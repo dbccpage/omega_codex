@@ -10,21 +10,30 @@ Consolidates the verified Slice M2 certificates (`evidence/m2_sr_gr_holonomy_swa
 on declared **terms** (`Terms`, `supplies_terms`, `holds_on`):
 1. Genuine 6-element `S3` frame group, orthogonal `3x3` representation `repS3`, and conjugacy
    invariance of fixed-point counts and the non-identity commutator `[s01, s12] = c021`.
-2. Closed 4-leg discrete interferometer (`ClosedInterferometerLoop`) with explicit `splitLeg`,
-   `upperTravelLeg`, `holdLeg`, and `lowerRecombLeg` Lorentzian displacements, resolving the
-   `SD-02A` static-hold `V^2 = 1/2` Rindler-vs.-Schwarzschild clock collision (`SD-08B`):
+2. Closed 4-leg discrete interferometer (`ClosedInterferometerLoop`) supplying four Lorentzian leg
+   displacements (`splitLeg`, `upperTravelLeg`, `holdLeg`, `lowerRecombLeg`), a 4-edge `S3`
+   connection `conn`, and recombination phase `recombPhase` as independent fields (`SD-08B` on
+   assigned connection and calibrated phase; deriving two-arm timelike transport from leg geometry
+   and independently calibrating detector phase remains open in `SD-08D`):
    `srBoostDiamondLoop` realizes rational Pythagorean boost triples `(3, 4, 5)` and `(5, 12, 13)`
    with nonzero proper-time difference (`-16`) and pure-coboundary plaquette holonomy (`K = e`,
    `4 * p_+ = 4`), whereas `grTidalPlaquetteLoop` realizes contractible tidal plaquette holonomy
    (`[s01, s12] = c021 != e`, `4 * p_+ = 2`), invariant across all `6^4 = 1,296` four-vertex
-   `S3` regaugings (`closed_loop_separates_sr_rindler_from_gr_tidal_across_all_vertex_regaugings`).
-3. Simply connected `2x2` Thomas-Wigner coboundary factorization over any group law (`Board G`),
+   `S3` regaugings (`closed_loop_separates_sr_rindler_from_gr_tidal_across_all_vertex_regaugings`),
+   paired with connection-exchange and `i`-phase diagnostic controls
+   (`interferometer_reads_assigned_connection_and_phase_controls`) and the exact Carroll radial
+   orthonormal-frame boost-connection rectangle benchmark (`95/512` vs `0` in
+   `carroll_radial_boost_rectangle_rindler_zero_vs_schwarzschild_95_512`).
+3. Contractible `2x2` Thomas-Wigner coboundary factorization over any group law (`GridBoard G`),
    single-edge hold vs. tidal 2-cell non-cancellation across all vertex gauges, and the exact
    `pi`-phase sign-aliasing / angle-reflection boundary (`tagged_pi_alias_and_orientation_boundary`).
 4. Multi-hinge discrete Regge complex (`MultiHingeReggeComplex`), discrete Bianchi cocycle
-   identity `d1 (d0 phi) = 0`, positive-definite stiffness uniqueness and cleared-denominator
-   `SD-06B` mass-normalized two-species backreaction (`multi_hinge_bianchi_identity_and_stiffness_uniqueness`),
-   plus `OWE-10704` bare-scale freedom and `OWE-10705` zero-stiffness dichotomy
+   identity `d1 (d0 phi) = 0`, 3-hinge Bianchi-constrained equilibrium uniqueness when a stationary
+   point exists, modulo-`im B^T` matter-load distinguishability with explicit `(0, 0, 0)` vs.
+   `(1, 1, 1)` gauge-kernel collision (`bianchi_im_bt_kernel_witness_and_load_distinguishability`),
+   unconstrained scalar species-ratio criterion under nonzero masses (`m_a != 0, m_b != 0` in
+   `multi_hinge_bianchi_identity_and_stiffness_uniqueness`), plus `OWE-10704` bare-scale freedom
+   and `OWE-10705` zero-stiffness dichotomy
    (`multi_hinge_preserves_owe10704_scale_freedom_and_owe10705_zero_alpha_degeneracy`).
 5. Sub-triangulation refinement non-uniqueness (`OWE-10706` / `SD-08C`): explicit 4-hinge fans
    `R_A` and `R_B` share coarse plaquette holonomy and discrete Bianchi closure yet diverge on
@@ -255,9 +264,38 @@ def SchwarzschildStaticHoldSpec.quarterTurns (h : SchwarzschildStaticHoldSpec) :
     if d = 0 || h.n2Num * h.n1Den < h.n1Num * h.n2Den then none
     else if num4 % d = 0 then some (num4 / d) else none
 
-/-- Closed 4-leg interferometer with explicit `splitLeg`, `upperTravelLeg`, `holdLeg`,
-`lowerRecombLeg` proper-time/Minkowski increments, 4-edge `S3` plaquette connection,
-static-hold quarter-turn clock datum, and recombination reference phase. -/
+/-- Exact rational `(num, den)` subtraction `(n1, d1) - (n2, d2) = (n1 * d2 - n2 * d1, d1 * d2)`. -/
+def ratSubPair (x y : Int × Int) : Int × Int :=
+  (x.1 * y.2 - y.1 * x.2, x.2 * y.2)
+
+/-- Exact rational equality with explicit nonzero denominators (`x.2 ≠ 0 ∧ y.2 ≠ 0`). -/
+def ratEqNonzeroDen (x y : Int × Int) : Prop :=
+  x.2 ≠ 0 ∧ y.2 ≠ 0 ∧ x.1 * y.2 = y.1 * x.2
+
+/-- Orthonormal-frame Rindler radial boost-connection rectangle difference `a - a` over
+unit coordinate time `dt = 1` across two static-hold heights (`N'(ell) = a` constant). -/
+def rindlerRectBoostLoop (a : Int × Int) : Int × Int :=
+  ratSubPair a a
+
+/-- Orthonormal-frame Schwarzschild radial boost rate `N'(ell) = 1 / (2 r^2)` (`r_s = 1`,
+`ds^2 = -N(ell)^2 dt^2 + d ell^2`) at rational radius `r = rNum / rDen`, represented as
+`(rDen^2, 2 * rNum^2)`. -/
+def schwarzschildRadialBoostRate (rNum rDen : Int) : Int × Int :=
+  (rDen * rDen, 2 * rNum * rNum)
+
+/-- Orthonormal-frame Schwarzschild radial boost-connection rectangle loop difference over
+unit coordinate time `dt = 1` across `r_1` and `r_2`: `1 / (2 r_1^2) - 1 / (2 r_2^2)`. -/
+def schwarzschildRectBoostLoop (h : SchwarzschildStaticHoldSpec) : Int × Int :=
+  ratSubPair
+    (schwarzschildRadialBoostRate (Int.ofNat h.r1Num) (Int.ofNat h.r1Den))
+    (schwarzschildRadialBoostRate (Int.ofNat h.r2Num) (Int.ofNat h.r2Den))
+
+/-- Closed 4-leg interferometer supplying four explicit timelike Minkowski leg displacements
+(`splitLeg`, `upperTravelLeg`, `holdLeg`, `lowerRecombLeg`), a 4-edge `S3` plaquette connection
+`conn`, a static-hold quarter-turn clock datum, and a recombination reference phase `recombPhase`
+as independent fields. Closed-loop readout `closedLoopPPlusNum4` evaluates the assigned connection
+and calibrated recombination phase (`SD-08B`); deriving two-arm timelike transport from leg
+geometry and independently calibrating detector phase is tracked as open bridge `SD-08D`. -/
 structure ClosedInterferometerLoop where
   splitLeg : LorentzLeg
   upperTravelLeg : LorentzLeg
@@ -325,6 +363,18 @@ def grTidalPlaquetteLoop : ClosedInterferometerLoop where
   holdQuarterTurns := canonicalSchwarzschildHold.quarterTurns
   recombPhase := .one
   baseQutrit := .p0
+
+/-- Diagnostic control: SR boost-diamond leg kinematics paired with the curved tidal connection. -/
+def srLegsWithGrConnLoop : ClosedInterferometerLoop :=
+  { srBoostDiamondLoop with conn := grTidalPlaquetteLoop.conn }
+
+/-- Diagnostic control: GR plaquette leg kinematics paired with the flat pure-coboundary connection. -/
+def grLegsWithSrConnLoop : ClosedInterferometerLoop :=
+  { grTidalPlaquetteLoop with conn := srBoostDiamondLoop.conn }
+
+/-- Diagnostic control: SR boost-diamond loop with recombination phase shifted to `posI` (`i`). -/
+def srFlatPhasePosILoop : ClosedInterferometerLoop :=
+  { srBoostDiamondLoop with recombPhase := .posI }
 
 private theorem compConjS3 (g1 h1 a g0 h0 : S3) :
     mulS3 (mulS3 g1 (mulS3 (mulS3 h1 a) (invS3 h0))) (invS3 g0) =
@@ -458,7 +508,69 @@ theorem closed_loop_separates_sr_rindler_from_gr_tidal_across_all_vertex_regaugi
   · rw [hs.1]; intro hEq; exact hg.1 hEq.symm
   · rw [hs.2, hg.2.2.2]; decide
 
-/-! ## 3. Simply Connected `2x2` Thomas-Wigner Coboundary & `pi`-Phase Aliasing Fence -/
+/-- Connection-exchange and phase-shift diagnostic controls (`SD-08B` / `SD-08D` scope fence):
+exchanging assigned connections (`SR` legs with tidal `conn` gives `4 * p_+ = 2`, i.e. `p_+ = 1/2`;
+tidal legs with flat `conn` gives `4 * p_+ = 4`, i.e. `p_+ = 1`) and shifting the flat loop's
+recombination phase to `posI` (`i`) gives `4 * p_+ = 2` (`p_+ = 1/2`) across all `6^4 = 1,296`
+four-vertex `S3` regaugings, showing directly that `closedLoopPPlusNum4` reads the assigned
+connection and recombination phase rather than deriving transport from leg displacements alone. -/
+theorem interferometer_reads_assigned_connection_and_phase_controls :
+    srLegsWithGrConnLoop.legsValidB = true ∧
+    srLegsWithGrConnLoop.closesB = true ∧
+    srLegsWithGrConnLoop.properTimeDiff = -16 ∧
+    grLegsWithSrConnLoop.legsValidB = true ∧
+    grLegsWithSrConnLoop.closesB = true ∧
+    grLegsWithSrConnLoop.properTimeDiff = -2 ∧
+    srFlatPhasePosILoop.legsValidB = true ∧
+    srFlatPhasePosILoop.closesB = true ∧
+    (∀ g : VertexGauge,
+      (srLegsWithGrConnLoop.regauge g).conn.holonomy ≠ .e ∧
+      (srLegsWithGrConnLoop.regauge g).closedLoopPPlusNum4 = 2 ∧
+      (grLegsWithSrConnLoop.regauge g).conn.holonomy = .e ∧
+      (grLegsWithSrConnLoop.regauge g).closedLoopPPlusNum4 = 4 ∧
+      (srFlatPhasePosILoop.regauge g).conn.holonomy = .e ∧
+      (srFlatPhasePosILoop.regauge g).closedLoopPPlusNum4 = 2) := by
+  refine ⟨by decide, by decide, by decide, by decide, by decide, by decide, by decide, by decide, ?_⟩
+  intro g
+  have hs := sr_boost_diamond_zero_curvature_holonomy.2.2.2.2.2.2.2 g
+  have hg := gr_tidal_plaquette_regauging_invariant.2.2.2.2.2.2 g
+  have hSwapSRHol : (srLegsWithGrConnLoop.regauge g).conn.holonomy ≠ .e := hg.1
+  have hSwapGRHol : (grLegsWithSrConnLoop.regauge g).conn.holonomy = .e := hs.1
+  have hPhaseHol : (srFlatPhasePosILoop.regauge g).conn.holonomy = .e := hs.1
+  refine ⟨hSwapSRHol, ?_, hSwapGRHol, ?_, hPhaseHol, ?_⟩
+  · rw [closedLoopPPlusNum4_regauge]; decide
+  · rw [closedLoopPPlusNum4_regauge]; decide
+  · rw [closedLoopPPlusNum4_regauge]; decide
+
+/-- Exact Carroll radial orthonormal-frame boost-connection (`N'(ell) dt`) rectangle benchmark
+over unit coordinate time (`dt = 1`) across static-hold heights (`SD-08B`, with two-arm timelike
+transport and independent detector-phase calibration kept open in `SD-08D`):
+Rindler constant slope `a` cancels (`a - a = 0`), whereas Schwarzschild (`r_s = 1`,
+`N'(ell) = 1 / (2 r^2)`) across `r_1 = 4/3` (`9/32`) and `r_2 = 16/7` (`49/512`) yields exact
+non-canceling boost-loop residual `9/32 - 49/512 = 95/512 != 0` (`gcd(95, 512) = 1`). -/
+theorem carroll_radial_boost_rectangle_rindler_zero_vs_schwarzschild_95_512 :
+    (∀ aNum aDen : Int, aDen ≠ 0 →
+      ratEqNonzeroDen (rindlerRectBoostLoop (aNum, aDen)) (0, 1)) ∧
+    schwarzschildRadialBoostRate (Int.ofNat canonicalSchwarzschildHold.r1Num)
+      (Int.ofNat canonicalSchwarzschildHold.r1Den) = (9, 32) ∧
+    schwarzschildRadialBoostRate (Int.ofNat canonicalSchwarzschildHold.r2Num)
+      (Int.ofNat canonicalSchwarzschildHold.r2Den) = (49, 512) ∧
+    ratEqNonzeroDen (schwarzschildRectBoostLoop canonicalSchwarzschildHold) (95, 512) ∧
+    ¬ ratEqNonzeroDen (schwarzschildRectBoostLoop canonicalSchwarzschildHold) (0, 1) ∧
+    Nat.gcd 95 512 = 1 := by
+  refine ⟨?_, rfl, rfl, ?_, ?_, by decide⟩
+  · intro aNum aDen hDen
+    refine ⟨?_, by decide, ?_⟩
+    · dsimp [rindlerRectBoostLoop, ratSubPair]
+      intro hMul
+      rcases Int.mul_eq_zero.mp hMul with h | h <;> exact hDen h
+    · dsimp [rindlerRectBoostLoop, ratSubPair]
+      rw [Int.sub_self, Int.zero_mul, Int.zero_mul]
+  · refine ⟨by decide, by decide, by decide⟩
+  · intro h
+    exact absurd h.2.2 (by decide)
+
+/-! ## 3. Contractible `2x2` Thomas-Wigner Coboundary & `pi`-Phase Aliasing Fence -/
 
 structure GroupLaw (G : Type u) where
   one : G
@@ -838,13 +950,23 @@ def BianchiStationary3 (denom : Int) (C : MultiHingeReggeComplex 3 3)
     (C.alpha hIdx1 * (k hIdx1 - denom * C.kappa0 hIdx1) + denom * load hIdx1) * v hIdx1 +
     (C.alpha hIdx2 * (k hIdx2 - denom * C.kappa0 hIdx2) + denom * load hIdx2) * v hIdx2 = 0
 
-/-- Cleared-denominator `SD-06B` stationary numerator `kStarNum = alpha * kappa0 - g * tau`
-over common denominator `alpha`, with mass-normalized shift numerator/denominator
-`(kappa0 - kStar) / m = (g * tau) / (alpha * m)`. -/
+/-- Image of `B^T` for `B = (1, 1, 1)` on 3 hinges: uniform gauge-shift loads `(c, c, c)`
+annihilated on the Bianchi tangent kernel `v_0 + v_1 + v_2 = 0`. -/
+def InImBTranspose3 (u : Fin 3 → Int) : Prop :=
+  ∃ c : Int, u hIdx0 = c ∧ u hIdx1 = c ∧ u hIdx2 = c
+
+def zeroLoad3 : Fin 3 → Int := fun _ => 0
+def onesLoad3 : Fin 3 → Int := fun _ => 1
+def zeroHinges3 : Fin 3 → Int := fun _ => 0
+
+def unitFlatTriangleComplex : MultiHingeReggeComplex 3 3 :=
+  triangleReggeComplex 1 1 1 0 0 0
+
+/-- Cleared-denominator `SD-06B` unconstrained scalar species shift numerator/denominator
+`(kappa0 - kStar) / m = (g * tau) / (alpha * m)` (requiring `alpha > 0` and `m ≠ 0` so
+denominator `alpha * m ≠ 0`). -/
 def sd06bShiftPair (alpha g tau m : Int) : Int × Int :=
   (g * tau, alpha * m)
-
-def ratCrossEq (x y : Int × Int) : Prop := x.1 * y.2 = y.1 * x.2
 
 private theorem singleHingeEnergy_diff (a k0 l x : Int) :
     singleHingeEnergy a k0 l (x + 1) - singleHingeEnergy a k0 l (x - 1) =
@@ -944,9 +1066,10 @@ private theorem pos_quad_sum3_zero {a0 a1 a2 u0 u1 u2 : Int}
     · rcases Int.mul_eq_zero.mp h with h' | h' <;> exact h'
   exact ⟨hu0, hu1, hu2⟩
 
-/-- Discrete Bianchi cocycle identity (`bianchi (d0 phi) = 0`), positive-definite stiffness
-uniqueness on the Bianchi-admissible subspace over cleared denominators, and cleared-denominator
-`SD-06B` mass-normalized two-species backreaction (`1/2 = 1/2` vs. `1/200 != 1/2`). -/
+/-- Discrete Bianchi cocycle identity (`bianchi (d0 phi) = 0`), 3-hinge positive-definite
+stiffness uniqueness when a Bianchi-stationary equilibrium exists, and separate unconstrained
+scalar `SD-06B` species-ratio equivalence under explicit nonzero mass guards (`m_a ≠ 0`, `m_b ≠ 0`,
+rejecting `m = 0` zero denominators; `1/2 = 1/2` vs. `1/200 != 1/2`). -/
 theorem multi_hinge_bianchi_identity_and_stiffness_uniqueness :
     (∀ (a0 a1 a2 k00 k01 k02 : Int) (phi : Fin 3 → Int),
       (triangleReggeComplex a0 a1 a2 k00 k01 k02).bianchi
@@ -957,14 +1080,17 @@ theorem multi_hinge_bianchi_identity_and_stiffness_uniqueness :
       BianchiStationary3 denom (triangleReggeComplex a0 a1 a2 k00 k01 k02) load k2 →
       k1 = k2) ∧
     (∀ (alpha tau g_a m_a g_b m_b : Int),
-      0 < alpha → tau ≠ 0 →
-      (ratCrossEq (sd06bShiftPair alpha g_a tau m_a) (sd06bShiftPair alpha g_b tau m_b) ↔
+      0 < alpha → tau ≠ 0 → m_a ≠ 0 → m_b ≠ 0 →
+      (sd06bShiftPair alpha g_a tau m_a).2 ≠ 0 ∧
+      (sd06bShiftPair alpha g_b tau m_b).2 ≠ 0 ∧
+      (ratEqNonzeroDen (sd06bShiftPair alpha g_a tau m_a) (sd06bShiftPair alpha g_b tau m_b) ↔
         g_a * m_b = g_b * m_a)) ∧
-    ratCrossEq (sd06bShiftPair 4 2 3 3) (1, 2) ∧
-    ratCrossEq (sd06bShiftPair 4 4 3 6) (1, 2) ∧
-    ¬ ratCrossEq (sd06bShiftPair 4 4 3 600) (1, 2) ∧
-    ratCrossEq (sd06bShiftPair 4 4 3 600) (1, 200) := by
-  refine ⟨?_, ?_, ?_, ?_, ?_, ?_, ?_⟩
+    (∀ alpha g tau : Int, ¬ ratEqNonzeroDen (sd06bShiftPair alpha g tau 0) (1, 2)) ∧
+    ratEqNonzeroDen (sd06bShiftPair 4 2 3 3) (1, 2) ∧
+    ratEqNonzeroDen (sd06bShiftPair 4 4 3 6) (1, 2) ∧
+    ¬ ratEqNonzeroDen (sd06bShiftPair 4 4 3 600) (1, 2) ∧
+    ratEqNonzeroDen (sd06bShiftPair 4 4 3 600) (1, 200) := by
+  refine ⟨?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_⟩
   · intro a0 a1 a2 k00 k01 k02 phi
     dsimp [triangleReggeComplex, hIdx0, hIdx1, hIdx2]
     omega
@@ -1015,12 +1141,26 @@ theorem multi_hinge_bianchi_identity_and_stiffness_uniqueness :
     | ⟨2, _⟩ =>
         have hi : (⟨2, ‹_›⟩ : Fin 3) = hIdx2 := rfl
         rw [hi]; dsimp [u] at hu2; omega
-  · intro alpha tau g_a m_a g_b m_b hAlpha hTau
-    dsimp [ratCrossEq, sd06bShiftPair]
+  · intro alpha tau g_a m_a g_b m_b hAlpha hTau hMa hMb
+    have hDenA : (sd06bShiftPair alpha g_a tau m_a).2 ≠ 0 := by
+      dsimp [sd06bShiftPair]
+      intro hMul
+      rcases Int.mul_eq_zero.mp hMul with hA | hM
+      · omega
+      · exact hMa hM
+    have hDenB : (sd06bShiftPair alpha g_b tau m_b).2 ≠ 0 := by
+      dsimp [sd06bShiftPair]
+      intro hMul
+      rcases Int.mul_eq_zero.mp hMul with hA | hM
+      · omega
+      · exact hMb hM
+    refine ⟨hDenA, hDenB, ?_⟩
     have hSwap : ∀ x y z w : Int, (x * y) * (z * w) = (z * y) * (x * w) := fun x y z w => by
       simp only [Int.mul_left_comm, Int.mul_comm]
     constructor
-    · intro hCross
+    · intro hEq
+      have hCross := hEq.2.2
+      dsimp [sd06bShiftPair] at hCross
       have hFact : (alpha * tau) * (g_a * m_b - g_b * m_a) = 0 := by
         rw [Int.mul_sub]
         have hL : (alpha * tau) * (g_a * m_b) = (g_a * tau) * (alpha * m_b) := hSwap alpha tau g_a m_b
@@ -1032,14 +1172,127 @@ theorem multi_hinge_bianchi_identity_and_stiffness_uniqueness :
         · exact False.elim (hTau hT)
       · omega
     · intro hGM
+      refine ⟨hDenA, hDenB, ?_⟩
+      dsimp [sd06bShiftPair]
       have hL : (g_a * tau) * (alpha * m_b) = (alpha * tau) * (g_a * m_b) := hSwap g_a tau alpha m_b
       have hR : (g_b * tau) * (alpha * m_a) = (alpha * tau) * (g_b * m_a) := hSwap g_b tau alpha m_a
       rw [hL, hR, hGM]
-  · change (sd06bShiftPair 4 2 3 3).1 * 2 = 1 * (sd06bShiftPair 4 2 3 3).2; decide
-  · change (sd06bShiftPair 4 4 3 6).1 * 2 = 1 * (sd06bShiftPair 4 4 3 6).2; decide
-  · intro h; change (sd06bShiftPair 4 4 3 600).1 * 2 = 1 * (sd06bShiftPair 4 4 3 600).2 at h
-    revert h; decide
-  · change (sd06bShiftPair 4 4 3 600).1 * 200 = 1 * (sd06bShiftPair 4 4 3 600).2; decide
+  · intro alpha g tau h
+    have hz : (sd06bShiftPair alpha g tau 0).2 = 0 := by
+      dsimp [sd06bShiftPair]; exact Int.mul_zero alpha
+    exact h.1 hz
+  · exact ⟨by decide, by decide, by decide⟩
+  · exact ⟨by decide, by decide, by decide⟩
+  · intro h; exact absurd h.2.2 (by decide)
+  · exact ⟨by decide, by decide, by decide⟩
+
+/-- `im B^T` gauge-kernel collision witness and modulo-`im B^T` matter-load distinguishability
+on the 3-hinge Bianchi-constrained Regge model (`SD-06B`):
+1. With `B = (1, 1, 1)`, unit stiffness `(1, 1, 1)`, zero reference deficits `(0, 0, 0)`, and
+   `denom = 1`, distinct matter loads `zeroLoad3 = (0, 0, 0)` and `onesLoad3 = (1, 1, 1)` satisfy
+   `onesLoad3 - zeroLoad3 ∈ im B^T` and share the **exact same** constrained equilibrium
+   `zeroHinges3 = (0, 0, 0)`.
+2. For any `denom > 0`, two matter loads `load1` and `load2` admit a common Bianchi-stationary
+   hinge vector `kStar` if and only if `load1 - load2 ∈ im B^T`; hence `load1 - load2 ∉ im B^T`
+   strictly separates any Bianchi-stationary equilibria `k1 ≠ k2`. -/
+theorem bianchi_im_bt_kernel_witness_and_load_distinguishability :
+    zeroLoad3 ≠ onesLoad3 ∧
+    InImBTranspose3 (fun i => onesLoad3 i - zeroLoad3 i) ∧
+    BianchiStationary3 1 unitFlatTriangleComplex zeroLoad3 zeroHinges3 ∧
+    BianchiStationary3 1 unitFlatTriangleComplex onesLoad3 zeroHinges3 ∧
+    (∀ (denom a0 a1 a2 k00 k01 k02 : Int) (load1 load2 kStar : Fin 3 → Int),
+      0 < denom →
+      BianchiStationary3 denom (triangleReggeComplex a0 a1 a2 k00 k01 k02) load1 kStar →
+      (BianchiStationary3 denom (triangleReggeComplex a0 a1 a2 k00 k01 k02) load2 kStar ↔
+        InImBTranspose3 (fun i => load1 i - load2 i))) ∧
+    (∀ (denom a0 a1 a2 k00 k01 k02 : Int) (load1 load2 k1 k2 : Fin 3 → Int),
+      0 < denom →
+      BianchiStationary3 denom (triangleReggeComplex a0 a1 a2 k00 k01 k02) load1 k1 →
+      BianchiStationary3 denom (triangleReggeComplex a0 a1 a2 k00 k01 k02) load2 k2 →
+      ¬ InImBTranspose3 (fun i => load1 i - load2 i) →
+      k1 ≠ k2) := by
+  have hNe : zeroLoad3 ≠ onesLoad3 := by
+    intro hEq
+    have h0 := congrFun hEq hIdx0
+    exact (by decide : (0 : Int) ≠ 1) h0
+  have hImOnes : InImBTranspose3 (fun i => onesLoad3 i - zeroLoad3 i) :=
+    ⟨1, rfl, rfl, rfl⟩
+  have hZeroSt : BianchiStationary3 1 unitFlatTriangleComplex zeroLoad3 zeroHinges3 := by
+    refine ⟨rfl, ?_⟩
+    intro v _
+    dsimp [unitFlatTriangleComplex, triangleReggeComplex, zeroLoad3, zeroHinges3, hIdx0, hIdx1, hIdx2]
+    omega
+  have hOnesSt : BianchiStationary3 1 unitFlatTriangleComplex onesLoad3 zeroHinges3 := by
+    refine ⟨rfl, ?_⟩
+    intro v hv
+    dsimp [unitFlatTriangleComplex, triangleReggeComplex, onesLoad3, zeroHinges3, hIdx0, hIdx1, hIdx2] at hv ⊢
+    omega
+  have hIff : ∀ (denom a0 a1 a2 k00 k01 k02 : Int) (load1 load2 kStar : Fin 3 → Int),
+      0 < denom →
+      BianchiStationary3 denom (triangleReggeComplex a0 a1 a2 k00 k01 k02) load1 kStar →
+      (BianchiStationary3 denom (triangleReggeComplex a0 a1 a2 k00 k01 k02) load2 kStar ↔
+        InImBTranspose3 (fun i => load1 i - load2 i)) := by
+    intro denom a0 a1 a2 k00 k01 k02 load1 load2 kStar hDen hSt1
+    let C := triangleReggeComplex a0 a1 a2 k00 k01 k02
+    constructor
+    · intro hSt2
+      let v01 : Fin 3 → Int := fun i => if i = hIdx0 then 1 else if i = hIdx1 then -1 else 0
+      let v12 : Fin 3 → Int := fun i => if i = hIdx1 then 1 else if i = hIdx2 then -1 else 0
+      have hv01 : C.bianchi v01 = 0 := rfl
+      have hv12 : C.bianchi v12 = 0 := rfl
+      have eq1_01 := hSt1.2 v01 hv01
+      have eq2_01 := hSt2.2 v01 hv01
+      have eq1_12 := hSt1.2 v12 hv12
+      have eq2_12 := hSt2.2 v12 hv12
+      have hv01_0 : v01 hIdx0 = 1 := rfl
+      have hv01_1 : v01 hIdx1 = -1 := rfl
+      have hv01_2 : v01 hIdx2 = 0 := rfl
+      have hv12_0 : v12 hIdx0 = 0 := rfl
+      have hv12_1 : v12 hIdx1 = 1 := rfl
+      have hv12_2 : v12 hIdx2 = -1 := rfl
+      rw [hv01_0, hv01_1, hv01_2] at eq1_01 eq2_01
+      rw [hv12_0, hv12_1, hv12_2] at eq1_12 eq2_12
+      have hDiff01 : denom * ((load1 hIdx0 - load2 hIdx0) - (load1 hIdx1 - load2 hIdx1)) = 0 := by
+        simp only [Int.mul_sub]
+        omega
+      have hDiff12 : denom * ((load1 hIdx1 - load2 hIdx1) - (load1 hIdx2 - load2 hIdx2)) = 0 := by
+        simp only [Int.mul_sub]
+        omega
+      have hd01 : load1 hIdx0 - load2 hIdx0 = load1 hIdx1 - load2 hIdx1 := by
+        rcases Int.mul_eq_zero.mp hDiff01 with hd | hsub
+        · omega
+        · omega
+      have hd12 : load1 hIdx1 - load2 hIdx1 = load1 hIdx2 - load2 hIdx2 := by
+        rcases Int.mul_eq_zero.mp hDiff12 with hd | hsub
+        · omega
+        · omega
+      exact ⟨load1 hIdx0 - load2 hIdx0, rfl, hd01.symm, (hd01.trans hd12).symm⟩
+    · intro ⟨c, hc0, hc1, hc2⟩
+      dsimp at hc0 hc1 hc2
+      refine ⟨hSt1.1, ?_⟩
+      intro v hv
+      have h1 := hSt1.2 v hv
+      have hl0 : load2 hIdx0 = load1 hIdx0 - c := by omega
+      have hl1 : load2 hIdx1 = load1 hIdx1 - c := by omega
+      have hl2 : load2 hIdx2 = load1 hIdx2 - c := by omega
+      have hB : v hIdx0 + v hIdx1 + v hIdx2 = 0 := hv
+      have hShift :
+          (denom * c) * v hIdx0 + (denom * c) * v hIdx1 + (denom * c) * v hIdx2 = 0 := by
+        rw [← Int.mul_add (denom * c) (v hIdx0) (v hIdx1),
+            ← Int.mul_add (denom * c) (v hIdx0 + v hIdx1) (v hIdx2),
+            hB, Int.mul_zero]
+      have hStep : ∀ (p l d c0 w : Int),
+          (p + d * (l - c0)) * w = (p + d * l) * w - (d * c0) * w := fun p l d c0 w => by
+        rw [Int.mul_sub, ← Int.add_sub_assoc, Int.sub_mul]
+      rw [hl0, hl1, hl2, hStep, hStep, hStep]
+      have hRearr : ∀ (r0 s0 r1 s1 r2 s2 : Int),
+          (r0 - s0) + (r1 - s1) + (r2 - s2) = (r0 + r1 + r2) - (s0 + s1 + s2) :=
+        fun _ _ _ _ _ _ => by omega
+      rw [hRearr, h1, hShift, Int.sub_zero]
+  refine ⟨hNe, hImOnes, hZeroSt, hOnesSt, hIff, ?_⟩
+  intro denom a0 a1 a2 k00 k01 k02 load1 load2 k1 k2 hDen hSt1 hSt2 hNotIm hEq
+  subst hEq
+  exact hNotIm ((hIff denom a0 a1 a2 k00 k01 k02 load1 load2 k1 hDen hSt1).mp hSt2)
 
 /-- `OWE-10704` bare-scale freedom (uniform positive unit rescaling `s > 0` preserves stationary
 multi-hinge configurations, keeping `G` and `hbar` as external `Terms`) and `OWE-10705`
@@ -1236,10 +1489,13 @@ end Chalmers.ClosedInterferometerRegge
 #print axioms Chalmers.ClosedInterferometerRegge.sr_boost_diamond_zero_curvature_holonomy
 #print axioms Chalmers.ClosedInterferometerRegge.gr_tidal_plaquette_regauging_invariant
 #print axioms Chalmers.ClosedInterferometerRegge.closed_loop_separates_sr_rindler_from_gr_tidal_across_all_vertex_regaugings
+#print axioms Chalmers.ClosedInterferometerRegge.interferometer_reads_assigned_connection_and_phase_controls
+#print axioms Chalmers.ClosedInterferometerRegge.carroll_radial_boost_rectangle_rindler_zero_vs_schwarzschild_95_512
 #print axioms Chalmers.ClosedInterferometerRegge.thomas_wigner_flat_holonomy_factors_as_pure_coboundary
 #print axioms Chalmers.ClosedInterferometerRegge.rindler_matches_single_edge_hold_not_tidal_2cell
 #print axioms Chalmers.ClosedInterferometerRegge.tagged_pi_alias_and_orientation_boundary
 #print axioms Chalmers.ClosedInterferometerRegge.multi_hinge_bianchi_identity_and_stiffness_uniqueness
+#print axioms Chalmers.ClosedInterferometerRegge.bianchi_im_bt_kernel_witness_and_load_distinguishability
 #print axioms Chalmers.ClosedInterferometerRegge.multi_hinge_preserves_owe10704_scale_freedom_and_owe10705_zero_alpha_degeneracy
 #print axioms Chalmers.ClosedInterferometerRegge.refinements_share_coarse_holonomy_and_bianchi
 #print axioms Chalmers.ClosedInterferometerRegge.refinements_diverge_on_quadratic_curvature_energy

@@ -1,5 +1,5 @@
 """Exact zero-float verifier for Slice M2: Closed-Interferometer SR vs. GR Holonomy
-and Multi-Hinge Discrete Regge Calculus (SD-02A, SD-05A/B, SD-06A/B, SD-08A/B/C,
+and Multi-Hinge Discrete Regge Calculus (SD-02A, SD-05A/B, SD-06A/B, SD-08A/B/C/D,
 CH-06, GR-04, OWE-10704..10706).
 
 Standard library only; exact arithmetic over int, bool, fractions.Fraction,
@@ -185,7 +185,13 @@ class PlaquetteConnection:
 
 @dataclass(frozen=True)
 class ClosedInterferometerLoop:
-    """Closed 4-leg discrete interferometer on 12-dim (Q_path x Qutrit_S3 x F)."""
+    """Closed 4-leg discrete interferometer on 12-dim (Q_path x Qutrit_S3 x F).
+
+    Supplies leg kinematics, the 4-edge S_3 connection `conn`, and `recomb_phase`
+    as independent fields (SD-08B holds on the assigned connection and calibrated
+    recombination phase; deriving two-arm timelike transport from leg geometry
+    and independently calibrating detector phase remains open in SD-08D).
+    """
 
     split_leg: LorentzLeg
     upper_travel_leg: LorentzLeg
@@ -508,6 +514,78 @@ def verify_closed_interferometer_and_1296_regaugings() -> dict[str, object]:
     if sr_hol_images != {E_S3} or gr_hol_images != {C012_S3, C021_S3} or not sr_hol_images.isdisjoint(gr_hol_images):
         raise ValueError("SR and GR holonomy conjugacy classes failed disjointness")
 
+    # Connection-exchange and i-phase diagnostic controls (SD-08B / SD-08D scope fence)
+    sr_legs_gr_conn = ClosedInterferometerLoop(
+        split_leg=sr_loop.split_leg,
+        upper_travel_leg=sr_loop.upper_travel_leg,
+        hold_leg=sr_loop.hold_leg,
+        lower_recomb_leg=sr_loop.lower_recomb_leg,
+        conn=gr_loop.conn,
+        hold_dtau=sr_loop.hold_dtau,
+        recomb_phase=C_ONE,
+        init_qutrit=sr_loop.init_qutrit,
+        flag_active=True,
+    )
+    gr_legs_sr_conn = ClosedInterferometerLoop(
+        split_leg=gr_loop.split_leg,
+        upper_travel_leg=gr_loop.upper_travel_leg,
+        hold_leg=gr_loop.hold_leg,
+        lower_recomb_leg=gr_loop.lower_recomb_leg,
+        conn=sr_loop.conn,
+        hold_dtau=gr_loop.hold_dtau,
+        recomb_phase=C_ONE,
+        init_qutrit=gr_loop.init_qutrit,
+        flag_active=True,
+    )
+    sr_flat_phase_i = ClosedInterferometerLoop(
+        split_leg=sr_loop.split_leg,
+        upper_travel_leg=sr_loop.upper_travel_leg,
+        hold_leg=sr_loop.hold_leg,
+        lower_recomb_leg=sr_loop.lower_recomb_leg,
+        conn=sr_loop.conn,
+        hold_dtau=sr_loop.hold_dtau,
+        recomb_phase=C_I,
+        init_qutrit=sr_loop.init_qutrit,
+        flag_active=True,
+    )
+    ctrl_sr_gr = evolve_closed_loop_12d_density(sr_legs_gr_conn)
+    ctrl_gr_sr = evolve_closed_loop_12d_density(gr_legs_sr_conn)
+    ctrl_phase_i = evolve_closed_loop_12d_density(sr_flat_phase_i)
+    if (
+        sr_legs_gr_conn.proper_time_diff() != -16
+        or ctrl_sr_gr["holonomy"] != C021_S3
+        or ctrl_sr_gr["p_plus_fwd"] != R_HALF
+        or gr_legs_sr_conn.proper_time_diff() != -2
+        or ctrl_gr_sr["holonomy"] != E_S3
+        or ctrl_gr_sr["p_plus_fwd"] != R_ONE
+        or sr_flat_phase_i.proper_time_diff() != -16
+        or ctrl_phase_i["holonomy"] != E_S3
+        or ctrl_phase_i["p_plus_fwd"] != R_HALF
+    ):
+        raise ValueError("Connection-exchange or i-phase control 12x12 readout mismatch")
+    for g0 in ALL_S3:
+        g_rep = (g0, S01_S3, C012_S3, S12_S3)
+        if (
+            evolve_closed_loop_12d_density(sr_legs_gr_conn.regauge(g_rep))["p_plus_fwd"] != R_HALF
+            or evolve_closed_loop_12d_density(gr_legs_sr_conn.regauge(g_rep))["p_plus_fwd"] != R_ONE
+            or evolve_closed_loop_12d_density(sr_flat_phase_i.regauge(g_rep))["p_plus_fwd"] != R_HALF
+        ):
+            raise ValueError("Regauged connection-exchange or i-phase control failed")
+
+    # Carroll radial orthonormal-frame boost-connection N'(ell) dt rectangle benchmark (dt = 1)
+    r1_rect, r2_rect = Fraction(4, 3), Fraction(16, 7)
+    rindler_boost_rect = Fraction(7, 5) - Fraction(7, 5)
+    schwarz_rate_r1 = ONE / (2 * r1_rect * r1_rect)
+    schwarz_rate_r2 = ONE / (2 * r2_rect * r2_rect)
+    schwarz_boost_rect = schwarz_rate_r1 - schwarz_rate_r2
+    if (
+        rindler_boost_rect != ZERO
+        or schwarz_rate_r1 != Fraction(9, 32)
+        or schwarz_rate_r2 != Fraction(49, 512)
+        or schwarz_boost_rect != Fraction(95, 512)
+    ):
+        raise ValueError("Carroll radial boost-connection rectangle benchmark (95/512 vs 0) failed")
+
     # Rational SO^+(1, 2) Thomas-Wigner rotation + 2x2 flat coboundary grid check (Packet 02)
     i3_f = fmat_id(3)
 
@@ -600,7 +678,21 @@ def verify_closed_interferometer_and_1296_regaugings() -> dict[str, object]:
             gr_res0["p_plus_fwd"].format_exact(),
             gr_res0["p_plus_shadow"].format_exact(),
         ],
-        "thomas_wigner_so12_cos_sin": ["40/41", "9/41"],
+        "assigned_connection_and_phase_controls_p_plus": {
+            "sr_legs_gr_conn": ctrl_sr_gr["p_plus_fwd"].format_exact(),
+            "gr_legs_sr_conn": ctrl_gr_sr["p_plus_fwd"].format_exact(),
+            "sr_flat_phase_i": ctrl_phase_i["p_plus_fwd"].format_exact(),
+        },
+        "carroll_radial_boost_rectangle": {
+            "rindler_loop": str(rindler_boost_rect),
+            "schwarzschild_r1_rate": str(schwarz_rate_r1),
+            "schwarzschild_r2_rate": str(schwarz_rate_r2),
+            "schwarzschild_loop": str(schwarz_boost_rect),
+        },
+        "thomas_wigner_so12_cos_sin": [
+            str(wigner_rot[1][1]),
+            str(wigner_rot[2][1]),
+        ],
         "flat_2x2_perimeter_identity": True,
         "pi_alias_reflection_fixed_quarters": fixed_quarter_angles,
     }
@@ -655,6 +747,23 @@ def rational_log_midpoint_trapezoid_bounds(
         lower += step / mid
         upper += step * HALF * (ONE / a + ONE / b)
     return lower, upper
+
+
+def sd06b_mass_normalized_shift(
+    alpha: Fraction,
+    kappa0: Fraction,
+    coupling_g: Fraction,
+    tau: Fraction,
+    mass: Fraction,
+) -> Fraction:
+    """Unconstrained scalar SD-06B mass-normalized shift (kappa0 - k_star) / mass
+    with explicit positive-stiffness and nonzero-mass guards."""
+    if alpha <= ZERO:
+        raise ValueError("SD-06B stiffness alpha must be strictly positive")
+    if mass == ZERO:
+        raise ValueError("SD-06B species mass must be nonzero")
+    k_star = kappa0 - (coupling_g * tau) / alpha
+    return (kappa0 - k_star) / mass
 
 
 def verify_multi_hinge_regge_benchmarks_and_fences() -> dict[str, object]:
@@ -718,16 +827,41 @@ def verify_multi_hinge_regge_benchmarks_and_fences() -> dict[str, object]:
     if fmat_mul(d_tri_tet, d_edge_tri) != fmat_zero(5, 10):
         raise ValueError("4-simplex 10-hinge discrete Bianchi d2 o d1 != 0")
 
-    # 2. Exact KKT Bianchi-constrained 3-hinge Regge equilibrium & OWE-10704 scale invariance
+    # 2. Exact KKT Bianchi-constrained 3-hinge Regge equilibrium, im B^T kernel witness & OWE-10704
+    bianchi_c = (ONE, ONE, ONE)
+    unit_alpha = (ONE, ONE, ONE)
+    zero_kappa0 = (ZERO, ZERO, ZERO)
+    k_zero_load, lam_zero = solve_bianchi_constrained_regge(
+        unit_alpha, zero_kappa0, (ZERO, ZERO, ZERO), bianchi_c
+    )
+    k_ones_load, lam_ones = solve_bianchi_constrained_regge(
+        unit_alpha, zero_kappa0, (ONE, ONE, ONE), bianchi_c
+    )
+    if (
+        k_zero_load != (ZERO, ZERO, ZERO)
+        or k_ones_load != (ZERO, ZERO, ZERO)
+        or k_zero_load != k_ones_load
+        or lam_zero == lam_ones
+    ):
+        raise ValueError("im B^T kernel witness failed: (0,0,0) and (1,1,1) must share equilibrium (0,0,0)")
+
     alpha_vec = (Fraction(2), Fraction(3), Fraction(6))
     kappa0_vec = (Fraction(1), Fraction(-2), ONE)  # satisfies B(kappa0) = 0
     load_t1 = (Fraction(3), Fraction(-3), ZERO)
+    load_t1_im_bt_shift = tuple(l_i + Fraction(5, 2) for l_i in load_t1)
     load_t2 = (Fraction(6), ZERO, Fraction(-6))
-    bianchi_c = (ONE, ONE, ONE)
     k_star_1, _ = solve_bianchi_constrained_regge(alpha_vec, kappa0_vec, load_t1, bianchi_c)
+    k_star_1_shift, _ = solve_bianchi_constrained_regge(
+        alpha_vec, kappa0_vec, load_t1_im_bt_shift, bianchi_c
+    )
     k_star_2, _ = solve_bianchi_constrained_regge(alpha_vec, kappa0_vec, load_t2, bianchi_c)
-    if sum(k_star_1, ZERO) != ZERO or sum(k_star_2, ZERO) != ZERO or k_star_1 == k_star_2:
-        raise ValueError("Distinct transverse matter loads failed unique Bianchi equilibrium separation")
+    if (
+        sum(k_star_1, ZERO) != ZERO
+        or sum(k_star_2, ZERO) != ZERO
+        or k_star_1 != k_star_1_shift
+        or k_star_1 == k_star_2
+    ):
+        raise ValueError("Modulo-im B^T matter-load equilibrium distinguishability failed")
 
     # OWE-10704: Uniform positive bare-unit rescaling s = 17/5 leaves k_star strictly unchanged
     scale_s = Fraction(17, 5)
@@ -740,17 +874,17 @@ def verify_multi_hinge_regge_benchmarks_and_fences() -> dict[str, object]:
     if k_star_scaled != k_star_1:
         raise ValueError("OWE-10704 violated: uniform positive scale s altered stationary hinges")
 
-    # 3. SD-06B: Two-species mass-normalized backreaction over cleared denominators & Fraction
+    # 3. SD-06B: Unconstrained scalar two-species mass-normalized shift with nonzero mass guard
     alpha_sd = Fraction(4)
     kappa0_sd = Fraction(5)
     tau_sd = Fraction(3)
     g_a, m_a = Fraction(2), Fraction(3)
     g_b, m_b = Fraction(4), Fraction(6)
-    k_a = kappa0_sd - (g_a * tau_sd) / alpha_sd
-    k_b = kappa0_sd - (g_b * tau_sd) / alpha_sd
-    shift_norm_a = (kappa0_sd - k_a) / m_a
-    shift_norm_b = (kappa0_sd - k_b) / m_b
-    shift_norm_bad = (kappa0_sd - k_b) / Fraction(600)
+    shift_norm_a = sd06b_mass_normalized_shift(alpha_sd, kappa0_sd, g_a, tau_sd, m_a)
+    shift_norm_b = sd06b_mass_normalized_shift(alpha_sd, kappa0_sd, g_b, tau_sd, m_b)
+    shift_norm_bad = sd06b_mass_normalized_shift(
+        alpha_sd, kappa0_sd, g_b, tau_sd, Fraction(600)
+    )
     if shift_norm_a != HALF or shift_norm_b != HALF or shift_norm_bad != Fraction(1, 200):
         raise ValueError("SD-06B mass-normalized shift check failed")
 
@@ -841,6 +975,10 @@ def verify_multi_hinge_regge_benchmarks_and_fences() -> dict[str, object]:
 
     return {
         "bianchi_3hinge_and_4simplex_10hinge_verified": True,
+        "im_bt_kernel_collision_zero_vs_ones_equilibrium": [
+            str(x) for x in k_ones_load
+        ],
+        "im_bt_modulo_load_invariance_verified": True,
         "k_star_t1": [str(x) for x in k_star_1],
         "k_star_t2": [str(x) for x in k_star_2],
         "owe10704_scale_invariance_verified": True,
@@ -982,13 +1120,34 @@ class ClosedInterferometerReggeAuditTests(unittest.TestCase):
         self.assertEqual(
             res["closed_loop_12d_p_plus_sr_vs_gr_vs_shadow"], ["1", "1/2", "1"]
         )
-        self.assertEqual(res["thomas_wigner_so12_cos_sin"], ["40/41", "9/41"])
+        self.assertEqual(
+            res["assigned_connection_and_phase_controls_p_plus"],
+            {
+                "sr_legs_gr_conn": "1/2",
+                "gr_legs_sr_conn": "1",
+                "sr_flat_phase_i": "1/2",
+            },
+        )
+        self.assertEqual(
+            res["carroll_radial_boost_rectangle"],
+            {
+                "rindler_loop": "0",
+                "schwarzschild_r1_rate": "9/32",
+                "schwarzschild_r2_rate": "49/512",
+                "schwarzschild_loop": "95/512",
+            },
+        )
+        self.assertEqual(res["thomas_wigner_so12_cos_sin"], ["40/41", "-9/41"])
         self.assertTrue(res["flat_2x2_perimeter_identity"])
         self.assertEqual(res["pi_alias_reflection_fixed_quarters"], [0, 2])
 
     def test_multi_hinge_regge_benchmarks_and_fences(self) -> None:
         res = verify_multi_hinge_regge_benchmarks_and_fences()
         self.assertTrue(res["bianchi_3hinge_and_4simplex_10hinge_verified"])
+        self.assertEqual(
+            res["im_bt_kernel_collision_zero_vs_ones_equilibrium"], ["0", "0", "0"]
+        )
+        self.assertTrue(res["im_bt_modulo_load_invariance_verified"])
         self.assertNotEqual(res["k_star_t1"], res["k_star_t2"])
         self.assertTrue(res["owe10704_scale_invariance_verified"])
         self.assertEqual(res["sd06b_mass_normalized_shifts"], ["1/2", "1/2", "1/200"])
@@ -1074,6 +1233,16 @@ class ClosedInterferometerReggeAuditTests(unittest.TestCase):
             self.assertNotEqual(
                 Fraction(1, 64) + coarse_term,
                 Fraction(9, 512) + coarse_term,
+            )
+
+        # Mutant 6: Zero species mass (m = 0) rejected by SD-06B mass-normalized shift guard
+        with self.assertRaises(ValueError):
+            sd06b_mass_normalized_shift(
+                Fraction(4), Fraction(5), Fraction(2), Fraction(3), ZERO
+            )
+        with self.assertRaises(ValueError):
+            sd06b_mass_normalized_shift(
+                ZERO, Fraction(5), Fraction(2), Fraction(3), Fraction(3)
             )
 
     def test_zero_float_and_test_hygiene_ast(self) -> None:
