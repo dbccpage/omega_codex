@@ -44,6 +44,9 @@ engine_category_theory = { path = "../category_theory" }
 engine_general_relativity = { package = "omega_general_relativity", path = "../omega_general_relativity" }
 engine_replay = { path = "../core/replay" }
 
+[build-dependencies]
+governance = { path = "../governance" }
+
 [dev-dependencies]
 engine_homology = { path = "../homology" }
 engine_majorana = { path = "../majorana" }

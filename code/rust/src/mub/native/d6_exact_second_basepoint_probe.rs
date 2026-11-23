@@ -290,13 +290,19 @@ mod tests {
 
     #[test]
     fn write_campaign_artifact() {
-        let tmp = std::env::temp_dir()
-            .join(format!("omega_mub_second_basepoint_{}", std::process::id()));
-        let p = write_second_basepoint_artifact_to_dir(&tmp).expect("write");
+        struct TempDirGuard(std::path::PathBuf);
+        impl Drop for TempDirGuard {
+            fn drop(&mut self) {
+                let _ = std::fs::remove_dir_all(&self.0);
+            }
+        }
+        let tmp = TempDirGuard(
+            std::env::temp_dir().join(format!("omega_mub_second_basepoint_{}", std::process::id())),
+        );
+        let p = write_second_basepoint_artifact_to_dir(&tmp.0).expect("write");
         assert!(p.exists());
         let raw = std::fs::read_to_string(&p).unwrap();
         assert!(raw.contains("OpenResidual"));
         assert!(raw.contains("dita_F6_"));
-        let _ = std::fs::remove_dir_all(&tmp);
     }
 }

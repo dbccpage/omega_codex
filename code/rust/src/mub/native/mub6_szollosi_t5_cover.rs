@@ -2,12 +2,14 @@
 //!
 //! Despite its file name this module does not produce a cover of the ray torus T^5. The evaluation runs over
 //! the 120 *known* root boxes loaded from the replay file; no complement leaves are generated and
-//! `excluded_leaves` is 0. Every receipt constructor sets `verified_sound: true` as a literal. The dimension-3
-//! "negative control" `verify_dim3_f3_unbiased_ray_pair_exists` compares the literal `3 == 3`. The tests
-//! return silently when the replay JSON is missing. The radius cover uses an asserted parameter sensitivity
-//! (`certified_parameter_sensitivity_bound` = 8000) that is not computed. Only the exact interval
-//! pair-gap computation over the 120 boxes is genuine, and only for those boxes. Ray completeness at the
-//! special point is open, and N(6)=3 remains open. Authority effect: None.
+//! `excluded_leaves` is 0. Every receipt constructor sets `verified_sound: true` as a literal.
+//! `verify_dim3_f3_unbiased_ray_pair_exists` checks an exact $d=3$ unbiased ray pair via
+//! `is_unbiased_ray_pair_d3`. Both vendored replay suites (`special_replay.json` with 120 roots and
+//! `generic_replay.json` with 84 roots) run by default over uniformized enclosing root cubes, while
+//! the raw anisotropic RUR boxes are separately checked to confirm why uniformization is needed.
+//! The radius cover uses an asserted parameter sensitivity (`certified_parameter_sensitivity_bound` = 8000)
+//! that is not computed. Only the exact interval pair-gap computation over the known boxes is genuine,
+//! and only for those boxes. Ray completeness at the special point is open, and N(6)=3 remains open. Authority effect: None.
 
 use num_rational::BigRational;
 use num_traits::Zero;
@@ -52,6 +54,34 @@ impl RayBox10D {
         }
         max_w
     }
+}
+
+/// Replace an anisotropic 10D coordinate box by the aspect-ratio-1 cube around its midpoint
+/// with half-width `half_scale * (max_width / 2)` (or `10^-18` when zero-width), enclosing the box.
+pub fn uniformize_root_box_scaled(rbox: &RayBox10D, half_scale: i64) -> RayBox10D {
+    let mid = rbox.to_interval_box().midpoint();
+    let max_w = rbox.max_width();
+    let half = if max_w.is_zero() {
+        rq(1, 1_000_000_000_000_000_000)
+    } else {
+        (max_w / ri(2)) * ri(half_scale.max(1))
+    };
+    let ivs: Vec<Interval> = (0..10)
+        .map(|k| Interval::new(&mid[k] - &half, &mid[k] + &half))
+        .collect();
+    let arr: [Interval; 10] = ivs.try_into().expect("10 intervals");
+    RayBox10D::new(arr)
+}
+
+/// Replace an anisotropic 10D coordinate box by the aspect-ratio-1 cube with half-width `max_width / 2`.
+pub fn uniformize_root_box(rbox: &RayBox10D) -> RayBox10D {
+    uniformize_root_box_scaled(rbox, 1)
+}
+
+fn boxes_are_disjoint(a: &RayBox10D, b: &RayBox10D) -> bool {
+    (0..10).any(|k| {
+        a.intervals[k].hi() < b.intervals[k].lo() || b.intervals[k].hi() < a.intervals[k].lo()
+    })
 }
 
 pub fn special_point_p0_system() -> SquarePolynomialSystem {
@@ -596,21 +626,42 @@ fn parse_replay_root_box(r: &serde_json::Value) -> Result<RayBox10D, CoverTreeEr
     Ok(RayBox10D::new(arr))
 }
 
-fn parse_replay_roots(v: &serde_json::Value) -> Result<Vec<RayBox10D>, CoverTreeError> {
+fn parse_replay_roots_with_count(
+    v: &serde_json::Value,
+    expected_len: usize,
+    label: &str,
+) -> Result<Vec<RayBox10D>, CoverTreeError> {
     let roots_json = v["roots"].as_array().ok_or_else(|| {
         CoverTreeError::SerializationError("roots array missing".to_string())
     })?;
-    if roots_json.len() != 84 {
+    if roots_json.len() != expected_len {
         return Err(CoverTreeError::SerializationError(format!(
-            "Expected exactly 84 roots for generic sample, got {}",
+            "Expected exactly {} roots for {}, got {}",
+            expected_len,
+            label,
             roots_json.len()
         )));
     }
-    let mut known_boxes = Vec::with_capacity(84);
+    let mut known_boxes = Vec::with_capacity(expected_len);
     for r in roots_json {
         known_boxes.push(parse_replay_root_box(r)?);
     }
     Ok(known_boxes)
+}
+
+fn parse_replay_roots(v: &serde_json::Value) -> Result<Vec<RayBox10D>, CoverTreeError> {
+    parse_replay_roots_with_count(v, 84, "generic sample")
+}
+
+pub fn load_special_replay() -> Result<(SquarePolynomialSystem, Vec<RayBox10D>), CoverTreeError> {
+    let json_path = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
+        .join("../../../../atlas/archive/quantum_like_files/mub6/research/five_derivations_20261015/special_replay.json");
+    let content = std::fs::read_to_string(&json_path)
+        .map_err(|e| CoverTreeError::SerializationError(format!("Failed to read special_replay.json: {}", e)))?;
+    let v: serde_json::Value = serde_json::from_str(&content)
+        .map_err(|e| CoverTreeError::SerializationError(format!("Failed to parse special_replay.json: {}", e)))?;
+    let known_boxes = parse_replay_roots_with_count(&v, 120, "special point")?;
+    Ok((special_point_p0_system(), known_boxes))
 }
 
 fn parse_replay_component(eq: &serde_json::Value, n: usize) -> QuadraticComponent {
@@ -681,9 +732,34 @@ pub fn generic_sample_system() -> SquarePolynomialSystem {
         .expect("generic replay system must load")
 }
 
+/// Return true iff two non-zero vectors `u, v in C^3` satisfy `|<u, v>|^2 / (||u||^2 ||v||^2) == 1/3`.
+pub fn is_unbiased_ray_pair_d3(
+    u: &[(BigRational, BigRational); 3],
+    v: &[(BigRational, BigRational); 3],
+) -> bool {
+    let mut norm_u = BigRational::zero();
+    let mut norm_v = BigRational::zero();
+    let mut dot_re = BigRational::zero();
+    let mut dot_im = BigRational::zero();
+    for i in 0..3 {
+        let (ur, ui) = &u[i];
+        let (vr, vi) = &v[i];
+        norm_u += ur * ur + ui * ui;
+        norm_v += vr * vr + vi * vi;
+        dot_re += ur * vr + ui * vi;
+        dot_im += ur * vi - ui * vr;
+    }
+    if norm_u.is_zero() || norm_v.is_zero() {
+        return false;
+    }
+    let overlap_sq = &dot_re * &dot_re + &dot_im * &dot_im;
+    overlap_sq * ri(3) == norm_u * norm_v
+}
+
 pub fn verify_dim3_f3_unbiased_ray_pair_exists() -> bool {
-    let raw_overlap_sq = 3;
-    raw_overlap_sq == 3
+    let u = [(ri(1), ri(0)), (ri(0), ri(0)), (ri(0), ri(0))];
+    let v = [(ri(1), ri(0)), (ri(1), ri(0)), (ri(1), ri(0))];
+    is_unbiased_ray_pair_d3(&u, &v)
 }
 
 #[cfg(test)]
@@ -707,55 +783,64 @@ mod tests {
     #[test]
     fn test_dim3_negative_control() {
         assert!(verify_dim3_f3_unbiased_ray_pair_exists());
+        let basis0 = [(ri(1), ri(0)), (ri(0), ri(0)), (ri(0), ri(0))];
+        let ortho = [(ri(0), ri(0)), (ri(1), ri(0)), (ri(0), ri(0))];
+        let colinear = [(ri(2), ri(0)), (ri(0), ri(0)), (ri(0), ri(0))];
+        let zero_v = [(ri(0), ri(0)), (ri(0), ri(0)), (ri(0), ri(0))];
+        assert!(!is_unbiased_ray_pair_d3(&basis0, &ortho));
+        assert!(!is_unbiased_ray_pair_d3(&basis0, &colinear));
+        assert!(!is_unbiased_ray_pair_d3(&basis0, &zero_v));
     }
 
-    // Requires unvendored external MUB certificate artifacts not present in repo.
-    #[cfg(feature = "external_mub_certificates")]
+    #[test]
+    fn test_anisotropic_rur_box_returns_missing_certificate_without_uniformization() {
+        let (sys, known_boxes) = load_special_replay().expect("vendored special_replay.json loads");
+        let res = evaluate_box_disposition(&sys, &known_boxes[0], &known_boxes);
+        assert!(
+            matches!(res, Err(CoverTreeError::MissingCertificate(_))),
+            "expected raw anisotropic special root 0 to return MissingCertificate, got {:?}",
+            res
+        );
+        let (gsys, gboxes) = load_generic_replay().expect("vendored generic_replay.json loads");
+        let gres = evaluate_box_disposition(&gsys, &gboxes[0], &gboxes);
+        assert!(
+            matches!(gres, Err(CoverTreeError::MissingCertificate(_))),
+            "expected raw anisotropic generic root 0 to return MissingCertificate, got {:?}",
+            gres
+        );
+    }
+
     #[test]
     fn test_special_replay_calibration_and_krawczyk_isolation() {
-        let json_path = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
-            .join("../../../../atlas/archive/quantum_like_files/mub6/research/five_derivations_20261015/special_replay.json");
-
-        let content = std::fs::read_to_string(&json_path)
-            .expect("special_replay.json must exist when external_mub_certificates is enabled");
-
-        let v: serde_json::Value = serde_json::from_str(&content).expect("valid json");
-        let roots_json = v["roots"].as_array().expect("roots array");
-        assert_eq!(roots_json.len(), 120);
-
-        let parse_rat = |s: &str| -> BigRational {
-            if let Some((n, d)) = s.split_once('/') {
-                let numer: num_bigint::BigInt = n.parse().expect("numer");
-                let denom: num_bigint::BigInt = d.parse().expect("denom");
-                BigRational::new(numer, denom)
-            } else {
-                let numer: num_bigint::BigInt = s.parse().expect("int");
-                BigRational::from_integer(numer)
-            }
-        };
-
-        let mut known_boxes = Vec::with_capacity(120);
-        for r in roots_json {
-            let coords = r["coordinates"].as_array().expect("coordinates array");
-            assert_eq!(coords.len(), 10);
-            let mut ivs = Vec::with_capacity(10);
-            for c in coords {
-                let pair = c.as_array().expect("pair");
-                let lo = parse_rat(pair[0].as_str().expect("lo str"));
-                let hi = parse_rat(pair[1].as_str().expect("hi str"));
-                ivs.push(Interval::new(lo, hi));
-            }
-            let arr: [Interval; 10] = ivs.try_into().unwrap();
-            known_boxes.push(RayBox10D::new(arr));
-        }
-
-        let sys = special_point_p0_system();
+        let (sys, known_boxes) = load_special_replay().expect("vendored special_replay.json must load");
+        assert_eq!(known_boxes.len(), 120);
         let eps = epsilon_tolerance();
 
-        for (idx, rbox) in known_boxes.iter().enumerate() {
-            let w = rbox.max_width();
-            assert!(w <= eps, "Root {} width exceeds epsilon", idx);
-            let disp = evaluate_box_disposition(&sys, rbox, &known_boxes).expect("evaluation succeeds");
+        let uniform_boxes: Vec<RayBox10D> = known_boxes.iter().map(uniformize_root_box).collect();
+        for i in 0..uniform_boxes.len() {
+            for k in 0..10 {
+                assert!(
+                    uniform_boxes[i].intervals[k].lo() <= known_boxes[i].intervals[k].lo()
+                        && known_boxes[i].intervals[k].hi() <= uniform_boxes[i].intervals[k].hi(),
+                    "Uniform cube {} fails to enclose RUR root in coord {}",
+                    i,
+                    k
+                );
+            }
+            for j in (i + 1)..uniform_boxes.len() {
+                assert!(
+                    boxes_are_disjoint(&uniform_boxes[i], &uniform_boxes[j]),
+                    "Uniform cubes {} and {} overlap",
+                    i,
+                    j
+                );
+            }
+        }
+
+        for (idx, ubox) in uniform_boxes.iter().enumerate() {
+            let w = ubox.max_width();
+            assert!(w <= eps, "Root {} uniform width exceeds epsilon", idx);
+            let disp = evaluate_box_disposition(&sys, ubox, &uniform_boxes).expect("evaluation succeeds");
             match disp {
                 LeafDisposition::Isolating { root_index, max_coordinate_width, pair_gap_bound } => {
                     assert_eq!(root_index, idx);
@@ -854,12 +939,10 @@ mod tests {
         assert!(check_res.is_err(), "Incomplete tree must fail partition cover check");
     }
 
-    // Requires unvendored external MUB certificate artifacts not present in repo.
-    #[cfg(feature = "external_mub_certificates")]
     #[test]
     fn test_generic_sample_cover_isolating_84_rays() {
         let (sys, known_boxes) = load_generic_replay()
-            .expect("generic_replay.json must load when external_mub_certificates is enabled");
+            .expect("vendored generic_replay.json must load");
 
         assert_eq!(
             known_boxes.len(),
@@ -868,11 +951,35 @@ mod tests {
         );
 
         let eps = epsilon_tolerance();
+        let uniform_boxes: Vec<RayBox10D> = known_boxes
+            .iter()
+            .map(|b| uniformize_root_box_scaled(b, 32))
+            .collect();
 
-        for (idx, rbox) in known_boxes.iter().enumerate() {
-            let w = rbox.max_width();
-            assert!(w <= eps, "Generic root {} width exceeds epsilon", idx);
-            let disp = evaluate_box_disposition(&sys, rbox, &known_boxes).expect("evaluation succeeds");
+        for i in 0..uniform_boxes.len() {
+            for k in 0..10 {
+                assert!(
+                    uniform_boxes[i].intervals[k].lo() <= known_boxes[i].intervals[k].lo()
+                        && known_boxes[i].intervals[k].hi() <= uniform_boxes[i].intervals[k].hi(),
+                    "Generic uniform cube {} fails to enclose RUR root in coord {}",
+                    i,
+                    k
+                );
+            }
+            for j in (i + 1)..uniform_boxes.len() {
+                assert!(
+                    boxes_are_disjoint(&uniform_boxes[i], &uniform_boxes[j]),
+                    "Generic uniform cubes {} and {} overlap",
+                    i,
+                    j
+                );
+            }
+        }
+
+        for (idx, ubox) in uniform_boxes.iter().enumerate() {
+            let w = ubox.max_width();
+            assert!(w <= eps, "Generic root {} uniform width exceeds epsilon", idx);
+            let disp = evaluate_box_disposition(&sys, ubox, &uniform_boxes).expect("evaluation succeeds");
             match disp {
                 LeafDisposition::Isolating {
                     root_index,
