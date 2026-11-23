@@ -1,0 +1,39 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/src/checks/checks_g09/tests/test_lggr_detector_recovery.rs",
+  "nodes": [
+    "DER-162"
+  ],
+  "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/src/checks/checks_g09/Cargo.toml",
+    "--test",
+    "test_lggr_detector_recovery",
+    "--",
+    "--nocapture"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "aac3ad0feb47e94d6d9740e13d559b7ed0034b73",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.100.0",
+  "platform": "linux-x86_64",
+  "recorded_at": "2026-11-22T07:59:47+00:00",
+  "exit_code": 0,
+  "tests_run": 1,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "code/rust/src/checks/checks_g09/tests/test_lggr_detector_recovery.rs": "d4a293be6ca238461f025611335a0e4fde5068ede3639c822bd8f7d75fbcb518",
+    "dag/derivations/integration/evidence/lean_receipts/wdp_evaluator_gluing_defect_verification.json": "40bc7f62be3f156a85cd48da6748413b7f4c1a5681ec1b4f29d414d4596c5938",
+    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e"
+  },
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

@@ -1,7 +1,8 @@
 //! Quantitative LinearControl closure, F2 score bounds, Horner controls, and Lean oracle checks.
-use codex_check_common::recorded_path;
+#[path = "../../checks_g09/tests/support/lggr_custody.rs"]
+mod lggr_custody;
 use checks_g09::lean_mutation::{gate_on, run_captured, Compiled, Harness, Mutation, TempDir};
-use codex_check_common::{repo_root, sha256_hex};
+use codex_check_common::{recorded_path, repo_root};
 use omega_codex_kernels::spine::information::f2_score_bounds::{
     balanced_cap_poly, balanced_def_poly, certified_dyadic_lip_error_bound, cubic_cap_poly,
     cubic_def_poly, poly_bounds_horner_recursive, poly_deriv_unit_bound, poly_rem_lip,
@@ -246,17 +247,16 @@ fn source_custody_and_anchors() {
     let inputs = m["inputs"].as_array().unwrap();
     let actual: BTreeSet<_> = inputs
         .iter()
-        .map(|i| i["path"].as_str().unwrap().to_owned())
+        .map(|i| {
+            let p = i["path"].as_str().unwrap();
+            p.strip_prefix("code/rust/checks/")
+                .map_or_else(|| p.to_owned(), |s| format!("code/rust/src/checks/{s}"))
+        })
         .collect();
     assert_eq!(actual, expected, "complete declared source closure");
     assert_eq!(actual.len(), inputs.len(), "no duplicate inputs");
     for i in inputs {
-        let p = i["path"].as_str().unwrap();
-        assert_eq!(
-            sha256_hex(&std::fs::read(recorded_path(&repo_root(), p)).unwrap()),
-            i["sha256"].as_str().unwrap(),
-            "{p}"
-        );
+        lggr_custody::check_bytes(&repo_root(), i);
     }
 }
 
