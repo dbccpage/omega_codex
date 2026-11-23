@@ -70,6 +70,7 @@ import subprocess
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 EXPORTER_SCRIPT = REPO_ROOT / "ops/atlas/export_vertex_ai_markdown.py"
@@ -357,6 +358,40 @@ class TestExporterAndResearchMemory(unittest.TestCase):
             )
             with self.assertRaisesRegex(ValueError, "SHA-256 mismatch"):
                 memory_mod.cmd_build_db(exp_dir, db_path)
+
+    def test_changed_bytes_during_import_roll_back_the_snapshot(self):
+        snapshot = "a" * 40
+        with tempfile.TemporaryDirectory() as folder:
+            export = Path(folder)
+            db = export / "test.sqlite3"
+            summary = dict(snapshot_revision=snapshot, total_result_cards=0,
+                           total_exported_chunks=0, total_exported_sections=0, manifest_rows=1)
+            manifest = export / "vertex_ai_manifest.jsonl"
+            for name, key in [("result_cards", "result_cards"), ("vertex_ai_sections", "sections"),
+                              ("vertex_ai_chunks", "chunks"), ("vertex_ai_manifest", "manifest")]:
+                path = export / f"{name}.jsonl"
+                raw = json.dumps(dict(path="a", snapshot_revision=snapshot)).encode() if path == manifest else b""
+                path.write_bytes(raw)
+                summary[f"{key}_jsonl_sha256"] = hashlib.sha256(raw).hexdigest()
+            summary_file = export / "export_summary.json"
+            summary_file.write_text(json.dumps(dict(summary, declared_input_scope="original")), encoding="utf-8")
+            memory_mod.cmd_build_db(export, db)
+            summary_file.write_text(json.dumps(dict(summary, declared_input_scope="replacement")), encoding="utf-8")
+            preflight = memory_mod._validate_export_bundle
+
+            def change_manifest(path):
+                validated = preflight(path)
+                manifest.write_bytes(json.dumps(dict(path="b", snapshot_revision=snapshot)).encode())
+                return validated
+
+            with patch.object(memory_mod, "_validate_export_bundle", side_effect=change_manifest):
+                with self.assertRaisesRegex(ValueError, "SHA-256 mismatch.*during import"):
+                    memory_mod.cmd_build_db(export, db)
+            conn = sqlite3.connect(db)
+            try:
+                self.assertEqual(conn.execute("SELECT * FROM snapshots").fetchone()[1], "original")
+            finally:
+                conn.close()
 
     def test_finding_3_strict_packet_budget_and_oversized_first_bundle_refusal(self):
         """Review Finding #3:

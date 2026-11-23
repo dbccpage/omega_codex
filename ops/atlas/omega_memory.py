@@ -18,6 +18,7 @@ import sqlite3
 import subprocess
 import urllib.error
 import urllib.request
+from contextlib import contextmanager
 from pathlib import Path
 
 DEFAULT_OPENAI_STORES = [
@@ -275,6 +276,21 @@ def _validate_export_bundle(export_dir: Path) -> tuple[dict, str, Path, Path, Pa
     return summary, snap, cards_file, sec_file, chk_file, man_file
 
 
+@contextmanager
+def _verified_export_lines(path: Path, expected_digest: str):
+    """Bind the rows actually read by the transaction to their exported digest."""
+    digest = hashlib.sha256()
+    with path.open("rb") as stream:
+        def lines():
+            for raw in stream:
+                digest.update(raw)
+                yield raw.decode("utf-8")
+
+        yield lines()
+    if digest.hexdigest() != expected_digest:
+        raise ValueError(f"SHA-256 mismatch for {path.name} during import")
+
+
 def cmd_build_db(export_dir: Path, db_path: Path):
     summary, snap, cards_file, sec_file, chk_file, man_file = _validate_export_bundle(export_dir)
 
@@ -301,7 +317,7 @@ def cmd_build_db(export_dir: Path, db_path: Path):
                 conn.execute(f"DELETE FROM {tbl} WHERE snapshot_revision = ?", (snap,))
 
             cards_count = 0
-            with cards_file.open("r", encoding="utf-8") as f:
+            with _verified_export_lines(cards_file, summary["result_cards_jsonl_sha256"]) as f:
                 for line in f:
                     if not line.strip():
                         continue
@@ -427,7 +443,7 @@ def cmd_build_db(export_dir: Path, db_path: Path):
                     cards_count += 1
 
             sec_count = 0
-            with sec_file.open("r", encoding="utf-8") as f:
+            with _verified_export_lines(sec_file, summary["sections_jsonl_sha256"]) as f:
                 for line in f:
                     if not line.strip():
                         continue
@@ -468,7 +484,7 @@ def cmd_build_db(export_dir: Path, db_path: Path):
                     sec_count += 1
 
             chk_count = 0
-            with chk_file.open("r", encoding="utf-8") as f:
+            with _verified_export_lines(chk_file, summary["chunks_jsonl_sha256"]) as f:
                 for line in f:
                     if not line.strip():
                         continue
@@ -527,7 +543,7 @@ def cmd_build_db(export_dir: Path, db_path: Path):
                     chk_count += 1
 
             man_count = 0
-            with man_file.open("r", encoding="utf-8") as f:
+            with _verified_export_lines(man_file, summary["manifest_jsonl_sha256"]) as f:
                 for line in f:
                     if not line.strip():
                         continue
