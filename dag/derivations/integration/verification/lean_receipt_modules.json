@@ -4,23 +4,36 @@
     {
       "module": "WitnessedDifference.EdgeWithoutNodes",
       "namespace": "WitnessedDifference.EdgeWithoutNodes",
-      "allowed_axioms": ["Quot.sound", "propext"],
-      "imports": ["IncidenceIdentity"],
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "IncidenceIdentity"
+      ],
       "receipt": "dag/derivations/owe_05_occurrence_license/edge_without_nodes/lean.json",
       "scoped_project": true
     },
     {
       "module": "Reasoning.GradeTwo.NoetherLadderCensus",
       "namespace": "Reasoning.GradeTwo.NoetherLadderCensus",
-      "allowed_axioms": ["Quot.sound", "propext"],
-      "imports": ["WitnessedDifference.DiscreteNoetherLadder"],
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.DiscreteNoetherLadder"
+      ],
       "receipt": "dag/derivations/integration/agent2_grade_two_native_follow_up/ladder/NoetherLadderCensus.json",
       "scoped_project": true
     },
     {
       "module": "Reasoning.GradeTwo.ChordSquareCensus",
       "namespace": "Reasoning.GradeTwo.ChordSquareCensus",
-      "allowed_axioms": ["Quot.sound", "propext"],
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/agent2_grade_two_native_follow_up/ChordSquareCensus.json",
       "standalone": true
@@ -28,7 +41,10 @@
     {
       "module": "Reasoning.GradeTwo.Agent2ArchivedTables",
       "namespace": "Reasoning.GradeTwo.Agent2ArchivedTables",
-      "allowed_axioms": ["Quot.sound", "propext"],
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/agent2_grade_two_native_follow_up/Agent2ArchivedTables.json",
       "standalone": true
@@ -36,16 +52,26 @@
     {
       "module": "Reasoning.GradeTwo.Agent2FiniteModels",
       "namespace": "Reasoning.GradeTwo.Agent2FiniteModels",
-      "allowed_axioms": ["Quot.sound", "propext"],
-      "imports": ["Reasoning.SideFreeExamples"],
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Reasoning.SideFreeExamples"
+      ],
       "receipt": "dag/derivations/integration/agent2_grade_two_native_follow_up/Agent2FiniteModels.json",
       "scoped_project": true
     },
     {
       "module": "Reasoning.GradeTwo.HollowTriangle",
       "namespace": "Reasoning.GradeTwo.HollowTriangle",
-      "allowed_axioms": ["Quot.sound", "propext"],
-      "imports": ["Reasoning.GradeTwo.MatrixFixtures"],
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Reasoning.GradeTwo.MatrixFixtures"
+      ],
       "receipt": "dag/derivations/integration/agent2_grade_two_native_follow_up/HollowTriangle.json",
       "scoped_project": true
     },
@@ -10962,6 +10988,18 @@
         "Computation.LocalReplacementObstructions"
       ],
       "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_replacement_cost_and_reversal_barrier_verification.json"
+    },
+    {
+      "module": "Computation.WitnessedOccurrenceCost",
+      "namespace": "OmegaCodex.Computation.WitnessedOccurrenceCost.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Computation.CostModelIndependence"
+      ],
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_witnessed_occurrence_cost_verification.json"
     }
   ]
 }

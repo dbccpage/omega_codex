@@ -959,7 +959,8 @@ roots = [
   "Computation.CostModelIndependence",
   "Computation.ParsimoniousPatchAlgebra",
   "Computation.FanoRetractionAndMatchgates",
-  "Computation.ReplacementCostAndReversalBarrier"
+  "Computation.ReplacementCostAndReversalBarrier",
+  "Computation.WitnessedOccurrenceCost"
 ]
 
 # LGGR/PFP/CW integration wave C (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.

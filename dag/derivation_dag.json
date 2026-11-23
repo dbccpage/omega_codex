@@ -10056,6 +10056,16 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "Computation.WitnessedOccurrenceCost",
+      "source": "lean4/Computation/WitnessedOccurrenceCost.lean",
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_witnessed_occurrence_cost_verification.json",
+      "theorems_checked": 21,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -174075,6 +174085,56 @@
           "experiments/computation/witnessed_difference_erasure/paper.md"
         ]
       }
+    },
+    {
+      "id": "DER-44985",
+      "code": "COMP-WITNESSED-OCCURRENCE-COST-AND-ERASURE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Second-End Erasure Equivalence, Grammar vs Run-Charge Separation, and Shared-First-End Two-Target Symmetry",
+      "statement": "In lean4/Computation/WitnessedOccurrenceCost.lean (core-only Lean 4.33.0, 21 public theorems, 10 at 0 axioms [], all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): establishes directly from InP, NP, and PEqualsNP that for a declared calculus (M, pair), P equals NP precisely when erasing a polynomially bounded second end from any polynomially checkable relation leaves a relation decidable in polynomial cost (pequalsnp_iff_second_end_erasure, pequalsnp_iff_paired_second_end_erasure, accepted_pair_settles_first_end, eraseRelSecondEnd_in_NP, all 0 axioms []). Holding run charge fixed at exact output length on every run (SameRunChargeAsOutputLength), fnModel (Word -> Word) has InP and NP both constructively equivalent to Nonempty (DecidablePred L) while retaining distinct occurrences and opposite verdicts (fnModel_inP_iff_decidablePred, fnModel_np_iff_decidablePred, fnModel_retains_distinct_occurrences_and_opposite_verdicts), whereas equipping OProg and diagOracle with the exact same output-length charge and same tpair (oOutLenModel diagOracle) still places searchLang diagOracle in NP (1 oracle query when y is supplied) and outside P (grammar_vs_output_length_charge_separation), separating admitted program grammar from run charge. On SmallestSharedFirstEnd, a deterministic section exists while no deterministic section respects record-exchange symmetry swap (shared_first_end_two_targets, fano_two_witness_shared_first_end, 0 axioms []), separating recognizing lift existence from returning a symmetry-respecting lift. OWE-51 stays open.",
+      "research_map_refs": [
+        "N01",
+        "N21"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/WitnessedOccurrenceCost.lean",
+        "lean_module": "Computation.WitnessedOccurrenceCost",
+        "receipt_json": "dag/derivations/29_computation/evidence/lean_receipts/computation_witnessed_occurrence_cost_verification.json",
+        "lean_theorems": [
+          "accepted_pair_settles_first_end",
+          "eraseRelSecondEnd_in_NP",
+          "pequalsnp_iff_second_end_erasure",
+          "pequalsnp_iff_paired_second_end_erasure",
+          "fnModel_charge_eq_output_length",
+          "fnModel_inP_iff_decidablePred",
+          "fnModel_np_iff_decidablePred",
+          "fnModel_retains_distinct_occurrences_and_opposite_verdicts",
+          "oOutLenModel_charge_eq_output_length",
+          "querySameLen_single_query_on_supplied_second_end",
+          "searchLang_in_NP_outLen",
+          "no_oprog_decides_diag_outLen",
+          "searchLang_not_in_P_diag_outLen",
+          "diag_outLen_not_PEqualsNP",
+          "grammar_vs_output_length_charge_separation",
+          "section_exists_on_shared_first_end",
+          "no_section_on_two_fibre_respects_swap",
+          "no_section_respects_swap",
+          "no_section_fixed_by_swap",
+          "shared_first_end_two_targets",
+          "fano_two_witness_shared_first_end"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/29_computation/der_44985_witnessed_occurrence_cost.md",
+          "experiments/computation/witnessed_difference_erasure/paper.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -240869,6 +240929,36 @@
       "to": "OWE-51",
       "kind": "motivates_bridge",
       "note": "Separates SupportDeriv from CountDeriv and establishes all-length chain vs bounded-degree graph reversal defect barriers without settling OWE-51."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44985",
+      "kind": "supplies_terms",
+      "note": "DER-44985 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "DER-191",
+      "to": "DER-44985",
+      "kind": "derives",
+      "note": "Unfolds InP, NP, and PEqualsNP for the 0-axiom second-end erasure equivalence and qualifies fnModel by Nonempty (DecidablePred L)."
+    },
+    {
+      "from": "DER-44977",
+      "to": "DER-44985",
+      "kind": "derives",
+      "note": "Instantiates shared-first-end two-target symmetry on Marked difference witnesses and punctured-Fano six_realizes_agreement."
+    },
+    {
+      "from": "DER-44981",
+      "to": "DER-44985",
+      "kind": "derives",
+      "note": "Equips OProg and diagOracle with exact output-length run charge (oOutLenModel diagOracle) to separate admitted grammar from run charge."
+    },
+    {
+      "from": "DER-44985",
+      "to": "OWE-51",
+      "kind": "motivates_bridge",
+      "note": "Characterizes PEqualsNP via second-end erasure (0 axioms), separates admitted grammar from output-length run charge, and splits Fano lift recognition from swap-equivariant selection without settling OWE-51."
     }
   ],
   "terms_catalog": {
@@ -240991,7 +241081,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 2078,
+      "count": 2079,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -241004,9 +241094,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 2078 derived results (checked by 22616 constructive Lean 4.33.0 theorems across 950 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 2079 derived results (checked by 22637 constructive Lean 4.33.0 theorems across 951 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
     "does_not_support": "Any claim that the 1351 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 4779-node derivation DAG is explicitly typed as DERIVED (2078), OWED (2691), or IMAGINED (10), all 22616 theorems across 950 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 4780-node derivation DAG is explicitly typed as DERIVED (2079), OWED (2691), or IMAGINED (10), all 22637 theorems across 951 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   },
   "source_graphs": {

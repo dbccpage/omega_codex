@@ -1,8 +1,8 @@
 {
   "toolchain": "leanprover/lean4:v4.33.0",
-  "modules_checked": 8,
-  "total_public_theorems": 173,
-  "total_zero_axiom_theorems": 40,
+  "modules_checked": 9,
+  "total_public_theorems": 194,
+  "total_zero_axiom_theorems": 50,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -656,6 +656,74 @@
           "propext",
           "Quot.sound"
         ]
+      }
+    },
+    "Computation.WitnessedOccurrenceCost": {
+      "source": "lean4/Computation/WitnessedOccurrenceCost.lean",
+      "source_sha256": "1f111a32aa0a023a67eb0cbfde142a60a9c82d0240034fd4bf6e2425be5f57bd",
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_witnessed_occurrence_cost_verification.json",
+      "theorems_checked": 21,
+      "zero_axiom_theorems": 10,
+      "observed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "disallowed_axioms": {},
+      "dependencies": {
+        "accepted_pair_settles_first_end": [],
+        "eraseRelSecondEnd_in_NP": [],
+        "pequalsnp_iff_second_end_erasure": [],
+        "pequalsnp_iff_paired_second_end_erasure": [],
+        "fnModel_charge_eq_output_length": [
+          "propext",
+          "Quot.sound"
+        ],
+        "fnModel_inP_iff_decidablePred": [
+          "propext",
+          "Quot.sound"
+        ],
+        "fnModel_np_iff_decidablePred": [
+          "propext",
+          "Quot.sound"
+        ],
+        "fnModel_retains_distinct_occurrences_and_opposite_verdicts": [
+          "propext",
+          "Quot.sound"
+        ],
+        "oOutLenModel_charge_eq_output_length": [
+          "propext",
+          "Quot.sound"
+        ],
+        "querySameLen_single_query_on_supplied_second_end": [
+          "propext",
+          "Quot.sound"
+        ],
+        "searchLang_in_NP_outLen": [
+          "propext",
+          "Quot.sound"
+        ],
+        "no_oprog_decides_diag_outLen": [
+          "propext",
+          "Quot.sound"
+        ],
+        "searchLang_not_in_P_diag_outLen": [
+          "propext",
+          "Quot.sound"
+        ],
+        "diag_outLen_not_PEqualsNP": [
+          "propext",
+          "Quot.sound"
+        ],
+        "grammar_vs_output_length_charge_separation": [
+          "propext",
+          "Quot.sound"
+        ],
+        "section_exists_on_shared_first_end": [],
+        "no_section_on_two_fibre_respects_swap": [],
+        "no_section_respects_swap": [],
+        "no_section_fixed_by_swap": [],
+        "shared_first_end_two_targets": [],
+        "fano_two_witness_shared_first_end": []
       }
     }
   }

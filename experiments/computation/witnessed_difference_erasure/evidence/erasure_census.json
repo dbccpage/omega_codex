@@ -273,5 +273,29 @@
         "multiplicity": 0
       }
     ]
+  },
+  "shared_first_end_two_targets": {
+    "minimal_shared_first_end_occurrences": 2,
+    "deterministic_sections_count": 2,
+    "swap_respecting_sections_count": 0,
+    "single_report_011_valid_witness_bits": [
+      0,
+      1
+    ],
+    "punctured_fano_total_models": 10,
+    "punctured_fano_pole_flip_fixed_points": 0
+  },
+  "output_length_charge_stage_check": {
+    "stage_word_length": 3,
+    "candidate_second_ends": 8,
+    "sample_query_budget": 2,
+    "remaining_unqueried_candidates": 6,
+    "first_unqueried_witness": [
+      0,
+      0,
+      1
+    ],
+    "supplied_second_end_queries": 1,
+    "max_verdict_output_length_charge": 1
   }
 }

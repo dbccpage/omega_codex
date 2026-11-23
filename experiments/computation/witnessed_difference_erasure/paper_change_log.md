@@ -1,5 +1,14 @@
 # Paper Change Log: Witnessed-Difference Erasure
 
+## v0.3 — 2026-11-23 (Second-End Erasure Equivalence, Grammar vs Output-Length Run Charge, Shared-First-End Two-Target Symmetry, and `main` Header Sync)
+
+- **`main` sync & `PolyTimeClasses.lean` header update:** Synced with `origin/main` (incorporating `04dd962fe`, where `OWE-54` and `OWE-62` are discharged via `lean4/Computation/StandardTapeClasses.lean` `p_iff`, `np_iff`, `DER-16233`, while `OWE-51` stays `OPEN`), updated stale header/doc comments in `lean4/Computation/PolyTimeClasses.lean`, and refreshed dependent Lean receipt SHA-256 bindings and `dag/derivations/FILE_RECEIPTS.tsv`.
+- **Slice 9 landed (`DER-44985`, `lean4/Computation/WitnessedOccurrenceCost.lean`, `21` public theorems, `10` with `0` axioms `[]`, zero `Classical.choice`, zero `sorryAx`, bringing package total across `DER-44977`–`DER-44985` to `9` modules / `194` public theorems / `50` at `0` axioms `[]`):**
+  - `0`-axiom (`[]`) second-end erasure equivalences `pequalsnp_iff_second_end_erasure` and `pequalsnp_iff_paired_second_end_erasure` plus `accepted_pair_settles_first_end` and `eraseRelSecondEnd_in_NP`.
+  - Constructive `fnModel` host-decidability qualification (`fnModel_inP_iff_decidablePred`, `fnModel_np_iff_decidablePred`, `fnModel_retains_distinct_occurrences_and_opposite_verdicts`, `0 Classical.choice`) and fixed-output-length-charge separation against `oOutLenModel diagOracle` (`searchLang_in_NP_outLen`, `no_oprog_decides_diag_outLen`, `grammar_vs_output_length_charge_separation`), separating admitted program grammar from run charge.
+  - `0`-axiom (`[]`) smallest shared-first-end / Fano two-target symmetry theorems (`section_exists_on_shared_first_end`, `no_section_on_two_fibre_respects_swap`, `no_section_respects_swap`, `no_section_fixed_by_swap`, `shared_first_end_two_targets`, `fano_two_witness_shared_first_end`).
+- **Working paper & census:** Updated `paper.md` (§§1.1, 5.1–5.3, Abstract, §10), `paper_claim_ledger.md` (`WDE-01`–`WDE-30`), `README.md`, `experiments/README.md`, `code/erasure_census.py`, `evidence/erasure_census.json`, `evidence/lean_axiom_audit.json`, `dag/README.md`, and `dag/derivation_dag.json`.
+
 ## v0.2 — 2026-11-23 (PR #526 Review Remediations + Track B + Track C + Reversal Barrier)
 
 - **PR #526 review corrections applied across manuscript, claim ledger, derivation cards (`DER-44977`–`DER-44979`), and `dag/derivation_dag.json`:**

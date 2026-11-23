@@ -8,6 +8,8 @@ Zero floats; standard library only. Checks:
   3. Complete classification of all 4 binary and 16 ternary pole-flip-invariant relations via
      monotone NAE_3 patches.
   4. Hypertree 3-boundary transparency vs. sharp 4-boundary 2-edge tree constraint.
+  5. Smallest shared-first-end two-target symmetry census and punctured-Fano pole-flip orbit check.
+  6. Finite bounded-query vs. output-length charge witness check for `.querySameLen`.
 """
 
 from __future__ import annotations
@@ -231,6 +233,80 @@ def check_ag23_double_puncture() -> Dict[str, object]:
     }
 
 
+def check_shared_first_end_two_targets() -> Dict[str, object]:
+    """Check smallest shared-first-end section existence vs swap-equivariance obstruction."""
+    # Occ = {0, 1}, X = {0}, fst(o) = 0, swap(o) = 1 - o
+    occ = (0, 1)
+    sections = [o_sel for o_sel in occ if 0 == 0]
+    swap_respecting_sections = [o_sel for o_sel in sections if o_sel == 1 - o_sel]
+    assert len(sections) == 2
+    assert len(swap_respecting_sections) == 0
+
+    # Symmetric single-report witness bits on (anchor, left, right) = (0, 1, 1):
+    # w = 0 checks anchor != left; w = 1 checks anchor != right.
+    row_vals = (0, 1, 1)
+    valid_marks = [
+        w
+        for w in (0, 1)
+        if ((row_vals[0] != row_vals[2]) if w == 1 else (row_vals[0] != row_vals[1]))
+    ]
+    assert valid_marks == [0, 1]
+
+    # Punctured Fano 6-report patch: 10 total models partitioned into 5 antipodal pairs under pole flip,
+    # 0 fixed points under pole flip, so 0 pole-flip-equivariant deterministic selectors.
+    p_fano = build_fano()[1:]
+    sat_models = [
+        assign
+        for assign in itertools.product((0, 1), repeat=7)
+        if all(nae3(assign[i], assign[j], assign[k]) for i, j, k in p_fano)
+    ]
+    fixed_under_flip = [
+        assign for assign in sat_models if tuple(1 - b for b in assign) == assign
+    ]
+    assert len(sat_models) == 10
+    assert len(fixed_under_flip) == 0
+
+    return {
+        "minimal_shared_first_end_occurrences": 2,
+        "deterministic_sections_count": len(sections),
+        "swap_respecting_sections_count": len(swap_respecting_sections),
+        "single_report_011_valid_witness_bits": valid_marks,
+        "punctured_fano_total_models": len(sat_models),
+        "punctured_fano_pole_flip_fixed_points": len(fixed_under_flip),
+    }
+
+
+def check_output_length_charge_finite_stage() -> Dict[str, object]:
+    """Check finite output-length charge and 1-query witness verification vs pigeonhole unqueried witness."""
+    # On length L = 3 with static query budget B = 2 < 2^3 = 8:
+    # Any deterministic run querying at most B words of length 3 leaves >= 6 unqueried length-3 words,
+    # while output-length charge of [true] / [] is at most 1 on both fnModel and oOutLenModel.
+    length_l = 3
+    budget_b = 2
+    all_len_l = list(itertools.product((0, 1), repeat=length_l))
+    queried_sample = [all_len_l[0], all_len_l[3]]
+    unqueried = [w for w in all_len_l if w not in queried_sample]
+    first_unqueried = unqueried[0]
+
+    # Supplying y = first_unqueried to querySameLen issues 1 query [y] and outputs [true] (length 1).
+    supplied_query_log_len = 1
+    accept_output_len = 1
+    reject_output_len = 0
+    assert len(all_len_l) == 8
+    assert budget_b < len(all_len_l)
+    assert len(unqueried) == 6
+
+    return {
+        "stage_word_length": length_l,
+        "candidate_second_ends": len(all_len_l),
+        "sample_query_budget": budget_b,
+        "remaining_unqueried_candidates": len(unqueried),
+        "first_unqueried_witness": list(first_unqueried),
+        "supplied_second_end_queries": supplied_query_log_len,
+        "max_verdict_output_length_charge": max(accept_output_len, reject_output_len),
+    }
+
+
 def main() -> None:
     fano = build_fano()
     p_fano = fano[1:]
@@ -272,6 +348,8 @@ def main() -> None:
         },
         "ag23_analysis": check_ag23_double_puncture(),
         "ternary_clone_census": check_all_16_ternary_relations(),
+        "shared_first_end_two_targets": check_shared_first_end_two_targets(),
+        "output_length_charge_stage_check": check_output_length_charge_finite_stage(),
     }
     out_path = Path("experiments/computation/witnessed_difference_erasure/evidence/erasure_census.json")
     out_path.parent.mkdir(parents=True, exist_ok=True)

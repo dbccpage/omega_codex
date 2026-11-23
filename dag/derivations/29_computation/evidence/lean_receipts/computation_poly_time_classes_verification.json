@@ -1,7 +1,7 @@
 {
   "verified": true,
   "source": "lean4/Computation/PolyTimeClasses.lean",
-  "source_sha256": "b5e5ffba8d16e13b6a09e39e855f27338469f556b139afa6a572ab1c10dfd1dd",
+  "source_sha256": "7469254ee23b8ff969efac6ce73c772975c510ac086f3cdf99c29a13b1dc1135",
   "direct_imports": {
     "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13"
   },
