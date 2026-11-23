@@ -612,4 +612,19 @@ mod tests {
             assert!(matches!(ScoreClaim { token: Some(token), ..claim }.validate(), Err(CompletionError::TokenMismatch { .. })));
         }
     }
+
+    #[test]
+    fn incomplete_score_with_e_finding_preserves_known_ceiling_e() {
+        let claim = ScoreClaim {
+            level: Level::L3,
+            gates: GateGrades::new([Some(Grade::B), Some(Grade::B), Some(Grade::E), None, Some(Grade::B)]),
+            is_complete: false,
+            composite: None,
+            token: None,
+        };
+        assert_eq!(
+            claim.validate(),
+            Err(CompletionError::Unassessed { gates: vec![Gate::G4], known_ceiling: Some(Grade::E) })
+        );
+    }
 }

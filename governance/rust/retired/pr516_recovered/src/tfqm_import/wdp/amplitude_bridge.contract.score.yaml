@@ -1,0 +1,250 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp/amplitude_bridge.rs",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp/amplitude_bridge.rs",
+      "sha256": "92256b824ca21ba5b9da491c52a274382f5b46ddedc05a8704d1faeb8a30e52a"
+    },
+    "authority_effect": "None",
+    "boundaries": [
+      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+    ],
+    "contract_id": "source-coverage-baseline-v1",
+    "evidence": [
+      {
+        "path": "code/rust/src/wdp/amplitude_bridge.rs",
+        "sha256": "92256b824ca21ba5b9da491c52a274382f5b46ddedc05a8704d1faeb8a30e52a"
+      },
+      {
+        "path": "SCORING.md",
+        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+      }
+    ],
+    "operations": {
+      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+      "source_identity": "The exact source bytes identified by subject and source_sha256."
+    },
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+    "role": "source module",
+    "schema_id": "tfqm.source-contract.v1",
+    "source_sha256": "92256b824ca21ba5b9da491c52a274382f5b46ddedc05a8704d1faeb8a30e52a",
+    "subject": "code/rust/src/wdp/amplitude_bridge.rs"
+  },
+  "contract_history": [
+    {
+      "bytes": 1590,
+      "original_paths": [
+        "code/rust/src/wdp/amplitude_bridge.contract.score.yaml#coverage-contract"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp/amplitude_bridge.rs\",\n    \"sha256\": \"d580c2ecf1b895e222a55c9903c55fcfbd1e842cf8bdfde955164213721d36df\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp/amplitude_bridge.rs\",\n      \"sha256\": \"d580c2ecf1b895e222a55c9903c55fcfbd1e842cf8bdfde955164213721d36df\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"d580c2ecf1b895e222a55c9903c55fcfbd1e842cf8bdfde955164213721d36df\",\n  \"subject\": \"code/rust/src/wdp/amplitude_bridge.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp/amplitude_bridge.rs",
+          "sha256": "d580c2ecf1b895e222a55c9903c55fcfbd1e842cf8bdfde955164213721d36df"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp/amplitude_bridge.rs",
+            "sha256": "d580c2ecf1b895e222a55c9903c55fcfbd1e842cf8bdfde955164213721d36df"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "d580c2ecf1b895e222a55c9903c55fcfbd1e842cf8bdfde955164213721d36df",
+        "subject": "code/rust/src/wdp/amplitude_bridge.rs"
+      },
+      "sha256": "3e9169ffed5f3bc69a5e06ee0852dd7f5760f8f3099cdf4f50a799ec7741f6d8"
+    },
+    {
+      "bytes": 1590,
+      "original_paths": [
+        "code/rust/src/wdp/amplitude_bridge.contract.score.yaml#source-coverage-baseline-v1"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp/amplitude_bridge.rs\",\n    \"sha256\": \"92256b824ca21ba5b9da491c52a274382f5b46ddedc05a8704d1faeb8a30e52a\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp/amplitude_bridge.rs\",\n      \"sha256\": \"92256b824ca21ba5b9da491c52a274382f5b46ddedc05a8704d1faeb8a30e52a\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"92256b824ca21ba5b9da491c52a274382f5b46ddedc05a8704d1faeb8a30e52a\",\n  \"subject\": \"code/rust/src/wdp/amplitude_bridge.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp/amplitude_bridge.rs",
+          "sha256": "92256b824ca21ba5b9da491c52a274382f5b46ddedc05a8704d1faeb8a30e52a"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp/amplitude_bridge.rs",
+            "sha256": "92256b824ca21ba5b9da491c52a274382f5b46ddedc05a8704d1faeb8a30e52a"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "92256b824ca21ba5b9da491c52a274382f5b46ddedc05a8704d1faeb8a30e52a",
+        "subject": "code/rust/src/wdp/amplitude_bridge.rs"
+      },
+      "sha256": "adf926afd68bc4edd691f5ee5e0be09a3d3317c9b5c0443e13e565b2af68e01c"
+    }
+  ],
+  "current_contract": "adf926afd68bc4edd691f5ee5e0be09a3d3317c9b5c0443e13e565b2af68e01c",
+  "current_scoring": "80496eeb900a5f31e4b463ea7b94709f3ee762c0548e55861f4e414fe0dfa504",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1582,
+      "original_paths": [
+        "code/rust/src/wdp/amplitude_bridge.contract.score.yaml#coverage-score"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp/amplitude_bridge.rs\",\n    \"sha256\": \"d580c2ecf1b895e222a55c9903c55fcfbd1e842cf8bdfde955164213721d36df\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp/amplitude_bridge.rs\",\n      \"sha256\": \"d580c2ecf1b895e222a55c9903c55fcfbd1e842cf8bdfde955164213721d36df\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Exact\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp/amplitude_bridge.rs",
+          "sha256": "d580c2ecf1b895e222a55c9903c55fcfbd1e842cf8bdfde955164213721d36df"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp/amplitude_bridge.rs",
+            "sha256": "d580c2ecf1b895e222a55c9903c55fcfbd1e842cf8bdfde955164213721d36df"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Exact",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "c816a64b2f557190229cbf1bbab10ba4f8a65179925e24ad3152a69dc2d8c3cd"
+    },
+    {
+      "bytes": 2179,
+      "original_paths": [
+        "code/rust/src/wdp/amplitude_bridge.contract.score.yaml#source-coverage-baseline-v1"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp/amplitude_bridge.rs\",\n    \"sha256\": \"92256b824ca21ba5b9da491c52a274382f5b46ddedc05a8704d1faeb8a30e52a\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp/amplitude_bridge.rs\",\n      \"sha256\": \"92256b824ca21ba5b9da491c52a274382f5b46ddedc05a8704d1faeb8a30e52a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Exact\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"rebound\": {\n    \"date\": \"2026-10-27\",\n    \"from_path\": \"code/rust/src/wdp/amplitude_bridge.rs\",\n    \"from_sha256\": \"d580c2ecf1b895e222a55c9903c55fcfbd1e842cf8bdfde955164213721d36df\",\n    \"note\": \"Rename-only rebind on 2026-10-27, authorized by the maintainer: private-engine names were removed from in-repo code (crate aliases omega_<x> to tfqm_<x>, omega_native to native, omega_mub tests to mub, omega_* binaries renamed, comments naming the private repository rewritten). The grades, level and completion flag are copied unchanged from the previous assessment and were not re-derived.\"\n  },\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp/amplitude_bridge.rs",
+          "sha256": "92256b824ca21ba5b9da491c52a274382f5b46ddedc05a8704d1faeb8a30e52a"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp/amplitude_bridge.rs",
+            "sha256": "92256b824ca21ba5b9da491c52a274382f5b46ddedc05a8704d1faeb8a30e52a"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Exact",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "rebound": {
+          "date": "2026-10-27",
+          "from_path": "code/rust/src/wdp/amplitude_bridge.rs",
+          "from_sha256": "d580c2ecf1b895e222a55c9903c55fcfbd1e842cf8bdfde955164213721d36df",
+          "note": "Rename-only rebind on 2026-10-27, authorized by the maintainer: private-engine names were removed from in-repo code (crate aliases omega_<x> to tfqm_<x>, omega_native to native, omega_mub tests to mub, omega_* binaries renamed, comments naming the private repository rewritten). The grades, level and completion flag are copied unchanged from the previous assessment and were not re-derived."
+        },
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "80496eeb900a5f31e4b463ea7b94709f3ee762c0548e55861f4e414fe0dfa504"
+    }
+  ]
+}

@@ -23,6 +23,24 @@ pub const POLICY_SCHEMA: &str = "tfqm.governance-policy.v1";
 pub const BASELINE_SCHEMA: &str = "tfqm.governance-baseline.v1";
 /// Environment variable that selects the build-time mode.
 pub const MODE_ENV: &str = "TFQM_GOVERNANCE";
+/// Canonical root directory for folder-per-source Rust governance records.
+pub const RUST_RECORDS_DIR: &str = "governance/rust/records";
+/// Canonical contract-score filename inside each Rust source's record folder.
+pub const CANONICAL_RECORD_NAME: &str = "record.contract.score.yaml";
+
+/// Resolution of a governed source's contract-score companion path.
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub enum CompanionResolution {
+    /// Single companion path to inspect (canonical folder or legacy sibling fallback).
+    Resolved(String),
+    /// Both a canonical record folder entry and a legacy sibling sidecar exist simultaneously.
+    Conflict {
+        /// Canonical path under `governance/rust/records/`.
+        canonical: String,
+        /// Legacy sibling sidecar path next to the source file.
+        legacy: String,
+    },
+}
 
 /// The language family of a governed source ("build kind").
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Hash)]
@@ -230,6 +248,43 @@ impl Policy {
         };
         let base = if self.companion.collision_suffixes.iter().any(sibling) { name } else { stem };
         format!("{}{base}{}", prefix(dir), self.companion.suffix)
+    }
+
+    /// Canonical folder-per-source record path for a Rust source under `code/rust/`.
+    pub fn canonical_rust_record_path(&self, rel_path: &str) -> Option<String> {
+        let _ = self;
+        let sub = rel_path.strip_prefix("code/rust/")?;
+        if sub.is_empty() {
+            return None;
+        }
+        Some(format!("{RUST_RECORDS_DIR}/{sub}/{CANONICAL_RECORD_NAME}"))
+    }
+
+    /// Resolve a source's companion path, checking canonical `governance/rust/records/`
+    /// before legacy siblings and rejecting dual-location conflicts.
+    pub fn resolve_companion(&self, rel_path: &str, exists: impl Fn(&str) -> bool) -> CompanionResolution {
+        let legacy = self.companion_path(rel_path, &exists);
+        match self.canonical_rust_record_path(rel_path) {
+            Some(canonical) => {
+                let has_canonical = exists(&canonical);
+                let has_legacy = exists(&legacy);
+                match (has_canonical, has_legacy) {
+                    (true, true) => CompanionResolution::Conflict { canonical, legacy },
+                    (true, false) | (false, false) => CompanionResolution::Resolved(canonical),
+                    (false, true) => CompanionResolution::Resolved(legacy),
+                }
+            }
+            None => CompanionResolution::Resolved(legacy),
+        }
+    }
+
+    /// Invert a canonical Rust record path back to its `code/rust/...` source path.
+    pub fn source_of_canonical_rust_record(record_path: &str) -> Option<String> {
+        let inner = record_path.strip_prefix("governance/rust/records/")?.strip_suffix("/record.contract.score.yaml")?;
+        if inner.is_empty() {
+            return None;
+        }
+        Some(format!("code/rust/{inner}"))
     }
 }
 
@@ -730,20 +785,24 @@ pub(crate) mod tests {
         }
     }
 
+    fn check_reviewed_category(category: &str) {
+        let mut value: Value = serde_json::from_str(POLICY).unwrap();
+        let pin = serde_json::json!({"sha256": "a".repeat(64), "category": category, "reason": "human-reviewed exact source"});
+        value["support_exceptions"] = serde_json::json!({"code/test.py": pin});
+        let policy = Policy::from_json(&value.to_string()).unwrap();
+        assert_eq!(policy.floor_for("code/test.py", &"a".repeat(64)).min_level, Level::L1);
+        assert_eq!(policy.floor_for("code/test.py", &"b".repeat(64)), policy.floor);
+        assert_eq!(policy.floor_for("code/other.py", &"a".repeat(64)), policy.floor);
+        for path in ["../test.py", "/test.py", "code/*.py", "C:/test.py", "code//test.py"] {
+            value["support_exceptions"] = serde_json::json!({path: pin});
+            assert!(Policy::from_json(&value.to_string()).is_err(), "{category}: {path}");
+        }
+    }
+
     #[test]
     fn reviewed_bounded_categories_keep_exact_path_and_digest_admission() {
         for category in ["reviewed_bounded_research_runtime", "reviewed_bounded_exact_helper", "reviewed_test_harness"] {
-            let mut value: Value = serde_json::from_str(POLICY).unwrap();
-            let pin = serde_json::json!({"sha256": "a".repeat(64), "category": category, "reason": "human-reviewed exact source"});
-            value["support_exceptions"] = serde_json::json!({"code/test.py": pin});
-            let policy = Policy::from_json(&value.to_string()).unwrap();
-            assert_eq!(policy.floor_for("code/test.py", &"a".repeat(64)).min_level, Level::L1);
-            assert_eq!(policy.floor_for("code/test.py", &"b".repeat(64)), policy.floor);
-            assert_eq!(policy.floor_for("code/other.py", &"a".repeat(64)), policy.floor);
-            for path in ["../test.py", "/test.py", "code/*.py", "C:/test.py", "code//test.py"] {
-                value["support_exceptions"] = serde_json::json!({path: pin});
-                assert!(Policy::from_json(&value.to_string()).is_err(), "{category}: {path}");
-            }
+            check_reviewed_category(category);
         }
     }
 

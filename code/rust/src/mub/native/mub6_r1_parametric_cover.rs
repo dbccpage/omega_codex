@@ -150,13 +150,19 @@ mod tests {
 
     #[test]
     fn write_r1_design_artifact_ok() {
-        let tmp =
-            std::env::temp_dir().join(format!("omega_mub_r1_design_{}", std::process::id()));
-        let p = write_r1_design_artifact_to_dir(&tmp).expect("write");
+        struct TempDirGuard(std::path::PathBuf);
+        impl Drop for TempDirGuard {
+            fn drop(&mut self) {
+                let _ = std::fs::remove_dir_all(&self.0);
+            }
+        }
+        let tmp = TempDirGuard(
+            std::env::temp_dir().join(format!("omega_mub_r1_design_{}", std::process::id())),
+        );
+        let p = write_r1_design_artifact_to_dir(&tmp.0).expect("write");
         assert!(p.exists());
         let raw = std::fs::read_to_string(&p).unwrap();
         assert!(raw.contains("R1-S1"));
         assert!(raw.contains("OpenResidual"));
-        let _ = std::fs::remove_dir_all(&tmp);
     }
 }

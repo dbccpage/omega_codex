@@ -1,2 +1,5 @@
 # Keep the TFQM policy and baseline byte-identical to the pinned source.
 *.json -text
+/governance/rust/records/** -text
+/governance/rust/retired/** -text
+/governance/rust/history/** -text

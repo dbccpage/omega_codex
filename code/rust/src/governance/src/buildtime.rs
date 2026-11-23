@@ -18,10 +18,11 @@
 //! Cost: one directory walk of the package and one SHA-256 per source and companion.
 
 use std::fmt;
+use std::fs;
 use std::io::{self, Write};
-use std::path::{Path, PathBuf};
+use std::path::{Component, Path, PathBuf};
 
-use super::policy::{Baseline, Policy, PolicyError, BASELINE_PATH, MODE_ENV, POLICY_PATH};
+use super::policy::{Baseline, CompanionResolution, Policy, PolicyError, BASELINE_PATH, MODE_ENV, POLICY_PATH};
 use super::repo::{self, RepoError};
 use super::{verify_paths, BaselineStatus, Report};
 
@@ -95,29 +96,153 @@ fn check_package_including(manifest_dir: &Path, extra_sources: &[PathBuf]) -> Re
     let policy = Policy::load(&root.join(POLICY_PATH)).map_err(BuildError::Policy)?;
     let baseline = Baseline::load(&root.join(BASELINE_PATH)).map_err(BuildError::Policy)?;
     let mut sources = repo::package_sources(manifest_dir).map_err(BuildError::Repo)?;
+    sources.extend(manifest_target_sources(manifest_dir));
     sources.extend_from_slice(extra_sources);
     sources.sort();
     sources.dedup();
     let rel: Vec<String> = sources.iter().filter_map(|p| repo::rel_posix(&root, p)).collect();
     let report = verify_paths(&policy, &baseline, &root, &rel);
     let mut rerun = vec![root.join(POLICY_PATH), root.join(BASELINE_PATH)];
-    rerun.extend(watched_dirs(&sources));
+    let manifest = manifest_dir.join("Cargo.toml");
+    if manifest.is_file() {
+        rerun.push(manifest);
+    }
+    rerun.extend(watched_dirs(&sources, manifest_dir));
     rerun.extend(sources);
     for file in &report.files {
-        let companion = policy.companion_path(&file.path, |p| root.join(p).is_file());
-        // A missing companion of a failing file is watched too, so creating it reruns.
-        if root.join(&companion).is_file() || file.failed() {
-            rerun.push(root.join(companion));
+        push_watched_companions(&policy, &root, file, &mut rerun);
+    }
+    rerun.sort();
+    rerun.dedup();
+    Ok(PackageCheck { root, report, rerun })
+}
+
+fn push_if_watched(root: &Path, rel: String, failed: bool, rerun: &mut Vec<PathBuf>) {
+    let abs = root.join(rel);
+    if abs.is_file() || failed {
+        rerun.push(abs);
+    }
+}
+
+fn push_watched_companions(policy: &Policy, root: &Path, file: &super::FileReport, rerun: &mut Vec<PathBuf>) {
+    let failed = file.failed();
+    if let Some(canonical) = policy.canonical_rust_record_path(&file.path) {
+        push_if_watched(root, canonical, failed, rerun);
+    }
+    match policy.resolve_companion(&file.path, |p| root.join(p).is_file()) {
+        CompanionResolution::Resolved(comp) => {
+            push_if_watched(root, comp, failed, rerun);
+            push_if_watched(root, policy.companion_path(&file.path, |p| root.join(p).is_file()), failed, rerun);
+        }
+        CompanionResolution::Conflict { canonical, legacy } => {
+            push_if_watched(root, canonical, failed, rerun);
+            push_if_watched(root, legacy, failed, rerun);
         }
     }
-    Ok(PackageCheck { root, report, rerun })
+}
+
+/// Extract explicit `path = "..."` targets from `[lib]`, `[[bin]]`, `[[test]]`,
+/// `[[example]]`, and `[[bench]]` tables in `manifest_dir/Cargo.toml`.
+fn manifest_target_sources(manifest_dir: &Path) -> Vec<PathBuf> {
+    let Ok(text) = fs::read_to_string(manifest_dir.join("Cargo.toml")) else {
+        return Vec::new();
+    };
+    let mut found = Vec::new();
+    let mut in_target_table = false;
+    for line in text.lines() {
+        let code = strip_toml_comment(line).trim();
+        if code.is_empty() {
+            continue;
+        }
+        if code.starts_with('[') && code.ends_with(']') {
+            let name = code.trim_matches(|c| c == '[' || c == ']').trim();
+            in_target_table = matches!(name, "lib" | "bin" | "test" | "example" | "bench");
+            continue;
+        }
+        if !in_target_table {
+            continue;
+        }
+        if let Some(path) = target_path_from_line(code, manifest_dir) {
+            found.push(path);
+        }
+    }
+    found.sort();
+    found.dedup();
+    found
+}
+
+fn target_path_from_line(code: &str, manifest_dir: &Path) -> Option<PathBuf> {
+    let (lhs, rhs) = code.split_once('=')?;
+    if lhs.trim() != "path" {
+        return None;
+    }
+    let rel = unquote_toml_string(rhs.trim())?;
+    let path = join_lexical(manifest_dir, &rel.replace('\\', "/"))?;
+    (path.extension().is_some_and(|e| e == "rs") && path.is_file()).then_some(path)
+}
+
+fn strip_toml_comment(line: &str) -> &str {
+    let mut in_double = false;
+    let mut in_single = false;
+    let mut escaped = false;
+    for (idx, ch) in line.char_indices() {
+        if escaped {
+            escaped = false;
+            continue;
+        }
+        if in_double && ch == '\\' {
+            escaped = true;
+            continue;
+        }
+        if ch == '"' && !in_single {
+            in_double = !in_double;
+        } else if ch == '\'' && !in_double {
+            in_single = !in_single;
+        } else if ch == '#' && !in_double && !in_single {
+            return line.get(..idx).unwrap_or(line);
+        }
+    }
+    line
+}
+
+fn unquote_toml_string(raw: &str) -> Option<String> {
+    raw.strip_prefix('"')
+        .and_then(|s| s.strip_suffix('"'))
+        .or_else(|| raw.strip_prefix('\'').and_then(|s| s.strip_suffix('\'')))
+        .map(str::to_owned)
+}
+
+fn join_lexical(base: &Path, rel: &str) -> Option<PathBuf> {
+    let mut out = PathBuf::new();
+    for comp in base.components() {
+        match comp {
+            Component::CurDir => {}
+            Component::ParentDir if !out.pop() => return None,
+            Component::ParentDir => {}
+            other => out.push(other.as_os_str()),
+        }
+    }
+    for seg in rel.split('/') {
+        match seg {
+            "" | "." => {}
+            ".." if !out.pop() => return None,
+            ".." => {}
+            other => out.push(other),
+        }
+    }
+    Some(out)
 }
 
 /// Directories holding sources, so that adding a file reruns the build script.
 /// Cargo scans a watched directory recursively, so a directory with a `target`
-/// subdirectory (the workspace root) is not watched; its files are watched one by one.
-fn watched_dirs(sources: &[PathBuf]) -> Vec<PathBuf> {
-    let mut dirs: Vec<PathBuf> = sources.iter().filter_map(|s| s.parent()).filter(|d| !d.join("target").is_dir()).map(Path::to_path_buf).collect();
+/// subdirectory (the workspace root) or outside `manifest_dir` is not watched.
+fn watched_dirs(sources: &[PathBuf], manifest_dir: &Path) -> Vec<PathBuf> {
+    let mut dirs: Vec<PathBuf> = sources
+        .iter()
+        .filter_map(|s| s.parent())
+        .filter(|d| d.starts_with(manifest_dir) && !d.join("target").is_dir())
+        .map(Path::to_path_buf)
+        .collect();
     dirs.sort();
     dirs.dedup();
     dirs
@@ -368,5 +493,40 @@ mod tests {
         assert!(matches!(decide(Mode::Warn, &report), Decision::Warn(lines) if lines.len() == 2));
         assert!(matches!(decide(Mode::New, &report), Decision::Abort(text) if text.contains("TFQM_GOVERNANCE=new")));
         assert!(matches!(decide(Mode::Enforce, &report), Decision::Abort(text) if text.contains("TFQM_GOVERNANCE=enforce")));
+    }
+
+    #[test]
+    fn manifest_external_tests_and_canonical_companions_are_checked_and_rewatched() {
+        let repo = Repo::new("bt-manifest-ext");
+        repo.scored("code/rust/src/p/src/lib.rs", b"pub fn p() {}\n", "L4", "B");
+        let ext_sha = repo.write("code/rust/tests/ext.rs", b"#[test] fn ext() {}\n");
+        let ext_doc = crate::descriptor::tests::companion(
+            "code/rust/tests/ext.rs",
+            &ext_sha,
+            crate::descriptor::tests::score("code/rust/tests/ext.rs", &ext_sha, "L4", [Some("B"); 5], Some("B"), Some("L4B"), true),
+        );
+        repo.write("governance/rust/records/tests/ext.rs/record.contract.score.yaml", ext_doc.as_bytes());
+        repo.write("code/rust/tests/unrelated.rs", b"#[test] fn unrelated() {}\n");
+        repo.write(
+            "code/rust/src/p/Cargo.toml",
+            b"[package]\nname = \"p\"\nversion = \"0.1.0\"\n[[test]]\nname = \"ext\"\npath = \"../../tests/ext.rs\"\n",
+        );
+
+        let check = check_package(&repo.root.join("code/rust/src/p")).unwrap();
+        assert!(check.report.is_clean(), "{}", check.report);
+        assert!(check.rerun.contains(&repo.root.join("code/rust/src/p/Cargo.toml")));
+        assert!(check.rerun.contains(&repo.root.join("code/rust/tests/ext.rs")));
+        assert!(check.rerun.contains(&repo.root.join("governance/rust/records/tests/ext.rs/record.contract.score.yaml")));
+        assert!(!check.rerun.contains(&repo.root.join("code/rust/tests/unrelated.rs")));
+
+        // Metadata-only change to ext.rs canonical companion triggers enforcement failure.
+        let mut stale_val: serde_json::Value = serde_json::from_str(&ext_doc).unwrap();
+        stale_val["contract"]["artifact"]["sha256"] = serde_json::json!("f".repeat(64));
+        repo.write(
+            "governance/rust/records/tests/ext.rs/record.contract.score.yaml",
+            stale_val.to_string().as_bytes(),
+        );
+        let (_, result) = output(&repo, "code/rust/src/p", Some("enforce"));
+        assert!(result.is_err());
     }
 }
