@@ -6,7 +6,7 @@
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/auth_incompleteness/carrier_candidates.rs",
-      "sha256": "c7e8978a764f7b167002edde0ab1d9acc03179f392876cc1100e2a94752fe5eb"
+      "sha256": "f93ebfe92765344a8fbc83ce8cd8c083d40bec984624d1177796151f9536ba29"
     },
     "authority_effect": "None",
     "boundaries": [
@@ -18,19 +18,23 @@
     "evidence": [
       {
         "path": "code/rust/src/auth_incompleteness/carrier_candidates.rs",
-        "sha256": "c7e8978a764f7b167002edde0ab1d9acc03179f392876cc1100e2a94752fe5eb"
+        "sha256": "f93ebfe92765344a8fbc83ce8cd8c083d40bec984624d1177796151f9536ba29"
       },
       {
-        "path": "evidence/auth_incompleteness/mutation_receipt.json",
+        "path": "dag/derivations/evidence/auth_incompleteness/mutation_receipt.json",
         "sha256": "1926e40e221401363ca4218fb17867813f84755459c03bd10680d1e78679ed69"
       },
       {
-        "path": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/README.md",
-        "sha256": "080c98c75294dab0b4c723ef790f852bbd71c19b134a8bbedfa6c521e69b4072"
+        "path": "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/original/code/replay_packet/packet_manifest.json",
+        "sha256": "c4447fd3a86c4763c51b67f759d3ee9af58772b672f2ee6b5685396fab721b08"
       },
       {
-        "path": "SCORING.md",
-        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        "path": "experiments/computation/witnessed_difference_erasure/evidence/auth_incompleteness_formal_replay.json",
+        "sha256": "bf67b7c5fada55b04b4accc717ce5148c331a3afc7b0dafc2cf0ff61020a53cc"
+      },
+      {
+        "path": "governance/tfqm/SCORING.md",
+        "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
       }
     ],
     "operations": {
@@ -44,8 +48,9 @@
     "purpose": "Structural gate over the computability-carrier candidate record that refuses premature selection or admission.",
     "role": "source module",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "c7e8978a764f7b167002edde0ab1d9acc03179f392876cc1100e2a94752fe5eb",
-    "subject": "code/rust/src/auth_incompleteness/carrier_candidates.rs"
+    "source_sha256": "f93ebfe92765344a8fbc83ce8cd8c083d40bec984624d1177796151f9536ba29",
+    "subject": "code/rust/src/auth_incompleteness/carrier_candidates.rs",
+    "rebind_note": "PR 526 archive path relocation. The previous source and current source differ only in the archive prefix. The explicit Lean 4.35.0 replay reproduced the recorded packet and carrier report."
   },
   "contract_history": [
     {
@@ -153,10 +158,68 @@
         "subject": "code/rust/src/auth_incompleteness/carrier_candidates.rs"
       },
       "sha256": "2ec6f9b8302b913ec050ac4fe64254e6d7ced1a74da99ebce4cf1dc130595e76"
+    },
+    {
+      "bytes": 2622,
+      "original_paths": [
+        "governance/rust/records/src/auth_incompleteness/carrier_candidates.rs/record.contract.score.yaml#pr526-archive-path"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/auth_incompleteness/carrier_candidates.rs\",\n    \"sha256\": \"f93ebfe92765344a8fbc83ce8cd8c083d40bec984624d1177796151f9536ba29\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Bounded finite replay under the recovered manifest's own trust root; not custody, collision resistance, evaluator soundness or a Lean-correspondence theorem.\",\n    \"Ported from PowerShell that was read, never executed; the PowerShell 7.6.3 runtime pin is not checked.\",\n    \"Graded L4D against SCORING.md; no higher grade is claimed.\"\n  ],\n  \"contract_id\": \"tfqm-auth-incompleteness-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/auth_incompleteness/carrier_candidates.rs\",\n      \"sha256\": \"f93ebfe92765344a8fbc83ce8cd8c083d40bec984624d1177796151f9536ba29\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/auth_incompleteness/mutation_receipt.json\",\n      \"sha256\": \"1926e40e221401363ca4218fb17867813f84755459c03bd10680d1e78679ed69\"\n    },\n    {\n      \"path\": \"atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/original/code/replay_packet/packet_manifest.json\",\n      \"sha256\": \"c4447fd3a86c4763c51b67f759d3ee9af58772b672f2ee6b5685396fab721b08\"\n    },\n    {\n      \"path\": \"experiments/computation/witnessed_difference_erasure/evidence/auth_incompleteness_formal_replay.json\",\n      \"sha256\": \"bf67b7c5fada55b04b4accc717ce5148c331a3afc7b0dafc2cf0ff61020a53cc\"\n    },\n    {\n      \"path\": \"governance/tfqm/SCORING.md\",\n      \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"Structural gate over the computability-carrier candidate record that refuses premature selection or admission.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Structural gate over the computability-carrier candidate record that refuses premature selection or admission.\",\n  \"role\": \"source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"f93ebfe92765344a8fbc83ce8cd8c083d40bec984624d1177796151f9536ba29\",\n  \"subject\": \"code/rust/src/auth_incompleteness/carrier_candidates.rs\",\n  \"rebind_note\": \"PR 526 archive path relocation. The previous source and current source differ only in the archive prefix. The explicit Lean 4.35.0 replay reproduced the recorded packet and carrier report.\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/auth_incompleteness/carrier_candidates.rs",
+          "sha256": "f93ebfe92765344a8fbc83ce8cd8c083d40bec984624d1177796151f9536ba29"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Bounded finite replay under the recovered manifest's own trust root; not custody, collision resistance, evaluator soundness or a Lean-correspondence theorem.",
+          "Ported from PowerShell that was read, never executed; the PowerShell 7.6.3 runtime pin is not checked.",
+          "Graded L4D against SCORING.md; no higher grade is claimed."
+        ],
+        "contract_id": "tfqm-auth-incompleteness-v1",
+        "evidence": [
+          {
+            "path": "code/rust/src/auth_incompleteness/carrier_candidates.rs",
+            "sha256": "f93ebfe92765344a8fbc83ce8cd8c083d40bec984624d1177796151f9536ba29"
+          },
+          {
+            "path": "dag/derivations/evidence/auth_incompleteness/mutation_receipt.json",
+            "sha256": "1926e40e221401363ca4218fb17867813f84755459c03bd10680d1e78679ed69"
+          },
+          {
+            "path": "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/original/code/replay_packet/packet_manifest.json",
+            "sha256": "c4447fd3a86c4763c51b67f759d3ee9af58772b672f2ee6b5685396fab721b08"
+          },
+          {
+            "path": "experiments/computation/witnessed_difference_erasure/evidence/auth_incompleteness_formal_replay.json",
+            "sha256": "bf67b7c5fada55b04b4accc717ce5148c331a3afc7b0dafc2cf0ff61020a53cc"
+          },
+          {
+            "path": "governance/tfqm/SCORING.md",
+            "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "Structural gate over the computability-carrier candidate record that refuses premature selection or admission.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Structural gate over the computability-carrier candidate record that refuses premature selection or admission.",
+        "role": "source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "f93ebfe92765344a8fbc83ce8cd8c083d40bec984624d1177796151f9536ba29",
+        "subject": "code/rust/src/auth_incompleteness/carrier_candidates.rs",
+        "rebind_note": "PR 526 archive path relocation. The previous source and current source differ only in the archive prefix. The explicit Lean 4.35.0 replay reproduced the recorded packet and carrier report."
+      },
+      "sha256": "9adc65b4bbc5882450e4ca9c1be645795bacbd0b3923e03968c25109621214fd"
     }
   ],
-  "current_contract": "2ec6f9b8302b913ec050ac4fe64254e6d7ced1a74da99ebce4cf1dc130595e76",
-  "current_scoring": "380ffc2aae4289962cc0cc6406c5a7e5ddcf5520bfbca9fa981f1ded00a40de8",
+  "current_contract": "9adc65b4bbc5882450e4ca9c1be645795bacbd0b3923e03968c25109621214fd",
+  "current_scoring": "9966800e49e1b44d1b575095079ee3b38b9739ff777f1072e31b2cc4536d4109",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -298,6 +361,80 @@
         "score_token": "L4D"
       },
       "sha256": "380ffc2aae4289962cc0cc6406c5a7e5ddcf5520bfbca9fa981f1ded00a40de8"
+    },
+    {
+      "bytes": 3098,
+      "original_paths": [
+        "governance/rust/records/src/auth_incompleteness/carrier_candidates.rs/record.contract.score.yaml#pr526-archive-path"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/auth_incompleteness/carrier_candidates.rs\",\n    \"sha256\": \"f93ebfe92765344a8fbc83ce8cd8c083d40bec984624d1177796151f9536ba29\"\n  },\n  \"assessment_id\": \"auth-incompleteness-2026-11-13-carrier_candidates.rs-path-rebind-2026-11-16-pr526\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Module headers state the scope fence and AuthorityEffect None.\",\n    \"G2\": \"SHA-256 over exact bytes; string and JSON comparisons only; no arithmetic.\",\n    \"G3\": \"Every refusal is a Refusal or CarrierRecordError with the original message; no panics on library paths.\",\n    \"G4\": \"Path-only rebind of the previous assessment. The prior mutation receipt records 30 killed mutants. The current formal replay verifies the relocated packet and reproduces its report.\",\n    \"G5\": \"Short functions; one pass over eight artifacts.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-23T07:08:00.822625+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/auth_incompleteness/carrier_candidates.rs\",\n      \"sha256\": \"f93ebfe92765344a8fbc83ce8cd8c083d40bec984624d1177796151f9536ba29\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/auth_incompleteness/mutation_receipt.json\",\n      \"sha256\": \"1926e40e221401363ca4218fb17867813f84755459c03bd10680d1e78679ed69\"\n    },\n    {\n      \"path\": \"atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/original/code/replay_packet/packet_manifest.json\",\n      \"sha256\": \"c4447fd3a86c4763c51b67f759d3ee9af58772b672f2ee6b5685396fab721b08\"\n    },\n    {\n      \"path\": \"experiments/computation/witnessed_difference_erasure/evidence/auth_incompleteness_formal_replay.json\",\n      \"sha256\": \"bf67b7c5fada55b04b4accc717ce5148c331a3afc7b0dafc2cf0ff61020a53cc\"\n    },\n    {\n      \"path\": \"governance/tfqm/SCORING.md\",\n      \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"grade_ceiling_basis\": \"Every gate held at D for the reasons in basis; none is graded higher.\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"L4D retained from the linked assessment on byte-identical logic after the archive path substitution. The mutation run belongs to the earlier assessment.\",\n  \"open_higher_grade_findings\": [\n    \"Mutants are hand-made; no automated mutation tool was run.\",\n    \"The formal replay test runs only where elan is installed.\"\n  ],\n  \"previous_assessment_sha256\": \"380ffc2aae4289962cc0cc6406c5a7e5ddcf5520bfbca9fa981f1ded00a40de8\",\n  \"profile\": \"Non-Numeric\",\n  \"rebind_note\": \"PR 526 archive path relocation. The previous source and current source differ only in the archive prefix. The explicit Lean 4.35.0 replay reproduced the recorded packet and carrier report.\",\n  \"rubric\": {\n    \"path\": \"governance/tfqm/SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/auth_incompleteness/carrier_candidates.rs",
+          "sha256": "f93ebfe92765344a8fbc83ce8cd8c083d40bec984624d1177796151f9536ba29"
+        },
+        "assessment_id": "auth-incompleteness-2026-11-13-carrier_candidates.rs-path-rebind-2026-11-16-pr526",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Module headers state the scope fence and AuthorityEffect None.",
+          "G2": "SHA-256 over exact bytes; string and JSON comparisons only; no arithmetic.",
+          "G3": "Every refusal is a Refusal or CarrierRecordError with the original message; no panics on library paths.",
+          "G4": "Path-only rebind of the previous assessment. The prior mutation receipt records 30 killed mutants. The current formal replay verifies the relocated packet and reproduces its report.",
+          "G5": "Short functions; one pass over eight artifacts."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-23T07:08:00.822625+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/auth_incompleteness/carrier_candidates.rs",
+            "sha256": "f93ebfe92765344a8fbc83ce8cd8c083d40bec984624d1177796151f9536ba29"
+          },
+          {
+            "path": "dag/derivations/evidence/auth_incompleteness/mutation_receipt.json",
+            "sha256": "1926e40e221401363ca4218fb17867813f84755459c03bd10680d1e78679ed69"
+          },
+          {
+            "path": "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/original/code/replay_packet/packet_manifest.json",
+            "sha256": "c4447fd3a86c4763c51b67f759d3ee9af58772b672f2ee6b5685396fab721b08"
+          },
+          {
+            "path": "experiments/computation/witnessed_difference_erasure/evidence/auth_incompleteness_formal_replay.json",
+            "sha256": "bf67b7c5fada55b04b4accc717ce5148c331a3afc7b0dafc2cf0ff61020a53cc"
+          },
+          {
+            "path": "governance/tfqm/SCORING.md",
+            "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "grade_ceiling_basis": "Every gate held at D for the reasons in basis; none is graded higher.",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "L4D retained from the linked assessment on byte-identical logic after the archive path substitution. The mutation run belongs to the earlier assessment.",
+        "open_higher_grade_findings": [
+          "Mutants are hand-made; no automated mutation tool was run.",
+          "The formal replay test runs only where elan is installed."
+        ],
+        "previous_assessment_sha256": "380ffc2aae4289962cc0cc6406c5a7e5ddcf5520bfbca9fa981f1ded00a40de8",
+        "profile": "Non-Numeric",
+        "rebind_note": "PR 526 archive path relocation. The previous source and current source differ only in the archive prefix. The explicit Lean 4.35.0 replay reproduced the recorded packet and carrier report.",
+        "rubric": {
+          "path": "governance/tfqm/SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "9966800e49e1b44d1b575095079ee3b38b9739ff777f1072e31b2cc4536d4109"
     }
   ]
 }
