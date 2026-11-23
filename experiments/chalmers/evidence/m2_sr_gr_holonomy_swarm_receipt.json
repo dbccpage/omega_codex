@@ -1,0 +1,553 @@
+{
+  "AuthorityEffect": "None",
+  "schema_version": "1.0.0",
+  "campaign": "m2_sr_gr_holonomy",
+  "replay_isolated": false,
+  "generated_at_utc": "2026-11-23T00:15:00.126443+00:00",
+  "manifest_relpath": "experiments/chalmers/manifests/m2_sr_gr_holonomy_manifest.json",
+  "manifest_sha256": "8d7d5448eaae6c875074e5c8b00fc32fb12304aac267269ff9ad305878ebf80a",
+  "overall_status": "COMPLETED",
+  "packet_count": 5,
+  "verified_count": 5,
+  "packets": [
+    {
+      "packet_id": "01_closed_interferometer_legs_fugu_ultra",
+      "milestone": "M2",
+      "role": "proposer",
+      "provider": "fugu",
+      "model": "fugu-ultra",
+      "status": "VERIFIED",
+      "final_attempt_index": 1,
+      "response_id": "resp-e66b1aaf4446",
+      "prompt_sha256": "39f8b80c1ce44e07c17268e8ef7b94eb84f3d9055210e204788a83172e24d4de",
+      "raw_output_sha256": "bddd8ace002e0da173294ff38af755c89b1275335892740f521d1d80fd0f2696",
+      "attempts": [
+        {
+          "attempt_index": 0,
+          "response_id": "resp-42a7cfcf2a3e",
+          "prompt_relpath": "experiments/chalmers/runs/m2_sr_gr_holonomy/01_closed_interferometer_legs_fugu_ultra/attempt_00/rendered_prompt.json",
+          "prompt_sha256": "ae11ee7611615b24cb3e5f1fd022ac805478f56493228a0ed47f688bef916d45",
+          "raw_output_relpath": "experiments/chalmers/runs/m2_sr_gr_holonomy/01_closed_interferometer_legs_fugu_ultra/attempt_00/raw_output.txt",
+          "raw_output_sha256": "094037bd2c7b25f95592e9bbddd8993e3abf45dba19056baf2e11ba6ec783b80",
+          "response_relpath": "experiments/chalmers/runs/m2_sr_gr_holonomy/01_closed_interferometer_legs_fugu_ultra/attempt_00/response.json",
+          "response_sha256": "e2afda50a1103e6ed921156ea406d791355cf6e05405b37e1979f5273207f224",
+          "telemetry": {
+            "input_tokens": 1971,
+            "output_tokens": 25506,
+            "reasoning_tokens": 9894,
+            "orchestration_input_tokens": 40480,
+            "orchestration_output_tokens": 76262,
+            "total_tokens": 27477
+          },
+          "verification": {
+            "passed": false,
+            "checked_theorems": [
+              "S3.allS3_complete",
+              "S3.mulImg",
+              "S3.mulAssoc",
+              "S3.oneMul",
+              "S3.mulOne",
+              "S3.invOne",
+              "S3.invMulSelf",
+              "S3.mulInvSelf",
+              "S3.invMulCancelLeft",
+              "S3.mulInvRev",
+              "S3.commS01S12",
+              "S3.fixedPointsConj",
+              "S3.conjEqOneIff",
+              "VertexGauge.inv_mul",
+              "R_one",
+              "R_mul",
+              "R_inv",
+              "holonomy_regauge",
+              "holonomy_trivial_iff",
+              "fixedPoints_regauge",
+              "Phase4.mul_re",
+              "Phase4.mul_im",
+              "Phase4.unit_norm",
+              "Phase4.clock_signal_identity",
+              "static_clock_edge_cases",
+              "loop_holonomy_regauge",
+              "loop_trivial_iff",
+              "loop_fixedPoints_regauge",
+              "worldlines_regauge",
+              "recombVis_of_fixed",
+              "static_holds_distinct",
+              "vertex_regauging_count",
+              "sr_pure_gauge",
+              "sr_boost_legs_rational_pythagorean",
+              "sr_boost_diamond_zero_curvature_holonomy",
+              "gr_tidal_plaquette_regauging_invariant",
+              "static_hold_visibility_collides",
+              "closed_loop_separates_sr_rindler_from_gr_tidal_across_all_vertex_regaugings"
+            ],
+            "axiom_census": {},
+            "zero_float_ast_ok": true,
+            "diagnostics": "C:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_zt_x9aet\\ProposalProbe.lean:488:0: error: unterminated comment"
+          }
+        },
+        {
+          "attempt_index": 1,
+          "response_id": "resp-e66b1aaf4446",
+          "prompt_relpath": "experiments/chalmers/runs/m2_sr_gr_holonomy/01_closed_interferometer_legs_fugu_ultra/attempt_01/rendered_prompt.json",
+          "prompt_sha256": "39f8b80c1ce44e07c17268e8ef7b94eb84f3d9055210e204788a83172e24d4de",
+          "raw_output_relpath": "experiments/chalmers/runs/m2_sr_gr_holonomy/01_closed_interferometer_legs_fugu_ultra/attempt_01/raw_output.txt",
+          "raw_output_sha256": "bddd8ace002e0da173294ff38af755c89b1275335892740f521d1d80fd0f2696",
+          "response_relpath": "experiments/chalmers/runs/m2_sr_gr_holonomy/01_closed_interferometer_legs_fugu_ultra/attempt_01/response.json",
+          "response_sha256": "6c73c5fee014dd40ce52fae9bde021ce0ee3ad18e00b8e0e28a2b94311531abd",
+          "telemetry": {
+            "input_tokens": 4953,
+            "output_tokens": 28480,
+            "reasoning_tokens": 15632,
+            "orchestration_input_tokens": 44410,
+            "orchestration_output_tokens": 64496,
+            "total_tokens": 33433
+          },
+          "verification": {
+            "passed": true,
+            "checked_theorems": [
+              "S3.allS3_complete",
+              "S3.mulImg",
+              "S3.mulAssoc",
+              "S3.oneMul",
+              "S3.mulOne",
+              "S3.invOne",
+              "S3.invMulSelf",
+              "S3.mulInvSelf",
+              "S3.invMulCancelLeft",
+              "S3.mulInvRev",
+              "S3.commS01S12",
+              "S3.fixedPointsConj",
+              "eConj",
+              "compConj",
+              "cancelMid",
+              "cancelMid2",
+              "hol_regauge_raw",
+              "holonomy_regauge",
+              "regauge_one",
+              "regauge_mul",
+              "sr_holonomy_trivial",
+              "gr_holonomy",
+              "sr_regauged_holonomy",
+              "conjC021",
+              "gr_regauged_holonomy",
+              "vertex_gauge_count",
+              "sr_boost_rationals",
+              "static_holds_distinct",
+              "static_hold_collision",
+              "sr_boost_diamond_zero_curvature_holonomy",
+              "gr_tidal_plaquette_regauging_invariant",
+              "closed_loop_separates_sr_rindler_from_gr_tidal_across_all_vertex_regaugings"
+            ],
+            "axiom_census": {
+              "S3.allS3_complete": [
+                "propext"
+              ],
+              "S3.commS01S12": [
+                "propext"
+              ],
+              "S3.fixedPointsConj": [
+                "propext"
+              ],
+              "S3.invMulCancelLeft": [
+                "propext"
+              ],
+              "S3.invMulSelf": [
+                "propext"
+              ],
+              "S3.invOne": [],
+              "S3.mulAssoc": [
+                "propext"
+              ],
+              "S3.mulImg": [
+                "propext"
+              ],
+              "S3.mulInvRev": [
+                "propext"
+              ],
+              "S3.mulInvSelf": [
+                "propext"
+              ],
+              "S3.mulOne": [
+                "propext"
+              ],
+              "S3.oneMul": [
+                "propext"
+              ],
+              "cancelMid": [
+                "propext"
+              ],
+              "cancelMid2": [
+                "propext"
+              ],
+              "closed_loop_separates_sr_rindler_from_gr_tidal_across_all_vertex_regaugings": [
+                "propext"
+              ],
+              "compConj": [
+                "propext"
+              ],
+              "conjC021": [
+                "propext"
+              ],
+              "eConj": [
+                "propext"
+              ],
+              "gr_holonomy": [
+                "propext"
+              ],
+              "gr_regauged_holonomy": [
+                "propext"
+              ],
+              "gr_tidal_plaquette_regauging_invariant": [
+                "propext"
+              ],
+              "hol_regauge_raw": [
+                "propext"
+              ],
+              "holonomy_regauge": [
+                "propext"
+              ],
+              "regauge_mul": [
+                "propext"
+              ],
+              "regauge_one": [
+                "propext"
+              ],
+              "sr_boost_diamond_zero_curvature_holonomy": [
+                "propext"
+              ],
+              "sr_boost_rationals": [],
+              "sr_holonomy_trivial": [
+                "propext"
+              ],
+              "sr_regauged_holonomy": [
+                "propext"
+              ],
+              "static_hold_collision": [],
+              "static_holds_distinct": [],
+              "vertex_gauge_count": []
+            },
+            "zero_float_ast_ok": true,
+            "diagnostics": "OK"
+          }
+        }
+      ]
+    },
+    {
+      "packet_id": "02_rindler_regauging_opponent_astra",
+      "milestone": "M2",
+      "role": "opponent",
+      "provider": "openai",
+      "model": "gpt-6.2-astra",
+      "status": "VERIFIED",
+      "final_attempt_index": 0,
+      "response_id": "resp_04b07ad9894b8748006b037eff838087d2b61e67cd641128a5",
+      "prompt_sha256": "3a2e7b04fa5b90c2408d07a471ea029e6ba972873b496dc77cd4bd7a32d8a4e6",
+      "raw_output_sha256": "38de65eae448ab7fb20b01ed27a9bc13e145a76d109f5d0bb621731cd282a95d",
+      "attempts": [
+        {
+          "attempt_index": 0,
+          "response_id": "resp_04b07ad9894b8748006b037eff838087d2b61e67cd641128a5",
+          "prompt_relpath": "experiments/chalmers/runs/m2_sr_gr_holonomy/02_rindler_regauging_opponent_astra/attempt_00/rendered_prompt.json",
+          "prompt_sha256": "3a2e7b04fa5b90c2408d07a471ea029e6ba972873b496dc77cd4bd7a32d8a4e6",
+          "raw_output_relpath": "experiments/chalmers/runs/m2_sr_gr_holonomy/02_rindler_regauging_opponent_astra/attempt_00/raw_output.txt",
+          "raw_output_sha256": "38de65eae448ab7fb20b01ed27a9bc13e145a76d109f5d0bb621731cd282a95d",
+          "response_relpath": "experiments/chalmers/runs/m2_sr_gr_holonomy/02_rindler_regauging_opponent_astra/attempt_00/response.json",
+          "response_sha256": "c17ef8ed7747d070326f9c48fef2508c525e46f248675eb19a6cef85cf3d8b83",
+          "telemetry": {
+            "input_tokens": 504,
+            "output_tokens": 17538,
+            "reasoning_tokens": 10051,
+            "orchestration_input_tokens": 0,
+            "orchestration_output_tokens": 0,
+            "total_tokens": 18042
+          },
+          "verification": {
+            "passed": true,
+            "checked_theorems": [
+              "SliceM2.popR",
+              "SliceM2.popL",
+              "SliceM2.inv_unique",
+              "SliceM2.back_op",
+              "SliceM2.back_back",
+              "SliceM2.delta_unit",
+              "SliceM2.tw_chain",
+              "SliceM2.tw_delta",
+              "SliceM2.tw_unit",
+              "SliceM2.conj_ne",
+              "SliceM2.cell_reg",
+              "SliceM2.row_reg",
+              "SliceM2.col_reg",
+              "SliceM2.per_reg",
+              "SliceM2.walk_next",
+              "SliceM2.pot_v",
+              "SliceM2.pot_lift",
+              "SliceM2.pot_h",
+              "SliceM2.solve_link",
+              "SliceM2.link_chain",
+              "SliceM2.factors_per",
+              "SliceM2.thomas_wigner_flat_holonomy_factors_as_pure_coboundary",
+              "SliceM2.separate_cell",
+              "SliceM2.pure_flat",
+              "SliceM2.attempted_flat_loop",
+              "SliceM2.rindler_matches_single_edge_hold_not_tidal_2cell",
+              "SliceM2.flip_flip",
+              "SliceM2.flip_fixed",
+              "SliceM2.two_channel_pi",
+              "SliceM2.two_channel_phase_frame",
+              "SliceM2.tagged_pi_alias_boundary",
+              "SliceM2.orientation_at_pi"
+            ],
+            "axiom_census": {
+              "SliceM2.attempted_flat_loop": [
+                "propext"
+              ],
+              "SliceM2.back_back": [],
+              "SliceM2.back_op": [
+                "propext"
+              ],
+              "SliceM2.cell_reg": [
+                "propext"
+              ],
+              "SliceM2.col_reg": [
+                "propext"
+              ],
+              "SliceM2.conj_ne": [
+                "propext"
+              ],
+              "SliceM2.delta_unit": [
+                "propext"
+              ],
+              "SliceM2.factors_per": [
+                "propext"
+              ],
+              "SliceM2.flip_fixed": [
+                "propext"
+              ],
+              "SliceM2.flip_flip": [],
+              "SliceM2.inv_unique": [],
+              "SliceM2.link_chain": [
+                "propext"
+              ],
+              "SliceM2.orientation_at_pi": [],
+              "SliceM2.per_reg": [
+                "propext"
+              ],
+              "SliceM2.popL": [],
+              "SliceM2.popR": [],
+              "SliceM2.pot_h": [
+                "propext"
+              ],
+              "SliceM2.pot_lift": [
+                "propext"
+              ],
+              "SliceM2.pot_v": [],
+              "SliceM2.pure_flat": [
+                "propext"
+              ],
+              "SliceM2.rindler_matches_single_edge_hold_not_tidal_2cell": [
+                "propext"
+              ],
+              "SliceM2.row_reg": [
+                "propext"
+              ],
+              "SliceM2.separate_cell": [
+                "propext"
+              ],
+              "SliceM2.solve_link": [],
+              "SliceM2.tagged_pi_alias_boundary": [
+                "propext"
+              ],
+              "SliceM2.thomas_wigner_flat_holonomy_factors_as_pure_coboundary": [
+                "propext"
+              ],
+              "SliceM2.tw_chain": [
+                "propext"
+              ],
+              "SliceM2.tw_delta": [
+                "propext"
+              ],
+              "SliceM2.tw_unit": [
+                "propext"
+              ],
+              "SliceM2.two_channel_phase_frame": [
+                "propext"
+              ],
+              "SliceM2.two_channel_pi": [
+                "propext"
+              ],
+              "SliceM2.walk_next": []
+            },
+            "zero_float_ast_ok": true,
+            "diagnostics": "OK"
+          }
+        }
+      ]
+    },
+    {
+      "packet_id": "03_multihinge_regge_bianchi_fugu_max",
+      "milestone": "M2",
+      "role": "proposer",
+      "provider": "fugu",
+      "model": "fugu-max",
+      "status": "VERIFIED",
+      "final_attempt_index": 1,
+      "response_id": "resp-68107bd260f5",
+      "prompt_sha256": "9ec2f59dcf16a4b35039c54c4cb8ace21f4b205030b362e21f26558231caf688",
+      "raw_output_sha256": "f916a7336bf42280722d8c500c0c239c4bf83fd619dcea0c4fb6aad8f16ca76b",
+      "attempts": [
+        {
+          "attempt_index": 0,
+          "response_id": "resp-a5c1c39d36db",
+          "prompt_relpath": "experiments/chalmers/runs/m2_sr_gr_holonomy/03_multihinge_regge_bianchi_fugu_max/attempt_00/rendered_prompt.json",
+          "prompt_sha256": "4e5fd36a88cf54ec2837d25b969e36066db5de0e45a3fec833f77a799bf75c7d",
+          "raw_output_relpath": "experiments/chalmers/runs/m2_sr_gr_holonomy/03_multihinge_regge_bianchi_fugu_max/attempt_00/raw_output.txt",
+          "raw_output_sha256": "84371681e8b09a0b5f959ba25e27757f00066c54af656a6a89a42d0b63d30959",
+          "response_relpath": "experiments/chalmers/runs/m2_sr_gr_holonomy/03_multihinge_regge_bianchi_fugu_max/attempt_00/response.json",
+          "response_sha256": "67dddeacbec17761f6b3f441c538c549f9600f3b942374b45fc988a7b8387cc1",
+          "telemetry": {
+            "input_tokens": 771,
+            "output_tokens": 33207,
+            "reasoning_tokens": 32058,
+            "orchestration_input_tokens": 0,
+            "orchestration_output_tokens": 0,
+            "total_tokens": 33978
+          },
+          "verification": {
+            "passed": false,
+            "checked_theorems": [
+              "multi_hinge_preserves_owe10704_scale_freedom_and_owe10705_zero_alpha_degeneracy",
+              "multi_hinge_bianchi_identity_and_stiffness_uniqueness"
+            ],
+            "axiom_census": {},
+            "zero_float_ast_ok": true,
+            "diagnostics": "C:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_mt35iq3i\\ProposalProbe.lean:18:17: warning: Variable name `s` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _s\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_mt35iq3i\\ProposalProbe.lean:18:19: warning: Variable name `G` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _G\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_mt35iq3i\\ProposalProbe.lean:18:21: warning: Variable name `hbar` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hbar\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_mt35iq3i\\ProposalProbe.lean:20:18: warning: Variable name `stress` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _stress\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_mt35iq3i\\ProposalProbe.lean:20:33: warning: Variable name `k` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _k\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_mt35iq3i\\ProposalProbe.lean:59:10: error: failed to synthesize\n  Decidable (ratEq (normalizedShift 2 3 4 6) (1, 2))\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_mt35iq3i\\ProposalProbe.lean:60:10: error: failed to synthesize\n  Decidable ¬ratEq (normalizedShift 2 3 4 600) (1, 2)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'multi_hinge_preserves_owe10704_scale_freedom_and_owe10705_zero_alpha_degeneracy' does not depend on any axioms\n'multi_hinge_bianchi_identity_and_stiffness_uniqueness' depends on axioms: [sorryAx]"
+          }
+        },
+        {
+          "attempt_index": 1,
+          "response_id": "resp-68107bd260f5",
+          "prompt_relpath": "experiments/chalmers/runs/m2_sr_gr_holonomy/03_multihinge_regge_bianchi_fugu_max/attempt_01/rendered_prompt.json",
+          "prompt_sha256": "9ec2f59dcf16a4b35039c54c4cb8ace21f4b205030b362e21f26558231caf688",
+          "raw_output_relpath": "experiments/chalmers/runs/m2_sr_gr_holonomy/03_multihinge_regge_bianchi_fugu_max/attempt_01/raw_output.txt",
+          "raw_output_sha256": "f916a7336bf42280722d8c500c0c239c4bf83fd619dcea0c4fb6aad8f16ca76b",
+          "response_relpath": "experiments/chalmers/runs/m2_sr_gr_holonomy/03_multihinge_regge_bianchi_fugu_max/attempt_01/response.json",
+          "response_sha256": "ec1ae75d4b2e9007d78da056e35d787409c4fe487e4ea1b4e82c7a48f334a073",
+          "telemetry": {
+            "input_tokens": 3017,
+            "output_tokens": 2406,
+            "reasoning_tokens": 934,
+            "orchestration_input_tokens": 0,
+            "orchestration_output_tokens": 0,
+            "total_tokens": 5423
+          },
+          "verification": {
+            "passed": true,
+            "checked_theorems": [
+              "multi_hinge_preserves_owe10704_scale_freedom_and_owe10705_zero_alpha_degeneracy",
+              "multi_hinge_bianchi_identity_and_stiffness_uniqueness"
+            ],
+            "axiom_census": {
+              "multi_hinge_bianchi_identity_and_stiffness_uniqueness": [],
+              "multi_hinge_preserves_owe10704_scale_freedom_and_owe10705_zero_alpha_degeneracy": []
+            },
+            "zero_float_ast_ok": true,
+            "diagnostics": "OK"
+          }
+        }
+      ]
+    },
+    {
+      "packet_id": "04_continuum_regulator_fence_sol",
+      "milestone": "M2",
+      "role": "opponent",
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "status": "VERIFIED",
+      "final_attempt_index": 0,
+      "response_id": "resp_0d3a07301f03f306016b037eff797087d29bc27442f97f4727",
+      "prompt_sha256": "ff3971cee0854cc47964c142744466ef5d8135b226a70c294639d5f5499d4399",
+      "raw_output_sha256": "bbd810faad0e351a142885e1d3b38e8e84b91205350c9623b14485a408c8a010",
+      "attempts": [
+        {
+          "attempt_index": 0,
+          "response_id": "resp_0d3a07301f03f306016b037eff797087d29bc27442f97f4727",
+          "prompt_relpath": "experiments/chalmers/runs/m2_sr_gr_holonomy/04_continuum_regulator_fence_sol/attempt_00/rendered_prompt.json",
+          "prompt_sha256": "ff3971cee0854cc47964c142744466ef5d8135b226a70c294639d5f5499d4399",
+          "raw_output_relpath": "experiments/chalmers/runs/m2_sr_gr_holonomy/04_continuum_regulator_fence_sol/attempt_00/raw_output.txt",
+          "raw_output_sha256": "bbd810faad0e351a142885e1d3b38e8e84b91205350c9623b14485a408c8a010",
+          "response_relpath": "experiments/chalmers/runs/m2_sr_gr_holonomy/04_continuum_regulator_fence_sol/attempt_00/response.json",
+          "response_sha256": "9eafb7a08de5c8bf64cd4f2bd904131a7a88edaac678f7e5b3af79867b5ca067",
+          "telemetry": {
+            "input_tokens": 448,
+            "output_tokens": 8393,
+            "reasoning_tokens": 5564,
+            "orchestration_input_tokens": 0,
+            "orchestration_output_tokens": 0,
+            "total_tokens": 8841
+          },
+          "verification": {
+            "passed": true,
+            "checked_theorems": [
+              "refinement_fans_and_defects",
+              "refinements_share_coarse_holonomy_and_bianchi",
+              "refinements_diverge_on_quadratic_curvature_energy",
+              "regulated_energies_equal_iff",
+              "explicit_regulator_equalizes"
+            ],
+            "axiom_census": {
+              "explicit_regulator_equalizes": [],
+              "refinement_fans_and_defects": [],
+              "refinements_diverge_on_quadratic_curvature_energy": [],
+              "refinements_share_coarse_holonomy_and_bianchi": [],
+              "regulated_energies_equal_iff": [
+                "propext"
+              ]
+            },
+            "zero_float_ast_ok": true,
+            "diagnostics": "OK"
+          }
+        }
+      ]
+    },
+    {
+      "packet_id": "05_m2_claim_hygiene_luna",
+      "milestone": "M2",
+      "role": "hygiene",
+      "provider": "openai",
+      "model": "gpt-5.4-mini",
+      "status": "VERIFIED",
+      "final_attempt_index": 0,
+      "response_id": "resp_0e6a199cb56e31a0016b037f6308ec87d2b40cd8ecd3ddd30b",
+      "prompt_sha256": "e87ffd6edd170a0d9aa4b3e6acff0cf4c743aa1adc33a7b914bec80f05bf70a0",
+      "raw_output_sha256": "50db6f43b12c657f21a479efba9e6b273417d94c6f08c601a4d527973f899222",
+      "attempts": [
+        {
+          "attempt_index": 0,
+          "response_id": "resp_0e6a199cb56e31a0016b037f6308ec87d2b40cd8ecd3ddd30b",
+          "prompt_relpath": "experiments/chalmers/runs/m2_sr_gr_holonomy/05_m2_claim_hygiene_luna/attempt_00/rendered_prompt.json",
+          "prompt_sha256": "e87ffd6edd170a0d9aa4b3e6acff0cf4c743aa1adc33a7b914bec80f05bf70a0",
+          "raw_output_relpath": "experiments/chalmers/runs/m2_sr_gr_holonomy/05_m2_claim_hygiene_luna/attempt_00/raw_output.txt",
+          "raw_output_sha256": "50db6f43b12c657f21a479efba9e6b273417d94c6f08c601a4d527973f899222",
+          "response_relpath": "experiments/chalmers/runs/m2_sr_gr_holonomy/05_m2_claim_hygiene_luna/attempt_00/response.json",
+          "response_sha256": "31ab44e2f9e63eae6c5e08e9b9ab0127b9609a7a08df834da1d38a330e111ccf",
+          "telemetry": {
+            "input_tokens": 607,
+            "output_tokens": 1300,
+            "reasoning_tokens": 264,
+            "orchestration_input_tokens": 0,
+            "orchestration_output_tokens": 0,
+            "total_tokens": 1907
+          },
+          "verification": {
+            "passed": true,
+            "checked_theorems": [],
+            "axiom_census": {},
+            "zero_float_ast_ok": true,
+            "diagnostics": "SCHEMA_AND_AST_OK"
+          }
+        }
+      ]
+    }
+  ]
+}

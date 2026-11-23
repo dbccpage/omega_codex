@@ -2,21 +2,21 @@
   "AuthorityEffect": "None",
   "schema": "chalmers_unified_lean4_receipt_v1",
   "status": "PASS",
-  "generated_at_utc": "2026-11-22T21:52:57Z",
-  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "generated_at_utc": "2026-11-23T00:42:17Z",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "build_mode": "standalone_direct_lean_import_init_only",
   "allowed_axioms": [
     "propext",
     "Quot.sound"
   ],
   "readme_path": "experiments/chalmers/lean4/README.md",
-  "readme_sha256": "c146cd98248a21b0b35afe2f952cd583acbf3bcc674e0c543bc70d24cb726da1",
+  "readme_sha256": "1107d489ac31791de1916807c3791cd3815bbee3b50c64b98f706305c86a6784",
   "totals": {
-    "module_count": 6,
-    "theorem_count": 166,
-    "axiom_free_theorem_count": 101,
-    "propext_only_theorem_count": 40,
-    "propext_and_quot_sound_theorem_count": 25,
+    "module_count": 7,
+    "theorem_count": 178,
+    "axiom_free_theorem_count": 102,
+    "propext_only_theorem_count": 49,
+    "propext_and_quot_sound_theorem_count": 27,
     "disallowed_axiom_theorem_count": 0,
     "all_exit_zero": true
   },
@@ -1219,6 +1219,121 @@
         "'Chalmers.Prop2DarkCopyResolution.reprobing_invariance_countermodel' does not depend on any axioms",
         "'Chalmers.Prop2DarkCopyResolution.referential_lexical_revision_separates_omega1_omega2_yet_preserves_dark_copy' does not depend on any axioms",
         "'Chalmers.Prop2DarkCopyResolution.coherence_clause_allows_unnoticed_gap_without_law' does not depend on any axioms"
+      ]
+    },
+    {
+      "module": "ClosedInterferometerRegge",
+      "source_path": "experiments/chalmers/lean4/ClosedInterferometerRegge.lean",
+      "sha256": "dbd146bf92405fad85a9870b6fae84c1a2f7a4b82ab1c561b00c361e10ad442e",
+      "command": "lean experiments/chalmers/lean4/ClosedInterferometerRegge.lean",
+      "exit_code": 0,
+      "imports": [
+        "Init"
+      ],
+      "theorem_count": 12,
+      "theorems": [
+        "Chalmers.ClosedInterferometerRegge.s3_group_and_conjugacy_laws",
+        "Chalmers.ClosedInterferometerRegge.plaquette_holonomy_regauge_conjugation",
+        "Chalmers.ClosedInterferometerRegge.sr_boost_diamond_zero_curvature_holonomy",
+        "Chalmers.ClosedInterferometerRegge.gr_tidal_plaquette_regauging_invariant",
+        "Chalmers.ClosedInterferometerRegge.closed_loop_separates_sr_rindler_from_gr_tidal_across_all_vertex_regaugings",
+        "Chalmers.ClosedInterferometerRegge.thomas_wigner_flat_holonomy_factors_as_pure_coboundary",
+        "Chalmers.ClosedInterferometerRegge.rindler_matches_single_edge_hold_not_tidal_2cell",
+        "Chalmers.ClosedInterferometerRegge.tagged_pi_alias_and_orientation_boundary",
+        "Chalmers.ClosedInterferometerRegge.multi_hinge_bianchi_identity_and_stiffness_uniqueness",
+        "Chalmers.ClosedInterferometerRegge.multi_hinge_preserves_owe10704_scale_freedom_and_owe10705_zero_alpha_degeneracy",
+        "Chalmers.ClosedInterferometerRegge.refinements_share_coarse_holonomy_and_bianchi",
+        "Chalmers.ClosedInterferometerRegge.refinements_diverge_on_quadratic_curvature_energy"
+      ],
+      "missing_axiom_prints": [],
+      "disallowed_axioms": [],
+      "axiom_census": [
+        {
+          "theorem": "Chalmers.ClosedInterferometerRegge.s3_group_and_conjugacy_laws",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ClosedInterferometerRegge.plaquette_holonomy_regauge_conjugation",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ClosedInterferometerRegge.sr_boost_diamond_zero_curvature_holonomy",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ClosedInterferometerRegge.gr_tidal_plaquette_regauging_invariant",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ClosedInterferometerRegge.closed_loop_separates_sr_rindler_from_gr_tidal_across_all_vertex_regaugings",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ClosedInterferometerRegge.thomas_wigner_flat_holonomy_factors_as_pure_coboundary",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ClosedInterferometerRegge.rindler_matches_single_edge_hold_not_tidal_2cell",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ClosedInterferometerRegge.tagged_pi_alias_and_orientation_boundary",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ClosedInterferometerRegge.multi_hinge_bianchi_identity_and_stiffness_uniqueness",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ClosedInterferometerRegge.multi_hinge_preserves_owe10704_scale_freedom_and_owe10705_zero_alpha_degeneracy",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ClosedInterferometerRegge.refinements_share_coarse_holonomy_and_bianchi",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ClosedInterferometerRegge.refinements_diverge_on_quadratic_curvature_energy",
+          "axioms": [
+            "propext"
+          ]
+        }
+      ],
+      "print_axioms_stdout": [
+        "'Chalmers.ClosedInterferometerRegge.s3_group_and_conjugacy_laws' depends on axioms: [propext]",
+        "'Chalmers.ClosedInterferometerRegge.plaquette_holonomy_regauge_conjugation' depends on axioms: [propext]",
+        "'Chalmers.ClosedInterferometerRegge.sr_boost_diamond_zero_curvature_holonomy' depends on axioms: [propext]",
+        "'Chalmers.ClosedInterferometerRegge.gr_tidal_plaquette_regauging_invariant' depends on axioms: [propext]",
+        "'Chalmers.ClosedInterferometerRegge.closed_loop_separates_sr_rindler_from_gr_tidal_across_all_vertex_regaugings' depends on axioms: [propext]",
+        "'Chalmers.ClosedInterferometerRegge.thomas_wigner_flat_holonomy_factors_as_pure_coboundary' depends on axioms: [propext]",
+        "'Chalmers.ClosedInterferometerRegge.rindler_matches_single_edge_hold_not_tidal_2cell' depends on axioms: [propext]",
+        "'Chalmers.ClosedInterferometerRegge.tagged_pi_alias_and_orientation_boundary' depends on axioms: [propext]",
+        "'Chalmers.ClosedInterferometerRegge.multi_hinge_bianchi_identity_and_stiffness_uniqueness' depends on axioms: [propext, Quot.sound]",
+        "'Chalmers.ClosedInterferometerRegge.multi_hinge_preserves_owe10704_scale_freedom_and_owe10705_zero_alpha_degeneracy' depends on axioms: [propext, Quot.sound]",
+        "'Chalmers.ClosedInterferometerRegge.refinements_share_coarse_holonomy_and_bianchi' does not depend on any axioms",
+        "'Chalmers.ClosedInterferometerRegge.refinements_diverge_on_quadratic_curvature_energy' depends on axioms: [propext]"
       ]
     },
     {

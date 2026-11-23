@@ -58,6 +58,9 @@ def _load_sibling_module(mod_name: str) -> ModuleType:
 
 verify_ghz_receipt_file = _load_sibling_module("unified_ghz_bell_probe").verify_receipt_file
 verify_sd_receipt_file = _load_sibling_module("sustained_difference_calculus").verify_receipt_file
+_m2_audit_mod = _load_sibling_module("closed_interferometer_regge_audit")
+verify_m2_receipt_file = _m2_audit_mod.verify_receipt_file
+verify_m2_swarm_receipt = _m2_audit_mod.verify_m2_swarm_receipt
 
 SCRIPT_PATH = Path(__file__).resolve()
 CHALMERS_ROOT = SCRIPT_PATH.parents[2]
@@ -84,6 +87,7 @@ LEAN_MODULES = (
     "experiments/chalmers/lean4/ReflectiveRevisionBoundary.lean",
     "experiments/chalmers/lean4/EnactedProcessCalculus.lean",
     "experiments/chalmers/lean4/Prop2DarkCopyResolution.lean",
+    "experiments/chalmers/lean4/ClosedInterferometerRegge.lean",
     "experiments/chalmers/sources/qm_path_integral_projection/lean4/FiniteProjection.lean",
 )
 
@@ -110,6 +114,7 @@ ZERO_FLOAT_PYTHON_FILES = (
     "experiments/chalmers/code/python/self_awareness_revision_audit.py",
     "experiments/chalmers/code/python/sustained_difference_calculus.py",
     "experiments/chalmers/code/python/prop2_dark_copy_audit.py",
+    "experiments/chalmers/code/python/closed_interferometer_regge_audit.py",
     "experiments/chalmers/code/python/check_unified_package.py",
 )
 
@@ -125,6 +130,7 @@ CLAIM_HYGIENE_MARKDOWN_FILES = (
     "experiments/chalmers/docs/ultimate_mystery_synthesis.md",
     "experiments/chalmers/docs/sustained_witnessed_difference_program.md",
     "experiments/chalmers/docs/prop2_dark_copy_resolution.md",
+    "experiments/chalmers/docs/closed_interferometer_and_multi_hinge_regge.md",
     "experiments/chalmers/docs/monograph_completion_plan.md",
     "experiments/chalmers/packets/chalmers_stalk_adversary.yaml",
     "experiments/chalmers/packets/ultimate_mystery_four_pillar_audit.yaml",
@@ -141,6 +147,7 @@ LINK_CHECK_EXPLICIT_FILES = (
     "experiments/chalmers/code/rust/README.md",
     "experiments/chalmers/docs/sustained_witnessed_difference_program.md",
     "experiments/chalmers/docs/prop2_dark_copy_resolution.md",
+    "experiments/chalmers/docs/closed_interferometer_and_multi_hinge_regge.md",
     "experiments/chalmers/docs/monograph_completion_plan.md",
 )
 
@@ -157,10 +164,12 @@ TRACKED_PACKAGE_FILES = (
     "experiments/chalmers/lean4/ReflectiveRevisionBoundary.lean",
     "experiments/chalmers/lean4/EnactedProcessCalculus.lean",
     "experiments/chalmers/lean4/Prop2DarkCopyResolution.lean",
+    "experiments/chalmers/lean4/ClosedInterferometerRegge.lean",
     "experiments/chalmers/docs/unified_experiment_protocol.md",
     "experiments/chalmers/docs/ultimate_mystery_synthesis.md",
     "experiments/chalmers/docs/sustained_witnessed_difference_program.md",
     "experiments/chalmers/docs/prop2_dark_copy_resolution.md",
+    "experiments/chalmers/docs/closed_interferometer_and_multi_hinge_regge.md",
     "experiments/chalmers/docs/monograph_completion_plan.md",
     "experiments/chalmers/docs/antibody_catalog.md",
     "experiments/chalmers/docs/correction_carriers.md",
@@ -181,6 +190,7 @@ TRACKED_PACKAGE_FILES = (
     "experiments/chalmers/code/python/self_awareness_revision_audit.py",
     "experiments/chalmers/code/python/sustained_difference_calculus.py",
     "experiments/chalmers/code/python/prop2_dark_copy_audit.py",
+    "experiments/chalmers/code/python/closed_interferometer_regge_audit.py",
     "experiments/chalmers/code/python/run_prop2_dark_copy_swarm.py",
     "experiments/chalmers/code/python/run_chalmers_derivation_swarm.py",
     "experiments/chalmers/code/python/promote_verified_swarm_packets.py",
@@ -190,6 +200,8 @@ TRACKED_PACKAGE_FILES = (
     "experiments/chalmers/evidence/sustained_difference_calculus_receipt.json",
     "experiments/chalmers/evidence/prop2_dark_copy_audit_receipt.json",
     "experiments/chalmers/evidence/prop2_dark_copy_swarm_receipt.json",
+    "experiments/chalmers/evidence/closed_interferometer_regge_receipt.json",
+    "experiments/chalmers/evidence/m2_sr_gr_holonomy_swarm_receipt.json",
     "experiments/chalmers/evidence/unified_lean4_receipt.json",
     "experiments/chalmers/sources/chalmers_v1/paper_v1.md",
     "experiments/chalmers/sources/gerunds_reunion_astra/paper.md",
@@ -340,6 +352,7 @@ def check_zero_float_ast() -> dict[str, object]:
 def verify_wave2_python_receipts(
     sa_replay_tests_ran: int,
     sd_replay_tests_ran: int,
+    m2_replay_tests_ran: int,
 ) -> dict[str, object]:
     ghz_receipt_path = CHALMERS_ROOT / "evidence" / "unified_ghz_bell_probe_receipt.json"
     sa_receipt_path = (
@@ -348,16 +361,28 @@ def verify_wave2_python_receipts(
     sd_receipt_path = (
         CHALMERS_ROOT / "evidence" / "sustained_difference_calculus_receipt.json"
     )
+    m2_receipt_path = (
+        CHALMERS_ROOT / "evidence" / "closed_interferometer_regge_receipt.json"
+    )
+    m2_swarm_receipt_path = (
+        CHALMERS_ROOT / "evidence" / "m2_sr_gr_holonomy_swarm_receipt.json"
+    )
     if not ghz_receipt_path.exists():
         raise PackageGateError(f"Missing Wave 2A receipt: {ghz_receipt_path}")
     if not sa_receipt_path.exists():
         raise PackageGateError(f"Missing Wave 2B receipt: {sa_receipt_path}")
     if not sd_receipt_path.exists():
         raise PackageGateError(f"Missing Wave 7 receipt: {sd_receipt_path}")
+    if not m2_receipt_path.exists():
+        raise PackageGateError(f"Missing Slice M2 receipt: {m2_receipt_path}")
+    if not m2_swarm_receipt_path.exists():
+        raise PackageGateError(f"Missing Slice M2 swarm receipt: {m2_swarm_receipt_path}")
 
     try:
         verify_ghz_receipt_file(ghz_receipt_path)
         verify_sd_receipt_file(sd_receipt_path)
+        verify_m2_receipt_file(m2_receipt_path)
+        m2_swarm_info = verify_m2_swarm_receipt(m2_swarm_receipt_path)
     except ValueError as exc:
         raise PackageGateError(str(exc)) from exc
 
@@ -435,6 +460,26 @@ def verify_wave2_python_receipts(
             "Unexpected test count in prop2_dark_copy_audit_receipt.json"
         )
 
+    m2_payload = json.loads(m2_receipt_path.read_text(encoding="utf-8"))
+    m2_gen_run = m2_payload.get("generation_tests_run")
+    m2_gen_passed = m2_payload.get("generation_tests_passed")
+    m2_post_chk = m2_payload.get("post_write_binding_check")
+    m2_replay_meta = m2_payload.get("full_suite_replay")
+    if (
+        m2_gen_run != 5
+        or m2_gen_passed != 5
+        or not isinstance(m2_post_chk, dict)
+        or m2_post_chk.get("verified_target_after_write") is not True
+        or not isinstance(m2_replay_meta, dict)
+        or m2_replay_meta.get("executed_during_generation") is not False
+        or m2_replay_meta.get("total_test_count") != 7
+        or m2_replay_meta.get("replay_only_test_count") != 2
+        or m2_replay_tests_ran != m2_replay_meta.get("total_test_count")
+    ):
+        raise PackageGateError(
+            "Invalid generation vs full-replay test accounting in closed_interferometer_regge_receipt.json"
+        )
+
     return {
         "ghz_receipt_sha256": sha256_file(ghz_receipt_path),
         "self_awareness_receipt_sha256": sha256_file(sa_receipt_path),
@@ -447,6 +492,12 @@ def verify_wave2_python_receipts(
         "sustained_difference_full_replay_tests_passed": int(sd_replay_tests_ran),
         "prop2_audit_receipt_sha256": sha256_file(prop2_receipt_path),
         "prop2_audit_tests_passed": int(prop2_payload["tests_passed"]),
+        "closed_interferometer_regge_receipt_sha256": sha256_file(m2_receipt_path),
+        "closed_interferometer_regge_generation_tests_passed": int(m2_gen_passed),
+        "closed_interferometer_regge_post_write_binding_verified": True,
+        "closed_interferometer_regge_full_replay_tests_passed": int(m2_replay_tests_ran),
+        "m2_swarm_receipt_sha256": str(m2_swarm_info["receipt_sha256"]),
+        "m2_swarm_verified_packets": int(m2_swarm_info["verified_packets"]),
     }
 
 
@@ -729,6 +780,7 @@ def check_standalone_lean_modules(
         with tempfile.NamedTemporaryFile(
             mode="w",
             encoding="utf-8",
+            newline="\n",
             dir=lean_receipt_path.parent,
             prefix=f".{lean_receipt_path.name}.",
             suffix=".tmp",
@@ -1101,6 +1153,14 @@ def run_all_python_suites(verify_history: bool) -> dict[str, object]:
                 ],
             ),
             (
+                "closed_interferometer_regge_audit.py",
+                [
+                    py,
+                    "experiments/chalmers/code/python/closed_interferometer_regge_audit.py",
+                    "-v",
+                ],
+            ),
+            (
                 "run_prop2_dark_copy_swarm_verify",
                 [
                     py,
@@ -1126,6 +1186,7 @@ def run_all_python_suites(verify_history: bool) -> dict[str, object]:
     reunion_claim_rows_verified = 0
     self_awareness_replay_tests_ran = 0
     sustained_difference_replay_tests_ran = 0
+    closed_interferometer_replay_tests_ran = 0
     for label, argv in commands:
         res = run_checked_command(label, argv, REPO_ROOT)
         if label == "reunion_check_paper.py":
@@ -1162,6 +1223,14 @@ def run_all_python_suites(verify_history: bool) -> dict[str, object]:
                 raise PackageGateError(
                     f"Expected 9 non-skipped tests in prop2_dark_copy_audit.py replay, got:\n{combined_out[-300:]}"
                 )
+        if label == "closed_interferometer_regge_audit.py":
+            combined_out = f"{res['stdout']}\n{res['stderr']}"
+            m_ran = re.search(r"Ran\s+(\d+)\s+tests\b", combined_out)
+            if not m_ran or int(m_ran.group(1)) != 7 or "skipped" in combined_out.lower():
+                raise PackageGateError(
+                    f"Expected 7 non-skipped tests in closed_interferometer_regge_audit.py replay, got:\n{combined_out[-300:]}"
+                )
+            closed_interferometer_replay_tests_ran = int(m_ran.group(1))
         executed.append(
             {
                 "label": label,
@@ -1178,6 +1247,7 @@ def run_all_python_suites(verify_history: bool) -> dict[str, object]:
         "reunion_archive_claim_rows_verified": reunion_claim_rows_verified,
         "self_awareness_replay_tests_ran": self_awareness_replay_tests_ran,
         "sustained_difference_replay_tests_ran": sustained_difference_replay_tests_ran,
+        "closed_interferometer_replay_tests_ran": closed_interferometer_replay_tests_ran,
         "suites": executed,
     }
 
@@ -1334,6 +1404,9 @@ def main(argv: list[str] | None = None) -> int:
         wave2_receipts = verify_wave2_python_receipts(
             sa_replay_tests_ran=int(python_suites["self_awareness_replay_tests_ran"]),
             sd_replay_tests_ran=int(python_suites["sustained_difference_replay_tests_ran"]),
+            m2_replay_tests_ran=int(
+                python_suites["closed_interferometer_replay_tests_ran"]
+            ),
         )
         lean_gate = check_standalone_lean_modules(
             write_lean_receipt=bool(args.write_lean_receipt)
