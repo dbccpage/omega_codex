@@ -33,6 +33,8 @@ pub enum Rule {
     Completeness,
     /// Below the acceptance floor.
     Floor,
+    /// Duplicate companions exist in both canonical and legacy locations.
+    Conflict,
 }
 
 impl Rule {
@@ -46,6 +48,7 @@ impl Rule {
             Rule::Binding => "BINDING",
             Rule::Completeness => "COMPLETENESS",
             Rule::Floor => "FLOOR",
+            Rule::Conflict => "CONFLICT",
         }
     }
 }
@@ -71,6 +74,8 @@ pub enum Violation {
     Completeness { path: String, field: String, expected: String, found: String },
     /// The score is below the floor.
     Floor { path: String, expected: String, found: String },
+    /// Duplicate companions exist at both the canonical folder and legacy sibling path.
+    Conflict { path: String, canonical: String, legacy: String },
 }
 
 impl Violation {
@@ -84,6 +89,7 @@ impl Violation {
             Violation::Binding { .. } => Rule::Binding,
             Violation::Completeness { .. } => Rule::Completeness,
             Violation::Floor { .. } => Rule::Floor,
+            Violation::Conflict { .. } => Rule::Conflict,
         }
     }
 
@@ -96,7 +102,8 @@ impl Violation {
             | Violation::Schema { path, .. }
             | Violation::Binding { path, .. }
             | Violation::Completeness { path, .. }
-            | Violation::Floor { path, .. } => path,
+            | Violation::Floor { path, .. }
+            | Violation::Conflict { path, .. } => path,
         }
     }
 }
@@ -113,6 +120,9 @@ impl fmt::Display for Violation {
                 write!(f, "{path}: [{code}] {field}: expected {expected}, found {found}")
             }
             Violation::Floor { path, expected, found } => write!(f, "{path}: [{code}] score: expected {expected}, found {found}"),
+            Violation::Conflict { path, canonical, legacy } => {
+                write!(f, "{path}: [{code}] duplicate companions exist at {canonical} and {legacy}")
+            }
         }
     }
 }
@@ -457,6 +467,17 @@ mod tests {
         let io = Violation::Io { path: "q".into(), message: "gone".into() };
         assert_eq!(io.to_string(), "q: [IO] gone");
         assert_eq!(io.rule().code(), "IO");
+        let conflict = Violation::Conflict {
+            path: "code/rust/a.rs".into(),
+            canonical: "governance/rust/records/a.rs/record.contract.score.yaml".into(),
+            legacy: "code/rust/a.contract.score.yaml".into(),
+        };
+        assert_eq!(conflict.rule(), Rule::Conflict);
+        assert_eq!(conflict.rule().code(), "CONFLICT");
+        assert_eq!(
+            conflict.to_string(),
+            "code/rust/a.rs: [CONFLICT] duplicate companions exist at governance/rust/records/a.rs/record.contract.score.yaml and code/rust/a.contract.score.yaml"
+        );
         let names: Vec<&str> = standard_verifiers().iter().map(|v| v.name()).collect();
         assert_eq!(names, ["schema", "binding", "completeness", "floor"]);
     }

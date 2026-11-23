@@ -7,6 +7,7 @@
 Version 2.0.0 keeps its levels, gates, grade definitions and record schema. The entries below are editorial corrections; records that cite version 2.0.0 stay valid.
 
 - **2026-10-22.** (1) The repository acceptance floor is now stated in [section 1.5](#15-repository-acceptance-floor): a completed score at level L4 or L5 **and** composite grade D or better. Older score records that say `requested_target: L4E or higher` meant any L4 score, `L4E` included; that target is superseded by the floor. (2) Section 7, scenario 7, put the claim-mapping failure of a trivial Lean proof in Gate 2. Claim mapping belongs to Gate 1 (section 3.1 and RULE_LEAN_001), so the scenario now says Gate 1; its score `L2E` is unchanged. The floor is enforced by [`governance/`](governance/README.md).
+- **2026-11-22.** (1) Clarified applicability across Omega Codex Rust crates under `code/rust/` and canonical folder-per-source companion storage under `governance/rust/records/` (with legacy sibling fallback, failing on duplicate records). (2) Reconciled Section 7 Scenario 4 and Calibration Row 4 with `code/rust/src/governance/src/score.rs` (`CompletionError::Unassessed { known_ceiling: Some(Grade::E), .. }`): an incomplete evaluation retaining a demonstrated `E` finding keeps `is_complete: false` and `score_token: null` while recording `known_ceiling: E` (falling below the acceptance floor without fabricating a completed score). (3) Refined `RULE_RS_005` for `panic = "abort"`, `extern "C"` vs `extern "C-unwind"`, and foreign FFI exceptions.
 
 This document establishes the canonical, fail-closed code evaluation rubric across all software and formal artifacts in this workspace. Version 2.0.0 updates the evaluation framework across nine language profiles and computational environments: **SQL**, **Lean 4**, **C# / .NET**, **C++**, **Python**, **Rust**, **Coq / Rocq**, **Wolfram|Alpha (Service)**, and **Wolfram Language (Code)**.
 
@@ -275,7 +276,7 @@ These thresholds are rubric policy defaults, not claimed general scientific laws
 - **RULE_RS_002 (Justified Indexing):** Direct slice indexing (`slice[i]`) panics on out-of-bounds [^34]. Production library paths must use `slice.get(i)` returning `Option<&T>` or document a rigorous mathematical bounds proof.
 - **RULE_RS_003 (Construction & Deserialization Paths):** Domain value objects must enforce invariants across all construction paths, private constructors, and `serde::Deserialize` implementations.
 - **RULE_RS_004 (Unsafe Encapsulation):** Every `unsafe` block must be accompanied by a `// SAFETY:` comment establishing the precise preconditions and safety invariants upheld [^33].
-- **RULE_RS_005 (Panic Boundary in FFI):** Panicking across `extern "C"` boundaries is undefined behavior. Foreign exports must catch unwinding panics using `std::panic::catch_unwind` [^35].
+- **RULE_RS_005 (Panic Boundary in FFI):** Unwinding across an `extern "C"` ABI boundary is undefined behavior. Foreign exports must abort (`panic = "abort"`) or catch unwinding panics inside the Rust boundary with `std::panic::catch_unwind`; where Rust-to-Rust unwinding across FFI is intentionally permitted, declare `extern "C-unwind"` explicitly, and catch foreign C++ / FFI exceptions at the FFI shim before crossing into Rust frames [^35].
 
 ### 4.7 Coq / Rocq
 - **RULE_COQ_001 (Final Theorem Types & Hypotheses):** Theorem conclusions must match scientific claims without lingering section hypotheses or unverified premise vacuities [^37].
@@ -408,8 +409,8 @@ The following eighteen scenarios establish normative precedents for boundary eva
 3. **Incomplete Assessment with High Baseline (`null`):**
    A high-grade cryptographic hash module scores `[G1: A, G2: A, G3: A, G4: Unassessed, G5: A]` because the mutation suite timed out on CI. The evaluation cannot certify without evidence: Grade: `null`, Score: `null`, Known Ceiling: `A`.
 
-4. **Demonstrated Defect Outweighs Incomplete Evidence (`L3E`):**
-   A matrix multiplication routine has an established buffer-overflow bug detected by AddressSanitizer (Gate 3 = `E`). Gate 4 was unassessed. The known `E` finding is retained: Score: **`L3E`**.
+4. **Demonstrated Defect Outweighs Incomplete Evidence (`null`, Known Ceiling `E`):**
+   A matrix multiplication routine has an established buffer-overflow bug detected by AddressSanitizer (Gate 3 = `E`). Gate 4 was unassessed. Because Gate 4 lacks evidence, the score remains incomplete (`is_complete: false`, Grade: `null`, Score: `null`), while the known `E` finding sets **Known Ceiling: `E`** (falling below the acceptance floor without fabricating a completed token; see `code/rust/src/governance/src/score.rs`).
 
 5. **Float Leakage in Exact Rational Engine (`L4E`):**
    A rational fraction library computes determinants using exact rationals on all paths except intermediate eigenvalue preconditioning where an IEEE-754 `f64` cast is used. Violates Exact Profile Gate 2: **`L4E`**.
@@ -463,7 +464,7 @@ The following eight calibration rows provide full explicit five-gate evaluations
 | **1** | Rust `no_std` bitwise power-of-two helper | `L1` | Exact | `A+` | `A+` | `A+` | `A+` | `A+` | **`A+`** | **`L1A+`** |
 | **2** | Distributed consensus engine with unwrap panic | `L5` | Non-Numeric | `A` | `A` | `E` | `A` | `A` | **`E`** | **`L5E`** |
 | **3** | Cryptographic hash module (mutation timeout) | `L3` | Exact | `A` | `A` | `A` | `null` | `A` | **`null`** | **`null`** |
-| **4** | Matrix multiply with ASan buffer-overflow | `L3` | Numerical | `B` | `B` | `E` | `null` | `B` | **`E`** | **`L3E`** |
+| **4** | Matrix multiply with ASan buffer-overflow | `L3` | Numerical | `B` | `B` | `E` | `null` | `B` | **`null` (ceil `E`)** | **`null` (`is_complete: false`)** |
 | **5** | Rational matrix solver with float cast | `L4` | Exact | `A` | `E` | `A` | `A` | `A` | **`E`** | **`L4E`** |
 | **6** | Python auth module with production assert | `L3` | Non-Numeric | `A` | `B` | `E` | `B` | `A` | **`E`** | **`L3E`** |
 | **7** | High complexity dispatch routine (Nesting = 4) | `L3` | Non-Numeric | `A` | `A` | `A` | `A` | `B` | **`B`** | **`L3B`** |
