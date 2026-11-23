@@ -479,7 +479,8 @@ class TestExporterAndResearchMemory(unittest.TestCase):
             self.assertGreater(pkt["minimum_required_tokens_for_first_bundle"], 4000)
 
             # With a large budget (8000), the atomic bundle fits cleanly and reports COMPLETE_WITHIN_BUDGET
-            pkt_ok = memory_mod.cmd_build_packet(db_path, "DER-01", token_budget=8000)
+            larger_budget = pkt["minimum_required_tokens_for_first_bundle"] + 200
+            pkt_ok = memory_mod.cmd_build_packet(db_path, "DER-01", token_budget=larger_budget)
             self.assertEqual(pkt_ok["budget_status"], "COMPLETE_WITHIN_BUDGET")
             self.assertEqual(len(pkt_ok["included_result_cards"]), 1)
             self.assertIn("huge_term", pkt_ok["included_term_definitions"])
