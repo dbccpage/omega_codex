@@ -9956,6 +9956,56 @@
         "propext"
       ],
       "scoped_project": true
+    },
+    {
+      "module": "Computation.WitnessedDifferenceErasure",
+      "source": "lean4/Computation/WitnessedDifferenceErasure.lean",
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_witnessed_difference_erasure_verification.json",
+      "theorems_checked": 27,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Computation.DifferencePatchAlgebra",
+      "source": "lean4/Computation/DifferencePatchAlgebra.lean",
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_difference_patch_algebra_verification.json",
+      "theorems_checked": 15,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Computation.LocalReplacementObstructions",
+      "source": "lean4/Computation/LocalReplacementObstructions.lean",
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_local_replacement_obstructions_verification.json",
+      "theorems_checked": 17,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Computation.ErasureCountingAndBarriers",
+      "source": "lean4/Computation/ErasureCountingAndBarriers.lean",
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_erasure_counting_and_barriers_verification.json",
+      "theorems_checked": 16,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Computation.CostModelIndependence",
+      "source": "lean4/Computation/CostModelIndependence.lean",
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_cost_model_independence_verification.json",
+      "theorems_checked": 23,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -85121,7 +85171,12 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/2026-11-06-authorization-incompleteness/authorization_incompleteness_theory_claim_ledger.md"
+          "dag/derivations/integration/recovered_sources/2026-11-06-authorization-incompleteness/authorization_incompleteness_theory_claim_ledger.md",
+          "dag/derivations/29_computation/owe_4264_auth_incompleteness_replay_audit.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/auth_incompleteness/replay_packet.rs",
+          "code/rust/src/auth_incompleteness/tests/replay_packet.rs"
         ]
       }
     },
@@ -173352,6 +173407,249 @@
           "dag/derivations/owe_05_occurrence_license/edge_without_nodes/README.md"
         ]
       }
+    },
+    {
+      "id": "DER-44977",
+      "code": "COMP-WITNESSED-DIFFERENCE-ERASURE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Witnessed-Difference Erasure Threshold, Punctured-Fano x5 Context Compression, and Clocked Machine Reduction",
+      "statement": "In lean4/Computation/WitnessedDifferenceErasure.lean (core-only Lean 4.33.0, 27 public theorems, 10 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): over two fixed readout poles (Bool), erasing one witness bit from a 3-occurrence marked difference report yields Monotone NAE-3-SAT (forget_marks, mixedBit_iff, mixedBit_eq_nae). Retaining that witness bit reduces compatibility to negative-edge balance in SignedGraphBalance (DER-155) and 2-colourability in TagColouring (DER-192) (marked_iff_gauge, marked_sat_iff_two_colourable, marked_sat_implies_even_closed). Seven Fano reports have no two-pole readout (seven_impossible, fanoComplete_unsat), while six punctured Fano reports force boundary agreement a = b = c with exact interior multiplicity 5 on 000 and 111 and 0 elsewhere (six_forces_agreement, six_realizes_agreement, boundary_iff, extension_count), yielding exact arbitrary-context satisfiability and x5 counting compression (replace_in_context, replace_fano_in_reports, countModels_fano_compression). A 7-report strictly linear punctured-Fano negation gadget (negGadget_forces_opposite, negGadget_uniform_and_linear) reduces signed NAE-3-SAT (DER-16210) and clocked LocalTableau.Machine acceptance (DER-16200) to pure monotone AllMixed (signed_nae_iff_monotone_mixed, local_machine_iff_monotone_mixed). Scope: does not settle OWE-51 and establishes no super-polynomial lower bound.",
+      "research_map_refs": [
+        "N01",
+        "N21"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/WitnessedDifferenceErasure.lean",
+        "lean_module": "Computation.WitnessedDifferenceErasure",
+        "receipt_json": "dag/derivations/29_computation/evidence/lean_receipts/computation_witnessed_difference_erasure_verification.json",
+        "lean_theorems": [
+          "forget_marks",
+          "mixedBit_iff",
+          "mixedBit_eq_nae",
+          "six_forces_agreement",
+          "six_realizes_agreement",
+          "boundary_iff",
+          "replace_in_context",
+          "seven_impossible",
+          "extension_count",
+          "allMixed_append",
+          "fanoPatch_iff_six",
+          "fanoComplete_unsat",
+          "mergePort_eq_of_agree",
+          "replace_fano_in_reports",
+          "countModels_fano_compression",
+          "marked_iff_gauge",
+          "marked_sat_iff_two_colourable",
+          "marked_sat_implies_even_closed",
+          "negGadget_length",
+          "negGadget_forces_opposite",
+          "negGadget_satisfied_by_lift",
+          "tripleToMonotone_length",
+          "signedToMonotone_length",
+          "signed_nae_iff_monotone_mixed",
+          "local_machine_iff_monotone_mixed",
+          "negGadget_eq_ofFn",
+          "negGadget_uniform_and_linear"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/29_computation/der_44977_witnessed_difference_erasure.md",
+          "experiments/computation/witnessed_difference_erasure/paper.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-44978",
+      "code": "COMP-DIFFERENCE-PATCH-ALGEBRA",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Exact Classification of Boundary Relations Realized by Witnessed-Difference Patches",
+      "statement": "In lean4/Computation/DifferencePatchAlgebra.lean (core-only Lean 4.33.0, 15 public theorems, 4 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): a decidable k-ary Boolean relation R is boundary-realizable by a finite monotone 3-uniform witnessed-difference patch iff R is invariant under global pole flip b -> !b (mixed_flip, allMixed_flip, boundaryRealized_poleFlip_invariant, splitNae_spec, chainSplits_spec, poleFlip_invariant_boundaryRealized, boundary_relation_classification). Concrete multiplicity contrasts show a 5-vertex non-linear patch forcing binary equality EQ_2 with interior multiplicity 4 (eq2NonLinear_boundary_iff, eq2NonLinear_count) and a 2-edge tree on 4 boundary ports forbidding (0,0,1,1) and (1,1,0,0) with non-uniform multiplicity histogram 0:2, 1:10, 2:4 (twoEdgeTree_boundary_iff, twoEdgeTree_count_histogram). Scope: characterizes realizable relations without claiming patch-size minimality; OWE-51 stays open.",
+      "research_map_refs": [
+        "N01",
+        "N21"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/DifferencePatchAlgebra.lean",
+        "lean_module": "Computation.DifferencePatchAlgebra",
+        "receipt_json": "dag/derivations/29_computation/evidence/lean_receipts/computation_difference_patch_algebra_verification.json",
+        "lean_theorems": [
+          "mixed_flip",
+          "allMixed_flip",
+          "boundaryRealized_poleFlip_invariant",
+          "splitNae_mono",
+          "splitNae_vars_lt",
+          "splitNae_spec",
+          "antipodalLits_maxVarLt",
+          "chainSplits_spec",
+          "decode_encodeMonoPort",
+          "poleFlip_invariant_boundaryRealized",
+          "boundary_relation_classification",
+          "eq2NonLinear_boundary_iff",
+          "eq2NonLinear_count",
+          "twoEdgeTree_boundary_iff",
+          "twoEdgeTree_count_histogram"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/29_computation/der_44978_difference_patch_algebra.md",
+          "experiments/computation/witnessed_difference_erasure/paper.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-44979",
+      "code": "COMP-LOCAL-REPLACEMENT-OBSTRUCTIONS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Local Replacement Obstructions, Parsimonious Double-Punctured AG(2,3), and Hyperforest 3-Boundary Transparency",
+      "statement": "In lean4/Computation/LocalReplacementObstructions.lean (core-only Lean 4.33.0, 17 public theorems, 7 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): punctured-Fano 7-vertex 6-triple replacement is incomplete on linear 3-hypergraphs because K_5^(3) (k5_unsat) and the strictly linear affine plane AG(2,3) (9 vertices, 12 lines; ag23_uniform_and_linear, ag23_unsat, ag23_eleven_impossible) have zero two-pole readouts while every 7-vertex subset of AG(2,3) spans at most 5 lines (ag23_no_7v_6e_subpatch). Deleting two intersecting lines from AG(2,3) leaves a 10-line linear Fano-free patch forcing boundary agreement a = b = c with unique interior assignment (a, !a, !a, a, !a, !a) (ten_forces_agreement, ten_boundary_iff, ten_interior_unique, ten_extension_count) and parsimonious x1 arbitrary-context count preservation (countModels_ten_parsimonious). Every finite 3-uniform hyperforest is satisfiable and 3-boundary transparent on any three distinct non-edge ports (hyperforest_three_boundary_transparent, hyperforest_sat, hyperforest_forces_no_binary_relation, hyperforest_forces_no_nonedge_ternary_relation), establishing |B| = 4 as the exact threshold for acyclic constraint forcing. Scope: external high-girth 3-chromatic existence (Erdos-Hajnal 1966) is imported, not mechanized here; OWE-51 stays open.",
+      "research_map_refs": [
+        "N01",
+        "N21"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/LocalReplacementObstructions.lean",
+        "lean_module": "Computation.LocalReplacementObstructions",
+        "receipt_json": "dag/derivations/29_computation/evidence/lean_receipts/computation_local_replacement_obstructions_verification.json",
+        "lean_theorems": [
+          "k5Check_false",
+          "k5_unsat",
+          "ag23_uniform_and_linear",
+          "ag23_no_7v_6e_subpatch",
+          "ten_forces_agreement",
+          "ten_realizes_agreement",
+          "ten_boundary_iff",
+          "ten_interior_unique",
+          "ten_extension_count",
+          "ag23_eleven_impossible",
+          "ag23_unsat",
+          "countModels_ten_parsimonious",
+          "hyperforest_distinct_ports",
+          "hyperforest_three_boundary_transparent",
+          "hyperforest_sat",
+          "hyperforest_forces_no_binary_relation",
+          "hyperforest_forces_no_nonedge_ternary_relation"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/29_computation/der_44979_local_replacement_obstructions.md",
+          "experiments/computation/witnessed_difference_erasure/paper.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-44980",
+      "code": "COMP-ERASURE-COUNTING-AND-BARRIERS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Global Pole-Flip Involution, Sign Cancellation, and Modular Counting Blindness",
+      "statement": "In lean4/Computation/ErasureCountingAndBarriers.lean (core-only Lean 4.33.0, 16 public theorems, 1 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): global pole negation flipVec is a fixed-point-free involution on nonempty bitvectors preserving AllMixed (flipVec_invol, flipVec_ne_self_of_nonempty, checkAllMixed_flipVec, allBitsHead_map_flip), forcing totalCountHead = 2 * halfCount and evenness mod 2 (totalCountHead_eq_two_mul_halfCount, totalCountHead_mod_two_zero). Instantiating SignCancellation.involution_cancel (DER-12901) shows every flip-sign-reversing sum vanishes (signed_sum_vanishes). Finite countermodels show mod-2 half-count blindness between satisfiable eq2NonLinear (4) and unsatisfiable fanoComplete (0) (mod2_blindness_countermodel) and mod-5 blindness between fanoPatch (5) and fanoComplete (0) (mod5_blindness_countermodel), contrasting with ag23Ten_halfCount_one (1) and hypertree_small_counts. Scope: does not establish #P-hardness; OWE-51 stays open.",
+      "research_map_refs": [
+        "N01",
+        "N21"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/ErasureCountingAndBarriers.lean",
+        "lean_module": "Computation.ErasureCountingAndBarriers",
+        "receipt_json": "dag/derivations/29_computation/evidence/lean_receipts/computation_erasure_counting_and_barriers_verification.json",
+        "lean_theorems": [
+          "flipVec_invol",
+          "flipVec_length",
+          "flipVec_ne_self_of_nonempty",
+          "evalList_flipVec",
+          "checkAllMixed_flipVec",
+          "allBitsHead_length",
+          "allBitsHead_nodup",
+          "flipVec_mem_allBitsHead",
+          "allBitsHead_map_flip",
+          "totalCountHead_eq_two_mul_halfCount",
+          "totalCountHead_mod_two_zero",
+          "signed_sum_vanishes",
+          "mod2_blindness_countermodel",
+          "mod5_blindness_countermodel",
+          "ag23Ten_halfCount_one",
+          "hypertree_small_counts"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/29_computation/der_44980_erasure_counting_and_barriers.md",
+          "experiments/computation/witnessed_difference_erasure/paper.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-44981",
+      "code": "COMP-COST-MODEL-INDEPENDENCE-BOUNDED-ORACLE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Cost-Model Independence of PEqualsNP via a Constructive Bounded-Query Oracle Algebra",
+      "statement": "In lean4/Computation/CostModelIndependence.lean (core-only Lean 4.33.0, 23 public theorems, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): constructs a finite-AST adaptive bounded-query oracle algebra OProg satisfying the CostModel size law, static per-program query budget, and exact query locality (evalWithLog_size_law, queries_le_budget, evalWithLog_agree) and instantiating CostModel, PairLen, Projection, and PairTransport over tpair for every oracle O. For every O, searchLang O lies in NP (oModel O) tpair (searchLang_in_NP). Using total coding/decoding (decode_encodeOProg) and constructive pigeonhole choice (firstUnqueried_some), stage diagonalization constructs a single computable oracle diagOracle (diagOracle_eq_stage) such that no OProg decides searchLang diagOracle (no_oprog_decides_diag, searchLang_not_in_P_diag, diag_not_PEqualsNP). Paired with fnModel_PEqualsNP (DER-191), PEqualsNP is independent of the four abstract PolyTimeClasses structures (pequalsnp_independent_of_costmodel_laws). Scope: bounded-query-per-program oracle algebra, not full unbounded-loop oracle Turing machines on StandardTapeClasses; OWE-51 stays open.",
+      "research_map_refs": [
+        "N01",
+        "N21"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/CostModelIndependence.lean",
+        "lean_module": "Computation.CostModelIndependence",
+        "receipt_json": "dag/derivations/29_computation/evidence/lean_receipts/computation_cost_model_independence_verification.json",
+        "lean_theorems": [
+          "factor2_pairPos",
+          "fst_factor2_lt",
+          "snd_factor2_lt",
+          "decode_encodeWord",
+          "evalWithLog_size_law",
+          "queries_le_budget",
+          "evalWithLog_agree",
+          "searchLang_in_NP",
+          "decode_encodeOProg",
+          "firstUnqueried_some",
+          "stage_len_lt_succ",
+          "stage_len_mono",
+          "stage_len_gt_index",
+          "stage_pos_subset",
+          "stage_pos_mono",
+          "stage_new_ge",
+          "stage_pos_lt_bound",
+          "stage_stable_below",
+          "diagOracle_eq_stage",
+          "no_oprog_decides_diag",
+          "searchLang_not_in_P_diag",
+          "diag_not_PEqualsNP",
+          "pequalsnp_independent_of_costmodel_laws"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/29_computation/der_44981_cost_model_independence.md",
+          "experiments/computation/witnessed_difference_erasure/paper.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -239882,6 +240180,144 @@
       "to": "OWE-05",
       "kind": "motivates_bridge",
       "note": "The same local answers permit either disjoint or touching edges. A received mark still requires its binding to the participants and coverage."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44977",
+      "kind": "supplies_terms",
+      "note": "DER-44977 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44978",
+      "kind": "supplies_terms",
+      "note": "DER-44978 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44979",
+      "kind": "supplies_terms",
+      "note": "DER-44979 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44980",
+      "kind": "supplies_terms",
+      "note": "DER-44980 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44981",
+      "kind": "supplies_terms",
+      "note": "DER-44981 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "DER-155",
+      "to": "DER-44977",
+      "kind": "derives",
+      "note": "imports SignedGraphBalance to connect retained 1-bit witness marks to negative edges and even closed walks."
+    },
+    {
+      "from": "DER-192",
+      "to": "DER-44977",
+      "kind": "derives",
+      "note": "imports TagColouring to equate satisfiability of marked reports with 2-colourability."
+    },
+    {
+      "from": "DER-16200",
+      "to": "DER-44977",
+      "kind": "derives",
+      "note": "imports LocalTableau to lift clocked local Boolean machine acceptance into monotone AllMixed."
+    },
+    {
+      "from": "DER-16210",
+      "to": "DER-44977",
+      "kind": "derives",
+      "note": "imports SATGraphGadgets to compile signed NAE-3-SAT to pure monotone AllMixed via negGadget."
+    },
+    {
+      "from": "DER-44977",
+      "to": "DER-44978",
+      "kind": "derives",
+      "note": "uses negGadget and AllMixed from DER-44977 to realize arbitrary pole-flip-invariant boundary relations."
+    },
+    {
+      "from": "DER-44977",
+      "to": "DER-44979",
+      "kind": "derives",
+      "note": "uses AllMixed, mergePort, and countModels from DER-44977 to establish Fano-free obstructions, parsimonious AG(2,3) compression, and hyperforest transparency."
+    },
+    {
+      "from": "DER-44978",
+      "to": "DER-44979",
+      "kind": "derives",
+      "note": "uses twoEdgeTree boundary forcing from DER-44978 alongside hyperforest 3-boundary transparency to mark the exact |B| = 4 threshold."
+    },
+    {
+      "from": "DER-12901",
+      "to": "DER-44980",
+      "kind": "derives",
+      "note": "imports SignCancellation.involution_cancel to show global pole-flip sign-reversing sums vanish."
+    },
+    {
+      "from": "DER-44977",
+      "to": "DER-44980",
+      "kind": "derives",
+      "note": "counts satisfying assignments of fanoPatch and fanoComplete under global pole-flip involution."
+    },
+    {
+      "from": "DER-44978",
+      "to": "DER-44980",
+      "kind": "derives",
+      "note": "uses eq2NonLinear from DER-44978 as a mod-2 half-count blindness countermodel."
+    },
+    {
+      "from": "DER-44979",
+      "to": "DER-44980",
+      "kind": "derives",
+      "note": "contrasts ag23Ten half-count 1 against mod-2 and mod-5 blindness countermodels."
+    },
+    {
+      "from": "DER-191",
+      "to": "DER-44981",
+      "kind": "derives",
+      "note": "imports PolyTimeClasses structures and pairs fnModel_PEqualsNP with diag_not_PEqualsNP to establish independence."
+    },
+    {
+      "from": "DER-44980",
+      "to": "DER-44981",
+      "kind": "derives",
+      "note": "imports allBitsHead and allBitsHead_nodup for constructive pigeonhole choice in stage diagonalization."
+    },
+    {
+      "from": "DER-44977",
+      "to": "OWE-51",
+      "kind": "motivates_bridge",
+      "note": "Isolates the 1-bit witness-erasure threshold between bipartite parity checking and clocked nondeterministic computation without settling OWE-51."
+    },
+    {
+      "from": "DER-44978",
+      "to": "OWE-51",
+      "kind": "motivates_bridge",
+      "note": "Characterizes all boundary relations forced by finite difference patches as the pole-flip-invariant clone without settling OWE-51."
+    },
+    {
+      "from": "DER-44979",
+      "to": "OWE-51",
+      "kind": "motivates_bridge",
+      "note": "Establishes Fano-free linear obstructions, parsimonious x1 double-punctured AG(2,3) compression, and hyperforest 3-boundary transparency without settling OWE-51."
+    },
+    {
+      "from": "DER-44980",
+      "to": "OWE-51",
+      "kind": "motivates_bridge",
+      "note": "Connects pole-flip involution doubling and modular blindness to difference-erasure counting without settling OWE-51."
+    },
+    {
+      "from": "DER-44981",
+      "to": "OWE-51",
+      "kind": "motivates_bridge",
+      "note": "Shows PEqualsNP is independent of the four abstract PolyTimeClasses laws via a bounded-query oracle algebra without settling OWE-51."
     }
   ],
   "terms_catalog": {
@@ -240004,7 +240440,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 2068,
+      "count": 2073,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
