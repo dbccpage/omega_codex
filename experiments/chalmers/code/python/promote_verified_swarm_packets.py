@@ -29,13 +29,16 @@ from typing import Sequence
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from run_chalmers_derivation_swarm import (  # noqa: E402
+    DEFAULT_WAVE1_BUNDLE_RELPATH,
     JsonObject,
     SecretGuard,
     as_dict,
     check_lean4_module,
     check_zero_float_python_ast,
+    load_tar_gz_bundle,
     normalize_lf,
     resolve_env_endpoints,
+    resolve_swarm_artifact_bytes,
     sanitized_lean_env,
     sha256_lf_str,
     validate_proposal_schema,
@@ -394,8 +397,17 @@ def load_verified_payloads(
     allow_replay: bool,
     require_all_verified: bool,
     packet_filter: frozenset[str] | None,
+    bundle_path: Path | None = None,
 ) -> tuple[str, tuple[VerifiedPacketPayload, ...]]:
-    ok, errs = verify_swarm_receipt(receipt_path, repo_root, guard)
+    effective_bundle = bundle_path
+    if effective_bundle is None:
+        default_bundle = repo_root / DEFAULT_WAVE1_BUNDLE_RELPATH
+        if default_bundle.is_file():
+            effective_bundle = default_bundle
+    ok, errs = verify_swarm_receipt(
+        receipt_path, repo_root, guard, bundle_path=effective_bundle
+    )
+    bundle_members = load_tar_gz_bundle(effective_bundle)
     if not ok:
         joined = "\n  ".join(errs)
         raise RuntimeError(
@@ -456,8 +468,11 @@ def load_verified_payloads(
 
         raw_rel = str(chosen_attempt.get("raw_output_relpath", ""))
         expected_sha = str(pkt.get("raw_output_sha256", ""))
-        raw_disk_path = repo_root / raw_rel
-        disk_bytes = raw_disk_path.read_bytes()
+        disk_bytes, _src_kind = resolve_swarm_artifact_bytes(
+            raw_rel, repo_root, bundle_members
+        )
+        if disk_bytes is None:
+            raise RuntimeError(f"{pid}: missing raw_output artifact {raw_rel}")
         if hashlib.sha256(disk_bytes).hexdigest() != expected_sha:
             raise RuntimeError(f"{pid}: disk SHA-256 mismatch on {raw_rel}")
 
@@ -669,10 +684,14 @@ def verify_planned_artifacts(
     for art in planned:
         label = art.dest_path.name
         if art.kind == "lean" and not skip_lean_recheck:
+            declared_imports, _body = split_lean_imports_and_body(art.content_lf)
+            merged_allowed = tuple(
+                dict.fromkeys([*allowed_imports, *(m for m in declared_imports if m == "ChalmersCore")])
+            )
             ok, _census, diag = check_lean4_module(
                 lean_source=art.content_lf,
                 theorem_names=art.lean_theorems_to_check,
-                allowed_imports=allowed_imports,
+                allowed_imports=merged_allowed,
                 lean_bin=lean_bin,
                 lean_path_env=lean_path_env,
             )

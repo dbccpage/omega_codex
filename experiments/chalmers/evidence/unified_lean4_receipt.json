@@ -2,7 +2,7 @@
   "AuthorityEffect": "None",
   "schema": "chalmers_unified_lean4_receipt_v1",
   "status": "PASS",
-  "generated_at_utc": "2026-11-23T03:08:38Z",
+  "generated_at_utc": "2026-11-23T06:31:23Z",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "build_mode": "standalone_direct_lean_import_init_only",
   "allowed_axioms": [
@@ -10,17 +10,58 @@
     "Quot.sound"
   ],
   "readme_path": "experiments/chalmers/lean4/README.md",
-  "readme_sha256": "849806aef270921e1c471e325eb7f52334d313b19dc8bdfa35fee54ca5f5ebce",
+  "readme_sha256": "161fdb700866b7537f4a3185f5f3e4b2847fe5af660cc9014cf25c0b331f60f9",
   "totals": {
-    "module_count": 9,
-    "theorem_count": 236,
-    "axiom_free_theorem_count": 144,
-    "propext_only_theorem_count": 61,
-    "propext_and_quot_sound_theorem_count": 31,
+    "module_count": 11,
+    "theorem_count": 248,
+    "axiom_free_theorem_count": 142,
+    "propext_only_theorem_count": 74,
+    "propext_and_quot_sound_theorem_count": 32,
     "disallowed_axiom_theorem_count": 0,
     "all_exit_zero": true
   },
   "modules": [
+    {
+      "module": "ChalmersCore",
+      "source_path": "experiments/chalmers/lean4/ChalmersCore.lean",
+      "sha256": "b018a04c65cab2cd4887a8da921f95f00ee0c2107cec6cc01af8a680b9202bdc",
+      "command": "lean experiments/chalmers/lean4/ChalmersCore.lean",
+      "exit_code": 0,
+      "imports": [
+        "Init"
+      ],
+      "theorem_count": 3,
+      "theorems": [
+        "Chalmers.Core.core_schema_fiber_constancy_iff",
+        "Chalmers.Core.core_mRefl_108_transition_count",
+        "Chalmers.Core.core_enacted_carrier_pi_shadow_commutation_and_erasure"
+      ],
+      "missing_axiom_prints": [],
+      "disallowed_axioms": [],
+      "axiom_census": [
+        {
+          "theorem": "Chalmers.Core.core_schema_fiber_constancy_iff",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.Core.core_mRefl_108_transition_count",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.Core.core_enacted_carrier_pi_shadow_commutation_and_erasure",
+          "axioms": [
+            "propext"
+          ]
+        }
+      ],
+      "print_axioms_stdout": [
+        "'Chalmers.Core.core_schema_fiber_constancy_iff' does not depend on any axioms",
+        "'Chalmers.Core.core_mRefl_108_transition_count' depends on axioms: [propext]",
+        "'Chalmers.Core.core_enacted_carrier_pi_shadow_commutation_and_erasure' depends on axioms: [propext]"
+      ]
+    },
     {
       "module": "UnifiedPullbackObstruction",
       "source_path": "experiments/chalmers/lean4/UnifiedPullbackObstruction.lean",
@@ -1389,13 +1430,13 @@
     {
       "module": "ClosedInterferometerRegge",
       "source_path": "experiments/chalmers/lean4/ClosedInterferometerRegge.lean",
-      "sha256": "13495e9ef13bae57a6ee0e967ecef7d9afa3eaa90e240f0ed7c00946b8b11927",
+      "sha256": "ba1c1fa3d758600d1537acced961e5d2ee6ee92e6cddbfb7a2eb3ad5d115668b",
       "command": "lean experiments/chalmers/lean4/ClosedInterferometerRegge.lean",
       "exit_code": 0,
       "imports": [
         "Init"
       ],
-      "theorem_count": 15,
+      "theorem_count": 16,
       "theorems": [
         "Chalmers.ClosedInterferometerRegge.s3_group_and_conjugacy_laws",
         "Chalmers.ClosedInterferometerRegge.plaquette_holonomy_regauge_conjugation",
@@ -1403,6 +1444,7 @@
         "Chalmers.ClosedInterferometerRegge.gr_tidal_plaquette_regauging_invariant",
         "Chalmers.ClosedInterferometerRegge.closed_loop_separates_sr_rindler_from_gr_tidal_across_all_vertex_regaugings",
         "Chalmers.ClosedInterferometerRegge.interferometer_reads_assigned_connection_and_phase_controls",
+        "Chalmers.ClosedInterferometerRegge.erased_connection_loses_holonomy_and_detector_readout_recovery",
         "Chalmers.ClosedInterferometerRegge.carroll_radial_boost_rectangle_rindler_zero_vs_schwarzschild_95_512",
         "Chalmers.ClosedInterferometerRegge.thomas_wigner_flat_holonomy_factors_as_pure_coboundary",
         "Chalmers.ClosedInterferometerRegge.rindler_matches_single_edge_hold_not_tidal_2cell",
@@ -1448,6 +1490,12 @@
         },
         {
           "theorem": "Chalmers.ClosedInterferometerRegge.interferometer_reads_assigned_connection_and_phase_controls",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ClosedInterferometerRegge.erased_connection_loses_holonomy_and_detector_readout_recovery",
           "axioms": [
             "propext"
           ]
@@ -1515,6 +1563,7 @@
         "'Chalmers.ClosedInterferometerRegge.gr_tidal_plaquette_regauging_invariant' depends on axioms: [propext]",
         "'Chalmers.ClosedInterferometerRegge.closed_loop_separates_sr_rindler_from_gr_tidal_across_all_vertex_regaugings' depends on axioms: [propext]",
         "'Chalmers.ClosedInterferometerRegge.interferometer_reads_assigned_connection_and_phase_controls' depends on axioms: [propext]",
+        "'Chalmers.ClosedInterferometerRegge.erased_connection_loses_holonomy_and_detector_readout_recovery' depends on axioms: [propext]",
         "'Chalmers.ClosedInterferometerRegge.carroll_radial_boost_rectangle_rindler_zero_vs_schwarzschild_95_512' depends on axioms: [propext]",
         "'Chalmers.ClosedInterferometerRegge.thomas_wigner_flat_holonomy_factors_as_pure_coboundary' depends on axioms: [propext]",
         "'Chalmers.ClosedInterferometerRegge.rindler_matches_single_edge_hold_not_tidal_2cell' depends on axioms: [propext]",
@@ -1529,13 +1578,13 @@
     {
       "module": "PreregisteredTabletopSeal",
       "source_path": "experiments/chalmers/lean4/PreregisteredTabletopSeal.lean",
-      "sha256": "235c549acd3d2b3b8b2b689d3584fa95d6fc8517a1b0c11195116ecddf66f247",
+      "sha256": "b1de8ec1d44bfa1be1e647e56152bac945e0a7fd1d58bf805f74264a5f9f8cef",
       "command": "lean experiments/chalmers/lean4/PreregisteredTabletopSeal.lean",
       "exit_code": 0,
       "imports": [
         "Init"
       ],
-      "theorem_count": 34,
+      "theorem_count": 37,
       "theorems": [
         "Chalmers.PreregisteredTabletopSeal.frameCommitmentTuple_injective_metadata",
         "Chalmers.PreregisteredTabletopSeal.unsealScheduledResponse_admits_cannotTell_and_rejects_noticedLater",
@@ -1564,13 +1613,16 @@
         "Chalmers.PreregisteredTabletopSeal.Opponent.blinded_replay_control_accepted",
         "Chalmers.PreregisteredTabletopSeal.Opponent.yoked_replay_exact_counts",
         "Chalmers.PreregisteredTabletopSeal.TrialArm_protocol_bindings",
+        "Chalmers.PreregisteredTabletopSeal.verifyIssuedSchedule_rejects_digest_mismatch",
         "Chalmers.PreregisteredTabletopSeal.dryRunTrialArmGate_iff_and_live_block",
         "Chalmers.PreregisteredTabletopSeal.clean_scheduled_arms_accepted_and_live_blocked",
         "Chalmers.PreregisteredTabletopSeal.regression_r1_sd04b_singleton_self_declared_no_replay_rejected",
         "Chalmers.PreregisteredTabletopSeal.regression_r2_anchor_metadata_mutation_same_digest_rejected",
         "Chalmers.PreregisteredTabletopSeal.regression_r3_valid_cannotTell_accepted_and_retained_in_denominator",
         "Chalmers.PreregisteredTabletopSeal.regression_r4_singleton_cell_submission_rejected",
-        "Chalmers.PreregisteredTabletopSeal.regression_r5_single_condition_per_cell_submission_rejected"
+        "Chalmers.PreregisteredTabletopSeal.regression_r5_single_condition_per_cell_submission_rejected",
+        "Chalmers.PreregisteredTabletopSeal.regression_r6_m_orb_pad_schedule_condition_cloning_rejected",
+        "Chalmers.PreregisteredTabletopSeal.regression_r7_empty_schedule_rows_rejected_all_three_arms"
       ],
       "missing_axiom_prints": [],
       "disallowed_axioms": [],
@@ -1690,20 +1742,34 @@
           "axioms": []
         },
         {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.verifyIssuedSchedule_rejects_digest_mismatch",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
           "theorem": "Chalmers.PreregisteredTabletopSeal.dryRunTrialArmGate_iff_and_live_block",
-          "axioms": []
+          "axioms": [
+            "propext"
+          ]
         },
         {
           "theorem": "Chalmers.PreregisteredTabletopSeal.clean_scheduled_arms_accepted_and_live_blocked",
-          "axioms": []
+          "axioms": [
+            "propext"
+          ]
         },
         {
           "theorem": "Chalmers.PreregisteredTabletopSeal.regression_r1_sd04b_singleton_self_declared_no_replay_rejected",
-          "axioms": []
+          "axioms": [
+            "propext"
+          ]
         },
         {
           "theorem": "Chalmers.PreregisteredTabletopSeal.regression_r2_anchor_metadata_mutation_same_digest_rejected",
-          "axioms": []
+          "axioms": [
+            "propext"
+          ]
         },
         {
           "theorem": "Chalmers.PreregisteredTabletopSeal.regression_r3_valid_cannotTell_accepted_and_retained_in_denominator",
@@ -1713,11 +1779,27 @@
         },
         {
           "theorem": "Chalmers.PreregisteredTabletopSeal.regression_r4_singleton_cell_submission_rejected",
-          "axioms": []
+          "axioms": [
+            "propext"
+          ]
         },
         {
           "theorem": "Chalmers.PreregisteredTabletopSeal.regression_r5_single_condition_per_cell_submission_rejected",
-          "axioms": []
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.regression_r6_m_orb_pad_schedule_condition_cloning_rejected",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.regression_r7_empty_schedule_rows_rejected_all_three_arms",
+          "axioms": [
+            "propext"
+          ]
         }
       ],
       "print_axioms_stdout": [
@@ -1748,13 +1830,71 @@
         "'Chalmers.PreregisteredTabletopSeal.Opponent.blinded_replay_control_accepted' does not depend on any axioms",
         "'Chalmers.PreregisteredTabletopSeal.Opponent.yoked_replay_exact_counts' does not depend on any axioms",
         "'Chalmers.PreregisteredTabletopSeal.TrialArm_protocol_bindings' does not depend on any axioms",
-        "'Chalmers.PreregisteredTabletopSeal.dryRunTrialArmGate_iff_and_live_block' does not depend on any axioms",
-        "'Chalmers.PreregisteredTabletopSeal.clean_scheduled_arms_accepted_and_live_blocked' does not depend on any axioms",
-        "'Chalmers.PreregisteredTabletopSeal.regression_r1_sd04b_singleton_self_declared_no_replay_rejected' does not depend on any axioms",
-        "'Chalmers.PreregisteredTabletopSeal.regression_r2_anchor_metadata_mutation_same_digest_rejected' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.verifyIssuedSchedule_rejects_digest_mismatch' depends on axioms: [propext]",
+        "'Chalmers.PreregisteredTabletopSeal.dryRunTrialArmGate_iff_and_live_block' depends on axioms: [propext]",
+        "'Chalmers.PreregisteredTabletopSeal.clean_scheduled_arms_accepted_and_live_blocked' depends on axioms: [propext]",
+        "'Chalmers.PreregisteredTabletopSeal.regression_r1_sd04b_singleton_self_declared_no_replay_rejected' depends on axioms: [propext]",
+        "'Chalmers.PreregisteredTabletopSeal.regression_r2_anchor_metadata_mutation_same_digest_rejected' depends on axioms: [propext]",
         "'Chalmers.PreregisteredTabletopSeal.regression_r3_valid_cannotTell_accepted_and_retained_in_denominator' depends on axioms: [propext]",
-        "'Chalmers.PreregisteredTabletopSeal.regression_r4_singleton_cell_submission_rejected' does not depend on any axioms",
-        "'Chalmers.PreregisteredTabletopSeal.regression_r5_single_condition_per_cell_submission_rejected' does not depend on any axioms"
+        "'Chalmers.PreregisteredTabletopSeal.regression_r4_singleton_cell_submission_rejected' depends on axioms: [propext]",
+        "'Chalmers.PreregisteredTabletopSeal.regression_r5_single_condition_per_cell_submission_rejected' depends on axioms: [propext]",
+        "'Chalmers.PreregisteredTabletopSeal.regression_r6_m_orb_pad_schedule_condition_cloning_rejected' depends on axioms: [propext]",
+        "'Chalmers.PreregisteredTabletopSeal.regression_r7_empty_schedule_rows_rejected_all_three_arms' depends on axioms: [propext]"
+      ]
+    },
+    {
+      "module": "WitnessedSecondEndErasure",
+      "source_path": "experiments/chalmers/lean4/WitnessedSecondEndErasure.lean",
+      "sha256": "2d6ccd17becb6d6b0a79ad5a1181615525776991a04415c17abb777bad8ce655",
+      "command": "lean experiments/chalmers/lean4/WitnessedSecondEndErasure.lean",
+      "exit_code": 0,
+      "imports": [
+        "Init",
+        "ChalmersCore"
+      ],
+      "theorem_count": 5,
+      "theorems": [
+        "Chalmers.WitnessedSecondEndErasure.p_equals_np_iff_second_end_erasure",
+        "Chalmers.WitnessedSecondEndErasure.fnModel_inP_and_inNP_iff_nonempty_decidablePred",
+        "Chalmers.WitnessedSecondEndErasure.boundedQuery_outputLength_inNP_not_inP",
+        "Chalmers.WitnessedSecondEndErasure.shared_first_end_section_exists_no_swap_equivariant_section",
+        "Chalmers.WitnessedSecondEndErasure.second_end_erasure_instantiates_core_obstruction_schema"
+      ],
+      "missing_axiom_prints": [],
+      "disallowed_axioms": [],
+      "axiom_census": [
+        {
+          "theorem": "Chalmers.WitnessedSecondEndErasure.p_equals_np_iff_second_end_erasure",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.WitnessedSecondEndErasure.fnModel_inP_and_inNP_iff_nonempty_decidablePred",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.WitnessedSecondEndErasure.boundedQuery_outputLength_inNP_not_inP",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "Chalmers.WitnessedSecondEndErasure.shared_first_end_section_exists_no_swap_equivariant_section",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.WitnessedSecondEndErasure.second_end_erasure_instantiates_core_obstruction_schema",
+          "axioms": []
+        }
+      ],
+      "print_axioms_stdout": [
+        "'Chalmers.WitnessedSecondEndErasure.p_equals_np_iff_second_end_erasure' does not depend on any axioms",
+        "'Chalmers.WitnessedSecondEndErasure.fnModel_inP_and_inNP_iff_nonempty_decidablePred' depends on axioms: [propext]",
+        "'Chalmers.WitnessedSecondEndErasure.boundedQuery_outputLength_inNP_not_inP' depends on axioms: [propext, Quot.sound]",
+        "'Chalmers.WitnessedSecondEndErasure.shared_first_end_section_exists_no_swap_equivariant_section' does not depend on any axioms",
+        "'Chalmers.WitnessedSecondEndErasure.second_end_erasure_instantiates_core_obstruction_schema' does not depend on any axioms"
       ]
     },
     {
