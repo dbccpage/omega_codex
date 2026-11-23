@@ -1,4 +1,4 @@
-use theory_of_finite_qm::campaigns::import_bundle::{authority_fence, ImportSlot};
+use engine_quantum_physics::campaigns::import_bundle::{authority_fence, ImportSlot};
 const PROVENANCE: &str = "Origin: code/rust/src/qm/campaigns/import_bundle.rs Claim: urn:fqm:import-bundle:seven-slots-and-complex-joint-sixteen AuthorityEffect: None";
 const SAMPLE: i64 = 2;
 const EXPECTED: i64 = 16;

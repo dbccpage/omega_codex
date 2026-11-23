@@ -6,8 +6,8 @@
 use linear_algebra::backend::basic_matrix::BasicMatrix;
 use linear_algebra::exact_field::{matrix as mx, ExactFieldError};
 use num_traits::{Signed, Zero};
-use omega_number_theory::cyclotomic::GaussianRat;
-use omega_number_theory::rational::{ri, rq, Rational};
+use engine_number_theory::cyclotomic::GaussianRat;
+use engine_number_theory::rational::{ri, rq, Rational};
 use omega_quantum_physics::exact_hermitian::gi;
 
 use omega_quantum_physics::bipartite_operator::{self as bo, ProductDecomposition};

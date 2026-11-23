@@ -1,4 +1,4 @@
-use theory_of_finite_qm::campaigns::causal_order::{census_unlabeled, construct_c1};
+use engine_quantum_physics::campaigns::causal_order::{census_unlabeled, construct_c1};
 const PROVENANCE: &str = "Origin: code/rust/src/qm/campaigns/causal_order.rs Claim: urn:fqm:causal-order:fork-incomparable-pair-and-three-element-census AuthorityEffect: None";
 const SAMPLE: i64 = 3;
 const EXPECTED: i64 = 3;

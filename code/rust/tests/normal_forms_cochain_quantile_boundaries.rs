@@ -11,7 +11,7 @@
 //! copied here; each call is made on a `NormalFormsStore` with the function the
 //! evaluator method delegates to, so the replayed trace is the same.
 
-use theory_of_finite_qm::qm::normal_forms::cochain::{
+use normal_forms::cochain::{
     apply_sales_cdc, quantile_cochain_remove, verify_quantile_cochain_invariants, BucketSettings, CdcOptions,
     NormalFormsStore, SalesCdcEvent,
 };

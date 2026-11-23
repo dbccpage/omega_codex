@@ -16,6 +16,7 @@ members = [
     "src/operad_theory",
     "src/homology",
     "src/quantum_physics",
+    "src/qed",
     "src/omega_general_relativity",
     "src/algebraic_fields",
     "src/sheaf_theory",
@@ -48,7 +49,14 @@ members = [
     "src/core/replay",
     "src/core/contracts",
     "src/core/certifiers",
+    "src/wdp_engine",
     "src/runtime/prompt_evolution",
+    "src/runtime/lifts",
+    "src/runtime/pipelines",
+    "src/runtime/runtime",
+    "src/runtime/state",
+    "src/runtime/symbol_host_runtime",
+    "src/mub",
     "src/auth_incompleteness",
     "src/fsp",
     "src/ravera_dfm",
@@ -58,21 +66,8 @@ members = [
     "src/least_action_replay",
     "tests/e2e_campaign",
 ]
-# These imported crates were path dependencies of the standalone TFQM package.
-# Keep their independent test and binary targets outside workspace-wide commands.
-exclude = [
-    "src/tfqm_import/engine/engine_lifts",
-    "src/tfqm_import/engine/engine_pipelines",
-    "src/tfqm_import/engine/engine_runtime",
-    "src/tfqm_import/engine/engine_state",
-    "src/tfqm_import/engine/engine_symbol_host_runtime",
-    "src/tfqm_import/engine/engine_wdp",
-    "src/tfqm_import/mub",
-    "src/tfqm_import/wdp",
-]
 default-members = [
     "src/core/omega_codex_kernels",
-    "src/tfqm_import",
     "src/algebraic_fields",
     "src/homology",
     "src/divergence",
@@ -110,26 +105,28 @@ engine_combinatorics = { path = "src/combinatorics" }
 engine_lie_theory = { path = "src/lie_theory" }
 omega_general_relativity = { path = "src/omega_general_relativity" }
 engine_general_relativity = { package = "omega_general_relativity", path = "src/omega_general_relativity" }
-engine_runtime = { path = "src/tfqm_import/engine/engine_runtime" }
+engine_lifts = { path = "src/runtime/lifts" }
+engine_pipelines = { path = "src/runtime/pipelines" }
+engine_runtime = { path = "src/runtime/runtime" }
+engine_state = { path = "src/runtime/state" }
+engine_symbol_host_runtime = { path = "src/runtime/symbol_host_runtime" }
 engine_quantum_physics = { path = "src/quantum_physics" }
+omega_qed = { path = "src/qed" }
 engine_number_theory = { path = "src/number_theory" }
 engine_holonomy = { path = "src/holonomy" }
 engine_types = { path = "src/core/types" }
 engine_category_theory = { path = "src/category_theory" }
 engine_finite_probability = { path = "src/finite_probability" }
-tfqm_finite_probability = { package = "engine_finite_probability", path = "src/finite_probability" }
 tfqm_fsp = { path = "src/fsp" }
 engine_fusion_categories = { path = "src/fusion_categories" }
 engine_higher_category_theory = { path = "src/higher_category_theory" }
-tfqm_holonomy = { package = "engine_holonomy", path = "src/holonomy" }
 engine_homotopy_type_theory = { path = "src/homotopy_type_theory" }
 lggr_evaluation = { path = "src/lggr/evaluation" }
-tfqm_local_green_global_red_lggr = { package = "lggr_evaluation", path = "src/lggr/evaluation" }
 engine_majorana = { path = "src/majorana" }
-tfqm_mub = { path = "src/tfqm_import/mub" }
+omega_mub = { path = "src/mub" }
 engine_operad_theory = { path = "src/operad_theory" }
 engine_sheaf_theory = { path = "src/sheaf_theory" }
-tfqm_wdp = { path = "src/tfqm_import/wdp" }
+engine_wdp = { path = "src/wdp_engine" }
 proptest = "1.5"
 sha2 = "0.10"
 governance = { path = "src/governance" }
@@ -150,6 +147,9 @@ opt-level = 2
 
 # Keep the exact quantum calculations at their previous dependency optimization level.
 [profile.dev.package.engine_quantum_physics]
+opt-level = 2
+
+[profile.dev.package.omega_qed]
 opt-level = 2
 
 [profile.release]

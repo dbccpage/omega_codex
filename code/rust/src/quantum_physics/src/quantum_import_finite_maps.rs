@@ -3657,7 +3657,6 @@ pub mod foundational_derivation_closure;
 pub mod page_wootters_tsirelson_wigner;
 pub mod qcd_beta0_wilson_confinement_control;
 pub mod ravera_dfm_finite_to_continuum;
-pub mod vacuum_polarization_lamb_shift;
 
 pub use algebraic_bound_state_spectra::*;
 pub use electroweak_dfm_weinberg_control::*;
@@ -3666,7 +3665,6 @@ pub use foundational_derivation_closure::*;
 pub use page_wootters_tsirelson_wigner::*;
 pub use qcd_beta0_wilson_confinement_control::*;
 pub use ravera_dfm_finite_to_continuum::*;
-pub use vacuum_polarization_lamb_shift::*;
 
 // Origin: code/rust/src/engine/engine_quantum_physics/src/quantum_import_finite_maps.rs
 // Claim: urn:omega:crates_rs:omega-quantum-physics:quantum-import-finite-maps:l4-production-boundary:v1

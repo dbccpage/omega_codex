@@ -1,8 +1,8 @@
 //! The signed dependent term YY = -(XX)(ZZ) and the finite output carrier.
 // The workspace excludes the full symbol host. Compile only its two published inputs.
-#[path = "../../tfqm_import/engine/engine_symbol_host_runtime/src/f2.rs"]
+#[path = "../../runtime/symbol_host_runtime/src/f2.rs"]
 pub mod f2;
-#[path = "../../tfqm_import/engine/engine_symbol_host_runtime/src/stabilizer/mod.rs"]
+#[path = "../../runtime/symbol_host_runtime/src/stabilizer/mod.rs"]
 pub mod stabilizer;
 use stabilizer::{solve, StabilizerOutcome};
 use serde_json::{json, Value};

@@ -27,3 +27,7 @@ engine_homology = { path = "../homology" }
 doctest = false
 name = "engine_majorana"
 path = "src/lib.rs"
+
+[[test]]
+name = "majorana_syndrome_readout"
+path = "../../tests/majorana_syndrome_readout.rs"

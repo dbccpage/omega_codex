@@ -174,7 +174,7 @@ fn oracle(sample: i64) -> Result<i64, ClaimError> {
 }
 
 fn library_agrees(value: i64) -> Result<(), ClaimError> {
-    let purity = theory_of_finite_qm::campaigns::born_normalization::verify()
+    let purity = engine_quantum_physics::campaigns::born_normalization::verify()
         .map_err(|_| violated("born purity", 0, value))?;
     ratio_is(&purity, value, 2)
 }

@@ -15,9 +15,9 @@
 //! copied here; each call is made on a `NormalFormsStore` with the function the
 //! evaluator method delegates to, so the replayed trace is the same.
 
-use theory_of_finite_qm::qm::normal_forms::cochain::bqnf_repair::RepairReport;
-use theory_of_finite_qm::qm::normal_forms::cochain::pyval::float_repr;
-use theory_of_finite_qm::qm::normal_forms::cochain::{
+use normal_forms::cochain::bqnf_repair::RepairReport;
+use normal_forms::cochain::pyval::float_repr;
+use normal_forms::cochain::{
     apply_sales_cdc, compute_true_median, estimate_quantile, process_bqnf_incremental_repair,
     rebalance_quantile_cochain, verify_quantile_cochain_invariants, BucketSettings, CdcOptions, NormalFormsStore,
     PyError, RepairOptions, SalesCdcEvent,

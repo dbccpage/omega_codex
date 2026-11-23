@@ -371,15 +371,15 @@ fn historical_paths_are_explicit_and_not_guessed() {
     );
     assert_eq!(
         relocate("omega_engine_atlas/coda_atlas/F004_papers/010_mub6/artifacts/a.json"),
-        "atlas/archive/papers/core/mub6/artifacts/a.json"
+        "atlas/archive/quantum_like_files/mub6/artifacts/a.json"
     );
     assert_eq!(
         relocate("omega_engine/crates_rs/omega_mub/fixtures/a.json"),
-        "code/rust/src/tfqm_import/mub/fixtures/a.json"
+        "code/rust/src/mub/fixtures/a.json"
     );
     assert_eq!(
         relocate("code/rust/src/mub/fixtures/a.json"),
-        "code/rust/src/tfqm_import/mub/fixtures/a.json"
+        "code/rust/src/mub/fixtures/a.json"
     );
     assert_eq!(relocate("unrelated/a.json"), "unrelated/a.json");
 }
@@ -439,7 +439,7 @@ fn annotated_receipts_preserve_history_and_fixture_status() {
         let snapshot = change["historical_snapshot"].as_str().unwrap();
         verify_receipt(&root, snapshot, change["before_sha256"].as_str().unwrap()).unwrap();
         let mut annotated: Value =
-            serde_json::from_slice(&std::fs::read(root.join(path)).unwrap()).unwrap();
+            serde_json::from_slice(&std::fs::read(root.join(relocate(path))).unwrap()).unwrap();
         let old: Value =
             serde_json::from_slice(&std::fs::read(root.join(snapshot)).unwrap()).unwrap();
         let fields = change["added_fields"].as_object().unwrap();
@@ -467,7 +467,7 @@ fn annotated_receipts_preserve_history_and_fixture_status() {
             .as_array_mut()
             .unwrap()
             .iter_mut()
-            .find(|r| relocate(r["path"].as_str().unwrap()) == path)
+            .find(|r| relocate(r["path"].as_str().unwrap()) == relocate(path))
             .unwrap();
         assert_eq!(record["sha256"], change["after_sha256"]);
         record["sha256"] = change["before_sha256"].clone();

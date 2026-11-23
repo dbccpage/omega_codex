@@ -96569,7 +96569,7 @@
         "doc_refs": [
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_12.md",
           "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
-          "code/rust/src/tfqm_import/examples/grade_one_remaining.rs"
+          "code/rust/src/mub/examples/grade_one_remaining.rs"
         ]
       },
       "price_evidence": {
@@ -96785,7 +96785,7 @@
         "doc_refs": [
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p02.md",
           "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
-          "code/rust/src/tfqm_import/examples/grade_one_remaining.rs"
+          "code/rust/src/mub/examples/grade_one_remaining.rs"
         ]
       },
       "price_evidence": {
@@ -96818,7 +96818,7 @@
         "doc_refs": [
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p07.md",
           "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
-          "code/rust/src/tfqm_import/examples/grade_one_remaining.rs"
+          "code/rust/src/mub/examples/grade_one_remaining.rs"
         ]
       },
       "price_evidence": {
@@ -99646,7 +99646,7 @@
         "doc_refs": [
           "dag/derivations/integration/rust_source_review_2026-11-12/slice_06_mub.md",
           "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
-          "code/rust/src/tfqm_import/examples/grade_one_remaining.rs"
+          "code/rust/src/mub/examples/grade_one_remaining.rs"
         ]
       }
     },
@@ -99880,7 +99880,7 @@
         "doc_refs": [
           "dag/derivations/integration/rust_source_review_2026-11-12/slice_08_categories_hott_operads.md",
           "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
-          "code/rust/src/tfqm_import/examples/grade_one_remaining.rs"
+          "code/rust/src/mub/examples/grade_one_remaining.rs"
         ]
       }
     },
@@ -99957,7 +99957,7 @@
         "doc_refs": [
           "dag/derivations/integration/rust_source_review_2026-11-12/slice_08_categories_hott_operads.md",
           "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
-          "code/rust/src/tfqm_import/examples/grade_one_remaining.rs"
+          "code/rust/src/mub/examples/grade_one_remaining.rs"
         ]
       }
     },
@@ -142197,7 +142197,7 @@
           "code/rust/tests/ready_intake.rs"
         ],
         "rust_modules": [
-          "code/rust/src/tfqm_import/wdp/derivation_controls/wdp_appw_all_m_inertia.rs"
+          "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appw_all_m_inertia.rs"
         ]
       }
     },
@@ -142309,7 +142309,7 @@
           "code/rust/tests/ready_intake.rs"
         ],
         "rust_modules": [
-          "code/rust/src/tfqm_import/qm/born_effect_valuation.rs"
+          "code/rust/src/quantum_physics/src/born_effect_valuation.rs"
         ]
       }
     },
@@ -142365,7 +142365,7 @@
           "code/rust/tests/ready_intake.rs"
         ],
         "rust_modules": [
-          "code/rust/src/tfqm_import/qm/campaigns/gleason.rs"
+          "code/rust/src/quantum_physics/src/campaigns/gleason.rs"
         ]
       }
     },
@@ -142393,7 +142393,7 @@
           "code/rust/tests/ready_intake.rs"
         ],
         "rust_modules": [
-          "code/rust/src/tfqm_import/qm/discrete_time_stone.rs"
+          "code/rust/src/quantum_physics/src/discrete_time_stone.rs"
         ]
       }
     },
@@ -142421,7 +142421,7 @@
           "code/rust/tests/ready_intake.rs"
         ],
         "rust_modules": [
-          "code/rust/src/tfqm_import/wdp/po000_exact.rs"
+          "code/rust/src/wdp_engine/src/po000_exact.rs"
         ]
       }
     },
@@ -147084,13 +147084,14 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/dita_torus_replay/README.md",
-          "dag/derivations/integration/dita_torus_replay/replay.rust-workspace.json"
+          "dag/derivations/integration/dita_torus_replay/replay.rust-workspace.json",
+          "dag/derivations/integration/dita_torus_replay/replay.omega-mub.json"
         ],
         "rust_checks": [
           "code/rust/tests/mub/test_dita_torus_replay.rs"
         ],
         "rust_modules": [
-          "code/rust/src/tfqm_import/mub/dita_torus_replay.rs"
+          "code/rust/src/mub/dita_torus_replay.rs"
         ],
         "lean_file": "lean4/DitaTorus.lean",
         "lean_module": "DitaTorus",
@@ -162444,7 +162445,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent4_source_readouts/results.tsv",
           "dag/derivations/integration/agent4_source_readouts/README.md",
-          "code/rust/src/tfqm_import/qm/campaigns/gleason.rs"
+          "code/rust/src/quantum_physics/src/campaigns/gleason.rs"
         ]
       }
     },
@@ -162900,7 +162901,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p09.md",
-          "code/rust/src/tfqm_import/wdp/question_preserving_encoding.rs"
+          "code/rust/src/wdp_engine/src/question_preserving_encoding.rs"
         ]
       }
     },
@@ -162961,7 +162962,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/slice_07_symbol_game_woland.md",
-          "code/rust/src/tfqm_import/engine/engine_symbol_host_runtime/src/rewriting/operation_tests.rs"
+          "code/rust/src/runtime/symbol_host_runtime/src/rewriting/operation_tests.rs"
         ]
       }
     },
@@ -163057,7 +163058,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_14.md",
-          "code/rust/src/tfqm_import/qm/campaigns/dressed_qed.rs"
+          "code/rust/src/qed/src/campaigns/dressed_qed.rs"
         ]
       }
     },
@@ -163177,7 +163178,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/slice_09_qm_homology_linalg.md",
-          "code/rust/src/tfqm_import/qm/campaigns/contextuality_f2.rs"
+          "code/rust/src/quantum_physics/src/campaigns/contextuality_f2.rs"
         ]
       }
     },
@@ -163271,7 +163272,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_03_tfqm_wdp_g7.md",
-          "code/rust/src/tfqm_import/wdp/derivation_controls/wdp_o10_signed_measure_positivity.rs"
+          "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o10_signed_measure_positivity.rs"
         ]
       }
     },
@@ -163394,7 +163395,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_18.md",
-          "code/rust/src/tfqm_import/qm/observer_functor.rs"
+          "code/rust/src/quantum_physics/src/observer_functor.rs"
         ]
       }
     },
@@ -163424,7 +163425,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_19.md",
-          "code/rust/src/tfqm_import/qm/u1_phase_completion.rs"
+          "code/rust/src/quantum_physics/src/u1_phase_completion.rs"
         ]
       }
     },
@@ -163456,7 +163457,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/slice_02_anom_tests_b.md",
-          "code/rust/src/tfqm_import/wdp/derivation_controls/wdp_o12_real_time.rs"
+          "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o12_real_time.rs"
         ]
       }
     },
@@ -163486,7 +163487,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/slice_02_anom_tests_b.md",
-          "code/rust/src/tfqm_import/wdp/derivation_controls/wdp_appw_gaussian_limits.rs"
+          "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appw_gaussian_limits.rs"
         ]
       }
     },
@@ -163516,7 +163517,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/slice_02_anom_tests_b.md",
-          "code/rust/src/tfqm_import/wdp/derivation_controls/wdp_appw_uniform_volume.rs"
+          "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appw_uniform_volume.rs"
         ]
       }
     },
@@ -163546,7 +163547,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/slice_03_tfqm_wdp.md",
-          "code/rust/src/tfqm_import/wdp/derivation_controls/wdp_appw_uniform_volume.rs"
+          "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appw_uniform_volume.rs"
         ]
       }
     },
@@ -163576,7 +163577,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/slice_05_anom_wdp.md",
-          "code/rust/src/tfqm_import/wdp/amplitude_bridge.rs"
+          "code/rust/src/wdp_engine/src/amplitude_bridge.rs"
         ]
       }
     },
@@ -164145,7 +164146,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_03_tfqm_wdp_g4.md",
-          "code/rust/src/tfqm_import/wdp/stochastic_package.rs"
+          "code/rust/src/wdp_engine/src/stochastic_package.rs"
         ]
       }
     },
@@ -164175,7 +164176,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_03_tfqm_wdp_g7.md",
-          "code/rust/src/tfqm_import/wdp/derivation_controls/wdp_ch17_semiring_classification.rs"
+          "code/rust/src/wdp_engine/tests/derivation_controls/wdp_ch17_semiring_classification.rs"
         ]
       }
     },
@@ -165087,7 +165088,7 @@
         "doc_refs": [
           "dag/derivations/integration/grade_two_agent_5/README.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p09.md",
-          "code/rust/src/tfqm_import/wdp/solver_of_solvers.rs"
+          "code/rust/src/wdp_engine/src/solver_of_solvers.rs"
         ]
       }
     },
@@ -165853,7 +165854,7 @@
         "doc_refs": [
           "dag/derivations/integration/grade2_agent4/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_14.md",
-          "code/rust/src/tfqm_import/qm/campaigns/channel_census.rs"
+          "code/rust/src/quantum_physics/src/campaigns/channel_census.rs"
         ]
       }
     },
@@ -165888,7 +165889,7 @@
           "dag/derivations/integration/grade2_agent4/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/slice_04_anom_quantum_physics.md",
           "code/rust/src/quantum_physics/src/busch_effects.rs",
-          "code/rust/src/tfqm_import/qm/campaigns/busch_effects.rs"
+          "code/rust/src/quantum_physics/src/campaigns/busch_effects.rs"
         ]
       }
     },
@@ -165929,7 +165930,7 @@
         "doc_refs": [
           "dag/derivations/integration/grade2_agent4/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/slice_07_symbol_game_woland.md",
-          "code/rust/src/tfqm_import/engine/engine_symbol_host_runtime/src/stabilizer/solver.rs",
+          "code/rust/src/runtime/symbol_host_runtime/src/stabilizer/solver.rs",
           "code/rust/src/quantum_physics/examples/grade_two_pauli.rs"
         ]
       }
@@ -170575,7 +170576,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
-          "code/rust/src/tfqm_import/examples/grade_one_remaining.rs",
+          "code/rust/src/mub/examples/grade_one_remaining.rs",
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_12.md",
           "code/rust/src/quantum_physics/src/regge_gravity_ghz_chern_finite_maps.rs"
         ]
@@ -170606,9 +170607,9 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
-          "code/rust/src/tfqm_import/examples/grade_one_remaining.rs",
+          "code/rust/src/mub/examples/grade_one_remaining.rs",
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p02.md",
-          "code/rust/src/tfqm_import/wdp/coda/q/finite_shadow_exact.rs"
+          "code/rust/src/wdp_engine/src/coda/q/finite_shadow_exact.rs"
         ]
       }
     },
@@ -170637,9 +170638,9 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
-          "code/rust/src/tfqm_import/examples/grade_one_remaining.rs",
+          "code/rust/src/mub/examples/grade_one_remaining.rs",
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p07.md",
-          "code/rust/src/tfqm_import/wdp/observation_cost.rs"
+          "code/rust/src/wdp_engine/src/observation_cost.rs"
         ]
       }
     },
@@ -170669,9 +170670,9 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
-          "code/rust/src/tfqm_import/examples/grade_one_remaining.rs",
+          "code/rust/src/mub/examples/grade_one_remaining.rs",
           "dag/derivations/integration/rust_source_review_2026-11-12/slice_06_mub.md",
-          "code/rust/src/tfqm_import/mub/native/d6_exact_tangent_obstruction.rs"
+          "code/rust/src/mub/native/d6_exact_tangent_obstruction.rs"
         ]
       }
     },
@@ -170702,7 +170703,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/slice_07_symbol_game_woland.md",
-          "code/rust/src/tfqm_import/engine/engine_symbol_host_runtime/src/rewriting/permutation.rs"
+          "code/rust/src/runtime/symbol_host_runtime/src/rewriting/permutation.rs"
         ]
       }
     },
@@ -170731,7 +170732,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
-          "code/rust/src/tfqm_import/examples/grade_one_remaining.rs",
+          "code/rust/src/mub/examples/grade_one_remaining.rs",
           "dag/derivations/integration/rust_source_review_2026-11-12/slice_08_categories_hott_operads.md",
           "code/rust/src/category_theory/src/adjunction/galois_connection.rs"
         ]
@@ -170762,7 +170763,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
-          "code/rust/src/tfqm_import/examples/grade_one_remaining.rs",
+          "code/rust/src/mub/examples/grade_one_remaining.rs",
           "dag/derivations/integration/rust_source_review_2026-11-12/slice_08_categories_hott_operads.md",
           "code/rust/src/homotopy_type_theory/src/pi_type.rs"
         ]
