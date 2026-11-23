@@ -265,7 +265,9 @@ fn level_from_root(
             // An irrational root is not zero: if the interval straddles zero, the
             // root lies on the side where the radical changes sign.
             let zero = Exact::zero();
-            let sign = if enclosure.lo() < &zero && enclosure.hi() > &zero {
+            let sign = if exact {
+                enclosure.lo().cmp(&zero)
+            } else if enclosure.lo() < &zero && enclosure.hi() > &zero {
                 if radical.sign_at(enclosure.lo()) == radical.sign_at(&zero) {
                     Ordering::Greater
                 } else {
@@ -496,6 +498,15 @@ mod tests {
                     .collect()
             })
             .collect()
+    }
+
+    #[test]
+    fn exact_zero_found_during_refinement_has_zero_sign() {
+        let radical = Polynomial::from_coefficients(vec![q(0), q(1)]);
+        let root = RootLocation::Isolated(Interval::new(q(-1), q(1)));
+        let level = level_from_root(&radical, root, 1, &engine_kernel::exact(1, 2)).unwrap();
+        assert_eq!(level.exact_value(), Some(&q(0)));
+        assert_eq!(level.sign(), Ordering::Equal);
     }
 
     fn exact_levels(result: &QuantumGaps) -> Vec<Exact> {

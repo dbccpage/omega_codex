@@ -140,7 +140,7 @@ impl DiagnosticSnapshot {
             return Err(DiagnosticVectorError::NegativeBudget);
         }
         if let XiState::Bounded(bounds) = &xi {
-            if bounds.lower > bounds.upper || bounds.squared_lower > bounds.squared_upper {
+            if !bounds.is_well_formed() {
                 return Err(DiagnosticVectorError::NonFiniteComponent { field: "xi" });
             }
         }
@@ -209,6 +209,16 @@ mod tests {
             precision_bits: 64,
             half_normalized: true,
         }
+    }
+
+    #[test]
+    fn rejects_consistent_order_with_inconsistent_xi_squares() {
+        let mut bounds = computation(1, 1, 1).bounds().unwrap();
+        bounds.squared_upper = engine_kernel::integer(1);
+        assert_eq!(
+            snapshot_with(0.0, XiState::Bounded(bounds), 0.0, 0.0, 0.0).unwrap_err(),
+            DiagnosticVectorError::NonFiniteComponent { field: "xi" }
+        );
     }
 
     #[test]

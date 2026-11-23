@@ -38,6 +38,26 @@ pub struct DensityLift {
     pub probabilities: Vec<Exact>,
 }
 
+impl DensityLift {
+    fn validate(&self) -> Result<(), XiError> {
+        if self.total_mass.denom().is_zero()
+            || self.probabilities.iter().any(|p| p.denom().is_zero())
+        {
+            return Err(XiError::NonFiniteInput);
+        }
+        if !self.total_mass.is_positive()
+            || self.signs.len() != self.probabilities.len()
+            || self.signs.iter().zip(&self.probabilities).any(|(sign, p)| {
+                !matches!(sign, -1..=1) || p.is_negative() || (*sign == 0) != p.is_zero()
+            })
+            || self.probabilities.iter().sum::<Exact>() != Exact::one()
+        {
+            return Err(XiError::InvalidDensityLift);
+        }
+        Ok(())
+    }
+}
+
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Hash, Serialize, Deserialize)]
 pub enum XiValidity {
     Valid,
@@ -77,6 +97,20 @@ impl XiBounds {
         }
     }
 
+    /// Check the structure of bounds supplied by callers or read from the wire.
+    pub fn is_well_formed(&self) -> bool {
+        let endpoints = [&self.lower, &self.upper, &self.squared_lower, &self.squared_upper];
+        if !(1..=MAX_PRECISION_BITS).contains(&self.precision_bits)
+            || endpoints.iter().any(|x| x.denom().is_zero() || x.is_negative())
+        {
+            return false;
+        }
+        self.lower <= self.upper
+            && self.squared_lower <= self.squared_upper
+            && &self.lower * &self.lower <= self.squared_lower
+            && &self.upper * &self.upper >= self.squared_upper
+    }
+
     /// Ξ² is known exactly.
     pub fn squared_is_exact(&self) -> bool {
         self.squared_lower == self.squared_upper
@@ -94,7 +128,10 @@ impl XiBounds {
 
     /// `self` is certainly smaller than `other`: the bounds are disjoint.
     pub fn certainly_below(&self, other: &XiBounds) -> bool {
-        self.half_normalized == other.half_normalized && self.upper < other.lower
+        self.half_normalized == other.half_normalized
+            && self.is_well_formed()
+            && other.is_well_formed()
+            && self.upper < other.lower
     }
 }
 
@@ -210,6 +247,8 @@ pub enum XiError {
     NonFiniteInput,
     #[error("zero mass in density lift")]
     ZeroMass,
+    #[error("density lift must have positive mass and a normalized signed probability vector")]
+    InvalidDensityLift,
     #[error("precision of {0} bits is outside 1..={max}", max = MAX_PRECISION_BITS)]
     PrecisionOutOfRange(u32),
 }
@@ -276,12 +315,11 @@ impl XiFunctional {
         if precision_bits == 0 || precision_bits > MAX_PRECISION_BITS {
             return Err(XiError::PrecisionOutOfRange(precision_bits));
         }
-        if left.probabilities.len() != right.probabilities.len()
-            || left.signs.len() != left.probabilities.len()
-            || right.signs.len() != right.probabilities.len()
-        {
-            return Err(XiError::NonFiniteInput);
+        if left.probabilities.len() != right.probabilities.len() {
+            return Err(XiError::InvalidDensityLift);
         }
+        left.validate()?;
+        right.validate()?;
         let mut overlap = Interval::point(Exact::zero());
         for e in 0..left.probabilities.len() {
             let sign = left.signs[e] * right.signs[e];
@@ -527,6 +565,34 @@ mod tests {
         let b = bounds(&[ex(9), ex(-1)], &[ex(1), ex(4)], &ex(5), true);
         assert!(b.squared_lower <= q(49, 50) && q(49, 50) <= b.squared_upper);
         assert!(&b.squared_upper - &b.squared_lower <= q(1, 1 << 60));
+    }
+
+    #[test]
+    fn trace_distance_refuses_invalid_density_lifts() {
+        let valid = XiFunctional::density_lift(&[ex(1), ex(1)]).unwrap();
+        for bad in [
+            DensityLift { signs: vec![i8::MIN, 1], ..valid.clone() },
+            DensityLift { signs: vec![0, 1], ..valid.clone() },
+            DensityLift { probabilities: vec![ex(1), ex(1)], ..valid.clone() },
+            DensityLift { probabilities: vec![ex(-1), ex(2)], ..valid.clone() },
+            DensityLift { total_mass: ex(0), ..valid.clone() },
+        ] {
+            let read: DensityLift = serde_json::from_str(&serde_json::to_string(&bad).unwrap())
+                .unwrap();
+            assert_eq!(
+                XiFunctional::pure_state_trace_distance_bounds(&read, &valid, BITS, true),
+                Err(XiError::InvalidDensityLift)
+            );
+        }
+
+        let undefined = DensityLift {
+            probabilities: vec![Exact::new_raw(1.into(), 0.into()), q(1, 2)],
+            ..valid.clone()
+        };
+        assert_eq!(
+            XiFunctional::pure_state_trace_distance_bounds(&valid, &undefined, BITS, true),
+            Err(XiError::NonFiniteInput)
+        );
     }
 
     #[test]

@@ -13,7 +13,6 @@ use engine_functional::xi::{XiBounds, XiComputation};
 use engine_kernel::evidence::{
     CarrierManifestHash, CertifiedScalar, CheckerRef, Hash256, ReplayHash, ToleranceProfileHash,
 };
-use num_traits::Signed;
 use serde::{Deserialize, Serialize};
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Hash, Serialize, Deserialize)]
@@ -78,10 +77,7 @@ impl XiDiagnostic {
             return Err(XiDiagnosticError::MissingBindings);
         }
         let bounds = xi_comp.bounds().ok_or(XiDiagnosticError::MissingBindings)?;
-        if bounds.lower.is_negative()
-            || bounds.lower > bounds.upper
-            || bounds.squared_lower > bounds.squared_upper
-        {
+        if !bounds.is_well_formed() {
             return Err(XiDiagnosticError::InvalidBounds);
         }
 

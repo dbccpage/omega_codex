@@ -73,9 +73,13 @@ impl DualWitness {
     ) -> Result<Self, DualWitnessError> {
         let computed =
             Phi1Functional::verify_display_dual_pairing(dual, primal, claimed_evaluation)?;
+        let dual_value = computed
+            .to_f64()
+            .filter(|value| value.is_finite())
+            .ok_or(DualWitnessError::DisplayValueOverflow)?;
         Ok(Self {
             phi: display_vector(dual),
-            dual_value: computed.to_f64().unwrap_or(f64::NAN),
+            dual_value,
             is_circulation: false,
             is_bounded: true,
         })
@@ -235,6 +239,15 @@ mod tests {
             .expect("claimed pairing matches ⟨y,x⟩");
         assert_eq!(witness.dual_value, 2.0);
         assert_eq!(witness.phi.len(), 2);
+    }
+
+    #[test]
+    fn exact_pairing_outside_display_range_is_refused() {
+        let huge = BigRational::from_integer(BigInt::from(10).pow(400));
+        assert_eq!(
+            DualWitness::try_from_claimed_evaluation(&[r(1)], &[huge.clone()], &huge).unwrap_err(),
+            DualWitnessError::DisplayValueOverflow
+        );
     }
 
     #[test]

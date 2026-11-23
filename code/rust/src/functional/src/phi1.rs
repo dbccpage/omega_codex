@@ -692,6 +692,8 @@ pub enum DualWitnessError {
     NonFiniteEntry,
     #[error("dual norm exceeds the unit bound")]
     DualNormBoundViolation,
+    #[error("dual evaluation is outside the finite display range")]
+    DisplayValueOverflow,
     #[error("claimed evaluation {claimed} does not equal pairing {computed}")]
     EvaluationMismatch {
         claimed: BigRational,
