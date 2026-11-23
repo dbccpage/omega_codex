@@ -563,6 +563,114 @@ NEGATED_CLAIM_CONTEXT_RE = re.compile(
 )
 
 
+CARD_FIELDS = (
+    "Statement", "Holds On (Terms)", "Discharges / Extends",
+    "Counterexamples / Excluded Scope", "Lean / Rust / Receipt Pointers",
+)
+CARD_HEADING = re.compile(r"^(DER|OWE|IMG|TFQ)-(\d+):\s+\S", re.IGNORECASE)
+CARD_FIELD = re.compile(r"^\s*(?:[-*]\s+)?\*\*([^*]+?)\*\*\s*:?\s+(.+)$")
+WITNESS_LINE = re.compile(r"^(countermodel|obstructs):\s+(.+)$", re.IGNORECASE)
+
+
+def canonical_claim(heading_path: list[str]) -> str | None:
+    match = CARD_HEADING.match(heading_path[-1]) if heading_path else None
+    return normalize_claim_token(*match.groups()) if match else None
+
+
+def card_fields(section: dict) -> list[str]:
+    """Read the five leading fields of a claim section in source order."""
+    fields = []
+    for line in section["body"].splitlines():
+        stripped = line.strip()
+        if not stripped or stripped.startswith("#"):
+            continue
+        match = CARD_FIELD.match(line)
+        if not match:
+            break
+        fields.append(match[1].rstrip(":"))
+    return fields
+
+
+def dag_source_lines(raw: bytes):
+    """Locate actual top-level node fields in the committed JSON, including reordered fields."""
+    text = raw.decode("utf-8-sig")
+    decoder = json.JSONDecoder()
+    whitespace = re.compile(r"\s*")
+
+    def advance(offset):
+        return whitespace.match(text, offset).end()
+
+    def fields(start):
+        offset = advance(start + 1)
+        while text[offset] != "}":
+            key, end = decoder.raw_decode(text, offset)
+            value = advance(advance(end) + 1)  # colon
+            yield key, value
+            _, end = decoder.raw_decode(text, value)
+            offset = advance(end)
+            if text[offset] == ",":
+                offset = advance(offset + 1)
+
+    array = next(value for key, value in fields(advance(0)) if key == "nodes")
+    offset = advance(array + 1)
+    line, previous = 1, 0
+    while text[offset] != "]":
+        node, end = decoder.raw_decode(text, offset)
+        wanted = "statement" if isinstance(node.get("statement"), str) and node["statement"] else "id"
+        position = next(value for key, value in fields(offset) if key == wanted)
+        line += text.count("\n", previous, position)
+        yield node["id"], "dag_" + wanted, line
+        previous = position
+        offset = advance(end)
+        if text[offset] == ",":
+            offset = advance(offset + 1)
+
+
+def add_source_pointer(spans: dict, claim_id: str, rank: tuple, pointer: dict) -> None:
+    candidates = sorted([*spans[claim_id], (rank, pointer)], key=lambda item: item[0])
+    distinct = {}
+    for entry in candidates:
+        distinct.setdefault(entry[1]["source_path"], entry)
+    spans[claim_id] = list(distinct.values())[:2]
+
+
+def section_witnesses(section: dict, path: str, digest: str, source_lines: list[str]) -> list[dict]:
+    """Read explicit witness lines from prose, keeping their exact Git locations."""
+    records = []
+    fence = None
+    in_math = False
+    start, end = section["line_span"]
+    for number, line in enumerate(source_lines[start - 1:end], start):
+        stripped = line.strip()
+        marker = re.match(r"^(\x60{3,}|~{3,})", stripped)
+        if marker:
+            run = marker[1]
+            if fence is None:
+                fence = run
+            elif run[0] == fence[0] and len(run) >= len(fence) and not stripped[len(run):].strip():
+                fence = None
+            continue
+        if not fence and stripped.startswith("$$"):
+            if stripped == "$$" or stripped.count("$$") == 1:
+                in_math = not in_math
+            continue
+        if fence or in_math or line.startswith(("    ", "\t")) or stripped.startswith(">"):
+            continue
+        field = CARD_FIELD.match(stripped)
+        if field:
+            if field[1].rstrip(":") != "Counterexamples / Excluded Scope":
+                continue
+            stripped = field[2]
+        elif stripped.startswith(("- ", "* ")):
+            stripped = stripped[2:]
+        for part in re.split(r"(?<=[.!?])\s+(?=(?:countermodel|obstructs):)", stripped, flags=re.IGNORECASE):
+            witness = WITNESS_LINE.match(part)
+            if witness:
+                records.append({"kind": witness[1].lower(), "text": witness[2], "source_path": path,
+                                "line_span": [number, number], "source_blob_sha256": digest})
+    return records
+
+
 def classify_section_claims(
     heading_path: list[str],
     body: str,
@@ -642,7 +750,10 @@ def classify_section_claims(
         file_claim = normalize_claim_token(m_file.group(1), m_file.group(2))
 
     # Determine asserted_claims conservatively:
-    if heading_is_comparative:
+    subject = canonical_claim(heading_path)
+    if subject in nodes_by_id and tuple(card_fields({"body": body})) == CARD_FIELDS:
+        asserted = [subject]
+    elif heading_is_comparative:
         # Comparative heading ("DER-01 vs DER-02" or "Citing DER-01"): treat all as mentioned, none as single asserted claim
         asserted = []
     elif imm_heading_claims:
@@ -823,6 +934,8 @@ def build_result_cards(
     term_definitions: dict,
     evidence_state_by_id: dict,
     commit_sha: str,
+    source_spans: dict | None = None,
+    witnesses: dict | None = None,
 ) -> list[dict]:
     """Build compact Layer-2 Result Cards for every DAG node using the unified evidence_state."""
     cards = []
@@ -869,6 +982,12 @@ def build_result_cards(
                 )
             ):
                 counterexamples.append(sent.strip())
+
+        recorded_witnesses = (witnesses or {}).get(nid, [])
+        explicit = [f"{w['kind']}: {w['text']}" for w in recorded_witnesses]
+        statement_witnesses = [sentence for sentence in counterexamples if WITNESS_LINE.match(sentence)]
+        excluded_scope = list(dict.fromkeys([*explicit, *statement_witnesses, *counterexamples[:6]]))
+        pointers = (source_spans or {}).get(nid, [])
 
         # Verification types come strictly from resolve_evidence_state
         # (plus discharge propagation ONLY when the discharging node itself has verified Lean or current Rust receipt)
@@ -986,6 +1105,7 @@ def build_result_cards(
                 "bucket": contract["bucket"],
                 "status_detail": contract["status_detail"],
                 "statement": stmt,
+                **({"negative_witnesses": recorded_witnesses} if recorded_witnesses else {}),
                 "holds_on": contract["holds_on"],
                 "discharged_by": contract["discharged_by"],
                 "lean_theorems": arts.get("lean_theorems", []),
@@ -1034,7 +1154,9 @@ def build_result_cards(
             "doc_refs": arts.get("doc_refs", []),
             "verification_mode": ev_state["gated_execution_summary"],
             "receipt_binding_scope": ev_state["receipt_binding_scope"],
-            "counterexamples_and_excluded_scope": counterexamples[:6],
+            "counterexamples_and_excluded_scope": excluded_scope,
+            "negative_witnesses": recorded_witnesses,
+            "source_spans": [pointer for _, pointer in pointers],
             "snapshot_revision": commit_sha,
         })
     return cards
@@ -1126,7 +1248,9 @@ def export_snapshot(args, out_dir, commit_sha, blobs, read_blob):
     def source_digest(path):
         return hashlib.sha256(read_blob(path)).hexdigest()
 
-    dag = git_show_json("dag/derivation_dag.json")
+    dag_path = "dag/derivation_dag.json"
+    dag_raw = read_blob(dag_path) if dag_path in blobs else b"null"
+    dag = json.loads(dag_raw)
     if not isinstance(dag, dict) or not isinstance(dag.get("nodes"), list):
         raise ValueError("Snapshot lacks a valid dag/derivation_dag.json")
     audit = git_show_json("dag/tripartite_correspondence_audit.json") or {}
@@ -1150,6 +1274,8 @@ def export_snapshot(args, out_dir, commit_sha, blobs, read_blob):
     for k, v in reloc_map.items():
         reloc_rev[v].append(k)
 
+    source_spans = defaultdict(list)
+    witnesses = defaultdict(list)
     file_owners = defaultdict(set)
     cited_code_paths = set()
     for n in dag.get("nodes", []):
@@ -1248,6 +1374,7 @@ def export_snapshot(args, out_dir, commit_sha, blobs, read_blob):
             seen_doc_ids.add(doc_id)
 
             text_str = raw.decode("utf-8", errors="replace")
+            source_lines = text_str.splitlines() if edition == "active_codex" and role == "derivation_text" else []
 
             if not text_str.strip():
                 manifest_rows.append({
@@ -1314,6 +1441,39 @@ def export_snapshot(args, out_dir, commit_sha, blobs, read_blob):
                     sec["heading_path"], sec["body"], owners, path, nodes_by_id
                 )
 
+                if edition == "active_codex" and role == "derivation_text" and path.startswith("dag/derivations/"):
+                    heading_id = canonical_claim(sec["heading_path"])
+                    if len(asserted_claims) == 1:
+                        rid = asserted_claims[0]
+                        if rid == heading_id or rid in owners:
+                            start, end = sec["line_span"]
+                            canonical = rid == heading_id and tuple(card_fields(sec)) == CARD_FIELDS
+                            rank = (0 if canonical else 1, rid != heading_id, rid not in owners, path, start)
+                            pointer = {"source_path": path, "source_blob_sha256": h,
+                                       "line_span": [start, min(end, start + 89)],
+                                       "kind": "canonical_card" if canonical else "asserted_section"}
+                            add_source_pointer(source_spans, rid, rank, pointer)
+                            named_ancestor = any(canonical_claim([label]) == rid for label in sec["heading_path"])
+                            sole_owner = list(owners) == [rid] and not mentioned_claims
+                            if named_ancestor or sole_owner:
+                                witnesses[rid].extend(section_witnesses(sec, path, h, source_lines))
+
+                    # A citation in a registered dossier gives a location, with no claim of authorship.
+                    pending = set(owners).intersection(mentioned_claims)
+                    if pending:
+                        first, last = sec["line_span"]
+                        for number, line in enumerate(source_lines[first - 1:last], first):
+                            for match in re.finditer(r"\b(DER|OWE|IMG|TFQ)[-_](\d{1,5})\b", line, re.IGNORECASE):
+                                rid = normalize_claim_token(*match.groups())
+                                if rid not in pending:
+                                    continue
+                                pending.remove(rid)
+                                pointer = {"kind": "registered_mention", "source_path": path,
+                                           "source_blob_sha256": h, "line_span": [number, number]}
+                                add_source_pointer(source_spans, rid, (3, True, True, path, number), pointer)
+                            if not pending:
+                                break
+
                 # Build per-claim contract dictionary for asserted and mentioned claims
                 # (plus doc_owner_claims when a file is owned by <= 8 claims, avoiding 1,000-claim repetition on shared files)
                 relevant_cids = []
@@ -1351,9 +1511,10 @@ def export_snapshot(args, out_dir, commit_sha, blobs, read_blob):
                 asserted_banner = "; ".join(asserted_banner_parts) if asserted_banner_parts else "none"
                 mentioned_banner = ", ".join(mentioned_claims[:10]) if mentioned_claims else "none"
 
-                # Revision-independent context header (so unrelated commits do NOT change embedding_text_sha256!)
+                # Coordinates and record IDs are snapshot metadata. Embed only semantic context and text.
+                heading_context = " > ".join(sec["heading_path"])
                 embedding_header = (
-                    f"[Source: {path} (lines {sec['line_span'][0]}-{sec['line_span'][1]}) | "
+                    f"[Source: {path} | Heading: {heading_context} | "
                     f"Category: {source_category} | Edition: {edition} | Role: {role} | "
                     f"Section Status: {section_status} | Asserted Claims: {asserted_banner} | "
                     f"Mentioned Claims: {mentioned_banner}]\n\n"
@@ -1364,13 +1525,13 @@ def export_snapshot(args, out_dir, commit_sha, blobs, read_blob):
                 record_sha256 = hashlib.sha256(record_payload.encode("utf-8")).hexdigest()
 
                 # Reserve the chunk context header word count so full chunk text (header + body) is strictly <= args.max_chunk_words
-                sample_chk_header = (
-                    f"[Chunk 999/999 of {section_id} | "
-                    f"Source: {path} (lines {sec['line_span'][0]}-{sec['line_span'][1]}) | "
-                    f"Edition: {edition} | Section Status: {section_status} | "
-                    f"Asserted Claims: {asserted_banner}]"
+                brief_heading = " ".join(heading_context.split()[:16])
+                chunk_header = (
+                    f"[Source: {path} | Heading: {brief_heading} | Edition: {edition} | "
+                    f"Section Status: {section_status} | Claims: {','.join(asserted_claims[:8]) or 'none'} | "
+                    f"Terms: {','.join(asserted_holds_on[:8]) or 'none'}]"
                 )
-                header_words = len(sample_chk_header.split())
+                header_words = len(chunk_header.split())
                 max_body_words = max(20, args.max_chunk_words - header_words)
 
                 child_chunks = split_section_into_bounded_chunks(
@@ -1428,12 +1589,7 @@ def export_snapshot(args, out_dir, commit_sha, blobs, read_blob):
 
                     c_body = c_info["body"]
                     c_span = c_info["line_span"]
-                    chunk_embedding_text = (
-                        f"[Chunk {c_idx}/{len(child_chunks)} of {section_id} | "
-                        f"Source: {path} (lines {c_span[0]}-{c_span[1]}) | "
-                        f"Edition: {edition} | Section Status: {section_status} | "
-                        f"Asserted Claims: {asserted_banner}]\n\n{c_body}"
-                    )
+                    chunk_embedding_text = f"{chunk_header}\n\n{c_body}"
                     chk_emb_sha = hashlib.sha256(chunk_embedding_text.encode("utf-8")).hexdigest()
                     chk_rec_sha = hashlib.sha256(f"{commit_sha}:{h}:{cid_str}:{chk_emb_sha}".encode("utf-8")).hexdigest()
 
@@ -1488,6 +1644,12 @@ def export_snapshot(args, out_dir, commit_sha, blobs, read_blob):
             })
 
     # Write compact Layer-2 Result Cards
+    dag_digest = hashlib.sha256(dag_raw).hexdigest()
+    for rid, kind, line in dag_source_lines(dag_raw):
+        pointer = {"kind": kind, "source_path": dag_path, "source_blob_sha256": dag_digest,
+                   "line_span": [line, line]}
+        add_source_pointer(source_spans, rid, (2, False, False, dag_path, line), pointer)
+
     cards = build_result_cards(
         dag=dag,
         nodes_by_id=nodes_by_id,
@@ -1497,6 +1659,8 @@ def export_snapshot(args, out_dir, commit_sha, blobs, read_blob):
         term_definitions=term_definitions,
         evidence_state_by_id=evidence_state_by_id,
         commit_sha=commit_sha,
+        source_spans=source_spans,
+        witnesses=witnesses,
     )
     with cards_path.open("w", encoding="utf-8", newline="\n") as cf:
         for card in cards:
@@ -1536,6 +1700,7 @@ def export_snapshot(args, out_dir, commit_sha, blobs, read_blob):
     crd_sha = file_sha256(cards_path)
     man_sha = file_sha256(manifest_jsonl_path)
     summary = {
+        "embedding_text_format": "semantic_header_v2",
         "snapshot_revision": commit_sha,
         "declared_input_scope": (
             "tracked_markdown_under_dag_derivations_only"

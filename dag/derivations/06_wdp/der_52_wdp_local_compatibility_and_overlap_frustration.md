@@ -43,13 +43,19 @@ lean_theorems:
 rust_oracle: "code/rust/src/spine/information/local_observation.rs"
 test_tiers:
   unit: "code/rust/tests/spine/information.rs"
-  integration: "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
+  integration: "code/rust/src/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
   e2e: "code/rust/tests/spine/information.rs"
   mutation: "code/rust/tests/spine/information.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 
 # DER-52: Constructive Section-Backed and Quotient-Level Decoder Equivalence, Cleared-Denominator Readout Bounds, and 3-Window Overlap Frustration
+
+- **Statement** Under the stated section and symmetry/transitivity hypotheses, a decoder recovers the repair class exactly when equal observations imply equivalent inputs. Any global section gives agreeing restrictions. On a Boolean triangle, each local parity condition can hold while the three conditions have no common assignment.
+- **Holds On (Terms)** `S0_lean_core_host`, `S4_retention_state_bit`, `S5_additive_cost_target`, and `M1_carrier_multiplicity`.
+- **Discharges / Extends** DER-11, DER-15, DER-43, and DER-51 feed this derivation. DER-73 uses it, and DER-117 extends it.
+- **Counterexamples / Excluded Scope** countermodel: In the three-window Boolean fixture, every pair admits an assignment and the triple admits none. obstructs: Pairwise satisfiability alone cannot supply a global assignment.
+- **Lean / Rust / Receipt Pointers** [Lean declarations](../../../lean4/WitnessedDifference/LocalCompatibility.lean) · [Rust fixture](../../../code/rust/src/spine/information/local_observation.rs) · [Lean receipt](evidence/lean_receipts/wdp_local_compatibility_verification.json)
 
 ## §1. Mathematical Statement
 
@@ -122,7 +128,7 @@ A Boolean assignment satisfying the two equalities and the closing inequality wo
 Removing any one window gives a satisfiable pair in the Rust fixture. Requiring all three leaves no satisfying assignment.
 
 ### 4.3 Test Suite Integration
-[The spine information target](../../../code/rust/tests/spine/information.rs) runs `three_window_frustration`. [The earlier-layers suite](../../../code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs) also checks the three-window case in `test_constructive_decoder_bounds_circulation_and_frustrated_cycle`.
+[The spine information target](../../../code/rust/tests/spine/information.rs) runs `three_window_frustration`. [The earlier-layers suite](../../../code/rust/src/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs) also checks the three-window case in `test_constructive_decoder_bounds_circulation_and_frustrated_cycle`.
 
 ### 4.4 DAG Dependency Linkages
 - **Upstream Parents**: `OWE-01`, `OWE-03`, `OWE-04`, `DER-11`, `DER-15`, `DER-43`, `DER-51`
