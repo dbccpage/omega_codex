@@ -5,8 +5,8 @@
   "debug_tests_passed": true,
   "release_tests_passed": true,
   "file_sha256": {
-    "code/rust/Cargo.toml": "362091f0c1a7f9c992498252c01bce54d65eb1832e2768710a6cc675c2c0e8a4",
-    "code/rust/Cargo.lock": "ea53af4fb46c8a67d4bac1525979db750a5b3f13404973d530e796a07a2bd416",
+    "code/rust/Cargo.toml": "1561ffd7f3978eb1c37991ac9bef4ff6568e561556890ba62edf452cae1bb089",
+    "code/rust/Cargo.lock": "ba1c6318be42739d3ffcc577c330627a2555b77e6b5adbaef2f229268ef83c96",
     "code/rust/src/core/omega_codex_kernels/Cargo.toml": "8c2cadf8845a55b04ad6d25b6ed8ef05ae25735e3d2eb706969687b8716011df",
     "code/rust/src/lib.rs": "b9eff3f142f1fc232ffc7c9802e4805043af264ed5b76e507c8a0b61d98c11e2",
     "code/rust/tests/unit/test_kernels_unit.rs": "a75241af9251a57f59111ad725d1f9649796dfa8271b405521c5c189575b7ec9",
@@ -24,12 +24,12 @@
   ],
   "scope": "Source-bound verification receipt for Rust 4-tier exact rational kernels in debug and release profiles.",
   "recorded": {
-    "date": "2026-11-21",
-    "on_top_of_commit": "3288bf72d20dafd8b2ac0267e58ac0677d3ddf28",
+    "date": "2026-11-22",
+    "on_top_of_commit": "57835874a9f3af26f71ddabb62619818b02306ba",
     "toolchain": "rustc 1.99.0 (b940084d7 2026-09-28)",
     "commands": [
       "cargo test --offline --locked -j 1 --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test unit_kernels --test integration_wdp_po --test e2e_trimodal_pipeline --test mutation_adversarial",
-      "cargo test --offline --locked --release -j 1 --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test unit_kernels --test integration_wdp_po --test e2e_trimodal_pipeline --test mutation_adversarial"
+      "cargo test --offline --locked -j 1 --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test unit_kernels --test integration_wdp_po --test e2e_trimodal_pipeline --test mutation_adversarial --release"
     ],
     "environment": "Windows x86_64, offline locked dependencies.",
     "exit_status": {
@@ -41,14 +41,14 @@
       "release": 11
     },
     "execution": {
-      "debug": "dag/derivations/integration/verification/rust_kernels_rerecord_pr493_m1_m4/kernels_debug.txt",
-      "release": "dag/derivations/integration/verification/rust_kernels_rerecord_pr493_m1_m4/kernels_release.txt"
+      "debug": "dag/derivations/integration/verification/rust_kernels_rerecord_pr516_m5_m6/kernels_debug.txt",
+      "release": "dag/derivations/integration/verification/rust_kernels_rerecord_pr516_m5_m6/kernels_release.txt"
     },
-    "note": "Replayed the four kernel test targets in debug and release profiles against the 8-file bound manifest, lockfile, kernel crate manifest, and suite inputs for PR #493 M1-M4."
+    "note": "Executed the four kernel test targets against the M5/M6 workspace manifest and lockfile. The logs use <workspace> and <cargo-target> for machine-specific paths."
   },
   "supersedes": {
-    "path": "dag/derivations/integration/verification/rust_kernels_rerecord_pr493_m1_m4/previous_receipt.json",
-    "sha256": "374e12083fe8e1ccff3b19af9c3777cc78eff9e4262620d42b2da60235fe61b0",
+    "path": "dag/derivations/integration/verification/rust_kernels_rerecord_pr516_m5_m6/previous_receipt.json",
+    "sha256": "56c7047ac4268bb2c5688009b3e0aed3a24397f08d405831fefcbee27854c2f4",
     "why": "Retain the prior execution receipt for its recorded manifest."
   }
 }

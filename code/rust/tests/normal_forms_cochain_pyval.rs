@@ -4,7 +4,7 @@
 //! Copied from omega_codex code/rust/checks/normal_forms/tests/cochain_pyval.rs.
 //! AuthorityEffect: None.
 
-use theory_of_finite_qm::qm::normal_forms::cochain::pyval::{
+use normal_forms::cochain::pyval::{
     float_repr, fraction_str, parse_fraction, parse_py_float, parse_py_int, py_compare, py_eq, py_float, py_index,
     py_int, py_iter, py_key, py_len, py_repr, py_str, str_list_repr, str_repr, truthy, CmpOp, PyErrorKind,
 };
@@ -514,7 +514,7 @@ const EQ_MATRIX: &str = "1000000000000000000001001100000000000000001100100000000
 const LT_MATRIX: &str = "EEEEEEEEEEEEEEEEEEEEE0000001EEEEEEEEEE11E1001101EEEEEEEEEE11E1001101EEEEEEEEEE11E0000001EEEEEEEEEE11E0000001EEEEEEEEEE11E1001101EEEEEEEEEE11E0000000EEEEEEEEEE11EEEEEEEE011EEEEEEEEEEEEEEEEE001EEEEEEEEEEEEEEEEE000EEEEEEEEEEEEEEEEEEEE0111EEEEEEEEEEEEEEEE0001EEEEEEEEEEEEEEEE0001EEEEEEEEEEEEEEEE0000EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE0000000EEEEEEEEEE00E0000000EEEEEEEEEE10";
 const LT_ERR: &str = "'<' not supported between instances of 'str' and 'int'";
 
-fn outcome<T>(r: Result<T, theory_of_finite_qm::qm::normal_forms::cochain::PyError>, show: impl Fn(T) -> String) -> (String, String) {
+fn outcome<T>(r: Result<T, normal_forms::cochain::PyError>, show: impl Fn(T) -> String) -> (String, String) {
     match r {
         Ok(v) => ("ok".into(), show(v)),
         Err(e) => (e.kind.name().into(), e.message),
@@ -615,10 +615,10 @@ fn len_iter_index_key_float_int_follow_python() {
 
 #[test]
 fn strip_space_int_conversion_and_constructors_match_python() {
-    use theory_of_finite_qm::qm::normal_forms::cochain::pyval::{
+    use normal_forms::cochain::pyval::{
         bigint_to_f64, is_py_space, py_compare_int, py_strip, type_name, view, CmpOp, Py,
     };
-    use theory_of_finite_qm::qm::normal_forms::cochain::{PyError, PyErrorKind};
+    use normal_forms::cochain::{PyError, PyErrorKind};
     use num_bigint::BigInt;
     // Python: [repr(s.strip()) for s in ...]
     assert_eq!(py_strip("\x1c a \u{3000}"), "a");

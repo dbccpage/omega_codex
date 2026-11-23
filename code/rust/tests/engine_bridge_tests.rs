@@ -1,4 +1,4 @@
-use theory_of_finite_qm::campaigns::engine_bridge::ENGINE_BRIDGE_FENCE;
+use engine_runtime::qm_engine_bridge::ENGINE_BRIDGE_FENCE;
 const PROVENANCE: &str = "Origin: code/rust/src/qm/campaigns/engine_bridge.rs Claim: urn:fqm:engine-bridge:exact-born-trace-not-a-float-lens AuthorityEffect: None";
 const SAMPLE: i64 = 2;
 const EXPECTED: i64 = 1;

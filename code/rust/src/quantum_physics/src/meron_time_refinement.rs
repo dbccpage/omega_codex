@@ -27,7 +27,7 @@ impl<T, E: std::fmt::Debug> CheckedInvariantExt_e03487b0<T> for std::result::Res
         }
     }
 }
-use crate::majorana_fock_algebra::{FockCarrier, MajoranaError};
+use engine_majorana::majorana_fock_algebra::{FockCarrier, MajoranaError};
 use linear_algebra::backend::basic_matrix::BasicMatrix;
 use linear_algebra::exact_field::second_order_jet::MatrixJet2;
 use linear_algebra::exact_field::{matrix as mx, ExactFieldError};

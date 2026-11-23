@@ -10,17 +10,29 @@ autotests = false
 
 [dev-dependencies]
 engine_contracts = { path = "../../src/core/contracts" }
+engine_functional = { path = "../../src/functional" }
+engine_fusion_categories = { path = "../../src/fusion_categories" }
 engine_homology = { path = "../../src/homology" }
+engine_kernel = { path = "../../src/core/kernel" }
+engine_majorana = { path = "../../src/majorana" }
+engine_number_theory = { path = "../../src/number_theory" }
 engine_policy = { path = "../../src/core/policy" }
+engine_sheaf_theory = { path = "../../src/sheaf_theory" }
 linear_algebra = { path = "../../src/linear_algebra" }
+num-bigint = "0.4"
+num-integer = "0.1"
+num-rational = "0.4"
 num-traits = "0.2"
 omega_finite_probability = { package = "engine_finite_probability", path = "../../src/finite_probability" }
-omega_number_theory = { package = "engine_number_theory", path = "../../src/number_theory" }
+omega_general_relativity = { path = "../../src/omega_general_relativity" }
+omega_qed = { path = "../../src/qed" }
 omega_quantum_physics = { package = "engine_quantum_physics", path = "../../src/quantum_physics" }
 omega_solvers = { package = "engine_solvers", path = "../../src/solvers" }
 serde_json = "1"
 sha2 = "0.10"
 tempfile = "3"
+tfqm_fsp = { path = "../../src/fsp" }
+thiserror = "2"
 
 [[test]]
 name = "custody_manifest_falsification"
@@ -41,3 +53,15 @@ path = "../tfqm_tensor_entanglement/product_non_factorization.rs"
 [[test]]
 name = "separability_witness"
 path = "../tfqm_tensor_entanglement/separability_witness.rs"
+
+[[test]]
+name = "ready_intake"
+path = "../ready_intake.rs"
+
+[[test]]
+name = "ready_followup"
+path = "../ready_followup.rs"
+
+[[test]]
+name = "suite_report"
+path = "../suite_report.rs"

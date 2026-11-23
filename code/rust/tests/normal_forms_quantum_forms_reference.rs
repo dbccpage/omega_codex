@@ -16,9 +16,9 @@ use std::collections::HashMap;
 use num_bigint::BigInt;
 use num_rational::BigRational;
 use serde_json::{json, Value};
-use theory_of_finite_qm::qm::normal_forms::domain::pyfmt::fraction_str;
-use theory_of_finite_qm::qm::normal_forms::domain::quantum_forms::*;
-use theory_of_finite_qm::qm::normal_forms::domain::scalar::Scalar;
+use normal_forms::domain::pyfmt::fraction_str;
+use normal_forms::domain::quantum_forms::*;
+use normal_forms::domain::scalar::Scalar;
 
 fn q(n: i64, d: i64) -> BigRational {
     BigRational::new(BigInt::from(n), BigInt::from(d))
@@ -29,11 +29,11 @@ fn si(n: i64) -> Scalar {
 fn sv(xs: &[i64]) -> Vec<Scalar> {
     xs.iter().map(|&x| si(x)).collect()
 }
-fn err_json(e: theory_of_finite_qm::qm::normal_forms::domain::DomainError) -> Value {
+fn err_json(e: normal_forms::domain::DomainError) -> Value {
     json!({"err": e.class_name(), "msg": e.message})
 }
 fn bssnf() -> Value {
-    let bs = |r: Result<BssnfResult, theory_of_finite_qm::qm::normal_forms::domain::DomainError>| match r {
+    let bs = |r: Result<BssnfResult, normal_forms::domain::DomainError>| match r {
         Ok(r) => {
             let m = r.transformed_matrix.map(|m| m.iter().map(|row| row.iter().map(fraction_str).collect::<Vec<_>>()).collect::<Vec<_>>());
             json!({"t": r.terminal, "g": r.gaugeable, "gauge": r.gauge, "cycle": r.odd_cycle, "m": m})
@@ -64,7 +64,7 @@ fn micnf() -> Value {
     let sectors = vec![sec("a", q(1, 2).into(), 1), sec("b", q(1, 2).into(), -1), sec("c", si(3), 1), sec("d", si(2), 1), sec("e", si(2), -1)];
     let ids = |xs: &[&str]| -> Vec<String> { xs.iter().map(|s| s.to_string()).collect() };
     let inv = |xs: &[(&str, &str)]| -> HashMap<String, String> { xs.iter().map(|(a, b)| (a.to_string(), b.to_string())).collect() };
-    let mc = |r: Result<MicnfResult, theory_of_finite_qm::qm::normal_forms::domain::DomainError>| match r {
+    let mc = |r: Result<MicnfResult, normal_forms::domain::DomainError>| match r {
         Ok(r) => {
             let pairs: Vec<[String; 2]> = r.pairs.iter().map(|(a, b)| [a.clone(), b.clone()]).collect();
             json!([r.terminal, pairs, r.survivors, fraction_str(&r.signed_sum), fraction_str(&r.survivor_sum)])
@@ -89,7 +89,7 @@ fn micnf() -> Value {
 }
 
 fn quantile() -> Value {
-    let qr = |r: Result<QuantileRepairResult, theory_of_finite_qm::qm::normal_forms::domain::DomainError>| match r {
+    let qr = |r: Result<QuantileRepairResult, normal_forms::domain::DomainError>| match r {
         Ok(r) => json!([r.terminal, r.estimated_quantile, r.true_quantile, r.error_delta, r.tolerance, r.within_tolerance, r.reason]),
         Err(e) => err_json(e),
     };

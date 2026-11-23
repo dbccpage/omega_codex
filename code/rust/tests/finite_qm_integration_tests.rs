@@ -1,4 +1,4 @@
-use theory_of_finite_qm::campaigns::carrier::{carrier_d3_mub_tomography, d3_eisenstein_norm_holds, d5_phase_space_holds, finite_commutator_trace};
+use engine_quantum_physics::campaigns::carrier::{carrier_d3_mub_tomography, d3_eisenstein_norm_holds, d5_phase_space_holds, finite_commutator_trace};
 const PROVENANCE: &str = "Origin: code/rust/src/qm/campaigns/carrier.rs Claim: urn:fqm:carrier:d5-phase-space-magic-and-commutator-gap AuthorityEffect: None";
 const SAMPLE: i64 = 5;
 const EXPECTED: i64 = 25;

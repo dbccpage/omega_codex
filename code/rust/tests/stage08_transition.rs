@@ -1,7 +1,7 @@
 //! Two-coordinate transition-law examples from TFQM Stage 08.
-use theory_of_finite_qm::linear_algebra::scalars::{qr, Field, Involution, Ring, Semiring};
-use theory_of_finite_qm::linear_algebra::{q, GaussianRational as G};
-use theory_of_finite_qm::qm::finite_wigner::{
+use algebraic_fields::linear_algebra::scalars::{qr, Field, Involution, Ring, Semiring};
+use algebraic_fields::linear_algebra::{q, GaussianRational as G};
+use engine_quantum_physics::qm::finite_wigner::{
     born_transition, inner, same_ray, transition_probability, vnorm, FiniteWignerError,
 };
 
@@ -10,11 +10,11 @@ type State = [G; 2];
 fn probability(
     x: &State,
     y: &State,
-) -> Result<theory_of_finite_qm::linear_algebra::Q, FiniteWignerError> {
+) -> Result<algebraic_fields::linear_algebra::Q, FiniteWignerError> {
     transition_probability(x, y)
 }
 
-fn ray_key(v: &State) -> Result<State, theory_of_finite_qm::linear_algebra::scalars::ScalarError> {
+fn ray_key(v: &State) -> Result<State, algebraic_fields::linear_algebra::scalars::ScalarError> {
     let anchor = if v[0] == z(0, 0) { &v[1] } else { &v[0] };
     Ok(scale(&anchor.try_inv()?, v))
 }

@@ -144,7 +144,7 @@ fn oracle(sample: i64) -> Result<i64, ClaimError> {
 }
 
 fn library_agrees(value: i64) -> Result<(), ClaimError> {
-    let (count, _signalled) = theory_of_finite_qm::campaigns::no_signalling::enumerate_rival_compositions()
+    let (count, _signalled) = engine_quantum_physics::campaigns::no_signalling::enumerate_rival_compositions()
         .map_err(|_| violated("rivals", 0, 5))?;
     require(count as i64 == 5, "rival count", count as i64, 5)?;
     require(value == 12, "mass", value, 12)

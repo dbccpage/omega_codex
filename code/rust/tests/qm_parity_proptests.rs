@@ -19,21 +19,21 @@ use num_traits::{One, Zero};
 use engine_number_theory::rational::{rq as num_rq, Rational};
 use proptest::prelude::*;
 
-use theory_of_finite_qm::linear_algebra::basic_matrix::BasicMatrix;
-use theory_of_finite_qm::linear_algebra::scalars::{q, qr, Q};
-use theory_of_finite_qm::linear_algebra::{elimination, matrix, ordered};
-use theory_of_finite_qm::qm::campaigns::quantum_correlation::Q1_MAX_AT_BOUND_STR;
-use theory_of_finite_qm::qm::report_fiber::{
+use algebraic_fields::linear_algebra::basic_matrix::BasicMatrix;
+use algebraic_fields::linear_algebra::scalars::{q, qr, Q};
+use algebraic_fields::linear_algebra::{elimination, matrix, ordered};
+use engine_quantum_physics::qm::campaigns::quantum_correlation::Q1_MAX_AT_BOUND_STR;
+use engine_quantum_physics::qm::report_fiber::{
     entanglement_determinant, phase_blind, tensor2, PresentedCarrier,
 };
-use theory_of_finite_qm::qm::textbook_problems::{
+use engine_quantum_physics::qm::textbook_problems::{
     build_qm_question_atlas, run_textbook_atlas, solve_q58_infinite_square_well,
     solve_q59_harmonic_oscillator_fock, solve_q60_potential_barrier_transfer,
     solve_q61_stern_gerlach_and_rabi, solve_q62_clebsch_gordan_two_spins,
     solve_q63_perturbation_and_stark, solve_q64_pancharatnam_berry_phase,
     solve_q65_fermi_golden_rule_and_revival,
 };
-use theory_of_finite_qm::qm::u1_phase_completion::{
+use engine_quantum_physics::qm::u1_phase_completion::{
     affine_cayley, circle_mul, inverse_cayley, is_unit_circle,
 };
 
