@@ -1,0 +1,119 @@
+{
+  "AuthorityEffect": "None",
+  "schema": "omega_codex.chalmers.preregistered_tabletop_harness.v1",
+  "status": "PASS",
+  "checked_at_utc": "2026-11-23T00:48:27+00:00",
+  "generation_command": "py -3.12 experiments/chalmers/code/python/preregistered_tabletop_harness.py --write-receipt experiments/chalmers/evidence/preregistered_tabletop_harness_receipt.json",
+  "command": "py -3.12 experiments/chalmers/code/python/preregistered_tabletop_harness.py -v",
+  "python_version": "3.12.10",
+  "arithmetic_domain": "exact_int_bool_fraction_sha256_only",
+  "zero_float_ast_verified": true,
+  "live_human_trials_claimed": 0,
+  "live_hardware_trials_claimed": 0,
+  "source_path": "experiments/chalmers/code/python/preregistered_tabletop_harness.py",
+  "source_sha256": "0ad00f74fd92a86e4be8ba551318966af001159761932515d46ba5ba70d80f83",
+  "generation_tests_run": 12,
+  "generation_tests_passed": 12,
+  "generation_test_names": [
+    "test_01_rfc4231_hmac_sha256_and_salted_commitment_vectors",
+    "test_02_deterministic_trial_block_generator_reproducibility",
+    "test_03_der16571_pre_review_seal_ordering_and_2048_grid",
+    "test_04_retrospective_unsealed_testimony_forgeries_rejected",
+    "test_05_ab_phys_09_missed_click_postselection_detector",
+    "test_06_ab_phys_13_paired_error_zero_covariance_gate",
+    "test_07_m_orb_pad_qp03_synthetic_dry_run_end_to_end",
+    "test_08_c_rim_fresh_ch01_synthetic_dry_run_and_word_gate",
+    "test_09_sd04b_unannounced_coupling_shift_dry_run_and_leakage_gate",
+    "test_10_empirical_hypothesis_and_zero_live_trials_firewall",
+    "test_12_zero_float_ast_and_swarm_receipt_custody",
+    "test_semantic_mutants_rejected"
+  ],
+  "post_write_binding_check": {
+    "function": "verify_receipt_file",
+    "verified_target_after_write": true
+  },
+  "full_suite_replay": {
+    "command": "py -3.12 experiments/chalmers/code/python/preregistered_tabletop_harness.py -v",
+    "executed_during_generation": false,
+    "total_test_count": 14,
+    "replay_only_test_count": 2,
+    "replay_only_test_names": [
+      "test_receipt_binding_when_present",
+      "test_write_receipt_custom_path_with_stale_default"
+    ],
+    "all_test_names": [
+      "test_01_rfc4231_hmac_sha256_and_salted_commitment_vectors",
+      "test_02_deterministic_trial_block_generator_reproducibility",
+      "test_03_der16571_pre_review_seal_ordering_and_2048_grid",
+      "test_04_retrospective_unsealed_testimony_forgeries_rejected",
+      "test_05_ab_phys_09_missed_click_postselection_detector",
+      "test_06_ab_phys_13_paired_error_zero_covariance_gate",
+      "test_07_m_orb_pad_qp03_synthetic_dry_run_end_to_end",
+      "test_08_c_rim_fresh_ch01_synthetic_dry_run_and_word_gate",
+      "test_09_sd04b_unannounced_coupling_shift_dry_run_and_leakage_gate",
+      "test_10_empirical_hypothesis_and_zero_live_trials_firewall",
+      "test_12_zero_float_ast_and_swarm_receipt_custody",
+      "test_receipt_binding_when_present",
+      "test_semantic_mutants_rejected",
+      "test_write_receipt_custom_path_with_stale_default"
+    ]
+  },
+  "audit_summary": {
+    "live_human_trials_claimed": 0,
+    "live_hardware_trials_claimed": 0,
+    "empirical_hypothesis_claims_preserved": [
+      "CH-01",
+      "GR-08",
+      "QP-03",
+      "SD-04B"
+    ],
+    "generated_dry_run_blocks": {
+      "M-ORB-PAD": {
+        "issued_slots": 16,
+        "block_commitment_sha256": "51f7b79a0442ea12e3fb2d31fba5c8e934cb792e20336ddea08a80efd015c31a"
+      },
+      "C-RIM-FRESH": {
+        "issued_slots": 8,
+        "block_commitment_sha256": "cf7b06719e9edcf6b059baa493030a72a16fea5668f56c1911873494f6331608"
+      },
+      "SD-04B": {
+        "issued_slots": 8,
+        "block_commitment_sha256": "a705bd5b0b13e94c3a6f346a2857aca7dc22075a5110ade2ad1e95275f9f6733"
+      }
+    },
+    "der16571_exhaustive_seal_grid_records": 2048,
+    "opponent_retrospective_forgeries_rejected": 9,
+    "ab_phys_09_schedule_scores": {
+      "postselected_retained_rate": "1",
+      "full_schedule_bit0_rate": "3/4",
+      "full_schedule_fair_tape_rate": "3/4",
+      "gr_post_chsh_postselected_vs_all": [
+        "4",
+        "3/2"
+      ]
+    },
+    "ab_phys_13_covariance_checks": {
+      "balanced_cleared_cov": 0,
+      "shared_sign_attack_sums_a_b_ab_cleared": [
+        0,
+        0,
+        48,
+        192
+      ],
+      "plus_one_fallback_flat_clock_offset_eta_9_10": "6627/390625"
+    },
+    "m_orb_pad_four_case_predictions": {
+      "movement_only_ceiling": "1/2",
+      "frames_only_ceiling": "1/2",
+      "joint_action_frame_score": "1",
+      "raw_ballot_same_prob": "51/100"
+    },
+    "swarm_custody": {
+      "campaign": "m5_tabletop_seal_harness",
+      "swarm_receipt_sha256": "3dd185cbb17c439813a870eacad659e4925109ef4fc8956b3d8fe4038e4161b5",
+      "manifest_sha256": "9d13df52c03894d5a3f3482407b406627214fc3611257375af178d4184df5eab",
+      "verified_packets": 3,
+      "swarm_checked_theorem_total": 125
+    }
+  }
+}
