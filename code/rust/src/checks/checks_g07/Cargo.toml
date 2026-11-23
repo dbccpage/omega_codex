@@ -562,3 +562,9 @@ required-features = ["grp_c"]
 [[test]]
 name = "test_obligation_derivations"
 path = "tests/test_obligation_derivations.rs"
+
+[[test]]
+name = "test_finite_field_gauss_norm"
+path = "tests/test_finite_field_gauss_norm.rs"
+required-features = ["grp_c"]
+
