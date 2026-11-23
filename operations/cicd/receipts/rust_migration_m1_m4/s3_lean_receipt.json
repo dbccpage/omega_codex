@@ -6,7 +6,7 @@
   "lean_version": "4.33.0",
   "schema": "omega.autop.s3.lean.v1",
   "source_hashes_lf_sha256": {
-    "code/rust/Cargo.lock": "a4364420ab6f6946a7f95f3a48de9e2d35b8d3568fd8e8af51ce73e7d1356e37",
+    "code/rust/Cargo.lock": "1045e8e12bdb88e1a8c03203024bda0616858e5ea7e1df545392a2097638397e",
     "code/rust/Cargo.toml": "547f75a5674df62b8a7181d68935ff7996bf87546294ae9eadc3f4e4aadcd940",
     "code/rust/src/autop/autop_s1/Cargo.toml": "795d0f61da5f92a361b6659fa80e29816ce61f261e1d7305d8d48b742b249a64",
     "code/rust/src/autop/autop_s1/contract.json": "1dc65d4064d9ad8c45c8f15619411151a2b81a45d6df85338d48c7b3fe1a404c",
