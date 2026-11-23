@@ -467,15 +467,15 @@ def verify_wave2_python_receipts(
     m5_post_chk = m5_payload.get("post_write_binding_check")
     m5_replay_meta = m5_payload.get("full_suite_replay")
     if (
-        m5_gen_run != 17
-        or m5_gen_passed != 17
+        m5_gen_run != 19
+        or m5_gen_passed != 19
         or m5_payload.get("live_human_trials_claimed") != 0
         or m5_payload.get("live_hardware_trials_claimed") != 0
         or not isinstance(m5_post_chk, dict)
         or m5_post_chk.get("verified_target_after_write") is not True
         or not isinstance(m5_replay_meta, dict)
         or m5_replay_meta.get("executed_during_generation") is not False
-        or m5_replay_meta.get("total_test_count") != 19
+        or m5_replay_meta.get("total_test_count") != 21
         or m5_replay_meta.get("replay_only_test_count") != 2
         or m5_replay_tests_ran != m5_replay_meta.get("total_test_count")
     ):
@@ -1228,9 +1228,9 @@ def run_all_python_suites(verify_history: bool) -> dict[str, object]:
         if label == "preregistered_tabletop_harness.py":
             combined_out = f"{res['stdout']}\n{res['stderr']}"
             m_ran = re.search(r"Ran\s+(\d+)\s+tests\b", combined_out)
-            if not m_ran or int(m_ran.group(1)) != 19 or "skipped" in combined_out.lower():
+            if not m_ran or int(m_ran.group(1)) != 21 or "skipped" in combined_out.lower():
                 raise PackageGateError(
-                    f"Expected 19 non-skipped tests in preregistered_tabletop_harness.py replay, got:\n{combined_out[-300:]}"
+                    f"Expected 21 non-skipped tests in preregistered_tabletop_harness.py replay, got:\n{combined_out[-300:]}"
                 )
             m5_harness_replay_tests_ran = int(m_ran.group(1))
         executed.append(
