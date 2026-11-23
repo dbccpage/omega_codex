@@ -88,3 +88,33 @@ fn reducible_polynomial_is_rejected_fail_closed() {
     let err = ExplicitFinField::from_poly(3, &[2, 0, 1]).unwrap_err();
     assert!(err.contains("not irreducible"));
 }
+
+#[test]
+fn cyclic_group_gauss_norm_overflow_safe_for_extreme_i64() {
+    // Regression for P2: i64::MAX = 1 (mod 3), so (3, i64::MAX, 0) must match (3, 1, 0)
+    // with radical size 1 and squared norm 3 (without panicking in debug or wrapping to 0 in release).
+    let phi3 = cyclotomic(3);
+    let (ns_max, rad_max) = cyclic_group_gauss_norm_and_radical(3, i64::MAX, 0);
+    let (ns_one, rad_one) = cyclic_group_gauss_norm_and_radical(3, 1, 0);
+    assert_eq!(rad_max, 1);
+    assert_eq!(rad_max, rad_one);
+    assert_eq!(ns_max, ns_one);
+    assert!(equals_integer(&ns_max, 3, &phi3));
+
+    // Also verify i64::MIN and mixed extreme coefficients across moduli 3 and 9.
+    for &(n, a, b) in &[
+        (3usize, i64::MIN, i64::MAX),
+        (3usize, i64::MAX, i64::MIN),
+        (9usize, i64::MAX, i64::MIN),
+        (9usize, i64::MIN, i64::MAX),
+    ] {
+        let a_red = (a as i128).rem_euclid(n as i128) as i64;
+        let b_red = (b as i128).rem_euclid(n as i128) as i64;
+        assert_eq!(
+            cyclic_group_gauss_norm_and_radical(n, a, b),
+            cyclic_group_gauss_norm_and_radical(n, a_red, b_red),
+            "n={n} a={a} b={b}"
+        );
+    }
+}
+

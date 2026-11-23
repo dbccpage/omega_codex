@@ -1,7 +1,7 @@
 {
   "verified": true,
   "source": "lean4/PhaseKernels/FiniteFieldGaussNorm.lean",
-  "source_sha256": "e058b2d17b19be100d4783c8c0afa4bdba79a0ed437a2bb20ad453d8f0b5490d",
+  "source_sha256": "aecc38a26cfcaa389034b023325b488ce2507d6dfc211fb846b448a0dea6a0c7",
   "direct_imports": {
     "lean4/PhaseKernels/GaussNorm.lean": "00b266b92ac92857d18e351417c399645787f24d9d618dde040a7d132013577f"
   },
@@ -11,7 +11,7 @@
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 66,
+  "theorems_checked": 79,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -150,6 +150,34 @@
       "propext",
       "Quot.sound"
     ],
+    "std_basis_expansion": [
+      "propext",
+      "Quot.sound"
+    ],
+    "std_basis_unique": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chirp_scaled_expansion": [
+      "propext",
+      "Quot.sound"
+    ],
+    "inner_chirp_lincomb": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chirp_linear_indep": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chirp_basis_expansion": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chirp_basis_unique": [
+      "propext",
+      "Quot.sound"
+    ],
     "eNorm_mul": [
       "propext",
       "Quot.sound"
@@ -175,6 +203,30 @@
       "Quot.sound"
     ],
     "gf9_mub_example": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eMod3_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eMod3_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eMod3_sumList": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eMod3_omegaPow": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gf9_chirp_entry_mod3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gf9_chirp_not_eisenstein_basis": [
       "propext",
       "Quot.sound"
     ],

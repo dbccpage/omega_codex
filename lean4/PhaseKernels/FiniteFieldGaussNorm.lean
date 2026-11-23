@@ -29,17 +29,28 @@ Results:
 * `gauss_abs_nondeg`: when `rad(B) = {0}`, `(∑ F) · star (∑ F) = |H|`.
 * `linear_char_sum_eq_zero` & `linear_char_sum_zero`: `∑_x ψ(c x) = q [c = 0]` on `FinField q`.
 * `quad_gauss_norm_sq`: for `a ≠ 0` and any `b`, `|∑_x ψ(a x² + b x)|² = q` on any odd
-  finite field `𝔽_q` (prime-power norm portion of OWE-3123; the prime sign law
-  `g_p² = (-1)^((p-1)/2) p` remains explicitly open in OWE-3123).
-* `std_inner`, `chirp_inner_same_basis`, `mub_std_chirp`, `mub_chirp_chirp`:
-  the `q + 1` bases `{e_y}` and `{x ↦ ψ(a x² + b x)}_b` (`a ∈ F`) are orthogonal with norms
-  `1` or `q` and satisfy `|⟨u, v⟩|² · q = |u|² · |v|²` across distinct bases (discharging
-  OWE-3003 natively in core Lean).
+  finite field `𝔽_q` (prime-power norm portion of OWE-3123; companion module
+  `PhaseKernels.PrimeGaussSignLaw` / DER-11516 proves the prime sign law
+  `g_p² = (-1)^((p-1)/2) p`).
+* `std_inner`, `chirp_inner_same_basis`, `mub_std_chirp`, `mub_chirp_chirp`,
+  `chirp_scaled_expansion`: over any commutative involutive domain (`StarScalars R`,
+  `NoZeroDivisors`), the `q + 1` families `{e_y}` and `{x ↦ ψ(a x² + b x)}_b` (`a ∈ F`) are
+  orthogonal with squared norms `1` or `q`, satisfy `|⟨u, v⟩|² · q = |u|² · |v|²` across
+  distinct families, and satisfy the scaled expansion `∑_b ⟨v, v_{a,b}⟩ v_{a,b} = q · v`.
+* `std_basis_expansion`, `std_basis_unique`, `chirp_linear_indep`, `chirp_basis_expansion`,
+  `chirp_basis_unique`: `{e_y}` is an `R`-basis over any `StarScalars R`; each chirp family
+  is linearly independent whenever `q ≠ 0` in `R`, and is an `R`-basis (spanning with unique
+  coordinates) under the explicit invertibility term `S.mul invQ (natMul q) = S.one` (e.g.
+  after extending scalars to a field where `q` is invertible).
 
-Fixtures:
+Fixtures & Countermodels:
 * `GF(9) = 𝔽₃[i]` (`FinField 9`) into Eisenstein integers `ℤ[ω]` (`StarScalars`, `NoZeroDivisors`,
-  characteristic zero) shows all terms are jointly inhabited at a non-prime odd prime power.
-* `ℤ/9` with `a = 3` (`|rad| = 3`) realizes `gauss_abs_radical` with `|G|² = 9 · 3 = 27 ≠ 9`.
+  characteristic zero) shows all Gram-identity terms are jointly inhabited at a non-prime odd
+  prime power (`gf9_gauss_norm_example`, `gf9_mub_example`), while `gf9_chirp_not_eisenstein_basis`
+  shows via mod-3 reduction `ω ↦ 1` that the `GF(9)` chirps do not span `ℤ[ω]^9` without
+  inverting `q = 9`.
+* `ℤ/9` with `F(x) = ω^(x² mod 3)` and `B(y, w) = ω^(2 y w mod 3)` (`|rad| = 3`) realizes
+  `gauss_abs_radical` with `|G|² = 9 · 3 = 27 ≠ 9` (`z9_degenerate_radical_norm_27`).
 -/
 
 namespace PhaseKernels.FiniteFieldGaussNorm
@@ -756,6 +767,188 @@ theorem mub_chirp_chirp {q : Nat} {R : Type} {F : FinField q} {S : StarScalars R
   rw [hns, chirp_inner_same_basis hz ψ a b b, chirp_inner_same_basis hz ψ a' b' b',
       if_pos rfl, if_pos rfl]
 
+/-- Standard family `{e_y}` spans `Fin q → R` over any `StarScalars R`. -/
+theorem std_basis_expansion {q : Nat} {R : Type} (S : StarScalars R) (v : Fin q → R) (x : Fin q) :
+    sumFin S.toScalars (fun y => S.mul (v y) (stdBasis S y x)) = v x := by
+  unfold stdBasis
+  rw [sumFin_single S.toScalars x]
+  · simp only [ite_true, S.mul_one]
+  · intro y hy
+    have hne : x ≠ y := fun h => hy h.symm
+    simp only [hne, ite_false, mul_zero]
+
+/-- Coordinates in the standard family `{e_y}` are unique over any `StarScalars R`. -/
+theorem std_basis_unique {q : Nat} {R : Type} (S : StarScalars R) (v c : Fin q → R)
+    (hrep : ∀ x : Fin q, sumFin S.toScalars (fun y => S.mul (c y) (stdBasis S y x)) = v x)
+    (y : Fin q) : c y = v y := by
+  have hx := hrep y
+  rw [std_basis_expansion S c y] at hx
+  exact hx
+
+/-- Scaled reconstruction (Parseval spanning identity) for each chirp family `a ∈ F`,
+holding over every commutative involutive domain (`StarScalars R`, `NoZeroDivisors`)
+without requiring `q` to be invertible in `R`:
+`∑_b ⟨v, v_{a,b}⟩ v_{a,b}(x) = q · v(x)`. -/
+theorem chirp_scaled_expansion {q : Nat} {R : Type} {F : FinField q} {S : StarScalars R}
+    (hz : NoZeroDivisors S.toScalars) (ψ : StarAddChar F S) (a : Fin q)
+    (v : Fin q → R) (x : Fin q) :
+    sumFin S.toScalars (fun b =>
+      S.mul (inner S v (chirpVec F S ψ a b)) (chirpVec F S ψ a b x)) =
+      S.mul (natMul S.toScalars q) (v x) := by
+  unfold inner chirpVec sumFin
+  have hpush : sumList S.toScalars (List.finRange q) (fun b =>
+      S.mul (sumList S.toScalars (List.finRange q) (fun y =>
+        S.mul (v y) (S.star (ψ.val (F.add (F.mul a (F.mul y y)) (F.mul b y))))))
+        (ψ.val (F.add (F.mul a (F.mul x x)) (F.mul b x)))) =
+      sumList S.toScalars (List.finRange q) (fun b =>
+        sumList S.toScalars (List.finRange q) (fun y =>
+          S.mul (S.mul (v y) (ψ.val (F.mul a (F.sub (F.mul x x) (F.mul y y)))))
+                (ψ.val (F.mul (F.sub x y) b)))) := by
+    refine sumList_congr S.toScalars _ (fun b _ => ?_)
+    rw [S.mul_comm, mul_sumList]
+    refine sumList_congr S.toScalars _ (fun y _ => ?_)
+    have hphase : S.mul (ψ.val (F.add (F.mul a (F.mul x x)) (F.mul b x)))
+        (S.star (ψ.val (F.add (F.mul a (F.mul y y)) (F.mul b y)))) =
+        S.mul (ψ.val (F.mul a (F.sub (F.mul x x) (F.mul y y))))
+              (ψ.val (F.mul (F.sub x y) b)) := by
+      rw [ψ.star_eq_neg, ← ψ.map_add, ← ψ.map_add]
+      congr 1
+      unfold FinField.sub
+      rw [F.neg_add_distrib, F.add_add_add_comm, ← F.mul_neg a (F.mul y y), ← F.mul_neg b y,
+          ← F.mul_add, ← F.mul_add, F.mul_comm b (F.add x (F.neg y))]
+    calc
+      S.mul (ψ.val (F.add (F.mul a (F.mul x x)) (F.mul b x)))
+            (S.mul (v y) (S.star (ψ.val (F.add (F.mul a (F.mul y y)) (F.mul b y)))))
+          = S.mul (v y) (S.mul (ψ.val (F.add (F.mul a (F.mul x x)) (F.mul b x)))
+              (S.star (ψ.val (F.add (F.mul a (F.mul y y)) (F.mul b y))))) := by
+            rw [← S.mul_assoc, S.mul_comm (ψ.val _) (v y), S.mul_assoc]
+      _ = S.mul (v y) (S.mul (ψ.val (F.mul a (F.sub (F.mul x x) (F.mul y y))))
+              (ψ.val (F.mul (F.sub x y) b))) := by rw [hphase]
+      _ = S.mul (S.mul (v y) (ψ.val (F.mul a (F.sub (F.mul x x) (F.mul y y)))))
+              (ψ.val (F.mul (F.sub x y) b)) := (S.mul_assoc _ _ _).symm
+  rw [hpush, sumList_comm]
+  have hfactor : sumList S.toScalars (List.finRange q) (fun y =>
+      sumList S.toScalars (List.finRange q) (fun b =>
+        S.mul (S.mul (v y) (ψ.val (F.mul a (F.sub (F.mul x x) (F.mul y y)))))
+              (ψ.val (F.mul (F.sub x y) b)))) =
+      sumList S.toScalars (List.finRange q) (fun y =>
+        S.mul (S.mul (v y) (ψ.val (F.mul a (F.sub (F.mul x x) (F.mul y y)))))
+              (sumFin S.toScalars (fun b => ψ.val (F.mul (F.sub x y) b)))) := by
+    refine sumList_congr S.toScalars _ (fun y _ => ?_)
+    exact (mul_sumList S.toScalars _ (List.finRange q) _).symm
+  rw [hfactor]
+  change sumFin S.toScalars (fun y =>
+    S.mul (S.mul (v y) (ψ.val (F.mul a (F.sub (F.mul x x) (F.mul y y)))))
+          (sumFin S.toScalars (fun b => ψ.val (F.mul (F.sub x y) b)))) = _
+  rw [sumFin_single S.toScalars x]
+  · rw [F.sub_self, F.sub_self, F.mul_zero, ψ.map_zero, S.mul_one, linear_char_sum_zero ψ, S.mul_comm]
+  · intro y hy
+    have hne : F.sub x y ≠ F.zero := fun h0 => hy (F.sub_eq_zero_iff.mp h0).symm
+    rw [linear_char_sum_eq_zero hz ψ hne, mul_zero]
+
+/-- Inner product of an `R`-linear combination of chirps with a chirp `v_{a,b₀}` extracts
+`q · c(b₀)`. -/
+theorem inner_chirp_lincomb {q : Nat} {R : Type} {F : FinField q} {S : StarScalars R}
+    (hz : NoZeroDivisors S.toScalars) (ψ : StarAddChar F S) (a : Fin q)
+    (c : Fin q → R) (b₀ : Fin q) :
+    inner S (fun x => sumFin S.toScalars (fun b => S.mul (c b) (chirpVec F S ψ a b x)))
+            (chirpVec F S ψ a b₀) =
+      S.mul (c b₀) (natMul S.toScalars q) := by
+  unfold inner sumFin
+  have hpush : sumList S.toScalars (List.finRange q) (fun x =>
+      S.mul (sumList S.toScalars (List.finRange q) (fun b => S.mul (c b) (chirpVec F S ψ a b x)))
+            (S.star (chirpVec F S ψ a b₀ x))) =
+      sumList S.toScalars (List.finRange q) (fun x =>
+        sumList S.toScalars (List.finRange q) (fun b =>
+          S.mul (c b) (S.mul (chirpVec F S ψ a b x) (S.star (chirpVec F S ψ a b₀ x))))) := by
+    refine sumList_congr S.toScalars _ (fun x _ => ?_)
+    rw [S.mul_comm, mul_sumList]
+    refine sumList_congr S.toScalars _ (fun b _ => ?_)
+    rw [S.mul_comm, S.mul_assoc]
+  rw [hpush, sumList_comm]
+  have hfactor : sumList S.toScalars (List.finRange q) (fun b =>
+      sumList S.toScalars (List.finRange q) (fun x =>
+        S.mul (c b) (S.mul (chirpVec F S ψ a b x) (S.star (chirpVec F S ψ a b₀ x))))) =
+      sumList S.toScalars (List.finRange q) (fun b =>
+        S.mul (c b) (inner S (chirpVec F S ψ a b) (chirpVec F S ψ a b₀))) := by
+    refine sumList_congr S.toScalars _ (fun b _ => ?_)
+    exact (mul_sumList S.toScalars _ (List.finRange q) _).symm
+  rw [hfactor]
+  change sumFin S.toScalars (fun b =>
+    S.mul (c b) (inner S (chirpVec F S ψ a b) (chirpVec F S ψ a b₀))) = _
+  rw [sumFin_single S.toScalars b₀]
+  · rw [chirp_inner_same_basis hz ψ a b₀ b₀, if_pos rfl]
+  · intro b hb
+    rw [chirp_inner_same_basis hz ψ a b b₀, if_neg hb, mul_zero]
+
+/-- Linear independence of each chirp family `{v_{a,b}}_b` over `R`, provided `q ≠ 0` in `R`. -/
+theorem chirp_linear_indep {q : Nat} {R : Type} {F : FinField q} {S : StarScalars R}
+    (hz : NoZeroDivisors S.toScalars) (ψ : StarAddChar F S)
+    (hq : natMul S.toScalars q ≠ S.zero) (a : Fin q)
+    (c : Fin q → R)
+    (hlin : ∀ x : Fin q,
+      sumFin S.toScalars (fun b => S.mul (c b) (chirpVec F S ψ a b x)) = S.zero)
+    (b₀ : Fin q) : c b₀ = S.zero := by
+  have h0 : inner S (fun x => sumFin S.toScalars (fun b => S.mul (c b) (chirpVec F S ψ a b x)))
+                    (chirpVec F S ψ a b₀) = S.zero := by
+    unfold inner
+    change sumList S.toScalars (List.finRange q) (fun x =>
+        S.mul (sumFin S.toScalars (fun b => S.mul (c b) (chirpVec F S ψ a b x)))
+              (S.star (chirpVec F S ψ a b₀ x))) = S.zero
+    have hzero : sumList S.toScalars (List.finRange q) (fun x =>
+        S.mul (sumFin S.toScalars (fun b => S.mul (c b) (chirpVec F S ψ a b x)))
+              (S.star (chirpVec F S ψ a b₀ x))) =
+        sumList S.toScalars (List.finRange q) (fun _ => S.zero) := by
+      refine sumList_congr S.toScalars _ (fun x _ => ?_)
+      rw [hlin x, zero_mul]
+    rw [hzero, sumList_zero]
+  rw [inner_chirp_lincomb hz ψ a c b₀] at h0
+  rcases hz _ _ h0 with hc0 | hq0
+  · exact hc0
+  · exact absurd hq0 hq
+
+/-- `R`-basis spanning theorem for each chirp family `{v_{a,b}}_b` under the explicit scalar
+invertibility term `S.mul invQ (natMul q) = S.one` (e.g. after extending scalars to a field
+where `q` is invertible). -/
+theorem chirp_basis_expansion {q : Nat} {R : Type} {F : FinField q} {S : StarScalars R}
+    (hz : NoZeroDivisors S.toScalars) (ψ : StarAddChar F S)
+    (invQ : R) (hinvQ : S.mul invQ (natMul S.toScalars q) = S.one)
+    (a : Fin q) (v : Fin q → R) (x : Fin q) :
+    sumFin S.toScalars (fun b =>
+      S.mul (S.mul invQ (inner S v (chirpVec F S ψ a b))) (chirpVec F S ψ a b x)) = v x := by
+  have hscaled := congrArg (S.mul invQ) (chirp_scaled_expansion hz ψ a v x)
+  rw [← S.mul_assoc, hinvQ, one_mul] at hscaled
+  rw [← hscaled]
+  unfold sumFin
+  rw [mul_sumList]
+  refine sumList_congr S.toScalars _ (fun b _ => ?_)
+  exact S.mul_assoc invQ _ _
+
+/-- Unique coordinates in each chirp family `{v_{a,b}}_b` under scalar invertibility of `q`. -/
+theorem chirp_basis_unique {q : Nat} {R : Type} {F : FinField q} {S : StarScalars R}
+    (hz : NoZeroDivisors S.toScalars) (ψ : StarAddChar F S)
+    (invQ : R) (hinvQ : S.mul invQ (natMul S.toScalars q) = S.one)
+    (a : Fin q) (v c : Fin q → R)
+    (hrep : ∀ x : Fin q,
+      sumFin S.toScalars (fun b => S.mul (c b) (chirpVec F S ψ a b x)) = v x)
+    (b₀ : Fin q) :
+    c b₀ = S.mul invQ (inner S v (chirpVec F S ψ a b₀)) := by
+  have hinner : inner S (fun x => sumFin S.toScalars (fun b => S.mul (c b) (chirpVec F S ψ a b x)))
+                        (chirpVec F S ψ a b₀) =
+      inner S v (chirpVec F S ψ a b₀) := by
+    unfold inner
+    change sumList S.toScalars (List.finRange q) (fun x =>
+        S.mul (sumFin S.toScalars (fun b => S.mul (c b) (chirpVec F S ψ a b x)))
+              (S.star (chirpVec F S ψ a b₀ x))) =
+      sumList S.toScalars (List.finRange q) (fun x =>
+        S.mul (v x) (S.star (chirpVec F S ψ a b₀ x)))
+    refine sumList_congr S.toScalars _ (fun x _ => ?_)
+    rw [hrep x]
+  rw [inner_chirp_lincomb hz ψ a c b₀] at hinner
+  have hmul := congrArg (S.mul invQ) hinner
+  rw [← S.mul_assoc, S.mul_comm invQ (c b₀), S.mul_assoc, hinvQ, S.mul_one] at hmul
+  exact hmul
+
 end PhaseKernels.FiniteFieldGaussNorm
 
 /-! ### Fixtures: inhabited non-prime odd prime power `GF(9)` into `ℤ[ω]`, plus `ℤ/9` radical control -/
@@ -949,8 +1142,134 @@ theorem gf9_mub_example :
       natMul eisensteinStar.toScalars 9 :=
   (mub_chirp_chirp eisenstein_nzd gf9Char (by decide) ⟨0, by omega⟩ ⟨5, by omega⟩).1
 
-/-- Degenerate radical witness on `ℤ/9`: `F(x) = ω^(x² mod 3)` (`a = 3` mod 9) has radical
-`3ℤ/9ℤ` of size `3`, so `gauss_abs_radical` gives `|G|² = 9 · 3 = 27 ≠ 9`. -/
+/-- Reduction homomorphism `ℤ[ω] → 𝔽₃` sending `ω ↦ 1`, i.e. `a + b ω ↦ (a + b) mod 3`. -/
+def eMod3 (z : Eisenstein) : Fin 3 :=
+  ⟨((z.a + z.b) % 3).toNat, by
+    have hlt := Int.emod_lt_of_pos (z.a + z.b) (by omega : (0 : Int) < 3)
+    have hnn := Int.emod_nonneg (z.a + z.b) (by omega : (3 : Int) ≠ 0)
+    omega⟩
+
+def sumListFin3 {α : Type} : List α → (α → Fin 3) → Fin 3
+  | [], _ => 0
+  | a :: t, f => f a + sumListFin3 t f
+
+theorem eMod3_add (x y : Eisenstein) :
+    eMod3 (eAdd x y) = eMod3 x + eMod3 y := by
+  apply Fin.ext
+  have hnx := Int.emod_nonneg (x.a + x.b) (by omega : (3 : Int) ≠ 0)
+  have hny := Int.emod_nonneg (y.a + y.b) (by omega : (3 : Int) ≠ 0)
+  have htx := Int.toNat_of_nonneg hnx
+  have hty := Int.toNat_of_nonneg hny
+  have hsum : (eAdd x y).a + (eAdd x y).b = (x.a + x.b) + (y.a + y.b) := by
+    simp only [eAdd]; omega
+  have h1 : (((eAdd x y).a + (eAdd x y).b) % 3) =
+      (((x.a + x.b) % 3) + ((y.a + y.b) % 3)) % 3 := by
+    rw [hsum, Int.add_emod]
+  have h2 : (((eMod3 x).val + (eMod3 y).val : Nat) : Int) =
+      ((x.a + x.b) % 3) + ((y.a + y.b) % 3) := by
+    simp only [eMod3, Int.natCast_add, htx, hty]
+  have hcast : (((((eMod3 x).val + (eMod3 y).val) % 3 : Nat) : Int)) =
+      (((eAdd x y).a + (eAdd x y).b) % 3) := by
+    rw [Int.natCast_emod, h2]
+    change (((x.a + x.b) % 3) + ((y.a + y.b) % 3)) % 3 = _
+    exact h1.symm
+  have hnxy := Int.emod_nonneg ((eAdd x y).a + (eAdd x y).b) (by omega : (3 : Int) ≠ 0)
+  have htxy := Int.toNat_of_nonneg hnxy
+  show (((eAdd x y).a + (eAdd x y).b) % 3).toNat = ((eMod3 x).val + (eMod3 y).val) % 3
+  exact Int.ofNat.inj (htxy.trans hcast.symm)
+
+theorem eMod3_mul (x y : Eisenstein) :
+    eMod3 (eMul x y) = eMod3 x * eMod3 y := by
+  apply Fin.ext
+  have hnx := Int.emod_nonneg (x.a + x.b) (by omega : (3 : Int) ≠ 0)
+  have hny := Int.emod_nonneg (y.a + y.b) (by omega : (3 : Int) ≠ 0)
+  have htx := Int.toNat_of_nonneg hnx
+  have hty := Int.toNat_of_nonneg hny
+  have hdiff : (eMul x y).a + (eMul x y).b = (x.a + x.b) * (y.a + y.b) - 3 * (x.b * y.b) := by
+    simp only [eMul, Int.add_mul, Int.mul_add]
+    omega
+  have hmod : ((eMul x y).a + (eMul x y).b) % 3 = ((x.a + x.b) * (y.a + y.b)) % 3 := by
+    rw [hdiff]
+    have hd : (3 : Int) ∣ (((x.a + x.b) * (y.a + y.b) - 3 * (x.b * y.b)) - (x.a + x.b) * (y.a + y.b)) :=
+      ⟨-(x.b * y.b), by rw [Int.mul_neg]; omega⟩
+    exact (Int.emod_eq_emod_iff_emod_sub_eq_zero).mpr (Int.emod_eq_zero_of_dvd hd)
+  have h1 : (((eMul x y).a + (eMul x y).b) % 3) =
+      (((x.a + x.b) % 3) * ((y.a + y.b) % 3)) % 3 := by
+    rw [hmod, Int.mul_emod]
+  have h2 : (((eMod3 x).val * (eMod3 y).val : Nat) : Int) =
+      ((x.a + x.b) % 3) * ((y.a + y.b) % 3) := by
+    simp only [eMod3, Int.natCast_mul, htx, hty]
+  have hcast : (((((eMod3 x).val * (eMod3 y).val) % 3 : Nat) : Int)) =
+      (((eMul x y).a + (eMul x y).b) % 3) := by
+    rw [Int.natCast_emod, h2]
+    change (((x.a + x.b) % 3) * ((y.a + y.b) % 3)) % 3 = _
+    exact h1.symm
+  have hnxy := Int.emod_nonneg ((eMul x y).a + (eMul x y).b) (by omega : (3 : Int) ≠ 0)
+  have htxy := Int.toNat_of_nonneg hnxy
+  show (((eMul x y).a + (eMul x y).b) % 3).toNat = ((eMod3 x).val * (eMod3 y).val) % 3
+  exact Int.ofNat.inj (htxy.trans hcast.symm)
+
+theorem eMod3_sumList {α : Type} (l : List α) (f : α → Eisenstein) :
+    eMod3 (sumList eisensteinStar.toScalars l f) = sumListFin3 l (fun x => eMod3 (f x)) := by
+  induction l with
+  | nil => rfl
+  | cons a t ih =>
+    simp only [sumList, sumListFin3]
+    show eMod3 (eAdd (f a) (sumList eisensteinStar.toScalars t f)) = _
+    rw [eMod3_add, ih]
+
+theorem eMod3_omegaPow (u : Nat) : eMod3 (omegaPow u) = 1 := by
+  unfold omegaPow
+  have h : u % 3 = 0 ∨ u % 3 = 1 ∨ u % 3 = 2 := by omega
+  rcases h with h0 | h1 | h2
+  · rw [h0]; decide
+  · rw [h1]; decide
+  · rw [h2]; decide
+
+/-- Every entry of every `GF(9)` chirp vector reduces to `1 ∈ 𝔽₃` under `ω ↦ 1`,
+so the reduced `9 × 9` chirp matrix has rank `1` over `𝔽₃`. -/
+theorem gf9_chirp_entry_mod3 (a b x : Fin 9) :
+    eMod3 (chirpVec gf9Field eisensteinStar gf9Char a b x) = 1 := by
+  unfold chirpVec gf9Char
+  exact eMod3_omegaPow _
+
+/-- Counterexample to claiming the `GF(9)` chirps form a `ℤ[ω]`-basis without inverting `q = 9`:
+no `ℤ[ω]`-linear combination of `{v_{a,b}}_b` equals the standard basis vector `e_0`. -/
+theorem gf9_chirp_not_eisenstein_basis (a : Fin 9) :
+    ¬ ∃ c : Fin 9 → Eisenstein, ∀ x : Fin 9,
+      sumFin eisensteinStar.toScalars
+        (fun b => eisensteinStar.mul (c b) (chirpVec gf9Field eisensteinStar gf9Char a b x)) =
+        stdBasis eisensteinStar ⟨0, by omega⟩ x := by
+  rintro ⟨c, hc⟩
+  have hAt : ∀ x : Fin 9,
+      sumListFin3 (List.finRange 9) (fun b => eMod3 (c b)) =
+        eMod3 (stdBasis eisensteinStar (⟨0, by omega⟩ : Fin 9) x) := by
+    intro x
+    have hx := congrArg eMod3 (hc x)
+    unfold sumFin at hx
+    rw [eMod3_sumList] at hx
+    have hfun : (fun b : Fin 9 =>
+        eMod3 (eisensteinStar.mul (c b) (chirpVec gf9Field eisensteinStar gf9Char a b x))) =
+        (fun b : Fin 9 => eMod3 (c b)) := by
+      funext b
+      show eMod3 (eMul (c b) (chirpVec gf9Field eisensteinStar gf9Char a b x)) = _
+      rw [eMod3_mul, gf9_chirp_entry_mod3, Fin.mul_one]
+    rw [hfun] at hx
+    exact hx
+  have h0 := hAt ⟨0, by omega⟩
+  have h1 := hAt ⟨1, by omega⟩
+  have heq : eMod3 (stdBasis eisensteinStar (⟨0, by omega⟩ : Fin 9) (⟨0, by omega⟩ : Fin 9)) =
+             eMod3 (stdBasis eisensteinStar (⟨0, by omega⟩ : Fin 9) (⟨1, by omega⟩ : Fin 9)) :=
+    h0.symm.trans h1
+  have h0v : eMod3 (stdBasis eisensteinStar (⟨0, by omega⟩ : Fin 9) (⟨0, by omega⟩ : Fin 9)) = 1 := by
+    simp [stdBasis, eMod3, eisensteinStar]
+  have h1v : eMod3 (stdBasis eisensteinStar (⟨0, by omega⟩ : Fin 9) (⟨1, by omega⟩ : Fin 9)) = 0 := by
+    simp [stdBasis, eMod3, eisensteinStar]
+  rw [h0v, h1v] at heq
+  cases heq
+
+/-- Degenerate radical witness on `ℤ/9`: `F(x) = ω^(x² mod 3)` and `B(y, w) = ω^(2 y w mod 3)`
+has radical `3ℤ/9ℤ` of size `3`, so `gauss_abs_radical` gives `|G|² = 9 · 3 = 27 ≠ 9`. -/
 def z9Group : FinAbGroup 9 where
   zero := ⟨0, by omega⟩
   add := fun x y => ⟨(x.val + y.val) % 9, Nat.mod_lt _ (by omega)⟩
@@ -985,6 +1304,14 @@ end FiniteFieldGaussNormFixture
 #print axioms PhaseKernels.FiniteFieldGaussNorm.chirp_inner_same_basis
 #print axioms PhaseKernels.FiniteFieldGaussNorm.mub_std_chirp
 #print axioms PhaseKernels.FiniteFieldGaussNorm.mub_chirp_chirp
+#print axioms PhaseKernels.FiniteFieldGaussNorm.std_basis_expansion
+#print axioms PhaseKernels.FiniteFieldGaussNorm.std_basis_unique
+#print axioms PhaseKernels.FiniteFieldGaussNorm.chirp_scaled_expansion
+#print axioms PhaseKernels.FiniteFieldGaussNorm.chirp_linear_indep
+#print axioms PhaseKernels.FiniteFieldGaussNorm.chirp_basis_expansion
+#print axioms PhaseKernels.FiniteFieldGaussNorm.chirp_basis_unique
 #print axioms FiniteFieldGaussNormFixture.gf9_gauss_norm_example
 #print axioms FiniteFieldGaussNormFixture.gf9_mub_example
+#print axioms FiniteFieldGaussNormFixture.gf9_chirp_entry_mod3
+#print axioms FiniteFieldGaussNormFixture.gf9_chirp_not_eisenstein_basis
 #print axioms FiniteFieldGaussNormFixture.z9_degenerate_radical_norm_27

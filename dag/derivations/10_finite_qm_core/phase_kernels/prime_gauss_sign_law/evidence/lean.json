@@ -3,10 +3,10 @@
   "source": "lean4/PhaseKernels/PrimeGaussSignLaw.lean",
   "source_sha256": "a67fb7ad816bdc4ee046d98bb91c09e8b1d8b910f51b703fea595f3e56132c21",
   "direct_imports": {
-    "lean4/PhaseKernels/FiniteFieldGaussNorm.lean": "e058b2d17b19be100d4783c8c0afa4bdba79a0ed437a2bb20ad453d8f0b5490d"
+    "lean4/PhaseKernels/FiniteFieldGaussNorm.lean": "aecc38a26cfcaa389034b023325b488ce2507d6dfc211fb846b448a0dea6a0c7"
   },
   "import_closure": {
-    "lean4/PhaseKernels/FiniteFieldGaussNorm.lean": "e058b2d17b19be100d4783c8c0afa4bdba79a0ed437a2bb20ad453d8f0b5490d",
+    "lean4/PhaseKernels/FiniteFieldGaussNorm.lean": "aecc38a26cfcaa389034b023325b488ce2507d6dfc211fb846b448a0dea6a0c7",
     "lean4/PhaseKernels/GaussNorm.lean": "00b266b92ac92857d18e351417c399645787f24d9d618dde040a7d132013577f",
     "lean4/PhaseKernels/QuadraticMassKeeping.lean": "faa03378423ce17a95852f288f9b56fef0ec6c5379de32b87b9b70d2d7c63762"
   },

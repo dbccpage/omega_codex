@@ -35,6 +35,11 @@ const TABLE: &[Mutation] = &[
         "theorem z9_degenerate_radical_norm_27 :\n    normSq eisensteinStar (sumFin eisensteinStar.toScalars z9DegF) =\n      natMul eisensteinStar.toScalars 27 := by",
         "theorem z9_degenerate_radical_norm_27 :\n    normSq eisensteinStar (sumFin eisensteinStar.toScalars z9DegF) =\n      natMul eisensteinStar.toScalars 9 := by",
     ),
+    (
+        "M06_drop_invQ_in_chirp_basis_expansion",
+        "    (invQ : R) (hinvQ : S.mul invQ (natMul S.toScalars q) = S.one)\n    (a : Fin q) (v : Fin q → R) (x : Fin q) :\n    sumFin S.toScalars (fun b =>\n      S.mul (S.mul invQ (inner S v (chirpVec F S ψ a b))) (chirpVec F S ψ a b x)) = v x := by",
+        "    (invQ : R)\n    (a : Fin q) (v : Fin q → R) (x : Fin q) :\n    sumFin S.toScalars (fun b =>\n      S.mul (S.mul invQ (inner S v (chirpVec F S ψ a b))) (chirpVec F S ψ a b x)) = v x := by",
+    ),
 ];
 
 fn harness() -> Harness {
@@ -49,7 +54,7 @@ fn harness() -> Harness {
 
 #[test]
 fn mutation_anchors_occur_exactly_once() {
-    assert_eq!(TABLE.len(), 5);
+    assert_eq!(TABLE.len(), 6);
     harness().assert_table_well_formed(TABLE);
 }
 

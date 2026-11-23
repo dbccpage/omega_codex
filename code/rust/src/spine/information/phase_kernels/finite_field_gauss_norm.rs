@@ -6,7 +6,7 @@
 //!
 //! All arithmetic is exact over `𝔽_p[x]/(f(x))` and `ℤ[ζ_p]/(Φ_p)` — zero floats.
 
-use super::ring::{conj, cyclic_mul, cyclotomic, equals_integer, md};
+use super::ring::{conj, cyclic_mul, cyclotomic, equals_integer};
 
 /// An explicit finite field `GF(p^k) = 𝔽_p[x] / (mod_poly)` of order `q = p^k`.
 ///
@@ -378,16 +378,26 @@ impl ExplicitFinField {
 
 /// General finite-abelian-group quadratic Gauss sum `∑_{x < n} ζ_n^{a x^2 + b x}` on `ℤ/n`
 /// together with its exact radical size `gcd(2 a, n)` (for comparing `|G|^2 = n · |rad|`).
+///
+/// Coefficients are reduced modulo `n` in `i128` before multiplication so extreme `i64`
+/// inputs (such as `i64::MAX` or `i64::MIN`) cannot overflow in debug or release builds.
 pub fn cyclic_group_gauss_norm_and_radical(n: usize, a: i64, b: i64) -> (Vec<i64>, usize) {
-    let ni = n as i64;
+    assert!(n > 0, "group order n must be positive");
+    let n128 = n as i128;
+    let a_mod = (a as i128).rem_euclid(n128);
+    let b_mod = (b as i128).rem_euclid(n128);
+    let two_a_mod = (2 * a_mod).rem_euclid(n128);
     let mut g = vec![0i64; n];
-    for x in 0..ni {
-        g[md(a * x * x + b * x, ni)] += 1;
+    for x in 0..n128 {
+        let x2 = (x * x).rem_euclid(n128);
+        let idx = (a_mod * x2 + b_mod * x).rem_euclid(n128) as usize;
+        g[idx] += 1;
     }
     let ns = cyclic_mul(&g, &conj(&g));
     let mut rad_count = 0usize;
-    for w in 0..ni {
-        if (0..ni).all(|y| md(2 * a * y * w, ni) == 0) {
+    for w in 0..n128 {
+        let step = (two_a_mod * w).rem_euclid(n128);
+        if (0..n128).all(|y| (step * y).rem_euclid(n128) == 0) {
             rad_count += 1;
         }
     }
