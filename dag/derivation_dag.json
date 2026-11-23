@@ -9958,6 +9958,26 @@
       "scoped_project": true
     },
     {
+      "module": "PhaseKernels.FiniteFieldGaussNorm",
+      "source": "lean4/PhaseKernels/FiniteFieldGaussNorm.lean",
+      "receipt": "dag/derivations/10_finite_qm_core/phase_kernels/finite_field_gauss_norm/evidence/lean.json",
+      "theorems_checked": 79,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "PhaseKernels.PrimeGaussSignLaw",
+      "source": "lean4/PhaseKernels/PrimeGaussSignLaw.lean",
+      "receipt": "dag/derivations/10_finite_qm_core/phase_kernels/prime_gauss_sign_law/evidence/lean.json",
+      "theorems_checked": 61,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
       "module": "Computation.WitnessedDifferenceErasure",
       "source": "lean4/Computation/WitnessedDifferenceErasure.lean",
       "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_witnessed_difference_erasure_verification.json",
@@ -52844,7 +52864,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Let F be a finite field with 2 != 0, R a commutative domain with involution, and psi: F -> R a nontrivial …",
-      "statement": "Original-host proof registered at DER-16303. Native Lean discharge remains open. Recovered claim (high value): Let F be a finite field with 2 != 0, R a commutative domain with involution, and psi: F -> R a nontrivial additive character with star psi(t) = psi(-t). Take the q+1 bases {e_y} and {x -> psi(a x^2 + b x)}_b for a in F. They are orthogonal (norms 1 or q), and |<u,v>|^2 q = |u|^2 |v|^2 holds across bases. Lemma: sum_x psi(c x) = q[c=0], and |sum_x psi(c x^2 + d x)|^2 = q for c != 0. Listed in the legacy claim map tfqm_pfprust_2026-11-11/mub_numbertheory-2.map.json as mub_numbertheory-2/odd-characteristic-mub-theorem; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Native comparison at DER-11515. The original Gram identities, orthogonality, and scaled reconstruction hold on the recovered terms. The original claim that the chirp families span over every commutative involutive domain fails over Z[omega] in dimension 9: gf9_chirp_not_eisenstein_basis shows that e_0 cannot be spanned. The corrected basis statement holds when q * 1_R is invertible, by chirp_basis_expansion and chirp_basis_unique. The historical original-host record remains at DER-16303, from tfqm_pfprust_2026-11-11/mub_numbertheory-2.map.json, mub_numbertheory-2/odd-characteristic-mub-theorem.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -52859,7 +52879,8 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/FILE_RECEIPTS.tsv",
-          "dag/derivations/integration/ready_intake_50/README.md"
+          "dag/derivations/integration/ready_intake_50/README.md",
+          "dag/derivations/10_finite_qm_core/phase_kernels/finite_field_gauss_norm/README.md"
         ]
       }
     },
@@ -55973,10 +55994,10 @@
       "id": "OWE-3123",
       "code": "INTAKE-3123",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "For a finite field F_q, q odd, nontrivial additive character psi and a != 0: the quadratic Gauss sum …",
-      "statement": "Recovered claim (medium value): For a finite field F_q, q odd, nontrivial additive character psi and a != 0: the quadratic Gauss sum G(a,b) = sum_x psi(a x^2 + b x) satisfies |G(a,b)|^2 = q, and every nontrivial linear sum sum_x psi(c x) (c != 0) is 0. For prime p, the classical g_p = sum_x zeta_p^(x^2) satisfies g_p^2 = (-1)^((p-1)/2) p, so g_p is real iff p = 1 mod 4. This identity is what makes chirp bases mutually unbiased in every odd prime and prime-power dimension. Listed in the legacy claim map tfqm_pfprust_2026-11-11/mub_numbertheory-1.map.json as mub_numbertheory-1/gauss-sum-norm-q; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged natively in core Lean 4.33.0 by DER-11515 (odd prime-power |G(a,b)|^2 = q and nontrivial linear-sum vanishing: PhaseKernels.FiniteFieldGaussNorm) and DER-11516 (prime-field sign law g_p^2 = (-1)^((p-1)/2) p, reality biconditional g_p^- = g_p <-> p = 1 mod 4 under 2*p != 0, and Galois multiplicative-shift action: PhaseKernels.PrimeGaussSignLaw). Covers legacy recovered claim mub_numbertheory-1/gauss-sum-norm-q (tfqm_pfprust_2026-11-11/mub_numbertheory-1.map.json).",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -55992,7 +56013,9 @@
         "doc_refs": [
           "dag/derivations/FILE_RECEIPTS.tsv",
           "dag/derivations/integration/ready_intake_100/README.md",
-          "dag/derivations/integration/ready_intake_100/results.json"
+          "dag/derivations/integration/ready_intake_100/results.json",
+          "dag/derivations/10_finite_qm_core/phase_kernels/finite_field_gauss_norm/README.md",
+          "dag/derivations/10_finite_qm_core/phase_kernels/prime_gauss_sign_law/README.md"
         ]
       }
     },
@@ -56077,10 +56100,10 @@
       "id": "OWE-3127",
       "code": "INTAKE-3127",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "For q = p^k odd (q in {3,5,7,9,11,13,25,27}), GF(q) is built from explicit irreducible polynomials, with …",
-      "statement": "Recovered claim (medium value): For q = p^k odd (q in {3,5,7,9,11,13,25,27}), GF(q) is built from explicit irreducible polynomials, with psi(t) = zeta_p^{Tr(t)} in Z[zeta_p] held as integer vectors modulo Phi_p. Checks: psi is nontrivial and unitary; the quadratic-phase vectors are orthogonal within each basis with norm q; |<v_{a,b},v_{a',b'}>|^2 = q for a != a' (the Weil/Gauss-sum identity |sum_x psi(c x^2 + d x)|^2 = q for c != 0); |<e_y,v_{a,b}>|^2 = 1; there are q + 1 bases. Listed in the legacy claim map tfqm_pfprust_2026-11-11/mub_numbertheory-2.map.json as mub_numbertheory-2/odd-prime-power-weil-sum-check; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-11515 (exact zero-float Rust GF(q) irreducible-polynomial checks for q in {3,5,7,9,11,13,25,27,49} in code/rust/src/spine/information/phase_kernels/finite_field_gauss_norm.rs and core-Lean 4.33.0 module PhaseKernels.FiniteFieldGaussNorm). Covers legacy recovered claim mub_numbertheory-2/odd-prime-power-weil-sum-check (tfqm_pfprust_2026-11-11/mub_numbertheory-2.map.json): GF(q) built from explicit irreducible polynomials with psi(t) = zeta_p^{Tr(t)} in Z[zeta_p]/Phi_p, checking unitarity and nontriviality of psi, orthogonality within each family with norm q, |<v_{a,b}, v_{a',b'}>|^2 = q for a != a', |<e_y, v_{a,b}>|^2 = 1, and q + 1 families (with R-basis spanning after inverting q, e.g., in Q(zeta_p)).",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -56094,7 +56117,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/10_finite_qm_core/phase_kernels/finite_field_gauss_norm/README.md"
         ]
       }
     },
@@ -173439,6 +173463,215 @@
       }
     },
     {
+      "id": "DER-11515",
+      "code": "PHASE-KERNELS-FINITE-FIELD-GAUSS-NORM",
+      "title": "Finite-group Gauss-sum modulus, odd prime-power fields, and odd-characteristic q+1 MUB Gram and basis theorems",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "research_map_refs": [
+        "N14",
+        "RT-07"
+      ],
+      "statement": "In lean4/PhaseKernels/FiniteFieldGaussNorm.lean (core Lean 4.33.0 only, axioms within propext and Quot.sound; imports PhaseKernels.GaussNorm, DER-11501; reconstructed from GRH GaussSumModulusOfLattice.gauss_abs at 40e56bab). Over any finite abelian group FinAbGroup n and commutative involutive domain (StarScalars R, NoZeroDivisors), any quadratic phase F with F(y+w) = F(y) F(w) B(y,w), unit modulus, additive B in the first slot, and F = 1 on rad(B) satisfies normSq (sum F) = n * |rad(B)| (gauss_abs_radical), reducing to n when rad(B) = {0} (gauss_abs_nondeg). Over any odd finite field FinField q (1 + 1 != 0) with nontrivial star-compatible additive character psi (StarAddChar F S), every nontrivial linear sum vanishes (linear_char_sum_eq_zero), every quadratic Gauss sum with a != 0 satisfies normSq (sum_x psi(a x^2 + b x)) = q (quad_gauss_norm_sq), and the q+1 vector families {e_y} and {v_{a,b}: x -> psi(a x^2 + b x)}_b are orthogonal within each family with norms 1 or q (std_inner, chirp_inner_same_basis), satisfy |<u,v>|^2 * q = |u|^2 * |v|^2 across distinct families (mub_std_chirp, mub_chirp_chirp), and satisfy the scaled reconstruction identity sum_b <v, v_{a,b}> v_{a,b}(x) = q * v(x) (chirp_scaled_expansion). Each chirp family is R-linearly independent under q * 1_R != 0 (chirp_linear_indep) and forms an R-basis of R^q with unique coordinates under the explicit scalar-invertibility term S.mul invQ (natMul q) = S.one (chirp_basis_expansion, chirp_basis_unique; std_basis_expansion, std_basis_unique). Records the corrected version of OWE-3003 under the invertibility term and the counterexample to the original general spanning assertion, discharges OWE-3127 in exact zero-float Rust for q in {3,5,7,9,11,13,25,27,49}, and together with DER-11516 (PhaseKernels.PrimeGaussSignLaw) discharges OWE-3123. Inhabited fixtures and countermodels: GF(9) into Z[omega] (gf9_gauss_norm_example, gf9_mub_example), GF(9)/Z[omega] non-spanning counterexample under omega -> 1 mod 3 giving rank-1 reduced chirp matrices (gf9_chirp_entry_mod3, gf9_chirp_not_eisenstein_basis), degenerate-radical countermodel on Z/9 with F(x) = omega^(x^2 mod 3) and B(y,w) = omega^(2 y w mod 3) giving radical size 3 and |G|^2 = 27 != 9 (z9_degenerate_radical_norm_27), plus Rust controls for a = 0, GF(4), GF(8), Z/9, Z/15, extreme i64 coefficients, and reducible polynomials. Six real-Lean statement mutations fail to compile.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/PhaseKernels/FiniteFieldGaussNorm.lean",
+        "lean_module": "PhaseKernels.FiniteFieldGaussNorm",
+        "receipt_json": "dag/derivations/10_finite_qm_core/phase_kernels/finite_field_gauss_norm/evidence/lean.json",
+        "lean_theorems": [
+          "natMul_eq_sumTo",
+          "natMul_one",
+          "PhaseKernels.FiniteFieldGaussNorm.one_mul",
+          "PhaseKernels.FiniteFieldGaussNorm.zero_mul",
+          "neg_add",
+          "PhaseKernels.FiniteFieldGaussNorm.add_mul",
+          "PhaseKernels.FiniteFieldGaussNorm.sub_eq_zero_iff",
+          "PhaseKernels.FiniteFieldGaussNorm.mul_neg",
+          "natMul_add",
+          "mul_natMul_one",
+          "sumList_perm",
+          "sumList_map",
+          "sumList_congr",
+          "sumList_zero",
+          "sumList_add",
+          "mul_sumList",
+          "star_sumList",
+          "sumList_comm",
+          "sumList_const_one",
+          "sumList_filter_ite",
+          "perm_extract",
+          "perm_of_nodup_mem",
+          "nodup_map_of_inj",
+          "filter_eq_nil_of_not_mem",
+          "sumFin_bijection",
+          "filter_eq_length_one",
+          "sumFin_single",
+          "FinAbGroup.zero_add",
+          "FinAbGroup.neg_add",
+          "sumFin_translate",
+          "char_sum_eq_zero",
+          "char_sum_trivial",
+          "gauss_abs_radical",
+          "gauss_abs_nondeg",
+          "PhaseKernels.FiniteFieldGaussNorm.FinField.one_mul",
+          "add_right_cancel",
+          "mul_zero",
+          "PhaseKernels.FiniteFieldGaussNorm.FinField.zero_mul",
+          "PhaseKernels.FiniteFieldGaussNorm.FinField.add_mul",
+          "neg_unique",
+          "PhaseKernels.FiniteFieldGaussNorm.FinField.mul_neg",
+          "neg_mul",
+          "neg_add_distrib",
+          "add_add_add_comm",
+          "mul_ne_zero",
+          "PhaseKernels.FiniteFieldGaussNorm.FinField.sub_eq_zero_iff",
+          "sub_self",
+          "two_mul",
+          "quad_expand",
+          "quad_diff",
+          "StarAddChar.mul_star",
+          "linear_char_sum_eq_zero",
+          "linear_char_sum_zero",
+          "quad_gauss_norm_sq",
+          "std_inner",
+          "chirp_inner_same_basis",
+          "mub_std_chirp",
+          "mub_chirp_chirp",
+          "std_basis_expansion",
+          "std_basis_unique",
+          "chirp_scaled_expansion",
+          "inner_chirp_lincomb",
+          "chirp_linear_indep",
+          "chirp_basis_expansion",
+          "chirp_basis_unique",
+          "eNorm_mul",
+          "sq_nonneg_int",
+          "sq_eq_zero_int",
+          "eNorm_eq_zero_iff",
+          "eisenstein_nzd",
+          "gf9_gauss_norm_example",
+          "gf9_mub_example",
+          "eMod3_add",
+          "eMod3_mul",
+          "eMod3_sumList",
+          "eMod3_omegaPow",
+          "gf9_chirp_entry_mod3",
+          "gf9_chirp_not_eisenstein_basis",
+          "z9_degenerate_radical_norm_27"
+        ],
+        "rust_checks": [
+          "code/rust/src/checks/checks_g07/tests/test_finite_field_gauss_norm.rs",
+          "code/rust/src/checks/checks_g09/tests/test_finite_field_gauss_norm_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_finite_qm_core/phase_kernels/finite_field_gauss_norm/README.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/phase_kernels/finite_field_gauss_norm.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-11516",
+      "code": "PHASE-KERNELS-PRIME-GAUSS-SIGN-LAW",
+      "title": "Prime-field quadratic Gauss-sum sign law, reality characterization, and multiplicative-shift action",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "research_map_refs": [
+        "N14",
+        "RT-07"
+      ],
+      "statement": "In lean4/PhaseKernels/PrimeGaussSignLaw.lean (core Lean 4.33.0 only, axioms within propext and Quot.sound; imports PhaseKernels.FiniteFieldGaussNorm, DER-11515; reconstructs Mathlib gaussSum_sq and GRH GaussRoot.exists_gauss at 40e56bab on DER-11501 ring terms without Mathlib, Field, or CharZero). Over any commutative domain (Scalars R, NoZeroDivisors S) with a root z of exact odd-prime order p (ExactOrder S p z, euclid, not p | 2), derives Fermat little theorem (fermat_little), Wilson theorem (wilson_units), -1 is a square mod p for p = 1 mod 4 (neg_one_is_square_of_mod4_eq_one) and a non-square for p = 3 mod 4 (neg_one_not_square_of_mod4_eq_three), and the multiplicative-shift dichotomy G(a) = g_p for quadratic residues (gaussSumScaled_of_isSquare) and G(a) = -g_p for non-residues via choice-free 2-to-1 fiber counting (perm_of_countEq, gaussSumScaled_of_not_isSquare). Setting a = -1 and combining with DER-11501 gauss_norm gives g_p^- = g_p for p = 1 mod 4, g_p^- = -g_p for p = 3 mod 4, and the sign law g_p^2 = (-1)^((p-1)/2) * p (prime_gauss_sum_sq, prime_gauss_sum_sq_mod4_eq_one, prime_gauss_sum_sq_mod4_eq_three). Under the explicit term 2*p != 0 in R, g_p^- = g_p iff p = 1 mod 4 (prime_gauss_sum_real_iff), with characteristic-2 GF(4) countermodel (char2_gf4_real_iff_countermodel) showing g_3^- = g_3 despite 3 = 3 mod 4 when 2 = 0. Also establishes the ring-endomorphism Galois shift law (prime_gauss_sum_hom_isSquare, prime_gauss_sum_hom_not_isSquare) and inhabited fixtures in Eisenstein Z[omega] (p = 3) and Z/11 (p = 5). Together with DER-11515, discharges OWE-3123 natively. Exact Rust checks verify p <= 61, all nonzero residues for p <= 31, and controls (GF(4), n = 2, 6, and n = 9 at a = 3). Five real-Lean statement mutations fail to compile.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/PhaseKernels/PrimeGaussSignLaw.lean",
+        "lean_module": "PhaseKernels.PrimeGaussSignLaw",
+        "receipt_json": "dag/derivations/10_finite_qm_core/phase_kernels/prime_gauss_sign_law/evidence/lean.json",
+        "lean_theorems": [
+          "mul_eq_zero_of_dvd_strict_lt",
+          "mul_eq_one_of_dvd_between",
+          "sumList_append",
+          "finRange_succ_perm",
+          "sumTo_eq_sumFin",
+          "nodup_length_le_of_subset",
+          "surj_of_inj_fin",
+          "list_map_sum_add",
+          "countEq_append",
+          "countEq_perm",
+          "countEq_pos_iff",
+          "countEq_eq_zero_of_not_mem",
+          "sum_countEq_finRange",
+          "all_eq_two_of_le_two_and_sum",
+          "countEq_le_one_of_nodup",
+          "countEq_finRange_eq_one",
+          "perm_of_countEq",
+          "sumFin_bijection_of_inj",
+          "odd_prime_ge_three",
+          "odd_prime_mod4",
+          "mul_mod_inj",
+          "exists_mul_inv",
+          "invFin_mul_eq_one",
+          "invFin_ne_zero",
+          "invFin_unique",
+          "invFin_involutive",
+          "invFin_fixed_iff",
+          "prodInt_append",
+          "prodInt_perm",
+          "dvd_prodInt_map_sub",
+          "prodInt_map_mul",
+          "not_dvd_prodInt",
+          "mem_unitsFin",
+          "unitsFin_nodup",
+          "unitsFin_length",
+          "fermat_little",
+          "neg_one_not_square_of_mod4_eq_three",
+          "prodInt_involution",
+          "pm1_sq_mod",
+          "wilson_units",
+          "neg_one_is_square_of_mod4_eq_one",
+          "gaussSum_mul_partner",
+          "gaussSumScaled_of_isSquare",
+          "quad_fiber_count_le_two",
+          "quad_zero_fiber_count_eq_one",
+          "gaussSumScaled_of_not_isSquare",
+          "prime_gauss_sum_partner_mod4_eq_one",
+          "prime_gauss_sum_partner_mod4_eq_three",
+          "prime_gauss_sum_sq_mod4_eq_one",
+          "prime_gauss_sum_sq_mod4_eq_three",
+          "prime_gauss_sum_sq",
+          "prime_gauss_sum_real_iff",
+          "map_sumTo_hom",
+          "map_pow_hom",
+          "hom_gaussSum_eq_scaled",
+          "prime_gauss_sum_hom_isSquare",
+          "prime_gauss_sum_hom_not_isSquare",
+          "g3_eisenstein_sq_eq_neg_three",
+          "euclid5",
+          "g5_mod11_sq_eq_five",
+          "char2_gf4_real_iff_countermodel"
+        ],
+        "rust_checks": [
+          "code/rust/src/checks/checks_g07/tests/test_prime_gauss_sign_law.rs",
+          "code/rust/src/checks/checks_g09/tests/test_prime_gauss_sign_law_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_finite_qm_core/phase_kernels/prime_gauss_sign_law/README.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/phase_kernels/gauss_norm.rs",
+          "code/rust/src/spine/information/phase_kernels/ring.rs"
+        ]
+      }
+    },
+    {
       "id": "DER-44977",
       "code": "COMP-WITNESSED-DIFFERENCE-ERASURE",
       "bucket": "DERIVED",
@@ -224645,7 +224878,7 @@
       "from": "DER-16303",
       "to": "OWE-3003",
       "kind": "extends_to",
-      "note": "Original-host proof registered at DER-16303. Native Lean discharge remains open."
+      "note": "Historical original-host record retained at DER-16303. DER-11515 compares its scope with the native Gram identities, corrected basis theorem, and counterexample."
     },
     {
       "from": "OWE-01",
@@ -240375,6 +240608,54 @@
     },
     {
       "from": "OWE-01",
+      "to": "DER-11515",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-11501",
+      "to": "DER-11515",
+      "kind": "derives",
+      "note": "PhaseKernels.FiniteFieldGaussNorm imports PhaseKernels.GaussNorm and extends gauss_norm to arbitrary finite abelian groups and odd finite fields."
+    },
+    {
+      "from": "DER-11515",
+      "to": "OWE-3003",
+      "kind": "extends_to",
+      "note": "Supplies native Gram and orthogonality identities and supplies the corrected basis theorem under q-invertibility. The GF(9)/Z[omega] counterexample refutes the broader spanning claim."
+    },
+    {
+      "from": "DER-11515",
+      "to": "OWE-3127",
+      "kind": "extends_to",
+      "note": "Discharges OWE-3127 with exact GF(q) irreducible-polynomial Rust checks for q in {3,5,7,9,11,13,25,27,49} and native Lean theorems."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-11516",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-11515",
+      "to": "DER-11516",
+      "kind": "derives",
+      "note": "PhaseKernels.PrimeGaussSignLaw imports PhaseKernels.FiniteFieldGaussNorm and builds the prime-field sign law on DER-11501 gauss_norm."
+    },
+    {
+      "from": "DER-11515",
+      "to": "OWE-3123",
+      "kind": "extends_to",
+      "note": "Supplies the odd prime-power |G(a,b)|^2 = q and linear character vanishing part of OWE-3123."
+    },
+    {
+      "from": "DER-11516",
+      "to": "OWE-3123",
+      "kind": "extends_to",
+      "note": "Supplies the prime-field sign law g_p^2 = (-1)^((p-1)/2) p and reality biconditional discharging OWE-3123."
+    },
+    {
+      "from": "OWE-01",
       "to": "DER-44977",
       "kind": "supplies_terms",
       "note": "DER-44977 names S0_lean_core_host, provided by OWE-01."
@@ -240710,7 +240991,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 2076,
+      "count": 2078,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -240723,9 +241004,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 2067 derived results (checked by 22296 constructive Lean 4.33.0 theorems across 939 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 1353 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 4768-node derivation DAG is explicitly typed as DERIVED (2067), OWED (2691), or IMAGINED (10), all 22296 theorems across 939 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 2078 derived results (checked by 22616 constructive Lean 4.33.0 theorems across 950 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 1351 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 4779-node derivation DAG is explicitly typed as DERIVED (2078), OWED (2691), or IMAGINED (10), all 22616 theorems across 950 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   },
   "source_graphs": {

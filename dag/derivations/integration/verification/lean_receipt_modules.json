@@ -6021,6 +6021,30 @@
       "receipt": "dag/derivations/10_finite_qm_core/phase_kernels/gauss_norm/evidence/lean.json"
     },
     {
+      "module": "PhaseKernels.FiniteFieldGaussNorm",
+      "namespace": "PhaseKernels.FiniteFieldGaussNorm.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "PhaseKernels.GaussNorm"
+      ],
+      "receipt": "dag/derivations/10_finite_qm_core/phase_kernels/finite_field_gauss_norm/evidence/lean.json"
+    },
+    {
+      "module": "PhaseKernels.PrimeGaussSignLaw",
+      "namespace": "PhaseKernels.PrimeGaussSignLaw.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "PhaseKernels.FiniteFieldGaussNorm"
+      ],
+      "receipt": "dag/derivations/10_finite_qm_core/phase_kernels/prime_gauss_sign_law/evidence/lean.json"
+    },
+    {
       "module": "PhaseKernels.QuadraticCycle",
       "namespace": "QuadraticCycle.",
       "allowed_axioms": [
@@ -10836,6 +10860,108 @@
       ],
       "receipt": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
       "scoped_project": true
+    },
+    {
+      "module": "Computation.WitnessedDifferenceErasure",
+      "namespace": "OmegaCodex.Computation.WitnessedDifferenceErasure.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Computation.TagColouring",
+        "Computation.SATGraphGadgets"
+      ],
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_witnessed_difference_erasure_verification.json"
+    },
+    {
+      "module": "Computation.DifferencePatchAlgebra",
+      "namespace": "OmegaCodex.Computation.DifferencePatchAlgebra.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Computation.WitnessedDifferenceErasure"
+      ],
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_difference_patch_algebra_verification.json"
+    },
+    {
+      "module": "Computation.LocalReplacementObstructions",
+      "namespace": "OmegaCodex.Computation.LocalReplacementObstructions.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Computation.DifferencePatchAlgebra"
+      ],
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_local_replacement_obstructions_verification.json"
+    },
+    {
+      "module": "Computation.ErasureCountingAndBarriers",
+      "namespace": "OmegaCodex.Computation.ErasureCountingAndBarriers.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Computation.LocalReplacementObstructions",
+        "Computation.SignCancellation"
+      ],
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_erasure_counting_and_barriers_verification.json"
+    },
+    {
+      "module": "Computation.CostModelIndependence",
+      "namespace": "OmegaCodex.Computation.CostModelIndependence.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Computation.PolyTimeClasses",
+        "Computation.ErasureCountingAndBarriers"
+      ],
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_cost_model_independence_verification.json"
+    },
+    {
+      "module": "Computation.ParsimoniousPatchAlgebra",
+      "namespace": "OmegaCodex.Computation.ParsimoniousPatchAlgebra.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Computation.DifferencePatchAlgebra",
+        "Computation.LocalReplacementObstructions"
+      ],
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_parsimonious_patch_algebra_verification.json"
+    },
+    {
+      "module": "Computation.FanoRetractionAndMatchgates",
+      "namespace": "OmegaCodex.Computation.FanoRetractionAndMatchgates.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Computation.WitnessedDifferenceErasure",
+        "Computation.PolyTimeClasses",
+        "LGGR.PrimitiveDifference"
+      ],
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_fano_retraction_and_matchgates_verification.json"
+    },
+    {
+      "module": "Computation.ReplacementCostAndReversalBarrier",
+      "namespace": "OmegaCodex.Computation.ReplacementCostAndReversalBarrier.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Computation.LocalReplacementObstructions"
+      ],
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_replacement_cost_and_reversal_barrier_verification.json"
     }
   ]
 }
