@@ -12,6 +12,9 @@ pub mod trace_config;
 pub mod trace_paths;
 pub mod trace_policy;
 pub mod trace_writer;
+pub mod otlp_projection;
+pub mod record_log;
+pub mod subtree_cache;
 
 pub use run_folder::{
     compute_file_sha256, generate_run_folder_name, sanitize_task_slug, seal_run_folder,

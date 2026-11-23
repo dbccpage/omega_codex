@@ -1,11 +1,11 @@
-//! the coordinator adversarial diagnostic functor.
+//! Woland adversarial diagnostic functor.
 //!
-//! the coordinator is adversarial diagnosis, NOT final enforcement.
-//! the coordinator may recommend Blackrod action but CANNOT enforce.
+//! Woland is adversarial diagnosis, NOT final enforcement.
+//! Woland may recommend Blackrod action but CANNOT enforce.
 //!
 //! # Safety Invariant
 //!
-//! the coordinator can only diagnose and recommend. Enforcement authority is
+//! Woland can only diagnose and recommend. Enforcement authority is
 //! exclusively held by Blackrod. This separation ensures that diagnostic
 //! findings must pass through an enforcement gate before action is taken.
 
@@ -16,9 +16,34 @@ use serde::{Deserialize, Serialize};
 // Diagnostic Functor Trait
 // ============================================================================
 
+/// Typed outcome of a diagnostic inspection distinguishing an unconfigured
+/// inspector (`NotInspected`) from an executed inspection (`Inspected`).
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub enum InspectionOutcome<F> {
+    /// No diagnostic checker was configured or executed.
+    NotInspected,
+    /// An inspection ran and produced the contained findings (empty when clean).
+    Inspected(Vec<F>),
+}
+
+impl<F> InspectionOutcome<F> {
+    /// Returns true only when an inspection actually executed.
+    pub const fn is_inspected(&self) -> bool {
+        matches!(self, Self::Inspected(_))
+    }
+
+    /// Returns the findings slice when inspected, or `None` when not inspected.
+    pub fn findings(&self) -> Option<&[F]> {
+        match self {
+            Self::NotInspected => None,
+            Self::Inspected(items) => Some(items.as_slice()),
+        }
+    }
+}
+
 /// Diagnostic functor trait.
 ///
-/// Inspects artifacts for obstruction findings. the coordinator diagnoses but
+/// Inspects artifacts for obstruction findings. Woland diagnoses but
 /// does NOT enforce. Enforcement authority is held by Blackrod.
 pub trait DiagnosticFunctor {
     /// Artifact type being inspected.
@@ -28,15 +53,16 @@ pub trait DiagnosticFunctor {
 
     /// Inspect an artifact for obstruction findings.
     ///
-    /// Returns a list of findings. the coordinator diagnoses but does NOT enforce.
-    fn inspect(&self, artifact: &Self::Artifact) -> Vec<Self::Finding>;
+    /// Returns `InspectionOutcome::NotInspected` when no checker is configured,
+    /// or `InspectionOutcome::Inspected(findings)` when an inspection ran.
+    fn inspect(&self, artifact: &Self::Artifact) -> InspectionOutcome<Self::Finding>;
 }
 
 // ============================================================================
 // Obstruction Findings
 // ============================================================================
 
-/// Obstruction findings that the coordinator can detect.
+/// Obstruction findings that Woland can detect.
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub enum ObstructionFinding {
     /// Hidden contradiction detected.
@@ -71,7 +97,7 @@ pub enum ObstructionFinding {
 }
 
 // ============================================================================
-// the coordinator Recommendations
+// Woland Recommendations
 // ============================================================================
 
 /// Urgency level for recommendations.
@@ -87,11 +113,11 @@ pub enum Urgency {
     Critical,
 }
 
-/// the coordinator can only recommend, never enforce.
+/// Woland can only recommend, never enforce.
 ///
 /// All recommendations are advisory. Enforcement authority is held by Blackrod.
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
-pub enum CoordinatorRecommendation {
+pub enum WolandRecommendation {
     /// Refer finding to Blackrod for enforcement consideration.
     ReferToBlackrod {
         finding: ObstructionFinding,
@@ -163,10 +189,12 @@ pub struct DiagnosticRecord {
     pub id: String,
     /// Artifact that was inspected.
     pub artifact_inspected: String,
-    /// Findings from inspection.
+    /// Typed inspection outcome (`NotInspected` vs `Inspected(findings)`).
+    pub outcome: InspectionOutcome<ObstructionFinding>,
+    /// Findings from inspection (empty when `NotInspected` or when clean).
     pub findings: Vec<ObstructionFinding>,
     /// Recommendations based on findings.
-    pub recommendations: Vec<CoordinatorRecommendation>,
+    pub recommendations: Vec<WolandRecommendation>,
     /// Timestamp of inspection.
     pub timestamp: String,
     /// Trace identifier for audit.
@@ -174,47 +202,73 @@ pub struct DiagnosticRecord {
 }
 
 // ============================================================================
-// the coordinator
+// Woland
 // ============================================================================
 
-/// the coordinator adversarial diagnostic entity.
+/// Type alias for an injected artifact inspection function.
+pub type ArtifactInspector =
+    std::sync::Arc<dyn Fn(&DiagnosticArtifact) -> Vec<ObstructionFinding> + Send + Sync>;
+
+/// Woland adversarial diagnostic entity.
 ///
-/// the coordinator inspects artifacts for obstruction findings and recommends actions.
-/// the coordinator CANNOT enforce - enforcement authority is held by Blackrod.
-#[derive(Debug, Clone, Default)]
+/// Woland inspects artifacts for obstruction findings and recommends actions.
+/// Woland CANNOT enforce - enforcement authority is held by Blackrod.
+#[derive(Clone, Default)]
 pub struct Woland {
     /// Unique identifier.
     pub id: String,
     /// Log of diagnostic inspections.
     pub findings_log: Vec<DiagnosticRecord>,
+    /// Optional injected diagnostic checker. When `None`, `inspect` returns `NotInspected`.
+    checker: Option<ArtifactInspector>,
+}
+
+impl std::fmt::Debug for Woland {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        f.debug_struct("Woland")
+            .field("id", &self.id)
+            .field("findings_log", &self.findings_log)
+            .field("has_checker", &self.checker.is_some())
+            .finish()
+    }
 }
 
 impl DiagnosticFunctor for Woland {
     type Artifact = DiagnosticArtifact;
     type Finding = ObstructionFinding;
 
-    fn inspect(&self, _artifact: &Self::Artifact) -> Vec<Self::Finding> {
-        // Inspects artifact for obstruction findings.
-        // the coordinator diagnoses but does NOT enforce.
-        // TODO: Implement inspection logic based on artifact type and content.
-        Vec::new()
+    fn inspect(&self, artifact: &Self::Artifact) -> InspectionOutcome<Self::Finding> {
+        match &self.checker {
+            None => InspectionOutcome::NotInspected,
+            Some(check) => InspectionOutcome::Inspected(check(artifact)),
+        }
     }
 }
 
 impl Woland {
-    /// Create a new the coordinator instance.
+    /// Create a new Woland instance without an active checker (`NotInspected` until configured).
     pub fn new(id: impl Into<String>) -> Self {
         Self {
             id: id.into(),
             findings_log: Vec::new(),
+            checker: None,
         }
+    }
+
+    /// Attach an explicit artifact checker so `inspect` executes and returns `Inspected(...)`.
+    pub fn with_checker<F>(mut self, checker: F) -> Self
+    where
+        F: Fn(&DiagnosticArtifact) -> Vec<ObstructionFinding> + Send + Sync + 'static,
+    {
+        self.checker = Some(std::sync::Arc::new(checker));
+        self
     }
 
     /// Recommend Blackrod action for a finding.
     ///
-    /// the coordinator may recommend Blackrod action but cannot enforce.
-    pub fn recommend(&self, finding: ObstructionFinding, urgency: Urgency) -> CoordinatorRecommendation {
-        CoordinatorRecommendation::ReferToBlackrod { finding, urgency }
+    /// Woland may recommend Blackrod action but cannot enforce.
+    pub fn recommend(&self, finding: ObstructionFinding, urgency: Urgency) -> WolandRecommendation {
+        WolandRecommendation::ReferToBlackrod { finding, urgency }
     }
 
     /// Recommend council review for a finding.
@@ -222,8 +276,8 @@ impl Woland {
         &self,
         finding: ObstructionFinding,
         council_id: CouncilId,
-    ) -> CoordinatorRecommendation {
-        CoordinatorRecommendation::FlagForCouncilReview {
+    ) -> WolandRecommendation {
+        WolandRecommendation::FlagForCouncilReview {
             finding,
             council_id,
         }
@@ -234,8 +288,8 @@ impl Woland {
         &self,
         artifact_id: impl Into<String>,
         evidence_needed: impl Into<String>,
-    ) -> CoordinatorRecommendation {
-        CoordinatorRecommendation::RequestEvidence {
+    ) -> WolandRecommendation {
+        WolandRecommendation::RequestEvidence {
             artifact_id: artifact_id.into(),
             evidence_needed: evidence_needed.into(),
         }
@@ -246,17 +300,17 @@ impl Woland {
         &self,
         artifact_id: impl Into<String>,
         annotation: impl Into<String>,
-    ) -> CoordinatorRecommendation {
-        CoordinatorRecommendation::AnnotateArtifact {
+    ) -> WolandRecommendation {
+        WolandRecommendation::AnnotateArtifact {
             artifact_id: artifact_id.into(),
             annotation: annotation.into(),
         }
     }
 
-    /// the coordinator CANNOT enforce - this must always fail.
+    /// Woland CANNOT enforce - this must always fail.
     ///
     /// Enforcement authority is exclusively held by Blackrod.
-    /// the coordinator diagnoses but does NOT enforce.
+    /// Woland diagnoses but does NOT enforce.
     pub fn enforce(&self) -> GovernanceResult<()> {
         Err(GovernanceError::AuthorityViolation(
             "Woland diagnoses but cannot enforce. Refer to Blackrod.".into(),
@@ -265,19 +319,25 @@ impl Woland {
 
     /// Perform diagnostic inspection and log results.
     pub fn diagnose(&mut self, artifact: &DiagnosticArtifact) -> DiagnosticRecord {
-        let findings = self.inspect(artifact);
-        let recommendations: Vec<CoordinatorRecommendation> = findings
+        let outcome = self.inspect(artifact);
+        let findings = match &outcome {
+            InspectionOutcome::NotInspected => Vec::new(),
+            InspectionOutcome::Inspected(list) => list.clone(),
+        };
+        let recommendations: Vec<WolandRecommendation> = findings
             .iter()
             .map(|f| self.recommend(f.clone(), Urgency::Medium))
             .collect();
 
+        let seq = self.findings_log.len();
         let record = DiagnosticRecord {
-            id: format!("diag:{}", self.findings_log.len()),
+            id: format!("diag:{seq}"),
             artifact_inspected: artifact.id.clone(),
-            findings: findings.clone(),
+            outcome,
+            findings,
             recommendations,
-            timestamp: "TODO:timestamp".to_string(),
-            trace_id: TraceId::new("trace:diagnostic"),
+            timestamp: format!("seq:{seq}"),
+            trace_id: TraceId::new(format!("trace:diagnostic:{}:{seq}", self.id)),
         };
 
         self.findings_log.push(record.clone());
@@ -349,7 +409,6 @@ impl Woland {
     }
 }
 
-// Origin: code/rust/src/engine/engine_contracts/src/enforcement_governance_coordinator.rs
 // Claim: urn:omega:crates_rs:omega-contracts:enforcement-governance-woland:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
@@ -445,13 +504,13 @@ mod tests {
     use super::*;
 
     #[test]
-    fn coordinator_cannot_enforce() {
+    fn woland_cannot_enforce() {
         let woland = Woland::new("woland-001");
         assert!(woland.enforce().is_err());
     }
 
     #[test]
-    fn coordinator_can_recommend_blackrod_action() {
+    fn woland_can_recommend_blackrod_action() {
         let woland = Woland::new("woland-001");
         let finding = ObstructionFinding::FakeCertainty {
             claim: "claim-001".into(),
@@ -461,12 +520,12 @@ mod tests {
         let recommendation = woland.recommend(finding.clone(), Urgency::High);
         assert!(matches!(
             recommendation,
-            CoordinatorRecommendation::ReferToBlackrod { .. }
+            WolandRecommendation::ReferToBlackrod { .. }
         ));
     }
 
     #[test]
-    fn coordinator_detects_self_certification() {
+    fn woland_detects_self_certification() {
         let woland = Woland::new("woland-001");
         let artifact = DiagnosticArtifact::new("art-001", ArtifactType::Code, "hash123");
 
@@ -479,7 +538,7 @@ mod tests {
     }
 
     #[test]
-    fn coordinator_no_self_certification_when_different_actors() {
+    fn woland_no_self_certification_when_different_actors() {
         let woland = Woland::new("woland-001");
         let artifact = DiagnosticArtifact::new("art-001", ArtifactType::Code, "hash123");
 
@@ -488,7 +547,7 @@ mod tests {
     }
 
     #[test]
-    fn coordinator_detects_fake_certainty() {
+    fn woland_detects_fake_certainty() {
         let woland = Woland::new("woland-001");
         let finding = woland.check_fake_certainty("strong claim", &["evidence-1".into()], 3);
 
@@ -500,7 +559,7 @@ mod tests {
     }
 
     #[test]
-    fn coordinator_no_fake_certainty_with_sufficient_evidence() {
+    fn woland_no_fake_certainty_with_sufficient_evidence() {
         let woland = Woland::new("woland-001");
         let evidence = vec!["ev1".into(), "ev2".into(), "ev3".into()];
         let finding = woland.check_fake_certainty("strong claim", &evidence, 3);
@@ -509,7 +568,7 @@ mod tests {
     }
 
     #[test]
-    fn coordinator_detects_weak_tests() {
+    fn woland_detects_weak_tests() {
         let woland = Woland::new("woland-001");
         let test_ids = vec!["test1".into(), "test2".into(), "test3".into()];
         let assertion_counts = vec![1, 5, 2];
@@ -527,13 +586,46 @@ mod tests {
     }
 
     #[test]
-    fn coordinator_diagnose_creates_record() {
+    fn woland_diagnose_creates_record() {
         let mut woland = Woland::new("woland-001");
         let artifact = DiagnosticArtifact::new("art-001", ArtifactType::Code, "hash123");
 
         let record = woland.diagnose(&artifact);
         assert_eq!(record.artifact_inspected, "art-001");
+        assert_eq!(record.outcome, InspectionOutcome::NotInspected);
+        assert!(!record.outcome.is_inspected());
+        assert_eq!(record.outcome.findings(), None);
         assert_eq!(woland.findings_log.len(), 1);
+    }
+
+    #[test]
+    fn rust_05_injected_checker_distinguishes_clean_inspection_from_not_inspected() {
+        let mut woland = Woland::new("woland-002").with_checker(|art| {
+            let author = art.metadata.get("author");
+            let certifier = art.metadata.get("certifier");
+            match (author, certifier) {
+                (Some(a), Some(c)) if a == c => vec![ObstructionFinding::SelfCertification {
+                    actor: a.clone(),
+                    artifact_id: art.id.clone(),
+                }],
+                _ => Vec::new(),
+            }
+        });
+        let clean = DiagnosticArtifact::new("art-clean", ArtifactType::Code, "hash1")
+            .with_metadata("author", "alice")
+            .with_metadata("certifier", "bob");
+        let clean_rec = woland.diagnose(&clean);
+        assert_eq!(clean_rec.outcome, InspectionOutcome::Inspected(Vec::new()));
+        assert!(clean_rec.outcome.is_inspected());
+        assert_eq!(clean_rec.outcome.findings(), Some(&[][..]));
+
+        let self_cert = DiagnosticArtifact::new("art-self", ArtifactType::Code, "hash2")
+            .with_metadata("author", "alice")
+            .with_metadata("certifier", "alice");
+        let dirty_rec = woland.diagnose(&self_cert);
+        assert!(dirty_rec.outcome.is_inspected());
+        assert_eq!(dirty_rec.findings.len(), 1);
+        assert_eq!(dirty_rec.recommendations.len(), 1);
     }
 }
 
