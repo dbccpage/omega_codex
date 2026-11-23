@@ -23,29 +23,39 @@ Layers, kept apart:
   `Projection` (`proj_out`, `proj_poly`, for `p_sub_np`) and `PairTransport` (`pmap_out`,
   `pmap_poly`, `guard_out`, `guard_poly`, for `np_preimage`, `np_transport`). Every statement about
   `InP` and `NP` holds for every model satisfying the laws it takes.
-  ADMISSION, OWED (owed item `tm_cost_model_laws`, PLAN item O04): an instance of these laws for a
-  concrete Turing machine model with its step count and polynomial overhead is NOT given here. So P
-  and NP here are relative to the declared model, not to Turing machines.
-  `CostModel.run` is total, so a Turing machine instance must take clocked or halting programs.
-  Three instances ARE given, and none is a machine model: `fnModel` (programs are all functions,
-  cost = output length; it shows the laws are jointly satisfiable, in it every decidable language
-  is in P and `PEqualsNP` holds), `minModel` (identity, constants and composition; countermodels for
-  P) and `synModel` (finite program terms with an injective code; a diagonal language outside NP,
-  countermodel for NP transport). In `minModel` and `synModel` every program is polynomial, and in
-  `fnModel` every decidable language is in P, so none of them hosts a countermodel for the
-  polynomiality hypotheses `hf`, `hg` of `p_transport` / `np_transport`; those are not shown to be
-  needed here.
+  Repository status note (`OWE-54`, `OWE-62`, `OWE-51`): an instance of these laws for a concrete
+  Turing machine model with its step count and polynomial overhead is not defined inside this file,
+  so `InP` and `NP` in this module alone are relative to a declared `CostModel` (`CostModel.run` is
+  total, so a machine instance takes clocked or halting programs). Downstream on `main`, both
+  `OWE-54` (`tm_cost_model_laws`: concrete binary tape machine `CostModel`, `PairLen`,
+  `Projection`, and `PairTransport` across `DER-16212`, `DER-16223`, `DER-16229`..`DER-16239`) and
+  `OWE-62` (`standard_complexity_class_equivalence`: two-way equivalences `p_iff` and `np_iff`
+  between `InP model` / `NP model tpair` and state-accepting binary Turing machine classes
+  `StandardP` / `StandardNP` in `lean4/Computation/StandardTapeClasses.lean`, `DER-16233`) are
+  discharged (`DISCHARGED_PROOF_OBLIGATION`), while `OWE-51` (`p_versus_np_open_question`) remains
+  open (`OPEN_PROOF_OBLIGATION`).
+  Within this file, three non-machine instances are given: `fnModel` (programs are all functions,
+  cost = output length; it shows the laws are jointly satisfiable, in it every host-decidable
+  language is in P and `PEqualsNP` holds), `minModel` (identity, constants and composition;
+  countermodels for P) and `synModel` (finite program terms with an injective code; a diagonal
+  language outside NP, countermodel for NP transport). In `minModel` and `synModel` every program
+  is polynomial, and in `fnModel` every decidable language is in P, so none of them hosts a
+  countermodel for the polynomiality hypotheses `hf`, `hg` of `p_transport` / `np_transport`; those
+  are not shown to be needed here.
 * No performed witnessing.
 
-Named admissions: `tm_cost_model_laws` (owed, above). The laws of `CostModel`, `PairLen`,
-`Projection` and `PairTransport` are declarations of the model, not derived facts.
+Named terms: `tm_cost_model_laws` (`OWE-54`, discharged downstream as noted above). The laws of
+`CostModel`, `PairLen`, `Projection` and `PairTransport` are declarations of the model, not derived
+facts.
 
 P versus NP: `PEqualsNP M pair` (NP ⊆ P within the declared model) is MODEL-RELATIVE. It holds in
-the degenerate `fnModel` (`fnModel_PEqualsNP`), so it is not the Clay question; it coincides with
-the Turing-machine question only for a model shown to be the Turing machine model, which needs the
-owed instance `tm_cost_model_laws` (O04). That question is open (Clay problem) and no theorem here
-bears on it. Cook-Levin and NP-completeness of step-bounded rewriting
-(atlas Proposition 2.2) are not carried (imported results, not stated).
+the degenerate `fnModel` (`fnModel_PEqualsNP`) and fails in the bounded-query diagonal oracle model
+of `Computation.CostModelIndependence` (`diag_not_PEqualsNP`), so `PEqualsNP M pair` on arbitrary
+`CostModel` instances is not the Clay question. It coincides with the deterministic binary
+Turing-machine question via the discharged `OWE-54` tape model and `OWE-62` equivalences (`p_iff`,
+`np_iff` in `Computation.StandardTapeClasses`); that Turing-machine question (`OWE-51`) remains
+open (Clay problem) and no theorem here settles it. Cook-Levin and NP-completeness of step-bounded
+rewriting (atlas Proposition 2.2) are not carried (imported results, not stated).
 
 Bounds and their task / comparison class / cost measure:
 * `two_pow_not_polyBounded`: growth comparison of the function `2^n` against the class of all
@@ -340,7 +350,8 @@ abbrev Word := List Bool
 * `comp_cost`: composition costs at most `κ` times the sum of the two step counts plus the input
   length plus one (additive cost with a linear overhead);
 * `size_law`: a run writes at most one output letter per step beyond the input length.
-The Turing machine instance of these laws is OWED (`tm_cost_model_laws`). -/
+The concrete binary tape machine instance is supplied downstream (`OWE-54`, `OWE-62`; see
+`Computation.StandardTapeClasses`). -/
 structure CostModel where
   Prog : Type
   run : Prog → Word → Word × Nat
@@ -402,9 +413,9 @@ structure PairTransport (M : CostModel) (pair : Word → Word → Word) where
 
 /-- "P = NP within the declared model `M` with pairing `pair`": every NP language of the model is
 in P of the model. MODEL-RELATIVE: it holds in the degenerate `fnModel` (`fnModel_PEqualsNP`), so
-it is not the Clay question. It coincides with the Turing-machine question only for a model shown
-to be the Turing machine model, which needs the owed instance `tm_cost_model_laws` (O04); that
-question is open, and no theorem here bears on it. -/
+on arbitrary `CostModel` instances it is not the Clay question. For the binary tape model
+discharging `OWE-54` and `OWE-62` (`Computation.StandardTapeClasses.p_iff`, `np_iff`), it coincides
+with the deterministic Turing-machine question (`OWE-51`), which remains open. -/
 def PEqualsNP (M : CostModel) (pair : Word → Word → Word) : Prop := ∀ L, NP M pair L → InP M L
 
 section Model

@@ -1,0 +1,348 @@
+{
+  "external_source_root": "C:\\.ana\\authorization_an_incompleteness_theory",
+  "search_roots": [
+    "atlas/archive/quantum_like_files/fsp/authorization_incompleteness",
+    "dag/derivations/integration/recovered_sources/2026-11-06-authorization-incompleteness"
+  ],
+  "base_revision": "88071094e379586a2707d34142caa96729ffabad",
+  "total_external_files": 42,
+  "lean_files_total": 11,
+  "lean_files_lf_sha256_identical": 10,
+  "counts": {
+    "IDENTICAL_LF_SHA256": 25,
+    "ARCHIVED_WITH_RECOVERY_HEADER_OR_PATH_UPDATE": 13,
+    "ABSENT_NON_THEOREM_SUPPORT": 4
+  },
+  "absent_files": [
+    "_support/authorization_incompleteness_dtm1_token_code_red_team_dialogue_raw.md",
+    "_support/authorization_incompleteness_g5c_terminalization_red_team_dialogue_raw.md",
+    "_support/authorization_incompleteness_theory_update_packet.md",
+    "authorization_incompleteness_theory_change_log.md"
+  ],
+  "restored_file": {
+    "path": "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/reconstructed/lean-toolchain",
+    "sha256_raw": "2bdc48adfa58d0017e538a0ad117c5d73d35deec879978f909406a80c8037273",
+    "lf_only": true
+  },
+  "rust_crate_repair": {
+    "package": "tfqm_auth_incompleteness",
+    "command": "cargo test --offline --manifest-path code/rust/Cargo.toml -p tfqm_auth_incompleteness",
+    "verified_tests": {
+      "carrier_candidates": "8 passed, 0 failed",
+      "replay_packet": "24 passed, 0 failed",
+      "total": "32 passed, 0 failed"
+    },
+    "repaired_files": [
+      "code/rust/src/auth_incompleteness/replay_packet.rs",
+      "code/rust/src/auth_incompleteness/carrier_candidates.rs",
+      "code/rust/src/auth_incompleteness/lib.rs",
+      "code/rust/src/auth_incompleteness/tests/replay_packet.rs",
+      "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/reconstructed/lean-toolchain"
+    ],
+    "explicit_formal_replay": {
+      "command": "code/rust/target/debug/auth_incompleteness_replay.exe --formal-replay",
+      "elan_version": "elan 4.1.2 (58e8d545e 2025-05-26)",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "verification_status": "verified",
+      "formal_replay": "pass",
+      "terminal": "open",
+      "receipt_path": "experiments/computation/witnessed_difference_erasure/evidence/auth_incompleteness_formal_replay.json"
+    }
+  },
+  "files": [
+    {
+      "source_rel": "_support/authorization_incompleteness_dtm1_token_code_red_team_dialogue_raw.md",
+      "source_lf_sha256": "f782b2296e2f77f448ed286cd02b567bfe41fa4fdd3a70f95fd8a3a51c199e93",
+      "archive_rel": null,
+      "archive_lf_sha256": null,
+      "status": "ABSENT_NON_THEOREM_SUPPORT"
+    },
+    {
+      "source_rel": "_support/authorization_incompleteness_dtm1_token_code_update_packet.md",
+      "source_lf_sha256": "5dd975953189a26abf8092fe25a946934a6eb3ff98f5d438807c9e1ab0e8f59f",
+      "archive_rel": "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/authorization_incompleteness_dtm1_token_code_update_packet.md",
+      "archive_lf_sha256": "796b99650531f96d129b3db8a96e4984aabd03d9d9386e7ad5b86461d06ca7df",
+      "status": "ARCHIVED_WITH_RECOVERY_HEADER_OR_PATH_UPDATE"
+    },
+    {
+      "source_rel": "_support/authorization_incompleteness_dtm2_input_execution_red_team_dialogue_raw.md",
+      "source_lf_sha256": "ef4a0d7e4a70b7a5c77f78da1af4ce5660a0514f28e3595ebbbcfecc04915fe0",
+      "archive_rel": "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/authorization_incompleteness_dtm2_input_execution_red_team_dialogue_raw.md",
+      "archive_lf_sha256": "da69034cb8815cbc03629a322755b1ff7f35825f586ff3fefedc663082db0236",
+      "status": "ARCHIVED_WITH_RECOVERY_HEADER_OR_PATH_UPDATE"
+    },
+    {
+      "source_rel": "_support/authorization_incompleteness_dtm2_input_execution_update_packet.md",
+      "source_lf_sha256": "023c31d22e46026b1ca71dd31c5aeb6a6e90ff683946949f63957ee122da542a",
+      "archive_rel": "dag/derivations/integration/recovered_sources/2026-11-06-authorization-incompleteness/_support/authorization_incompleteness_dtm2_input_execution_update_packet.md",
+      "archive_lf_sha256": "023c31d22e46026b1ca71dd31c5aeb6a6e90ff683946949f63957ee122da542a",
+      "status": "IDENTICAL_LF_SHA256"
+    },
+    {
+      "source_rel": "_support/authorization_incompleteness_g5c_terminalization_red_team_dialogue_raw.md",
+      "source_lf_sha256": "200d29a19a3454975ed06cfb414688c00278d61889b7c1912843f1e346ebc105",
+      "archive_rel": null,
+      "archive_lf_sha256": null,
+      "status": "ABSENT_NON_THEOREM_SUPPORT"
+    },
+    {
+      "source_rel": "_support/authorization_incompleteness_g5c_terminalization_update_packet.md",
+      "source_lf_sha256": "9ebf818da5f0377e127cae1311e24b857338c3043cacb0f173b9be62f81b4013",
+      "archive_rel": "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/authorization_incompleteness_g5c_terminalization_update_packet.md",
+      "archive_lf_sha256": "9ae39a4781904d22596c7b649509fd34ac1ebee4709748180105049753445b2e",
+      "status": "ARCHIVED_WITH_RECOVERY_HEADER_OR_PATH_UPDATE"
+    },
+    {
+      "source_rel": "_support/authorization_incompleteness_theory_red_team_dialogue_raw.md",
+      "source_lf_sha256": "994e9761f41c38d37fdcc6ee842e583c3f00fff4f9be38ca3aed8d70e0fb1254",
+      "archive_rel": "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/authorization_incompleteness_theory_red_team_dialogue_raw.md",
+      "archive_lf_sha256": "d82040ae365722831a28a1b09e8571c6bccdfc925edf8faeb7343d8a7fb3ae04",
+      "status": "ARCHIVED_WITH_RECOVERY_HEADER_OR_PATH_UPDATE"
+    },
+    {
+      "source_rel": "_support/authorization_incompleteness_theory_update_packet.md",
+      "source_lf_sha256": "52aaa6a3c24ad94cb64b8fc0bf2465d5ade85f9d651a859be896f60d30b363ac",
+      "archive_rel": null,
+      "archive_lf_sha256": null,
+      "status": "ABSENT_NON_THEOREM_SUPPORT"
+    },
+    {
+      "source_rel": "authorization_incompleteness_theory.md",
+      "source_lf_sha256": "f9c7d66b7ba173b0924df9b542fa44c1bc8997ae00fe55f2c00da4e659b01f19",
+      "archive_rel": "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/authorization_incompleteness_theory.md",
+      "archive_lf_sha256": "71cd507642cce8ef451189097acd333162642eeb85345ffa304bff305a620697",
+      "status": "ARCHIVED_WITH_RECOVERY_HEADER_OR_PATH_UPDATE"
+    },
+    {
+      "source_rel": "authorization_incompleteness_theory_change_log.md",
+      "source_lf_sha256": "bd8874dad151dbb328045fbb16770114aa9f19cf29523e78c75998fded827901",
+      "archive_rel": null,
+      "archive_lf_sha256": null,
+      "status": "ABSENT_NON_THEOREM_SUPPORT"
+    },
+    {
+      "source_rel": "authorization_incompleteness_theory_claim_ledger.md",
+      "source_lf_sha256": "2f6a9075292ebe3226d3689b3fc73b11958e62a33182a38c033ea810c2b62b5e",
+      "archive_rel": "dag/derivations/integration/recovered_sources/2026-11-06-authorization-incompleteness/authorization_incompleteness_theory_claim_ledger.md",
+      "archive_lf_sha256": "2f6a9075292ebe3226d3689b3fc73b11958e62a33182a38c033ea810c2b62b5e",
+      "status": "IDENTICAL_LF_SHA256"
+    },
+    {
+      "source_rel": "code/integration_tests/test_transition_packet_integration.ps1",
+      "source_lf_sha256": "a9f55e60791238ccb1319b825e1c68340ce7fdc2ab31bfb6b6fc6db603c80305",
+      "archive_rel": "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/original/code/integration_tests/test_transition_packet_integration.ps1",
+      "archive_lf_sha256": "a9f55e60791238ccb1319b825e1c68340ce7fdc2ab31bfb6b6fc6db603c80305",
+      "status": "IDENTICAL_LF_SHA256"
+    },
+    {
+      "source_rel": "code/replay_packet/packet_manifest.json",
+      "source_lf_sha256": "c4447fd3a86c4763c51b67f759d3ee9af58772b672f2ee6b5685396fab721b08",
+      "archive_rel": "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/original/code/replay_packet/packet_manifest.json",
+      "archive_lf_sha256": "c4447fd3a86c4763c51b67f759d3ee9af58772b672f2ee6b5685396fab721b08",
+      "status": "IDENTICAL_LF_SHA256"
+    },
+    {
+      "source_rel": "code/replay_packet/README.md",
+      "source_lf_sha256": "8d0a6c600aaed23a66faf010b0f19b7ec40147f2497a6b407eac9d4279795652",
+      "archive_rel": "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/original/code/replay_packet/README.md",
+      "archive_lf_sha256": "8d0a6c600aaed23a66faf010b0f19b7ec40147f2497a6b407eac9d4279795652",
+      "status": "IDENTICAL_LF_SHA256"
+    },
+    {
+      "source_rel": "code/replay_packet/replay_packet.psm1",
+      "source_lf_sha256": "7b55c23f76d76da4b43b3a20618f5d927becbe8057ac78f557eaef3845076edc",
+      "archive_rel": "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/original/code/replay_packet/replay_packet.psm1",
+      "archive_lf_sha256": "7b55c23f76d76da4b43b3a20618f5d927becbe8057ac78f557eaef3845076edc",
+      "status": "IDENTICAL_LF_SHA256"
+    },
+    {
+      "source_rel": "code/replay_packet/terminal_policy.json",
+      "source_lf_sha256": "7850093f96b6a451b73c67391398805c027a41cf2a810fc010f0a8779ab01da4",
+      "archive_rel": "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/original/code/replay_packet/terminal_policy.json",
+      "archive_lf_sha256": "7850093f96b6a451b73c67391398805c027a41cf2a810fc010f0a8779ab01da4",
+      "status": "IDENTICAL_LF_SHA256"
+    },
+    {
+      "source_rel": "code/replay_packet/transition_contract.json",
+      "source_lf_sha256": "697d2c9ef63397954d202ded4288213da1c758aa0bd4bc10049263e141698dc5",
+      "archive_rel": "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/original/code/replay_packet/transition_contract.json",
+      "archive_lf_sha256": "697d2c9ef63397954d202ded4288213da1c758aa0bd4bc10049263e141698dc5",
+      "status": "IDENTICAL_LF_SHA256"
+    },
+    {
+      "source_rel": "code/replay_packet/transition_proposal.json",
+      "source_lf_sha256": "84811c74c47c94141ad11f5114d45e9e1e9504fe46314f53649d0d375df777d9",
+      "archive_rel": "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/original/code/replay_packet/transition_proposal.json",
+      "archive_lf_sha256": "84811c74c47c94141ad11f5114d45e9e1e9504fe46314f53649d0d375df777d9",
+      "status": "IDENTICAL_LF_SHA256"
+    },
+    {
+      "source_rel": "code/replay_packet/verify_transition_packet.ps1",
+      "source_lf_sha256": "8281bb577bba3947a0577860e7592bb966133f64953c7839c23001c81ad654fd",
+      "archive_rel": "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/original/code/replay_packet/verify_transition_packet.ps1",
+      "archive_lf_sha256": "8281bb577bba3947a0577860e7592bb966133f64953c7839c23001c81ad654fd",
+      "status": "IDENTICAL_LF_SHA256"
+    },
+    {
+      "source_rel": "code/tests/test_computability_carrier_candidates.ps1",
+      "source_lf_sha256": "bb8f3ab228c887a0dcea97eecbfdb27231b72b252c8f06c52b6ca618a6b230e7",
+      "archive_rel": "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/original/code/tests/test_computability_carrier_candidates.ps1",
+      "archive_lf_sha256": "ee9547bee4d92530d08003bb461efc3e9be0eb8efc3a9eba59b5359d6976c4ed",
+      "status": "ARCHIVED_WITH_RECOVERY_HEADER_OR_PATH_UPDATE"
+    },
+    {
+      "source_rel": "code/tests/test_replay_packet.ps1",
+      "source_lf_sha256": "47178b94b33d690d7bfbc1ae3141e90e1a63ed70c00091ac319bd7abe596284a",
+      "archive_rel": "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/original/code/tests/test_replay_packet.ps1",
+      "archive_lf_sha256": "47178b94b33d690d7bfbc1ae3141e90e1a63ed70c00091ac319bd7abe596284a",
+      "status": "IDENTICAL_LF_SHA256"
+    },
+    {
+      "source_rel": "computability_carrier_candidates.json",
+      "source_lf_sha256": "8f951b3afd30a62ffe0a6e667b8a171ee513e821cb75bc3aaa0552eca0c39f29",
+      "archive_rel": "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/original/computability_carrier_candidates.json",
+      "archive_lf_sha256": "4af4d2ba26a0ea47b0f184523a2d7238d4e91d317cb526968e5ebe9bcbb1d102",
+      "status": "ARCHIVED_WITH_RECOVERY_HEADER_OR_PATH_UPDATE"
+    },
+    {
+      "source_rel": "computability_lift_admission.md",
+      "source_lf_sha256": "1a34793af0f8a0e8f91dfefa491d433f02ec63b7162f7bc240077249bdc59605",
+      "archive_rel": "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/computability_lift_admission.md",
+      "archive_lf_sha256": "ca0576eab3751c4afcc3cb9ecf28d5010409cb014674317902a9b8cbb194b7fe",
+      "status": "ARCHIVED_WITH_RECOVERY_HEADER_OR_PATH_UPDATE"
+    },
+    {
+      "source_rel": "controlled_turing_derivation_series.md",
+      "source_lf_sha256": "722bc4ff6561fb8392b8f70050da9913594179afea9b95142febc368f1750002",
+      "archive_rel": "dag/derivations/integration/recovered_sources/2026-11-06-authorization-incompleteness/controlled_turing_derivation_series.md",
+      "archive_lf_sha256": "722bc4ff6561fb8392b8f70050da9913594179afea9b95142febc368f1750002",
+      "status": "IDENTICAL_LF_SHA256"
+    },
+    {
+      "source_rel": "evidence/source_map.md",
+      "source_lf_sha256": "b96c1f003673bce51b056c56b8aff6cccc344cf3e598c150c38dab6ea7da6a37",
+      "archive_rel": "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/original/evidence/source_map.md",
+      "archive_lf_sha256": "f82aebb9469169ce4a311097af78886ec14dd23253c0f25855a00d04e75fa976",
+      "status": "ARCHIVED_WITH_RECOVERY_HEADER_OR_PATH_UPDATE"
+    },
+    {
+      "source_rel": "formal/authorization_incompleteness_core.lean",
+      "source_lf_sha256": "80776d087b1800e0c917fd0cc9dfd6068126f49f38bf7376a6e956b5d0ad2991",
+      "archive_rel": "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/original/formal/authorization_incompleteness_core.lean",
+      "archive_lf_sha256": "80776d087b1800e0c917fd0cc9dfd6068126f49f38bf7376a6e956b5d0ad2991",
+      "status": "IDENTICAL_LF_SHA256"
+    },
+    {
+      "source_rel": "formal/direct_turing_machine_models.lean",
+      "source_lf_sha256": "0fb0e2bd0688bd926904235e3e666504b82ab45d4a72f7d53e3ddfcec46402c9",
+      "archive_rel": "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean",
+      "archive_lf_sha256": "0fb0e2bd0688bd926904235e3e666504b82ab45d4a72f7d53e3ddfcec46402c9",
+      "status": "IDENTICAL_LF_SHA256"
+    },
+    {
+      "source_rel": "formal/direct_turing_machine_token_code_models.lean",
+      "source_lf_sha256": "6d3aecf402c15951b53eccf49e1609180346bac425496f3cd85264e6ba527153",
+      "archive_rel": "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean",
+      "archive_lf_sha256": "6d3aecf402c15951b53eccf49e1609180346bac425496f3cd85264e6ba527153",
+      "status": "IDENTICAL_LF_SHA256"
+    },
+    {
+      "source_rel": "formal/global_computability_lift_models.lean",
+      "source_lf_sha256": "c3a3d2a9ba5fb5a78f1a36ebdb3e3e754510956143097a8af4831df74fddb18d",
+      "archive_rel": "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/original/formal/global_computability_lift_models.lean",
+      "archive_lf_sha256": "c3a3d2a9ba5fb5a78f1a36ebdb3e3e754510956143097a8af4831df74fddb18d",
+      "status": "IDENTICAL_LF_SHA256"
+    },
+    {
+      "source_rel": "formal/logical_externality_models.lean",
+      "source_lf_sha256": "4955e53d4dfedb619b9da91eefcc510975a7ecbeffad2d9dc804dd3ce496f35a",
+      "archive_rel": "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/original/formal/logical_externality_models.lean",
+      "archive_lf_sha256": "4955e53d4dfedb619b9da91eefcc510975a7ecbeffad2d9dc804dd3ce496f35a",
+      "status": "IDENTICAL_LF_SHA256"
+    },
+    {
+      "source_rel": "formal/primitive_difference_authorization_models.lean",
+      "source_lf_sha256": "4178e928eac8f349a98cc03d7f9b13604296f12d57f5f221d09fc6436c410d47",
+      "archive_rel": "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/original/formal/primitive_difference_authorization_models.lean",
+      "archive_lf_sha256": "4178e928eac8f349a98cc03d7f9b13604296f12d57f5f221d09fc6436c410d47",
+      "status": "IDENTICAL_LF_SHA256"
+    },
+    {
+      "source_rel": "formal/primitive_difference_p0_bridge.lean",
+      "source_lf_sha256": "205df3a04fbf7e6850e919e9f40b635c14b23b1e2bccda71bba35390bd2b7e51",
+      "archive_rel": "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/original/formal/primitive_difference_p0_bridge.lean",
+      "archive_lf_sha256": "1aa8c85662b188f97b2702ffc43bd0d5e9969978a9eb4ba6b59bd80e0a431a95",
+      "status": "ARCHIVED_WITH_RECOVERY_HEADER_OR_PATH_UPDATE"
+    },
+    {
+      "source_rel": "formal/README.md",
+      "source_lf_sha256": "bee9b788be86ffc01647ed94d7259d5e7d8767fd9633064488101a952ecf6793",
+      "archive_rel": "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/original/formal/README.md",
+      "archive_lf_sha256": "bee9b788be86ffc01647ed94d7259d5e7d8767fd9633064488101a952ecf6793",
+      "status": "IDENTICAL_LF_SHA256"
+    },
+    {
+      "source_rel": "formal/replay_packet_binding_models.lean",
+      "source_lf_sha256": "a0d50e28e7c5fb67468ecc34f24ccf6b101542e94377969e97c963f02310ebdb",
+      "archive_rel": "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/original/formal/replay_packet_binding_models.lean",
+      "archive_lf_sha256": "a0d50e28e7c5fb67468ecc34f24ccf6b101542e94377969e97c963f02310ebdb",
+      "status": "IDENTICAL_LF_SHA256"
+    },
+    {
+      "source_rel": "formal/tape_control_authorization_models.lean",
+      "source_lf_sha256": "c6d4e136cd5e0c8f696383518cee4657bd58e3354b07960f5525216b28af87df",
+      "archive_rel": "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/original/formal/tape_control_authorization_models.lean",
+      "archive_lf_sha256": "c6d4e136cd5e0c8f696383518cee4657bd58e3354b07960f5525216b28af87df",
+      "status": "IDENTICAL_LF_SHA256"
+    },
+    {
+      "source_rel": "formal/tape_transition_invariant_models.lean",
+      "source_lf_sha256": "5d6467c5b88a3955bd78f55a6629fe5c204a004bfe4e68c11b24e11544e1fab0",
+      "archive_rel": "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean",
+      "archive_lf_sha256": "5d6467c5b88a3955bd78f55a6629fe5c204a004bfe4e68c11b24e11544e1fab0",
+      "status": "IDENTICAL_LF_SHA256"
+    },
+    {
+      "source_rel": "formal/terminal_authorization_boundary_models.lean",
+      "source_lf_sha256": "a0ac0eec152cf48147a6294c3e4c84d933b71c3032e76e19ea51e10735d954d3",
+      "archive_rel": "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean",
+      "archive_lf_sha256": "a0ac0eec152cf48147a6294c3e4c84d933b71c3032e76e19ea51e10735d954d3",
+      "status": "IDENTICAL_LF_SHA256"
+    },
+    {
+      "source_rel": "formal_binding_manifest.md",
+      "source_lf_sha256": "50b2673ad6e6ce3e8f3cba55fbcc848fac64db21600db6e8d1a9e63e96b7f915",
+      "archive_rel": "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/original/formal_binding_manifest.md",
+      "archive_lf_sha256": "50b2673ad6e6ce3e8f3cba55fbcc848fac64db21600db6e8d1a9e63e96b7f915",
+      "status": "IDENTICAL_LF_SHA256"
+    },
+    {
+      "source_rel": "goals.yaml",
+      "source_lf_sha256": "183b004161b287b4870186e5ddd75c253818a6cc846a8d4963a68ce7065a3b8a",
+      "archive_rel": "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/goals.yaml",
+      "archive_lf_sha256": "152c4e028f62066572a61a1c2feca2468a0e8670388c426114f1d2d60917bf17",
+      "status": "ARCHIVED_WITH_RECOVERY_HEADER_OR_PATH_UPDATE"
+    },
+    {
+      "source_rel": "proof_program.md",
+      "source_lf_sha256": "fbd1ffe39b81da93b46b144f8b76be535514f0d58233fe20d1f1549974ab43a9",
+      "archive_rel": "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/proof_program.md",
+      "archive_lf_sha256": "e624d01a2371d6d8856a17c535ad1916abd8b1353450755c7281fe22e87b720f",
+      "status": "ARCHIVED_WITH_RECOVERY_HEADER_OR_PATH_UPDATE"
+    },
+    {
+      "source_rel": "README.md",
+      "source_lf_sha256": "8b18116c9ecab1a34827b77772cde960d49ac491bf4f37180eed42c2ad531644",
+      "archive_rel": "dag/derivations/integration/recovered_sources/2026-11-06-authorization-incompleteness/README.md",
+      "archive_lf_sha256": "8b18116c9ecab1a34827b77772cde960d49ac491bf4f37180eed42c2ad531644",
+      "status": "IDENTICAL_LF_SHA256"
+    },
+    {
+      "source_rel": "seal_derivation_series.md",
+      "source_lf_sha256": "c5f145c39c9d1bea0eadbc6dee4337af9c6101c38e3cd4c5e4b08799c895c10a",
+      "archive_rel": "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/seal_derivation_series.md",
+      "archive_lf_sha256": "83817ef0a12d6c1e2147115508be9a9c703f2a55f8ee58c539c6d51263f56bc3",
+      "status": "ARCHIVED_WITH_RECOVERY_HEADER_OR_PATH_UPDATE"
+    }
+  ]
+}

@@ -9,7 +9,7 @@
     "lean4/Computation/BinaryStackTape.lean": "de1ceafb25d142513faa611acc17639ad6af440801ddfc78c143950c76ce9dea",
     "lean4/Computation/BinaryTMClock.lean": "c997a64b5c2b92cd1339d9827ed1b180aa667a8558eb221c1ee852bb6f1e527c",
     "lean4/Computation/CleanProjection.lean": "ef5a0a1565dcf5a8b5add303cd6851d6506634e71740def902fc7f13c06dc01e",
-    "lean4/Computation/PolyTimeClasses.lean": "b5e5ffba8d16e13b6a09e39e855f27338469f556b139afa6a572ab1c10dfd1dd",
+    "lean4/Computation/PolyTimeClasses.lean": "7469254ee23b8ff969efac6ce73c772975c510ac086f3cdf99c29a13b1dc1135",
     "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13",
     "lean4/Computation/StackMachineSimulation.lean": "3b3930534e41d8220b24453fba9d11fc4e8417535f533eec33f9c1e8031a7829",
     "lean4/Computation/StackRoutines.lean": "024da7993a402d974fa2bdc04288203b6149eebfe27c814acc7401050c665e41",
