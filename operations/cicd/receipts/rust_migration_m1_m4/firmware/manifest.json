@@ -1,9 +1,9 @@
 {
   "schema": "omega.atpu.c5.firmware-artifact.v1",
   "physical_execution": "NOT_ATTEMPTED",
-  "source_base_commit": "d3c47cac4570d1171b93abb3114f248309bcb5cc",
-  "source_state": "Rust workspace migration M1\u2013M4, using the eight inputs below.",
-  "fingerprint": "a63c7c11254cb7db6886b71579b4c4b18292eff496ba62a88d4e5b7cda990e95",
+  "source_base_commit": "9f6c20e13ea4d2117927bf6993f1b9c1e7ef1991",
+  "source_state": "Locked release build from the listed Git revision and eight fingerprint inputs.",
+  "fingerprint": "40a048ae29e400fd133fc791d4172f907ad8c9886b740419c81fa0b9887bf6be",
   "wiring_revision": 1,
   "compiler_stdout": "rustc 1.99.0 (b940084d7 2026-09-28)\n",
   "build_environment": {
@@ -29,26 +29,30 @@
     "Cargo.toml": "1d71d9109c4ed0ef4d75f1ac34e224be64151810a00c7bb7eca43dd20e4cdb99",
     "../atpu_c5_protocol/src/lib.rs": "ab5744f228319823b39cbf2b4a993014ad04bcfc6ea4fbef3bee751fc2a4f4a1",
     "../atpu_c5_protocol/Cargo.toml": "b9b784823ac5e8958f9183fd1349940cc4d0ba9e6ab0c62321195480d08e0608",
-    "../../../Cargo.toml": "362091f0c1a7f9c992498252c01bce54d65eb1832e2768710a6cc675c2c0e8a4",
-    "../../../Cargo.lock": "ea53af4fb46c8a67d4bac1525979db750a5b3f13404973d530e796a07a2bd416"
+    "../../../Cargo.toml": "547f75a5674df62b8a7181d68935ff7996bf87546294ae9eadc3f4e4aadcd940",
+    "../../../Cargo.lock": "a4364420ab6f6946a7f95f3a48de9e2d35b8d3568fd8e8af51ce73e7d1356e37"
   },
-  "elf_sha256": "5a9eba5e1abc0a8ee62dd4c65938822c3dfb0d4475a2efe43cb80c89feff6461",
-  "elf_bytes": 66616,
-  "uf2_sha256": "d749a6ab1ba85d8826008f1586479e73ee5beb022d38469f4ba3c8023f9df8f8",
-  "uf2_bytes": 70656,
-  "identity_sha256": "bc368d87d66b77f58c7038db30861de77a5ff155fd0457bba13d3926999ef52f",
+  "elf_sha256": "4d637b1f4ffa9f3cb1ca4c591379c7f365a72f01cf7c019be0eda05f1c4bed14",
+  "elf_bytes": 66752,
+  "uf2_sha256": "db4d21429d65e5fdbce05fd842f1cb570ac76adeb46133f25f55192218d65b09",
+  "uf2_bytes": 71168,
+  "identity_sha256": "392d3b908160d455aed2ffcbcc4f72e67916f21abb43653c90483d1ef5599721",
   "converter": {
-    "version": "picotool v2.3.1 (Linux, GNU-11.4.0, Release)",
-    "url": "https://github.com/raspberrypi/pico-sdk-tools/releases/download/v2.3.1-0/picotool-2.3.1-x86_64-lin.tar.gz",
-    "archive_sha256": "878a1a1e7d8336b8be60300c7218f366d9790c0d3a211b181d6d172e80b1248e"
+    "version": "picotool v2.3.1 (Windows, GNU-16.2.0, Release)",
+    "url": "https://github.com/raspberrypi/pico-sdk-tools/releases/download/v2.3.1-0/picotool-2.3.1-x64-win.zip",
+    "archive_sha256": "68730be0813f8f35be2cca147cf7f1572662d5dcf0f5ba468e02a6dd9e85db2b"
   },
-  "build_command": "cargo build --offline --locked --manifest-path code/rust/Cargo.toml -p omega_atpu_c5_firmware --features device --target thumbv8m.main-none-eabihf --release",
+  "build_command": "cargo build --offline --locked --manifest-path code/rust/Cargo.toml -p omega_atpu_c5_firmware --features device --target thumbv8m.main-none-eabihf --release --message-format=json-render-diagnostics",
   "conversion_command": "picotool uf2 convert atpu-c5-firmware -t elf atpu-c5.uf2 -t uf2",
   "file_inspection": {
     "format": "ELF32 little-endian ARM",
-    "entry": "0x10000125"
+    "entry": "0x10000125",
+    "uf2_family": "rp2350-arm-s",
+    "elf_load_segments_checked": 3,
+    "elf_load_bytes_checked": 35388,
+    "uf2_blocks_checked": 139
   },
   "fingerprint_recomputed_from_sources": true,
-  "generated_utc": "2026-11-22T05:46:35Z",
+  "generated_utc": "2026-11-23T23:11:47Z",
   "scope": "Build consistency only. Binary correctness, device attestation and physical execution are outside this replay."
 }
