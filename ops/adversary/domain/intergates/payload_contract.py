@@ -6,6 +6,7 @@ AuthorityEffect: None.
 from __future__ import annotations
 
 import math
+from fractions import Fraction
 
 PAYLOAD_FIELDS = {
     "PFP-IG-01-FLOW-BAND": {"prompt_complexity_delta": "number", "agent_capacity_score": "number"},
@@ -64,6 +65,8 @@ SOURCE_TRUST_FIELDS = {"task_id": "nonempty_text", "source_digest": "nonempty_te
 
 
 def _finite_number(value: object) -> bool:
+    if isinstance(value, Fraction):
+        return True
     if not isinstance(value, (int, float)) or isinstance(value, bool):
         return False
     try:
