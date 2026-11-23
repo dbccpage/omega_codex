@@ -256,6 +256,87 @@ pub fn warning_lines(report: &AuditReport, report_path: &str) -> Vec<String> {
     lines
 }
 
+/// The evidence spec whose files the build refuses to leave unbound (EC-17).
+pub const PILOT_SPEC: &str =
+    "omega_engine/crates_rs/omega_contracts/evidence/observation_cost_pilot.evidence_spec.json";
+
+/// Build-refusal lines for one pilot's files; empty when every pilot contract
+/// exists, binds, resolves and is compiled, and every pilot source is named by
+/// one of those bindings. Other crates stay warning-only.
+pub fn pilot_findings(
+    report: &AuditReport,
+    repo_root: &Path,
+    contracts: &[String],
+    sources: &[String],
+) -> Vec<String> {
+    let mut lines = Vec::new();
+    let mut named: BTreeSet<&str> = BTreeSet::new();
+    for contract in contracts {
+        if !repo_root.join(contract).is_file() {
+            lines.push(format!("PILOT_CONTRACT_MISSING: {contract}"));
+            continue;
+        }
+        let outcomes: Vec<&BindingOutcome> = report
+            .outcomes
+            .iter()
+            .filter(|o| &o.binding.contract == contract)
+            .collect();
+        if outcomes.is_empty() {
+            lines.push(format!("PILOT_CONTRACT_UNBOUND: {contract} declares no binding the audit read"));
+        }
+        for outcome in outcomes {
+            match &outcome.resolution {
+                Resolution::Unresolved(reason) => lines.push(format!(
+                    "CONTRACT_BINDING_UNRESOLVED: {contract} ({}): {}",
+                    outcome.binding.contract_id,
+                    describe(reason)
+                )),
+                Resolution::Resolved { file, compiled: Some(false) } => lines.push(format!(
+                    "CONTRACT_BINDING_NOT_COMPILED: {contract} ({}): {file} is reached by no mod declaration",
+                    outcome.binding.contract_id
+                )),
+                Resolution::Resolved { file, .. } => {
+                    named.insert(file.as_str());
+                }
+            }
+        }
+    }
+    for source in sources {
+        if !named.contains(source.as_str()) {
+            lines.push(format!("PILOT_SOURCE_UNBOUND: {source} is named by no resolved pilot binding"));
+        }
+    }
+    lines
+}
+
+/// The contracts and Rust sources an evidence spec names, deduplicated.
+pub fn spec_files(spec: &serde_json::Value) -> (Vec<String>, Vec<String>) {
+    assert_eq!(spec["schema"], "omega.evidence_spec.v1", "PILOT_SPEC_INVALID: schema");
+    let rows = spec["obligations"].as_array().expect("PILOT_SPEC_INVALID: obligations array");
+    assert!(!rows.is_empty(), "PILOT_SPEC_INVALID: no obligations");
+    let mut ids = BTreeSet::new();
+    for row in rows {
+        let id = row["id"].as_str().expect("PILOT_SPEC_INVALID: obligation id");
+        assert!(!id.trim().is_empty() && ids.insert(id), "PILOT_SPEC_INVALID: duplicate or empty id");
+        for key in ["contracts", "rust_sources"] {
+            let paths = row[key].as_array().expect("PILOT_SPEC_INVALID: path array");
+            assert!(!paths.is_empty() && paths.iter().all(|p| p.as_str().is_some_and(|s| !s.trim().is_empty())),
+                "PILOT_SPEC_INVALID: empty or malformed {key}");
+        }
+    }
+    let collect = |key: &str| -> Vec<String> {
+        let set: BTreeSet<String> = spec["obligations"]
+            .as_array()
+            .into_iter()
+            .flatten()
+            .flat_map(|o| o[key].as_array().cloned().unwrap_or_default())
+            .filter_map(|v| v.as_str().map(str::to_owned))
+            .collect();
+        set.into_iter().collect()
+    };
+    (collect("contracts"), collect("rust_sources"))
+}
+
 /// The full report, including every unbound and uncompiled file.
 pub fn render_report(report: &AuditReport) -> String {
     let mut out =

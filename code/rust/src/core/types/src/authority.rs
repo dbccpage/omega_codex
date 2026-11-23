@@ -408,6 +408,11 @@ impl ResidualTerminal {
     pub fn is_sealed_residual(&self) -> bool {
         matches!(self, ResidualTerminal::ClosedResidual)
     }
+
+    /// Alias for `is_sealed_residual` matching Anomalon's `ResidualTerminal::is_anomalon`.
+    pub fn is_anomalon(&self) -> bool {
+        self.is_sealed_residual()
+    }
 }
 
 /// Pipeline outcome: the partition `P → T ⊔ F` with `T = T_auth ⊔ T_scoped_neg ⊔ T_res`.

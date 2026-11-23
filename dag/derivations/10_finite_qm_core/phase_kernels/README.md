@@ -72,8 +72,8 @@ Controls (Rust, one per term):
 | `p` odd | `p = 2`, `G = 1 + z = 0` | `0` |
 | `p` prime | `N = 9, α = 3`, `G = 3 + 6 z³` | `27` |
 
-Checked in Rust for every odd prime to 31, every `α ≢ 0`, every `β`. The sign law
-`g_p² = (−1)^((p−1)/2) p` (`g_p = Σ_x z^(x²)`) is checked to 31 only and is not in Lean.
+This slice checked the norm in Rust for every odd prime to 31, every `α ≢ 0`, and every `β`.
+[DER-11516](prime_gauss_sign_law/README.md) proves the general prime-field square law in core Lean.
 
 ### A potential and site-dependent costs (DER-11506, milestone 5.4)
 
@@ -172,8 +172,8 @@ the legacy claim OWE-3770 are not.
   only when constant, at every odd prime (Rust census to `p = 7`).
 - **OWE-9504** (milestone 5.6): `I + i H` is invertible for self-adjoint `H` over `Q(i)`, and
   `n × n` matrices over `Q(i)` meet the `StarAlg` terms, in Lean (Rust: `det ≠ 0` on the box).
-- **OWE-3123** stays open: DER-11501 covers its prime-field norm; the prime-power fields and
-  the sign law for every `p` remain.
+- **OWE-3123** is covered by [DER-11515](finite_field_gauss_norm/README.md) for the odd finite-field
+  norm and linear sums, and by [DER-11516](prime_gauss_sign_law/README.md) for the prime-field square law.
 - IMG-03 (the conjugate pairing), OWE-118 (amplitudes add), OWE-120 (the limit).
 
 No novelty is claimed: these are known results recovered on our terms.

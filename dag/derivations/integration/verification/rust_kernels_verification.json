@@ -5,8 +5,8 @@
   "debug_tests_passed": true,
   "release_tests_passed": true,
   "file_sha256": {
-    "code/rust/Cargo.toml": "1561ffd7f3978eb1c37991ac9bef4ff6568e561556890ba62edf452cae1bb089",
-    "code/rust/Cargo.lock": "96aad0587d723b4b988f57ff7f5a3d2539279a18f834f86bd48ab016e9ced873",
+    "code/rust/Cargo.toml": "547f75a5674df62b8a7181d68935ff7996bf87546294ae9eadc3f4e4aadcd940",
+    "code/rust/Cargo.lock": "a4364420ab6f6946a7f95f3a48de9e2d35b8d3568fd8e8af51ce73e7d1356e37",
     "code/rust/src/core/omega_codex_kernels/Cargo.toml": "8c2cadf8845a55b04ad6d25b6ed8ef05ae25735e3d2eb706969687b8716011df",
     "code/rust/src/lib.rs": "b9eff3f142f1fc232ffc7c9802e4805043af264ed5b76e507c8a0b61d98c11e2",
     "code/rust/tests/unit/test_kernels_unit.rs": "a75241af9251a57f59111ad725d1f9649796dfa8271b405521c5c189575b7ec9",
@@ -24,8 +24,8 @@
   ],
   "scope": "Source-bound verification receipt for Rust 4-tier exact rational kernels in debug and release profiles.",
   "recorded": {
-    "date": "2026-11-22",
-    "on_top_of_commit": "aac9ccfca0e9ba7025e7af1c39127415a57a0481",
+    "date": "2026-11-23",
+    "on_top_of_commit": "04dd962fe2e1b9772f60f4526ba4059346f6fe87",
     "toolchain": "rustc 1.99.0 (b940084d7 2026-09-28)",
     "commands": [
       "cargo test --offline --locked -j 1 --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test unit_kernels --test integration_wdp_po --test e2e_trimodal_pipeline --test mutation_adversarial",
@@ -41,14 +41,14 @@
       "release": 11
     },
     "execution": {
-      "debug": "dag/derivations/integration/verification/rust_kernels_rerecord_pr516_governance_phase1/kernels_debug.txt",
-      "release": "dag/derivations/integration/verification/rust_kernels_rerecord_pr516_governance_phase1/kernels_release.txt"
+      "debug": "dag/derivations/integration/verification/rust_kernels_rerecord_golden_rust_slice1/kernels_debug.txt",
+      "release": "dag/derivations/integration/verification/rust_kernels_rerecord_golden_rust_slice1/kernels_release.txt"
     },
-    "note": "Executed the four kernel test targets in debug and release profiles after adding offline governance build-dependency lockfile entries across five crates on top of origin/main (aac9ccfca). The logs use <workspace> and <cargo-target> for machine-specific paths."
+    "note": "Executed the four kernel test targets in debug and release profiles after Slice 1 workspace unification (adding omega_ooutwire_primitives and upgrading engine_contracts dependencies) on top of origin/main (04dd962fe). The logs use <workspace> and <cargo-target> for machine-specific paths."
   },
   "supersedes": {
-    "path": "dag/derivations/integration/verification/rust_kernels_rerecord_pr516_governance_phase1/previous_receipt.json",
-    "sha256": "701528e4e1a34bfb772ad5f1fea6fa9215d31a932032e0f7ac1646e87fcfad95",
+    "path": "dag/derivations/integration/verification/rust_kernels_rerecord_golden_rust_slice1/previous_receipt.json",
+    "sha256": "227c566823f15ffdeb0d39823d4e05f0acdd110d1632455302ce9f362cef9660",
     "why": "Retain the prior execution receipt for its recorded manifest."
   }
 }

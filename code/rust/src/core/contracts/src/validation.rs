@@ -14,6 +14,8 @@ pub mod invariant_atlas;
 pub mod registry;
 #[path = "validation_rules.rs"]
 pub mod rules;
+#[path = "validation_lean_obligations.rs"]
+pub mod lean_obligations;
 #[path = "validation_source_bindings.rs"]
 pub mod source_bindings;
 #[path = "validation_validator.rs"]

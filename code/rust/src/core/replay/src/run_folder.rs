@@ -1,4 +1,4 @@
-//! Sealed, content-addressed RunFolderV1 for the symbol host.
+//! Sealed, content-addressed RunFolderV1 for the Symbol Game.
 //!
 //! AuthorityEffect: None.
 //! Every execution produces exactly one sealed RunFolderV1 under
@@ -35,6 +35,8 @@ pub enum RunTrigger {
     Challenge,
     Mining,
     OperandAdmission,
+    /// A public request served by `omega_symbol_game serve` (anomalon.com).
+    Web,
     Test,
 }
 
@@ -47,6 +49,7 @@ impl RunTrigger {
             Self::Challenge => Some("challenge"),
             Self::Mining => Some("mining"),
             Self::OperandAdmission => Some("operand_admission"),
+            Self::Web => Some("web"),
             _ => None,
         }
     }
@@ -72,6 +75,7 @@ impl RunTrigger {
             "challenge" => Some(Self::Challenge),
             "mining" => Some(Self::Mining),
             "operand_admission" => Some(Self::OperandAdmission),
+            "web" => Some(Self::Web),
             _ => None,
         }
     }
@@ -196,15 +200,11 @@ pub fn sanitize_task_slug(task: &str) -> String {
 }
 
 /// Compute canonical run folder name `<utc>_<trigger>_<task>_<id>/`.
-///
-/// `seq` is a plain counter that keeps two runs with the same utc, trigger
-/// and task apart. The SHA-256 here only shortens the name; nothing secret
-/// goes in and the id is not a cryptographic nonce.
 pub fn generate_run_folder_name(
     utc: &str,
     trigger: RunTrigger,
     task: &str,
-    seq: u64,
+    nonce: u64,
 ) -> (String, String) {
     let slug = sanitize_task_slug(task);
     let mut hasher = Sha256::new();
@@ -214,7 +214,7 @@ pub fn generate_run_folder_name(
     hasher.update(b":");
     hasher.update(slug.as_bytes());
     hasher.update(b":");
-    hasher.update(seq.to_string().as_bytes());
+    hasher.update(nonce.to_string().as_bytes());
     let digest = format!("{:x}", hasher.finalize());
     let id_12 = &digest[..12];
     let folder_name = format!("{}_{}_{}_{}", utc, trigger.as_str(), slug, id_12);
@@ -287,7 +287,27 @@ fn fallback_last_line_sha256(path: &Path) -> Result<Option<String>, RunFolderErr
     }))
 }
 
+/// Streams whose only writer is [`AppendLogV1`]. For these a record that does
+/// not parse is a refusal; there is no last-line fallback digest.
+const APPEND_LOG_ONLY_STREAMS: [&str; 1] = ["journal.jsonl"];
+
+fn chain_tampered(path: &Path, reason: String) -> RunFolderError {
+    RunFolderError::ChainTampered {
+        stream: path
+            .file_name()
+            .unwrap_or_default()
+            .to_string_lossy()
+            .into_owned(),
+        reason,
+    }
+}
+
 /// Verify integrity of an AppendLog stream if present.
+///
+/// A stream named in [`APPEND_LOG_ONLY_STREAMS`] must be a verifying
+/// `AppendLogV1` chain. Other streams may still be plain JSONL written by
+/// unchecked writers; for those a non-`AppendLogV1` file keeps the last-line
+/// digest as its head (a residual until their writers are checked).
 fn verify_stream_chain(path: &Path) -> Result<Option<String>, RunFolderError> {
     if !path.exists() {
         return Ok(None);
@@ -299,24 +319,29 @@ fn verify_stream_chain(path: &Path) -> Result<Option<String>, RunFolderError> {
     if metadata.len() == 0 {
         return Ok(None);
     }
+    let append_log_only = path
+        .file_name()
+        .and_then(|name| name.to_str())
+        .is_some_and(|name| APPEND_LOG_ONLY_STREAMS.contains(&name));
 
     match AppendLogV1::open(path.to_path_buf()) {
         Ok((log, _)) => Ok(log.head_sha256().map(|s| s.to_string())),
-        Err(AppendLogError::CorruptRecord { .. }) => {
-            // If it's not formatted as an AppendLogRecordV1 (e.g. plain JSONL),
-            // compute the hash of the last line as chain head without error.
+        Err(AppendLogError::CorruptRecord { line_number, reason }) if append_log_only => {
+            Err(chain_tampered(path, format!("line {line_number}: {reason}")))
+        }
+        Err(error @ AppendLogError::NonIntegerNumber { .. }) if append_log_only => {
+            Err(chain_tampered(path, error.to_string()))
+        }
+        Err(AppendLogError::CorruptRecord { .. } | AppendLogError::NonIntegerNumber { .. }) => {
+            // Not an exact AppendLogRecordV1 stream (e.g. plain JSONL from an
+            // unchecked writer): keep the last-line digest as its head.
             fallback_last_line_sha256(path)
         }
         Err(AppendLogError::ChainViolation { line_number, reason }) => {
-            let err = RunFolderError::ChainTampered {
-                stream: path
-                    .file_name()
-                    .unwrap_or_default()
-                    .to_string_lossy()
-                    .into_owned(),
-                reason: format!("line {line_number}: {reason}"),
-            };
-            Err(err)
+            Err(chain_tampered(path, format!("line {line_number}: {reason}")))
+        }
+        Err(error @ (AppendLogError::GenesisInput(_) | AppendLogError::HeadMismatch { .. })) => {
+            Err(chain_tampered(path, error.to_string()))
         }
         Err(AppendLogError::Io { path: p, source }) => Err(RunFolderError::Io { path: p, source }),
         Err(AppendLogError::Serialize(s)) => Err(RunFolderError::Json(s)),
@@ -332,6 +357,7 @@ fn collect_stream_chain_heads(
         "prime_trace.jsonl",
         "obstructions.jsonl",
         "cemetery.jsonl",
+        "journal.jsonl",
     ];
     let mut chain_heads = BTreeMap::new();
     for stream_name in &stream_names {
@@ -559,10 +585,10 @@ impl RunFolder {
         utc: &str,
         trigger: RunTrigger,
         task: &str,
-        seq: u64,
+        nonce: u64,
         manifest_builder: impl FnOnce(String) -> RunManifestV1,
     ) -> Result<Self, RunFolderError> {
-        let (folder_name, _) = generate_run_folder_name(utc, trigger, task, seq);
+        let (folder_name, _) = generate_run_folder_name(utc, trigger, task, nonce);
         let folder_path = base_dir.join(&folder_name);
         if folder_path.exists() {
             return Err(RunFolderError::RunFolderExists(folder_path.display().to_string()));
@@ -654,7 +680,7 @@ impl RunFolder {
     }
 }
 
-// Origin: code/rust/src/engine/engine_replay/src/run_folder.rs
+// Origin: omega_engine/crates_rs/engine_replay/src/run_folder.rs
 // Claim: urn:omega:crates_rs:omega-replay:run-folder:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
@@ -666,8 +692,15 @@ mod tests {
 
     #[test]
     fn test_slug_sanitization() {
-        assert_eq!(sanitize_task_slug("my task / with spaces!"), "my_task___with_spaces");
+        // `classify_slug_char` keeps ASCII alphanumerics, `_` and `-`, maps
+        // whitespace to `_`, and drops everything else. So the `/` and `!`
+        // vanish and only the two spaces around `/` leave underscores.
+        assert_eq!(sanitize_task_slug("my task / with spaces!"), "my_task__with_spaces");
+        assert_eq!(sanitize_task_slug("a/b"), "ab");
+        assert_eq!(sanitize_task_slug("a\tb-c_d"), "a_b-c_d");
+        assert_eq!(sanitize_task_slug("/!?"), "task");
         assert_eq!(sanitize_task_slug(""), "task");
+        assert_eq!(sanitize_task_slug(&"x".repeat(50)).len(), 40);
     }
 
     #[test]

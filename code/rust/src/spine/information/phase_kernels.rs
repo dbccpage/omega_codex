@@ -21,6 +21,8 @@ pub mod quadratic_mass_keeping;
 
 pub mod gauss_norm;
 
+pub mod finite_field_gauss_norm;
+
 pub mod quadratic_cycle;
 
 pub mod root_order_forced;

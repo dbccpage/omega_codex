@@ -28,6 +28,8 @@ pub use math_corpus::{validate_math_corpus, MathCorpusError, MathCorpusReport};
 pub use projections::{verify_projected_corpus, ProjectionError, ProjectionReport};
 pub use v1_loader::{load_v1_dir, V1LoadError, V1LoadReport};
 pub use v1_types::{ContractKind, DescriptorBlock, EngineContractV1, EngineContractV1Status};
+pub type OmegaContractV1 = EngineContractV1;
+pub type OmegaContractV1Status = EngineContractV1Status;
 pub use v1_validate::validate_v1;
 
 
