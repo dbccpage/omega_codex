@@ -27,3 +27,6 @@ hex = "0.4"
 nalgebra = "0.33"
 sha2 = "0.10"
 
+[build-dependencies]
+governance = { path = "../governance" }
+

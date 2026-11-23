@@ -485,9 +485,16 @@ mod tests {
 
     #[test]
     fn write_registry_artifact() {
-        let tmp =
-            std::env::temp_dir().join(format!("omega_mub_chm_registry_{}", std::process::id()));
-        let p = write_chm_registry_artifact_to_dir(&tmp).expect("write registry");
+        struct TempDirGuard(std::path::PathBuf);
+        impl Drop for TempDirGuard {
+            fn drop(&mut self) {
+                let _ = std::fs::remove_dir_all(&self.0);
+            }
+        }
+        let tmp = TempDirGuard(
+            std::env::temp_dir().join(format!("omega_mub_chm_registry_{}", std::process::id())),
+        );
+        let p = write_chm_registry_artifact_to_dir(&tmp.0).expect("write registry");
         assert!(p.exists());
         let raw = std::fs::read_to_string(&p).unwrap();
         assert!(raw.contains("ENC-1147"));
@@ -499,6 +506,5 @@ mod tests {
             assert_ne!(replayed, "NeighborhoodFullTorusCoverComplete");
             assert_eq!(locus["status"].as_str(), Some(replayed));
         }
-        let _ = std::fs::remove_dir_all(&tmp);
     }
 }
