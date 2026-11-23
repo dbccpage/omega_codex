@@ -1,8 +1,13 @@
-//! Finite floating-point Lp diagnostics, not exact quotient/proof evidence.
+//! Finite floating-point Lp diagnostics, not exact quotient/proof evidence,
+//! plus exact finite rational norm magnitudes over ℚ.
 //!
 //! Positive p<1 gives a quasi-norm and does not carry triangle-inequality status.
 //! Positive infinity gives the maximum magnitude. Scaling avoids unnecessary
 //! intermediate overflow/underflow; the result remains a floating approximation.
+use engine_kernel::elementary::sqrt_enclosure;
+use engine_kernel::interval::Interval;
+use engine_kernel::Exact;
+use num_traits::{Signed, Zero};
 use serde::{Deserialize, Serialize};
 
 /// Legacy floating L2 diagnostic. It preserves IEEE nonfinite/overflow behavior;
@@ -39,6 +44,13 @@ pub enum LpKind {
     QuasiNorm,
 }
 
+/// The orders whose magnitude is an exact rational for rational input.
+#[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Hash, Serialize, Deserialize)]
+pub enum LpOrder {
+    One,
+    Infinity,
+}
+
 #[derive(Debug, Clone, Copy, PartialEq, Eq, thiserror::Error)]
 pub enum LpNormError {
     #[error("LP_INVALID_ORDER: positive finite p or positive infinity required")]
@@ -47,6 +59,42 @@ pub enum LpNormError {
     NonFiniteInput { index: usize },
     #[error("LP_UNREPRESENTABLE_MAGNITUDE")]
     UnrepresentableMagnitude,
+    #[error("LP_INVALID_PRECISION: {bits} bits")]
+    InvalidPrecision { bits: u32 },
+}
+
+fn check_exact_entries(values: &[Exact]) -> Result<(), LpNormError> {
+    match values.iter().position(|value| value.denom().is_zero()) {
+        Some(index) => Err(LpNormError::NonFiniteInput { index }),
+        None => Ok(()),
+    }
+}
+
+/// Exact squared L2 magnitude `Σ x_i²`.
+pub fn l2_squared(values: &[Exact]) -> Result<Exact, LpNormError> {
+    check_exact_entries(values)?;
+    Ok(values.iter().fold(Exact::zero(), |acc, x| acc + x * x))
+}
+
+/// Exact rational enclosure of the L2 magnitude, width at most `2^-bits`
+/// (a point when the root is exact at that precision).
+pub fn l2_bounds(values: &[Exact], bits: u32) -> Result<Interval, LpNormError> {
+    let squared = l2_squared(values)?;
+    sqrt_enclosure(&squared, bits).map_err(|_| LpNormError::InvalidPrecision { bits })
+}
+
+/// Exact `Σ |x_i|` (order one) or `max |x_i|` (order infinity); the empty
+/// vector has magnitude zero.
+pub fn exact_lp_norm(values: &[Exact], order: LpOrder) -> Result<Exact, LpNormError> {
+    check_exact_entries(values)?;
+    Ok(match order {
+        LpOrder::One => values.iter().fold(Exact::zero(), |acc, x| acc + x.abs()),
+        LpOrder::Infinity => values
+            .iter()
+            .map(|x| x.abs())
+            .max()
+            .unwrap_or_else(Exact::zero),
+    })
 }
 
 /// Checked finite approximate magnitude. Not a theorem, quotient distance,
@@ -273,5 +321,47 @@ mod tests {
         let scaled = lp_norm(&[-21.0, -7.0, 14.0], 3.5).unwrap();
         close(scaled.value(), base.value() * 7.0, 1e-14);
         assert_eq!(base.kind(), LpKind::Norm);
+    }
+
+    #[test]
+    fn exact_l2_and_exact_lp_values() {
+        let q = |n: i64, d: i64| engine_kernel::exact(n, d);
+        let values = [q(-3, 1), q(4, 1)];
+        assert_eq!(exact_lp_norm(&values, LpOrder::One).unwrap(), q(7, 1));
+        assert_eq!(exact_lp_norm(&values, LpOrder::Infinity).unwrap(), q(4, 1));
+        assert_eq!(l2_squared(&values).unwrap(), q(25, 1));
+        assert_eq!(l2_bounds(&values, 64).unwrap(), Interval::point(q(5, 1)));
+        assert!(exact_lp_norm(&[], LpOrder::One).unwrap().is_zero());
+        assert!(exact_lp_norm(&[], LpOrder::Infinity).unwrap().is_zero());
+    }
+
+    #[test]
+    fn exact_l2_bounds_enclose_irrational_root() {
+        let q = |n: i64, d: i64| engine_kernel::exact(n, d);
+        let bounds = l2_bounds(&[q(1, 1), q(1, 1)], 64).unwrap();
+        let two = q(2, 1);
+        assert!(bounds.lo() * bounds.lo() <= two && two <= bounds.hi() * bounds.hi());
+        assert!(bounds.hi() - bounds.lo() <= q(1, 1 << 62));
+    }
+
+    #[test]
+    fn exact_norms_refuse_zero_denominator_and_invalid_precision() {
+        let q = |n: i64, d: i64| engine_kernel::exact(n, d);
+        let undefined = Exact::new_raw(1.into(), 0.into());
+        let values = [q(1, 1), undefined];
+        for order in [LpOrder::One, LpOrder::Infinity] {
+            assert_eq!(
+                exact_lp_norm(&values, order),
+                Err(LpNormError::NonFiniteInput { index: 1 })
+            );
+        }
+        assert_eq!(
+            l2_squared(&values),
+            Err(LpNormError::NonFiniteInput { index: 1 })
+        );
+        assert_eq!(
+            l2_bounds(&[q(1, 1)], 0),
+            Err(LpNormError::InvalidPrecision { bits: 0 })
+        );
     }
 }

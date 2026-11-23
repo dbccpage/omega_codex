@@ -599,64 +599,81 @@ impl Phi1Functional {
     }
 }
 
-/// Floating replay measurements. These are not a verified exact quotient value.
-#[derive(Debug, Clone, Copy, PartialEq)]
+/// Exact replay measurements of a rational primal/dual proposal. These are
+/// measurements, not a verified quotient value or an admission.
+#[derive(Debug, Clone, PartialEq, Eq)]
 pub struct PrimalDualDiagnostic {
-    pub primal_mass: f64,
-    pub dual_pairing: f64,
-    pub identity_defect: f64,
-    pub dual_boundary_defect: f64,
-    pub dual_norm_defect: f64,
+    pub primal_mass: BigRational,
+    pub dual_pairing: BigRational,
+    pub identity_defect: BigRational,
+    pub dual_boundary_defect: BigRational,
+    pub dual_norm_defect: BigRational,
 }
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, thiserror::Error)]
 pub enum PrimalDualDiagnosticError {
     #[error("primal/dual diagnostic dimensions differ")]
     DimensionMismatch,
-    #[error("primal/dual diagnostic contains nonfinite input or arithmetic")]
+    #[error("primal/dual diagnostic contains an entry with a zero denominator")]
     NonFinite,
 }
 
+fn max_abs(values: impl Iterator<Item = BigRational>) -> BigRational {
+    values.fold(BigRational::zero(), |acc, v| {
+        let a = v.abs();
+        if a > acc {
+            a
+        } else {
+            acc
+        }
+    })
+}
+
 impl Phi1Functional {
-    /// Measure a floating primal/dual proposal. The caller decides policy over
-    /// the result; no tolerance, admission status, or authorization is accepted here.
+    /// Measure a rational primal/dual proposal exactly. `d0` is given by rows,
+    /// one row per entry of `omega`. The caller decides policy over the result;
+    /// no tolerance, admission status, or authorization is accepted here.
     pub fn diagnose_primal_dual(
-        d0: &nalgebra::DMatrix<f64>,
-        omega: &nalgebra::DVector<f64>,
-        alpha: &nalgebra::DVector<f64>,
-        dual: &nalgebra::DVector<f64>,
+        d0: &[Vec<BigRational>],
+        omega: &[BigRational],
+        alpha: &[BigRational],
+        dual: &[BigRational],
     ) -> Result<PrimalDualDiagnostic, PrimalDualDiagnosticError> {
-        if d0.nrows() != omega.len() || d0.ncols() != alpha.len() || dual.len() != omega.len() {
+        if d0.len() != omega.len()
+            || d0.iter().any(|row| row.len() != alpha.len())
+            || dual.len() != omega.len()
+        {
             return Err(PrimalDualDiagnosticError::DimensionMismatch);
         }
         if d0
             .iter()
-            .chain(omega.iter())
-            .chain(alpha.iter())
-            .chain(dual.iter())
-            .any(|x| !x.is_finite())
+            .flatten()
+            .chain(omega)
+            .chain(alpha)
+            .chain(dual)
+            .any(|x| x.denom().is_zero())
         {
             return Err(PrimalDualDiagnosticError::NonFinite);
         }
-        let residual = omega - d0 * alpha;
-        let primal_mass = Self::unweighted_l1_diagnostic(residual.as_slice());
-        let dual_pairing = dual.dot(omega);
-        let boundary = d0.transpose() * dual;
-        let dual_boundary_defect = boundary.iter().map(|x| x.abs()).fold(0.0, f64::max);
-        let dual_norm_defect = (dual.iter().map(|x| x.abs()).fold(0.0, f64::max) - 1.0).max(0.0);
-        let identity_defect = (primal_mass - dual_pairing).abs();
-        if [
-            primal_mass,
-            dual_pairing,
-            dual_boundary_defect,
-            dual_norm_defect,
-            identity_defect,
-        ]
-        .iter()
-        .any(|x| !x.is_finite())
-        {
-            return Err(PrimalDualDiagnosticError::NonFinite);
-        }
+        let residual: Vec<BigRational> = d0
+            .iter()
+            .zip(omega)
+            .map(|(row, w)| w - dot(row, alpha))
+            .collect();
+        let primal_mass = l1_mass(&residual);
+        let dual_pairing = dot(dual, omega);
+        let dual_boundary_defect = max_abs((0..alpha.len()).map(|j| {
+            d0.iter()
+                .zip(dual)
+                .fold(BigRational::zero(), |acc, (row, y)| acc + &row[j] * y)
+        }));
+        let excess = max_abs(dual.iter().cloned()) - BigRational::from_integer(1.into());
+        let dual_norm_defect = if excess.is_positive() {
+            excess
+        } else {
+            BigRational::zero()
+        };
+        let identity_defect = (&primal_mass - &dual_pairing).abs();
         Ok(PrimalDualDiagnostic {
             primal_mass,
             dual_pairing,
@@ -667,46 +684,47 @@ impl Phi1Functional {
     }
 }
 
-#[derive(Debug, Clone, PartialEq, thiserror::Error)]
+#[derive(Debug, Clone, PartialEq, Eq, thiserror::Error)]
 pub enum DualWitnessError {
     #[error("dual and primal must have the same length")]
     DimensionMismatch,
-    #[error("dual or primal entry is non-finite")]
+    #[error("dual, primal or claimed entry has a zero denominator")]
     NonFiniteEntry,
     #[error("dual norm exceeds the unit bound")]
     DualNormBoundViolation,
     #[error("claimed evaluation {claimed} does not equal pairing {computed}")]
-    EvaluationMismatch { claimed: f64, computed: f64 },
+    EvaluationMismatch {
+        claimed: BigRational,
+        computed: BigRational,
+    },
 }
 
 impl Phi1Functional {
-    /// Bounded finite pairing only; this does not establish primal optimality.
+    /// Bounded finite pairing only, decided exactly on ℚ; this does not
+    /// establish primal optimality.
     pub fn verify_display_dual_pairing(
-        dual: &[f64],
-        primal: &[f64],
-        claimed_evaluation: f64,
-    ) -> Result<f64, DualWitnessError> {
+        dual: &[BigRational],
+        primal: &[BigRational],
+        claimed_evaluation: &BigRational,
+    ) -> Result<BigRational, DualWitnessError> {
         if dual.len() != primal.len() {
             return Err(DualWitnessError::DimensionMismatch);
         }
-        if dual.iter().any(|v| !v.is_finite())
-            || primal.iter().any(|v| !v.is_finite())
-            || !claimed_evaluation.is_finite()
+        if dual
+            .iter()
+            .chain(primal)
+            .chain(std::iter::once(claimed_evaluation))
+            .any(|v| v.denom().is_zero())
         {
             return Err(DualWitnessError::NonFiniteEntry);
         }
-        let linf = dual.iter().map(|v| v.abs()).fold(0.0_f64, f64::max);
-        if linf > 1.0 {
+        if max_abs(dual.iter().cloned()) > BigRational::from_integer(1.into()) {
             return Err(DualWitnessError::DualNormBoundViolation);
         }
-        let computed = dual
-            .iter()
-            .zip(primal.iter())
-            .map(|(y, x)| y * x)
-            .sum::<f64>();
-        if computed != claimed_evaluation {
+        let computed = dot(dual, primal);
+        if &computed != claimed_evaluation {
             return Err(DualWitnessError::EvaluationMismatch {
-                claimed: claimed_evaluation,
+                claimed: claimed_evaluation.clone(),
                 computed,
             });
         }
@@ -1118,46 +1136,48 @@ mod ownership_replay_tests {
         .is_none());
     }
     #[test]
-    fn floating_replay_refuses_shapes_nonfinite_inputs_and_overflow() {
-        use nalgebra::{DMatrix, DVector};
-        let d0 = DMatrix::from_row_slice(2, 1, &[1.0, 1.0]);
-        let v = |x: &[f64]| DVector::from_column_slice(x);
-        let result = Phi1Functional::diagnose_primal_dual(
-            &d0,
-            &v(&[2.0, 0.0]),
-            &v(&[1.0]),
-            &v(&[1.0, -1.0]),
-        )
-        .unwrap();
+    fn exact_replay_refuses_shapes_and_undefined_inputs() {
+        let d0 = vec![vec![q(1)], vec![q(1)]];
+        let result =
+            Phi1Functional::diagnose_primal_dual(&d0, &[q(2), q(0)], &[q(1)], &[q(1), q(-1)])
+                .unwrap();
         assert_eq!(
             (
-                result.primal_mass,
-                result.dual_pairing,
-                result.identity_defect
+                result.primal_mass.clone(),
+                result.dual_pairing.clone(),
+                result.identity_defect.clone(),
+                result.dual_boundary_defect.clone(),
+                result.dual_norm_defect.clone()
             ),
-            (2.0, 2.0, 0.0)
+            (q(2), q(2), q(0), q(0), q(0))
         );
-        assert!(Phi1Functional::diagnose_primal_dual(
-            &d0,
-            &v(&[2.0]),
-            &v(&[1.0]),
-            &v(&[1.0, -1.0])
-        )
-        .is_err());
-        assert!(Phi1Functional::diagnose_primal_dual(
-            &d0,
-            &v(&[f64::INFINITY, 0.0]),
-            &v(&[1.0]),
-            &v(&[1.0, -1.0])
-        )
-        .is_err());
-        assert!(Phi1Functional::diagnose_primal_dual(
-            &d0,
-            &v(&[f64::MAX, f64::MAX]),
-            &v(&[-f64::MAX]),
-            &v(&[1.0, -1.0])
-        )
-        .is_err());
+        assert!(
+            Phi1Functional::diagnose_primal_dual(&d0, &[q(2)], &[q(1)], &[q(1), q(-1)]).is_err()
+        );
+        let undefined = BigRational::new_raw(1.into(), 0.into());
+        assert_eq!(
+            Phi1Functional::diagnose_primal_dual(&d0, &[undefined, q(0)], &[q(1)], &[q(1), q(-1)]),
+            Err(PrimalDualDiagnosticError::NonFinite)
+        );
+    }
+    #[test]
+    fn exact_dual_pairing_refuses_norm_and_mismatch() {
+        let half = BigRational::new(1.into(), 2.into());
+        assert_eq!(
+            Phi1Functional::verify_display_dual_pairing(&[half.clone()], &[q(3)], &q(1)),
+            Err(DualWitnessError::EvaluationMismatch {
+                claimed: q(1),
+                computed: BigRational::new(3.into(), 2.into()),
+            })
+        );
+        assert_eq!(
+            Phi1Functional::verify_display_dual_pairing(&[half], &[q(2)], &q(1)),
+            Ok(q(1))
+        );
+        assert_eq!(
+            Phi1Functional::verify_display_dual_pairing(&[q(2)], &[q(1)], &q(2)),
+            Err(DualWitnessError::DualNormBoundViolation)
+        );
     }
     #[test]
     fn binary_projection_matches_independent_exhaustion_and_reports_caps() {

@@ -5,10 +5,13 @@
 //! AuthorityEffect: None.
 
 pub mod cert_channel_capacity;
+pub mod cert_claim_terms_gate;
 pub mod cert_cohomology_admission;
+pub mod cert_cohomology_c011;
 pub mod cert_hodge_decomp;
 pub mod cert_lggr_soundness;
 pub mod cert_phi1_distribution;
+pub mod cert_reasoning_gates;
 pub mod compliance;
 pub mod data_cochain_packet;
 pub mod data_difference_ledger;
@@ -16,6 +19,7 @@ pub mod data_repair_packet;
 pub mod finite_belief_game;
 pub mod router_plan_grammar;
 pub mod router_structure_extension;
+pub mod router_swarm_learning_client;
 pub mod solver_cohomology_mayer_vietoris;
 pub mod solver_cohomology_quotient_phi1;
 pub mod solver_cohomology_sheaf;
@@ -25,6 +29,7 @@ pub mod solver_convex_finite_hull;
 pub mod solver_convex_vertex_enum;
 pub mod solver_crn_deficiency;
 pub mod solver_descent_gradient;
+pub mod solver_f2_cubic_fibre_peel;
 pub mod solver_fixpoint_operator;
 pub mod solver_flow_gomory_hu;
 pub mod solver_flow_network_simplex;

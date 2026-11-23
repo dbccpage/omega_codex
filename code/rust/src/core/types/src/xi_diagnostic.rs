@@ -9,10 +9,11 @@
 //! both exact $\Phi_1$ and $\Gamma_2$ comparison keys tie.
 
 use engine_functional::phi1::VerifiedExactPhi1;
-use engine_functional::xi::XiComputation;
+use engine_functional::xi::{XiBounds, XiComputation};
 use engine_kernel::evidence::{
     CarrierManifestHash, CertifiedScalar, CheckerRef, Hash256, ReplayHash, ToleranceProfileHash,
 };
+use num_traits::Signed;
 use serde::{Deserialize, Serialize};
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Hash, Serialize, Deserialize)]
@@ -30,8 +31,8 @@ pub enum AuthorityCeiling {
 /// both exact Phi1 and Gamma2 keys tie. This carrier cannot authorize a move.
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct XiDiagnostic {
-    /// The $\Xi$ display value. Not for certifier branch logic.
-    pub display_value: f64,
+    /// Exact rational bounds on $\Xi$. Not for certifier branch logic.
+    pub bounds: XiBounds,
     /// Certified interval or exact scalar representation of Xi.
     pub certified_value: Option<CertifiedScalar>,
 
@@ -51,10 +52,8 @@ pub struct XiDiagnosticRef {
 
 #[derive(Debug, thiserror::Error)]
 pub enum XiDiagnosticError {
-    #[error("non-finite Xi display value: {0}")]
-    NonFinite(f64),
-    #[error("negative Xi display value: {0}")]
-    Negative(f64),
+    #[error("Xi bounds are inverted or negative")]
+    InvalidBounds,
     #[error("Missing required replay/evidence hash bindings for certifier use")]
     MissingBindings,
     #[error("Authority ceiling violation")]
@@ -78,17 +77,16 @@ impl XiDiagnostic {
         if !xi_comp.matches_phi1(phi1) {
             return Err(XiDiagnosticError::MissingBindings);
         }
-        let display_value = xi_comp.value().ok_or(XiDiagnosticError::MissingBindings)?;
-
-        if !display_value.is_finite() {
-            return Err(XiDiagnosticError::NonFinite(display_value));
-        }
-        if display_value < 0.0 {
-            return Err(XiDiagnosticError::Negative(display_value));
+        let bounds = xi_comp.bounds().ok_or(XiDiagnosticError::MissingBindings)?;
+        if bounds.lower.is_negative()
+            || bounds.lower > bounds.upper
+            || bounds.squared_lower > bounds.squared_upper
+        {
+            return Err(XiDiagnosticError::InvalidBounds);
         }
 
         Ok(Self {
-            display_value,
+            bounds,
             certified_value,
             input_hash,
             carrier_hash,
@@ -100,7 +98,7 @@ impl XiDiagnostic {
     }
 }
 
-// Origin: code/rust/src/engine/engine_types/src/xi_diagnostic.rs
+// Origin: code/rust/src/core/types/src/xi_diagnostic.rs
 // Claim: urn:omega:crates_rs:omega-types:xi-diagnostic:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
@@ -148,12 +146,12 @@ mod tests {
         )
     }
 
-    fn tie_breaker(phi1: &VerifiedExactPhi1, tolerance: f64) -> XiComputation {
+    fn tie_breaker(phi1: &VerifiedExactPhi1, precision_bits: u32) -> XiComputation {
         XiFunctional::compute(
             phi1.primal_residual(),
             phi1.dual_witness(),
             phi1.value(),
-            tolerance,
+            precision_bits,
             true,
         )
     }
@@ -190,7 +188,7 @@ mod tests {
     #[test]
     fn xi_diagnostic_rejects_invalid_computation() {
         let phi1 = positive_phi1();
-        let invalid = XiFunctional::compute(&[r(1)], &[r(0)], &r(1), 0.0, true);
+        let invalid = XiFunctional::compute(&[r(1)], &[r(0)], &r(1), 64, true);
         assert!(matches!(
             make_diagnostic(&phi1, &invalid),
             Err(XiDiagnosticError::MissingBindings)
@@ -199,10 +197,22 @@ mod tests {
 
     #[test]
     fn xi_diagnostic_rejects_non_finite_display_value() {
+        // Exact inputs have no NaN; the undefined value is a zero denominator.
         let phi1 = positive_phi1();
-        for tolerance in [f64::NAN, f64::INFINITY] {
+        let undefined = num_rational::BigRational::new_raw(1.into(), 0.into());
+        let invalid = XiFunctional::compute(&[undefined, r(0)], &[r(1), r(1)], &r(1), 64, true);
+        assert!(matches!(
+            make_diagnostic(&phi1, &invalid),
+            Err(XiDiagnosticError::MissingBindings)
+        ));
+    }
+
+    #[test]
+    fn xi_diagnostic_rejects_out_of_range_precision() {
+        let phi1 = positive_phi1();
+        for bits in [0, engine_kernel::elementary::MAX_PRECISION_BITS + 1] {
             assert!(matches!(
-                make_diagnostic(&phi1, &tie_breaker(&phi1, tolerance)),
+                make_diagnostic(&phi1, &tie_breaker(&phi1, bits)),
                 Err(XiDiagnosticError::MissingBindings)
             ));
         }
@@ -211,7 +221,7 @@ mod tests {
     #[test]
     fn xi_diagnostic_rejects_negative_display_value() {
         let phi1 = positive_phi1();
-        let invalid = XiFunctional::compute(&[r(1)], &[r(-1)], &r(-1), 0.0, true);
+        let invalid = XiFunctional::compute(&[r(1)], &[r(-1)], &r(-1), 64, true);
         assert!(matches!(
             make_diagnostic(&phi1, &invalid),
             Err(XiDiagnosticError::MissingBindings)
@@ -221,8 +231,12 @@ mod tests {
     #[test]
     fn xi_diagnostic_accepts_finite_nonnegative_tie_breaker() {
         let phi1 = positive_phi1();
-        let diagnostic = make_diagnostic(&phi1, &tie_breaker(&phi1, 0.0)).unwrap();
-        assert!((diagnostic.display_value - 0.5_f64.sqrt()).abs() < 1e-12);
+        let diagnostic = make_diagnostic(&phi1, &tie_breaker(&phi1, 64)).unwrap();
+        // Ξ = √(1/2): exact rational bounds bracket it, and Ξ² = 1/2 is enclosed.
+        let half = engine_kernel::exact(1, 2);
+        let b = &diagnostic.bounds;
+        assert!(&b.lower * &b.lower <= half && half <= &b.upper * &b.upper);
+        assert!(b.squared_lower <= half && half <= b.squared_upper);
         assert_eq!(
             diagnostic.authority_ceiling,
             AuthorityCeiling::DiagnosticOnly
@@ -233,8 +247,8 @@ mod tests {
     #[test]
     fn xi_diagnostic_accepts_exact_zero_computation() {
         let phi1 = verified_phi1();
-        let diagnostic = make_diagnostic(&phi1, &tie_breaker(&phi1, 0.0)).unwrap();
-        assert_eq!(diagnostic.display_value, 0.0);
+        let diagnostic = make_diagnostic(&phi1, &tie_breaker(&phi1, 64)).unwrap();
+        assert!(diagnostic.bounds.is_exact() && diagnostic.bounds.lower == engine_kernel::integer(0));
     }
 
     #[test]
@@ -242,11 +256,11 @@ mod tests {
         let zero = verified_phi1();
         let positive = positive_phi1();
         assert!(matches!(
-            make_diagnostic(&positive, &tie_breaker(&zero, 0.0)),
+            make_diagnostic(&positive, &tie_breaker(&zero, 64)),
             Err(XiDiagnosticError::MissingBindings)
         ));
         assert!(matches!(
-            make_diagnostic(&zero, &tie_breaker(&positive, 0.0)),
+            make_diagnostic(&zero, &tie_breaker(&positive, 64)),
             Err(XiDiagnosticError::MissingBindings)
         ));
     }

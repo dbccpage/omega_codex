@@ -1,19 +1,41 @@
-use nalgebra::{DMatrix, DVector};
-use num_complex::Complex64;
-use num_traits::{Signed, Zero};
+//! Ξ: the primal-dual density tie-breaker, decided on ℚ.
+//!
+//! For a saturated Φ₁ certificate (residual `h`, dual witness `φ`, with
+//! `⟨φ, h⟩ = Φ₁ > 0`) the conditional density lifts are the pure states
+//! `ψ(v)_e = sign(v_e) · √(|v_e| / ‖v‖₁)`. Their overlap is
+//!
+//! ```text
+//! o = ⟨ψ(h) | ψ(φ)⟩ = Σ_e sign(h_e φ_e) · √(|h_e φ_e| / (‖h‖₁ ‖φ‖₁))
+//! ```
+//!
+//! and the half-normalized trace distance is `Ξ = √(1 − o²)`; the unhalved
+//! trace norm is `2Ξ`. Each `√` is a surd, so Ξ has no exact rational form in
+//! general. This module never takes a float: every term is either an exact
+//! rational square root (numerator and denominator perfect squares) or an
+//! exact rational enclosure of width at most `2^-bits` from
+//! [`engine_kernel::elementary::sqrt_enclosure`]. The result is [`XiBounds`]:
+//! rational lower and upper bounds on Ξ² and on Ξ, which coincide when Ξ is
+//! rational. A tie-break may use Ξ only where two bounds are disjoint.
+//!
+//! AuthorityEffect: None. Ξ is a tertiary tie-breaker, never an authority.
+
+use num_bigint::BigInt;
+use num_traits::{One, Signed, Zero};
+use engine_kernel::elementary::{sqrt_enclosure, MAX_PRECISION_BITS};
+use engine_kernel::interval::Interval;
 use engine_kernel::Exact;
 use serde::{Deserialize, Serialize};
 
-/// Conditional density lift ρ(v) as a density matrix.
+/// Conditional density lift of a vector `v`, held exactly.
 ///
-/// This is a scale-invariant representation of the vector v:
-/// - `ψ(v)_e = sign(v_e) · √(|v_e|/‖v‖₁)`
-/// - `ρ(v) = |ψ⟩⟨ψ|` (rank-1 density matrix)
-#[derive(Debug, Clone, Serialize, Deserialize)]
+/// `ψ(v)_e = signs[e] · √(probabilities[e])`, with
+/// `probabilities[e] = |v_e| / ‖v‖₁` (they sum to one). The amplitudes
+/// themselves are surds and are not materialized; `ρ(v) = |ψ⟩⟨ψ|`.
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct DensityLift {
-    pub density_matrix: DMatrix<Complex64>,
-    pub state_vector: DVector<Complex64>,
-    pub total_mass: f64,
+    pub total_mass: Exact,
+    pub signs: Vec<i8>,
+    pub probabilities: Vec<Exact>,
 }
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Hash, Serialize, Deserialize)]
@@ -21,23 +43,74 @@ pub enum XiValidity {
     Valid,
     SaturationFailed,
     DensityLiftUndefined,
+    /// A zero denominator, a negative Φ₁, or an empty residual.
     NonFiniteInput,
     FirewallNotChecked,
+    /// The precision lies outside `1..=MAX_PRECISION_BITS`.
+    PrecisionOutOfRange,
 }
 
-/// Evaluator-owned magnitude. A wire scalar cannot construct this result.
+/// Exact rational bounds on Ξ and Ξ², in the normalization that was asked for.
+///
+/// `squared_lower ≤ Ξ² ≤ squared_upper` and `lower ≤ Ξ ≤ upper`. When the
+/// overlap is rational the squared bounds coincide; when Ξ is rational all
+/// four coincide. Each non-exact square root contributes at most `2^-bits`.
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct XiBounds {
+    pub squared_lower: Exact,
+    pub squared_upper: Exact,
+    pub lower: Exact,
+    pub upper: Exact,
+    pub precision_bits: u32,
+    pub half_normalized: bool,
+}
+
+impl XiBounds {
+    fn zero(precision_bits: u32, half_normalized: bool) -> Self {
+        Self {
+            squared_lower: Exact::zero(),
+            squared_upper: Exact::zero(),
+            lower: Exact::zero(),
+            upper: Exact::zero(),
+            precision_bits,
+            half_normalized,
+        }
+    }
+
+    /// Ξ² is known exactly.
+    pub fn squared_is_exact(&self) -> bool {
+        self.squared_lower == self.squared_upper
+    }
+
+    /// Ξ is known exactly.
+    pub fn is_exact(&self) -> bool {
+        self.lower == self.upper
+    }
+
+    /// The exact Ξ, when it is rational.
+    pub fn exact_value(&self) -> Option<&Exact> {
+        self.is_exact().then_some(&self.lower)
+    }
+
+    /// `self` is certainly smaller than `other`: the bounds are disjoint.
+    pub fn certainly_below(&self, other: &XiBounds) -> bool {
+        self.half_normalized == other.half_normalized && self.upper < other.lower
+    }
+}
+
+/// Evaluator-owned bounds. A wire value cannot construct this result.
 ///
 /// ```compile_fail
 /// use engine_functional::xi::XiResult;
 /// let forged: XiResult = serde_json::from_str("{}").unwrap();
 /// ```
 /// ```compile_fail
-/// use engine_functional::xi::XiResult;
-/// fn overwrite(result: &mut XiResult) { result.value = 4.0; }
+/// use engine_functional::xi::{XiBounds, XiResult};
+/// fn overwrite(result: &mut XiResult, b: XiBounds) { result.bounds = b; }
 /// ```
 #[derive(Debug, Clone, Serialize)]
 pub struct XiResult {
-    value: f64,
+    bounds: XiBounds,
     validity: XiValidity,
     primal_density: Option<DensityLift>,
     dual_density: Option<DensityLift>,
@@ -51,8 +124,8 @@ pub struct XiResult {
 }
 
 impl XiResult {
-    pub fn value(&self) -> f64 {
-        self.value
+    pub fn bounds(&self) -> &XiBounds {
+        &self.bounds
     }
     pub fn validity(&self) -> XiValidity {
         self.validity
@@ -70,7 +143,10 @@ impl XiResult {
 
 #[derive(Debug, Clone, Serialize)]
 enum XiComputationKind {
-    ExactZero,
+    ExactZero {
+        precision_bits: u32,
+        half_normalized: bool,
+    },
     ValidTieBreaker(XiResult),
     Invalid(XiValidity),
 }
@@ -90,7 +166,7 @@ pub struct XiComputation {
 
 impl XiComputation {
     pub fn is_exact_zero(&self) -> bool {
-        matches!(self.kind, XiComputationKind::ExactZero)
+        matches!(self.kind, XiComputationKind::ExactZero { .. })
     }
     pub fn result(&self) -> Option<&XiResult> {
         match &self.kind {
@@ -98,16 +174,26 @@ impl XiComputation {
             _ => None,
         }
     }
-    pub fn value(&self) -> Option<f64> {
+    /// The bounds on Ξ: a point at zero for an exact repair, `None` if invalid.
+    pub fn bounds(&self) -> Option<XiBounds> {
         match &self.kind {
-            XiComputationKind::ExactZero => Some(0.0),
-            XiComputationKind::ValidTieBreaker(result) => Some(result.value),
+            XiComputationKind::ExactZero {
+                precision_bits,
+                half_normalized,
+            } => Some(XiBounds::zero(*precision_bits, *half_normalized)),
+            XiComputationKind::ValidTieBreaker(result) => Some(result.bounds.clone()),
             XiComputationKind::Invalid(_) => None,
+        }
+    }
+    pub fn validity(&self) -> XiValidity {
+        match &self.kind {
+            XiComputationKind::Invalid(validity) => *validity,
+            _ => XiValidity::Valid,
         }
     }
     pub fn matches_phi1(&self, phi1: &crate::phi1::VerifiedExactPhi1) -> bool {
         match &self.kind {
-            XiComputationKind::ExactZero => phi1.value().is_zero(),
+            XiComputationKind::ExactZero { .. } => phi1.value().is_zero(),
             XiComputationKind::ValidTieBreaker(result) => {
                 &result.phi1_value == phi1.value()
                     && result.primal_residual == phi1.primal_residual()
@@ -118,138 +204,135 @@ impl XiComputation {
     }
 }
 
-#[derive(Debug, thiserror::Error)]
+#[derive(Debug, Clone, PartialEq, Eq, thiserror::Error)]
 pub enum XiError {
-    #[error("non-finite vector entries in input")]
+    #[error("a vector entry has a zero denominator")]
     NonFiniteInput,
     #[error("zero mass in density lift")]
     ZeroMass,
-    #[error("density-lift tolerance must be finite and nonnegative")]
-    InvalidTolerance,
+    #[error("precision of {0} bits is outside 1..={max}", max = MAX_PRECISION_BITS)]
+    PrecisionOutOfRange(u32),
 }
 
-/// Ξ: Primal-dual density tie-breaker diagnostic.
-///
-/// Computes the trace distance between conditional density lifts.
+/// The exact rational square root of `q ≥ 0`, if `q` is a rational square.
+fn rational_sqrt(q: &Exact) -> Option<Exact> {
+    if q.is_negative() {
+        return None;
+    }
+    let (n, d) = (q.numer(), q.denom());
+    let (rn, rd): (BigInt, BigInt) = (n.sqrt(), d.sqrt());
+    (&rn * &rn == *n && &rd * &rd == *d).then(|| Exact::new(rn, rd))
+}
+
+/// An exact enclosure of `√q`: a point when `q` is a rational square,
+/// otherwise width at most `2^-bits`.
+fn sqrt_bounds(q: &Exact, bits: u32) -> Result<Interval, XiError> {
+    if let Some(root) = rational_sqrt(q) {
+        return Ok(Interval::point(root));
+    }
+    sqrt_enclosure(q, bits).map_err(|_| XiError::PrecisionOutOfRange(bits))
+}
+
+/// Ξ: Primal-dual density tie-breaker diagnostic, exact on ℚ.
 pub struct XiFunctional;
 
 impl XiFunctional {
-    fn build_density_state_vector(
-        vector: &DVector<f64>,
-        total_mass: f64,
-    ) -> Result<DVector<Complex64>, XiError> {
-        // Compute the conditional state vector: ψ_e = sign(v_e) · √(|v_e|/M)
-        let n = vector.len();
-        let mut state_vector = DVector::from_element(n, Complex64::new(0.0, 0.0));
-
-        for i in 0..n {
-            let v_i = vector[i];
-            let sign = if v_i >= 0.0 { 1.0 } else { -1.0 };
-            let magnitude = (v_i.abs() / total_mass).sqrt();
-            if !magnitude.is_finite() {
-                return Err(XiError::NonFiniteInput);
-            }
-            state_vector[i] = Complex64::new(sign * magnitude, 0.0);
-        }
-        Ok(state_vector)
-    }
-
-    /// Compute the conditional density lift ρ(v) for a vector v.
-    pub fn compute_density_lift(
-        vector: &DVector<f64>,
-        tolerance: f64,
-    ) -> Result<DensityLift, XiError> {
-        // A non-finite or negative tolerance makes `mass <= tolerance` false
-        // for a zero vector, and the following division then yields NaN.
-        if !tolerance.is_finite() || tolerance < 0.0 {
-            return Err(XiError::InvalidTolerance);
-        }
-        if vector.iter().any(|&x| !x.is_finite()) {
+    /// The exact conditional density lift `ρ(v)`.
+    pub fn density_lift(vector: &[Exact]) -> Result<DensityLift, XiError> {
+        if vector.iter().any(|value| value.denom().is_zero()) {
             return Err(XiError::NonFiniteInput);
         }
-
-        // Compute total mass M(v) = ‖v‖₁
-        let total_mass: f64 = vector.iter().map(|&x| x.abs()).sum();
-        if !total_mass.is_finite() {
-            return Err(XiError::NonFiniteInput);
-        }
-
-        // If mass is zero, the lift is undefined
-        if total_mass <= tolerance {
+        let total_mass = vector.iter().fold(Exact::zero(), |acc, v| acc + v.abs());
+        if total_mass.is_zero() {
             return Err(XiError::ZeroMass);
         }
-
-        let state_vector = Self::build_density_state_vector(vector, total_mass)?;
-
-        // Compute the density matrix: ρ = |ψ⟩⟨ψ|
-        let n = vector.len();
-        let mut density_matrix = DMatrix::from_element(n, n, Complex64::new(0.0, 0.0));
-        for i in 0..n {
-            for j in 0..n {
-                density_matrix[(i, j)] = state_vector[i] * state_vector[j].conj();
-            }
-        }
-
         Ok(DensityLift {
-            density_matrix,
-            state_vector,
+            signs: vector
+                .iter()
+                .map(|v| {
+                    if v.is_negative() {
+                        -1
+                    } else if v.is_zero() {
+                        0
+                    } else {
+                        1
+                    }
+                })
+                .collect(),
+            probabilities: vector.iter().map(|v| v.abs() / &total_mass).collect(),
             total_mass,
         })
     }
 
-    /// Compute the trace distance between two pure-state density vectors.
+    /// Exact bounds on the trace distance between two pure-state lifts.
     ///
-    /// For rank-1 pure-state density matrices `ρ_ψ = |ψ⟩⟨ψ|` and `ρ_φ = |φ⟩⟨φ|`,
-    /// the half-normalized trace distance is:
-    /// ```text
-    /// D(ρ_ψ, ρ_φ) = sqrt(1 - |⟨ψ|φ⟩|²)
-    /// ```
-    /// Unhalved trace norm is:
-    /// ```text
-    /// 2 * sqrt(1 - |⟨ψ|φ⟩|²)
-    /// ```
-    pub fn pure_state_trace_distance(
-        psi: &DVector<Complex64>,
-        phi: &DVector<Complex64>,
+    /// `Ξ_half = √(1 − o²)` with `o = Σ_e s_e √(p_e q_e)`; unhalved is `2 Ξ_half`.
+    pub fn pure_state_trace_distance_bounds(
+        left: &DensityLift,
+        right: &DensityLift,
+        precision_bits: u32,
         half_normalized: bool,
-    ) -> f64 {
-        let finite_state = |state: &DVector<Complex64>| {
-            state
-                .iter()
-                .all(|entry| entry.re.is_finite() && entry.im.is_finite())
-        };
-        // Zip would drop the longer tail and report a distance for a different pair.
-        if psi.len() != phi.len() || !finite_state(psi) || !finite_state(phi) {
-            return f64::NAN;
+    ) -> Result<XiBounds, XiError> {
+        if precision_bits == 0 || precision_bits > MAX_PRECISION_BITS {
+            return Err(XiError::PrecisionOutOfRange(precision_bits));
         }
-        // Compute inner product ⟨ψ|φ⟩
-        let inner_product: Complex64 = psi.iter().zip(phi.iter()).map(|(p, d)| p.conj() * d).sum();
-        let overlap = inner_product.norm_sqr(); // |⟨ψ|φ⟩|²
-
-        // Cap overlap to 1.0 to avoid floating point precision issues
-        let overlap = overlap.clamp(0.0, 1.0);
-        let dist = f64::sqrt(1.0 - overlap);
-
-        if half_normalized {
-            dist
+        if left.probabilities.len() != right.probabilities.len()
+            || left.signs.len() != left.probabilities.len()
+            || right.signs.len() != right.probabilities.len()
+        {
+            return Err(XiError::NonFiniteInput);
+        }
+        let mut overlap = Interval::point(Exact::zero());
+        for e in 0..left.probabilities.len() {
+            let sign = left.signs[e] * right.signs[e];
+            if sign == 0 {
+                continue;
+            }
+            let term = sqrt_bounds(
+                &(&left.probabilities[e] * &right.probabilities[e]),
+                precision_bits,
+            )?;
+            overlap = if sign > 0 {
+                overlap.add(&term)
+            } else {
+                overlap.sub(&term)
+            };
+        }
+        // Cauchy–Schwarz: |o| ≤ 1 for unit vectors, so clamping loses nothing.
+        let one = Exact::one();
+        let clamp = |x: &Exact| x.clone().max(-one.clone()).min(one.clone());
+        let overlap = Interval::new(clamp(overlap.lo()), clamp(overlap.hi()));
+        let overlap_sq = overlap.sq();
+        let half_sq_lo = (&one - overlap_sq.hi()).max(Exact::zero());
+        let half_sq_hi = (&one - overlap_sq.lo()).max(Exact::zero());
+        let half = Interval::new(
+            sqrt_bounds(&half_sq_lo, precision_bits)?.lo().clone(),
+            sqrt_bounds(&half_sq_hi, precision_bits)?.hi().clone(),
+        );
+        let (scale, scale_sq) = if half_normalized {
+            (Exact::one(), Exact::one())
         } else {
-            2.0 * dist
-        }
+            (engine_kernel::integer(2), engine_kernel::integer(4))
+        };
+        Ok(XiBounds {
+            squared_lower: half_sq_lo * &scale_sq,
+            squared_upper: half_sq_hi * &scale_sq,
+            lower: half.lo() * &scale,
+            upper: half.hi() * &scale,
+            precision_bits,
+            half_normalized,
+        })
     }
 
-    /// Compute Ξ(P,ω) = ‖ρ(h₁*) - ρ(φ*)‖_tr from exact inputs.
+    /// Compute Ξ(P,ω) = ‖ρ(h₁*) − ρ(φ*)‖_tr from exact inputs, as exact bounds.
     ///
-    /// Everything that gates admission is decided on ℚ: Φ₁ = 0, and the
-    /// primal-dual saturation ⟨φ*, h₁*⟩ = Φ₁. Only the returned magnitude is a
-    /// float, because Ξ is a trace distance `sqrt(1 - |⟨ψ|φ⟩|²)` over density
-    /// lifts whose entries are `√(|v_e|/M)` — a sum of surds, with no exact
-    /// rational form. It is typed [`XiState::UncertifiedFloat`] downstream and
-    /// may only separate candidates the exact functionals already tied.
+    /// Every gate is decided on ℚ: Φ₁ = 0 (exact repair, Ξ = 0), equal
+    /// lengths, and the primal-dual saturation ⟨φ*, h₁*⟩ = Φ₁.
     pub fn compute(
         primal_residual: &[Exact],
         dual_witness: &[Exact],
         phi1_value: &Exact,
-        tolerance: f64,
+        precision_bits: u32,
         half_normalized: bool,
     ) -> XiComputation {
         XiComputation {
@@ -257,7 +340,7 @@ impl XiFunctional {
                 primal_residual,
                 dual_witness,
                 phi1_value,
-                tolerance,
+                precision_bits,
                 half_normalized,
             ),
         }
@@ -267,9 +350,12 @@ impl XiFunctional {
         primal_residual: &[Exact],
         dual_witness: &[Exact],
         phi1_value: &Exact,
-        tolerance: f64,
+        precision_bits: u32,
         half_normalized: bool,
     ) -> XiComputationKind {
+        if precision_bits == 0 || precision_bits > MAX_PRECISION_BITS {
+            return XiComputationKind::Invalid(XiValidity::PrecisionOutOfRange);
+        }
         if primal_residual
             .iter()
             .chain(dual_witness)
@@ -279,17 +365,16 @@ impl XiFunctional {
         {
             return XiComputationKind::Invalid(XiValidity::NonFiniteInput);
         }
-        // Φ₁ = 0 is exact repair, and it is decided on ℚ. Deciding it by
-        // `phi1 <= tolerance` reported a Φ₁ of 1/10^11 as an exact repair --
-        // the same defect class as a residual gate calling 1e-9 closed.
+        // Φ₁ = 0 is exact repair, and it is decided on ℚ, never by a tolerance.
         if phi1_value.is_zero() {
-            return XiComputationKind::ExactZero;
+            return XiComputationKind::ExactZero {
+                precision_bits,
+                half_normalized,
+            };
         }
-
         if primal_residual.len() != dual_witness.len() {
             return XiComputationKind::Invalid(XiValidity::DensityLiftUndefined);
         }
-
         // Saturation, decided on ℚ: ⟨φ*, h₁*⟩ = Φ₁ exactly, or Ξ is not admitted.
         let inner_product = primal_residual
             .iter()
@@ -298,50 +383,34 @@ impl XiFunctional {
         if inner_product != *phi1_value {
             return XiComputationKind::Invalid(XiValidity::SaturationFailed);
         }
-
-        // Past the exact gates. The lift itself needs reals.
-        let to_float = |values: &[Exact]| -> Option<DVector<f64>> {
-            values
-                .iter()
-                .map(engine_kernel::approximate)
-                .collect::<Option<Vec<f64>>>()
-                .map(DVector::from_vec)
-        };
-        let (Some(primal_f), Some(dual_f)) = (to_float(primal_residual), to_float(dual_witness))
-        else {
-            return XiComputationKind::Invalid(XiValidity::NonFiniteInput);
-        };
-
-        let primal_density = Self::compute_density_lift(&primal_f, tolerance);
-        let dual_density = Self::compute_density_lift(&dual_f, tolerance);
-
-        let (primal_lift, dual_lift) = match (primal_density, dual_density) {
+        let (primal_lift, dual_lift) = match (
+            Self::density_lift(primal_residual),
+            Self::density_lift(dual_witness),
+        ) {
             (Ok(p), Ok(d)) => (p, d),
-            (Err(XiError::NonFiniteInput | XiError::InvalidTolerance), _)
-            | (_, Err(XiError::NonFiniteInput | XiError::InvalidTolerance)) => {
+            (Err(XiError::NonFiniteInput), _) | (_, Err(XiError::NonFiniteInput)) => {
                 return XiComputationKind::Invalid(XiValidity::NonFiniteInput);
             }
-            _ => {
-                return XiComputationKind::Invalid(XiValidity::DensityLiftUndefined);
-            }
+            _ => return XiComputationKind::Invalid(XiValidity::DensityLiftUndefined),
         };
-
-        // Compute trace distance via pure-state formula
-        let value = Self::pure_state_trace_distance(
-            &primal_lift.state_vector,
-            &dual_lift.state_vector,
+        let bounds = match Self::pure_state_trace_distance_bounds(
+            &primal_lift,
+            &dual_lift,
+            precision_bits,
             half_normalized,
-        );
-        if !value.is_finite() {
-            return XiComputationKind::Invalid(XiValidity::NonFiniteInput);
-        }
-
+        ) {
+            Ok(bounds) => bounds,
+            Err(XiError::PrecisionOutOfRange(_)) => {
+                return XiComputationKind::Invalid(XiValidity::PrecisionOutOfRange)
+            }
+            Err(_) => return XiComputationKind::Invalid(XiValidity::DensityLiftUndefined),
+        };
         XiComputationKind::ValidTieBreaker(XiResult {
-            value,
+            bounds,
             validity: XiValidity::Valid,
             primal_density: Some(primal_lift),
             dual_density: Some(dual_lift),
-            // Established exactly above, before any float was taken.
+            // Established exactly above.
             saturation_verified: true,
             primal_residual: primal_residual.to_vec(),
             dual_witness: dual_witness.to_vec(),
@@ -350,222 +419,182 @@ impl XiFunctional {
     }
 }
 
-// Origin: code/rust/src/engine/engine_functional/src/xi.rs
+// Origin: code/rust/src/functional/src/xi.rs
 // Claim: urn:omega:crates_rs:omega-functional:xi:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
-// Computational-Profile: Numerical (floating-point convergence and error tolerance bound monitored)
+// Computational-Profile: Exact (BigRational; square roots enclosed by engine_kernel::elementary::sqrt_enclosure)
 // Mutation Accounting: killed=6, survived=0, demonstrably_equivalent=0, invalid=0, inconclusive=0, unrun=0 (rejects invalid/error mutant states)
 
 #[cfg(test)]
 mod tests {
     use super::*;
-    use approx::assert_relative_eq;
 
-    fn compute(
-        primal: &[Exact],
-        dual: &[Exact],
-        phi1: &Exact,
-        tolerance: f64,
-        half: bool,
-    ) -> XiComputationKind {
-        XiFunctional::compute(primal, dual, phi1, tolerance, half).kind
+    const BITS: u32 = 64;
+
+    fn compute(primal: &[Exact], dual: &[Exact], phi1: &Exact, half: bool) -> XiComputationKind {
+        XiFunctional::compute(primal, dual, phi1, BITS, half).kind
     }
 
     fn ex(value: i64) -> Exact {
         engine_kernel::integer(value)
     }
 
+    fn q(n: i64, d: i64) -> Exact {
+        engine_kernel::exact(n, d)
+    }
+
+    fn bounds(primal: &[Exact], dual: &[Exact], phi1: &Exact, half: bool) -> XiBounds {
+        match compute(primal, dual, phi1, half) {
+            XiComputationKind::ValidTieBreaker(result) => result.bounds,
+            other => panic!("expected a valid tie-breaker, got {other:?}"),
+        }
+    }
+
+    #[test]
+    fn density_lift_is_exact_and_sums_to_one() {
+        let lift = XiFunctional::density_lift(&[ex(1), ex(-2), ex(3)]).unwrap();
+        assert_eq!(lift.total_mass, ex(6));
+        assert_eq!(lift.signs, vec![1, -1, 1]);
+        assert_eq!(lift.probabilities, vec![q(1, 6), q(1, 3), q(1, 2)]);
+        let total = lift.probabilities.iter().fold(Exact::zero(), |a, p| a + p);
+        assert_eq!(total, Exact::one());
+    }
+
     #[test]
     fn test_density_lift_rejects_zero_mass() {
-        let v = DVector::from_vec(vec![0.0, 0.0, 0.0]);
-        assert!(matches!(
-            XiFunctional::compute_density_lift(&v, 1e-10),
+        assert_eq!(
+            XiFunctional::density_lift(&[ex(0), ex(0)]),
             Err(XiError::ZeroMass)
-        ));
+        );
     }
 
     #[test]
     fn test_density_lift_rejects_nan_entries() {
-        let v = DVector::from_vec(vec![1.0, f64::NAN, 3.0]);
-        assert!(matches!(
-            XiFunctional::compute_density_lift(&v, 1e-10),
+        // The exact analogue of a NaN entry is a zero denominator.
+        let undefined = Exact::new_raw(BigInt::one(), BigInt::zero());
+        assert_eq!(
+            XiFunctional::density_lift(&[ex(1), undefined.clone()]),
             Err(XiError::NonFiniteInput)
+        );
+        assert!(matches!(
+            compute(&[ex(1), undefined], &[ex(1), ex(0)], &ex(1), true),
+            XiComputationKind::Invalid(XiValidity::NonFiniteInput)
         ));
     }
 
     #[test]
-    fn test_density_lift_state_norm_is_one() {
-        let v = DVector::from_vec(vec![1.0, -2.0, 3.0]);
-        let lift = XiFunctional::compute_density_lift(&v, 1e-10).unwrap();
-        let norm_sqr: f64 = lift.state_vector.iter().map(|c| c.norm_sqr()).sum();
-        assert_relative_eq!(norm_sqr, 1.0, epsilon = 1e-10);
+    fn density_lift_is_scale_invariant_up_to_global_sign() {
+        let a = XiFunctional::density_lift(&[ex(1), ex(2), ex(3)]).unwrap();
+        let b = XiFunctional::density_lift(&[ex(-2), ex(-4), ex(-6)]).unwrap();
+        assert_eq!(a.probabilities, b.probabilities);
+        assert_eq!(b.signs, vec![-1, -1, -1]);
     }
 
     #[test]
-    fn test_density_lift_is_scale_invariant_for_positive_scale() {
-        let v = DVector::from_vec(vec![1.0, 2.0, 3.0]);
-        let v_scaled = DVector::from_vec(vec![2.0, 4.0, 6.0]);
-        let lift1 = XiFunctional::compute_density_lift(&v, 1e-10).unwrap();
-        let lift2 = XiFunctional::compute_density_lift(&v_scaled, 1e-10).unwrap();
-
-        for i in 0..3 {
-            for j in 0..3 {
-                assert_relative_eq!(
-                    lift1.density_matrix[(i, j)].norm(),
-                    lift2.density_matrix[(i, j)].norm(),
-                    epsilon = 1e-6
-                );
-            }
-        }
+    fn identical_lifts_have_exact_zero_distance() {
+        let b = bounds(&[ex(1), ex(0)], &[ex(1), ex(0)], &ex(1), true);
+        assert!(b.is_exact());
+        assert_eq!(b.exact_value(), Some(&Exact::zero()));
     }
 
     #[test]
-    fn test_density_lift_changes_sign_for_negative_scale_or_doc_clarifies_phase_equivalence() {
-        let v = DVector::from_vec(vec![1.0, 2.0, 3.0]);
-        let v_scaled = DVector::from_vec(vec![-2.0, -4.0, -6.0]);
-        let lift1 = XiFunctional::compute_density_lift(&v, 1e-10).unwrap();
-        let lift2 = XiFunctional::compute_density_lift(&v_scaled, 1e-10).unwrap();
-
-        // rho = |psi><psi| should be identical despite global phase factor of -1
-        for i in 0..3 {
-            for j in 0..3 {
-                assert_relative_eq!(
-                    lift1.density_matrix[(i, j)].norm(),
-                    lift2.density_matrix[(i, j)].norm(),
-                    epsilon = 1e-6
-                );
-            }
-        }
+    fn rational_overlap_gives_exact_xi() {
+        // M = N = 5, o = 2/5 + 2/5 = 4/5, Ξ² = 9/25, Ξ = 3/5; unhalved 6/5.
+        let half = bounds(&[ex(4), ex(1)], &[ex(1), ex(4)], &ex(8), true);
+        assert_eq!(half.squared_lower, q(9, 25));
+        assert!(half.squared_is_exact());
+        assert_eq!(half.exact_value(), Some(&q(3, 5)));
+        let full = bounds(&[ex(4), ex(1)], &[ex(1), ex(4)], &ex(8), false);
+        assert_eq!(full.squared_lower, q(36, 25));
+        assert_eq!(full.exact_value(), Some(&q(6, 5)));
     }
 
     #[test]
-    fn test_identical_density_lifts_have_zero_distance() {
-        let v = DVector::from_vec(vec![1.0, 2.0, 3.0]);
-        let lift = XiFunctional::compute_density_lift(&v, 1e-10).unwrap();
-        let dist =
-            XiFunctional::pure_state_trace_distance(&lift.state_vector, &lift.state_vector, true);
-        assert_relative_eq!(dist, 0.0, epsilon = 1e-10);
+    fn surd_overlap_is_enclosed_by_rational_bounds() {
+        // o = √(1/2), so Ξ² = 1/2 and Ξ = √(1/2), both irrational.
+        let b = bounds(&[ex(1), ex(0)], &[ex(1), ex(1)], &ex(1), true);
+        assert!(b.squared_lower <= q(1, 2) && q(1, 2) <= b.squared_upper);
+        assert!(!b.is_exact());
+        assert!(&b.lower * &b.lower <= q(1, 2) && q(1, 2) <= &b.upper * &b.upper);
+        // Width: one enclosure inside the overlap, one in the final root.
+        assert!(&b.upper - &b.lower <= q(1, 1 << 60));
     }
 
     #[test]
-    fn test_orthogonal_density_lifts_have_distance_one_half_normalized() {
-        let v1 = DVector::from_vec(vec![1.0, 0.0]);
-        let v2 = DVector::from_vec(vec![0.0, 1.0]);
-        let lift1 = XiFunctional::compute_density_lift(&v1, 1e-10).unwrap();
-        let lift2 = XiFunctional::compute_density_lift(&v2, 1e-10).unwrap();
-        let dist =
-            XiFunctional::pure_state_trace_distance(&lift1.state_vector, &lift2.state_vector, true);
-        assert_relative_eq!(dist, 1.0, epsilon = 1e-10);
+    fn negative_overlap_terms_are_signed() {
+        // h = (9, −1), φ = (1, 4): ⟨φ,h⟩ = 5, o = (3 − 2)/√50 = 1/√50, Ξ² = 49/50.
+        let b = bounds(&[ex(9), ex(-1)], &[ex(1), ex(4)], &ex(5), true);
+        assert!(b.squared_lower <= q(49, 50) && q(49, 50) <= b.squared_upper);
+        assert!(&b.squared_upper - &b.squared_lower <= q(1, 1 << 60));
     }
 
     #[test]
-    fn test_trace_distance_uses_pure_state_formula_not_entrywise_l1() {
-        let v1 = DVector::from_vec(vec![1.0, 0.0]);
-        let v2 = DVector::from_vec(vec![1.0, 1.0]);
-        let lift1 = XiFunctional::compute_density_lift(&v1, 1e-10).unwrap();
-        let lift2 = XiFunctional::compute_density_lift(&v2, 1e-10).unwrap();
-        let dist_half =
-            XiFunctional::pure_state_trace_distance(&lift1.state_vector, &lift2.state_vector, true);
-        let dist_full = XiFunctional::pure_state_trace_distance(
-            &lift1.state_vector,
-            &lift2.state_vector,
-            false,
-        );
-        // <psi1|psi2> = 1/sqrt(2) = ~0.707. overlap sqr = 0.5. 1 - 0.5 = 0.5. sqrt(0.5) = ~0.707
-        assert_relative_eq!(dist_half, 0.5f64.sqrt(), epsilon = 1e-10);
-        assert_relative_eq!(dist_full, 2.0 * 0.5f64.sqrt(), epsilon = 1e-10);
+    fn orthogonal_support_gives_exact_one() {
+        // Disjoint supports: o = 0, Ξ_half = 1; saturation needs a shared entry,
+        // so use the lift bound directly.
+        let a = XiFunctional::density_lift(&[ex(1), ex(0)]).unwrap();
+        let b = XiFunctional::density_lift(&[ex(0), ex(1)]).unwrap();
+        let half = XiFunctional::pure_state_trace_distance_bounds(&a, &b, BITS, true).unwrap();
+        assert_eq!(half.exact_value(), Some(&Exact::one()));
+        let full = XiFunctional::pure_state_trace_distance_bounds(&a, &b, BITS, false).unwrap();
+        assert_eq!(full.exact_value(), Some(&ex(2)));
     }
 
     #[test]
-    fn test_xi_bounded_by_one_half_normalized() {
-        let v1 = DVector::from_vec(vec![1.0, 0.0]);
-        let v2 = DVector::from_vec(vec![0.0, 1.0]);
-        let lift1 = XiFunctional::compute_density_lift(&v1, 1e-10).unwrap();
-        let lift2 = XiFunctional::compute_density_lift(&v2, 1e-10).unwrap();
-        let dist =
-            XiFunctional::pure_state_trace_distance(&lift1.state_vector, &lift2.state_vector, true);
-        assert!(dist <= 1.0);
-    }
-
-    #[test]
-    fn test_xi_bounded_by_two_unhalved() {
-        let v1 = DVector::from_vec(vec![1.0, 0.0]);
-        let v2 = DVector::from_vec(vec![0.0, 1.0]);
-        let lift1 = XiFunctional::compute_density_lift(&v1, 1e-10).unwrap();
-        let lift2 = XiFunctional::compute_density_lift(&v2, 1e-10).unwrap();
-        let dist = XiFunctional::pure_state_trace_distance(
-            &lift1.state_vector,
-            &lift2.state_vector,
-            false,
-        );
-        assert!(dist <= 2.0);
+    fn disjoint_bounds_order_and_overlapping_bounds_do_not() {
+        let small = bounds(&[ex(1), ex(0)], &[ex(1), ex(0)], &ex(1), true);
+        let large = bounds(&[ex(4), ex(1)], &[ex(1), ex(4)], &ex(8), true);
+        assert!(small.certainly_below(&large));
+        assert!(!large.certainly_below(&small));
+        assert!(!large.certainly_below(&large));
     }
 
     #[test]
     fn a_sub_tolerance_phi1_is_not_an_exact_repair() {
-        // Under the previous `phi1 <= tolerance` test, Phi1 = 1/10^11 returned
-        // ExactZero: an open obstruction reported as a repair.
         let tiny = engine_kernel::exact(1, 100_000_000_000);
         let primal = [ex(1), ex(0)];
         let dual = [ex(1), ex(0)];
         assert!(!matches!(
-            compute(&primal, &dual, &tiny, 1e-10, true),
-            XiComputationKind::ExactZero
+            compute(&primal, &dual, &tiny, true),
+            XiComputationKind::ExactZero { .. }
         ));
         assert!(matches!(
-            compute(&primal, &dual, &ex(0), 1e-10, true),
-            XiComputationKind::ExactZero
+            compute(&primal, &dual, &ex(0), true),
+            XiComputationKind::ExactZero { .. }
         ));
     }
 
     #[test]
     fn test_saturation_failure_blocks_xi_admission() {
-        let primal = [ex(1), ex(0)];
-        let dual = [ex(0), ex(1)]; // inner prod = 0
-        let phi1 = ex(1); // mismatch
-        let tol = 1e-10;
-
-        let comp = compute(&primal, &dual, &phi1, tol, true);
         assert!(matches!(
-            comp,
+            compute(&[ex(1), ex(0)], &[ex(0), ex(1)], &ex(1), true),
             XiComputationKind::Invalid(XiValidity::SaturationFailed)
         ));
     }
 
     #[test]
     fn compute_rejects_primal_dual_length_mismatch() {
-        let primal = [ex(1), ex(0)];
-        let dual = [ex(1)];
-        let phi1 = ex(1);
         assert!(matches!(
-            compute(&primal, &dual, &phi1, 1e-10, true),
+            compute(&[ex(1), ex(0)], &[ex(1)], &ex(1), true),
             XiComputationKind::Invalid(XiValidity::DensityLiftUndefined)
         ));
     }
 
     #[test]
-    fn bad_tolerance_and_overflowed_mass_do_not_return_a_nan_lift() {
-        let zero = DVector::from_vec(vec![0.0]);
-        assert!(matches!(
-            XiFunctional::compute_density_lift(&zero, f64::NAN),
-            Err(XiError::InvalidTolerance)
-        ));
-        assert!(matches!(
-            XiFunctional::compute_density_lift(&zero, -1.0),
-            Err(XiError::InvalidTolerance)
-        ));
-        let huge = DVector::from_vec(vec![f64::MAX, f64::MAX]);
-        assert!(matches!(
-            XiFunctional::compute_density_lift(&huge, 0.0),
-            Err(XiError::NonFiniteInput)
-        ));
-        assert!(matches!(
-            compute(&[ex(1)], &[ex(1)], &ex(1), f64::NAN, true),
-            XiComputationKind::Invalid(XiValidity::NonFiniteInput)
-        ));
-        let left = DVector::from_vec(vec![Complex64::new(1.0, 0.0)]);
-        let right = DVector::from_vec(vec![Complex64::new(1.0, 0.0), Complex64::new(0.0, 0.0)]);
-        assert!(XiFunctional::pure_state_trace_distance(&left, &right, true).is_nan());
+    fn precision_outside_range_is_refused() {
+        for bits in [0, MAX_PRECISION_BITS + 1] {
+            assert!(matches!(
+                XiFunctional::compute(&[ex(1)], &[ex(1)], &ex(1), bits, true).kind,
+                XiComputationKind::Invalid(XiValidity::PrecisionOutOfRange)
+            ));
+        }
+    }
+
+    #[test]
+    fn exact_zero_reports_point_bounds() {
+        let computation = XiFunctional::compute(&[ex(1)], &[ex(0)], &ex(0), BITS, false);
+        let b = computation.bounds().unwrap();
+        assert!(b.is_exact() && b.lower.is_zero() && !b.half_normalized);
     }
 }

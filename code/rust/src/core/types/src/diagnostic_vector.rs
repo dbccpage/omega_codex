@@ -5,7 +5,7 @@
 //! Operation selection is policy, not ontology. It is deferred to policy modules.
 
 use crate::closure_defect::DisplayScalar;
-use engine_functional::xi::XiComputation;
+use engine_functional::xi::{XiBounds, XiComputation};
 use serde::Serialize;
 
 #[derive(Debug, Clone, PartialEq, Eq, thiserror::Error)]
@@ -66,32 +66,31 @@ impl EvidenceBoundary {
 
 /// The Ξ tie-breaker's diagnostic state.
 ///
-/// Ξ is a primal-dual trace distance — `sqrt(1 − overlap)` — so a non-trivial
-/// value is FLOATING POINT with no exact rational certificate. It must never be
-/// promoted to exact, certified, or authority-carrying status; the type carries
-/// no `Certified(DisplayScalar)` variant precisely so a float cannot be laundered
-/// into one. The one exact case Ξ produces is the zero tie, kept distinct.
+/// Ξ is a primal-dual trace distance `sqrt(1 − o²)` whose overlap `o` is a sum
+/// of surds, so a non-trivial value is in general irrational. The evaluator
+/// returns exact rational bounds on Ξ and Ξ² ([`XiBounds`]); no float is taken.
+/// The bounds are a tie-break input only and never carry authority. The zero
+/// tie (exact repair) is kept distinct.
 #[derive(Debug, Clone, Serialize, PartialEq)]
 pub enum XiState {
     NotEvaluated,
     NotApplicable,
     Refused,
-    /// Ξ resolved to an EXACT zero (the densities coincide; no float arithmetic).
+    /// Ξ resolved to an EXACT zero (Φ₁ = 0, exact repair).
     ExactZero,
-    /// A floating-point trace-distance diagnostic. UNCERTIFIED by construction —
-    /// it is a display/tie-break number, not an exact certificate.
-    UncertifiedFloat(f64),
+    /// Exact rational bounds on Ξ from a valid tie-breaker. A point when Ξ is
+    /// rational. Tie-break only.
+    Bounded(XiBounds),
 }
 
 impl XiState {
-    /// Tag an [`XiComputation`] with its honest provenance. A valid tie-breaker
-    /// is float-derived, so it becomes [`XiState::UncertifiedFloat`], NEVER a
-    /// certified value; only the exact-zero tie is exact.
+    /// Tag an [`XiComputation`] with its provenance: the exact-zero tie, the
+    /// exact bounds of a valid tie-breaker, or a refusal.
     pub fn from_computation(computation: &XiComputation) -> Self {
         if computation.is_exact_zero() {
             Self::ExactZero
         } else if let Some(result) = computation.result() {
-            Self::UncertifiedFloat(result.value())
+            Self::Bounded(result.bounds().clone())
         } else {
             Self::Refused
         }
@@ -140,8 +139,8 @@ impl DiagnosticSnapshot {
         if budget.0 < 0.0 {
             return Err(DiagnosticVectorError::NegativeBudget);
         }
-        if let XiState::UncertifiedFloat(value) = &xi {
-            if !value.is_finite() {
+        if let XiState::Bounded(bounds) = &xi {
+            if bounds.lower > bounds.upper || bounds.squared_lower > bounds.squared_upper {
                 return Err(DiagnosticVectorError::NonFiniteComponent { field: "xi" });
             }
         }
@@ -179,7 +178,7 @@ fn validate_unit_interval(field: &'static str, value: f64) -> Result<(), Diagnos
     Ok(())
 }
 
-// Origin: code/rust/src/engine/engine_types/src/diagnostic_vector.rs
+// Origin: code/rust/src/core/types/src/diagnostic_vector.rs
 // Claim: urn:omega:crates_rs:omega-types:diagnostic-vector:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
@@ -196,17 +195,30 @@ mod tests {
             &[engine_kernel::integer(primal)],
             &[engine_kernel::integer(dual)],
             &engine_kernel::integer(phi1),
-            0.0,
+            64,
             true,
         )
     }
 
+    fn inverted_bounds() -> XiBounds {
+        XiBounds {
+            squared_lower: engine_kernel::integer(1),
+            squared_upper: engine_kernel::integer(0),
+            lower: engine_kernel::integer(1),
+            upper: engine_kernel::integer(0),
+            precision_bits: 64,
+            half_normalized: true,
+        }
+    }
+
     #[test]
-    fn a_valid_tie_breaker_is_an_uncertified_float() {
-        assert_eq!(
-            XiState::from_computation(&computation(1, 1, 1)),
-            XiState::UncertifiedFloat(0.0)
-        );
+    fn a_valid_tie_breaker_carries_exact_bounds() {
+        match XiState::from_computation(&computation(1, 1, 1)) {
+            XiState::Bounded(bounds) => {
+                assert_eq!(bounds.exact_value(), Some(&engine_kernel::integer(0)));
+            }
+            other => panic!("expected exact bounds, got {other:?}"),
+        }
     }
 
     #[test]
@@ -271,8 +283,7 @@ mod tests {
             DiagnosticVectorError::NonFiniteComponent { field: "r_cl" }
         );
         assert_eq!(
-            snapshot_with(0.0, XiState::UncertifiedFloat(f64::INFINITY), 0.0, 0.0, 0.0)
-                .unwrap_err(),
+            snapshot_with(0.0, XiState::Bounded(inverted_bounds()), 0.0, 0.0, 0.0).unwrap_err(),
             DiagnosticVectorError::NonFiniteComponent { field: "xi" }
         );
         assert_eq!(

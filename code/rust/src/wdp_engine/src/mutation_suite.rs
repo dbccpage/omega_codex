@@ -1,0 +1,297 @@
+//! A test suite read as a finite institution over a mutant carrier.
+//!
+//! Carrier point 0 is the original program `P0`; points `1..n` are its mutants.
+//! A member is one test, a table `carrier -> {0 pass, 1 fail}`. classCount and
+//! separation redundancy come from [`crate::institution::Institution`]; the ease
+//! value is the exact least total price of tests whose union separates `P0`
+//! from every killed mutant, solved by a dynamic program over subsets of the
+//! killed mutants. Every number is VERIFIED_FINITE on exactly the carrier
+//! supplied, never a claim about unseen mutants. AuthorityEffect: None.
+use crate::institution::{Carrier, Institution, Presentation};
+use serde::Deserialize;
+use serde_json::{json, Value};
+
+pub const REQUEST_SCHEMA: &str = "omega.wdp.mutation-suite-request.v1";
+pub const RESPONSE_SCHEMA: &str = "omega.wdp.mutation-suite-analysis.v1";
+/// Hard bound: the exact cover table has `2^MAX_KILLED` entries.
+pub const MAX_KILLED: usize = 20;
+
+#[derive(Deserialize)]
+#[serde(deny_unknown_fields)]
+struct Request {
+    schema: String,
+    test_ids: Vec<String>,
+    columns: Vec<Vec<u64>>,
+    prices: Vec<u64>,
+    n_points: usize,
+}
+
+fn refuse(code: &str, detail: impl std::fmt::Display) -> String {
+    format!("{code}: {detail}")
+}
+
+fn gcd(mut a: u64, mut b: u64) -> u64 {
+    while b != 0 {
+        (a, b) = (b, a % b);
+    }
+    a
+}
+
+/// `num/den` in lowest terms, or `0` when the denominator is zero.
+fn ratio(num: u64, den: u64) -> String {
+    if den == 0 || num == 0 {
+        return "0".into();
+    }
+    let g = gcd(num, den);
+    if den / g == 1 {
+        (num / g).to_string()
+    } else {
+        format!("{}/{}", num / g, den / g)
+    }
+}
+
+fn validate(request: &Request) -> Result<(), String> {
+    if request.schema != REQUEST_SCHEMA {
+        return Err(refuse("SCHEMA_UNSUPPORTED", &request.schema));
+    }
+    if request.test_ids.len() != request.columns.len() {
+        return Err(refuse("COLUMN_ARITY", "one column per test"));
+    }
+    if request.n_points == 0 {
+        return Err(refuse("CARRIER_EMPTY", "point 0 is the original program"));
+    }
+    if request.columns.iter().any(|c| c.len() != request.n_points) {
+        return Err(refuse(
+            "COLUMN_LENGTH",
+            "each column is aligned to the carrier",
+        ));
+    }
+    if request.columns.iter().flatten().any(|v| *v > 1) {
+        return Err(refuse("COLUMN_VALUE", "values are 0 (pass) or 1 (fail)"));
+    }
+    if request.columns.iter().any(|c| c[0] != 0) {
+        return Err(refuse("BASELINE_FAILS", "every member passes the original"));
+    }
+    if request.prices.len() != request.columns.len() {
+        return Err(refuse("PRICE_ARITY", "one price per test"));
+    }
+    if request.prices.contains(&0) {
+        return Err(refuse("PRICE_NONPOSITIVE", "prices are positive integers"));
+    }
+    Ok(())
+}
+
+/// Exact least total price of members separating point 0 from every killed
+/// point, with the least-index witness reached by the ascending-state program.
+fn min_cover(
+    columns: &[Vec<u64>],
+    prices: &[u64],
+    killed: &[usize],
+) -> Result<(u64, Vec<usize>), String> {
+    if killed.len() > MAX_KILLED {
+        return Err(refuse(
+            "CAP_OUT_OF_BOUNDS",
+            "too many mutants for the exact cover",
+        ));
+    }
+    if killed.is_empty() {
+        return Ok((0, Vec::new()));
+    }
+    let masks: Vec<usize> = columns
+        .iter()
+        .map(|col| {
+            killed
+                .iter()
+                .enumerate()
+                .filter(|(_, &m)| col[m] != col[0])
+                .fold(0usize, |mask, (bit, _)| mask | (1 << bit))
+        })
+        .collect();
+    let full = (1usize << killed.len()) - 1;
+    let total = prices
+        .iter()
+        .try_fold(0u64, |acc, p| acc.checked_add(*p))
+        .ok_or_else(|| refuse("PRICE_OVERFLOW", "the suite price exceeds u64"))?;
+    let inf = total
+        .checked_add(1)
+        .ok_or_else(|| refuse("PRICE_OVERFLOW", "the suite price exceeds u64"))?;
+    let mut best = vec![inf; full + 1];
+    let mut choice: Vec<Option<(usize, usize)>> = vec![None; full + 1];
+    best[0] = 0;
+    for state in 0..=full {
+        if best[state] >= inf {
+            continue;
+        }
+        for (t, &mask) in masks.iter().enumerate() {
+            if mask == 0 {
+                continue;
+            }
+            let next = state | mask;
+            let cost = best[state] + prices[t];
+            if cost < best[next] {
+                best[next] = cost;
+                choice[next] = Some((state, t));
+            }
+        }
+    }
+    let mut witness = Vec::new();
+    let mut state = full;
+    while state != 0 {
+        let (prev, t) = choice[state]
+            .ok_or_else(|| refuse("COVER_UNREACHABLE", "killed mutant with no covering test"))?;
+        witness.push(t);
+        state = prev;
+    }
+    witness.sort_unstable();
+    witness.dedup();
+    Ok((best[full], witness))
+}
+
+fn institution(columns: &[Vec<u64>], n_points: usize) -> Result<Institution, String> {
+    let points = (0..n_points as u64).collect();
+    let carrier = Carrier::new(points).map_err(|e| refuse("INSTITUTION_REFUSED", e))?;
+    let members = columns
+        .iter()
+        .map(|c| Presentation::new(c.clone()))
+        .collect();
+    Institution::new(carrier, members).map_err(|e| refuse("INSTITUTION_REFUSED", e))
+}
+
+/// Analyse one suite over one carrier. Errors are `CODE: detail` strings.
+pub fn analyse(payload: &Value) -> Result<Value, String> {
+    let request: Request =
+        serde_json::from_value(payload.clone()).map_err(|e| refuse("REQUEST_INVALID", e))?;
+    validate(&request)?;
+    let (columns, n) = (&request.columns, request.n_points);
+    let whole = institution(columns, n)?;
+    let total = whole.class_count();
+    let mut redundancy = Vec::with_capacity(n - 1);
+    for m in 1..n as u64 {
+        redundancy.push(
+            whole
+                .redundancy(0, m)
+                .map_err(|e| refuse("INSTITUTION_REFUSED", e))?,
+        );
+    }
+    let killed: Vec<usize> = (1..n).filter(|&m| redundancy[m - 1] > 0).collect();
+    let surviving: Vec<usize> = (1..n).filter(|&m| redundancy[m - 1] == 0).collect();
+    let suite_price = request
+        .prices
+        .iter()
+        .try_fold(0u64, |acc, p| acc.checked_add(*p))
+        .ok_or_else(|| refuse("PRICE_OVERFLOW", "the suite price exceeds u64"))?;
+    let (ease_cost, witness) = min_cover(columns, &request.prices, &killed)?;
+    let mut without = Vec::with_capacity(columns.len());
+    for position in 0..columns.len() {
+        let rest = whole
+            .without_members(&[position])
+            .map_err(|e| refuse("INSTITUTION_REFUSED", e))?;
+        without.push(rest.class_count());
+    }
+    let constant: Vec<usize> = columns
+        .iter()
+        .enumerate()
+        .filter(|(_, c)| c.iter().all(|v| *v == c[0]))
+        .map(|(i, _)| i)
+        .collect();
+    let neutral: Vec<usize> = (0..columns.len())
+        .filter(|&i| without[i] == total)
+        .collect();
+    Ok(json!({
+        "schema": RESPONSE_SCHEMA,
+        "n_points": n,
+        "class_count": total,
+        "killed": killed,
+        "surviving": surviving,
+        "redundancy_by_mutant": redundancy,
+        "ease_cost": ease_cost,
+        "ease_witness": witness,
+        "constant_members": constant,
+        "removal_neutral_members": neutral,
+        "class_count_without": without,
+        "mutation_score": ratio(killed.len() as u64, (n - 1) as u64),
+        "ease_ratio": ratio(ease_cost, suite_price),
+        "status": "VERIFIED_FINITE",
+        "authority_effect": "None",
+    }))
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn request(columns: Value, prices: Value, n: usize) -> Value {
+        let ids: Vec<String> = (0..columns.as_array().unwrap().len())
+            .map(|i| format!("t{i}"))
+            .collect();
+        json!({"schema": REQUEST_SCHEMA, "test_ids": ids, "columns": columns, "prices": prices, "n_points": n})
+    }
+
+    #[test]
+    fn the_hand_computed_suite() {
+        let cols = json!([[0, 1, 1, 0], [0, 1, 0, 0], [0, 0, 0, 0]]);
+        let out = analyse(&request(cols, json!([1, 1, 1]), 4)).unwrap();
+        assert_eq!(out["class_count"], json!(3));
+        assert_eq!(out["killed"], json!([1, 2]));
+        assert_eq!(out["surviving"], json!([3]));
+        assert_eq!(out["redundancy_by_mutant"], json!([2, 1, 0]));
+        assert_eq!(
+            (out["ease_cost"].clone(), out["ease_witness"].clone()),
+            (json!(1), json!([0]))
+        );
+        assert_eq!(out["class_count_without"], json!([2, 2, 3]));
+        assert_eq!(out["removal_neutral_members"], json!([2]));
+        assert_eq!(out["mutation_score"], json!("2/3"));
+        assert_eq!(out["ease_ratio"], json!("1/3"));
+    }
+
+    #[test]
+    fn declared_prices_steer_the_cover() {
+        let cols = json!([[0, 1, 1], [0, 1, 0], [0, 0, 1]]);
+        let out = analyse(&request(cols.clone(), json!([10, 1, 1]), 3)).unwrap();
+        assert_eq!(
+            (out["ease_cost"].clone(), out["ease_witness"].clone()),
+            (json!(2), json!([1, 2]))
+        );
+        let out = analyse(&request(cols, json!([1, 1, 1]), 3)).unwrap();
+        assert_eq!(
+            (out["ease_cost"].clone(), out["ease_witness"].clone()),
+            (json!(1), json!([0]))
+        );
+    }
+
+    #[test]
+    fn out_of_contract_input_is_refused_with_its_code() {
+        let code = |r: Value| {
+            analyse(&r)
+                .unwrap_err()
+                .split(':')
+                .next()
+                .unwrap()
+                .to_owned()
+        };
+        assert_eq!(
+            code(request(json!([[1, 0]]), json!([1]), 2)),
+            "BASELINE_FAILS"
+        );
+        assert_eq!(
+            code(request(json!([[0, 2]]), json!([1]), 2)),
+            "COLUMN_VALUE"
+        );
+        assert_eq!(
+            code(request(json!([[0, 1, 1]]), json!([1]), 2)),
+            "COLUMN_LENGTH"
+        );
+        assert_eq!(
+            code(request(json!([[0, 1]]), json!([0]), 2)),
+            "PRICE_NONPOSITIVE"
+        );
+        assert_eq!(
+            code(request(json!([[0, 1]]), json!([1, 1]), 2)),
+            "PRICE_ARITY"
+        );
+        let mut arity = request(json!([[0, 1]]), json!([1]), 2);
+        arity["test_ids"] = json!(["a", "b"]);
+        assert_eq!(code(arity), "COLUMN_ARITY");
+    }
+}
