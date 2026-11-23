@@ -1,0 +1,378 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/lib.rs",
+  "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
+  "contract": {
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/lib.rs",
+      "sha256": "2f104302d173da8efe5e17f89aaa0610bb2c4d718fcecadc08501f25ccbcd74d"
+    },
+    "authority_effect": "None",
+    "boundaries": [
+      "Re-exports only; no mathematics is defined here.",
+      "crate_root_inventory_holds delegates to tfqm_fsp and qm::domain and claims nothing beyond them."
+    ],
+    "contract_id": "tfqm-root-crate-v1",
+    "evidence": [
+      {
+        "path": "code/rust/src/lib.rs",
+        "sha256": "2f104302d173da8efe5e17f89aaa0610bb2c4d718fcecadc08501f25ccbcd74d"
+      },
+      {
+        "path": "code/rust/tests/test_fsp.rs",
+        "sha256": "9192a1439adac9804efbbb68b9a26c26da11e58751dc2886b6e9bf5c966ac458"
+      },
+      {
+        "path": "SCORING.md",
+        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+      }
+    ],
+    "operations": {
+      "scope_boundary": "Root crate of code/rust: declares the in-crate modules, re-exports the vendored engine_* crates and the kept tfqm_* crates under stable names, and checks the fsp and QM domain invariants.",
+      "source_identity": "The exact source bytes identified by subject and source_sha256."
+    },
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Root crate of code/rust: declares the in-crate modules, re-exports the vendored engine_* crates and the kept tfqm_* crates under stable names, and checks the fsp and QM domain invariants.",
+    "role": "Crate root",
+    "schema_id": "tfqm.source-contract.v1",
+    "source_sha256": "2f104302d173da8efe5e17f89aaa0610bb2c4d718fcecadc08501f25ccbcd74d",
+    "subject": "code/rust/src/lib.rs"
+  },
+  "contract_history": [
+    {
+      "bytes": 1554,
+      "original_paths": [
+        "code/rust/src/lib.contract.score.yaml#coverage-contract"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/lib.rs\",\n    \"sha256\": \"06c94a48399e77727edc334bd6746accf01a1b3a5fc89f4bfc1db9ebc636c252\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/lib.rs\",\n      \"sha256\": \"06c94a48399e77727edc334bd6746accf01a1b3a5fc89f4bfc1db9ebc636c252\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"package or module entrypoint\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"06c94a48399e77727edc334bd6746accf01a1b3a5fc89f4bfc1db9ebc636c252\",\n  \"subject\": \"code/rust/src/lib.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/lib.rs",
+          "sha256": "06c94a48399e77727edc334bd6746accf01a1b3a5fc89f4bfc1db9ebc636c252"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "code/rust/src/lib.rs",
+            "sha256": "06c94a48399e77727edc334bd6746accf01a1b3a5fc89f4bfc1db9ebc636c252"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "package or module entrypoint",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "06c94a48399e77727edc334bd6746accf01a1b3a5fc89f4bfc1db9ebc636c252",
+        "subject": "code/rust/src/lib.rs"
+      },
+      "sha256": "17def5a8d3c3dbbce46df6c3acf758ba585b42213d3fbf2c1a608807b89a8b7d"
+    },
+    {
+      "bytes": 534,
+      "original_paths": [
+        "code/rust/src/lib.rs#tfq1052-contract"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"authority_effect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/lib.rs\",\n    \"sha256\": \"3e25c9f03ac14fa432c2fa6242348ba0910061a011903a9dde8d346a478e336e\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:fqcd-strong-coupling-area-law:lib\",\n  \"symbols\": [\n    \"FQCD-STRONG-COUPLING-AREA-LAW\"\n  ],\n  \"owned_invariants\": [\n    \"Exact finite-group strong-coupling area-law and screening bounds for TFQ-1052.\",\n    \"AuthorityEffect None; scoped to CONDITIONAL DAG status.\"\n  ]\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/lib.rs",
+          "sha256": "3e25c9f03ac14fa432c2fa6242348ba0910061a011903a9dde8d346a478e336e"
+        },
+        "authority_effect": "None",
+        "contract_urn": "urn:tfqm:fqcd-strong-coupling-area-law:lib",
+        "owned_invariants": [
+          "Exact finite-group strong-coupling area-law and screening bounds for TFQ-1052.",
+          "AuthorityEffect None; scoped to CONDITIONAL DAG status."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "FQCD-STRONG-COUPLING-AREA-LAW"
+        ]
+      },
+      "sha256": "6fe075255fa5841a29664b0bda2de20ac9996c56b04ce00999276da23cedd136"
+    },
+    {
+      "bytes": 534,
+      "original_paths": [
+        "code/rust/src/lib.contract.score.yaml#rebind-2026-11-13"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/lib.rs\",\n    \"sha256\": \"4dde6087d2d1cb79707e682f3f3127249c7a808a1805a9101a696a67359bb8c7\"\n  },\n  \"authority_effect\": \"None\",\n  \"contract_urn\": \"urn:tfqm:fqcd-strong-coupling-area-law:lib\",\n  \"owned_invariants\": [\n    \"Exact finite-group strong-coupling area-law and screening bounds for TFQ-1052.\",\n    \"AuthorityEffect None; scoped to CONDITIONAL DAG status.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"FQCD-STRONG-COUPLING-AREA-LAW\"\n  ]\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/lib.rs",
+          "sha256": "4dde6087d2d1cb79707e682f3f3127249c7a808a1805a9101a696a67359bb8c7"
+        },
+        "authority_effect": "None",
+        "contract_urn": "urn:tfqm:fqcd-strong-coupling-area-law:lib",
+        "owned_invariants": [
+          "Exact finite-group strong-coupling area-law and screening bounds for TFQ-1052.",
+          "AuthorityEffect None; scoped to CONDITIONAL DAG status."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "FQCD-STRONG-COUPLING-AREA-LAW"
+        ]
+      },
+      "sha256": "c0a6314d5e85be808b89a807f669fb5b062fcd09dde2531e8dbf3ddb7f1635d6"
+    },
+    {
+      "bytes": 1762,
+      "original_paths": [
+        "code/rust/src/lib.contract.score.yaml#rescore-2026-11-13"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/lib.rs\",\n    \"sha256\": \"2f104302d173da8efe5e17f89aaa0610bb2c4d718fcecadc08501f25ccbcd74d\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Re-exports only; no mathematics is defined here.\",\n    \"crate_root_inventory_holds delegates to tfqm_fsp and qm::domain and claims nothing beyond them.\"\n  ],\n  \"contract_id\": \"tfqm-root-crate-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/lib.rs\",\n      \"sha256\": \"2f104302d173da8efe5e17f89aaa0610bb2c4d718fcecadc08501f25ccbcd74d\"\n    },\n    {\n      \"path\": \"code/rust/tests/test_fsp.rs\",\n      \"sha256\": \"9192a1439adac9804efbbb68b9a26c26da11e58751dc2886b6e9bf5c966ac458\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"Root crate of code/rust: declares the in-crate modules, re-exports the vendored engine_* crates and the kept tfqm_* crates under stable names, and checks the fsp and QM domain invariants.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Root crate of code/rust: declares the in-crate modules, re-exports the vendored engine_* crates and the kept tfqm_* crates under stable names, and checks the fsp and QM domain invariants.\",\n  \"role\": \"Crate root\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"2f104302d173da8efe5e17f89aaa0610bb2c4d718fcecadc08501f25ccbcd74d\",\n  \"subject\": \"code/rust/src/lib.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/lib.rs",
+          "sha256": "2f104302d173da8efe5e17f89aaa0610bb2c4d718fcecadc08501f25ccbcd74d"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Re-exports only; no mathematics is defined here.",
+          "crate_root_inventory_holds delegates to tfqm_fsp and qm::domain and claims nothing beyond them."
+        ],
+        "contract_id": "tfqm-root-crate-v1",
+        "evidence": [
+          {
+            "path": "code/rust/src/lib.rs",
+            "sha256": "2f104302d173da8efe5e17f89aaa0610bb2c4d718fcecadc08501f25ccbcd74d"
+          },
+          {
+            "path": "code/rust/tests/test_fsp.rs",
+            "sha256": "9192a1439adac9804efbbb68b9a26c26da11e58751dc2886b6e9bf5c966ac458"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "Root crate of code/rust: declares the in-crate modules, re-exports the vendored engine_* crates and the kept tfqm_* crates under stable names, and checks the fsp and QM domain invariants.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Root crate of code/rust: declares the in-crate modules, re-exports the vendored engine_* crates and the kept tfqm_* crates under stable names, and checks the fsp and QM domain invariants.",
+        "role": "Crate root",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "2f104302d173da8efe5e17f89aaa0610bb2c4d718fcecadc08501f25ccbcd74d",
+        "subject": "code/rust/src/lib.rs"
+      },
+      "sha256": "a30b9ffc1648a91ab6d9102e8c8fd1231345d32d4b04a6959271fec06022418c"
+    }
+  ],
+  "current_contract": "a30b9ffc1648a91ab6d9102e8c8fd1231345d32d4b04a6959271fec06022418c",
+  "current_scoring": "44b447084253191275dc961c4f8fca645e03ab94ba3bf188a937f3b13147eff3",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {
+    "code/rust/src/lib.rs#tfq1052-contract": "6fe075255fa5841a29664b0bda2de20ac9996c56b04ce00999276da23cedd136",
+    "code/rust/src/lib.rs#tfq1052-scoring": "da9ba5504f048f37bab9c045fc673737ab563419e2294a728578b82035059287"
+  },
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1554,
+      "original_paths": [
+        "code/rust/src/lib.contract.score.yaml#coverage-score"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/lib.rs\",\n    \"sha256\": \"06c94a48399e77727edc334bd6746accf01a1b3a5fc89f4bfc1db9ebc636c252\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/lib.rs\",\n      \"sha256\": \"06c94a48399e77727edc334bd6746accf01a1b3a5fc89f4bfc1db9ebc636c252\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Non-Numeric\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/lib.rs",
+          "sha256": "06c94a48399e77727edc334bd6746accf01a1b3a5fc89f4bfc1db9ebc636c252"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/lib.rs",
+            "sha256": "06c94a48399e77727edc334bd6746accf01a1b3a5fc89f4bfc1db9ebc636c252"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Non-Numeric",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "ec2ccd6e890d367d4073d6002c3a65f3d06bf296183ad4db41345d7dae5373c2"
+    },
+    {
+      "bytes": 406,
+      "original_paths": [
+        "code/rust/src/lib.rs#tfq1052-scoring"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"authority_effect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/lib.rs\",\n    \"sha256\": \"3e25c9f03ac14fa432c2fa6242348ba0910061a011903a9dde8d346a478e336e\",\n    \"language\": \"Rust\"\n  },\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L4D\",\n  \"is_complete\": true\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/lib.rs",
+          "sha256": "3e25c9f03ac14fa432c2fa6242348ba0910061a011903a9dde8d346a478e336e"
+        },
+        "authority_effect": "None",
+        "composite_grade": "D",
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "is_complete": true,
+        "level": "L4",
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "da9ba5504f048f37bab9c045fc673737ab563419e2294a728578b82035059287"
+    },
+    {
+      "bytes": 816,
+      "original_paths": [
+        "code/rust/src/lib.contract.score.yaml#rebind-2026-11-13"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/lib.rs\",\n    \"sha256\": \"4dde6087d2d1cb79707e682f3f3127249c7a808a1805a9101a696a67359bb8c7\"\n  },\n  \"authority_effect\": \"None\",\n  \"composite_grade\": \"D\",\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"rebound\": {\n    \"date\": \"2026-11-13\",\n    \"from_path\": \"code/rust/src/lib.rs\",\n    \"from_sha256\": \"3e25c9f03ac14fa432c2fa6242348ba0910061a011903a9dde8d346a478e336e\",\n    \"note\": \"Rename-only: the re-exports now name the vendored engine_<x> crates instead of the deleted tfqm_<x> forks (maintainer-requested fork cleanup). Level, gates and completion flag are copied unchanged and were not re-derived.\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/lib.rs",
+          "sha256": "4dde6087d2d1cb79707e682f3f3127249c7a808a1805a9101a696a67359bb8c7"
+        },
+        "authority_effect": "None",
+        "composite_grade": "D",
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "is_complete": true,
+        "level": "L4",
+        "rebound": {
+          "date": "2026-11-13",
+          "from_path": "code/rust/src/lib.rs",
+          "from_sha256": "3e25c9f03ac14fa432c2fa6242348ba0910061a011903a9dde8d346a478e336e",
+          "note": "Rename-only: the re-exports now name the vendored engine_<x> crates instead of the deleted tfqm_<x> forks (maintainer-requested fork cleanup). Level, gates and completion flag are copied unchanged and were not re-derived."
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "f98d84a8850115e51ebf497e34bc134b45bcdc697791540de3de41a9f4ab786b"
+    },
+    {
+      "bytes": 2112,
+      "original_paths": [
+        "code/rust/src/lib.contract.score.yaml#rescore-2026-11-13"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/lib.rs\",\n    \"sha256\": \"2f104302d173da8efe5e17f89aaa0610bb2c4d718fcecadc08501f25ccbcd74d\"\n  },\n  \"assessment_id\": \"rescore-2026-11-13-root-lib\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"No header or claim URN; purpose stated only in this contract.\",\n    \"G2\": \"No arithmetic left; delegation is exact.\",\n    \"G3\": \"Result<(), &'static str> propagated with ?; no typed error.\",\n    \"G4\": \"Three tests (fqcd_strong_coupling_area_law_test, test_fsp, suite_report) assert is_ok only; no negative case at this boundary.\",\n    \"G5\": \"Flat list of re-exports; mixes engine_* and tfqm_* names by design.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-13T23:30:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/lib.rs\",\n      \"sha256\": \"2f104302d173da8efe5e17f89aaa0610bb2c4d718fcecadc08501f25ccbcd74d\"\n    },\n    {\n      \"path\": \"code/rust/tests/test_fsp.rs\",\n      \"sha256\": \"9192a1439adac9804efbbb68b9a26c26da11e58751dc2886b6e9bf5c966ac458\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"grade_ceiling_basis\": \"Every gate held at D for the reasons in basis.\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"level_basis\": \"A crate root of module declarations and re-exports with one delegating invariant function; SCORING.md L1 names simple re-exports, and the delegation lifts it only to standard idiom (L2). The earlier L4D record over-stated it, and the earlier body ran a constant harmonic sum and an index-mass check on a literal list.\",\n  \"open_higher_grade_findings\": [\n    \"No module docs.\",\n    \"No negative test for crate_root_inventory_holds.\"\n  ],\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/lib.rs",
+          "sha256": "2f104302d173da8efe5e17f89aaa0610bb2c4d718fcecadc08501f25ccbcd74d"
+        },
+        "assessment_id": "rescore-2026-11-13-root-lib",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "No header or claim URN; purpose stated only in this contract.",
+          "G2": "No arithmetic left; delegation is exact.",
+          "G3": "Result<(), &'static str> propagated with ?; no typed error.",
+          "G4": "Three tests (fqcd_strong_coupling_area_law_test, test_fsp, suite_report) assert is_ok only; no negative case at this boundary.",
+          "G5": "Flat list of re-exports; mixes engine_* and tfqm_* names by design."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-13T23:30:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/lib.rs",
+            "sha256": "2f104302d173da8efe5e17f89aaa0610bb2c4d718fcecadc08501f25ccbcd74d"
+          },
+          {
+            "path": "code/rust/tests/test_fsp.rs",
+            "sha256": "9192a1439adac9804efbbb68b9a26c26da11e58751dc2886b6e9bf5c966ac458"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "grade_ceiling_basis": "Every gate held at D for the reasons in basis.",
+        "is_complete": true,
+        "level": "L2",
+        "level_basis": "A crate root of module declarations and re-exports with one delegating invariant function; SCORING.md L1 names simple re-exports, and the delegation lifts it only to standard idiom (L2). The earlier L4D record over-stated it, and the earlier body ran a constant harmonic sum and an index-mass check on a literal list.",
+        "open_higher_grade_findings": [
+          "No module docs.",
+          "No negative test for crate_root_inventory_holds."
+        ],
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2D"
+      },
+      "sha256": "44b447084253191275dc961c4f8fca645e03ab94ba3bf188a937f3b13147eff3"
+    }
+  ]
+}
