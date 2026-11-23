@@ -1,8 +1,8 @@
 {
   "toolchain": "leanprover/lean4:v4.33.0",
-  "modules_checked": 9,
-  "total_public_theorems": 194,
-  "total_zero_axiom_theorems": 50,
+  "modules_checked": 13,
+  "total_public_theorems": 330,
+  "total_zero_axiom_theorems": 68,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -724,6 +724,536 @@
         "no_section_fixed_by_swap": [],
         "shared_first_end_two_targets": [],
         "fano_two_witness_shared_first_end": []
+      }
+    },
+    "Computation.LinearMachineCompiler": {
+      "source": "lean4/Computation/LinearMachineCompiler.lean",
+      "source_sha256": "9116914ddf0ebb94b162aba1f376f07f4467fe75afdb40a7af41628b441722d9",
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_linear_machine_compiler_verification.json",
+      "theorems_checked": 20,
+      "zero_axiom_theorems": 0,
+      "observed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "disallowed_axioms": {},
+      "dependencies": {
+        "mem_allFinLinVars": [
+          "propext",
+          "Quot.sound"
+        ],
+        "allFinLinVars_length": [
+          "propext",
+          "Quot.sound"
+        ],
+        "refEqClauses_distinct": [
+          "propext"
+        ],
+        "refEqClauses_iff": [
+          "propext",
+          "Quot.sound"
+        ],
+        "chainDistinct_length": [
+          "propext",
+          "Quot.sound"
+        ],
+        "chainDistinct_distinct": [
+          "propext",
+          "Quot.sound"
+        ],
+        "topClauseDistinct_distinct": [
+          "propext",
+          "Quot.sound"
+        ],
+        "le_maxClauseLen": [
+          "propext"
+        ],
+        "cnfToDistinctSigned_distinct": [
+          "propext",
+          "Quot.sound"
+        ],
+        "cnfToDistinctSigned_length": [
+          "propext",
+          "Quot.sound"
+        ],
+        "cnfToDistinctSigned_iff": [
+          "propext",
+          "Quot.sound"
+        ],
+        "compileLinear_length": [
+          "propext",
+          "Quot.sound"
+        ],
+        "cnfToLinearMonotone_strictlyLinear": [
+          "propext",
+          "Quot.sound"
+        ],
+        "cnfToLinearMonotone_iff": [
+          "propext",
+          "Quot.sound"
+        ],
+        "cnfToLinearMonotone_length": [
+          "propext",
+          "Quot.sound"
+        ],
+        "mem_allBoundedTableauVars": [
+          "propext",
+          "Quot.sound"
+        ],
+        "allBoundedTableauVars_length": [
+          "propext",
+          "Quot.sound"
+        ],
+        "boundedFormula_iff": [
+          "propext",
+          "Quot.sound"
+        ],
+        "boundedFormula_size": [
+          "propext",
+          "Quot.sound"
+        ],
+        "local_machine_to_strictly_linear_monotone": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    "Computation.OracleTapeBGS": {
+      "source": "lean4/Computation/OracleTapeBGS.lean",
+      "source_sha256": "67f720e30d8e4bd004f34a4299c584a1462c1d1af662db068a39a82c9373b18c",
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_oracle_tape_bgs_verification.json",
+      "theorems_checked": 21,
+      "zero_axiom_theorems": 0,
+      "observed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "disallowed_axioms": {},
+      "dependencies": {
+        "otmSeg_trans": [
+          "propext",
+          "Quot.sound"
+        ],
+        "otmSeg_to_run": [
+          "propext",
+          "Quot.sound"
+        ],
+        "otmTrace_steps_le": [
+          "propext",
+          "Quot.sound"
+        ],
+        "otmRun_trace": [
+          "propext",
+          "Quot.sound"
+        ],
+        "otmTrace_agree": [
+          "Quot.sound"
+        ],
+        "standardP_subset_oracleP": [
+          "propext"
+        ],
+        "standardNP_subset_oracleNP": [
+          "propext"
+        ],
+        "oracleP_empty_iff_standardP": [
+          "propext"
+        ],
+        "oracleNP_empty_iff_standardNP": [
+          "propext"
+        ],
+        "oraclePEqualsNP_empty_iff": [
+          "propext"
+        ],
+        "matchActive_tpair": [
+          "propext",
+          "Quot.sound"
+        ],
+        "searchVerifier_in_OracleP": [
+          "propext",
+          "Quot.sound"
+        ],
+        "searchLang_in_OracleNP": [
+          "propext",
+          "Quot.sound"
+        ],
+        "decode_encodeNatList": [
+          "propext",
+          "Quot.sound"
+        ],
+        "decode_encodeInstr": [
+          "propext",
+          "Quot.sound"
+        ],
+        "decodeSpec_encodeSpec": [
+          "propext",
+          "Quot.sound"
+        ],
+        "prev_lt_diagLength": [
+          "propext",
+          "Quot.sound"
+        ],
+        "poly_lt_two_pow_diagLength": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bgsOracle_eq_stage": [
+          "propext",
+          "Quot.sound"
+        ],
+        "no_otm_decides_bgs": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bgs_separating_oracle": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    "Computation.CountDerivLowerBounds": {
+      "source": "lean4/Computation/CountDerivLowerBounds.lean",
+      "source_sha256": "7447b984aa53b21d4653b923d35cd654280a2985059a6e6d40c1fc41f1e463ca",
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_count_deriv_lower_bounds_verification.json",
+      "theorems_checked": 34,
+      "zero_axiom_theorems": 2,
+      "observed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "disallowed_axioms": {},
+      "dependencies": {
+        "nodup_subset_length": [
+          "propext",
+          "Quot.sound"
+        ],
+        "countDeriv_ports_le_peakArity": [
+          "propext"
+        ],
+        "countDeriv_pow_ports_le_totalEntries": [
+          "propext",
+          "Quot.sound"
+        ],
+        "countDeriv_local": [
+          "propext",
+          "Quot.sound"
+        ],
+        "ContractionDeriv.leaves_nodup": [
+          "propext",
+          "Quot.sound"
+        ],
+        "shared_port_mem_ports": [
+          "propext",
+          "Quot.sound"
+        ],
+        "contraction_balanced_subtree": [
+          "propext",
+          "Quot.sound"
+        ],
+        "contraction_lower_bound_of_balanced_boundary": [
+          "propext",
+          "Quot.sound"
+        ],
+        "ag23Ten_interior_connected": [
+          "propext",
+          "Quot.sound"
+        ],
+        "graphPortNat_injective": [
+          "propext",
+          "Quot.sound"
+        ],
+        "graphAssemblyNat_length": [
+          "propext",
+          "Quot.sound"
+        ],
+        "graphAssemblyNat_get": [
+          "propext",
+          "Quot.sound"
+        ],
+        "graphAssembly_balanced_boundary_from_cut": [
+          "propext",
+          "Quot.sound"
+        ],
+        "chainBlockCountDeriv_eval": [
+          "propext",
+          "Quot.sound"
+        ],
+        "chain_countDeriv_bounded_arity": [
+          "propext",
+          "Quot.sound"
+        ],
+        "finSum_congr": [],
+        "finSum_zero": [],
+        "finSum_add": [
+          "propext",
+          "Quot.sound"
+        ],
+        "finSum_mul_left": [
+          "propext"
+        ],
+        "finSum_mul_right": [
+          "propext"
+        ],
+        "finSum_swap": [
+          "propext",
+          "Quot.sound"
+        ],
+        "finSum_delta": [
+          "propext",
+          "Quot.sound"
+        ],
+        "hasFactorRank_mul": [
+          "propext",
+          "Quot.sound"
+        ],
+        "hasFactorRank_project_left": [
+          "propext",
+          "Quot.sound"
+        ],
+        "hasFactorRank_project_right": [
+          "propext",
+          "Quot.sound"
+        ],
+        "int_linear_dep_of_lt": [
+          "propext",
+          "Quot.sound"
+        ],
+        "identity_factor_rank_ge": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bitsOfFin_finOfBits": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bitsOfFin_injective": [
+          "propext",
+          "Quot.sound"
+        ],
+        "eqAssign_eq_true_iff": [
+          "propext",
+          "Quot.sound"
+        ],
+        "parallel_eq_factor_rank_ge_two_pow": [
+          "propext",
+          "Quot.sound"
+        ],
+        "countDeriv_factorRank_le_left": [
+          "propext",
+          "Quot.sound"
+        ],
+        "countDeriv_factorRank_le_right": [
+          "propext",
+          "Quot.sound"
+        ],
+        "parallel_eq_countDeriv_ports_ge": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    "Computation.ExplicitExpanderFamily": {
+      "source": "lean4/Computation/ExplicitExpanderFamily.lean",
+      "source_sha256": "41f6a41a32ff916ec3093a179bd85e533b5fd0a650d483d8434b72dcfc634ca8",
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_explicit_expander_family_verification.json",
+      "theorems_checked": 61,
+      "zero_axiom_theorems": 16,
+      "observed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "disallowed_axioms": {},
+      "dependencies": {
+        "finSum_bijection": [
+          "propext",
+          "Quot.sound"
+        ],
+        "finSum_const": [
+          "propext",
+          "Quot.sound"
+        ],
+        "finSum_sub": [
+          "propext",
+          "Quot.sound"
+        ],
+        "finSum_nonneg": [
+          "propext",
+          "Quot.sound"
+        ],
+        "finSum_le_finSum": [
+          "propext",
+          "Quot.sound"
+        ],
+        "finSum_eq_zero_of_nonneg": [
+          "propext",
+          "Quot.sound"
+        ],
+        "finSum_prod_pair": [
+          "propext",
+          "Quot.sound"
+        ],
+        "finSum_pair_bijection": [
+          "propext",
+          "Quot.sound"
+        ],
+        "normSq_nonneg": [
+          "propext",
+          "Quot.sound"
+        ],
+        "inner_comm": [
+          "propext"
+        ],
+        "inner_add_left": [
+          "propext",
+          "Quot.sound"
+        ],
+        "inner_add_right": [
+          "propext",
+          "Quot.sound"
+        ],
+        "inner_sub_left": [
+          "propext",
+          "Quot.sound"
+        ],
+        "inner_mul_left": [
+          "propext"
+        ],
+        "inner_mul_right": [
+          "propext"
+        ],
+        "normSq_scale": [
+          "propext"
+        ],
+        "normSq_add": [
+          "propext",
+          "Quot.sound"
+        ],
+        "normSq_sub": [
+          "propext",
+          "Quot.sound"
+        ],
+        "cauchy_schwarz": [
+          "propext",
+          "Quot.sound"
+        ],
+        "sq_finSum_le": [
+          "propext",
+          "Quot.sound"
+        ],
+        "weighted_sum_normSq_le": [
+          "propext",
+          "Quot.sound"
+        ],
+        "rot_double_sum_inv": [
+          "propext",
+          "Quot.sound"
+        ],
+        "adjOp_sum": [
+          "propext",
+          "Quot.sound"
+        ],
+        "adjOp_symm": [
+          "propext",
+          "Quot.sound"
+        ],
+        "adjOp_contraction": [
+          "propext",
+          "Quot.sound"
+        ],
+        "spectralBound_mono": [
+          "propext",
+          "Quot.sound"
+        ],
+        "edgesOfRot_length": [
+          "propext"
+        ],
+        "edgesOfRot_degree_le": [
+          "propext",
+          "Quot.sound"
+        ],
+        "cheeger_cutSize_ge": [
+          "propext",
+          "Quot.sound"
+        ],
+        "adjOp_rotCube": [
+          "propext",
+          "Quot.sound"
+        ],
+        "spectralBound_cube": [
+          "propext",
+          "Quot.sound"
+        ],
+        "spectralBound_zigzag": [
+          "propext",
+          "Quot.sound"
+        ],
+        "FinField.zero_add": [],
+        "FinField.neg_add": [],
+        "FinField.add_cancel_left": [],
+        "FinField.neg_neg": [],
+        "FinField.sub_sub_self": [],
+        "FinField.sub_eq_zero_iff": [],
+        "FinField.mul_zero": [],
+        "FinField.mul_neg": [],
+        "FinField.mul_sub": [],
+        "FinField.sub_mul": [],
+        "FinField.sub_add_cancel": [],
+        "FinField.add_sub_cancel": [],
+        "FinField.sub_sub_cancel": [],
+        "affineFieldGraph_spectralBound": [
+          "propext",
+          "Quot.sound"
+        ],
+        "adjOp_rotSq": [
+          "propext",
+          "Quot.sound"
+        ],
+        "spectralBound_sq": [
+          "propext",
+          "Quot.sound"
+        ],
+        "spectralBound_rotCastV": [],
+        "baseH2_spectral": [
+          "propext",
+          "Quot.sound"
+        ],
+        "baseH1_spectral": [
+          "propext",
+          "Quot.sound"
+        ],
+        "baseB_spectral": [
+          "propext",
+          "Quot.sound"
+        ],
+        "baseH4_spectral": [
+          "propext",
+          "Quot.sound"
+        ],
+        "expanderN_pos": [],
+        "expanderN_ge_base": [],
+        "expanderG_spectralBound": [
+          "propext",
+          "Quot.sound"
+        ],
+        "expanderG_bounded_degree": [
+          "propext",
+          "Quot.sound"
+        ],
+        "expanderG_bisection_linear": [
+          "propext",
+          "Quot.sound"
+        ],
+        "expanderG_balanced16_linear": [
+          "propext",
+          "Quot.sound"
+        ],
+        "infinite_bounded_degree_expander_reversal_barrier": [
+          "propext",
+          "Quot.sound"
+        ],
+        "expander_contraction_lower_bound": [
+          "propext",
+          "Quot.sound"
+        ]
       }
     }
   }

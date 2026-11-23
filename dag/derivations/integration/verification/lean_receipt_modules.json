@@ -11000,6 +11000,57 @@
         "Computation.CostModelIndependence"
       ],
       "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_witnessed_occurrence_cost_verification.json"
+    },
+    {
+      "module": "Computation.LinearMachineCompiler",
+      "namespace": "OmegaCodex.Computation.LinearMachineCompiler.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Computation.LocalTableau",
+        "Computation.ParsimoniousPatchAlgebra",
+        "Computation.WitnessedDifferenceErasure"
+      ],
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_linear_machine_compiler_verification.json"
+    },
+    {
+      "module": "Computation.OracleTapeBGS",
+      "namespace": "OmegaCodex.Computation.OracleTapeBGS.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Computation.StandardTapeClasses",
+        "Computation.CostModelIndependence"
+      ],
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_oracle_tape_bgs_verification.json"
+    },
+    {
+      "module": "Computation.CountDerivLowerBounds",
+      "namespace": "OmegaCodex.Computation.CountDerivLowerBounds.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Computation.ReplacementCostAndReversalBarrier"
+      ],
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_count_deriv_lower_bounds_verification.json"
+    },
+    {
+      "module": "Computation.ExplicitExpanderFamily",
+      "namespace": "OmegaCodex.Computation.ExplicitExpanderFamily.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Computation.CountDerivLowerBounds"
+      ],
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_explicit_expander_family_verification.json"
     }
   ]
 }

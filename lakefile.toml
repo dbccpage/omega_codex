@@ -960,7 +960,11 @@ roots = [
   "Computation.ParsimoniousPatchAlgebra",
   "Computation.FanoRetractionAndMatchgates",
   "Computation.ReplacementCostAndReversalBarrier",
-  "Computation.WitnessedOccurrenceCost"
+  "Computation.WitnessedOccurrenceCost",
+  "Computation.LinearMachineCompiler",
+  "Computation.OracleTapeBGS",
+  "Computation.CountDerivLowerBounds",
+  "Computation.ExplicitExpanderFamily"
 ]
 
 # LGGR/PFP/CW integration wave C (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.

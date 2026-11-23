@@ -10066,6 +10066,46 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "Computation.LinearMachineCompiler",
+      "source": "lean4/Computation/LinearMachineCompiler.lean",
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_linear_machine_compiler_verification.json",
+      "theorems_checked": 20,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Computation.OracleTapeBGS",
+      "source": "lean4/Computation/OracleTapeBGS.lean",
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_oracle_tape_bgs_verification.json",
+      "theorems_checked": 21,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Computation.CountDerivLowerBounds",
+      "source": "lean4/Computation/CountDerivLowerBounds.lean",
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_count_deriv_lower_bounds_verification.json",
+      "theorems_checked": 34,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Computation.ExplicitExpanderFamily",
+      "source": "lean4/Computation/ExplicitExpanderFamily.lean",
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_explicit_expander_family_verification.json",
+      "theorems_checked": 61,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -174135,6 +174175,258 @@
           "experiments/computation/witnessed_difference_erasure/paper.md"
         ]
       }
+    },
+    {
+      "id": "DER-44986",
+      "code": "COMP-LINEAR-MACHINE-COMPILER",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Strictly 3-Uniform Linear Monotone Compiler Directly on LocalTableau.Machine",
+      "statement": "In lean4/Computation/LinearMachineCompiler.lean (core-only Lean 4.33.0, 20 public theorems, 0 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): replaces the repeated-port pipeline of DER-44977 (which inherited (flag, bot, bot) from SATGraphGadgets.cnf_to_nae) with a direct strictly 3-uniform linear compiler on LocalTableau.Machine (DER-16200). Introduces three distinct constant reference wires ref0, ref1, ref2 forced equal by 4 distinct-variable signed NAE-3 clauses (refEqClauses_distinct, refEqClauses_iff), compiles every CNF clause of width 0, 1, 2, or >= 3 into distinct-variable signed NAE-3 clauses (cnfToDistinctSigned_distinct, cnfToDistinctSigned_length, cnfToDistinctSigned_iff), and pipes them through compileLinear (DER-44982) into a strictly 3-uniform, strictly linear pure monotone AllMixed hypergraph (compileLinear_length, cnfToLinearMonotone_strictlyLinear, cnfToLinearMonotone_iff, cnfToLinearMonotone_length). Over the exact finite tableau carrier BoundedTableauVar w t ((t + 1) * w + t base variables, boundedFormula_iff, boundedFormula_size), every clocked LocalTableau.Machine w with tap arity <= k compiles to compileMachineLinear m s t satisfying StrictlyLinear, exact acceptance equisatisfiability, clause count <= w + t * (w * 2^(k + 1)) + 1, max clause width <= k + 2, and exact closed-form report count (local_machine_to_strictly_linear_monotone). Scope: establishes equisatisfiability and strict linearity without asserting exact x1 witness-count parsimony across CNF Tseitin splits or settling OWE-51.",
+      "research_map_refs": [
+        "N01",
+        "N21"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/LinearMachineCompiler.lean",
+        "lean_module": "Computation.LinearMachineCompiler",
+        "receipt_json": "dag/derivations/29_computation/evidence/lean_receipts/computation_linear_machine_compiler_verification.json",
+        "lean_theorems": [
+          "mem_allFinLinVars",
+          "allFinLinVars_length",
+          "refEqClauses_distinct",
+          "refEqClauses_iff",
+          "chainDistinct_length",
+          "chainDistinct_distinct",
+          "topClauseDistinct_distinct",
+          "le_maxClauseLen",
+          "cnfToDistinctSigned_distinct",
+          "cnfToDistinctSigned_length",
+          "cnfToDistinctSigned_iff",
+          "compileLinear_length",
+          "cnfToLinearMonotone_strictlyLinear",
+          "cnfToLinearMonotone_iff",
+          "cnfToLinearMonotone_length",
+          "mem_allBoundedTableauVars",
+          "allBoundedTableauVars_length",
+          "boundedFormula_iff",
+          "boundedFormula_size",
+          "local_machine_to_strictly_linear_monotone"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/29_computation/der_44986_linear_machine_compiler.md",
+          "experiments/computation/witnessed_difference_erasure/paper.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-44987",
+      "code": "COMP-ORACLE-TAPE-BGS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Unbounded-Loop Oracle-Tape Extension of StandardTapeClasses and Baker-Gill-Solovay Separating Oracle",
+      "statement": "In lean4/Computation/OracleTapeBGS.lean (core-only Lean 4.33.0, 21 public theorems, 0 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): extends StandardTapeClasses (DER-16233) with an explicit write/clear/query oracle tape supporting unbounded loops and adaptive polynomial-time oracle queries (otmSeg_trans, otmSeg_to_run, otmTrace_steps_le, otmRun_trace, otmTrace_agree). Establishes conservative inclusion and exact equivalence at the empty oracle O = fun _ => false (standardP_subset_oracleP, standardNP_subset_oracleNP, oracleP_empty_iff_standardP, oracleNP_empty_iff_standardNP, oraclePEqualsNP_empty_iff). Constructs an explicit 20-state quadratic-time oracle-TM verifier placing oracleSearchLang O x := exists y, y.length = x.length and O y = true inside OracleNP O for every oracle O (matchActive_tpair, searchVerifier_in_OracleP, searchLang_in_OracleNP). Encodes every oracle-TM decider specification (n, p, start, accept, c, d) via total Cantor coding (decode_encodeNatList, decode_encodeInstr, decodeSpec_encodeSpec) and constructs a computable stage-diagonalizing oracle bgsOracle (prev_lt_diagLength, poly_lt_two_pow_diagLength, bgsOracle_eq_stage) such that no polynomial-time unbounded-loop oracle TM decides oracleSearchLang bgsOracle (no_otm_decides_bgs, bgs_separating_oracle). Scope: establishes the relativized separation side for unbounded-loop oracle TMs without constructing a collapsing PSPACE oracle or settling unrelativized OWE-51.",
+      "research_map_refs": [
+        "N01",
+        "N21"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/OracleTapeBGS.lean",
+        "lean_module": "Computation.OracleTapeBGS",
+        "receipt_json": "dag/derivations/29_computation/evidence/lean_receipts/computation_oracle_tape_bgs_verification.json",
+        "lean_theorems": [
+          "otmSeg_trans",
+          "otmSeg_to_run",
+          "otmTrace_steps_le",
+          "otmRun_trace",
+          "otmTrace_agree",
+          "standardP_subset_oracleP",
+          "standardNP_subset_oracleNP",
+          "oracleP_empty_iff_standardP",
+          "oracleNP_empty_iff_standardNP",
+          "oraclePEqualsNP_empty_iff",
+          "matchActive_tpair",
+          "searchVerifier_in_OracleP",
+          "searchLang_in_OracleNP",
+          "decode_encodeNatList",
+          "decode_encodeInstr",
+          "decodeSpec_encodeSpec",
+          "prev_lt_diagLength",
+          "poly_lt_two_pow_diagLength",
+          "bgsOracle_eq_stage",
+          "no_otm_decides_bgs",
+          "bgs_separating_oracle"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/29_computation/der_44987_oracle_tape_bgs.md",
+          "experiments/computation/witnessed_difference_erasure/paper.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-44988",
+      "code": "COMP-COUNT-DERIV-LOWER-BOUNDS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Treewidth Balanced-Cut and Exact-Integer Rank-Width Lower Bounds on CountDeriv",
+      "statement": "In lean4/Computation/CountDerivLowerBounds.lean (core-only Lean 4.33.0, 34 public theorems, 2 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): establishes treewidth and rank-width lower bounds for natural-number weighted local replacement CountDeriv (DER-44984) alongside a sharp constant-arity chain upper bound. (1) Every complete read-once ContractionDeriv absorbing all reports of rs (|rs| >= 2) has a 1/3-2/3 balanced subtree whose live ports contain every boundary port shared across the cut (ContractionDeriv.leaves_nodup, shared_port_mem_ports, contraction_balanced_subtree), forcing peakArity >= b and totalEntries >= 2^b whenever every balanced subset has >= b boundary ports (contraction_lower_bound_of_balanced_boundary). (2) Using exhaustive interior connectivity of ag23TenPatch over all 1024 report subsets (ag23Ten_interior_connected), any bounded-degree graph assembly (deg <= D, 2E = Dn) with [n/16, 15n/16] cut expansion >= cCut forces >= min (E/12) (min (n/16) (cCut/D)) boundary ports on every balanced report subset (graphAssembly_balanced_boundary_from_cut), contrasting with chainAssembly (t + 1) which admits an explicit CountDeriv at peakArity <= 9 and totalEntries <= 9020 * (t + 1) for every t : Nat (chainBlockCountDeriv_eval, chain_countDeriv_bounded_arity). (3) Via exact Int Gaussian elimination (int_linear_dep_of_lt, identity_factor_rank_ge), any general CountDeriv permitting arbitrary report reuse that computes k-wire parallel equality across ports 0..k-1 vs k..2k-1 has factor-rank >= 2^k (parallel_eq_factor_rank_ge_two_pow) bounded above by 2^|leftPorts| and 2^|rightPorts| (countDeriv_factorRank_le_left, countDeriv_factorRank_le_right), forcing ports.length >= 2k, peakArity >= 2k, and totalEntries >= 2^(2k) (parallel_eq_countDeriv_ports_ge). Scope: bounds local weighted derivations without ruling out non-read-once 0-port scalar refutations or settling OWE-51.",
+      "research_map_refs": [
+        "N01",
+        "N21"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/CountDerivLowerBounds.lean",
+        "lean_module": "Computation.CountDerivLowerBounds",
+        "receipt_json": "dag/derivations/29_computation/evidence/lean_receipts/computation_count_deriv_lower_bounds_verification.json",
+        "lean_theorems": [
+          "nodup_subset_length",
+          "countDeriv_ports_le_peakArity",
+          "countDeriv_pow_ports_le_totalEntries",
+          "countDeriv_local",
+          "ContractionDeriv.leaves_nodup",
+          "shared_port_mem_ports",
+          "contraction_balanced_subtree",
+          "contraction_lower_bound_of_balanced_boundary",
+          "ag23Ten_interior_connected",
+          "graphPortNat_injective",
+          "graphAssemblyNat_length",
+          "graphAssemblyNat_get",
+          "graphAssembly_balanced_boundary_from_cut",
+          "chainBlockCountDeriv_eval",
+          "chain_countDeriv_bounded_arity",
+          "finSum_congr",
+          "finSum_zero",
+          "finSum_add",
+          "finSum_mul_left",
+          "finSum_mul_right",
+          "finSum_swap",
+          "finSum_delta",
+          "hasFactorRank_mul",
+          "hasFactorRank_project_left",
+          "hasFactorRank_project_right",
+          "int_linear_dep_of_lt",
+          "identity_factor_rank_ge",
+          "bitsOfFin_finOfBits",
+          "bitsOfFin_injective",
+          "eqAssign_eq_true_iff",
+          "parallel_eq_factor_rank_ge_two_pow",
+          "countDeriv_factorRank_le_left",
+          "countDeriv_factorRank_le_right",
+          "parallel_eq_countDeriv_ports_ge"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/29_computation/der_44988_count_deriv_lower_bounds.md",
+          "experiments/computation/witnessed_difference_erasure/paper.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-44989",
+      "code": "COMP-EXPLICIT-EXPANDER-FAMILY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Explicit Infinite Constant-Degree Zig-Zag Expander Family Lifting Reversal and ContractionDeriv Barriers to Omega(N_t) and 2^Omega(N_t)",
+      "statement": "In lean4/Computation/ExplicitExpanderFamily.lean (core-only Lean 4.33.0, 61 public theorems, 16 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): mechanizes an explicit infinite constant-degree spectral expander family 100% over exact Int arithmetic (zero floats, zero Mathlib). Formalizes rotation-map graphs RotGraph N D, exact integer inner products and Cauchy-Schwarz (cauchy_schwarz, sq_finSum_le, weighted_sum_normSq_le), symmetric adjacency contraction (adjOp_symm, adjOp_contraction), integer spectral expansion SpectralBound G p q, Cheeger edge-expansion (cheeger_cutSize_ge), graph squaring and cubing (spectralBound_sq, spectralBound_cube), Reingold-Vadhan-Wigderson zig-zag product spectral bound (spectralBound_zigzag), and finite-field affine plane expanders H(F_Q) with lambda <= 1/sqrt(Q) (affineFieldGraph_spectralBound) instantiated concretely on F_37 (field37, baseH2_spectral: lambda <= 1/6) and F_37[sqrt(2)] = F_1369 (field1369, baseH1_spectral: lambda <= 1/36). Builds baseB = H1 (z) H2 and baseH4 = baseB (z) H2 (|V| = 37^8 = expanderD^2, deg = 37^2, lambda <= 101/300) and iterates G_0 = rotSq baseB, G_(t+1) = rotZigZag (rotSq (expanderG t)) baseH4 with fixed uniform degree expanderD = 37^4 = 1,874,161 (vertex incidence <= 3,748,322 independent of t, expanderG_bounded_degree), unbounded vertex count N_t = 37^(6 + 8t), and uniform SpectralBound (expanderG t) 3 5 for every t : Nat (expanderG_spectralBound). Derives linear bisection >= 370,000 * N_t (expanderG_bisection_linear) and [N_t/16, 15N_t/16] cut >= 87,850 * N_t (expanderG_balanced16_linear), lifting DER-44984's Petersen reversal witness (>= 5) to >= 370,000 * N_t simultaneous defects for every t : Nat (infinite_bounded_degree_expander_reversal_barrier) and instantiating DER-44988's read-once ContractionDeriv lower bound to peakArity >= N_t / 43 and totalEntries >= 2^(N_t / 43) (expander_contraction_lower_bound). Scope: charges single-port reversal defect and read-once contraction arity/entries without settling OWE-51.",
+      "research_map_refs": [
+        "N01",
+        "N21"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/ExplicitExpanderFamily.lean",
+        "lean_module": "Computation.ExplicitExpanderFamily",
+        "receipt_json": "dag/derivations/29_computation/evidence/lean_receipts/computation_explicit_expander_family_verification.json",
+        "lean_theorems": [
+          "finSum_bijection",
+          "finSum_const",
+          "finSum_sub",
+          "finSum_nonneg",
+          "finSum_le_finSum",
+          "finSum_eq_zero_of_nonneg",
+          "finSum_prod_pair",
+          "finSum_pair_bijection",
+          "normSq_nonneg",
+          "inner_comm",
+          "inner_add_left",
+          "inner_add_right",
+          "inner_sub_left",
+          "inner_mul_left",
+          "inner_mul_right",
+          "normSq_scale",
+          "normSq_add",
+          "normSq_sub",
+          "cauchy_schwarz",
+          "sq_finSum_le",
+          "weighted_sum_normSq_le",
+          "rot_double_sum_inv",
+          "adjOp_sum",
+          "adjOp_symm",
+          "adjOp_contraction",
+          "spectralBound_mono",
+          "edgesOfRot_length",
+          "edgesOfRot_degree_le",
+          "cheeger_cutSize_ge",
+          "adjOp_rotCube",
+          "spectralBound_cube",
+          "spectralBound_zigzag",
+          "FinField.zero_add",
+          "FinField.neg_add",
+          "FinField.add_cancel_left",
+          "FinField.neg_neg",
+          "FinField.sub_sub_self",
+          "FinField.sub_eq_zero_iff",
+          "FinField.mul_zero",
+          "FinField.mul_neg",
+          "FinField.mul_sub",
+          "FinField.sub_mul",
+          "FinField.sub_add_cancel",
+          "FinField.add_sub_cancel",
+          "FinField.sub_sub_cancel",
+          "affineFieldGraph_spectralBound",
+          "adjOp_rotSq",
+          "spectralBound_sq",
+          "spectralBound_rotCastV",
+          "baseH2_spectral",
+          "baseH1_spectral",
+          "baseB_spectral",
+          "baseH4_spectral",
+          "expanderN_pos",
+          "expanderN_ge_base",
+          "expanderG_spectralBound",
+          "expanderG_bounded_degree",
+          "expanderG_bisection_linear",
+          "expanderG_balanced16_linear",
+          "infinite_bounded_degree_expander_reversal_barrier",
+          "expander_contraction_lower_bound"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/29_computation/der_44989_explicit_expander_family.md",
+          "experiments/computation/witnessed_difference_erasure/paper.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -240959,6 +241251,108 @@
       "to": "OWE-51",
       "kind": "motivates_bridge",
       "note": "Characterizes PEqualsNP via second-end erasure (0 axioms), separates admitted grammar from output-length run charge, and splits Fano lift recognition from swap-equivariant selection without settling OWE-51."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44986",
+      "kind": "supplies_terms",
+      "note": "DER-44986 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44987",
+      "kind": "supplies_terms",
+      "note": "DER-44987 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44988",
+      "kind": "supplies_terms",
+      "note": "DER-44988 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44989",
+      "kind": "supplies_terms",
+      "note": "DER-44989 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "DER-16200",
+      "to": "DER-44986",
+      "kind": "derives",
+      "note": "imports LocalTableau.Machine and gate specs from DER-16200 for finite-carrier tableau compilation."
+    },
+    {
+      "from": "DER-44977",
+      "to": "DER-44986",
+      "kind": "derives",
+      "note": "imports AllMixed and Report from DER-44977 as the monotone witnessed-difference target."
+    },
+    {
+      "from": "DER-44982",
+      "to": "DER-44986",
+      "kind": "derives",
+      "note": "imports StrictlyLinear and compileLinear from DER-44982 to eliminate repeated-port machine clauses."
+    },
+    {
+      "from": "DER-16233",
+      "to": "DER-44987",
+      "kind": "derives",
+      "note": "extends StandardTapeClasses (DER-16233) with an explicit oracle tape and establishes exact empty-oracle equivalence."
+    },
+    {
+      "from": "DER-44981",
+      "to": "DER-44987",
+      "kind": "derives",
+      "note": "reuses Cantor pair coding and constructive firstUnqueried witness selection from DER-44981 for unbounded-loop BGS diagonalization."
+    },
+    {
+      "from": "DER-44979",
+      "to": "DER-44988",
+      "kind": "derives",
+      "note": "imports ag23TenPatch from DER-44979 to verify exhaustive interior connectivity and chain upper bounds."
+    },
+    {
+      "from": "DER-44984",
+      "to": "DER-44988",
+      "kind": "derives",
+      "note": "imports CountDeriv, chainAssembly, and graphAssembly from DER-44984 to establish treewidth and rank-width lower bounds."
+    },
+    {
+      "from": "DER-44984",
+      "to": "DER-44989",
+      "kind": "derives",
+      "note": "instantiates graph_expander_reversal_barrier from DER-44984 on the explicit infinite constant-degree expander family."
+    },
+    {
+      "from": "DER-44988",
+      "to": "DER-44989",
+      "kind": "derives",
+      "note": "instantiates contraction_lower_bound_of_balanced_boundary and graphAssembly_balanced_boundary_from_cut from DER-44988 on expanderG t."
+    },
+    {
+      "from": "DER-44986",
+      "to": "OWE-51",
+      "kind": "motivates_bridge",
+      "note": "Upgrades the LocalTableau machine reduction to strict 3-uniform linearity without settling OWE-51."
+    },
+    {
+      "from": "DER-44987",
+      "to": "OWE-51",
+      "kind": "motivates_bridge",
+      "note": "Formalizes the Baker-Gill-Solovay relativized separation barrier on StandardTapeClasses without settling unrelativized OWE-51."
+    },
+    {
+      "from": "DER-44988",
+      "to": "OWE-51",
+      "kind": "motivates_bridge",
+      "note": "Establishes treewidth and exact-integer rank-width lower bounds on CountDeriv contrasting with constant-arity chains without settling OWE-51."
+    },
+    {
+      "from": "DER-44989",
+      "to": "OWE-51",
+      "kind": "motivates_bridge",
+      "note": "Constructs an explicit infinite constant-degree expander family lifting reversal defect to Omega(N_t) and read-once contraction entries to 2^Omega(N_t) without settling OWE-51."
     }
   ],
   "terms_catalog": {
@@ -241081,7 +241475,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 2079,
+      "count": 2083,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -241094,9 +241488,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 2079 derived results (checked by 22637 constructive Lean 4.33.0 theorems across 951 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 2083 derived results (checked by 22773 constructive Lean 4.33.0 theorems across 955 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
     "does_not_support": "Any claim that the 1351 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 4780-node derivation DAG is explicitly typed as DERIVED (2079), OWED (2691), or IMAGINED (10), all 22637 theorems across 951 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 4784-node derivation DAG is explicitly typed as DERIVED (2083), OWED (2691), or IMAGINED (10), all 22773 theorems across 955 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   },
   "source_graphs": {
