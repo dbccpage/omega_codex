@@ -2,7 +2,7 @@
   "AuthorityEffect": "None",
   "schema": "chalmers_unified_lean4_receipt_v1",
   "status": "PASS",
-  "generated_at_utc": "2026-11-23T02:35:14Z",
+  "generated_at_utc": "2026-11-23T03:08:38Z",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "build_mode": "standalone_direct_lean_import_init_only",
   "allowed_axioms": [
@@ -10,13 +10,13 @@
     "Quot.sound"
   ],
   "readme_path": "experiments/chalmers/lean4/README.md",
-  "readme_sha256": "7dc8e30521f6d0a598719086f55963ac9621a2f91011050b91bc99dde7c4f1d4",
+  "readme_sha256": "849806aef270921e1c471e325eb7f52334d313b19dc8bdfa35fee54ca5f5ebce",
   "totals": {
-    "module_count": 7,
-    "theorem_count": 187,
-    "axiom_free_theorem_count": 113,
-    "propext_only_theorem_count": 47,
-    "propext_and_quot_sound_theorem_count": 27,
+    "module_count": 9,
+    "theorem_count": 236,
+    "axiom_free_theorem_count": 144,
+    "propext_only_theorem_count": 61,
+    "propext_and_quot_sound_theorem_count": 31,
     "disallowed_axiom_theorem_count": 0,
     "all_exit_zero": true
   },
@@ -1384,6 +1384,377 @@
         "'Chalmers.ContinuingCorrectionJunction.lifted_trace_projects_to_base' does not depend on any axioms",
         "'Chalmers.ContinuingCorrectionJunction.two_look_junction_dark_copy_product_invariant' depends on axioms: [propext]",
         "'Chalmers.ContinuingCorrectionJunction.bit_coupled_readout_breaks_dark_copy_parity' does not depend on any axioms"
+      ]
+    },
+    {
+      "module": "ClosedInterferometerRegge",
+      "source_path": "experiments/chalmers/lean4/ClosedInterferometerRegge.lean",
+      "sha256": "13495e9ef13bae57a6ee0e967ecef7d9afa3eaa90e240f0ed7c00946b8b11927",
+      "command": "lean experiments/chalmers/lean4/ClosedInterferometerRegge.lean",
+      "exit_code": 0,
+      "imports": [
+        "Init"
+      ],
+      "theorem_count": 15,
+      "theorems": [
+        "Chalmers.ClosedInterferometerRegge.s3_group_and_conjugacy_laws",
+        "Chalmers.ClosedInterferometerRegge.plaquette_holonomy_regauge_conjugation",
+        "Chalmers.ClosedInterferometerRegge.sr_boost_diamond_zero_curvature_holonomy",
+        "Chalmers.ClosedInterferometerRegge.gr_tidal_plaquette_regauging_invariant",
+        "Chalmers.ClosedInterferometerRegge.closed_loop_separates_sr_rindler_from_gr_tidal_across_all_vertex_regaugings",
+        "Chalmers.ClosedInterferometerRegge.interferometer_reads_assigned_connection_and_phase_controls",
+        "Chalmers.ClosedInterferometerRegge.carroll_radial_boost_rectangle_rindler_zero_vs_schwarzschild_95_512",
+        "Chalmers.ClosedInterferometerRegge.thomas_wigner_flat_holonomy_factors_as_pure_coboundary",
+        "Chalmers.ClosedInterferometerRegge.rindler_matches_single_edge_hold_not_tidal_2cell",
+        "Chalmers.ClosedInterferometerRegge.tagged_pi_alias_and_orientation_boundary",
+        "Chalmers.ClosedInterferometerRegge.multi_hinge_bianchi_identity_and_stiffness_uniqueness",
+        "Chalmers.ClosedInterferometerRegge.bianchi_im_bt_kernel_witness_and_load_distinguishability",
+        "Chalmers.ClosedInterferometerRegge.multi_hinge_preserves_owe10704_scale_freedom_and_owe10705_zero_alpha_degeneracy",
+        "Chalmers.ClosedInterferometerRegge.refinements_share_coarse_holonomy_and_bianchi",
+        "Chalmers.ClosedInterferometerRegge.refinements_diverge_on_quadratic_curvature_energy"
+      ],
+      "missing_axiom_prints": [],
+      "disallowed_axioms": [],
+      "axiom_census": [
+        {
+          "theorem": "Chalmers.ClosedInterferometerRegge.s3_group_and_conjugacy_laws",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ClosedInterferometerRegge.plaquette_holonomy_regauge_conjugation",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ClosedInterferometerRegge.sr_boost_diamond_zero_curvature_holonomy",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ClosedInterferometerRegge.gr_tidal_plaquette_regauging_invariant",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ClosedInterferometerRegge.closed_loop_separates_sr_rindler_from_gr_tidal_across_all_vertex_regaugings",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ClosedInterferometerRegge.interferometer_reads_assigned_connection_and_phase_controls",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ClosedInterferometerRegge.carroll_radial_boost_rectangle_rindler_zero_vs_schwarzschild_95_512",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ClosedInterferometerRegge.thomas_wigner_flat_holonomy_factors_as_pure_coboundary",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ClosedInterferometerRegge.rindler_matches_single_edge_hold_not_tidal_2cell",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ClosedInterferometerRegge.tagged_pi_alias_and_orientation_boundary",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ClosedInterferometerRegge.multi_hinge_bianchi_identity_and_stiffness_uniqueness",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ClosedInterferometerRegge.bianchi_im_bt_kernel_witness_and_load_distinguishability",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ClosedInterferometerRegge.multi_hinge_preserves_owe10704_scale_freedom_and_owe10705_zero_alpha_degeneracy",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ClosedInterferometerRegge.refinements_share_coarse_holonomy_and_bianchi",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ClosedInterferometerRegge.refinements_diverge_on_quadratic_curvature_energy",
+          "axioms": [
+            "propext"
+          ]
+        }
+      ],
+      "print_axioms_stdout": [
+        "'Chalmers.ClosedInterferometerRegge.s3_group_and_conjugacy_laws' depends on axioms: [propext]",
+        "'Chalmers.ClosedInterferometerRegge.plaquette_holonomy_regauge_conjugation' depends on axioms: [propext]",
+        "'Chalmers.ClosedInterferometerRegge.sr_boost_diamond_zero_curvature_holonomy' depends on axioms: [propext]",
+        "'Chalmers.ClosedInterferometerRegge.gr_tidal_plaquette_regauging_invariant' depends on axioms: [propext]",
+        "'Chalmers.ClosedInterferometerRegge.closed_loop_separates_sr_rindler_from_gr_tidal_across_all_vertex_regaugings' depends on axioms: [propext]",
+        "'Chalmers.ClosedInterferometerRegge.interferometer_reads_assigned_connection_and_phase_controls' depends on axioms: [propext]",
+        "'Chalmers.ClosedInterferometerRegge.carroll_radial_boost_rectangle_rindler_zero_vs_schwarzschild_95_512' depends on axioms: [propext]",
+        "'Chalmers.ClosedInterferometerRegge.thomas_wigner_flat_holonomy_factors_as_pure_coboundary' depends on axioms: [propext]",
+        "'Chalmers.ClosedInterferometerRegge.rindler_matches_single_edge_hold_not_tidal_2cell' depends on axioms: [propext]",
+        "'Chalmers.ClosedInterferometerRegge.tagged_pi_alias_and_orientation_boundary' depends on axioms: [propext]",
+        "'Chalmers.ClosedInterferometerRegge.multi_hinge_bianchi_identity_and_stiffness_uniqueness' depends on axioms: [propext, Quot.sound]",
+        "'Chalmers.ClosedInterferometerRegge.bianchi_im_bt_kernel_witness_and_load_distinguishability' depends on axioms: [propext, Quot.sound]",
+        "'Chalmers.ClosedInterferometerRegge.multi_hinge_preserves_owe10704_scale_freedom_and_owe10705_zero_alpha_degeneracy' depends on axioms: [propext, Quot.sound]",
+        "'Chalmers.ClosedInterferometerRegge.refinements_share_coarse_holonomy_and_bianchi' does not depend on any axioms",
+        "'Chalmers.ClosedInterferometerRegge.refinements_diverge_on_quadratic_curvature_energy' depends on axioms: [propext]"
+      ]
+    },
+    {
+      "module": "PreregisteredTabletopSeal",
+      "source_path": "experiments/chalmers/lean4/PreregisteredTabletopSeal.lean",
+      "sha256": "235c549acd3d2b3b8b2b689d3584fa95d6fc8517a1b0c11195116ecddf66f247",
+      "command": "lean experiments/chalmers/lean4/PreregisteredTabletopSeal.lean",
+      "exit_code": 0,
+      "imports": [
+        "Init"
+      ],
+      "theorem_count": 34,
+      "theorems": [
+        "Chalmers.PreregisteredTabletopSeal.frameCommitmentTuple_injective_metadata",
+        "Chalmers.PreregisteredTabletopSeal.unsealScheduledResponse_admits_cannotTell_and_rejects_noticedLater",
+        "Chalmers.PreregisteredTabletopSeal.sealGateScheduled_rejects_anchor_metadata_or_late_commit",
+        "Chalmers.PreregisteredTabletopSeal.der16571_proxy_disagrees_and_answer_recovery",
+        "Chalmers.PreregisteredTabletopSeal.postselectionFree_rejects_dropped_or_gap",
+        "Chalmers.PreregisteredTabletopSeal.zeroCovGate_iff_ge_two",
+        "Chalmers.PreregisteredTabletopSeal.pairedZeroCov_iff",
+        "Chalmers.PreregisteredTabletopSeal.regression_r4_singleton_residual_pair_rejected",
+        "Chalmers.PreregisteredTabletopSeal.regression_r5_single_condition_cell_universal_rejection",
+        "Chalmers.PreregisteredTabletopSeal.Opponent.seal_violation_rejected",
+        "Chalmers.PreregisteredTabletopSeal.Opponent.retrospective_forgery_rejected",
+        "Chalmers.PreregisteredTabletopSeal.Opponent.preregistered_dry_run_accepted",
+        "Chalmers.PreregisteredTabletopSeal.Opponent.wrong_denominator_rejected",
+        "Chalmers.PreregisteredTabletopSeal.Opponent.incomplete_rows_rejected",
+        "Chalmers.PreregisteredTabletopSeal.Opponent.missed_click_postselection_rejected",
+        "Chalmers.PreregisteredTabletopSeal.Opponent.full_denominator_controls_accepted",
+        "Chalmers.PreregisteredTabletopSeal.Opponent.missed_click_exact_counts",
+        "Chalmers.PreregisteredTabletopSeal.Opponent.nonzero_covariance_rejected",
+        "Chalmers.PreregisteredTabletopSeal.Opponent.paired_error_attack_rejected",
+        "Chalmers.PreregisteredTabletopSeal.Opponent.paired_error_control_accepted",
+        "Chalmers.PreregisteredTabletopSeal.Opponent.initial_word_postselection_rejected",
+        "Chalmers.PreregisteredTabletopSeal.Opponent.initial_word_control_accepted",
+        "Chalmers.PreregisteredTabletopSeal.Opponent.initial_word_exact_counts",
+        "Chalmers.PreregisteredTabletopSeal.Opponent.yoked_replay_leakage_rejected",
+        "Chalmers.PreregisteredTabletopSeal.Opponent.blinded_replay_control_accepted",
+        "Chalmers.PreregisteredTabletopSeal.Opponent.yoked_replay_exact_counts",
+        "Chalmers.PreregisteredTabletopSeal.TrialArm_protocol_bindings",
+        "Chalmers.PreregisteredTabletopSeal.dryRunTrialArmGate_iff_and_live_block",
+        "Chalmers.PreregisteredTabletopSeal.clean_scheduled_arms_accepted_and_live_blocked",
+        "Chalmers.PreregisteredTabletopSeal.regression_r1_sd04b_singleton_self_declared_no_replay_rejected",
+        "Chalmers.PreregisteredTabletopSeal.regression_r2_anchor_metadata_mutation_same_digest_rejected",
+        "Chalmers.PreregisteredTabletopSeal.regression_r3_valid_cannotTell_accepted_and_retained_in_denominator",
+        "Chalmers.PreregisteredTabletopSeal.regression_r4_singleton_cell_submission_rejected",
+        "Chalmers.PreregisteredTabletopSeal.regression_r5_single_condition_per_cell_submission_rejected"
+      ],
+      "missing_axiom_prints": [],
+      "disallowed_axioms": [],
+      "axiom_census": [
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.frameCommitmentTuple_injective_metadata",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.unsealScheduledResponse_admits_cannotTell_and_rejects_noticedLater",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.sealGateScheduled_rejects_anchor_metadata_or_late_commit",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.der16571_proxy_disagrees_and_answer_recovery",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.postselectionFree_rejects_dropped_or_gap",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.zeroCovGate_iff_ge_two",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.pairedZeroCov_iff",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.regression_r4_singleton_residual_pair_rejected",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.regression_r5_single_condition_cell_universal_rejection",
+          "axioms": [
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.Opponent.seal_violation_rejected",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.Opponent.retrospective_forgery_rejected",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.Opponent.preregistered_dry_run_accepted",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.Opponent.wrong_denominator_rejected",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.Opponent.incomplete_rows_rejected",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.Opponent.missed_click_postselection_rejected",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.Opponent.full_denominator_controls_accepted",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.Opponent.missed_click_exact_counts",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.Opponent.nonzero_covariance_rejected",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.Opponent.paired_error_attack_rejected",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.Opponent.paired_error_control_accepted",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.Opponent.initial_word_postselection_rejected",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.Opponent.initial_word_control_accepted",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.Opponent.initial_word_exact_counts",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.Opponent.yoked_replay_leakage_rejected",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.Opponent.blinded_replay_control_accepted",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.Opponent.yoked_replay_exact_counts",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.TrialArm_protocol_bindings",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.dryRunTrialArmGate_iff_and_live_block",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.clean_scheduled_arms_accepted_and_live_blocked",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.regression_r1_sd04b_singleton_self_declared_no_replay_rejected",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.regression_r2_anchor_metadata_mutation_same_digest_rejected",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.regression_r3_valid_cannotTell_accepted_and_retained_in_denominator",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.regression_r4_singleton_cell_submission_rejected",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.regression_r5_single_condition_per_cell_submission_rejected",
+          "axioms": []
+        }
+      ],
+      "print_axioms_stdout": [
+        "'Chalmers.PreregisteredTabletopSeal.frameCommitmentTuple_injective_metadata' depends on axioms: [propext]",
+        "'Chalmers.PreregisteredTabletopSeal.unsealScheduledResponse_admits_cannotTell_and_rejects_noticedLater' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.sealGateScheduled_rejects_anchor_metadata_or_late_commit' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.der16571_proxy_disagrees_and_answer_recovery' depends on axioms: [propext]",
+        "'Chalmers.PreregisteredTabletopSeal.postselectionFree_rejects_dropped_or_gap' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.zeroCovGate_iff_ge_two' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.pairedZeroCov_iff' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.regression_r4_singleton_residual_pair_rejected' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.regression_r5_single_condition_cell_universal_rejection' depends on axioms: [Quot.sound]",
+        "'Chalmers.PreregisteredTabletopSeal.Opponent.seal_violation_rejected' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.Opponent.retrospective_forgery_rejected' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.Opponent.preregistered_dry_run_accepted' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.Opponent.wrong_denominator_rejected' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.Opponent.incomplete_rows_rejected' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.Opponent.missed_click_postselection_rejected' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.Opponent.full_denominator_controls_accepted' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.Opponent.missed_click_exact_counts' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.Opponent.nonzero_covariance_rejected' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.Opponent.paired_error_attack_rejected' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.Opponent.paired_error_control_accepted' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.Opponent.initial_word_postselection_rejected' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.Opponent.initial_word_control_accepted' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.Opponent.initial_word_exact_counts' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.Opponent.yoked_replay_leakage_rejected' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.Opponent.blinded_replay_control_accepted' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.Opponent.yoked_replay_exact_counts' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.TrialArm_protocol_bindings' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.dryRunTrialArmGate_iff_and_live_block' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.clean_scheduled_arms_accepted_and_live_blocked' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.regression_r1_sd04b_singleton_self_declared_no_replay_rejected' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.regression_r2_anchor_metadata_mutation_same_digest_rejected' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.regression_r3_valid_cannotTell_accepted_and_retained_in_denominator' depends on axioms: [propext]",
+        "'Chalmers.PreregisteredTabletopSeal.regression_r4_singleton_cell_submission_rejected' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.regression_r5_single_condition_per_cell_submission_rejected' does not depend on any axioms"
       ]
     },
     {
