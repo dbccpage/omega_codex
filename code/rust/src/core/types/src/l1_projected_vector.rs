@@ -24,6 +24,7 @@ pub enum L1ProjectionError {
     NonFiniteEntry { index: usize, value: f64 },
     EmptyVector,
     NormOverflow { norm: f64 },
+    UnrepresentableNorm,
 }
 
 impl fmt::Display for L1ProjectionError {
@@ -39,6 +40,9 @@ impl fmt::Display for L1ProjectionError {
             Self::NormOverflow { norm } => {
                 write!(f, "L1ProjectedVector: norm overflow = {norm}")
             }
+            Self::UnrepresentableNorm => {
+                write!(f, "L1ProjectedVector: exact norm has no float display")
+            }
         }
     }
 }
@@ -46,7 +50,7 @@ impl fmt::Display for L1ProjectionError {
 impl L1ProjectedVector {
     /// Construct a verified L1-projected vector.
     ///
-    /// Checks all entries are finite and computes the L1 norm.
+    /// Checks all entries are finite and computes the L1 norm exactly, rounded once.
     /// Returns `Err` for nonfinite entries, overflow, or an empty vector.
     pub fn from_verified(data: Vec<f64>, certified: bool) -> Result<Self, L1ProjectionError> {
         if data.is_empty() {
@@ -58,7 +62,15 @@ impl L1ProjectedVector {
                 return Err(L1ProjectionError::NonFiniteEntry { index: i, value: v });
             }
         }
-        let l1_norm = engine_functional::Phi1Functional::unweighted_l1_diagnostic(&data);
+        // Sum exactly on Q (every finite float is a rational), then round once.
+        let exact: Option<Vec<num_rational::BigRational>> = data
+            .iter()
+            .map(|v| num_rational::BigRational::from_float(*v))
+            .collect();
+        let l1_norm = exact
+            .and_then(|q| engine_functional::Phi1Functional::unweighted_l1_rational(&q))
+            .and_then(|mass| num_traits::ToPrimitive::to_f64(&mass))
+            .ok_or(L1ProjectionError::UnrepresentableNorm)?;
 
         if !l1_norm.is_finite() {
             return Err(L1ProjectionError::NormOverflow { norm: l1_norm });

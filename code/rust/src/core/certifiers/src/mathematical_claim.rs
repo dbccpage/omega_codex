@@ -1214,6 +1214,12 @@ mod mechanized_locus_tests {
             .expect("haar row");
         assert_ne!(haar.status, "MECHANIZED");
         assert!(haar.lean_locus.is_none());
+    }
+
+    #[test]
+    #[ignore = "needs omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/lean4/{Paper,Homology}.lean, which is not in this repository"]
+    fn registry_mechanized_rows_exist_in_atlas_tree() {
+        let root = repository_root();
         for claim in MASTER_TRACEABILITY_REGISTRY
             .iter()
             .filter(|claim| claim.status == "MECHANIZED")

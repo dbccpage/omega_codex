@@ -1,0 +1,29 @@
+{
+  "certificate_name": "higgs_pure_linear_certificate",
+  "authority_effect": "None",
+  "claim_ledger_ref": "HELL-C8",
+  "claim_status": "FAILED",
+  "verdict": "Pure L1 iterator energy is strictly LINEAR (R2_linear = 1.000000). Mexican-hat potential requires manual polynomial injection.",
+  "r2_scores": {
+    "r2_linear": 1.0,
+    "r2_quadratic": 1.0,
+    "r2_quartic": 0.985563
+  },
+  "fits": {
+    "linear_coeffs": [
+      1.0,
+      4.1163755192779636e-16
+    ],
+    "quadratic_coeffs": [
+      5.0886375254881075e-17,
+      0.9999999999999994,
+      -7.53644380168212e-16
+    ],
+    "quartic_coeffs": [
+      -0.006243487343351383,
+      0.3212266688592807,
+      0.6122470314582664
+    ]
+  },
+  "sha256_fingerprint": "bc195cf655f0edc5a9482e36ef0cab1448145e4da22fc1f09326afebdecbc0d6"
+}

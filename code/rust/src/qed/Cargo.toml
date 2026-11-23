@@ -28,6 +28,9 @@ num-rational = { version = "0.4", features = ["serde"] }
 num-traits = "0.2"
 thiserror = "2"
 
+[build-dependencies]
+governance = { path = "../governance" }
+
 [dev-dependencies]
 tfqm_fsp = { path = "../fsp" }
 

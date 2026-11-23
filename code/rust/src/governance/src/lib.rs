@@ -34,7 +34,7 @@ pub mod score;
 pub mod verify;
 
 pub use descriptor::ContractDescriptor;
-pub use policy::{ArtifactKind, ArtifactKindSpec, Baseline, BaselineEntry, Policy, PolicyError};
+pub use policy::{ArtifactKind, ArtifactKindSpec, Baseline, BaselineEntry, CompanionResolution, Policy, PolicyError};
 pub use score::{Floor, Gate, GateGrades, Grade, Level, ScoreError, ScoreToken};
 pub use verify::{
     BindingVerifier, CompletenessVerifier, Context, FloorVerifier, Rule, SchemaVerifier, SourceFile, Verifier, Violation,
@@ -184,11 +184,23 @@ pub fn verify_file(policy: &Policy, baseline: &Baseline, root: &Path, rel_path: 
     if policy.pinned_for(rel_path).is_some_and(|pin| pin.sha256 == sha256) {
         return Some(report(Some(sha256), status, Outcome::Boilerplate));
     }
-    let companion = policy.companion_path(rel_path, |p| root.join(p).is_file());
-    let source = SourceFile { rel_path: rel_path.to_owned(), sha256: sha256.clone(), kind: spec.kind(), language: spec.language().to_owned(), companion };
-    let outcome = match check_source(policy, baseline, root, &source) {
-        Ok(token) => Outcome::Pass(token),
-        Err(violations) => Outcome::Fail(violations),
+    let outcome = match policy.resolve_companion(rel_path, |p| root.join(p).is_file()) {
+        CompanionResolution::Conflict { canonical, legacy } => {
+            Outcome::Fail(vec![Violation::Conflict { path: rel_path.to_owned(), canonical, legacy }])
+        }
+        CompanionResolution::Resolved(companion) => {
+            let source = SourceFile {
+                rel_path: rel_path.to_owned(),
+                sha256: sha256.clone(),
+                kind: spec.kind(),
+                language: spec.language().to_owned(),
+                companion,
+            };
+            match check_source(policy, baseline, root, &source) {
+                Ok(token) => Outcome::Pass(token),
+                Err(violations) => Outcome::Fail(violations),
+            }
+        }
     };
     Some(report(Some(sha256), status, outcome))
 }
@@ -375,5 +387,36 @@ pub(crate) mod tests {
         assert_eq!(file.outcome, Outcome::Pass("L4D".parse().unwrap()));
         let py = verify_file(&repo.policy, &Baseline::default(), &repo.root, "code/t.py").unwrap();
         assert!(matches!(py.violations(), [Violation::MissingCompanion { expected, .. }] if expected == "code/t.py.contract.score.yaml"));
+    }
+
+    #[test]
+    fn canonical_rust_record_folder_fallback_and_conflict() {
+        let repo = Repo::new("canonical-records");
+        let sha = repo.write("code/rust/src/m/lib.rs", b"pub fn m() {}\n");
+        let doc = companion(
+            "code/rust/src/m/lib.rs",
+            &sha,
+            score("code/rust/src/m/lib.rs", &sha, "L4", [Some("C"); 5], Some("C"), Some("L4C"), true),
+        );
+        // 1. Legacy sibling fallback when canonical folder is absent.
+        repo.write("code/rust/src/m/lib.contract.score.yaml", doc.as_bytes());
+        let leg = verify_file(&repo.policy, &Baseline::default(), &repo.root, "code/rust/src/m/lib.rs").unwrap();
+        assert_eq!(leg.outcome, Outcome::Pass("L4C".parse().unwrap()));
+
+        // 2. Dual-location conflict when canonical folder is also created.
+        repo.write("governance/rust/records/src/m/lib.rs/record.contract.score.yaml", doc.as_bytes());
+        let both = verify_file(&repo.policy, &Baseline::default(), &repo.root, "code/rust/src/m/lib.rs").unwrap();
+        assert!(matches!(
+            both.violations(),
+            [Violation::Conflict { path, canonical, legacy }]
+                if path == "code/rust/src/m/lib.rs"
+                && canonical == "governance/rust/records/src/m/lib.rs/record.contract.score.yaml"
+                && legacy == "code/rust/src/m/lib.contract.score.yaml"
+        ));
+
+        // 3. Canonical folder passes once legacy sibling is removed.
+        fs::remove_file(repo.root.join("code/rust/src/m/lib.contract.score.yaml")).unwrap();
+        let can = verify_file(&repo.policy, &Baseline::default(), &repo.root, "code/rust/src/m/lib.rs").unwrap();
+        assert_eq!(can.outcome, Outcome::Pass("L4C".parse().unwrap()));
     }
 }

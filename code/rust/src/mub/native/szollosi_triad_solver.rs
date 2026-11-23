@@ -564,10 +564,17 @@ mod tests {
         assert!(receipt.valid_szollosi_discrete_chm_count > 0);
         assert_eq!(receipt.tao_vs_szollosi_mu_triads_found, 0);
 
-        let tmp =
-            std::env::temp_dir().join(format!("omega_mub_szollosi_triad_{}", std::process::id()));
+        struct TempDirGuard(std::path::PathBuf);
+        impl Drop for TempDirGuard {
+            fn drop(&mut self) {
+                let _ = std::fs::remove_dir_all(&self.0);
+            }
+        }
+        let tmp = TempDirGuard(
+            std::env::temp_dir().join(format!("omega_mub_szollosi_triad_{}", std::process::id())),
+        );
         let paths =
-            emit_receipt_files_to_dirs(&receipt, &tmp.join("artifacts"), &tmp.join("runs/mub6"))
+            emit_receipt_files_to_dirs(&receipt, &tmp.0.join("artifacts"), &tmp.0.join("runs/mub6"))
                 .expect("Receipt files emitted");
         for p in paths {
             assert!(p.exists());
@@ -575,6 +582,5 @@ mod tests {
             assert!(content.contains("omega.mub.szollosi-triad-search.v1"));
             assert!(content.contains("stated region only"));
         }
-        let _ = std::fs::remove_dir_all(&tmp);
     }
 }

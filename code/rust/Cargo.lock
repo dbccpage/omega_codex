@@ -34,6 +34,7 @@ version = "0.1.0"
 dependencies = [
  "blake3",
  "engine_number_theory",
+ "governance",
  "linear_algebra",
  "nalgebra",
  "num-bigint",
@@ -701,6 +702,7 @@ name = "engine_contracts"
 version = "0.1.0"
 dependencies = [
  "blake3",
+ "engine_category_theory",
  "engine_functional",
  "engine_kernel",
  "engine_policy",
@@ -816,6 +818,7 @@ dependencies = [
  "engine_functional",
  "engine_homotopy_type_theory",
  "engine_number_theory",
+ "governance",
  "hex",
  "linear_algebra",
  "nalgebra",
@@ -1024,6 +1027,7 @@ dependencies = [
  "engine_number_theory",
  "engine_policy",
  "engine_solvers",
+ "governance",
  "linear_algebra",
  "nalgebra",
  "num-bigint",
@@ -1223,6 +1227,7 @@ dependencies = [
  "engine_solvers",
  "engine_types",
  "engine_wire_primitives",
+ "governance",
  "hex",
  "lggr_evaluation",
  "linear_algebra",
@@ -2046,6 +2051,10 @@ dependencies = [
 ]
 
 [[package]]
+name = "omega_ooutwire_primitives"
+version = "0.1.0"
+
+[[package]]
 name = "omega_qed"
 version = "0.1.0"
 dependencies = [
@@ -2054,6 +2063,7 @@ dependencies = [
  "engine_lie_theory",
  "engine_number_theory",
  "engine_quantum_physics",
+ "governance",
  "linear_algebra",
  "num-bigint",
  "num-integer",

@@ -17,12 +17,15 @@
 pub mod blackrod;
 #[path = "enforcement_governance_errors.rs"]
 pub mod errors;
-#[path = "enforcement_governance_coordinator.rs"]
-pub mod coordinator;
+#[path = "enforcement_governance_woland.rs"]
+pub mod woland;
+pub use woland as coordinator;
 
 pub use blackrod::*;
 pub use errors::*;
-pub use coordinator::*;
+pub use woland::*;
+
+pub type CoordinatorRecommendation = WolandRecommendation;
 
 /// Which bureau signed a proposal.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]

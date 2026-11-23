@@ -43,14 +43,18 @@ CORPUS_CHOICES = ("all", "literature", "ana_library", "omega_codex", "tfqm", "re
 ANA_LIBRARY_DIR = Path(r"C:\.ana\library")
 TFQM_REPO_ROOT = Path(r"C:\Users\a343o\source\repos\theory_of_finite_quantum_mechanics")
 
-# (corpus_id, repo_root, section, scan_root, extensions, repo_header_name, staged_subdir)
+OMEGA_ATLAS_ARCHIVE = (REPO_ROOT / "atlas" / "archive").resolve()
+TFQM_DAG_EDITION = REPO_ROOT / "dag" / "derivations" / "tfqm"
+TFQM_DERIVATIONS = TFQM_DAG_EDITION / "derivations"
+
+# (corpus_id, source_root, section, scan_root, extensions, repo_header_name, staged_subdir)
 REPO_SECTION_SPECS: tuple[tuple[str, Path, str, Path, frozenset[str], str, str], ...] = (
     ("omega_codex", REPO_ROOT, "dag_derivations", REPO_ROOT / "dag" / "derivations", frozenset({".md", ".lean", ".rs"}), "omega_codex", "dag_derivations"),
     ("omega_codex", REPO_ROOT, "lean4", REPO_ROOT / "lean4", frozenset({".md", ".lean", ".rs"}), "omega_codex", "lean4"),
     ("omega_codex", REPO_ROOT, "code", REPO_ROOT / "code", frozenset({".md", ".lean", ".rs"}), "omega_codex", "code"),
     ("omega_codex", REPO_ROOT, "atlas_archive", REPO_ROOT / "atlas" / "archive", frozenset({".md"}), "omega_codex", "omega_atlas_archive"),
     ("omega_codex", REPO_ROOT, "atlas", REPO_ROOT / "atlas", frozenset({".md"}), "omega_codex", "omega_atlas"),
-    ("tfqm", TFQM_REPO_ROOT, "dag_derivations", TFQM_REPO_ROOT / "dag" / "derivations", frozenset({".md"}), "theory_of_finite_quantum_mechanics", "tfqm_dag_derivations"),
+    ("tfqm", TFQM_DAG_EDITION, "dag_derivations", TFQM_DERIVATIONS, frozenset({".md"}), "theory_of_finite_quantum_mechanics", "tfqm_dag_derivations"),
     ("tfqm", TFQM_REPO_ROOT, "atlas_archive", TFQM_REPO_ROOT / "atlas" / "archive", frozenset({".md"}), "theory_of_finite_quantum_mechanics", "tfqm_atlas_archive"),
 )
 EXCLUDED_PATH_PARTS = {"target", ".lake", "__pycache__", "node_modules", ".git"}
@@ -121,6 +125,25 @@ def _get_git_head_sha_for(repo_root: Path) -> str:
         check=True,
     )
     return res.stdout.strip()
+
+
+def _repo_path(path: Path, source_root: Path) -> str:
+    relative = path.relative_to(source_root)
+    if source_root == TFQM_DAG_EDITION:
+        relative = Path("dag") / relative
+    return relative.as_posix()
+
+
+def _belongs_to_other_section(corpus_id: str, section: str, path: Path) -> bool:
+    if corpus_id != "omega_codex":
+        return False
+    if section == "atlas":
+        return path.resolve().is_relative_to(OMEGA_ATLAS_ARCHIVE)
+    return (
+        section == "dag_derivations"
+        and path.is_relative_to(TFQM_DERIVATIONS)
+        and path.suffix.lower() == ".md"
+    )
 
 
 def _sha256_bytes(data: bytes) -> str:
@@ -234,13 +257,18 @@ def build_omega_markdown() -> tuple[list[CorpusItem], list[CorpusItem], dict[str
     written_count = 0
     unchanged_count = 0
 
-    atlas_archive_dir = (REPO_ROOT / "atlas" / "archive").resolve()
-    for corpus_id, repo_root, section, scan_root, exts, repo_header_name, staged_subdir in REPO_SECTION_SPECS:
+    for corpus_id, source_root, section, scan_root, exts, repo_header_name, staged_subdir in REPO_SECTION_SPECS:
         if not scan_root.is_dir():
+            if source_root == TFQM_DAG_EDITION:
+                raise FileNotFoundError(f"Missing the landed TFQM derivations: {scan_root}")
             continue
-        if repo_root not in git_shas:
-            git_shas[repo_root] = _get_git_head_sha_for(repo_root)
-        git_sha = git_shas[repo_root]
+        if source_root == TFQM_DAG_EDITION:
+            receipt = REPO_ROOT / "dag/derivations/integration/tfqm/atlas_landing/verification.json"
+            git_sha = json.loads(receipt.read_bytes())["source"]
+        else:
+            if source_root not in git_shas:
+                git_shas[source_root] = _get_git_head_sha_for(source_root)
+            git_sha = git_shas[source_root]
         sec_key = f"{corpus_id}:{section}"
         sec_stats = {"total": 0, ".md": 0, ".lean": 0, ".rs": 0}
         for p in sorted(scan_root.rglob("*")):
@@ -248,7 +276,7 @@ def build_omega_markdown() -> tuple[list[CorpusItem], list[CorpusItem], dict[str
                 continue
             if corpus_id == "omega_codex" and p.resolve().is_relative_to(python_dir):
                 continue
-            if corpus_id == "omega_codex" and section == "atlas" and p.resolve().is_relative_to(atlas_archive_dir):
+            if _belongs_to_other_section(corpus_id, section, p):
                 continue
             if any(part in EXCLUDED_PATH_PARTS for part in p.parts):
                 continue
@@ -259,7 +287,7 @@ def build_omega_markdown() -> tuple[list[CorpusItem], list[CorpusItem], dict[str
             if not raw.strip():
                 continue
             text = raw.decode("utf-8")
-            rel_posix = p.relative_to(repo_root).as_posix()
+            rel_posix = _repo_path(p, source_root)
             orig_sha = _sha256_bytes(raw)
             staged_name = _staged_filename(corpus_id, section, rel_posix, ext)
             if staged_name in seen_upload_names or staged_name in seen_ana_names:
@@ -1309,19 +1337,16 @@ def cmd_verify_coverage(_args: argparse.Namespace) -> int:
                     "attributes": rec.get("attributes") or {},
                 }
 
-    checks = [
-        ("ana_library_all", "ana_library", ANA_LIBRARY_DIR, None, "all"),
-        ("omega_codex_dag_derivations_md", "omega_codex", REPO_ROOT / "dag" / "derivations", REPO_ROOT, "dag_derivations"),
-        ("omega_codex_atlas_archive_md", "omega_codex", REPO_ROOT / "atlas" / "archive", REPO_ROOT, "atlas_archive"),
-        ("omega_codex_atlas_md", "omega_codex", REPO_ROOT / "atlas", REPO_ROOT, "atlas"),
-        ("tfqm_dag_derivations_md", "tfqm", TFQM_REPO_ROOT / "dag" / "derivations", TFQM_REPO_ROOT, "dag_derivations"),
-        ("tfqm_atlas_archive_md", "tfqm", TFQM_REPO_ROOT / "atlas" / "archive", TFQM_REPO_ROOT, "atlas_archive"),
-    ]
+    checks = [("ana_library_all", "ana_library", ANA_LIBRARY_DIR, None, "all")]
+    checks.extend(
+        (f"{corpus_id}_{section}_md", corpus_id, scan_root, source_root, section)
+        for corpus_id, source_root, section, scan_root, *_ in REPO_SECTION_SPECS
+        if section in {"dag_derivations", "atlas_archive", "atlas"}
+    )
 
-    atlas_archive_dir = (REPO_ROOT / "atlas" / "archive").resolve()
     results = []
     any_missing = False
-    for label, corpus_id, scan_root, repo_root, section in checks:
+    for label, corpus_id, scan_root, source_root, section in checks:
         if not scan_root.is_dir():
             raise RuntimeError(f"Requested directory not found: {scan_root}")
         files = sorted(
@@ -1329,7 +1354,7 @@ def cmd_verify_coverage(_args: argparse.Namespace) -> int:
             if p.is_file()
             and not any(part in EXCLUDED_PATH_PARTS for part in p.parts)
             and (corpus_id == "ana_library" or p.suffix.lower() == ".md")
-            and not (label == "omega_codex_atlas_md" and p.resolve().is_relative_to(atlas_archive_dir))
+            and not _belongs_to_other_section(corpus_id, section, p)
         )
         by_store: Counter[str] = Counter()
         missing: list[dict[str, str]] = []
@@ -1338,8 +1363,8 @@ def cmd_verify_coverage(_args: argparse.Namespace) -> int:
                 expected_name = p.name
                 rel_path = p.relative_to(scan_root).as_posix()
             else:
-                assert repo_root is not None
-                rel_path = p.relative_to(repo_root).as_posix()
+                assert source_root is not None
+                rel_path = _repo_path(p, source_root)
                 expected_name = _staged_filename(corpus_id, section, rel_path, ".md")
             hit = completed_by_name.get(expected_name)
             if hit is None:
