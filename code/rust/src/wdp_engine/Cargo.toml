@@ -1,0 +1,106 @@
+[package]
+autoexamples = false
+autotests = false
+name = "engine_wdp"
+version = "0.1.0"
+license = "PolyForm-Noncommercial-1.0.0"
+edition = "2021"
+description = "Witnessed Difference Programme foundational mathematics: Finite Obstruction Calculus, exact rational dual-certified cochains, Moore behavioral quotients, presheaves, and connections to HoTT, Homology, Higher Categories, and Quantum Mechanics."
+
+# Upstream unit tests and examples are not built here; code/rust only links the library.
+[lib]
+doctest = false
+
+[dependencies]
+engine_wire_primitives = { path = "../core/wire_primitives" }
+engine_policy = { path = "../core/policy" }
+engine_types = { path = "../core/types" }
+engine_certifiers = { path = "../core/certifiers" }
+nalgebra = "0.33"
+engine_epk = { package = "lggr_evaluation", path = "../lggr/evaluation" }
+engine_measurement = { path = "../core/measurement" }
+num-bigint = { version = "0.4", features = ["serde"] }
+num-rational = { version = "0.4", features = ["serde"] }
+num-traits = "0.2"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "2"
+blake3 = "1.8"
+sha2 = "0.10"
+hex = "0.4"
+engine_homotopy_type_theory = { path = "../homotopy_type_theory" }
+engine_functional = { path = "../functional" }
+engine_homology = { path = "../homology" }
+linear_algebra = { path = "../linear_algebra" }
+engine_holonomy = { path = "../holonomy" }
+engine_kernel = { path = "../core/kernel" }
+engine_combinatorics = { path = "../combinatorics" }
+engine_quantum_physics = { path = "../quantum_physics" }
+engine_finite_probability = { path = "../finite_probability" }
+engine_number_theory = { path = "../number_theory" }
+engine_solvers = { path = "../solvers" }
+
+engine_category_theory = { path = "../category_theory" }
+engine_general_relativity = { package = "omega_general_relativity", path = "../omega_general_relativity" }
+engine_replay = { path = "../core/replay" }
+
+[dev-dependencies]
+engine_homology = { path = "../homology" }
+engine_majorana = { path = "../majorana" }
+serde_yaml = "0.9"
+
+[[example]]
+name = "balance_preserving_edits"
+path = "src/examples/balance_preserving_edits.rs"
+
+[[example]]
+name = "finite_derivations"
+path = "src/examples/finite_derivations.rs"
+
+[[example]]
+name = "genesis_bell"
+path = "src/examples/genesis_bell.rs"
+
+[[example]]
+name = "genesis_construction"
+path = "src/examples/genesis_construction.rs"
+
+[[example]]
+name = "guarded_chain_transport"
+path = "src/examples/guarded_chain_transport.rs"
+
+[[example]]
+name = "prime_rosetta_report"
+path = "src/examples/prime_rosetta_report.rs"
+
+[[example]]
+name = "question_preserving_encoding"
+path = "src/examples/question_preserving_encoding.rs"
+
+[[example]]
+name = "sparse_guarded_transport"
+path = "src/examples/sparse_guarded_transport.rs"
+
+[[example]]
+name = "witnessed_reasoning_replay"
+path = "src/examples/witnessed_reasoning_replay.rs"
+
+[[example]]
+name = "replay_gauge_appendix"
+path = "src/examples/replay_gauge_appendix.rs"
+
+[[example]]
+name = "validate_claim_dag"
+path = "src/examples/validate_claim_dag.rs"
+
+[[example]]
+name = "grade_one_quadratic_encoding"
+path = "examples/grade_one_quadratic_encoding.rs"
+
+[[test]]
+name = "test_finite_routing"
+path = "tests/test_finite_routing.rs"
+
+[[test]]
+name = "test_question_preserving_encoding"
+path = "tests/test_question_preserving_encoding.rs"

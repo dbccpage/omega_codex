@@ -1,4 +1,4 @@
-use theory_of_finite_qm::campaigns::commuting_obs::construct_c3_antichain;
+use engine_quantum_physics::campaigns::commuting_obs::construct_c3_antichain;
 const PROVENANCE: &str = "Origin: code/rust/src/qm/campaigns/commuting_obs.rs Claim: urn:fqm:commuting-observables:antichain-pair-count AuthorityEffect: None";
 const SAMPLE: i64 = 3;
 const EXPECTED: i64 = 3;

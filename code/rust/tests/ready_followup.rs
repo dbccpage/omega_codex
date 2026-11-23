@@ -19,8 +19,8 @@ fn q(n: i64, d: i64) -> Q {
 
 #[test]
 fn cabello_vertex_census() {
-    use engine_quantum_physics::kochen_specker::{CABELLO_18_VECTORS, CABELLO_9_CONTEXTS};
-    use tfqm_finite_probability::cabello_certificates::{certify, quadratic};
+    use omega_finite_probability::cabello_certificates::{certify, quadratic};
+    use omega_quantum_physics::kochen_specker::{CABELLO_18_VECTORS, CABELLO_9_CONTEXTS};
     let rays = CABELLO_18_VECTORS.iter().map(|r| r.to_vec()).collect();
     let frames = CABELLO_9_CONTEXTS.iter().map(|r| r.to_vec()).collect();
     let c = certify(rays, frames, 48620, 3).unwrap();
@@ -58,7 +58,7 @@ mod realification;
 #[allow(dead_code)]
 #[path = "../src/finite_probability/bell_separator_extension.rs"]
 mod separator;
-pub use tfqm_finite_probability::{error, joint_table, simplex, stochastic_map};
+pub use omega_finite_probability::{error, joint_table, simplex, stochastic_map};
 #[allow(dead_code)]
 #[path = "../src/finite_probability/log_form.rs"]
 mod logs;
@@ -73,7 +73,7 @@ fn ising_associators() {
         fusion_category::{FSymbols, FusionCategory},
         scalar::sqrt_two,
     };
-    use engine_general_relativity::spin_foam::ising_f;
+    use omega_general_relativity::spin_foam::ising_f;
     use engine_number_theory::cyclotomic_field::Cyclotomic;
     type K = Cyclotomic<16>;
     let ribbon = catalog::ising::<K>().unwrap();
@@ -210,7 +210,7 @@ fn parity_cycles() {
 
 #[test]
 fn signed_reports() {
-    use tfqm_finite_probability::signed_representation::{
+    use omega_finite_probability::signed_representation::{
         SignedInstrumentQuotient, SignedValuation,
     };
     let w = SignedValuation::from_weights(vec![q(2, 1), q(-1, 1), q(0, 1)]).unwrap();

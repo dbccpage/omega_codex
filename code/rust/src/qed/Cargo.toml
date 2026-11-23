@@ -1,0 +1,36 @@
+[package]
+autoexamples = false
+autobins = false
+autotests = false
+name = "omega_qed"
+version = "0.1.0"
+edition = "2021"
+description = "Exact QED, Dirac Clifford families, lattice Dirac doubling, Lamb shift, vacuum polarization, Feynman diagrams, and finite QCD area-law certifiers (AuthorityEffect None)"
+license = "PolyForm-Noncommercial-1.0.0"
+
+[lib]
+doctest = false
+path = "src/lib.rs"
+
+[lints]
+workspace = true
+
+[dependencies]
+engine_combinatorics = { path = "../combinatorics" }
+engine_kernel = { path = "../core/kernel" }
+engine_lie_theory = { path = "../lie_theory" }
+engine_number_theory = { path = "../number_theory" }
+engine_quantum_physics = { path = "../quantum_physics" }
+linear_algebra = { path = "../linear_algebra" }
+num-bigint = { version = "0.4", features = ["serde"] }
+num-integer = "0.1"
+num-rational = { version = "0.4", features = ["serde"] }
+num-traits = "0.2"
+thiserror = "2"
+
+[dev-dependencies]
+tfqm_fsp = { path = "../fsp" }
+
+[[test]]
+name = "fqcd_strong_coupling_area_law_test"
+path = "../../tests/fqcd_strong_coupling_area_law_test.rs"

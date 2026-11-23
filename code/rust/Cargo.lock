@@ -965,8 +965,10 @@ dependencies = [
  "num-bigint",
  "num-rational",
  "num-traits",
+ "proptest",
  "serde",
  "serde_json",
+ "serde_yaml",
  "thiserror",
 ]
 
@@ -1006,6 +1008,7 @@ dependencies = [
 name = "engine_quantum_physics"
 version = "0.1.0"
 dependencies = [
+ "algebraic_fields",
  "constants",
  "engine_category_theory",
  "engine_certifiers",
@@ -1033,6 +1036,7 @@ dependencies = [
  "serde",
  "serde_json",
  "tempfile",
+ "tfqm_fsp",
  "thiserror",
 ]
 
@@ -1061,12 +1065,15 @@ dependencies = [
  "constants",
  "engine_functional",
  "engine_homology",
+ "engine_number_theory",
  "engine_policy",
+ "engine_quantum_physics",
  "engine_types",
  "engine_wdp",
  "linear_algebra",
  "nalgebra",
  "num-complex 0.4.6",
+ "num-rational",
  "num-traits",
  "rayon",
  "serde",
@@ -1207,6 +1214,7 @@ dependencies = [
  "engine_homology",
  "engine_homotopy_type_theory",
  "engine_kernel",
+ "engine_majorana",
  "engine_measurement",
  "engine_number_theory",
  "engine_policy",
@@ -1225,6 +1233,7 @@ dependencies = [
  "omega_general_relativity",
  "serde",
  "serde_json",
+ "serde_yaml",
  "sha2",
  "thiserror",
 ]
@@ -1997,6 +2006,60 @@ dependencies = [
  "num-traits",
  "serde",
  "serde_json",
+ "thiserror",
+]
+
+[[package]]
+name = "omega_mub"
+version = "0.1.0"
+dependencies = [
+ "engine_category_theory",
+ "engine_certifiers",
+ "engine_contracts",
+ "engine_functional",
+ "engine_homotopy_type_theory",
+ "engine_kernel",
+ "engine_number_theory",
+ "engine_pipelines",
+ "engine_policy",
+ "engine_quantum_physics",
+ "engine_solvers",
+ "engine_state",
+ "engine_symbol_host_runtime",
+ "engine_types",
+ "engine_wdp",
+ "flate2",
+ "governance",
+ "linear_algebra",
+ "nalgebra",
+ "num-bigint",
+ "num-integer",
+ "num-rational",
+ "num-traits",
+ "proc-macro2",
+ "pyo3",
+ "serde",
+ "serde_json",
+ "sha2",
+ "syn 2.0.119",
+ "thiserror",
+]
+
+[[package]]
+name = "omega_qed"
+version = "0.1.0"
+dependencies = [
+ "engine_combinatorics",
+ "engine_kernel",
+ "engine_lie_theory",
+ "engine_number_theory",
+ "engine_quantum_physics",
+ "linear_algebra",
+ "num-bigint",
+ "num-integer",
+ "num-rational",
+ "num-traits",
+ "tfqm_fsp",
  "thiserror",
 ]
 
@@ -2925,38 +2988,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "tfqm_mub"
-version = "0.1.0"
-dependencies = [
- "engine_certifiers",
- "engine_contracts",
- "engine_functional",
- "engine_homotopy_type_theory",
- "engine_kernel",
- "engine_number_theory",
- "engine_pipelines",
- "engine_policy",
- "engine_quantum_physics",
- "engine_solvers",
- "engine_state",
- "engine_symbol_host_runtime",
- "engine_types",
- "flate2",
- "governance",
- "linear_algebra",
- "nalgebra",
- "num-bigint",
- "num-integer",
- "num-rational",
- "num-traits",
- "serde",
- "serde_json",
- "sha2",
- "tfqm_wdp",
- "thiserror",
-]
-
-[[package]]
 name = "tfqm_ravera_dfm"
 version = "0.1.0"
 dependencies = [
@@ -3003,91 +3034,6 @@ dependencies = [
  "num-integer",
  "num-rational",
  "num-traits",
-]
-
-[[package]]
-name = "tfqm_wdp"
-version = "0.1.0"
-dependencies = [
- "blake3",
- "engine_category_theory",
- "engine_certifiers",
- "engine_combinatorics",
- "engine_finite_probability",
- "engine_functional",
- "engine_holonomy",
- "engine_homology",
- "engine_homotopy_type_theory",
- "engine_kernel",
- "engine_measurement",
- "engine_number_theory",
- "engine_policy",
- "engine_quantum_physics",
- "engine_replay",
- "engine_solvers",
- "engine_types",
- "engine_wdp",
- "engine_wire_primitives",
- "governance",
- "hex",
- "lggr_evaluation",
- "linear_algebra",
- "nalgebra",
- "num-bigint",
- "num-rational",
- "num-traits",
- "omega_general_relativity",
- "serde",
- "serde_json",
- "sha2",
- "thiserror",
-]
-
-[[package]]
-name = "theory_of_finite_qm"
-version = "0.1.0"
-dependencies = [
- "algebraic_fields",
- "blake3",
- "engine_category_theory",
- "engine_combinatorics",
- "engine_finite_probability",
- "engine_functional",
- "engine_fusion_categories",
- "engine_higher_category_theory",
- "engine_holonomy",
- "engine_homology",
- "engine_homotopy_type_theory",
- "engine_kernel",
- "engine_lie_theory",
- "engine_majorana",
- "engine_number_theory",
- "engine_operad_theory",
- "engine_policy",
- "engine_quantum_physics",
- "engine_runtime",
- "engine_sheaf_theory",
- "engine_solvers",
- "engine_types",
- "governance",
- "hex",
- "lggr_evaluation",
- "linear_algebra",
- "nalgebra",
- "num-bigint",
- "num-integer",
- "num-rational",
- "num-traits",
- "omega_general_relativity",
- "proptest",
- "serde",
- "serde_json",
- "sha2",
- "tfqm_fsp",
- "tfqm_mub",
- "tfqm_wdp",
- "thiserror",
- "toml_edit",
 ]
 
 [[package]]

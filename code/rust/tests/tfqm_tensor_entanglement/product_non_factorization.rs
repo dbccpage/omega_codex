@@ -9,8 +9,8 @@ use linear_algebra::exact_field::matrix as mx;
 use num_traits::{One, Signed, Zero};
 use omega_finite_probability::error::ClassicalShadowError;
 use omega_finite_probability::stochastic_map::StochasticMap;
-use omega_number_theory::cyclotomic::GaussianRat;
-use omega_number_theory::rational::{ri, rq, Rational};
+use engine_number_theory::cyclotomic::GaussianRat;
+use engine_number_theory::rational::{ri, rq, Rational};
 use omega_quantum_physics::exact_hermitian::gi;
 
 use omega_finite_probability::joint_table::{JointTable, WeightTableError};

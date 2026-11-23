@@ -1,4 +1,4 @@
-use theory_of_finite_qm::campaigns::cancellations::evaluate_sorkin_i3_cancellation;
+use engine_quantum_physics::campaigns::cancellations::evaluate_sorkin_i3_cancellation;
 const PROVENANCE: &str = "Origin: code/rust/src/qm/campaigns/cancellations.rs Claim: urn:fqm:sorkin:seven-term-i3-vanishes AuthorityEffect: None";
 const SAMPLE: i64 = 7;
 const EXPECTED: i64 = 7;

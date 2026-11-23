@@ -164,7 +164,7 @@ fn oracle(sample: i64) -> Result<i64, ClaimError> {
 }
 
 fn library_agrees(value: i64) -> Result<(), ClaimError> {
-    let image = theory_of_finite_qm::campaigns::cochain::verify()
+    let image = engine_quantum_physics::campaigns::cochain::verify()
         .map_err(|_| violated("cochain", 0, value))?;
     require(image.len() as i64 == value, "image length", image.len() as i64, value)?;
     let mut index = 0i64;

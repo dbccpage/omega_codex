@@ -151,7 +151,7 @@ fn oracle(sample: i64) -> Result<i64, ClaimError> {
 }
 
 fn library_agrees(value: i64) -> Result<(), ClaimError> {
-    let library = theory_of_finite_qm::campaigns::rungs::verify().map_err(|_| violated("rungs", 0, value))?;
+    let library = engine_quantum_physics::campaigns::rungs::verify().map_err(|_| violated("rungs", 0, value))?;
     require(library as i64 == value, "library rung", library as i64, value)
 }
 
