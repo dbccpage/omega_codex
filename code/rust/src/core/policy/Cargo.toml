@@ -9,9 +9,8 @@ description = "Layer 6: admissibility evaluation and ActionLicense minting for t
 authors = ["Engine contributors"]
 license = "PolyForm-Noncommercial-1.0.0"
 
-# Upstream unit tests and examples are not built here; code/rust only links the library.
+# Unit tests and binaries compile cleanly against workspace crates.
 [lib]
-test = false
 doctest = false
 
 [dependencies]
@@ -28,4 +27,12 @@ unicode-normalization = "0.1"
 
 [dev-dependencies]
 num-bigint = "0.4"
+
+[[bin]]
+name = "policy_manifest_gate"
+path = "src/bin/policy_manifest_gate.rs"
+
+[[bin]]
+name = "policy_gate_eval"
+path = "src/bin/policy_gate_eval.rs"
 

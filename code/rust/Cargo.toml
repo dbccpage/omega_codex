@@ -49,6 +49,7 @@ members = [
     "src/core/replay",
     "src/core/contracts",
     "src/core/certifiers",
+    "src/core/ooutwire_primitives",
     "src/wdp_engine",
     "src/runtime/prompt_evolution",
     "src/runtime/lifts",

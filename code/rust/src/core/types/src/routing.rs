@@ -231,9 +231,7 @@ mod tests {
 
     #[test]
     fn test_pfp_terminal_routing_matches_the_shared_data_file() {
-        let text = include_str!(
-            "../../../../omega_engine_pfp/infrastructure/yaml/stages/terminal_routing.json"
-        );
+        let text = include_str!("../fixtures/terminal_routing.json");
         let data: serde_json::Value = serde_json::from_str(text).expect("valid JSON");
         let routing = data["routing"].as_object().expect("routing object");
         assert_eq!(routing.len(), PfpTerminal::ALL.len());

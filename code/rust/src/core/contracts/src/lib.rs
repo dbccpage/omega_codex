@@ -7,10 +7,16 @@ pub type BoundaryResult_c17daf41<T> = std::result::Result<T, BoundaryError_c17da
 pub mod artifact_policy;
 pub mod authorization_basis;
 pub mod binding;
+pub mod build_attestation;
 pub mod contract_images;
 pub mod contracts_contract;
+pub mod corpus_ids;
+pub mod council_canon;
+pub mod council_decision_wire;
+pub mod council_standard_decision;
 pub mod descriptors;
 pub mod enforcement;
+pub mod evidence_manifest;
 pub mod file_contract_substring;
 pub mod improvement;
 pub mod in_code_contracts;

@@ -4,13 +4,20 @@ pub mod authority_effect_label;
 pub mod authority_index;
 pub mod candidate;
 pub mod ceiling;
+pub mod context_outcome;
+pub mod ddc_op;
 pub mod descent_packet;
 pub mod detector_adequacy;
 pub mod domain_types;
+pub mod exact_domain;
+pub mod execution_record;
 pub mod failures;
 pub mod fda;
 pub mod gauge_sep_cert;
 pub mod invariant_packet;
+#[allow(dead_code)]
+mod jcs;
+pub mod labeled;
 pub mod node_id;
 pub mod operator;
 pub mod operator_metadata;
@@ -34,6 +41,8 @@ pub mod terminal_status;
 pub mod tolerant_float;
 pub mod trace_artifact;
 pub mod trace_artifact_id;
+pub mod utc_text;
+pub mod verdict_encoding;
 pub mod witness;
 
 // ── Batch 1: TIER 0 — Pure standalone ───────────────────────────────────────
