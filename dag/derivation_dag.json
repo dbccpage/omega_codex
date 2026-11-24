@@ -1425,7 +1425,7 @@
     {
       "module": "ProjectionObstruction.HigherCell.Theorem42Isolation",
       "source": "lean4/ProjectionObstruction/HigherCell/Theorem42Isolation.lean",
-      "receipt": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_higher_cell_theorem42_isolation_verification.json",
+      "receipt": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_higher_cell_theorem42_isolation_verification.replay-2026-11-24.json",
       "theorems_checked": 6,
       "allowed_axioms": [
         "Quot.sound",
@@ -4056,7 +4056,7 @@
     {
       "module": "Research.UnnamedStructure.C2.Presentations",
       "source": "lean4/Research/UnnamedStructure/C2/Presentations.lean",
-      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C2_Presentations.json",
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C2_Presentations.replay-2026-11-24.json",
       "theorems_checked": 5,
       "allowed_axioms": [
         "Quot.sound",
@@ -4066,7 +4066,7 @@
     {
       "module": "Research.UnnamedStructure.C6.Rebuild",
       "source": "lean4/Research/UnnamedStructure/C6/Rebuild.lean",
-      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C6_Rebuild.json",
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C6_Rebuild.replay-2026-11-24.json",
       "theorems_checked": 8,
       "allowed_axioms": [
         "Quot.sound",
@@ -4076,7 +4076,7 @@
     {
       "module": "Research.UnnamedStructure.C6.OrientationPrice",
       "source": "lean4/Research/UnnamedStructure/C6/OrientationPrice.lean",
-      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C6_OrientationPrice.json",
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C6_OrientationPrice.replay-2026-11-24.json",
       "theorems_checked": 1,
       "allowed_axioms": [
         "Quot.sound",
@@ -4086,7 +4086,7 @@
     {
       "module": "Research.UnnamedStructure.C1.Yardstick",
       "source": "lean4/Research/UnnamedStructure/C1/Yardstick.lean",
-      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C1_Yardstick.json",
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C1_Yardstick.replay-2026-11-24.json",
       "theorems_checked": 15,
       "allowed_axioms": [
         "Quot.sound",
@@ -4096,7 +4096,7 @@
     {
       "module": "Research.UnnamedStructure.C3.ApartFirst",
       "source": "lean4/Research/UnnamedStructure/C3/ApartFirst.lean",
-      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C3_ApartFirst.json",
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C3_ApartFirst.replay-2026-11-24.json",
       "theorems_checked": 8,
       "allowed_axioms": [
         "Quot.sound",
@@ -4106,14 +4106,14 @@
     {
       "module": "Research.UnnamedStructure.C3.ApartnessFibres",
       "source": "lean4/Research/UnnamedStructure/C3/ApartnessFibres.lean",
-      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C3_ApartnessFibres.json",
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C3_ApartnessFibres.replay-2026-11-24.json",
       "theorems_checked": 1,
       "allowed_axioms": []
     },
     {
       "module": "Research.UnnamedStructure.C4.QuantumFork",
       "source": "lean4/Research/UnnamedStructure/C4/QuantumFork.lean",
-      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_QuantumFork.json",
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_QuantumFork.replay-2026-11-24.json",
       "theorems_checked": 12,
       "allowed_axioms": [
         "Quot.sound",
@@ -4123,7 +4123,7 @@
     {
       "module": "Research.UnnamedStructure.C4.HalfExchangeExtension",
       "source": "lean4/Research/UnnamedStructure/C4/HalfExchangeExtension.lean",
-      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_HalfExchangeExtension.json",
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_HalfExchangeExtension.replay-2026-11-24.json",
       "theorems_checked": 2,
       "allowed_axioms": [
         "propext"
@@ -4132,7 +4132,7 @@
     {
       "module": "Research.UnnamedStructure.C4.LocalDifference",
       "source": "lean4/Research/UnnamedStructure/C4/LocalDifference.lean",
-      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_LocalDifference.json",
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_LocalDifference.replay-2026-11-24.json",
       "theorems_checked": 7,
       "allowed_axioms": [
         "Quot.sound",
@@ -4142,14 +4142,14 @@
     {
       "module": "Research.UnnamedStructure.C4.ContextualModels",
       "source": "lean4/Research/UnnamedStructure/C4/ContextualModels.lean",
-      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_ContextualModels.json",
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_ContextualModels.replay-2026-11-24.json",
       "theorems_checked": 5,
       "allowed_axioms": []
     },
     {
       "module": "Research.UnnamedStructure.C5.Reflective",
       "source": "lean4/Research/UnnamedStructure/C5/Reflective.lean",
-      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C5_Reflective.json",
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C5_Reflective.replay-2026-11-24.json",
       "theorems_checked": 6,
       "allowed_axioms": [
         "propext"
@@ -4158,7 +4158,7 @@
     {
       "module": "Research.UnnamedStructure.C5.ReflectionBridges",
       "source": "lean4/Research/UnnamedStructure/C5/ReflectionBridges.lean",
-      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C5_ReflectionBridges.json",
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C5_ReflectionBridges.replay-2026-11-24.json",
       "theorems_checked": 4,
       "allowed_axioms": [
         "Quot.sound",
@@ -4343,7 +4343,7 @@
     {
       "module": "WitnessedDifference.FirstThings",
       "source": "lean4/WitnessedDifference/FirstThings.lean",
-      "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/relocation/first_things_verification.json",
+      "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/relocation/first_things_verification.replay-2026-11-24.json",
       "theorems_checked": 9,
       "allowed_axioms": [
         "Quot.sound"
@@ -4479,7 +4479,7 @@
     {
       "module": "WitnessedDifference.ReceiptAdmission",
       "source": "lean4/WitnessedDifference/ReceiptAdmission.lean",
-      "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/receipt_admission_verification.json",
+      "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/receipt_admission_verification.replay-2026-11-24.json",
       "theorems_checked": 4,
       "allowed_axioms": [
         "Quot.sound",
@@ -4489,7 +4489,7 @@
     {
       "module": "WitnessedDifference.ReceiptPartnerIncidence",
       "source": "lean4/WitnessedDifference/ReceiptPartnerIncidence.lean",
-      "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/receipt_partner_incidence_verification.json",
+      "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/receipt_partner_incidence_verification.replay-2026-11-24.json",
       "theorems_checked": 12,
       "allowed_axioms": [
         "Quot.sound",
@@ -6569,7 +6569,7 @@
     {
       "module": "WitnessedDifference.FloorDependencyLedger",
       "source": "lean4/WitnessedDifference/FloorDependencyLedger.lean",
-      "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_floor_dependency_ledger_verification.json",
+      "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_floor_dependency_ledger_verification.replay-2026-11-24.json",
       "theorems_checked": 7,
       "allowed_axioms": [
         "Quot.sound",
@@ -6749,7 +6749,7 @@
     {
       "module": "WitnessedDifference.LeftTailMinimality",
       "source": "lean4/WitnessedDifference/LeftTailMinimality.lean",
-      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_left_tail_minimality_verification.json",
+      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_left_tail_minimality_verification.replay-2026-11-24.json",
       "theorems_checked": 35,
       "allowed_axioms": [
         "Quot.sound",
@@ -6759,7 +6759,7 @@
     {
       "module": "WitnessedDifference.FormerTwonessBoundary",
       "source": "lean4/WitnessedDifference/FormerTwonessBoundary.lean",
-      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_former_twoness_boundary_verification.json",
+      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_former_twoness_boundary_verification.replay-2026-11-24.json",
       "theorems_checked": 29,
       "allowed_axioms": [
         "Quot.sound",
@@ -6769,7 +6769,7 @@
     {
       "module": "WitnessedDifference.ChoicePrinciplePrices",
       "source": "lean4/WitnessedDifference/ChoicePrinciplePrices.lean",
-      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_choice_principle_prices_verification.json",
+      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_choice_principle_prices_verification.replay-2026-11-24.json",
       "theorems_checked": 32,
       "allowed_axioms": [
         "Quot.sound",
@@ -6779,7 +6779,7 @@
     {
       "module": "WitnessedDifference.CodeUniverse",
       "source": "lean4/WitnessedDifference/CodeUniverse.lean",
-      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_code_universe_verification.json",
+      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_code_universe_verification.replay-2026-11-24.json",
       "theorems_checked": 27,
       "allowed_axioms": [
         "Quot.sound",
@@ -6789,7 +6789,7 @@
     {
       "module": "WitnessedDifference.WCodeSuccession",
       "source": "lean4/WitnessedDifference/WCodeSuccession.lean",
-      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_w_code_succession_verification.json",
+      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_w_code_succession_verification.replay-2026-11-24.json",
       "theorems_checked": 46,
       "allowed_axioms": [
         "Quot.sound",
@@ -8197,7 +8197,7 @@
     {
       "module": "Reasoning.CycleGaugeBounds",
       "source": "lean4/Reasoning/CycleGaugeBounds.lean",
-      "receipt": "dag/derivations/integration/parallel_50_after_3391/CycleGaugeBounds.json",
+      "receipt": "dag/derivations/integration/parallel_50_after_3391/CycleGaugeBounds.replay-2026-11-24.json",
       "theorems_checked": 10,
       "allowed_axioms": [
         "Quot.sound",
@@ -8422,7 +8422,7 @@
       "module": "Reasoning.FiniteGateObligations",
       "scoped_project": true,
       "source": "lean4/Reasoning/FiniteGateObligations.lean",
-      "receipt": "dag/derivations/integration/agent3_grade_one/FiniteGateObligations.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one/FiniteGateObligations.replay-2026-11-24.json",
       "theorems_checked": 14,
       "allowed_axioms": [
         "Quot.sound",
@@ -8474,7 +8474,7 @@
       "module": "Reasoning.FiniteRecoveryChecks",
       "scoped_project": true,
       "source": "lean4/Reasoning/FiniteRecoveryChecks.lean",
-      "receipt": "dag/derivations/integration/grade_one_agent_4/FiniteRecoveryChecks.json",
+      "receipt": "dag/derivations/integration/grade_one_agent_4/FiniteRecoveryChecks.replay-2026-11-24.json",
       "theorems_checked": 12,
       "allowed_axioms": [
         "Quot.sound",
@@ -8562,7 +8562,7 @@
       "module": "Reasoning.GradeOne.ConstructiveBounds",
       "scoped_project": true,
       "source": "lean4/Reasoning/GradeOne/ConstructiveBounds.lean",
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/ConstructiveBounds.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/ConstructiveBounds.replay-2026-11-24.json",
       "theorems_checked": 7,
       "allowed_axioms": [
         "Quot.sound",
@@ -8573,7 +8573,7 @@
       "module": "Reasoning.GradeOne.CutFactorization",
       "scoped_project": true,
       "source": "lean4/Reasoning/GradeOne/CutFactorization.lean",
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/CutFactorization.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/CutFactorization.replay-2026-11-24.json",
       "theorems_checked": 3,
       "allowed_axioms": [
         "Quot.sound",
@@ -8606,7 +8606,7 @@
       "module": "Reasoning.GradeOne.FiniteCochainNorms",
       "scoped_project": true,
       "source": "lean4/Reasoning/GradeOne/FiniteCochainNorms.lean",
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/FiniteCochainNorms.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/FiniteCochainNorms.replay-2026-11-24.json",
       "theorems_checked": 11,
       "allowed_axioms": [
         "Quot.sound",
@@ -8749,7 +8749,7 @@
       "module": "Reasoning.GradeOne.LpCochains",
       "scoped_project": true,
       "source": "lean4/Reasoning/GradeOne/LpCochains.lean",
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/LpCochains.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/LpCochains.replay-2026-11-24.json",
       "theorems_checked": 1,
       "allowed_axioms": [
         "Quot.sound",
@@ -8826,7 +8826,7 @@
       "module": "Reasoning.GradeOne.ShadowReadouts",
       "scoped_project": true,
       "source": "lean4/Reasoning/GradeOne/ShadowReadouts.lean",
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/ShadowReadouts.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/ShadowReadouts.replay-2026-11-24.json",
       "theorems_checked": 5,
       "allowed_axioms": [
         "Quot.sound",
@@ -8837,7 +8837,7 @@
       "module": "Reasoning.GradeOne.SheafStatus",
       "scoped_project": true,
       "source": "lean4/Reasoning/GradeOne/SheafStatus.lean",
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/SheafStatus.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/SheafStatus.replay-2026-11-24.json",
       "theorems_checked": 2,
       "allowed_axioms": [
         "Quot.sound",
@@ -8935,7 +8935,7 @@
     {
       "module": "Reasoning.GradeOneQuantum",
       "source": "lean4/Reasoning/GradeOneQuantum.lean",
-      "receipt": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneQuantum.json",
+      "receipt": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneQuantum.replay-2026-11-24.json",
       "theorems_checked": 18,
       "allowed_axioms": [
         "Quot.sound",
@@ -9198,7 +9198,7 @@
       "module": "Reasoning.SourceReadouts",
       "scoped_project": true,
       "source": "lean4/Reasoning/SourceReadouts.lean",
-      "receipt": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.json",
+      "receipt": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.replay-2026-11-24.json",
       "theorems_checked": 20,
       "allowed_axioms": [
         "Quot.sound",
@@ -9505,7 +9505,7 @@
     {
       "module": "GradeTwo.AgentTwo",
       "source": "lean4/GradeTwo/AgentTwo.lean",
-      "receipt": "dag/derivations/integration/grade2_agent2/AgentTwo.json",
+      "receipt": "dag/derivations/integration/grade2_agent2/AgentTwo.replay-2026-11-24.json",
       "theorems_checked": 46,
       "allowed_axioms": [
         "Quot.sound",
@@ -9623,7 +9623,7 @@
     {
       "module": "Reasoning.GradeTwo.RouteBridges",
       "source": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
-      "receipt": "dag/derivations/integration/grade2_agent3/RouteBridges.json",
+      "receipt": "dag/derivations/integration/grade2_agent3/RouteBridges.replay-2026-11-24.json",
       "theorems_checked": 28,
       "allowed_axioms": [
         "Quot.sound",
@@ -9830,7 +9830,7 @@
       "module": "Reasoning.GradeTwo.IntervalRecurrence",
       "scoped_project": true,
       "source": "lean4/Reasoning/GradeTwo/IntervalRecurrence.lean",
-      "receipt": "dag/derivations/integration/grade_two_nine_row_follow_up/recurrence/IntervalRecurrence.json",
+      "receipt": "dag/derivations/integration/grade_two_nine_row_follow_up/recurrence/IntervalRecurrence.replay-2026-11-24.json",
       "theorems_checked": 101,
       "allowed_axioms": [
         "Quot.sound",
@@ -9949,7 +9949,7 @@
     {
       "module": "Reasoning.GradeTwo.Agent2ProbeOwners",
       "source": "lean4/Reasoning/GradeTwo/Agent2ProbeOwners.lean",
-      "receipt": "dag/derivations/integration/agent2_grade_two_native_follow_up/probes/Agent2ProbeOwners.json",
+      "receipt": "dag/derivations/integration/agent2_grade_two_native_follow_up/probes/Agent2ProbeOwners.replay-2026-11-24.json",
       "theorems_checked": 18,
       "allowed_axioms": [
         "Quot.sound",
@@ -28552,7 +28552,7 @@
       "artifacts": {
         "lean_file": "lean4/ProjectionObstruction/HigherCell/Theorem42Isolation.lean",
         "lean_module": "ProjectionObstruction.HigherCell.Theorem42Isolation",
-        "receipt_json": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_higher_cell_theorem42_isolation_verification.json",
+        "receipt_json": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_higher_cell_theorem42_isolation_verification.replay-2026-11-24.json",
         "lean_theorems": [
           "sumTangent_iota_ge",
           "sumTangent_iota_lt",
@@ -46900,13 +46900,13 @@
       "artifacts": {
         "lean_file": "lean4/Research/UnnamedStructure/C2/Presentations.lean",
         "lean_module": "Research.UnnamedStructure.C2.Presentations",
-        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C2_Presentations.json",
+        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C2_Presentations.replay-2026-11-24.json",
         "lean_theorems": [
-          "Unnamed.Presentations.bool_graph_iff_s2",
-          "Unnamed.Presentations.free_single_orbit_is_involutive",
-          "Unnamed.Presentations.occurrence_independent",
-          "Unnamed.Presentations.occurrence_roundtrips",
-          "Unnamed.Presentations.maps_to_bool_iff_decidable"
+          "bool_graph_iff_s2",
+          "free_single_orbit_is_involutive",
+          "occurrence_independent",
+          "occurrence_roundtrips",
+          "maps_to_bool_iff_decidable"
         ],
         "rust_checks": [],
         "doc_refs": [
@@ -46936,16 +46936,16 @@
       "artifacts": {
         "lean_file": "lean4/Research/UnnamedStructure/C6/Rebuild.lean",
         "lean_module": "Research.UnnamedStructure.C6.Rebuild",
-        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C6_Rebuild.json",
+        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C6_Rebuild.replay-2026-11-24.json",
         "lean_theorems": [
-          "Unnamed.Rebuild.bool_orientation_is_d2",
-          "Unnamed.Rebuild.d2_initial_rebuilt",
-          "Unnamed.Rebuild.oriented_local_iff_decidable_eq",
-          "Unnamed.Rebuild.selection_rebuilds_local",
-          "Unnamed.Rebuild.ne_forced_rebuilt",
-          "Unnamed.Rebuild.bill_leaves_open_from_pair",
-          "Unnamed.Rebuild.floor_supply_iff_pair_embeds",
-          "Unnamed.Rebuild.floor_supply_iff_bool_embeds_rebuilt"
+          "bool_orientation_is_d2",
+          "d2_initial_rebuilt",
+          "oriented_local_iff_decidable_eq",
+          "selection_rebuilds_local",
+          "ne_forced_rebuilt",
+          "bill_leaves_open_from_pair",
+          "floor_supply_iff_pair_embeds",
+          "floor_supply_iff_bool_embeds_rebuilt"
         ],
         "rust_checks": [],
         "doc_refs": [
@@ -46975,9 +46975,9 @@
       "artifacts": {
         "lean_file": "lean4/Research/UnnamedStructure/C6/OrientationPrice.lean",
         "lean_module": "Research.UnnamedStructure.C6.OrientationPrice",
-        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C6_OrientationPrice.json",
+        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C6_OrientationPrice.replay-2026-11-24.json",
         "lean_theorems": [
-          "Unnamed.Rebuild.per_object_orientation_iff_unique_choice_bool"
+          "per_object_orientation_iff_unique_choice_bool"
         ],
         "rust_checks": [],
         "doc_refs": [
@@ -47007,23 +47007,23 @@
       "artifacts": {
         "lean_file": "lean4/Research/UnnamedStructure/C1/Yardstick.lean",
         "lean_module": "Research.UnnamedStructure.C1.Yardstick",
-        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C1_Yardstick.json",
+        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C1_Yardstick.replay-2026-11-24.json",
         "lean_theorems": [
-          "UnnamedStructure.C1.local_iff_initial",
-          "UnnamedStructure.C1.arbitrary_collapse",
-          "UnnamedStructure.C1.interpretation_preorder",
-          "UnnamedStructure.C1.build_invariants",
-          "UnnamedStructure.C1.grammar_does_not_collapse",
-          "UnnamedStructure.C1.oneOcc_nontrivial",
-          "UnnamedStructure.C1.oneOcc_not_atom",
-          "UnnamedStructure.C1.spareBill_rehousing",
-          "UnnamedStructure.C1.oneOcc_no_container",
-          "UnnamedStructure.C1.injection_adds_unoccupied",
-          "UnnamedStructure.C1.oneOcc_local",
-          "UnnamedStructure.C1.beginningBill_not_local",
-          "UnnamedStructure.C1.oneOcc_not_noOrder",
-          "UnnamedStructure.C1.oneOcc_reflective_bool",
-          "UnnamedStructure.C1.u0_scope"
+          "local_iff_initial",
+          "arbitrary_collapse",
+          "interpretation_preorder",
+          "build_invariants",
+          "grammar_does_not_collapse",
+          "oneOcc_nontrivial",
+          "oneOcc_not_atom",
+          "spareBill_rehousing",
+          "oneOcc_no_container",
+          "injection_adds_unoccupied",
+          "oneOcc_local",
+          "beginningBill_not_local",
+          "oneOcc_not_noOrder",
+          "oneOcc_reflective_bool",
+          "u0_scope"
         ],
         "rust_checks": [],
         "doc_refs": [
@@ -47053,16 +47053,16 @@
       "artifacts": {
         "lean_file": "lean4/Research/UnnamedStructure/C3/ApartFirst.lean",
         "lean_module": "Research.UnnamedStructure.C3.ApartFirst",
-        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C3_ApartFirst.json",
+        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C3_ApartFirst.replay-2026-11-24.json",
         "lean_theorems": [
-          "Unnamed.ApartFirst.same_equivalence",
-          "Unnamed.ApartFirst.same_can_fail_transitivity",
-          "Unnamed.ApartFirst.tight_pair_gives_ends",
-          "Unnamed.ApartFirst.single_orbit_apart",
-          "Unnamed.ApartFirst.observer_cotransitivity_price",
-          "Unnamed.ApartFirst.restricted_forcing_can_be_stronger",
-          "Unnamed.ApartFirst.relative_unique_map_class",
-          "Unnamed.ApartFirst.distinction_at_type_level"
+          "same_equivalence",
+          "same_can_fail_transitivity",
+          "tight_pair_gives_ends",
+          "single_orbit_apart",
+          "observer_cotransitivity_price",
+          "restricted_forcing_can_be_stronger",
+          "relative_unique_map_class",
+          "distinction_at_type_level"
         ],
         "rust_checks": [],
         "doc_refs": [
@@ -47090,9 +47090,9 @@
       "artifacts": {
         "lean_file": "lean4/Research/UnnamedStructure/C3/ApartnessFibres.lean",
         "lean_module": "Research.UnnamedStructure.C3.ApartnessFibres",
-        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C3_ApartnessFibres.json",
+        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C3_ApartnessFibres.replay-2026-11-24.json",
         "lean_theorems": [
-          "Unnamed.ApartFirst.cotransitive_pair_can_fail_tightness"
+          "cotransitive_pair_can_fail_tightness"
         ],
         "rust_checks": [],
         "doc_refs": [
@@ -47122,20 +47122,20 @@
       "artifacts": {
         "lean_file": "lean4/Research/UnnamedStructure/C4/QuantumFork.lean",
         "lean_module": "Research.UnnamedStructure.C4.QuantumFork",
-        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_QuantumFork.json",
+        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_QuantumFork.replay-2026-11-24.json",
         "lean_theorems": [
-          "Unnamed.QuantumFork.no_internal_half_exchange",
-          "Unnamed.QuantumFork.four_point_half_exchange",
-          "Unnamed.QuantumFork.half_exchange_needs_four",
-          "Unnamed.QuantumFork.antisymmetric_square",
-          "Unnamed.QuantumFork.scalar_half_exchange_requires_root",
-          "Unnamed.QuantumFork.scalar_half_exchange_of_root",
-          "Unnamed.QuantumFork.field_half_exchange_iff",
-          "Unnamed.QuantumFork.gaussian_half_exchange",
-          "Unnamed.QuantumFork.diagonal_retract",
-          "Unnamed.QuantumFork.sign_average_gives_retraction",
-          "Unnamed.QuantumFork.phase_lost",
-          "Unnamed.QuantumFork.no_full_recovery_from_retraction"
+          "no_internal_half_exchange",
+          "four_point_half_exchange",
+          "half_exchange_needs_four",
+          "antisymmetric_square",
+          "scalar_half_exchange_requires_root",
+          "scalar_half_exchange_of_root",
+          "field_half_exchange_iff",
+          "gaussian_half_exchange",
+          "diagonal_retract",
+          "sign_average_gives_retraction",
+          "phase_lost",
+          "no_full_recovery_from_retraction"
         ],
         "rust_checks": [],
         "doc_refs": [
@@ -47165,10 +47165,10 @@
       "artifacts": {
         "lean_file": "lean4/Research/UnnamedStructure/C4/HalfExchangeExtension.lean",
         "lean_module": "Research.UnnamedStructure.C4.HalfExchangeExtension",
-        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_HalfExchangeExtension.json",
+        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_HalfExchangeExtension.replay-2026-11-24.json",
         "lean_theorems": [
-          "Unnamed.QuantumFork.half_exchange_on_four",
-          "Unnamed.QuantumFork.retraction_loses_imaginary_coherence"
+          "half_exchange_on_four",
+          "retraction_loses_imaginary_coherence"
         ],
         "rust_checks": [],
         "doc_refs": [
@@ -47197,15 +47197,15 @@
       "artifacts": {
         "lean_file": "lean4/Research/UnnamedStructure/C4/LocalDifference.lean",
         "lean_module": "Research.UnnamedStructure.C4.LocalDifference",
-        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_LocalDifference.json",
+        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_LocalDifference.replay-2026-11-24.json",
         "lean_theorems": [
-          "Unnamed.LocalDifference.classical_iff_glues",
-          "Unnamed.LocalDifference.one_context_recovers",
-          "Unnamed.LocalDifference.two_contexts_glue",
-          "Unnamed.LocalDifference.two_pair_presheaf_glues",
-          "Unnamed.LocalDifference.specker_no_section",
-          "Unnamed.LocalDifference.specker_no_nonnegative_extension",
-          "Unnamed.LocalDifference.two_binary_tables_glue"
+          "classical_iff_glues",
+          "one_context_recovers",
+          "two_contexts_glue",
+          "two_pair_presheaf_glues",
+          "specker_no_section",
+          "specker_no_nonnegative_extension",
+          "two_binary_tables_glue"
         ],
         "rust_checks": [],
         "doc_refs": [
@@ -47234,13 +47234,13 @@
       "artifacts": {
         "lean_file": "lean4/Research/UnnamedStructure/C4/ContextualModels.lean",
         "lean_module": "Research.UnnamedStructure.C4.ContextualModels",
-        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_ContextualModels.json",
+        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_ContextualModels.replay-2026-11-24.json",
         "lean_theorems": [
-          "Unnamed.LocalDifference.pr_table_support",
-          "Unnamed.LocalDifference.pr_table_matching_overlap",
-          "Unnamed.LocalDifference.pr_no_section",
-          "Unnamed.LocalDifference.triangle_can_glue",
-          "Unnamed.LocalDifference.pr_overlap_is_shared"
+          "pr_table_support",
+          "pr_table_matching_overlap",
+          "pr_no_section",
+          "triangle_can_glue",
+          "pr_overlap_is_shared"
         ],
         "rust_checks": [],
         "doc_refs": [
@@ -47269,14 +47269,14 @@
       "artifacts": {
         "lean_file": "lean4/Research/UnnamedStructure/C5/Reflective.lean",
         "lean_module": "Research.UnnamedStructure.C5.Reflective",
-        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C5_Reflective.json",
+        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C5_Reflective.replay-2026-11-24.json",
         "lean_theorems": [
-          "Unnamed.Reflective.sum_models_pair",
-          "Unnamed.Reflective.inductive_models_pair",
-          "Unnamed.Reflective.prop_iso_iff_readout",
-          "Unnamed.Reflective.prop_readout_of_unique_choice",
-          "Unnamed.Reflective.checker_realizes_pair",
-          "Unnamed.Reflective.checker_distinguishes_inputs"
+          "sum_models_pair",
+          "inductive_models_pair",
+          "prop_iso_iff_readout",
+          "prop_readout_of_unique_choice",
+          "checker_realizes_pair",
+          "checker_distinguishes_inputs"
         ],
         "rust_checks": [],
         "doc_refs": [
@@ -47305,12 +47305,12 @@
       "artifacts": {
         "lean_file": "lean4/Research/UnnamedStructure/C5/ReflectionBridges.lean",
         "lean_module": "Research.UnnamedStructure.C5.ReflectionBridges",
-        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C5_ReflectionBridges.json",
+        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C5_ReflectionBridges.replay-2026-11-24.json",
         "lean_theorems": [
-          "Unnamed.Reflective.prop_readout_iff_unique_choice",
-          "Unnamed.Reflective.checker_image_iso",
-          "Unnamed.Reflective.checker_image_receives",
-          "Unnamed.Reflective.checker_encoded_verdicts"
+          "prop_readout_iff_unique_choice",
+          "checker_image_iso",
+          "checker_image_receives",
+          "checker_encoded_verdicts"
         ],
         "rust_checks": [],
         "doc_refs": [
@@ -48574,17 +48574,17 @@
       "artifacts": {
         "lean_file": "lean4/WitnessedDifference/FirstThings.lean",
         "lean_module": "WitnessedDifference.FirstThings",
-        "receipt_json": "dag/derivations/01_pregenesis/evidence/lean_receipts/relocation/first_things_verification.json",
+        "receipt_json": "dag/derivations/01_pregenesis/evidence/lean_receipts/relocation/first_things_verification.replay-2026-11-24.json",
         "lean_theorems": [
-          "WitnessedDifference.FirstThings.floor_has_two_ends",
-          "WitnessedDifference.FirstThings.decidable_two_ends_supply_floor",
-          "WitnessedDifference.FirstThings.carrier_pair_has_unique_occurrence",
-          "WitnessedDifference.FirstThings.covering_relation_is_distinction",
-          "WitnessedDifference.FirstThings.inscription_underdetermines_floor",
-          "WitnessedDifference.FirstThings.interpreted_pair_seed_has_unique_occurrence",
-          "WitnessedDifference.FirstThings.interpreted_seed_has_unique_orbit",
-          "WitnessedDifference.FirstThings.other_text_has_no_denotation",
-          "WitnessedDifference.FirstThings.literal_does_not_denote_on_bool"
+          "floor_has_two_ends",
+          "decidable_two_ends_supply_floor",
+          "carrier_pair_has_unique_occurrence",
+          "covering_relation_is_distinction",
+          "inscription_underdetermines_floor",
+          "interpreted_pair_seed_has_unique_occurrence",
+          "interpreted_seed_has_unique_orbit",
+          "other_text_has_no_denotation",
+          "literal_does_not_denote_on_bool"
         ],
         "rust_checks": [],
         "rust_modules": [
@@ -49098,7 +49098,7 @@
       "artifacts": {
         "lean_file": "lean4/WitnessedDifference/ReceiptAdmission.lean",
         "lean_module": "WitnessedDifference.ReceiptAdmission",
-        "receipt_json": "dag/derivations/01_pregenesis/evidence/lean_receipts/receipt_admission_verification.json",
+        "receipt_json": "dag/derivations/01_pregenesis/evidence/lean_receipts/receipt_admission_verification.replay-2026-11-24.json",
         "lean_theorems": [
           "licensed_iff_received_scope_and_unique_fibers",
           "licensed_has_unique_occurrence",
@@ -49136,7 +49136,7 @@
       "artifacts": {
         "lean_file": "lean4/WitnessedDifference/ReceiptPartnerIncidence.lean",
         "lean_module": "WitnessedDifference.ReceiptPartnerIncidence",
-        "receipt_json": "dag/derivations/01_pregenesis/evidence/lean_receipts/receipt_partner_incidence_verification.json",
+        "receipt_json": "dag/derivations/01_pregenesis/evidence/lean_receipts/receipt_partner_incidence_verification.replay-2026-11-24.json",
         "lean_theorems": [
           "report_injective",
           "endpoint_report",
@@ -130969,7 +130969,7 @@
       "artifacts": {
         "lean_file": "lean4/WitnessedDifference/FloorDependencyLedger.lean",
         "lean_module": "WitnessedDifference.FloorDependencyLedger",
-        "receipt_json": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_floor_dependency_ledger_verification.json",
+        "receipt_json": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_floor_dependency_ledger_verification.replay-2026-11-24.json",
         "lean_theorems": [
           "closedFormer_atMostOne",
           "closedFormer_no_twoness",
@@ -131008,7 +131008,7 @@
       "artifacts": {
         "lean_file": "lean4/WitnessedDifference/FloorDependencyLedger.lean",
         "lean_module": "WitnessedDifference.FloorDependencyLedger",
-        "receipt_json": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_floor_dependency_ledger_verification.json",
+        "receipt_json": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_floor_dependency_ledger_verification.replay-2026-11-24.json",
         "lean_theorems": [
           "three_point_no_free_involution",
           "no_automorphism_invariant_selector_fin3",
@@ -132229,7 +132229,7 @@
       "artifacts": {
         "lean_file": "lean4/WitnessedDifference/LeftTailMinimality.lean",
         "lean_module": "WitnessedDifference.LeftTailMinimality",
-        "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_left_tail_minimality_verification.json",
+        "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_left_tail_minimality_verification.replay-2026-11-24.json",
         "lean_theorems": [
           "no_ends_of_three_distinct",
           "unit_has_no_ends",
@@ -132299,7 +132299,7 @@
       "artifacts": {
         "lean_file": "lean4/WitnessedDifference/FormerTwonessBoundary.lean",
         "lean_module": "WitnessedDifference.FormerTwonessBoundary",
-        "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_former_twoness_boundary_verification.json",
+        "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_former_twoness_boundary_verification.replay-2026-11-24.json",
         "lean_theorems": [
           "atMostOne_empty",
           "atMostOne_pempty",
@@ -132363,7 +132363,7 @@
       "artifacts": {
         "lean_file": "lean4/WitnessedDifference/ChoicePrinciplePrices.lean",
         "lean_module": "WitnessedDifference.ChoicePrinciplePrices",
-        "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_choice_principle_prices_verification.json",
+        "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_choice_principle_prices_verification.replay-2026-11-24.json",
         "lean_theorems": [
           "ends_twoElement",
           "binarySelection_implies_uniqueChoiceBool",
@@ -132430,7 +132430,7 @@
       "artifacts": {
         "lean_file": "lean4/WitnessedDifference/CodeUniverse.lean",
         "lean_module": "WitnessedDifference.CodeUniverse",
-        "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_code_universe_verification.json",
+        "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_code_universe_verification.replay-2026-11-24.json",
         "lean_theorems": [
           "toFun_injective",
           "invFun_injective",
@@ -132492,7 +132492,7 @@
       "artifacts": {
         "lean_file": "lean4/WitnessedDifference/WCodeSuccession.lean",
         "lean_module": "WitnessedDifference.WCodeSuccession",
-        "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_w_code_succession_verification.json",
+        "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_w_code_succession_verification.replay-2026-11-24.json",
         "lean_theorems": [
           "sup_false_eq_zeroC",
           "sup_true_eq_succC",
@@ -147094,7 +147094,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/CycleGaugeBounds.lean",
         "lean_module": "Reasoning.CycleGaugeBounds",
-        "receipt_json": "dag/derivations/integration/parallel_50_after_3391/CycleGaugeBounds.json",
+        "receipt_json": "dag/derivations/integration/parallel_50_after_3391/CycleGaugeBounds.replay-2026-11-24.json",
         "lean_theorems": [
           "gauge_fixed_l2_zero_difference",
           "gauge_fixed_lp_zero_difference"
@@ -147123,7 +147123,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/CycleGaugeBounds.lean",
         "lean_module": "Reasoning.CycleGaugeBounds",
-        "receipt_json": "dag/derivations/integration/parallel_50_after_3391/CycleGaugeBounds.json",
+        "receipt_json": "dag/derivations/integration/parallel_50_after_3391/CycleGaugeBounds.replay-2026-11-24.json",
         "lean_theorems": [
           "gauge_fixed_kernel_trivial"
         ],
@@ -147151,7 +147151,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/CycleGaugeBounds.lean",
         "lean_module": "Reasoning.CycleGaugeBounds",
-        "receipt_json": "dag/derivations/integration/parallel_50_after_3391/CycleGaugeBounds.json",
+        "receipt_json": "dag/derivations/integration/parallel_50_after_3391/CycleGaugeBounds.replay-2026-11-24.json",
         "lean_theorems": [
           "l1c_t01_coercivity_bound"
         ],
@@ -147179,7 +147179,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/CycleGaugeBounds.lean",
         "lean_module": "Reasoning.CycleGaugeBounds",
-        "receipt_json": "dag/derivations/integration/parallel_50_after_3391/CycleGaugeBounds.json",
+        "receipt_json": "dag/derivations/integration/parallel_50_after_3391/CycleGaugeBounds.replay-2026-11-24.json",
         "lean_theorems": [
           "l1_quotient_subadditive",
           "circulation_residual",
@@ -153205,7 +153205,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/FiniteGateObligations.lean",
         "lean_module": "Reasoning.FiniteGateObligations",
-        "receipt_json": "dag/derivations/integration/agent3_grade_one/FiniteGateObligations.json",
+        "receipt_json": "dag/derivations/integration/agent3_grade_one/FiniteGateObligations.replay-2026-11-24.json",
         "lean_theorems": [
           "feasible_dominates"
         ],
@@ -153234,7 +153234,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/FiniteGateObligations.lean",
         "lean_module": "Reasoning.FiniteGateObligations",
-        "receipt_json": "dag/derivations/integration/agent3_grade_one/FiniteGateObligations.json",
+        "receipt_json": "dag/derivations/integration/agent3_grade_one/FiniteGateObligations.replay-2026-11-24.json",
         "lean_theorems": [
           "lower_phi_preferred"
         ],
@@ -153263,7 +153263,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/FiniteGateObligations.lean",
         "lean_module": "Reasoning.FiniteGateObligations",
-        "receipt_json": "dag/derivations/integration/agent3_grade_one/FiniteGateObligations.json",
+        "receipt_json": "dag/derivations/integration/agent3_grade_one/FiniteGateObligations.replay-2026-11-24.json",
         "lean_theorems": [
           "mass_eq_nsum"
         ],
@@ -153292,7 +153292,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/FiniteGateObligations.lean",
         "lean_module": "Reasoning.FiniteGateObligations",
-        "receipt_json": "dag/derivations/integration/agent3_grade_one/FiniteGateObligations.json",
+        "receipt_json": "dag/derivations/integration/agent3_grade_one/FiniteGateObligations.replay-2026-11-24.json",
         "lean_theorems": [
           "classify_all_descent"
         ],
@@ -153321,7 +153321,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/FiniteGateObligations.lean",
         "lean_module": "Reasoning.FiniteGateObligations",
-        "receipt_json": "dag/derivations/integration/agent3_grade_one/FiniteGateObligations.json",
+        "receipt_json": "dag/derivations/integration/agent3_grade_one/FiniteGateObligations.replay-2026-11-24.json",
         "lean_theorems": [
           "classify_all_invalid"
         ],
@@ -153350,7 +153350,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/FiniteGateObligations.lean",
         "lean_module": "Reasoning.FiniteGateObligations",
-        "receipt_json": "dag/derivations/integration/agent3_grade_one/FiniteGateObligations.json",
+        "receipt_json": "dag/derivations/integration/agent3_grade_one/FiniteGateObligations.replay-2026-11-24.json",
         "lean_theorems": [
           "classify_all_tearing"
         ],
@@ -153379,7 +153379,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/FiniteGateObligations.lean",
         "lean_module": "Reasoning.FiniteGateObligations",
-        "receipt_json": "dag/derivations/integration/agent3_grade_one/FiniteGateObligations.json",
+        "receipt_json": "dag/derivations/integration/agent3_grade_one/FiniteGateObligations.replay-2026-11-24.json",
         "lean_theorems": [
           "descent_rejects"
         ],
@@ -153408,7 +153408,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/FiniteGateObligations.lean",
         "lean_module": "Reasoning.FiniteGateObligations",
-        "receipt_json": "dag/derivations/integration/agent3_grade_one/FiniteGateObligations.json",
+        "receipt_json": "dag/derivations/integration/agent3_grade_one/FiniteGateObligations.replay-2026-11-24.json",
         "lean_theorems": [
           "empty_is_stalled"
         ],
@@ -153437,7 +153437,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/FiniteGateObligations.lean",
         "lean_module": "Reasoning.FiniteGateObligations",
-        "receipt_json": "dag/derivations/integration/agent3_grade_one/FiniteGateObligations.json",
+        "receipt_json": "dag/derivations/integration/agent3_grade_one/FiniteGateObligations.replay-2026-11-24.json",
         "lean_theorems": [
           "mixed_stalls",
           "invalid_and_tearing"
@@ -153467,7 +153467,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/FiniteGateObligations.lean",
         "lean_module": "Reasoning.FiniteGateObligations",
-        "receipt_json": "dag/derivations/integration/agent3_grade_one/FiniteGateObligations.json",
+        "receipt_json": "dag/derivations/integration/agent3_grade_one/FiniteGateObligations.replay-2026-11-24.json",
         "lean_theorems": [
           "zero_geom_rejects_curvature",
           "zero_geom_rejects_nonzero_curv"
@@ -153497,7 +153497,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/FiniteGateObligations.lean",
         "lean_module": "Reasoning.FiniteGateObligations",
-        "receipt_json": "dag/derivations/integration/agent3_grade_one/FiniteGateObligations.json",
+        "receipt_json": "dag/derivations/integration/agent3_grade_one/FiniteGateObligations.replay-2026-11-24.json",
         "lean_theorems": [
           "zero_geom_rejects_xi",
           "zero_geom_rejects_nonzero_xi"
@@ -154106,7 +154106,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/FiniteRecoveryChecks.lean",
         "lean_module": "Reasoning.FiniteRecoveryChecks",
-        "receipt_json": "dag/derivations/integration/grade_one_agent_4/FiniteRecoveryChecks.json",
+        "receipt_json": "dag/derivations/integration/grade_one_agent_4/FiniteRecoveryChecks.replay-2026-11-24.json",
         "lean_theorems": [
           "may_formula_at_five",
           "identity_fixed_points_and_kernel",
@@ -154139,7 +154139,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/FiniteRecoveryChecks.lean",
         "lean_module": "Reasoning.FiniteRecoveryChecks",
-        "receipt_json": "dag/derivations/integration/grade_one_agent_4/FiniteRecoveryChecks.json",
+        "receipt_json": "dag/derivations/integration/grade_one_agent_4/FiniteRecoveryChecks.replay-2026-11-24.json",
         "lean_theorems": [
           "positive_square_obstruction",
           "directed_adjacency_readouts"
@@ -154169,7 +154169,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/FiniteRecoveryChecks.lean",
         "lean_module": "Reasoning.FiniteRecoveryChecks",
-        "receipt_json": "dag/derivations/integration/grade_one_agent_4/FiniteRecoveryChecks.json",
+        "receipt_json": "dag/derivations/integration/grade_one_agent_4/FiniteRecoveryChecks.replay-2026-11-24.json",
         "lean_theorems": [
           "restricted_token_weights",
           "irredundant_pair_and_minimum",
@@ -154200,7 +154200,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/FiniteRecoveryChecks.lean",
         "lean_module": "Reasoning.FiniteRecoveryChecks",
-        "receipt_json": "dag/derivations/integration/grade_one_agent_4/FiniteRecoveryChecks.json",
+        "receipt_json": "dag/derivations/integration/grade_one_agent_4/FiniteRecoveryChecks.replay-2026-11-24.json",
         "lean_theorems": [
           "iter_preserves_symmetry",
           "simultaneous_flip_has_no_fixed_pair"
@@ -155112,7 +155112,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeOne/ConstructiveBounds.lean",
         "lean_module": "Reasoning.GradeOne.ConstructiveBounds",
-        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/ConstructiveBounds.json",
+        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/ConstructiveBounds.replay-2026-11-24.json",
         "lean_theorems": [
           "harmonic_coboundary"
         ],
@@ -155141,7 +155141,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeOne/ConstructiveBounds.lean",
         "lean_module": "Reasoning.GradeOne.ConstructiveBounds",
-        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/ConstructiveBounds.json",
+        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/ConstructiveBounds.replay-2026-11-24.json",
         "lean_theorems": [
           "two_slice_gate"
         ],
@@ -155170,7 +155170,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeOne/ConstructiveBounds.lean",
         "lean_module": "Reasoning.GradeOne.ConstructiveBounds",
-        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/ConstructiveBounds.json",
+        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/ConstructiveBounds.replay-2026-11-24.json",
         "lean_theorems": [
           "exchange_and_gate"
         ],
@@ -155199,7 +155199,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeOne/ConstructiveBounds.lean",
         "lean_module": "Reasoning.GradeOne.ConstructiveBounds",
-        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/ConstructiveBounds.json",
+        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/ConstructiveBounds.replay-2026-11-24.json",
         "lean_theorems": [
           "dirac_and_commutant"
         ],
@@ -155228,7 +155228,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeOne/ConstructiveBounds.lean",
         "lean_module": "Reasoning.GradeOne.ConstructiveBounds",
-        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/ConstructiveBounds.json",
+        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/ConstructiveBounds.replay-2026-11-24.json",
         "lean_theorems": [
           "three_sector_bound"
         ],
@@ -155257,7 +155257,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeOne/ConstructiveBounds.lean",
         "lean_module": "Reasoning.GradeOne.ConstructiveBounds",
-        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/ConstructiveBounds.json",
+        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/ConstructiveBounds.replay-2026-11-24.json",
         "lean_theorems": [
           "edgewise_additivity"
         ],
@@ -155286,7 +155286,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeOne/ConstructiveBounds.lean",
         "lean_module": "Reasoning.GradeOne.ConstructiveBounds",
-        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/ConstructiveBounds.json",
+        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/ConstructiveBounds.replay-2026-11-24.json",
         "lean_theorems": [
           "circulation"
         ],
@@ -155315,7 +155315,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeOne/CutFactorization.lean",
         "lean_module": "Reasoning.GradeOne.CutFactorization",
-        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/CutFactorization.json",
+        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/CutFactorization.replay-2026-11-24.json",
         "lean_theorems": [
           "clean_boundary_factorization_requires_declared_cut"
         ],
@@ -155344,7 +155344,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeOne/CutFactorization.lean",
         "lean_module": "Reasoning.GradeOne.CutFactorization",
-        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/CutFactorization.json",
+        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/CutFactorization.replay-2026-11-24.json",
         "lean_theorems": [
           "diagonal_shortcut_refuses_clean_boundary_factorization_laws"
         ],
@@ -155373,7 +155373,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeOne/CutFactorization.lean",
         "lean_module": "Reasoning.GradeOne.CutFactorization",
-        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/CutFactorization.json",
+        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/CutFactorization.replay-2026-11-24.json",
         "lean_theorems": [
           "missing_factorization_data_blocks_clean_boundary_laws"
         ],
@@ -155576,7 +155576,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeOne/FiniteCochainNorms.lean",
         "lean_module": "Reasoning.GradeOne.FiniteCochainNorms",
-        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/FiniteCochainNorms.json",
+        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/FiniteCochainNorms.replay-2026-11-24.json",
         "lean_theorems": [
           "lp_defect_nonneg"
         ],
@@ -155605,7 +155605,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeOne/FiniteCochainNorms.lean",
         "lean_module": "Reasoning.GradeOne.FiniteCochainNorms",
-        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/FiniteCochainNorms.json",
+        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/FiniteCochainNorms.replay-2026-11-24.json",
         "lean_theorems": [
           "lp_pow_norm_nonneg"
         ],
@@ -155634,7 +155634,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeOne/FiniteCochainNorms.lean",
         "lean_module": "Reasoning.GradeOne.FiniteCochainNorms",
-        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/FiniteCochainNorms.json",
+        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/FiniteCochainNorms.replay-2026-11-24.json",
         "lean_theorems": [
           "phi_p_3_nonneg"
         ],
@@ -155663,7 +155663,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeOne/FiniteCochainNorms.lean",
         "lean_module": "Reasoning.GradeOne.FiniteCochainNorms",
-        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/FiniteCochainNorms.json",
+        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/FiniteCochainNorms.replay-2026-11-24.json",
         "lean_theorems": [
           "l2sq3_zero_iff"
         ],
@@ -155692,7 +155692,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeOne/FiniteCochainNorms.lean",
         "lean_module": "Reasoning.GradeOne.FiniteCochainNorms",
-        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/FiniteCochainNorms.json",
+        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/FiniteCochainNorms.replay-2026-11-24.json",
         "lean_theorems": [
           "potential_v1_le_edge0"
         ],
@@ -155721,7 +155721,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeOne/FiniteCochainNorms.lean",
         "lean_module": "Reasoning.GradeOne.FiniteCochainNorms",
-        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/FiniteCochainNorms.json",
+        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/FiniteCochainNorms.replay-2026-11-24.json",
         "lean_theorems": [
           "potential_v2_le_edge_sum"
         ],
@@ -155750,7 +155750,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeOne/FiniteCochainNorms.lean",
         "lean_module": "Reasoning.GradeOne.FiniteCochainNorms",
-        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/FiniteCochainNorms.json",
+        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/FiniteCochainNorms.replay-2026-11-24.json",
         "lean_theorems": [
           "cycle3_d0_add"
         ],
@@ -155779,7 +155779,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeOne/FiniteCochainNorms.lean",
         "lean_module": "Reasoning.GradeOne.FiniteCochainNorms",
-        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/FiniteCochainNorms.json",
+        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/FiniteCochainNorms.replay-2026-11-24.json",
         "lean_theorems": [
           "l1_norm3_positive_definite"
         ],
@@ -155808,7 +155808,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeOne/FiniteCochainNorms.lean",
         "lean_module": "Reasoning.GradeOne.FiniteCochainNorms",
-        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/FiniteCochainNorms.json",
+        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/FiniteCochainNorms.replay-2026-11-24.json",
         "lean_theorems": [
           "residual3_add"
         ],
@@ -155837,7 +155837,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeOne/FiniteCochainNorms.lean",
         "lean_module": "Reasoning.GradeOne.FiniteCochainNorms",
-        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/FiniteCochainNorms.json",
+        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/FiniteCochainNorms.replay-2026-11-24.json",
         "lean_theorems": [
           "l1_norm3_eq_cast_laws"
         ],
@@ -155866,7 +155866,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeOne/FiniteCochainNorms.lean",
         "lean_module": "Reasoning.GradeOne.FiniteCochainNorms",
-        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/FiniteCochainNorms.json",
+        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/FiniteCochainNorms.replay-2026-11-24.json",
         "lean_theorems": [
           "pairing_eq_l1_norm_of_cs"
         ],
@@ -158826,7 +158826,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeOne/LpCochains.lean",
         "lean_module": "Reasoning.GradeOne.LpCochains",
-        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/LpCochains.json",
+        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/LpCochains.replay-2026-11-24.json",
         "lean_theorems": [
           "lp_pow_norm_nonneg"
         ],
@@ -159701,7 +159701,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeOne/ShadowReadouts.lean",
         "lean_module": "Reasoning.GradeOne.ShadowReadouts",
-        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/ShadowReadouts.json",
+        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/ShadowReadouts.replay-2026-11-24.json",
         "lean_theorems": [
           "fiber_equivalent_shadow_invariant_iff_laws"
         ],
@@ -159731,7 +159731,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeOne/ShadowReadouts.lean",
         "lean_module": "Reasoning.GradeOne.ShadowReadouts",
-        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/ShadowReadouts.json",
+        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/ShadowReadouts.replay-2026-11-24.json",
         "lean_theorems": [
           "injective_encoding_implies_target_image_injective_laws"
         ],
@@ -159761,7 +159761,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeOne/ShadowReadouts.lean",
         "lean_module": "Reasoning.GradeOne.ShadowReadouts",
-        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/ShadowReadouts.json",
+        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/ShadowReadouts.replay-2026-11-24.json",
         "lean_theorems": [
           "pair_target_image_injective_iff_joint_laws"
         ],
@@ -159791,7 +159791,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeOne/ShadowReadouts.lean",
         "lean_module": "Reasoning.GradeOne.ShadowReadouts",
-        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/ShadowReadouts.json",
+        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/ShadowReadouts.replay-2026-11-24.json",
         "lean_theorems": [
           "target_encoding_preserves_shadow_invariant_laws"
         ],
@@ -159821,7 +159821,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeOne/ShadowReadouts.lean",
         "lean_module": "Reasoning.GradeOne.ShadowReadouts",
-        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/ShadowReadouts.json",
+        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/ShadowReadouts.replay-2026-11-24.json",
         "lean_theorems": [
           "nonseparating_bridge_cannot_decode_target_laws"
         ],
@@ -159851,7 +159851,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeOne/SheafStatus.lean",
         "lean_module": "Reasoning.GradeOne.SheafStatus",
-        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/SheafStatus.json",
+        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/SheafStatus.replay-2026-11-24.json",
         "lean_theorems": [
           "local_sheaf_consistency_does_not_prove_epk_equivalence"
         ],
@@ -159881,7 +159881,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeOne/SheafStatus.lean",
         "lean_module": "Reasoning.GradeOne.SheafStatus",
-        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/SheafStatus.json",
+        "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/SheafStatus.replay-2026-11-24.json",
         "lean_theorems": [
           "local_consistency_without_bridge_maps_is_not_ready"
         ],
@@ -161026,7 +161026,7 @@
         ],
         "lean_file": "lean4/Reasoning/GradeOneQuantum.lean",
         "lean_module": "Reasoning.GradeOneQuantum",
-        "receipt_json": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneQuantum.json",
+        "receipt_json": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneQuantum.replay-2026-11-24.json",
         "lean_theorems": [
           "finite_frame_outside_psd",
           "frame_forces_negative"
@@ -161087,7 +161087,7 @@
         ],
         "lean_file": "lean4/Reasoning/GradeOneQuantum.lean",
         "lean_module": "Reasoning.GradeOneQuantum",
-        "receipt_json": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneQuantum.json",
+        "receipt_json": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneQuantum.replay-2026-11-24.json",
         "lean_theorems": [
           "ds_qm072_bit_shadow_q1_q4_obstruction_and_p7_c10_bloch_refutation"
         ]
@@ -161117,7 +161117,7 @@
         ],
         "lean_file": "lean4/Reasoning/GradeOneQuantum.lean",
         "lean_module": "Reasoning.GradeOneQuantum",
-        "receipt_json": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneQuantum.json",
+        "receipt_json": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneQuantum.replay-2026-11-24.json",
         "lean_theorems": [
           "born_redundancy",
           "normalize_idempotent",
@@ -161155,7 +161155,7 @@
         ],
         "lean_file": "lean4/Reasoning/GradeOneQuantum.lean",
         "lean_module": "Reasoning.GradeOneQuantum",
-        "receipt_json": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneQuantum.json",
+        "receipt_json": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneQuantum.replay-2026-11-24.json",
         "lean_theorems": [
           "mixer_collision"
         ]
@@ -161531,7 +161531,7 @@
         ],
         "lean_file": "lean4/Reasoning/GradeOneQuantum.lean",
         "lean_module": "Reasoning.GradeOneQuantum",
-        "receipt_json": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneQuantum.json",
+        "receipt_json": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneQuantum.replay-2026-11-24.json",
         "lean_theorems": [
           "bad_matrix_readouts",
           "all_cabello_checks_do_not_certify_psd"
@@ -161562,7 +161562,7 @@
         ],
         "lean_file": "lean4/Reasoning/GradeOneQuantum.lean",
         "lean_module": "Reasoning.GradeOneQuantum",
-        "receipt_json": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneQuantum.json",
+        "receipt_json": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneQuantum.replay-2026-11-24.json",
         "lean_theorems": [
           "hypercharge_cubic"
         ]
@@ -161592,7 +161592,7 @@
         ],
         "lean_file": "lean4/Reasoning/GradeOneQuantum.lean",
         "lean_module": "Reasoning.GradeOneQuantum",
-        "receipt_json": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneQuantum.json",
+        "receipt_json": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneQuantum.replay-2026-11-24.json",
         "lean_theorems": [
           "commutator_and_reverse",
           "scalar_sum_does_not_certify_closure"
@@ -162459,7 +162459,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/SourceReadouts.lean",
         "lean_module": "Reasoning.SourceReadouts",
-        "receipt_json": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.json",
+        "receipt_json": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.replay-2026-11-24.json",
         "lean_theorems": [
           "averaging_increases_defect"
         ],
@@ -162489,7 +162489,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/SourceReadouts.lean",
         "lean_module": "Reasoning.SourceReadouts",
-        "receipt_json": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.json",
+        "receipt_json": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.replay-2026-11-24.json",
         "lean_theorems": [
           "square_cohomology"
         ],
@@ -162519,7 +162519,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/SourceReadouts.lean",
         "lean_module": "Reasoning.SourceReadouts",
-        "receipt_json": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.json",
+        "receipt_json": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.replay-2026-11-24.json",
         "lean_theorems": [
           "shear_cycle"
         ],
@@ -162549,7 +162549,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/SourceReadouts.lean",
         "lean_module": "Reasoning.SourceReadouts",
-        "receipt_json": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.json",
+        "receipt_json": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.replay-2026-11-24.json",
         "lean_theorems": [
           "triangle_minimum_and_shifts"
         ],
@@ -162579,7 +162579,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/SourceReadouts.lean",
         "lean_module": "Reasoning.SourceReadouts",
-        "receipt_json": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.json",
+        "receipt_json": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.replay-2026-11-24.json",
         "lean_theorems": [
           "phase_fibre_witness"
         ],
@@ -162609,7 +162609,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/SourceReadouts.lean",
         "lean_module": "Reasoning.SourceReadouts",
-        "receipt_json": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.json",
+        "receipt_json": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.replay-2026-11-24.json",
         "lean_theorems": [
           "token_erasure"
         ],
@@ -162639,7 +162639,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/SourceReadouts.lean",
         "lean_module": "Reasoning.SourceReadouts",
-        "receipt_json": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.json",
+        "receipt_json": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.replay-2026-11-24.json",
         "lean_theorems": [
           "support_collision"
         ],
@@ -162669,7 +162669,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/SourceReadouts.lean",
         "lean_module": "Reasoning.SourceReadouts",
-        "receipt_json": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.json",
+        "receipt_json": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.replay-2026-11-24.json",
         "lean_theorems": [
           "empty_move_list"
         ],
@@ -162700,7 +162700,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/SourceReadouts.lean",
         "lean_module": "Reasoning.SourceReadouts",
-        "receipt_json": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.json",
+        "receipt_json": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.replay-2026-11-24.json",
         "lean_theorems": [
           "two_demand_policies"
         ],
@@ -162730,7 +162730,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/SourceReadouts.lean",
         "lean_module": "Reasoning.SourceReadouts",
-        "receipt_json": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.json",
+        "receipt_json": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.replay-2026-11-24.json",
         "lean_theorems": [
           "boundary_table"
         ],
@@ -162761,7 +162761,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/SourceReadouts.lean",
         "lean_module": "Reasoning.SourceReadouts",
-        "receipt_json": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.json",
+        "receipt_json": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.replay-2026-11-24.json",
         "lean_theorems": [
           "packet_without_certificate"
         ],
@@ -162792,7 +162792,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/SourceReadouts.lean",
         "lean_module": "Reasoning.SourceReadouts",
-        "receipt_json": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.json",
+        "receipt_json": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.replay-2026-11-24.json",
         "lean_theorems": [
           "nine_minima"
         ],
@@ -162822,7 +162822,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/SourceReadouts.lean",
         "lean_module": "Reasoning.SourceReadouts",
-        "receipt_json": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.json",
+        "receipt_json": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.replay-2026-11-24.json",
         "lean_theorems": [
           "path_separation_floor"
         ],
@@ -162852,7 +162852,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/SourceReadouts.lean",
         "lean_module": "Reasoning.SourceReadouts",
-        "receipt_json": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.json",
+        "receipt_json": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.replay-2026-11-24.json",
         "lean_theorems": [
           "negative_cabello_ray"
         ],
@@ -162882,7 +162882,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/SourceReadouts.lean",
         "lean_module": "Reasoning.SourceReadouts",
-        "receipt_json": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.json",
+        "receipt_json": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.replay-2026-11-24.json",
         "lean_theorems": [
           "commuting_separate_lines"
         ],
@@ -162912,7 +162912,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/SourceReadouts.lean",
         "lean_module": "Reasoning.SourceReadouts",
-        "receipt_json": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.json",
+        "receipt_json": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.replay-2026-11-24.json",
         "lean_theorems": [
           "binary_coboundary"
         ],
@@ -162942,7 +162942,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/SourceReadouts.lean",
         "lean_module": "Reasoning.SourceReadouts",
-        "receipt_json": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.json",
+        "receipt_json": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.replay-2026-11-24.json",
         "lean_theorems": [
           "euler_ambiguity"
         ],
@@ -162972,7 +162972,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/SourceReadouts.lean",
         "lean_module": "Reasoning.SourceReadouts",
-        "receipt_json": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.json",
+        "receipt_json": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.replay-2026-11-24.json",
         "lean_theorems": [
           "damping_probabilities"
         ],
@@ -163002,7 +163002,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/SourceReadouts.lean",
         "lean_module": "Reasoning.SourceReadouts",
-        "receipt_json": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.json",
+        "receipt_json": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.replay-2026-11-24.json",
         "lean_theorems": [
           "changed_observation"
         ],
@@ -163032,7 +163032,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/SourceReadouts.lean",
         "lean_module": "Reasoning.SourceReadouts",
-        "receipt_json": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.json",
+        "receipt_json": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.replay-2026-11-24.json",
         "lean_theorems": [
           "graph_proposals"
         ],
@@ -166569,7 +166569,7 @@
       "artifacts": {
         "lean_file": "lean4/GradeTwo/AgentTwo.lean",
         "lean_module": "GradeTwo.AgentTwo",
-        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.json",
+        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.replay-2026-11-24.json",
         "lean_theorems": [
           "licensed_epk_lift_compatible_with_lggr",
           "licensed_countermodel"
@@ -166599,7 +166599,7 @@
       "artifacts": {
         "lean_file": "lean4/GradeTwo/AgentTwo.lean",
         "lean_module": "GradeTwo.AgentTwo",
-        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.json",
+        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.replay-2026-11-24.json",
         "lean_theorems": [
           "licensed_epk_lift_requires_all_lift_fields",
           "licensed_epk_lift_requires_source_obstruction",
@@ -166632,7 +166632,7 @@
       "artifacts": {
         "lean_file": "lean4/GradeTwo/AgentTwo.lean",
         "lean_module": "GradeTwo.AgentTwo",
-        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.json",
+        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.replay-2026-11-24.json",
         "lean_theorems": [
           "missing_source_obstruction_refuses_epk_lift",
           "missing_new_carrier_refuses_epk_lift",
@@ -166666,7 +166666,7 @@
       "artifacts": {
         "lean_file": "lean4/GradeTwo/AgentTwo.lean",
         "lean_module": "GradeTwo.AgentTwo",
-        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.json",
+        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.replay-2026-11-24.json",
         "lean_theorems": [
           "epk_spine_summary_terminal_status_matches_classifier"
         ],
@@ -166695,7 +166695,7 @@
       "artifacts": {
         "lean_file": "lean4/GradeTwo/AgentTwo.lean",
         "lean_module": "GradeTwo.AgentTwo",
-        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.json",
+        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.replay-2026-11-24.json",
         "lean_theorems": [
           "epk_spine_certificate_implies_exact",
           "epk_spine_certificate_implies_admissible_witnessed_exact"
@@ -166725,7 +166725,7 @@
       "artifacts": {
         "lean_file": "lean4/GradeTwo/AgentTwo.lean",
         "lean_module": "GradeTwo.AgentTwo",
-        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.json",
+        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.replay-2026-11-24.json",
         "lean_theorems": [
           "epk_spine_not_ready_iff_repaired_without_certificate",
           "terminal_packet_controls"
@@ -166755,7 +166755,7 @@
       "artifacts": {
         "lean_file": "lean4/GradeTwo/AgentTwo.lean",
         "lean_module": "GradeTwo.AgentTwo",
-        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.json",
+        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.replay-2026-11-24.json",
         "lean_theorems": [
           "epk_spine_ready_decomposes"
         ],
@@ -166784,7 +166784,7 @@
       "artifacts": {
         "lean_file": "lean4/GradeTwo/AgentTwo.lean",
         "lean_module": "GradeTwo.AgentTwo",
-        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.json",
+        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.replay-2026-11-24.json",
         "lean_theorems": [
           "missing_source_obstruction_blocks_epk_spine_ready",
           "missing_new_carrier_blocks_epk_spine_ready"
@@ -166814,7 +166814,7 @@
       "artifacts": {
         "lean_file": "lean4/GradeTwo/AgentTwo.lean",
         "lean_module": "GradeTwo.AgentTwo",
-        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.json",
+        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.replay-2026-11-24.json",
         "lean_theorems": [
           "epk_spine_raw_phi_noncongruent_blocks_classifier"
         ],
@@ -166843,7 +166843,7 @@
       "artifacts": {
         "lean_file": "lean4/GradeTwo/AgentTwo.lean",
         "lean_module": "GradeTwo.AgentTwo",
-        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.json",
+        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.replay-2026-11-24.json",
         "lean_theorems": [
           "epk_spine_repair_boundary_repaired_iff"
         ],
@@ -166872,7 +166872,7 @@
       "artifacts": {
         "lean_file": "lean4/GradeTwo/AgentTwo.lean",
         "lean_module": "GradeTwo.AgentTwo",
-        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.json",
+        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.replay-2026-11-24.json",
         "lean_theorems": [
           "packetization_contract_no_authority",
           "operation_tree_output_not_authority",
@@ -166903,7 +166903,7 @@
       "artifacts": {
         "lean_file": "lean4/GradeTwo/AgentTwo.lean",
         "lean_module": "GradeTwo.AgentTwo",
-        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.json",
+        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.replay-2026-11-24.json",
         "lean_theorems": [
           "identity_decodes",
           "empty_fuel_refuses",
@@ -166943,7 +166943,7 @@
       "artifacts": {
         "lean_file": "lean4/GradeTwo/AgentTwo.lean",
         "lean_module": "GradeTwo.AgentTwo",
-        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.json",
+        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.replay-2026-11-24.json",
         "lean_theorems": [
           "byte_mismatch_refuses",
           "dropped_coordinate_refuses",
@@ -166975,7 +166975,7 @@
       "artifacts": {
         "lean_file": "lean4/GradeTwo/AgentTwo.lean",
         "lean_module": "GradeTwo.AgentTwo",
-        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.json",
+        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.replay-2026-11-24.json",
         "lean_theorems": [
           "checkedPermutation_roundtrip",
           "checkedPermutation_vector"
@@ -167005,7 +167005,7 @@
       "artifacts": {
         "lean_file": "lean4/GradeTwo/AgentTwo.lean",
         "lean_module": "GradeTwo.AgentTwo",
-        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.json",
+        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.replay-2026-11-24.json",
         "lean_theorems": [
           "decoded_external_boundary",
           "decoded_postorder_ordinals"
@@ -170108,7 +170108,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
         "lean_module": "Reasoning.GradeTwo.RouteBridges",
-        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.json",
+        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.replay-2026-11-24.json",
         "lean_theorems": [
           "stage1_survivor_tower_and_retraction_eq"
         ],
@@ -170137,7 +170137,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
         "lean_module": "Reasoning.GradeTwo.RouteBridges",
-        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.json",
+        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.replay-2026-11-24.json",
         "lean_theorems": [
           "stage3_diamond_coboundary_vs_chord_holonomy_eq",
           "diamond_trees_and_gradients"
@@ -170167,7 +170167,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
         "lean_module": "Reasoning.GradeTwo.RouteBridges",
-        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.json",
+        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.replay-2026-11-24.json",
         "lean_theorems": [
           "pg_root_coproduct_inert_diamond_and_six_operation_separation",
           "tagged_channels_disjoint"
@@ -170197,7 +170197,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
         "lean_module": "Reasoning.GradeTwo.RouteBridges",
-        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.json",
+        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.replay-2026-11-24.json",
         "lean_theorems": [
           "l1_observer_h1_h5_cochain_flatness_and_wdp_window_mass_realification",
           "complex_commutant",
@@ -170228,7 +170228,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
         "lean_module": "Reasoning.GradeTwo.RouteBridges",
-        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.json",
+        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.replay-2026-11-24.json",
         "lean_theorems": [
           "gp_and_l1_imported_field_circle_dilation_and_time_interpolation_boundaries",
           "four_reset_dilations",
@@ -170260,7 +170260,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
         "lean_module": "Reasoning.GradeTwo.RouteBridges",
-        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.json",
+        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.replay-2026-11-24.json",
         "lean_theorems": [
           "pg_collapse_barrier_protected_questions_and_l1_kkt_trace_embed"
         ],
@@ -170289,7 +170289,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
         "lean_module": "Reasoning.GradeTwo.RouteBridges",
-        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.json",
+        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.replay-2026-11-24.json",
         "lean_theorems": [
           "l1_qm020_thm5_thm7_and_qm121_ladder_rungs_2_to_6_separation"
         ],
@@ -170318,7 +170318,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
         "lean_module": "Reasoning.GradeTwo.RouteBridges",
-        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.json",
+        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.replay-2026-11-24.json",
         "lean_theorems": [
           "fq_impl_wdp_amplitude_realification_pairing_and_gauss_matrix_algebra",
           "gaussian_coordinates",
@@ -170349,7 +170349,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
         "lean_module": "Reasoning.GradeTwo.RouteBridges",
-        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.json",
+        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.replay-2026-11-24.json",
         "lean_theorems": [
           "ds_qm030_032_graded_pathsum_overcount_transfer_and_feynman_shadow",
           "graded_paths"
@@ -170379,7 +170379,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
         "lean_module": "Reasoning.GradeTwo.RouteBridges",
-        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.json",
+        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.replay-2026-11-24.json",
         "lean_theorems": [
           "ds_qm021_040_041_043_commutator_heisenberg_global_weight_and_conditioning",
           "swap_pictures",
@@ -170410,7 +170410,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
         "lean_module": "Reasoning.GradeTwo.RouteBridges",
-        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.json",
+        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.replay-2026-11-24.json",
         "lean_theorems": [
           "ds_qm081_082_090_093_stochastic_contraction_channel_shadow_firewall_and_cochain",
           "channel_shadows"
@@ -170440,7 +170440,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
         "lean_module": "Reasoning.GradeTwo.RouteBridges",
-        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.json",
+        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.replay-2026-11-24.json",
         "lean_theorems": [
           "pg_to_sn_and_wdp_route_chain_composition"
         ],
@@ -170469,7 +170469,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
         "lean_module": "Reasoning.GradeTwo.RouteBridges",
-        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.json",
+        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.replay-2026-11-24.json",
         "lean_theorems": [
           "l1_to_l2_and_cross_fragment_route_composition"
         ],
@@ -170498,7 +170498,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
         "lean_module": "Reasoning.GradeTwo.RouteBridges",
-        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.json",
+        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.replay-2026-11-24.json",
         "lean_theorems": [
           "conditional_route_bridges_pg_l1_fq_ds_sixteen_route_closure"
         ],
@@ -170527,7 +170527,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
         "lean_module": "Reasoning.GradeTwo.RouteBridges",
-        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.json",
+        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.replay-2026-11-24.json",
         "lean_theorems": [
           "l1_qm020_c10_branch_pinching_and_residual_sector_orbit_closure",
           "pinching_idempotent"
@@ -173204,7 +173204,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeTwo/IntervalRecurrence.lean",
         "lean_module": "Reasoning.GradeTwo.IntervalRecurrence",
-        "receipt_json": "dag/derivations/integration/grade_two_nine_row_follow_up/recurrence/IntervalRecurrence.json",
+        "receipt_json": "dag/derivations/integration/grade_two_nine_row_follow_up/recurrence/IntervalRecurrence.replay-2026-11-24.json",
         "lean_theorems": [
           "le_of_not_le",
           "le_of_not_lt",
@@ -173504,7 +173504,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeTwo/Agent2ProbeOwners.lean",
         "lean_module": "Reasoning.GradeTwo.Agent2ProbeOwners",
-        "receipt_json": "dag/derivations/integration/agent2_grade_two_native_follow_up/probes/Agent2ProbeOwners.json",
+        "receipt_json": "dag/derivations/integration/agent2_grade_two_native_follow_up/probes/Agent2ProbeOwners.replay-2026-11-24.json",
         "lean_theorems": [
           "structural_alignment_example",
           "structural_alignment_lacks_report_grounding",
@@ -173576,7 +173576,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeTwo/Agent2ProbeOwners.lean",
         "lean_module": "Reasoning.GradeTwo.Agent2ProbeOwners",
-        "receipt_json": "dag/derivations/integration/agent2_grade_two_native_follow_up/probes/Agent2ProbeOwners.json",
+        "receipt_json": "dag/derivations/integration/agent2_grade_two_native_follow_up/probes/Agent2ProbeOwners.replay-2026-11-24.json",
         "lean_theorems": [
           "nonboundary_cup_square"
         ],
@@ -173695,7 +173695,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeTwo/Agent2ProbeOwners.lean",
         "lean_module": "Reasoning.GradeTwo.Agent2ProbeOwners",
-        "receipt_json": "dag/derivations/integration/agent2_grade_two_native_follow_up/probes/Agent2ProbeOwners.json",
+        "receipt_json": "dag/derivations/integration/agent2_grade_two_native_follow_up/probes/Agent2ProbeOwners.replay-2026-11-24.json",
         "lean_theorems": [
           "all_words_criterion",
           "bounded_words_criterion"
@@ -173724,7 +173724,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeTwo/Agent2ProbeOwners.lean",
         "lean_module": "Reasoning.GradeTwo.Agent2ProbeOwners",
-        "receipt_json": "dag/derivations/integration/agent2_grade_two_native_follow_up/probes/Agent2ProbeOwners.json",
+        "receipt_json": "dag/derivations/integration/agent2_grade_two_native_follow_up/probes/Agent2ProbeOwners.replay-2026-11-24.json",
         "lean_theorems": [
           "reading_w",
           "reading_a",

@@ -1,0 +1,50 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/FloorDependencyLedger.lean",
+  "source_sha256": "9a75c1708b1fc053f806b623a0a21744dab00a64e9281cecc57d6896b8ef3cdc",
+  "direct_imports": {
+    "lean4/WitnessedDifference/TwonessSupply.lean": "512c2c6d699e2440782dc56234a172a615f4ce3adb3a77ec6d8cae3416dbab57",
+    "lean4/WitnessedDifference/FirstThings.lean": "2c9743d6c3998452c15b118f5b9b0e3ff2127535ff116b0214ba745b4f95ed17"
+  },
+  "import_closure": {
+    "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30",
+    "lean4/WitnessedDifference/ApartnessSchemaPrices.lean": "36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5",
+    "lean4/WitnessedDifference/Beginning.lean": "854148c786068400b3ebbe0301d20fca9d0dfa0216c55d17c2738658b72b1ef1",
+    "lean4/WitnessedDifference/FirstThings.lean": "2c9743d6c3998452c15b118f5b9b0e3ff2127535ff116b0214ba745b4f95ed17",
+    "lean4/WitnessedDifference/LocatedCellPrices.lean": "2b4854e8053c3d53ebbc12479bd10ce2a1efaed3f9c9e1012186d34123c01c48",
+    "lean4/WitnessedDifference/NineReadings.lean": "55cf3cb997bcf9095bc21cb2d5f010d157ccd7cca64274b232741ab8ee74ae1f",
+    "lean4/WitnessedDifference/PointedInitiality.lean": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a",
+    "lean4/WitnessedDifference/PointingExtraction.lean": "9a7c728b7798f447a066e31e5a5a0d94c9ae10c011c1b9e7ce9f61618727f5da",
+    "lean4/WitnessedDifference/PointingFloor.lean": "d5951b61764ce8df872c37b3ed29f73bf692c1c8ecaf9079dd8cbedde1207b85",
+    "lean4/WitnessedDifference/TwonessSupply.lean": "512c2c6d699e2440782dc56234a172a615f4ce3adb3a77ec6d8cae3416dbab57"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 7,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "closedFormer_atMostOne": [
+      "Quot.sound"
+    ],
+    "closedFormer_no_twoness": [
+      "Quot.sound"
+    ],
+    "code_in_closedFormer": [],
+    "three_point_no_free_involution": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_automorphism_invariant_selector_fin3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "proof_carrier_atMostOne": [],
+    "propext_collapses_equivalent": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

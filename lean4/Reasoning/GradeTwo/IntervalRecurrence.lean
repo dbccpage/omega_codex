@@ -1556,7 +1556,7 @@ theorem repeat_does_not_lower_cost (alphabet : Chan → List (List X)) (answer :
     ∃ p, feasible alphabet answer C (U.erase i) p ∧
       planCost price p ≤ planCost price (Plan.query i branches) := by
   obtain ⟨sig, p, hmem, hmeet, hf⟩ := hseen
-  subst hmeet
+  rw [hmeet] at hf
   have hmemCost : planCost price p ∈ branches.map fun bp => planCost price bp.2 :=
     List.mem_map.mpr ⟨(sig, p), hmem, rfl⟩
   rw [planCost, branchWorst_eq]
