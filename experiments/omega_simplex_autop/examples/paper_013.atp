@@ -1,0 +1,74 @@
+// Paper 013: Reasoning Trace Validation by Path-Additive Coboundary Defects
+// Domain: Inference / Reasoning Traces
+// Dependency: Paper 008, Paper 009
+//
+// Target contract:
+//   proof      → Lean4 theorem
+//   certify    → Rust runtime verifier
+//   evaluator  → scoped acceptance block (owns accept/reject)
+//   observe    → Python experiment only
+
+// ── Typed Functionals ───────────────────────────────────────────────
+type ReasoningState
+type InferenceStep
+functional I_trace : ScalarDefect
+functional Phi_trace : CohomologicalNorm
+functional PathComm : ScalarDefect
+
+// ── Definitions ─────────────────────────────────────────────────────
+certify ReasoningStateDefinition(R) where
+  condition has_graph : exists P, reasoning_graph(P)
+  condition has_section : exists s, reasoning_section(s)
+  condition has_manifest : exists M, reasoning_manifest(M)
+  condition has_observer : formal_observer(O) in M
+  emits rust
+
+law ReasoningFailureDefinition where
+  proof structural_failure :
+    structural_reasoning_failure is_defined_as topological_non_embeddability_relative_to_observer
+    and inference_step fails_to_embed without_increasing_irreducible_defect_Phi_O
+  
+  proof application_layer_hallucination :
+    structural_reasoning_failure is_graph_relative_not_factual_hallucination
+
+// ////////////////////////////////////////////////////////////////////////////
+// S3 -- Section 3: Observer-Relative Commutativity Bound
+// ////////////////////////////////////////////////////////////////////////////
+functional PathComm(p1, p2, a) : Real where
+  PathComm(p1, p2, a) = eval_path(p1, a) - eval_path(p2, a)
+  emits rust
+
+proposition ObserverRelativeCommutativityBound where
+  assume path_additive_evaluation : evaluation_is_additive_along_edges
+  assume compatible_gauge_family : observer_provides_compatible_gauge
+
+  conclude commutativity_defect_bound :
+    forall p1 p2 C,
+      let C = closed_edge_walk(p1, reversed(p2)) in
+      abs(PathComm(p1, p2, a)) <= sum_over(e in C, j_e(delta_e))
+      and sum_over(e in C, j_e(delta_e)) <= I_trace(delta)
+
+  proof reasoning_error_classification :
+    diagram_non_commutativity implies observer_measured_topological_non_embeddability
+
+// ////////////////////////////////////////////////////////////////////////////
+// S5 & S6 -- Sections 5 and 6: Resolution and Descent Control
+// ////////////////////////////////////////////////////////////////////////////
+operator StateCorrection : ReasoningState -> ReasoningState where
+  emits proposal
+  forbid acceptance
+  emits rust
+
+operator StructuralRefinement : ReasoningState -> ReasoningState where
+  emits proposal
+  forbid acceptance
+  emits rust
+
+evaluator TraceStepEvaluator where
+  reject iff Phi_trace > 0 and no_admissible_repair_lift_accepted
+
+law MonotoneDescentRequiresActivePolicy where
+  forbid passive_monotonicity
+  
+  proof guarded_descent_law_required :
+    monotonicity_appears_only_when_controller_uses_descent_only_acceptance_policy

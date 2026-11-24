@@ -1,0 +1,138 @@
+// Paper 001: M-Compatible Gauge Classification on Banach Presheaf Coboundaries with the L1 Maximal-Symmetry Endpoint
+// Domain: Functional Analysis / Presheaf Cohomology — classification, uniqueness
+// Dependency: Paper Alpha, Paper 000
+//
+// Target contract:
+//   proof        → Lean4 theorem
+//   certify      → Rust runtime verifier (finite concrete data only)
+//   countermodel → Lean4 existential witness
+//   observe      → Python experiment only
+
+// ── Typed Functionals ───────────────────────────────────────────────
+functional L1Seminorm : L1Norm
+functional AlphaScaling : PositiveReal
+
+// ////////////////////////////////////////////////////////////////////////////
+// S2 -- Theorem: M-Compatible Gauge / Convex Body Correspondence
+// ////////////////////////////////////////////////////////////////////////////
+proposition MCompatibleClassification where
+  variable j : Gauge(V, M)
+  
+  assume gauge_axioms :
+    forall x y lam T,
+      j(0) = 0
+      and (j(x) = 0 iff x = 0)
+      and j(lam * x) = abs(lam) * j(x)
+      and j(x + y) <= j(x) + j(y)
+      and (T in M implies j(T * x) <= norm(T) * j(x))
+
+  conclude correspondence :
+    equiv(Gauge(V, M), MContractiveSymmetricConvexBodies)
+    
+  proof classification : lean Theorem_MCompatible_Gauge
+
+// ////////////////////////////////////////////////////////////////////////////
+// S4 -- Lemma 2.1: Direction Independence (Maximal Symmetry)
+// ////////////////////////////////////////////////////////////////////////////
+morphism DirectionIndependence : CochainSpace -> CochainSpace where
+  assume maximal_symmetry : M = End_b(V)
+  DirectionIndependence(delta) = rotate(delta)
+  proof hahn_banach_rotation : forall dim, hahn_banach_rotation_holds(dim)
+  proof direction_independent : forall dim, direction_independence_holds(dim)
+
+// ////////////////////////////////////////////////////////////////////////////
+// S4 -- Theorem 2.2: Free L1 Seminorm Classification
+// ////////////////////////////////////////////////////////////////////////////
+proposition FreeL1SeminormClassification where
+  variable nu : Seminorm(CochainSpace)
+
+  assume P1 : EdgewiseAdditive(nu)
+  assume P2 : Faithful(nu)
+  assume P3 : MCompatibleFunctorial(nu)
+  assume P4 : IsomorphismInvariant(nu)
+
+  conclude unique_l1_outer :
+    exists alpha > 0, nu = alpha * sum_over(e, j_e)
+
+  conclude pure_scalar_endpoint :
+    ScalarStalk and MaximalSymmetry and EdgeExchangeSymmetry
+    implies exists alpha > 0, nu = alpha * l1_norm
+
+  proof conditional_bounds :
+    PaperPO000_proves_conditional_uniqueness_under_stated_axioms
+    and does_not_claim_l1_is_forced_for_all_observer_classes
+
+  proof classification : lean Theorem_2_2
+  proof l2_fails_P1 :
+    exists x y, disjoint(x, y) and
+      l2_norm(x + y) != l2_norm(x) + l2_norm(y)
+
+  proof linf_fails_P1 :
+    exists x y, disjoint(x, y) and
+      linf_norm(x + y) != linf_norm(x) + linf_norm(y)
+
+// ////////////////////////////////////////////////////////////////////////////
+// S6 -- Necessity of Each Property (Countermodels → Lean witnesses)
+// ////////////////////////////////////////////////////////////////////////////
+countermodel DropP1 where
+  witness nu = linf_norm
+  satisfies P2
+  satisfies P3
+  satisfies P4
+  violates P1
+  maps lean theorem Necessity_P1
+
+countermodel DropP2 where
+  witness nu = zero_norm
+  satisfies P1
+  satisfies P3
+  satisfies P4
+  violates P2
+  maps lean theorem Necessity_P2
+
+countermodel DropP3 where
+  witness nu = direction_dependent_norm
+  satisfies P1
+  satisfies P2
+  satisfies P4
+  violates P3
+  maps lean theorem Necessity_P3
+
+countermodel DropP4 where
+  witness nu = nonuniform_weighted_l1
+  satisfies P1
+  satisfies P2
+  satisfies P3
+  violates P4
+  maps lean theorem Necessity_P4
+
+// ////////////////////////////////////////////////////////////////////////////
+// S7 -- Structural Uniqueness
+// ////////////////////////////////////////////////////////////////////////////
+proposition NormalizedUniqueness where
+  variable nu : Seminorm(CochainSpace)
+
+  assume normalized : satisfies_P1_P4(nu)
+
+  conclude unique_up_to_scale :
+    exists alpha, alpha > 0 and nu = alpha * l1_norm
+
+  proof commutative_factorization :
+    forall dim, factorization_holds(dim)
+  proof l1_uniquely_additive :
+    additive_and_factoring(nu) implies nu = l1_norm
+
+// ////////////////////////////////////////////////////////////////////////////
+// S8 -- Presheaf Coboundary (abstract theorem, not runtime certify)
+// ////////////////////////////////////////////////////////////////////////////
+proof coboundary_zero :
+  forall presheaf s,
+    global_section(s) implies I(s) = 0
+
+proof nonzero_defect :
+  forall presheaf s,
+    inconsistent_mod_global_sections(s) implies I(s) > 0
+
+proof contractive_bound :
+  forall presheaf restriction,
+    contractive_inequality_holds(restriction)
