@@ -349,6 +349,30 @@ theorem nt_bijection_preserves_public_joint_marginals
     (trajectory_likelihood_pushforward bij m trace)
     m.prior
 
+def invBijection {E : Type} (bij : Bijection E) : Bijection E where
+  toFun := bij.invFun
+  invFun := bij.toFun
+  left_inv := bij.right_inv
+  right_inv := bij.left_inv
+
+/-- Consumes `Bijection.right_inv` (`LA1-06`) via `invBijection` to certify exact roundtrip
+recovery of `pushforwardModel` (`nt_bijection_preserves_public_joint_marginals` itself needs
+only `left_inv`). -/
+theorem pushforward_roundtrip_recovers_model
+    {E I R : Type} (bij : Bijection E) (m : FiniteReportModel E I R)
+    (i : I) (e : E) (r : R) (trace : List (I × R)) :
+    (pushforwardModel bij (pushforwardModel (invBijection bij) m)).step i e = m.step i e ∧
+    (pushforwardModel bij (pushforwardModel (invBijection bij) m)).reportKernel e i r =
+      m.reportKernel e i r ∧
+    publicJointMarginal (pushforwardModel bij (pushforwardModel (invBijection bij) m)) trace =
+      publicJointMarginal m trace := by
+  refine ⟨?_, ?_, ?_⟩
+  · dsimp [pushforwardModel, invBijection]
+    rw [bij.right_inv, bij.right_inv]
+  · dsimp [pushforwardModel, invBijection]
+    rw [bij.right_inv]
+  · rw [nt_bijection_preserves_public_joint_marginals, nt_bijection_preserves_public_joint_marginals]
+
 def boolInversionBijection : Bijection Bool where
   toFun := Bool.not
   invFun := Bool.not
@@ -592,6 +616,10 @@ def allSyms12 : List Sym6 :=
    .perturbNamed .direct, .perturbNamed .inverted, .perturbNamed .faultZ,
    .selfAudit]
 
+/-- Scope note (`LA1-07`): `stepCommandCopier9`'s `.selfAudit` branch reads `st.1` (unlike
+`auditTagByCommandCopy` below, which reads `announcedCmd` without inspecting `actualGate` and
+separates on perturbed `.inverted`/`.faultZ` gates in
+`secret_gate_fault_separates_internal_probe_from_command_copier`). -/
 theorem command_id_copier_matches_all_108_named_perturb_transitions :
     allStates9.length = 9 ∧
     allSyms12.length = 12 ∧
@@ -835,6 +863,7 @@ end Chalmers.ReflectiveRevisionBoundary
 #print axioms Chalmers.ReflectiveRevisionBoundary.trajectory_likelihood_pushforward
 #print axioms Chalmers.ReflectiveRevisionBoundary.sum_prior_likelihood_map
 #print axioms Chalmers.ReflectiveRevisionBoundary.nt_bijection_preserves_public_joint_marginals
+#print axioms Chalmers.ReflectiveRevisionBoundary.pushforward_roundtrip_recovers_model
 #print axioms Chalmers.ReflectiveRevisionBoundary.inverted_private_labels_preserve_all_public_marginals
 #print axioms Chalmers.ReflectiveRevisionBoundary.reflective_updater_separated_from_self_tag_mimics
 #print axioms Chalmers.ReflectiveRevisionBoundary.token_only_witness_indistinguishable_on_reread_vs_fresh
