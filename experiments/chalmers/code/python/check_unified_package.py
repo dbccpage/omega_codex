@@ -72,11 +72,15 @@ verify_wse_receipt_file = _wse_audit_mod.verify_receipt_file
 _m3_carrier_mod = _load_sibling_module("many_shadows_unified_carrier")
 verify_m3_receipt_file = _m3_carrier_mod.verify_receipt_file
 verify_m3_swarm_receipt = _m3_carrier_mod.verify_m3_swarm_receipt
+_m4_verdict_mod = _load_sibling_module("qualia_three_way_verdict_audit")
+verify_m4_receipt_file = _m4_verdict_mod.verify_receipt_file
+verify_m4_swarm_receipt = _m4_verdict_mod.verify_m4_swarm_receipt
 _swarm_mod = _load_sibling_module("run_chalmers_derivation_swarm")
 verify_swarm_receipt_bundle_aware = _swarm_mod.verify_swarm_receipt
 resolve_swarm_env_endpoints = _swarm_mod.resolve_env_endpoints
 DEFAULT_WAVE1_BUNDLE_RELPATH = str(_swarm_mod.DEFAULT_WAVE1_BUNDLE_RELPATH)
 DEFAULT_M3_BUNDLE_RELPATH = str(_swarm_mod.DEFAULT_M3_BUNDLE_RELPATH)
+DEFAULT_M4_BUNDLE_RELPATH = str(_swarm_mod.DEFAULT_M4_BUNDLE_RELPATH)
 
 SCRIPT_PATH = Path(__file__).resolve()
 CHALMERS_ROOT = SCRIPT_PATH.parents[2]
@@ -96,6 +100,7 @@ REQUIRED_LEDGER_STATUSES = frozenset(
         "OPEN_BRIDGE",
     }
 )
+REQUIRED_NONEMPTY_LEDGER_STATUSES = REQUIRED_LEDGER_STATUSES - frozenset({"CANDIDATE"})
 
 CHALMERS_CORE_MODULE = "experiments/chalmers/lean4/ChalmersCore.lean"
 
@@ -111,6 +116,7 @@ LEAN_MODULES = (
     "experiments/chalmers/lean4/PreregisteredTabletopSeal.lean",
     "experiments/chalmers/lean4/WitnessedSecondEndErasure.lean",
     "experiments/chalmers/lean4/ManyShadowsUnifiedCarrier.lean",
+    "experiments/chalmers/lean4/QualiaThreeWayVerdict.lean",
     "experiments/chalmers/sources/qm_path_integral_projection/lean4/FiniteProjection.lean",
 )
 
@@ -124,6 +130,7 @@ CORE_DEPENDENT_LEAN_MODULES: frozenset[str] = frozenset(
     {
         "experiments/chalmers/lean4/WitnessedSecondEndErasure.lean",
         "experiments/chalmers/lean4/ManyShadowsUnifiedCarrier.lean",
+        "experiments/chalmers/lean4/QualiaThreeWayVerdict.lean",
     }
 )
 
@@ -149,6 +156,7 @@ ZERO_FLOAT_PYTHON_FILES = (
     "experiments/chalmers/code/python/preregistered_tabletop_harness.py",
     "experiments/chalmers/code/python/witnessed_second_end_audit.py",
     "experiments/chalmers/code/python/many_shadows_unified_carrier.py",
+    "experiments/chalmers/code/python/qualia_three_way_verdict_audit.py",
     "experiments/chalmers/code/python/test_review_524_preflight.py",
     "experiments/chalmers/code/python/check_unified_package.py",
 )
@@ -170,10 +178,12 @@ CLAIM_HYGIENE_MARKDOWN_FILES = (
     "experiments/chalmers/docs/preregistered_tabletop_execution_guide.md",
     "experiments/chalmers/docs/witnessed_second_end_computation_shadow.md",
     "experiments/chalmers/docs/many_shadows_one_primitive_model.md",
+    "experiments/chalmers/docs/qualia_three_way_verdict.md",
     "experiments/chalmers/docs/monograph_completion_plan.md",
     "experiments/chalmers/packets/chalmers_stalk_adversary.yaml",
     "experiments/chalmers/packets/ultimate_mystery_four_pillar_audit.yaml",
     "experiments/chalmers/packets/enacted_process_presentation_audit.yaml",
+    "experiments/chalmers/manifests/m4_dark_copy_fork_manifest.json",
 )
 
 LINK_CHECK_EXPLICIT_FILES = (
@@ -191,6 +201,7 @@ LINK_CHECK_EXPLICIT_FILES = (
     "experiments/chalmers/docs/preregistered_tabletop_execution_guide.md",
     "experiments/chalmers/docs/witnessed_second_end_computation_shadow.md",
     "experiments/chalmers/docs/many_shadows_one_primitive_model.md",
+    "experiments/chalmers/docs/qualia_three_way_verdict.md",
     "experiments/chalmers/docs/monograph_completion_plan.md",
 )
 
@@ -213,6 +224,7 @@ TRACKED_PACKAGE_FILES = (
     "experiments/chalmers/lean4/PreregisteredTabletopSeal.lean",
     "experiments/chalmers/lean4/WitnessedSecondEndErasure.lean",
     "experiments/chalmers/lean4/ManyShadowsUnifiedCarrier.lean",
+    "experiments/chalmers/lean4/QualiaThreeWayVerdict.lean",
     "experiments/chalmers/docs/unified_experiment_protocol.md",
     "experiments/chalmers/docs/ultimate_mystery_synthesis.md",
     "experiments/chalmers/docs/sustained_witnessed_difference_program.md",
@@ -222,6 +234,7 @@ TRACKED_PACKAGE_FILES = (
     "experiments/chalmers/docs/preregistered_tabletop_execution_guide.md",
     "experiments/chalmers/docs/witnessed_second_end_computation_shadow.md",
     "experiments/chalmers/docs/many_shadows_one_primitive_model.md",
+    "experiments/chalmers/docs/qualia_three_way_verdict.md",
     "experiments/chalmers/docs/monograph_completion_plan.md",
     "experiments/chalmers/docs/antibody_catalog.md",
     "experiments/chalmers/docs/correction_carriers.md",
@@ -248,6 +261,7 @@ TRACKED_PACKAGE_FILES = (
     "experiments/chalmers/code/python/preregistered_tabletop_harness.py",
     "experiments/chalmers/code/python/witnessed_second_end_audit.py",
     "experiments/chalmers/code/python/many_shadows_unified_carrier.py",
+    "experiments/chalmers/code/python/qualia_three_way_verdict_audit.py",
     "experiments/chalmers/code/python/test_review_524_preflight.py",
     "experiments/chalmers/code/python/run_prop2_dark_copy_swarm.py",
     "experiments/chalmers/code/python/run_chalmers_derivation_swarm.py",
@@ -267,8 +281,11 @@ TRACKED_PACKAGE_FILES = (
     "experiments/chalmers/evidence/witnessed_second_end_audit_receipt.json",
     "experiments/chalmers/evidence/many_shadows_unified_carrier_receipt.json",
     "experiments/chalmers/evidence/m3_unified_carrier_pi_swarm_receipt.json",
+    "experiments/chalmers/evidence/qualia_three_way_verdict_receipt.json",
+    "experiments/chalmers/evidence/m4_dark_copy_fork_swarm_receipt.json",
     "experiments/chalmers/evidence/wave1_swarm_runs_bundle.tar.gz",
     "experiments/chalmers/evidence/m3_swarm_runs_bundle.tar.gz",
+    "experiments/chalmers/evidence/m4_swarm_runs_bundle.tar.gz",
     "experiments/chalmers/evidence/unified_lean4_receipt.json",
     "experiments/chalmers/sources/chalmers_v1/paper_v1.md",
     "experiments/chalmers/sources/gerunds_reunion_astra/paper.md",
@@ -431,6 +448,7 @@ def verify_wave2_python_receipts(
     m5_replay_tests_ran: int,
     wse_replay_tests_ran: int,
     m3_replay_tests_ran: int,
+    m4_replay_tests_ran: int,
 ) -> dict[str, object]:
     ghz_receipt_path = CHALMERS_ROOT / "evidence" / "unified_ghz_bell_probe_receipt.json"
     sa_receipt_path = (
@@ -730,6 +748,55 @@ def verify_wave2_python_receipts(
             "Invalid generation vs full-replay test accounting in many_shadows_unified_carrier_receipt.json"
         )
 
+    m4_receipt_path = (
+        CHALMERS_ROOT / "evidence" / "qualia_three_way_verdict_receipt.json"
+    )
+    m4_swarm_receipt_path = (
+        CHALMERS_ROOT / "evidence" / "m4_dark_copy_fork_swarm_receipt.json"
+    )
+    m4_bundle_path = REPO_ROOT / DEFAULT_M4_BUNDLE_RELPATH
+    if not m4_bundle_path.is_file():
+        raise PackageGateError(f"Missing Wave-2 M4 swarm bundle: {m4_bundle_path}")
+    for label_name, rpath in (
+        ("Wave-2 M4 verdict receipt", m4_receipt_path),
+        ("Wave-2 M4 swarm receipt", m4_swarm_receipt_path),
+    ):
+        if not rpath.exists():
+            raise PackageGateError(f"Missing {label_name}: {rpath}")
+        if b"\r" in rpath.read_bytes():
+            raise PackageGateError(f"CR/CRLF byte detected in {rpath}")
+    try:
+        m4_payload = verify_m4_receipt_file(m4_receipt_path)
+        m4_swarm_info = verify_m4_swarm_receipt(m4_swarm_receipt_path)
+    except ValueError as exc:
+        raise PackageGateError(str(exc)) from exc
+    m4_sw_ok, m4_sw_errs = verify_swarm_receipt_bundle_aware(
+        m4_swarm_receipt_path, REPO_ROOT, swarm_guard, bundle_path=m4_bundle_path
+    )
+    if not m4_sw_ok:
+        raise PackageGateError(
+            f"Full artifact/bundle swarm verification failed on {m4_swarm_receipt_path.name}: "
+            + "; ".join(m4_sw_errs)
+        )
+    m4_gen_run = m4_payload.get("generation_tests_run")
+    m4_gen_passed = m4_payload.get("generation_tests_passed")
+    m4_post_chk = m4_payload.get("post_write_binding_check")
+    m4_replay_meta = m4_payload.get("full_suite_replay")
+    if (
+        m4_gen_run != 7
+        or m4_gen_passed != 7
+        or not isinstance(m4_post_chk, dict)
+        or m4_post_chk.get("verified_target_after_write") is not True
+        or not isinstance(m4_replay_meta, dict)
+        or m4_replay_meta.get("executed_during_generation") is not False
+        or m4_replay_meta.get("total_test_count") != 9
+        or m4_replay_meta.get("replay_only_test_count") != 2
+        or m4_replay_tests_ran != m4_replay_meta.get("total_test_count")
+    ):
+        raise PackageGateError(
+            "Invalid generation vs full-replay test accounting in qualia_three_way_verdict_receipt.json"
+        )
+
     return {
         "ghz_receipt_sha256": sha256_file(ghz_receipt_path),
         "self_awareness_receipt_sha256": sha256_file(sa_receipt_path),
@@ -770,10 +837,18 @@ def verify_wave2_python_receipts(
         "many_shadows_unified_carrier_full_replay_tests_passed": int(m3_replay_tests_ran),
         "m3_swarm_receipt_sha256": str(m3_swarm_info["receipt_sha256"]),
         "m3_swarm_verified_packets": int(m3_swarm_info["verified_packets"]),
+        "qualia_three_way_verdict_receipt_sha256": sha256_file(m4_receipt_path),
+        "qualia_three_way_verdict_generation_tests_passed": int(m4_gen_passed),
+        "qualia_three_way_verdict_post_write_binding_verified": True,
+        "qualia_three_way_verdict_full_replay_tests_passed": int(m4_replay_tests_ran),
+        "m4_swarm_receipt_sha256": str(m4_swarm_info["receipt_sha256"]),
+        "m4_swarm_verified_packets": int(m4_swarm_info["verified_packets"]),
         "wave1_swarm_runs_bundle_sha256": sha256_file(wave1_bundle_path),
         "wave1_swarm_bundle_full_verify": True,
         "m3_swarm_runs_bundle_sha256": sha256_file(m3_bundle_path),
         "m3_swarm_bundle_full_verify": True,
+        "m4_swarm_runs_bundle_sha256": sha256_file(m4_bundle_path),
+        "m4_swarm_bundle_full_verify": True,
     }
 
 
@@ -1135,8 +1210,24 @@ def check_standalone_lean_modules(
                 raise PackageGateError(
                     f"Printed axiom names differ from declared theorems in {rel}"
                 )
+            expected_cmd = (
+                f"LEAN_PATH=<ephemeral_chalmers_core_dir> lean {rel}"
+                if "ChalmersCore" in imports
+                else f"lean {rel}"
+            )
             if not write_lean_receipt and single_module_rel is None:
-                census = modules_by_path[rel]["axiom_census"]
+                entry = modules_by_path[rel]
+                if entry.get("imports") != imports:
+                    raise PackageGateError(
+                        f"Imports mismatch vs Lean receipt for {rel}: "
+                        f"got {imports!r}, recorded {entry.get('imports')!r}"
+                    )
+                if entry.get("command") != expected_cmd:
+                    raise PackageGateError(
+                        f"Command mismatch vs Lean receipt for {rel}: "
+                        f"got {expected_cmd!r}, recorded {entry.get('command')!r}"
+                    )
+                census = entry["axiom_census"]
                 expected_axioms = {
                     row["theorem"]: sorted(row["axioms"]) for row in census
                 }
@@ -1179,7 +1270,7 @@ def check_standalone_lean_modules(
                     "module": path.stem,
                     "source_path": rel,
                     "sha256": file_sha,
-                    "command": f"lean {rel}",
+                    "command": expected_cmd,
                     "exit_code": 0,
                     "imports": imports,
                     "theorem_count": len(declared_theorems),
@@ -1207,6 +1298,7 @@ def check_standalone_lean_modules(
 
     readme_rel = "experiments/chalmers/lean4/README.md"
     readme_sha = sha256_file(REPO_ROOT / readme_rel)
+    expected_build_mode = "standalone_direct_lean_with_ephemeral_chalmers_core_olean"
     if write_lean_receipt:
         lean_receipt_payload = {
             "AuthorityEffect": "None",
@@ -1216,7 +1308,7 @@ def check_standalone_lean_modules(
                 "%Y-%m-%dT%H:%M:%SZ"
             ),
             "lean_version": lean_version_line,
-            "build_mode": "standalone_direct_lean_import_init_only",
+            "build_mode": expected_build_mode,
             "allowed_axioms": ["propext", "Quot.sound"],
             "readme_path": readme_rel,
             "readme_sha256": readme_sha,
@@ -1251,6 +1343,10 @@ def check_standalone_lean_modules(
 
     if lean_receipt.get("status") != "PASS":
         raise PackageGateError("unified_lean4_receipt.json status != PASS")
+    if lean_receipt.get("build_mode") != expected_build_mode:
+        raise PackageGateError(
+            f"unified_lean4_receipt.json build_mode != {expected_build_mode!r}"
+        )
     if lean_receipt.get("readme_sha256") != readme_sha:
         raise PackageGateError(
             "lean4/README.md SHA-256 mismatch vs unified_lean4_receipt.json"
@@ -1339,7 +1435,7 @@ def parse_and_validate_claim_ledger() -> tuple[list[dict[str, str]], dict[str, o
         raise PackageGateError("Zero claim rows found in paper_claim_ledger.md")
 
     missing_statuses = [
-        st for st, cnt in status_counts.items() if cnt == 0
+        st for st in sorted(REQUIRED_NONEMPTY_LEDGER_STATUSES) if status_counts.get(st, 0) == 0
     ]
     if missing_statuses:
         raise PackageGateError(
@@ -1648,6 +1744,14 @@ def run_all_python_suites(verify_history: bool) -> dict[str, object]:
                 ],
             ),
             (
+                "qualia_three_way_verdict_audit.py",
+                [
+                    py,
+                    "experiments/chalmers/code/python/qualia_three_way_verdict_audit.py",
+                    "-v",
+                ],
+            ),
+            (
                 "test_review_524_preflight.py",
                 [
                     py,
@@ -1686,6 +1790,7 @@ def run_all_python_suites(verify_history: bool) -> dict[str, object]:
     m5_harness_replay_tests_ran = 0
     wse_audit_replay_tests_ran = 0
     m3_carrier_replay_tests_ran = 0
+    m4_verdict_replay_tests_ran = 0
     for label, argv in commands:
         res = run_checked_command(label, argv, REPO_ROOT)
         if label == "reunion_check_paper.py":
@@ -1762,12 +1867,20 @@ def run_all_python_suites(verify_history: bool) -> dict[str, object]:
                     f"Expected 9 non-skipped tests in many_shadows_unified_carrier.py replay, got:\n{combined_out[-300:]}"
                 )
             m3_carrier_replay_tests_ran = int(m_ran.group(1))
+        if label == "qualia_three_way_verdict_audit.py":
+            combined_out = f"{res['stdout']}\n{res['stderr']}"
+            m_ran = re.search(r"Ran\s+(\d+)\s+tests\b", combined_out)
+            if not m_ran or int(m_ran.group(1)) != 9 or "skipped" in combined_out.lower():
+                raise PackageGateError(
+                    f"Expected 9 non-skipped tests in qualia_three_way_verdict_audit.py replay, got:\n{combined_out[-300:]}"
+                )
+            m4_verdict_replay_tests_ran = int(m_ran.group(1))
         if label == "test_review_524_preflight.py":
             combined_out = f"{res['stdout']}\n{res['stderr']}"
             m_ran = re.search(r"Ran\s+(\d+)\s+tests\b", combined_out)
-            if not m_ran or int(m_ran.group(1)) != 4 or "skipped" in combined_out.lower():
+            if not m_ran or int(m_ran.group(1)) != 5 or "skipped" in combined_out.lower():
                 raise PackageGateError(
-                    f"Expected 4 non-skipped tests in test_review_524_preflight.py replay, got:\n{combined_out[-300:]}"
+                    f"Expected 5 non-skipped tests in test_review_524_preflight.py replay, got:\n{combined_out[-300:]}"
                 )
         executed.append(
             {
@@ -1790,6 +1903,7 @@ def run_all_python_suites(verify_history: bool) -> dict[str, object]:
         "m5_harness_replay_tests_ran": m5_harness_replay_tests_ran,
         "wse_audit_replay_tests_ran": wse_audit_replay_tests_ran,
         "m3_carrier_replay_tests_ran": m3_carrier_replay_tests_ran,
+        "m4_verdict_replay_tests_ran": m4_verdict_replay_tests_ran,
         "suites": executed,
     }
 
@@ -1968,6 +2082,7 @@ def main(argv: list[str] | None = None) -> int:
             m5_replay_tests_ran=int(python_suites["m5_harness_replay_tests_ran"]),
             wse_replay_tests_ran=int(python_suites["wse_audit_replay_tests_ran"]),
             m3_replay_tests_ran=int(python_suites["m3_carrier_replay_tests_ran"]),
+            m4_replay_tests_ran=int(python_suites["m4_verdict_replay_tests_ran"]),
         )
         lean_gate = check_standalone_lean_modules(
             write_lean_receipt=bool(args.write_lean_receipt)

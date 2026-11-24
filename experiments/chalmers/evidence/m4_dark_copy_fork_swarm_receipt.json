@@ -1,0 +1,388 @@
+{
+  "AuthorityEffect": "None",
+  "schema_version": "1.0.0",
+  "campaign": "m4_dark_copy_fork",
+  "replay_isolated": false,
+  "generated_at_utc": "2026-11-24T07:28:49.074347+00:00",
+  "manifest_relpath": "experiments/chalmers/manifests/m4_dark_copy_fork_manifest.json",
+  "manifest_sha256": "555425928248fd902ff59ad1044958b3c97e820a1d9a5c90c87058c0174f5a05",
+  "overall_status": "COMPLETED",
+  "packet_count": 5,
+  "verified_count": 5,
+  "packets": [
+    {
+      "packet_id": "01_fork_a_constitutive_gates_fugu_ultra",
+      "milestone": "M4",
+      "role": "proposer",
+      "provider": "fugu",
+      "model": "fugu-ultra",
+      "status": "VERIFIED",
+      "final_attempt_index": 0,
+      "response_id": "resp-b578eccacee7",
+      "prompt_sha256": "8001be45889dde7bc030b75e9055b003f15bb859e98f2e8ed6c4a1eae4e4f5b3",
+      "raw_output_sha256": "a7adf5f60139a4363fb7f5f706e996401565f520d305c34565874d317bd42c44",
+      "attempts": [
+        {
+          "attempt_index": 0,
+          "response_id": "resp-b578eccacee7",
+          "prompt_relpath": "experiments/chalmers/runs/m4_dark_copy_fork/01_fork_a_constitutive_gates_fugu_ultra/attempt_00/rendered_prompt.json",
+          "prompt_sha256": "8001be45889dde7bc030b75e9055b003f15bb859e98f2e8ed6c4a1eae4e4f5b3",
+          "raw_output_relpath": "experiments/chalmers/runs/m4_dark_copy_fork/01_fork_a_constitutive_gates_fugu_ultra/attempt_00/raw_output.txt",
+          "raw_output_sha256": "a7adf5f60139a4363fb7f5f706e996401565f520d305c34565874d317bd42c44",
+          "response_relpath": "experiments/chalmers/runs/m4_dark_copy_fork/01_fork_a_constitutive_gates_fugu_ultra/attempt_00/response.json",
+          "response_sha256": "c49ff3fa3c9431125f103fbeb6ea4eb2146b6c0cba9680b762d508f6b1bd443c",
+          "telemetry": {
+            "input_tokens": 3064,
+            "output_tokens": 17038,
+            "reasoning_tokens": 13371,
+            "orchestration_input_tokens": 45099,
+            "orchestration_output_tokens": 77232,
+            "total_tokens": 20102
+          },
+          "verification": {
+            "passed": true,
+            "checked_theorems": [
+              "ForkASignatureResults.publicly_grounded_null_lifts_agree",
+              "ForkASignatureResults.null_lift_separation_refutes_public_grounding",
+              "ForkASignatureResults.separation_requires_supplied_premise_given_grounding_rule",
+              "ForkASignatureResults.chain_endpoints_differ",
+              "ForkASignatureResults.no_zero_step_chain",
+              "ForkASignatureResults.bool_separation_implies_injective",
+              "ForkASignatureResults.noticing_sync_iff_cross_fiber_term",
+              "ForkASignatureResults.gradual_replacement_fading_qualia_requires_noticing_bridge_term"
+            ],
+            "axiom_census": {
+              "ForkASignatureResults.bool_separation_implies_injective": [],
+              "ForkASignatureResults.chain_endpoints_differ": [],
+              "ForkASignatureResults.gradual_replacement_fading_qualia_requires_noticing_bridge_term": [],
+              "ForkASignatureResults.no_zero_step_chain": [],
+              "ForkASignatureResults.noticing_sync_iff_cross_fiber_term": [],
+              "ForkASignatureResults.null_lift_separation_refutes_public_grounding": [],
+              "ForkASignatureResults.publicly_grounded_null_lifts_agree": [],
+              "ForkASignatureResults.separation_requires_supplied_premise_given_grounding_rule": []
+            },
+            "zero_float_ast_ok": true,
+            "diagnostics": "OK"
+          }
+        }
+      ]
+    },
+    {
+      "packet_id": "02_fork_b_russellian_bundle_astra",
+      "milestone": "M4",
+      "role": "proposer",
+      "provider": "openai",
+      "model": "gpt-6.2-astra",
+      "status": "VERIFIED",
+      "final_attempt_index": 1,
+      "response_id": "resp_08992b9342d76955006b0538043ef087d2bde97f3d516ffd88",
+      "prompt_sha256": "91a981a30039876b489ad45d8d2e863c828d405efa3cf807cdd6ae3265f67470",
+      "raw_output_sha256": "de8e67314d25f7c4bca33d2fad6ced9dca3fc9b1c44a1004007dcd28aef7a5d5",
+      "attempts": [
+        {
+          "attempt_index": 0,
+          "response_id": "resp_0900668e19638204006b0536600f5087d284acf6aed021ab87",
+          "prompt_relpath": "experiments/chalmers/runs/m4_dark_copy_fork/02_fork_b_russellian_bundle_astra/attempt_00/rendered_prompt.json",
+          "prompt_sha256": "8078dffe26b91cb61b86ef94adea20bce7aaa15f7f65b66674393f5bd815c120",
+          "raw_output_relpath": "experiments/chalmers/runs/m4_dark_copy_fork/02_fork_b_russellian_bundle_astra/attempt_00/raw_output.txt",
+          "raw_output_sha256": "3213dea10e678681b269aa60cfefd6a44d421695d0ff679516ba13d1f3bebf84",
+          "response_relpath": "experiments/chalmers/runs/m4_dark_copy_fork/02_fork_b_russellian_bundle_astra/attempt_00/response.json",
+          "response_sha256": "e83e3b261b2663a44d2a25d87a6b75d7968cf5c29dcae35f3d7f0d6333a5bb03",
+          "telemetry": {
+            "input_tokens": 959,
+            "output_tokens": 18936,
+            "reasoning_tokens": 12491,
+            "orchestration_input_tokens": 0,
+            "orchestration_output_tokens": 0,
+            "total_tokens": 19895
+          },
+          "verification": {
+            "passed": false,
+            "checked_theorems": [
+              "ForkB.image_total",
+              "ForkB.image_graph",
+              "ForkB.image_update_unique",
+              "ForkB.non_projectable_intrinsic_step_breaks_physical_determinism_or_signals",
+              "ForkB.trace_descends",
+              "ForkB.projectable_bundle_with_fiber_involution_admits_inverted_twin",
+              "ForkB.twisted_certificate",
+              "ForkB.twisted_return",
+              "ForkB.twisted_no_constant_product",
+              "ForkB.carrier_descent",
+              "ForkB.rigid_intrinsic_bundle_criterion",
+              "ForkB.russellian_intrinsic_monism_blocks_product_typing_iff_quiddity_coupled",
+              "ForkB.two_state_comparator_gate",
+              "ForkB.comparator_benchmark",
+              "ForkB.factorable_dynamics_restore_dark_copy"
+            ],
+            "axiom_census": {},
+            "zero_float_ast_ok": true,
+            "diagnostics": "C:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_mwentvg0\\ProposalProbe.lean:100:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_mwentvg0\\ProposalProbe.lean:111:57: warning: This simp argument is unused:\n  Function.comp\n\nHint: Omit it from the simp argument list.\n  [apply] simp [IntrinsicBundleLift.VerticalAuto, IsBijection, hi, hp, hs, ho]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_mwentvg0\\ProposalProbe.lean:116:16: error: (kernel) unknown constant '_private._stdin.0.ForkB.vertical_over'\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_mwentvg0\\ProposalProbe.lean:194:25: error: Application type mismatch: The argument\n  hp\nhas type\n  (false, (enc x).snd) = (false, (enc y).snd)\nbut is expected to have type\n  enc x = enc y\nin the application\n  congrArg Prod.snd hp\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_mwentvg0\\ProposalProbe.lean:273:8: error: (kernel) unknown constant '_private._stdin.0.ForkB.vertical_over'\n'ForkB.image_total' does not depend on any axioms\n'ForkB.image_graph' does not depend on any axioms\n'ForkB.image_update_unique' depends on axioms: [Quot.sound]\n'ForkB.non_projectable_intrinsic_step_breaks_physical_determinism_or_signals' does not depend on any axioms\n'ForkB.trace_descends' depends on axioms: [propext]\n'ForkB.projectable_bundle_with_fiber_involution_admits_inverted_twin' depends on axioms: [ForkB.inverted_traces]\n'ForkB.twisted_certificate' depends on axioms: [propext, Quot.sound]\n'ForkB.twisted_return' depends on axioms: [propext]\n'ForkB.twisted_no_constant_product' depends on axioms: [propext, sorryAx]\n'ForkB.carrier_descent' does not depend on any axioms\n'ForkB.rigid_intrinsic_bundle_criterion' depends on axioms: [Quot.sound]\n'ForkB.russellian_intrinsic_monism_blocks_product_typing_iff_quiddity_coupled' depends on axioms: [Quot.sound]\n'ForkB.two_state_comparator_gate' does not depend on any axioms\n'ForkB.comparator_benchmark' depends on axioms: [ForkB.comparator_benchmark]\n'ForkB.factorable_dynamics_restore_dark_copy' depends on axioms: [propext, Quot.sound, ForkB.inverted_traces]"
+          }
+        },
+        {
+          "attempt_index": 1,
+          "response_id": "resp_08992b9342d76955006b0538043ef087d2bde97f3d516ffd88",
+          "prompt_relpath": "experiments/chalmers/runs/m4_dark_copy_fork/02_fork_b_russellian_bundle_astra/attempt_01/rendered_prompt.json",
+          "prompt_sha256": "91a981a30039876b489ad45d8d2e863c828d405efa3cf807cdd6ae3265f67470",
+          "raw_output_relpath": "experiments/chalmers/runs/m4_dark_copy_fork/02_fork_b_russellian_bundle_astra/attempt_01/raw_output.txt",
+          "raw_output_sha256": "de8e67314d25f7c4bca33d2fad6ced9dca3fc9b1c44a1004007dcd28aef7a5d5",
+          "response_relpath": "experiments/chalmers/runs/m4_dark_copy_fork/02_fork_b_russellian_bundle_astra/attempt_01/response.json",
+          "response_sha256": "6b3ea061f89be49e3729d07ddcdd7be70cfde57e40a17f9ddb762386531e07d4",
+          "telemetry": {
+            "input_tokens": 3539,
+            "output_tokens": 18227,
+            "reasoning_tokens": 11575,
+            "orchestration_input_tokens": 0,
+            "orchestration_output_tokens": 0,
+            "total_tokens": 21766
+          },
+          "verification": {
+            "passed": true,
+            "checked_theorems": [
+              "ForkB.image_total",
+              "ForkB.image_graph",
+              "ForkB.image_update_unique",
+              "ForkB.non_projectable_intrinsic_step_breaks_physical_determinism_or_signals",
+              "ForkB.trace_descends",
+              "ForkB.projectable_bundle_with_fiber_involution_admits_inverted_twin",
+              "ForkB.twisted_certificate",
+              "ForkB.twisted_return",
+              "ForkB.twisted_no_constant_product",
+              "ForkB.carrier_descent",
+              "ForkB.rigid_intrinsic_bundle_criterion",
+              "ForkB.russellian_intrinsic_monism_blocks_product_typing_iff_quiddity_coupled",
+              "ForkB.two_state_comparator_gate",
+              "ForkB.comparator_benchmark",
+              "ForkB.factorable_dynamics_restore_dark_copy"
+            ],
+            "axiom_census": {
+              "ForkB.carrier_descent": [],
+              "ForkB.comparator_benchmark": [
+                "Quot.sound"
+              ],
+              "ForkB.factorable_dynamics_restore_dark_copy": [
+                "propext",
+                "Quot.sound"
+              ],
+              "ForkB.image_graph": [],
+              "ForkB.image_total": [],
+              "ForkB.image_update_unique": [
+                "Quot.sound"
+              ],
+              "ForkB.non_projectable_intrinsic_step_breaks_physical_determinism_or_signals": [],
+              "ForkB.projectable_bundle_with_fiber_involution_admits_inverted_twin": [
+                "propext"
+              ],
+              "ForkB.rigid_intrinsic_bundle_criterion": [
+                "Quot.sound"
+              ],
+              "ForkB.russellian_intrinsic_monism_blocks_product_typing_iff_quiddity_coupled": [
+                "Quot.sound"
+              ],
+              "ForkB.trace_descends": [
+                "propext"
+              ],
+              "ForkB.twisted_certificate": [
+                "propext",
+                "Quot.sound"
+              ],
+              "ForkB.twisted_no_constant_product": [
+                "propext"
+              ],
+              "ForkB.twisted_return": [
+                "propext",
+                "Quot.sound"
+              ],
+              "ForkB.two_state_comparator_gate": []
+            },
+            "zero_float_ast_ok": true,
+            "diagnostics": "OK"
+          }
+        }
+      ]
+    },
+    {
+      "packet_id": "03_adversarial_fork_breaker_fugu_max",
+      "milestone": "M4",
+      "role": "opponent",
+      "provider": "fugu",
+      "model": "fugu-max",
+      "status": "VERIFIED",
+      "final_attempt_index": 1,
+      "response_id": "resp-413b46e4727c",
+      "prompt_sha256": "8d9d7c9ad71563d21bd0865a06e860202b3cd7a587c6acce6784e0567344d89a",
+      "raw_output_sha256": "71cfa2430ddf479346646eaa7bc8d929fd8691854db1a22612587c5127a1173d",
+      "attempts": [
+        {
+          "attempt_index": 0,
+          "response_id": "resp-6fee3a48ed98",
+          "prompt_relpath": "experiments/chalmers/runs/m4_dark_copy_fork/03_adversarial_fork_breaker_fugu_max/attempt_00/rendered_prompt.json",
+          "prompt_sha256": "80e66e73590fc72e6b33411d2bff3af12688d2075277bb883d0c531ddb6d86ad",
+          "raw_output_relpath": "experiments/chalmers/runs/m4_dark_copy_fork/03_adversarial_fork_breaker_fugu_max/attempt_00/raw_output.txt",
+          "raw_output_sha256": "571cbb40710f2f1b82fb2fb06ab02db92cd1f906c386de82b8f93ce053636c10",
+          "response_relpath": "experiments/chalmers/runs/m4_dark_copy_fork/03_adversarial_fork_breaker_fugu_max/attempt_00/response.json",
+          "response_sha256": "1a083485e56c418ff1cb82524948632ab03e5c503a750533d3e53fa3206f0aeb",
+          "telemetry": {
+            "input_tokens": 1940,
+            "output_tokens": 95999,
+            "reasoning_tokens": 92826,
+            "orchestration_input_tokens": 0,
+            "orchestration_output_tokens": 0,
+            "total_tokens": 97939
+          },
+          "verification": {
+            "passed": false,
+            "checked_theorems": [
+              "Attack.rigid_deterministic_lift_isomorphic_to_quotient_or_has_dead_states",
+              "Attack.disguised_acquaintance_index_is_equivalent_to_external_terms_row"
+            ],
+            "axiom_census": {},
+            "zero_float_ast_ok": true,
+            "diagnostics": "C:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_t0lo1rq5\\ProposalProbe.lean:7:38: warning: Variable name `L` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _L\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_t0lo1rq5\\ProposalProbe.lean:8:37: warning: Variable name `L` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _L\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_t0lo1rq5\\ProposalProbe.lean:9:35: warning: Variable name `L` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _L\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_t0lo1rq5\\ProposalProbe.lean:38:23: error: expected token\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_t0lo1rq5\\ProposalProbe.lean:100:5: error: unknown tactic\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_t0lo1rq5\\ProposalProbe.lean:98:10: error: unsolved goals\nu : Fin 2\n⊢ ∃ e, p4 e = u\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_t0lo1rq5\\ProposalProbe.lean:107:3: error: unknown tactic\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_t0lo1rq5\\ProposalProbe.lean:105:53: error: unsolved goals\ne : Fin 4\ni : Fin 2\n⊢ p4 (stepE4 e i) = stepU4 (p4 e) i\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_t0lo1rq5\\ProposalProbe.lean:112:3: error: unknown tactic\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_t0lo1rq5\\ProposalProbe.lean:110:67: error: unsolved goals\nu i : Fin 2\n⊢ stepE4 (finiteSec u) i = finiteSec (stepU4 u i)\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_t0lo1rq5\\ProposalProbe.lean:120:35: error: expected token\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_t0lo1rq5\\ProposalProbe.lean:190:6: error: No goals to be solved\n'Attack.rigid_deterministic_lift_isomorphic_to_quotient_or_has_dead_states' depends on axioms: [sorryAx]\n'Attack.disguised_acquaintance_index_is_equivalent_to_external_terms_row' depends on axioms: [sorryAx]"
+          }
+        },
+        {
+          "attempt_index": 1,
+          "response_id": "resp-413b46e4727c",
+          "prompt_relpath": "experiments/chalmers/runs/m4_dark_copy_fork/03_adversarial_fork_breaker_fugu_max/attempt_01/rendered_prompt.json",
+          "prompt_sha256": "8d9d7c9ad71563d21bd0865a06e860202b3cd7a587c6acce6784e0567344d89a",
+          "raw_output_relpath": "experiments/chalmers/runs/m4_dark_copy_fork/03_adversarial_fork_breaker_fugu_max/attempt_01/raw_output.txt",
+          "raw_output_sha256": "71cfa2430ddf479346646eaa7bc8d929fd8691854db1a22612587c5127a1173d",
+          "response_relpath": "experiments/chalmers/runs/m4_dark_copy_fork/03_adversarial_fork_breaker_fugu_max/attempt_01/response.json",
+          "response_sha256": "fe78fc65b28cba524a0ae16a4ca88786f1011252c4fd571753e42c639b3dcd0b",
+          "telemetry": {
+            "input_tokens": 8449,
+            "output_tokens": 82350,
+            "reasoning_tokens": 78856,
+            "orchestration_input_tokens": 0,
+            "orchestration_output_tokens": 0,
+            "total_tokens": 90799
+          },
+          "verification": {
+            "passed": true,
+            "checked_theorems": [
+              "Attack.rigid_deterministic_lift_isomorphic_to_quotient_or_has_dead_states",
+              "Attack.disguised_acquaintance_index_is_equivalent_to_external_terms_row"
+            ],
+            "axiom_census": {
+              "Attack.disguised_acquaintance_index_is_equivalent_to_external_terms_row": [
+                "propext"
+              ],
+              "Attack.rigid_deterministic_lift_isomorphic_to_quotient_or_has_dead_states": [
+                "propext",
+                "Quot.sound"
+              ]
+            },
+            "zero_float_ast_ok": true,
+            "diagnostics": "OK"
+          }
+        }
+      ]
+    },
+    {
+      "packet_id": "04_fork_c_independence_closure_sol",
+      "milestone": "M4",
+      "role": "proposer",
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "status": "VERIFIED",
+      "final_attempt_index": 0,
+      "response_id": "resp_02178819c0deeb3a016b05365ff8a487d28a3d9420fecc8c6c",
+      "prompt_sha256": "583225e894b3603fe20ddb1e714e106263951e583468ea2ee543618056d59347",
+      "raw_output_sha256": "2d3568feb00ec0ed0c1fd5fff144a7808225b8c3ae5d126f5e3de218dca0b4c2",
+      "attempts": [
+        {
+          "attempt_index": 0,
+          "response_id": "resp_02178819c0deeb3a016b05365ff8a487d28a3d9420fecc8c6c",
+          "prompt_relpath": "experiments/chalmers/runs/m4_dark_copy_fork/04_fork_c_independence_closure_sol/attempt_00/rendered_prompt.json",
+          "prompt_sha256": "583225e894b3603fe20ddb1e714e106263951e583468ea2ee543618056d59347",
+          "raw_output_relpath": "experiments/chalmers/runs/m4_dark_copy_fork/04_fork_c_independence_closure_sol/attempt_00/raw_output.txt",
+          "raw_output_sha256": "2d3568feb00ec0ed0c1fd5fff144a7808225b8c3ae5d126f5e3de218dca0b4c2",
+          "response_relpath": "experiments/chalmers/runs/m4_dark_copy_fork/04_fork_c_independence_closure_sol/attempt_00/response.json",
+          "response_sha256": "f4c9d5ba750dd14cf1420146945c44aee2482d16eac39cb20a6f7438345d01f1",
+          "telemetry": {
+            "input_tokens": 1088,
+            "output_tokens": 11256,
+            "reasoning_tokens": 7828,
+            "orchestration_input_tokens": 0,
+            "orchestration_output_tokens": 0,
+            "total_tokens": 12344
+          },
+          "verification": {
+            "passed": true,
+            "checked_theorems": [
+              "Chalmers.PiVerdict.public_theory_iff_reflective",
+              "Chalmers.PiVerdict.phenomenal_presence_independent_of_public_operational_theory",
+              "Chalmers.PiVerdict.flat_public_theory",
+              "Chalmers.PiVerdict.first_person_encounter_terms_uniquely_close_stalk",
+              "Chalmers.PiVerdict.qualia_three_way_exhaustion_and_conditional_independence_on_pi",
+              "Chalmers.PiVerdict.arbitrary_extension_bivalence_fails"
+            ],
+            "axiom_census": {
+              "Chalmers.PiVerdict.arbitrary_extension_bivalence_fails": [
+                "propext"
+              ],
+              "Chalmers.PiVerdict.first_person_encounter_terms_uniquely_close_stalk": [
+                "propext"
+              ],
+              "Chalmers.PiVerdict.flat_public_theory": [
+                "propext"
+              ],
+              "Chalmers.PiVerdict.phenomenal_presence_independent_of_public_operational_theory": [
+                "propext"
+              ],
+              "Chalmers.PiVerdict.public_theory_iff_reflective": [
+                "propext"
+              ],
+              "Chalmers.PiVerdict.qualia_three_way_exhaustion_and_conditional_independence_on_pi": [
+                "propext"
+              ]
+            },
+            "zero_float_ast_ok": true,
+            "diagnostics": "OK"
+          }
+        }
+      ]
+    },
+    {
+      "packet_id": "05_m4_antibodies_and_monograph_verdict_luna",
+      "milestone": "M4",
+      "role": "hygiene",
+      "provider": "openai",
+      "model": "gpt-5.4-mini",
+      "status": "VERIFIED",
+      "final_attempt_index": 0,
+      "response_id": "resp_0c8e73034a268c21016b05371a0c1487d2a0e262aa442eebb2",
+      "prompt_sha256": "50c66e355018462c64eab56eeb5c7ce0d2a0e21d7d74f8204a9cea8d312ed1c8",
+      "raw_output_sha256": "abee841f5c8d5b9e062e6c02a29b4a325456b8b9343713a44170b4c679a10905",
+      "attempts": [
+        {
+          "attempt_index": 0,
+          "response_id": "resp_0c8e73034a268c21016b05371a0c1487d2a0e262aa442eebb2",
+          "prompt_relpath": "experiments/chalmers/runs/m4_dark_copy_fork/05_m4_antibodies_and_monograph_verdict_luna/attempt_00/rendered_prompt.json",
+          "prompt_sha256": "50c66e355018462c64eab56eeb5c7ce0d2a0e21d7d74f8204a9cea8d312ed1c8",
+          "raw_output_relpath": "experiments/chalmers/runs/m4_dark_copy_fork/05_m4_antibodies_and_monograph_verdict_luna/attempt_00/raw_output.txt",
+          "raw_output_sha256": "abee841f5c8d5b9e062e6c02a29b4a325456b8b9343713a44170b4c679a10905",
+          "response_relpath": "experiments/chalmers/runs/m4_dark_copy_fork/05_m4_antibodies_and_monograph_verdict_luna/attempt_00/response.json",
+          "response_sha256": "0c58917dba09ab9c4c21d4c4ef0088755b7ad22bf47ee24a65839fa01f2dfe34",
+          "telemetry": {
+            "input_tokens": 578,
+            "output_tokens": 2362,
+            "reasoning_tokens": 129,
+            "orchestration_input_tokens": 0,
+            "orchestration_output_tokens": 0,
+            "total_tokens": 2940
+          },
+          "verification": {
+            "passed": true,
+            "checked_theorems": [],
+            "axiom_census": {},
+            "zero_float_ast_ok": true,
+            "diagnostics": "SCHEMA_AND_AST_OK"
+          }
+        }
+      ]
+    }
+  ]
+}

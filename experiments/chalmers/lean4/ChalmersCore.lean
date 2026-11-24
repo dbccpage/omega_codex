@@ -19,6 +19,11 @@ Exports:
    `projectMind`, and `ErasedConnectionLoopRecord` / `eraseCarrierConnection` so all `M3`
    packets compile against one shared carrier (`UM-06A`, keeping `UM-06` Qualia stalk,
    `SD-08A`, `SD-08C`, and `SD-08D` explicitly open).
+4. Shared Wave-2 `M4` Qualia / dark-copy verdict types (`PublicOperationalTracePi`,
+   `ConstitutiveBridgeCandidate` with four gate predicates `PubliclyGrounded`/`NonCircularTerms`,
+   `ExcludesTwoStateComparator`, `SurvivesNTBijection`, `AllNullQuantified`,
+   `IntrinsicBundleLift`, `FirstPersonEncounterTerms`, and `QualiaShadowView`) unifying
+   `UM-06`'s fourth pillar (`LocalGlobalObstructionSchema`) with `QualiaThreeWayVerdict.lean`.
 -/
 
 namespace Chalmers.Core
@@ -702,8 +707,195 @@ theorem core_enacted_carrier_pi_shadow_commutation_and_erasure :
       hF.symm.trans ((congrArg f hEq).trans hT)
     exact (by decide : (4 : Int) ≠ 2) h42
 
+-- ============================================================================
+-- 6. Shared Wave-2 `M4` Qualia / Dark-Copy Verdict Types
+-- ============================================================================
+
+/-- Public third-person operational trace across all four `EnactedCarrierPi` shadows
+    (`QM`, `SR`, `GR`, and `Mind`). -/
+structure PublicOperationalTracePi where
+  qm : QMShadowView
+  sr : SRShadowView
+  gr : GRShadowView
+  mind : MindShadowView
+  deriving DecidableEq, Repr
+
+def publicOperationalTracePi (terms : PiShadowTerms) (pi : EnactedCarrierPi) :
+    PublicOperationalTracePi where
+  qm := projectQM terms pi
+  sr := projectSR terms pi
+  gr := projectGR terms pi
+  mind := projectMind terms pi
+
+/-- Explicit bijection witness without `Classical.choice`. -/
+def IsBijection {α : Type} (f g : α → α) : Prop :=
+  (∀ a : α, g (f a) = a) ∧ (∀ a : α, f (g a) = a)
+
+/-- Candidate constitutive bridge predicate and stalk valuation on `Pi × Bool` tested
+    against the four adversarial gates (`CH-11`, `UM-07`, `SD-08A`, `UMS-08`). -/
+structure ConstitutiveBridgeCandidate (Pi V X : Type) where
+  r : Pi × Bool → X
+  s : V → X
+  nullSet : V → Prop
+  isComparator : Pi → Prop
+  isEnacted : Pi → Prop
+  antecedent : Pi × Bool → Prop
+  bridgePremiseSupplied : Bool
+
+/-- Gate 1a: antecedent and stalk valuation factor through public physical state `Prod.fst`. -/
+def PubliclyGrounded {Pi V X : Type} (c : ConstitutiveBridgeCandidate Pi V X) : Prop :=
+  FactorsThrough Prod.fst c.r ∧
+  ∀ pi : Pi, c.antecedent (pi, true) ↔ c.antecedent (pi, false)
+
+/-- Gate 1b (`NonCircularTerms`): unless an explicit external constitutive bridge premise
+    is declared (`bridgePremiseSupplied = true`), the candidate factors through `Prod.fst`. -/
+def NonCircularTerms {Pi V X : Type} (c : ConstitutiveBridgeCandidate Pi V X) : Prop :=
+  c.bridgePremiseSupplied = false → PubliclyGrounded c
+
+/-- Gate 2 (`AB-PHEN-04`): excludes every 2-state parity/comparator machine from
+    constitutive eligibility and preserves comparator null-lift compatibility. -/
+def ExcludesTwoStateComparator {Pi V X : Type} (c : ConstitutiveBridgeCandidate Pi V X) : Prop :=
+  (∀ comp : Pi, c.isComparator comp → ∀ b : Bool, ¬ c.antecedent (comp, b)) ∧
+  (∀ comp : Pi, c.isComparator comp → CompatibleNullLift c.r c.s c.nullSet (comp, true))
+
+/-- Gate 3 (`AB-PHEN-08` `NT`): non-null phenomenal fiber has cardinality `>= 2`,
+    is invariant under non-null label bijections `σ : V ↔ V`, and respects structural
+    physical state relabelings `τ : Pi ↔ Pi`. -/
+def SurvivesNTBijection {Pi V X : Type} (c : ConstitutiveBridgeCandidate Pi V X) : Prop :=
+  (∃ v1 v2 : V, ¬ c.nullSet v1 ∧ ¬ c.nullSet v2 ∧ v1 ≠ v2) ∧
+  (∀ (σ σInv : V → V), IsBijection σ σInv →
+    (∀ v : V, c.nullSet (σ v) ↔ c.nullSet v) →
+    ∀ ub : Pi × Bool,
+      (∃ v : V, ¬ c.nullSet v ∧ c.r ub = c.s v) →
+      (∃ v' : V, ¬ c.nullSet v' ∧ c.r ub = c.s (σInv v'))) ∧
+  (∀ (τ τInv : Pi → Pi), IsBijection τ τInv →
+    (∀ pi : Pi, c.isEnacted (τ pi) ↔ c.isEnacted pi) →
+    (∀ pi : Pi, c.isComparator (τ pi) ↔ c.isComparator pi) →
+    ∀ pi : Pi, ∀ b : Bool,
+      CompatibleNullLift c.r c.s c.nullSet (pi, b) ↔
+        CompatibleNullLift c.r c.s c.nullSet (τ pi, b))
+
+/-- Gate 4 (`AB-PHEN-16`): multi-null fiber `|V_0| >= 2`, and enacted lit pairs exclude
+    every null element `v0 ∈ V_0` rather than only a single designated null constant. -/
+def AllNullQuantified {Pi V X : Type} (c : ConstitutiveBridgeCandidate Pi V X) : Prop :=
+  (∃ v0a v0b : V, c.nullSet v0a ∧ c.nullSet v0b ∧ v0a ≠ v0b) ∧
+  ∀ pi : Pi, c.isEnacted pi → c.antecedent (pi, true) →
+    ∀ v0 : V, c.nullSet v0 → c.r (pi, true) ≠ c.s v0
+
+/-- Non-product intrinsic bundle carrier `p : E → U` for Fork B (Russellian intrinsic monism). -/
+structure IntrinsicBundleLift (E U I O : Type) where
+  proj : E → U
+  stepE : E → I → E
+  stepU : U → I → U
+  outE : E → O
+  outU : U → O
+  surj : ∀ u : U, ∃ e : E, proj e = u
+
+def IntrinsicBundleLift.StepProjectable {E U I O : Type}
+    (b : IntrinsicBundleLift E U I O) : Prop :=
+  ∀ e : E, ∀ i : I, b.proj (b.stepE e i) = b.stepU (b.proj e) i
+
+def IntrinsicBundleLift.OutProjectable {E U I O : Type}
+    (b : IntrinsicBundleLift E U I O) : Prop :=
+  ∀ e : E, b.outE e = b.outU (b.proj e)
+
+def IntrinsicBundleLift.VerticalAuto {E U I O : Type}
+    (b : IntrinsicBundleLift E U I O) (tau tauInv : E → E) : Prop :=
+  IsBijection tau tauInv ∧
+  (∀ e : E, b.proj (tau e) = b.proj e) ∧
+  (∀ e : E, ∀ i : I, b.stepE (tau e) i = tau (b.stepE e i)) ∧
+  (∀ e : E, b.outE (tau e) = b.outE e)
+
+def IntrinsicBundleLift.HasSection {E U I O : Type}
+    (b : IntrinsicBundleLift E U I O) (sec : U → E) : Prop :=
+  ∀ u : U, b.proj (sec u) = u
+
+/-- Constructive predicate separating non-degenerate enacted `EnactedCarrierPi`
+    states (`occLeft ≠ occRight ∧ carriedTouch = true`) from degenerate/comparator records. -/
+def isEnactedReflectivePi (pi : EnactedCarrierPi) : Bool :=
+  decide (pi.occLeft ≠ pi.occRight) && pi.carriedTouch
+
+/-- Explicit fourth-pillar external `Terms` witness (`DER-16571` / Qualia stalk/acquaintance
+    clause for `UM-06`), analogous to `PiShadowTerms` for `QM`, `SR`, `GR`, and `Mind`. -/
+structure FirstPersonEncounterTerms where
+  sealedAccountConfirmed : Bool
+  excludesTwoStateComparator : Bool
+  allNullExcluded : Bool
+  deriving DecidableEq, Repr
+
+def closedEncounterTerms : FirstPersonEncounterTerms :=
+  ⟨true, true, true⟩
+
+def publicOnlyEncounterTerms : FirstPersonEncounterTerms :=
+  ⟨false, true, true⟩
+
+def FirstPersonEncounterTerms.closesStalk
+    (enc : FirstPersonEncounterTerms) (pi : EnactedCarrierPi) : Bool :=
+  enc.sealedAccountConfirmed && enc.excludesTwoStateComparator &&
+    enc.allNullExcluded && isEnactedReflectivePi pi
+
+structure QualiaShadowView where
+  publicTrace : PublicOperationalTracePi
+  enactedStalkPresent : Bool
+  deriving DecidableEq, Repr
+
+def projectQualia (shadowTerms : PiShadowTerms) (enc : FirstPersonEncounterTerms)
+    (pi : EnactedCarrierPi) : QualiaShadowView where
+  publicTrace := publicOperationalTracePi shadowTerms pi
+  enactedStalkPresent := enc.closesStalk pi
+
+def piPublicTraceObstruction :
+    LocalGlobalObstructionSchema (EnactedCarrierPi × Bool) PublicOperationalTracePi Bool where
+  localProj := fun ub => publicOperationalTracePi fullShadowTerms ub.1
+  globalTarget := fun ub => ub.2
+  witnessA := (piStarFlat, true)
+  witnessB := (piStarFlat, false)
+  localAgree := rfl
+  targetDiffer := by decide
+
+def piEncounterTermsObstruction :
+    LocalGlobalObstructionSchema
+      (EnactedCarrierPi × FirstPersonEncounterTerms) PublicOperationalTracePi Bool where
+  localProj := fun pe => publicOperationalTracePi fullShadowTerms pe.1
+  globalTarget := fun pe => pe.2.closesStalk pe.1
+  witnessA := (piStarFlat, closedEncounterTerms)
+  witnessB := (piStarFlat, publicOnlyEncounterTerms)
+  localAgree := rfl
+  targetDiffer := by decide
+
+theorem core_publicly_grounded_bridge_preserves_null_lifts
+    {Pi V X : Type} (c : ConstitutiveBridgeCandidate Pi V X)
+    (hpub : PubliclyGrounded c) (pi : Pi) :
+    CompatibleNullLift c.r c.s c.nullSet (pi, true) ↔
+      CompatibleNullLift c.r c.s c.nullSet (pi, false) := by
+  have hr : c.r (pi, true) = c.r (pi, false) := hpub.1 (pi, true) (pi, false) rfl
+  constructor
+  · rintro ⟨p, hphys, hnull⟩
+    have hcomp' : c.r (pi, false) = c.s p.phen :=
+      hr.symm.trans ((congrArg c.r hphys.symm).trans p.compat)
+    exact ⟨⟨(pi, false), p.phen, hcomp'⟩, rfl, hnull⟩
+  · rintro ⟨p, hphys, hnull⟩
+    have hcomp' : c.r (pi, true) = c.s p.phen :=
+      hr.trans ((congrArg c.r hphys.symm).trans p.compat)
+    exact ⟨⟨(pi, true), p.phen, hcomp'⟩, rfl, hnull⟩
+
+theorem core_qualia_stalk_schema_and_encounter_terms :
+    ¬ FactorsThrough piPublicTraceObstruction.localProj piPublicTraceObstruction.globalTarget ∧
+    ¬ FactorsThrough piEncounterTermsObstruction.localProj piEncounterTermsObstruction.globalTarget ∧
+    (projectQualia fullShadowTerms closedEncounterTerms piStarFlat).enactedStalkPresent = true ∧
+    (projectQualia fullShadowTerms publicOnlyEncounterTerms piStarFlat).enactedStalkPresent = false := by
+  refine ⟨?_, ?_, rfl, rfl⟩
+  · exact ((core_schema_fiber_constancy_iff
+      piPublicTraceObstruction.localProj piPublicTraceObstruction.globalTarget).2
+      piPublicTraceObstruction rfl rfl).1
+  · exact ((core_schema_fiber_constancy_iff
+      piEncounterTermsObstruction.localProj piEncounterTermsObstruction.globalTarget).2
+      piEncounterTermsObstruction rfl rfl).1
+
 end Chalmers.Core
 
 #print axioms Chalmers.Core.core_schema_fiber_constancy_iff
 #print axioms Chalmers.Core.core_mRefl_108_transition_count
 #print axioms Chalmers.Core.core_enacted_carrier_pi_shadow_commutation_and_erasure
+#print axioms Chalmers.Core.core_publicly_grounded_bridge_preserves_null_lifts
+#print axioms Chalmers.Core.core_qualia_stalk_schema_and_encounter_terms

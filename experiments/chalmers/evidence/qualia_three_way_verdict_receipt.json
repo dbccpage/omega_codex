@@ -1,0 +1,144 @@
+{
+  "AuthorityEffect": "None",
+  "schema": "omega_codex.chalmers.qualia_three_way_verdict.v1",
+  "status": "PASS",
+  "checked_at_utc": "2026-11-24T08:52:14+00:00",
+  "generation_command": "py -3.12 experiments/chalmers/code/python/qualia_three_way_verdict_audit.py --write-receipt experiments/chalmers/evidence/qualia_three_way_verdict_receipt.json",
+  "command": "py -3.12 experiments/chalmers/code/python/qualia_three_way_verdict_audit.py -v",
+  "python_version": "3.12.10",
+  "arithmetic_domain": "exact_int_bool_fraction_only",
+  "zero_float_ast_verified": true,
+  "source_path": "experiments/chalmers/code/python/qualia_three_way_verdict_audit.py",
+  "source_sha256": "67053ae151e37f76b2a6261e385990d6ac908d4fedfed2262de431aa114b87bc",
+  "generation_tests_run": 7,
+  "generation_tests_passed": 7,
+  "generation_test_names": [
+    "test_01_fork_a_n4_256_trajectories_and_four_gates",
+    "test_02_fork_b_surjective_fin4_to_fin2_and_twisted_bundle",
+    "test_03_ab_phen_08_acquaintance_vs_external_terms",
+    "test_04_fork_c_finite_carrier_base_models_and_um06",
+    "test_05_m4_swarm_receipt_and_bundle_custody",
+    "test_06_pr547_review_regressions",
+    "test_semantic_mutants_rejected"
+  ],
+  "post_write_binding_check": {
+    "function": "verify_receipt_file",
+    "verified_target_after_write": true
+  },
+  "full_suite_replay": {
+    "command": "py -3.12 experiments/chalmers/code/python/qualia_three_way_verdict_audit.py -v",
+    "executed_during_generation": false,
+    "total_test_count": 9,
+    "replay_only_test_count": 2,
+    "replay_only_test_names": [
+      "test_receipt_binding_when_present",
+      "test_write_receipt_custom_path_with_stale_default"
+    ],
+    "all_test_names": [
+      "test_01_fork_a_n4_256_trajectories_and_four_gates",
+      "test_02_fork_b_surjective_fin4_to_fin2_and_twisted_bundle",
+      "test_03_ab_phen_08_acquaintance_vs_external_terms",
+      "test_04_fork_c_finite_carrier_base_models_and_um06",
+      "test_05_m4_swarm_receipt_and_bundle_custody",
+      "test_06_pr547_review_regressions",
+      "test_receipt_binding_when_present",
+      "test_semantic_mutants_rejected",
+      "test_write_receipt_custom_path_with_stale_default"
+    ]
+  },
+  "audit_summary": {
+    "fork_a": {
+      "n4_trajectories_checked": 256,
+      "public_grounded_sync_count": 0,
+      "cross_fiber_sync_count": 128,
+      "gate_table": {
+        "passing": {
+          "non_circular": true,
+          "excludes_comparator": true,
+          "survives_nt": true,
+          "all_null_quantified": true,
+          "lit_null_lift": false,
+          "dark_null_lift": true
+        },
+        "publicly_grounded": {
+          "non_circular": true,
+          "excludes_comparator": true,
+          "survives_nt": true,
+          "all_null_quantified": true,
+          "lit_null_lift": false,
+          "dark_null_lift": false
+        },
+        "comparator_failing": {
+          "non_circular": true,
+          "excludes_comparator": false,
+          "survives_nt": true,
+          "all_null_quantified": true,
+          "lit_null_lift": false,
+          "dark_null_lift": true
+        },
+        "nt_singleton_lit_failing": {
+          "non_circular": true,
+          "excludes_comparator": true,
+          "survives_nt": false,
+          "all_null_quantified": true,
+          "lit_null_lift": false,
+          "dark_null_lift": true
+        },
+        "designated_null_only": {
+          "non_circular": true,
+          "excludes_comparator": true,
+          "survives_nt": true,
+          "all_null_quantified": false,
+          "lit_null_lift": true,
+          "dark_null_lift": true
+        }
+      }
+    },
+    "fork_b": {
+      "surjective_fin4_to_fin2_count": 14,
+      "total_projectable_deterministic_transitions": 1280,
+      "rigid_transitions_count": 864,
+      "non_rigid_transitions_count": 416,
+      "rigid_with_closed_section_count": 384,
+      "rigid_no_transient_stalk_count": 0,
+      "two_input_rigid_aut_order": 1,
+      "twisted_bundle_fiber_sizes": [
+        2,
+        4
+      ]
+    },
+    "ab_phen_08": {
+      "finite_predicates_checked": 84,
+      "exact_equivalence_positive_count": 3
+    },
+    "fork_c": {
+      "finite_carrier_base_models_checked": 1554,
+      "finite_fiber_bivalent_n_le_3": 0,
+      "finite_fiber_bivalent_at_n4": 24,
+      "finite_fiber_bivalent_total": 24,
+      "coarse_false_positive_bivalent_count": 880,
+      "finite_fork_a_count": 116,
+      "finite_fork_b_candidate_count": 906,
+      "other_non_bivalent_or_dark_count": 508,
+      "pairwise_overlap_count": 0,
+      "reviewer_counterexample_verified": true,
+      "um06_closed_encounter_pi_star_flat": true,
+      "um06_public_only_pi_star_flat": false,
+      "um06_comparator_excluded": true
+    },
+    "m4_swarm": {
+      "receipt_sha256": "c2db7c4c655ea41fb16e4117db805af046d2a8c07aacedc21e40a240ace27b3d",
+      "manifest_sha256": "555425928248fd902ff59ad1044958b3c97e820a1d9a5c90c87058c0174f5a05",
+      "packet_count": 5,
+      "verified_packets": 5
+    },
+    "open_bridges_preserved": [
+      "CH-11",
+      "UM-07",
+      "SD-08A",
+      "SD-08C",
+      "SD-08D"
+    ],
+    "fraction_scale_sanity": "1/2"
+  }
+}
