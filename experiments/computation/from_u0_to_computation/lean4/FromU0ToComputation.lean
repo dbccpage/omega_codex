@@ -3,3 +3,5 @@ import FromU0ToComputation.IrreducibilityAndHierarchy
 import FromU0ToComputation.AlgorithmicComplexity
 import FromU0ToComputation.CombinatorAndReversibleBasis
 import FromU0ToComputation.QuantumCircuitBridge
+import FromU0ToComputation.AlgebrizationQueryEvasion
+import FromU0ToComputation.CyclotomicQFT

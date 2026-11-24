@@ -1,0 +1,18 @@
+{
+  "AuthorityEffect": "None",
+  "schema": "from_u0_to_computation_addendum_manifest_v1",
+  "preserves_historical_manifest": "experiments/computation/from_u0_to_computation/sources/SHA256_MANIFEST.json",
+  "files": [
+    {
+      "name": "pequalnp_and_external_lean_2026_11_24_receipt.md",
+      "relative_path": "experiments/computation/from_u0_to_computation/sources/pequalnp_and_external_lean_2026_11_24_receipt.md",
+      "bytes": 6266,
+      "lines": 40,
+      "lf_count": 40,
+      "crlf_count": 0,
+      "eol": "LF",
+      "trailing_lf": true,
+      "sha256": "4c0081f33df4e838f7bf3ea9226bc2667b2f245c84b48c98e7dd8277d1c22496"
+    }
+  ]
+}

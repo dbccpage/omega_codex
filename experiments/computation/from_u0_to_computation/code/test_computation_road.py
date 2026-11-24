@@ -275,6 +275,15 @@ class TestModuleFunctionalInvariants(unittest.TestCase):
         self.assertEqual(hier["within_t_machines_separated"], hier["within_t_machines_total"])
         self.assertEqual(hier["within_t_machines_total"], 6)
         self.assertFalse(hier["insufficient_budget_negative_control"]["diag_completed"])
+        mb = hier["malformed_code_budget_boundary"]
+        self.assertFalse(mb["budget_eq_decode_cost"]["diag_completed"])
+        self.assertTrue(mb["budget_eq_decode_cost"]["timed_out_interpreter"])
+        self.assertEqual(mb["budget_eq_decode_cost"]["diag_steps"], 1)
+        self.assertTrue(mb["budget_eq_decode_cost_plus_one"]["diag_completed"])
+        self.assertFalse(mb["budget_eq_decode_cost_plus_one"]["diag_verdict"])
+        self.assertEqual(mb["budget_eq_decode_cost_plus_one"]["diag_steps"], 2)
+        self.assertFalse(mb["empty_code_zero_budget"]["diag_completed"])
+        self.assertEqual(mb["empty_code_zero_budget"]["diag_steps"], 0)
 
     def test_prefix_complexity_census_invariants(self) -> None:
         mod = load_sibling_module("prefix_complexity_census")
@@ -384,6 +393,26 @@ class TestClaimHygieneAndTerms(unittest.TestCase):
         self.assertTrue(scan_text_claim_hygiene(bad_wave))
         bad_term = "Requires an " + "".join(("ad", "mission")) + " gate."
         self.assertTrue(scan_text_legacy_terms(bad_term))
+
+    def test_source_manifests_byte_identical(self) -> None:
+        repo_root = PACKAGE_DIR.parent.parent.parent
+        sources_dir = PACKAGE_DIR.joinpath("sources")
+        for manifest_name in ("SHA256_MANIFEST.json", "ADDENDUM_SHA256_MANIFEST.json"):
+            manifest_path = sources_dir.joinpath(manifest_name)
+            self.assertTrue(manifest_path.is_file(), f"Missing manifest {manifest_path}")
+            manifest = parse_json_strict_no_floats(manifest_path.read_bytes())
+            entries = manifest.get("files", [])
+            self.assertGreaterEqual(len(entries), 1)
+            for entry in entries:
+                target = repo_root.joinpath(entry["relative_path"])
+                self.assertTrue(target.is_file(), f"Missing source {target}")
+                raw = target.read_bytes()
+                self.assertEqual(len(raw), entry["bytes"], f"Byte count drift on {target}")
+                self.assertEqual(
+                    hashlib.sha256(raw).hexdigest(),
+                    entry["sha256"],
+                    f"SHA-256 drift on {target}",
+                )
 
 
 SUITE_TEST_CLASSES = (
