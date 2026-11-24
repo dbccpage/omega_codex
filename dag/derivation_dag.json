@@ -139327,10 +139327,10 @@
       "id": "DER-16117",
       "code": "BINARY-WINDOW-COST",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
       "title": "Two binary fields are the exact price of three readings",
-      "statement": "Exactly the positive widths of at least two binary fields admit a surjective three-way reading. The two-field construction uses the carried pair quotient. Any integer alternating triangle coefficient invariant under reflection vanishes.",
+      "statement": "Exactly the positive widths of at least two binary fields admit a surjective three-way reading. The two-field construction uses the carried pair quotient. Any integer alternating triangle coefficient invariant under reflection vanishes. The Rust census lists every reading at widths 0 and 1, checks the pair-quotient padding for widths 2 through 16, and checks that identity on integers from -256 through 256. OWE-06 stays priced: pair-formation and the oriented face sign remain owed terms.",
       "research_map_refs": [
         "N10",
         "N12"
@@ -139347,9 +139347,16 @@
           "minimum_two_fields",
           "invariant_alternating_face_zero"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/ready_obligations_2026_11_20.md"
+          "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+          "dag/derivations/08_spine/der_16117_binary_window_cost.md",
+          "atlas/der_16117_binary_window_cost.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/binary_window_cost.rs"
         ]
       }
     },
@@ -139357,10 +139364,10 @@
       "id": "DER-16118",
       "code": "ANONYMOUS-WITNESS-STEP",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "5_INTERNAL_METATHEORY",
       "title": "A deterministic update commuting with all site permutations fixes each anonymous site",
-      "statement": "On an equality carrier with a third site for each distinct pair, commuting with transpositions forces every deterministic unary update to be the identity. All later observations are constant. Every two-site orbit repeats by the second update.",
+      "statement": "On an equality carrier with a third site for each distinct pair, commuting with transpositions forces every deterministic unary update to be the identity. All later observations are constant. Every two-site orbit repeats by the second update. The Rust census checks swap-twice on every triple of sites for carriers of size 0 through 5, checks that every transposition-commuting step on the sizes in that range which have a third site is the identity, checks that every observation into {0, 1} stays at its initial value along runs of length 0 through 8 for those steps, and checks all four Bool endomaps for the second-iterate alternative. OWE-07 stays priced: a supplied allocator, order, or active update remains a term.",
       "research_map_refs": [
         "N21",
         "N22"
@@ -139379,9 +139386,16 @@
           "no_new_observation",
           "bool_escape_ends"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/ready_obligations_2026_11_20.md"
+          "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+          "dag/derivations/08_spine/der_16118_anonymous_witness_step.md",
+          "atlas/der_16118_anonymous_witness_step.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/anonymous_witness_step.rs"
         ]
       }
     },
@@ -139389,10 +139403,10 @@
       "id": "DER-16119",
       "code": "SYMMETRIC-REPAIR-MEMORY",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "5_INTERNAL_METATHEORY",
       "title": "A symmetric repair preserves site collisions and full history needs exactly two to the k states",
-      "statement": "Every deterministic equivariant repair of a symmetric initial state preserves its site-report collisions, including on a rotated triangle. Every bounded encoder of full k-bit histories has a colliding pair below 2^k states. Binary evaluation attains that bound.",
+      "statement": "Every deterministic equivariant repair of a symmetric initial state preserves its site-report collisions, including on a rotated triangle. Every bounded encoder of full k-bit histories has a colliding pair below 2^k states. Binary evaluation attains that bound. The Rust census checks bit lengths 0 through 8: every encoder into fewer than 2^k values collides on two distinct length-k words, with every table listed for k through 3 and unused-value exhaustion for k from 4 through 8, and base-two evaluation separates those words at the bounds 2^k and 2^k+1. On the eight binary markings of the directed triangle, every rotation-commuting update keeps a rotation-fixed state reporting the same value at Fin 3 sites 0 and 1 through round 8. OWE-13 stays priced: a supplied indexed landmark remains a term.",
       "research_map_refs": [
         "N22"
       ],
@@ -139410,9 +139424,16 @@
           "indistinguishable_after_repairs",
           "triangle_collision"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/ready_obligations_2026_11_20.md"
+          "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+          "dag/derivations/08_spine/der_16119_symmetric_repair_memory.md",
+          "atlas/der_16119_symmetric_repair_memory.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/symmetric_repair_memory.rs"
         ]
       }
     },
@@ -139420,10 +139441,10 @@
       "id": "DER-16120",
       "code": "FINITE-HOST-PRINCIPLES",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
       "title": "Finite selection, finite Boolean comprehension and a propositional fork model",
-      "statement": "Finite-domain total relations admit sections without choice and finite Boolean comprehension is equivalent to EM. A propositional fork refutes EM and WLEM and has no persistent Boolean reading of its atom. With all classical predicates and computably tracked data functions, a diagonal total single-valued relation has no tracked Boolean section. The intended choice-free Lean 4 calculus still needs a sound interpretation in the relevant separating models.",
+      "statement": "Finite-domain total relations admit sections without choice and finite Boolean comprehension is equivalent to EM. A propositional fork refutes EM and WLEM and has no persistent Boolean reading of its atom. With all classical predicates and computably tracked data functions, a diagonal total single-valued relation has no tracked Boolean section. The intended choice-free Lean 4 calculus still needs a sound interpretation in the relevant separating models. The Rust census builds one least-index section for every total relation on Fin n with n from 0 through 4, exhausts the three-world fork on access, atom monotonicity, root EM failure, root WLEM failure, and the absence of a persistent Boolean reading of the atom, and checks program indices 0 through 7, where no row is a tracked Boolean graph of the diagonal; that census does not show finite Boolean comprehension equivalent to excluded middle for every proposition and does not show the diagonal theorem for every program.",
       "research_map_refs": [
         "N03",
         "N05"
@@ -139448,9 +139469,16 @@
           "diagonal_untracked",
           "diagonal_total_unique"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/ready_obligations_2026_11_20.md"
+          "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+          "dag/derivations/08_spine/der_16120_finite_host_principles.md",
+          "atlas/der_16120_finite_host_principles.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/finite_host_principles.rs"
         ]
       }
     },
@@ -139458,10 +139486,10 @@
       "id": "DER-16039",
       "code": "STAKE-MENU-TRANSPORT",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Stake readings, label-map cost and demand transport",
-      "statement": "The pinned E2, E5, E6, E7 and E9 verdict functions induce apart and same readings. Cardinalities of finite well-formed marked-context profiles, orbit membership and class count are preserved by regime isomorphisms, giving reading_carried for every rule on every in-range pair. Adding the verdict function to the observable list distinguishes E3/E4 and E2/E7. For declaring an engine among the 144 members of allEngines, the least refined capability count is seven, attained by minEngineE1. A stake constant on increasing pairs transports HasDemand in both directions under every regime isomorphism. Apart on increasing pairs and Free otherwise is a concrete nonuniform stake satisfying that transport.",
+      "statement": "The pinned E2, E5, E6, E7 and E9 verdict functions induce apart and same readings. Cardinalities of finite well-formed marked-context profiles, orbit membership and class count are preserved by regime isomorphisms, giving reading_carried for every rule on every in-range pair. Adding the verdict function to the observable list distinguishes E3/E4 and E2/E7. For declaring an engine among the 144 members of allEngines, the least refined capability count is seven, attained by minEngineE1. A stake constant on increasing pairs transports HasDemand in both directions under every regime isomorphism. Apart on increasing pairs and Free otherwise is a concrete nonuniform stake satisfying that transport. The Rust census decides label agreement for all nine rules and three labels on both orbit bits of the empty observation, separates the observable lists of E3/E4 and E2/E7 by the verdict at that cell, reads a refined count on each of the 144 engine declarations with floor seven at minEngineE1, and reads the directional stake on the pairs (0, 1) and (1, 0); that census does not show profile cardinality or demand transport for every regime isomorphism.",
       "research_map_refs": [
         "N12",
         "N30",
@@ -139488,24 +139516,27 @@
           "transport_increasing",
           "uniform_not_necessary"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/06_wdp/stake_menu_and_demand.md"
+          "dag/derivations/06_wdp/stake_menu_and_demand.md",
+          "dag/derivations/06_wdp/der_16039_stake_menu_transport.md",
+          "atlas/der_16039_stake_menu_transport.md"
         ],
         "rust_modules": [
-          "code/rust/src/checks/checks_g07/src/bin/check_obligation_models.rs"
-        ],
-        "rust_correspondence": "Finite control implementation. No execution receipt is claimed for this binary."
+          "code/rust/src/spine/succession/stake_menu_transport.rs"
+        ]
       }
     },
     {
       "id": "DER-16040",
       "code": "TRACE-AND-GLUING",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Visible trace indistinguishability and the logical strength of component gluing",
-      "statement": "The sheet and trivial lifts have identical visible traces for every initial state and horizon, so no trace predicate classifies hidden two-step irreflexivity. Three overlapping three-slot probes and a separate anchor fit in six slots. Independent Boolean writes to the nine probe positions and anchor are equivalent to slot injectivity and require at least ten slots. Endogenous terms forcing the hidden distinction and independent allocation remain open. For arbitrary HFamily, unrestricted gluing selects representatives of every setoid and entails excluded middle. The three-element Heyting chain separates weak excluded middle from excluded middle at the propositional level. A choice operation suffices for unrestricted gluing, and ClassicalComponentGluing supplies a checked classical host instance. DER-14502 gives the exact WLEM equivalence for sign families. No equivalence between unrestricted gluing and excluded middle is asserted.",
+      "statement": "The sheet and trivial lifts have identical visible traces for every initial state and horizon, so no trace predicate classifies hidden two-step irreflexivity. Three overlapping three-slot probes and a separate anchor fit in six slots. Independent Boolean writes to the nine probe positions and anchor are equivalent to slot injectivity and require at least ten slots. Endogenous terms forcing the hidden distinction and independent allocation remain open. For arbitrary HFamily, unrestricted gluing selects representatives of every setoid and entails excluded middle. The three-element Heyting chain separates weak excluded middle from excluded middle at the propositional level. A choice operation suffices for unrestricted gluing, and ClassicalComponentGluing supplies a checked classical host instance. DER-14502 gives the exact WLEM equivalence for sign families. No equivalence between unrestricted gluing and excluded middle is asserted. The Rust census compares the sheet and trivial lifts on the four states of Bool × Bool for horizons 0 through 8, places the three overlapping three-slot windows and the separate anchor on six slots including the shared cell, finds no injection of ten labels into fewer than ten slots and one injective ten-slot board, and separates weak excluded middle from excluded middle on the three-element Heyting chain; that census does not list every lift and does not decide unrestricted gluing, choice, or an equivalence with excluded middle.",
       "research_map_refs": [
         "N11",
         "N17",
@@ -139533,9 +139564,16 @@
           "unrestricted_gluing_implies_em",
           "chain_separates_wlem_em"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/06_wdp/visible_trace_and_component_gluing.md"
+          "dag/derivations/06_wdp/visible_trace_and_component_gluing.md",
+          "dag/derivations/06_wdp/der_16040_trace_and_gluing.md",
+          "atlas/der_16040_trace_and_gluing.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/trace_and_gluing.rs"
         ]
       }
     },
@@ -139543,10 +139581,10 @@
       "id": "DER-16041",
       "code": "MARKED-GRAPH-BOUNDS",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Marked graph component extension, finite search and extremal variety",
-      "statement": "Barbour and Smolin v1, section 4, specifies the connections between vertices in the marked ball. The source note pairs all five definitions with text or equation (5), and identifies the graph extension of the ring terminology. On the triangle-tail example Lean computes both induced and traversed-edge readings, giving first distinctions at one and two. Every reachable vertex is within n−1 steps. Any common covering radius bounds K. The certified markedDecision enumerates b^(a−1) assignments on balls of sizes a,b, fixes the mark and reconstructs an inverse by scanning the source ball. Component isomorphisms at radius n−1 extend to automorphisms by acting inside a component or interchanging two components and fixing the rest. Rigidity and being told apart are equivalent on every finite simple graph. For the deterministic DER-39 action increasing the radius and reading cumulative ball size, discreteness of behavioral equivalence on the initial vertex states implies every distinct pair is told apart. The exact reciprocal-radius score lies between n/(n−1) and n. A connected maximizer exists for every n≥6 and the maximum at six is six. The static finite action is the score. The other variety is represented by powers of the adjacency table and a list of exact square-root radicands, evaluated on the three-vertex path.",
+      "statement": "Barbour and Smolin v1, section 4, specifies the connections between vertices in the marked ball. The source note pairs all five definitions with text or equation (5), and identifies the graph extension of the ring terminology. On the triangle-tail example Lean computes both induced and traversed-edge readings, giving first distinctions at one and two. Every reachable vertex is within n−1 steps. Any common covering radius bounds K. The certified markedDecision enumerates b^(a−1) assignments on balls of sizes a,b, fixes the mark and reconstructs an inverse by scanning the source ball. Component isomorphisms at radius n−1 extend to automorphisms by acting inside a component or interchanging two components and fixing the rest. Rigidity and being told apart are equivalent on every finite simple graph. For the deterministic DER-39 action increasing the radius and reading cumulative ball size, discreteness of behavioral equivalence on the initial vertex states implies every distinct pair is told apart. The exact reciprocal-radius score lies between n/(n−1) and n. A connected maximizer exists for every n≥6 and the maximum at six is six. The static finite action is the score. The other variety is represented by powers of the adjacency table and a list of exact square-root radicands, evaluated on the three-vertex path. The Rust census reads the triangle-tail induced and traversed-edge charts at radii zero, one, and two, the three-vertex path's six squared row distances at power one and the middle return of two walks, and the six-vertex score (6, 1); that census does not list every finite simple graph and does not show that rigidity is equivalent to being told apart on every such graph.",
       "research_map_refs": [
         "N30",
         "N31"
@@ -139599,11 +139637,16 @@
           "maximum_every_large_order",
           "six_maximum"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/06_wdp/marked_graph_obligations.md"
+          "dag/derivations/06_wdp/marked_graph_obligations.md",
+          "dag/derivations/06_wdp/der_16041_marked_graph_bounds.md",
+          "atlas/der_16041_marked_graph_bounds.md"
         ],
         "rust_modules": [
+          "code/rust/src/spine/succession/marked_graph_bounds.rs",
           "code/rust/src/checks/checks_g07/src/bin/check_obligation_models.rs"
         ],
         "rust_correspondence": "Finite control implementation. No execution receipt is claimed for this binary."
@@ -139613,10 +139656,10 @@
       "id": "DER-16200",
       "code": "LOCALTABLEAU",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Clocked local Boolean machine reduces to CNF",
-      "statement": "For any bounded-tap Boolean tape, the compiled CNF has a model iff a branch sequence accepts after the declared clock. Its clause count is at most w+t*w*2^(k+1)+1 with gate clauses of width at most k+2.",
+      "statement": "For any bounded-tap Boolean tape, the compiled CNF has a model iff a branch sequence accepts after the declared clock. Its clause count is at most w+t*w*2^(k+1)+1 with gate clauses of width at most k+2. The Rust census reads gate clause counts and widths on input lists of length 0, 1, and 2, and on one machine of width 2, tap length at most 1, and clock at most 2, where a compiled model exists exactly when some branch sequence accepts and the clause count obeys that bound; that census does not decide the claim for every machine.",
       "research_map_refs": [
         "N01"
       ],
@@ -139640,9 +139683,16 @@
           "flat_length_le",
           "polynomial_tableau_size"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/computation.md"
+          "dag/derivations/08_spine/obligation_derivations/computation.md",
+          "dag/derivations/08_spine/der_16200_local_tableau.md",
+          "atlas/der_16200_local_tableau.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/local_tableau.rs"
         ]
       }
     },
@@ -139650,10 +139700,10 @@
       "id": "DER-16201",
       "code": "ENGINEPREFIXSIMULATION",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Initial declaration under finite run-prefix inclusion",
-      "statement": "At both plain genesis readings the E1/HALT declaration is initial in the run-prefix preorder on all 144 declarations for each supplied stake and responder host.",
+      "statement": "At both plain genesis readings the E1/HALT declaration is initial in the run-prefix preorder on all 144 declarations for each supplied stake and responder host. The Rust census finds minEngineE1 among those 144, with continuation neither growth nor switch, and for both separated bits demand at genesis mode false fails, so the only prefix is the empty trace and reflexivity is the identity on those 144; that census does not list every host's event traces and does not check simulation_trans on every triple.",
       "research_map_refs": [
         "N26",
         "N29",
@@ -139674,9 +139724,16 @@
           "e1_quiet",
           "initial_prefix"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/computation.md"
+          "dag/derivations/08_spine/obligation_derivations/computation.md",
+          "dag/derivations/08_spine/der_16201_engine_prefix_simulation.md",
+          "atlas/der_16201_engine_prefix_simulation.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/engine_prefix_simulation.rs"
         ]
       }
     },
@@ -139684,10 +139741,10 @@
       "id": "DER-16202",
       "code": "ERASINGREACH",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Quadratic reach certificates for deletion of a zero",
-      "statement": "For the fixed zero-deletion rule in arbitrary word contexts, every reachable pair has a checked certificate of bit length at most (encoded instance length+2)^2.",
+      "statement": "For the fixed zero-deletion rule in arbitrary word contexts, every reachable pair has a checked certificate of bit length at most (encoded instance length+2)^2. The Rust census checks words of length 0 through 4 with letters in {0,1}: every target reached by deleting zeros has a checked certificate of at most that bit length, and the deletion count plus the target length equals the source length; that census does not decide the claim for every word or every alphabet.",
       "research_map_refs": [
         "N12"
       ],
@@ -139705,9 +139762,16 @@
           "short_certificate",
           "reachable_has_short_witness"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/computation.md"
+          "dag/derivations/08_spine/obligation_derivations/computation.md",
+          "dag/derivations/08_spine/der_16202_erasing_reach.md",
+          "atlas/der_16202_erasing_reach.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/erasing_reach.rs"
         ]
       }
     },
@@ -139715,10 +139779,10 @@
       "id": "DER-16203",
       "code": "CONTRACTCORRESPONDENCE",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "BCNF implication, deterministic replay and square-readout curvature",
-      "statement": "On lists of nontrivial dependencies, the superkey test implies the superkey-or-prime test. Equal event lists replay identically from each common state. For the named axis energy the quadratic trapezoid curvature budget 2 works on every grid and 1 fails.",
+      "statement": "On lists of nontrivial dependencies, the superkey test implies the superkey-or-prime test. Equal event lists replay identically from each common state. For the named axis energy the quadratic trapezoid curvature budget 2 works on every grid and 1 fails. The Rust census checks grids 1 through 8, nontrivial dependency lists of length 0 through 3 whose sides are the subsets of {0,1}, and equal event lists of length 0 through 4 on one 14-event alphabet from genesisP: the two square-trapezoid comparisons hold on those grids, every such list whose determinants are superkeys is accepted by the superkey-or-prime checker, and the two copies of each event list replay to the same state; that census does not decide the claim for every grid, every attribute type, or every event list.",
       "research_map_refs": [
         "INTAKE-2026-11-16",
         "N23",
@@ -139737,9 +139801,16 @@
           "bcnf_implies_3nf",
           "axis_energy_quadrature"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/geometry.md"
+          "dag/derivations/08_spine/obligation_derivations/geometry.md",
+          "dag/derivations/08_spine/der_16203_contract_correspondence.md",
+          "atlas/der_16203_contract_correspondence.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/contract_correspondence.rs"
         ]
       }
     },
@@ -139747,10 +139818,10 @@
       "id": "DER-16204",
       "code": "FORESTCUTPOTENTIAL",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Integer and rational potentials on a graph forest",
-      "statement": "If each edge occurrence can be cut off from its other endpoint while preserving the sides of all remaining edges, every weighting is a potential difference over the integers and the rationals. The cited no-return-walk handoff also establishes both specializations directly.",
+      "statement": "If each edge occurrence can be cut off from its other endpoint while preserving the sides of all remaining edges, every weighting is a potential difference over the integers and the rationals. The cited no-return-walk handoff also establishes both specializations directly. The Rust census checks edge lists of length 0 through 2 on vertices 0 through 2, with integer weights from -2 through 2 and reduced rational weights whose numerator is from -2 through 2 and whose denominator is 1 or 2: every such list that meets the cut condition has a potential, built by the same recurrence as the Lean proof, whose edge differences recover those weights; that census does not decide the claim for every forest or every weighting.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -139767,9 +139838,16 @@
           "integer_exact",
           "rational_exact"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/repair.md"
+          "dag/derivations/08_spine/obligation_derivations/repair.md",
+          "dag/derivations/08_spine/der_16204_forest_cut_potential.md",
+          "atlas/der_16204_forest_cut_potential.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/forest_cut_potential.rs"
         ]
       }
     },
@@ -139777,10 +139855,10 @@
       "id": "DER-16205",
       "code": "FIBRERADIUS",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Finite rational fibre minimax and a dual obstruction to exactness",
-      "statement": "The sharp uniform error budget on a finite report table is the largest half-width, attained by fibre midpoints. A positive feasible dual value rules out an exact repair for all finite rational input matrices.",
+      "statement": "The sharp uniform error budget on a finite report table is the largest half-width, attained by fibre midpoints. A positive feasible dual value rules out an exact repair for all finite rational input matrices. The Rust census checks report tables of length 0 through 3 whose entries are the seven reduced weights with numerator from -2 through 2 and denominator 1 or 2 (400 tables): the empty table has radius 0, and on each table the centre is the midpoint of the least and greatest entry, the radius is half that width, the centre fits, and when the width is positive no smaller nonnegative budget fits; that census does not decide the claim for every report table and does not instantiate the positive dual obstruction.",
       "research_map_refs": [
         "LGGR",
         "LGGR-O02"
@@ -139804,9 +139882,16 @@
           "le_largest",
           "finite_fibre_minimax"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/repair.md"
+          "dag/derivations/08_spine/obligation_derivations/repair.md",
+          "dag/derivations/08_spine/der_16205_fibre_radius.md",
+          "atlas/der_16205_fibre_radius.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/fibre_radius.rs"
         ]
       }
     },
@@ -139814,10 +139899,10 @@
       "id": "DER-16206",
       "code": "SHIFTMINIMUMBOUNDS",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Two-sided bounds for the least integer shift",
-      "statement": "The least integer shift sum lies between the loop cost plus the pair disagreement and that same lower bound plus twice the oriented complete-graph objective at any comparison potential.",
+      "statement": "The least integer shift sum lies between the loop cost plus the pair disagreement and that same lower bound plus twice the oriented complete-graph objective at any comparison potential. The Rust census checks the 81 ordered atom lists with term count 0 through 2 and length 0 through 2 whose endpoints lie below that count, against the potentials in {-1, 0, 1} on those terms (679 pairs): each pair meets the reverse residual bound and the loop-plus-disagreement floor, and on each list the least shift sum inside that box meets the upper bound at every potential in the box; that census does not claim the box contains the global integer minimizer and does not claim every state.",
       "research_map_refs": [
         "N27",
         "N28"
@@ -139834,9 +139919,16 @@
           "reverse_cost_le",
           "minimum_bounds"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/repair.md"
+          "dag/derivations/08_spine/obligation_derivations/repair.md",
+          "dag/derivations/08_spine/der_16206_shift_minimum_bounds.md",
+          "atlas/der_16206_shift_minimum_bounds.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/shift_minimum_bounds.rs"
         ]
       }
     },
@@ -139844,10 +139936,10 @@
       "id": "DER-16207",
       "code": "BOXSUBDIVISION",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Dyadic refinement of a finite three-dimensional box",
-      "statement": "Each level-(n+1) cell has a unique parent and octant, and the summed geometric volume of the eight children equals the parent volume.",
+      "statement": "Each level-(n+1) cell has a unique parent and octant, and the summed geometric volume of the eight children equals the parent volume. The Rust census checks every parent cell at levels 0 through 3 and every octant (4680 pairs) and every cell at levels 1 through 4 (4680 cells): each pair satisfies locate(child(parent, octant)) = (parent, octant) and each cell equals child(locate(cell)), and for exponents 0 through 12 it checks 8 * 8^n = 8^(n+1); that census does not claim every level.",
       "research_map_refs": [
         "N28",
         "N30"
@@ -139865,9 +139957,16 @@
           "child_locate",
           "volume_conservation"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/geometry.md"
+          "dag/derivations/08_spine/obligation_derivations/geometry.md",
+          "dag/derivations/08_spine/der_16207_box_subdivision.md",
+          "atlas/der_16207_box_subdivision.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/box_subdivision.rs"
         ]
       }
     },
@@ -139875,10 +139974,10 @@
       "id": "DER-16208",
       "code": "MODULARDIGONS",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Graph colouring and cut thresholds on finite two-complexes",
-      "statement": "For every p at least two, a graph with m edges gives m(p-1) digons. On the residue face checker their cost is m(p-2) plus the monochromatic-edge count. At p=2 it is the complement of cut size. The rational dual certificate is in DER-12910.",
+      "statement": "For every p at least two, a graph with m edges gives m(p-1) digons. On the residue face checker their cost is m(p-2) plus the monochromatic-edge count. At p=2 it is the complement of cut size. The rational dual certificate is in DER-12910. The Rust census checks moduli 2 through 4, vertex counts 0 through 3, every edge list of length 0 through 2 whose endpoints are strictly below that vertex count, and every assignment of that length with each label strictly below the modulus (9648 rows): each such row has face count m(p-1) and unsatisfied-face count m(p-2) plus the monochromatic-edge count, and at p=2 the unsatisfied-face count plus the cut size equals m; that census does not claim every graph or every modulus.",
       "research_map_refs": [
         "N26",
         "RT-04"
@@ -139900,9 +139999,16 @@
           "colouring_reduction",
           "binary_cut_cost"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/computation.md"
+          "dag/derivations/08_spine/obligation_derivations/computation.md",
+          "dag/derivations/08_spine/der_16208_modular_digons.md",
+          "atlas/der_16208_modular_digons.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/modular_digons.rs"
         ]
       }
     },
@@ -139910,10 +140016,10 @@
       "id": "DER-16209",
       "code": "BLOCHDECAY",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Rational rotations, depolarization and the Pauli square",
-      "statement": "For rational orthogonal frames the squared Bloch distance scales by the square of the product of the per-step attenuation factors, and the traceless Bloch matrix squares to the squared vector length times the identity. Under 0 <= p <= p_i <= 1, attenuation is bounded by (1-p)^t and by the reciprocal of 1+t*p.",
+      "statement": "For rational orthogonal frames the squared Bloch distance scales by the square of the product of the per-step attenuation factors, and the traceless Bloch matrix squares to the squared vector length times the identity. Under 0 <= p <= p_i <= 1, attenuation is bounded by (1-p)^t and by the reciprocal of 1+t*p. The Rust census checks the identity and the three single-axis sign flips, entries in {-1, 0, 1}, every vector with coordinates in {-1, 0, 1}, factors in {0, 1/2, 1}, and histories of length 0 through 2 drawn from those frames and factors (108 turn rows, 8748 one-step rows, and 114453 history rows), the Pauli square on those 27 vectors, and for each p in {0, 1/2, 1} and each t from 0 through 8 the bound (1-p)^t <= 1/(1+t*p) together with the attenuation bound on the 251 histories whose factors lie between that p and 1; that census does not claim every rational frame or every attenuation.",
       "research_map_refs": [
         "N22",
         "N23"
@@ -139940,9 +140046,16 @@
           "attenuation_bound",
           "decay_le_inv"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/geometry.md"
+          "dag/derivations/08_spine/obligation_derivations/geometry.md",
+          "dag/derivations/08_spine/der_16209_bloch_decay.md",
+          "atlas/der_16209_bloch_decay.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/bloch_decay.rs"
         ]
       }
     },
@@ -139950,10 +140063,10 @@
       "id": "DER-16210",
       "code": "SATGRAPHGADGETS",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "CNF and the clocked tableau reduce to 3-colouring and MAX-CUT",
-      "statement": "A CNF instance reduces to one not-all-equal triple per clause and literal occurrence. Exactly 15 graph edges per triple suffice for 3-colouring and six edges per triple for MAX-CUT with threshold five per triple. Both equivalences compose with DER-16200.",
+      "statement": "A CNF instance reduces to one not-all-equal triple per clause and literal occurrence. Exactly 15 graph edges per triple suffice for 3-colouring and six edges per triple for MAX-CUT with threshold five per triple. Both equivalences compose with DER-16200. The Rust census, on atoms {0, 1}, checks each formula of 0 through 2 clauses whose clauses have 0 through 2 literals (463 formulas), where the colour-block edge count is 15 times the triple count and the cut-block edge count is 6 times the triple count, and checks every ordered triple of those four literals under every Boolean assignment of the two atoms (256 rows), where the cut score is at most 5 and equals 5 exactly when the good/NAE condition holds; that census does not claim every CNF, leaves the general 3-colouring bijection in Lean, and does not re-check the DER-16200 composition for every machine.",
       "research_map_refs": [
         "N07"
       ],
@@ -139988,9 +140101,16 @@
           "tableau_sat",
           "machine_to_graphs"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/computation.md"
+          "dag/derivations/08_spine/obligation_derivations/computation.md",
+          "dag/derivations/08_spine/der_16210_sat_graph_gadgets.md",
+          "atlas/der_16210_sat_graph_gadgets.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/sat_graph_gadgets.rs"
         ]
       }
     },
@@ -140036,10 +140156,10 @@
       "id": "DER-16212",
       "code": "BINARYTMCLOCK",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Clocked finite-state TM0 on binary input and output",
-      "statement": "A successful evaluation on the blank/zero/one tape returns a halted configuration within budget, and the binary readout length grows by at most the actual transition count. The separate composition result is DER-16223.",
+      "statement": "A successful evaluation on the blank/zero/one tape returns a halted configuration within budget, and the binary readout length grows by at most the actual transition count. The separate composition result is DER-16223. The Rust census, on one state, checks every program on the three cells none, some false, and some true, each cell either halting or writing false or writing true or moving left or right (125 programs), on each input word of length 0 through 2 (7 words) and each budget t from 0 through 3 (3500 rows): the initial output equals the word, and on each of the 1058 rows where the clock returns a configuration and a count k, k is at most t, that configuration has no step, and the output length is at most the input length plus k, while 2442 rows time out; that census does not claim every machine and does not close DER-16223.",
       "research_map_refs": [
         "N01",
         "N24"
@@ -140060,9 +140180,16 @@
           "clock_sound",
           "binary_size_law"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/computation.md"
+          "dag/derivations/08_spine/obligation_derivations/computation.md",
+          "dag/derivations/08_spine/der_16212_binary_tm_clock.md",
+          "atlas/der_16212_binary_tm_clock.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/binary_tm_clock.rs"
         ]
       }
     },
@@ -140070,10 +140197,10 @@
       "id": "DER-16213",
       "code": "DISJOINTMATRIX",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Lossless disjoint recodings and singleton calibration",
-      "statement": "A finite integer matrix preserves disjointness exactly when its rows have at most one nonzero entry. Such a map is lossless exactly when each column is nonzero. Common weighted singleton calibration suffices for a common scale on all inputs. Eight fixed pairs obstruct the ordinary ordered-pair mixing bijection.",
+      "statement": "A finite integer matrix preserves disjointness exactly when its rows have at most one nonzero entry. Such a map is lossless exactly when each column is nonzero. Common weighted singleton calibration suffices for a common scale on all inputs. Eight fixed pairs obstruct the ordinary ordered-pair mixing bijection. The Rust census checks each of the 107 matrices with row count and column count from 0 through 2 and entries in {-1, 0, 1}: preservation holds on the 47 sparse matrices and fails on the other 60 by two standard basis vectors, and on each sparse matrix losslessness on entries in {-1, 0, 1} holds exactly when every column is nonzero (21 hold, 26 fail); each fixed count from 0 through 8 has square different from 8; the census does not claim every integer matrix or every natural number, and calibrated_scale stays in Lean.",
       "research_map_refs": [
         "N29",
         "RT-07"
@@ -140100,9 +140227,16 @@
           "calibrated_scale",
           "pair_fixed_point_obstruction"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/readout.md"
+          "dag/derivations/08_spine/obligation_derivations/readout.md",
+          "dag/derivations/08_spine/der_16213_disjoint_matrix.md",
+          "atlas/der_16213_disjoint_matrix.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/disjoint_matrix.rs"
         ]
       }
     },
@@ -140110,10 +140244,10 @@
       "id": "DER-16214",
       "code": "PEELCANDIDATEBOUNDS",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Binary null-subspace points, bounded contraction rows and branch budgets",
-      "statement": "In binary coordinates adapted to a null subspace of codimension k, a (k+1)-window avoiding the radical supplies a nonradical null-subspace point. Every contraction there factors through two k-bit row coordinates. A nonzero symmetric bilinear form vanishing on K x K has a nonzero row annihilating K. The product bounds include 9, 945, 893025 and 7059362625.",
+      "statement": "In binary coordinates adapted to a null subspace of codimension k, a (k+1)-window avoiding the radical supplies a nonradical null-subspace point. Every contraction there factors through two k-bit row coordinates. A nonzero symmetric bilinear form vanishing on K x K has a nonzero row annihilating K. The product bounds include 9, 945, 893025 and 7059362625. The Rust census checks each bit width from 0 through 4 (31 vectors and 341 pairs) for the zero laws and the encode-unpack inverse, checks branch indices 1 through 4 against 9, 945, 893025 and 7059362625, checks all 7 linear windows and all 5 trilinear forms among 514 Boolean cubes on the coordinate pairs (0, 0), (0, 1) and (1, 0), checks all 1023 admissible count lists at j = 0, and at j = 1 checks only the 111 lists of length 0 through 2; the census does not claim every codimension or every list.",
       "research_map_refs": [
         "N23"
       ],
@@ -140141,9 +140275,16 @@
           "contraction_rows",
           "tree_bound"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/algebra.md"
+          "dag/derivations/08_spine/obligation_derivations/algebra.md",
+          "dag/derivations/08_spine/der_16214_peel_candidate_bounds.md",
+          "atlas/der_16214_peel_candidate_bounds.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/peel_candidate_bounds.rs"
         ]
       }
     },
@@ -140151,10 +140292,10 @@
       "id": "DER-16215",
       "code": "ORBITCALIBRATION",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Identification of positive cross-orbit weights by measured cycle costs",
-      "statement": "An integer incidence panel identifies all positive integer weights exactly when it has no nonzero invisible direction. If a common price per occurrence supplies the target, every separating panel recovers that common weight. Independent prices remain supplied data.",
+      "statement": "An integer incidence panel identifies all positive integer weights exactly when it has no nonzero invisible direction. If a common price per occurrence supplies the target, every separating panel recovers that common weight. Independent prices remain supplied data. The Rust census checks each of the 107 matrices with cycle count and orbit count from 0 through 2 and entries in {-1, 0, 1}, and each direction with coordinates in {-1, 0, 1}: 61 matrices separate on that box, all 217 invisible box directions build strictly positive profiles that share an applyM image and differ by that direction, those profiles agree on each of the 61, and each of the 1395 box residuals against a unit in {-1, 0, 1} on those 61 matrices recovers the unit whenever it fits that constant unit's applyM column (183 do); the row (1, -1) hides the nonzero direction (1, 1); the census does not decide Separates for every integer direction and does not claim every integer panel, every integer direction, or every price.",
       "research_map_refs": [
         "N24",
         "N29",
@@ -140175,9 +140316,16 @@
           "identifies_iff",
           "unit_price_selects"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/readout.md"
+          "dag/derivations/08_spine/obligation_derivations/readout.md",
+          "dag/derivations/08_spine/der_16215_orbit_calibration.md",
+          "atlas/der_16215_orbit_calibration.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/orbit_calibration.rs"
         ]
       }
     },
@@ -140185,10 +140333,10 @@
       "id": "DER-16216",
       "code": "DYADICTOWER",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "An exact domain with compatible primitive dyadic roots",
-      "statement": "Starting in the five-element field, adjoining successive square roots of an anisotropic parameter doubles the order at each stage. The constructive direct limit of the injective extensions is one commutative scalar domain and satisfies the PrimitiveRoot and DyadicRoots interfaces of DER-176 at every level.",
+      "statement": "Starting in the five-element field, adjoining successive square roots of an anisotropic parameter doubles the order at each stage. The constructive direct limit of the injective extensions is one commutative scalar domain and satisfies the PrimitiveRoot and DyadicRoots interfaces of DER-176 at every level. The Rust census checks the five residues on all 25 products and all 25 anisotropy pairs, embed of those residues, all 25 stage-1 elements on all 625 products, all 625 norm pairs, all 625 anisotropy pairs, and all 15625 triples, the 625-element stage-2 carrier and its embed of those 25 elements without scanning stage-2 products, and zeta for n from 0 through 4 at orders 1, 2, 4, 8, and 16; carrier orders 5, 25, and 625 square and do not double, 4 is not 1, and the census does not claim the direct limit or PrimitiveRoot at every level.",
       "research_map_refs": [
         "N23",
         "OQ-05"
@@ -140250,9 +140398,16 @@
           "primitive",
           "exact_tower"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/algebra.md"
+          "dag/derivations/08_spine/obligation_derivations/algebra.md",
+          "dag/derivations/08_spine/der_16216_dyadic_tower.md",
+          "atlas/der_16216_dyadic_tower.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/dyadic_tower.rs"
         ]
       }
     },
@@ -140299,10 +140454,10 @@
       "id": "DER-16218",
       "code": "SIGNMATRIXCLASSIFICATION",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Classification of separable readouts at every sign matrix of order at least two",
-      "statement": "A nonzero, nonnegative zero-normalized integer readout with rational multiplier p/q exists exactly at sign-orthogonal matrices. For every keeping readout p=Nq and the sectors agree on one positive semidefinite quadratic form. The two Sylvester examples also pass direct kernel reduction.",
+      "statement": "A nonzero, nonnegative zero-normalized integer readout with rational multiplier p/q exists exactly at sign-orthogonal matrices. For every keeping readout p=Nq and the sectors agree on one positive semidefinite quadratic form. The two Sylvester examples also pass direct kernel reduction. The Rust census checks every column dot of all 16 sign matrices of order 2 and all 512 of order 3, finding 8 and 0 orthogonal, checks on each orthogonal matrix that the image dot equals n times the dot for every pair of vectors with coordinates in {-1, 0, 1} and that the squared first coordinate keeps weight at multiplier (n, 1) on every state with coordinates in {-1, 0, 1} times {-1, 0, 1}, exhibits one non-orthogonal sign matrix with a wrong column dot and one state in that box where this readout fails without ruling out every other readout, checks the inequalities 0 ≤ a, 0 ≤ c, and d*d ≤ 4*a*c together with the quadratic form at (1, 0), (0, 1), and (d, -2*a) for each of the 125 coefficient triples in {-2, -1, 0, 1, 2}, and recomputes every column dot of lowThreeSigns 4 and lowThreeSigns 8, both orthogonal, while leaving every readout, every n ≥ 2, and every integer state in Lean.",
       "research_map_refs": [
         "N29",
         "RT-07"
@@ -140353,9 +140508,16 @@
           "exists_iff_orthogonal",
           "sylvester_examples"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/algebra.md"
+          "dag/derivations/08_spine/obligation_derivations/algebra.md",
+          "dag/derivations/08_spine/der_16218_sign_matrix_classification.md",
+          "atlas/der_16218_sign_matrix_classification.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/sign_matrix_classification.rs"
         ]
       }
     },
@@ -140363,10 +140525,10 @@
       "id": "DER-16219",
       "code": "TERMINALTRACK",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Binary output decoding on the terminal main track",
-      "statement": "In the projected marked track every finite representative of a terminal singleton output, including any padding and the empty binary numeral for zero, decodes to its natural value. The pinned compiler relations in the derivation transfer this representation to the terminal tape of the fixed machine M0.",
+      "statement": "In the projected marked track every finite representative of a terminal singleton output, including any padding and the empty binary numeral for zero, decodes to its natural value. The pinned compiler relations in the derivation transfer this representation to the terminal tape of the fixed machine M0. The Rust census checks decode of the reversed word mapped to some, followed by each padding k from 0 through 8, on none and on one positive for each of 1 through 255 (2304 rows), together with markedPrefix on those marks, the interior track some bit1 then none then some cons, decodeStack of each digits-plus-cons stack, the encodable construction on 0 through 255, and the four stacks empty, lone bit0, lone consList, and bit0 followed by consList, while leaving every natural, every padding, every track, and the machine M0 transfer in Lean.",
       "research_map_refs": [
         "N21"
       ],
@@ -140384,9 +140546,16 @@
           "decode_terminal",
           "encodable"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/computation.md"
+          "dag/derivations/08_spine/obligation_derivations/computation.md",
+          "dag/derivations/08_spine/der_16219_terminal_track.md",
+          "atlas/der_16219_terminal_track.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/terminal_track.rs"
         ]
       }
     },
@@ -140394,10 +140563,10 @@
       "id": "DER-16220",
       "code": "CYCLOTOMICCHARTS",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Cyclotomic and real-quadratic chart maps and common readout transport",
-      "statement": "Integral polynomial charts are commutative rings. Divisibility and unit-exponent substitution give ring maps with root-lifting and modular-inverse terms. A primitive eighth root in a domain yields an exact square root of two. Rational scalar extension and dyadic inclusions are typed. On the common map the descent, certified-answer transport and equality of finite-word emissions specialize to the Galois automorphisms. The complex realization and root lifts are specified in the derivation.",
+      "statement": "Integral polynomial charts are commutative rings. Divisibility and unit-exponent substitution give ring maps with root-lifting and modular-inverse terms. A primitive eighth root in a domain yields an exact square root of two. Rational scalar extension and dyadic inclusions are typed. On the common map the descent, certified-answer transport and equality of finite-word emissions specialize to the Galois automorphisms. The complex realization and root lifts are specified in the derivation. The Rust census checks, on integers x from -3 through 3, that eval of power n equals x^n for n from 0 through 8 (63 rows) and that eval of sub on each such power and on realGenerator equals the evaluation of that target at the evaluated substituent, for each integer constant from -2 through 2 and for var (420 rows); records that at x=1 the value (1 + 1^7)^2 is 4 and not 2; checks that the 17 integer charts of constants from -8 through 8 are pairwise distinct at the one integer point 0 (136 pairs); records that modulo 5 the constants 0 and 5 agree, so that injectivity fails; checks on the 25-element product with parameter 2 that r=(0, 1) satisfies r^k=1 for k from 0 through 16 exactly when 8 divides k, that r^4=-1, and that (r + r^7)^2 equals the ring element 2 with 2 nonzero; checks that none of the 5 residues is a primitive eighth root on those exponents; checks that for a in {1, 3, 5, 7} the element r^a has that same order-8 pattern on exponents 0 through 16 and that applying the power a twice returns r, using a*a=1+8*k; and checks, without scanning the 625 products, that in the 625-element stage with parameter r the root s=(0, 1) satisfies s^k=1 for k from 0 through 16 exactly at k=0 and k=16 and that (s^a)^2=(s^2)^a for those four exponents, while leaving every CommRing, every chart, RationalHost, common_readouts, galois_readouts, and every word in Lean.",
       "research_map_refs": [
         "N14"
       ],
@@ -140430,9 +140599,16 @@
           "common_readouts",
           "galois_readouts"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/algebra.md"
+          "dag/derivations/08_spine/obligation_derivations/algebra.md",
+          "dag/derivations/08_spine/der_16220_cyclotomic_charts.md",
+          "atlas/der_16220_cyclotomic_charts.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/cyclotomic_charts.rs"
         ]
       }
     },
@@ -140440,10 +140616,10 @@
       "id": "DER-16221",
       "code": "REFINEDMARKPAIRS",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Natural pair bijection for mixing with recorded mark origins",
-      "statement": "Refine each mixed mark by its previous slot and axis. Compatible ordered pairs in the output split equivariantly into two copies of the input pairs, with both inverse equations. Cross-source pairs cancel in sign-opposite pairs. Forgetting origins recovers the cardinality obstruction for ordinary pairs.",
+      "statement": "Refine each mixed mark by its previous slot and axis. Compatible ordered pairs in the output split equivariantly into two copies of the input pairs, with both inverse equations. Cross-source pairs cancel in sign-opposite pairs. Forgetting origins recovers the cardinality obstruction for ordinary pairs. The Rust census checks copy_compatible on every pair of the 24 names with label in {0, 1}, slot and axis booleans, and history in {[], [false], [true]}, and on every pair of output bits (2304 rows), with the name map the identity; checks that the compatible ordered pairs are exactly the 48 pairs that agree on slot, axis, and history, including the 24 diagonal pairs and both orders of the remaining pairs, and that the 264 ordered pairs with equal labels but unequal slot, axis, or history stay incompatible; checks that split and join are inverses on each of the 96 compatible mixed pairs and on both copies of each of the 48 compatible input pairs; checks that the identity renaming and the renaming that swaps labels 0 and 1 and preserves slot, axis, and history satisfy split_natural on every mixed compatible pair (192 rows), while a map that flips the slot fails sameSlot on all 24 names and is not used as a renaming; checks cross_cancels for every output bit, every ordered pair of distinct source bits, and every a and b in {-2, -1, 0, 1, 2} (100 rows) and same_source_survives for every output bit, every source bit, and those a and b (100 rows); records that for output false, both sources false, and a = b = 1 the cross sum is 2; and checks chart_size, which does not read names, on every pair of points with coordinates in {-2, -1, 0, 1, 2} (625 rows), while a history of length 2 is not a row, a coordinate of 3 is not a row, and every carrier, every renaming, and every integer pair stay in Lean.",
       "research_map_refs": [
         "N29",
         "RT-07"
@@ -140465,9 +140641,16 @@
           "same_source_survives",
           "chart_size"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/readout.md"
+          "dag/derivations/08_spine/obligation_derivations/readout.md",
+          "dag/derivations/08_spine/der_16221_refined_mark_pairs.md",
+          "atlas/der_16221_refined_mark_pairs.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/refined_mark_pairs.rs"
         ]
       }
     },
@@ -140475,10 +140658,10 @@
       "id": "DER-16222",
       "code": "TMPROJECTION",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "A bounded binary tape projection program",
-      "statement": "An eight-state deterministic TM0 projects the first component of the binary pair. Its run is total on arbitrary input words with a bound of three times the input length plus one. The readout skips blank cells.",
+      "statement": "An eight-state deterministic TM0 projects the first component of the binary pair. Its run is total on arbitrary input words with a bound of three times the input length plus one. The readout skips blank cells. The Rust census checks fst_all on every word of length 0 through 6 (127 words): the clock of budget 3|w|+1 returns, the cost is at most that budget, the machine is halted, and the output equals the first component of dec; checks that budget 0 returns none on each of those words, because state 0 moves; checks fst_pair on every pair of words of length 0 through 3 (225 pairs): the output equals the first word and dec of tpair equals that pair; and checks one tape whose cells are some true, blank, and some false, whose output is true then false, while a word of length 7 is not a row, a component of length 4 is not a row, and every longer word, eraseRun, scanRun, and DER-16223 stay in Lean.",
       "research_map_refs": [
         "N01",
         "N24"
@@ -140498,9 +140681,16 @@
           "fst_all",
           "fst_pair"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/computation.md"
+          "dag/derivations/08_spine/obligation_derivations/computation.md",
+          "dag/derivations/08_spine/der_16222_tm_projection.md",
+          "atlas/der_16222_tm_projection.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/tm_projection.rs"
         ]
       }
     },
@@ -140543,10 +140733,10 @@
       "id": "DER-16224",
       "code": "TMCLASSCORRESPONDENCE",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Polynomial classes and uniform clean-output tape machines",
-      "statement": "For each language of binary words, the P and NP predicates of the clean tape model agree in both directions with polynomially clocked finite tape deciders and verifiers in the same terminal convention. A deterministic clock recovers the program and the number of transitions.",
+      "statement": "For each language of binary words, the P and NP predicates of the clean tape model agree in both directions with polynomially clocked finite tape deciders and verifiers in the same terminal convention. A deterministic clock recovers the program and the number of transitions. The Rust census checks ready output for every word of length 0 through 6 and every left and right pad from 0 through 3, checks fstMachine from the unpadded ready configuration and every left and right pad in 0 through 2 on every word of length 0 through 4 under budget 3|w|+1 for a shared output word and transition count, and on the 127 unpadded words of length 0 through 6 records whether the output equals the one-bit list true and that the observed count is at most 3(|w|+1), without placing a language in P or NP, while a word of length 7 is not a row, a pad of 4 is not a row, a second machine is not a row, and every language, every program, and DER-16223 stay in Lean.",
       "research_map_refs": [
         "N01",
         "N24"
@@ -140570,9 +140760,16 @@
           "p_iff",
           "np_iff"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/computation.md"
+          "dag/derivations/08_spine/obligation_derivations/computation.md",
+          "dag/derivations/08_spine/der_16224_tm_class_correspondence.md",
+          "atlas/der_16224_tm_class_correspondence.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/tm_class_correspondence.rs"
         ]
       }
     },
@@ -140580,10 +140777,10 @@
       "id": "DER-16225",
       "code": "ORBITEDITCLOCK",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Cycle calibration by a shortest unit-edit clock",
-      "statement": "Starting with an empty occurrence inventory, the minimum number of single-coordinate edits is the sum of the target counts. This independent clock prices the two separating cycles at two and three and fixes each positive orbit weight at one in these units.",
+      "statement": "Starting with an empty occurrence inventory, the minimum number of single-coordinate edits is the sum of the target counts. This independent clock prices the two separating cycles at two and three and fixes each positive orbit weight at one in these units. The Rust census checks the thirteen profiles of length 0, 1, or 2 with entries in {0, 1, 2}, where the increment path from the zero list has one edit per added occurrence, ends at the profile, and has length equal to the sum, a same-length search with entries in {0, 1, 2, 3} through depth equal to the sum first meets the profile at that depth, every one-step edit changes the sum by +1 or by -1, one add from [0,0] followed by the matching remove returns in 2 steps and is longer than the zero-length stay, and a = 3 - 2 = 1 with b = 2 - a = 1, together with a path of length 2 from [0,0] to [1,1] and a path of length 3 from [0,0] to [2,1], while a length of 3 is not a row, an entry of 3 is not a target row, an entry of 4 is not a search state, an entry of 2 is a count rather than a second price, and the census does not claim every profile or every integer price outside this arithmetic.",
       "research_map_refs": [
         "N24",
         "N29",
@@ -140607,9 +140804,16 @@
           "shortest",
           "two_cycle_calibration"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/readout.md"
+          "dag/derivations/08_spine/obligation_derivations/readout.md",
+          "dag/derivations/08_spine/der_16225_orbit_edit_clock.md",
+          "atlas/der_16225_orbit_edit_clock.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/orbit_edit_clock.rs"
         ]
       }
     },
@@ -140617,10 +140821,10 @@
       "id": "DER-16226",
       "code": "KLEENEDECIDERS",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Boolean deciders for the eight-constructor Kleene language",
-      "statement": "A finite evaluation derivation defines the ordinary partial-recursive instruction semantics. The true inputs of every total Boolean decider form the halting domain of a program, negation and computable precomposition preserve the class, and no member decides self-halting.",
+      "statement": "A finite evaluation derivation defines the ordinary partial-recursive instruction semantics. The true inputs of every total Boolean decider form the halting domain of a program, negation and computable precomposition preserve the class, and no member decides self-halting. The Rust census checks that for a and b from 0 through 8 the shell max*max <= pair < (max+1)*(max+1) holds and the 81 pair values are pairwise distinct, that the 56 codes formed by the 4 atoms, by pair and comp and prec of two atoms, and by search of one atom have pairwise distinct encode values, that a code of depth 2 is not a row, that for x from 0 through 8 zero returns 0 and succ returns x+1 with no other value at most 8 returned, that left returns a and right returns b on pair a b, that pair of zero and succ returns pair 0 (x+1) and comp of succ after succ returns x+2, that flip at 0 returns 1 and at 1 returns 0 and not the other value, that comp of flip after zero returns 1 on x from 0 through 8, that comp of flip after comp of succ after zero returns 0 on x from 0 through 4, that right of pair 0 n returns n for n from 0 through 8, and that search of right at pair 0 0 returns 0 while input 1 has no output k <= 8, which is one diverging row inside the bound and does not decide self-halting.",
       "research_map_refs": [
         "N21",
         "N16"
@@ -140649,9 +140853,16 @@
           "search_iff",
           "self_halting_not_computable"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/computation.md"
+          "dag/derivations/08_spine/obligation_derivations/computation.md",
+          "dag/derivations/08_spine/der_16226_kleene_deciders.md",
+          "atlas/der_16226_kleene_deciders.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/kleene_deciders.rs"
         ]
       }
     },
@@ -140659,10 +140870,10 @@
       "id": "DER-16227",
       "code": "KLEENEARITHMETIC",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Arithmetic and bounded loops compile to Kleene programs",
-      "statement": "Composition, primitive recursion, pairing and projections realize total numeric programs, including addition, multiplication, zero branching, parity, and halving.",
+      "statement": "Composition, primitive recursion, pairing and projections realize total numeric programs, including addition, multiplication, zero branching, parity, and halving. The Rust census checks that for a and b from 0 through 8, unpair of pair a b equals (a, b) and pair of next a b equals pair a b plus 1, that for n from 0 through 80, pair of unpair n equals n and the left and right of that unpair recombine to n, that for a and k from 0 through 12 the addition recursion equals a+k, that for a and k from 0 through 8 the multiplication recursion equals a*k, that for a and b from 0 through 4 and test in {0, 1, 2} the branch recursion equals a when test is 0 and b otherwise, that for n from 0 through 32 iterating halfStep from 0 for n steps unpairs to (n/2, n%2), and that a constant built by k successors of zero equals k for k from 0 through 8 on one input, while an argument above these bounds is not a row and the census does not build the Kleene codes or claim Recursive at every input.",
       "research_map_refs": [
         "N16",
         "N21"
@@ -140698,9 +140909,16 @@
           "halfR",
           "parityR"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/computation.md"
+          "dag/derivations/08_spine/obligation_derivations/computation.md",
+          "dag/derivations/08_spine/der_16227_kleene_arithmetic.md",
+          "atlas/der_16227_kleene_arithmetic.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/kleene_arithmetic.rs"
         ]
       }
     },
@@ -140708,10 +140926,10 @@
       "id": "DER-16228",
       "code": "CANONICALSTARTWORD",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "A computable canonical entry word for a fixed interpreter",
-      "statement": "The finite positional word names are injective for injective bounded digit tags. An explicit Kleene program computes the marked bottom cell and reversed binary input at every argument. The four interpreter conditions for ordinary computable predicates follow from the remaining fixed machine simulation equality.",
+      "statement": "The finite positional word names are injective for injective bounded digit tags. An explicit Kleene program computes the marked bottom cell and reversed binary input at every argument. The four interpreter conditions for ordinary computable predicates follow from the remaining fixed machine simulation equality. The Rust census checks that for n from 0 through 32 the bit list is empty at 0 and otherwise the least bit, odd as true, followed by the bits of n/2, and reading those bits as binary recovers n, that the configuration word is lend, state, bottom, the reversed bit marks, and rend for the six marks with base 8 and its name equals base times render of the three-mark head plus the rend tag, that render of 0 is the head and render of a positive n is base times render of n/2 plus the digit tag of the low bit, and that after n updates the remaining component is 0 and finish equals that render, and that for base 2 and tags 0 and 1 all 127 words of length 0 through 6 have distinct names, while two different symbols that both have tag 0 are not an injective-tag row, base 1 is not a row, a word of length 7 is not a row, an argument above 32 is not a canonical row, and the census does not quantify over every numbering or every machine, does not simulate the interpreter, and does not decide self-halting.",
       "research_map_refs": [
         "N21",
         "N16"
@@ -140741,9 +140959,16 @@
           "closure_under_start",
           "interpreter_bundle"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/computation.md"
+          "dag/derivations/08_spine/obligation_derivations/computation.md",
+          "dag/derivations/08_spine/der_16228_canonical_start_word.md",
+          "atlas/der_16228_canonical_start_word.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/canonical_start_word.rs"
         ]
       }
     },
