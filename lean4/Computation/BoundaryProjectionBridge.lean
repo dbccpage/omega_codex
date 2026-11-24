@@ -10,16 +10,18 @@ Addresses review §§6.1–6.3 (`DER-44992`), providing one typed finite pushfor
 `(q_* w)(b) = ∑_{e ∈ carrier, q(e) = b} w(e)` shared across all five layers of the computation
 campaign:
 
-1. **Five Weight Targets under One Interface (`CommAddMonoid` + `pathListPushforward`):**
-   - Retained witness list (`pathListPushforward`: `List E` under `++`, forgetting nothing),
+1. **Four `CommAddMonoid` Pushforward Targets Plus Separate Ordered-List Retention:**
    - Boolean support (`boolOrMonoid`: `(Bool, ||, false)`, `NP` / reachability),
    - Natural multiplicity (`natAddMonoid`: `(Nat, +, 0)`, `#P` / schedule counting),
    - Signed integer sum (`intAddMonoid`: `(Int, +, 0)`, `GapP` / Pfaffian matchgates),
    - Gaussian-integer amplitude (`giAddMonoid`: `(BookedPhase.Kernel.GI, gadd, gzero)`, `ℤ[i]`
-     phased branch sums).
-2. **Functorial Composition (`pushforward_comp`, §6.1):**
+     phased branch sums),
+   - Alongside separate order-preserving witness-fibre filtering (`pathListPushforward`, whose
+     `.length` recovers `natAddMonoid` unit pushforward while ordered concatenation `++` is
+     non-commutative and violates grouped composition: `ordered_list_pushforward_noncomm_counterexample`).
+2. **Functorial Composition on `CommAddMonoid` (`pushforward_comp`, §6.1):**
    `pushforward M carrier (f ∘ q) w c = pushforward M bs f (pushforward M carrier q w) c`
-   (`(f ∘ q)_* w = f_* (q_* w)`).
+   (`(f ∘ q)_* w = f_* (q_* w)` for commutative additive monoids `M`).
 3. **Homomorphism Commutation vs. Destructive Cancellation (`pushforward_hom`,
    `support_pushforward_commutes`, `signed_and_phased_cancellation_break_support`, §6.1):**
    Support projection `sigmaNat : Nat → Bool` commutes with `pushforward` (`σ(q_* w) = q_* (σ ∘ w)`),
@@ -440,5 +442,44 @@ theorem fibre_descent_vs_fibre_aggregation :
     dsimp only at h0 h1
     rw [h0] at h1
     exact absurd h1 (by decide)
+
+/-- Length of the retained ordered witness list `pathListPushforward carrier q b` coincides with
+    the commutative `natAddMonoid` unit pushforward `(q_* 1)(b)`. -/
+theorem pathListPushforward_length_eq_nat {E B : Type} [DecidableEq B]
+    (carrier : List E) (q : E → B) (b : B) :
+    (pathListPushforward carrier q b).length =
+      pushforward natAddMonoid carrier q (fun _ => 1) b := by
+  unfold pathListPushforward pushforward
+  have h1 : ∀ xs : List E, xs.length = finSum natAddMonoid xs (fun _ => 1) := by
+    intro xs
+    induction xs with
+    | nil => rfl
+    | cons _ xr ih =>
+      rw [List.length_cons, ih]
+      change finSum natAddMonoid xr (fun _ => 1) + 1 = 1 + finSum natAddMonoid xr (fun _ => 1)
+      omega
+  exact h1 _
+
+/-- **Ordered-List Non-Commutative Grouping Counterexample (`ordered_list_pushforward_noncomm_counterexample`):**
+    On `carrier = [0, 1, 2]` with `q(0) = false, q(1) = true, q(2) = false`, intermediate
+    duplicate-free carrier `bs = [false, true]`, and `f _ = ()`:
+    - Direct filtering along `f ∘ q` retains `[0, 1, 2]`;
+    - Grouping by `q` over `bs` and concatenating retains `[0, 2, 1] ≠ [0, 1, 2]`;
+    - Both retained lists have cardinality `3 = pushforward natAddMonoid [0, 1, 2] (f ∘ q) (fun _ => 1) ()`. -/
+theorem ordered_list_pushforward_noncomm_counterexample :
+    let carrier : List Nat := [0, 1, 2]
+    let q : Nat → Bool := fun i => decide (i = 1)
+    let bs : List Bool := [false, true]
+    let f : Bool → Unit := fun _ => ()
+    pathListPushforward carrier (fun i => f (q i)) () = [0, 1, 2] ∧
+    (bs.flatMap fun b =>
+      if decide (f b = ()) then pathListPushforward carrier q b else []) = [0, 2, 1] ∧
+    pathListPushforward carrier (fun i => f (q i)) () ≠
+      (bs.flatMap fun b =>
+        if decide (f b = ()) then pathListPushforward carrier q b else []) ∧
+    (pathListPushforward carrier (fun i => f (q i)) ()).length = 3 ∧
+    ((bs.flatMap fun b =>
+      if decide (f b = ()) then pathListPushforward carrier q b else [])).length = 3 := by
+  decide
 
 end OmegaCodex.Computation.BoundaryProjectionBridge

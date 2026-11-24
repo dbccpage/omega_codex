@@ -73,18 +73,45 @@
     }
   },
   "shortcuts_and_partial_erasure": {
-    "partial_erasure_fano_unsat": {
-      "bound": 1856,
-      "sat": false,
-      "work": 1600
+    "nested_closure_lookup_counterexample": {
+      "n32_m1_visits_vs_closure_cmps": [
+        70,
+        502
+      ],
+      "n8_m0_visits_vs_closure_cmps": [
+        17,
+        28
+      ],
+      "n8_m1_visits_vs_closure_cmps": [
+        22,
+        34
+      ]
     },
-    "partial_erasure_punctured_fano_sat": {
-      "bound": 832,
+    "partial_erasure_arr_fano_unsat": {
+      "bound": 7840,
+      "sat": false,
+      "store_ops": 5426
+    },
+    "partial_erasure_arr_punctured_fano_sat": {
+      "bound": 3584,
       "sat": true,
-      "work": 720
+      "store_ops": 2506
     },
     "petersen_assembly_models": 2,
     "petersen_components": 1,
+    "repeated_port_removePort_vs_erase": {
+      "double_projection_overcount_sum": 4,
+      "report": [
+        0,
+        0,
+        1
+      ],
+      "single_projection_table": [
+        1,
+        1
+      ],
+      "true_models": 2
+    },
     "two_triangles_assembly_models": 4,
     "two_triangles_components": 2
   },
@@ -94,6 +121,28 @@
       "causal_classes": 1,
       "raw_schedules": 2
     },
+    "encode_report_bin_012": {
+      "bound_at_d2": 18,
+      "port_bit_lengths": [
+        4,
+        6,
+        6
+      ],
+      "total_bits": 16
+    },
+    "ordered_list_grouping_counterexample": {
+      "common_nat_count": 3,
+      "direct_filter": [
+        0,
+        1,
+        2
+      ],
+      "grouped_concat": [
+        0,
+        2,
+        1
+      ]
+    },
     "pushforward_cancellation": {
       "bool_support": true,
       "gi_sum": [
@@ -102,7 +151,20 @@
       ],
       "int_sum": 0
     },
-    "sparse_x_or_y_pinned_count": 3,
-    "sparse_x_or_y_unpinned_count": 6
+    "sparse_mixed_width_cnf_end_to_end": {
+      "num_ports": 368,
+      "num_reports": 465,
+      "pinned_count": 1,
+      "strictly_linear": true,
+      "unpinned_count": 2
+    },
+    "sparse_x_or_y_end_to_end": {
+      "num_ports": 271,
+      "num_reports": 341,
+      "num_wires": 7,
+      "pinned_count": 3,
+      "strictly_linear": true,
+      "unpinned_count": 6
+    }
   }
 }

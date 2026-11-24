@@ -29,7 +29,7 @@
       },
       "dag_computation_census": {
         "replay_identical": true,
-        "sha256": "54d253782e7bf17731680c7572b134cc563e8b70b583802f1aa2aef6d9aad9a0"
+        "sha256": "dd332c4f6a50ac655f1240346730daaf13a0dde846120f8eef2ee58cf82a3987"
       },
       "exact_qi_circuit_replay": {
         "replay_identical": true,
@@ -37,7 +37,7 @@
       },
       "multiway_causal_check": {
         "replay_identical": true,
-        "sha256": "9f1ec4c7a01db77af6377422b4592480928bec62a4cdbd758d981751958bb29b"
+        "sha256": "270b7242015a1a447d28a9755795b32de954dc0a9c568876026d17ea49bb2f09"
       },
       "prefix_complexity_census": {
         "replay_identical": true,

@@ -1,7 +1,7 @@
 {
   "verified": true,
   "source": "lean4/Computation/BoundaryProjectionBridge.lean",
-  "source_sha256": "160996915ff0f9c3151e3d4c232e39bc40b01a73fc78488709993724888e3d64",
+  "source_sha256": "d76f951b7aa0c986686c29fd0b7c5ea5d20a65166687a0f3a2c86224b89accfd",
   "direct_imports": {
     "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
     "lean4/BookedPhase/Kernel.lean": "4413e57b0e01f1570d278dd3098f53257e782fcea1ef944a99a1519efb9da41b",
@@ -28,7 +28,7 @@
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 15,
+  "theorems_checked": 17,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -77,7 +77,12 @@
     "fibre_descent_vs_fibre_aggregation": [
       "propext",
       "Quot.sound"
-    ]
+    ],
+    "pathListPushforward_length_eq_nat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ordered_list_pushforward_noncomm_counterexample": []
   },
   "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
 }

@@ -16,14 +16,17 @@ Instantiates the shared finite pushforward interface
 `(q_* w)(b) = ∑_{e ∈ carrier, q(e) = b} w(e)` (`DER-44992`, root mirror
 `Computation.BoundaryProjectionBridge`) directly on the `FromU0ToComputation` types:
 
-1. **Five Weight Targets:** retained witness list `pathListPushforward`, Boolean support
+1. **Four `CommAddMonoid` Targets Plus Separate Ordered-List Retention:** Boolean support
    `boolOrMonoid` (`CanReach` / `NP`), natural multiplicity `natAddMonoid` (`#P` / schedule
    counting), signed integer sum `intAddMonoid` (`GapP` / matchgates), and Gaussian-integer
-   amplitude `giAddMonoid` (`QuantumCircuitBridge.GI` = `ℤ[i]`).
-2. **Functoriality & Homomorphism Commutation (`pushforward_comp`, `pushforward_hom`,
-   `support_pushforward_commutes`):** `(f ∘ q)_* w = f_* (q_* w)` and `σ(q_* w) = q_* (σ ∘ w)`
-   for `sigmaNat : Nat → Bool`, contrasted with destructive `Int` and `GI` cancellation
-   (`signed_and_gi_cancellation_break_support`).
+   amplitude `giAddMonoid` (`QuantumCircuitBridge.GI` = `ℤ[i]`), alongside separate
+   order-preserving witness-fibre filtering `pathListPushforward` (whose `.length` maps to
+   `natAddMonoid` while ordered concatenation fails grouped composition:
+   `ordered_list_pushforward_noncomm_counterexample`).
+2. **Functoriality & Homomorphism Commutation on `CommAddMonoid` (`pushforward_comp`,
+   `pushforward_hom`, `support_pushforward_commutes`):** `(f ∘ q)_* w = f_* (q_* w)` and
+   `σ(q_* w) = q_* (σ ∘ w)` for `sigmaNat : Nat → Bool`, contrasted with destructive `Int` and
+   `GI` cancellation (`signed_and_gi_cancellation_break_support`).
 3. **Mazurkiewicz `HistoryEqv` Quotient Accounting (`historySetoid`,
    `swap2_schedule_vs_history_class_counts`):** on `swap2Sys` from `[false, true, false, true]`
    to `[true, false, true, false]`, the two ordered schedules `swap2Path02` (`0;2`) and
@@ -377,5 +380,36 @@ theorem fibre_descent_vs_fibre_aggregation :
     dsimp only at h0 h1
     rw [h0] at h1
     exact absurd h1 (by decide)
+
+theorem pathListPushforward_length_eq_nat {E B : Type} [DecidableEq B]
+    (carrier : List E) (q : E → B) (b : B) :
+    (pathListPushforward carrier q b).length =
+      pushforward natAddMonoid carrier q (fun _ => 1) b := by
+  unfold pathListPushforward pushforward
+  have h1 : ∀ xs : List E, xs.length = finSum natAddMonoid xs (fun _ => 1) := by
+    intro xs
+    induction xs with
+    | nil => rfl
+    | cons _ xr ih =>
+      rw [List.length_cons, ih]
+      change finSum natAddMonoid xr (fun _ => 1) + 1 = 1 + finSum natAddMonoid xr (fun _ => 1)
+      omega
+  exact h1 _
+
+theorem ordered_list_pushforward_noncomm_counterexample :
+    let carrier : List Nat := [0, 1, 2]
+    let q : Nat → Bool := fun i => decide (i = 1)
+    let bs : List Bool := [false, true]
+    let f : Bool → Unit := fun _ => ()
+    pathListPushforward carrier (fun i => f (q i)) () = [0, 1, 2] ∧
+    (bs.flatMap fun b =>
+      if decide (f b = ()) then pathListPushforward carrier q b else []) = [0, 2, 1] ∧
+    pathListPushforward carrier (fun i => f (q i)) () ≠
+      (bs.flatMap fun b =>
+        if decide (f b = ()) then pathListPushforward carrier q b else []) ∧
+    (pathListPushforward carrier (fun i => f (q i)) ()).length = 3 ∧
+    ((bs.flatMap fun b =>
+      if decide (f b = ()) then pathListPushforward carrier q b else [])).length = 3 := by
+  decide
 
 end FromU0ToComputation.BoundaryProjectionBridge

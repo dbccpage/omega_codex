@@ -32,7 +32,7 @@
       "9_INFORMATION_EVALUATOR_DEFECTS": 71
     },
     "lean_inventory_modules": 961,
-    "lean_inventory_theorems": 23374,
+    "lean_inventory_theorems": 23391,
     "schema_version": "1.0.0",
     "status_detail_counts": {
       "ARCHIVED_UNREPLAYED_PAPER": 19,
@@ -1233,7 +1233,7 @@
         "layer": "9_COMPUTATION_AND_COMPLEXITY",
         "lean_file": "lean4/Computation/ShortcutsAndQuantitativeErasure.lean",
         "lean_module": "Computation.ShortcutsAndQuantitativeErasure",
-        "lean_theorems_count": 36,
+        "lean_theorems_count": 49,
         "out_edges": 1,
         "receipt_json": "dag/derivations/29_computation/evidence/lean_receipts/computation_shortcuts_and_quantitative_erasure_verification.json",
         "status_detail": "LEAN4_VERIFIED"
@@ -1250,7 +1250,7 @@
         "layer": "9_COMPUTATION_AND_COMPLEXITY",
         "lean_file": "lean4/Computation/SparseCountingCompiler.lean",
         "lean_module": "Computation.SparseCountingCompiler",
-        "lean_theorems_count": 61,
+        "lean_theorems_count": 63,
         "out_edges": 1,
         "receipt_json": "dag/derivations/29_computation/evidence/lean_receipts/computation_sparse_counting_compiler_verification.json",
         "status_detail": "LEAN4_VERIFIED"
@@ -1267,7 +1267,7 @@
         "layer": "9_COMPUTATION_AND_COMPLEXITY",
         "lean_file": "lean4/Computation/BoundaryProjectionBridge.lean",
         "lean_module": "Computation.BoundaryProjectionBridge",
-        "lean_theorems_count": 15,
+        "lean_theorems_count": 17,
         "out_edges": 1,
         "receipt_json": "dag/derivations/29_computation/evidence/lean_receipts/computation_boundary_projection_bridge_verification.json",
         "status_detail": "LEAN4_VERIFIED"
@@ -1636,15 +1636,15 @@
     },
     "combined_computation_quantum_totals": {
       "computation_receipt_modules": 63,
-      "computation_receipt_theorems": 1960,
+      "computation_receipt_theorems": 1977,
       "registered_modules": 87,
-      "total_theorems": 2444
+      "total_theorems": 2461
     },
     "computation_29": {
       "all_verified": true,
       "axiom_counts": {
-        "Quot.sound": 838,
-        "propext": 1177
+        "Quot.sound": 853,
+        "propext": 1192
       },
       "disallowed_axioms": [],
       "modules": [
@@ -1701,16 +1701,16 @@
         },
         {
           "axiom_counts": {
-            "Quot.sound": 3,
-            "propext": 13
+            "Quot.sound": 4,
+            "propext": 14
           },
           "disallowed_axioms": [],
           "receipt_path": "dag/derivations/29_computation/evidence/lean_receipts/computation_boundary_projection_bridge_verification.json",
           "source": "lean4/Computation/BoundaryProjectionBridge.lean",
-          "theorems_checked": 15,
+          "theorems_checked": 17,
           "toolchain": "leanprover/lean4:v4.33.0",
           "verified": true,
-          "zero_axiom_theorems": 2
+          "zero_axiom_theorems": 3
         },
         {
           "axiom_counts": {
@@ -1973,16 +1973,16 @@
         },
         {
           "axiom_counts": {
-            "Quot.sound": 26,
-            "propext": 31
+            "Quot.sound": 38,
+            "propext": 43
           },
           "disallowed_axioms": [],
           "receipt_path": "dag/derivations/29_computation/evidence/lean_receipts/computation_shortcuts_and_quantitative_erasure_verification.json",
           "source": "lean4/Computation/ShortcutsAndQuantitativeErasure.lean",
-          "theorems_checked": 36,
+          "theorems_checked": 49,
           "toolchain": "leanprover/lean4:v4.33.0",
           "verified": true,
-          "zero_axiom_theorems": 5
+          "zero_axiom_theorems": 6
         },
         {
           "axiom_counts": {
@@ -2012,13 +2012,13 @@
         },
         {
           "axiom_counts": {
-            "Quot.sound": 46,
-            "propext": 55
+            "Quot.sound": 48,
+            "propext": 57
           },
           "disallowed_axioms": [],
           "receipt_path": "dag/derivations/29_computation/evidence/lean_receipts/computation_sparse_counting_compiler_verification.json",
           "source": "lean4/Computation/SparseCountingCompiler.lean",
-          "theorems_checked": 61,
+          "theorems_checked": 63,
           "toolchain": "leanprover/lean4:v4.33.0",
           "verified": true,
           "zero_axiom_theorems": 6
@@ -2090,8 +2090,8 @@
         }
       ],
       "receipt_count": 34,
-      "total_theorems": 1531,
-      "zero_axiom_theorems": 347
+      "total_theorems": 1548,
+      "zero_axiom_theorems": 349
     },
     "other_computation_receipts": {
       "all_verified": true,

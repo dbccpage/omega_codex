@@ -2089,10 +2089,10 @@ theorem local_machine_sparse_counting {w : Nat} (m : LocalTableau.Machine w)
   exact ⟨hmain.1, hmain.2.2.1.trans hcnf_eq_choices,
          by rw [hmain.2.2.2, hcnf_eq_choices], hlen_bound⟩
 
-/-- **Linear vs. Quadratic ETH Exponent Transfer (`eth_linear_vs_quadratic_exponent_transfer`, §5.1):**
-    Under a linear size bound `M ≤ C * n` (`C ≥ 1`), any exponential lower bound `2^(c * n)`
-    transfers linearly to `2^(c * (M / C))`, whereas a quadratic compilation `M = n * n` reduces
-    `n` to `Nat.sqrt M`. -/
+/-- **Elementary Size/Exponent Scaling Arithmetic (`eth_linear_vs_quadratic_exponent_transfer`, §5.1):**
+    Arithmetic scaling lemma: under `M ≤ C * n` (`C ≥ 1`), `2 ^ (M / C) ≤ 2 ^ n`, whereas
+    `(n * n) / n ≤ n`. Scope: pure natural-number arithmetic illustrating exponent preservation vs.
+    quadratic dilution; does not quantify algorithms, reductions, or the Exponential Time Hypothesis. -/
 theorem eth_linear_vs_quadratic_exponent_transfer (C n M : Nat) (hC : 0 < C)
     (hlin : M ≤ C * n) :
     M ≤ C * n ∧ 2 ^ (M / C) ≤ 2 ^ n ∧ (n * n) / n ≤ n := by
@@ -2141,8 +2141,8 @@ theorem encodePosBin_length_le : ∀ (n d : Nat), n < 2 ^ d → (encodePosBin n)
         rw [Nat.pow_succ] at hn; omega
       exact Nat.succ_le_succ (ih ((k + 1) / 2) hdiv)
 
-/-- Binary port-index encoding uses `≤ 6 * d + 6` bits per triple whenever all port indices `< 2^d - 1`
-    (logarithmic in port index, avoiding unary index blowup, §5.3). -/
+/-- Binary port-index encoding uses `≤ 6 * d + 6` bits per triple whenever all port indices satisfy
+    `port + 1 < 2 ^ d` (logarithmic in port index, avoiding unary index blowup, §5.3). -/
 theorem encodeReportBin_length_le (r : Report Nat) (d : Nat)
     (ha : r.anchor + 1 < 2 ^ d) (hl : r.left + 1 < 2 ^ d) (hr : r.right + 1 < 2 ^ d) :
     (encodeReportBin r).length ≤ 6 * d + 6 := by
@@ -2163,6 +2163,31 @@ theorem encodeReportBin_length_le (r : Report Nat) (d : Nat)
   unfold encodeReportBin
   rw [List.length_append, List.length_append]
   omega
+
+/-- Hypergraph-level binary bit-length bound: `m = rs.length` reports whose port indices all satisfy
+    `port + 1 < 2 ^ d` encode in `≤ rs.length * (6 * d + 6)` bits (`O(m log N)` at `d = ⌈log₂(N + 1)⌉`). -/
+theorem encodeHypergraphBin_length_le (rs : List (Report Nat)) (d : Nat)
+    (hports : ∀ r ∈ rs, r.anchor + 1 < 2 ^ d ∧ r.left + 1 < 2 ^ d ∧ r.right + 1 < 2 ^ d) :
+    (encodeHypergraphBin rs).length ≤ rs.length * (6 * d + 6) := by
+  induction rs with
+  | nil => simp [encodeHypergraphBin]
+  | cons r rest ih =>
+    have hr := hports r (List.mem_cons_self ..)
+    have hlen_r := encodeReportBin_length_le r d hr.1 hr.2.1 hr.2.2
+    have hlen_rest := ih (fun r' hr' => hports r' (List.mem_cons_of_mem r hr'))
+    unfold encodeHypergraphBin
+    rw [List.flatMap_cons, List.length_append, List.length_cons, Nat.succ_mul]
+    exact Nat.le_trans (Nat.add_le_add hlen_r hlen_rest) (by omega)
+
+/-- Concrete single-report binary length check on `⟨0, 1, 2⟩` (`N = 3`, `d = 2`):
+    `encodeNatBin 0` = `4` bits, `encodeNatBin 1` = `6` bits, `encodeNatBin 2` = `6` bits,
+    total `16 ≤ 6 * 2 + 6 = 18` bits. -/
+theorem encodeReportBin_unit_example :
+    (encodeNatBin 0).length = 4 ∧
+    (encodeNatBin 1).length = 6 ∧
+    (encodeNatBin 2).length = 6 ∧
+    (encodeReportBin ⟨0, 1, 2⟩).length = 16 := by
+  simp [encodeReportBin, encodeNatBin, encodePosBin]
 
 /-- Linear-pass array-backed certificate verifier for pure monotone colorings: checks `rs` in
     exact `rs.length` report steps. -/

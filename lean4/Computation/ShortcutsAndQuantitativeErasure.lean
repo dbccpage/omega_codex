@@ -29,15 +29,18 @@ Slice 14 (`DER-44990`) of the Witnessed-Difference Erasure campaign (`OWE-51`), 
    - Pairs `O(k)` coordinatewise `evalParallelEq` (`k` bit checks, `2^k` satisfying pairs) and
      single-bit flip sensitivity on all `2k` ports directly beside `parallel_eq_countDeriv_ports_ge`
      (`totalEntries ≥ 2 ^ (2 * k)`).
-3. **Quantitative `r`-Erased-Mark Adjacency-List Algorithm (`O(2^r (n + m))`):**
+3. **Quantitative `r`-Erased-Mark Indexed-Array Algorithm (`solvePartialErasureArr`):**
    - Formalizes `PartiallyMarkedSys n` (`supplied` marked reports + `r` `erased` reports, total `m`).
    - Proves `partiallyMarkedSat_iff_exists_completion`: compatibility holds iff some `w ∈ {0, 1}^r`
      completes all `m` reports into a bipartite disequality graph.
-   - Implements an explicit linear-work adjacency-list BFS 2-colourer `bipartiteAdjCheck` with
-     tracked elementary operation count `≤ 2 * n + 5 * m + 1`, proving exact correctness
-     (`solvePartialErasure_spec`) and total work bound
-     `(solvePartialErasure sys).2 ≤ 2 ^ r * (2 * n + 6 * m + 2)` (`O(2^r (n + m))`), together with
-     constant-erasure and logarithmic-erasure polynomial corollaries.
+   - Separates the pure functional graph-visit reference model (`bipartiteAdjCheck`,
+     `solvePartialErasure`, whose nested function closures perform `O(depth)` equality comparisons
+     if evaluated without an indexed store, witnessed by `functional_closure_lookup_depth_counterexample`)
+     from the linearly-threaded `Array`-store implementation (`SizedArr`, `bipartiteAdjCheckArr`,
+     `solvePartialErasureArr`), which charges every `Array.replicate` cell initialization, indexed
+     `Array` read, `Array.set` write, stack push/pop, and DFS `cons` step in `.2` and proves
+     `(solvePartialErasureArr sys).2 ≤ 2 ^ r * (13 * n + 21 * m + 7)` (`solvePartialErasureArr_spec`,
+     `quantitative_erasure_regimes_arr`) in the unit-cost indexed-array (Word-RAM) store model.
 
 Core-only Lean 4.33.0, axioms within `[propext, Quot.sound]`, zero `Classical.choice`, zero `sorryAx`.
 -/
@@ -767,8 +770,9 @@ theorem partiallyMarkedSat_iff_exists_completion {n : Nat} (sys : PartiallyMarke
         (marked_iff_edge_neq ρ rw.1 rw.2).mpr
           (hedges _ (List.mem_append_right _ (List.mem_map.mpr ⟨rw, hrw, rfl⟩)))⟩
 
-/-- Build undirected adjacency lists `Fin n → List (Fin n)` from edge list `es`, charging `2`
-    bucket insertions per edge. -/
+/-- Pure functional reference adjacency map `Fin n → List (Fin n)` over edge list `es`,
+    recording `2` abstract bucket-insertion visits per edge (refined to contiguous `Array` buckets
+    in `buildAdjArr` below). -/
 def buildAdjLists {n : Nat} : List (Fin n × Fin n) → (Fin n → List (Fin n)) × Nat
   | [] => (fun _ => [], 0)
   | (u, v) :: es =>
@@ -937,7 +941,9 @@ def bfsSweepVertices {n : Nat} (adj : Fin n → List (Fin n)) (fuel : Nat) :
       let (colFinal, wkRest) := bfsSweepVertices adj fuel vs col₁
       (colFinal, 1 + wkComp + wkRest)
 
-/-- Linear-work `O(n + m)` adjacency-list 2-colouring checker returning `(isBipartite, workSteps)`. -/
+/-- Pure functional reference 2-colouring checker returning `(isBipartite, abstractVisits)`
+    (refined to contiguous `Array` stores with explicit read/write accounting in
+    `bipartiteAdjCheckArr` below). -/
 def bipartiteAdjCheck (n : Nat) (es : List (Fin n × Fin n)) : Bool × Nat :=
   let (adj, wkAdj) := buildAdjLists es
   let potFuel := n + 2 * es.length
@@ -1482,11 +1488,12 @@ def solvePartialErasure {n : Nat} (sys : PartiallyMarkedSys n) : Bool × Nat :=
   let supEdges := sys.supplied.map fun sw => markedEdgeFin sw.1 sw.2
   solvePartialErasureLoop supEdges sys.erased (allBoolLists sys.erased.length)
 
-/-- **Quantitative `r`-Erased-Mark Algorithm Theorem (`T(n, m, r) = O(2^r (n + m))`):**
-    For EVERY `n : Nat` and EVERY `sys : PartiallyMarkedSys n` with `m = sys.totalReports` total
-    reports and `r = sys.erased.length` erased witness marks:
-    1. `(solvePartialErasure sys).1 = true ↔ PartiallyMarkedSat sys` (exact decision).
-    2. `(solvePartialErasure sys).2 ≤ 2 ^ r * (2 * n + 6 * m + 2)` (`O(2^r (n + m))` explicit work). -/
+/-- **Abstract Graph-Visit Reference Bound (`solvePartialErasure_spec`):**
+    Bounds the abstract vertex/edge visit counter `.2` of the pure functional reference model
+    `solvePartialErasure` (`≤ 2 ^ r * (2 * n + 6 * m + 2)`). Because nested function closures
+    incur `O(depth)` lookup comparisons if evaluated naively (`functional_closure_lookup_depth_counterexample`),
+    operational indexed-store execution and store-operation bounds are provided by
+    `solvePartialErasureArr` and `solvePartialErasureArr_spec` below. -/
 theorem solvePartialErasure_spec {n : Nat} (sys : PartiallyMarkedSys n) :
     ((solvePartialErasure sys).1 = true ↔ PartiallyMarkedSat sys) ∧
     (solvePartialErasure sys).2 ≤
@@ -1546,10 +1553,8 @@ theorem solvePartialErasure_spec {n : Nat} (sys : PartiallyMarkedSys n) :
   rw [allBoolLists_length] at hwk
   exact ⟨hiff.trans (partiallyMarkedSat_iff_exists_completion sys).symm, hwk⟩
 
-/-- **Constant & Logarithmic Erasure Polynomial Corollaries:**
-    1. When `r ≤ c` (constant erased marks), work is linear `≤ 2^c * (2 * n + 6 * m + 2)`.
-    2. When `2 ^ r ≤ (n + m + 1) ^ k` (in particular `r ≤ log₂(n + m + 1)` at `k = 1`), work is
-       polynomially bounded by `(n + m + 1) ^ k * (2 * n + 6 * m + 2)`. -/
+/-- Abstract graph-visit corollaries for constant and logarithmic erasure (see
+    `quantitative_erasure_regimes_arr` below for indexed-array store operation bounds). -/
 theorem quantitative_erasure_regimes {n : Nat} (sys : PartiallyMarkedSys n) :
     (∀ c : Nat, sys.erased.length ≤ c →
       (solvePartialErasure sys).2 ≤ 2 ^ c * (2 * n + 6 * sys.totalReports + 2)) ∧
@@ -1557,6 +1562,577 @@ theorem quantitative_erasure_regimes {n : Nat} (sys : PartiallyMarkedSys n) :
       (solvePartialErasure sys).2 ≤
         (n + sys.totalReports + 1) ^ k * (2 * n + 6 * sys.totalReports + 2)) := by
   have hwk := (solvePartialErasure_spec sys).2
+  refine ⟨?_, ?_⟩
+  · intro c hle
+    exact Nat.le_trans hwk
+      (Nat.mul_le_mul_right _ (Nat.pow_le_pow_right (by decide) hle))
+  · intro k hpow
+    exact Nat.le_trans hwk (Nat.mul_le_mul_right _ hpow)
+
+/-! ## Part 4. Linearly-Threaded `Array` Store Refinement & Store-Operation Bounds -/
+
+/-- Explicit instrumentation of equality comparisons performed when evaluating a chain of `d`
+    nested functional updates `fun x => if x = u then ... else col x` on an unvisited vertex:
+    demonstrates why nested closures incur `O(n^2)` equality checks across an `n`-vertex sweep
+    unless refined to an indexed `Array` store (`SizedArr`). -/
+def closureChainLookupCmps {n : Nat} : List (Fin n × Bool) → Fin n → Option Bool × Nat
+  | [], _ => (none, 0)
+  | (u, b) :: rest, x =>
+    if x = u then (some b, 1)
+    else
+      let (res, c) := closureChainLookupCmps rest x
+      (res, c + 1)
+
+def closureSweepCmps {n : Nat} :
+    List (Fin n) → List (Fin n × Bool) → List (Fin n × Bool) × Nat
+  | [], env => (env, 0)
+  | v :: vs, env =>
+    let (res, c₁) := closureChainLookupCmps env v
+    match res with
+    | some _ =>
+      let (env', c₂) := closureSweepCmps vs env
+      (env', c₁ + c₂)
+    | none =>
+      let (env', c₂) := closureSweepCmps vs ((v, false) :: env)
+      (env', c₁ + c₂)
+
+/-- **Nested-Closure Quadratic Lookup Countermodel (`functional_closure_lookup_depth_counterexample`):**
+    On `n = 8` vertices with `6` isolated vertices `0..5` and a single edge `(6, 7)`,
+    `bipartiteAdjCheck` records `22` abstract visits, whereas a naive nested-closure color store
+    already performs `28` equality comparisons during an `8`-vertex edgeless sweep (`8 * 7 / 2 = 28`)
+    and `34` color-lookup equality comparisons on `[(6, 7)]` (`21` during the sweep when `7` is
+    colored from `6`, plus `13` across neighbor and final edge lookups). -/
+theorem functional_closure_lookup_depth_counterexample :
+    (bipartiteAdjCheck 8 []).2 = 17 ∧
+    (closureSweepCmps (List.finRange 8) []).2 = 28 ∧
+    (bipartiteAdjCheck 8 [(⟨6, by decide⟩, ⟨7, by decide⟩)]).2 = 22 := by
+  decide
+
+/-- Contiguous length-`n` `Array` store providing unit-indexed `get` and linearly-threaded `set`
+    without nested function closures. -/
+def SizedArr (n : Nat) (α : Type) := { a : Array α // a.size = n }
+
+def SizedArr.replicate {α : Type} (n : Nat) (v : α) : SizedArr n α :=
+  ⟨Array.replicate n v, Array.size_replicate⟩
+
+def SizedArr.get {n : Nat} {α : Type} (s : SizedArr n α) (x : Fin n) : α :=
+  s.1[x.1]'(by rw [s.2]; exact x.2)
+
+def SizedArr.set {n : Nat} {α : Type} (s : SizedArr n α) (u : Fin n) (v : α) : SizedArr n α :=
+  ⟨s.1.set u.1 v (by rw [s.2]; exact u.2), by rw [Array.size_set, s.2]⟩
+
+def SizedArr.toFn {n : Nat} {α : Type} (s : SizedArr n α) : Fin n → α :=
+  fun x => s.get x
+
+theorem SizedArr.replicate_toFn {α : Type} (n : Nat) (v : α) :
+    (SizedArr.replicate n v).toFn = fun _ => v := by
+  funext x
+  simp [SizedArr.toFn, SizedArr.get, SizedArr.replicate]
+
+theorem SizedArr.set_toFn {n : Nat} {α : Type} (s : SizedArr n α) (u : Fin n) (v : α) :
+    (s.set u v).toFn = fun x => if x = u then v else s.toFn x := by
+  funext x
+  simp only [SizedArr.toFn, SizedArr.get, SizedArr.set, Array.getElem_set]
+  by_cases h : x = u
+  · subst h; simp
+  · have hval : u.1 ≠ x.1 := fun hv => h (Fin.ext hv.symm)
+    simp [h, hval]
+
+/-- Build contiguous `SizedArr n (List (Fin n))` adjacency buckets, charging `n + 1` for
+    `Array.replicate n []` initialization and `5` store/list operations (`1` uncons + `2` indexed
+    `Array` reads + `2` linearly-threaded `Array.set` writes) per edge. -/
+def buildAdjArr {n : Nat} : List (Fin n × Fin n) → SizedArr n (List (Fin n)) × Nat
+  | [] => (SizedArr.replicate n [], n + 1)
+  | (u, v) :: es =>
+    let (adj, wk) := buildAdjArr es
+    let lu := adj.get u
+    let adj₁ := adj.set u (v :: lu)
+    let lv := adj₁.get v
+    let adj₂ := adj₁.set v (u :: lv)
+    (adj₂, wk + 5)
+
+theorem buildAdjArr_spec {n : Nat} (es : List (Fin n × Fin n)) :
+    (buildAdjArr es).1.toFn = (buildAdjLists es).1 ∧
+    (buildAdjArr es).2 = n + 5 * es.length + 1 := by
+  induction es with
+  | nil =>
+    unfold buildAdjArr buildAdjLists
+    exact ⟨SizedArr.replicate_toFn n [], by simp⟩
+  | cons e es ih =>
+    rcases e with ⟨u, v⟩
+    unfold buildAdjArr buildAdjLists
+    rcases hba : buildAdjArr es with ⟨adj, wk⟩
+    rw [hba] at ih
+    dsimp only at ih ⊢
+    refine ⟨?_, by rw [ih.2, List.length_cons]; omega⟩
+    have h1 : (adj.set u (v :: adj.get u)).toFn =
+        fun x => if x = u then v :: (buildAdjLists es).1 x else (buildAdjLists es).1 x := by
+      rw [SizedArr.set_toFn]
+      funext x
+      have hgu : adj.get u = (buildAdjLists es).1 u := by
+        change adj.toFn u = _; rw [ih.1]
+      have hgx : adj.toFn x = (buildAdjLists es).1 x := by rw [ih.1]
+      by_cases hxu : x = u
+      · subst hxu; simp [hgu]
+      · simp [hxu, hgx]
+    let adj₁ := adj.set u (v :: adj.get u)
+    change (adj₁.set v (u :: adj₁.get v)).toFn = _
+    rw [SizedArr.set_toFn]
+    funext x
+    have hgv : adj₁.get v = adj₁.toFn v := rfl
+    rw [hgv, h1]
+    by_cases hxv : x = v
+    · subst hxv; simp
+    · simp [hxv]
+
+/-- Scan neighbor list `nbrs` over an indexed `SizedArr n (Option Bool)` color store, charging
+    every list step (`1`), indexed color read (`1`), indexed color write (`1`), and frontier stack
+    push (`1`). -/
+def scanAdjNeighborsArr {n : Nat} (cu : Bool) :
+    List (Fin n) → SizedArr n (Option Bool) → List (Fin n × Bool) →
+    SizedArr n (Option Bool) × List (Fin n × Bool) × Nat
+  | [], col, q => (col, q, 1)
+  | w :: ws, col, q =>
+    match col.get w with
+    | some _ =>
+      let (col', q', wk) := scanAdjNeighborsArr cu ws col q
+      (col', q', wk + 2)
+    | none =>
+      let col₁ := col.set w (some (!cu))
+      let (col', q', wk) := scanAdjNeighborsArr cu ws col₁ ((w, !cu) :: q)
+      (col', q', wk + 4)
+
+theorem scanAdjNeighborsArr_refines {n : Nat} (cu : Bool) :
+    ∀ (nbrs : List (Fin n)) (col : SizedArr n (Option Bool)) (q : List (Fin n × Bool)),
+      (scanAdjNeighborsArr cu nbrs col q).1.toFn =
+        (scanAdjNeighbors cu nbrs col.toFn q).1 ∧
+      (scanAdjNeighborsArr cu nbrs col q).2.1 =
+        (scanAdjNeighbors cu nbrs col.toFn q).2.1 ∧
+      (scanAdjNeighborsArr cu nbrs col q).2.2 ≤
+        4 * (scanAdjNeighbors cu nbrs col.toFn q).2.2 + 1 := by
+  intro nbrs
+  induction nbrs with
+  | nil =>
+    intro col q
+    unfold scanAdjNeighborsArr scanAdjNeighbors
+    exact ⟨rfl, rfl, by simp⟩
+  | cons w ws ih =>
+    intro col q
+    unfold scanAdjNeighborsArr scanAdjNeighbors
+    have hgw : col.toFn w = col.get w := rfl
+    rw [hgw]
+    cases hcw : col.get w with
+    | some _ =>
+      dsimp only
+      have hsub := ih col q
+      rcases hsa : scanAdjNeighborsArr cu ws col q with ⟨col', q', wkA⟩
+      rcases hsf : scanAdjNeighbors cu ws col.toFn q with ⟨colF, qF, wkF⟩
+      rw [hsa, hsf] at hsub
+      dsimp only at hsub ⊢
+      exact ⟨hsub.1, hsub.2.1, by omega⟩
+    | none =>
+      dsimp only
+      let col₁ := col.set w (some (!cu))
+      have hto₁ : col₁.toFn = fun x => if x = w then some (!cu) else col.toFn x :=
+        SizedArr.set_toFn col w (some (!cu))
+      have hsub := ih col₁ ((w, !cu) :: q)
+      rw [hto₁] at hsub
+      rcases hsa : scanAdjNeighborsArr cu ws col₁ ((w, !cu) :: q) with ⟨col', q', wkA⟩
+      rcases hsf : scanAdjNeighbors cu ws (fun x => if x = w then some (!cu) else col.toFn x)
+          ((w, !cu) :: q) with ⟨colF, qF, wkF⟩
+      rw [hsa, hsf] at hsub
+      dsimp only at hsub ⊢
+      exact ⟨hsub.1, hsub.2.1, by omega⟩
+
+/-- Indexed-array frontier loop charging `1` stack pop and `1` `adj.get u` bucket read per popped
+    vertex `(u, cu)` plus `scanAdjNeighborsArr` operations. -/
+def bfsQueueLoopArr {n : Nat} (adj : SizedArr n (List (Fin n))) :
+    Nat → List (Fin n × Bool) → SizedArr n (Option Bool) → SizedArr n (Option Bool) × Nat
+  | 0, _, col => (col, 1)
+  | _ + 1, [], col => (col, 1)
+  | fuel + 1, (u, cu) :: qs, col =>
+    let nbrs := adj.get u
+    let (col', qs', wkScan) := scanAdjNeighborsArr cu nbrs col qs
+    let (colFinal, wkRest) := bfsQueueLoopArr adj fuel qs' col'
+    (colFinal, 2 + wkScan + wkRest)
+
+theorem bfsQueueLoopArr_refines {n : Nat} (adj : SizedArr n (List (Fin n))) :
+    ∀ (fuel : Nat) (q : List (Fin n × Bool)) (col : SizedArr n (Option Bool)),
+      (bfsQueueLoopArr adj fuel q col).1.toFn =
+        (bfsQueueLoop adj.toFn fuel q col.toFn).1 ∧
+      (bfsQueueLoopArr adj fuel q col).2 ≤
+        4 * (bfsQueueLoop adj.toFn fuel q col.toFn).2 + 1 := by
+  intro fuel
+  induction fuel with
+  | zero =>
+    intro q col
+    unfold bfsQueueLoopArr bfsQueueLoop
+    exact ⟨rfl, by simp⟩
+  | succ fuel ih =>
+    intro q col
+    cases q with
+    | nil =>
+      unfold bfsQueueLoopArr bfsQueueLoop
+      exact ⟨rfl, by simp⟩
+    | cons uc qs =>
+      rcases uc with ⟨u, cu⟩
+      unfold bfsQueueLoopArr bfsQueueLoop
+      dsimp only
+      have hgu : adj.toFn u = adj.get u := rfl
+      rw [hgu]
+      have hscan := scanAdjNeighborsArr_refines cu (adj.get u) col qs
+      rcases hsa : scanAdjNeighborsArr cu (adj.get u) col qs with ⟨col', qs', wkScanA⟩
+      rcases hsf : scanAdjNeighbors cu (adj.get u) col.toFn qs with ⟨colF, qsF, wkScanF⟩
+      rw [hsa, hsf] at hscan
+      dsimp only at hscan ⊢
+      have hrec := ih qs' col'
+      rcases hla : bfsQueueLoopArr adj fuel qs' col' with ⟨colFinalA, wkRestA⟩
+      rw [hla, hscan.1, hscan.2.1] at hrec
+      rcases hlf : bfsQueueLoop adj.toFn fuel qsF colF with ⟨colFinalF, wkRestF⟩
+      rw [hlf] at hrec
+      dsimp only at hrec ⊢
+      exact ⟨hrec.1, by omega⟩
+
+/-- Outer vertex sweep over an indexed `SizedArr n (Option Bool)` color store, charging `2` ops on
+    an already-colored vertex (`1` list uncons + `1` `col.get`) and `4` ops when seeding a new
+    component (`1` list uncons + `1` `col.get` + `1` `col.set` + `1` stack init). -/
+def bfsSweepVerticesArr {n : Nat} (adj : SizedArr n (List (Fin n))) (fuel : Nat) :
+    List (Fin n) → SizedArr n (Option Bool) → SizedArr n (Option Bool) × Nat
+  | [], col => (col, 1)
+  | v :: vs, col =>
+    match col.get v with
+    | some _ =>
+      let (col', wk) := bfsSweepVerticesArr adj fuel vs col
+      (col', 2 + wk)
+    | none =>
+      let col₀ := col.set v (some false)
+      let (col₁, wkComp) := bfsQueueLoopArr adj fuel [(v, false)] col₀
+      let (colFinal, wkRest) := bfsSweepVerticesArr adj fuel vs col₁
+      (colFinal, 4 + wkComp + wkRest)
+
+theorem bfsSweepVerticesArr_refines {n : Nat} (adj : SizedArr n (List (Fin n))) (fuel : Nat) :
+    ∀ (vs : List (Fin n)) (col : SizedArr n (Option Bool)),
+      (bfsSweepVerticesArr adj fuel vs col).1.toFn =
+        (bfsSweepVertices adj.toFn fuel vs col.toFn).1 ∧
+      (bfsSweepVerticesArr adj fuel vs col).2 ≤
+        5 * (bfsSweepVertices adj.toFn fuel vs col.toFn).2 + 1 := by
+  intro vs
+  induction vs with
+  | nil =>
+    intro col
+    unfold bfsSweepVerticesArr bfsSweepVertices
+    exact ⟨rfl, by simp⟩
+  | cons v vs ih =>
+    intro col
+    unfold bfsSweepVerticesArr bfsSweepVertices
+    have hgv : col.toFn v = col.get v := rfl
+    rw [hgv]
+    cases hcv : col.get v with
+    | some _ =>
+      dsimp only
+      have hsub := ih col
+      rcases hsa : bfsSweepVerticesArr adj fuel vs col with ⟨col', wkA⟩
+      rcases hsf : bfsSweepVertices adj.toFn fuel vs col.toFn with ⟨colF, wkF⟩
+      rw [hsa, hsf] at hsub
+      dsimp only at hsub ⊢
+      exact ⟨hsub.1, by omega⟩
+    | none =>
+      dsimp only
+      let col₀ := col.set v (some false)
+      have hto₀ : col₀.toFn = fun x => if x = v then some false else col.toFn x :=
+        SizedArr.set_toFn col v (some false)
+      have hloop := bfsQueueLoopArr_refines adj fuel [(v, false)] col₀
+      rw [hto₀] at hloop
+      rcases hla : bfsQueueLoopArr adj fuel [(v, false)] col₀ with ⟨col₁A, wkCompA⟩
+      rcases hlf : bfsQueueLoop adj.toFn fuel [(v, false)]
+          (fun x => if x = v then some false else col.toFn x) with ⟨col₁F, wkCompF⟩
+      rw [hla, hlf] at hloop
+      dsimp only at hloop ⊢
+      have hsub := ih col₁A
+      rw [hloop.1] at hsub
+      rcases hsa : bfsSweepVerticesArr adj fuel vs col₁A with ⟨colFinalA, wkRestA⟩
+      rcases hsf : bfsSweepVertices adj.toFn fuel vs col₁F with ⟨colFinalF, wkRestF⟩
+      rw [hsa, hsf] at hsub
+      dsimp only at hsub ⊢
+      exact ⟨hsub.1, by omega⟩
+
+/-- Explicit edge-disequality pass over `SizedArr n (Option Bool)`, charging `1` list uncons +
+    `2` indexed `Array` reads + `1` Boolean inequality check (`4` operations) per edge. -/
+def checkEdgesArr {n : Nat} (col : SizedArr n (Option Bool)) :
+    List (Fin n × Fin n) → Bool × Nat
+  | [] => (true, 1)
+  | e :: es =>
+    let c1 := (col.get e.1).getD false
+    let c2 := (col.get e.2).getD false
+    let (okRest, wk) := checkEdgesArr col es
+    ((c1 != c2) && okRest, wk + 4)
+
+theorem checkEdgesArr_spec {n : Nat} (col : SizedArr n (Option Bool))
+    (es : List (Fin n × Fin n)) :
+    (checkEdgesArr col es).1 =
+      (es.all fun e => ((col.toFn e.1).getD false) != ((col.toFn e.2).getD false)) ∧
+    (checkEdgesArr col es).2 = 4 * es.length + 1 := by
+  induction es with
+  | nil =>
+    unfold checkEdgesArr
+    exact ⟨rfl, by simp⟩
+  | cons e es ih =>
+    unfold checkEdgesArr
+    rcases hce : checkEdgesArr col es with ⟨okRest, wk⟩
+    rw [hce] at ih
+    dsimp only at ih ⊢
+    rw [List.all_cons, ih.1, ih.2, List.length_cons]
+    exact ⟨rfl, by omega⟩
+
+/-- **Indexed-Array `O(n + m)` Bipartite Checker (`bipartiteAdjCheckArr`):**
+    Uses contiguous `SizedArr` stores for both adjacency lists and vertex colors, charging every
+    `Array.replicate` cell initialization (`n` for adjacency, `n` for colors), `List.finRange n`
+    allocation (`n + 1`), indexed `Array` read (`1`), linearly-threaded `Array.set` write (`1`),
+    frontier stack push/pop (`1`), and edge verification check (`4` per edge). -/
+def bipartiteAdjCheckArr (n : Nat) (es : List (Fin n × Fin n)) : Bool × Nat :=
+  let (adj, wkAdj) := buildAdjArr es
+  let potFuel := n + 2 * es.length
+  let vs := List.finRange n
+  let colInit := SizedArr.replicate n (none : Option Bool)
+  let (col, wkBfs) := bfsSweepVerticesArr adj potFuel vs colInit
+  let (ok, wkChk) := checkEdgesArr col es
+  (ok, wkAdj + (2 * n + 1) + wkBfs + wkChk)
+
+theorem bipartiteAdjCheckArr_spec (n : Nat) (es : List (Fin n × Fin n)) :
+    (bipartiteAdjCheckArr n es).1 = (bipartiteAdjCheck n es).1 ∧
+    ((bipartiteAdjCheckArr n es).1 = true ↔
+      ∃ ρ : Fin n → Bool, ∀ e ∈ es, ρ e.1 ≠ ρ e.2) ∧
+    (bipartiteAdjCheckArr n es).2 ≤ 13 * n + 19 * es.length + 4 := by
+  have hadj := buildAdjArr_spec es
+  let potFuel := n + 2 * es.length
+  have hsum_init : (((List.finRange n).map fun v =>
+      1 + ((buildAdjLists es).1 v).length)).sum = n + 2 * es.length := by
+    have hsplit : ∀ (vs : List (Fin n)) (f : Fin n → Nat),
+        (vs.map fun v => 1 + f v).sum = vs.length + (vs.map f).sum := by
+      intro vs f
+      induction vs with
+      | nil => rfl
+      | cons v vs ih => simp only [List.map_cons, List.sum_cons, List.length_cons, ih]; omega
+    rw [hsplit, List.length_finRange, sum_adj_lengths_eq]
+  have hpot_le : ∀ col, bfsPot (buildAdjLists es).1 [] col ≤ potFuel := by
+    intro col
+    unfold bfsPot
+    simp only [List.map_nil, List.sum_nil, Nat.zero_add]
+    have hfilt_le : ∀ (vs : List (Fin n)),
+        ((vs.filter fun v => (col v).isNone).map fun v =>
+          1 + ((buildAdjLists es).1 v).length).sum ≤
+        (vs.map fun v => 1 + ((buildAdjLists es).1 v).length).sum := by
+      intro vs
+      induction vs with
+      | nil => exact Nat.le_refl 0
+      | cons v vs ih =>
+        rw [List.filter_cons, List.map_cons, List.sum_cons]
+        cases (col v).isNone <;> simp only [Bool.false_eq_true, if_false, if_true,
+          List.map_cons, List.sum_cons] <;> omega
+    exact Nat.le_trans (hfilt_le (List.finRange n)) (hsum_init ▸ Nat.le_refl _)
+  have hsweepF := (bfsSweepVertices_spec es potFuel hpot_le (List.finRange n) (fun _ => none)).1
+  have hpot_none : bfsPot (buildAdjLists es).1 [] (fun _ => none) = n + 2 * es.length := by
+    unfold bfsPot
+    simp only [List.map_nil, List.sum_nil, Nat.zero_add, Option.isNone_none]
+    have hfilt : (List.finRange n).filter (fun _ => true) = List.finRange n := by
+      induction List.finRange n with | nil => rfl | cons a as ih => simp [ih]
+    rw [hfilt, hsum_init]
+  rw [hpot_none, List.length_finRange] at hsweepF
+  unfold bipartiteAdjCheckArr bipartiteAdjCheck
+  rcases hba : buildAdjArr es with ⟨adjA, wkAdjA⟩
+  rcases hbf : buildAdjLists es with ⟨adjF, wkAdjF⟩
+  rw [hba, hbf] at hadj
+  dsimp only at hadj ⊢
+  have hsweepR := bfsSweepVerticesArr_refines adjA potFuel (List.finRange n)
+    (SizedArr.replicate n (none : Option Bool))
+  rw [hadj.1, SizedArr.replicate_toFn] at hsweepR
+  have hbf_fst : (buildAdjLists es).1 = adjF := congrArg Prod.fst hbf
+  rw [hbf_fst] at hsweepF
+  rcases hsa : bfsSweepVerticesArr adjA potFuel (List.finRange n)
+      (SizedArr.replicate n (none : Option Bool)) with ⟨colA, wkBfsA⟩
+  rcases hsf : bfsSweepVertices adjF potFuel (List.finRange n) (fun _ => none) with ⟨colF, wkBfsF⟩
+  rw [hsa, hsf] at hsweepR
+  rw [hsf] at hsweepF
+  dsimp only at hsweepR hsweepF ⊢
+  have hchk := checkEdgesArr_spec colA es
+  rcases hca : checkEdgesArr colA es with ⟨okA, wkChkA⟩
+  rw [hca, hsweepR.1] at hchk
+  dsimp only at hchk ⊢
+  have hbspec := (bipartiteAdjCheck_spec n es).1
+  unfold bipartiteAdjCheck at hbspec
+  rw [hbf] at hbspec
+  dsimp only at hbspec
+  rw [hsf] at hbspec
+  dsimp only at hbspec
+  refine ⟨hchk.1, hchk.1 ▸ hbspec, ?_⟩
+  omega
+
+/-- Convert supplied `(report, witnessBit)` pairs into initial disequality edges, charging `2`
+    list/edge steps per supplied report. -/
+def buildSuppliedEdges {n : Nat} : List (Report (Fin n) × Bool) → List (Fin n × Fin n) × Nat
+  | [] => ([], 1)
+  | sw :: rest =>
+    let (es, wk) := buildSuppliedEdges rest
+    (markedEdgeFin sw.1 sw.2 :: es, wk + 2)
+
+theorem buildSuppliedEdges_spec {n : Nat} (sup : List (Report (Fin n) × Bool)) :
+    (buildSuppliedEdges sup).1 = (sup.map fun sw => markedEdgeFin sw.1 sw.2) ∧
+    (buildSuppliedEdges sup).2 = 2 * sup.length + 1 := by
+  induction sup with
+  | nil => exact ⟨rfl, rfl⟩
+  | cons sw rest ih =>
+    unfold buildSuppliedEdges
+    rcases hbs : buildSuppliedEdges rest with ⟨es, wk⟩
+    rw [hbs] at ih
+    dsimp only at ih ⊢
+    exact ⟨congrArg (markedEdgeFin sw.1 sw.2 :: ·) ih.1, by rw [ih.2, List.length_cons]; omega⟩
+
+/-- Depth-first binary branching over erased reports `erased`, prepending each candidate edge onto
+    `accEdges` in `O(1)` (`List.cons`) without materializing `allBoolLists` or copying `supEdges`,
+    and running `bipartiteAdjCheckArr` at each of the `2^r` leaves. -/
+def dfsPartialErasureArr {n : Nat} :
+    List (Report (Fin n)) → List (Fin n × Fin n) → Bool × Nat
+  | [], accEdges => bipartiteAdjCheckArr n accEdges
+  | rep :: rest, accEdges =>
+    let (okF, wkF) := dfsPartialErasureArr rest (markedEdgeFin rep false :: accEdges)
+    let (okT, wkT) := dfsPartialErasureArr rest (markedEdgeFin rep true :: accEdges)
+    (okF || okT, 3 + wkF + wkT)
+
+/-- **Indexed-Array `r`-Erased-Mark Solver (`solvePartialErasureArr`):**
+    Executes DFS over `sys.erased` backed by linearly-threaded `SizedArr` adjacency and color
+    arrays, returning `(isSat, storeOps)` where `storeOps` counts every `Array.replicate` cell
+    initialization, indexed `Array` read, `Array.set` write, frontier stack push/pop, edge check,
+    and DFS `cons` step. -/
+def solvePartialErasureArr {n : Nat} (sys : PartiallyMarkedSys n) : Bool × Nat :=
+  let (supEdges, wkSup) := buildSuppliedEdges sys.supplied
+  let (ok, wkDfs) := dfsPartialErasureArr sys.erased supEdges
+  (ok, wkSup + wkDfs)
+
+private theorem dfsPartialErasureArr_spec {n : Nat} (m : Nat) :
+    ∀ (erased : List (Report (Fin n))) (accEdges : List (Fin n × Fin n)),
+      accEdges.length + erased.length = m →
+      ((dfsPartialErasureArr erased accEdges).1 = true ↔
+        ∃ ρ : Fin n → Bool, (∀ e ∈ accEdges, ρ e.1 ≠ ρ e.2) ∧ AllMixed ρ erased) ∧
+      (dfsPartialErasureArr erased accEdges).2 + 3 ≤
+        2 ^ erased.length * (13 * n + 19 * m + 7) := by
+  intro erased
+  induction erased with
+  | nil =>
+    intro accEdges hlen
+    unfold dfsPartialErasureArr
+    have hb := bipartiteAdjCheckArr_spec n accEdges
+    have hm : accEdges.length = m := by simp at hlen; exact hlen
+    rw [hm] at hb
+    refine ⟨?_, ?_⟩
+    · rw [hb.2.1]
+      exact ⟨fun ⟨ρ, hρ⟩ => ⟨ρ, hρ, fun _ h => False.elim (List.not_mem_nil h)⟩,
+             fun ⟨ρ, hρ, _⟩ => ⟨ρ, hρ⟩⟩
+    · simp only [List.length_nil, Nat.pow_zero, Nat.one_mul]
+      omega
+  | cons rep rest ih =>
+    intro accEdges hlen
+    unfold dfsPartialErasureArr
+    have hlenF : (markedEdgeFin rep false :: accEdges).length + rest.length = m := by
+      simp only [List.length_cons] at hlen ⊢; omega
+    have hlenT : (markedEdgeFin rep true :: accEdges).length + rest.length = m := by
+      simp only [List.length_cons] at hlen ⊢; omega
+    have ihF := ih (markedEdgeFin rep false :: accEdges) hlenF
+    have ihT := ih (markedEdgeFin rep true :: accEdges) hlenT
+    rcases hdF : dfsPartialErasureArr rest (markedEdgeFin rep false :: accEdges) with ⟨okF, wkF⟩
+    rcases hdT : dfsPartialErasureArr rest (markedEdgeFin rep true :: accEdges) with ⟨okT, wkT⟩
+    rw [hdF] at ihF
+    rw [hdT] at ihT
+    dsimp only at ihF ihT ⊢
+    refine ⟨?_, ?_⟩
+    · rw [Bool.or_eq_true, ihF.1, ihT.1]
+      constructor
+      · rintro (⟨ρ, hF, hrest⟩ | ⟨ρ, hT, hrest⟩)
+        · refine ⟨ρ, fun e he => hF e (List.mem_cons_of_mem _ he), fun r' hr' => ?_⟩
+          rcases List.mem_cons.mp hr' with rfl | htail
+          · exact Or.inl ((marked_iff_edge_neq ρ r' false).mpr (hF _ (List.mem_cons_self ..)))
+          · exact hrest r' htail
+        · refine ⟨ρ, fun e he => hT e (List.mem_cons_of_mem _ he), fun r' hr' => ?_⟩
+          rcases List.mem_cons.mp hr' with rfl | htail
+          · exact Or.inr ((marked_iff_edge_neq ρ r' true).mpr (hT _ (List.mem_cons_self ..)))
+          · exact hrest r' htail
+      · rintro ⟨ρ, hacc, hall⟩
+        have hrep : Mixed ρ rep := hall rep (List.mem_cons_self ..)
+        have hrest : AllMixed ρ rest := fun r' hr' => hall r' (List.mem_cons_of_mem rep hr')
+        rcases hrep with h1 | h2
+        · refine Or.inl ⟨ρ, ?_, hrest⟩
+          intro e he
+          rcases List.mem_cons.mp he with rfl | htail
+          · exact (marked_iff_edge_neq ρ rep false).mp h1
+          · exact hacc e htail
+        · refine Or.inr ⟨ρ, ?_, hrest⟩
+          intro e he
+          rcases List.mem_cons.mp he with rfl | htail
+          · exact (marked_iff_edge_neq ρ rep true).mp h2
+          · exact hacc e htail
+    · rw [List.length_cons, Nat.pow_succ, Nat.mul_comm (2 ^ rest.length) 2, Nat.two_mul,
+          Nat.add_mul]
+      omega
+
+/-- **Quantitative `r`-Erased-Mark Indexed-Array Store Theorem (`solvePartialErasureArr_spec`):**
+    For EVERY `n : Nat` and EVERY `sys : PartiallyMarkedSys n` with `m = sys.totalReports` total
+    reports and `r = sys.erased.length` erased witness marks:
+    1. `(solvePartialErasureArr sys).1 = true ↔ PartiallyMarkedSat sys` (exact decision).
+    2. `(solvePartialErasureArr sys).2 ≤ 2 ^ r * (13 * n + 21 * m + 7)` indexed-array store and
+       list operations (counting every `Array.replicate` cell initialization, indexed `Array` read,
+       linearly-threaded `Array.set` write, frontier stack push/pop, edge check, and DFS `cons` step;
+       executes in `O(2^r (n + m))` under unit-cost indexed-array access). -/
+theorem solvePartialErasureArr_spec {n : Nat} (sys : PartiallyMarkedSys n) :
+    ((solvePartialErasureArr sys).1 = true ↔ PartiallyMarkedSat sys) ∧
+    (solvePartialErasureArr sys).2 ≤
+      2 ^ sys.erased.length * (13 * n + 21 * sys.totalReports + 7) := by
+  have hsup := buildSuppliedEdges_spec sys.supplied
+  unfold solvePartialErasureArr
+  rcases hbs : buildSuppliedEdges sys.supplied with ⟨supEdges, wkSup⟩
+  rw [hbs] at hsup
+  dsimp only at hsup ⊢
+  have hlen : supEdges.length + sys.erased.length = sys.totalReports := by
+    rw [hsup.1, List.length_map]; rfl
+  have hdfs := dfsPartialErasureArr_spec sys.totalReports sys.erased supEdges hlen
+  rcases hdd : dfsPartialErasureArr sys.erased supEdges with ⟨ok, wkDfs⟩
+  rw [hdd] at hdfs
+  dsimp only at hdfs ⊢
+  have hsup_le_m : sys.supplied.length ≤ sys.totalReports := by
+    unfold PartiallyMarkedSys.totalReports; omega
+  have hpow_pos : 1 ≤ 2 ^ sys.erased.length := Nat.one_le_pow _ _ (by decide)
+  have h2m_le : 2 * sys.totalReports ≤ 2 ^ sys.erased.length * (2 * sys.totalReports) := by
+    have := Nat.mul_le_mul_right (2 * sys.totalReports) hpow_pos
+    simpa using this
+  refine ⟨?_, ?_⟩
+  · rw [hdfs.1, hsup.1]
+    constructor
+    · rintro ⟨ρ, hedges, hmix⟩
+      refine ⟨ρ, fun sw hsw => ?_, hmix⟩
+      exact (marked_iff_edge_neq ρ sw.1 sw.2).mpr
+        (hedges _ (List.mem_map.mpr ⟨sw, hsw, rfl⟩))
+    · rintro ⟨ρ, hsupM, hmix⟩
+      refine ⟨ρ, fun e he => ?_, hmix⟩
+      obtain ⟨sw, hsw, rfl⟩ := List.mem_map.mp he
+      exact (marked_iff_edge_neq ρ sw.1 sw.2).mp (hsupM sw hsw)
+  · have hrhs : 2 ^ sys.erased.length * (13 * n + 19 * sys.totalReports + 7) +
+        2 ^ sys.erased.length * (2 * sys.totalReports) =
+        2 ^ sys.erased.length * (13 * n + 21 * sys.totalReports + 7) := by
+      rw [← Nat.mul_add]
+      congr 1
+      omega
+    omega
+
+/-- **Indexed-Array Constant & Logarithmic Erasure Corollaries (`quantitative_erasure_regimes_arr`):**
+    1. When `r ≤ c` (constant erased marks), indexed-array store operations satisfy
+       `(solvePartialErasureArr sys).2 ≤ 2 ^ c * (13 * n + 21 * m + 7)`.
+    2. When `2 ^ r ≤ (n + m + 1) ^ k` (in particular `r ≤ log₂(n + m + 1)` at `k = 1`), store
+       operations satisfy `(solvePartialErasureArr sys).2 ≤ (n + m + 1) ^ k * (13 * n + 21 * m + 7)`. -/
+theorem quantitative_erasure_regimes_arr {n : Nat} (sys : PartiallyMarkedSys n) :
+    (∀ c : Nat, sys.erased.length ≤ c →
+      (solvePartialErasureArr sys).2 ≤ 2 ^ c * (13 * n + 21 * sys.totalReports + 7)) ∧
+    (∀ k : Nat, 2 ^ sys.erased.length ≤ (n + sys.totalReports + 1) ^ k →
+      (solvePartialErasureArr sys).2 ≤
+        (n + sys.totalReports + 1) ^ k * (13 * n + 21 * sys.totalReports + 7)) := by
+  have hwk := (solvePartialErasureArr_spec sys).2
   refine ⟨?_, ?_⟩
   · intro c hle
     exact Nat.le_trans hwk

@@ -6,8 +6,8 @@
   "build_command": "lake build",
   "audit_command": "lake env lean <temp_probe.lean>",
   "modules_checked": 8,
-  "total_public_theorems": 385,
-  "total_zero_axiom_theorems": 91,
+  "total_public_theorems": 387,
+  "total_zero_axiom_theorems": 92,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -1264,9 +1264,9 @@
     },
     "FromU0ToComputation.BoundaryProjectionBridge": {
       "source": "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/BoundaryProjectionBridge.lean",
-      "source_sha256": "ed3a7ce6a70aff2c71bff046d5494f11c1b84147e134f1f8710c149058c58368",
-      "theorems_checked": 9,
-      "zero_axiom_theorems": 2,
+      "source_sha256": "14123d0c4919ed242bd1b777c737392c682d5bf46ff13a3f4f74ae1f74ff6e37",
+      "theorems_checked": 11,
+      "zero_axiom_theorems": 3,
       "observed_axioms": [
         "Quot.sound",
         "propext"
@@ -1274,32 +1274,37 @@
       "disallowed_axioms": {},
       "missing_declarations": [],
       "dependencies": {
-        "FromU0ToComputation.BoundaryProjectionBridge.sigmaNat_add": [],
-        "FromU0ToComputation.BoundaryProjectionBridge.finSum_zero": [
+        "sigmaNat_add": [],
+        "finSum_zero": [
           "propext"
         ],
-        "FromU0ToComputation.BoundaryProjectionBridge.finSum_congr": [],
-        "FromU0ToComputation.BoundaryProjectionBridge.pushforward_comp": [
+        "finSum_congr": [],
+        "pushforward_comp": [
           "propext"
         ],
-        "FromU0ToComputation.BoundaryProjectionBridge.pushforward_hom": [
+        "pushforward_hom": [
           "propext"
         ],
-        "FromU0ToComputation.BoundaryProjectionBridge.support_pushforward_commutes": [
+        "support_pushforward_commutes": [
           "propext"
         ],
-        "FromU0ToComputation.BoundaryProjectionBridge.signed_and_gi_cancellation_break_support": [
+        "signed_and_gi_cancellation_break_support": [
           "Quot.sound",
           "propext"
         ],
-        "FromU0ToComputation.BoundaryProjectionBridge.swap2_schedule_vs_history_class_counts": [
+        "swap2_schedule_vs_history_class_counts": [
           "Quot.sound",
           "propext"
         ],
-        "FromU0ToComputation.BoundaryProjectionBridge.fibre_descent_vs_fibre_aggregation": [
+        "fibre_descent_vs_fibre_aggregation": [
           "Quot.sound",
           "propext"
-        ]
+        ],
+        "pathListPushforward_length_eq_nat": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ordered_list_pushforward_noncomm_counterexample": []
       }
     }
   }

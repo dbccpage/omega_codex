@@ -1,10 +1,10 @@
 {
   "toolchain": "leanprover/lean4:v4.33.0",
   "modules_checked": 16,
-  "total_public_theorems": 459,
-  "total_zero_axiom_theorems": 76,
-  "total_receipt_theorems_including_private": 727,
-  "total_receipt_zero_axiom_including_private": 149,
+  "total_public_theorems": 470,
+  "total_zero_axiom_theorems": 78,
+  "total_receipt_theorems_including_private": 744,
+  "total_receipt_zero_axiom_including_private": 151,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -105,7 +105,7 @@
       "source": "lean4/Computation/DifferencePatchAlgebra.lean",
       "source_sha256": "75072881bd8b60adeed2d248bb70ad0a3de304dcb2f44f38e06fcb7714acee96",
       "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_difference_patch_algebra_verification.json",
-      "theorems_checked": 20,
+      "theorems_checked": 15,
       "all_theorems_in_receipt": 27,
       "zero_axiom_theorems": 4,
       "all_zero_axiom_in_receipt": 7,
@@ -119,26 +119,6 @@
         "allMixed_flip": [],
         "boundaryRealized_poleFlip_invariant": [
           "propext"
-        ],
-        "splitNae_nil": [
-          "propext",
-          "Quot.sound"
-        ],
-        "splitNae_one": [
-          "propext",
-          "Quot.sound"
-        ],
-        "splitNae_two": [
-          "propext",
-          "Quot.sound"
-        ],
-        "splitNae_three": [
-          "propext",
-          "Quot.sound"
-        ],
-        "splitNae_cons4": [
-          "propext",
-          "Quot.sound"
         ],
         "splitNae_mono": [
           "propext",
@@ -1481,12 +1461,12 @@
     },
     "Computation.ShortcutsAndQuantitativeErasure": {
       "source": "lean4/Computation/ShortcutsAndQuantitativeErasure.lean",
-      "source_sha256": "97c08842e1415d2d554b10a5071accdf270857f153bde9abef27ab3099bc8d3c",
+      "source_sha256": "af8e41151d60d8c4ceda05945d92cba35ce8baea64c73bb4287053934c643926",
       "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_shortcuts_and_quantitative_erasure_verification.json",
-      "theorems_checked": 24,
-      "all_theorems_in_receipt": 36,
-      "zero_axiom_theorems": 2,
-      "all_zero_axiom_in_receipt": 5,
+      "theorems_checked": 36,
+      "all_theorems_in_receipt": 49,
+      "zero_axiom_theorems": 3,
+      "all_zero_axiom_in_receipt": 6,
       "observed_axioms": [
         "Quot.sound",
         "propext"
@@ -1579,15 +1559,60 @@
         "quantitative_erasure_regimes": [
           "propext",
           "Quot.sound"
+        ],
+        "functional_closure_lookup_depth_counterexample": [],
+        "SizedArr.replicate_toFn": [
+          "propext",
+          "Quot.sound"
+        ],
+        "SizedArr.set_toFn": [
+          "propext",
+          "Quot.sound"
+        ],
+        "buildAdjArr_spec": [
+          "propext",
+          "Quot.sound"
+        ],
+        "scanAdjNeighborsArr_refines": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bfsQueueLoopArr_refines": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bfsSweepVerticesArr_refines": [
+          "propext",
+          "Quot.sound"
+        ],
+        "checkEdgesArr_spec": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bipartiteAdjCheckArr_spec": [
+          "propext",
+          "Quot.sound"
+        ],
+        "buildSuppliedEdges_spec": [
+          "propext",
+          "Quot.sound"
+        ],
+        "solvePartialErasureArr_spec": [
+          "propext",
+          "Quot.sound"
+        ],
+        "quantitative_erasure_regimes_arr": [
+          "propext",
+          "Quot.sound"
         ]
       }
     },
     "Computation.SparseCountingCompiler": {
       "source": "lean4/Computation/SparseCountingCompiler.lean",
-      "source_sha256": "9921bb30f79d23a03c1adfc212b763480b1d78a37cc09a1d650a78008ebff0ab",
+      "source_sha256": "3336ac7ed18c81449f910b9b9f31f988917105dd2b2a2304abc05fa7a42bc683",
       "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_sparse_counting_compiler_verification.json",
-      "theorems_checked": 39,
-      "all_theorems_in_receipt": 61,
+      "theorems_checked": 41,
+      "all_theorems_in_receipt": 63,
       "zero_axiom_theorems": 0,
       "all_zero_axiom_in_receipt": 6,
       "observed_axioms": [
@@ -1741,6 +1766,14 @@
           "propext",
           "Quot.sound"
         ],
+        "encodeHypergraphBin_length_le": [
+          "propext",
+          "Quot.sound"
+        ],
+        "encodeReportBin_unit_example": [
+          "propext",
+          "Quot.sound"
+        ],
         "verifyColoringLinear_spec": [
           "propext",
           "Quot.sound"
@@ -1753,12 +1786,12 @@
     },
     "Computation.BoundaryProjectionBridge": {
       "source": "lean4/Computation/BoundaryProjectionBridge.lean",
-      "source_sha256": "160996915ff0f9c3151e3d4c232e39bc40b01a73fc78488709993724888e3d64",
+      "source_sha256": "d76f951b7aa0c986686c29fd0b7c5ea5d20a65166687a0f3a2c86224b89accfd",
       "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_boundary_projection_bridge_verification.json",
-      "theorems_checked": 11,
-      "all_theorems_in_receipt": 15,
-      "zero_axiom_theorems": 1,
-      "all_zero_axiom_in_receipt": 2,
+      "theorems_checked": 13,
+      "all_theorems_in_receipt": 17,
+      "zero_axiom_theorems": 2,
+      "all_zero_axiom_in_receipt": 3,
       "observed_axioms": [
         "Quot.sound",
         "propext"
@@ -1798,7 +1831,12 @@
         "fibre_descent_vs_fibre_aggregation": [
           "propext",
           "Quot.sound"
-        ]
+        ],
+        "pathListPushforward_length_eq_nat": [
+          "propext",
+          "Quot.sound"
+        ],
+        "ordered_list_pushforward_noncomm_counterexample": []
       }
     }
   }

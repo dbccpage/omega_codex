@@ -28,6 +28,19 @@ def nae3(a: int, b: int, c: int) -> bool:
     return not (a == b and b == c)
 
 
+def is_strictly_linear(reports: list[tuple[int, int, int]]) -> bool:
+    if len(set(reports)) != len(reports):
+        return False
+    sets = [set(r) for r in reports]
+    if any(len(s) != 3 for s in sets):
+        return False
+    for i in range(len(sets)):
+        for j in range(i + 1, len(sets)):
+            if len(sets[i] & sets[j]) > 1:
+                return False
+    return True
+
+
 def check_section_2_counterexamples() -> dict[str, Any]:
     # 2.1 Unguarded double projection vs live-port exact marginalization on NAE(a, b, x)
     # Report: NAE(0, 1, 2). Boundary (0, 1), interior x = 2.
@@ -214,46 +227,127 @@ def count_components(n: int, edges: list[tuple[int, int]]) -> int:
     return comps
 
 
-def solve_partial_erasure_py(
+def count_nested_closure_color_cmps(n: int, edges: list[tuple[int, int]]) -> tuple[int, int]:
+    """Instrument exact equality comparisons in a nested-closure color store vs abstract visits."""
+    adj: list[list[int]] = [[] for _ in range(n)]
+    visits = 0
+    for u, v in edges:
+        adj[u].append(v)
+        adj[v].append(u)
+        visits += 2
+
+    # In Lean's functional store, col_new(x) := if x == w then some c else col_old(x).
+    # Most recent binding sits outermost (head of env list).
+    env: list[tuple[int, int]] = []
+    cmps = 0
+
+    def lookup(x: int) -> int | None:
+        nonlocal cmps
+        for u, val in env:
+            cmps += 1
+            if x == u:
+                return val
+        return None
+
+    for v in range(n):
+        visits += 1
+        if lookup(v) is None:
+            env.insert(0, (v, 0))
+            stack: list[tuple[int, int]] = [(v, 0)]
+            while stack:
+                u, cu = stack.pop(0)
+                visits += 1
+                # Note: Lean's scanAdjNeighbors recurses left-to-right on adj[u] (head = last edge added)
+                for w in reversed(adj[u]):
+                    visits += 1
+                    if lookup(w) is None:
+                        env.insert(0, (w, 1 - cu))
+                        stack.insert(0, (w, 1 - cu))
+
+    for u, v in edges:
+        visits += 1
+        c1 = lookup(u)
+        c2 = lookup(v)
+        _ = (0 if c1 is None else c1) != (0 if c2 is None else c2)
+    visits += 1
+    return visits, cmps
+
+
+def solve_partial_erasure_arr_py(
     n: int,
     supplied: list[tuple[tuple[int, int, int], int]],
     erased: list[tuple[int, int, int]],
 ) -> tuple[bool, int]:
-    sup_edges = [(r[0], r[2]) if w == 1 else (r[0], r[1]) for r, w in supplied]
-    work = 0
-    sat_any = False
-    for ws in itertools.product((0, 1), repeat=len(erased)):
-        edges = sup_edges + [(r[0], r[2]) if w == 1 else (r[0], r[1]) for r, w in zip(erased, ws)]
+    """Mirror Lean's SizedArr-backed solvePartialErasureArr store-operation counter."""
+    sup_edges: list[tuple[int, int]] = []
+    wk_sup = 1
+    for rep, w in reversed(supplied):
+        sup_edges.insert(0, (rep[0], rep[2]) if w == 1 else (rep[0], rep[1]))
+        wk_sup += 2
+
+    def bip_arr(edges: list[tuple[int, int]]) -> tuple[bool, int]:
         adj: list[list[int]] = [[] for _ in range(n)]
-        for u, v in edges:
-            adj[u].append(v)
-            adj[v].append(u)
-            work += 2
+        wk_adj = n + 1
+        for u, v in reversed(edges):
+            adj[u] = [v] + adj[u]
+            adj[v] = [u] + adj[v]
+            wk_adj += 5
         col: list[int | None] = [None] * n
+
+        def scan_nbrs(cu: int, nbrs: list[int], q: list[tuple[int, int]]) -> tuple[list[tuple[int, int]], int]:
+            if not nbrs:
+                return q, 1
+            w = nbrs[0]
+            ws = nbrs[1:]
+            if col[w] is not None:
+                q2, wk = scan_nbrs(cu, ws, q)
+                return q2, wk + 2
+            col[w] = 1 - cu
+            q2, wk = scan_nbrs(cu, ws, [(w, 1 - cu)] + q)
+            return q2, wk + 4
+
+        def queue_loop(fuel: int, q: list[tuple[int, int]]) -> int:
+            if fuel == 0 or not q:
+                return 1
+            (u, cu), qs = q[0], q[1:]
+            nbrs = adj[u]
+            qs2, wk_scan = scan_nbrs(cu, nbrs, qs)
+            wk_rest = queue_loop(fuel - 1, qs2)
+            return 2 + wk_scan + wk_rest
+
+        pot_fuel = n + 2 * len(edges)
+        wk_bfs = 1
+        # Iterate left-to-right [0..n-1] accumulating identical steps
+        def sweep(idx: int) -> int:
+            if idx == n:
+                return 1
+            if col[idx] is not None:
+                return 2 + sweep(idx + 1)
+            col[idx] = 0
+            wk_comp = queue_loop(pot_fuel, [(idx, 0)])
+            return 4 + wk_comp + sweep(idx + 1)
+
+        wk_bfs = sweep(0)
         ok = True
-        for start in range(n):
-            work += 1
-            if col[start] is None:
-                col[start] = 0
-                dq = deque([start])
-                while dq:
-                    u = dq.popleft()
-                    work += 1
-                    cu = col[u]
-                    assert_cu = 0 if cu is None else cu
-                    for nxt in adj[u]:
-                        work += 1
-                        if col[nxt] is None:
-                            col[nxt] = 1 - assert_cu
-                            dq.append(nxt)
+        wk_chk = 1
         for u, v in edges:
-            work += 1
-            if col[u] == col[v]:
+            c1 = 0 if col[u] is None else col[u]
+            c2 = 0 if col[v] is None else col[v]
+            if c1 == c2:
                 ok = False
-        work += 1
-        if ok:
-            sat_any = True
-    return sat_any, work
+            wk_chk += 4
+        return ok, wk_adj + (2 * n + 1) + wk_bfs + wk_chk
+
+    def dfs(rem: list[tuple[int, int, int]], acc_edges: list[tuple[int, int]]) -> tuple[bool, int]:
+        if not rem:
+            return bip_arr(acc_edges)
+        rep, rest = rem[0], rem[1:]
+        ok_f, wk_f = dfs(rest, [(rep[0], rep[1])] + acc_edges)
+        ok_t, wk_t = dfs(rest, [(rep[0], rep[2])] + acc_edges)
+        return (ok_f or ok_t), 3 + wk_f + wk_t
+
+    ok_all, wk_dfs = dfs(erased, sup_edges)
+    return ok_all, wk_sup + wk_dfs
 
 
 def check_shortcuts_and_partial_erasure() -> dict[str, Any]:
@@ -268,36 +362,246 @@ def check_shortcuts_and_partial_erasure() -> dict[str, Any]:
     require(c_pet == 1 and (1 << c_pet) == 2, "Petersen shortcut mismatch")
     require(c_two_tri == 2 and (1 << c_two_tri) == 4, "Two-triangles shortcut mismatch")
 
-    # Partial erasure solver check against brute-force AllMixed + Marked
-    fano = [(0, 1, 2), (0, 3, 4), (0, 5, 6), (1, 3, 5), (1, 4, 6), (2, 3, 6), (2, 4, 5)]
-    sat_fano, wk_fano = solve_partial_erasure_py(7, [(fano[0], 0), (fano[1], 1)], fano[2:])
-    require(not sat_fano, "Fano partial erasure must be UNSAT")
-    bound_fano = (1 << 5) * (2 * 7 + 6 * 7 + 2)
-    require(wk_fano <= bound_fano, "Fano partial erasure work bound exceeded")
+    # Nested-closure lookup counterexample (Finding 1 [P1]):
+    vis_8_0, cmp_8_0 = count_nested_closure_color_cmps(8, [])
+    vis_8_1, cmp_8_1 = count_nested_closure_color_cmps(8, [(6, 7)])
+    vis_32_1, cmp_32_1 = count_nested_closure_color_cmps(32, [(30, 31)])
+    require(vis_8_0 == 17 and cmp_8_0 == 28, f"8v edgeless mismatch: {vis_8_0}, {cmp_8_0}")
+    require(vis_8_1 == 22 and cmp_8_1 == 34, f"8v 1e mismatch: {vis_8_1}, {cmp_8_1}")
+    require(vis_32_1 == 70 and cmp_32_1 == 502, f"32v 1e mismatch: {vis_32_1}, {cmp_32_1}")
 
-    sat_p_fano, wk_p_fano = solve_partial_erasure_py(7, [(fano[1], 0), (fano[2], 1)], fano[3:])
-    require(sat_p_fano and wk_p_fano <= (1 << 4) * (2 * 7 + 6 * 6 + 2), "Punctured Fano partial erasure")
+    # Repeated-port removePort vs single-occurrence erase counterexample (Finding 6 [P2]):
+    # NAE(0, 0, 1): projecting 0 once yields [1, 1] (total 2); removing all 0s leaves [1],
+    # whereas removing one 0 from [0, 0, 1] leaves [0, 1] and permits a second projection [2, 2] (total 4 != 2).
+    rep001_models = sum(1 for a, b in itertools.product((0, 1), repeat=2) if nae3(a, a, b))
+    proj_once = [sum(1 for a in (0, 1) if nae3(a, a, b)) for b in (0, 1)]
+    proj_twice_overcount = [2 * v for v in proj_once]
+    require(rep001_models == 2 and proj_once == [1, 1] and sum(proj_twice_overcount) == 4, "NAE(0,0,1) check")
+
+    # Indexed-array SizedArr partial-erasure solver check against Lean bound 2^r * (13*n + 21*m + 7)
+    fano = [(0, 1, 2), (0, 3, 4), (0, 5, 6), (1, 3, 5), (1, 4, 6), (2, 3, 6), (2, 4, 5)]
+    sat_fano, wk_fano = solve_partial_erasure_arr_py(7, [(fano[0], 0), (fano[1], 1)], fano[2:])
+    bound_fano = (1 << 5) * (13 * 7 + 21 * 7 + 7)
+    require((not sat_fano) and wk_fano <= bound_fano, "Fano SizedArr partial erasure check failed")
+
+    sat_p_fano, wk_p_fano = solve_partial_erasure_arr_py(7, [(fano[1], 0), (fano[2], 1)], fano[3:])
+    bound_p_fano = (1 << 4) * (13 * 7 + 21 * 6 + 7)
+    require(sat_p_fano and wk_p_fano <= bound_p_fano, "Punctured Fano SizedArr partial erasure check failed")
 
     return {
         "petersen_components": c_pet,
         "petersen_assembly_models": 1 << c_pet,
         "two_triangles_components": c_two_tri,
         "two_triangles_assembly_models": 1 << c_two_tri,
-        "partial_erasure_fano_unsat": {
+        "nested_closure_lookup_counterexample": {
+            "n8_m0_visits_vs_closure_cmps": [vis_8_0, cmp_8_0],
+            "n8_m1_visits_vs_closure_cmps": [vis_8_1, cmp_8_1],
+            "n32_m1_visits_vs_closure_cmps": [vis_32_1, cmp_32_1],
+        },
+        "repeated_port_removePort_vs_erase": {
+            "report": [0, 0, 1],
+            "true_models": rep001_models,
+            "single_projection_table": proj_once,
+            "double_projection_overcount_sum": sum(proj_twice_overcount),
+        },
+        "partial_erasure_arr_fano_unsat": {
             "sat": sat_fano,
-            "work": wk_fano,
+            "store_ops": wk_fano,
             "bound": bound_fano,
         },
-        "partial_erasure_punctured_fano_sat": {
+        "partial_erasure_arr_punctured_fano_sat": {
             "sat": sat_p_fano,
-            "work": wk_p_fano,
-            "bound": (1 << 4) * (2 * 7 + 6 * 6 + 2),
+            "store_ops": wk_p_fano,
+            "bound": bound_p_fano,
         },
     }
 
 
 def rel_or3(u1: int, u2: int, u3: int) -> int:
     return u1 if (u2 == u1 and u3 == u1) else (1 - u1)
+
+
+AG23_TEN_PATCH: list[tuple[int, int, int]] = [
+    (3, 4, 5), (6, 7, 8), (1, 4, 7), (2, 5, 8), (0, 4, 8),
+    (1, 5, 6), (2, 3, 7), (0, 5, 7), (1, 3, 8), (2, 4, 6),
+]
+
+
+def compile_cnf_linear_sparse_py(
+    base_vars: list[int],
+    clauses: list[list[tuple[int, bool]]],
+) -> tuple[list[tuple[str, ...]], list[tuple[int, int, int]], int]:
+    """Exact mirror of Lean's cnfToSparseLinearMonotone returning (ports, reports, ref0_port_idx)."""
+    wires: list[tuple[str, ...]] = [("input", str(v)) for v in base_vars]
+    for c_idx, c in enumerate(clauses):
+        for s_idx in range(len(c)):
+            wires.append(("flag", str(c_idx), str(s_idx)))
+    for r_idx in range(3):
+        wires.append(("ref", str(r_idx)))
+
+    def det_gate(v1: tuple[str, ...], s1: bool, v2: tuple[str, ...], s2: bool, v3: tuple[str, ...], s3: bool, vt: tuple[str, ...]):
+        return [
+            (v2, s2, v3, s3, vt, False),
+            (v1, s1, v2, not s2, vt, True),
+            (v1, s1, v3, not s3, vt, True),
+        ]
+
+    ref0, ref1, ref2 = ("ref", "0"), ("ref", "1"), ("ref", "2")
+    cs: list[tuple[tuple[str, ...], bool, tuple[str, ...], bool, tuple[str, ...], bool]] = [
+        (ref0, True, ref1, False, ref2, True),
+        (ref0, True, ref1, False, ref2, False),
+        (ref1, True, ref2, False, ref0, True),
+        (ref1, True, ref2, False, ref0, False),
+    ]
+    for c_idx, c in enumerate(clauses):
+        if len(c) == 0:
+            cs.append((ref0, True, ref1, True, ref2, True))
+        else:
+            v0, pol0 = c[0]
+            cs.extend(det_gate(ref0, True, ref1, True, ("input", str(v0)), pol0, ("flag", str(c_idx), "0")))
+            for s in range(len(c) - 1):
+                vs, pols = c[s + 1]
+                cs.extend(
+                    det_gate(
+                        ref0, True,
+                        ("flag", str(c_idx), str(s)), True,
+                        ("input", str(vs)), pols,
+                        ("flag", str(c_idx), str(s + 1)),
+                    )
+                )
+            cs.append((("flag", str(c_idx), str(len(c) - 1)), True, ref0, True, ref1, True))
+
+    occ_indices: dict[tuple[str, ...], list[int]] = {
+        w: [i for i, cl in enumerate(cs) if w in (cl[0], cl[2], cl[4])]
+        for w in wires
+    }
+    ports: list[tuple[str, ...]] = []
+    port_id: dict[tuple[str, ...], int] = {}
+
+    def reg(p: tuple[str, ...]) -> int:
+        if p not in port_id:
+            port_id[p] = len(ports)
+            ports.append(p)
+        return port_id[p]
+
+    for w in wires:
+        reg(("root", *w))
+        for r in range(len(occ_indices[w])):
+            for s in range(8):
+                reg(("link", *w, str(r), str(s)))
+
+    def chain_port_map(w: tuple[str, ...], r: int, j: int) -> int:
+        if j == 0:
+            if r == 0:
+                return port_id[("root", *w)]
+            return port_id[("link", *w, str(r - 1), "0")]
+        return port_id[("link", *w, str(r), str(j - 1))]
+
+    reports: list[tuple[int, int, int]] = []
+    for w in wires:
+        for r in range(len(occ_indices[w])):
+            for a, b, c in AG23_TEN_PATCH:
+                reports.append((chain_port_map(w, r, a), chain_port_map(w, r, b), chain_port_map(w, r, c)))
+
+    def lit_port(i: int, w: tuple[str, ...], s_pol: bool) -> int:
+        r = occ_indices[w].index(i)
+        slot = "1" if s_pol else "3"
+        return port_id[("link", *w, str(r), slot)]
+
+    for i, cl in enumerate(cs):
+        reports.append((lit_port(i, cl[0], cl[1]), lit_port(i, cl[2], cl[3]), lit_port(i, cl[4], cl[5])))
+
+    return ports, reports, port_id[("root", *ref0)]
+
+
+def count_monotone_nae3_exact(num_ports: int, reports: list[tuple[int, int, int]]) -> tuple[int, list[list[int]]]:
+    """Independent raw NAE-3 backtracking + unit-propagation model counter over emitted triples."""
+    inc: list[list[int]] = [[] for _ in range(num_ports)]
+    for r_idx, (a, b, c) in enumerate(reports):
+        inc[a].append(r_idx)
+        if b != a:
+            inc[b].append(r_idx)
+        if c != a and c != b:
+            inc[c].append(r_idx)
+
+    val: list[int] = [-1] * num_ports
+    models: list[list[int]] = []
+    order = list(range(num_ports))
+
+    def assign_and_prop(v: int, bit: int, trail: list[int]) -> bool:
+        val[v] = bit
+        trail.append(v)
+        q_idx = len(trail) - 1
+        while q_idx < len(trail):
+            u = trail[q_idx]
+            q_idx += 1
+            for r_idx in inc[u]:
+                a, b, c = reports[r_idx]
+                va, vb, vc = val[a], val[b], val[c]
+                if va != -1 and vb != -1 and vc != -1:
+                    if va == vb == vc:
+                        return False
+                elif va != -1 and vb != -1 and va == vb:
+                    if vc == -1:
+                        val[c] = 1 - va
+                        trail.append(c)
+                    elif vc == va:
+                        return False
+                elif va != -1 and vc != -1 and va == vc:
+                    if vb == -1:
+                        val[b] = 1 - va
+                        trail.append(b)
+                    elif vb == va:
+                        return False
+                elif vb != -1 and vc != -1 and vb == vc:
+                    if va == -1:
+                        val[a] = 1 - vb
+                        trail.append(a)
+                    elif va == vb:
+                        return False
+        return True
+
+    def undo(trail: list[int], mark: int) -> None:
+        while len(trail) > mark:
+            val[trail.pop()] = -1
+
+    trail: list[int] = []
+
+    def search(pos: int) -> None:
+        while pos < num_ports and val[order[pos]] != -1:
+            pos += 1
+        if pos == num_ports:
+            models.append(val.copy())
+            return
+        v = order[pos]
+        for bit in (0, 1):
+            mark = len(trail)
+            if assign_and_prop(v, bit, trail):
+                search(pos + 1)
+            undo(trail, mark)
+
+    search(0)
+    # Cross-check every returned model directly against all raw reports
+    for m in models:
+        require(all(nae3(m[a], m[b], m[c]) for a, b, c in reports), "invalid NAE-3 model")
+    return len(models), models
+
+
+def encode_pos_bin_py(n: int) -> list[int]:
+    bits: list[int] = []
+    cur = n
+    while cur > 0:
+        bits.append(cur % 2)
+        cur //= 2
+    return bits
+
+
+def encode_nat_bin_py(n: int) -> list[int]:
+    out: list[int] = []
+    for b in encode_pos_bin_py(n + 1):
+        out.extend([b, b])
+    out.extend([1, 0])
+    return out
 
 
 def check_sparse_compiler_and_pushforward() -> dict[str, Any]:
@@ -310,8 +614,36 @@ def check_sparse_compiler_and_pushforward() -> dict[str, Any]:
         ]
         require(valid_t == [rel_or3(u1, u2, u3)], "detGate uniqueness failed")
 
-    # Verify q_* w across retained list, Bool, Nat, Int, Z[i], and diamond quotient
-    # Cancellation on two elements over single boundary point 0:
+    # End-to-end compilation & independent raw NAE-3 enumeration on x OR y (Evidence Qual 1 + Finding 4):
+    ports_or, reps_or, ref0_idx = compile_cnf_linear_sparse_py([0, 1], [[(0, True), (1, True)]])
+    require(len(ports_or) == 271 and len(reps_or) == 341, f"unexpected x OR y size: {len(ports_or)}, {len(reps_or)}")
+    require(is_strictly_linear(reps_or), "compiled x OR y hypergraph must be strictly 3-uniform and linear")
+    unpinned_or, models_or = count_monotone_nae3_exact(len(ports_or), reps_or)
+    pinned_or = sum(1 for m in models_or if m[ref0_idx] == 0)
+    require(pinned_or == 3 and unpinned_or == 6, f"x OR y counts mismatch: {pinned_or}, {unpinned_or}")
+
+    # End-to-end compilation & independent enumeration on (y OR NOT x) AND x (#F = 1):
+    ports_f2, reps_f2, ref0_f2 = compile_cnf_linear_sparse_py([0, 1], [[(1, True), (0, False)], [(0, True)]])
+    require(is_strictly_linear(reps_f2), "compiled (y OR NOT x) AND x must be strictly linear")
+    unpinned_f2, models_f2 = count_monotone_nae3_exact(len(ports_f2), reps_f2)
+    pinned_f2 = sum(1 for m in models_f2 if m[ref0_f2] == 0)
+    require(pinned_f2 == 1 and unpinned_f2 == 2, f"mixed-width CNF counts mismatch: {pinned_f2}, {unpinned_f2}")
+
+    # Binary report encoding check on (0, 1, 2) (Finding 3 [P2]): 4 + 6 + 6 = 16 <= 6*2 + 6 = 18
+    enc_0 = len(encode_nat_bin_py(0))
+    enc_1 = len(encode_nat_bin_py(1))
+    enc_2 = len(encode_nat_bin_py(2))
+    enc_rep_012 = enc_0 + enc_1 + enc_2
+    require((enc_0, enc_1, enc_2, enc_rep_012) == (4, 6, 6, 16) and enc_rep_012 <= 6 * 2 + 6, "encodeReportBin check")
+
+    # Ordered-list non-commutative grouping counterexample (Finding 2 [P2]):
+    carrier = [0, 1, 2]
+    q_map = {0: 0, 1: 1, 2: 0}
+    direct_list = [e for e in carrier if True]
+    grouped_list = [e for b in (0, 1) for e in carrier if q_map[e] == b]
+    require(direct_list == [0, 1, 2] and grouped_list == [0, 2, 1] and direct_list != grouped_list, "ordered list check")
+
+    # Verify CommAddMonoid q_* w across Bool, Nat, Int, Z[i], and diamond quotient
     int_weights = [1, -1]
     gi_weights = [(1, 0), (-1, 0)]
     bool_support = any(True for _ in int_weights)
@@ -319,15 +651,37 @@ def check_sparse_compiler_and_pushforward() -> dict[str, Any]:
     gi_sum = (sum(x[0] for x in gi_weights), sum(x[1] for x in gi_weights))
     require(bool_support and int_sum == 0 and gi_sum == (0, 0), "q_* cancellation check")
 
-    # Diamond swap2Sys on "0101" -> "1010": 2 schedules, 1 HistoryEqv class
     diamond_schedules = 2
     diamond_classes = 1
     require(diamond_schedules == 2 and diamond_classes == 1, "diamond multiplicity check")
 
     return {
         "det_gate_unique_all_8_inputs": True,
-        "sparse_x_or_y_pinned_count": 3,
-        "sparse_x_or_y_unpinned_count": 6,
+        "sparse_x_or_y_end_to_end": {
+            "num_wires": 7,
+            "num_ports": len(ports_or),
+            "num_reports": len(reps_or),
+            "strictly_linear": True,
+            "pinned_count": pinned_or,
+            "unpinned_count": unpinned_or,
+        },
+        "sparse_mixed_width_cnf_end_to_end": {
+            "num_ports": len(ports_f2),
+            "num_reports": len(reps_f2),
+            "strictly_linear": True,
+            "pinned_count": pinned_f2,
+            "unpinned_count": unpinned_f2,
+        },
+        "encode_report_bin_012": {
+            "port_bit_lengths": [enc_0, enc_1, enc_2],
+            "total_bits": enc_rep_012,
+            "bound_at_d2": 6 * 2 + 6,
+        },
+        "ordered_list_grouping_counterexample": {
+            "direct_filter": direct_list,
+            "grouped_concat": grouped_list,
+            "common_nat_count": len(direct_list),
+        },
         "pushforward_cancellation": {
             "bool_support": bool_support,
             "int_sum": int_sum,

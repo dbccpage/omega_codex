@@ -10142,7 +10142,7 @@
       "module": "Computation.ShortcutsAndQuantitativeErasure",
       "source": "lean4/Computation/ShortcutsAndQuantitativeErasure.lean",
       "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_shortcuts_and_quantitative_erasure_verification.json",
-      "theorems_checked": 36,
+      "theorems_checked": 49,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -10152,7 +10152,7 @@
       "module": "Computation.SparseCountingCompiler",
       "source": "lean4/Computation/SparseCountingCompiler.lean",
       "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_sparse_counting_compiler_verification.json",
-      "theorems_checked": 61,
+      "theorems_checked": 63,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -10162,7 +10162,7 @@
       "module": "Computation.BoundaryProjectionBridge",
       "source": "lean4/Computation/BoundaryProjectionBridge.lean",
       "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_boundary_projection_bridge_verification.json",
-      "theorems_checked": 15,
+      "theorems_checked": 17,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -175309,7 +175309,7 @@
       "status_detail": "LEAN4_VERIFIED",
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "title": "Connected-Component Equality-Assembly Shortcut, Factored Parallel Equality, and Quantitative r-Erased-Mark Solver",
-      "statement": "In lean4/Computation/ShortcutsAndQuantitativeErasure.lean (core-only Lean 4.33.0, 24 public theorems, 2 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): (1) constructs the duplicate-free exhaustive model list allGraphAssemblyModels edges of exact cardinality 2 ^ numComponents n edges (graphAssembly_models_count_eq_two_pow_components) and deduces expanderG_shortcut_beside_contraction (exact model count 2 via numComponents = 1 on expanderG t right beside ContractionDeriv's >= 2^(N_t / 43) lower bound), contrasted with unsatisfiable parity-frustrated triangleParityConflict_unsat; (2) establishes parallel_eq_compact_and_bit_flip_sensitive (k comparisons and 2k-wire single-bit sensitivity beside full-table 2^(2k)); and (3) establishes bipartiteAdjCheck_spec, solvePartialErasure_spec, and quantitative_erasure_regimes deciding PartiallyMarkedSat with r erased witness marks in explicit elementary work <= 2^r * (2n + 6m + 2). Scope: separates representation-specific lower bounds from relation shortcuts; OWE-51 stays OPEN.",
+      "statement": "In lean4/Computation/ShortcutsAndQuantitativeErasure.lean (core-only Lean 4.33.0, 36 public theorems, 3 with zero axioms, 49 receipt-checked theorems, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): (1) constructs the duplicate-free exhaustive model list allGraphAssemblyModels edges of exact cardinality 2 ^ numComponents n edges (graphAssembly_models_count_eq_two_pow_components) and deduces expanderG_shortcut_beside_contraction (exact model count 2 via numComponents = 1 on expanderG t right beside ContractionDeriv's >= 2^(N_t / 43) lower bound), contrasted with unsatisfiable parity-frustrated triangleParityConflict_unsat; (2) establishes parallel_eq_compact_and_bit_flip_sensitive (k comparisons and 2k-wire single-bit sensitivity beside full-table 2^(2k)); and (3) separates the abstract graph-visit counter (solvePartialErasure_spec, paired with functional_closure_lookup_depth_counterexample exhibiting quadratic nested-closure lookup comparisons) from the linearly-threaded SizedArr indexed-array solver (bipartiteAdjCheckArr_spec, solvePartialErasureArr_spec, quantitative_erasure_regimes_arr), which charges every Array.replicate cell initialization, indexed Array read, Array.set write, frontier stack push/pop, edge check, and DFS cons step in <= 2^r * (13n + 21m + 7) store operations under unit-cost indexed-array access. Scope: separates representation-specific lower bounds from relation shortcuts; OWE-51 stays OPEN.",
       "research_map_refs": [
         "N01",
         "N21"
@@ -175358,7 +175358,20 @@
           "bfsSweepVertices_spec",
           "bipartiteAdjCheck_spec",
           "solvePartialErasure_spec",
-          "quantitative_erasure_regimes"
+          "quantitative_erasure_regimes",
+          "functional_closure_lookup_depth_counterexample",
+          "SizedArr.replicate_toFn",
+          "SizedArr.set_toFn",
+          "buildAdjArr_spec",
+          "scanAdjNeighborsArr_refines",
+          "bfsQueueLoopArr_refines",
+          "bfsSweepVerticesArr_refines",
+          "checkEdgesArr_spec",
+          "bipartiteAdjCheckArr_spec",
+          "buildSuppliedEdges_spec",
+          "dfsPartialErasureArr_spec",
+          "solvePartialErasureArr_spec",
+          "quantitative_erasure_regimes_arr"
         ],
         "rust_checks": [],
         "doc_refs": [
@@ -175374,7 +175387,7 @@
       "status_detail": "LEAN4_VERIFIED",
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "title": "Sparse Symmetry-Normalized #P Counting Compiler and Encoded Runtime Accounting",
-      "statement": "In lean4/Computation/SparseCountingCompiler.lean (core-only Lean 4.33.0, 39 public theorems, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): (1) establishes unpinned_count_even_on_nonempty, x_or_y_three_models_unpinned_impossible (refuting raw unpinned x1 compilation of x v y), and finLinWire_unused_flag_doubles_witness (isolating 2^U unused-flag doubling 4 = 2^1 * 2 on (y v ~x) /\\ x); (2) constructs clause-sized deterministic SparseWire (U = 0) and occurrence-sized compileLinearSparse of exact length 31 * cs.length (O(|V| + sum |c|)), establishing sparse_counting_compiler_main (both pinnedSparseModelCount = cnfModelCount and unpinnedSparseModelCount = 2 * cnfModelCount), or2Formula_sparse_counts (3 and 6), and local_machine_sparse_counting on LocalTableau.Machine branch witnesses; and (3) establishes linear ETH exponent transfer eth_linear_vs_quadratic_exponent_transfer, binary encoding bound encodeReportBin_length_le, linear verifier verifyColoringLinear_spec (3 * |rs|), and unary-vs-binary clock separation clock_value_vs_bitlength. Scope: symmetry-normalized counting reduction; OWE-51 stays OPEN.",
+      "statement": "In lean4/Computation/SparseCountingCompiler.lean (core-only Lean 4.33.0, 41 public theorems, 63 receipt-checked theorems, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): (1) establishes unpinned_count_even_on_nonempty, x_or_y_three_models_unpinned_impossible (x OR y has 3 models, obstructing raw unpinned x1 compilation), and finLinWire_unused_flag_doubles_witness (2^U unused-flag factor on (y OR NOT x) AND x); (2) constructs SparseWire V f allocating one deterministic prefix-OR flag .flag cIdx s per literal position s < |c| (|W| = |V| + sum |c| + 3, U = 0 unused padding flags, allSparseWires_length) with cnfToSparseDetSigned and occurrence-indexed compileLinearSparse / cnfToSparseLinearMonotone emitting 31 * cs.length <= 31 * (4 + |f| + 3 * sum |c|) strictly 3-uniform, strictly linear monotone reports satisfying pinnedSparseModelCount = #F and unpinnedSparseModelCount = 2 * #F (sparse_counting_compiler_main, or2Formula_sparse_counts, local_machine_sparse_counting); and (3) establishes elementary size/exponent arithmetic scaling eth_linear_vs_quadratic_exponent_transfer (not quantifying algorithms or ETH), self-delimiting binary report encoding bounds <= 6 * d + 6 per report when port + 1 < 2^d and <= m * (6 * d + 6) overall (encodeReportBin_length_le, encodeHypergraphBin_length_le, encodeReportBin_unit_example: 16 <= 18 bits on (0, 1, 2) at d = 2), array-backed coloring verification in |rs| report steps (verifyColoringLinear_spec), and unary vs binary clock bit-length accounting (clock_value_vs_bitlength). Scope: OWE-51 stays OPEN.",
       "research_map_refs": [
         "N01",
         "N21"
@@ -175447,6 +175460,8 @@
           "eth_linear_vs_quadratic_exponent_transfer",
           "encodePosBin_length_le",
           "encodeReportBin_length_le",
+          "encodeHypergraphBin_length_le",
+          "encodeReportBin_unit_example",
           "verifyColoringLinear_spec",
           "clock_value_vs_bitlength"
         ],
@@ -175464,7 +175479,7 @@
       "status_detail": "LEAN4_VERIFIED",
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "title": "Unified Finite Boundary Projection Across Histories, Support, Counting, Signs, and Gaussian Integers",
-      "statement": "In lean4/Computation/BoundaryProjectionBridge.lean (core-only Lean 4.33.0, 11 public theorems, 1 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx; mirrored in FromU0ToComputation.BoundaryProjectionBridge): defines finite fiber pushforward (pushforward M carrier q w)(b) across retained lists, Bool support, Nat counting, Int signed sums, and BookedPhase.Kernel.GI = Z[i] amplitudes; establishes functoriality pushforward_comp, monoid homomorphism commutation pushforward_hom, positivity commutation support_pushforward_commutes vs Int and Z[i] destructive interference signed_and_phased_cancellation_break_support, ZeroEquivalence quotient fiber weighting schedule_vs_quotient_class_multiplicity and diamond_schedule_vs_class_counts (schedule count 2 vs causal-class count 1), and fibre_descent_vs_fibre_aggregation separating w = wBar o q from marginalization q_* w on twoEdgeTree. Scope: finite algebraic pushforward bridge; OWE-51 stays OPEN.",
+      "statement": "In lean4/Computation/BoundaryProjectionBridge.lean (core-only Lean 4.33.0, 13 public theorems, 2 with zero axioms, 17 receipt-checked theorems, mirrored in FromU0ToComputation.BoundaryProjectionBridge, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): (1) formalizes pushforward M carrier q w over CommAddMonoid targets Bool (boolOrMonoid), Nat (natAddMonoid), Int (intAddMonoid), and Z[i] (giAddMonoid), establishing pushforward_comp, pushforward_hom, and support_pushforward_commutes (sigmaNat), while separating order-preserving pathListPushforward (pathListPushforward_length_eq_nat) and exhibiting ordered_list_pushforward_noncomm_counterexample ([0, 1, 2] vs [0, 2, 1] under grouped concatenation, both length 3); (2) establishes signed_and_phased_cancellation_break_support over Int and Z[i], schedule_vs_quotient_class_multiplicity, and diamond_schedule_vs_class_counts (2 schedules vs 1 causal class); and (3) establishes fibre_descent_vs_fibre_aggregation separating fibre-constant descent (w = wBar o q) from fibre summation (q_* w). Scope: finite carriers with decidable boundary equality; OWE-51 stays OPEN.",
       "research_map_refs": [
         "N01",
         "N21"
@@ -175492,7 +175507,9 @@
           "schedule_vs_quotient_class_multiplicity",
           "eq_of_decide_ne_false",
           "diamond_schedule_vs_class_counts",
-          "fibre_descent_vs_fibre_aggregation"
+          "fibre_descent_vs_fibre_aggregation",
+          "pathListPushforward_length_eq_nat",
+          "ordered_list_pushforward_noncomm_counterexample"
         ],
         "rust_checks": [],
         "doc_refs": [
@@ -242748,9 +242765,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 2089 derived results (checked by 23374 constructive Lean 4.33.0 theorems across 961 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 2089 derived results (checked by 23391 constructive Lean 4.33.0 theorems across 961 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
     "does_not_support": "Any claim that the 1348 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 4790-node derivation DAG is explicitly typed as DERIVED (2089), OWED (2691), or IMAGINED (10), all 23374 theorems across 961 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 4790-node derivation DAG is explicitly typed as DERIVED (2089), OWED (2691), or IMAGINED (10), all 23391 theorems across 961 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   },
   "source_graphs": {

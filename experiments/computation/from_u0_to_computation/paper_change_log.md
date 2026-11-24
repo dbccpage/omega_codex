@@ -1,5 +1,14 @@
 # Paper Change Log: From U0 to Computation
 
+## v0.9 — 2026-11-24 (PR #559 Review Remediations: `CommAddMonoid` vs Ordered-List Pushforward Separation in `U0C-40` & §4.8, Synchronized `witnessed_difference_erasure` `v0.6`, and Updated Census)
+
+- **Ordered-list vs `CommAddMonoid` pushforward remediation (`P2`, `FromU0ToComputation.BoundaryProjectionBridge`, `+2` public theorems -> `11` public theorems, `3` zero-axiom `[]`, `413` lines; `paper.md` §4.8, `U0C-40`):**
+  - Restricted `pushforward_comp` and `pushforward_hom` in `paper.md` §4.8 and `paper_claim_ledger.md` (`U0C-40`) strictly to commutative additive monoids `CommAddMonoid` (`Bool`, `Nat`, `Int`, `GI = ℤ[i]`), separating order-preserving `pathListPushforward` (`pathListPushforward_length_eq_nat`) and mechanizing zero-axiom `ordered_list_pushforward_noncomm_counterexample` (`[]`: `carrier = [0, 1, 2]` with `q = (0, 1, 0)` yields `[0, 1, 2]` directly vs `[0, 2, 1]` under fibre-grouped concatenation, both of length `3`).
+  - Synchronized `shadowDeriv` (`DER-44988`) in `paper.md` §4.8 and added `ordered_list_grouping_counterexample` to `code/multiway_causal_check.py` (`evidence/multiway_receipt.json`, `sha256: 270b72...2f09`).
+- **Synchronized `witnessed_difference_erasure` (`v0.6`, `DER-44977`–`DER-44992`) in §3.2, §5, §6, §8, and `U0C-11`:**
+  - Updated §3.2 for indexed-array `solvePartialErasureArr` (`≤ 2^r * (13n + 21m + 7)` store/list operations over `SizedArr n α` vs abstract visit counter `solvePartialErasure` and `functional_closure_lookup_depth_counterexample`), `LinearParsimoniousFin`, `removePort P x`, `SparseWire` (`|W| = |V| + Σ|c| + 3`), exact `6*d + 6` binary report encoding, elementary exponent arithmetic scope of `eth_linear_vs_quadratic_exponent_transfer`, and updated WDE counts (`470` public [`78` `[]`] / `744` receipt [`151` `[]`]).
+- **Re-audited Lean axioms and re-ran deterministic zero-float Python suite:** Updated `evidence/lean_axiom_audit.json` (`8` modules, `387` public theorems [`92` `[]`, `103` `["propext"]`, `3` `["Quot.sound"]`, `189` `["Quot.sound", "propext"]`], `all_clean: true`), `evidence/dag_computation_census.json` (`dd332c...3987`: `961` Lean modules / `23,391` theorems, `87` registered core computation/quantum modules / `2,461` theorems [`1,548` in `29_computation`]), and `evidence/python_suite_receipt.json` (`9bead7...bac8`, `14/14` `unittest` pass, `6/6` double-run byte-identical). `OWE-51` and `OWE-4264` remain `OPEN`.
+
 ## v0.8 — 2026-11-24 (Synchronized `WDE_review_and_integration` Upgrade Across §3.2, Unified Finite Boundary Projection `BoundaryProjectionBridge.lean`, and Updated Live DAG Census)
 
 - **New core Lean 4.33.0 module (`FromU0ToComputation.BoundaryProjectionBridge`, `382` lines, `9` public theorems, `2` zero-axiom `[]`, mirrored in root `Computation.BoundaryProjectionBridge` `DER-44992`, bringing `FromU0ToComputation.*` to `8` modules / `385` public theorems / `91` zero-axiom `[]`):**

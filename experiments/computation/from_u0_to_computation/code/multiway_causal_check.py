@@ -472,6 +472,14 @@ def build_receipt() -> dict[str, Any]:
     if three_12012012_schedules != 6 or three_12012012_classes != 1:
         raise ValueError("3-redex schedule vs causal-class separation check failed")
 
+    # Ordered-list grouping counterexample (ordered_list_pushforward_noncomm_counterexample):
+    list_carrier = [0, 1, 2]
+    list_q = {0: 0, 1: 1, 2: 0}
+    list_direct = [e for e in list_carrier if True]
+    list_grouped = [e for b in (0, 1) for e in list_carrier if list_q[e] == b]
+    if list_direct != [0, 1, 2] or list_grouped != [0, 2, 1] or list_direct == list_grouped:
+        raise ValueError("ordered list non-commutative grouping check failed")
+
     boundary_projection_bridge = {
         "bool_shadow_commutes_with_nat": bool_from_nat == bool_push,
         "diamond_12012": {
@@ -484,6 +492,11 @@ def build_receipt() -> dict[str, Any]:
         },
         "gi_pushforward": {"0": gi_push[0], "1": gi_push[1]},
         "nat_pushforward": {"0": nat_push[0], "1": nat_push[1]},
+        "ordered_list_grouping_counterexample": {
+            "common_nat_count": len(list_direct),
+            "direct_filter": list_direct,
+            "grouped_concat": list_grouped,
+        },
         "retained_fibres": {"0": retained_fibres[0], "1": retained_fibres[1]},
         "signed_cancels_at_0": signed_push[0] == 0 and signed_supp_nonempty_at_0,
         "signed_pushforward": {"0": signed_push[0], "1": signed_push[1]},
