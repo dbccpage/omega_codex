@@ -1,0 +1,42 @@
+// L060: Category Theory (Tower-Level)
+// Domain: Mathematics — Morphisms, functors, natural transformations, Godement exchange
+// Dependency: L020 (Category Basics), L000 (Composition)
+//
+// Mapping:
+//   category Cat               -> category of small categories
+//   functor FunctorialTower     -> maps between categorical levels
+//   natural godement_exchange   -> interchange law for natural transformations
+//   morphism horizontal_comp   -> α * β: horizontal composition
+
+// ////////////////////////////////////////////////////////////////////////////
+// 1. Cat — Framework Category
+// ////////////////////////////////////////////////////////////////////////////
+category Cat where
+  object SmallCategory
+  object FunctorCategory
+  proof identity_functor : forall C, Id_C_is_functor
+  proof composition_functor : forall F G, G_compose_F_is_functor
+
+// ////////////////////////////////////////////////////////////////////////////
+// 2. Functorial Tower — Between Levels
+// ////////////////////////////////////////////////////////////////////////////
+functor FunctorialTower : Cat -> Cat where
+  object SmallCategory -> FunctorCategory
+  proof preserves_composition : forall f g, F_gf_eq_Fg_Ff
+  proof preserves_identity : forall A, F_id_A_eq_id_FA
+
+// ////////////////////////////////////////////////////////////////////////////
+// 3. Godement Exchange — Interchange Law
+// ////////////////////////////////////////////////////////////////////////////
+natural godement_exchange : FunctorialTower => FunctorialTower where
+  component alpha_A : F(A) -> G(A)
+  proof naturality : forall f_A_B, G_f_alpha_A_eq_alpha_B_F_f
+  proof interchange : forall eps eta tau sigma, eps_eta_star_tau_sigma_eq_eps_tau_dot_eta_sigma
+
+// ////////////////////////////////////////////////////////////////////////////
+// 4. Horizontal Composition
+// ////////////////////////////////////////////////////////////////////////////
+morphism horizontal_comp : Cat -> Cat where
+  horizontal_comp(alpha, beta) = alpha_star_beta
+  proof godement_product : forall alpha_F_G beta_H_K, well_defined_horizontal
+  proof vertical_then_horizontal : forall v_comp h_comp, interchange_law_holds

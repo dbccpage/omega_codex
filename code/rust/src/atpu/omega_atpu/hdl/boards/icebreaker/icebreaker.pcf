@@ -1,0 +1,24 @@
+# iCEBreaker v1.0 (Lattice iCE40UP5K-SG48) pins used by the ATPU demos.
+# Checked 2026-11-11, pin by pin, against the YosysHQ reference file
+# https://github.com/YosysHQ/icestorm/blob/master/examples/icebreaker/icebreaker.pcf
+# (LED1 27, LED2 25, LED3 21, LED4 23, LED5 26; the rest as below).
+# Board revisions differ: compare with the pcf for YOUR revision before
+# flashing. A wrong output pin can fight another driver.
+set_io -nowarn CLK    35
+set_io -nowarn RX      6
+set_io -nowarn TX      9
+set_io -nowarn BTN_N  10
+set_io -nowarn LEDR_N 11
+set_io -nowarn LEDG_N 37
+# Break-off PMOD (PMOD2): five LEDs, three buttons. Optional.
+set_io -nowarn LED1   27
+set_io -nowarn LED2   25
+set_io -nowarn LED3   21
+set_io -nowarn LED4   23
+set_io -nowarn LED5   26
+# PMOD1A: jumper wires to the breadboard.
+set_io -nowarn P1A1    4
+set_io -nowarn P1A2    2
+set_io -nowarn P1A3   47
+set_io -nowarn P1A4   45
+set_io -nowarn P1A7    3
