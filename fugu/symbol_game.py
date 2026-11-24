@@ -15,9 +15,15 @@ from jsonschema import validators
 from dotenv import load_dotenv
 from openai import APITimeoutError, OpenAI, RateLimitError
 
+try:
+    from fugu import pfp_record_builder
+except ImportError:
+    import pfp_record_builder
+
 FUGU_DIR = Path(__file__).resolve().parent
 REPO_ROOT = FUGU_DIR.parent
 RUNS_DIR = FUGU_DIR / "runs"
+PFP_DATA_DIR = REPO_ROOT / "experiments" / "pfp_data"
 
 PROVIDER_CONFIGS: dict[str, dict[str, str]] = {
     "sakana": {
@@ -328,6 +334,8 @@ def main(argv: list[str] | None = None) -> int:
             "message": str(exc),
         }
         (out_dir / "receipt.json").write_text(json.dumps(receipt, indent=2), encoding="utf-8")
+        record = pfp_record_builder.build_symbol_game_record(out_dir, packet=packet)
+        pfp_record_builder.write_combined_record(record, PFP_DATA_DIR / f"{run_name}.md")
         print(
             f"TIMEOUT after {args.timeout}s (receipt written to {out_dir / 'receipt.json'})",
             file=sys.stderr,
@@ -346,6 +354,8 @@ def main(argv: list[str] | None = None) -> int:
             "resets_at": err_info.get("resets_at"),
         }
         (out_dir / "receipt.json").write_text(json.dumps(receipt, indent=2), encoding="utf-8")
+        record = pfp_record_builder.build_symbol_game_record(out_dir, packet=packet)
+        pfp_record_builder.write_combined_record(record, PFP_DATA_DIR / f"{run_name}.md")
         print(
             f"RATE_LIMITED (429): {receipt['message']} (receipt written to {out_dir / 'receipt.json'})",
             file=sys.stderr,
@@ -383,6 +393,8 @@ def main(argv: list[str] | None = None) -> int:
         (out_dir / "response.json").write_text(json.dumps(parsed, indent=2), encoding="utf-8")
     receipt["response_accepted"] = accepted
     (out_dir / "receipt.json").write_text(json.dumps(receipt, indent=2), encoding="utf-8")
+    record = pfp_record_builder.build_symbol_game_record(out_dir, packet=packet)
+    pfp_record_builder.write_combined_record(record, PFP_DATA_DIR / f"{run_name}.md")
     if not accepted:
         print(f"Incomplete or invalid response; see {out_dir / 'receipt.json'}", file=sys.stderr)
         return 1
