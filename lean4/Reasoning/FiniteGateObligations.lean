@@ -1,4 +1,4 @@
-import tfqm.Imported.OperatorLifts.Lifts
+import Tfqm.Imported.OperatorLifts.Lifts
 import Regulate
 
 namespace Reasoning.FiniteGateObligations

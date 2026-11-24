@@ -2,9 +2,9 @@ import Derivation.Erasure
 import Derivation.GraphGenesis
 import Derivation.NoOutsideFidelity
 import QuotientFiber
-import tfqm.GleasonCyclotomicObstruction
-import tfqm.Mub4GaloisFieldContextuality
-import tfqm.PregenesisWdpPhiWellDefinedL1Duality
+import Tfqm.GleasonCyclotomicObstruction
+import Tfqm.Mub4GaloisFieldContextuality
+import Tfqm.PregenesisWdpPhiWellDefinedL1Duality
 
 namespace Reasoning.SourceReadouts
 

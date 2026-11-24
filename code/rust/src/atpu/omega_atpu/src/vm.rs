@@ -168,7 +168,7 @@ fn betti_from_ranks(counts: &[usize], ranks: &[usize]) -> Vec<usize> {
         .collect()
 }
 
-/// The request-admission contract, shared by the VM and the replay verifier:
+/// The request-admission Contract, shared by the VM and the replay verifier:
 /// a request refused here has no answer, certified or unresolved.
 pub fn admit_op(op: &AtpuOp, budget: &AtpuBudget) -> Result<(), AtpuError> {
     let admit_primes = |primes: &[u32]| -> Result<(), AtpuError> {

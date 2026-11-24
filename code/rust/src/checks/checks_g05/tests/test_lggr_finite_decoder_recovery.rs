@@ -8,9 +8,9 @@ use std::{env,fs,path::Path,process::{Command,Output},time::{SystemTime,UNIX_EPO
 pub use target::canon;
 #[allow(dead_code)]
 #[path="../../../../../../dag/derivations/09_information/lggr_collision_recovery/source/rust/descent.rs"] mod source;
-const LEAN_DIR: &str = "lean4/DerivationSources/09_information/lggr_finite_decoder_recovery";
-const PINS:&[(&str,&str)]=&[("lean4/DerivationSources/09_information/lggr_finite_decoder_recovery/DecoderRecovery.lean","04342053b47efa5337495ad2961cc97d9611d3e06bbcfec17cb8ee85eea2cbfb"),
-("lean4/DerivationSources/09_information/lggr_finite_decoder_recovery/Oracle.lean","ca9d4ff9d672e6a414cf51d7cac47b3401353d320a1179f5e32320c5630868ee"),
+const LEAN_DIR: &str = "lean4/DerivationSources/N09Information/LggrFiniteDecoderRecovery";
+const PINS:&[(&str,&str)]=&[("lean4/DerivationSources/N09Information/LggrFiniteDecoderRecovery/DecoderRecovery.lean","04342053b47efa5337495ad2961cc97d9611d3e06bbcfec17cb8ee85eea2cbfb"),
+("lean4/DerivationSources/N09Information/LggrFiniteDecoderRecovery/Oracle.lean","ca9d4ff9d672e6a414cf51d7cac47b3401353d320a1179f5e32320c5630868ee"),
 ("lean4/RetentionAndRefusal.lean","2734680344a49f7066e784cc9380f43518edb8ec4173f3d898d20d3ed69675bc"),
 ("lean-toolchain","302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"),
 ("code/rust/src/checks/checks_g07/src/lggr_collision.rs","fd77b67ef59c67b54d3e57cde45ab9a446526da30cf1fc5d8a0165851245b703"),

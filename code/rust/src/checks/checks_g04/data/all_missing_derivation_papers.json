@@ -526,7 +526,7 @@
    "code": "PO-HIGHER-CELL-THEOREM42-ISOLATION",
    "title_slug": "higher-cell-tangent-isolation-and-local-projector-support",
    "stage": "03_finite_obstruction",
-   "lean_module": "ProjectionObstruction.HigherCell.Theorem42_Isolation",
+   "lean_module": "ProjectionObstruction.HigherCell.Theorem42Isolation",
    "python_oracle": "code/python/src/po/higher_cell.py",
    "unit": "code/python/tests/unit/test_po_higher_cell_unit.py",
    "integration": "code/python/tests/integration/test_cross_language_parity.py",

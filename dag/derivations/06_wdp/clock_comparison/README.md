@@ -20,7 +20,7 @@ composition. Constrained observer descent builds a pointwise union when
 sections already agree, then checks target admissibility. Clock comparison
 instead allows a separate additive correction for each local reading scale.
 Pairwise solvability by independently chosen corrections supplies no agreement
-at the shared clock. Sources are [U0](../../../../lean4/research/unnamed_structure/C2/UnnamedStructure.lean),
+at the shared clock. Sources are [U0](../../../../lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean),
 [U0 registration](../../08_spine/unnamed_structure/record/REGISTRATION.md),
 [incidence identity](../../../../docs/incidence_identity.md),
 [retention](../../../../lean4/WitnessedDifference/Observer.lean),

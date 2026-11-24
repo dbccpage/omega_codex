@@ -3,18 +3,18 @@
   "source": "lean4/Reasoning/GradeOne/TowerReadouts.lean",
   "source_sha256": "8ec504251fff0841e3938820f8afbdac4ac0c4d62a455b44d62fbf5cdeb90212",
   "direct_imports": {
-    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/TokenFrontier.lean": "fb1a9de7271ee6d134d2a0e42d6b39bf606ff33e045ff8fd0f189f84799fd0cb",
-    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/TowerZeta.lean": "ee783fc1678d45ef5314575e039d95147721af5704586ffa6487c0b77a6c0bf1",
-    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/TriggerNotLicense.lean": "214e39ea3b9dfc3c7523ba40043e1f4dffd55d798ff493ff065dd9f8d2c2b1d2",
-    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/TypedPacketShadow.lean": "8f2ecdcdb696fd711d6dfe9d159b0e0c1d342acf29055228324ecf9f26bcbdab"
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/TokenFrontier.lean": "fb1a9de7271ee6d134d2a0e42d6b39bf606ff33e045ff8fd0f189f84799fd0cb",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/TowerZeta.lean": "ee783fc1678d45ef5314575e039d95147721af5704586ffa6487c0b77a6c0bf1",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/TriggerNotLicense.lean": "214e39ea3b9dfc3c7523ba40043e1f4dffd55d798ff493ff065dd9f8d2c2b1d2",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/TypedPacketShadow.lean": "8f2ecdcdb696fd711d6dfe9d159b0e0c1d342acf29055228324ecf9f26bcbdab"
   },
   "import_closure": {
-    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/RuntimeLimits.lean": "cfd075ef41a78aab84b89605435b1adf3f251b53239dcdc64b07b279657b21d0",
-    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/SLevel.lean": "4fededd39a87ef2d5a38db30305fcdb7f86e56c45269cbbeec0ed2f68eb3db88",
-    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/TokenFrontier.lean": "fb1a9de7271ee6d134d2a0e42d6b39bf606ff33e045ff8fd0f189f84799fd0cb",
-    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/TowerZeta.lean": "ee783fc1678d45ef5314575e039d95147721af5704586ffa6487c0b77a6c0bf1",
-    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/TriggerNotLicense.lean": "214e39ea3b9dfc3c7523ba40043e1f4dffd55d798ff493ff065dd9f8d2c2b1d2",
-    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/TypedPacketShadow.lean": "8f2ecdcdb696fd711d6dfe9d159b0e0c1d342acf29055228324ecf9f26bcbdab"
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/RuntimeLimits.lean": "cfd075ef41a78aab84b89605435b1adf3f251b53239dcdc64b07b279657b21d0",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/SLevel.lean": "4fededd39a87ef2d5a38db30305fcdb7f86e56c45269cbbeec0ed2f68eb3db88",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/TokenFrontier.lean": "fb1a9de7271ee6d134d2a0e42d6b39bf606ff33e045ff8fd0f189f84799fd0cb",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/TowerZeta.lean": "ee783fc1678d45ef5314575e039d95147721af5704586ffa6487c0b77a6c0bf1",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/TriggerNotLicense.lean": "214e39ea3b9dfc3c7523ba40043e1f4dffd55d798ff493ff065dd9f8d2c2b1d2",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/TypedPacketShadow.lean": "8f2ecdcdb696fd711d6dfe9d159b0e0c1d342acf29055228324ecf9f26bcbdab"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

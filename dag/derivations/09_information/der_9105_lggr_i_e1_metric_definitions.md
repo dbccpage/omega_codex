@@ -94,7 +94,7 @@ of length zero through four over the eight Boolean triples (4680 nonempty plus
 the empty refusal), and 245 scalar cases: both masses range over
 {-2,-1/3,0,1/3,1,2,7} and epsilon over {-1,0,1/1000000000000,1/3,2}.
 Each scalar case additionally checks all nine pairs of mode tags, giving 2205
-mode/domain decisions. The actual [Lean oracle](../../../lean4/DerivationSources/09_information/der_9105/evidence/E1Oracle.lean)
+mode/domain decisions. The actual [Lean oracle](../../../lean4/DerivationSources/N09Information/Der9105/Evidence/E1Oracle.lean)
 computes the registered definitions and compares Q values directly with fresh
 Rust rows. It checks every field, case identity/order, and the total 4926 rows.
 The stored table must also agree with the fresh output.

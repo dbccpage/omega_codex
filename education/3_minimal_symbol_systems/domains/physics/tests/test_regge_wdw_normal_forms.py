@@ -18,7 +18,7 @@ from regge_wdw_evaluator import ReggeWdwEvaluator
 
 
 def test_lean4_regge_wdw_core_compilation():
-    """Validates that lean4/regge_wdw_core.lean elaborates cleanly with zero errors."""
+    """Validates that lean4/ReggeWdwCore.lean elaborates cleanly with zero errors."""
     lean_file = current_dir.parent / "lean4" / "regge_wdw_core.lean"
     assert lean_file.exists(), f"Missing Lean 4 core file: {lean_file}"
     res = subprocess.run(["lean", str(lean_file)], capture_output=True, text=True)

@@ -44,7 +44,7 @@ fn closure(root: &Path, path: &str, hashes: &mut BTreeMap<String, String>) {
             for m in line.split_whitespace() {
                 let rel = m.replace('.', "/") + ".lean";
                 let candidate = [
-                    format!("lean4/atpu/{rel}"),
+                    format!("lean4/Atpu/{rel}"),
                     format!("lean4/{rel}"),
                 ]
                 .into_iter()
@@ -76,7 +76,7 @@ fn rust_sources(root: &Path, dir: &Path, hashes: &mut BTreeMap<String, String>) 
     }
 }
 fn netlist_proof(netlist: &str) -> String {
-    format!("import AtpuC5Circuit\nopen AtpuC5Circuit WitnessedDifference.EditableChordSquare\n{}\ntheorem netlist_matches (h : EdgeBits) (u : Labels) :\n  generated h.e01 h.e13 h.e32 h.e20 h.e03 u.u0 u.u1 u.u2 u.u3 = bits (network h u) := by rfl\nset_option pp.fullNames true\n#eval IO.println \"BEGIN_NETLIST\"\n#check @netlist_matches\n#print axioms netlist_matches\n#eval IO.println \"END_NETLIST\"\n",circuit::lean_network(netlist).unwrap())
+    format!("import AtpuC5Circuit\nopen AtpuC5Circuit WitnessedDifference.EditableChordSquare\n{}\ntheorem netlist_matches (h : EdgeBits) (u : Labels) :\n  generated h.e01 h.e13 h.e32 h.e20 h.e03 u.u0 u.u1 u.u2 u.u3 = bits (network h u) := by rfl\nset_option pp.fullNames true\n#eval IO.println \"BEGIN_NETLIST\"\n#check @netlist_matches\n#print Axioms netlist_matches\n#eval IO.println \"END_NETLIST\"\n",circuit::lean_network(netlist).unwrap())
 }
 
 #[test]
@@ -94,7 +94,7 @@ fn real_lean_circuit_census_and_source_bound_theorems() {
             "env",
             "lean",
             "--run",
-            "lean4/atpu/AtpuC5Census.lean",
+            "lean4/Atpu/AtpuC5Census.lean",
         ],
     );
     assert!(ok, "{out}");
@@ -118,7 +118,7 @@ fn real_lean_circuit_census_and_source_bound_theorems() {
     let (ok, netlog) = command(&root, &["env", "lean", generated.to_str().unwrap()]);
     fs::write(dir.join("netlist.log"), &netlog).unwrap();
     assert!(ok, "{netlog}");
-    assert!(netlog.contains("does not depend on any axioms"));
+    assert!(netlog.contains("does not depend on any Axioms"));
     // Diagnostics can contain temporary paths. Store only the declaration's
     // exact checked type, between explicit audit markers.
     let netlist_statement = netlog
@@ -133,7 +133,7 @@ fn real_lean_circuit_census_and_source_bound_theorems() {
         .collect::<Vec<_>>()
         .join("\n");
     assert!(netlist_statement.starts_with("netlist_matches :"));
-    let source = text(&root.join("lean4/atpu/AtpuC5Circuit.lean"));
+    let source = text(&root.join("lean4/Atpu/AtpuC5Circuit.lean"));
     for word in ["sorry", "axiom ", "unsafe ", "partial ", "native_decide"] {
         assert!(!source.contains(word), "forbidden proof token: {word}");
     }
@@ -147,7 +147,7 @@ fn real_lean_circuit_census_and_source_bound_theorems() {
         "import AtpuC5Circuit\nset_option pp.fullNames true\nset_option pp.universes true\n",
     );
     for name in &names {
-        audit+=&format!("#eval IO.println \"BEGIN:{name}\"\n#check @AtpuC5Circuit.{name}\n#print axioms AtpuC5Circuit.{name}\n#eval IO.println \"END:{name}\"\n");
+        audit+=&format!("#eval IO.println \"BEGIN:{name}\"\n#check @AtpuC5Circuit.{name}\n#print Axioms AtpuC5Circuit.{name}\n#eval IO.println \"END:{name}\"\n");
     }
     let af = dir.join("Audit.lean");
     fs::write(&af, audit).unwrap();
@@ -164,7 +164,7 @@ fn real_lean_circuit_census_and_source_bound_theorems() {
             .next()
             .unwrap()
             .trim();
-        let (statement, axioms) = if let Some((s, a)) = block.split_once("depends on axioms:") {
+        let (statement, Axioms) = if let Some((s, a)) = block.split_once("depends on Axioms:") {
             let deps = a
                 .trim()
                 .trim_start_matches('[')
@@ -184,7 +184,7 @@ fn real_lean_circuit_census_and_source_bound_theorems() {
                 deps,
             )
         } else {
-            assert!(block.contains("does not depend on any axioms"));
+            assert!(block.contains("does not depend on any Axioms"));
             (
                 block
                     .lines()
@@ -196,7 +196,7 @@ fn real_lean_circuit_census_and_source_bound_theorems() {
         };
         theorems.insert(
             format!("AtpuC5Circuit.{name}"),
-            json!({"statement":statement,"axioms":axioms}),
+            json!({"statement":statement,"Axioms":Axioms}),
         );
     }
     let mut mutants = Vec::new();
@@ -230,7 +230,7 @@ fn real_lean_circuit_census_and_source_bound_theorems() {
     let mut hashes = BTreeMap::new();
     closure(
         &root,
-        "lean4/atpu/AtpuC5Census.lean",
+        "lean4/Atpu/AtpuC5Census.lean",
         &mut hashes,
     );
     for file in [
@@ -258,7 +258,7 @@ fn real_lean_circuit_census_and_source_bound_theorems() {
         rust_sources(&root, &root.join(dir), &mut hashes);
     }
     let receipt = json!({"schema":"omega.atpu.c5.lean.v1","lean_version":"4.33.0","theorems":theorems,
-        "netlist_matches":{"statement":netlist_statement,"axioms":[],"generated_source_lf_sha256":digest(proof.as_bytes())},
+        "netlist_matches":{"statement":netlist_statement,"Axioms":[],"generated_source_lf_sha256":digest(proof.as_bytes())},
         "source_hashes_lf_sha256":hashes,"census_rows":512,"mutations":mutants,"physical_measurements":0});
     let path = root.join(concat!(
         "operations/cicd/receipts/rust_migration_m1_m4/",

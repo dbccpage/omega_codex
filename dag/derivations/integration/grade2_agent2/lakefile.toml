@@ -5,12 +5,12 @@ defaultTargets = ["AgentTwo"]
 
 [[lean_lib]]
 name = "Tfqm"
-srcDir = "lean4/tfqm"
+srcDir = "lean4/Tfqm"
 roots = ["Imported.LegacyTopLevel.FiniteConsequences", "Imported.LegacyTopLevel.LGGR", "Imported.LegacyTopLevel.PrimitiveDifference", "Imported.LegacyTopLevel.SLevel", "Imported.LegacyTopLevel.Sweeper", "PointedObstructionClassifier", "PrimitiveAdmissibleRepair", "PrimitiveLiftCandidate", "PrimitiveLiftCertificate", "PrimitiveObstructionPipeline", "PrimitiveRepairBoundary", "PrimitiveRepairCertificate", "PrimitiveRepairWitness", "PrimitiveSpineSummary", "PrimitiveTerminalPacket"]
 
 [[lean_lib]]
 name = "Woland"
-srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland"
 roots = ["ExplicitGraftLaws", "ExplicitInputAction", "GateIdeal", "PlanarTree", "SlotSelection", "SymmetricGateQuotient"]
 
 [[lean_lib]]
@@ -20,5 +20,5 @@ roots = ["GradeTwo.AgentTwo", "GradeTwo.NativeModelBridge"]
 
 [[lean_lib]]
 name = "LegacyKernel"
-srcDir = "lean4/DerivationSources/integration/recovered_sources/tfqm"
-roots = ["legacy.PrimitiveDifference"]
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/Tfqm"
+roots = ["Legacy.PrimitiveDifference"]

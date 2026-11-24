@@ -85,7 +85,7 @@ uses checked operations; no rational or weighted metric is introduced here.
 
 The [comparison table](der_9107/evidence/comparison.tsv) covers all 73*73=5329
 ordered pairs of lists of length zero through two over eight Boolean triples.
-The actual [Lean oracle](../../../lean4/DerivationSources/09_information/der_9107/evidence/E3Oracle.lean) checks the source and
+The actual [Lean oracle](../../../lean4/DerivationSources/N09Information/Der9107/Evidence/E3Oracle.lean) checks the source and
 Omega counts and signed sums against fresh Rust output, every individual
 condition, each pair identity/order, and complete row coverage. It also checks
 the actual registered singleton and current Omega fixture identities. The

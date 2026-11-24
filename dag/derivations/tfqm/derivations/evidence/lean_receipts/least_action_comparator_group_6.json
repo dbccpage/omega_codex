@@ -31,7 +31,7 @@
   "Lean default kernel accepts the solution"
  ],
  "output_tail": [
-  "Building contract.group.solution_6",
+  "Building Contract.Group.Solution6",
   "ℹ [2/12] Replayed ClassicalActionWave",
   "Build completed successfully (12 jobs).",
   "Running nanoda kernel on solution",

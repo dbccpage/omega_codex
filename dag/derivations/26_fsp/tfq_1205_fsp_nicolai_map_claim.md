@@ -51,4 +51,4 @@ Cited NonAbelianGaugeSigns.lean::nicolai_map_exact_sign_elimination does not exi
 
 - **Cited Sources**:
   - `atlas/archive/papers/core/fsp/theory_of_finite_fsp.md:571-583`
-  - `atlas/archive/papers/core/fsp/lean4/regge_wdw_core.lean:806-810`
+  - `atlas/archive/papers/core/fsp/lean4/ReggeWdwCore.lean:806-810`

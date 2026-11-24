@@ -9,7 +9,7 @@ use codex_check_common::repo_root;
 use serde_json::Value;
 use std::{fs, process::Command};
 const DIR: &str = "dag/derivations/09_information/der_9129/evidence/";
-const LEAN_DIR: &str = "lean4/DerivationSources/09_information/der_9129/evidence/";
+const LEAN_DIR: &str = "lean4/DerivationSources/N09Information/Der9129/Evidence/";
 fn bits(xs: &[i128]) -> Vec<V> {
     xs.iter().copied().map(V::Integer).collect()
 }

@@ -8,7 +8,7 @@ use serde_json::Value;
 use std::{fs, process::Command};
 
 const DIR: &str = "dag/derivations/09_information/der_9126/helper_port/";
-const LEAN_DIR: &str = "lean4/DerivationSources/09_information/der_9126/helper_port/";
+const LEAN_DIR: &str = "lean4/DerivationSources/N09Information/Der9126/HelperPort/";
 
 fn specification() -> Value {
     serde_json::from_slice(

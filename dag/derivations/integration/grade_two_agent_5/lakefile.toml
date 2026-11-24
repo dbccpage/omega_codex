@@ -13,14 +13,14 @@ roots = ["ProjectionObstruction.Curvature.CurvedDerivation", "Reasoning.GradeTwo
 
 [[lean_lib]]
 name = "HornOwner"
-srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory"
 roots = ["DendroidalSet","OperadicNerve","SimplicialSet","TwoCategory","Monoidal","Bicategory"]
 
 [[lean_lib]]
 name = "FixtureOwners"
-srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine"
 roots = ["UseOnceTerms","IsolatedRoots"]
 
 [[lean_lib]]
 name = "ExactRat"
-srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4"

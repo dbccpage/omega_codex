@@ -173,7 +173,7 @@ pub struct AlgebraDef {
     pub name: String,
     pub carrier: String,
     pub operations: Vec<(String, String)>,
-    pub axioms: HashMap<String, String>,
+    pub Axioms: HashMap<String, String>,
 }
 
 #[derive(Clone, Debug, PartialEq)]

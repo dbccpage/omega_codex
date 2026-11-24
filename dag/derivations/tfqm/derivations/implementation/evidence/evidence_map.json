@@ -112,7 +112,7 @@
    "sha256_basis": "bytes",
    "size": 3816
   },
-  "atlas/archive/papers/core/fsp/lean4/regge_wdw_core.lean": {
+  "atlas/archive/papers/core/fsp/lean4/ReggeWdwCore.lean": {
    "sha256": "8f20ead1eb7c40441e6ccee48c7b5c828d0d93319928ea2df7ec322226e164b9",
    "sha256_basis": "bytes",
    "size": 38201
@@ -11087,7 +11087,7 @@
    "sha256_basis": "bytes",
    "size": 14187
   },
-  "lean4/Imported/CoordinateWiseAdditivity/gs003_coordinate_l1.lean": {
+  "lean4/Imported/CoordinateWiseAdditivity/Gs003CoordinateL1.lean": {
    "sha256": "07ccbbad40edfdf33388fed09c701273fb3ef1e3ce3ae4ab7557d038dd17a42a",
    "sha256_basis": "bytes",
    "size": 58282
@@ -11387,7 +11387,7 @@
    "sha256_basis": "bytes",
    "size": 10782
   },
-  "lean4/Imported/L1ObstructionFramework/lp_general_certificate.lean": {
+  "lean4/Imported/L1ObstructionFramework/LpGeneralCertificate.lean": {
    "sha256": "f0364fa7b80f8bd494d99da2e9703461b1bf0b88d33e605e175c19fc58f325f7",
    "sha256_basis": "bytes",
    "size": 6579
@@ -46678,7 +46678,7 @@
      "cited_in": [
       "node.source"
      ],
-     "command": "cd lean4 && lake build   # the library that contains lean4/Imported/CoordinateWiseAdditivity/gs003_coordinate_l1.lean",
+     "command": "cd lean4 && lake build   # the library that contains lean4/Imported/CoordinateWiseAdditivity/Gs003CoordinateL1.lean",
      "command_note": null,
      "counted": true,
      "counts": true,
@@ -46688,7 +46688,7 @@
      "file_exists": true,
      "generated": false,
      "kind": "lean_decl",
-     "path": "lean4/Imported/CoordinateWiseAdditivity/gs003_coordinate_l1.lean",
+     "path": "lean4/Imported/CoordinateWiseAdditivity/Gs003CoordinateL1.lean",
      "receipts": [
       {
        "decl_ambiguous": false,
@@ -49653,7 +49653,7 @@
      "cited_in": [
       "node.source"
      ],
-     "command": "cd lean4 && lake build   # the library that contains lean4/Imported/L1ObstructionFramework/lp_general_certificate.lean",
+     "command": "cd lean4 && lake build   # the library that contains lean4/Imported/L1ObstructionFramework/LpGeneralCertificate.lean",
      "command_note": null,
      "counted": true,
      "counts": true,
@@ -49663,7 +49663,7 @@
      "file_exists": true,
      "generated": false,
      "kind": "lean_decl",
-     "path": "lean4/Imported/L1ObstructionFramework/lp_general_certificate.lean",
+     "path": "lean4/Imported/L1ObstructionFramework/LpGeneralCertificate.lean",
      "receipts": [
       {
        "decl_ambiguous": false,
@@ -49685,7 +49685,7 @@
      "cited_in": [
       "node.lean"
      ],
-     "command": "cd lean4 && lake build   # the library that contains lean4/Imported/L1ObstructionFramework/lp_general_certificate.lean",
+     "command": "cd lean4 && lake build   # the library that contains lean4/Imported/L1ObstructionFramework/LpGeneralCertificate.lean",
      "command_note": null,
      "counted": true,
      "counts": true,
@@ -49699,7 +49699,7 @@
      "file_exists": true,
      "generated": false,
      "kind": "lean_decl",
-     "path": "lean4/Imported/L1ObstructionFramework/lp_general_certificate.lean",
+     "path": "lean4/Imported/L1ObstructionFramework/LpGeneralCertificate.lean",
      "receipts": [
       {
        "decl_ambiguous": false,
@@ -318276,7 +318276,7 @@
      "cited_in": [
       "node.source"
      ],
-     "command": "cd lean4 && lake build   # the library that contains atlas/archive/papers/core/fsp/lean4/regge_wdw_core.lean",
+     "command": "cd lean4 && lake build   # the library that contains atlas/archive/papers/core/fsp/lean4/ReggeWdwCore.lean",
      "command_note": null,
      "counted": true,
      "counts": true,
@@ -318286,7 +318286,7 @@
      "file_exists": true,
      "generated": false,
      "kind": "lean_decl",
-     "path": "atlas/archive/papers/core/fsp/lean4/regge_wdw_core.lean",
+     "path": "atlas/archive/papers/core/fsp/lean4/ReggeWdwCore.lean",
      "receipts": [],
      "replay": "none",
      "resolution": "present",
@@ -318385,7 +318385,7 @@
      "cited_in": [
       "node.source"
      ],
-     "command": "cd lean4 && lake build   # the library that contains atlas/archive/papers/core/fsp/lean4/regge_wdw_core.lean",
+     "command": "cd lean4 && lake build   # the library that contains atlas/archive/papers/core/fsp/lean4/ReggeWdwCore.lean",
      "command_note": null,
      "counted": true,
      "counts": true,
@@ -318395,7 +318395,7 @@
      "file_exists": true,
      "generated": false,
      "kind": "lean_decl",
-     "path": "atlas/archive/papers/core/fsp/lean4/regge_wdw_core.lean",
+     "path": "atlas/archive/papers/core/fsp/lean4/ReggeWdwCore.lean",
      "receipts": [],
      "replay": "none",
      "resolution": "present",
@@ -326412,7 +326412,7 @@
      "cited_in": [
       "node.source"
      ],
-     "command": "cd lean4 && lake build   # the library that contains atlas/archive/papers/core/fsp/lean4/regge_wdw_core.lean",
+     "command": "cd lean4 && lake build   # the library that contains atlas/archive/papers/core/fsp/lean4/ReggeWdwCore.lean",
      "command_note": null,
      "counted": true,
      "counts": true,
@@ -326422,7 +326422,7 @@
      "file_exists": true,
      "generated": false,
      "kind": "lean_decl",
-     "path": "atlas/archive/papers/core/fsp/lean4/regge_wdw_core.lean",
+     "path": "atlas/archive/papers/core/fsp/lean4/ReggeWdwCore.lean",
      "receipts": [],
      "replay": "none",
      "resolution": "present",
@@ -407667,7 +407667,7 @@
    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
    "module": "Imported.CoordinateWiseAdditivity.gs003_coordinate_l1",
-   "path": "lean4/Imported/CoordinateWiseAdditivity/gs003_coordinate_l1.lean",
+   "path": "lean4/Imported/CoordinateWiseAdditivity/Gs003CoordinateL1.lean",
    "receipt_file": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_emergence.json",
    "receipt_file_sha256": "6a9987030d63c159b42d4e54960bc3a5e2514c0cc02d6c5c69aa7372202b7dbd",
    "recorded_sha256": "07ccbbad40edfdf33388fed09c701273fb3ef1e3ce3ae4ab7557d038dd17a42a",
@@ -407693,7 +407693,7 @@
    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
    "module": "Imported.L1ObstructionFramework.lp_general_certificate",
-   "path": "lean4/Imported/L1ObstructionFramework/lp_general_certificate.lean",
+   "path": "lean4/Imported/L1ObstructionFramework/LpGeneralCertificate.lean",
    "receipt_file": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_emergence.json",
    "receipt_file_sha256": "6a9987030d63c159b42d4e54960bc3a5e2514c0cc02d6c5c69aa7372202b7dbd",
    "recorded_sha256": "f0364fa7b80f8bd494d99da2e9703461b1bf0b88d33e605e175c19fc58f325f7",

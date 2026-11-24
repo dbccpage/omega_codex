@@ -12,7 +12,7 @@ The PFP replay covers four C022 examples, 40 C024 cases and 32 C027 cases at rev
 
 The seven supplied survivor bits give (0,1,1,1,0,1,1) and prefix sums (0,1,2,3,3,4,5). The D2 list has two slots. Restricting the retraction to 0 and 1 and refusing 2 gives zero defect on the three tests. The source supplies the bits and the support list. It does not construct them from the inert inscription.
 
-Sources. [CoupledRelationalProjectors.lean](../../../../lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean)
+Sources. [CoupledRelationalProjectors.lean](../../../../lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/CoupledRelationalProjectors.lean)
 
 Lean declarations and axiom dependencies. [stage1_survivor_tower_and_retraction_eq](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L10) (none). [Receipt](RouteBridges.json)
 
@@ -22,7 +22,7 @@ Lean declarations and axiom dependencies. [stage1_survivor_tower_and_retraction_
 
 On the declared four vertices and five edges, b₁ = 5−4+1 = 2. Enumerating the three-edge subsets gives eight spanning trees. Both fundamental cycle sums telescope for every integer vertex potential. The supplied cochain has sums (1,−1), so it cannot be a gradient.
 
-Sources. [CoupledRelationalProjectors.lean](../../../../lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean)
+Sources. [CoupledRelationalProjectors.lean](../../../../lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/CoupledRelationalProjectors.lean)
 
 Lean declarations and axiom dependencies. [stage3_diamond_coboundary_vs_chord_holonomy_eq](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L14) (none), [diamond_trees_and_gradients](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L80) (propext, Quot.sound). [Receipt](RouteBridges.json)
 
@@ -32,7 +32,7 @@ Lean declarations and axiom dependencies. [stage3_diamond_coboundary_vs_chord_ho
 
 The root supplies distinct coproduct constructors. Cross-channel equality is impossible for any payloads. The integer coordinate projections reconstruct the supplied pair. With the six coded operations, only index 3 increments the ledger. The specified stage test accepts 0 and rejects every successor. Supplying the tag and stage rule is part of the construction.
 
-Sources. [DerivationDagQMClosure.lean](../../../../lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean)
+Sources. [DerivationDagQMClosure.lean](../../../../lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean)
 
 Lean declarations and axiom dependencies. [pg_root_coproduct_inert_diamond_and_six_operation_separation](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L18) (propext, Quot.sound), [tagged_channels_disjoint](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L85) (none). [Receipt](RouteBridges.json)
 
@@ -44,7 +44,7 @@ The source tests three of the H1–H5 laws: max loses disjoint additivity (1 ver
 
 The three explicit failures concern H2, H3 and H5. Equalities a=d and b=−c describe the scalar commutant on the supplied entrywise multiplication-by-J equations.
 
-Sources. [DerivationDagQMClosure.lean](../../../../lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean)
+Sources. [DerivationDagQMClosure.lean](../../../../lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean)
 
 Lean declarations and axiom dependencies. [l1_observer_h1_h5_cochain_flatness_and_wdp_window_mass_realification](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L22) (propext, Quot.sound), [complex_commutant](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L95) (propext, Quot.sound), [scalar_commutant](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L107) (none). [Receipt](RouteBridges.json)
 
@@ -56,7 +56,7 @@ The Gaussian norm equation for an inverse of 1+i requires an even integer to equ
 
 Dividing either displayed Gaussian matrix by 2 gives an actual square root over the complex numbers.
 
-Sources. [DerivationDagQMClosure.lean](../../../../lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean)
+Sources. [DerivationDagQMClosure.lean](../../../../lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean)
 
 Lean declarations and axiom dependencies. [gp_and_l1_imported_field_circle_dilation_and_time_interpolation_boundaries](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L33) (propext, Quot.sound), [four_reset_dilations](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L123) (propext), [gaussian_swap_roots](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L125) (none), [swap_has_no_ordered_square_root](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L136) (propext, Quot.sound). [Receipt](RouteBridges.json)
 
@@ -66,7 +66,7 @@ Lean declarations and axiom dependencies. [gp_and_l1_imported_field_circle_dilat
 
 A constant projection of Bool followed by any g has equal outputs. The swap of two points has no fixed point, while the reflection of three fixes the middle. Three unit defects paired with the directed cycle sum to 3 after subtracting any integer vertex gradient. The cancellation uses the closed cycle and the supplied signs.
 
-Sources. [DerivationDagQMClosure.lean](../../../../lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean)
+Sources. [DerivationDagQMClosure.lean](../../../../lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean)
 
 Lean declarations and axiom dependencies. [pg_collapse_barrier_protected_questions_and_l1_kkt_trace_embed](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L37) (propext, Quot.sound). [Receipt](RouteBridges.json)
 
@@ -76,7 +76,7 @@ Lean declarations and axiom dependencies. [pg_collapse_barrier_protected_questio
 
 For two integer amplitudes the four Gaussian phases cancel the cross term in the summed intensity, giving four times the diagonal intensity. Inputs (1,1) and (1,−1) agree on squared entries and yield unnormalized Hadamard intensities (4,0) and (0,4). The supplied rungs 2–6 are finite readout, composition, interference, cancellation and fourth-power witnesses. Averaging or observing only the input diagonal discards the sign needed by the mixer.
 
-Sources. [DerivationDagQMClosure.lean](../../../../lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean)
+Sources. [DerivationDagQMClosure.lean](../../../../lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean)
 
 Lean declarations and axiom dependencies. [l1_qm020_thm5_thm7_and_qm121_ladder_rungs_2_to_6_separation](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L41) (propext, Quot.sound). [Receipt](RouteBridges.json)
 
@@ -86,7 +86,7 @@ Lean declarations and axiom dependencies. [l1_qm020_thm5_thm7_and_qm121_ladder_r
 
 (3+4i)/5 and (−7+24i)/25 have unit norm. Multiplication by p+iq gives the realification block with determinant p²+q² and trace 2p. All n² matrix positions are independent Gaussian coefficients. Splitting each into two integer coordinates is invertible and gives 2n² independent integer coordinates, or real dimension 2n² after scalar extension. The preserved 3–4–5 example separates the squared norm from the first and third powers.
 
-Sources. [DerivationDagQMClosure.lean](../../../../lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean)
+Sources. [DerivationDagQMClosure.lean](../../../../lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean)
 
 Lean declarations and axiom dependencies. [fq_impl_wdp_amplitude_realification_pairing_and_gauss_matrix_algebra](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L45) (propext, Quot.sound), [gaussian_coordinates](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L179) (propext, Quot.sound), [coordinate_inverses](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L192) (Quot.sound). [Receipt](RouteBridges.json)
 
@@ -96,7 +96,7 @@ Lean declarations and axiom dependencies. [fq_impl_wdp_amplitude_realification_p
 
 For any two integer 2×2 transfer matrices, each product entry sums exactly the paths through the two intermediate labels. The ungraded source fixture counts three descriptions of one event. With amplitudes +1 and −1 the coherent square is 0 while summing individual squares gives 2.
 
-Sources. [DerivationDagQMClosure.lean](../../../../lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean)
+Sources. [DerivationDagQMClosure.lean](../../../../lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean)
 
 Lean declarations and axiom dependencies. [ds_qm030_032_graded_pathsum_overcount_transfer_and_feynman_shadow](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L49) (propext, Quot.sound), [graded_paths](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L204) (none). [Receipt](RouteBridges.json)
 
@@ -106,7 +106,7 @@ Lean declarations and axiom dependencies. [ds_qm030_032_graded_pathsum_overcount
 
 For every pair of 2×2 matrices over a commutative ring the swap-conjugated state and the swap-conjugated observable give equal paired traces. On the source two-path symmetric form, the total minus diagonal mass equals 2d₁₂. Pinching to the diagonal is idempotent. The source includes a nonzero commutator and an order-sensitive update.
 
-Sources. [DerivationDagQMClosure.lean](../../../../lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean)
+Sources. [DerivationDagQMClosure.lean](../../../../lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean)
 
 Lean declarations and axiom dependencies. [ds_qm021_040_041_043_commutator_heisenberg_global_weight_and_conditioning](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L53) (propext, Quot.sound), [swap_pictures](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L216) (propext), [pinching_idempotent](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L222) (none). [Receipt](RouteBridges.json)
 
@@ -116,7 +116,7 @@ Lean declarations and axiom dependencies. [ds_qm021_040_041_043_commutator_heise
 
 The equal-weight average kills (1,−1). Conjugation by Z and the identity have exactly the same pinched output on every integer 2×2 matrix and disagree on the off-diagonal swap. The diagonal entries of [Z,A] vanish. The separate Boolean authority gate requires its supplied flags; agreement of channel shadows supplies none of them.
 
-Sources. [DerivationDagQMClosure.lean](../../../../lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean)
+Sources. [DerivationDagQMClosure.lean](../../../../lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean)
 
 Lean declarations and axiom dependencies. [ds_qm081_082_090_093_stochastic_contraction_channel_shadow_firewall_and_cochain](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L57) (propext, Quot.sound), [channel_shadows](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L224) (propext). [Receipt](RouteBridges.json)
 
@@ -126,7 +126,7 @@ Lean declarations and axiom dependencies. [ds_qm081_082_090_093_stochastic_contr
 
 On the given accounting rules two term additions give two sites. Strictly increasing counts cannot return to the initial count. The free words [0,1] and [1,0] are distinct and have the same two letter counts. Thus the Parikh ledger loses order. Realizing the S(n) and WDP reading still uses the supplied separation and trace rules.
 
-Sources. [DerivationDagQMClosure.lean](../../../../lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean)
+Sources. [DerivationDagQMClosure.lean](../../../../lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean)
 
 Lean declarations and axiom dependencies. [pg_to_sn_and_wdp_route_chain_composition](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L61) (propext, Quot.sound). [Receipt](RouteBridges.json)
 
@@ -136,7 +136,7 @@ Lean declarations and axiom dependencies. [pg_to_sn_and_wdp_route_chain_composit
 
 The squared-intensity expansion adds the two weights exactly iff twice the real cross term vanishes, equivalently the integer cross term is zero. On (1,1) the two Gram choices yield 2 and 3. For each of seven import indices there is a mask omitting just that index. This is independence of input flags in the finite gate.
 
-Sources. [DerivationDagQMClosure.lean](../../../../lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean)
+Sources. [DerivationDagQMClosure.lean](../../../../lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean)
 
 Lean declarations and axiom dependencies. [l1_to_l2_and_cross_fragment_route_composition](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L65) (propext, Quot.sound). [Receipt](RouteBridges.json)
 
@@ -146,7 +146,7 @@ Lean declarations and axiom dependencies. [l1_to_l2_and_cross_fragment_route_com
 
 For every pair of Boolean inputs the route passes iff both its shadow and its import pass. A verified shadow with the import false fails. For each of the 16 positions the source constructs a mask omitting that position alone. This proves the rule of the supplied gate; it grants no physical import.
 
-Sources. [DerivationDagQMClosure.lean](../../../../lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean)
+Sources. [DerivationDagQMClosure.lean](../../../../lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean)
 
 Lean declarations and axiom dependencies. [conditional_route_bridges_pg_l1_fq_ds_sixteen_route_closure](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L69) (none). [Receipt](RouteBridges.json)
 
@@ -156,7 +156,7 @@ Lean declarations and axiom dependencies. [conditional_route_bridges_pg_l1_fq_ds
 
 Z pinching cancels both off-diagonal entries for arbitrary b,c. The two unnormalized branches have the same pinched shadow and opposite X traces +2 and −2. If dihedral invariance equates the four sector weights and their total is 4m, each equals m. A concentrated allocation (4m,0,0,0) meets the total alone.
 
-Sources. [DerivationDagQMClosure.lean](../../../../lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean)
+Sources. [DerivationDagQMClosure.lean](../../../../lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean)
 
 Lean declarations and axiom dependencies. [l1_qm020_c10_branch_pinching_and_residual_sector_orbit_closure](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L73) (propext, Quot.sound), [pinching_idempotent](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L222) (none). [Receipt](RouteBridges.json)
 

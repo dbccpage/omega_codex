@@ -3609,11 +3609,11 @@
       "workspace_sha256": "b08c31e94b6697f6d3c6a77433d26717eacc36610eadf317c7d9e97180bcb813"
     },
     {
-      "source": "papers/core/fsp/lean4/regge_wdw_core.lean",
-      "destination": "dag/derivations/26_fsp/fsp/lean4/regge_wdw_core.lean",
+      "source": "papers/core/fsp/lean4/ReggeWdwCore.lean",
+      "destination": "dag/derivations/26_fsp/fsp/lean4/ReggeWdwCore.lean",
       "sha256": "8f20ead1eb7c40441e6ccee48c7b5c828d0d93319928ea2df7ec322226e164b9",
       "bytes": 38201,
-      "workspace_source": "atlas/core/fsp/lean4/regge_wdw_core.lean",
+      "workspace_source": "atlas/core/fsp/lean4/ReggeWdwCore.lean",
       "workspace_sha256": "8f20ead1eb7c40441e6ccee48c7b5c828d0d93319928ea2df7ec322226e164b9"
     },
     {

@@ -42,7 +42,7 @@ Higher-cell tangent isolation and support locality of degree-k cochain projector
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `ProjectionObstruction.HigherCell.Theorem42_Isolation`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `ProjectionObstruction.HigherCell.Theorem42_Isolation` (`lean4/ProjectionObstruction/HigherCell/Theorem42_Isolation.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/po/higher_cell.py`.
+Establish and check the invariant declarations in `ProjectionObstruction.HigherCell.Theorem42_Isolation` (`lean4/ProjectionObstruction/HigherCell/Theorem42Isolation.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/po/higher_cell.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `ProjectionObstruction.HigherCell.Theorem42_Isolation` (`6` checked declaration(s)) and the executable checks in `code/python/src/po/higher_cell.py` within the declared finite discrete model.
@@ -56,7 +56,7 @@ Establish and check the invariant declarations in `ProjectionObstruction.HigherC
 
 ### 2.1 Lean 4 Module
 - **Module**: `ProjectionObstruction.HigherCell.Theorem42_Isolation`
-- **Source File**: `lean4/ProjectionObstruction/HigherCell/Theorem42_Isolation.lean`
+- **Source File**: `lean4/ProjectionObstruction/HigherCell/Theorem42Isolation.lean`
 - **Verification Receipt**: `dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_higher_cell_theorem42_isolation_verification.json`
 
 ### 2.2 Primary Declarations & Theorems

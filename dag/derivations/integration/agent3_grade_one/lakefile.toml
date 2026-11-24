@@ -5,46 +5,46 @@ buildDir = ".lake/agent3_grade_one"
 [[lean_lib]]
 name = "GradeOneObligations"
 srcDir = "lean4"
-roots = ["Reasoning.FiniteProductObligations", "Reasoning.FiniteNormalFormObligations", "Reasoning.FiniteAuthorityObligations", "Reasoning.FiniteGateObligations", "WitnessedDifference", "tfqm.Imported.OperatorLifts.Lifts"]
+roots = ["Reasoning.FiniteProductObligations", "Reasoning.FiniteNormalFormObligations", "Reasoning.FiniteAuthorityObligations", "Reasoning.FiniteGateObligations", "WitnessedDifference", "Tfqm.Imported.OperatorLifts.Lifts"]
 
 [[lean_lib]]
 name = "AutoPFiniteCore"
-srcDir = "lean4/autop"
+srcDir = "lean4/AutoP"
 roots = ["AutoPFinite.Values", "AutoPFinite.Relations", "AutoPFinite.Core", "AutoPFinite.Boundary", "AutoPFinite.Semantics", "AutoPFiniteCore"]
 
 [[lean_lib]]
 name = "AtpuC5Circuit"
-srcDir = "lean4/atpu"
+srcDir = "lean4/Atpu"
 
 [[lean_lib]]
 name = "Diagonalization"
-srcDir = "lean4/DerivationSources/integration/recovered_sources/19L57G1"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/N19L57G1"
 
 [[lean_lib]]
 name = "ObserverHierarchySources"
-srcDir = "lean4/DerivationSources/integration/shortlist_44/observer"
+srcDir = "lean4/DerivationSources/Integration/Shortlist44/Observer"
 roots = ["ObserverHierarchy", "SeparationCapacity"]
 
 [[lean_lib]]
 name = "RecoveredReadoutSources"
-srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4"
 roots = ["NormalFormsCore"]
 
 [[lean_lib]]
 name = "RecoveredFiniteAuthority"
-srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/028_finite_authority_and_non_terminal_computation/lean4"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N028FiniteAuthorityAndNonTerminalComputation/Lean4"
 roots = ["FiniteAuthority"]
 
 [[lean_lib]]
 name = "RecoveredDegreeSeparation"
-srcDir = "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/004_degree_wise_dsl/lean4"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N004DegreeWiseDsl/Lean4"
 roots = ["DegreeSeparation"]
 
 [[lean_lib]]
 name = "RecoveredResidualNonCreation"
-srcDir = "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N027TheAuthorityFirewallAMachineCheckedSeparationOfEvidenceFromAuthorityInFiniteSystems/Lean4"
 roots = ["ResidualNonCreation"]
 
 [[lean_lib]]
 name = "Regulate"
-srcDir = "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N018ConstraintLevelRegulationViaMultiChannelObstructionDiagnostics/Lean4"

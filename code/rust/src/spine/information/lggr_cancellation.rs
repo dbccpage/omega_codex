@@ -275,7 +275,7 @@ mod tests {
                 "env",
                 "lean",
                 "--run",
-                "lean4/DerivationSources/09_information/der_9104/evidence/D4Oracle.lean",
+                "lean4/DerivationSources/N09Information/Der9104/Evidence/D4Oracle.lean",
             ])
             .current_dir(root)
             .output()

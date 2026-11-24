@@ -1,4 +1,4 @@
-import lp_cochains
+import LpCochains
 
 namespace Reasoning.GradeOne.LpCochains
 

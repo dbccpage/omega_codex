@@ -3,12 +3,12 @@
   "source": "lean4/Reasoning/GradeOne/RefusalRoles.lean",
   "source_sha256": "7d7becebc10f9efea80900345ed32581f4f1f847a671d3fe7bae1060b2497040",
   "direct_imports": {
-    "lean4/DerivationSources/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/004_role_non_impersonation_and_authority_preservation/lean4/AuthorityResidual.lean": "26bcff6ac6fb89fea8200b0e9746dce17916397c06bfe70c6f4fda7499aee278",
-    "lean4/DerivationSources/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/004_role_non_impersonation_and_authority_preservation/lean4/ExceptionPipeline.lean": "cb20e651af664734d842b8b2e2d3ccf543423a96e2efa91cf4bb37c622a9b5e0"
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N004RoleNonImpersonationAndAuthorityPreservation/Lean4/AuthorityResidual.lean": "26bcff6ac6fb89fea8200b0e9746dce17916397c06bfe70c6f4fda7499aee278",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N004RoleNonImpersonationAndAuthorityPreservation/Lean4/ExceptionPipeline.lean": "cb20e651af664734d842b8b2e2d3ccf543423a96e2efa91cf4bb37c622a9b5e0"
   },
   "import_closure": {
-    "lean4/DerivationSources/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/004_role_non_impersonation_and_authority_preservation/lean4/AuthorityResidual.lean": "26bcff6ac6fb89fea8200b0e9746dce17916397c06bfe70c6f4fda7499aee278",
-    "lean4/DerivationSources/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/004_role_non_impersonation_and_authority_preservation/lean4/ExceptionPipeline.lean": "cb20e651af664734d842b8b2e2d3ccf543423a96e2efa91cf4bb37c622a9b5e0"
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N004RoleNonImpersonationAndAuthorityPreservation/Lean4/AuthorityResidual.lean": "26bcff6ac6fb89fea8200b0e9746dce17916397c06bfe70c6f4fda7499aee278",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N004RoleNonImpersonationAndAuthorityPreservation/Lean4/ExceptionPipeline.lean": "cb20e651af664734d842b8b2e2d3ccf543423a96e2efa91cf4bb37c622a9b5e0"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

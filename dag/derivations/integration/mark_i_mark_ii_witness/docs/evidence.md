@@ -4,7 +4,7 @@ The four records for each claim, statement, evidence, run, and authority, are th
 
 ## What was checked
 
-P1–P13 are the Lean declarations in `../../../../../lean4/DerivationSources/integration/mark_i_mark_ii_witness/lean4/MarkWitnessFinite.lean` and `../../../../../lean4/DerivationSources/integration/mark_i_mark_ii_witness/lean4/ConditionalBookkeeping.lean`. The Rust file `../code/tests/finite_claims.rs` checks the same finite carriers. The commands and the axiom list are in `run.md`.
+P1–P13 are the Lean declarations in `../../../../../lean4/DerivationSources/Integration/MarkIMarkIiWitness/Lean4/MarkWitnessFinite.lean` and `../../../../../lean4/DerivationSources/Integration/MarkIMarkIiWitness/Lean4/ConditionalBookkeeping.lean`. The Rust file `../code/tests/finite_claims.rs` checks the same finite carriers. The commands and the axiom list are in `run.md`.
 
 Original bytes and hashes are in `../original/README.md`. The historical snapshot hash of the Mark note matches the file now at `../original/mark_semantics_note.md`. The two later Fugu files match the hashes named in `dag/derivations/09_information/incidence_identity.md`.
 

@@ -6,4 +6,4 @@ defaultTargets = ["FiniteRecoveryChecks"]
 [[lean_lib]]
 name = "FiniteRecoveryChecks"
 srcDir = "lean4"
-roots = ["Reasoning.FiniteRecoveryChecks", "tfqm.PregenesisWdpBridgeObligations"]
+roots = ["Reasoning.FiniteRecoveryChecks", "Tfqm.PregenesisWdpBridgeObligations"]

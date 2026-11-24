@@ -107,7 +107,7 @@ fn e1_source_correspondence_and_custody() {
         copied.trim(),
         target[target.find("def isNGD").unwrap()..target.find("end Source").unwrap()].trim()
     );
-    let source_root=norm("lean4/DerivationSources/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean");
+    let source_root=norm("lean4/DerivationSources/N09Information/Der9104/Evidence/Source/LggrIEvaluatedPathKernels.lean");
     let statement = |s: &str| {
         let tail = &s[s.find("theorem E1_ngd_pgd_zdr_partition").unwrap()..];
         tail[..tail.find(":=").unwrap()]

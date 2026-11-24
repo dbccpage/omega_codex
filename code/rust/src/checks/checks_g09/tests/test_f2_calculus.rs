@@ -133,7 +133,7 @@ fn table()->String {
  let fresh=root.join(".lake/f2-comparison.tsv"); std::fs::write(&fresh,&good).unwrap();
  let run=|text:&str| {
  std::fs::write(&fresh,text).unwrap();
- let r=std::process::Command::new("lake").args(["env","lean","--run","lean4/DerivationSources/09_information/der_9126/evidence/CalculusOracle.lean"]).arg(&fresh).current_dir(&root).output().unwrap();
+ let r=std::process::Command::new("lake").args(["env","lean","--run","lean4/DerivationSources/N09Information/Der9126/Evidence/CalculusOracle.lean"]).arg(&fresh).current_dir(&root).output().unwrap();
  (r.status.success(),format!("{}{}",String::from_utf8_lossy(&r.stdout),String::from_utf8_lossy(&r.stderr)))
  };
  let r=run(&good);assert!(r.0,"{}",r.1); assert_eq!(r.1.trim(),"F2 VERIFIED: 48 rows; positive and negative nonzero increments");

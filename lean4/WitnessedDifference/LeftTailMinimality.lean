@@ -1,5 +1,5 @@
-import research.unnamed_structure.C6.OrientationPrice
-import research.unnamed_structure.C3.ApartnessFibres
+import Research.UnnamedStructure.C6.OrientationPrice
+import Research.UnnamedStructure.C3.ApartnessFibres
 import WitnessedDifference.FirstThings
 
 /-!

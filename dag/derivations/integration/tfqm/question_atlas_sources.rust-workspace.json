@@ -802,9 +802,9 @@
       "destination": "code/rust/src/tfqm_import/qm/campaigns/nonabelian_dfm.rs",
       "destination_blob": "c680e7405bba15c972190be5b17e1e4a24243d2f"
     },
-    "lean4/regge_wdw_core.lean": {
+    "lean4/ReggeWdwCore.lean": {
       "source_blob": "4527360f758b8cb0f913b7843f10f7dbcb0939ed",
-      "destination": "lean4/regge_wdw_core.lean",
+      "destination": "lean4/ReggeWdwCore.lean",
       "destination_blob": "4527360f758b8cb0f913b7843f10f7dbcb0939ed"
     },
     "lean4/Discrete4DBianchiSpectralContraction.lean": {

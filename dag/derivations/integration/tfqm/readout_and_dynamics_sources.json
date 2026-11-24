@@ -174,8 +174,8 @@
     },
     {
       "from": "atlas/archive/finite_carriers_to_born/references.md",
-      "target": "../../../lean4/Imported/L1ObstructionFramework/lp_general_certificate.lean",
-      "destination": "../../../lean4/Imported/L1ObstructionFramework/lp_general_certificate.lean"
+      "target": "../../../lean4/Imported/L1ObstructionFramework/LpGeneralCertificate.lean",
+      "destination": "../../../lean4/Imported/L1ObstructionFramework/LpGeneralCertificate.lean"
     },
     {
       "from": "atlas/archive/finite_carriers_to_born/references.md",
@@ -2145,7 +2145,7 @@
     {
       "from": "atlas/archive/finite_carriers_to_born/references.md",
       "target": "../../../lean4/lean-toolchain",
-      "destination": "../../../lean4/tfqm_born_readout/lean-toolchain"
+      "destination": "../../../lean4/TfqmBornReadout/lean-toolchain"
     },
     {
       "from": "atlas/archive/finite_dynamics_and_action/references.md",
@@ -2160,7 +2160,7 @@
     {
       "from": "atlas/archive/finite_dynamics_and_action/references.md",
       "target": "../../../lean4/lean-toolchain",
-      "destination": "../../../lean4/tfqm_born_readout/lean-toolchain"
+      "destination": "../../../lean4/TfqmBornReadout/lean-toolchain"
     },
     {
       "from": "atlas/archive/finite_dynamics_and_action/references.md",

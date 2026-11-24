@@ -12,7 +12,7 @@
     "lean4/WitnessedDifference/LocatedCellPrices.lean",
     "lean4/WitnessedDifference/PointingExtraction.lean",
     "lean4/WitnessedDifference/Beginning.lean",
-    "lean4/research/unnamed_structure/C2/UnnamedStructure.lean",
+    "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean",
     "lean4/WitnessedDifference/FiniteHostPrinciples.lean",
     "lean4/Owe200/ChoiceComparison.lean"
   ],
@@ -26,7 +26,7 @@
     "lean4/WitnessedDifference/PointedInitiality.lean": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a",
     "lean4/WitnessedDifference/PointingExtraction.lean": "9a7c728b7798f447a066e31e5a5a0d94c9ae10c011c1b9e7ce9f61618727f5da",
     "lean4/WitnessedDifference/PointingFloor.lean": "d5951b61764ce8df872c37b3ed29f73bf692c1c8ecaf9079dd8cbedde1207b85",
-    "lean4/research/unnamed_structure/C2/UnnamedStructure.lean": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30"
+    "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30"
   },
   "historical_reference_sha256": {
     "dag/derivations/01_pregenesis/lean_receipts/wdp_apartness_schema_prices_verification.json": "e0f325b3745f411f80bc9f37d67e5694b5ca7ad2585775541852bfd7a5d76ad6",

@@ -1,8 +1,8 @@
-import l1c_lp_cochains
-import l1c_lp_strict_uniqueness
-import l1c_t01_attainment
-import l1c_t02_quotient_norm
-import l1c_t04_complementary_slackness
+import L1cLpCochains
+import L1cLpStrictUniqueness
+import L1cT01Attainment
+import L1cT02QuotientNorm
+import L1cT04ComplementarySlackness
 
 namespace Reasoning.GradeOne.FiniteCochainNorms
 
