@@ -1,0 +1,125 @@
+{
+  "ast_zero_float_audit": {
+    "files_scanned": [
+      "code/ca_shortcut_and_hierarchy.py",
+      "code/dag_computation_census.py",
+      "code/exact_qi_circuit_replay.py",
+      "code/multiway_causal_check.py",
+      "code/prefix_complexity_census.py",
+      "code/test_computation_road.py",
+      "code/tests/__init__.py",
+      "code/tests/test_computation_road_suite.py",
+      "code/toffoli_and_ski_check.py"
+    ],
+    "forbidden_imports_count": 0,
+    "passed": true,
+    "violations_count": 0
+  },
+  "claim_hygiene_audit": {
+    "files_scanned_count": 9,
+    "passed": true,
+    "violations_count": 0
+  },
+  "double_run_replay": {
+    "all_byte_identical": true,
+    "modules": {
+      "ca_shortcut_and_hierarchy": {
+        "replay_identical": true,
+        "sha256": "d10304aeca0b644101a353834d528ab4529a836551b198bee9d9a04c29ed648c"
+      },
+      "dag_computation_census": {
+        "replay_identical": true,
+        "sha256": "5ef555845bf76dbf4d17eaaed52a067cb4960232c0ff6484f5d4038e3edc029a"
+      },
+      "exact_qi_circuit_replay": {
+        "replay_identical": true,
+        "sha256": "cf650990f1b1be8676ede38977fb3a0f15cb153bf376748fae1762cc77fb221f"
+      },
+      "multiway_causal_check": {
+        "replay_identical": true,
+        "sha256": "5b4190fc124438b7555fb0df5401b774609703e38a3750aac77154d4f8570f43"
+      },
+      "prefix_complexity_census": {
+        "replay_identical": true,
+        "sha256": "3ec70f6b6d65e9e84ff4f8a239dd4f638d8531ffc1d893d72fa18eafb4506786"
+      },
+      "toffoli_and_ski_check": {
+        "replay_identical": true,
+        "sha256": "2eee2039786c4a839107bf910da71a149203da71683f888085b2aab3b423d041"
+      }
+    }
+  },
+  "module": "test_computation_road",
+  "schema_version": "1.0.0",
+  "scope_fence": {
+    "does_not_support": "Lean kernel elaboration, Rust workspace tests, or empirical claims outside the declared finite Python suite.",
+    "narrowest_claim": "Checks unit invariants, deterministic double-run replay, zero-float AST compliance, Claim Hygiene, and terms wording across code/.",
+    "supports": "Deterministic verification of the M3 Python codebase independent of evidence/ disk state."
+  },
+  "terms_audit": {
+    "files_scanned_count": 9,
+    "passed": true,
+    "violations_count": 0
+  },
+  "unittest_summary": {
+    "all_passed": true,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0,
+    "test_cases": [
+      {
+        "id": "TestClaimHygieneAndTerms.test_all_code_files_claim_hygiene_and_terms_clean",
+        "status": "pass"
+      },
+      {
+        "id": "TestClaimHygieneAndTerms.test_negative_control_detects_hype_handwave_and_legacy_term",
+        "status": "pass"
+      },
+      {
+        "id": "TestDoubleRunReplayDeterminism.test_all_six_workers_double_run_byte_identical",
+        "status": "pass"
+      },
+      {
+        "id": "TestModuleFunctionalInvariants.test_ca_shortcut_and_hierarchy_invariants",
+        "status": "pass"
+      },
+      {
+        "id": "TestModuleFunctionalInvariants.test_dag_computation_census_invariants",
+        "status": "pass"
+      },
+      {
+        "id": "TestModuleFunctionalInvariants.test_exact_qi_circuit_replay_invariants",
+        "status": "pass"
+      },
+      {
+        "id": "TestModuleFunctionalInvariants.test_multiway_causal_check_invariants",
+        "status": "pass"
+      },
+      {
+        "id": "TestModuleFunctionalInvariants.test_prefix_complexity_census_invariants",
+        "status": "pass"
+      },
+      {
+        "id": "TestModuleFunctionalInvariants.test_toffoli_and_ski_check_invariants",
+        "status": "pass"
+      },
+      {
+        "id": "TestZeroFloatASTScanner.test_all_code_files_zero_float_and_zero_div",
+        "status": "pass"
+      },
+      {
+        "id": "TestZeroFloatASTScanner.test_negative_control_rejects_builtins_float_bypasses",
+        "status": "pass"
+      },
+      {
+        "id": "TestZeroFloatASTScanner.test_negative_control_rejects_float_div_and_math_import",
+        "status": "pass"
+      },
+      {
+        "id": "TestZeroFloatASTScanner.test_negative_control_rejects_nonfinite_json_constants",
+        "status": "pass"
+      }
+    ],
+    "tests_run": 13
+  }
+}

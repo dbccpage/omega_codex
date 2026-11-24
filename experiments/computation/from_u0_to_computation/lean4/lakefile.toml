@@ -1,0 +1,14 @@
+name = "from_u0_to_computation"
+version = "0.1.0"
+defaultTargets = ["FromU0ToComputation"]
+
+[[lean_lib]]
+name = "FromU0ToComputation"
+roots = [
+  "FromU0ToComputation",
+  "FromU0ToComputation.MultiwayCausalInvariance",
+  "FromU0ToComputation.IrreducibilityAndHierarchy",
+  "FromU0ToComputation.AlgorithmicComplexity",
+  "FromU0ToComputation.CombinatorAndReversibleBasis",
+  "FromU0ToComputation.QuantumCircuitBridge"
+]
