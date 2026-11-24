@@ -7,11 +7,11 @@ use checks_g09::lean_mutation::{run_captured,Compiled};
 use checks_g09::lggr_epk::{DetectorAdequacyGuard,DetectorAdequacyStatus::*,EvaluatorVerdictTriple};
 use checks_g09::expert_aggregation::VerdictInput;
 use std::{env,fs,path::Path,process::Command,time::{Duration,SystemTime,UNIX_EPOCH}};
-const LEAN_DIR: &str = "lean4/DerivationSources/09_information/lggr_detector_recovery";
+const LEAN_DIR: &str = "lean4/DerivationSources/N09Information/LggrDetectorRecovery";
 const ARCHIVE:&str="atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4";
 const LF_PINS:&[(&str,&str)]=&[
-    ("lean4/DerivationSources/09_information/lggr_detector_recovery/DetectorRecovery.lean","dc55468b70deee4f8dd4dd16d4b1fe993c9453fea4b1e3ade59e7420acc147f4"),
-    ("lean4/DerivationSources/09_information/lggr_detector_recovery/Oracle.lean","4c2883c56df5bdec1fc47f61ccf5e852d8535fb20808d0358bf1444cf9266b28"),
+    ("lean4/DerivationSources/N09Information/LggrDetectorRecovery/DetectorRecovery.lean","dc55468b70deee4f8dd4dd16d4b1fe993c9453fea4b1e3ade59e7420acc147f4"),
+    ("lean4/DerivationSources/N09Information/LggrDetectorRecovery/Oracle.lean","4c2883c56df5bdec1fc47f61ccf5e852d8535fb20808d0358bf1444cf9266b28"),
     ("lean4/WitnessedDifference/EvaluatorGluingDefect.lean","17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e"),
     ("lean-toolchain","302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"),
     ("code/rust/src/checks/checks_g09/src/lggr_epk/metrics.rs","c50661789474b0115318306598a0b7c5c1810ee6900c80989ef50f30c0ed0d92"),
@@ -34,7 +34,7 @@ const RAW_PINS:&[(&str,&str)]=&[
     ("atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/17_defect_packet_non_sufficiency.lean","a7aaacd09857f058cf883ec21710b8ee9d45a5f07a248a70053961a70b7bd811"),
     ("atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/22_detector_adequacy.lean","a5a0df55f51e4886a03d7039a09df6bdd23e756f90f83b8b675069b56d142eb4"),
 ];
-const SOURCE_ORDER:&[&str]=&["01_local_green_counterexample","02_delta_partition","07_dashboard_insufficiency","09_defect_class_normal_forms","10_egd_zero_gate","11_egd_decomposition","12_signed_defect_balance","13_two_rate_dashboard_insufficiency","14_defect_moment_reconstruction","15_ngd_exposure_decomposition","primitive_difference","08_primitive_difference_bridge","16_diagnostic_quotient_sufficiency","17_defect_packet_non_sufficiency","22_detector_adequacy"];
+const SOURCE_ORDER:&[&str]=&["01_local_green_counterexample","02_delta_partition","07_dashboard_insufficiency","09_defect_class_normal_forms","10_egd_zero_gate","11_egd_decomposition","12_signed_defect_balance","13_two_rate_dashboard_insufficiency","14_defect_moment_reconstruction","15_ngd_exposure_decomposition","PrimitiveDifference","08_primitive_difference_bridge","16_diagnostic_quotient_sufficiency","17_defect_packet_non_sufficiency","22_detector_adequacy"];
 fn raw_pins_match_archive() {
     assert_eq!(RAW_PINS.len(), SOURCE_ORDER.len());
     for ((path, _), name) in RAW_PINS.iter().zip(SOURCE_ORDER) {

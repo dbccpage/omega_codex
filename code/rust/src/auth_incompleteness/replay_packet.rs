@@ -1,9 +1,9 @@
 //! Bounded SHA-256 replay packet for the four-configuration transition table.
 //!
 //! It checks that every artifact named by a packet manifest has its licensed role, path, kind and
-//! SHA-256 digest; it reads the proposal, contract and terminal policy under exact key sets; it
-//! enumerates the transition table, tests the clean-terminal contract, finds marked-cell
-//! countertraces and compares the full-configuration report with the control-only report.
+//! SHA-256 digest; it reads the proposal, Contract and terminal policy under exact key sets; it
+//! enumerates the transition table, tests the clean-terminal Contract, finds marked-cell
+//! countertraces and compares the full-configuration report with the Control-only report.
 //! Terminal is `open` after a verified replay.
 //!
 //! Deliberate differences from the PowerShell original: the PowerShell 7.6.3 runtime pin is not
@@ -43,7 +43,7 @@ pub const PREFIX_MAP: [(&str, &str); 2] = [
 /// Licensed (role, path suffix after ORIGINAL_PREFIX or full path, kind), in manifest order.
 pub const EXPECTED_ARTIFACT: [(&str, &str, &str); 8] = [
     ("proposal", "code/replay_packet/transition_proposal.json", "proposal"),
-    ("contract", "code/replay_packet/transition_contract.json", "contract"),
+    ("Contract", "code/replay_packet/transition_contract.json", "Contract"),
     ("terminal_policy", "code/replay_packet/terminal_policy.json", "terminal_policy"),
     ("evaluator", "code/replay_packet/replay_packet.psm1", "evaluator"),
     ("verifier", "code/replay_packet/verify_transition_packet.ps1", "verifier"),
@@ -359,30 +359,30 @@ fn check_proposal(proposal: &Value) -> R<BTreeMap<String, Transition>> {
     Ok(table)
 }
 
-/// The contract's two declared carriers, once checked.
+/// The Contract's two declared carriers, once checked.
 struct Contract {
     clean_rejects: Vec<String>,
     marked_accepts: Vec<String>,
 }
 
-fn check_contract(contract: &Value) -> R<Contract> {
+fn check_contract(Contract: &Value) -> R<Contract> {
     let keys = ["schema_version", "contract_id", "authority_effect", "clean_terminal_rejects", "marked_cell_accepts", "reports", "expected"];
-    let c = assert_exact_keys(contract, &keys, "contract")?;
+    let c = assert_exact_keys(Contract, &keys, "Contract")?;
     if c["schema_version"] != CONTRACT_SCHEMA {
-        return refuse("contract schema version is not supported");
+        return refuse("Contract schema version is not supported");
     }
     if c["contract_id"] != "finite-transition-adequacy-v1" {
-        return refuse("contract identifier is not licensed");
+        return refuse("Contract identifier is not licensed");
     }
     if c["authority_effect"] != "None" {
-        return refuse("contract must declare AuthorityEffect None");
+        return refuse("Contract must declare AuthorityEffect None");
     }
-    let clean_rejects = assert_exact_string_set(&c["clean_terminal_rejects"], &["haltedMarked"], "contract clean_terminal_rejects")?;
+    let clean_rejects = assert_exact_string_set(&c["clean_terminal_rejects"], &["haltedMarked"], "Contract clean_terminal_rejects")?;
     let marked_accepts =
-        assert_exact_string_set(&c["marked_cell_accepts"], &["runningMarked", "haltedMarked"], "contract marked_cell_accepts")?;
-    let reports = assert_exact_keys(&c["reports"], &["full_report", "control_only_report"], "contract reports")?;
+        assert_exact_string_set(&c["marked_cell_accepts"], &["runningMarked", "haltedMarked"], "Contract marked_cell_accepts")?;
+    let reports = assert_exact_keys(&c["reports"], &["full_report", "control_only_report"], "Contract reports")?;
     if reports["full_report"] != "configuration" || reports["control_only_report"] != "transition_control" {
-        return refuse("contract report interfaces are not the declared pair");
+        return refuse("Contract report interfaces are not the declared pair");
     }
     let expected_keys = [
         "clean_terminal_preserved",
@@ -391,22 +391,22 @@ fn check_contract(contract: &Value) -> R<Contract> {
         "control_only_report_adequate",
         "control_only_authorization",
     ];
-    let e = assert_exact_keys(&c["expected"], &expected_keys, "contract expected results")?;
+    let e = assert_exact_keys(&c["expected"], &expected_keys, "Contract expected results")?;
     for field in ["clean_terminal_preserved", "full_report_adequate", "control_only_report_adequate"] {
         if !e[field].is_boolean() {
-            return refuse(format!("contract expected {field} must be Boolean"));
+            return refuse(format!("Contract expected {field} must be Boolean"));
         }
     }
     if e["required_marked_countertrace"] != "runningMarked" {
-        return refuse("contract expected required_marked_countertrace is not licensed");
+        return refuse("Contract expected required_marked_countertrace is not licensed");
     }
     if e["control_only_authorization"] != "open_due_to_inadequate_report" {
-        return refuse("contract expected control_only_authorization is not licensed");
+        return refuse("Contract expected control_only_authorization is not licensed");
     }
     Ok(Contract { clean_rejects, marked_accepts })
 }
 
-/// First pair of configurations with one control report but different marked-cell answers.
+/// First pair of configurations with one Control report but different marked-cell answers.
 fn control_counterexample(table: &BTreeMap<String, Transition>, marked: &[String]) -> Option<Value> {
     let mut groups: Vec<(&str, Vec<&str>)> = Vec::new();
     for configuration in CONFIGURATIONS {
@@ -430,9 +430,9 @@ fn control_counterexample(table: &BTreeMap<String, Transition>, marked: &[String
 }
 
 /// Port of Get-TransitionEvaluation: exact-key checks, enumeration, then expectation checks.
-pub fn transition_evaluation(proposal: &Value, contract: &Value) -> R<Value> {
+pub fn transition_evaluation(proposal: &Value, Contract: &Value) -> R<Value> {
     let table = check_proposal(proposal)?;
-    let c = check_contract(contract)?;
+    let c = check_contract(Contract)?;
     let mut clean_preserved = true;
     let mut countertraces = Vec::new();
     for configuration in CONFIGURATIONS {
@@ -448,13 +448,13 @@ pub fn transition_evaluation(proposal: &Value, contract: &Value) -> R<Value> {
     let counterexample = control_counterexample(&table, &c.marked_accepts);
     let control_adequate = counterexample.is_none();
     let authorization = if control_adequate { "eligible_for_scoped_decision" } else { "open_due_to_inadequate_report" };
-    let expected = &contract["expected"];
+    let expected = &Contract["expected"];
     let agreements = [
         ("clean_terminal_preserved", json!(clean_preserved), "evaluator disagrees with the declared clean-terminal result"),
         // The identity report is adequate by construction, as in the original.
         ("full_report_adequate", json!(true), "evaluator disagrees with the declared full-report adequacy result"),
-        ("control_only_report_adequate", json!(control_adequate), "evaluator disagrees with the declared control-only adequacy result"),
-        ("control_only_authorization", json!(authorization), "evaluator disagrees with the declared control-only authorization route"),
+        ("control_only_report_adequate", json!(control_adequate), "evaluator disagrees with the declared Control-only adequacy result"),
+        ("control_only_authorization", json!(authorization), "evaluator disagrees with the declared Control-only authorization route"),
     ];
     for (field, got, message) in agreements {
         if expected[field] != got {
@@ -496,10 +496,10 @@ pub fn invoke_replay_packet(root: &Path, manifest_path: &str) -> R<Value> {
     let packet = check_packet(root, manifest_path)?;
     let paths = &packet.artifact_paths;
     let proposal = read_json(&paths["proposal"], "proposal")?;
-    let contract = read_json(&paths["contract"], "contract")?;
+    let Contract = read_json(&paths["Contract"], "Contract")?;
     let policy = read_json(&paths["terminal_policy"], "terminal policy")?;
     check_policy(&policy)?;
-    let evaluation = transition_evaluation(&proposal, &contract)?;
+    let evaluation = transition_evaluation(&proposal, &Contract)?;
     Ok(json!({
         "schema_version": PACKET_SCHEMA,
         "packet_id": packet.manifest["packet_id"],

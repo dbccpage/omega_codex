@@ -10,7 +10,7 @@ use std::{
     time::Instant,
 };
 
-const LEAN: &str = "lean4/autop";
+const LEAN: &str = "lean4/AutoP";
 const RECEIPT: &str = concat!(
     "operations/cicd/receipts/rust_migration_m1_m4/",
     "s3_lean_receipt.json",

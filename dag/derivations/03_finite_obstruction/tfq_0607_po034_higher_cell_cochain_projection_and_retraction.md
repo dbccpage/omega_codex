@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `03_finite_obstruction` | **Status**: `PROVED_LEAN`  
 > **UUID**: `ec3ce5d6-b2ab-5745-8c5c-13418eee6aea`  
 > **Parent Derivation(s)**: TFQ-0600  
-> **Lean 4 Correspondence**: `ProjectionObstruction.HigherCell.Theorem41_Idempotence` (`lean4/ProjectionObstruction/HigherCell/Theorem41_Idempotence.lean`)  
+> **Lean 4 Correspondence**: `ProjectionObstruction.HigherCell.Theorem41_Idempotence` (`lean4/ProjectionObstruction/HigherCell/Theorem41Idempotence.lean`)  
 > **Python Mechanization**: `code/python/src/po/higher_cell.py` (`HigherCellOperatorSpace`)  
 
 ---
@@ -60,7 +60,7 @@ Formalize marginal preservation, idempotence, and 1-local operator isolation on 
 
 ### 2.1 Lean 4 Module
 - **Module**: `ProjectionObstruction.HigherCell.Theorem41_Idempotence`
-- **Source File**: `lean4/ProjectionObstruction/HigherCell/Theorem41_Idempotence.lean`
+- **Source File**: `lean4/ProjectionObstruction/HigherCell/Theorem41Idempotence.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `ProjectionObstruction.HigherCell.theorem41_marginal_preservation`

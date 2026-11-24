@@ -417,7 +417,7 @@
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "lean4/ProjectionObstruction/HigherCell/Theorem41_Idempotence.lean (different projector)"
+    "ref": "lean4/ProjectionObstruction/HigherCell/Theorem41Idempotence.lean (different projector)"
    },
    "verdict": "REFERENCE",
    "reason": "Standard facts; cite against any ENF/BQNF fixed-point claim."

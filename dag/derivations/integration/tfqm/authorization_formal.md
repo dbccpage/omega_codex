@@ -4,13 +4,13 @@ For every fixed natural-number input `n`, there is no total computable Boolean f
 
 ## Source and builds
 
-All 14 Lean files and 27 companions in this slice have the same Git blobs as TFQM revision `be848a5c3858ec1babe9201464bfc3cb66a2413a`. This includes the eleven modules imported by the authorization root, the separate Mathlib bridge, the authorization root itself and its `Core` quotient dependency. The Lake project builds both the root and the Mathlib bridge by default. It uses Lean 4.35.0 and the nine package revisions from the source lock. The migration build used the locally installed packages after checking each revision. [Lake configuration](../../../../lean4/tfqm_authorization/lakefile.toml) · [Dependency pins](../../../../lean4/tfqm_authorization/lake-manifest.json)
+All 14 Lean files and 27 companions in this slice have the same Git blobs as TFQM revision `be848a5c3858ec1babe9201464bfc3cb66a2413a`. This includes the eleven modules imported by the authorization root, the separate Mathlib bridge, the authorization root itself and its `Core` quotient dependency. The Lake project builds both the root and the Mathlib bridge by default. It uses Lean 4.35.0 and the nine package revisions from the source lock. The migration build used the locally installed packages after checking each revision. [Lake configuration](../../../../lean4/TfqmAuthorization/lakefile.toml) · [Dependency pins](../../../../lean4/TfqmAuthorization/lake-manifest.json)
 
 Run these commands from the Omega repository root. The first project uses the locked Mathlib packages. The second uses Omega's Lean core package. Each command selects its compiler explicitly.
 
 ```text
-elan run leanprover/lean4:v4.35.0 lake -d lean4/tfqm_authorization build
-elan run leanprover/lean4:v4.33.0 lake -d lean4/tfqm_authorization/omega build
+elan run leanprover/lean4:v4.35.0 lake -d lean4/TfqmAuthorization build
+elan run leanprover/lean4:v4.33.0 lake -d lean4/TfqmAuthorization/Omega build
 ```
 
 ## Statements and axioms
@@ -30,7 +30,7 @@ The four theorems in the last row are exactly the four Mathlib bridge theorems. 
 
 The receipt locates 80 related Omega declarations and records their signatures and axioms separately. These references include restatements. For example, Omega's marked-cell decider theorem explicitly applies the full configuration report to its input. The TFQM statement applies the decision directly to the configuration.
 
-Ten comparison theorems on Lean 4.33.0 establish the following on the recovered source types. [Comparison proofs](../../../../lean4/tfqm_authorization/omega/AuthorizationComparison.lean)
+Ten comparison theorems on Lean 4.33.0 establish the following on the recovered source types. [Comparison proofs](../../../../lean4/TfqmAuthorization/Omega/AuthorizationComparison.lean)
 
 - Report factorization and adequacy have definitionally identical predicates. A validity split in a source report fiber rules out an Omega authorizer on that report.
 - Copying the five fields between the source primitive-difference structure and Omega's kernel round-trips in both directions. Projection gives the same quotient class. The source quotient theorem establishes Omega's equivalence between equality of classes and the zero relation.

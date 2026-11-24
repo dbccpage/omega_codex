@@ -1,7 +1,7 @@
 import DerivationDagQMClosure
 import WitnessedDifference.BornNormalizationLaws
-import tfqm.GleasonCyclotomicObstruction
-import tfqm.Imported.LegacyTopLevel.Level21DiscreteRegge
+import Tfqm.GleasonCyclotomicObstruction
+import Tfqm.Imported.LegacyTopLevel.Level21DiscreteRegge
 
 namespace Reasoning.GradeOneQuantum
 

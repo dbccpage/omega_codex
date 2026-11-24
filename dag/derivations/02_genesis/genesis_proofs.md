@@ -1251,7 +1251,7 @@ Lean: `lean4/WeightedL1Duality.lean::weighted_l1_strong_duality`,
 `lean4/WeightedL1Duality.lean::cyc_residuals_differ`,
 `lean4/WeightedL1Duality.lean::cyc_harmonic`,
 `lean4/WeightedL1Duality.lean::adjunctionCochain_not_cycD_transpose`.
-`lean4/Imported/L1ObstructionFramework/lp_general_certificate.lean::general_finite_certificate_optimality`
+`lean4/Imported/L1ObstructionFramework/LpGeneralCertificate.lean::general_finite_certificate_optimality`
 states the certificate over integer lists, with an arbitrary coboundary map in place of $d_0$.
 
 ### 6.3 The exact sequence of the closure charge

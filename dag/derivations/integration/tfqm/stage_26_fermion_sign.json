@@ -833,7 +833,7 @@
       "source": [
         "dag/derivations/26_fsp/tfq_1205_fsp_nicolai_map_claim.md",
         "atlas/archive/papers/core/fsp/theory_of_finite_fsp.md",
-        "atlas/archive/papers/core/fsp/lean4/regge_wdw_core.lean"
+        "atlas/archive/papers/core/fsp/lean4/ReggeWdwCore.lean"
       ],
       "lean": [],
       "rust": [],
@@ -855,7 +855,7 @@
       "source": [
         "dag/derivations/26_fsp/tfq_1206_fsp_witten_index_invariance.md",
         "atlas/archive/papers/core/fsp/theory_of_finite_fsp.md",
-        "atlas/archive/papers/core/fsp/lean4/regge_wdw_core.lean",
+        "atlas/archive/papers/core/fsp/lean4/ReggeWdwCore.lean",
         "dag/derivations/independent/fsp-witten-index-invariance.md",
         "dag/derivations/evidence/lean_receipts/campaign_fsp-witten-index-invariance_lean_replay.json"
       ],
@@ -1183,7 +1183,7 @@
       "source": [
         "dag/derivations/26_fsp/tfq_1216_fsp_dirac_kahler_spinfoam_claim.md",
         "atlas/archive/papers/core/fsp/theory_of_finite_fsp.md",
-        "atlas/archive/papers/core/fsp/lean4/regge_wdw_core.lean"
+        "atlas/archive/papers/core/fsp/lean4/ReggeWdwCore.lean"
       ],
       "lean": [],
       "rust": [],
@@ -2133,7 +2133,7 @@
       "f004_refs": [
         "dag/derivations/26_fsp/tfq_1205_fsp_nicolai_map_claim.md",
         "atlas/archive/papers/core/fsp/theory_of_finite_fsp.md:571-583",
-        "atlas/archive/papers/core/fsp/lean4/regge_wdw_core.lean:806-810"
+        "atlas/archive/papers/core/fsp/lean4/ReggeWdwCore.lean:806-810"
       ],
       "id": "TFQ-1205",
       "lean4": [],
@@ -2158,7 +2158,7 @@
       "f004_refs": [
         "dag/derivations/26_fsp/tfq_1206_fsp_witten_index_invariance.md",
         "atlas/archive/papers/core/fsp/theory_of_finite_fsp.md:584-597",
-        "atlas/archive/papers/core/fsp/lean4/regge_wdw_core.lean:796-800",
+        "atlas/archive/papers/core/fsp/lean4/ReggeWdwCore.lean:796-800",
         "dag/derivations/independent/fsp-witten-index-invariance.md",
         "dag/derivations/evidence/lean_receipts/campaign_fsp-witten-index-invariance_lean_replay.json"
       ],
@@ -2502,7 +2502,7 @@
       "f004_refs": [
         "dag/derivations/26_fsp/tfq_1216_fsp_dirac_kahler_spinfoam_claim.md",
         "atlas/archive/papers/core/fsp/theory_of_finite_fsp.md:720-733",
-        "atlas/archive/papers/core/fsp/lean4/regge_wdw_core.lean:548-562"
+        "atlas/archive/papers/core/fsp/lean4/ReggeWdwCore.lean:548-562"
       ],
       "id": "TFQ-1216",
       "lean4": [],
@@ -3049,7 +3049,7 @@
       "source": [
         "dag/derivations/26_fsp/tfq_1205_fsp_nicolai_map_claim.md",
         "atlas/archive/papers/core/fsp/theory_of_finite_fsp.md",
-        "atlas/archive/papers/core/fsp/lean4/regge_wdw_core.lean"
+        "atlas/archive/papers/core/fsp/lean4/ReggeWdwCore.lean"
       ]
     },
     {
@@ -3063,7 +3063,7 @@
       "source": [
         "dag/derivations/26_fsp/tfq_1206_fsp_witten_index_invariance.md",
         "atlas/archive/papers/core/fsp/theory_of_finite_fsp.md",
-        "atlas/archive/papers/core/fsp/lean4/regge_wdw_core.lean"
+        "atlas/archive/papers/core/fsp/lean4/ReggeWdwCore.lean"
       ]
     },
     {
@@ -3205,7 +3205,7 @@
       "source": [
         "dag/derivations/26_fsp/tfq_1216_fsp_dirac_kahler_spinfoam_claim.md",
         "atlas/archive/papers/core/fsp/theory_of_finite_fsp.md",
-        "atlas/archive/papers/core/fsp/lean4/regge_wdw_core.lean"
+        "atlas/archive/papers/core/fsp/lean4/ReggeWdwCore.lean"
       ]
     },
     {

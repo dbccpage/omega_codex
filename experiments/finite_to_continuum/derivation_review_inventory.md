@@ -22,9 +22,9 @@ The source checkout contains 2,688 Lean files and a 15,316,524-byte `dag/derivat
 - [CompletionRelativeObstruction.lean](C:/Users/a343o/source/repos/omega_codex/lean4/WitnessedDifference/CompletionRelativeObstruction.lean) — DER-163. Stagewise solutions and a moving-witness obstruction to one global integer solution. SHA-256 `d2c508729302`.
 - [DyadicThreadTopologyPrices.lean](C:/Users/a343o/source/repos/omega_codex/lean4/WitnessedDifference/DyadicThreadTopologyPrices.lean) — DER-14703. Integer-thread subgroup, finite-prefix indistinguishability, and 2-adic versus discrete character continuity. SHA-256 `26b2bc2fe895`.
 - [PresentationCompletion.lean](C:/Users/a343o/source/repos/omega_codex/lean4/WitnessedDifference/PresentationCompletion.lean) — relative control and recovery through a presentation image. SHA-256 `651c7175a98a`.
-- [ContinuumVolumeInterfaceInventory.lean](C:/Users/a343o/source/repos/omega_codex/lean4/tfqm/ContinuumVolumeInterfaceInventory.lean) — TFQM fence around the continuum-volume and Pontryagin bridge. SHA-256 `ae1239514efe`.
-- [DyadicDirectLimitCircle.lean](C:/Users/a343o/source/repos/omega_codex/lean4/tfqm/DyadicDirectLimitCircle.lean) — direct-limit dyadic group, circle completion and open bridge fence. SHA-256 `16baec29b589`.
-- [U1CauchyCircleCompletion.lean](C:/Users/a343o/source/repos/omega_codex/lean4/tfqm/U1CauchyCircleCompletion.lean) — U(1) Cauchy-completion route and its stated limits. SHA-256 `6476774bab0f`.
+- [ContinuumVolumeInterfaceInventory.lean](C:/Users/a343o/source/repos/omega_codex/lean4/Tfqm/ContinuumVolumeInterfaceInventory.lean) — TFQM fence around the continuum-volume and Pontryagin bridge. SHA-256 `ae1239514efe`.
+- [DyadicDirectLimitCircle.lean](C:/Users/a343o/source/repos/omega_codex/lean4/Tfqm/DyadicDirectLimitCircle.lean) — direct-limit dyadic group, circle completion and open bridge fence. SHA-256 `16baec29b589`.
+- [U1CauchyCircleCompletion.lean](C:/Users/a343o/source/repos/omega_codex/lean4/Tfqm/U1CauchyCircleCompletion.lean) — U(1) Cauchy-completion route and its stated limits. SHA-256 `6476774bab0f`.
 
 ### Lean context candidates
 
@@ -38,12 +38,12 @@ The source checkout contains 2,688 Lean files and a 15,316,524-byte `dag/derivat
 - [LocalObservationCompletion.lean](C:/Users/a343o/source/repos/omega_codex/lean4/WitnessedDifference/LocalObservationCompletion.lean)
 - [HilbertLiftCompletion.lean](C:/Users/a343o/source/repos/omega_codex/lean4/WitnessedDifference/HilbertLiftCompletion.lean)
 - [RealHostReductions.lean](C:/Users/a343o/source/repos/omega_codex/lean4/WitnessedDifference/F2/RealHostReductions.lean)
-- [ContinuumLiftBoundary.lean](C:/Users/a343o/source/repos/omega_codex/lean4/tfqm/ContinuumLiftBoundary.lean)
-- [ContinuumHilbertLiftIntegerSlice.lean](C:/Users/a343o/source/repos/omega_codex/lean4/tfqm/ContinuumHilbertLiftIntegerSlice.lean)
-- [U1ChebyshevCauchyBridge.lean](C:/Users/a343o/source/repos/omega_codex/lean4/tfqm/U1ChebyshevCauchyBridge.lean)
-- [U1PhaseSynthesis.lean](C:/Users/a343o/source/repos/omega_codex/lean4/tfqm/U1PhaseSynthesis.lean)
-- [LqgContinuumLimitGap.lean](C:/Users/a343o/source/repos/omega_codex/lean4/tfqm/LqgContinuumLimitGap.lean)
-- [DressingFieldContinuumInterface.lean](C:/Users/a343o/source/repos/omega_codex/lean4/tfqm/DressingFieldContinuumInterface.lean)
+- [ContinuumLiftBoundary.lean](C:/Users/a343o/source/repos/omega_codex/lean4/Tfqm/ContinuumLiftBoundary.lean)
+- [ContinuumHilbertLiftIntegerSlice.lean](C:/Users/a343o/source/repos/omega_codex/lean4/Tfqm/ContinuumHilbertLiftIntegerSlice.lean)
+- [U1ChebyshevCauchyBridge.lean](C:/Users/a343o/source/repos/omega_codex/lean4/Tfqm/U1ChebyshevCauchyBridge.lean)
+- [U1PhaseSynthesis.lean](C:/Users/a343o/source/repos/omega_codex/lean4/Tfqm/U1PhaseSynthesis.lean)
+- [LqgContinuumLimitGap.lean](C:/Users/a343o/source/repos/omega_codex/lean4/Tfqm/LqgContinuumLimitGap.lean)
+- [DressingFieldContinuumInterface.lean](C:/Users/a343o/source/repos/omega_codex/lean4/Tfqm/DressingFieldContinuumInterface.lean)
 
 ### DAG nodes and usable route
 

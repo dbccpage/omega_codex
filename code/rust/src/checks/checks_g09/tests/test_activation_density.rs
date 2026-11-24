@@ -5,7 +5,7 @@ use codex_check_common::{repo_root, sha256_hex};
 use serde_json::Value;
 use std::{fs, process::Command};
 const DIR: &str = "dag/derivations/09_information/der_9127/numerical_port/";
-const LEAN_DIR: &str = "lean4/DerivationSources/09_information/der_9127/numerical_port/";
+const LEAN_DIR: &str = "lean4/DerivationSources/N09Information/Der9127/NumericalPort/";
 fn read(p: &str) -> Vec<u8> {
     fs::read(recorded_path(&repo_root(), format!("{DIR}{p}"))).unwrap()
 }

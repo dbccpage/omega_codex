@@ -22,7 +22,7 @@ import FoliatedFracton2Gauge
 import ChiralSuperconductorCore
 import KitaevHoneycombCore
 import MajoranaGinCore
-import regge_wdw_core
+import ReggeWdwCore
 
 namespace FermionSignAll
 

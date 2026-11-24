@@ -3,14 +3,14 @@
   "source": "lean4/Reasoning/GradeOne/ShadowReadouts.lean",
   "source_sha256": "aafbb3f13e8e1b0f14d27f529b7fc8f194010150d1a3b063c06ed8f6522f366e",
   "direct_imports": {
-    "lean4/tfqm/Imported/LegacyTopLevel/ShadowBoundary.lean": "17be95e6f2363d9884700ac3bca75c2daa922da445053b6982396efb7f2af213"
+    "lean4/Tfqm/Imported/LegacyTopLevel/ShadowBoundary.lean": "17be95e6f2363d9884700ac3bca75c2daa922da445053b6982396efb7f2af213"
   },
   "import_closure": {
-    "lean4/DerivationSources/integration/recovered_sources/tfqm/legacy/PrimitiveDifference.lean": "051258a23fd26f57d1ed90e0371c73d0a0b4a250b5bcf444db441f9b02b5fd83",
-    "lean4/tfqm/Imported/LegacyTopLevel/PrimitiveDifference.lean": "2a0d7e8d2604f4f691f675ed09fe8d7d3b5abd0ced1117a443d1269d9817d806",
-    "lean4/tfqm/Imported/LegacyTopLevel/SLevel.lean": "c181725f4ed9b6e95c7716fb39453136894aebce1dcab8072b53fb9d7a794bc4",
-    "lean4/tfqm/Imported/LegacyTopLevel/ShadowBoundary.lean": "17be95e6f2363d9884700ac3bca75c2daa922da445053b6982396efb7f2af213",
-    "lean4/tfqm/Imported/LegacyTopLevel/TowerZeta.lean": "adada9fbaf4cbe435ed59a56bb44d33fce89b0f5db039217d8528dcff6128005"
+    "lean4/DerivationSources/Integration/RecoveredSources/Tfqm/Legacy/PrimitiveDifference.lean": "051258a23fd26f57d1ed90e0371c73d0a0b4a250b5bcf444db441f9b02b5fd83",
+    "lean4/Tfqm/Imported/LegacyTopLevel/PrimitiveDifference.lean": "2a0d7e8d2604f4f691f675ed09fe8d7d3b5abd0ced1117a443d1269d9817d806",
+    "lean4/Tfqm/Imported/LegacyTopLevel/SLevel.lean": "c181725f4ed9b6e95c7716fb39453136894aebce1dcab8072b53fb9d7a794bc4",
+    "lean4/Tfqm/Imported/LegacyTopLevel/ShadowBoundary.lean": "17be95e6f2363d9884700ac3bca75c2daa922da445053b6982396efb7f2af213",
+    "lean4/Tfqm/Imported/LegacyTopLevel/TowerZeta.lean": "adada9fbaf4cbe435ed59a56bb44d33fce89b0f5db039217d8528dcff6128005"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

@@ -10,14 +10,14 @@ roots = [
   "PhaseBlindPresentation",
   "QuotientFiber",
   "Reasoning.SourceReadouts",
-  "tfqm.GleasonCyclotomicObstruction",
-  "tfqm.Mub4GaloisFieldContextuality",
-  "tfqm.PregenesisWdpPhiWellDefinedL1Duality",
+  "Tfqm.GleasonCyclotomicObstruction",
+  "Tfqm.Mub4GaloisFieldContextuality",
+  "Tfqm.PregenesisWdpPhiWellDefinedL1Duality",
 ]
 
 [[lean_lib]]
 name = "RegimeSources"
-srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
 roots = [
   "Derivation.Apartness",
   "Derivation.Attachment",

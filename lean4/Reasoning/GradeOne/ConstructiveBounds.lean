@@ -1,6 +1,6 @@
 import DerivationDagQMClosure
 import Level17HodgeDecomposition
-import l1c_lp_duality
+import L1cLpDuality
 
 namespace Reasoning.GradeOne.ConstructiveBounds
 

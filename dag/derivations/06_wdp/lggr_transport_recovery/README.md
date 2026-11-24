@@ -82,7 +82,7 @@ cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g05
 
 The harness builds the scoped canonical Lean dependencies, compiles both
 unchanged source modules and the recovery module into a fresh scratch directory,
-prints actual types and axiom dependencies, and executes `../../../../lean4/DerivationSources/06_wdp/lggr_transport_recovery/Oracle.lean`.
+prints actual types and axiom dependencies, and executes `../../../../lean4/DerivationSources/N06Wdp/LggrTransportRecovery/Oracle.lean`.
 It verifies all 24 [bound inputs](inputs.json) before testing. The native receipt
 binds the test source, which pins the input manifest by SHA-256. Historical
 receipts are unchanged. [Execution and review evidence](execution/summary.json)

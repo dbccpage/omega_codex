@@ -15,7 +15,7 @@ use std::{
 #[rustfmt::skip]
 #[path = "../../../../../../dag/derivations/09_information/lggr_minimax_recovery/source/rust/minimax.rs"]
 mod source;
-const LEAN_DIR: &str = "lean4/DerivationSources/09_information/lggr_minimax_recovery";
+const LEAN_DIR: &str = "lean4/DerivationSources/N09Information/LggrMinimaxRecovery";
 const INPUTS_SHA: &str = "07db915c67b6f8fb589a45b62c8ff5a23781f4b7906fdca80c812ae1b1a86a7b";
 fn q(n: i64, d: i64) -> Q {
     Q::new(n.into(), d.into())
@@ -293,7 +293,7 @@ fn native_proofs_source_bridges_and_rational_oracle() {
             .unwrap(),
         "canonical dependencies",
     );
-    let source_dir = "lean4/DerivationSources/09_information/lggr_collision_recovery/source/lean4";
+    let source_dir = "lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4";
     for (dir, module) in [
         (source_dir, "LggrVII"),
         (source_dir, "LggrVIII"),

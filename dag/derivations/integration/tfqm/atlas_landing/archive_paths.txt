@@ -670,7 +670,7 @@ papers/core/fsp/lean4/FrustratedSpectrumObstruction.lean
 papers/core/fsp/lean4/MeronCharacter.lean
 papers/core/fsp/lean4/MeronClusterInvolution.lean
 papers/core/fsp/lean4/NormalFormLaws.lean
-papers/core/fsp/lean4/regge_wdw_core.lean
+papers/core/fsp/lean4/ReggeWdwCore.lean
 papers/core/fsp/normal_forms/nf.change.bqnf.yaml
 papers/core/fsp/normal_forms/nf.experimental.gauge.yaml
 papers/core/fsp/normal_forms/nf.physics.cdt_fermion_sign.yaml

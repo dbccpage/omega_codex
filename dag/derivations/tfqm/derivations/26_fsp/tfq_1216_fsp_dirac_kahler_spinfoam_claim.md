@@ -51,4 +51,4 @@ Cited ReggePachnerWdw.lean::dirac_kahler_fermion_positivity does not exist. regg
 
 - **Cited Sources**:
   - `atlas/archive/papers/core/fsp/theory_of_finite_fsp.md:720-733`
-  - `atlas/archive/papers/core/fsp/lean4/regge_wdw_core.lean:548-562`
+  - `atlas/archive/papers/core/fsp/lean4/ReggeWdwCore.lean:548-562`

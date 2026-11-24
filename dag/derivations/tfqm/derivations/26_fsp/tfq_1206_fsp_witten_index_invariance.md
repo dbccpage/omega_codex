@@ -55,6 +55,6 @@ Cited NonAbelianGaugeSigns.lean::witten_index_beta_independence does not exist. 
 
 - **Cited Sources**:
   - `atlas/archive/papers/core/fsp/theory_of_finite_fsp.md:584-597`
-  - `atlas/archive/papers/core/fsp/lean4/regge_wdw_core.lean:796-800`
+  - `atlas/archive/papers/core/fsp/lean4/ReggeWdwCore.lean:796-800`
   - `dag/derivations/independent/fsp-witten-index-invariance.md`
   - `dag/derivations/evidence/lean_receipts/campaign_fsp-witten-index-invariance_lean_replay.json`

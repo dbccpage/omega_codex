@@ -79,8 +79,8 @@ pub const RUST_MECHANIZED_LEAN_MODULES: [&str; 18] = [
     "ProjectionObstruction.DualWitness.ZeroGap",
     "ProjectionObstruction.GaugeRigidity.CycleQuotient",
     "ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1",
-    "ProjectionObstruction.HigherCell.Theorem41_Idempotence",
-    "ProjectionObstruction.HigherCell.Theorem42_Isolation",
+    "ProjectionObstruction.HigherCell.Theorem41Idempotence",
+    "ProjectionObstruction.HigherCell.Theorem42Isolation",
     "ProjectionObstruction.Factorization.ProjectionFactor",
     "ProjectionObstruction.Presheaf.PrimeTriadRouter",
 ];

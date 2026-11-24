@@ -213,7 +213,7 @@ pub fn generate_python(module: &AtpModule) -> String {
                 out.push_str("    while max_iterations is None or _iter < max_iterations:\n");
                 out.push_str("        state = await step(state)\n");
                 out.push_str("        _iter += 1\n");
-                out.push_str("        # Yield control to prevent blocking\n");
+                out.push_str("        # Yield Control to prevent blocking\n");
                 out.push_str("        await asyncio.sleep(0)\n");
                 out.push_str("    return state\n\n");
             }
@@ -812,7 +812,7 @@ fn emit_tqc_instruction(out: &mut String, i: usize, instr: &TQCInstruction) {
             ));
         }
         TQCInstruction::CNOT {
-            control: target,
+            Control: target,
             target: ancilla,
         } => {
             out.push_str(&format!(
@@ -834,14 +834,14 @@ fn emit_tqc_instruction(out: &mut String, i: usize, instr: &TQCInstruction) {
         } => {
             emit_tqc_correction_instr(out, *qubit, correction);
         }
-        TQCInstruction::MeasurementEntangle { control, target } => {
+        TQCInstruction::MeasurementEntangle { Control, target } => {
             out.push_str(&format!(
-                "  ; Measurement-based entanglement: control={}, target={}\n",
-                control, target
+                "  ; Measurement-based entanglement: Control={}, target={}\n",
+                Control, target
             ));
             out.push_str(&format!(
                 "  call void @__tqc__entangle(%MajoranaMode* %q{}, %MajoranaMode* %q{})\n",
-                control, target
+                Control, target
             ));
         }
     }

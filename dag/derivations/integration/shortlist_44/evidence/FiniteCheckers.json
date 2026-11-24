@@ -3,8 +3,8 @@
   "source": "lean4/Reasoning/FiniteCheckers.lean",
   "source_sha256": "18db374932214bb0605dd9529561e987e8a44b5e38c9ce0cadc091104c2371c8",
   "direct_imports": {
-    "lean4/atpu/AtpuC5Circuit.lean": "65c86e2e7ff86d23cc3b15ffa39cf5cc86463ddc6dd66e914ef27c54a94a126f",
-    "lean4/autop/AutoPFinite/Core.lean": "aef33c881c55632c93fdd7f35bb4cf743305c59faa816109035296478741e86f",
+    "lean4/Atpu/AtpuC5Circuit.lean": "65c86e2e7ff86d23cc3b15ffa39cf5cc86463ddc6dd66e914ef27c54a94a126f",
+    "lean4/AutoP/AutoPFinite/Core.lean": "aef33c881c55632c93fdd7f35bb4cf743305c59faa816109035296478741e86f",
     "dag/derivations/integration/recovered_sources/19L57G1/Diagonalization.lean": "28018b9f003757ad2f1bee6c34def44e383575103e032d665038a8d4c7c30bc8"
   },
   "import_closure": {
@@ -15,10 +15,10 @@
     "lean4/WitnessedDifference/EditableChordSquare.lean": "0a7785cc9f3b3b3f2f1a4821f9790cb0fe2b7f3570f51b7a697e3ec4fe517b3b",
     "lean4/WitnessedDifference/FamilyClosureNaturality.lean": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
     "lean4/WitnessedDifference/NaturalSectionHolonomy.lean": "0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a",
-    "lean4/atpu/AtpuC5Circuit.lean": "65c86e2e7ff86d23cc3b15ffa39cf5cc86463ddc6dd66e914ef27c54a94a126f",
-    "lean4/autop/AutoPFinite/Core.lean": "aef33c881c55632c93fdd7f35bb4cf743305c59faa816109035296478741e86f",
-    "lean4/autop/AutoPFinite/Relations.lean": "a325278f76757753753f767eba28f805f4955e88889ba6e9ee0bce8623d454e6",
-    "lean4/autop/AutoPFinite/Values.lean": "a36d25d0161c21ef305d165533b3156c2bce586b4087c255f4ca53019047ef01"
+    "lean4/Atpu/AtpuC5Circuit.lean": "65c86e2e7ff86d23cc3b15ffa39cf5cc86463ddc6dd66e914ef27c54a94a126f",
+    "lean4/AutoP/AutoPFinite/Core.lean": "aef33c881c55632c93fdd7f35bb4cf743305c59faa816109035296478741e86f",
+    "lean4/AutoP/AutoPFinite/Relations.lean": "a325278f76757753753f767eba28f805f4955e88889ba6e9ee0bce8623d454e6",
+    "lean4/AutoP/AutoPFinite/Values.lean": "a36d25d0161c21ef305d165533b3156c2bce586b4087c255f4ca53019047ef01"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

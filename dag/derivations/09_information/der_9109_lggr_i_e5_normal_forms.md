@@ -83,7 +83,7 @@ entire input domain, retaining all input bits, local product, signed value,
 three arithmetic flags and three semantic flags. A hand-specified truth table
 and class totals (one NGD, three PGD, four ZDR) check the result.
 
-The actual [Lean oracle](../../../lean4/DerivationSources/09_information/der_9109/evidence/E5Oracle.lean) compares the registered
+The actual [Lean oracle](../../../lean4/DerivationSources/N09Information/Der9109/Evidence/E5Oracle.lean) compares the registered
 source and current Omega predicates, signed classes and both semantic forms
 with fresh Rust output. It checks each row's identity/order and complete
 coverage. Fresh output must also equal the committed table. Three numerical

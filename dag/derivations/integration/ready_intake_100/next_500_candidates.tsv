@@ -14,11 +14,11 @@ queue_position	target	cited_source	declarations_found
 45	OWE-3286	code/rust/tests/m1_starting_point_audit.rs	group_a_obstructed_triangle_13_12_and_independent_cochain_checks
 46	OWE-3287	code/rust/tests/m1_starting_point_audit.rs	group_b_affine_clock_rate_mismatch_and_retention_controls
 47	OWE-3288	code/rust/tests/m1_starting_point_audit.rs	group_b_sync_potential_vs_elapsed_worldline_duration
-65	OWE-3306	lean4/autop/AutoPFinite/Core.lean	checker_sound
-66	OWE-3307	lean4/autop/AutoPFinite/Core.lean	execute_success_typed
-70	OWE-3311	lean4/atpu/AtpuC5Circuit.lean	faces_eq
-71	OWE-3312	lean4/atpu/AtpuC5Circuit.lean	flat_iff_assembles
-72	OWE-3313	lean4/atpu/AtpuC5Circuit.lean	flat_iff_some_labels
+65	OWE-3306	lean4/AutoP/AutoPFinite/Core.lean	checker_sound
+66	OWE-3307	lean4/AutoP/AutoPFinite/Core.lean	execute_success_typed
+70	OWE-3311	lean4/Atpu/AtpuC5Circuit.lean	faces_eq
+71	OWE-3312	lean4/Atpu/AtpuC5Circuit.lean	flat_iff_assembles
+72	OWE-3313	lean4/Atpu/AtpuC5Circuit.lean	flat_iff_some_labels
 73	OWE-3314	dag/derivations/integration/recovered_sources/19L57G1/Diagonalization.lean	higher_order_diagonalization
 77	OWE-3318	dag/derivations/integration/recovered_sources/anomalon/PrimitiveDifference.lean	deltaFactorMod_exists_iff_deltaCongruentMod
 78	OWE-3319	dag/derivations/integration/recovered_sources/anomalon/PrimitiveDifference.lean	invariantFactorMod_pair_exists_iff_component_factors
