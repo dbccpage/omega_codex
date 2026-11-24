@@ -38,7 +38,7 @@ replacement calculus `CountDeriv` (`DER-44984`):
      output realizes `k`-wire exact equality across a cut requires factor-rank `≥ 2 ^ k`, at least
      `k` live ports on each side (`peakArity ≥ 2 * k`), and `totalEntries ≥ 2 ^ (2 * k)`.
 
-Core-only Lean 4.33.0, axioms within `[propext, Quot.sound]`, zero `Classical.choice`, zero `sorry`.
+Core-only Lean 4.33.0, axioms within `[propext, Quot.sound]`, zero `Classical.choice`, zero `sorryAx`.
 -/
 
 set_option autoImplicit false
@@ -186,39 +186,371 @@ theorem countDeriv_local {rs : List (Report Nat)} (d : CountDeriv rs) :
         exact hag p (mem_removePort_iff.mpr ⟨hp, hpx⟩)
     simp only [CountDeriv.eval, hupd false, hupd true]
 
-/-! ## Part 2. Read-Once `ContractionDeriv` & Balanced-Vertex-Cut (Treewidth) Lower Bound -/
+/-! ## Part 2. Read-Once `ContractionDeriv`, Exact Marginal Semantics & Balanced-Cut Lower Bound -/
 
-/-- Exact read-once contraction derivation over `rs`, indexed by the list `L` of absorbed report
-    indices. `project d x` requires `x` not to occur in any report outside `L`. -/
-inductive ContractionDeriv (rs : List (Report Nat)) : List (Fin rs.length) → Type where
-  | leaf (i : Fin rs.length) : ContractionDeriv rs [i]
-  | combine {L₁ L₂ : List (Fin rs.length)}
-      (d₁ : ContractionDeriv rs L₁) (d₂ : ContractionDeriv rs L₂)
+/-- Exact read-once contraction derivation over `rs`, indexed by both the list `L` of absorbed
+    report indices and the current live boundary port list `P : List Nat`.
+    `project d x` requires both:
+    - `hlive : x ∈ P` (`x` is currently a live boundary port, preventing double projection), and
+    - `hclosed : ∀ i ∉ L, x ∉ reportPortList (rs.get i)` (`x` occurs in no unabsorbed report). -/
+inductive ContractionDeriv (rs : List (Report Nat)) :
+    List (Fin rs.length) → List Nat → Type where
+  | leaf (i : Fin rs.length) :
+      ContractionDeriv rs [i] (reportPortList (rs.get i))
+  | combine {L₁ L₂ : List (Fin rs.length)} {P₁ P₂ : List Nat}
+      (d₁ : ContractionDeriv rs L₁ P₁) (d₂ : ContractionDeriv rs L₂ P₂)
       (hdisj : ∀ i, i ∈ L₁ → i ∉ L₂) :
-      ContractionDeriv rs (L₁ ++ L₂)
-  | project {L : List (Fin rs.length)} (d : ContractionDeriv rs L) (x : Nat)
+      ContractionDeriv rs (L₁ ++ L₂) (mergePorts P₁ P₂)
+  | project {L : List (Fin rs.length)} {P : List Nat}
+      (d : ContractionDeriv rs L P) (x : Nat)
+      (hlive : x ∈ P)
       (hclosed : ∀ i : Fin rs.length, i ∉ L → x ∉ reportPortList (rs.get i)) :
-      ContractionDeriv rs L
+      ContractionDeriv rs L (removePort P x)
 
-def ContractionDeriv.toCountDeriv {rs : List (Report Nat)} {L : List (Fin rs.length)} :
-    ContractionDeriv rs L → CountDeriv rs
+def ContractionDeriv.toCountDeriv {rs : List (Report Nat)}
+    {L : List (Fin rs.length)} {P : List Nat} :
+    ContractionDeriv rs L P → CountDeriv rs
   | .leaf i => .init (rs.get i) (List.get_mem rs i)
   | .combine d₁ d₂ _ => .combine d₁.toCountDeriv d₂.toCountDeriv
-  | .project d x _ => .project d.toCountDeriv x
+  | .project d x _ _ => .project d.toCountDeriv x
 
-theorem ContractionDeriv.leaves_nodup {rs : List (Report Nat)} {L : List (Fin rs.length)}
-    (d : ContractionDeriv rs L) : L.Nodup := by
+/-- The type-level live-port index `P` coincides identically with `d.toCountDeriv.ports`. -/
+theorem ContractionDeriv.ports_eq {rs : List (Report Nat)}
+    {L : List (Fin rs.length)} {P : List Nat} (d : ContractionDeriv rs L P) :
+    d.toCountDeriv.ports = P := by
+  induction d with
+  | leaf i => rfl
+  | combine _ _ _ ih₁ ih₂ => simp [ContractionDeriv.toCountDeriv, CountDeriv.ports, ih₁, ih₂]
+  | project _ _ _ _ ih => simp [ContractionDeriv.toCountDeriv, CountDeriv.ports, ih]
+
+theorem ContractionDeriv.leaves_nodup {rs : List (Report Nat)}
+    {L : List (Fin rs.length)} {P : List Nat}
+    (d : ContractionDeriv rs L P) : L.Nodup := by
   induction d with
   | leaf i => simp
   | combine d₁ d₂ hdisj ih₁ ih₂ =>
     rw [List.nodup_append]
     exact ⟨ih₁, ih₂, fun a ha b hb heq => hdisj a ha (heq ▸ hb)⟩
-  | project _ _ _ ih => exact ih
+  | project _ _ _ _ ih => exact ih
+
+/-- Eliminated interior variables accumulated along a `ContractionDeriv` tree. -/
+def ContractionDeriv.elimVars {rs : List (Report Nat)}
+    {L : List (Fin rs.length)} {P : List Nat} :
+    ContractionDeriv rs L P → List Nat
+  | .leaf _ => []
+  | .combine d₁ d₂ _ => d₁.elimVars ++ d₂.elimVars
+  | .project d x _ _ => x :: d.elimVars
+
+/-- Exact indicator weight of the absorbed report occurrences `L` at assignment `ρ`. -/
+def absorbedWeight (rs : List (Report Nat)) (L : List (Fin rs.length)) (ρ : Nat → Bool) : Nat :=
+  match L with
+  | [] => 1
+  | i :: is =>
+    (if mixedBit (ρ (rs.get i).anchor) (ρ (rs.get i).left) (ρ (rs.get i).right) then 1 else 0) *
+      absorbedWeight rs is ρ
+
+theorem absorbedWeight_append (rs : List (Report Nat)) (L₁ L₂ : List (Fin rs.length))
+    (ρ : Nat → Bool) :
+    absorbedWeight rs (L₁ ++ L₂) ρ = absorbedWeight rs L₁ ρ * absorbedWeight rs L₂ ρ := by
+  induction L₁ with
+  | nil => simp [absorbedWeight]
+  | cons i is ih =>
+    simp only [List.cons_append, absorbedWeight, ih, Nat.mul_assoc]
+
+theorem absorbedWeight_upd_unused (rs : List (Report Nat)) (L : List (Fin rs.length))
+    (ρ : Nat → Bool) (x : Nat) (v : Bool)
+    (hun : ∀ i ∈ L, x ∉ reportPortList (rs.get i)) :
+    absorbedWeight rs L (updPort ρ x v) = absorbedWeight rs L ρ := by
+  induction L with
+  | nil => rfl
+  | cons i is ih =>
+    have hi : x ∉ reportPortList (rs.get i) := hun i (List.mem_cons_self ..)
+    have ha : updPort ρ x v (rs.get i).anchor = ρ (rs.get i).anchor := by
+      unfold updPort
+      rw [if_neg (fun (heq : (rs.get i).anchor = x) =>
+        hi (heq ▸ List.mem_cons_self ..))]
+    have hl : updPort ρ x v (rs.get i).left = ρ (rs.get i).left := by
+      unfold updPort
+      rw [if_neg (fun (heq : (rs.get i).left = x) =>
+        hi (heq ▸ List.mem_cons_of_mem _ (List.mem_cons_self ..)))]
+    have hr : updPort ρ x v (rs.get i).right = ρ (rs.get i).right := by
+      unfold updPort
+      rw [if_neg (fun (heq : (rs.get i).right = x) =>
+        hi (heq ▸ List.mem_cons_of_mem _ (List.mem_cons_of_mem _ (List.mem_singleton_self _))))]
+    simp only [absorbedWeight, ha, hl, hr,
+      ih (fun j hj => hun j (List.mem_cons_of_mem i hj))]
+
+private theorem absorbedWeight_congr (rs : List (Report Nat)) (L : List (Fin rs.length))
+    (σ τ : Nat → Bool)
+    (h : ∀ i ∈ L, absorbedWeight rs [i] σ = absorbedWeight rs [i] τ) :
+    absorbedWeight rs L σ = absorbedWeight rs L τ := by
+  induction L with
+  | nil => rfl
+  | cons i is ih =>
+    have hi := h i (List.mem_cons_self ..)
+    simp only [absorbedWeight, Nat.mul_one] at hi
+    simp only [absorbedWeight, hi, ih (fun j hj => h j (List.mem_cons_of_mem i hj))]
+
+/-- Marginal summation over an explicit list of eliminated variables `E`. -/
+def marginalSum (E : List Nat) (f : (Nat → Bool) → Nat) (ρ : Nat → Bool) : Nat :=
+  match E with
+  | [] => f ρ
+  | x :: xs => marginalSum xs f (updPort ρ x false) + marginalSum xs f (updPort ρ x true)
+
+private theorem updPort_comm {ρ : Nat → Bool} {x y : Nat} (hne : x ≠ y) (u v : Bool) :
+    updPort (updPort ρ x u) y v = updPort (updPort ρ y v) x u := by
+  funext p
+  unfold updPort
+  by_cases hpy : p = y
+  · subst hpy
+    rw [if_pos rfl, if_neg (Ne.symm hne), if_pos rfl]
+  · rw [if_neg hpy]
+    by_cases hpx : p = x
+    · subst hpx; rw [if_pos rfl, if_pos rfl]
+    · rw [if_neg hpx, if_neg hpy, if_neg hpx]
+
+private theorem marginalSum_mul_const_left (E : List Nat) (c : Nat)
+    (g : (Nat → Bool) → Nat) (ρ : Nat → Bool) :
+    marginalSum E (fun τ => c * g τ) ρ = c * marginalSum E g ρ := by
+  induction E generalizing ρ with
+  | nil => rfl
+  | cons x xs ih =>
+    simp only [marginalSum, ih, Nat.mul_add]
+
+private theorem marginalSum_congr (E : List Nat) (f₁ f₂ : (Nat → Bool) → Nat)
+    (h : ∀ τ, f₁ τ = f₂ τ) (ρ : Nat → Bool) :
+    marginalSum E f₁ ρ = marginalSum E f₂ ρ := by
+  induction E generalizing ρ with
+  | nil => exact h ρ
+  | cons x xs ih => simp only [marginalSum, ih]
+
+private theorem marginalSum_upd_unused (E : List Nat) (y : Nat) (f : (Nat → Bool) → Nat)
+    (hunused : ∀ τ v, f (updPort τ y v) = f τ)
+    (hy : y ∉ E) (ρ : Nat → Bool) (v : Bool) :
+    marginalSum E f (updPort ρ y v) = marginalSum E f ρ := by
+  induction E generalizing ρ with
+  | nil => exact hunused ρ v
+  | cons x xs ih =>
+    have hxy : x ≠ y := fun heq => hy (heq ▸ List.mem_cons_self ..)
+    have hyxs : y ∉ xs := fun hm => hy (List.mem_cons_of_mem x hm)
+    simp only [marginalSum]
+    rw [updPort_comm (Ne.symm hxy) v false, updPort_comm (Ne.symm hxy) v true,
+      ih hyxs (updPort ρ x false), ih hyxs (updPort ρ x true)]
+
+/-- Every live port or eliminated variable of `d` occurs in at least one absorbed report of `L`. -/
+theorem ContractionDeriv.port_origin {rs : List (Report Nat)}
+    {L : List (Fin rs.length)} {P : List Nat} (d : ContractionDeriv rs L P) :
+    ∀ p, (p ∈ P ∨ p ∈ d.elimVars) → ∃ i ∈ L, p ∈ reportPortList (rs.get i) := by
+  induction d with
+  | leaf i =>
+    intro p hp
+    rcases hp with hpP | hpE
+    · exact ⟨i, List.mem_singleton_self _, hpP⟩
+    · exact nomatch hpE
+  | combine d₁ d₂ _ ih₁ ih₂ =>
+    intro p hp
+    rcases hp with hpP | hpE
+    · rcases mem_mergePorts_iff.mp hpP with h1 | h2
+      · obtain ⟨i, hi, hpi⟩ := ih₁ p (Or.inl h1)
+        exact ⟨i, List.mem_append_left _ hi, hpi⟩
+      · obtain ⟨i, hi, hpi⟩ := ih₂ p (Or.inl h2)
+        exact ⟨i, List.mem_append_right _ hi, hpi⟩
+    · rcases List.mem_append.mp hpE with h1 | h2
+      · obtain ⟨i, hi, hpi⟩ := ih₁ p (Or.inr h1)
+        exact ⟨i, List.mem_append_left _ hi, hpi⟩
+      · obtain ⟨i, hi, hpi⟩ := ih₂ p (Or.inr h2)
+        exact ⟨i, List.mem_append_right _ hi, hpi⟩
+  | project d x hlive _ ih =>
+    intro p hp
+    rcases hp with hpP | hpE
+    · exact ih p (Or.inl (mem_removePort_iff.mp hpP).1)
+    · rcases List.mem_cons.mp hpE with rfl | hrest
+      · exact ih p (Or.inl hlive)
+      · exact ih p (Or.inr hrest)
+
+/-- Every variable eliminated inside `d` is closed outside `L`: it occurs in no report `i ∉ L`. -/
+theorem ContractionDeriv.elim_closed {rs : List (Report Nat)}
+    {L : List (Fin rs.length)} {P : List Nat} (d : ContractionDeriv rs L P) :
+    ∀ x ∈ d.elimVars, ∀ i : Fin rs.length, i ∉ L → x ∉ reportPortList (rs.get i) := by
+  induction d with
+  | leaf _ => intro _ hx; exact nomatch hx
+  | combine d₁ d₂ _ ih₁ ih₂ =>
+    intro x hx i hi
+    rcases List.mem_append.mp hx with h1 | h2
+    · exact ih₁ x h1 i (fun hm => hi (List.mem_append_left _ hm))
+    · exact ih₂ x h2 i (fun hm => hi (List.mem_append_right _ hm))
+  | project d y _ hclosed ih =>
+    intro x hx i hi
+    rcases List.mem_cons.mp hx with rfl | hrest
+    · exact hclosed i hi
+    · exact ih x hrest i hi
+
+/-- Eliminated variables are duplicate-free and disjoint from the remaining live ports `P`. -/
+theorem ContractionDeriv.elimVars_nodup_and_disjoint {rs : List (Report Nat)}
+    {L : List (Fin rs.length)} {P : List Nat} (d : ContractionDeriv rs L P) :
+    d.elimVars.Nodup ∧ (∀ x ∈ d.elimVars, x ∉ P) := by
+  induction d with
+  | leaf _ => exact ⟨List.nodup_nil, fun _ hx => nomatch hx⟩
+  | @combine L₁ L₂ P₁ P₂ d₁ d₂ hdisj ih₁ ih₂ =>
+    simp only [ContractionDeriv.elimVars]
+    refine ⟨?_, ?_⟩
+    · rw [List.nodup_append]
+      refine ⟨ih₁.1, ih₂.1, fun a ha b hb hab => ?_⟩
+      subst hab
+      obtain ⟨j, hj, hpj⟩ := d₂.port_origin a (Or.inr hb)
+      exact d₁.elim_closed a ha j (fun hj₁ => hdisj j hj₁ hj) hpj
+    · intro x hx hp
+      rcases List.mem_append.mp hx with h1 | h2
+      · rcases mem_mergePorts_iff.mp hp with hp₁ | hp₂
+        · exact ih₁.2 x h1 hp₁
+        · obtain ⟨j, hj, hpj⟩ := d₂.port_origin x (Or.inl hp₂)
+          exact d₁.elim_closed x h1 j (fun hj₁ => hdisj j hj₁ hj) hpj
+      · rcases mem_mergePorts_iff.mp hp with hp₁ | hp₂
+        · obtain ⟨i, hi, hpi⟩ := d₁.port_origin x (Or.inl hp₁)
+          exact d₂.elim_closed x h2 i (hdisj i hi) hpi
+        · exact ih₂.2 x h2 hp₂
+  | project d x hlive _ ih =>
+    simp only [ContractionDeriv.elimVars]
+    refine ⟨?_, ?_⟩
+    · rw [List.nodup_cons]
+      exact ⟨fun hx => ih.2 x hx hlive, ih.1⟩
+    · intro y hy hp
+      rcases List.mem_cons.mp hy with rfl | hrest
+      · exact (mem_removePort_iff.mp hp).2 rfl
+      · exact ih.2 y hrest (mem_removePort_iff.mp hp).1
+
+/-- **Exact Marginalization Invariant (`ContractionDeriv`):**
+    With live-port indexing (`hlive : x ∈ P`), every `ContractionDeriv` node evaluates to the
+    exact marginal sum of the indicator product of its absorbed reports `L` over precisely its
+    duplicate-free list `d.elimVars` of eliminated interior variables. -/
+theorem contractionDeriv_eval_eq_marginal {rs : List (Report Nat)}
+    {L : List (Fin rs.length)} {P : List Nat} (d : ContractionDeriv rs L P) (ρ : Nat → Bool) :
+    d.toCountDeriv.eval ρ = marginalSum d.elimVars (absorbedWeight rs L) ρ := by
+  induction d generalizing ρ with
+  | leaf i =>
+    simp [ContractionDeriv.toCountDeriv, ContractionDeriv.elimVars,
+      CountDeriv.eval, marginalSum, absorbedWeight]
+  | @combine L₁ L₂ P₁ P₂ d₁ d₂ hdisj ih₁ ih₂ =>
+    simp only [ContractionDeriv.toCountDeriv, ContractionDeriv.elimVars, CountDeriv.eval, ih₁, ih₂]
+    have hdisjE : ∀ x ∈ d₁.elimVars, ∀ y ∈ d₂.elimVars, x ≠ y := by
+      intro x hx y hy hxy
+      subst hxy
+      obtain ⟨j, hj, hpj⟩ := d₂.port_origin x (Or.inr hy)
+      exact d₁.elim_closed x hx j (fun hj₁ => hdisj j hj₁ hj) hpj
+    have h1unused : ∀ y ∈ d₂.elimVars, ∀ i ∈ L₁, y ∉ reportPortList (rs.get i) :=
+      fun y hy i hi => d₂.elim_closed y hy i (hdisj i hi)
+    have h2unused : ∀ x ∈ d₁.elimVars, ∀ j ∈ L₂, x ∉ reportPortList (rs.get j) :=
+      fun x hx j hj => d₁.elim_closed x hx j (fun hj₁ => hdisj j hj₁ hj)
+    have hbilin : ∀ (E₁ E₂ : List Nat) (τ : Nat → Bool),
+        (∀ x ∈ E₁, ∀ y ∈ E₂, x ≠ y) →
+        (∀ y ∈ E₂, ∀ i ∈ L₁, y ∉ reportPortList (rs.get i)) →
+        (∀ x ∈ E₁, ∀ j ∈ L₂, x ∉ reportPortList (rs.get j)) →
+        marginalSum E₁ (absorbedWeight rs L₁) τ * marginalSum E₂ (absorbedWeight rs L₂) τ =
+          marginalSum (E₁ ++ E₂) (absorbedWeight rs (L₁ ++ L₂)) τ := by
+      intro E₁
+      induction E₁ with
+      | nil =>
+        intro E₂ τ _ hu₁ _
+        simp only [List.nil_append, marginalSum]
+        have hstep : marginalSum E₂ (absorbedWeight rs (L₁ ++ L₂)) τ =
+            marginalSum E₂ (fun σ => absorbedWeight rs L₁ τ * absorbedWeight rs L₂ σ) τ := by
+          have haux : ∀ (Es : List Nat) (σ : Nat → Bool),
+              (∀ y ∈ Es, ∀ i ∈ L₁, y ∉ reportPortList (rs.get i)) →
+              (∀ i ∈ L₁, absorbedWeight rs [i] σ = absorbedWeight rs [i] τ) →
+              marginalSum Es (absorbedWeight rs (L₁ ++ L₂)) σ =
+                marginalSum Es (fun ω => absorbedWeight rs L₁ τ * absorbedWeight rs L₂ ω) σ := by
+            intro Es
+            induction Es with
+            | nil =>
+              intro σ _ heqL₁
+              simp only [marginalSum, absorbedWeight_append, absorbedWeight_congr rs L₁ σ τ heqL₁]
+            | cons y ys ihy =>
+              intro σ huys heqL₁
+              simp only [marginalSum]
+              have hupdL₁ : ∀ b : Bool, ∀ i ∈ L₁,
+                  absorbedWeight rs [i] (updPort σ y b) = absorbedWeight rs [i] τ := by
+                intro b i hi
+                rw [absorbedWeight_upd_unused rs [i] σ y b (fun j hj => by
+                  have hji : j = i := List.mem_singleton.mp hj
+                  subst hji
+                  exact huys y (List.mem_cons_self ..) j hi)]
+                exact heqL₁ i hi
+              rw [ihy (updPort σ y false) (fun z hz => huys z (List.mem_cons_of_mem y hz)) (hupdL₁ false),
+                  ihy (updPort σ y true) (fun z hz => huys z (List.mem_cons_of_mem y hz)) (hupdL₁ true)]
+          exact haux E₂ τ hu₁ (fun _ _ => rfl)
+        rw [hstep, marginalSum_mul_const_left]
+      | cons x xs ihx =>
+        intro E₂ τ hneE hu₁ hu₂
+        simp only [List.cons_append, marginalSum, Nat.add_mul]
+        have hE₂_x : ∀ b : Bool,
+            marginalSum E₂ (absorbedWeight rs L₂) τ =
+              marginalSum E₂ (absorbedWeight rs L₂) (updPort τ x b) := by
+          intro b
+          symm
+          apply marginalSum_upd_unused E₂ x (absorbedWeight rs L₂)
+          · intro ω v
+            exact absorbedWeight_upd_unused rs L₂ ω x v
+              (hu₂ x (List.mem_cons_self ..))
+          · exact fun hxE₂ => hneE x (List.mem_cons_self ..) x hxE₂ rfl
+        rw [hE₂_x false,
+            ihx E₂ (updPort τ x false)
+              (fun a ha y hy => hneE a (List.mem_cons_of_mem x ha) y hy)
+              hu₁
+              (fun a ha => hu₂ a (List.mem_cons_of_mem x ha))]
+        have hswitch : marginalSum E₂ (absorbedWeight rs L₂) (updPort τ x false) =
+            marginalSum E₂ (absorbedWeight rs L₂) (updPort τ x true) := by
+          rw [← hE₂_x false, hE₂_x true]
+        rw [hswitch,
+            ihx E₂ (updPort τ x true)
+              (fun a ha y hy => hneE a (List.mem_cons_of_mem x ha) y hy)
+              hu₁
+              (fun a ha => hu₂ a (List.mem_cons_of_mem x ha))]
+    exact hbilin d₁.elimVars d₂.elimVars ρ hdisjE h1unused h2unused
+  | project d x _ _ ih =>
+    simp only [ContractionDeriv.toCountDeriv, ContractionDeriv.elimVars,
+      CountDeriv.eval, marginalSum, ih]
+
+/-- **Double-Projection Counterexample & Live-Port Guard Witness (§2.1):**
+    On the single report `NAE(0, 1, 2)`:
+    - Unrestricted `CountDeriv` projecting port `2` once yields `(1, 2, 2, 1)` on boundary `00, 01, 10, 11`,
+      and projecting `2` a second time yields `(2, 4, 4, 2)` and total `12 ≠ 6`.
+    - Live-port-indexed `ContractionDeriv` permits the first projection (`2 ∈ [0, 1, 2]`), after which
+      `2 ∉ removePort [0, 1, 2] 2 = [0, 1]`, blocking any second projection of `2`, and the complete
+      live-port contraction of `0, 1, 2` evaluates to the exact model count `6`. -/
+theorem double_projection_guard_and_overcount_witness :
+    let r0 : Report Nat := ⟨0, 1, 2⟩
+    let dInit : CountDeriv [r0] := .init r0 (List.mem_singleton_self _)
+    let dOnce : CountDeriv [r0] := .project dInit 2
+    let dTwice : CountDeriv [r0] := .project dOnce 2
+    let dTotalBad : CountDeriv [r0] := .project (.project dTwice 1) 0
+    let cLeaf : ContractionDeriv [r0] [⟨0, by decide⟩] [0, 1, 2] := .leaf ⟨0, by decide⟩
+    let cOnce : ContractionDeriv [r0] [⟨0, by decide⟩] (removePort [0, 1, 2] 2) :=
+      .project cLeaf 2 (by decide) (fun i hi => by
+        match i with | ⟨0, _⟩ => exact False.elim (hi (List.mem_singleton_self _)))
+    let cFull : ContractionDeriv [r0] [⟨0, by decide⟩]
+        (removePort (removePort (removePort [0, 1, 2] 2) 1) 0) :=
+      .project (.project cOnce 1 (by decide) (fun i hi => by
+        match i with | ⟨0, _⟩ => exact False.elim (hi (List.mem_singleton_self _))))
+        0 (by decide) (fun i hi => by
+        match i with | ⟨0, _⟩ => exact False.elim (hi (List.mem_singleton_self _)))
+    (dOnce.eval (fun _ => false) = 1 ∧
+     dOnce.eval (fun p => p == 1) = 2 ∧
+     dOnce.eval (fun p => p == 0) = 2 ∧
+     dOnce.eval (fun _ => true) = 1) ∧
+    (dTwice.eval (fun _ => false) = 2 ∧
+     dTwice.eval (fun p => p == 1) = 4 ∧
+     dTwice.eval (fun p => p == 0) = 4 ∧
+     dTwice.eval (fun _ => true) = 2) ∧
+    dTotalBad.eval (fun _ => false) = 12 ∧
+    (2 ∉ removePort [0, 1, 2] 2) ∧
+    cFull.toCountDeriv.eval (fun _ => false) = 6 := by
+  decide
 
 /-- **Vertex-Boundary Inclusion:** Every port `p` occurring in both a report inside `L` and a
     report outside `L` cannot have been projected out inside `d`, so `p ∈ d.toCountDeriv.ports`. -/
-theorem shared_port_mem_ports {rs : List (Report Nat)} {L : List (Fin rs.length)}
-    (d : ContractionDeriv rs L) {i j : Fin rs.length} {p : Nat}
+theorem shared_port_mem_ports {rs : List (Report Nat)}
+    {L : List (Fin rs.length)} {P : List Nat}
+    (d : ContractionDeriv rs L P) {i j : Fin rs.length} {p : Nat}
     (hi : i ∈ L) (hj : j ∉ L)
     (hpi : p ∈ reportPortList (rs.get i)) (hpj : p ∈ reportPortList (rs.get j)) :
     p ∈ d.toCountDeriv.ports := by
@@ -233,37 +565,37 @@ theorem shared_port_mem_ports {rs : List (Report Nat)} {L : List (Fin rs.length)
     rcases List.mem_append.mp hi with hi₁ | hi₂
     · exact mem_mergePorts_left (ih₁ hi₁ hj₁)
     · exact mem_mergePorts_right (ih₂ hi₂ hj₂)
-  | project d x hclosed ih =>
+  | project d x _ hclosed ih =>
     have hmem := ih hi hj
     have hne : p ≠ x := fun heq => hclosed j hj (heq ▸ hpj)
     exact mem_removePort_iff.mpr ⟨hmem, hne⟩
 
-/-- **1/3–2/3 Balanced Tree Separator Lemma:** For any `M ≥ 2` and any `ContractionDeriv rs L` with
+/-- **1/3–2/3 Balanced Tree Separator Lemma:** For any `M ≥ 2` and any `ContractionDeriv rs L P` with
     `M ≤ 3 * L.length`, there exists a subtree `u` absorbing `L'` with
     `M ≤ 3 * L'.length ∧ 3 * L'.length ≤ 2 * M`, whose port arity and entry count lie within
     `d.toCountDeriv.peakArity` and `d.toCountDeriv.totalEntries`. -/
 theorem contraction_balanced_subtree {rs : List (Report Nat)} (M : Nat) (hM : 2 ≤ M) :
-    ∀ {L : List (Fin rs.length)} (d : ContractionDeriv rs L),
+    ∀ {L : List (Fin rs.length)} {P : List Nat} (d : ContractionDeriv rs L P),
       M ≤ 3 * L.length →
-      ∃ (L' : List (Fin rs.length)) (u : ContractionDeriv rs L'),
+      ∃ (L' : List (Fin rs.length)) (P' : List Nat) (u : ContractionDeriv rs L' P'),
         M ≤ 3 * L'.length ∧ 3 * L'.length ≤ 2 * M ∧
         u.toCountDeriv.ports.length ≤ d.toCountDeriv.peakArity ∧
         2 ^ u.toCountDeriv.ports.length ≤ d.toCountDeriv.totalEntries := by
-  intro L d hbig
+  intro L P d hbig
   induction d with
   | leaf i =>
     have h1 : ([i] : List (Fin rs.length)).length = 1 := rfl
     rw [h1] at hbig
-    refine ⟨[i], .leaf i, hbig, by omega,
+    refine ⟨[i], _, .leaf i, hbig, by omega,
       countDeriv_ports_le_peakArity _, countDeriv_pow_ports_le_totalEntries _⟩
-  | @combine L₁ L₂ d₁ d₂ hdisj ih₁ ih₂ =>
+  | @combine L₁ L₂ P₁ P₂ d₁ d₂ hdisj ih₁ ih₂ =>
     by_cases hok : 3 * (L₁ ++ L₂).length ≤ 2 * M
-    · refine ⟨L₁ ++ L₂, .combine d₁ d₂ hdisj, hbig, hok,
+    · refine ⟨L₁ ++ L₂, _, .combine d₁ d₂ hdisj, hbig, hok,
         countDeriv_ports_le_peakArity _, countDeriv_pow_ports_le_totalEntries _⟩
     · have hlen : (L₁ ++ L₂).length = L₁.length + L₂.length := List.length_append
       by_cases h1 : M ≤ 3 * L₁.length
-      · obtain ⟨L', u, hlo, hhi, hpk, hent⟩ := ih₁ h1
-        refine ⟨L', u, hlo, hhi, ?_, ?_⟩
+      · obtain ⟨L', P', u, hlo, hhi, hpk, hent⟩ := ih₁ h1
+        refine ⟨L', P', u, hlo, hhi, ?_, ?_⟩
         · have hm1 : d₁.toCountDeriv.peakArity ≤ (CountDeriv.combine d₁.toCountDeriv d₂.toCountDeriv).peakArity :=
             Nat.le_trans (Nat.le_max_left _ _) (Nat.le_max_right _ _)
           exact Nat.le_trans hpk hm1
@@ -274,8 +606,8 @@ theorem contraction_balanced_subtree {rs : List (Report Nat)} (M : Nat) (hM : 2 
             exact Nat.le_trans (Nat.le_add_left _ _) (Nat.le_add_right _ _)
           exact Nat.le_trans hent hm2
       · have h2 : M ≤ 3 * L₂.length := by omega
-        obtain ⟨L', u, hlo, hhi, hpk, hent⟩ := ih₂ h2
-        refine ⟨L', u, hlo, hhi, ?_, ?_⟩
+        obtain ⟨L', P', u, hlo, hhi, hpk, hent⟩ := ih₂ h2
+        refine ⟨L', P', u, hlo, hhi, ?_, ?_⟩
         · have hm1 : d₂.toCountDeriv.peakArity ≤ (CountDeriv.combine d₁.toCountDeriv d₂.toCountDeriv).peakArity :=
             Nat.le_trans (Nat.le_max_right _ _) (Nat.le_max_right _ _)
           exact Nat.le_trans hpk hm1
@@ -285,9 +617,9 @@ theorem contraction_balanced_subtree {rs : List (Report Nat)} (M : Nat) (hM : 2 
               d₁.toCountDeriv.totalEntries + d₂.toCountDeriv.totalEntries
             exact Nat.le_add_left _ _
           exact Nat.le_trans hent hm2
-  | @project L d x hclosed ih =>
-    obtain ⟨L', u, hlo, hhi, hpk, hent⟩ := ih hbig
-    refine ⟨L', u, hlo, hhi, ?_, ?_⟩
+  | project d x _ _ ih =>
+    obtain ⟨L', P', u, hlo, hhi, hpk, hent⟩ := ih hbig
+    refine ⟨L', P', u, hlo, hhi, ?_, ?_⟩
     · exact Nat.le_trans hpk (Nat.le_max_right _ _)
     · have hm : d.toCountDeriv.totalEntries ≤ (CountDeriv.project d.toCountDeriv x).totalEntries := by
         change d.toCountDeriv.totalEntries ≤
@@ -309,7 +641,7 @@ theorem contraction_lower_bound_of_balanced_boundary {rs : List (Report Nat)}
     (hcut : ∀ L : List (Fin rs.length), L.Nodup →
       rs.length ≤ 3 * L.length → 3 * L.length ≤ 2 * rs.length →
       ∃ B : List Nat, B.Nodup ∧ b ≤ B.length ∧ ∀ p ∈ B, IsBoundaryPort rs L p)
-    {Lall : List (Fin rs.length)} (d : ContractionDeriv rs Lall)
+    {Lall : List (Fin rs.length)} {Pall : List Nat} (d : ContractionDeriv rs Lall Pall)
     (hcomp : ∀ i : Fin rs.length, i ∈ Lall) :
     b ≤ d.toCountDeriv.peakArity ∧ 2 ^ b ≤ d.toCountDeriv.totalEntries := by
   have hLlen : rs.length ≤ Lall.length := by
@@ -318,7 +650,7 @@ theorem contraction_lower_bound_of_balanced_boundary {rs : List (Report Nat)}
     rw [List.length_finRange] at h1
     exact h1
   have hbig : rs.length ≤ 3 * Lall.length := by omega
-  obtain ⟨L', u, hlo, hhi, hpk, hent⟩ := contraction_balanced_subtree rs.length hge2 d hbig
+  obtain ⟨L', P', u, hlo, hhi, hpk, hent⟩ := contraction_balanced_subtree rs.length hge2 d hbig
   obtain ⟨B, hBnd, hBlen, hBbd⟩ := hcut L' u.leaves_nodup hlo hhi
   have hsub : ∀ p ∈ B, p ∈ u.toCountDeriv.ports := by
     intro p hp
@@ -1797,7 +2129,7 @@ private theorem finSum_extract {m : Nat} (j₀ : Fin (m + 1)) (f : Fin (m + 1) �
       omega
 
 /-- **Division-Free `Int` Linear Dependence Theorem (`int_linear_dep_of_lt`):**
-    Any `N` vectors in `Int^r` with `r < N` admit a nontrivial `Int` linear dependency
+    Any `N` vectors in `Int^r` with `r < N` have a nontrivial `Int` linear dependency
     (zero division, zero Mathlib, zero `Classical.choice`). -/
 theorem int_linear_dep_of_lt :
     ∀ (r N : Nat), r < N → ∀ (v : Fin N → Fin r → Int),
@@ -2377,6 +2709,160 @@ theorem parallel_eq_countDeriv_ports_ge {rs : List (Report Nat)} (k : Nat) (d : 
     omega
   refine ⟨h2k_le, Nat.le_trans h2k_le (countDeriv_ports_le_peakArity d),
     Nat.le_trans (Nat.pow_le_pow_right (by decide) h2k_le) (countDeriv_pow_ports_le_totalEntries d)⟩
+
+/-! ## Part 4. Boolean Shadow Semiring Homomorphism (`CountDeriv` ↔ `SupportDeriv`) -/
+
+/-- Support indicator semiring map `σ : Nat → Bool` (`σ(n) = decide (0 < n)`). -/
+def sigmaNat (n : Nat) : Bool :=
+  decide (0 < n)
+
+theorem sigmaNat_zero : sigmaNat 0 = false := rfl
+
+theorem sigmaNat_eq_false_iff (n : Nat) : sigmaNat n = false ↔ n = 0 := by
+  unfold sigmaNat
+  by_cases hn : 0 < n
+  · rw [decide_eq_true hn]
+    exact ⟨fun h => Bool.noConfusion h, fun h => by omega⟩
+  · rw [decide_eq_false hn]
+    exact ⟨fun _ => by omega, fun _ => rfl⟩
+
+theorem sigmaNat_add (a b : Nat) : sigmaNat (a + b) = (sigmaNat a || sigmaNat b) := by
+  unfold sigmaNat
+  by_cases ha : 0 < a
+  · rw [decide_eq_true ha, Bool.true_or]
+    exact decide_eq_true (by omega)
+  · rw [decide_eq_false ha, Bool.false_or]
+    have ha0 : a = 0 := by omega
+    subst ha0
+    rw [Nat.zero_add]
+
+theorem sigmaNat_mul (a b : Nat) : sigmaNat (a * b) = (sigmaNat a && sigmaNat b) := by
+  unfold sigmaNat
+  by_cases ha : 0 < a
+  · rw [decide_eq_true ha, Bool.true_and]
+    by_cases hb : 0 < b
+    · rw [decide_eq_true hb]
+      exact decide_eq_true (Nat.mul_pos ha hb)
+    · rw [decide_eq_false hb]
+      have hb0 : b = 0 := by omega
+      subst hb0
+      rw [Nat.mul_zero]
+      rfl
+  · rw [decide_eq_false ha, Bool.false_and]
+    have ha0 : a = 0 := by omega
+    subst ha0
+    rw [Nat.zero_mul]
+    rfl
+
+/-- Forgetful Boolean-shadow tree map from `CountDeriv rs` to `SupportDeriv rs`. -/
+def shadowDeriv {rs : List (Report Nat)} : CountDeriv rs → SupportDeriv rs
+  | .init r hmem => .init r hmem
+  | .combine d₁ d₂ => .combine (shadowDeriv d₁) (shadowDeriv d₂)
+  | .project d x => .project (shadowDeriv d) x
+
+/-- Canonical shape-preserving lift from `SupportDeriv rs` into `CountDeriv rs`. -/
+def supportToCountDeriv {rs : List (Report Nat)} : SupportDeriv rs → CountDeriv rs
+  | .init r hmem => .init r hmem
+  | .combine d₁ d₂ => .combine (supportToCountDeriv d₁) (supportToCountDeriv d₂)
+  | .project d x => .project (supportToCountDeriv d) x
+
+theorem shadow_ports {rs : List (Report Nat)} (d : CountDeriv rs) :
+    (shadowDeriv d).ports = d.ports := by
+  induction d with
+  | init _ _ => rfl
+  | combine _ _ ih₁ ih₂ => simp [shadowDeriv, SupportDeriv.ports, CountDeriv.ports, ih₁, ih₂]
+  | project _ _ ih => simp [shadowDeriv, SupportDeriv.ports, CountDeriv.ports, ih]
+
+theorem shadow_peakArity {rs : List (Report Nat)} (d : CountDeriv rs) :
+    (shadowDeriv d).peakArity = d.peakArity := by
+  induction d with
+  | init _ _ => rfl
+  | combine d₁ d₂ ih₁ ih₂ =>
+    simp [shadowDeriv, SupportDeriv.peakArity, CountDeriv.peakArity,
+      shadow_ports d₁, shadow_ports d₂, ih₁, ih₂]
+  | project d _ ih =>
+    simp [shadowDeriv, SupportDeriv.peakArity, CountDeriv.peakArity, shadow_ports d, ih]
+
+theorem shadow_totalEntries {rs : List (Report Nat)} (d : CountDeriv rs) :
+    (shadowDeriv d).totalEntries = d.totalEntries := by
+  induction d with
+  | init _ _ => rfl
+  | combine d₁ d₂ ih₁ ih₂ =>
+    simp [shadowDeriv, SupportDeriv.totalEntries, CountDeriv.totalEntries,
+      shadow_ports d₁, shadow_ports d₂, ih₁, ih₂]
+  | project d _ ih =>
+    simp [shadowDeriv, SupportDeriv.totalEntries, CountDeriv.totalEntries, shadow_ports d, ih]
+
+theorem shadow_supportToCountDeriv {rs : List (Report Nat)} (d : SupportDeriv rs) :
+    shadowDeriv (supportToCountDeriv d) = d := by
+  induction d with
+  | init _ _ => rfl
+  | combine _ _ ih₁ ih₂ => simp [supportToCountDeriv, shadowDeriv, ih₁, ih₂]
+  | project _ _ ih => simp [supportToCountDeriv, shadowDeriv, ih]
+
+theorem supportToCountDeriv_costs {rs : List (Report Nat)} (d : SupportDeriv rs) :
+    (supportToCountDeriv d).ports = d.ports ∧
+    (supportToCountDeriv d).peakArity = d.peakArity ∧
+    (supportToCountDeriv d).totalEntries = d.totalEntries := by
+  have h1 := shadow_ports (supportToCountDeriv d)
+  have h2 := shadow_peakArity (supportToCountDeriv d)
+  have h3 := shadow_totalEntries (supportToCountDeriv d)
+  rw [shadow_supportToCountDeriv] at h1 h2 h3
+  exact ⟨h1.symm, h2.symm, h3.symm⟩
+
+/-- **Boolean Shadow Theorem (`CountDeriv` → `SupportDeriv`):**
+    Even when a `CountDeriv` tree reuses reports or projects variables repeatedly, the positivity
+    indicator `sigmaNat (d.eval ρ) = [d.eval ρ > 0]` coincides identically with `(shadowDeriv d).eval ρ`,
+    with identical `ports`, `peakArity`, and `totalEntries`. -/
+theorem countDeriv_shadow_eval {rs : List (Report Nat)} (d : CountDeriv rs) (ρ : Nat → Bool) :
+    (shadowDeriv d).eval ρ = sigmaNat (d.eval ρ) := by
+  induction d generalizing ρ with
+  | init r _ =>
+    simp only [shadowDeriv, SupportDeriv.eval, CountDeriv.eval]
+    cases mixedBit (ρ r.anchor) (ρ r.left) (ρ r.right) <;> rfl
+  | combine d₁ d₂ ih₁ ih₂ =>
+    simp only [shadowDeriv, SupportDeriv.eval, CountDeriv.eval, sigmaNat_mul, ih₁, ih₂]
+  | project d x ih =>
+    simp only [shadowDeriv, SupportDeriv.eval, CountDeriv.eval, sigmaNat_add, ih]
+
+/-- **Scalar Zero-Refutation Equivalence:**
+    `rs` admits a `CountDeriv` zero-refutation (`∀ ρ, d.eval ρ = 0`) of peak arity `w` and total
+    entries `S` if and only if `rs` admits a `SupportDeriv` refutation (`∀ ρ, s.eval ρ = false`)
+    with identical `ports`, `peakArity = w`, and `totalEntries = S`. Consequently, every
+    `SupportDeriv` refutation lower bound transfers immediately to `Nat`-weighted `CountDeriv`. -/
+theorem countDeriv_zero_refutation_iff_support_refutation (rs : List (Report Nat))
+    (P : List Nat) (w S : Nat) :
+    (∃ d : CountDeriv rs, d.ports = P ∧ d.peakArity = w ∧ d.totalEntries = S ∧
+      ∀ ρ, d.eval ρ = 0) ↔
+    (∃ s : SupportDeriv rs, s.ports = P ∧ s.peakArity = w ∧ s.totalEntries = S ∧
+      ∀ ρ, s.eval ρ = false) := by
+  constructor
+  · rintro ⟨d, hp, hw, hS, hzero⟩
+    refine ⟨shadowDeriv d, ?_, ?_, ?_, ?_⟩
+    · rw [shadow_ports, hp]
+    · rw [shadow_peakArity, hw]
+    · rw [shadow_totalEntries, hS]
+    · intro ρ
+      rw [countDeriv_shadow_eval, hzero ρ, sigmaNat_zero]
+  · rintro ⟨s, hp, hw, hS, hfalse⟩
+    have hc := supportToCountDeriv_costs s
+    refine ⟨supportToCountDeriv s, hc.1.trans hp, hc.2.1.trans hw, hc.2.2.trans hS, ?_⟩
+    intro ρ
+    have hsh := countDeriv_shadow_eval (supportToCountDeriv s) ρ
+    rw [shadow_supportToCountDeriv, hfalse ρ] at hsh
+    exact (sigmaNat_eq_false_iff _).mp hsh.symm
+
+/-- **Signed Cancellation Boundary:**
+    Over `Int`, non-zero indicator `sigmaInt z = decide (z ≠ 0)` does NOT commute with addition:
+    `1 + (-1) = 0` sends two supported summands (`true || true = true`) to `false`. This exact
+    cancellation is where `CountDeriv` (`Nat`, zero-sum-free) separates from signed/matchgate/quantum
+    summation (`Int` / `ℤ[i]`). -/
+theorem signed_addition_breaks_shadow :
+    let sigmaInt : Int → Bool := fun z => decide (z ≠ 0)
+    sigmaInt ((1 : Int) + (-1 : Int)) = false ∧
+    (sigmaInt 1 || sigmaInt (-1)) = true ∧
+    sigmaInt ((1 : Int) + (-1 : Int)) ≠ (sigmaInt 1 || sigmaInt (-1)) := by
+  decide
 
 end OmegaCodex.Computation.CountDerivLowerBounds
 

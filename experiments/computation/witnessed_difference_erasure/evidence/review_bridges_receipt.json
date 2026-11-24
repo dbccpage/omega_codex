@@ -1,0 +1,108 @@
+{
+  "all_checks_passed": true,
+  "authority_effect": "None",
+  "module": "review_bridges_check",
+  "schema_version": "1.0.0",
+  "section_2_repairs_and_counterexamples": {
+    "s2_1_double_projection_overcount": {
+      "live_port_guard_blocks_second_project": true,
+      "single_projection_table": {
+        "00": 1,
+        "01": 2,
+        "10": 2,
+        "11": 1
+      },
+      "true_model_count": 6,
+      "unguarded_double_projection_sum": 12,
+      "unguarded_double_projection_table": {
+        "00": 2,
+        "01": 4,
+        "10": 4,
+        "11": 2
+      }
+    },
+    "s2_2_parity_and_unused_flags": {
+      "finlinwire_unused_flag_models": 4,
+      "sparsewire_zero_unused_flag_models": 2,
+      "uneven_formula_models": 1,
+      "unpinned_nonempty_always_even": true,
+      "x_or_y_models": 3
+    },
+    "s2_3_unsealed_fano_counterexamples": {
+      "breached_14vertex_16report_strictly_linear": true,
+      "breached_14vertex_halfCount": 1,
+      "breached_14vertex_models": 2,
+      "breached_7report_halfCount": 4,
+      "breached_7report_models": 8
+    },
+    "s2_4_disjoint_crossing_normalizations": {
+      "unit_adjacent": {
+        "signed_sum": 0,
+        "single_closure": 50,
+        "two_disjoint_signed_terms": [
+          625,
+          -625,
+          -625,
+          625
+        ],
+        "two_disjoint_unsigned": 2500
+      },
+      "weight5_adjacent": {
+        "signed_sum": 0,
+        "single_closure": 1250,
+        "two_disjoint_signed_terms": [
+          390625,
+          -390625,
+          -390625,
+          390625
+        ],
+        "two_disjoint_unsigned": 1562500
+      }
+    },
+    "s2_5_three_symmetry_targets": {
+      "forgotten_base_bool_to_unit": {
+        "ordinary_sections": 2,
+        "swap_equivariant_sections": 0
+      },
+      "punctured_fano_boundary_projection": {
+        "fixed_full_colorings": 0,
+        "global_flip_equivariant_sections": 5,
+        "legal_colorings": 10,
+        "ordinary_sections": 25
+      }
+    }
+  },
+  "shortcuts_and_partial_erasure": {
+    "partial_erasure_fano_unsat": {
+      "bound": 1856,
+      "sat": false,
+      "work": 1600
+    },
+    "partial_erasure_punctured_fano_sat": {
+      "bound": 832,
+      "sat": true,
+      "work": 720
+    },
+    "petersen_assembly_models": 2,
+    "petersen_components": 1,
+    "two_triangles_assembly_models": 4,
+    "two_triangles_components": 2
+  },
+  "sparse_compiler_and_pushforward": {
+    "det_gate_unique_all_8_inputs": true,
+    "diamond_schedule_vs_causal_class": {
+      "causal_classes": 1,
+      "raw_schedules": 2
+    },
+    "pushforward_cancellation": {
+      "bool_support": true,
+      "gi_sum": [
+        0,
+        0
+      ],
+      "int_sum": 0
+    },
+    "sparse_x_or_y_pinned_count": 3,
+    "sparse_x_or_y_unpinned_count": 6
+  }
+}

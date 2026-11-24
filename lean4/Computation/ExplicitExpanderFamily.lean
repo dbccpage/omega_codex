@@ -44,7 +44,7 @@ mechanized 100% over `Int` with zero reals, zero square roots, zero Mathlib, and
      `peakArity ≥ N_t / 43` (`Ω(N_t)`) and `totalEntries ≥ 2 ^ (N_t / 43)` (`2 ^ Ω(N_t)`),
      contrasting with `chain_countDeriv_bounded_arity` (`peakArity ≤ 9`, `DER-44988`).
 
-Core-only Lean 4.33.0, axioms within `[propext, Quot.sound]`, zero `Classical.choice`, zero `sorry`.
+Core-only Lean 4.33.0, axioms within `[propext, Quot.sound]`, zero `Classical.choice`, zero `sorryAx`.
 -/
 
 set_option autoImplicit false
@@ -2300,7 +2300,8 @@ theorem infinite_bounded_degree_expander_reversal_barrier (t : Nat)
     contrasting with `chain_countDeriv_bounded_arity` (`peakArity ≤ 9`, `DER-44988`). -/
 theorem expander_contraction_lower_bound (t : Nat)
     {Lall : List (Fin (graphAssemblyNat (edgesOfRot (expanderG t))).length)}
-    (d : ContractionDeriv (graphAssemblyNat (edgesOfRot (expanderG t))) Lall)
+    {Pall : List Nat}
+    (d : ContractionDeriv (graphAssemblyNat (edgesOfRot (expanderG t))) Lall Pall)
     (hcomp : ∀ i, i ∈ Lall) :
     expanderN t / 43 ≤ d.toCountDeriv.peakArity ∧
     2 ^ (expanderN t / 43) ≤ d.toCountDeriv.totalEntries := by

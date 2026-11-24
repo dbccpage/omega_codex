@@ -1,29 +1,60 @@
 {
   "verified": true,
   "source": "lean4/Computation/ExplicitExpanderFamily.lean",
-  "source_sha256": "41f6a41a32ff916ec3093a179bd85e533b5fd0a650d483d8434b72dcfc634ca8",
+  "source_sha256": "34dfcb44100996e208b3cae778beb351da07cc7e7a7f1e946295bafff247cff4",
   "direct_imports": {
-    "lean4/Computation/CountDerivLowerBounds.lean": "251323a192f93342d8ce14684d2088eb513eb3e30c807dfc4c733e6cc5b0f914"
+    "lean4/Computation/CountDerivLowerBounds.lean": "bc088b9b402af87c4af1d192016ea614427e132dee5ff201a0bf93ac509ded26"
   },
   "import_closure": {
-    "lean4/Computation/CountDerivLowerBounds.lean": "251323a192f93342d8ce14684d2088eb513eb3e30c807dfc4c733e6cc5b0f914",
-    "lean4/Computation/DifferencePatchAlgebra.lean": "4a1be33deff439873080ba86fc2bc8c013aac87a73e3c6837e15b196bf96bdfd",
-    "lean4/Computation/LocalReplacementObstructions.lean": "3fe3988616a33afcfd6b06fde1e6eadf59a9f9effeeb703ba5f1653c3ee69772",
+    "lean4/Computation/CountDerivLowerBounds.lean": "bc088b9b402af87c4af1d192016ea614427e132dee5ff201a0bf93ac509ded26",
+    "lean4/Computation/DifferencePatchAlgebra.lean": "75072881bd8b60adeed2d248bb70ad0a3de304dcb2f44f38e06fcb7714acee96",
+    "lean4/Computation/LocalReplacementObstructions.lean": "2c9ce1f618a4105d06c1e0426bb6231b6505ebdd31e1e8a7fea76adffc0d924d",
     "lean4/Computation/LocalTableau.lean": "58fa1b5ac538c78448d41aab4d42a4c1295f4875475d9a49ba8550a668f523ec",
-    "lean4/Computation/ReplacementCostAndReversalBarrier.lean": "b3ac504ca6cd3dff152d110ce0243469bbdd1ac1941d9996b384a21502f09ff7",
+    "lean4/Computation/ReplacementCostAndReversalBarrier.lean": "8e027e800dd43a4791501cf31d15a8d7ced0f9ba62ea3c22b1a638b1ed8f3d28",
     "lean4/Computation/SATGraphGadgets.lean": "7b4b6970c4ed6b0189d7db76c03fd467ad5f62ca07a94a8eba4e846e81fa5578",
     "lean4/Computation/TagColouring.lean": "0d42f81f274267a6942a822e1884edb09d35c7eaf28d3e05fe7343e0d0d027a1",
     "lean4/Computation/WitnessedDifferenceErasure.lean": "a3f5e5fb19f94a0ff27f992c4ddbd5603646fa7cb5b20763db25dbb23052d262",
     "lean4/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 61,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 89,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
   ],
   "dependencies": {
+    "sq_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "int_ofNat_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "int_mul4_swap": [
+      "propext"
+    ],
+    "skipFin_unskipFin": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unskipFin_skipFin": [
+      "propext",
+      "Quot.sound"
+    ],
+    "skipFin_ne": [
+      "propext",
+      "Quot.sound"
+    ],
+    "div_lt_of_lt_mul_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "finSum_extract_idx": [
+      "propext",
+      "Quot.sound"
+    ],
     "finSum_bijection": [
       "propext",
       "Quot.sound"
@@ -131,7 +162,19 @@
       "propext",
       "Quot.sound"
     ],
+    "vertexCount_eq_finSum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cutSize_edgesOfRot_eq_finSum": [
+      "propext",
+      "Quot.sound"
+    ],
     "cheeger_cutSize_ge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dec3_enc3": [
       "propext",
       "Quot.sound"
     ],
@@ -143,24 +186,64 @@
       "propext",
       "Quot.sound"
     ],
+    "dec2_enc2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "enc2_dec2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "finSum_dec2": [
+      "propext",
+      "Quot.sound"
+    ],
     "spectralBound_zigzag": [
       "propext",
       "Quot.sound"
     ],
-    "FinField.zero_add": [],
-    "FinField.neg_add": [],
-    "FinField.add_cancel_left": [],
-    "FinField.neg_neg": [],
-    "FinField.sub_sub_self": [],
-    "FinField.sub_eq_zero_iff": [],
-    "FinField.mul_zero": [],
-    "FinField.mul_neg": [],
-    "FinField.mul_sub": [],
-    "FinField.sub_mul": [],
-    "FinField.sub_add_cancel": [],
-    "FinField.add_sub_cancel": [],
-    "FinField.sub_sub_cancel": [],
+    "zero_add": [],
+    "neg_add": [],
+    "add_cancel_left": [],
+    "neg_neg": [],
+    "sub_sub_self": [],
+    "sub_eq_zero_iff": [],
+    "mul_zero": [],
+    "mul_neg": [],
+    "mul_sub": [],
+    "sub_mul": [],
+    "sub_add_cancel": [],
+    "add_sub_cancel": [],
+    "sub_sub_cancel": [],
     "affineFieldGraph_spectralBound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "f37_add_comm": [],
+    "f37_add_assoc": [
+      "propext",
+      "Quot.sound"
+    ],
+    "f37_add_zero": [],
+    "f37_add_neg": [],
+    "f37_mul_comm": [],
+    "f37_mul_assoc": [
+      "propext"
+    ],
+    "f37_mul_one": [],
+    "f37_mul_add": [
+      "propext"
+    ],
+    "f37_mul_inv": [],
+    "f37_quad_norm_ne_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "f37_add_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "f37_add_four": [
       "propext",
       "Quot.sound"
     ],
@@ -181,6 +264,8 @@
       "propext",
       "Quot.sound"
     ],
+    "expanderD_pos": [],
+    "expanderD_sq_pos": [],
     "baseB_spectral": [
       "propext",
       "Quot.sound"

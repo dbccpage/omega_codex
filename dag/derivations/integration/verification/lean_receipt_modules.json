@@ -11048,9 +11048,8 @@
         "propext"
       ],
       "imports": [
-        "Computation.LocalTableau",
         "Computation.ParsimoniousPatchAlgebra",
-        "Computation.WitnessedDifferenceErasure"
+        "Computation.SATGraphGadgets"
       ],
       "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_linear_machine_compiler_verification.json"
     },
@@ -11063,7 +11062,8 @@
       ],
       "imports": [
         "Computation.StandardTapeClasses",
-        "Computation.CostModelIndependence"
+        "Computation.CostModelIndependence",
+        "Computation.UnaryWitnessBudget"
       ],
       "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_oracle_tape_bgs_verification.json"
     },
@@ -11090,6 +11090,48 @@
         "Computation.CountDerivLowerBounds"
       ],
       "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_explicit_expander_family_verification.json"
+    },
+    {
+      "module": "Computation.ShortcutsAndQuantitativeErasure",
+      "namespace": "OmegaCodex.Computation.ShortcutsAndQuantitativeErasure.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Computation.ExplicitExpanderFamily",
+        "Computation.ParsimoniousPatchAlgebra",
+        "Computation.TagColouring"
+      ],
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_shortcuts_and_quantitative_erasure_verification.json"
+    },
+    {
+      "module": "Computation.SparseCountingCompiler",
+      "namespace": "OmegaCodex.Computation.SparseCountingCompiler.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Computation.LinearMachineCompiler",
+        "Computation.ErasureCountingAndBarriers"
+      ],
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_sparse_counting_compiler_verification.json"
+    },
+    {
+      "module": "Computation.BoundaryProjectionBridge",
+      "namespace": "OmegaCodex.Computation.BoundaryProjectionBridge.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "ZeroEquivalence",
+        "BookedPhase.Kernel",
+        "Computation.FanoRetractionAndMatchgates",
+        "Computation.CountDerivLowerBounds"
+      ],
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_boundary_projection_bridge_verification.json"
     }
   ]
 }

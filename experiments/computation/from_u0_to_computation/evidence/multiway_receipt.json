@@ -1,5 +1,45 @@
 {
   "all_checks_passed": true,
+  "boundary_projection_bridge": {
+    "bool_shadow_commutes_with_nat": true,
+    "diamond_12012": {
+      "causal_class_count": 1,
+      "schedule_count": 2
+    },
+    "disjoint_three_12012012": {
+      "causal_class_count": 1,
+      "schedule_count": 6
+    },
+    "gi_pushforward": {
+      "0": [
+        0,
+        0
+      ],
+      "1": [
+        0,
+        2
+      ]
+    },
+    "nat_pushforward": {
+      "0": 3,
+      "1": 3
+    },
+    "retained_fibres": {
+      "0": [
+        0,
+        1
+      ],
+      "1": [
+        2,
+        3
+      ]
+    },
+    "signed_cancels_at_0": true,
+    "signed_pushforward": {
+      "0": 0,
+      "1": 2
+    }
+  },
   "confluent_cases": {
     "adjacent_1212": {
       "all_paths_converge_to_unique_nf": true,
@@ -1161,8 +1201,8 @@
   "schema_version": "1.0.0",
   "scope_fence": {
     "does_not_support": "Unbounded infinite string-rewriting termination or full physical spacetime continuum claims.",
-    "narrowest_claim": "Checks exact finite multiway state graphs, disjoint-redex diamonds, labeled causal DAG isomorphism, and overlapping-redex non-confluence countermodels.",
-    "supports": "Finite multiway causal invariance witnesses and non-confluence countermodels aligned with Computation.R7DisjointInterchange."
+    "narrowest_claim": "Checks exact finite multiway state graphs, disjoint-redex diamonds, labeled causal DAG isomorphism, finite boundary pushforwards across semiring weights, and overlapping-redex non-confluence countermodels.",
+    "supports": "Finite multiway causal invariance witnesses, boundary-pushforward schedule-vs-class separations, and non-confluence countermodels aligned with Computation.R7DisjointInterchange and BoundaryProjectionBridge."
   },
   "terms": [
     "Bounded depth and path budget exploration over finite string-rewrite systems.",

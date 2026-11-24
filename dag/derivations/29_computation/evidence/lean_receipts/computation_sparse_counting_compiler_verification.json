@@ -1,0 +1,249 @@
+{
+  "verified": true,
+  "source": "lean4/Computation/SparseCountingCompiler.lean",
+  "source_sha256": "9921bb30f79d23a03c1adfc212b763480b1d78a37cc09a1d650a78008ebff0ab",
+  "direct_imports": {
+    "lean4/Computation/LinearMachineCompiler.lean": "ee6115cb0c98377da41e78c64851cf686bd3eb5161c353de9eaafc9c96e443d5",
+    "lean4/Computation/ErasureCountingAndBarriers.lean": "7ad595c9da2a07b80d9181aa61c380345493215a934bb95aecbe9e218e490848"
+  },
+  "import_closure": {
+    "lean4/Computation/DifferencePatchAlgebra.lean": "75072881bd8b60adeed2d248bb70ad0a3de304dcb2f44f38e06fcb7714acee96",
+    "lean4/Computation/ErasureCountingAndBarriers.lean": "7ad595c9da2a07b80d9181aa61c380345493215a934bb95aecbe9e218e490848",
+    "lean4/Computation/LinearMachineCompiler.lean": "ee6115cb0c98377da41e78c64851cf686bd3eb5161c353de9eaafc9c96e443d5",
+    "lean4/Computation/LocalReplacementObstructions.lean": "2c9ce1f618a4105d06c1e0426bb6231b6505ebdd31e1e8a7fea76adffc0d924d",
+    "lean4/Computation/LocalTableau.lean": "58fa1b5ac538c78448d41aab4d42a4c1295f4875475d9a49ba8550a668f523ec",
+    "lean4/Computation/ParsimoniousPatchAlgebra.lean": "41161dc6000d9cf8f858a81e97b8ed1cd6ddc7cd1db71886536c7d55f73997c9",
+    "lean4/Computation/SATGraphGadgets.lean": "7b4b6970c4ed6b0189d7db76c03fd467ad5f62ca07a94a8eba4e846e81fa5578",
+    "lean4/Computation/SignCancellation.lean": "3002ebff591d12a79faa1793434f0e4a9623ebb820b46dde5fe396a174871b6c",
+    "lean4/Computation/TagColouring.lean": "0d42f81f274267a6942a822e1884edb09d35c7eaf28d3e05fe7343e0d0d027a1",
+    "lean4/Computation/WitnessedDifferenceErasure.lean": "a3f5e5fb19f94a0ff27f992c4ddbd5603646fa7cb5b20763db25dbb23052d262",
+    "lean4/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 61,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "nodup_filter": [
+      "propext"
+    ],
+    "updFn_self": [
+      "propext"
+    ],
+    "updFn_ne": [
+      "propext"
+    ],
+    "allAssigns_outside_false": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_allAssigns_of_supp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_allAssigns_total": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nodup_map_on": [
+      "propext",
+      "Quot.sound"
+    ],
+    "allAssigns_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eraseFirstBy_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nodup_length_le_of_eqb": [
+      "propext",
+      "Quot.sound"
+    ],
+    "filter_length_eq_of_bij_eqb": [
+      "propext",
+      "Quot.sound"
+    ],
+    "filter_length_eq_two_mul_of_pole_bij": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fnEqOn_iff_on_supp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "checkMono_iff_allMixed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mixedBit_xor_pole": [],
+    "unpinned_count_even_on_nonempty": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unpinned_count_empty_le_one": [
+      "propext"
+    ],
+    "x_or_y_three_models_unpinned_impossible": [
+      "propext",
+      "Quot.sound"
+    ],
+    "finLinWire_unused_flag_doubles_witness": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_allSparseWires": [
+      "propext",
+      "Quot.sound"
+    ],
+    "flatMap_length_sum_local": [
+      "propext"
+    ],
+    "sum_finRange_clause_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "allSparseWires_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nodup_flatMap_disjoint": [
+      "propext",
+      "Quot.sound"
+    ],
+    "allSparseWires_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sparseRefEqClauses_distinct": [
+      "propext"
+    ],
+    "sparseRefEqClauses_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sparseClauseDetClauses_distinct": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sparseClauseDetClauses_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "take_succ_any": [
+      "propext"
+    ],
+    "evalSignedLit_input_eq_xor": [
+      "propext"
+    ],
+    "relOr3_xor_pole": [],
+    "sparseClauseDetClauses_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cnfToSparseDetSigned_distinct": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cnfToSparseDetSigned_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cnfToSparseDetSigned_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "occIndices_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_occIndices_iff": [
+      "propext"
+    ],
+    "findPos_get": [
+      "propext",
+      "Quot.sound"
+    ],
+    "occRank_inj": [
+      "propext",
+      "Quot.sound"
+    ],
+    "link_inj_same_var": [],
+    "mem_allSparseChainPorts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "allSparseChainPorts_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sparseChainPortMap_injective": [
+      "propext",
+      "Quot.sound"
+    ],
+    "clauseUses_v1": [],
+    "clauseUses_v2": [],
+    "clauseUses_v3": [],
+    "mem_sparseBlock_portVar": [
+      "propext",
+      "Quot.sound"
+    ],
+    "compileLinearSparse_strictlyLinear": [
+      "propext",
+      "Quot.sound"
+    ],
+    "occIndices_length_eq_count": [
+      "propext",
+      "Quot.sound"
+    ],
+    "compileLinearSparse_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "compileLinearSparse_allMixed_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sparse_counting_compiler_main": [
+      "propext",
+      "Quot.sound"
+    ],
+    "or2Formula_sparse_counts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "allBoundedTableauVars_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "local_machine_sparse_counting": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eth_linear_vs_quadratic_exponent_transfer": [
+      "propext",
+      "Quot.sound"
+    ],
+    "encodePosBin_length_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "encodeReportBin_length_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verifyColoringLinear_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "clock_value_vs_bitlength": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

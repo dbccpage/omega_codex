@@ -1,0 +1,157 @@
+{
+  "verified": true,
+  "source": "lean4/Computation/ShortcutsAndQuantitativeErasure.lean",
+  "source_sha256": "97c08842e1415d2d554b10a5071accdf270857f153bde9abef27ab3099bc8d3c",
+  "direct_imports": {
+    "lean4/Computation/ExplicitExpanderFamily.lean": "34dfcb44100996e208b3cae778beb351da07cc7e7a7f1e946295bafff247cff4",
+    "lean4/Computation/ParsimoniousPatchAlgebra.lean": "41161dc6000d9cf8f858a81e97b8ed1cd6ddc7cd1db71886536c7d55f73997c9",
+    "lean4/Computation/TagColouring.lean": "0d42f81f274267a6942a822e1884edb09d35c7eaf28d3e05fe7343e0d0d027a1"
+  },
+  "import_closure": {
+    "lean4/Computation/CountDerivLowerBounds.lean": "bc088b9b402af87c4af1d192016ea614427e132dee5ff201a0bf93ac509ded26",
+    "lean4/Computation/DifferencePatchAlgebra.lean": "75072881bd8b60adeed2d248bb70ad0a3de304dcb2f44f38e06fcb7714acee96",
+    "lean4/Computation/ExplicitExpanderFamily.lean": "34dfcb44100996e208b3cae778beb351da07cc7e7a7f1e946295bafff247cff4",
+    "lean4/Computation/LocalReplacementObstructions.lean": "2c9ce1f618a4105d06c1e0426bb6231b6505ebdd31e1e8a7fea76adffc0d924d",
+    "lean4/Computation/LocalTableau.lean": "58fa1b5ac538c78448d41aab4d42a4c1295f4875475d9a49ba8550a668f523ec",
+    "lean4/Computation/ParsimoniousPatchAlgebra.lean": "41161dc6000d9cf8f858a81e97b8ed1cd6ddc7cd1db71886536c7d55f73997c9",
+    "lean4/Computation/ReplacementCostAndReversalBarrier.lean": "8e027e800dd43a4791501cf31d15a8d7ced0f9ba62ea3c22b1a638b1ed8f3d28",
+    "lean4/Computation/SATGraphGadgets.lean": "7b4b6970c4ed6b0189d7db76c03fd467ad5f62ca07a94a8eba4e846e81fa5578",
+    "lean4/Computation/TagColouring.lean": "0d42f81f274267a6942a822e1884edb09d35c7eaf28d3e05fe7343e0d0d027a1",
+    "lean4/Computation/WitnessedDifferenceErasure.lean": "a3f5e5fb19f94a0ff27f992c4ddbd5603646fa7cb5b20763db25dbb23052d262",
+    "lean4/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 36,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "compRep_idem": [],
+    "compRep_edge_eq": [
+      "propext"
+    ],
+    "compRep_universal": [
+      "propext"
+    ],
+    "nodup_filter_fin": [
+      "propext"
+    ],
+    "compRoots_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "compRep_mem_compRoots": [
+      "propext"
+    ],
+    "allMixed_edgeBlockReports_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "allMixed_graphAssembly_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "getD_rootIdx_of_mem": [
+      "propext"
+    ],
+    "allBoolLists_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "allBoolLists_elem_len": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_allBoolLists": [
+      "propext",
+      "Quot.sound"
+    ],
+    "allBoolLists_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "graphAssembly_models_count_eq_two_pow_components": [
+      "propext",
+      "Quot.sound"
+    ],
+    "numComponents_eq_one_of_positive_cuts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "connected_graphAssembly_two_models": [
+      "propext",
+      "Quot.sound"
+    ],
+    "expanderG_shortcut_beside_contraction": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ten_port4_neg": [],
+    "triangleParityConflict_unsat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "parallel_eq_compact_and_bit_flip_sensitive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "marked_iff_edge_neq": [],
+    "partiallyMarkedSat_iff_exists_completion": [
+      "propext",
+      "Quot.sound"
+    ],
+    "buildAdjLists_work": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_buildAdjLists_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_adj_lengths_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "uncolored_sum_remove": [
+      "propext",
+      "Quot.sound"
+    ],
+    "not_xor_of_ne": [],
+    "xor_ne_of_ne": [],
+    "scanAdjNeighbors_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bfsQueueLoop_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "scanAdjNeighbors_witness": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bfsQueueLoop_witness": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bfsSweepVertices_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bipartiteAdjCheck_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "solvePartialErasure_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quantitative_erasure_regimes": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

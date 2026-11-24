@@ -30,7 +30,7 @@ structures (`CostModel`, `PairLen`, `Projection`, `PairTransport`):
    machines (which remains an explicit follow-up on `StandardTapeClasses`), and `OWE-51` remains
    `OPEN`.
 
-Core-only Lean 4.33.0, axioms within `[propext, Quot.sound]`, zero `Classical.choice`, zero `sorry`.
+Core-only Lean 4.33.0, axioms within `[propext, Quot.sound]`, zero `Classical.choice`, zero `sorryAx`.
 -/
 
 set_option autoImplicit false

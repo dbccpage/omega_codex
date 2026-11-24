@@ -5,9 +5,9 @@
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "build_command": "lake build",
   "audit_command": "lake env lean <temp_probe.lean>",
-  "modules_checked": 7,
-  "total_public_theorems": 345,
-  "total_zero_axiom_theorems": 85,
+  "modules_checked": 8,
+  "total_public_theorems": 354,
+  "total_zero_axiom_theorems": 87,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -1155,6 +1155,46 @@
         "FromU0ToComputation.CyclotomicQFT.qft3_period2_comb_offset1_spectrum": [
           "Quot.sound",
           "propext"
+        ]
+      }
+    },
+    "FromU0ToComputation.BoundaryProjectionBridge": {
+      "source": "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/BoundaryProjectionBridge.lean",
+      "source_sha256": "ed3a7ce6a70aff2c71bff046d5494f11c1b84147e134f1f8710c149058c58368",
+      "theorems_checked": 9,
+      "zero_axiom_theorems": 2,
+      "observed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "disallowed_axioms": {},
+      "missing_declarations": [],
+      "dependencies": {
+        "FromU0ToComputation.BoundaryProjectionBridge.sigmaNat_add": [],
+        "FromU0ToComputation.BoundaryProjectionBridge.finSum_zero": [
+          "propext"
+        ],
+        "FromU0ToComputation.BoundaryProjectionBridge.finSum_congr": [],
+        "FromU0ToComputation.BoundaryProjectionBridge.pushforward_comp": [
+          "propext"
+        ],
+        "FromU0ToComputation.BoundaryProjectionBridge.pushforward_hom": [
+          "propext"
+        ],
+        "FromU0ToComputation.BoundaryProjectionBridge.support_pushforward_commutes": [
+          "propext"
+        ],
+        "FromU0ToComputation.BoundaryProjectionBridge.signed_and_gi_cancellation_break_support": [
+          "propext",
+          "Quot.sound"
+        ],
+        "FromU0ToComputation.BoundaryProjectionBridge.swap2_schedule_vs_history_class_counts": [
+          "propext",
+          "Quot.sound"
+        ],
+        "FromU0ToComputation.BoundaryProjectionBridge.fibre_descent_vs_fibre_aggregation": [
+          "propext",
+          "Quot.sound"
         ]
       }
     }

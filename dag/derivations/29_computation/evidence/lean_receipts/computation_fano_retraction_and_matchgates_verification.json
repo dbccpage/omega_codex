@@ -1,10 +1,10 @@
 {
   "verified": true,
   "source": "lean4/Computation/FanoRetractionAndMatchgates.lean",
-  "source_sha256": "9fc96ae383d31e6353b8033dda24dd5f580e7906c72486beb109d4ba26412439",
+  "source_sha256": "ac101cbb2ef279090e675ad8a6053ea53c302ca577d3c9bcd6cf732e2d79ca2d",
   "direct_imports": {
-    "lean4/Computation/PolyTimeClasses.lean": "7469254ee23b8ff969efac6ce73c772975c510ac086f3cdf99c29a13b1dc1135",
     "lean4/Computation/WitnessedDifferenceErasure.lean": "a3f5e5fb19f94a0ff27f992c4ddbd5603646fa7cb5b20763db25dbb23052d262",
+    "lean4/Computation/PolyTimeClasses.lean": "7469254ee23b8ff969efac6ce73c772975c510ac086f3cdf99c29a13b1dc1135",
     "lean4/LGGR/PrimitiveDifference.lean": "3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b"
   },
   "import_closure": {
@@ -18,8 +18,8 @@
     "lean4/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 29,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 39,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -52,6 +52,7 @@
       "propext"
     ],
     "exchange_global_flip": [],
+    "xor_zero": [],
     "section_and_failed_sign_descent": [],
     "no_binary_exchange_factor": [
       "Quot.sound"
@@ -73,10 +74,30 @@
       "propext",
       "Quot.sound"
     ],
+    "planarFanChords_length": [
+      "propext"
+    ],
+    "planarFanChords_planar_noncrossing": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phasedWire_parallel_pfaffian_zero": [],
+    "foldl_mul_int_shift": [
+      "propext"
+    ],
+    "foldl_phasedWire_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planar_fan_ordinary_and_fermionic": [
+      "propext",
+      "Quot.sound"
+    ],
     "disjoint_crossings_closure": [
       "propext",
       "Quot.sound"
     ],
+    "disjoint_two_crossings_normalizations": [],
     "chainLinkTuples_length": [
       "propext",
       "Quot.sound"
@@ -92,6 +113,10 @@
     "chainRelReadouts_legal": [
       "propext",
       "Quot.sound"
+    ],
+    "pair_triple_xor_zero": [],
+    "filter_empty_of_forall_false": [
+      "propext"
     ],
     "affine_subspace_chain_card_le": [
       "propext",
