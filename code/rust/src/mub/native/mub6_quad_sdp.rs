@@ -611,6 +611,13 @@ pub fn cyc_real_rational(z: &Cyc24) -> Result<BigRational, String> {
     )
 }
 
+/// Quarantined diagnostic power-basis `a[0]` extractor retained ONLY for
+/// `mub6_degree6_sdp` / `mub6_degree8_sdp` (`SCOPE_STRING = "experimental_coefficient_projection_only_no_moment_soundness"`,
+/// `complete = false`, `moment_semantics_verified = false`).
+/// WARNING: `re.a[0]` is NOT the canonical real value of `z` in `Q(zeta_24)` (for example,
+/// `sqrt(2)`, `sqrt(3)`, and `sqrt(6)` all have `a[0] == 0`). Never use this function for
+/// zero-testing, ordering, or MUB certification; use `exact_rational` or
+/// `mub6_zerorel_variety::enclose_real_cyc24_nonzero_separated` instead.
 pub fn cyc_real_constant_coefficient(z: &Cyc24) -> BigRational {
     let re = z
         .add(&z.conj())

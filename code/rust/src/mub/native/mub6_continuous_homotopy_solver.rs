@@ -176,20 +176,21 @@ pub fn canonical_interface_homotopies() -> Vec<InterfaceHomotopy> {
     ]
 }
 
-#[derive(Debug, Clone, Serialize, Deserialize)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct HomotopyVerificationReport {
     pub firewall: String,
     pub authority_effect: String,
+    pub unverified_fixture_premise: bool,
+    pub mub_nonexistence_established: bool,
+    pub convex_combination_positive: bool,
     pub interface_count: usize,
     pub grid_steps_per_interface: usize,
     pub total_points_evaluated: usize,
     pub min_margin_num: String,
     pub min_margin_den: String,
-    pub min_margin_val: f64,
     pub all_margins_strictly_positive: bool,
     pub boundary_circulation_num: String,
     pub boundary_circulation_den: String,
-    pub boundary_circulation_val: f64,
     pub circulation_positive: bool,
     pub archimedean_norm_bound_certified: bool,
     pub real_spectrum_gluing_passed: bool,
@@ -216,49 +217,36 @@ pub fn run_continuous_boundary_homotopy_solver(
 
     let gamma = boundary_circulation_gamma();
     let circulation_pos = gamma.is_positive();
-    let real_spectrum_passed = all_positive && circulation_pos;
+    let convex_combination_positive = all_positive && circulation_pos;
     let charts = canonical_chart_certificates();
-    let archimedean_certified = charts.iter().all(|chart| {
+    let _fixture_archimedean_equal = charts.iter().all(|chart| {
         let bound = chart.archimedean_bound();
         bound == archimedean_radius_sq() && bound.is_positive()
     });
 
     let min_num = min_margin.numer().to_string();
     let min_den = min_margin.denom().to_string();
-    let min_val = min_margin.to_f64_lossy();
 
     let gamma_num = gamma.numer().to_string();
     let gamma_den = gamma.denom().to_string();
-    let gamma_val = gamma.to_f64_lossy();
 
     HomotopyVerificationReport {
         firewall: FIREWALL.to_string(),
         authority_effect: "None".to_string(),
+        unverified_fixture_premise: true,
+        mub_nonexistence_established: false,
+        convex_combination_positive,
         interface_count: homotopies.len(),
         grid_steps_per_interface: subdivisions,
         total_points_evaluated: total_points,
         min_margin_num: min_num,
         min_margin_den: min_den,
-        min_margin_val: min_val,
         all_margins_strictly_positive: all_positive,
         boundary_circulation_num: gamma_num,
         boundary_circulation_den: gamma_den,
-        boundary_circulation_val: gamma_val,
         circulation_positive: circulation_pos,
-        archimedean_norm_bound_certified: archimedean_certified,
-        real_spectrum_gluing_passed: real_spectrum_passed,
-    }
-}
-
-trait ToF64Lossy {
-    fn to_f64_lossy(&self) -> f64;
-}
-
-impl ToF64Lossy for BigRational {
-    fn to_f64_lossy(&self) -> f64 {
-        let n: f64 = self.numer().to_string().parse().unwrap_or(0.0);
-        let d: f64 = self.denom().to_string().parse().unwrap_or(1.0);
-        n / d
+        archimedean_norm_bound_certified: false,
+        real_spectrum_gluing_passed: false,
     }
 }
 
@@ -336,8 +324,11 @@ mod tests {
         assert_eq!(report.total_points_evaluated, 6 * 101);
         assert!(report.all_margins_strictly_positive);
         assert!(report.circulation_positive);
-        assert!(report.real_spectrum_gluing_passed);
-        assert!(report.archimedean_norm_bound_certified);
+        assert!(report.convex_combination_positive);
+        assert!(report.unverified_fixture_premise);
+        assert!(!report.mub_nonexistence_established);
+        assert!(!report.real_spectrum_gluing_passed);
+        assert!(!report.archimedean_norm_bound_certified);
         let margin = BigRational::new(
             report.min_margin_num.parse().unwrap(),
             report.min_margin_den.parse().unwrap(),

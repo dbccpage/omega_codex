@@ -3,10 +3,15 @@ use num_rational::BigRational;
 use serde::{Deserialize, Serialize};
 use std::path::PathBuf;
 
-use crate::native::exact::d6_exact_curvature_cochain::D;
+use crate::native::exact::d6_exact_curvature_cochain::{cmp_exact_real, D};
+use crate::native::exact::mub6_cyclotomic_enclosure::{cyc24_real_imag_enclosure, SqrtBox};
 use crate::native::exact::mub6_matrix6::{matrix_adjoint, matrix_mul, matrix_zero, Matrix6};
+use crate::native::exact::mub6_zerorel_variety::{
+    conservative_signed_rational_bound, enclose_real_cyc24_nonzero_separated,
+    try_conservative_signed_rational_bound,
+};
 use engine_number_theory::cyclotomic::Cyc24;
-use engine_number_theory::rational::ri;
+use engine_number_theory::rational::{ri, rq};
 
 pub type ExactVec = [Cyc24; D];
 
@@ -176,15 +181,21 @@ pub struct TransitionReport {
     pub sample_violations: Vec<TransitionViolation>,
 }
 
-fn update_min_max_rational(
-    val: &BigRational,
-    min_val: &mut Option<BigRational>,
-    max_val: &mut Option<BigRational>,
+fn update_min_max_cyc24(
+    val: &Cyc24,
+    min_val: &mut Option<Cyc24>,
+    max_val: &mut Option<Cyc24>,
 ) {
-    if min_val.as_ref().is_none_or(|cur| val < cur) {
+    if min_val
+        .as_ref()
+        .is_none_or(|cur| cmp_exact_real(val, cur) == std::cmp::Ordering::Less)
+    {
         *min_val = Some(val.clone());
     }
-    if max_val.as_ref().is_none_or(|cur| val > cur) {
+    if max_val
+        .as_ref()
+        .is_none_or(|cur| cmp_exact_real(val, cur) == std::cmp::Ordering::Greater)
+    {
         *max_val = Some(val.clone());
     }
 }
@@ -196,6 +207,68 @@ fn format_opt_rational(opt: Option<BigRational>) -> String {
     }
 }
 
+fn enclose_cyc24_real_zero_panic(z: &Cyc24) -> engine_kernel::interval::Interval {
+    match enclose_real_cyc24_nonzero_separated(z, &rq(1, 1_000_000_000_000)) {
+        Ok(iv) => iv,
+        Err(_) => cyc24_real_imag_enclosure(z, &SqrtBox::standard()).0,
+    }
+}
+
+#[allow(clippy::needless_range_loop)]
+pub fn try_check_hadamard_transition(
+    h1: &Matrix6,
+    h2: &Matrix6,
+) -> Result<TransitionReport, String> {
+    let h12 = matrix_mul(&matrix_adjoint(h1), h2);
+    let six = Cyc24::rat(ri(6));
+    let tol = rq(1, 1_000_000_000_000);
+
+    let mut violations = Vec::new();
+    let mut matching_count = 0;
+    let mut min_cyc: Option<Cyc24> = None;
+    let mut max_cyc: Option<Cyc24> = None;
+
+    for j in 0..D {
+        for k in 0..D {
+            let msq = mod_sq(&h12[j][k]);
+            update_min_max_cyc24(&msq, &mut min_cyc, &mut max_cyc);
+
+            if msq == six {
+                matching_count += 1;
+            } else {
+                let delta = msq.sub(&six);
+                let delta_rat = try_conservative_signed_rational_bound(&delta)?;
+                let obs_rat = ri(6) + &delta_rat;
+                violations.push(TransitionViolation {
+                    row: j,
+                    col: k,
+                    observed_mod_sq_rat: format!("{}/{}", obs_rat.numer(), obs_rat.denom()),
+                    delta_from_six: format!("{}/{}", delta_rat.numer(), delta_rat.denom()),
+                });
+            }
+        }
+    }
+
+    let min_val = match min_cyc {
+        Some(ref z) => Some(enclose_real_cyc24_nonzero_separated(z, &tol)?.lo().clone()),
+        None => None,
+    };
+    let max_val = match max_cyc {
+        Some(ref z) => Some(enclose_real_cyc24_nonzero_separated(z, &tol)?.hi().clone()),
+        None => None,
+    };
+
+    Ok(TransitionReport {
+        is_mutually_unbiased: violations.is_empty(),
+        total_entries: 36,
+        matching_entries_count: matching_count,
+        violation_count: violations.len(),
+        min_entry_mod_sq_rat: format_opt_rational(min_val),
+        max_entry_mod_sq_rat: format_opt_rational(max_val),
+        sample_violations: violations.iter().take(8).cloned().collect(),
+    })
+}
+
 #[allow(clippy::needless_range_loop)]
 pub fn check_hadamard_transition(h1: &Matrix6, h2: &Matrix6) -> TransitionReport {
     let h12 = matrix_mul(&matrix_adjoint(h1), h2);
@@ -203,28 +276,36 @@ pub fn check_hadamard_transition(h1: &Matrix6, h2: &Matrix6) -> TransitionReport
 
     let mut violations = Vec::new();
     let mut matching_count = 0;
-    let mut min_val: Option<BigRational> = None;
-    let mut max_val: Option<BigRational> = None;
+    let mut min_cyc: Option<Cyc24> = None;
+    let mut max_cyc: Option<Cyc24> = None;
 
     for j in 0..D {
         for k in 0..D {
             let msq = mod_sq(&h12[j][k]);
-            let rat_val = msq.a[0].clone();
-            update_min_max_rational(&rat_val, &mut min_val, &mut max_val);
+            update_min_max_cyc24(&msq, &mut min_cyc, &mut max_cyc);
 
             if msq == six {
                 matching_count += 1;
             } else {
                 let delta = msq.sub(&six);
+                let delta_rat = conservative_signed_rational_bound(&delta);
+                let obs_rat = ri(6) + &delta_rat;
                 violations.push(TransitionViolation {
                     row: j,
                     col: k,
-                    observed_mod_sq_rat: format!("{}/{}", rat_val.numer(), rat_val.denom()),
-                    delta_from_six: format!("{}/{}", delta.a[0].numer(), delta.a[0].denom()),
+                    observed_mod_sq_rat: format!("{}/{}", obs_rat.numer(), obs_rat.denom()),
+                    delta_from_six: format!("{}/{}", delta_rat.numer(), delta_rat.denom()),
                 });
             }
         }
     }
+
+    let min_val = min_cyc
+        .as_ref()
+        .map(|z| enclose_cyc24_real_zero_panic(z).lo().clone());
+    let max_val = max_cyc
+        .as_ref()
+        .map(|z| enclose_cyc24_real_zero_panic(z).hi().clone());
 
     TransitionReport {
         is_mutually_unbiased: violations.is_empty(),
@@ -549,6 +630,35 @@ mod tests {
         let tr = check_hadamard_transition(&s6, &b6);
         assert!(!tr.is_mutually_unbiased);
         assert!(tr.violation_count > 0);
+        assert!(tr.sample_violations.iter().all(|v| v.delta_from_six != "0/1"));
+    }
+
+    #[test]
+    fn hadamard_transition_never_reports_zero_delta_on_irrational_defects() {
+        let f6 = crate::native::exact::mub6_orbit_exhaustiveness::standard_fourier_f6();
+        let diag_exps = [0_i32, 0, 3, 21, 6, 18];
+        let h_adv: Matrix6 = std::array::from_fn(|r| {
+            let phase = Cyc24::zeta24(diag_exps[r]);
+            std::array::from_fn(|c| phase.mul(&f6[r][c]))
+        });
+        let rep = check_hadamard_transition(&f6, &h_adv);
+        assert!(!rep.is_mutually_unbiased);
+        assert!(rep.sample_violations.iter().all(|v| v.delta_from_six != "0/1"));
+        let v00 = rep
+            .sample_violations
+            .iter()
+            .find(|v| v.row == 0 && v.col == 0)
+            .unwrap();
+        let delta_00: BigRational = v00.delta_from_six.parse().unwrap();
+        assert!(delta_00 > rq(565_685, 100_000));
+
+        let s6 = tao_s6_matrix();
+        let h6 = crate::native::exact::mub6_haagerup::haagerup_h6_matrix();
+        let rep_s6_h6 = check_hadamard_transition(&s6, &h6);
+        let min_r: BigRational = rep_s6_h6.min_entry_mod_sq_rat.parse().unwrap();
+        let max_r: BigRational = rep_s6_h6.max_entry_mod_sq_rat.parse().unwrap();
+        assert!(min_r < ri(1));
+        assert!(max_r > ri(20));
     }
 
     #[test]

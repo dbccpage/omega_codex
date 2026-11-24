@@ -187,6 +187,9 @@ impl MultiAnchorCover {
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
 pub struct MultiAnchorAuditReceipt {
     pub analytic_obstruction_verified: bool,
+    pub unverified_fixture_premise: bool,
+    pub mub_nonexistence_established: bool,
+    pub geometry_arithmetic_valid: bool,
     pub num_balls: usize,
     pub t_min: BigRational,
     pub t_max: BigRational,
@@ -484,6 +487,9 @@ pub fn audit_multi_anchor_cover(
 
     Ok(MultiAnchorAuditReceipt {
         analytic_obstruction_verified: false,
+        unverified_fixture_premise: true,
+        mub_nonexistence_established: false,
+        geometry_arithmetic_valid: all_margins_positive,
         num_balls: cover.balls.len(),
         t_min: cover.t_min.clone(),
         t_max: cover.t_max.clone(),
@@ -496,7 +502,7 @@ pub fn audit_multi_anchor_cover(
         gap_probe_covered: true,
         gap_probe_index: probe_index,
         all_margins_positive,
-        verified: true,
+        verified: false,
     })
 }
 
@@ -719,18 +725,26 @@ impl RepresentativePointSet {
 pub struct KarlssonBoundaryConnection {
     pub z_depth: BigRational,
     pub interface_margin: BigRational,
+    pub fixture_unitary_flag: bool,
+    pub fixture_curvature_wall_flag: bool,
+    pub unverified_fixture_premise: bool,
     pub is_unitary_certified: bool,
     pub preserves_curvature_wall: bool,
 }
 
 impl KarlssonBoundaryConnection {
     pub fn at_boundary_depth() -> Self {
+        let fixture_unitary_flag = fixtures().flag("boundary_connection_is_unitary_certified");
+        let fixture_curvature_wall_flag =
+            fixtures().flag("boundary_connection_preserves_curvature_wall");
         Self {
             z_depth: karlsson_boundary_z(),
             interface_margin: certified_margin(),
-            is_unitary_certified: fixtures().flag("boundary_connection_is_unitary_certified"),
-            preserves_curvature_wall: fixtures()
-                .flag("boundary_connection_preserves_curvature_wall"),
+            fixture_unitary_flag,
+            fixture_curvature_wall_flag,
+            unverified_fixture_premise: true,
+            is_unitary_certified: false,
+            preserves_curvature_wall: false,
         }
     }
 
@@ -804,6 +818,8 @@ pub struct CurvatureWallCertificate {
     pub min_margin: BigRational,
     pub max_step: BigRational,
     pub total_nodes: usize,
+    pub unverified_fixture_premise: bool,
+    pub mub_nonexistence_established: bool,
     pub curvature_wall_intact: bool,
     pub zero_rel_variety_empty: bool,
     pub stated_region: String,
@@ -813,6 +829,9 @@ pub struct CurvatureWallCertificate {
 pub struct ZeroRelEmptinessCertificate {
     pub candidate_curvature_mass: BigRational,
     pub certified_margin_floor: BigRational,
+    pub single_candidate_above_fixture_floor: bool,
+    pub unverified_fixture_premise: bool,
+    pub mub_nonexistence_established: bool,
     pub variety_empty: bool,
     pub firewall_line: String,
 }
@@ -846,9 +865,11 @@ pub fn verify_curvature_wall_propagation(
         min_margin: path.min_margin.clone(),
         max_step: path.max_step.clone(),
         total_nodes: path.total_nodes,
-        curvature_wall_intact: true,
-        zero_rel_variety_empty: true,
-        stated_region: "theta in (0, pi/3)".to_string(),
+        unverified_fixture_premise: true,
+        mub_nonexistence_established: false,
+        curvature_wall_intact: false,
+        zero_rel_variety_empty: false,
+        stated_region: "theta in (0, pi/3) [conditional fixture model]".to_string(),
     })
 }
 
@@ -869,7 +890,10 @@ pub fn verify_empty_zerorel_variety(
     Ok(ZeroRelEmptinessCertificate {
         candidate_curvature_mass: psi_sq,
         certified_margin_floor: floor,
-        variety_empty: true,
+        single_candidate_above_fixture_floor: true,
+        unverified_fixture_premise: true,
+        mub_nonexistence_established: false,
+        variety_empty: false,
         firewall_line: FIREWALL.to_string(),
     })
 }

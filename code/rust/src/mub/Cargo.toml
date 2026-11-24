@@ -4,6 +4,7 @@ version = "0.1.0"
 edition = "2021"
 license = "Apache-2.0"
 autobins = false
+autotests = false
 
 [lib]
 name = "omega_mub"
@@ -53,6 +54,10 @@ path = "../../tests/mub/test_target_3_normalized_triples.rs"
 [[test]]
 name = "dita_torus_replay"
 path = "../../tests/mub/test_dita_torus_replay.rs"
+
+[[test]]
+name = "test_mub6_audit_remediations"
+path = "tests/test_mub6_audit_remediations.rs"
 
 [[example]]
 name = "grade_one_remaining"

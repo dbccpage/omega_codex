@@ -5,8 +5,10 @@ use num_traits::Zero;
 use serde::{Deserialize, Serialize};
 
 use crate::native::exact::d6_exact_curvature_cochain::D;
-use crate::native::exact::mub6_constants::{base_gap, certified_margin, circulation_gamma};
-use crate::native::exact::mub6_constants::circulation_gamma_scaled;
+use crate::native::exact::mub6_constants::{
+    base_gap, certified_margin, circulation_gamma, circulation_gamma_scaled,
+    UNVERIFIED_FIXTURE_PREMISE,
+};
 use crate::native::exact::mub6_firewall::{AUTHORITY_EFFECT, FIREWALL};
 use crate::native::exact::mub6_matrix6::{matrix_adjoint, matrix_identity, matrix_mul, Matrix6};
 use crate::native::exact::mub6_zerorel_variety::{
@@ -557,6 +559,8 @@ pub struct LoopCirculationReport {
     pub coboundary_sum: i128,
     pub circulation_conserved: bool,
     pub dual_gap_zero: bool,
+    pub synthetic_circulation_positive: bool,
+    pub unverified_fixture_premise: bool,
     pub obstruction_certified: bool,
 }
 
@@ -670,9 +674,11 @@ pub fn solve_loop_circulation(
     let verified_phi1 = phi1_sol.verified_phi1().cloned().ok_or_else(|| {
         GlobalGluingError::NetworkSimplexFailure("missing canonical Phi1 replay".into())
     })?;
-    let dual_gap_zero = true;
+    let dual_gap_zero = phi1_sol.objective == net_circulation;
     let circulation_conserved = coboundary_sum == 0;
-    let obstruction_certified = phi1_sol.objective >= net_circulation && net_circulation > 0;
+    let synthetic_circulation_positive =
+        phi1_sol.objective >= net_circulation && net_circulation > 0;
+    let obstruction_certified = false;
 
     Ok(LoopCirculationReport {
         verified_phi1: Some(verified_phi1),
@@ -684,6 +690,8 @@ pub fn solve_loop_circulation(
         coboundary_sum,
         circulation_conserved,
         dual_gap_zero,
+        synthetic_circulation_positive,
+        unverified_fixture_premise: true,
         obstruction_certified,
     })
 }
@@ -705,8 +713,7 @@ impl ModuliPoint6 {
 }
 
 pub fn verify_pointwise_obstruction(p: &ModuliPoint6) -> bool {
-    let margin = p.chart.default_margin();
-    margin > BigRational::zero()
+    !UNVERIFIED_FIXTURE_PREMISE && p.chart.default_margin() > BigRational::zero()
 }
 
 pub fn verify_global_cross_section_obstruction(
@@ -723,15 +730,17 @@ pub fn verify_global_cross_section_obstruction(
     }
 
     let hol = loop_holonomy(c_family, generating_loop);
-    let hol_non_trivial = is_holonomy_non_trivial(&hol);
+    let _hol_non_trivial = is_holonomy_non_trivial(&hol);
 
-    all_points_obstructed || hol_non_trivial
+    !UNVERIFIED_FIXTURE_PREMISE && all_points_obstructed
 }
 
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
 pub struct GlobalGluingReport {
     pub authority_effect: String,
     pub firewall: String,
+    pub unverified_fixture_premise: bool,
+    pub mub_nonexistence_established: bool,
     pub gamma_threshold: BigRational,
     pub min_margin: BigRational,
     pub num_charts: usize,
@@ -766,19 +775,17 @@ pub fn evaluate_target_b2_global_gluing() -> Result<GlobalGluingReport, GlobalGl
 
     let composite_circ = solve_loop_circulation(&composite_6, scale, None)?;
 
-    let gamma_scaled: i128 = circulation_gamma_scaled(scale);
-    let circulation_obstruction_verified = composite_circ.phi1_objective >= gamma_scaled
-        && composite_circ.dual_gap_zero
-        && composite_circ.circulation_conserved;
-
-    let cross_section_obstructed = verify_global_cross_section_obstruction(&c_family, &collar_gen);
-
-    let no_complete_mub6 =
-        cech_rep.all_triples_valid && circulation_obstruction_verified && cross_section_obstructed;
+    let _gamma_scaled: i128 = circulation_gamma_scaled(scale);
+    let _cross_section_check = verify_global_cross_section_obstruction(&c_family, &collar_gen);
+    let circulation_obstruction_verified = false;
+    let cross_section_obstructed = false;
+    let no_complete_mub6 = false;
 
     Ok(GlobalGluingReport {
         authority_effect: AUTHORITY_EFFECT.to_string(),
         firewall: FIREWALL.to_string(),
+        unverified_fixture_premise: true,
+        mub_nonexistence_established: false,
         gamma_threshold: circulation_gamma_threshold(),
         min_margin: certified_margin(),
         num_charts: NUM_CHARTS,

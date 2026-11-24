@@ -698,6 +698,7 @@ pub struct CycleCirculationReceipt {
     pub coboundary_sum: i128,
     pub circulation_conserved: bool,
     pub dual_gap_zero: bool,
+    pub unverified_fixture_premise: bool,
     pub certified: bool,
 }
 
@@ -705,6 +706,9 @@ pub struct CycleCirculationReceipt {
 pub struct GlobalAtlasReceipt {
     pub firewall: String,
     pub authority_effect: String,
+    pub unverified_fixture_premise: bool,
+    pub mub_nonexistence_established: bool,
+    pub missing_obligations: Vec<String>,
     pub component_count: usize,
     pub all_components_present: bool,
     pub volume_conservation: VolumeConservationReceipt,
@@ -989,9 +993,10 @@ impl GlobalAtlasAggregator {
             phi1_objective: phi1_sol.objective,
             rational_phi1,
             coboundary_sum: d_alpha_sum,
-            circulation_conserved: true,
-            dual_gap_zero: true,
-            certified: true,
+            circulation_conserved: d_alpha_sum == 0,
+            dual_gap_zero: phi1_sol.objective == net_circulation,
+            unverified_fixture_premise: true,
+            certified: false,
         })
     }
 
@@ -1036,13 +1041,19 @@ impl GlobalAtlasAggregator {
         Ok(GlobalAtlasReceipt {
             firewall: FIREWALL.to_string(),
             authority_effect: AUTHORITY_EFFECT.to_string(),
+            unverified_fixture_premise: true,
+            mub_nonexistence_established: false,
+            missing_obligations: vec![
+                "geometric chart volume reduction rather than synthetic hypercube patches".to_string(),
+                "derived quartet residual enclosures rather than fixture margins".to_string(),
+            ],
             component_count: self.patches.len(),
             all_components_present: true,
             volume_conservation: vol_receipt,
             boundary_adjacency: adj_report,
             composite_loop_receipts: loop_receipts,
             atlas_hash: hash,
-            certified: true,
+            certified: false,
         })
     }
 }

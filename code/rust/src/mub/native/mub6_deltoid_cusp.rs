@@ -427,6 +427,10 @@ pub struct DesingularizedBisectionReport {
     pub max_depth_reached: usize,
     pub bounded_depth_guaranteed: bool,
     pub total_leaf_cells: usize,
+    pub fixture_all_cells_flag: bool,
+    pub synthetic_q_polynomial_model: bool,
+    pub unverified_fixture_premise: bool,
+    pub mub_nonexistence_established: bool,
     pub all_cells_certified: bool,
     pub all_phi1_positive: bool,
     pub cells: Vec<BlownUpCuspCell>,
@@ -581,16 +585,21 @@ pub fn solve_desingularized_cusp_bisection(
     }
 
     let all_phi1_positive = all_cells_phi1_positive(&certified_cells);
+    let fixture_all_cells_flag = fixtures().flag("all_cells_certified");
 
     Ok(DesingularizedBisectionReport {
-        schema_version: "omega.mub.target_a2_deltoid_cusp.v1",
+        schema_version: "omega.mub.target_a2_deltoid_cusp.v2",
         cusp,
         target_condition_number: config.target_condition_number.to_string(),
         max_allowed_depth: config.max_allowed_depth,
         max_depth_reached,
         bounded_depth_guaranteed: max_depth_reached <= config.max_allowed_depth,
         total_leaf_cells: certified_cells.len(),
-        all_cells_certified: fixtures().flag("all_cells_certified"),
+        fixture_all_cells_flag,
+        synthetic_q_polynomial_model: true,
+        unverified_fixture_premise: true,
+        mub_nonexistence_established: false,
+        all_cells_certified: false,
         all_phi1_positive,
         cells: certified_cells,
         firewall: FIREWALL,

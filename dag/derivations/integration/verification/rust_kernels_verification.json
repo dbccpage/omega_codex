@@ -5,8 +5,8 @@
   "debug_tests_passed": true,
   "release_tests_passed": true,
   "file_sha256": {
-    "code/rust/Cargo.toml": "547f75a5674df62b8a7181d68935ff7996bf87546294ae9eadc3f4e4aadcd940",
-    "code/rust/Cargo.lock": "1045e8e12bdb88e1a8c03203024bda0616858e5ea7e1df545392a2097638397e",
+    "code/rust/Cargo.toml": "b633045617b3d188a3c269b8fd2bbdb51f2e59f835dc1ce8ae3aabbb730187e1",
+    "code/rust/Cargo.lock": "a2269f3caad2c87b06152bd6c4f87548d3dcde7745b755c6b436d1365d28e74e",
     "code/rust/src/core/omega_codex_kernels/Cargo.toml": "8c2cadf8845a55b04ad6d25b6ed8ef05ae25735e3d2eb706969687b8716011df",
     "code/rust/src/lib.rs": "b9eff3f142f1fc232ffc7c9802e4805043af264ed5b76e507c8a0b61d98c11e2",
     "code/rust/tests/unit/test_kernels_unit.rs": "a75241af9251a57f59111ad725d1f9649796dfa8271b405521c5c189575b7ec9",

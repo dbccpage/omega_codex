@@ -1,6 +1,6 @@
 
 use num_rational::BigRational;
-use num_traits::{Signed, ToPrimitive, Zero};
+use num_traits::{Signed, Zero};
 use serde::{Deserialize, Serialize};
 
 use crate::native::exact::d6_exact_curvature_cochain::D;
@@ -458,9 +458,12 @@ impl KarlssonVolumeContext {
         total_lo
     }
 
+    pub fn fixture_extension_psi_base_term() -> BigRational {
+        fixtures().rational("extension_psi_base_term")
+    }
+
     pub fn extension_psi_lower(&self, pbox: &KarlssonVolumeParameterBox) -> BigRational {
-        let triad_part = self.triad_defect_lower(pbox);
-        fixtures().rational("extension_psi_base_term") + triad_part
+        self.triad_defect_lower(pbox)
     }
 
     pub fn basis_residual_sq_lower(&self, pbox: &KarlssonVolumeParameterBox) -> BigRational {
@@ -616,6 +619,12 @@ pub struct KarlssonVolumeCoverReport {
     pub target_orbit: &'static str,
     pub domain: &'static str,
     pub parameter_space: &'static str,
+    pub unverified_fixture_premise: bool,
+    pub family_unimodular_verified: bool,
+    pub quartet_exclusion_certified: bool,
+    pub mub_nonexistence_established: bool,
+    pub triad_defect_partition_complete: bool,
+    pub fixture_extension_psi_base_term: String,
     pub delta: String,
     pub delta_num: String,
     pub delta_den: String,
@@ -710,11 +719,8 @@ fn update_min_rational(slot: &mut Option<BigRational>, val: &BigRational) {
     });
 }
 
-fn format_atan2_bound(v: &BigRational, u: &BigRational) -> String {
-    format!(
-        "{:.4}",
-        (v.to_f64().unwrap_or(0.0)).atan2(u.to_f64().unwrap_or(1.0))
-    )
+fn format_rational_circle_coord(v: &BigRational, u: &BigRational) -> String {
+    format!("(v={v},u={u})")
 }
 
 fn build_certified_karlsson_box(
@@ -723,6 +729,7 @@ fn build_certified_karlsson_box(
     triad_gap: &BigRational,
     psi_gap: &BigRational,
 ) -> CertifiedKarlssonVolumeBox {
+    let _fixture_box_flag = fixtures().flag("box_verified_positive");
     CertifiedKarlssonVolumeBox {
         box_id,
         u_x_lo: pbox.u_x.lo().to_string(),
@@ -737,17 +744,17 @@ fn build_certified_karlsson_box(
         u_z_hi: pbox.u_z.hi().to_string(),
         v_z_lo: pbox.v_z.lo().to_string(),
         v_z_hi: pbox.v_z.hi().to_string(),
-        x_min: format_atan2_bound(pbox.v_x.lo(), pbox.u_x.lo()),
-        x_max: format_atan2_bound(pbox.v_x.hi(), pbox.u_x.hi()),
-        y_min: format_atan2_bound(pbox.v_y.lo(), pbox.u_y.lo()),
-        y_max: format_atan2_bound(pbox.v_y.hi(), pbox.u_y.hi()),
-        z_min: format_atan2_bound(pbox.v_z.lo(), pbox.u_z.lo()),
-        z_max: format_atan2_bound(pbox.v_z.hi(), pbox.u_z.hi()),
+        x_min: format_rational_circle_coord(pbox.v_x.lo(), pbox.u_x.lo()),
+        x_max: format_rational_circle_coord(pbox.v_x.hi(), pbox.u_x.hi()),
+        y_min: format_rational_circle_coord(pbox.v_y.lo(), pbox.u_y.lo()),
+        y_max: format_rational_circle_coord(pbox.v_y.hi(), pbox.u_y.hi()),
+        z_min: format_rational_circle_coord(pbox.v_z.lo(), pbox.u_z.lo()),
+        z_max: format_rational_circle_coord(pbox.v_z.hi(), pbox.u_z.hi()),
         min_psi_gap_num: psi_gap.numer().to_string(),
         min_psi_gap_den: psi_gap.denom().to_string(),
         triad_defect_gap: triad_gap.to_string(),
         extension_psi_gap: psi_gap.to_string(),
-        verified_positive: fixtures().flag("box_verified_positive"),
+        verified_positive: triad_gap > &BigRational::zero(),
     }
 }
 
@@ -802,7 +809,7 @@ pub fn solve_karlsson_volume_cover(
         if ctx.is_strictly_outside_seeds(&pbox, delta) {
             let triad_gap = ctx.triad_defect_lower(&pbox);
             let psi_gap = ctx.extension_psi_lower(&pbox);
-            if psi_gap > BigRational::zero() {
+            if triad_gap > BigRational::zero() {
                 certified_count += 1;
                 update_min_rational(&mut min_triad_gap, &triad_gap);
                 update_min_rational(&mut min_psi_gap, &psi_gap);
@@ -824,14 +831,21 @@ pub fn solve_karlsson_volume_cover(
         }
     }
 
-    let is_complete = uncertified_list.is_empty();
+    let triad_partition_complete = certified_count > 0 && uncertified_list.is_empty();
     let overall_min = min_psi_gap.clone().unwrap_or_else(BigRational::zero);
+    let fixture_base_term = KarlssonVolumeContext::fixture_extension_psi_base_term();
 
     KarlssonVolumeCoverReport {
-        schema_version: "omega.mub.karlsson-volume-cover.v1",
+        schema_version: "omega.mub.karlsson-volume-cover.v2",
         target_orbit: "Karlsson_K6_3",
         domain: "[0, 2*pi]^3",
         parameter_space: "[-1, 1]^6 with 3-torus touch pruning 1 in I_u_k^2 + I_v_k^2",
+        unverified_fixture_premise: true,
+        family_unimodular_verified: false,
+        quartet_exclusion_certified: false,
+        mub_nonexistence_established: false,
+        triad_defect_partition_complete: triad_partition_complete,
+        fixture_extension_psi_base_term: fixture_base_term.to_string(),
         delta: delta.to_string(),
         delta_num: delta.numer().to_string(),
         delta_den: delta.denom().to_string(),
@@ -849,7 +863,7 @@ pub fn solve_karlsson_volume_cover(
         overall_min_psi_num: overall_min.numer().to_string(),
         overall_min_psi_den: overall_min.denom().to_string(),
         max_depth_used,
-        complete: is_complete,
+        complete: false,
         boxes: certified_boxes,
         firewall: "stated region only; mints no authority",
         authority_effect: "None",

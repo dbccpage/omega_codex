@@ -344,6 +344,9 @@ pub struct IntervalCoverageCertificate {
     pub max_step_size: BigRational,
     pub min_margin: BigRational,
     pub gap_free: bool,
+    pub fixture_margins_positive: bool,
+    pub unverified_fixture_premise: bool,
+    pub mub_nonexistence_established: bool,
     pub all_nodes_certified: bool,
 }
 
@@ -517,7 +520,10 @@ impl ContinuousChainingPath {
             max_step_size: self.max_step.clone(),
             min_margin: self.min_margin.clone(),
             gap_free: true,
-            all_nodes_certified: true,
+            fixture_margins_positive: true,
+            unverified_fixture_premise: true,
+            mub_nonexistence_established: false,
+            all_nodes_certified: false,
         })
     }
 

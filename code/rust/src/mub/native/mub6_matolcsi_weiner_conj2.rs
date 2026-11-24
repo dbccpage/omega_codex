@@ -214,6 +214,40 @@ pub fn make_displayed_karlsson_ansatz(x: &Cyc24, y: &Cyc24) -> [[Cyc24; 6]; 6] {
     ]
 }
 
+/// Builds the `6x6` unimodular 2-circulant block matrix `[[A, B], [B*, -A*]]`
+/// with `A = circ3(1, b, c)` and `B = circ3(1, e, f)` over `Cyc24`.
+pub fn make_two_circulant_block_matrix(
+    b: &Cyc24,
+    c: &Cyc24,
+    e: &Cyc24,
+    f: &Cyc24,
+) -> [[Cyc24; 6]; 6] {
+    let one = Cyc24::one();
+    let a_blk = crate::native::exact::mub6_orbit_exhaustiveness::circ3(&one, b, c);
+    let b_blk = crate::native::exact::mub6_orbit_exhaustiveness::circ3(&one, e, f);
+    std::array::from_fn(|r| {
+        std::array::from_fn(|col| match (r < 3, col < 3) {
+            (true, true) => a_blk[r][col].clone(),
+            (true, false) => b_blk[r][col - 3].clone(),
+            (false, true) => b_blk[col][r - 3].conj(),
+            (false, false) => a_blk[col - 3][r - 3].conj().neg(),
+        })
+    })
+}
+
+/// Canonical unimodular non-Hadamard 2-circulant witness (`(2, 5, 7, 11)` in `zeta_24` powers)
+/// whose Matolcsi-Weiner Conjecture-2 character sums vanish on all 20 `gamma_1` and 20 `gamma_2`
+/// permutations (`OWE-4726`), demonstrating that Conjecture-2 vanishing holds on terms of
+/// 2-circulant block parity without requiring `H H* = 6 I_6`.
+pub fn canonical_non_hadamard_two_circulant_witness() -> [[Cyc24; 6]; 6] {
+    make_two_circulant_block_matrix(
+        &Cyc24::zeta24(2),
+        &Cyc24::zeta24(5),
+        &Cyc24::zeta24(7),
+        &Cyc24::zeta24(11),
+    )
+}
+
 pub fn count_rows_with_minus_one(h: &[[Cyc24; 6]; 6]) -> usize {
     let neg_one = Cyc24::one().neg();
     let mut count = 0;
