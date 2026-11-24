@@ -1,0 +1,98 @@
+[package]
+autotests = false
+name = "omega_epistemic_immune_system"
+version = "0.1.0"
+edition = "2021"
+description = "Sovereign Rust Epistemic Immune System (EIS): anti-skill motifs, central tolerance thymus gate, two-signal danger gating, and formulary admission fences"
+authors = ["Anomalon Contributors"]
+license = "PolyForm-Noncommercial-1.0.0"
+
+[dependencies]
+engine_types = { path = "../../core/types" }
+engine_kernel = { path = "../../core/kernel" }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["arbitrary_precision", "raw_value"] }
+thiserror = "2"
+sha2 = "0.10"
+hex = "0.4"
+regex = "1.10"
+unicode-normalization = "0.1"
+num-bigint = "0.4"
+num-rational = "0.4"
+num-traits = "0.2"
+ed25519-dalek = "2.2"
+
+# Shared integration-test targets. Sources and fixtures live in `../tests/omega_epistemic_immune_system`.
+
+[[test]]
+name = "activation_parity"
+path = "tests/activation_parity.rs"
+
+[[test]]
+name = "activation_independence_witness"
+path = "tests/activation_independence_witness.rs"
+
+[[test]]
+name = "pharmacy_search"
+path = "tests/pharmacy_search.rs"
+
+[[test]]
+name = "activation_use_case_parity"
+path = "tests/activation_use_case_parity.rs"
+
+[[test]]
+name = "admission_support"
+path = "tests/admission_support.rs"
+
+[[test]]
+name = "authenticated_custody"
+path = "tests/authenticated_custody.rs"
+
+[[test]]
+name = "host_checks_parity"
+path = "tests/host_checks_parity.rs"
+
+[[test]]
+name = "independence_parity"
+path = "tests/independence_parity.rs"
+
+[[test]]
+name = "legacy_state_fences"
+path = "tests/legacy_state_fences.rs"
+
+[[test]]
+name = "regulation_exact_boundaries"
+path = "tests/regulation_exact_boundaries.rs"
+
+[[test]]
+name = "signal_gate_parity"
+path = "tests/signal_gate_parity.rs"
+
+[[test]]
+name = "learning_regulation_composition"
+path = "tests/learning_regulation_composition.rs"
+
+[[test]]
+name = "authorization_envelope"
+path = "tests/authorization_envelope.rs"
+
+[[test]]
+name = "capability_registry"
+path = "tests/capability_registry.rs"
+
+[[bin]]
+name = "sign_capability_registry"
+path = "src/bin/sign_capability_registry.rs"
+
+[[test]]
+name = "registry_signing_cli"
+path = "tests/registry_signing_cli.rs"
+
+[[test]]
+name = "normalization_parity"
+path = "tests/normalization_parity.rs"
+
+[[test]]
+name = "support_falsifiers_parity"
+path = "tests/support_falsifiers_parity.rs"
+
