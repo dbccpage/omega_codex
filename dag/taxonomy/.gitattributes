@@ -1,0 +1,2 @@
+# Empty terminal TSV cells are tab delimiters.
+*.tsv whitespace=-blank-at-eol

@@ -41168,7 +41168,8 @@
           "dag/derivations/08_succession/der_250_primitive_passage_four_gate_obstruction_and_step.md",
           "dag/derivations/integration/mark_i_mark_ii_witness/README.md"
         ],
-        "receipt_checker_after_registration": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs (runs once the MODULES/RECEIPTS entries land; it is not a recomputation)",
+        "receipt_checker_after_registration": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+        "rust_correspondence": "The recorded post-registration procedure runs once the MODULES/RECEIPTS entries land. It checks the receipt without recomputing the result.",
         "rust_modules": [
           "code/rust/src/spine/succession/primitive_passage.rs"
         ]
@@ -139386,7 +139387,7 @@
         "doc_refs": [
           "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
           "dag/derivations/08_spine/der_16117_binary_window_cost.md",
-          "atlas/der_16117_binary_window_cost.md"
+          "dag/derivations/08_spine/atlas_summaries/der_16117_binary_window_cost.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/binary_window_cost.rs"
@@ -139425,7 +139426,7 @@
         "doc_refs": [
           "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
           "dag/derivations/08_spine/der_16118_anonymous_witness_step.md",
-          "atlas/der_16118_anonymous_witness_step.md"
+          "dag/derivations/08_spine/atlas_summaries/der_16118_anonymous_witness_step.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/anonymous_witness_step.rs"
@@ -139463,7 +139464,7 @@
         "doc_refs": [
           "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
           "dag/derivations/08_spine/der_16119_symmetric_repair_memory.md",
-          "atlas/der_16119_symmetric_repair_memory.md"
+          "dag/derivations/08_spine/atlas_summaries/der_16119_symmetric_repair_memory.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/symmetric_repair_memory.rs"
@@ -139508,7 +139509,7 @@
         "doc_refs": [
           "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
           "dag/derivations/08_spine/der_16120_finite_host_principles.md",
-          "atlas/der_16120_finite_host_principles.md"
+          "dag/derivations/08_spine/atlas_summaries/der_16120_finite_host_principles.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/finite_host_principles.rs"
@@ -139555,7 +139556,7 @@
         "doc_refs": [
           "dag/derivations/06_wdp/stake_menu_and_demand.md",
           "dag/derivations/06_wdp/der_16039_stake_menu_transport.md",
-          "atlas/der_16039_stake_menu_transport.md"
+          "dag/derivations/06_wdp/atlas_summaries/der_16039_stake_menu_transport.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/stake_menu_transport.rs"
@@ -139603,7 +139604,7 @@
         "doc_refs": [
           "dag/derivations/06_wdp/visible_trace_and_component_gluing.md",
           "dag/derivations/06_wdp/der_16040_trace_and_gluing.md",
-          "atlas/der_16040_trace_and_gluing.md"
+          "dag/derivations/06_wdp/atlas_summaries/der_16040_trace_and_gluing.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/trace_and_gluing.rs"
@@ -139676,7 +139677,7 @@
         "doc_refs": [
           "dag/derivations/06_wdp/marked_graph_obligations.md",
           "dag/derivations/06_wdp/der_16041_marked_graph_bounds.md",
-          "atlas/der_16041_marked_graph_bounds.md"
+          "dag/derivations/06_wdp/atlas_summaries/der_16041_marked_graph_bounds.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/marked_graph_bounds.rs",
@@ -139722,7 +139723,7 @@
         "doc_refs": [
           "dag/derivations/08_spine/obligation_derivations/computation.md",
           "dag/derivations/08_spine/der_16200_local_tableau.md",
-          "atlas/der_16200_local_tableau.md"
+          "dag/derivations/08_spine/atlas_summaries/der_16200_local_tableau.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/local_tableau.rs"
@@ -139763,7 +139764,7 @@
         "doc_refs": [
           "dag/derivations/08_spine/obligation_derivations/computation.md",
           "dag/derivations/08_spine/der_16201_engine_prefix_simulation.md",
-          "atlas/der_16201_engine_prefix_simulation.md"
+          "dag/derivations/08_spine/atlas_summaries/der_16201_engine_prefix_simulation.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/engine_prefix_simulation.rs"
@@ -139801,7 +139802,7 @@
         "doc_refs": [
           "dag/derivations/08_spine/obligation_derivations/computation.md",
           "dag/derivations/08_spine/der_16202_erasing_reach.md",
-          "atlas/der_16202_erasing_reach.md"
+          "dag/derivations/08_spine/atlas_summaries/der_16202_erasing_reach.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/erasing_reach.rs"
@@ -139840,7 +139841,7 @@
         "doc_refs": [
           "dag/derivations/08_spine/obligation_derivations/geometry.md",
           "dag/derivations/08_spine/der_16203_contract_correspondence.md",
-          "atlas/der_16203_contract_correspondence.md"
+          "dag/derivations/08_spine/atlas_summaries/der_16203_contract_correspondence.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/contract_correspondence.rs"
@@ -139877,7 +139878,7 @@
         "doc_refs": [
           "dag/derivations/08_spine/obligation_derivations/repair.md",
           "dag/derivations/08_spine/der_16204_forest_cut_potential.md",
-          "atlas/der_16204_forest_cut_potential.md"
+          "dag/derivations/08_spine/atlas_summaries/der_16204_forest_cut_potential.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/forest_cut_potential.rs"
@@ -139921,7 +139922,7 @@
         "doc_refs": [
           "dag/derivations/08_spine/obligation_derivations/repair.md",
           "dag/derivations/08_spine/der_16205_fibre_radius.md",
-          "atlas/der_16205_fibre_radius.md"
+          "dag/derivations/08_spine/atlas_summaries/der_16205_fibre_radius.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/fibre_radius.rs"
@@ -139958,7 +139959,7 @@
         "doc_refs": [
           "dag/derivations/08_spine/obligation_derivations/repair.md",
           "dag/derivations/08_spine/der_16206_shift_minimum_bounds.md",
-          "atlas/der_16206_shift_minimum_bounds.md"
+          "dag/derivations/08_spine/atlas_summaries/der_16206_shift_minimum_bounds.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/shift_minimum_bounds.rs"
@@ -139996,7 +139997,7 @@
         "doc_refs": [
           "dag/derivations/08_spine/obligation_derivations/geometry.md",
           "dag/derivations/08_spine/der_16207_box_subdivision.md",
-          "atlas/der_16207_box_subdivision.md"
+          "dag/derivations/08_spine/atlas_summaries/der_16207_box_subdivision.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/box_subdivision.rs"
@@ -140038,7 +140039,7 @@
         "doc_refs": [
           "dag/derivations/08_spine/obligation_derivations/computation.md",
           "dag/derivations/08_spine/der_16208_modular_digons.md",
-          "atlas/der_16208_modular_digons.md"
+          "dag/derivations/08_spine/atlas_summaries/der_16208_modular_digons.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/modular_digons.rs"
@@ -140085,7 +140086,7 @@
         "doc_refs": [
           "dag/derivations/08_spine/obligation_derivations/geometry.md",
           "dag/derivations/08_spine/der_16209_bloch_decay.md",
-          "atlas/der_16209_bloch_decay.md"
+          "dag/derivations/08_spine/atlas_summaries/der_16209_bloch_decay.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/bloch_decay.rs"
@@ -140140,7 +140141,7 @@
         "doc_refs": [
           "dag/derivations/08_spine/obligation_derivations/computation.md",
           "dag/derivations/08_spine/der_16210_sat_graph_gadgets.md",
-          "atlas/der_16210_sat_graph_gadgets.md"
+          "dag/derivations/08_spine/atlas_summaries/der_16210_sat_graph_gadgets.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/sat_graph_gadgets.rs"
@@ -140219,7 +140220,7 @@
         "doc_refs": [
           "dag/derivations/08_spine/obligation_derivations/computation.md",
           "dag/derivations/08_spine/der_16212_binary_tm_clock.md",
-          "atlas/der_16212_binary_tm_clock.md"
+          "dag/derivations/08_spine/atlas_summaries/der_16212_binary_tm_clock.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/binary_tm_clock.rs"
@@ -140266,7 +140267,7 @@
         "doc_refs": [
           "dag/derivations/08_spine/obligation_derivations/readout.md",
           "dag/derivations/08_spine/der_16213_disjoint_matrix.md",
-          "atlas/der_16213_disjoint_matrix.md"
+          "dag/derivations/08_spine/atlas_summaries/der_16213_disjoint_matrix.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/disjoint_matrix.rs"
@@ -140314,7 +140315,7 @@
         "doc_refs": [
           "dag/derivations/08_spine/obligation_derivations/algebra.md",
           "dag/derivations/08_spine/der_16214_peel_candidate_bounds.md",
-          "atlas/der_16214_peel_candidate_bounds.md"
+          "dag/derivations/08_spine/atlas_summaries/der_16214_peel_candidate_bounds.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/peel_candidate_bounds.rs"
@@ -140355,7 +140356,7 @@
         "doc_refs": [
           "dag/derivations/08_spine/obligation_derivations/readout.md",
           "dag/derivations/08_spine/der_16215_orbit_calibration.md",
-          "atlas/der_16215_orbit_calibration.md"
+          "dag/derivations/08_spine/atlas_summaries/der_16215_orbit_calibration.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/orbit_calibration.rs"
@@ -140437,7 +140438,7 @@
         "doc_refs": [
           "dag/derivations/08_spine/obligation_derivations/algebra.md",
           "dag/derivations/08_spine/der_16216_dyadic_tower.md",
-          "atlas/der_16216_dyadic_tower.md"
+          "dag/derivations/08_spine/atlas_summaries/der_16216_dyadic_tower.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/dyadic_tower.rs"
@@ -140547,7 +140548,7 @@
         "doc_refs": [
           "dag/derivations/08_spine/obligation_derivations/algebra.md",
           "dag/derivations/08_spine/der_16218_sign_matrix_classification.md",
-          "atlas/der_16218_sign_matrix_classification.md"
+          "dag/derivations/08_spine/atlas_summaries/der_16218_sign_matrix_classification.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/sign_matrix_classification.rs"
@@ -140585,7 +140586,7 @@
         "doc_refs": [
           "dag/derivations/08_spine/obligation_derivations/computation.md",
           "dag/derivations/08_spine/der_16219_terminal_track.md",
-          "atlas/der_16219_terminal_track.md"
+          "dag/derivations/08_spine/atlas_summaries/der_16219_terminal_track.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/terminal_track.rs"
@@ -140638,7 +140639,7 @@
         "doc_refs": [
           "dag/derivations/08_spine/obligation_derivations/algebra.md",
           "dag/derivations/08_spine/der_16220_cyclotomic_charts.md",
-          "atlas/der_16220_cyclotomic_charts.md"
+          "dag/derivations/08_spine/atlas_summaries/der_16220_cyclotomic_charts.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/cyclotomic_charts.rs"
@@ -140680,7 +140681,7 @@
         "doc_refs": [
           "dag/derivations/08_spine/obligation_derivations/readout.md",
           "dag/derivations/08_spine/der_16221_refined_mark_pairs.md",
-          "atlas/der_16221_refined_mark_pairs.md"
+          "dag/derivations/08_spine/atlas_summaries/der_16221_refined_mark_pairs.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/refined_mark_pairs.rs"
@@ -140720,7 +140721,7 @@
         "doc_refs": [
           "dag/derivations/08_spine/obligation_derivations/computation.md",
           "dag/derivations/08_spine/der_16222_tm_projection.md",
-          "atlas/der_16222_tm_projection.md"
+          "dag/derivations/08_spine/atlas_summaries/der_16222_tm_projection.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/tm_projection.rs"
@@ -140799,7 +140800,7 @@
         "doc_refs": [
           "dag/derivations/08_spine/obligation_derivations/computation.md",
           "dag/derivations/08_spine/der_16224_tm_class_correspondence.md",
-          "atlas/der_16224_tm_class_correspondence.md"
+          "dag/derivations/08_spine/atlas_summaries/der_16224_tm_class_correspondence.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/tm_class_correspondence.rs"
@@ -140843,7 +140844,7 @@
         "doc_refs": [
           "dag/derivations/08_spine/obligation_derivations/readout.md",
           "dag/derivations/08_spine/der_16225_orbit_edit_clock.md",
-          "atlas/der_16225_orbit_edit_clock.md"
+          "dag/derivations/08_spine/atlas_summaries/der_16225_orbit_edit_clock.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/orbit_edit_clock.rs"
@@ -140892,7 +140893,7 @@
         "doc_refs": [
           "dag/derivations/08_spine/obligation_derivations/computation.md",
           "dag/derivations/08_spine/der_16226_kleene_deciders.md",
-          "atlas/der_16226_kleene_deciders.md"
+          "dag/derivations/08_spine/atlas_summaries/der_16226_kleene_deciders.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/kleene_deciders.rs"
@@ -140948,7 +140949,7 @@
         "doc_refs": [
           "dag/derivations/08_spine/obligation_derivations/computation.md",
           "dag/derivations/08_spine/der_16227_kleene_arithmetic.md",
-          "atlas/der_16227_kleene_arithmetic.md"
+          "dag/derivations/08_spine/atlas_summaries/der_16227_kleene_arithmetic.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/kleene_arithmetic.rs"
@@ -140998,7 +140999,7 @@
         "doc_refs": [
           "dag/derivations/08_spine/obligation_derivations/computation.md",
           "dag/derivations/08_spine/der_16228_canonical_start_word.md",
-          "atlas/der_16228_canonical_start_word.md"
+          "dag/derivations/08_spine/atlas_summaries/der_16228_canonical_start_word.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/canonical_start_word.rs"
@@ -152342,7 +152343,6 @@
           "dag/derivations/integration/agent3_grade_one/RESULTS.md",
           "dag/derivations/integration/omega_products_2026-11-13/s4/RESULTS.md",
           "dag/derivations/integration/agent3_grade_one/finite_product_fixtures.sha256",
-          "operations/cicd/receipts/lggr_probability_workspace/s4_circuit_lean_receipt.json",
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "code/rust/src/atpu/atpu_c5/tests/lean.rs"
         ]
@@ -152376,8 +152376,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one/RESULTS.md",
           "dag/derivations/integration/omega_products_2026-11-13/s4/THEOREMS.md",
-          "dag/derivations/integration/agent3_grade_one/finite_product_fixtures.sha256",
-          "operations/cicd/receipts/lggr_probability_workspace/s4_circuit_lean_receipt.json"
+          "dag/derivations/integration/agent3_grade_one/finite_product_fixtures.sha256"
         ]
       }
     },
@@ -152526,7 +152525,6 @@
           "dag/derivations/integration/agent3_grade_one/RESULTS.md",
           "dag/derivations/integration/omega_products_2026-11-13/s4/review/REVIEW.md",
           "dag/derivations/integration/agent3_grade_one/finite_product_fixtures.sha256",
-          "operations/cicd/receipts/lggr_probability_workspace/s4_circuit_lean_receipt.json",
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "code/rust/src/atpu/atpu_c5/tests/lean.rs"
         ]

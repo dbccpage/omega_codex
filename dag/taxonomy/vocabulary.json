@@ -1,0 +1,714 @@
+[
+  {
+    "key": "type-theory",
+    "system": "MSC2020",
+    "code": "03B38",
+    "label": "Type theory",
+    "url": "https://msc2020.org/MSC_2020.pdf",
+    "title_pattern": "\\b(type theor\\w*|dependent types?|univalence|cubical agda|identity types?|univalent|propositional truncation)\\b"
+  },
+  {
+    "key": "proof-theory",
+    "system": "MSC2020",
+    "code": "03F",
+    "label": "Proof theory and constructive mathematics",
+    "url": "https://msc2020.org/MSC_2020.pdf",
+    "title_pattern": "\\b(proof theor\\w*|constructivism|cut elimination|sequent calcul\\w*|conservativity|normalizability)\\b"
+  },
+  {
+    "key": "model-theory",
+    "system": "MSC2020",
+    "code": "03C",
+    "label": "Model theory",
+    "url": "https://msc2020.org/MSC_2020.pdf",
+    "title_pattern": "\\b(model theor\\w*|elementary equivalence|satisfiability|first-order model\\w*)\\b"
+  },
+  {
+    "key": "logic",
+    "system": "MSC2020",
+    "code": "03B",
+    "label": "General logic",
+    "url": "https://msc2020.org/MSC_2020.pdf",
+    "title_pattern": "\\b(propositional logic|first.order logic|higher.order logic|intuitionistic logic|predicate logic|deductive systems?|logical consequence|entailment|incompleteness|soundness and completeness|truth tables?|excluded middle|boolean comprehension|propositional truncation|boolean algebra|acceptance rule|syntactic entailment)\\b"
+  },
+  {
+    "key": "mechanized-proof",
+    "system": "MSC2020",
+    "code": "03B35",
+    "label": "Mechanization of proofs and logical operations",
+    "url": "https://msc2020.org/MSC_2020.pdf",
+    "title_pattern": "\\b(proof checkers?|proof certificates?|proof assistants?|proof search|reflection principle|reflective (closure|proof|stage)|kernel verification|certificate validation|proof kernel|bit.length for every reachable|self.hosting|proof theoretic reflection|self.reference bridges)\\b"
+  },
+  {
+    "key": "computability",
+    "system": "MSC2020",
+    "code": "03D",
+    "label": "Computability and recursion theory",
+    "url": "https://msc2020.org/MSC_2020.pdf",
+    "title_pattern": "\\b(computab\\w*|undecidab\\w*|turing machine\\w*|recursive enumer\\w*|halting|kleene|chomsky hierarchy)\\b"
+  },
+  {
+    "key": "sets-and-relations",
+    "system": "MSC2020",
+    "code": "03E",
+    "label": "Set theory",
+    "url": "https://msc2020.org/MSC_2020.pdf",
+    "title_pattern": "\\b(set theor\\w*|axiom of choice|well[- ]order\\w*|cardinal arithmetic|ordinal arithmetic|power set\\w*)\\b"
+  },
+  {
+    "key": "graph-theory",
+    "system": "MSC2020",
+    "code": "05C",
+    "label": "Graph theory",
+    "url": "https://msc2020.org/MSC_2020.pdf",
+    "title_pattern": "\\b(graph\\w*|treewidth|spanning trees?|arborescence|degree sequence|matching number|walk on|digraph\\w*|eulerian|de bruijn)\\b"
+  },
+  {
+    "key": "enumeration",
+    "system": "MSC2020",
+    "code": "05A",
+    "label": "Enumerative combinatorics",
+    "url": "https://msc2020.org/MSC_2020.pdf",
+    "title_pattern": "\\b(enumerat\\w*|counting formula|cycle index|binomial|permutation census|inclusion.exclusion|catalan|burnside|pigeonhole|exact count|radix bound|cardinality bound|count of|number of (contexts|coordinates|rows|states|ways)|coverage count|assignment count)\\b"
+  },
+  {
+    "key": "universal-algebra",
+    "system": "MSC2020",
+    "code": "08",
+    "label": "General algebraic systems",
+    "url": "https://msc2020.org/MSC_2020.pdf",
+    "title_pattern": "\\b(universal algebra|congruence lattic\\w*|term algebra|free algebra|equational law|subdirect products?|birkhoff)\\b"
+  },
+  {
+    "key": "number-theory",
+    "system": "MSC2020",
+    "code": "11",
+    "label": "Number theory",
+    "url": "https://msc2020.org/MSC_2020.pdf",
+    "title_pattern": "\\b(prime factor\\w*|legendre symbol|quadratic reciprocity|chinese remainder|diophant\\w*|euclidean algorithm|modular arithmetic|prime modulus|primitive roots? modulo|number theor\\w*|valuation ring|\\d-adic integers?|cyclotom\\w*|pell equation|quadratic residue\\w*|divisibilit\\w*|congruence modulo|modular inverse)\\b"
+  },
+  {
+    "key": "linear-algebra",
+    "system": "MSC2020",
+    "code": "15",
+    "label": "Linear and multilinear algebra; matrix theory",
+    "url": "https://msc2020.org/MSC_2020.pdf",
+    "title_pattern": "\\b(linear algebra|matrix|matrices|determinant|gram|rank.nullity|orthogonal projection|positive semidefinite|hermitian|eigen\\w*|tensor product|linear map|linear independen\\w*|direct sum|det\\(|matri[cs]\\w*|rank.zero|eigenvalue\\w*|projectors?|orthog\\w*|kernel dimension|matrix rank|gramian|l_?1.norm)\\b"
+  },
+  {
+    "key": "rings-and-algebras",
+    "system": "MSC2020",
+    "code": "16",
+    "label": "Associative rings and algebras",
+    "url": "https://msc2020.org/MSC_2020.pdf",
+    "title_pattern": "\\b(ring ideal|associative algebra|group ring|noncommutative ring|polynomial ring|ring homomorphism|algebra homomorphism)\\b"
+  },
+  {
+    "key": "lie-algebras",
+    "system": "MSC2020",
+    "code": "17B",
+    "label": "Lie algebras and Lie superalgebras",
+    "url": "https://msc2020.org/MSC_2020.pdf",
+    "title_pattern": "\\b(lie (sub)?algebras?|lie (super)?brackets?|chevalley.eilenberg)\\b"
+  },
+  {
+    "key": "category-theory",
+    "system": "MSC2020",
+    "code": "18",
+    "label": "Category theory; homological algebra",
+    "url": "https://msc2020.org/MSC_2020.pdf",
+    "title_pattern": "\\b(category theor\\w*|categorical semantics|categorical equivalence|categories|functor\\w*|adjunction\\w*|yoneda|natural transformation|preshe\\w+|categorical limits?|monoidal|colimits?|pullbacks?|pushouts?|operads?|sheaf condition|initial object|terminal object|sheaf\\w*|associator\\w*|naturality|grafting into|associahedron\\w*|universal property)\\b"
+  },
+  {
+    "key": "group-theory",
+    "system": "MSC2020",
+    "code": "20",
+    "label": "Group theory and generalizations",
+    "url": "https://msc2020.org/MSC_2020.pdf",
+    "title_pattern": "\\b(group theor\\w*|cyclic groups?|finite groups?|abelian groups?|groups of|groupoid\\w*|torsor\\w*|cayley graphs?|subgroups?|symmetry group|involution\\w*|equivari\\w*|orbit.stabili[sz]er|orbit partition|dihedral|monoids?|semigroup\\w*|automorphism\\w*|transposition\\w*|permutation (action|group)|conjugac\\w*|four.step orbit|orbit equivari\\w*|orbit calibration)\\b"
+  },
+  {
+    "key": "harmonic-analysis",
+    "system": "MSC2020",
+    "code": "43",
+    "label": "Abstract harmonic analysis",
+    "url": "https://msc2020.org/MSC_2020.pdf",
+    "title_pattern": "\\b(harmonic analysis|pontryagin|haar (measure|integral)|character (sum\\w*|orthogonal\\w*|dual\\w*|thread\\w*)|cyclic duality|fourier transform on (groups?|\\w+-groups?))\\b"
+  },
+  {
+    "key": "real-analysis",
+    "system": "MSC2020",
+    "code": "26",
+    "label": "Real functions",
+    "url": "https://msc2020.org/MSC_2020.pdf",
+    "title_pattern": "\\b(real analysis|taylor|derivative\\w*|riesz derivative|riemann integral|fundamental theorem of calculus|uniform convergence|differentiab\\w*|\\binterpolat\\w*)\\b"
+  },
+  {
+    "key": "differential-equations",
+    "system": "MSC2020",
+    "code": "35",
+    "label": "Partial differential equations",
+    "url": "https://msc2020.org/MSC_2020.pdf",
+    "title_pattern": "\\b(partial differential equations?|wave equations?|poisson equations?|pde|continuum schro?e?dinger equations?)\\b"
+  },
+  {
+    "key": "functional-analysis",
+    "system": "MSC2020",
+    "code": "46",
+    "label": "Functional analysis",
+    "url": "https://msc2020.org/MSC_2020.pdf",
+    "title_pattern": "\\b(functional analysis|hilbert spaces?|banach spaces?|hilbert lift|normed spaces?|operator norms?|inner.product spaces?|bounded linear functional|riesz representation)\\b"
+  },
+  {
+    "key": "operator-theory",
+    "system": "MSC2020",
+    "code": "47",
+    "label": "Operator theory",
+    "url": "https://msc2020.org/MSC_2020.pdf",
+    "title_pattern": "\\b(operator theor\\w*|spectral theor\\w*|self.adjoint operator\\w*|compact operator\\w*|resolvent operator\\w*|bounded operators?|operator spectra?)\\b"
+  },
+  {
+    "key": "geometry",
+    "system": "MSC2020",
+    "code": "51",
+    "label": "Geometry",
+    "url": "https://msc2020.org/MSC_2020.pdf",
+    "title_pattern": "\\b(euclidean geometry|projective geometry|affine geometry|synthetic geometry|geometric incidence)\\b"
+  },
+  {
+    "key": "combinatorial-geometry",
+    "system": "MSC2020",
+    "code": "52",
+    "label": "Convex and discrete geometry",
+    "url": "https://msc2020.org/MSC_2020.pdf",
+    "title_pattern": "\\b(discrete geometry|polyhedr\\w*|polytope\\w*|triangulat\\w*|cayley.menger|convex hull|convex polytop\\w*|quadrilateral|delaunay|voronoi|convex\\w*|rigidit\\w*|triangulated surfaces?|angle deficit|quadratic form|box subdivision|simplicial boundary)\\b"
+  },
+  {
+    "key": "differential-geometry",
+    "system": "MSC2020",
+    "code": "53",
+    "label": "Differential geometry",
+    "url": "https://msc2020.org/MSC_2020.pdf",
+    "title_pattern": "\\b(differential geometr\\w*|riemannian|lorentzian|gauss.bonnet|schl[aä]fli|geodesic\\w*|curvature|connection holonomy|levi.civita|tangent bundles?)\\b"
+  },
+  {
+    "key": "topology",
+    "system": "MSC2020",
+    "code": "54",
+    "label": "General topology",
+    "url": "https://msc2020.org/MSC_2020.pdf",
+    "title_pattern": "\\b(general topology|topological (space|group|completion|closure|quotient|equivalence)\\w*|discrete topology|circle topology|cauchy|nested (reading )?fibers|metric complet\\w*|inverse limits?|projective limits?|profinite|dyadic (refinement|tower|threads?)|compatible (thread\\w*|projective cochain\\w*)|integer threads?|prefix (metric|limit\\w*)|continuum complet\\w*|ultrametric\\w*)\\b"
+  },
+  {
+    "key": "algebraic-topology",
+    "system": "MSC2020",
+    "code": "55",
+    "label": "Algebraic topology",
+    "url": "https://msc2020.org/MSC_2020.pdf",
+    "title_pattern": "\\b(algebraic topology|cohomolog\\w*|homolog\\w*|coboundar\\w*|cocycl\\w*|cochain\\w*|fundamental group\\w*|homotop\\w*|betti|poincar[eé]|simplicial complexes|double complex\\w*|spectral sequence\\w*|incidence differential|persistent (homology|cohomology)|persistence pairs|euler characteristic|filtration page)\\b"
+  },
+  {
+    "key": "probability",
+    "system": "MSC2020",
+    "code": "60",
+    "label": "Probability theory and stochastic processes",
+    "url": "https://msc2020.org/MSC_2020.pdf",
+    "title_pattern": "\\b(probabilit\\w*|stochastic\\w*|random\\w*|markov|martingale|chebyshev|variance|covariance|concentration inequality|coupling of|every coupling|marginal\\w*|independent samples?|uniform draw|sampling law|likelihood)\\b"
+  },
+  {
+    "key": "statistics",
+    "system": "MSC2020",
+    "code": "62",
+    "label": "Statistics",
+    "url": "https://msc2020.org/MSC_2020.pdf",
+    "title_pattern": "\\b(statistic\\w*|bootstrap|significance test|confidence interval|power analysis|hypothesis test|estimator\\w*|resampl\\w*|variance estimate|false positives?|bias detector|statistical power|binomial test)\\b"
+  },
+  {
+    "key": "numerical-analysis",
+    "system": "MSC2020",
+    "code": "65",
+    "label": "Numerical analysis",
+    "url": "https://msc2020.org/MSC_2020.pdf",
+    "title_pattern": "\\b(numerical analysis|numerical integration|quadrature|extrapolat\\w*|discretization error|numerical stability|gauss.jordan|finite difference|trapezoid\\w*|interval enclosures?|stencil|mesh refinement|midpoint method|error enclosure|interval arithmet\\w*|richardson extrapolat\\w*)\\b"
+  },
+  {
+    "key": "automata-and-languages",
+    "system": "MSC2020",
+    "code": "68Q",
+    "label": "Theory of computing",
+    "url": "https://msc2020.org/MSC_2020.pdf",
+    "title_pattern": "\\b(automata|automaton|formal language\\w*|word rewriting|bisimulation|visible traces?|trace equivalence|transducer\\w*|state machines?|turing machines?|circuits?|lambda calculus|complexity|deci\\w+ algorithm|computational complexity)\\b"
+  },
+  {
+    "key": "optimization",
+    "system": "MSC2020",
+    "code": "90C",
+    "label": "Mathematical programming",
+    "url": "https://msc2020.org/MSC_2020.pdf",
+    "title_pattern": "\\b(minimax|linear program\\w*|convex optimi[sz]\\w*|primal.dual|shortest path|constraint optimi[sz]\\w*|matching problem|duality gap|cycle.l1.minimum|l1 minimum|gradient descent|least shift sum|argmin|minimum cost|maximal coupling|hitting set)\\b"
+  },
+  {
+    "key": "game-theory",
+    "system": "MSC2020",
+    "code": "91A",
+    "label": "Game theory",
+    "url": "https://msc2020.org/MSC_2020.pdf",
+    "title_pattern": "\\b(game theor\\w*|strategy profile\\w*|nash|zero.sum|equilibria|mechanism design|dominant strateg\\w*)\\b"
+  },
+  {
+    "key": "information-theory",
+    "system": "MSC2020",
+    "code": "94A",
+    "label": "Communication, information",
+    "url": "https://msc2020.org/MSC_2020.pdf",
+    "title_pattern": "\\b(information theor\\w*|entropy|shannon|communication rate|data.processing|rate.distortion|channel capacity|mutual information|coding bound|decod\\w*|recovery code\\w*|coding rates?|prefix code\\w*|separation channel|input-output collision)\\b"
+  },
+  {
+    "key": "codes",
+    "system": "MSC2020",
+    "code": "94B",
+    "label": "Theory of error-correcting codes and error-detecting codes",
+    "url": "https://msc2020.org/MSC_2020.pdf",
+    "title_pattern": "\\b(error.correct\\w*|error.detect\\w*|hamming code\\w*|reed.solomon|stabilizer code\\w*|coding theor\\w*)\\b"
+  },
+  {
+    "key": "quantum-theory",
+    "system": "MSC2020",
+    "code": "81",
+    "label": "Quantum theory",
+    "url": "https://msc2020.org/MSC_2020.pdf",
+    "title_pattern": "\\b(quantum|qubit\\w*|cptp|kraus|born rule|schr[oö]e?dinger|schroedinger|bell inequality|kochen.specker|gleason|wave function|mub\\w*|mutually unbiased|pauli|heisenberg|majorana|density (matrix|operator)|bose|fermion\\w*|chsh|clifford|bloch|stabilizer|hadamard|eigenphase|decoherence|cz gate|quantum contextual\\w*)\\b"
+  },
+  {
+    "key": "relativity",
+    "system": "MSC2020",
+    "code": "83",
+    "label": "Relativity and gravitational theory",
+    "url": "https://msc2020.org/MSC_2020.pdf",
+    "title_pattern": "\\b(relativit\\w*|einstein|minkowski|lorentz\\w*|regge|gravitat\\w*|spacetime|proper.time|causal diamonds?)\\b"
+  },
+  {
+    "key": "statistical-mechanics",
+    "system": "MSC2020",
+    "code": "82",
+    "label": "Statistical mechanics, structure of matter",
+    "url": "https://msc2020.org/MSC_2020.pdf",
+    "title_pattern": "\\b(statistical mechanics|thermodynamic|partition function|gibbs states?|ising model|boltzmann)\\b"
+  },
+  {
+    "key": "epistemology",
+    "system": "PhilPapers",
+    "code": "epistemology",
+    "label": "Epistemology",
+    "url": "https://philpapers.org/browse/epistemology",
+    "title_pattern": "\\b(epistemolog\\w*|epistemic (justification|authority|possibility|warrant)|knowledge (claim\\w*|attribution|condition\\w*)|testimony|evidential warrant|social epistemology)\\b"
+  },
+  {
+    "key": "metaphysics",
+    "system": "PhilPapers",
+    "code": "metaphysics",
+    "label": "Metaphysics",
+    "url": "https://philpapers.org/browse/metaphysics",
+    "title_pattern": "\\b(metaphys\\w*|ontolog\\w*|modal realism|identity of indiscernibles|numerical identity)\\b"
+  },
+  {
+    "key": "philosophy-of-mind",
+    "system": "PhilPapers",
+    "code": "philosophy-of-consciousness",
+    "label": "Philosophy of Consciousness",
+    "url": "https://philpapers.org/browse/philosophy-of-consciousness",
+    "title_pattern": "\\b(consciousness|qualia|phenomenal (experience|consciousness|character)|first.person experience|chalmers)\\b"
+  },
+  {
+    "key": "philosophy-of-science",
+    "system": "PhilPapers",
+    "code": "general-philosophy-of-science",
+    "label": "General Philosophy of Science",
+    "url": "https://philpapers.org/browse/general-philosophy-of-science",
+    "title_pattern": "\\b(philosophy of science|theory ladenness|underdetermination of (theory|theories)|scientific realism|empirical adequacy|scientific explanations?)\\b"
+  },
+  {
+    "key": "philosophy-of-language",
+    "system": "PhilPapers",
+    "code": "philosophy-of-language",
+    "label": "Philosophy of Language",
+    "url": "https://philpapers.org/browse/philosophy-of-language",
+    "title_pattern": "\\b(philosophy of language|speech acts?|semantic (reference|externalism)|truth conditions|sentence authority|denotation of a received)\\b"
+  },
+  {
+    "key": "philosophy-of-mathematics",
+    "system": "PhilPapers",
+    "code": "philosophy-of-mathematics",
+    "label": "Philosophy of Mathematics",
+    "url": "https://philpapers.org/browse/philosophy-of-mathematics",
+    "title_pattern": "\\b(philosophy of mathematics|mathematical structuralism|mathematical platonism|mathematical (realism|nominalism))\\b"
+  },
+  {
+    "key": "quantum-formalism",
+    "system": "PhySH",
+    "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+    "label": "Quantum correlations, foundations & formalism",
+    "url": "https://physh.org/concepts/01f70d47-cbac-4b5a-8ff9-0768e722511b",
+    "title_pattern": "\\b(quantum foundations|quantum formalism|born rule|gleason|kochen.specker)\\b"
+  },
+  {
+    "key": "schrodinger-equation",
+    "system": "PhySH",
+    "code": "645b6143-f550-4fbd-9800-3a1da372088f",
+    "label": "Schroedinger equation",
+    "url": "https://physh.org/concepts/645b6143-f550-4fbd-9800-3a1da372088f",
+    "title_pattern": "\\b(schr[oö]e?dinger|schroedinger)\\b"
+  },
+  {
+    "key": "quantum-entanglement",
+    "system": "PhySH",
+    "code": "5de0faa9-608e-450b-8d04-5aa4219dad8d",
+    "label": "Quantum entanglement",
+    "url": "https://physh.org/concepts/5de0faa9-608e-450b-8d04-5aa4219dad8d",
+    "title_pattern": "\\b(entanglement|bell contraction|bell inequality)\\b"
+  },
+  {
+    "key": "general-relativity",
+    "system": "PhySH",
+    "code": "6287ac05-d956-4c3c-9882-8ea7a798f964",
+    "label": "General relativity",
+    "url": "https://physh.org/concepts/6287ac05-d956-4c3c-9882-8ea7a798f964",
+    "title_pattern": "\\b(general relativity|regge|einstein.hilbert)\\b"
+  },
+  {
+    "key": "quantum-gravity",
+    "system": "PhySH",
+    "code": "6d5b9a32-cad0-4d9f-a837-b0f239f5cdc6",
+    "label": "Quantum gravity",
+    "url": "https://physh.org/concepts/6d5b9a32-cad0-4d9f-a837-b0f239f5cdc6",
+    "title_pattern": "\\b(quantum gravity|loop quantum gravity)\\b"
+  },
+  {
+    "key": "gravitation",
+    "system": "PhySH",
+    "code": "124f9214-0176-475c-b706-99df707e8411",
+    "label": "Gravitation",
+    "url": "https://physh.org/concepts/124f9214-0176-475c-b706-99df707e8411",
+    "title_pattern": "\\b(gravitation|gravitational|lattice gravity)\\b"
+  },
+  {
+    "key": "order-theory",
+    "system": "MSC2020",
+    "code": "06",
+    "label": "Order, lattices, ordered algebraic structures",
+    "title_pattern": "\\b(preorders?|partial orders?|lattices of|posets?|meet.semilattice\\w*|galois connections?|lattice homomorphism\\w*)\\b",
+    "url": "https://msc2020.org/MSC_2020.pdf"
+  },
+  {
+    "key": "dynamical-systems",
+    "system": "MSC2020",
+    "code": "37",
+    "label": "Dynamical systems and ergodic theory",
+    "title_pattern": "\\b(dynamical systems?|ergodic\\w*|invariant measures?|symbolic dynamics|periodic orbits?|return maps?)\\b",
+    "url": "https://msc2020.org/MSC_2020.pdf"
+  },
+  {
+    "key": "formal-verification",
+    "system": "MSC2020",
+    "code": "68V",
+    "label": "Computer science support for mathematical research and practice",
+    "title_pattern": "\\b(formal verification|formal proof|proof assistant\\w*|mechanized mathematics|automated theorem prov\\w*)\\b",
+    "url": "https://msc2020.org/MSC_2020.pdf"
+  },
+  {
+    "key": "metric-completion",
+    "system": "MSC2020",
+    "code": "54E50",
+    "label": "Complete metric spaces",
+    "title_pattern": "\\b(metric complet\\w*|complete metric spaces?|cauchy complet\\w*|cauchy sequences?)\\b",
+    "url": "https://msc2020.org/MSC_2020.pdf"
+  },
+  {
+    "key": "pontryagin-duality",
+    "system": "MSC2020",
+    "code": "22D35",
+    "label": "Duality theorems",
+    "title_pattern": "\\b(pontryagin (duality|dual)|locally compact abelian (group|duality)\\w*)\\b",
+    "url": "https://msc2020.org/MSC_2020.pdf"
+  },
+  {
+    "key": "special-relativity",
+    "system": "PhySH",
+    "code": "661293d0-1ffe-42d0-87fa-4c769446ecf8",
+    "label": "Special relativity",
+    "url": "https://physh.org/concepts/661293d0-1ffe-42d0-87fa-4c769446ecf8",
+    "title_pattern": "\\b(special relativity|lorentz boost\\w*|minkowski|proper.time)\\b"
+  },
+  {
+    "key": "relational-structures",
+    "system": "MSC2020",
+    "code": "08A02",
+    "label": "Relational systems, laws of composition",
+    "title_pattern": "\\b(binary relations?|two.position relation\\w*|irreflexive relations?|relational system\\w*|equivalence relations?|equality of (reports|readouts)|equal (profiles|readings|readouts|reports)|factor through|\\bquotients?\\b|fibre radius|fiber radius|undistinguishable|split mono|injectiv\\w+|surjectiv\\w+|factorization|kernel inclusion|relations on)\\b",
+    "url": "https://msc2020.org/MSC_2020.pdf"
+  },
+  {
+    "key": "rewriting",
+    "system": "MSC2020",
+    "code": "68Q42",
+    "label": "Grammars and rewriting systems",
+    "title_pattern": "\\b(word rewriting|rewrite systems?|newman lemma|newman.s lemma|normal.form quotients?|rewrite rules?|confluence)\\b",
+    "url": "https://msc2020.org/MSC_2020.pdf"
+  },
+  {
+    "key": "finite-state-behavior",
+    "system": "MSC2020",
+    "code": "68Q45",
+    "label": "Formal languages and automata",
+    "title_pattern": "\\b(automata|automaton|transducer\\w*|finite.word|visible traces?|trace (equivalence|indistinguishability)|behavioral (quotient|equivalence)|state machines?|finite (machine|controller)|finite (trace|transcript)|acceptance language|execution traces?|finite replay morphism|same label sequence|step.simulation|transition system\\w*)\\b",
+    "url": "https://msc2020.org/MSC_2020.pdf"
+  },
+  {
+    "key": "circuit-complexity",
+    "system": "MSC2020",
+    "code": "68Q06",
+    "label": "Networks and circuits as models of computation; circuit complexity",
+    "title_pattern": "\\b(circuit (counting|complexity|lower bound\\w*)|nand (completeness|circuits?)|boolean circuits?)\\b",
+    "url": "https://msc2020.org/MSC_2020.pdf"
+  },
+  {
+    "key": "coding-and-cryptography",
+    "system": "MSC2020",
+    "code": "94A60",
+    "label": "Cryptography",
+    "title_pattern": "\\b(cryptograph\\w*|hash function\\w*|commitment scheme\\w*|commit.reveal|digital signature\\w*|collision resist\\w*|message authentication)\\b",
+    "url": "https://msc2020.org/MSC_2020.pdf"
+  },
+  {
+    "key": "contextuality",
+    "system": "MSC2020",
+    "code": "81P13",
+    "label": "Contextuality in quantum theory",
+    "title_pattern": "\\b(contextual fraction|kochen.specker|contextuality|noncontextual\\w*|local hidden variables?)\\b",
+    "url": "https://msc2020.org/MSC_2020.pdf"
+  },
+  {
+    "key": "discrete-optimization",
+    "system": "MSC2020",
+    "code": "90C27",
+    "label": "Combinatorial optimization",
+    "title_pattern": "\\b(combinatorial optimization|hitting sets?|set cover|independent set|disjoint set packing)\\b",
+    "url": "https://msc2020.org/MSC_2020.pdf"
+  },
+  {
+    "key": "scheduling",
+    "system": "MSC2020",
+    "code": "90B35",
+    "label": "Deterministic scheduling theory in operations research",
+    "title_pattern": "\\b(?:earliest.deadline|deadline scheduling|deterministic scheduling|non.preemptible scheduling|priority queueing)\\b",
+    "url": "https://msc2020.org/MSC_2020.pdf"
+  },
+  {
+    "key": "quantum-measurement",
+    "system": "MSC2020",
+    "code": "81P15",
+    "label": "Quantum measurement theory, state operations, state preparations",
+    "title_pattern": "\\b(quantum measurements?|born rule|kraus operators?|state preparation|quantum instruments?)\\b",
+    "url": "https://msc2020.org/MSC_2020.pdf"
+  },
+  {
+    "key": "quantum-circuits",
+    "system": "MSC2020",
+    "code": "81P65",
+    "label": "Quantum gates",
+    "title_pattern": "\\b(quantum gates?|toffoli|ccz|clifford\\+t|clifford circuits?|quantum circuits?)\\b",
+    "url": "https://msc2020.org/MSC_2020.pdf"
+  },
+  {
+    "key": "quantum-channels",
+    "system": "MSC2020",
+    "code": "81P47",
+    "label": "Quantum channels, fidelity",
+    "title_pattern": "\\b(quantum channels?|cptp|stinespring|channel fidelity)\\b",
+    "url": "https://msc2020.org/MSC_2020.pdf"
+  },
+  {
+    "key": "quantum-bases",
+    "system": "MSC2020",
+    "code": "81P55",
+    "label": "Special bases (entangled, mutual unbiased, etc.)",
+    "title_pattern": "\\b(mutually unbiased|mubs?|weyl.heisenberg bases?)\\b",
+    "url": "https://msc2020.org/MSC_2020.pdf"
+  },
+  {
+    "key": "databases",
+    "system": "MSC2020",
+    "code": "68P15",
+    "label": "Database theory",
+    "title_pattern": "\\b(database\\w*|bcnf|3nf|boyce.codd|candidate key|functional dependenc\\w*|superkey|foreign key)\\b",
+    "url": "https://msc2020.org/MSC_2020.pdf"
+  },
+  {
+    "key": "variational-calculus",
+    "system": "MSC2020",
+    "code": "49",
+    "label": "Calculus of variations and optimal control; optimization",
+    "url": "https://msc2020.org/MSC_2020.pdf",
+    "title_pattern": "\\b(variational|noether|stationar\\w* (of|over|path\\w*)|euler.lagrange|first variation)\\b"
+  },
+  {
+    "key": "higher-categories",
+    "code": "18N",
+    "label": "Higher categories and homotopical algebra",
+    "title_pattern": "\\b(bicategor\\w*|higher categor\\w*|2.categor\\w*|quasi.categor\\w*|2.natural transformation|double categor\\w*|pseudofunctor\\w*)\\b",
+    "system": "MSC2020",
+    "url": "https://msc2020.org/MSC_2020.pdf"
+  },
+  {
+    "key": "monoidal-categories",
+    "code": "18M05",
+    "label": "Monoidal categories, symmetric monoidal categories",
+    "title_pattern": "\\b(monoidal categor\\w*|monoidal interchange|mac lane pentagon|cartesian associator|monoidal coherence)\\b",
+    "system": "MSC2020",
+    "url": "https://msc2020.org/MSC_2020.pdf"
+  },
+  {
+    "key": "operads",
+    "code": "18M60",
+    "label": "Operads (general)",
+    "title_pattern": "\\b(operad\\w*|dendroidal|corolla|operadic graft\\w*)\\b",
+    "system": "MSC2020",
+    "url": "https://msc2020.org/MSC_2020.pdf"
+  },
+  {
+    "key": "ribbon-categories",
+    "code": "18M15",
+    "label": "Braided monoidal categories and ribbon categories",
+    "title_pattern": "\\b(ribbon categor\\w*|ribbon twist|braided monoidal categor\\w*)\\b",
+    "system": "MSC2020",
+    "url": "https://msc2020.org/MSC_2020.pdf"
+  },
+  {
+    "key": "compact-closed-categories",
+    "code": "18M10",
+    "label": "Traced monoidal categories, compact closed categories, star-autonomous categories",
+    "title_pattern": "\\b(compact clos\\w*|quantum dimension|quantum trace|categorical trace)\\b",
+    "system": "MSC2020",
+    "url": "https://msc2020.org/MSC_2020.pdf"
+  },
+  {
+    "key": "chain-complexes",
+    "code": "18G35",
+    "label": "Chain complexes (category-theoretic aspects), dg categories",
+    "title_pattern": "\\b(chain map\\w*|chain complex\\w*|chain homotop\\w*|dg categor\\w*|closed degree.zero morphism\\w*)\\b",
+    "system": "MSC2020",
+    "url": "https://msc2020.org/MSC_2020.pdf"
+  },
+  {
+    "key": "triangulated-categories",
+    "code": "18G80",
+    "label": "Derived categories, triangulated categories",
+    "title_pattern": "\\b(triangulated categor\\w*|derived categor\\w*|octahedral (axiom|braid))\\b",
+    "system": "MSC2020",
+    "url": "https://msc2020.org/MSC_2020.pdf"
+  },
+  {
+    "key": "graph-trees",
+    "code": "05C05",
+    "label": "Trees",
+    "title_pattern": "\\b(spanning trees?|spanning forests?|rooted trees?)\\b",
+    "system": "MSC2020",
+    "url": "https://msc2020.org/MSC_2020.pdf"
+  },
+  {
+    "key": "clifford-algebra",
+    "code": "15A66",
+    "label": "Clifford algebras, spinors",
+    "title_pattern": "\\b(clifford relations?|clifford algebras?|anticommuting gamma)\\b",
+    "system": "MSC2020",
+    "url": "https://msc2020.org/MSC_2020.pdf"
+  },
+  {
+    "key": "quantum-field-theory",
+    "system": "MSC2020",
+    "code": "81T",
+    "label": "Quantum field theory; related classical field theories",
+    "title_pattern": "\\b(quantum field theor\\w*|qft|causal field theory)\\b",
+    "url": "https://msc2020.org/MSC_2020.pdf"
+  },
+  {
+    "key": "gauge-field-theory",
+    "system": "MSC2020",
+    "code": "81T13",
+    "label": "Yang-Mills and other gauge theories in quantum field theory",
+    "title_pattern": "\\b(yang.mills|gauge field theor\\w*|gauge boson\\w*|dressing field\\w*)\\b",
+    "url": "https://msc2020.org/MSC_2020.pdf"
+  },
+  {
+    "key": "topological-field-theory",
+    "system": "MSC2020",
+    "code": "81T45",
+    "label": "Topological field theories in quantum mechanics",
+    "title_pattern": "\\b(topological field theor\\w*|tqft)\\b",
+    "url": "https://msc2020.org/MSC_2020.pdf"
+  },
+  {
+    "key": "holography",
+    "system": "MSC2020",
+    "code": "81T35",
+    "label": "Correspondence, duality, holography (AdS/CFT, gauge/gravity, etc.)",
+    "title_pattern": "\\b(ads.cft|ads cft|holograph\\w*|gauge.gravity duality)\\b",
+    "url": "https://msc2020.org/MSC_2020.pdf"
+  },
+  {
+    "key": "quantum-chromodynamics",
+    "system": "MSC2020",
+    "code": "81V05",
+    "label": "Strong interaction, including quantum chromodynamics",
+    "title_pattern": "\\b(quantum chromodynamics|qcd)\\b",
+    "url": "https://msc2020.org/MSC_2020.pdf"
+  },
+  {
+    "key": "quantum-electrodynamics",
+    "system": "MSC2020",
+    "code": "81V10",
+    "label": "Electromagnetic interaction; quantum electrodynamics",
+    "title_pattern": "\\b(quantum electrodynamics|qed)\\b",
+    "url": "https://msc2020.org/MSC_2020.pdf"
+  },
+  {
+    "key": "elementary-number-theory",
+    "code": "11A",
+    "label": "Elementary number theory",
+    "title_pattern": "\\b(?:divisibility|modular arithmetic|euclidean algorithm|arithmetic of integers|primitive roots?)\\b",
+    "system": "MSC2020",
+    "url": "https://msc2020.org/MSC_2020.pdf"
+  },
+  {
+    "key": "inequalities",
+    "code": "26D",
+    "label": "Inequalities in real analysis",
+    "title_pattern": "\\b(?:analytical inequalit(?:y|ies)|power.sum inequalit(?:y|ies)|inequalities for sums)\\b",
+    "system": "MSC2020",
+    "url": "https://msc2020.org/MSC_2020.pdf"
+  },
+  {
+    "key": "ordered-fields",
+    "code": "12J15",
+    "label": "Ordered fields",
+    "title_pattern": "\\b(?:ordered fields?|ordered rational fields?|positive cones? of fields?)\\b",
+    "system": "MSC2020",
+    "url": "https://msc2020.org/MSC_2020.pdf"
+  },
+  {
+    "key": "causal-inference",
+    "code": "62D20",
+    "label": "Causal inference from observational studies",
+    "title_pattern": "\\b(?:causal inference|observational and interventional|intervention difference|causal confounding)\\b",
+    "system": "MSC2020",
+    "url": "https://msc2020.org/MSC_2020.pdf"
+  },
+  {
+    "key": "computational-complexity",
+    "code": "68Q25",
+    "label": "Analysis of algorithms and problem complexity",
+    "title_pattern": "\\b(?:computational complexity|decision.tree complexity|query complexity|probe complexity)\\b",
+    "system": "MSC2020",
+    "url": "https://msc2020.org/MSC_2020.pdf"
+  }
+]

@@ -1,0 +1,446 @@
+"""Check ID identity, artifact semantics, and classification review boundaries."""
+
+import csv
+import io
+import unittest
+from pathlib import Path
+
+import catalogue
+
+
+def rows(data):
+    return list(csv.DictReader(io.StringIO(data), delimiter="\t"))
+
+
+class TestCatalogue(unittest.TestCase):
+    def setUp(self):
+        self.node = {
+            "id": "OWE-08",
+            "title": "Two finite traces",
+            "code": "VISIBLE-TRACE",
+            "bucket": "OWED",
+            "status_detail": "OPEN_PROOF_OBLIGATION",
+            "layer": "6_OWED_BRIDGES",
+            "statement": "The alternatives agree.",
+            "artifacts": {"lean_module": "WitnessedDifference.VisibleTraces"},
+        }
+        self.vocabulary = {"trace": {"title_pattern": r"\btraces?\b"}}
+        self.review = {
+            "code": self.node["code"],
+            "statement_sha256": catalogue.sha256(self.node["statement"]),
+            "primary": "trace",
+            "secondary": [],
+            "role": "open-obligation",
+            "slug": "trace-ambiguity",
+            "rationale": "Two alternatives agree on the observed trace.",
+        }
+
+    def test_metadata_hints_preserve_blank_primary_and_exact_status(self):
+        result, counts = catalogue.render_topics(
+            {"OWE-08": self.node}, self.vocabulary, {}
+        )
+        row = rows(result)[0]
+        self.assertEqual(counts["one-metadata-match"], 1)
+        self.assertEqual(row["title_matches"], "trace")
+        self.assertEqual(row["code_matches"], "trace")
+        self.assertEqual(row["lean_module_stem_matches"], "trace")
+        self.assertEqual(row["primary"], "")
+        self.assertEqual(row["status_detail"], "OPEN_PROOF_OBLIGATION")
+
+    def test_review_binds_to_exact_statement(self):
+        args = {"OWE-08": self.node}, self.vocabulary, {"OWE-08": self.review}
+        result, counts = catalogue.render_topics(*args)
+        self.assertEqual(counts["statement-reviewed"], 1)
+        self.assertEqual(rows(result)[0]["primary"], "trace")
+        self.node["statement"] = "The alternatives disagree."
+        with self.assertRaisesRegex(ValueError, "Reviewed claim changed.*OWE-08"):
+            catalogue.render_topics(*args)
+
+    def test_typo_in_id_fails_instead_of_silently_dropping_review(self):
+        with self.assertRaisesRegex(ValueError, "absent DAG IDs"):
+            catalogue.render_topics(
+                {"OWE-08": self.node}, self.vocabulary, {"OWE-8": self.review}
+            )
+
+    def test_duplicate_ids_are_explicit_errors(self):
+        with self.assertRaisesRegex(ValueError, "Duplicate id"):
+            catalogue.keyed([self.node, self.node], "id")
+
+    def test_same_artifact_can_be_a_source_and_check_and_shared(self):
+        source = "code/rust/src/observer.rs"
+        doc = "dag/derivations/example/README.md"
+        nodes = {
+            "OWE-08": {"artifacts": {"rust_modules": [source], "doc_refs": [doc + "#term"]}},
+            "DER-16040": {"artifacts": {"rust_modules": [source], "rust_checks": [source],
+                                       "doc_refs": [doc]}},
+        }
+        index, _, estate, _, folders, _ = catalogue.render_files(nodes, {source, doc})
+        links = {(row["path"], row["artifact_role"]): row for row in rows(index)}
+        self.assertEqual(links[source, "rust_source"]["dag_ids"], "DER-16040,OWE-08")
+        self.assertEqual(links[source, "rust_check"]["dag_ids"], "DER-16040")
+        self.assertEqual(links[doc, "document_reference"]["resolution"], "tracked")
+        self.assertEqual(rows(estate)[0]["referencing_dag_ids"], "DER-16040,OWE-08")
+        self.assertEqual(rows(folders)[0]["referenced_files_below"], "1")
+
+    def test_reference_without_exact_tracked_match_stays_visible(self):
+        refs = {"lean4/Example.lean"}
+        self.assertEqual(catalogue.resolve_reference("lean4/example.lean", refs)[1], "missing-from-tree")
+        self.assertEqual(catalogue.resolve_reference("../Example.lean", refs)[1], "unrecognized-reference")
+        self.assertEqual(catalogue.resolve_reference("https://example.org/Example.lean", refs)[1], "external")
+
+    def test_imported_namespace_distinguishes_string_match_and_uuid(self):
+        records = [
+            {"id": "TFQ-0001", "uuid": "source-1"},
+            {"id": "TFQ-0002", "uuid": "source-2"},
+            {"id": "TFQ-0003", "uuid": "source-3"},
+        ]
+        imported = {"tfqm": {"repository": "source/repo", "revision": "HEAD",
+                             "graph": {"nodes": records}}}
+        canonical = {
+            "TFQ-0001": {"uuid": "source-1"},
+            "TFQ-0002": {"uuid": "another"},
+        }
+        table = rows(catalogue.render_source_ids(imported, canonical, {}))
+        self.assertEqual(
+            [row["id_relationship"] for row in table],
+            ["same-id-and-uuid", "same-id-only", "source-only"],
+        )
+
+    def test_verified_move_has_registered_and_current_paths(self):
+        old = "atlas/readout.md"
+        new = "dag/derivations/readout.md"
+        audit = [{"registered_path": old, "current_path": new, "identical_git_blob": "same"}]
+        self.assertEqual(catalogue.verified_relocations(audit, {new: "other"}), {})
+        moves = catalogue.verified_relocations(audit, {new: "same"})
+        node = {"DER-16040": {"artifacts": {"doc_refs": [old]}}}
+        index, _, estate, _, _, _ = catalogue.render_files(node, {new}, moves)
+        self.assertEqual(rows(index)[0]["path"], old)
+        self.assertEqual(rows(index)[0]["current_path"], new)
+        self.assertEqual(rows(estate)[0]["dag_registration"], "verified-relocation")
+
+    def test_catalogue_record_has_no_primary_subject(self):
+        review = dict(self.review, role="catalogue-record", primary="")
+        args = {"OWE-08": self.node}, self.vocabulary, {"OWE-08": review}
+        result, counts = catalogue.render_topics(*args)
+        self.assertEqual(counts["reviewed-catalogue-record"], 1)
+        self.assertEqual(rows(result)[0]["status_detail"], "OPEN_PROOF_OBLIGATION")
+        review["primary"] = "trace"
+        with self.assertRaisesRegex(ValueError, "Subject applicability"):
+            catalogue.render_topics(*args)
+
+    def test_identical_intake_uses_topics_and_preserves_obligation_role(self):
+        source = dict(self.node, id="DER-42", bucket="DERIVED", statement="A ∧ B.")
+        target = dict(
+            self.node,
+            status_detail="DISCHARGED_PROOF_OBLIGATION",
+            statement="Discharged by DER-42. Recovered claim (low value): A ∧ B Read in source.",
+        )
+        nodes = {"DER-42": source, "OWE-08": target}
+        review = {"DER-42": dict(self.review, role="theorem",
+                                  statement_sha256=catalogue.sha256(source["statement"]))}
+        edge = {"from": "DER-42", "to": "OWE-08", "kind": "extends_to",
+                "note": "Discharges the recovered claim."}
+        inherited = catalogue.add_identical_obligation_topics(nodes, [edge], review)
+        result, counts = catalogue.render_topics(nodes, self.vocabulary, inherited)
+        item = next(row for row in rows(result) if row["dag_id"] == "OWE-08")
+        self.assertEqual(counts["identical-claim-text"], 1)
+        self.assertEqual(item["status_detail"], "DISCHARGED_PROOF_OBLIGATION")
+        self.assertEqual(item["claim_role"], "obligation-record")
+        self.assertEqual(item["role_basis"], "dag-status")
+        self.assertEqual(item["matching_subject_source"], "DER-42")
+        for control in (
+            dict(target, statement=target["statement"].replace("∧", "∨")),
+            dict(target, statement=target["statement"].replace("DER-42", "DER-43")),
+            dict(target, status_detail="OPEN_PROOF_OBLIGATION"),
+        ):
+            with self.subTest(control=control):
+                changed = {"DER-42": source, "OWE-08": control}
+                self.assertNotIn("OWE-08", catalogue.add_identical_obligation_topics(changed, [edge], review))
+        for wrong_edge in (dict(edge, kind="motivates_bridge"), dict(edge, note="See also.")):
+            self.assertNotIn("OWE-08", catalogue.add_identical_obligation_topics(nodes, [wrong_edge], review))
+
+    def test_identical_registered_statement_before_intake(self):
+        source = dict(self.node, id="DER-42", bucket="DERIVED", statement="A ∧ B.")
+        target = dict(
+            self.node,
+            status_detail="DISCHARGED_PROOF_OBLIGATION",
+            statement="Discharged by DER-42. A ∧ B. Historical intake: Recovered claim: A.",
+        )
+        nodes = {"DER-42": source, "OWE-08": target}
+        review = {"DER-42": dict(self.review, role="theorem",
+                                 statement_sha256=catalogue.sha256(source["statement"]))}
+        edge = {"from": "DER-42", "to": "OWE-08", "kind": "extends_to",
+                "note": "Discharges the historical claim on the stated terms."}
+        inherited = catalogue.add_identical_obligation_topics(nodes, [edge], review)
+        self.assertEqual(inherited["OWE-08"]["matching_source"], "DER-42")
+
+        source["artifacts"] = dict(
+            lean_file="lean4/Example.lean", lean_module="Example", lean_theorems=["prove_a_b"]
+        )
+        named = dict(edge, note="DER-42 supplies prove_a_b.")
+        inherited = catalogue.add_identical_obligation_topics(nodes, [named], review)
+        self.assertEqual(inherited["OWE-08"]["matching_source"], "DER-42")
+        unnamed = dict(named, note="DER-42 supplies unrelated_theorem.")
+        self.assertNotIn("OWE-08", catalogue.add_identical_obligation_topics(nodes, [unnamed], review))
+
+        target["statement"] = "Discharged by DER-42. A. Historical intake: Recovered claim: A ∧ B."
+        rejected = catalogue.add_identical_obligation_topics(nodes, [edge], review)
+        self.assertNotIn("OWE-08", rejected)
+
+    def test_legacy_intake_reuses_a_copy_only_after_discharge(self):
+        source = dict(self.node, id="DER-42", bucket="DERIVED", statement="A ∧ B.")
+        target = dict(
+            self.node,
+            status_detail="DISCHARGED_PROOF_OBLIGATION",
+            statement="DER-42. A ∧ B. Recovered claim: A.",
+        )
+        nodes = {"DER-42": source, "OWE-08": target}
+        review = {"DER-42": self.review}
+        edge = {"from": "DER-42", "to": "OWE-08", "kind": "extends_to",
+                "note": "Discharges the historical statement on its named terms."}
+        inherited = catalogue.add_identical_obligation_topics(nodes, [edge], review)
+        self.assertEqual(inherited["OWE-08"]["matching_source"], "DER-42")
+        counter = dict(edge, note="Registers a checked counterexample to the historical statement.")
+        self.assertNotIn("OWE-08", catalogue.add_identical_obligation_topics(nodes, [counter], review))
+
+    def test_counterexample_comparison_keeps_obligation_priced(self):
+        source = dict(self.node, id="DER-42", bucket="DERIVED", statement="Concrete witness.")
+        target = dict(self.node, status_detail="PRICED_PROOF_OBLIGATION")
+        nodes = {"DER-42": source, "OWE-08": target}
+        edge = {"from": "DER-42", "to": "OWE-08", "kind": "extends_to",
+                "note": "Registers a checked counterexample to the historical statement."}
+        review = {"OWE-08": dict(self.review, comparison={
+            "dag_id": "DER-42", "statement_sha256": catalogue.sha256(source["statement"]),
+            "basis": "priced-obligation-counterexample",
+        })}
+        counts = catalogue.check_review_comparisons(nodes, [edge], review)
+        self.assertEqual(counts["priced-obligation-counterexample"], 1)
+        target["status_detail"] = "DISCHARGED_PROOF_OBLIGATION"
+        with self.assertRaisesRegex(ValueError, "Checked counterexample changed"):
+            catalogue.check_review_comparisons(nodes, [edge], review)
+
+    def test_copied_edge_note_and_target_discharge_name_agree(self):
+        source = dict(self.node, id="DER-42", bucket="DERIVED", statement="A ∧ B.")
+        target = dict(self.node, statement="Discharged by DER-42. Recovered claim: A.")
+        nodes = {"DER-42": source, "OWE-08": target}
+        edge = {"from": "DER-42", "to": "OWE-08", "kind": "extends_to", "note": "A ∧ B."}
+        self.assertEqual(catalogue.recorded_discharge_pairs(nodes, [edge]), {("DER-42", "OWE-08")})
+        target["statement"] = target["statement"].replace("DER-42", "DER-43")
+        self.assertEqual(catalogue.recorded_discharge_pairs(nodes, [edge]), set())
+
+    def test_receipt_check_and_historical_correction_are_distinct_comparisons(self):
+        source = dict(self.node, id="DER-42", bucket="DERIVED", statement="Concrete witness.",
+                      artifacts={"receipt_json": "receipt.json"})
+        target = dict(self.node, status_detail="DISCHARGED_PROOF_OBLIGATION",
+                      statement="Discharged by DER-42. Recovered claim: A.")
+        nodes = {"DER-42": source, "OWE-08": target}
+        checked = {"from": "DER-42", "to": "OWE-08", "kind": "extends_to",
+                   "note": "DER-42 checks the recovered assertion on the terms in its linked receipt."}
+        corrected = dict(checked, note="DER-42 corrects the historical assertion with a pinned-source counterexample.")
+        comparison = {"dag_id": "DER-42", "statement_sha256": catalogue.sha256(source["statement"]),
+                      "basis": "recorded-correction"}
+        reviewed = {"OWE-08": dict(self.review, comparison=comparison)}
+        self.assertEqual(catalogue.recorded_discharge_pairs(nodes, [checked]), {("DER-42", "OWE-08")})
+        self.assertEqual(catalogue.recorded_discharge_pairs(nodes, [corrected]), set())
+        self.assertEqual(catalogue.check_review_comparisons(nodes, [corrected], reviewed)["recorded-correction"], 1)
+        with self.assertRaisesRegex(ValueError, "Recorded correction changed"):
+            catalogue.check_review_comparisons(nodes, [checked], reviewed)
+        source["artifacts"] = {}
+        self.assertEqual(catalogue.recorded_discharge_pairs(nodes, [checked]), set())
+        with self.assertRaisesRegex(ValueError, "Recorded correction changed"):
+            catalogue.check_review_comparisons(nodes, [corrected], reviewed)
+
+    def test_finite_resolution_requires_the_same_registered_claim(self):
+        source = dict(self.node, id="DER-42", bucket="DERIVED", statement="A ∧ B.")
+        target = dict(self.node, status_detail="DISCHARGED_PROOF_OBLIGATION",
+                      statement="Discharged by DER-42. A ∧ B. Historical obligation: Recovered claim: A.")
+        nodes = {"DER-42": source, "OWE-08": target}
+        edge = {"from": "DER-42", "to": "OWE-08", "kind": "extends_to",
+                "note": "Establishes the finite or conditional statement on the documented input terms."}
+        review = {"DER-42": self.review}
+        included = catalogue.add_identical_obligation_topics(nodes, [edge], review)
+        self.assertEqual(included["OWE-08"]["matching_source"], "DER-42")
+        target["statement"] = target["statement"].replace("∧", "∨")
+        self.assertNotIn("OWE-08", catalogue.add_identical_obligation_topics(nodes, [edge], review))
+
+    def test_asset_roles_stay_independent_of_directory_and_topic(self):
+        paths = {
+            "atlas/archive/a/OldProof.lean",
+            "experiments/a/trial.json",
+            "education/c/lesson.md",
+            "code/rust/src/stdlib/Cargo.toml",
+            "lean4/Math/Family.lean",
+        }
+        nodes = {"OWE-08": {"artifacts": {"doc_refs": ["education/c/lesson.md"]}}}
+        index, _, estate, _, _, folders = catalogue.render_files(
+            nodes, paths, reviewed={"OWE-08": self.review}
+        )
+        by_path = {row["path"]: row for row in rows(estate)}
+        self.assertEqual(set(by_path), paths)
+        self.assertEqual(rows(index)[0]["artifact_role"], "document_reference")
+        self.assertEqual(by_path["education/c/lesson.md"]["linked_reviewed_subjects"], "trace")
+        self.assertEqual(by_path["atlas/archive/a/OldProof.lean"]["name_style"], "")
+        self.assertEqual(by_path["lean4/Math/Family.lean"]["name_style"], "pascal-case")
+        education = next(row for row in rows(folders) if row["path"] == "education")
+        self.assertEqual(education["linked_reviewed_subjects"], "trace")
+        self.assertEqual(education["referenced_files_below"], "1")
+
+    def test_tfqm_stage_context_is_separate_from_reviewed_subject(self):
+        source_node = {"id": "SRC-1", "stage": "FINITE_QM", "statement": "A finite test."}
+        sources = {"tfqm": {"repository": "source/repo", "revision": "pinned",
+                            "graph": {"stages": ["FINITE_QM"], "nodes": [source_node]}}}
+        records = {"tfqm": [{"stage": "FINITE_QM", "topics": ["trace"], "rationale": "Declared stage."}]}
+        context = catalogue.source_stage_registry(sources, self.vocabulary, records)
+        source = rows(catalogue.render_source_ids(sources, {}, self.vocabulary, context))[0]
+        self.assertEqual(source["source_stage_context"], "trace")
+        self.assertEqual(source["statement_excerpt"], "A finite test.")
+        case = dict(self.node, id="TFQ-1", stage="FINITE_QM", title="Uninformative title",
+                    code="UNTAGGED", artifacts={})
+        result, _ = catalogue.render_topics(
+            {"TFQ-1": case}, self.vocabulary, {}, stage_topics=context["tfqm"],
+        )
+        item = rows(result)[0]
+        self.assertEqual(item["source_stage_context"], "trace")
+        self.assertEqual(item["primary"], "")
+        self.assertEqual(item["topic_review"], "no-metadata-match")
+        records["tfqm"][0]["topics"] = ["absent-vocabulary"]
+        with self.assertRaisesRegex(ValueError, "Invalid subjects"):
+            catalogue.source_stage_registry(sources, self.vocabulary, records)
+
+    def test_lean_source_binding_tracks_paths_and_digests_without_checking_proofs(self):
+        source = "lean4/Some.lean"
+        receipt = "dag/derivations/some.json"
+        proof_bytes = b"theorem sample : True := trivial\n"
+        saved_digest = catalogue.sha256(proof_bytes.decode())
+        inventory = [{"module": "Some", "source": source, "receipt": receipt}]
+        nodes = {"DER-42": {"artifacts": {"lean_file": source, "receipt_json": receipt}}}
+        tracked = {source: "source-blob", receipt: "receipt-blob"}
+        blobs = {"source-blob": proof_bytes,
+                 "receipt-blob": ('{"source":"lean4/Some.lean","source_sha256":"' + saved_digest + '"}').encode()}
+        data, counts = catalogue.render_lean_source_bindings(inventory, nodes, tracked, blobs)
+        self.assertEqual(counts["source-path-and-digest-match"], 1)
+        self.assertEqual(rows(data)[0]["referencing_dag_ids"], "DER-42")
+        blobs["source-blob"] += b"\n"
+        _, counts = catalogue.render_lean_source_bindings(inventory, nodes, tracked, blobs)
+        self.assertEqual(counts["source-digest-mismatch"], 1)
+        _, counts = catalogue.render_lean_source_bindings(inventory, nodes, {}, {})
+        self.assertEqual(counts["missing-source-or-receipt"], 1)
+
+    def test_subject_view_keeps_subject_roles_and_implementation_roles_separate(self):
+        source = "lean4/Some.lean"
+        body = "code/rust/src/observer.rs"
+        check = "code/rust/tests/observer.rs"
+        node = dict(self.node, artifacts={"lean_file": source, "rust_modules": [body], "rust_checks": [check]})
+        vocabulary = {
+            "trace": {"system": "MSC2020", "code": "68Q45", "label": "Formal languages and automata"},
+            "logic": {"system": "MSC2020", "code": "03B", "label": "General logic"},
+        }
+        review = dict(self.review, secondary=["logic"])
+        table = rows(catalogue.render_subject_claims({"OWE-08": node}, vocabulary, {"OWE-08": review}))
+        by_key = {row["subject_key"]: row for row in table}
+        self.assertEqual(by_key["trace"]["subject_role"], "primary")
+        self.assertEqual(by_key["logic"]["subject_role"], "secondary")
+        self.assertEqual(by_key["trace"]["descriptive_derivation_stem"], "owe_08_trace_ambiguity")
+        self.assertEqual(by_key["trace"]["lean_sources"], source)
+        self.assertEqual(by_key["trace"]["rust_sources"], body)
+        self.assertEqual(by_key["trace"]["rust_checks"], check)
+        self.assertEqual(by_key["trace"]["status_detail"], "OPEN_PROOF_OBLIGATION")
+
+    def test_recorded_discharge_comparison_requires_both_status_and_edge(self):
+        source = dict(self.node, id="DER-42", statement="A bundled reconstruction.", bucket="DERIVED")
+        target = dict(self.node, status_detail="DISCHARGED_PROOF_OBLIGATION")
+        edge = {"from": "DER-42", "to": "OWE-08", "kind": "extends_to",
+                "note": "Discharges the original obligation."}
+        compared = {"dag_id": "DER-42", "statement_sha256": catalogue.sha256(source["statement"]),
+                    "basis": "recorded-discharge"}
+        nodes = {"DER-42": source, "OWE-08": target}
+        reviews = {"OWE-08": dict(self.review, comparison=compared)}
+        result = catalogue.check_review_comparisons(nodes, [edge], reviews)
+        self.assertEqual(result["recorded-discharge"], 1)
+        table, counts = catalogue.render_topics(nodes, self.vocabulary, reviews)
+        row = next(row for row in rows(table) if row["dag_id"] == "OWE-08")
+        self.assertEqual(row["reviewed_against"], "DER-42")
+        self.assertEqual(row["review_comparison"], "recorded-discharge")
+        self.assertEqual(row["matching_subject_source"], "")
+        self.assertEqual(counts["statement-reviewed"], 1)
+        with self.assertRaisesRegex(ValueError, "Recorded discharge changed"):
+            catalogue.check_review_comparisons(nodes, [dict(edge, kind="motivates_bridge")], reviews)
+        terminal_edge = dict(edge, note="A scoped check. Discharged by DER-42.")
+        self.assertEqual(catalogue.check_review_comparisons(nodes, [terminal_edge], reviews)["recorded-discharge"], 1)
+        with self.assertRaisesRegex(ValueError, "Recorded discharge changed"):
+            catalogue.check_review_comparisons(nodes, [dict(terminal_edge, note="Discharged by DER-43.")], reviews)
+        source["statement"] = "A different reconstruction."
+        with self.assertRaisesRegex(ValueError, "Compared statement changed"):
+            catalogue.check_review_comparisons(nodes, [edge], reviews)
+
+    def test_named_contract_discharge_requires_registered_theorems_and_target_link(self):
+        artifact = {"lean_file": "lean4/Some.lean", "lean_module": "Some",
+                    "lean_theorems": ["first", "second"]}
+        source = dict(self.node, id="DER-42", statement="Scoped result.",
+                      bucket="DERIVED", artifacts=artifact)
+        target = dict(self.node, status_detail="DISCHARGED_PROOF_OBLIGATION",
+                      statement="Original obligation. Discharged by DER-42.")
+        edge = {"from": "DER-42", "to": "OWE-08", "kind": "extends_to",
+                "note": "DER-42 supplies first, second."}
+        comparison = {"dag_id": "DER-42", "statement_sha256": catalogue.sha256(source["statement"]),
+                      "basis": "recorded-discharge"}
+        nodes = {"DER-42": source, "OWE-08": target}
+        reviews = {"OWE-08": dict(self.review, comparison=comparison)}
+        self.assertEqual(catalogue.check_review_comparisons(nodes, [edge], reviews)["recorded-discharge"], 1)
+        with self.assertRaisesRegex(ValueError, "Recorded discharge changed"):
+            catalogue.check_review_comparisons(nodes, [dict(edge, note="DER-42 supplies first, absent.")], reviews)
+        target["statement"] = "Original obligation. Discharged by DER-43."
+        with self.assertRaisesRegex(ValueError, "Recorded discharge changed"):
+            catalogue.check_review_comparisons(nodes, [edge], reviews)
+
+    def test_shared_lean_comparison_requires_all_registered_declarations(self):
+        artifact = {"lean_file": "lean4/Some.lean", "lean_module": "Some",
+                    "lean_theorems": ["first", "second"]}
+        source = dict(self.node, id="DER-42", statement="The full package.", artifacts=artifact)
+        target = dict(self.node, id="TFQ-1", artifacts=dict(artifact, lean_theorems=["second", "first"]))
+        nodes = {"DER-42": source, "TFQ-1": target}
+        comparison = {"dag_id": "DER-42", "statement_sha256": catalogue.sha256(source["statement"]),
+                      "basis": "shared-lean-declarations"}
+        review = {"TFQ-1": dict(self.review, comparison=comparison)}
+        self.assertEqual(catalogue.check_review_comparisons(nodes, [], review)["shared-lean-declarations"], 1)
+        target["artifacts"]["lean_theorems"] = ["first"]
+        with self.assertRaisesRegex(ValueError, "Shared Lean registration changed"):
+            catalogue.check_review_comparisons(nodes, [], review)
+
+    def test_original_host_replay_preserves_the_open_obligation(self):
+        source = dict(self.node, id="DER-42", statement="Original-host replay.", bucket="DERIVED")
+        target = dict(self.node, status_detail="OPEN_PROOF_OBLIGATION")
+        edge = {"from": "DER-42", "to": "OWE-08", "kind": "extends_to",
+                "note": "Registers the kernel replay on the original classical terms. The native obligation retains its stricter dependency policy."}
+        compared = {"dag_id": "DER-42", "statement_sha256": catalogue.sha256(source["statement"]),
+                    "basis": "original-host-replay"}
+        nodes = {"DER-42": source, "OWE-08": target}
+        reviews = {"OWE-08": dict(self.review, comparison=compared)}
+        for note in (
+            edge["note"],
+            "Original-host proof registered at DER-42. Native Lean discharge remains open.",
+            "Original-host Lean proof registered at DER-42. Native Lean discharge remains open.",
+        ):
+            with self.subTest(note=note):
+                result = catalogue.check_review_comparisons(nodes, [dict(edge, note=note)], reviews)
+                self.assertEqual(result["original-host-replay"], 1)
+        for note in (
+            "Discharges the original obligation.",
+            "Original-host Lean proof registered at DER-43. Native Lean discharge remains open.",
+        ):
+            with self.subTest(note=note):
+                with self.assertRaisesRegex(ValueError, "Original-host replay changed"):
+                    catalogue.check_review_comparisons(nodes, [dict(edge, note=note)], reviews)
+        target["status_detail"] = "DISCHARGED_PROOF_OBLIGATION"
+        with self.assertRaisesRegex(ValueError, "Original-host replay changed"):
+            catalogue.check_review_comparisons(nodes, [edge], reviews)
+
+    def test_generated_tables_equal_live_inputs(self):
+        for name, contents in catalogue.catalogue_outputs(None).items():
+            with self.subTest(name=name):
+                indexed = (Path(catalogue.HERE) / name).read_text(encoding="utf-8")
+                self.assertTrue(indexed == contents, f"Regenerate {name}")
+
+
+if __name__ == "__main__":
+    unittest.main()
