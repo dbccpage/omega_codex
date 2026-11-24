@@ -1,0 +1,59 @@
+# From U0 to Computation: Types, Rewriting, Complexity, Irreducibility, and Quantum Information
+
+Second computation research paper workspace under `experiments/computation/`, folding the three prior computation essays verbatim into `sources/`, tracing the full Omega Codex road from `U0` (`DER-01` / `<>`) through types, rewriting, `TM0`, halting, authorization, complexity, multiway causal invariance, computational irreducibility, Algorithmic Information Theory, `SKI`/reversible gates, and finite quantum information, and auditing the entire computation corpus against eight standard domains of computation.
+
+> **Epistemic boundary:** **`OWE-51` (`COMP-P-VERSUS-NP-OPEN`) remains `OPEN`.** Nothing in this package resolves $\mathsf{P}$ versus $\mathsf{NP}$ for deterministic Turing machines. Every derived result holds strictly on its declared finite, constructive, or external host terms, and October–November 2026 ETH reports remain strictly `REPORTED / UNCHECKED`.
+
+## What This Experiment Asks
+
+1. How far does Omega Codex's registered derivation corpus (`dag/derivation_dag.json` and `dag/derivations/`) carry the constructive road from primitive difference `U0` (`DER-01`) to `OmegaOne`, `UCode`/`WCodeSuccession`, `TM0` rewriting, authorization boundaries, `StandardTapeClasses`, `witnessed_difference_erasure` (`DER-44977`–`DER-44989`), `BookedPhase`/`CheapPhases`, and `FaultToleranceRecurrences`?
+2. Which standard computation topics remain unmechanized, `IMPORTED`, `OPEN`, or `MISSING` across an eight-domain completeness audit (Foundations; Automata & Circuits; Complexity Theory; Irreducibility, CA & Multiway; Algorithmic Information Theory; Quantum Computation; Thermodynamic & Reversible Computation; Interactive, Probabilistic & Distributed Computation)?
+3. Can the core-only Lean 4.33.0 (`[propext, Quot.sound]`, zero `Classical.choice`, zero Mathlib) boundary be extended with self-contained bridges for multiway causal invariance, clocked time hierarchy and Rule-90 shortcuts vs Rule-110/30 non-additivity, prefix-free Algorithmic Information Theory, `SKI` combinators and finite $2^k$ Landauer erasure, and exact $\mathbb{Z}[i]$ Deutsch–Jozsa / $N = 4$ Grover quantum circuits, paired with deterministic zero-float Python verification replays?
+4. Is any publicly available 2026 Perplexity AI `P = NP` artifact or Oct–Nov 2026 ETH preprint germane to `OWE-51` or Omega Codex's computation DAG nodes?
+5. How do the stale file paths, toolchain citations (`v4.35.0` vs `v4.33.0`), and lagging ledger statuses in the three prior essays reconcile against `origin/main` (`d023168a7ae5dd27ca54a8a3a3f08b3fe89d5640`), and what did Milestone M1's safety-gated worktree/branch cleanup remove and preserve?
+
+## Package Layout
+
+- [`paper.md`](paper.md) — Main manuscript tracing the 7-rung road from `U0` to computation, the 8-domain Completeness Audit, the `2026-11-23` Perplexity P=NP receipt & ETH analysis, stale-reference reconciliation, and 4-part Claim Hygiene Summary.
+- [`paper_claim_ledger.md`](paper_claim_ledger.md) — Claim-to-evidence ledger (`U0C-01`–`U0C-34`) binding every claim to epistemic status, DAG nodes, Lean 4.33.0 / Python witnesses, and axiom footprints.
+- [`paper_change_log.md`](paper_change_log.md) — Reverse-chronological revision and provenance log (`v0.1`–`v0.3`).
+- [`sources/SHA256_MANIFEST.json`](sources/SHA256_MANIFEST.json) — Verbatim SHA-256 provenance manifest for [`sources/computation_proofs.md`](sources/computation_proofs.md), [`sources/from_first_mark_to_quantum_computing.md`](sources/from_first_mark_to_quantum_computing.md), and [`sources/p_vs_np_and_eth_from_genesis.md`](sources/p_vs_np_and_eth_from_genesis.md) (originals left intact), plus [`sources/perplexity_p_np_2026_11_23_receipt.md`](sources/perplexity_p_np_2026_11_23_receipt.md).
+- [`lean4/FromU0ToComputation.lean`](lean4/FromU0ToComputation.lean) — Lean 4.33.0 root library importing the five core modules (`MultiwayCausalInvariance`, `IrreducibilityAndHierarchy`, `AlgorithmicComplexity`, `CombinatorAndReversibleBasis`, `QuantumCircuitBridge`).
+- [`code/test_computation_road.py`](code/test_computation_road.py) — Zero-float exact `unittest` / AST / Claim-Hygiene / double-run determinism suite covering all six Python workers in `code/`.
+- [`evidence/lean_axiom_audit.json`](evidence/lean_axiom_audit.json) — Programmatic `#print axioms` audit across all `203` public theorems (`36` zero-axiom `[]`, all within `[propext, Quot.sound]`).
+- [`evidence/python_suite_receipt.json`](evidence/python_suite_receipt.json) — Deterministic Python suite receipt (`13/13` `unittest` cases, `6/6` double-run byte-identical, `0` AST/hygiene/terms violations).
+- [`evidence/dag_computation_census.json`](evidence/dag_computation_census.json) — Live DAG and Lean receipt census (`4,784` nodes, `11,154` edges, `65` Layer 9 nodes, `84` registered core computation/quantum modules / `2,047` theorems).
+- [`evidence/cleanup_ledger.md`](evidence/cleanup_ledger.md) — Safety-gated M1 worktree and branch cleanup ledger (`14` removed, `3` pruned/verified absent, `8` preserved, `171` local and `7` remote branches deleted).
+- [`packets/owe_51_packet.json`](packets/owe_51_packet.json), [`packets/from_u0_to_computation_packet.json`](packets/from_u0_to_computation_packet.json) — 3,000-token Atlas selection packets generated via `ops/atlas/omega_memory.py build-packet`.
+
+## Where the Findings Landed
+
+This package serves as a synthesis, audit, and standalone formal/executable bridge workspace (`experiments/README.md` links here; no `dag/derivation_dag.json` nodes were mutated on `origin/main`):
+
+| Artifact Group | Scope & Counts | Verification / Provenance |
+|---|---|---|
+| Registered root computation & quantum corpus (`dag/derivation_dag.json`) | `84` core modules (`2,047` theorems: `31` `29_computation` / `1,134` including `13` [`witnessed_difference_erasure`](../witnessed_difference_erasure/README.md) modules / `330`; `25` `08_spine` comp / `254`; `4` other comp / `175`; `19` `BookedPhase` / `405`; `5` `CheapPhases` / `79`) + `3` `ExternalHosts` modules (`26` theorems, `22` `Classical.choice`) + `5` unregistered `lean4/Computation/*.lean` files | [`evidence/dag_computation_census.json`](evidence/dag_computation_census.json), [`dag/derivations/29_computation/README.md`](../../../dag/derivations/29_computation/README.md), [`dag/derivations/08_spine/obligation_derivations/computation.md`](../../../dag/derivations/08_spine/obligation_derivations/computation.md) |
+| M2 Lean 4.33.0 `FromU0ToComputation.*` (`5` modules) | `203` public theorems (`36` zero-axiom `[]`, `59` `["propext"]`, `2` `["Quot.sound"]`, `106` `["Quot.sound", "propext"]`; zero `Classical.choice`, zero `sorryAx`, zero Mathlib) | [`evidence/lean_axiom_audit.json`](evidence/lean_axiom_audit.json) (`all_clean: true`, `NC1`/`NC2` pass) |
+| M3 deterministic zero-float Python suite (`6` workers + `test_computation_road.py`) | `multiway_causal_check`, `ca_shortcut_and_hierarchy`, `prefix_complexity_census`, `toffoli_and_ski_check`, `exact_qi_circuit_replay`, `dag_computation_census` | [`evidence/python_suite_receipt.json`](evidence/python_suite_receipt.json) (`13/13` `unittest` pass, `6/6` double-run byte-identical, `0` float/AST violations) |
+| M1 cleanup & Perplexity `2026-11-23` dossier | M1 safety-gated cleanup ledger + `Q1`–`Q15` external search receipt (`pequalnp.com`, Oct 2026 ETH `REPORTED / UNCHECKED`) | [`evidence/cleanup_ledger.md`](evidence/cleanup_ledger.md), [`sources/perplexity_p_np_2026_11_23_receipt.md`](sources/perplexity_p_np_2026_11_23_receipt.md) |
+
+## How to Reproduce Every Check
+
+Run from the repository root (`from_u0_to_computation`):
+
+```pwsh
+# 1. Build all 5 Lean 4.33.0 core modules in this package
+lake -d experiments/computation/from_u0_to_computation/lean4 build
+
+# 2. Run the deterministic zero-float Python suite (AST, Claim Hygiene, terms, and double-run replay)
+py -3.12 experiments/computation/from_u0_to_computation/code/test_computation_road.py --check
+py -3.12 -m unittest discover -s experiments/computation/from_u0_to_computation/code/tests -p "test_*.py"
+
+# 3. Verify each of the 6 worker scripts independently in check mode
+py -3.12 experiments/computation/from_u0_to_computation/code/multiway_causal_check.py --check
+py -3.12 experiments/computation/from_u0_to_computation/code/ca_shortcut_and_hierarchy.py --check
+py -3.12 experiments/computation/from_u0_to_computation/code/prefix_complexity_census.py --check
+py -3.12 experiments/computation/from_u0_to_computation/code/toffoli_and_ski_check.py --check
+py -3.12 experiments/computation/from_u0_to_computation/code/exact_qi_circuit_replay.py --check
+py -3.12 experiments/computation/from_u0_to_computation/code/dag_computation_census.py --check
+```
