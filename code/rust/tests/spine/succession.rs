@@ -11,6 +11,9 @@ pub use omega_codex_kernels::{gcd_u128, ExactRat};
 
 #[path = "../../src/spine/succession"]
 mod succession {
+use omega_codex_kernels::spine::certificate_verifier;
+use omega_codex_kernels::spine::information::change_cost;
+use omega_codex_kernels::spine::own_language;
 pub mod regime4_no_return;
 pub mod relational_retention;
 pub mod naturals;
@@ -42,6 +45,39 @@ pub mod path_action;
 pub mod path_sum;
 pub mod quadratic_path_sum;
 pub mod relabel_noether;
+pub mod binary_window_cost;
+pub mod anonymous_witness_step;
+pub mod symmetric_repair_memory;
+pub mod finite_host_principles;
+pub mod stake_menu_transport;
+pub mod trace_and_gluing;
+pub mod marked_graph_bounds;
+pub mod local_tableau;
+pub mod engine_prefix_simulation;
+pub mod erasing_reach;
+pub mod contract_correspondence;
+pub mod forest_cut_potential;
+pub mod fibre_radius;
+pub mod shift_minimum_bounds;
+pub mod box_subdivision;
+pub mod modular_digons;
+pub mod bloch_decay;
+pub mod sat_graph_gadgets;
+pub mod binary_tm_clock;
+pub mod disjoint_matrix;
+pub mod peel_candidate_bounds;
+pub mod orbit_calibration;
+pub mod dyadic_tower;
+pub mod sign_matrix_classification;
+pub mod terminal_track;
+pub mod cyclotomic_charts;
+pub mod refined_mark_pairs;
+pub mod tm_projection;
+pub mod tm_class_correspondence;
+pub mod orbit_edit_clock;
+pub mod kleene_deciders;
+pub mod kleene_arithmetic;
+pub mod canonical_start_word;
 }
 
 mod path_sum_extensions {

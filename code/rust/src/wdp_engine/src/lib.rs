@@ -50,6 +50,7 @@
 pub struct BoundaryError_94f3cca7;
 #[allow(dead_code, non_camel_case_types, missing_docs)]
 pub type BoundaryResult_94f3cca7<T> = std::result::Result<T, BoundaryError_94f3cca7>;
+pub mod action_observation;
 pub mod amplitude_bridge;
 pub mod authority_gap;
 pub mod bridges;
@@ -72,9 +73,12 @@ pub mod genesis_observer;
 pub mod genesis_passage;
 pub mod genesis_refusal;
 pub mod guarded_chain_transport;
+pub mod institution;
+pub mod institution_ic;
 pub mod instrument_adapter;
 pub mod kan_wdp_bridge;
 pub mod meron_time_adapter;
+pub mod mutation_suite;
 pub mod observer;
 pub mod observer_adapter_completeness;
 pub mod observer_world_adapter;
@@ -421,3 +425,4 @@ extern crate self as engine_wdp;
 #[path = "../tests/derivation_controls/mod.rs"]
 mod paper_derivation_controls;
 pub mod application_kernel;
+pub use omega_ooutwire_primitives as primitives;

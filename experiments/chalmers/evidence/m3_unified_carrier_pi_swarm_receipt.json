@@ -1,0 +1,325 @@
+{
+  "AuthorityEffect": "None",
+  "schema_version": "1.0.0",
+  "campaign": "m3_unified_carrier_pi",
+  "replay_isolated": false,
+  "generated_at_utc": "2026-11-24T01:42:05.057904+00:00",
+  "manifest_relpath": "experiments/chalmers/manifests/m3_unified_carrier_pi_manifest.json",
+  "manifest_sha256": "934a8491db444899b2bf76675b9db4a50923d9643bd7abdf1a9710d036fb0ea0",
+  "overall_status": "COMPLETED",
+  "packet_count": 5,
+  "verified_count": 5,
+  "packets": [
+    {
+      "packet_id": "01_carrier_pi_core_and_descent_fugu_ultra",
+      "milestone": "M3",
+      "role": "proposer",
+      "provider": "fugu",
+      "model": "fugu-ultra",
+      "status": "VERIFIED",
+      "final_attempt_index": 0,
+      "response_id": "resp-9f8bc421f63c",
+      "prompt_sha256": "d606d25cbe13a5c8fdc201b69645b1e47119a99feb454f8edef56f32269e6c8d",
+      "raw_output_sha256": "05be8f915320893298bd1e3520fb3b9fe719a96e3b151b1acaea9cdb4382ca90",
+      "attempts": [
+        {
+          "attempt_index": 0,
+          "response_id": "resp-9f8bc421f63c",
+          "prompt_relpath": "experiments/chalmers/runs/m3_unified_carrier_pi/01_carrier_pi_core_and_descent_fugu_ultra/attempt_00/rendered_prompt.json",
+          "prompt_sha256": "d606d25cbe13a5c8fdc201b69645b1e47119a99feb454f8edef56f32269e6c8d",
+          "raw_output_relpath": "experiments/chalmers/runs/m3_unified_carrier_pi/01_carrier_pi_core_and_descent_fugu_ultra/attempt_00/raw_output.txt",
+          "raw_output_sha256": "05be8f915320893298bd1e3520fb3b9fe719a96e3b151b1acaea9cdb4382ca90",
+          "response_relpath": "experiments/chalmers/runs/m3_unified_carrier_pi/01_carrier_pi_core_and_descent_fugu_ultra/attempt_00/response.json",
+          "response_sha256": "43868591d20fadfa2eb955ec629846c07d80020dd92ccf522c7e1736e80316b3",
+          "telemetry": {
+            "input_tokens": 4316,
+            "output_tokens": 4395,
+            "reasoning_tokens": 1261,
+            "orchestration_input_tokens": 30970,
+            "orchestration_output_tokens": 25092,
+            "total_tokens": 8711
+          },
+          "verification": {
+            "passed": true,
+            "checked_theorems": [
+              "UM06A.pi_concrete_inhabited_and_well_typed",
+              "UM06A.four_shadows_share_local_global_obstruction",
+              "UM06A.obstructions_use_stripped_local_projections"
+            ],
+            "axiom_census": {
+              "UM06A.four_shadows_share_local_global_obstruction": [
+                "propext"
+              ],
+              "UM06A.obstructions_use_stripped_local_projections": [
+                "propext"
+              ],
+              "UM06A.pi_concrete_inhabited_and_well_typed": [
+                "propext"
+              ]
+            },
+            "zero_float_ast_ok": true,
+            "diagnostics": "OK"
+          }
+        }
+      ]
+    },
+    {
+      "packet_id": "02_cross_shadow_noninterference_astra",
+      "milestone": "M3",
+      "role": "proposer",
+      "provider": "openai",
+      "model": "gpt-6.2-astra",
+      "status": "VERIFIED",
+      "final_attempt_index": 1,
+      "response_id": "resp_095de8b55192acd4006b04e51ad12887d2a19697373df7bd4c",
+      "prompt_sha256": "8bbf43340f38ca4fd747e5e006b1b9e699fb7395670f6bd69d8c11eaac30cf8a",
+      "raw_output_sha256": "f844bdfc2a6964152d206f661391431d5305b74a87353e2e7f3b3b11c7d8d289",
+      "attempts": [
+        {
+          "attempt_index": 0,
+          "response_id": "resp_06ca4a3dd321a3b6006b04e3e5053487d2a9b1c9a4496915c1",
+          "prompt_relpath": "experiments/chalmers/runs/m3_unified_carrier_pi/02_cross_shadow_noninterference_astra/attempt_00/rendered_prompt.json",
+          "prompt_sha256": "2c1b02490efae93296f2de045c27ea08abfa95da277c7dab170ea477d00ce102",
+          "raw_output_relpath": "experiments/chalmers/runs/m3_unified_carrier_pi/02_cross_shadow_noninterference_astra/attempt_00/raw_output.txt",
+          "raw_output_sha256": "1b30346185c86de7aebaab760649580b114ab6ac6426ab35ed317da9dd3157de",
+          "response_relpath": "experiments/chalmers/runs/m3_unified_carrier_pi/02_cross_shadow_noninterference_astra/attempt_00/response.json",
+          "response_sha256": "5831c2c87691976a82587d0c9c18ee1381417f33f7f09225934a63864d6ee96d",
+          "telemetry": {
+            "input_tokens": 1156,
+            "output_tokens": 16292,
+            "reasoning_tokens": 14147,
+            "orchestration_input_tokens": 0,
+            "orchestration_output_tokens": 0,
+            "total_tokens": 17448
+          },
+          "verification": {
+            "passed": false,
+            "checked_theorems": [
+              "mind_locus_write_preserves_qm_nosignaling",
+              "local_frame_regauging_preserves_qm_visibility_and_mind_trace",
+              "ghz_and_reflective_separation_coexist_on_pi"
+            ],
+            "axiom_census": {},
+            "zero_float_ast_ok": true,
+            "diagnostics": "C:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_tb4y62zi\\ProposalProbe.lean:32:12: error: Application type mismatch: The argument\n  v\nhas type\n  Lean.TSyntax `ident\nbut is expected to have type\n  Lean.TSyntax [`Lean.Parser.Tactic.simpStar, `Lean.Parser.Tactic.simpErase, `Lean.Parser.Tactic.simpLemma]\nin the application\n  v.raw\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_tb4y62zi\\ProposalProbe.lean:32:16: error: Application type mismatch: The argument\n  u\nhas type\n  Lean.TSyntax `ident\nbut is expected to have type\n  Lean.TSyntax [`Lean.Parser.Tactic.simpStar, `Lean.Parser.Tactic.simpErase, `Lean.Parser.Tactic.simpLemma]\nin the application\n  u.raw\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_tb4y62zi\\ProposalProbe.lean:33:12: error: Application type mismatch: The argument\n  v\nhas type\n  Lean.TSyntax `ident\nbut is expected to have type\n  Lean.TSyntax [`Lean.Parser.Tactic.simpStar, `Lean.Parser.Tactic.simpErase, `Lean.Parser.Tactic.simpLemma]\nin the application\n  v.raw\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_tb4y62zi\\ProposalProbe.lean:33:16: error: Application type mismatch: The argument\n  u\nhas type\n  Lean.TSyntax `ident\nbut is expected to have type\n  Lean.TSyntax [`Lean.Parser.Tactic.simpStar, `Lean.Parser.Tactic.simpErase, `Lean.Parser.Tactic.simpLemma]\nin the application\n  u.raw\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_tb4y62zi\\ProposalProbe.lean:34:17: error: Application type mismatch: The argument\n  v\nhas type\n  Lean.TSyntax `ident\nbut is expected to have type\n  Lean.TSyntax [`Lean.Parser.Tactic.simpStar, `Lean.Parser.Tactic.simpErase, `Lean.Parser.Tactic.simpLemma]\nin the application\n  v.raw\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_tb4y62zi\\ProposalProbe.lean:34:21: error: Application type mismatch: The argument\n  u\nhas type\n  Lean.TSyntax `ident\nbut is expected to have type\n  Lean.TSyntax [`Lean.Parser.Tactic.simpStar, `Lean.Parser.Tactic.simpErase, `Lean.Parser.Tactic.simpLemma]\nin the application\n  u.raw\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_tb4y62zi\\ProposalProbe.lean:45:4: error: Tactic `_private._stdin.0.tacticPiStable_Across_` has not been implemented\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_tb4y62zi\\ProposalProbe.lean:47:4: error: Tactic `_private._stdin.0.tacticPiStable_Across_` has not been implemented\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_tb4y62zi\\ProposalProbe.lean:48:4: error: Tactic `_private._stdin.0.tacticPiStable_Across_` has not been implemented\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_tb4y62zi\\ProposalProbe.lean:58:4: error: Tactic `_private._stdin.0.tacticPiStable_Across_` has not been implemented\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_tb4y62zi\\ProposalProbe.lean:59:4: error: Tactic `_private._stdin.0.tacticPiStable_Across_` has not been implemented\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_tb4y62zi\\ProposalProbe.lean:60:4: error: Tactic `_private._stdin.0.tacticPiStable_Across_` has not been implemented\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_tb4y62zi\\ProposalProbe.lean:61:4: error: Tactic `_private._stdin.0.tacticPiStable_Across_` has not been implemented\n'mind_locus_write_preserves_qm_nosignaling' depends on axioms: [propext, sorryAx]\n'local_frame_regauging_preserves_qm_visibility_and_mind_trace' depends on axioms: [propext, sorryAx]\n'ghz_and_reflective_separation_coexist_on_pi' depends on axioms: [propext]"
+          }
+        },
+        {
+          "attempt_index": 1,
+          "response_id": "resp_095de8b55192acd4006b04e51ad12887d2a19697373df7bd4c",
+          "prompt_relpath": "experiments/chalmers/runs/m3_unified_carrier_pi/02_cross_shadow_noninterference_astra/attempt_01/rendered_prompt.json",
+          "prompt_sha256": "8bbf43340f38ca4fd747e5e006b1b9e699fb7395670f6bd69d8c11eaac30cf8a",
+          "raw_output_relpath": "experiments/chalmers/runs/m3_unified_carrier_pi/02_cross_shadow_noninterference_astra/attempt_01/raw_output.txt",
+          "raw_output_sha256": "f844bdfc2a6964152d206f661391431d5305b74a87353e2e7f3b3b11c7d8d289",
+          "response_relpath": "experiments/chalmers/runs/m3_unified_carrier_pi/02_cross_shadow_noninterference_astra/attempt_01/response.json",
+          "response_sha256": "dcd114674b85afa87a03ba0cd6d7555d0f7e6b4d8bce4bbc8cba76fa3d64e699",
+          "telemetry": {
+            "input_tokens": 4182,
+            "output_tokens": 5603,
+            "reasoning_tokens": 3449,
+            "orchestration_input_tokens": 0,
+            "orchestration_output_tokens": 0,
+            "total_tokens": 9785
+          },
+          "verification": {
+            "passed": true,
+            "checked_theorems": [
+              "mind_locus_write_preserves_qm_nosignaling",
+              "local_frame_regauging_preserves_qm_visibility_and_mind_trace",
+              "ghz_and_reflective_separation_coexist_on_pi"
+            ],
+            "axiom_census": {
+              "ghz_and_reflective_separation_coexist_on_pi": [
+                "propext"
+              ],
+              "local_frame_regauging_preserves_qm_visibility_and_mind_trace": [
+                "propext"
+              ],
+              "mind_locus_write_preserves_qm_nosignaling": [
+                "propext"
+              ]
+            },
+            "zero_float_ast_ok": true,
+            "diagnostics": "OK"
+          }
+        }
+      ]
+    },
+    {
+      "packet_id": "03_n2_terms_drop_obstructions_fugu_max",
+      "milestone": "M3",
+      "role": "opponent",
+      "provider": "fugu",
+      "model": "fugu-max",
+      "status": "VERIFIED",
+      "final_attempt_index": 1,
+      "response_id": "resp-c2f0f6b83089",
+      "prompt_sha256": "89eee91e7127d6f763de266b9348b6ece1f079df8546fa7cb5c8c16192fc89cf",
+      "raw_output_sha256": "ceadb3331caeae1443d70ee014d895ed8429df8ffaf8ae49c8e1f255f79efd52",
+      "attempts": [
+        {
+          "attempt_index": 0,
+          "response_id": "resp-25f30bf48d8f",
+          "prompt_relpath": "experiments/chalmers/runs/m3_unified_carrier_pi/03_n2_terms_drop_obstructions_fugu_max/attempt_00/rendered_prompt.json",
+          "prompt_sha256": "7b63496b8f6c912b202394ad7c011a6438a4c55585e40e8626566214d12d6137",
+          "raw_output_relpath": "experiments/chalmers/runs/m3_unified_carrier_pi/03_n2_terms_drop_obstructions_fugu_max/attempt_00/raw_output.txt",
+          "raw_output_sha256": "02245cc957738922bdde3d629fdb910c6a39e10558a5569e06b9d935e094d178",
+          "response_relpath": "experiments/chalmers/runs/m3_unified_carrier_pi/03_n2_terms_drop_obstructions_fugu_max/attempt_00/response.json",
+          "response_sha256": "55bebdec005ac60b3e19b5b5bac7fd47bf0e135b7e590af4c928d137ce2d296e",
+          "telemetry": {
+            "input_tokens": 1909,
+            "output_tokens": 36003,
+            "reasoning_tokens": 30311,
+            "orchestration_input_tokens": 0,
+            "orchestration_output_tokens": 0,
+            "total_tokens": 37912
+          },
+          "verification": {
+            "passed": false,
+            "checked_theorems": [
+              "N2TermsErasure.drop_qm_phase_collapses_to_local_ceiling",
+              "N2TermsErasure.drop_sr_causal_collapses_proper_time_asymmetry",
+              "N2TermsErasure.erase_gr_connection_loses_holonomy_and_readout_recovery",
+              "N2TermsErasure.drop_mind_locus_write_collapses_freshness_retention",
+              "N2TermsErasure.n2_no_terms_free_all_shadow_isomorphism"
+            ],
+            "axiom_census": {},
+            "zero_float_ast_ok": true,
+            "diagnostics": "C:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_7hisz24n\\ProposalProbe.lean:138:13: error: invalid 'by' tactic, expected type has not been provided\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_7hisz24n\\ProposalProbe.lean:313:13: error: invalid 'by' tactic, expected type has not been provided\n'N2TermsErasure.drop_qm_phase_collapses_to_local_ceiling' does not depend on any axioms\n'N2TermsErasure.drop_sr_causal_collapses_proper_time_asymmetry' does not depend on any axioms\n'N2TermsErasure.erase_gr_connection_loses_holonomy_and_readout_recovery' depends on axioms: [propext, sorryAx]\n'N2TermsErasure.drop_mind_locus_write_collapses_freshness_retention' does not depend on any axioms\n'N2TermsErasure.n2_no_terms_free_all_shadow_isomorphism' depends on axioms: [propext, sorryAx]"
+          }
+        },
+        {
+          "attempt_index": 1,
+          "response_id": "resp-c2f0f6b83089",
+          "prompt_relpath": "experiments/chalmers/runs/m3_unified_carrier_pi/03_n2_terms_drop_obstructions_fugu_max/attempt_01/rendered_prompt.json",
+          "prompt_sha256": "89eee91e7127d6f763de266b9348b6ece1f079df8546fa7cb5c8c16192fc89cf",
+          "raw_output_relpath": "experiments/chalmers/runs/m3_unified_carrier_pi/03_n2_terms_drop_obstructions_fugu_max/attempt_01/raw_output.txt",
+          "raw_output_sha256": "ceadb3331caeae1443d70ee014d895ed8429df8ffaf8ae49c8e1f255f79efd52",
+          "response_relpath": "experiments/chalmers/runs/m3_unified_carrier_pi/03_n2_terms_drop_obstructions_fugu_max/attempt_01/response.json",
+          "response_sha256": "6059396f822daf7a2bacbcd11cf98890cc46423941d9f38b813b75f5942720d0",
+          "telemetry": {
+            "input_tokens": 4315,
+            "output_tokens": 4901,
+            "reasoning_tokens": 561,
+            "orchestration_input_tokens": 0,
+            "orchestration_output_tokens": 0,
+            "total_tokens": 9216
+          },
+          "verification": {
+            "passed": true,
+            "checked_theorems": [
+              "N2TermsErasure.drop_qm_phase_collapses_to_local_ceiling",
+              "N2TermsErasure.drop_sr_causal_collapses_proper_time_asymmetry",
+              "N2TermsErasure.erase_gr_connection_loses_holonomy_and_readout_recovery",
+              "N2TermsErasure.drop_mind_locus_write_collapses_freshness_retention",
+              "N2TermsErasure.n2_no_terms_free_all_shadow_isomorphism"
+            ],
+            "axiom_census": {
+              "N2TermsErasure.drop_mind_locus_write_collapses_freshness_retention": [],
+              "N2TermsErasure.drop_qm_phase_collapses_to_local_ceiling": [],
+              "N2TermsErasure.drop_sr_causal_collapses_proper_time_asymmetry": [],
+              "N2TermsErasure.erase_gr_connection_loses_holonomy_and_readout_recovery": [
+                "propext"
+              ],
+              "N2TermsErasure.n2_no_terms_free_all_shadow_isomorphism": [
+                "propext"
+              ]
+            },
+            "zero_float_ast_ok": true,
+            "diagnostics": "OK"
+          }
+        }
+      ]
+    },
+    {
+      "packet_id": "04_kraus_stochastic_dark_copy_lift_sol",
+      "milestone": "M3",
+      "role": "opponent",
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "status": "VERIFIED",
+      "final_attempt_index": 0,
+      "response_id": "resp_0b5db8d5c6ca2275016b04e3e4f57087d29d2364bf949168e2",
+      "prompt_sha256": "a46c25407be4db78a2e4b3444f0b21c237625d6c1cfb32869e9a48d8ff62a30b",
+      "raw_output_sha256": "a05d192ca6d0ffeee016bffd6e4a76b857787bc795e00cd119b1726ea695e55f",
+      "attempts": [
+        {
+          "attempt_index": 0,
+          "response_id": "resp_0b5db8d5c6ca2275016b04e3e4f57087d29d2364bf949168e2",
+          "prompt_relpath": "experiments/chalmers/runs/m3_unified_carrier_pi/04_kraus_stochastic_dark_copy_lift_sol/attempt_00/rendered_prompt.json",
+          "prompt_sha256": "a46c25407be4db78a2e4b3444f0b21c237625d6c1cfb32869e9a48d8ff62a30b",
+          "raw_output_relpath": "experiments/chalmers/runs/m3_unified_carrier_pi/04_kraus_stochastic_dark_copy_lift_sol/attempt_00/raw_output.txt",
+          "raw_output_sha256": "a05d192ca6d0ffeee016bffd6e4a76b857787bc795e00cd119b1726ea695e55f",
+          "response_relpath": "experiments/chalmers/runs/m3_unified_carrier_pi/04_kraus_stochastic_dark_copy_lift_sol/attempt_00/response.json",
+          "response_sha256": "4c9cb6ec742ab955782662f79a67a455b5a5e6df3a27d6d34504ada26d3adb16",
+          "telemetry": {
+            "input_tokens": 586,
+            "output_tokens": 12997,
+            "reasoning_tokens": 8761,
+            "orchestration_input_tokens": 0,
+            "orchestration_output_tokens": 0,
+            "total_tokens": 13583
+          },
+          "verification": {
+            "passed": true,
+            "checked_theorems": [
+              "Gap517.pi_kraus_product_lift_preserves_all_branch_weights",
+              "Gap517.pi_kraus_factors_iff_full_selective_trace_invariant",
+              "Gap517.pi_kraus_event_factors_iff_event_invariant",
+              "Gap517.pi_kraus_example_factors"
+            ],
+            "axiom_census": {
+              "Gap517.pi_kraus_event_factors_iff_event_invariant": [],
+              "Gap517.pi_kraus_example_factors": [
+                "propext"
+              ],
+              "Gap517.pi_kraus_factors_iff_full_selective_trace_invariant": [],
+              "Gap517.pi_kraus_product_lift_preserves_all_branch_weights": []
+            },
+            "zero_float_ast_ok": true,
+            "diagnostics": "OK"
+          }
+        }
+      ]
+    },
+    {
+      "packet_id": "05_m3_hygiene_and_sync_luna",
+      "milestone": "M3",
+      "role": "hygiene",
+      "provider": "openai",
+      "model": "gpt-5.4-mini",
+      "status": "VERIFIED",
+      "final_attempt_index": 0,
+      "response_id": "resp_082bbd13fc972a1e016b04e3e4f5f087d282bd7ba9738ff085",
+      "prompt_sha256": "37ef0f92e8630d9df48ffe9b6095dbb927784911aed763ead48ad5501d5c6cd1",
+      "raw_output_sha256": "fe1c5e418eadd24fef97fae10735b4058a07600c54dd9f3c59a7167483ff55ac",
+      "attempts": [
+        {
+          "attempt_index": 0,
+          "response_id": "resp_082bbd13fc972a1e016b04e3e4f5f087d282bd7ba9738ff085",
+          "prompt_relpath": "experiments/chalmers/runs/m3_unified_carrier_pi/05_m3_hygiene_and_sync_luna/attempt_00/rendered_prompt.json",
+          "prompt_sha256": "37ef0f92e8630d9df48ffe9b6095dbb927784911aed763ead48ad5501d5c6cd1",
+          "raw_output_relpath": "experiments/chalmers/runs/m3_unified_carrier_pi/05_m3_hygiene_and_sync_luna/attempt_00/raw_output.txt",
+          "raw_output_sha256": "fe1c5e418eadd24fef97fae10735b4058a07600c54dd9f3c59a7167483ff55ac",
+          "response_relpath": "experiments/chalmers/runs/m3_unified_carrier_pi/05_m3_hygiene_and_sync_luna/attempt_00/response.json",
+          "response_sha256": "adbc06bf8b94f59c4581f65f676c57386b80548cfca5c7e30b0e2bdd5644df33",
+          "telemetry": {
+            "input_tokens": 420,
+            "output_tokens": 1187,
+            "reasoning_tokens": 67,
+            "orchestration_input_tokens": 0,
+            "orchestration_output_tokens": 0,
+            "total_tokens": 1607
+          },
+          "verification": {
+            "passed": true,
+            "checked_theorems": [],
+            "axiom_census": {},
+            "zero_float_ast_ok": true,
+            "diagnostics": "SCHEMA_AND_AST_OK"
+          }
+        }
+      ]
+    }
+  ]
+}

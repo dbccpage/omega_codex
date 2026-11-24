@@ -44,11 +44,69 @@ A third occupant **omitted by both parties** leaves this exact input intact. Ome
 
 The practical case for OmegaOne is a small rulebook two parties can replay without installing a theorem prover. This prototype interprets three judgments. Lean and Agda can already express the terms that matter here. A case for a larger kernel would need a specific additional judgment, an operational example that needs it, and a soundness comparison with the existing hosts. [OWE-01 and the cost of the host](../../../atlas/reconstruction_steps.tsv) · [Fugu question](fugu_prompt.md)
 
-With the registered Lean module built, the following commands replay the three tracks. Run the Agda command from a temporary copy if the generated interface file should stay outside the checkout.
+With the registered Lean modules built, the following commands replay all checks. Run the Agda commands from a temporary copy if the generated interface files should stay outside the checkout.
 
 ```sh
 python experiments/grade5_campaign/omegaone/replay.py
+python experiments/grade5_campaign/omegaone/replay_paths.py
+python experiments/grade5_campaign/omegaone/replay_subst.py
 (cd experiments/grade5_campaign/omegaone && agda --no-libraries --safe --without-K OmegaOne.agda)
 (cd experiments/grade5_campaign/omegaone && agda --no-libraries --safe --cubical TruncatedEdge.agda)
 z3 experiments/grade5_campaign/omegaone/support.smt2
 ```
+
+## Path equality and the two-sided inverse criterion (`OmegaOnePaths`)
+
+Starting from the local endpoint judgment $a : \mathrm{End}(e)$ (`IsEnd p n`), the next judgment asks whether two parallel paths on an agreed edge count as the same arrow. In [roundtrip.json](roundtrip.json), both sheets agree on the edge between `3` and `8` (in opposite orders) and compare the round trip `[3, 8, 3]` against the empty path `[3]`:
+
+| Reading supplied in the receipt | Arrow equality rule | Verdict on `[3, 8, 3]` vs `[3]` |
+| --- | --- | --- |
+| `endpoint` | All licensed paths with the same start and end agree. | `equal` |
+| `history` | Two licensed paths agree when their sequences of visited endpoint names agree. | `different` |
+| Reading omitted | No comparison rule is supplied. | `refused` |
+
+- **Lean 4.33.0 ([OmegaOnePaths.lean](../../../lean4/WitnessedDifference/OmegaOnePaths.lean)).** `historyCategory` (over `FinitePath`) and `endpointCategory` (`Nonempty (FinitePath R x y)`) both satisfy identity and associativity laws, with `forget_id`, `forget_comp`, and the free-category universal property (`extend_comp`, `extend_unique`). `endpoint_reading_iff` checks that an arbitrary target category $C$ interpreting the outward crossing as $f : A \to B$ and the return crossing as $g : B \to A$ factors through the endpoint reading if and only if $g \circ f = 1_A \wedge f \circ g = 1_B$. `u0_roundTrip` specializes the round-trip separation to every repository `U0`, and `accepted_edge_test` bridges every accepted `edge` sheet pair. Eight of the ten audited declarations report no axioms (`[]`), `sheets_agree_on_end_type` reports `[propext]`, and `accepted_edge_test` reports `[propext, Quot.sound]` (zero `Classical.choice`, zero `sorryAx`).
+- **Executable checker & differential replay ([omega_paths.py](omega_paths.py), [replay_paths.lean](replay_paths.lean), [replay_paths.py](replay_paths.py)).** Live Lean and Python agree entry-for-entry across `146,410` mixed inputs (`48` equal, `16` different, `146,346` refused) and `4,360` valid parallel paths (`2,312` equal, `2,048` different, `0` refused), plus `15` named controls, matching [replay_paths.sha256](replay_paths.sha256) (`8e46590045fa2243aad5713353fae82209b7883fd52d50471be638f9463c31bf`).
+
+```sh
+python experiments/grade5_campaign/omegaone/omega_paths.py < experiments/grade5_campaign/omegaone/roundtrip.json
+```
+
+## Substitution along a witnessed renaming (`OmegaOneSubstitution`)
+
+The next kernel milestone transports derivations between presentations along an agreed renaming map $\sigma$ recorded on both sheets (for example, `3 ↦ a, 8 ↦ b` in [subst_valid.json](subst_valid.json), versus the endpoint-merging renaming `3 ↦ a, 8 ↦ a` in [subst_merge.json](subst_merge.json)).
+
+- **Lean 4.33.0 ([OmegaOneSubstitution.lean](../../../lean4/WitnessedDifference/OmegaOneSubstitution.lean)).** Core theorems are parametric over arbitrary name types $\alpha \to \beta$:
+  - `mapEnd_surjective`, `mapEnd_injective_iff`, `invEnd_left`, and `invEnd_right` show endpoint membership $a : \mathrm{End}(e)$ transports as a computable bijection if and only if $\sigma(p_1) \neq \sigma(p_2)$.
+  - `mapPath_nil`, `mapPath_append`, `mapPath_id`, `mapPath_comp`, `mapPath_eq_extend`, `mapPath_injective`, `mapEndpoint_iff`, `endpoint_reading_pullback_iff`, and `renamed_roundTrip_readings` show path identities, composition, the endpoint reading (with its two-sided criterion), and the history reading (path distinctness) all survive any non-merging renaming.
+  - On `OmegaOneHandoff.Sheet` (`Nat → Nat`), `rename_mark_preserved` shows `mark` always survives, `rename_edge_iff` and `rename_whole_iff` prove `edge` and `whole` survive if and only if $\sigma(p_1) \neq \sigma(p_2)$, `verdict_invariant_under_rename` proves executable path-comparison invariance for all licensed paths under non-merging renamings, and `merging_rename_failure_diagnosis` proves that when $\sigma(p_1) = \sigma(p_2)$, `mark`, `IsEnd`, and `ExactRoster` still hold while `edge`, endpoint distinctness, irreflexive crossings `IrreflAlong`, and `pathVerdict` fail.
+  - `witness_38_to_ab` and `witness_38_to_aa_merge` instantiate `Nat → String` directly on `(3, 8) ↦ ("a", "b")` and `(3, 8) ↦ ("a", "a")`. Fifteen of the twenty-one audited declarations report no axioms (`[]`), and the six `OmegaOneHandoff.Sheet` bridge theorems report `[propext, Quot.sound]` (zero `Classical.choice`, zero `sorryAx`).
+- **Executable checker & differential replay ([omega_subst.py](omega_subst.py), [replay_subst.lean](replay_subst.lean), [replay_subst.py](replay_subst.py)).** `omega_subst.py` reports per-judgment statuses and `first_failed_judgment`. Live Lean and Python agree entry-for-entry across `10,890` cases over `30` panels (both verdict and exact failure code), plus `14` named controls (including string targets `"a","b"` and `"a","a"` and singleton-path isolation `[3]` vs `[3]`), matching [replay_subst.sha256](replay_subst.sha256) (`77480ec0cfd09962fd3edbf7c7a83fb18103c270ad4bfa6ece436290217b3ed0`).
+
+```sh
+python experiments/grade5_campaign/omegaone/omega_subst.py < experiments/grade5_campaign/omegaone/subst_valid.json
+python experiments/grade5_campaign/omegaone/omega_subst.py < experiments/grade5_campaign/omegaone/subst_merge.json
+```
+
+### Correspondence and term-ablation framing
+
+- **Adequate representation vs. tracking (DeDeo & Duede, arXiv:2603.13680v2).** In `U0`, `swap (swap x) = x` establishes that crossing twice returns to the same endpoint, yet `endpoint_reading_iff` shows arrow equality requires the stronger two-sided equations $g \circ f = 1_A \wedge f \circ g = 1_B$. Similarly, under a merging renaming `3 ↦ a, 8 ↦ a`, weaker surrogate judgments (`mark`, `IsEnd`, `ExactRoster`) still pass while `endpoint_distinctness` fails.
+- **Complementary term ablation (Fan & DeDeo, arXiv:2604.22519v1).** Holding the witnessed sheets fixed (`[3, 8]` / `[8, 3]`) and varying one declared term of agreement flips specific judgments reproducibly in standalone Python and Lean 4.33.0 core:
+
+| Varied term | `mark` | `End(e)` | `endpoint_distinctness` | `left` steps | `right` steps | Verdict / first failure |
+| --- | --- | --- | --- | --- | --- | --- |
+| Baseline (`[3,8,3]` vs `[3]`), `reading = endpoint` | pass | pass | pass | pass | pass | `equal` |
+| Baseline (`[3,8,3]` vs `[3]`), `reading = history` | pass | pass | pass | pass | pass | `different` |
+| Baseline (`[3,8,3]` vs `[3]`), `reading` omitted | pass | pass | pass | pass | pass | `refused` (`reading_omitted`) |
+| Valid renaming `3↦a, 8↦b` (`[3,8,3]` vs `[3]`), `endpoint` | pass | pass | pass | pass | pass | `equal` |
+| Valid renaming `3↦a, 8↦b` (`[3,8,3]` vs `[3]`), `history` | pass | pass | pass | pass | pass | `different` |
+| Merging renaming `3↦a, 8↦a` (`[3,8,3]` vs `[3]`), `history` | pass | pass | **fail** | **fail** | pass | `refused` (`endpoint_distinctness`) |
+| Merging renaming `3↦a, 8↦a` (`[3]` vs `[3]`), `history` | pass | pass | **fail** | pass | pass | `refused` (`endpoint_distinctness`) |
+| Unagreed renaming across sheets (`3↦a,8↦b` vs `3↦b,8↦a`) | pass | — | — | — | — | `refused` (`renaming_sheet_mismatch`) |
+
+### Claim Hygiene Summary
+
+1. **What this supports:** Within Lean 4.33.0 core (with zero `Classical.choice` and zero `sorryAx`) and the standalone Python checkers, `OmegaOnePaths` and `OmegaOneSubstitution` verify the free-category path extension, the two-sided inverse criterion for endpoint readings, universal preservation of `mark`/`edge`/`whole`/endpoint membership/composition/both readings under non-merging renamings, exact failure localization (`endpoint_distinctness`, and `left_path_steps` on non-trivial paths) under merging renamings, and exact finite Lean/Python agreement across `30,000 + 150,770 + 10,890` differential replay cases.
+2. **What this does not support:** These checks do not authenticate physical senders, derive elapsed time or physical kinematics, prove global coverage of an external carrier without an independent total faithful interpretation, prove general refinement of Python's JSON parser in Lean, or promote any claim to a DAG node.
+3. **Narrowest defensible claim:** On two agreed edge sheets, arrow equality turns on the declared comparison term (`endpoint` vs `history`) and presentation transport turns on agreed non-merging endpoint renaming ($\sigma(p_1) \neq \sigma(p_2)$); weakening either term changes the exact checked judgment shown in Lean and Python.
+4. **Next test needed:** Extend witnessed renaming from a single agreed edge to a multi-edge presentation (two edges sharing a vertex) to test whether local non-merging on each edge suffices or whether global vertex-overlap coherence is an additional required term.

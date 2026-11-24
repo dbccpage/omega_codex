@@ -1,0 +1,9 @@
+{
+  "sheets": [
+    {"scope": 7, "frame": [60, 62], "edge": [3, 8]},
+    {"scope": 7, "frame": [60, 62], "edge": [8, 3]}
+  ],
+  "reading": "history",
+  "left": [3, 8, 3],
+  "right": [3]
+}

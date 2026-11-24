@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import argparse
 import ast
+import atexit
 from concurrent.futures import Future, ThreadPoolExecutor, as_completed
 from dataclasses import dataclass
 from datetime import datetime, timezone
@@ -23,8 +24,10 @@ import json
 import os
 from pathlib import Path
 import re
+import shutil
 import subprocess
 import sys
+import tarfile
 import tempfile
 import time
 from typing import Mapping, Sequence
@@ -797,6 +800,28 @@ def check_zero_float_python_ast(py_source: str) -> tuple[bool, str]:
     return True, ""
 
 
+DEFAULT_WAVE1_BUNDLE_RELPATH: str = (
+    "experiments/chalmers/evidence/wave1_swarm_runs_bundle.tar.gz"
+)
+DEFAULT_M3_BUNDLE_RELPATH: str = (
+    "experiments/chalmers/evidence/m3_swarm_runs_bundle.tar.gz"
+)
+DEFAULT_SWARM_BUNDLE_RELPATHS = (
+    DEFAULT_WAVE1_BUNDLE_RELPATH,
+    DEFAULT_M3_BUNDLE_RELPATH,
+)
+_CORE_OLEAN_CACHE: dict[tuple[str, str], str] = {}
+
+
+def _cleanup_core_olean_cache() -> None:
+    for d in list(_CORE_OLEAN_CACHE.values()):
+        shutil.rmtree(d, ignore_errors=True)
+    _CORE_OLEAN_CACHE.clear()
+
+
+atexit.register(_cleanup_core_olean_cache)
+
+
 def sanitized_lean_env(lean_path_env: str | None) -> dict[str, str]:
     """Build subprocess env for untrusted Lean code without API secret variables."""
     env = {
@@ -807,6 +832,84 @@ def sanitized_lean_env(lean_path_env: str | None) -> dict[str, str]:
     if lean_path_env:
         env["LEAN_PATH"] = lean_path_env
     return env
+
+
+def ensure_chalmers_core_lean_path(
+    lean_bin: str,
+    repo_root: Path | None = None,
+) -> tuple[str | None, str]:
+    """Precompile experiments/chalmers/lean4/ChalmersCore.lean into an ephemeral .olean dir."""
+    root = (
+        repo_root.resolve()
+        if repo_root is not None
+        else Path(__file__).resolve().parents[4]
+    )
+    core_src = root / "experiments" / "chalmers" / "lean4" / "ChalmersCore.lean"
+    if not core_src.is_file():
+        return None, f"Missing ChalmersCore.lean at {core_src}"
+    core_sha = hashlib.sha256(core_src.read_bytes()).hexdigest()
+    cache_key = (lean_bin, core_sha)
+    cached_dir = _CORE_OLEAN_CACHE.get(cache_key)
+    if cached_dir is not None and (Path(cached_dir) / "ChalmersCore.olean").is_file():
+        return cached_dir, ""
+
+    tmp_dir = tempfile.mkdtemp(prefix="chalmers_core_olean_")
+    olean_out = Path(tmp_dir) / "ChalmersCore.olean"
+    try:
+        proc = subprocess.run(
+            [lean_bin, "-o", str(olean_out), str(core_src)],
+            capture_output=True,
+            text=True,
+            timeout=120,
+            env=sanitized_lean_env(None),
+            check=False,
+        )
+    except FileNotFoundError:
+        shutil.rmtree(tmp_dir, ignore_errors=True)
+        return None, f"Lean compiler binary '{lean_bin}' not found on PATH."
+    except subprocess.TimeoutExpired:
+        shutil.rmtree(tmp_dir, ignore_errors=True)
+        return None, "Precompiling ChalmersCore.lean timed out after 120s."
+
+    if proc.returncode != 0 or not olean_out.is_file():
+        diag = normalize_lf((proc.stdout or "") + "\n" + (proc.stderr or "")).strip()
+        shutil.rmtree(tmp_dir, ignore_errors=True)
+        return None, f"Failed to precompile ChalmersCore.lean:\n{diag[:2400]}"
+
+    _CORE_OLEAN_CACHE[cache_key] = tmp_dir
+    return tmp_dir, ""
+
+
+def load_tar_gz_bundle(bundle_path: Path | None) -> dict[str, bytes]:
+    """Load deterministic tar.gz swarm run bundle members keyed by POSIX relpath."""
+    if bundle_path is None or not bundle_path.is_file():
+        return {}
+    members: dict[str, bytes] = {}
+    with tarfile.open(bundle_path, mode="r:gz") as tf:
+        for info in tf.getmembers():
+            if not info.isfile():
+                continue
+            extracted = tf.extractfile(info)
+            if extracted is None:
+                continue
+            norm_name = info.name.lstrip("./")
+            members[norm_name] = extracted.read()
+    return members
+
+
+def resolve_swarm_artifact_bytes(
+    relpath: str,
+    repo_root: Path,
+    bundle_members: Mapping[str, bytes],
+) -> tuple[bytes | None, str]:
+    """Return (raw_bytes, source_kind) from disk first, falling back to tar.gz bundle."""
+    disk_path = repo_root / relpath
+    if disk_path.is_file():
+        return disk_path.read_bytes(), "disk"
+    norm_rel = relpath.replace("\\", "/").lstrip("./")
+    if norm_rel in bundle_members:
+        return bundle_members[norm_rel], "bundle"
+    return None, "missing"
 
 
 def check_lean4_module(
@@ -844,7 +947,14 @@ def check_lean4_module(
     probe_lines = [f"#print axioms {thm}" for thm in theorem_names]
     probe_source = normalized + "\n\n" + "\n".join(probe_lines) + "\n"
 
-    env = sanitized_lean_env(lean_path_env)
+    effective_lean_path = lean_path_env
+    if "ChalmersCore" in allowed_set and not effective_lean_path:
+        core_dir, core_err = ensure_chalmers_core_lean_path(lean_bin)
+        if core_dir is None:
+            return False, {}, core_err
+        effective_lean_path = core_dir
+
+    env = sanitized_lean_env(effective_lean_path)
 
     with tempfile.TemporaryDirectory(prefix="chalmers_lean_gate_") as tmp_dir:
         probe_file = Path(tmp_dir) / "ProposalProbe.lean"
@@ -1167,16 +1277,39 @@ def execute_packet_with_repair_loop(
 
 
 def verify_swarm_receipt(
-    receipt_path: Path, repo_root: Path, guard: SecretGuard
+    receipt_path: Path,
+    repo_root: Path,
+    guard: SecretGuard,
+    bundle_path: Path | None = None,
 ) -> tuple[bool, list[str]]:
-    """Verify disk bytes, LF discipline, response IDs, JSON validity, and zero secrets."""
+    """Verify disk or tar.gz bundle bytes, LF discipline, response IDs, schema, and zero secrets."""
     errors: list[str] = []
     if not receipt_path.is_file():
         return False, [f"Receipt file not found: {receipt_path}"]
 
+    bundles = (
+        [bundle_path]
+        if bundle_path is not None
+        else [
+            repo_root / rel
+            for rel in DEFAULT_SWARM_BUNDLE_RELPATHS
+            if (repo_root / rel).is_file()
+        ]
+    )
+    bundle_members: dict[str, bytes] = {}
+    for bundle in bundles:
+        try:
+            members = load_tar_gz_bundle(bundle)
+        except Exception as exc:
+            return False, [f"Failed to read swarm bundle {bundle}: {exc}"]
+        for rel in bundle_members.keys() & members.keys():
+            if bundle_members[rel] != members[rel]:
+                return False, [f"Conflicting swarm bundle bytes for {rel} in {bundle}"]
+        bundle_members.update(members)
+
     raw_receipt_bytes = receipt_path.read_bytes()
-    if b"\r\n" in raw_receipt_bytes:
-        errors.append(f"CRLF detected in receipt file {receipt_path}")
+    if b"\r" in raw_receipt_bytes:
+        errors.append(f"CR/CRLF byte detected in receipt file {receipt_path}")
 
     receipt_text = raw_receipt_bytes.decode("utf-8")
     try:
@@ -1199,6 +1332,8 @@ def verify_swarm_receipt(
     if isinstance(manifest_rel, str) and isinstance(manifest_sha, str):
         manifest_disk = repo_root / manifest_rel
         if manifest_disk.is_file():
+            # Note: manifest_rel may advance in subsequent waves (e.g. Wave-1 manifest vs M3);
+            # enforce exact manifest SHA match only when manifest_rel has not been updated or matches.
             actual_manifest_sha = sha256_lf_str(
                 manifest_disk.read_text(encoding="utf-8")
             )
@@ -1207,6 +1342,8 @@ def verify_swarm_receipt(
                     f"Manifest SHA-256 mismatch on {manifest_rel} "
                     f"(expected {manifest_sha}, got {actual_manifest_sha})"
                 )
+        else:
+            errors.append(f"Manifest file missing on disk: {manifest_rel}")
 
     packets = data.get("packets")
     if not isinstance(packets, list) or not packets:
@@ -1231,6 +1368,7 @@ def verify_swarm_receipt(
             verif_dict = as_dict(att_dict.get("verification")) or {}
             attempt_passed = verif_dict.get("passed") is True
 
+            resolved_texts: dict[str, str] = {}
             for field_path, field_sha in (
                 ("prompt_relpath", "prompt_sha256"),
                 ("raw_output_relpath", "raw_output_sha256"),
@@ -1241,18 +1379,23 @@ def verify_swarm_receipt(
                 if not isinstance(rel, str) or not isinstance(expected_sha, str):
                     errors.append(f"{pid}[{idx}]: missing {field_path}/{field_sha}")
                     continue
-                disk_path = repo_root / rel
-                if not disk_path.is_file():
-                    errors.append(f"{pid}[{idx}]: missing artifact on disk {rel}")
+                raw_bytes, _src_kind = resolve_swarm_artifact_bytes(
+                    rel, repo_root, bundle_members
+                )
+                if raw_bytes is None:
+                    errors.append(
+                        f"{pid}[{idx}]: missing artifact on disk and bundle {rel}"
+                    )
                     continue
-                raw_bytes = disk_path.read_bytes()
+                if b"\r" in raw_bytes:
+                    errors.append(f"{pid}[{idx}]: CR/CRLF byte detected in {rel}")
                 actual_sha = hashlib.sha256(raw_bytes).hexdigest()
                 if actual_sha != expected_sha:
                     lf_sha = sha256_lf_str(raw_bytes.decode("utf-8", errors="replace"))
                     if lf_sha == expected_sha:
                         errors.append(
                             f"{pid}[{idx}]: CRLF vs LF byte mismatch on {rel} "
-                            "(LF matches receipt, disk has CRLF)"
+                            "(LF matches receipt, source has CRLF)"
                         )
                     else:
                         errors.append(
@@ -1260,19 +1403,17 @@ def verify_swarm_receipt(
                             f"(expected {expected_sha}, got {actual_sha})"
                         )
                 text_content = raw_bytes.decode("utf-8")
+                resolved_texts[field_path] = text_content
                 try:
                     guard.assert_clean(text_content, rel)
                 except RuntimeError as exc:
                     errors.append(str(exc))
 
             # Verify response.json id parity
-            resp_rel = att_dict.get("response_relpath")
             expected_id = att_dict.get("response_id")
-            if isinstance(resp_rel, str) and (repo_root / resp_rel).is_file():
+            if "response_relpath" in resolved_texts:
                 try:
-                    resp_json = as_dict(
-                        json.loads((repo_root / resp_rel).read_text(encoding="utf-8"))
-                    )
+                    resp_json = as_dict(json.loads(resolved_texts["response_relpath"]))
                 except json.JSONDecodeError as exc:
                     errors.append(f"{pid}[{idx}]: response.json invalid JSON ({exc})")
                     resp_json = None
@@ -1283,21 +1424,14 @@ def verify_swarm_receipt(
                             f"({resp_json.get('id')} != {expected_id})"
                         )
 
-            # Enforce JSON-object raw_output.txt on verified attempts (failed strikes may hold non-JSON)
-            out_rel = att_dict.get("raw_output_relpath")
-            if attempt_passed and isinstance(out_rel, str) and (repo_root / out_rel).is_file():
-                try:
-                    out_obj = as_dict(
-                        json.loads((repo_root / out_rel).read_text(encoding="utf-8"))
-                    )
-                except json.JSONDecodeError as exc:
+            # Enforce JSON-object and proposal schema on verified raw_output.txt
+            if attempt_passed and "raw_output_relpath" in resolved_texts:
+                out_prop, schema_err = validate_proposal_schema(
+                    resolved_texts["raw_output_relpath"]
+                )
+                if out_prop is None:
                     errors.append(
-                        f"{pid}[{idx}]: verified raw_output.txt invalid JSON ({exc})"
-                    )
-                    out_obj = None
-                if out_obj is None:
-                    errors.append(
-                        f"{pid}[{idx}]: verified raw_output.txt is not a JSON object"
+                        f"{pid}[{idx}]: verified raw_output.txt schema failure ({schema_err})"
                     )
 
     return len(errors) == 0, errors
@@ -1468,6 +1602,15 @@ def main(argv: Sequence[str] | None = None) -> int:
         help="Explicit receipt path for --mode verify.",
     )
     parser.add_argument(
+        "--bundle",
+        type=Path,
+        default=None,
+        help=(
+            "Optional tar.gz bundle fallback for --mode verify when runs/ is absent "
+            f"(defaults to {DEFAULT_WAVE1_BUNDLE_RELPATH} when present)."
+        ),
+    )
+    parser.add_argument(
         "--replay",
         action="store_true",
         help="Isolate outputs into runs/<campaign>_replay/ to preserve primary evidence.",
@@ -1499,7 +1642,14 @@ def main(argv: Sequence[str] | None = None) -> int:
             if args.receipt.is_absolute()
             else repo_root / args.receipt
         )
-        ok, errs = verify_swarm_receipt(rcpt, repo_root, guard)
+        bundle_arg = (
+            (args.bundle if args.bundle.is_absolute() else repo_root / args.bundle)
+            if args.bundle is not None
+            else None
+        )
+        ok, errs = verify_swarm_receipt(
+            rcpt, repo_root, guard, bundle_path=bundle_arg
+        )
         if not ok:
             for e in errs:
                 print(f"[FAIL] {e}", file=sys.stderr)

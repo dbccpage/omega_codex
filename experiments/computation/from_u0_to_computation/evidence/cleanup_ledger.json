@@ -1,0 +1,1949 @@
+{
+  "milestone": "M1",
+  "generated_at_utc": "2026-11-24T01:14:00Z",
+  "origin_main_sha": "d023168a7ae5dd27ca54a8a3a3f08b3fe89d5640",
+  "summary_counts": {
+    "worktrees_removed": 14,
+    "worktrees_pruned_or_verified_absent": 3,
+    "worktrees_preserved": 8,
+    "worktrees_created": 1,
+    "worktrees_post_total": 9,
+    "local_branches_pre_total": 200,
+    "local_branches_deleted": 171,
+    "local_branches_deleted_via_d": 150,
+    "local_branches_deleted_via_D": 21,
+    "local_branches_preserved": 29,
+    "local_branches_created": 1,
+    "local_branches_post_total": 30,
+    "remote_refs_pre_total": 14,
+    "remote_branches_deleted": 7,
+    "remote_refs_preserved": 7,
+    "remote_refs_post_total": 7,
+    "open_prs_count": 3
+  },
+  "removed_worktrees": [
+    {
+      "path": "C:/Users/a343o/.codex/worktrees/3ec1/omega_codex",
+      "sha": "429a35415080212b9cc6be43bb8ec418d56662be",
+      "branch": "refs/heads/codex/qm-path-integral-projection",
+      "action": "REMOVED",
+      "justification": "Clean, HEAD ancestor of origin/main (PR #507 merged); removed via git worktree remove (no --force)"
+    },
+    {
+      "path": "C:/Users/a343o/.codex/worktrees/5091/omega_codex",
+      "sha": "753265f6cb4bb30e7b029aafcdd4adbc9f59a1a0",
+      "branch": "detached",
+      "action": "REMOVED",
+      "justification": "Clean, detached HEAD ancestor of origin/main (PR #519 merged); removed via git worktree remove (no --force)"
+    },
+    {
+      "path": "C:/Users/a343o/.codex/worktrees/6fd4/omega_codex",
+      "sha": "858c6e12d60c8a2311cbe9c687799860455fcf4c",
+      "branch": "detached",
+      "action": "REMOVED",
+      "justification": "Clean, detached HEAD ancestor of origin/main (PR #459 merged); removed via git worktree remove (no --force)"
+    },
+    {
+      "path": "C:/Users/a343o/.codex/worktrees/atlas-515-integration/omega_codex",
+      "sha": "f9b085c5e57e29d7ab7733dd74dba42ed698ea95",
+      "branch": "refs/heads/codex/review-532",
+      "action": "REMOVED",
+      "justification": "Clean, HEAD ancestor of origin/main (PR #532 merged); removed via git worktree remove (no --force)"
+    },
+    {
+      "path": "C:/Users/a343o/.codex/worktrees/c3b9/omega_codex",
+      "sha": "c8f34250dbecbbf874fa3607fbe7fcb5a8b69c0e",
+      "branch": "detached",
+      "action": "REMOVED",
+      "justification": "Clean, detached HEAD ancestor of origin/main (PR #425 merged); removed via git worktree remove (no --force)"
+    },
+    {
+      "path": "C:/Users/a343o/.codex/worktrees/db07/omega_codex",
+      "sha": "dd49bc46ad0239e27ee3f5e761a0576c586af03c",
+      "branch": "detached",
+      "action": "REMOVED",
+      "justification": "Clean, detached HEAD ancestor of origin/main (PR #513 merged); removed via git worktree remove (no --force)"
+    },
+    {
+      "path": "C:/Users/a343o/.codex/worktrees/f6b7/omega_codex",
+      "sha": "dc646cae7cd56b3d05b6841a853d721386d43128",
+      "branch": "refs/heads/codex/review-515-atlas",
+      "action": "REMOVED",
+      "justification": "Clean, HEAD ancestor of origin/main (PR #516 merged); removed via git worktree remove (no --force)"
+    },
+    {
+      "path": "C:/Users/a343o/.codex/worktrees/r/omega_codex",
+      "sha": "6f8176fce8f812bd6bdcff199dd4d135203d664e",
+      "branch": "detached",
+      "action": "REMOVED",
+      "justification": "Clean, detached HEAD ancestor of origin/main (PR #533 ancestor); removed via git worktree remove (no --force)"
+    },
+    {
+      "path": "C:/Users/a343o/.codex/worktrees/swarm3-relocation/omega_codex",
+      "sha": "ed44b2bf09d8ab817499d7b51202bd91d4005e05",
+      "branch": "refs/heads/codex/relocate-swarm3",
+      "action": "REMOVED",
+      "justification": "Clean, HEAD ancestor of origin/main (PR #387 merged); removed via git worktree remove (no --force)"
+    },
+    {
+      "path": "C:/Users/a343o/.gemini/antigravity/worktrees/omega_codex/replace_boost_omega_packets",
+      "sha": "2dde08f2fc4ff1ddf02a123af4591cc4730a64c4",
+      "branch": "refs/heads/replace_boost_omega_packets",
+      "action": "REMOVED",
+      "justification": "Clean, HEAD ancestor of origin/main (idle since 2026-11-22); removed via git worktree remove (no --force)"
+    },
+    {
+      "path": "C:/Users/a343o/.gemini/antigravity/worktrees/omega_codex/witnessed_difference_erasure",
+      "sha": "546ce811b7b6873f67209927e3616a3dabd48608",
+      "branch": "refs/heads/feat/witnessed-difference-erasure",
+      "action": "REMOVED",
+      "justification": "Clean, HEAD ancestor of origin/main (PR #526 merged); removed via git worktree remove (no --force)"
+    },
+    {
+      "path": "C:/Users/a343o/source/repos/omega_codex/.agents/worktrees/campaign-m5-m7",
+      "sha": "7a4429c994312286c7bf54132ee286469fcee816",
+      "branch": "refs/heads/campaign/rust-migration-m5-m7",
+      "action": "REMOVED",
+      "justification": "Clean, HEAD ancestor of origin/main (PR #516 merged); removed via git worktree remove (no --force)"
+    },
+    {
+      "path": "C:/Users/a343o/source/repos/omega_codex/.agents/worktrees/chalmers-plan",
+      "sha": "b55840202b0d3ef483c2fa7d2fc59edf8c45a982",
+      "branch": "detached",
+      "action": "REMOVED",
+      "justification": "Clean, detached HEAD ancestor of origin/main (PR #517 merged); removed via git worktree remove (no --force)"
+    },
+    {
+      "path": "C:/Users/a343o/source/repos/omega_codex/.agents/worktrees/pr516-review",
+      "sha": "b2f2bc3ef341363ca2a1d4aaeddf805de863a1f1",
+      "branch": "refs/heads/feat/pr516-review-and-governance-records",
+      "action": "REMOVED",
+      "justification": "Clean, HEAD ancestor of origin/main (PR #525 merged); removed via git worktree remove (no --force)"
+    }
+  ],
+  "pruned_worktrees": [
+    {
+      "path": "C:/Users/a343o/source/repos/omega_codex/.agents/worktrees/w1-gate0",
+      "sha": "3e90a25916e767fce67c7f5412a5094cf721d313",
+      "branch": "refs/heads/codex/hypothesis-h-review",
+      "action": "PRUNED_VERIFIED_ABSENT",
+      "justification": "Directory missing; Explorer 1 flagged prunable (PR #371 merged); already absent from .git/worktrees at Step 1; git worktree prune -v exited 0; branch deleted"
+    },
+    {
+      "path": "C:/Users/a343o/source/repos/omega_codex/.agents/worktrees/w1-t2-lorentz",
+      "sha": "3133ab2abc94473f341c7bdaed04e60379fb6135",
+      "branch": "refs/heads/feat/discharge-owe-11000",
+      "action": "PRUNED_VERIFIED_ABSENT",
+      "justification": "Directory missing; Explorer 1 flagged prunable (ancestor of origin/main); already absent from .git/worktrees at Step 1; git worktree prune -v exited 0; branch deleted"
+    },
+    {
+      "path": "C:/Users/a343o/source/repos/omega_codex/.agents/worktrees/tfqm-rust-ingest",
+      "sha": "89183091c9923adc762f6b0541453bb698895642",
+      "branch": "refs/heads/feat/ingest-tfqm-rust-code",
+      "action": "PRUNED_METADATA_ONLY_BRANCH_PRESERVED",
+      "justification": "Directory missing; Explorer 1 flagged prunable metadata; already absent from .git/worktrees at Step 1; git worktree prune -v exited 0; branch feat/ingest-tfqm-rust-code PRESERVED (2 unmerged commits)"
+    }
+  ],
+  "preserved_worktrees": [
+    {
+      "path": "C:/Users/a343o/source/repos/omega_codex",
+      "sha": "d023168a7ae5dd27ca54a8a3a3f08b3fe89d5640",
+      "branch": "refs/heads/main",
+      "action": "PRESERVED",
+      "clean": false,
+      "justification": "Primary repo checkout on main (synced to origin/main d023168a7ae5); never touched"
+    },
+    {
+      "path": "C:/Users/a343o/.codex/worktrees/2661/omega_codex",
+      "sha": "cb6c5f298154d7af588a67f7db94a15546ff66a8",
+      "branch": "refs/heads/codex/owe10-actual-state-realization",
+      "action": "PRESERVED",
+      "clean": false,
+      "justification": "Dirty WIP worktree (codex/owe10-actual-state-realization); preserved"
+    },
+    {
+      "path": "C:/Users/a343o/.gemini/antigravity/worktrees/8318c817-b28f-437a-b632-5cda9fee7b30/swarm-m3-7f86b7b5",
+      "sha": "bd05281515bb3ed90ef521f7bade329554f02745",
+      "branch": "refs/heads/feat/chalmers-m3-unified-carrier-pi",
+      "action": "PRESERVED",
+      "clean": true,
+      "justification": "Recent active Chalmers M3 session worktree; preserved"
+    },
+    {
+      "path": "C:/Users/a343o/.gemini/antigravity/worktrees/omega_codex/chalmers_monograph_swarm_waves",
+      "sha": "bd05281515bb3ed90ef521f7bade329554f02745",
+      "branch": "refs/heads/chalmers_monograph_swarm_waves",
+      "action": "PRESERVED",
+      "clean": true,
+      "justification": "Recent active Chalmers session worktree; preserved"
+    },
+    {
+      "path": "C:/Users/a343o/.gemini/antigravity/worktrees/omega_codex/omega_codex_atlas_integration",
+      "sha": "2dde08f2fc4ff1ddf02a123af4591cc4730a64c4",
+      "branch": "refs/heads/omega_codex_atlas_integration",
+      "action": "PRESERVED",
+      "clean": true,
+      "justification": "Current active chat workspace (omega_codex_atlas_integration); preserved"
+    },
+    {
+      "path": "C:/Users/a343o/source/repos/omega_codex/.agents/worktrees/golden-rust-taxonomy",
+      "sha": "9774a3bcb5d53e8401f7145599ac9412be8f7735",
+      "branch": "refs/heads/feat/golden-rust-slice3",
+      "action": "PRESERVED",
+      "clean": false,
+      "justification": "Dirty worktree + active cargo/rustc build (feat/golden-rust-slice3); preserved"
+    },
+    {
+      "path": "C:/Users/a343o/source/repos/omega_codex/.agents/worktrees/m7-p1-baseline",
+      "sha": "f85642887f0f9f2aacb27dcc8cb8dd49421daff1",
+      "branch": "refs/heads/m7/p1-baseline",
+      "action": "PRESERVED",
+      "clean": true,
+      "justification": "Unmerged WIP commit f85642887f0f (m7/p1-baseline); preserved"
+    },
+    {
+      "path": "C:/Users/a343o/source/repos/omega_codex/.agents/worktrees/m7-p1-e2e",
+      "sha": "5cd3b03416cf32105fcaef87035013b86d15e339",
+      "branch": "refs/heads/m7/p1-e2e",
+      "action": "PRESERVED",
+      "clean": true,
+      "justification": "Unmerged WIP commit 5cd3b03416cf (m7/p1-e2e); preserved"
+    }
+  ],
+  "created_worktree": {
+    "path": "C:\\Users\\a343o\\.gemini\\antigravity\\worktrees\\omega_codex\\from_u0_to_computation",
+    "branch": "feat/computation-road-from-u0-paper",
+    "head_sha": "d023168a7ae5dd27ca54a8a3a3f08b3fe89d5640",
+    "origin_main_sha": "d023168a7ae5dd27ca54a8a3a3f08b3fe89d5640",
+    "head_equals_origin_main": true,
+    "status_short": "",
+    "clean": true
+  },
+  "removed_local_branches": [
+    {
+      "name": "brev_local_orthogonality_chsh",
+      "sha": "9a6199e628c06f77fca7aa9ed64929b2484f94d7",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "campaign/rust-migration",
+      "sha": "f39791c9869dbd06d13949d79b227b529169607c",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "campaign/rust-migration-m5-m7",
+      "sha": "7a4429c994312286c7bf54132ee286469fcee816",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "chore/consolidate-atlas-and-experiments",
+      "sha": "f12fe472166d2889e5f40c304c24be9bbd6fe8ed",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "claude/intelligent-stonebraker-34c0c5",
+      "sha": "f6aad4e1ed9c8f56a185e360735eb2dcf16198a4",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "claude/project-thread-4h7m2a",
+      "sha": "910154fbadfc1de9734452de53a3b0eb50881e88",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "claude/project-thread-ci88kr",
+      "sha": "789454184212b462b2ca015ad04164fe66fa3b71",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "claude/project-thread-h2f4cs",
+      "sha": "82649f955c3e5694604fd0fc0267bb1c10b9f175",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "claude/project-thread-jabxra",
+      "sha": "e761e1b84b59f18d927a429e4c74a7b635b92a1a",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "claude/project-thread-q062rt",
+      "sha": "37cf7f4ce3837edd5b91a40b8c2d609cc0698359",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "claude/project-thread-v2ijat",
+      "sha": "46e6ce66d639da13b13ada1827e406aba9393df3",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/agent-2-grade-two-native-follow-up",
+      "sha": "9694a3fd3c3d6d81a1bb8b53fd43451bdca1ca07",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/anomalon-paper-authoring",
+      "sha": "03c4340bde6d8db726079a3b055da11fcf2573e5",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/archive-cleanup",
+      "sha": "5885a77acfecc1fab6490a47018d68e89f1d1cc3",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/ast03-ast06-dag",
+      "sha": "d88424e8517d4c5b070efb1679610cc62cbd625c",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/atlas-archive-consolidation",
+      "sha": "2d9cbaeb3b7393742e17dd496ad0281a4d0925a5",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/atlas-ledger-heading",
+      "sha": "7820fa6d7374e4e1d1498722816703645a133b3b",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/classical-action-full-paper",
+      "sha": "245a3c538d1235f2f9640addec3c96afbcb653d3",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/classical-action-wave-paper",
+      "sha": "dd606c5e124f6100d9926accae7cd28f5b322070",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/consolidate-gerunds-reunion-astra",
+      "sha": "f002afe8920a7a2fa151f5411a3f1e33bd8b5855",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/cw-m31-m35-replay-census",
+      "sha": "a5ae7d6f3a438c9b739ee4aa885fdf4b84922c5a",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/cw-workspace-relocation",
+      "sha": "089bb55f354adc1a49ea7ab26bc88f61d8b5ff4b",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/derive-4305-4354",
+      "sha": "d9eeaf56243e17a30d7adbc114f8ee0cc3b9e07b",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/expand-r2-distinction",
+      "sha": "c8f34250dbecbbf874fa3607fbe7fcb5a8b69c0e",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/expand-u0-floor",
+      "sha": "6dab29ed3b7549e0eeea97565f05f429f3c76b46",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/finite-to-continuum-monograph",
+      "sha": "51525080930a09a564f55ffb8d20b60f5ff3eb82",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/gerunds-compact-research-records",
+      "sha": "89d49482917f2dd71230c7fa04dc7e04040895ed",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/grade-one-constructive-rational-gates",
+      "sha": "197f2706d89b6585a02202bebf35d808b51cabfa",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/grade-two-native-follow-up",
+      "sha": "9614f72dceaafb66b6efb6d018ff7d3e0db111a6",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/grade-two-nine-row-follow-up",
+      "sha": "ddbc085ede34d8835174b6d5d1c3e1312853810b",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/hypothesis-h-checked-before-lggr-relocation",
+      "sha": "06fafae40781078d4a1f8ac02dbd928444c5a47f",
+      "flag": "-D",
+      "ancestor_of_origin_main": false,
+      "action": "DELETED",
+      "justification": "Verified squash-merged into origin/main (all 1 commit subject(s) matched verbatim in origin/main); deleted with git branch -D"
+    },
+    {
+      "name": "codex/hypothesis-h-review",
+      "sha": "3e90a25916e767fce67c7f5412a5094cf721d313",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/ignore-swarm3",
+      "sha": "2c5aaccb4d8b22d49780aeed7518b3486e5fc5e6",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/inquiry-and-institutional-warrant",
+      "sha": "c8f34250dbecbbf874fa3607fbe7fcb5a8b69c0e",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/institutional-knowledge-transfer",
+      "sha": "4562c2996d3d0ce892257a4d26b6da116e545540",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/institutional-paper-library",
+      "sha": "23a538886b165e737cd70b18775e662359e23490",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/institutional-paper-synthesis",
+      "sha": "e984a866590ea78719498a80f19faba967324e70",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/living-decision-audit",
+      "sha": "234f82d12b4bbaa94dd3c5874f29d5224025aef9",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/living-decision-lamp",
+      "sha": "d7de08036fa056124f484459c58d7bb01102305b",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/local-main-before-h-merge-20261120",
+      "sha": "c5ae35bd51ae5613477a69f54187ddc81e18647b",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/observer-completion-warrant",
+      "sha": "0504a316b94187842bee9999a80040fe7ad0ffb1",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/owe-6099-child-problem-binding",
+      "sha": "d21b7ec2aa44885178a9eb98f215093de36bf77e",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/owe-6131-total-column-typing",
+      "sha": "452d27f5acf61369990b01f734e7259745e35c57",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/owe-stakes-graphs-and-presentation-identity",
+      "sha": "b2888d0b1508ef9fbef61d5b2ee2a4181e88a81d",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/owe08-original-terms",
+      "sha": "81a3eaa6abf2066f7a0497afb35b0c51f3c00207",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/owe10-fugu-review",
+      "sha": "c2b2cd6e3e3423be2bd798ecc7f5e3416b331f30",
+      "flag": "-D",
+      "ancestor_of_origin_main": false,
+      "action": "DELETED",
+      "justification": "Verified squash-merged into origin/main (all 1 commit subject(s) matched verbatim in origin/main); deleted with git branch -D"
+    },
+    {
+      "name": "codex/packet-first-derivations",
+      "sha": "88071094e379586a2707d34142caa96729ffabad",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/packet-first-preview-515-516",
+      "sha": "d23b03383690e468e9fcf62783c5424e8660e4cb",
+      "flag": "-D",
+      "ancestor_of_origin_main": false,
+      "action": "DELETED",
+      "justification": "Verified squash-merged into origin/main (all 1 commit subject(s) matched verbatim in origin/main); deleted with git branch -D"
+    },
+    {
+      "name": "codex/priced-reconstruction-map",
+      "sha": "3ff49dd4776f90c4ec64cbbde25a2f2389403dff",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/qm-path-integral-projection",
+      "sha": "429a35415080212b9cc6be43bb8ec418d56662be",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/qualia-qm-gr-probe",
+      "sha": "74e1453099aa33a4ee5705753f5612981f696fa4",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/recover-qm-gr-mind",
+      "sha": "b9940a92ba48311cd3288c96d0ee9683076361ba",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/register-streaming-lake-source",
+      "sha": "b730528e4d604bdcfb79caf754dcb7e3f3680313",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/regulate-original-mul",
+      "sha": "b732473c666f3bb9219f56f54a5dc8c41487ab0b",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/relocate-swarm3",
+      "sha": "ed44b2bf09d8ab817499d7b51202bd91d4005e05",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/remove-retired-audit",
+      "sha": "d9f592ff4b0fa128a7508a3eeea53550e5b2c93f",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/repo-layout-cleanup",
+      "sha": "e55cfa2ea2d95910bcee3c3cc44dc35905d490e7",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/reunion-local-branch-inference",
+      "sha": "50b20250feee3ea27acb0c5c3baa220ea89a9bd9",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/reunion-paper-decision-controls",
+      "sha": "83c94bf4ea508dfd299dd97f01befaf15cb82868",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/reunion-shared-encounter",
+      "sha": "4c431a050e9ea15f2eb504bcbd9de916af869b3c",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/review-515-atlas",
+      "sha": "dc646cae7cd56b3d05b6841a853d721386d43128",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/review-516-migration",
+      "sha": "71db2144613ca464b59cc8f8b693f344ca372bb7",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/review-529-gauss",
+      "sha": "c4847e622bd606c89b92ef5ded8fa3a24d76c149",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/review-532",
+      "sha": "f9b085c5e57e29d7ab7733dd74dba42ed698ea95",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/review-integrate-354",
+      "sha": "428ebb825979b143f88167336e682ea3c3c14447",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/review-pr-497",
+      "sha": "d6cd919759534188c03f4504316ae3e134693252",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/rust-source-inventory",
+      "sha": "9f7045528a01e72498c5f7076c86492edec04e80",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/rust-source-layout",
+      "sha": "fe587aba363fbd461b2742106107e719b806877a",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/scoped-lake-source-review",
+      "sha": "23b023247ee7a1caaf9e5ecbe86fac90833b9097",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/tfqm-authorization-formal",
+      "sha": "c86640404ab93602d1cd21e4b7c15705ea41abe4",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/tfqm-authorization-replay",
+      "sha": "519c863b9f9745644300cdbd90ca51ef29fb2c42",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/tfqm-chsh-geometry",
+      "sha": "8a0623223951cfce33bb693767380f0722560e67",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/tfqm-conditional-hilbert-lift",
+      "sha": "00adc35b08d9fee9e21e5b2565d426fbc99c673a",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/tfqm-consolidated-atlas",
+      "sha": "922bb00f5b58c7b7ca2452e2c547cb3b7789e52c",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/tfqm-engine-contract-location",
+      "sha": "8052a22a5dab8d1983312258a58c0325052ee840",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/tfqm-engine-lie-theory",
+      "sha": "e8046c7699984d5a33ff32511a7a0799d327a7bb",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/tfqm-everett-archive",
+      "sha": "f8c3d46126a2cac2fef6e9bff0efa935ba9abc56",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/tfqm-everett-proof-sources",
+      "sha": "b957a6dfb6aedaf475f092e369fcad3f9a6aaeaa",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/tfqm-fermion-sign-archive",
+      "sha": "b8438e65329bda582d29f2c2b76e266fa0594fe4",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/tfqm-fqm-publication",
+      "sha": "3e510fd3376471e38c41bcf22f153c2df3ee41d7",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/tfqm-fsp-lean-receipts",
+      "sha": "459ab3fa39487e2cb74eec816a50fbd51cee98d8",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/tfqm-fsp-native",
+      "sha": "311b559c86a6382a360e74af7c60c6757d06a027",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/tfqm-genesis-import",
+      "sha": "52412a99c5edf0594aaa93114e18c3836c212245",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/tfqm-l1-l2-records",
+      "sha": "dcbd8e481d7ba1ed4b1559dfb8f4df2bc70cdd70",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/tfqm-math-slice-1",
+      "sha": "71a5a938a45ab03c2da5a1f446119c50fc6dca25",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/tfqm-migration-slices",
+      "sha": "8827d8aa0eb5b9741389b2af7f4928335d5b7077",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/tfqm-publication-witnesses",
+      "sha": "cc1d933deb502a80ac404330127934bae95926cb",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/tfqm-qc-viability",
+      "sha": "fee36d28c2a33ddbd050a1832d3d63f30ca4c076",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/tfqm-qm-question-atlas",
+      "sha": "cfa7cb2126cbce3c7d05e8386a4b06ce24e02f10",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/tfqm-readout-dynamics-archive",
+      "sha": "22b06be938a039dc67cabfc75ec3a6c70896f687",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/tfqm-rust-dump",
+      "sha": "041d25fecf6a34feca4c4ccb235e48b48a0fcb27",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/tfqm-rust-entrypoints",
+      "sha": "ce177b1013cda9e178d8adb7de350fa9849d4017",
+      "flag": "-D",
+      "ancestor_of_origin_main": false,
+      "action": "DELETED",
+      "justification": "Verified squash-merged into origin/main (all 1 commit subject(s) matched verbatim in origin/main); deleted with git branch -D"
+    },
+    {
+      "name": "codex/tfqm-rust-quality-fixtures",
+      "sha": "cd092112d6dd2f964f8b1079cf6abbc16c336bf2",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/tfqm-stage03-two-complexes",
+      "sha": "785f3829d415aa6e062086948088045f04a4dc83",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/tfqm-stage05-demand-recovery",
+      "sha": "23463931c66f5e8fb1817b9ab1547b85ca68013c",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/tfqm-stage05-source-records",
+      "sha": "b233b08298f8b00b83180f12ef37bef91bbb5f41",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/tfqm-stage07-l1-emergence",
+      "sha": "30f6f1c7d8084371fadbef8e73d1f10ba7cf21c8",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/tfqm-stage08-import-checks",
+      "sha": "b9da93accb7c05eb8cf0d729f8555fd81c09422a",
+      "flag": "-D",
+      "ancestor_of_origin_main": false,
+      "action": "DELETED",
+      "justification": "Verified squash-merged into origin/main (all 1 commit subject(s) matched verbatim in origin/main); deleted with git branch -D"
+    },
+    {
+      "name": "codex/tfqm-stage08-readout-laws",
+      "sha": "ef83e3085ffb0de6a2943e3fb245607a823b95be",
+      "flag": "-D",
+      "ancestor_of_origin_main": false,
+      "action": "DELETED",
+      "justification": "Verified squash-merged into origin/main (all 2 commit subject(s) matched verbatim in origin/main); deleted with git branch -D"
+    },
+    {
+      "name": "codex/tfqm-stage09-finite-hilbert",
+      "sha": "766165e01fdc8b67653294d8d29a182f2ad06b21",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/tfqm-stage26-fermion-sign",
+      "sha": "0730fe73892f5419dd121a6506fbf98dae005530",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/tfqm-stage27-tensor",
+      "sha": "11a5fbdfe0f04e11db9c7892c6bc8a2b4a6c19b1",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/tfqm-stage28-majorana",
+      "sha": "c4c42e4b421abbe05d3b3c78ee71a14c18c30f5d",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/tfqm-stage29-authorization",
+      "sha": "9ffc53da4eaafa9a9723ec08f749be2d860b8f5a",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "codex/tfqm-stage29-computation",
+      "sha": "d1576f1af0e2528163e6648c9905606d81a9a14e",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "exp_m4_1",
+      "sha": "ce8768de7dae0023c224e21f073766a4af1f4a53",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "exp_m4_2",
+      "sha": "ce8768de7dae0023c224e21f073766a4af1f4a53",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "exp_m4_3",
+      "sha": "ce8768de7dae0023c224e21f073766a4af1f4a53",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "feat/chalmers-m1b-split-junction",
+      "sha": "c61d82688c58d35d9101d06564a1d79e234d9b70",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "feat/chalmers-m2-sr-gr-regge",
+      "sha": "66b9e5a840c41ade7236b4c3cf7e10bbc3c893c6",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "feat/chalmers-m5-tabletop-harness",
+      "sha": "1c14ff7b5a8c1051772296cef7db2ca44b49bd8e",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "feat/chalmers-wave1-join1",
+      "sha": "95f9ec336bd139c2e8961eca221ea3f5fd660a9f",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "feat/cw-milestone-reconciliation",
+      "sha": "3188cf4c729f34d1897361a6fa1bff2b635b7094",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "feat/discharge-owe-11000",
+      "sha": "3133ab2abc94473f341c7bdaed04e60379fb6135",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "feat/golden-rust-slice2",
+      "sha": "230de32853d60831ca3d16fdeaabe8ad8d187411",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "feat/golden-rust-taxonomy",
+      "sha": "c57bf52811c7588feaa68229988bacddd3867bb8",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "feat/m3-gaussian-readout-inner-bookkeeping",
+      "sha": "fd1b5a194986da72c71dfff6a61f7cafa68cfbca",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "feat/nexus-wave1",
+      "sha": "139e91947a9844c632e4c06c50f620c84b9629da",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "feat/nexus-wave2",
+      "sha": "b381b3499cc818bb23add4ed9c2cee9e34e3a144",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "feat/po000-v6-9-26-reconstruction",
+      "sha": "0ce2983acd85ea408adb225d02f9ef9e4b40d8e1",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "feat/pr516-review-and-governance-records",
+      "sha": "b2f2bc3ef341363ca2a1d4aaeddf805de863a1f1",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "feat/tfqm-wave1-pure-core-derivations",
+      "sha": "f54c3db352ead9405d08faf0924ad88bbffcfa4b",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "feat/vector-store-architecture-and-handoff",
+      "sha": "1905babbbfd00789a384e017a6e02d48dd41998a",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "feat/witnessed-difference-erasure",
+      "sha": "546ce811b7b6873f67209927e3616a3dabd48608",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "grade2/agent-2",
+      "sha": "89594428dd948d4d12542047e0c29ca0f1ab0f95",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "grade2/agent-6",
+      "sha": "260fd9d8971d86114d753a28d48b468684ce8053",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "integrate/m3",
+      "sha": "0f04ef0de7ce5e55d413270c0addf859a5469bc1",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "m4-integrate",
+      "sha": "082fcb62c214dc167eaa7c04bccd4302d47a8c73",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "omega_codex_wave2",
+      "sha": "8f2c7c847e4b42fd4d90bcd127a05a24e025e0da",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "omega_codex_wave3",
+      "sha": "f5f00e5693316a795d0bba7cd919c13751582a9e",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "omega_codex_wave4",
+      "sha": "b1e4e7f8b95bd6d186b652f1c07f09b48cd231ee",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "omega_codex_wave5",
+      "sha": "fc13b9ec831b059a4ab7817756d1fab02fa99d1c",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "omega_codex_wave6",
+      "sha": "ebd8124beeab5890e539e4fab592b762e7ca483f",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "omega_codex_wave7",
+      "sha": "66b5f90fcdccdc71775aa3bbbbe8f71f18d49b66",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "owe-201-internal-former-grammar",
+      "sha": "aee4fd588e6cf488a061788a8b902d30fe6d0887",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "repair/pr-298",
+      "sha": "1614343431253f44512db05ae7915b9066701b22",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "replace_boost_omega_packets",
+      "sha": "2dde08f2fc4ff1ddf02a123af4591cc4730a64c4",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "stage-0-terms-ledger",
+      "sha": "193b577725eda1edd74d03e0e2400732147a89d7",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "stage-1-left-tail",
+      "sha": "7b45615f4811f4df6925a0cbc207f6b8bf2d8d3b",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "stage-10-self-improvement",
+      "sha": "c9cb8e79db7585afcb207d98c5a8ee3e5c49e87b",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "stage-2-universes",
+      "sha": "18e5fccbb60300a4767ff4e4019a59132e8f262a",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "stage-3-identity",
+      "sha": "6a58c8f553ad964f54776e53221313675ba7d06b",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "stage-4-higher-categories",
+      "sha": "248633aac7184393bb477c80031e5b856b200d1b",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "stage-5-cohomology",
+      "sha": "2fc42349b2a35fbba417a41aaf820c9160d3cd9b",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "stage-5-sync",
+      "sha": "5eefc571cfd7df3785a3caf3d87d05474e49903f",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "stage-8-reasoning-gates",
+      "sha": "168d3b63252f5f5a79b4fe9ffb28ea6eedb89bcf",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "stage-9-learning-swarm",
+      "sha": "ca096c63d2819eeba7f5bb23baff150e23436273",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "subagent-E2E-Iter-4-Remediation-Test-Writer-teamwork-test-writer-d6713b91",
+      "sha": "8f95c7a755a78920616b32a43a95fc0ca2d63184",
+      "flag": "-D",
+      "ancestor_of_origin_main": false,
+      "action": "DELETED",
+      "justification": "Verified squash-merged into origin/main (all 1 commit subject(s) matched verbatim in origin/main); deleted with git branch -D"
+    },
+    {
+      "name": "subagent-L2-A-Worker--Categories---Lie--teamwork-worker-086623c2",
+      "sha": "0c2a2c5f752d583fd2a94e77570da6d638e0ffb1",
+      "flag": "-D",
+      "ancestor_of_origin_main": false,
+      "action": "DELETED",
+      "justification": "Verified squash-merged into origin/main (all 1 commit subject(s) matched verbatim in origin/main); deleted with git branch -D"
+    },
+    {
+      "name": "subagent-M1-A-Quarantine-Worker-R2-teamwork-worker-e0aac6f2",
+      "sha": "8b82c639145067c9b49733d6eaabb7c015a81ffe",
+      "flag": "-D",
+      "ancestor_of_origin_main": false,
+      "action": "DELETED",
+      "justification": "Verified squash-merged into origin/main (all 1 commit subject(s) matched verbatim in origin/main); deleted with git branch -D"
+    },
+    {
+      "name": "subagent-M1-B-Virtual-Workspace-Worker-teamwork-worker-527e58b2",
+      "sha": "68f6a09e82ebf186abc6c0c5fda4e1f4d4234aa4",
+      "flag": "-D",
+      "ancestor_of_origin_main": false,
+      "action": "DELETED",
+      "justification": "Verified squash-merged into origin/main (all 1 commit subject(s) matched verbatim in origin/main); deleted with git branch -D"
+    },
+    {
+      "name": "subagent-M1-C-Constants-Kernel-STUB-01-Worker-teamwork-worker-beae544f",
+      "sha": "37b2bee2605325d6001f2c713209844f68318313",
+      "flag": "-D",
+      "ancestor_of_origin_main": false,
+      "action": "DELETED",
+      "justification": "Verified squash-merged into origin/main (all 1 commit subject(s) matched verbatim in origin/main); deleted with git branch -D"
+    },
+    {
+      "name": "subagent-M1-D-Wire---Prompt-Evolution-Worker-teamwork-worker-04b927d9",
+      "sha": "90aeef5a8f2ab5827ef381737db187fce1804c94",
+      "flag": "-D",
+      "ancestor_of_origin_main": false,
+      "action": "DELETED",
+      "justification": "Verified squash-merged into origin/main (all 1 commit subject(s) matched verbatim in origin/main); deleted with git branch -D"
+    },
+    {
+      "name": "subagent-M3-DAG-Hygiene-Challenger-teamwork-challenger-50b9725f",
+      "sha": "0f04ef0de7ce5e55d413270c0addf859a5469bc1",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "subagent-M3-Forensic-Integrity-Auditor-teamwork-auditor-0ac1ea90",
+      "sha": "0f04ef0de7ce5e55d413270c0addf859a5469bc1",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "subagent-M3-Mathematical-Probe-Challenger-teamwork-challenger-8aa7e299",
+      "sha": "0f04ef0de7ce5e55d413270c0addf859a5469bc1",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "subagent-Primary-M3-Verification-Reviewer-teamwork-reviewer-1228ee76",
+      "sha": "0f04ef0de7ce5e55d413270c0addf859a5469bc1",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "subagent-Secondary-M3-Code-Math-Reviewer-teamwork-reviewer-3f855a15",
+      "sha": "0f04ef0de7ce5e55d413270c0addf859a5469bc1",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "swarm-m3-7f86b7b5",
+      "sha": "bd05281515bb3ed90ef521f7bade329554f02745",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "w1/gate0-correspondence",
+      "sha": "57939fb502e184eef8c064774130b3e9aa3b4ac9",
+      "flag": "-D",
+      "ancestor_of_origin_main": false,
+      "action": "DELETED",
+      "justification": "Verified squash-merged into origin/main (all 1 commit subject(s) matched verbatim in origin/main); deleted with git branch -D"
+    },
+    {
+      "name": "w1/t1a-qm-refinement",
+      "sha": "c68b521d8aa11bea0c37c320eecb1de36b0cbf08",
+      "flag": "-D",
+      "ancestor_of_origin_main": false,
+      "action": "DELETED",
+      "justification": "Verified squash-merged into origin/main (all 1 commit subject(s) matched verbatim in origin/main); deleted with git branch -D"
+    },
+    {
+      "name": "w1/t1b-gravity-refinement",
+      "sha": "0c6775b8f84ee5e9f5aeea7a9d8dade54af15498",
+      "flag": "-D",
+      "ancestor_of_origin_main": false,
+      "action": "DELETED",
+      "justification": "Verified squash-merged into origin/main (all 1 commit subject(s) matched verbatim in origin/main); deleted with git branch -D"
+    },
+    {
+      "name": "w1/t2-lorentz-sprinkling",
+      "sha": "d48afd815b278777428a1e3f0d98984ade5e1ee6",
+      "flag": "-D",
+      "ancestor_of_origin_main": false,
+      "action": "DELETED",
+      "justification": "Verified squash-merged into origin/main (all 1 commit subject(s) matched verbatim in origin/main); deleted with git branch -D"
+    },
+    {
+      "name": "w2/t1c-reasoning-refinement",
+      "sha": "c3704b8b25726fa76f0a38dc76125383991a94d9",
+      "flag": "-D",
+      "ancestor_of_origin_main": false,
+      "action": "DELETED",
+      "justification": "Verified squash-merged into origin/main (all 1 commit subject(s) matched verbatim in origin/main); deleted with git branch -D"
+    },
+    {
+      "name": "w2/t3-happy-three-readings",
+      "sha": "877925276b9f5361584055c010640d383df8c655",
+      "flag": "-D",
+      "ancestor_of_origin_main": false,
+      "action": "DELETED",
+      "justification": "Verified squash-merged into origin/main (all 1 commit subject(s) matched verbatim in origin/main); deleted with git branch -D"
+    },
+    {
+      "name": "w2/t4-engine-adapter",
+      "sha": "41ef3500ac107382b4c7d69f6a09a178f726033d",
+      "flag": "-D",
+      "ancestor_of_origin_main": false,
+      "action": "DELETED",
+      "justification": "Verified squash-merged into origin/main (all 1 commit subject(s) matched verbatim in origin/main); deleted with git branch -D"
+    },
+    {
+      "name": "work/pr526-witnessed-occurrence-cost",
+      "sha": "93df4d88606b0a1a0db47f4e92d99c0d17b2a70b",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "worker/m3-cons02",
+      "sha": "a35b88ab2fd91e588a519b81524968c3eedbdb60",
+      "flag": "-D",
+      "ancestor_of_origin_main": false,
+      "action": "DELETED",
+      "justification": "Verified squash-merged into origin/main (all 1 commit subject(s) matched verbatim in origin/main); deleted with git branch -D"
+    },
+    {
+      "name": "worker/m3-fix1",
+      "sha": "cb9399d99a3d9629ec7d85282e0af47e66503424",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "worker/m3-fix2",
+      "sha": "ce8768de7dae0023c224e21f073766a4af1f4a53",
+      "flag": "-d",
+      "ancestor_of_origin_main": true,
+      "action": "DELETED",
+      "justification": "Verified ancestor of origin/main (d023168a7); deleted with git branch -d"
+    },
+    {
+      "name": "worker/m3-homology",
+      "sha": "86118974a75021a9e8b2696319d434a695f5192f",
+      "flag": "-D",
+      "ancestor_of_origin_main": false,
+      "action": "DELETED",
+      "justification": "Verified squash-merged into origin/main (all 1 commit subject(s) matched verbatim in origin/main); deleted with git branch -D"
+    }
+  ],
+  "preserved_local_branches": [
+    {
+      "name": "chalmers_monograph_swarm_waves",
+      "sha": "bd05281515bb3ed90ef521f7bade329554f02745",
+      "category": "MUST_PRESERVE",
+      "ancestor_of_origin_main": true,
+      "action": "PRESERVED",
+      "justification": "Checked out in preserved worktree C:/Users/a343o/.gemini/antigravity/worktrees/omega_codex/chalmers_monograph_swarm_waves"
+    },
+    {
+      "name": "codex/cw-m17-m23-m30-astra",
+      "sha": "5bda69ac26fe381b0b552b5a53534b5d26d6e133",
+      "category": "HOLD_REVIEW",
+      "ancestor_of_origin_main": false,
+      "action": "PRESERVED",
+      "justification": "HOLD_REVIEW: 1 unmerged commit(s) not matched verbatim in origin/main; held conservatively"
+    },
+    {
+      "name": "codex/finite-spine-census",
+      "sha": "a5f372a64f5bab60e8f841c4d520b90867f6658f",
+      "category": "MUST_PRESERVE",
+      "ancestor_of_origin_main": true,
+      "action": "PRESERVED",
+      "justification": "Explicitly preserved per dispatch guardrail (PR #534 merged)"
+    },
+    {
+      "name": "codex/owe10-actual-state-realization",
+      "sha": "cb6c5f298154d7af588a67f7db94a15546ff66a8",
+      "category": "MUST_PRESERVE",
+      "ancestor_of_origin_main": true,
+      "action": "PRESERVED",
+      "justification": "Checked out in preserved worktree C:/Users/a343o/.codex/worktrees/2661/omega_codex"
+    },
+    {
+      "name": "codex/primary-wip-preserved-20261120",
+      "sha": "0aa138209f072acd860761108d67a556006a0864",
+      "category": "MUST_PRESERVE",
+      "ancestor_of_origin_main": false,
+      "action": "PRESERVED",
+      "justification": "Unmerged local WIP/ingest/backup commits (3 unmerged commit(s))"
+    },
+    {
+      "name": "codex/review-all-353",
+      "sha": "d80d6664f335f47b3dc3a39fffcd67fecec976c2",
+      "category": "HOLD_REVIEW",
+      "ancestor_of_origin_main": false,
+      "action": "PRESERVED",
+      "justification": "HOLD_REVIEW: 1 unmerged commit(s) not matched verbatim in origin/main; held conservatively"
+    },
+    {
+      "name": "codex/review-all-354",
+      "sha": "24cd2b020520f84e6ce89f25eb4c45108dca821d",
+      "category": "HOLD_REVIEW",
+      "ancestor_of_origin_main": false,
+      "action": "PRESERVED",
+      "justification": "HOLD_REVIEW: 1 unmerged commit(s) not matched verbatim in origin/main; held conservatively"
+    },
+    {
+      "name": "feat/chalmers-m3-unified-carrier-pi",
+      "sha": "bd05281515bb3ed90ef521f7bade329554f02745",
+      "category": "MUST_PRESERVE",
+      "ancestor_of_origin_main": true,
+      "action": "PRESERVED",
+      "justification": "Checked out in preserved worktree C:/Users/a343o/.gemini/antigravity/worktrees/8318c817-b28f-437a-b632-5cda9fee7b30/swarm-m3-7f86b7b5"
+    },
+    {
+      "name": "feat/golden-rust-slice3",
+      "sha": "9774a3bcb5d53e8401f7145599ac9412be8f7735",
+      "category": "MUST_PRESERVE",
+      "ancestor_of_origin_main": true,
+      "action": "PRESERVED",
+      "justification": "Checked out in preserved worktree C:/Users/a343o/source/repos/omega_codex/.agents/worktrees/golden-rust-taxonomy"
+    },
+    {
+      "name": "feat/ingest-tfqm-rust-code",
+      "sha": "89183091c9923adc762f6b0541453bb698895642",
+      "category": "MUST_PRESERVE",
+      "ancestor_of_origin_main": false,
+      "action": "PRESERVED",
+      "justification": "Checked out in preserved worktree C:/Users/a343o/source/repos/omega_codex/.agents/worktrees/tfqm-rust-ingest"
+    },
+    {
+      "name": "m4-gr",
+      "sha": "c865dfc76b7d61692ee0b3166999769b31dc2170",
+      "category": "HOLD_REVIEW",
+      "ancestor_of_origin_main": false,
+      "action": "PRESERVED",
+      "justification": "HOLD_REVIEW: 3 unmerged commit(s) not matched verbatim in origin/main; held conservatively"
+    },
+    {
+      "name": "m4-lggr",
+      "sha": "a0f5d8d12b0dc467064ceb06d5b5918f7c5273a5",
+      "category": "HOLD_REVIEW",
+      "ancestor_of_origin_main": false,
+      "action": "PRESERVED",
+      "justification": "HOLD_REVIEW: 3 unmerged commit(s) not matched verbatim in origin/main; held conservatively"
+    },
+    {
+      "name": "m4-majorana",
+      "sha": "a45361b97beee02b7706da89c57340e3530ee4c8",
+      "category": "HOLD_REVIEW",
+      "ancestor_of_origin_main": false,
+      "action": "PRESERVED",
+      "justification": "HOLD_REVIEW: 2 unmerged commit(s) not matched verbatim in origin/main; held conservatively"
+    },
+    {
+      "name": "m4-sheaf",
+      "sha": "d5ed3c7434865a7ac207f34ac42e23d4fb26998e",
+      "category": "HOLD_REVIEW",
+      "ancestor_of_origin_main": false,
+      "action": "PRESERVED",
+      "justification": "HOLD_REVIEW: 5 unmerged commit(s) not matched verbatim in origin/main; held conservatively"
+    },
+    {
+      "name": "m4-solvers",
+      "sha": "528ff1f2828de8149a36860dc08250f9f9fd7c41",
+      "category": "HOLD_REVIEW",
+      "ancestor_of_origin_main": false,
+      "action": "PRESERVED",
+      "justification": "HOLD_REVIEW: 4 unmerged commit(s) not matched verbatim in origin/main; held conservatively"
+    },
+    {
+      "name": "m7/p1-baseline",
+      "sha": "f85642887f0f9f2aacb27dcc8cb8dd49421daff1",
+      "category": "MUST_PRESERVE",
+      "ancestor_of_origin_main": false,
+      "action": "PRESERVED",
+      "justification": "Checked out in preserved worktree C:/Users/a343o/source/repos/omega_codex/.agents/worktrees/m7-p1-baseline"
+    },
+    {
+      "name": "m7/p1-e2e",
+      "sha": "5cd3b03416cf32105fcaef87035013b86d15e339",
+      "category": "MUST_PRESERVE",
+      "ancestor_of_origin_main": false,
+      "action": "PRESERVED",
+      "justification": "Checked out in preserved worktree C:/Users/a343o/source/repos/omega_codex/.agents/worktrees/m7-p1-e2e"
+    },
+    {
+      "name": "main",
+      "sha": "d023168a7ae5dd27ca54a8a3a3f08b3fe89d5640",
+      "category": "MUST_PRESERVE",
+      "ancestor_of_origin_main": true,
+      "action": "PRESERVED",
+      "justification": "Primary mainline local branch checked out at C:/Users/a343o/source/repos/omega_codex (excluded from git_inventory.json safe_local_names per critical guardrail)"
+    },
+    {
+      "name": "omega_codex_atlas_integration",
+      "sha": "2dde08f2fc4ff1ddf02a123af4591cc4730a64c4",
+      "category": "MUST_PRESERVE",
+      "ancestor_of_origin_main": true,
+      "action": "PRESERVED",
+      "justification": "Checked out in preserved worktree C:/Users/a343o/.gemini/antigravity/worktrees/omega_codex/omega_codex_atlas_integration"
+    },
+    {
+      "name": "pr64-merge",
+      "sha": "f74273753c8486d2eb4dce4aa526a72d48e6e059",
+      "category": "HOLD_REVIEW",
+      "ancestor_of_origin_main": false,
+      "action": "PRESERVED",
+      "justification": "HOLD_REVIEW: 2 unmerged commit(s) not matched verbatim in origin/main; held conservatively"
+    },
+    {
+      "name": "subagent-DAG-and-Hygiene-Challenger-2-for-M4-wave-teamwork-challenger-95ba4c8b",
+      "sha": "03c9a30c1000621b2a5cae345fd5bdacc988d81e",
+      "category": "HOLD_REVIEW",
+      "ancestor_of_origin_main": false,
+      "action": "PRESERVED",
+      "justification": "HOLD_REVIEW: 2 unmerged commit(s) not matched verbatim in origin/main; held conservatively"
+    },
+    {
+      "name": "subagent-E2E-Iter-3-Source-Inventory-Fixer-teamwork-test-writer-9b582006",
+      "sha": "ac11c0e3513584f520c77d89d4106ad23969f98e",
+      "category": "HOLD_REVIEW",
+      "ancestor_of_origin_main": false,
+      "action": "PRESERVED",
+      "justification": "HOLD_REVIEW: 1 unmerged commit(s) not matched verbatim in origin/main; held conservatively"
+    },
+    {
+      "name": "subagent-E2E-Remediation-Test-Writer-teamwork-test-writer-388fcf47",
+      "sha": "85758b746c88ce5ff48808219786d650b18a52e1",
+      "category": "HOLD_REVIEW",
+      "ancestor_of_origin_main": false,
+      "action": "PRESERVED",
+      "justification": "HOLD_REVIEW: 1 unmerged commit(s) not matched verbatim in origin/main; held conservatively"
+    },
+    {
+      "name": "subagent-E2E-Suite-Test-Writer-teamwork-test-writer-313892ff",
+      "sha": "1f761b579d47875451a118236d327603e19c5015",
+      "category": "HOLD_REVIEW",
+      "ancestor_of_origin_main": false,
+      "action": "PRESERVED",
+      "justification": "HOLD_REVIEW: 1 unmerged commit(s) not matched verbatim in origin/main; held conservatively"
+    },
+    {
+      "name": "subagent-Forensic-Auditor-for-M4-verification-wave-teamwork-auditor-a80928fa",
+      "sha": "03c9a30c1000621b2a5cae345fd5bdacc988d81e",
+      "category": "HOLD_REVIEW",
+      "ancestor_of_origin_main": false,
+      "action": "PRESERVED",
+      "justification": "HOLD_REVIEW: 2 unmerged commit(s) not matched verbatim in origin/main; held conservatively"
+    },
+    {
+      "name": "subagent-M5-Explorer-Callers-Manifests-teamwork-explorer-f7cc12f4",
+      "sha": "03c9a30c1000621b2a5cae345fd5bdacc988d81e",
+      "category": "HOLD_REVIEW",
+      "ancestor_of_origin_main": false,
+      "action": "PRESERVED",
+      "justification": "HOLD_REVIEW: 2 unmerged commit(s) not matched verbatim in origin/main; held conservatively"
+    },
+    {
+      "name": "subagent-M5-Explorer-Omega-QED-teamwork-explorer-8584de13",
+      "sha": "03c9a30c1000621b2a5cae345fd5bdacc988d81e",
+      "category": "HOLD_REVIEW",
+      "ancestor_of_origin_main": false,
+      "action": "PRESERVED",
+      "justification": "HOLD_REVIEW: 2 unmerged commit(s) not matched verbatim in origin/main; held conservatively"
+    },
+    {
+      "name": "subagent-M5-Explorer-Quantum-Physics-teamwork-explorer-08874ba9",
+      "sha": "03c9a30c1000621b2a5cae345fd5bdacc988d81e",
+      "category": "HOLD_REVIEW",
+      "ancestor_of_origin_main": false,
+      "action": "PRESERVED",
+      "justification": "HOLD_REVIEW: 2 unmerged commit(s) not matched verbatim in origin/main; held conservatively"
+    },
+    {
+      "name": "wip/pre-stage0-backup-2026-11-18",
+      "sha": "13fd38a72d0b7c590301cc9eb4541fb96be45d4c",
+      "category": "MUST_PRESERVE",
+      "ancestor_of_origin_main": false,
+      "action": "PRESERVED",
+      "justification": "Unmerged local WIP/ingest/backup commits (1 unmerged commit(s))"
+    }
+  ],
+  "created_local_branch": {
+    "name": "feat/computation-road-from-u0-paper",
+    "sha": "d023168a7ae5dd27ca54a8a3a3f08b3fe89d5640",
+    "upstream": "origin/main",
+    "worktree": "C:\\Users\\a343o\\.gemini\\antigravity\\worktrees\\omega_codex\\from_u0_to_computation",
+    "action": "CREATED",
+    "justification": "Clean M1 feature branch created at origin/main for second computation paper"
+  },
+  "removed_remote_branches": [
+    {
+      "name": "origin/claude/project-thread-zogdrj",
+      "sha": "215907d7779a45aea8e9842c869dae8299d4ac8b",
+      "action": "DELETED",
+      "justification": "Ancestor of origin/main; deleted via git push origin --delete"
+    },
+    {
+      "name": "origin/codex/agent-2-glyph-catalog-base",
+      "sha": "fb15c5fde6de270820a39884238cce07d50f4d9a",
+      "action": "DELETED",
+      "justification": "Staging branch for merged PR #482; deleted via git push origin --delete"
+    },
+    {
+      "name": "origin/codex/agent-3-grade-one-final",
+      "sha": "ee28dcd0a20eb2c9ad2a833e27ac82f633a59de9",
+      "action": "DELETED",
+      "justification": "Ancestor of origin/main (PR #468 merged); deleted via git push origin --delete"
+    },
+    {
+      "name": "origin/codex/agent-3-grade-one-remaining",
+      "sha": "1422fe4f7e025f17b0fd727347c5f38e6a23616e",
+      "action": "DELETED",
+      "justification": "Squash-merged PR #465; deleted via git push origin --delete"
+    },
+    {
+      "name": "origin/codex/atlas-archive-layers",
+      "sha": "660b59a4e2018c6b18e9ed03dade4613d8ec1ed1",
+      "action": "DELETED",
+      "justification": "Ancestor of origin/main (PR #310 merged); deleted via git push origin --delete"
+    },
+    {
+      "name": "origin/feat/add-fugu-folder",
+      "sha": "f9fcdb57c9543467dfd9ff359d87c39428347c49",
+      "action": "DELETED",
+      "justification": "Squash-merged PR #508; deleted via git push origin --delete"
+    },
+    {
+      "name": "origin/feat/chalmers-m3-unified-carrier-pi",
+      "sha": "95f9ec336bd139c2e8961eca221ea3f5fd660a9f",
+      "action": "DELETED",
+      "justification": "Ancestor of origin/main (95f9ec336); deleted via git push origin --delete (local worktree/branch preserved)"
+    }
+  ],
+  "preserved_remote_refs": [
+    {
+      "name": "origin",
+      "sha": "d023168a7ae5dd27ca54a8a3a3f08b3fe89d5640",
+      "category": "SYMREF_HEAD",
+      "action": "PRESERVED",
+      "justification": "Remote HEAD symbolic ref tracking origin/main"
+    },
+    {
+      "name": "origin/codex/lggr-volume-i-f2-activation",
+      "sha": "79ee79b056903d6a3ab08639c0ca713ff6c6aad3",
+      "category": "HOLD_REVIEW",
+      "action": "PRESERVED",
+      "justification": "Unmerged commit 79ee79b05; target paths absent at exact paths on origin/main; held per guardrail"
+    },
+    {
+      "name": "origin/codex/tfqm-dag-migration",
+      "sha": "b3f0d69ddf679527b97a3919e26a599b54a0a114",
+      "category": "HOLD_REVIEW",
+      "action": "PRESERVED",
+      "justification": "12 unmerged commits (b3f0d69dd); ops/tfqm_migration/checkpoint.json absent on origin/main; held per guardrail"
+    },
+    {
+      "name": "origin/dependabot/npm_and_yarn/apps/codex_reader/web/echarts-6.1.0",
+      "sha": "5b78056ec0dec693562e749e09a621ff07f276d8",
+      "category": "OPEN_PR_536",
+      "action": "PRESERVED",
+      "justification": "Active open Dependabot PR #536; preserved"
+    },
+    {
+      "name": "origin/dependabot/npm_and_yarn/apps/codex_reader/web/multi-29fc28c206",
+      "sha": "da82c48117329483ae1a078cb71c75b81780493a",
+      "category": "OPEN_PR_538",
+      "action": "PRESERVED",
+      "justification": "Active open Dependabot PR #538; preserved"
+    },
+    {
+      "name": "origin/dependabot/npm_and_yarn/apps/codex_reader/web/multi-5cd834bfe7",
+      "sha": "44614c584ee31188f8c73ac09e828a334676ea59",
+      "category": "OPEN_PR_539",
+      "action": "PRESERVED",
+      "justification": "Active open Dependabot PR #539; preserved"
+    },
+    {
+      "name": "origin/main",
+      "sha": "d023168a7ae5dd27ca54a8a3a3f08b3fe89d5640",
+      "category": "MUST_PRESERVE",
+      "action": "PRESERVED",
+      "justification": "Default mainline branch"
+    }
+  ],
+  "open_prs": [
+    {
+      "headRefName": "dependabot/npm_and_yarn/apps/codex_reader/web/multi-5cd834bfe7",
+      "number": 539,
+      "title": "chore(deps): bump @vitest/mocker and vitest in /apps/codex_reader/web",
+      "url": "https://github.com/dbccpage/omega_codex/pull/539"
+    },
+    {
+      "headRefName": "dependabot/npm_and_yarn/apps/codex_reader/web/multi-29fc28c206",
+      "number": 538,
+      "title": "chore(deps): bump tinypool and vitest in /apps/codex_reader/web",
+      "url": "https://github.com/dbccpage/omega_codex/pull/538"
+    },
+    {
+      "headRefName": "dependabot/npm_and_yarn/apps/codex_reader/web/echarts-6.1.0",
+      "number": 536,
+      "title": "chore(deps): bump echarts from 5.6.0 to 6.1.0 in /apps/codex_reader/web",
+      "url": "https://github.com/dbccpage/omega_codex/pull/536"
+    }
+  ]
+}

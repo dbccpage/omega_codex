@@ -4,11 +4,11 @@
   "source_sha256": "41889a3f141c2aa4000890e84fe410143f4bfc1d2f91784ab49a28cc7db367f2",
   "direct_imports": {
     "lean4/Computation/CheckSearchCost.lean": "0bc9be25d3496d6e5984692ab1a006ec83ddcfe5c363aa2552df468e2cb4aedc",
-    "lean4/Computation/PolyTimeClasses.lean": "b5e5ffba8d16e13b6a09e39e855f27338469f556b139afa6a572ab1c10dfd1dd"
+    "lean4/Computation/PolyTimeClasses.lean": "7469254ee23b8ff969efac6ce73c772975c510ac086f3cdf99c29a13b1dc1135"
   },
   "import_closure": {
     "lean4/Computation/CheckSearchCost.lean": "0bc9be25d3496d6e5984692ab1a006ec83ddcfe5c363aa2552df468e2cb4aedc",
-    "lean4/Computation/PolyTimeClasses.lean": "b5e5ffba8d16e13b6a09e39e855f27338469f556b139afa6a572ab1c10dfd1dd",
+    "lean4/Computation/PolyTimeClasses.lean": "7469254ee23b8ff969efac6ce73c772975c510ac086f3cdf99c29a13b1dc1135",
     "lean4/Computation/ReachCertificate.lean": "8665d7be2b5c9f755fba434318e5ec2c3e3b6508a974907329b6856f8a89830f",
     "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13"
   },

@@ -9827,6 +9827,17 @@
       ]
     },
     {
+      "module": "Reasoning.GradeTwo.IntervalRecurrence",
+      "scoped_project": true,
+      "source": "lean4/Reasoning/GradeTwo/IntervalRecurrence.lean",
+      "receipt": "dag/derivations/integration/grade_two_nine_row_follow_up/recurrence/IntervalRecurrence.json",
+      "theorems_checked": 101,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
       "module": "Reasoning.GradeTwo.V6Cyclotomic",
       "scoped_project": true,
       "source": "lean4/Reasoning/GradeTwo/V6Cyclotomic.lean",
@@ -9971,6 +9982,136 @@
       "module": "PhaseKernels.PrimeGaussSignLaw",
       "source": "lean4/PhaseKernels/PrimeGaussSignLaw.lean",
       "receipt": "dag/derivations/10_finite_qm_core/phase_kernels/prime_gauss_sign_law/evidence/lean.json",
+      "theorems_checked": 61,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Computation.WitnessedDifferenceErasure",
+      "source": "lean4/Computation/WitnessedDifferenceErasure.lean",
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_witnessed_difference_erasure_verification.json",
+      "theorems_checked": 27,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Computation.DifferencePatchAlgebra",
+      "source": "lean4/Computation/DifferencePatchAlgebra.lean",
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_difference_patch_algebra_verification.json",
+      "theorems_checked": 15,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Computation.LocalReplacementObstructions",
+      "source": "lean4/Computation/LocalReplacementObstructions.lean",
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_local_replacement_obstructions_verification.json",
+      "theorems_checked": 17,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Computation.ErasureCountingAndBarriers",
+      "source": "lean4/Computation/ErasureCountingAndBarriers.lean",
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_erasure_counting_and_barriers_verification.json",
+      "theorems_checked": 16,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Computation.CostModelIndependence",
+      "source": "lean4/Computation/CostModelIndependence.lean",
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_cost_model_independence_verification.json",
+      "theorems_checked": 23,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Computation.ParsimoniousPatchAlgebra",
+      "source": "lean4/Computation/ParsimoniousPatchAlgebra.lean",
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_parsimonious_patch_algebra_verification.json",
+      "theorems_checked": 20,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Computation.FanoRetractionAndMatchgates",
+      "source": "lean4/Computation/FanoRetractionAndMatchgates.lean",
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_fano_retraction_and_matchgates_verification.json",
+      "theorems_checked": 29,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Computation.ReplacementCostAndReversalBarrier",
+      "source": "lean4/Computation/ReplacementCostAndReversalBarrier.lean",
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_replacement_cost_and_reversal_barrier_verification.json",
+      "theorems_checked": 26,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Computation.WitnessedOccurrenceCost",
+      "source": "lean4/Computation/WitnessedOccurrenceCost.lean",
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_witnessed_occurrence_cost_verification.json",
+      "theorems_checked": 21,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Computation.LinearMachineCompiler",
+      "source": "lean4/Computation/LinearMachineCompiler.lean",
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_linear_machine_compiler_verification.json",
+      "theorems_checked": 20,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Computation.OracleTapeBGS",
+      "source": "lean4/Computation/OracleTapeBGS.lean",
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_oracle_tape_bgs_verification.json",
+      "theorems_checked": 21,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Computation.CountDerivLowerBounds",
+      "source": "lean4/Computation/CountDerivLowerBounds.lean",
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_count_deriv_lower_bounds_verification.json",
+      "theorems_checked": 34,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Computation.ExplicitExpanderFamily",
+      "source": "lean4/Computation/ExplicitExpanderFamily.lean",
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_explicit_expander_family_verification.json",
       "theorems_checked": 61,
       "allowed_axioms": [
         "Quot.sound",
@@ -52801,10 +52942,10 @@
       "id": "OWE-3003",
       "code": "INTAKE-3003",
       "bucket": "OWED",
-      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Let F be a finite field with 2 != 0, R a commutative domain with involution, and psi: F -> R a nontrivial …",
-      "statement": "Discharged natively in core Lean 4.33.0 by DER-11515 (PhaseKernels.FiniteFieldGaussNorm): over any odd finite field F_q (2 != 0), commutative involutive domain R (StarScalars R, NoZeroDivisors), and nontrivial star-compatible additive character psi: F_q -> R, DER-11515 establishes sum_x psi(c x) = q[c=0] (linear_char_sum_eq_zero, linear_char_sum_zero), |sum_x psi(a x^2 + b x)|^2 = q for a != 0 (quad_gauss_norm_sq), within-family orthogonality with norms 1 or q (std_inner, chirp_inner_same_basis), cross-family Gram identity |<u,v>|^2 q = |u|^2 |v|^2 (mub_std_chirp, mub_chirp_chirp), and scaled reconstruction sum_b <v, v_{a,b}> v_{a,b}(x) = q v(x) (chirp_scaled_expansion); each chirp family is R-linearly independent under q * 1_R != 0 (chirp_linear_indep) and forms an R-basis of R^q with unique coordinates under the explicit scalar-invertibility term S.mul invQ (natMul q) = S.one (chirp_basis_expansion, chirp_basis_unique; e.g., extending scalars to a field where q is invertible). Narrowing note: the original intake wording called the chirp families bases over every commutative involutive domain R, which is obstructed without inverting q by the GF(9)/Z[omega] countermodel (gf9_chirp_entry_mod3, gf9_chirp_not_eisenstein_basis: reducing omega -> 1 mod 3 gives rank-1 matrices over F_3). Historical original-host record: DER-16303 (legacy claim map tfqm_pfprust_2026-11-11/mub_numbertheory-2.map.json, mub_numbertheory-2/odd-characteristic-mub-theorem).",
+      "statement": "Native comparison at DER-11515. The original Gram identities, orthogonality, and scaled reconstruction hold on the recovered terms. The original claim that the chirp families span over every commutative involutive domain fails over Z[omega] in dimension 9: gf9_chirp_not_eisenstein_basis shows that e_0 cannot be spanned. The corrected basis statement holds when q * 1_R is invertible, by chirp_basis_expansion and chirp_basis_unique. The historical original-host record remains at DER-16303, from tfqm_pfprust_2026-11-11/mub_numbertheory-2.map.json, mub_numbertheory-2/odd-characteristic-mub-theorem.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -85167,7 +85308,12 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/2026-11-06-authorization-incompleteness/authorization_incompleteness_theory_claim_ledger.md"
+          "dag/derivations/integration/recovered_sources/2026-11-06-authorization-incompleteness/authorization_incompleteness_theory_claim_ledger.md",
+          "dag/derivations/29_computation/owe_4264_auth_incompleteness_replay_audit.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/auth_incompleteness/replay_packet.rs",
+          "code/rust/src/auth_incompleteness/tests/replay_packet.rs"
         ]
       }
     },
@@ -96784,10 +96930,10 @@
       "id": "OWE-4710",
       "code": "INTAKE-4710",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Interval-report model: membership signature of a channel is constant on open gaps between endpoints, …",
-      "statement": "Recovered claim (low value): Interval-report model: membership signature of a channel is constant on open gaps between endpoints, giving a finite alphabet of at most 4|X|-1 signatures; fixed and adaptive robust separation costs by recursion without channel repeats. Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p01.md (sha256 abf9c67675dd), calibrated_reports.rs row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-36410. Recovered claim (low value): Interval-report model: membership signature of a channel is constant on open gaps between endpoints, giving a finite alphabet of at most 4|X|-1 signatures; fixed and adaptive robust separation costs by recursion without channel repeats. Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p01.md (sha256 abf9c67675dd), calibrated_reports.rs row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -139214,10 +139360,10 @@
       "id": "DER-16117",
       "code": "BINARY-WINDOW-COST",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
       "title": "Two binary fields are the exact price of three readings",
-      "statement": "Exactly the positive widths of at least two binary fields admit a surjective three-way reading. The two-field construction uses the carried pair quotient. Any integer alternating triangle coefficient invariant under reflection vanishes.",
+      "statement": "Exactly the positive widths of at least two binary fields admit a surjective three-way reading. The two-field construction uses the carried pair quotient. Any integer alternating triangle coefficient invariant under reflection vanishes. The Rust census lists every reading at widths 0 and 1, checks the pair-quotient padding for widths 2 through 16, and checks that identity on integers from -256 through 256. OWE-06 stays priced: pair-formation and the oriented face sign remain owed terms.",
       "research_map_refs": [
         "N10",
         "N12"
@@ -139234,9 +139380,16 @@
           "minimum_two_fields",
           "invariant_alternating_face_zero"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/ready_obligations_2026_11_20.md"
+          "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+          "dag/derivations/08_spine/der_16117_binary_window_cost.md",
+          "atlas/der_16117_binary_window_cost.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/binary_window_cost.rs"
         ]
       }
     },
@@ -139244,10 +139397,10 @@
       "id": "DER-16118",
       "code": "ANONYMOUS-WITNESS-STEP",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "5_INTERNAL_METATHEORY",
       "title": "A deterministic update commuting with all site permutations fixes each anonymous site",
-      "statement": "On an equality carrier with a third site for each distinct pair, commuting with transpositions forces every deterministic unary update to be the identity. All later observations are constant. Every two-site orbit repeats by the second update.",
+      "statement": "On an equality carrier with a third site for each distinct pair, commuting with transpositions forces every deterministic unary update to be the identity. All later observations are constant. Every two-site orbit repeats by the second update. The Rust census checks swap-twice on every triple of sites for carriers of size 0 through 5, checks that every transposition-commuting step on the sizes in that range which have a third site is the identity, checks that every observation into {0, 1} stays at its initial value along runs of length 0 through 8 for those steps, and checks all four Bool endomaps for the second-iterate alternative. OWE-07 stays priced: a supplied allocator, order, or active update remains a term.",
       "research_map_refs": [
         "N21",
         "N22"
@@ -139266,9 +139419,16 @@
           "no_new_observation",
           "bool_escape_ends"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/ready_obligations_2026_11_20.md"
+          "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+          "dag/derivations/08_spine/der_16118_anonymous_witness_step.md",
+          "atlas/der_16118_anonymous_witness_step.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/anonymous_witness_step.rs"
         ]
       }
     },
@@ -139276,10 +139436,10 @@
       "id": "DER-16119",
       "code": "SYMMETRIC-REPAIR-MEMORY",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "5_INTERNAL_METATHEORY",
       "title": "A symmetric repair preserves site collisions and full history needs exactly two to the k states",
-      "statement": "Every deterministic equivariant repair of a symmetric initial state preserves its site-report collisions, including on a rotated triangle. Every bounded encoder of full k-bit histories has a colliding pair below 2^k states. Binary evaluation attains that bound.",
+      "statement": "Every deterministic equivariant repair of a symmetric initial state preserves its site-report collisions, including on a rotated triangle. Every bounded encoder of full k-bit histories has a colliding pair below 2^k states. Binary evaluation attains that bound. The Rust census checks bit lengths 0 through 8: every encoder into fewer than 2^k values collides on two distinct length-k words, with every table listed for k through 3 and unused-value exhaustion for k from 4 through 8, and base-two evaluation separates those words at the bounds 2^k and 2^k+1. On the eight binary markings of the directed triangle, every rotation-commuting update keeps a rotation-fixed state reporting the same value at Fin 3 sites 0 and 1 through round 8. OWE-13 stays priced: a supplied indexed landmark remains a term.",
       "research_map_refs": [
         "N22"
       ],
@@ -139297,9 +139457,16 @@
           "indistinguishable_after_repairs",
           "triangle_collision"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/ready_obligations_2026_11_20.md"
+          "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+          "dag/derivations/08_spine/der_16119_symmetric_repair_memory.md",
+          "atlas/der_16119_symmetric_repair_memory.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/symmetric_repair_memory.rs"
         ]
       }
     },
@@ -139307,10 +139474,10 @@
       "id": "DER-16120",
       "code": "FINITE-HOST-PRINCIPLES",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
       "title": "Finite selection, finite Boolean comprehension and a propositional fork model",
-      "statement": "Finite-domain total relations admit sections without choice and finite Boolean comprehension is equivalent to EM. A propositional fork refutes EM and WLEM and has no persistent Boolean reading of its atom. With all classical predicates and computably tracked data functions, a diagonal total single-valued relation has no tracked Boolean section. The intended choice-free Lean 4 calculus still needs a sound interpretation in the relevant separating models.",
+      "statement": "Finite-domain total relations admit sections without choice and finite Boolean comprehension is equivalent to EM. A propositional fork refutes EM and WLEM and has no persistent Boolean reading of its atom. With all classical predicates and computably tracked data functions, a diagonal total single-valued relation has no tracked Boolean section. The intended choice-free Lean 4 calculus still needs a sound interpretation in the relevant separating models. The Rust census builds one least-index section for every total relation on Fin n with n from 0 through 4, exhausts the three-world fork on access, atom monotonicity, root EM failure, root WLEM failure, and the absence of a persistent Boolean reading of the atom, and checks program indices 0 through 7, where no row is a tracked Boolean graph of the diagonal; that census does not show finite Boolean comprehension equivalent to excluded middle for every proposition and does not show the diagonal theorem for every program.",
       "research_map_refs": [
         "N03",
         "N05"
@@ -139335,9 +139502,16 @@
           "diagonal_untracked",
           "diagonal_total_unique"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/ready_obligations_2026_11_20.md"
+          "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+          "dag/derivations/08_spine/der_16120_finite_host_principles.md",
+          "atlas/der_16120_finite_host_principles.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/finite_host_principles.rs"
         ]
       }
     },
@@ -139345,10 +139519,10 @@
       "id": "DER-16039",
       "code": "STAKE-MENU-TRANSPORT",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Stake readings, label-map cost and demand transport",
-      "statement": "The pinned E2, E5, E6, E7 and E9 verdict functions induce apart and same readings. Cardinalities of finite well-formed marked-context profiles, orbit membership and class count are preserved by regime isomorphisms, giving reading_carried for every rule on every in-range pair. Adding the verdict function to the observable list distinguishes E3/E4 and E2/E7. For declaring an engine among the 144 members of allEngines, the least refined capability count is seven, attained by minEngineE1. A stake constant on increasing pairs transports HasDemand in both directions under every regime isomorphism. Apart on increasing pairs and Free otherwise is a concrete nonuniform stake satisfying that transport.",
+      "statement": "The pinned E2, E5, E6, E7 and E9 verdict functions induce apart and same readings. Cardinalities of finite well-formed marked-context profiles, orbit membership and class count are preserved by regime isomorphisms, giving reading_carried for every rule on every in-range pair. Adding the verdict function to the observable list distinguishes E3/E4 and E2/E7. For declaring an engine among the 144 members of allEngines, the least refined capability count is seven, attained by minEngineE1. A stake constant on increasing pairs transports HasDemand in both directions under every regime isomorphism. Apart on increasing pairs and Free otherwise is a concrete nonuniform stake satisfying that transport. The Rust census decides label agreement for all nine rules and three labels on both orbit bits of the empty observation, separates the observable lists of E3/E4 and E2/E7 by the verdict at that cell, reads a refined count on each of the 144 engine declarations with floor seven at minEngineE1, and reads the directional stake on the pairs (0, 1) and (1, 0); that census does not show profile cardinality or demand transport for every regime isomorphism.",
       "research_map_refs": [
         "N12",
         "N30",
@@ -139375,24 +139549,27 @@
           "transport_increasing",
           "uniform_not_necessary"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/06_wdp/stake_menu_and_demand.md"
+          "dag/derivations/06_wdp/stake_menu_and_demand.md",
+          "dag/derivations/06_wdp/der_16039_stake_menu_transport.md",
+          "atlas/der_16039_stake_menu_transport.md"
         ],
         "rust_modules": [
-          "code/rust/src/checks/checks_g07/src/bin/check_obligation_models.rs"
-        ],
-        "rust_correspondence": "Finite control implementation. No execution receipt is claimed for this binary."
+          "code/rust/src/spine/succession/stake_menu_transport.rs"
+        ]
       }
     },
     {
       "id": "DER-16040",
       "code": "TRACE-AND-GLUING",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Visible trace indistinguishability and the logical strength of component gluing",
-      "statement": "The sheet and trivial lifts have identical visible traces for every initial state and horizon, so no trace predicate classifies hidden two-step irreflexivity. Three overlapping three-slot probes and a separate anchor fit in six slots. Independent Boolean writes to the nine probe positions and anchor are equivalent to slot injectivity and require at least ten slots. Endogenous terms forcing the hidden distinction and independent allocation remain open. For arbitrary HFamily, unrestricted gluing selects representatives of every setoid and entails excluded middle. The three-element Heyting chain separates weak excluded middle from excluded middle at the propositional level. A choice operation suffices for unrestricted gluing, and ClassicalComponentGluing supplies a checked classical host instance. DER-14502 gives the exact WLEM equivalence for sign families. No equivalence between unrestricted gluing and excluded middle is asserted.",
+      "statement": "The sheet and trivial lifts have identical visible traces for every initial state and horizon, so no trace predicate classifies hidden two-step irreflexivity. Three overlapping three-slot probes and a separate anchor fit in six slots. Independent Boolean writes to the nine probe positions and anchor are equivalent to slot injectivity and require at least ten slots. Endogenous terms forcing the hidden distinction and independent allocation remain open. For arbitrary HFamily, unrestricted gluing selects representatives of every setoid and entails excluded middle. The three-element Heyting chain separates weak excluded middle from excluded middle at the propositional level. A choice operation suffices for unrestricted gluing, and ClassicalComponentGluing supplies a checked classical host instance. DER-14502 gives the exact WLEM equivalence for sign families. No equivalence between unrestricted gluing and excluded middle is asserted. The Rust census compares the sheet and trivial lifts on the four states of Bool × Bool for horizons 0 through 8, places the three overlapping three-slot windows and the separate anchor on six slots including the shared cell, finds no injection of ten labels into fewer than ten slots and one injective ten-slot board, and separates weak excluded middle from excluded middle on the three-element Heyting chain; that census does not list every lift and does not decide unrestricted gluing, choice, or an equivalence with excluded middle.",
       "research_map_refs": [
         "N11",
         "N17",
@@ -139420,9 +139597,16 @@
           "unrestricted_gluing_implies_em",
           "chain_separates_wlem_em"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/06_wdp/visible_trace_and_component_gluing.md"
+          "dag/derivations/06_wdp/visible_trace_and_component_gluing.md",
+          "dag/derivations/06_wdp/der_16040_trace_and_gluing.md",
+          "atlas/der_16040_trace_and_gluing.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/trace_and_gluing.rs"
         ]
       }
     },
@@ -139430,10 +139614,10 @@
       "id": "DER-16041",
       "code": "MARKED-GRAPH-BOUNDS",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Marked graph component extension, finite search and extremal variety",
-      "statement": "Barbour and Smolin v1, section 4, specifies the connections between vertices in the marked ball. The source note pairs all five definitions with text or equation (5), and identifies the graph extension of the ring terminology. On the triangle-tail example Lean computes both induced and traversed-edge readings, giving first distinctions at one and two. Every reachable vertex is within n−1 steps. Any common covering radius bounds K. The certified markedDecision enumerates b^(a−1) assignments on balls of sizes a,b, fixes the mark and reconstructs an inverse by scanning the source ball. Component isomorphisms at radius n−1 extend to automorphisms by acting inside a component or interchanging two components and fixing the rest. Rigidity and being told apart are equivalent on every finite simple graph. For the deterministic DER-39 action increasing the radius and reading cumulative ball size, discreteness of behavioral equivalence on the initial vertex states implies every distinct pair is told apart. The exact reciprocal-radius score lies between n/(n−1) and n. A connected maximizer exists for every n≥6 and the maximum at six is six. The static finite action is the score. The other variety is represented by powers of the adjacency table and a list of exact square-root radicands, evaluated on the three-vertex path.",
+      "statement": "Barbour and Smolin v1, section 4, specifies the connections between vertices in the marked ball. The source note pairs all five definitions with text or equation (5), and identifies the graph extension of the ring terminology. On the triangle-tail example Lean computes both induced and traversed-edge readings, giving first distinctions at one and two. Every reachable vertex is within n−1 steps. Any common covering radius bounds K. The certified markedDecision enumerates b^(a−1) assignments on balls of sizes a,b, fixes the mark and reconstructs an inverse by scanning the source ball. Component isomorphisms at radius n−1 extend to automorphisms by acting inside a component or interchanging two components and fixing the rest. Rigidity and being told apart are equivalent on every finite simple graph. For the deterministic DER-39 action increasing the radius and reading cumulative ball size, discreteness of behavioral equivalence on the initial vertex states implies every distinct pair is told apart. The exact reciprocal-radius score lies between n/(n−1) and n. A connected maximizer exists for every n≥6 and the maximum at six is six. The static finite action is the score. The other variety is represented by powers of the adjacency table and a list of exact square-root radicands, evaluated on the three-vertex path. The Rust census reads the triangle-tail induced and traversed-edge charts at radii zero, one, and two, the three-vertex path's six squared row distances at power one and the middle return of two walks, and the six-vertex score (6, 1); that census does not list every finite simple graph and does not show that rigidity is equivalent to being told apart on every such graph.",
       "research_map_refs": [
         "N30",
         "N31"
@@ -139486,11 +139670,16 @@
           "maximum_every_large_order",
           "six_maximum"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/06_wdp/marked_graph_obligations.md"
+          "dag/derivations/06_wdp/marked_graph_obligations.md",
+          "dag/derivations/06_wdp/der_16041_marked_graph_bounds.md",
+          "atlas/der_16041_marked_graph_bounds.md"
         ],
         "rust_modules": [
+          "code/rust/src/spine/succession/marked_graph_bounds.rs",
           "code/rust/src/checks/checks_g07/src/bin/check_obligation_models.rs"
         ],
         "rust_correspondence": "Finite control implementation. No execution receipt is claimed for this binary."
@@ -139500,10 +139689,10 @@
       "id": "DER-16200",
       "code": "LOCALTABLEAU",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Clocked local Boolean machine reduces to CNF",
-      "statement": "For any bounded-tap Boolean tape, the compiled CNF has a model iff a branch sequence accepts after the declared clock. Its clause count is at most w+t*w*2^(k+1)+1 with gate clauses of width at most k+2.",
+      "statement": "For any bounded-tap Boolean tape, the compiled CNF has a model iff a branch sequence accepts after the declared clock. Its clause count is at most w+t*w*2^(k+1)+1 with gate clauses of width at most k+2. The Rust census reads gate clause counts and widths on input lists of length 0, 1, and 2, and on one machine of width 2, tap length at most 1, and clock at most 2, where a compiled model exists exactly when some branch sequence accepts and the clause count obeys that bound; that census does not decide the claim for every machine.",
       "research_map_refs": [
         "N01"
       ],
@@ -139527,9 +139716,16 @@
           "flat_length_le",
           "polynomial_tableau_size"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/computation.md"
+          "dag/derivations/08_spine/obligation_derivations/computation.md",
+          "dag/derivations/08_spine/der_16200_local_tableau.md",
+          "atlas/der_16200_local_tableau.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/local_tableau.rs"
         ]
       }
     },
@@ -139537,10 +139733,10 @@
       "id": "DER-16201",
       "code": "ENGINEPREFIXSIMULATION",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Initial declaration under finite run-prefix inclusion",
-      "statement": "At both plain genesis readings the E1/HALT declaration is initial in the run-prefix preorder on all 144 declarations for each supplied stake and responder host.",
+      "statement": "At both plain genesis readings the E1/HALT declaration is initial in the run-prefix preorder on all 144 declarations for each supplied stake and responder host. The Rust census finds minEngineE1 among those 144, with continuation neither growth nor switch, and for both separated bits demand at genesis mode false fails, so the only prefix is the empty trace and reflexivity is the identity on those 144; that census does not list every host's event traces and does not check simulation_trans on every triple.",
       "research_map_refs": [
         "N26",
         "N29",
@@ -139561,9 +139757,16 @@
           "e1_quiet",
           "initial_prefix"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/computation.md"
+          "dag/derivations/08_spine/obligation_derivations/computation.md",
+          "dag/derivations/08_spine/der_16201_engine_prefix_simulation.md",
+          "atlas/der_16201_engine_prefix_simulation.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/engine_prefix_simulation.rs"
         ]
       }
     },
@@ -139571,10 +139774,10 @@
       "id": "DER-16202",
       "code": "ERASINGREACH",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Quadratic reach certificates for deletion of a zero",
-      "statement": "For the fixed zero-deletion rule in arbitrary word contexts, every reachable pair has a checked certificate of bit length at most (encoded instance length+2)^2.",
+      "statement": "For the fixed zero-deletion rule in arbitrary word contexts, every reachable pair has a checked certificate of bit length at most (encoded instance length+2)^2. The Rust census checks words of length 0 through 4 with letters in {0,1}: every target reached by deleting zeros has a checked certificate of at most that bit length, and the deletion count plus the target length equals the source length; that census does not decide the claim for every word or every alphabet.",
       "research_map_refs": [
         "N12"
       ],
@@ -139592,9 +139795,16 @@
           "short_certificate",
           "reachable_has_short_witness"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/computation.md"
+          "dag/derivations/08_spine/obligation_derivations/computation.md",
+          "dag/derivations/08_spine/der_16202_erasing_reach.md",
+          "atlas/der_16202_erasing_reach.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/erasing_reach.rs"
         ]
       }
     },
@@ -139602,10 +139812,10 @@
       "id": "DER-16203",
       "code": "CONTRACTCORRESPONDENCE",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "BCNF implication, deterministic replay and square-readout curvature",
-      "statement": "On lists of nontrivial dependencies, the superkey test implies the superkey-or-prime test. Equal event lists replay identically from each common state. For the named axis energy the quadratic trapezoid curvature budget 2 works on every grid and 1 fails.",
+      "statement": "On lists of nontrivial dependencies, the superkey test implies the superkey-or-prime test. Equal event lists replay identically from each common state. For the named axis energy the quadratic trapezoid curvature budget 2 works on every grid and 1 fails. The Rust census checks grids 1 through 8, nontrivial dependency lists of length 0 through 3 whose sides are the subsets of {0,1}, and equal event lists of length 0 through 4 on one 14-event alphabet from genesisP: the two square-trapezoid comparisons hold on those grids, every such list whose determinants are superkeys is accepted by the superkey-or-prime checker, and the two copies of each event list replay to the same state; that census does not decide the claim for every grid, every attribute type, or every event list.",
       "research_map_refs": [
         "INTAKE-2026-11-16",
         "N23",
@@ -139624,9 +139834,16 @@
           "bcnf_implies_3nf",
           "axis_energy_quadrature"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/geometry.md"
+          "dag/derivations/08_spine/obligation_derivations/geometry.md",
+          "dag/derivations/08_spine/der_16203_contract_correspondence.md",
+          "atlas/der_16203_contract_correspondence.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/contract_correspondence.rs"
         ]
       }
     },
@@ -139634,10 +139851,10 @@
       "id": "DER-16204",
       "code": "FORESTCUTPOTENTIAL",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Integer and rational potentials on a graph forest",
-      "statement": "If each edge occurrence can be cut off from its other endpoint while preserving the sides of all remaining edges, every weighting is a potential difference over the integers and the rationals. The cited no-return-walk handoff also establishes both specializations directly.",
+      "statement": "If each edge occurrence can be cut off from its other endpoint while preserving the sides of all remaining edges, every weighting is a potential difference over the integers and the rationals. The cited no-return-walk handoff also establishes both specializations directly. The Rust census checks edge lists of length 0 through 2 on vertices 0 through 2, with integer weights from -2 through 2 and reduced rational weights whose numerator is from -2 through 2 and whose denominator is 1 or 2: every such list that meets the cut condition has a potential, built by the same recurrence as the Lean proof, whose edge differences recover those weights; that census does not decide the claim for every forest or every weighting.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -139654,9 +139871,16 @@
           "integer_exact",
           "rational_exact"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/repair.md"
+          "dag/derivations/08_spine/obligation_derivations/repair.md",
+          "dag/derivations/08_spine/der_16204_forest_cut_potential.md",
+          "atlas/der_16204_forest_cut_potential.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/forest_cut_potential.rs"
         ]
       }
     },
@@ -139664,10 +139888,10 @@
       "id": "DER-16205",
       "code": "FIBRERADIUS",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Finite rational fibre minimax and a dual obstruction to exactness",
-      "statement": "The sharp uniform error budget on a finite report table is the largest half-width, attained by fibre midpoints. A positive feasible dual value rules out an exact repair for all finite rational input matrices.",
+      "statement": "The sharp uniform error budget on a finite report table is the largest half-width, attained by fibre midpoints. A positive feasible dual value rules out an exact repair for all finite rational input matrices. The Rust census checks report tables of length 0 through 3 whose entries are the seven reduced weights with numerator from -2 through 2 and denominator 1 or 2 (400 tables): the empty table has radius 0, and on each table the centre is the midpoint of the least and greatest entry, the radius is half that width, the centre fits, and when the width is positive no smaller nonnegative budget fits; that census does not decide the claim for every report table and does not instantiate the positive dual obstruction.",
       "research_map_refs": [
         "LGGR",
         "LGGR-O02"
@@ -139691,9 +139915,16 @@
           "le_largest",
           "finite_fibre_minimax"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/repair.md"
+          "dag/derivations/08_spine/obligation_derivations/repair.md",
+          "dag/derivations/08_spine/der_16205_fibre_radius.md",
+          "atlas/der_16205_fibre_radius.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/fibre_radius.rs"
         ]
       }
     },
@@ -139701,10 +139932,10 @@
       "id": "DER-16206",
       "code": "SHIFTMINIMUMBOUNDS",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Two-sided bounds for the least integer shift",
-      "statement": "The least integer shift sum lies between the loop cost plus the pair disagreement and that same lower bound plus twice the oriented complete-graph objective at any comparison potential.",
+      "statement": "The least integer shift sum lies between the loop cost plus the pair disagreement and that same lower bound plus twice the oriented complete-graph objective at any comparison potential. The Rust census checks the 81 ordered atom lists with term count 0 through 2 and length 0 through 2 whose endpoints lie below that count, against the potentials in {-1, 0, 1} on those terms (679 pairs): each pair meets the reverse residual bound and the loop-plus-disagreement floor, and on each list the least shift sum inside that box meets the upper bound at every potential in the box; that census does not claim the box contains the global integer minimizer and does not claim every state.",
       "research_map_refs": [
         "N27",
         "N28"
@@ -139721,9 +139952,16 @@
           "reverse_cost_le",
           "minimum_bounds"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/repair.md"
+          "dag/derivations/08_spine/obligation_derivations/repair.md",
+          "dag/derivations/08_spine/der_16206_shift_minimum_bounds.md",
+          "atlas/der_16206_shift_minimum_bounds.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/shift_minimum_bounds.rs"
         ]
       }
     },
@@ -139731,10 +139969,10 @@
       "id": "DER-16207",
       "code": "BOXSUBDIVISION",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Dyadic refinement of a finite three-dimensional box",
-      "statement": "Each level-(n+1) cell has a unique parent and octant, and the summed geometric volume of the eight children equals the parent volume.",
+      "statement": "Each level-(n+1) cell has a unique parent and octant, and the summed geometric volume of the eight children equals the parent volume. The Rust census checks every parent cell at levels 0 through 3 and every octant (4680 pairs) and every cell at levels 1 through 4 (4680 cells): each pair satisfies locate(child(parent, octant)) = (parent, octant) and each cell equals child(locate(cell)), and for exponents 0 through 12 it checks 8 * 8^n = 8^(n+1); that census does not claim every level.",
       "research_map_refs": [
         "N28",
         "N30"
@@ -139752,9 +139990,16 @@
           "child_locate",
           "volume_conservation"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/geometry.md"
+          "dag/derivations/08_spine/obligation_derivations/geometry.md",
+          "dag/derivations/08_spine/der_16207_box_subdivision.md",
+          "atlas/der_16207_box_subdivision.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/box_subdivision.rs"
         ]
       }
     },
@@ -139762,10 +140007,10 @@
       "id": "DER-16208",
       "code": "MODULARDIGONS",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Graph colouring and cut thresholds on finite two-complexes",
-      "statement": "For every p at least two, a graph with m edges gives m(p-1) digons. On the residue face checker their cost is m(p-2) plus the monochromatic-edge count. At p=2 it is the complement of cut size. The rational dual certificate is in DER-12910.",
+      "statement": "For every p at least two, a graph with m edges gives m(p-1) digons. On the residue face checker their cost is m(p-2) plus the monochromatic-edge count. At p=2 it is the complement of cut size. The rational dual certificate is in DER-12910. The Rust census checks moduli 2 through 4, vertex counts 0 through 3, every edge list of length 0 through 2 whose endpoints are strictly below that vertex count, and every assignment of that length with each label strictly below the modulus (9648 rows): each such row has face count m(p-1) and unsatisfied-face count m(p-2) plus the monochromatic-edge count, and at p=2 the unsatisfied-face count plus the cut size equals m; that census does not claim every graph or every modulus.",
       "research_map_refs": [
         "N26",
         "RT-04"
@@ -139787,9 +140032,16 @@
           "colouring_reduction",
           "binary_cut_cost"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/computation.md"
+          "dag/derivations/08_spine/obligation_derivations/computation.md",
+          "dag/derivations/08_spine/der_16208_modular_digons.md",
+          "atlas/der_16208_modular_digons.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/modular_digons.rs"
         ]
       }
     },
@@ -139797,10 +140049,10 @@
       "id": "DER-16209",
       "code": "BLOCHDECAY",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Rational rotations, depolarization and the Pauli square",
-      "statement": "For rational orthogonal frames the squared Bloch distance scales by the square of the product of the per-step attenuation factors, and the traceless Bloch matrix squares to the squared vector length times the identity. Under 0 <= p <= p_i <= 1, attenuation is bounded by (1-p)^t and by the reciprocal of 1+t*p.",
+      "statement": "For rational orthogonal frames the squared Bloch distance scales by the square of the product of the per-step attenuation factors, and the traceless Bloch matrix squares to the squared vector length times the identity. Under 0 <= p <= p_i <= 1, attenuation is bounded by (1-p)^t and by the reciprocal of 1+t*p. The Rust census checks the identity and the three single-axis sign flips, entries in {-1, 0, 1}, every vector with coordinates in {-1, 0, 1}, factors in {0, 1/2, 1}, and histories of length 0 through 2 drawn from those frames and factors (108 turn rows, 8748 one-step rows, and 114453 history rows), the Pauli square on those 27 vectors, and for each p in {0, 1/2, 1} and each t from 0 through 8 the bound (1-p)^t <= 1/(1+t*p) together with the attenuation bound on the 251 histories whose factors lie between that p and 1; that census does not claim every rational frame or every attenuation.",
       "research_map_refs": [
         "N22",
         "N23"
@@ -139827,9 +140079,16 @@
           "attenuation_bound",
           "decay_le_inv"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/geometry.md"
+          "dag/derivations/08_spine/obligation_derivations/geometry.md",
+          "dag/derivations/08_spine/der_16209_bloch_decay.md",
+          "atlas/der_16209_bloch_decay.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/bloch_decay.rs"
         ]
       }
     },
@@ -139837,10 +140096,10 @@
       "id": "DER-16210",
       "code": "SATGRAPHGADGETS",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "CNF and the clocked tableau reduce to 3-colouring and MAX-CUT",
-      "statement": "A CNF instance reduces to one not-all-equal triple per clause and literal occurrence. Exactly 15 graph edges per triple suffice for 3-colouring and six edges per triple for MAX-CUT with threshold five per triple. Both equivalences compose with DER-16200.",
+      "statement": "A CNF instance reduces to one not-all-equal triple per clause and literal occurrence. Exactly 15 graph edges per triple suffice for 3-colouring and six edges per triple for MAX-CUT with threshold five per triple. Both equivalences compose with DER-16200. The Rust census, on atoms {0, 1}, checks each formula of 0 through 2 clauses whose clauses have 0 through 2 literals (463 formulas), where the colour-block edge count is 15 times the triple count and the cut-block edge count is 6 times the triple count, and checks every ordered triple of those four literals under every Boolean assignment of the two atoms (256 rows), where the cut score is at most 5 and equals 5 exactly when the good/NAE condition holds; that census does not claim every CNF, leaves the general 3-colouring bijection in Lean, and does not re-check the DER-16200 composition for every machine.",
       "research_map_refs": [
         "N07"
       ],
@@ -139875,9 +140134,16 @@
           "tableau_sat",
           "machine_to_graphs"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/computation.md"
+          "dag/derivations/08_spine/obligation_derivations/computation.md",
+          "dag/derivations/08_spine/der_16210_sat_graph_gadgets.md",
+          "atlas/der_16210_sat_graph_gadgets.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/sat_graph_gadgets.rs"
         ]
       }
     },
@@ -139923,10 +140189,10 @@
       "id": "DER-16212",
       "code": "BINARYTMCLOCK",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Clocked finite-state TM0 on binary input and output",
-      "statement": "A successful evaluation on the blank/zero/one tape returns a halted configuration within budget, and the binary readout length grows by at most the actual transition count. The separate composition result is DER-16223.",
+      "statement": "A successful evaluation on the blank/zero/one tape returns a halted configuration within budget, and the binary readout length grows by at most the actual transition count. The separate composition result is DER-16223. The Rust census, on one state, checks every program on the three cells none, some false, and some true, each cell either halting or writing false or writing true or moving left or right (125 programs), on each input word of length 0 through 2 (7 words) and each budget t from 0 through 3 (3500 rows): the initial output equals the word, and on each of the 1058 rows where the clock returns a configuration and a count k, k is at most t, that configuration has no step, and the output length is at most the input length plus k, while 2442 rows time out; that census does not claim every machine and does not close DER-16223.",
       "research_map_refs": [
         "N01",
         "N24"
@@ -139947,9 +140213,16 @@
           "clock_sound",
           "binary_size_law"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/computation.md"
+          "dag/derivations/08_spine/obligation_derivations/computation.md",
+          "dag/derivations/08_spine/der_16212_binary_tm_clock.md",
+          "atlas/der_16212_binary_tm_clock.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/binary_tm_clock.rs"
         ]
       }
     },
@@ -139957,10 +140230,10 @@
       "id": "DER-16213",
       "code": "DISJOINTMATRIX",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Lossless disjoint recodings and singleton calibration",
-      "statement": "A finite integer matrix preserves disjointness exactly when its rows have at most one nonzero entry. Such a map is lossless exactly when each column is nonzero. Common weighted singleton calibration suffices for a common scale on all inputs. Eight fixed pairs obstruct the ordinary ordered-pair mixing bijection.",
+      "statement": "A finite integer matrix preserves disjointness exactly when its rows have at most one nonzero entry. Such a map is lossless exactly when each column is nonzero. Common weighted singleton calibration suffices for a common scale on all inputs. Eight fixed pairs obstruct the ordinary ordered-pair mixing bijection. The Rust census checks each of the 107 matrices with row count and column count from 0 through 2 and entries in {-1, 0, 1}: preservation holds on the 47 sparse matrices and fails on the other 60 by two standard basis vectors, and on each sparse matrix losslessness on entries in {-1, 0, 1} holds exactly when every column is nonzero (21 hold, 26 fail); each fixed count from 0 through 8 has square different from 8; the census does not claim every integer matrix or every natural number, and calibrated_scale stays in Lean.",
       "research_map_refs": [
         "N29",
         "RT-07"
@@ -139987,9 +140260,16 @@
           "calibrated_scale",
           "pair_fixed_point_obstruction"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/readout.md"
+          "dag/derivations/08_spine/obligation_derivations/readout.md",
+          "dag/derivations/08_spine/der_16213_disjoint_matrix.md",
+          "atlas/der_16213_disjoint_matrix.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/disjoint_matrix.rs"
         ]
       }
     },
@@ -139997,10 +140277,10 @@
       "id": "DER-16214",
       "code": "PEELCANDIDATEBOUNDS",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Binary null-subspace points, bounded contraction rows and branch budgets",
-      "statement": "In binary coordinates adapted to a null subspace of codimension k, a (k+1)-window avoiding the radical supplies a nonradical null-subspace point. Every contraction there factors through two k-bit row coordinates. A nonzero symmetric bilinear form vanishing on K x K has a nonzero row annihilating K. The product bounds include 9, 945, 893025 and 7059362625.",
+      "statement": "In binary coordinates adapted to a null subspace of codimension k, a (k+1)-window avoiding the radical supplies a nonradical null-subspace point. Every contraction there factors through two k-bit row coordinates. A nonzero symmetric bilinear form vanishing on K x K has a nonzero row annihilating K. The product bounds include 9, 945, 893025 and 7059362625. The Rust census checks each bit width from 0 through 4 (31 vectors and 341 pairs) for the zero laws and the encode-unpack inverse, checks branch indices 1 through 4 against 9, 945, 893025 and 7059362625, checks all 7 linear windows and all 5 trilinear forms among 514 Boolean cubes on the coordinate pairs (0, 0), (0, 1) and (1, 0), checks all 1023 admissible count lists at j = 0, and at j = 1 checks only the 111 lists of length 0 through 2; the census does not claim every codimension or every list.",
       "research_map_refs": [
         "N23"
       ],
@@ -140028,9 +140308,16 @@
           "contraction_rows",
           "tree_bound"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/algebra.md"
+          "dag/derivations/08_spine/obligation_derivations/algebra.md",
+          "dag/derivations/08_spine/der_16214_peel_candidate_bounds.md",
+          "atlas/der_16214_peel_candidate_bounds.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/peel_candidate_bounds.rs"
         ]
       }
     },
@@ -140038,10 +140325,10 @@
       "id": "DER-16215",
       "code": "ORBITCALIBRATION",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Identification of positive cross-orbit weights by measured cycle costs",
-      "statement": "An integer incidence panel identifies all positive integer weights exactly when it has no nonzero invisible direction. If a common price per occurrence supplies the target, every separating panel recovers that common weight. Independent prices remain supplied data.",
+      "statement": "An integer incidence panel identifies all positive integer weights exactly when it has no nonzero invisible direction. If a common price per occurrence supplies the target, every separating panel recovers that common weight. Independent prices remain supplied data. The Rust census checks each of the 107 matrices with cycle count and orbit count from 0 through 2 and entries in {-1, 0, 1}, and each direction with coordinates in {-1, 0, 1}: 61 matrices separate on that box, all 217 invisible box directions build strictly positive profiles that share an applyM image and differ by that direction, those profiles agree on each of the 61, and each of the 1395 box residuals against a unit in {-1, 0, 1} on those 61 matrices recovers the unit whenever it fits that constant unit's applyM column (183 do); the row (1, -1) hides the nonzero direction (1, 1); the census does not decide Separates for every integer direction and does not claim every integer panel, every integer direction, or every price.",
       "research_map_refs": [
         "N24",
         "N29",
@@ -140062,9 +140349,16 @@
           "identifies_iff",
           "unit_price_selects"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/readout.md"
+          "dag/derivations/08_spine/obligation_derivations/readout.md",
+          "dag/derivations/08_spine/der_16215_orbit_calibration.md",
+          "atlas/der_16215_orbit_calibration.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/orbit_calibration.rs"
         ]
       }
     },
@@ -140072,10 +140366,10 @@
       "id": "DER-16216",
       "code": "DYADICTOWER",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "An exact domain with compatible primitive dyadic roots",
-      "statement": "Starting in the five-element field, adjoining successive square roots of an anisotropic parameter doubles the order at each stage. The constructive direct limit of the injective extensions is one commutative scalar domain and satisfies the PrimitiveRoot and DyadicRoots interfaces of DER-176 at every level.",
+      "statement": "Starting in the five-element field, adjoining successive square roots of an anisotropic parameter doubles the order at each stage. The constructive direct limit of the injective extensions is one commutative scalar domain and satisfies the PrimitiveRoot and DyadicRoots interfaces of DER-176 at every level. The Rust census checks the five residues on all 25 products and all 25 anisotropy pairs, embed of those residues, all 25 stage-1 elements on all 625 products, all 625 norm pairs, all 625 anisotropy pairs, and all 15625 triples, the 625-element stage-2 carrier and its embed of those 25 elements without scanning stage-2 products, and zeta for n from 0 through 4 at orders 1, 2, 4, 8, and 16; carrier orders 5, 25, and 625 square and do not double, 4 is not 1, and the census does not claim the direct limit or PrimitiveRoot at every level.",
       "research_map_refs": [
         "N23",
         "OQ-05"
@@ -140137,9 +140431,16 @@
           "primitive",
           "exact_tower"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/algebra.md"
+          "dag/derivations/08_spine/obligation_derivations/algebra.md",
+          "dag/derivations/08_spine/der_16216_dyadic_tower.md",
+          "atlas/der_16216_dyadic_tower.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/dyadic_tower.rs"
         ]
       }
     },
@@ -140186,10 +140487,10 @@
       "id": "DER-16218",
       "code": "SIGNMATRIXCLASSIFICATION",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Classification of separable readouts at every sign matrix of order at least two",
-      "statement": "A nonzero, nonnegative zero-normalized integer readout with rational multiplier p/q exists exactly at sign-orthogonal matrices. For every keeping readout p=Nq and the sectors agree on one positive semidefinite quadratic form. The two Sylvester examples also pass direct kernel reduction.",
+      "statement": "A nonzero, nonnegative zero-normalized integer readout with rational multiplier p/q exists exactly at sign-orthogonal matrices. For every keeping readout p=Nq and the sectors agree on one positive semidefinite quadratic form. The two Sylvester examples also pass direct kernel reduction. The Rust census checks every column dot of all 16 sign matrices of order 2 and all 512 of order 3, finding 8 and 0 orthogonal, checks on each orthogonal matrix that the image dot equals n times the dot for every pair of vectors with coordinates in {-1, 0, 1} and that the squared first coordinate keeps weight at multiplier (n, 1) on every state with coordinates in {-1, 0, 1} times {-1, 0, 1}, exhibits one non-orthogonal sign matrix with a wrong column dot and one state in that box where this readout fails without ruling out every other readout, checks the inequalities 0 ≤ a, 0 ≤ c, and d*d ≤ 4*a*c together with the quadratic form at (1, 0), (0, 1), and (d, -2*a) for each of the 125 coefficient triples in {-2, -1, 0, 1, 2}, and recomputes every column dot of lowThreeSigns 4 and lowThreeSigns 8, both orthogonal, while leaving every readout, every n ≥ 2, and every integer state in Lean.",
       "research_map_refs": [
         "N29",
         "RT-07"
@@ -140240,9 +140541,16 @@
           "exists_iff_orthogonal",
           "sylvester_examples"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/algebra.md"
+          "dag/derivations/08_spine/obligation_derivations/algebra.md",
+          "dag/derivations/08_spine/der_16218_sign_matrix_classification.md",
+          "atlas/der_16218_sign_matrix_classification.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/sign_matrix_classification.rs"
         ]
       }
     },
@@ -140250,10 +140558,10 @@
       "id": "DER-16219",
       "code": "TERMINALTRACK",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Binary output decoding on the terminal main track",
-      "statement": "In the projected marked track every finite representative of a terminal singleton output, including any padding and the empty binary numeral for zero, decodes to its natural value. The pinned compiler relations in the derivation transfer this representation to the terminal tape of the fixed machine M0.",
+      "statement": "In the projected marked track every finite representative of a terminal singleton output, including any padding and the empty binary numeral for zero, decodes to its natural value. The pinned compiler relations in the derivation transfer this representation to the terminal tape of the fixed machine M0. The Rust census checks decode of the reversed word mapped to some, followed by each padding k from 0 through 8, on none and on one positive for each of 1 through 255 (2304 rows), together with markedPrefix on those marks, the interior track some bit1 then none then some cons, decodeStack of each digits-plus-cons stack, the encodable construction on 0 through 255, and the four stacks empty, lone bit0, lone consList, and bit0 followed by consList, while leaving every natural, every padding, every track, and the machine M0 transfer in Lean.",
       "research_map_refs": [
         "N21"
       ],
@@ -140271,9 +140579,16 @@
           "decode_terminal",
           "encodable"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/computation.md"
+          "dag/derivations/08_spine/obligation_derivations/computation.md",
+          "dag/derivations/08_spine/der_16219_terminal_track.md",
+          "atlas/der_16219_terminal_track.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/terminal_track.rs"
         ]
       }
     },
@@ -140281,10 +140596,10 @@
       "id": "DER-16220",
       "code": "CYCLOTOMICCHARTS",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Cyclotomic and real-quadratic chart maps and common readout transport",
-      "statement": "Integral polynomial charts are commutative rings. Divisibility and unit-exponent substitution give ring maps with root-lifting and modular-inverse terms. A primitive eighth root in a domain yields an exact square root of two. Rational scalar extension and dyadic inclusions are typed. On the common map the descent, certified-answer transport and equality of finite-word emissions specialize to the Galois automorphisms. The complex realization and root lifts are specified in the derivation.",
+      "statement": "Integral polynomial charts are commutative rings. Divisibility and unit-exponent substitution give ring maps with root-lifting and modular-inverse terms. A primitive eighth root in a domain yields an exact square root of two. Rational scalar extension and dyadic inclusions are typed. On the common map the descent, certified-answer transport and equality of finite-word emissions specialize to the Galois automorphisms. The complex realization and root lifts are specified in the derivation. The Rust census checks, on integers x from -3 through 3, that eval of power n equals x^n for n from 0 through 8 (63 rows) and that eval of sub on each such power and on realGenerator equals the evaluation of that target at the evaluated substituent, for each integer constant from -2 through 2 and for var (420 rows); records that at x=1 the value (1 + 1^7)^2 is 4 and not 2; checks that the 17 integer charts of constants from -8 through 8 are pairwise distinct at the one integer point 0 (136 pairs); records that modulo 5 the constants 0 and 5 agree, so that injectivity fails; checks on the 25-element product with parameter 2 that r=(0, 1) satisfies r^k=1 for k from 0 through 16 exactly when 8 divides k, that r^4=-1, and that (r + r^7)^2 equals the ring element 2 with 2 nonzero; checks that none of the 5 residues is a primitive eighth root on those exponents; checks that for a in {1, 3, 5, 7} the element r^a has that same order-8 pattern on exponents 0 through 16 and that applying the power a twice returns r, using a*a=1+8*k; and checks, without scanning the 625 products, that in the 625-element stage with parameter r the root s=(0, 1) satisfies s^k=1 for k from 0 through 16 exactly at k=0 and k=16 and that (s^a)^2=(s^2)^a for those four exponents, while leaving every CommRing, every chart, RationalHost, common_readouts, galois_readouts, and every word in Lean.",
       "research_map_refs": [
         "N14"
       ],
@@ -140317,9 +140632,16 @@
           "common_readouts",
           "galois_readouts"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/algebra.md"
+          "dag/derivations/08_spine/obligation_derivations/algebra.md",
+          "dag/derivations/08_spine/der_16220_cyclotomic_charts.md",
+          "atlas/der_16220_cyclotomic_charts.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/cyclotomic_charts.rs"
         ]
       }
     },
@@ -140327,10 +140649,10 @@
       "id": "DER-16221",
       "code": "REFINEDMARKPAIRS",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Natural pair bijection for mixing with recorded mark origins",
-      "statement": "Refine each mixed mark by its previous slot and axis. Compatible ordered pairs in the output split equivariantly into two copies of the input pairs, with both inverse equations. Cross-source pairs cancel in sign-opposite pairs. Forgetting origins recovers the cardinality obstruction for ordinary pairs.",
+      "statement": "Refine each mixed mark by its previous slot and axis. Compatible ordered pairs in the output split equivariantly into two copies of the input pairs, with both inverse equations. Cross-source pairs cancel in sign-opposite pairs. Forgetting origins recovers the cardinality obstruction for ordinary pairs. The Rust census checks copy_compatible on every pair of the 24 names with label in {0, 1}, slot and axis booleans, and history in {[], [false], [true]}, and on every pair of output bits (2304 rows), with the name map the identity; checks that the compatible ordered pairs are exactly the 48 pairs that agree on slot, axis, and history, including the 24 diagonal pairs and both orders of the remaining pairs, and that the 264 ordered pairs with equal labels but unequal slot, axis, or history stay incompatible; checks that split and join are inverses on each of the 96 compatible mixed pairs and on both copies of each of the 48 compatible input pairs; checks that the identity renaming and the renaming that swaps labels 0 and 1 and preserves slot, axis, and history satisfy split_natural on every mixed compatible pair (192 rows), while a map that flips the slot fails sameSlot on all 24 names and is not used as a renaming; checks cross_cancels for every output bit, every ordered pair of distinct source bits, and every a and b in {-2, -1, 0, 1, 2} (100 rows) and same_source_survives for every output bit, every source bit, and those a and b (100 rows); records that for output false, both sources false, and a = b = 1 the cross sum is 2; and checks chart_size, which does not read names, on every pair of points with coordinates in {-2, -1, 0, 1, 2} (625 rows), while a history of length 2 is not a row, a coordinate of 3 is not a row, and every carrier, every renaming, and every integer pair stay in Lean.",
       "research_map_refs": [
         "N29",
         "RT-07"
@@ -140352,9 +140674,16 @@
           "same_source_survives",
           "chart_size"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/readout.md"
+          "dag/derivations/08_spine/obligation_derivations/readout.md",
+          "dag/derivations/08_spine/der_16221_refined_mark_pairs.md",
+          "atlas/der_16221_refined_mark_pairs.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/refined_mark_pairs.rs"
         ]
       }
     },
@@ -140362,10 +140691,10 @@
       "id": "DER-16222",
       "code": "TMPROJECTION",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "A bounded binary tape projection program",
-      "statement": "An eight-state deterministic TM0 projects the first component of the binary pair. Its run is total on arbitrary input words with a bound of three times the input length plus one. The readout skips blank cells.",
+      "statement": "An eight-state deterministic TM0 projects the first component of the binary pair. Its run is total on arbitrary input words with a bound of three times the input length plus one. The readout skips blank cells. The Rust census checks fst_all on every word of length 0 through 6 (127 words): the clock of budget 3|w|+1 returns, the cost is at most that budget, the machine is halted, and the output equals the first component of dec; checks that budget 0 returns none on each of those words, because state 0 moves; checks fst_pair on every pair of words of length 0 through 3 (225 pairs): the output equals the first word and dec of tpair equals that pair; and checks one tape whose cells are some true, blank, and some false, whose output is true then false, while a word of length 7 is not a row, a component of length 4 is not a row, and every longer word, eraseRun, scanRun, and DER-16223 stay in Lean.",
       "research_map_refs": [
         "N01",
         "N24"
@@ -140385,9 +140714,16 @@
           "fst_all",
           "fst_pair"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/computation.md"
+          "dag/derivations/08_spine/obligation_derivations/computation.md",
+          "dag/derivations/08_spine/der_16222_tm_projection.md",
+          "atlas/der_16222_tm_projection.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/tm_projection.rs"
         ]
       }
     },
@@ -140430,10 +140766,10 @@
       "id": "DER-16224",
       "code": "TMCLASSCORRESPONDENCE",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Polynomial classes and uniform clean-output tape machines",
-      "statement": "For each language of binary words, the P and NP predicates of the clean tape model agree in both directions with polynomially clocked finite tape deciders and verifiers in the same terminal convention. A deterministic clock recovers the program and the number of transitions.",
+      "statement": "For each language of binary words, the P and NP predicates of the clean tape model agree in both directions with polynomially clocked finite tape deciders and verifiers in the same terminal convention. A deterministic clock recovers the program and the number of transitions. The Rust census checks ready output for every word of length 0 through 6 and every left and right pad from 0 through 3, checks fstMachine from the unpadded ready configuration and every left and right pad in 0 through 2 on every word of length 0 through 4 under budget 3|w|+1 for a shared output word and transition count, and on the 127 unpadded words of length 0 through 6 records whether the output equals the one-bit list true and that the observed count is at most 3(|w|+1), without placing a language in P or NP, while a word of length 7 is not a row, a pad of 4 is not a row, a second machine is not a row, and every language, every program, and DER-16223 stay in Lean.",
       "research_map_refs": [
         "N01",
         "N24"
@@ -140457,9 +140793,16 @@
           "p_iff",
           "np_iff"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/computation.md"
+          "dag/derivations/08_spine/obligation_derivations/computation.md",
+          "dag/derivations/08_spine/der_16224_tm_class_correspondence.md",
+          "atlas/der_16224_tm_class_correspondence.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/tm_class_correspondence.rs"
         ]
       }
     },
@@ -140467,10 +140810,10 @@
       "id": "DER-16225",
       "code": "ORBITEDITCLOCK",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Cycle calibration by a shortest unit-edit clock",
-      "statement": "Starting with an empty occurrence inventory, the minimum number of single-coordinate edits is the sum of the target counts. This independent clock prices the two separating cycles at two and three and fixes each positive orbit weight at one in these units.",
+      "statement": "Starting with an empty occurrence inventory, the minimum number of single-coordinate edits is the sum of the target counts. This independent clock prices the two separating cycles at two and three and fixes each positive orbit weight at one in these units. The Rust census checks the thirteen profiles of length 0, 1, or 2 with entries in {0, 1, 2}, where the increment path from the zero list has one edit per added occurrence, ends at the profile, and has length equal to the sum, a same-length search with entries in {0, 1, 2, 3} through depth equal to the sum first meets the profile at that depth, every one-step edit changes the sum by +1 or by -1, one add from [0,0] followed by the matching remove returns in 2 steps and is longer than the zero-length stay, and a = 3 - 2 = 1 with b = 2 - a = 1, together with a path of length 2 from [0,0] to [1,1] and a path of length 3 from [0,0] to [2,1], while a length of 3 is not a row, an entry of 3 is not a target row, an entry of 4 is not a search state, an entry of 2 is a count rather than a second price, and the census does not claim every profile or every integer price outside this arithmetic.",
       "research_map_refs": [
         "N24",
         "N29",
@@ -140494,9 +140837,16 @@
           "shortest",
           "two_cycle_calibration"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/readout.md"
+          "dag/derivations/08_spine/obligation_derivations/readout.md",
+          "dag/derivations/08_spine/der_16225_orbit_edit_clock.md",
+          "atlas/der_16225_orbit_edit_clock.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/orbit_edit_clock.rs"
         ]
       }
     },
@@ -140504,10 +140854,10 @@
       "id": "DER-16226",
       "code": "KLEENEDECIDERS",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Boolean deciders for the eight-constructor Kleene language",
-      "statement": "A finite evaluation derivation defines the ordinary partial-recursive instruction semantics. The true inputs of every total Boolean decider form the halting domain of a program, negation and computable precomposition preserve the class, and no member decides self-halting.",
+      "statement": "A finite evaluation derivation defines the ordinary partial-recursive instruction semantics. The true inputs of every total Boolean decider form the halting domain of a program, negation and computable precomposition preserve the class, and no member decides self-halting. The Rust census checks that for a and b from 0 through 8 the shell max*max <= pair < (max+1)*(max+1) holds and the 81 pair values are pairwise distinct, that the 56 codes formed by the 4 atoms, by pair and comp and prec of two atoms, and by search of one atom have pairwise distinct encode values, that a code of depth 2 is not a row, that for x from 0 through 8 zero returns 0 and succ returns x+1 with no other value at most 8 returned, that left returns a and right returns b on pair a b, that pair of zero and succ returns pair 0 (x+1) and comp of succ after succ returns x+2, that flip at 0 returns 1 and at 1 returns 0 and not the other value, that comp of flip after zero returns 1 on x from 0 through 8, that comp of flip after comp of succ after zero returns 0 on x from 0 through 4, that right of pair 0 n returns n for n from 0 through 8, and that search of right at pair 0 0 returns 0 while input 1 has no output k <= 8, which is one diverging row inside the bound and does not decide self-halting.",
       "research_map_refs": [
         "N21",
         "N16"
@@ -140536,9 +140886,16 @@
           "search_iff",
           "self_halting_not_computable"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/computation.md"
+          "dag/derivations/08_spine/obligation_derivations/computation.md",
+          "dag/derivations/08_spine/der_16226_kleene_deciders.md",
+          "atlas/der_16226_kleene_deciders.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/kleene_deciders.rs"
         ]
       }
     },
@@ -140546,10 +140903,10 @@
       "id": "DER-16227",
       "code": "KLEENEARITHMETIC",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Arithmetic and bounded loops compile to Kleene programs",
-      "statement": "Composition, primitive recursion, pairing and projections realize total numeric programs, including addition, multiplication, zero branching, parity, and halving.",
+      "statement": "Composition, primitive recursion, pairing and projections realize total numeric programs, including addition, multiplication, zero branching, parity, and halving. The Rust census checks that for a and b from 0 through 8, unpair of pair a b equals (a, b) and pair of next a b equals pair a b plus 1, that for n from 0 through 80, pair of unpair n equals n and the left and right of that unpair recombine to n, that for a and k from 0 through 12 the addition recursion equals a+k, that for a and k from 0 through 8 the multiplication recursion equals a*k, that for a and b from 0 through 4 and test in {0, 1, 2} the branch recursion equals a when test is 0 and b otherwise, that for n from 0 through 32 iterating halfStep from 0 for n steps unpairs to (n/2, n%2), and that a constant built by k successors of zero equals k for k from 0 through 8 on one input, while an argument above these bounds is not a row and the census does not build the Kleene codes or claim Recursive at every input.",
       "research_map_refs": [
         "N16",
         "N21"
@@ -140585,9 +140942,16 @@
           "halfR",
           "parityR"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/computation.md"
+          "dag/derivations/08_spine/obligation_derivations/computation.md",
+          "dag/derivations/08_spine/der_16227_kleene_arithmetic.md",
+          "atlas/der_16227_kleene_arithmetic.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/kleene_arithmetic.rs"
         ]
       }
     },
@@ -140595,10 +140959,10 @@
       "id": "DER-16228",
       "code": "CANONICALSTARTWORD",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "A computable canonical entry word for a fixed interpreter",
-      "statement": "The finite positional word names are injective for injective bounded digit tags. An explicit Kleene program computes the marked bottom cell and reversed binary input at every argument. The four interpreter conditions for ordinary computable predicates follow from the remaining fixed machine simulation equality.",
+      "statement": "The finite positional word names are injective for injective bounded digit tags. An explicit Kleene program computes the marked bottom cell and reversed binary input at every argument. The four interpreter conditions for ordinary computable predicates follow from the remaining fixed machine simulation equality. The Rust census checks that for n from 0 through 32 the bit list is empty at 0 and otherwise the least bit, odd as true, followed by the bits of n/2, and reading those bits as binary recovers n, that the configuration word is lend, state, bottom, the reversed bit marks, and rend for the six marks with base 8 and its name equals base times render of the three-mark head plus the rend tag, that render of 0 is the head and render of a positive n is base times render of n/2 plus the digit tag of the low bit, and that after n updates the remaining component is 0 and finish equals that render, and that for base 2 and tags 0 and 1 all 127 words of length 0 through 6 have distinct names, while two different symbols that both have tag 0 are not an injective-tag row, base 1 is not a row, a word of length 7 is not a row, an argument above 32 is not a canonical row, and the census does not quantify over every numbering or every machine, does not simulate the interpreter, and does not decide self-halting.",
       "research_map_refs": [
         "N21",
         "N16"
@@ -140628,9 +140992,16 @@
           "closure_under_start",
           "interpreter_bundle"
         ],
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/tests/spine/succession.rs"
+        ],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/computation.md"
+          "dag/derivations/08_spine/obligation_derivations/computation.md",
+          "dag/derivations/08_spine/der_16228_canonical_start_word.md",
+          "atlas/der_16228_canonical_start_word.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/succession/canonical_start_word.rs"
         ]
       }
     },
@@ -172818,6 +173189,134 @@
       }
     },
     {
+      "id": "DER-36410",
+      "code": "GRADE-TWO-BATCH1-4710",
+      "title": "Repeat-free interval separation on unused channels with rational prices",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "On nonnegative rational prices, the repeat-free interval recurrence on a candidate list and an unused-channel list attains the least feasible decision-tree cost, and a query whose signature was already observed does not lower that cost. Channel membership is constant on an open gap between endpoints. For a positive state count and an endpoint list of length at most twice that count, the endpoint cells and the open gaps between them number at most 4|X|-1, and so do the distinct nonempty signatures drawn from that list. A subset of the supplied channel list separates an ordered interval pair exactly when no product reading meets both reports, and the fixed optimum is the least price sum of such a subset. The adaptive value is the worst visible-fiber cost. On a covering alphabet the one-step recurrence matches the Rust branch accumulation.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/IntervalRecurrence.lean",
+        "lean_module": "Reasoning.GradeTwo.IntervalRecurrence",
+        "receipt_json": "dag/derivations/integration/grade_two_nine_row_follow_up/recurrence/IntervalRecurrence.json",
+        "lean_theorems": [
+          "le_of_not_le",
+          "le_of_not_lt",
+          "qmin_le_left",
+          "qmin_le_right",
+          "le_qmin",
+          "qmin_mem",
+          "le_qmax_left",
+          "le_qmax_right",
+          "qmax_le",
+          "qmax_mem",
+          "qmax_comm",
+          "qmax_right_of_le",
+          "add_le_add_right",
+          "add_le_add_left",
+          "le_add_of_nonneg_left",
+          "add_nonneg",
+          "worst_nil",
+          "worst_singleton",
+          "worst_mem",
+          "le_worst_mem",
+          "worst_le",
+          "worst_nonneg",
+          "le_foldl_qmax_start",
+          "le_foldl_qmax_mem",
+          "foldl_qmax_le",
+          "fold_zero_eq_worst",
+          "allSome_map",
+          "worstOpt_map",
+          "best_nil",
+          "best_some_mem",
+          "best_of_minimum",
+          "best_spec",
+          "best_le_of_mem",
+          "best_nonneg",
+          "length_erase_mem",
+          "mem_erase_of_ne",
+          "not_mem_of_not_mem_erase",
+          "nil_of_length_zero",
+          "map_congr",
+          "selectSome_congr",
+          "selectSome_mem",
+          "valueFuel_resolved",
+          "value_resolved",
+          "mem_meet",
+          "meet_eq_of_subset",
+          "meet_nonempty_of_mem",
+          "sameAnswer_spec",
+          "childOpts_mem",
+          "queryCost_congr",
+          "value_unfold_unresolved",
+          "valueFuel_eq_of_le",
+          "selectSome_of_map_some",
+          "worstOpt_of_all_some",
+          "bestPresent_le_of_option",
+          "allSome_mem",
+          "allSome_of_none",
+          "allSome_of_no_none",
+          "allSome_eq_nil",
+          "child_values_of_query",
+          "gapMidpoints_length",
+          "representatives_length",
+          "finite_interval_alphabet",
+          "endpoint_card",
+          "open_gap_membership_constant",
+          "sampled_nonempty_signature",
+          "dedup_length_le",
+          "nonemptySupports_length_le",
+          "finite_signature_count",
+          "mem_supportAt",
+          "interval_alphabet_covers",
+          "overlap_in_both",
+          "pair_separator_or_reading",
+          "fixed_mask_iff_no_product_reading",
+          "mem_sublists",
+          "fixed_price_minimum",
+          "rustAccum_of_none",
+          "rustAccum_of_some",
+          "queryCost_le_of_children",
+          "adaptive_cost_is_worst_fiber",
+          "fiber_value_mem",
+          "none_of_allSome_none",
+          "valueFuel_nonneg",
+          "value_nonneg",
+          "covered_step_matches_rust_branch",
+          "value_matches_rust_step",
+          "branchWorst_eq",
+          "branchListOk_mem",
+          "branchListOk_of_all",
+          "depthAcc_ge",
+          "depthAcc_ge_mem",
+          "planDepth_branch",
+          "planDepth_zero",
+          "worst_eq_of_bounds",
+          "feasible_value_le",
+          "assemble_branches",
+          "value_has_plan",
+          "repeat_free_minimax",
+          "repeat_does_not_lower_cost",
+          "anySep_spec",
+          "subseq_mem",
+          "fixed_pair_price"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade_two_nine_row_follow_up/README.md"
+        ]
+      }
+    },
+    {
       "id": "DER-36987",
       "code": "GRADE-TWO-NINE-ROW-4887",
       "title": "Cyclotomic quotient certificate for the first ten V6 rows",
@@ -173410,7 +173909,7 @@
         "N14",
         "RT-07"
       ],
-      "statement": "In lean4/PhaseKernels/FiniteFieldGaussNorm.lean (core Lean 4.33.0 only, axioms within propext and Quot.sound; imports PhaseKernels.GaussNorm, DER-11501; reconstructed from GRH GaussSumModulusOfLattice.gauss_abs at 40e56bab). Over any finite abelian group FinAbGroup n and commutative involutive domain (StarScalars R, NoZeroDivisors), any quadratic phase F with F(y+w) = F(y) F(w) B(y,w), unit modulus, additive B in the first slot, and F = 1 on rad(B) satisfies normSq (sum F) = n * |rad(B)| (gauss_abs_radical), reducing to n when rad(B) = {0} (gauss_abs_nondeg). Over any odd finite field FinField q (1 + 1 != 0) with nontrivial star-compatible additive character psi (StarAddChar F S), every nontrivial linear sum vanishes (linear_char_sum_eq_zero), every quadratic Gauss sum with a != 0 satisfies normSq (sum_x psi(a x^2 + b x)) = q (quad_gauss_norm_sq), and the q+1 vector families {e_y} and {v_{a,b}: x -> psi(a x^2 + b x)}_b are orthogonal within each family with norms 1 or q (std_inner, chirp_inner_same_basis), satisfy |<u,v>|^2 * q = |u|^2 * |v|^2 across distinct families (mub_std_chirp, mub_chirp_chirp), and satisfy the scaled reconstruction identity sum_b <v, v_{a,b}> v_{a,b}(x) = q * v(x) (chirp_scaled_expansion). Each chirp family is R-linearly independent under q * 1_R != 0 (chirp_linear_indep) and forms an R-basis of R^q with unique coordinates under the explicit scalar-invertibility term S.mul invQ (natMul q) = S.one (chirp_basis_expansion, chirp_basis_unique; std_basis_expansion, std_basis_unique). Discharges OWE-3003 natively in core Lean at these explicit terms, discharges OWE-3127 in exact zero-float Rust for q in {3,5,7,9,11,13,25,27,49}, and together with DER-11516 (PhaseKernels.PrimeGaussSignLaw) discharges OWE-3123. Inhabited fixtures and countermodels: GF(9) into Z[omega] (gf9_gauss_norm_example, gf9_mub_example), GF(9)/Z[omega] non-spanning counterexample under omega -> 1 mod 3 giving rank-1 reduced chirp matrices (gf9_chirp_entry_mod3, gf9_chirp_not_eisenstein_basis), degenerate-radical countermodel on Z/9 with F(x) = omega^(x^2 mod 3) and B(y,w) = omega^(2 y w mod 3) giving radical size 3 and |G|^2 = 27 != 9 (z9_degenerate_radical_norm_27), plus Rust controls for a = 0, GF(4), GF(8), Z/9, Z/15, extreme i64 coefficients, and reducible polynomials. Six real-Lean statement mutations fail to compile.",
+      "statement": "In lean4/PhaseKernels/FiniteFieldGaussNorm.lean (core Lean 4.33.0 only, axioms within propext and Quot.sound; imports PhaseKernels.GaussNorm, DER-11501; reconstructed from GRH GaussSumModulusOfLattice.gauss_abs at 40e56bab). Over any finite abelian group FinAbGroup n and commutative involutive domain (StarScalars R, NoZeroDivisors), any quadratic phase F with F(y+w) = F(y) F(w) B(y,w), unit modulus, additive B in the first slot, and F = 1 on rad(B) satisfies normSq (sum F) = n * |rad(B)| (gauss_abs_radical), reducing to n when rad(B) = {0} (gauss_abs_nondeg). Over any odd finite field FinField q (1 + 1 != 0) with nontrivial star-compatible additive character psi (StarAddChar F S), every nontrivial linear sum vanishes (linear_char_sum_eq_zero), every quadratic Gauss sum with a != 0 satisfies normSq (sum_x psi(a x^2 + b x)) = q (quad_gauss_norm_sq), and the q+1 vector families {e_y} and {v_{a,b}: x -> psi(a x^2 + b x)}_b are orthogonal within each family with norms 1 or q (std_inner, chirp_inner_same_basis), satisfy |<u,v>|^2 * q = |u|^2 * |v|^2 across distinct families (mub_std_chirp, mub_chirp_chirp), and satisfy the scaled reconstruction identity sum_b <v, v_{a,b}> v_{a,b}(x) = q * v(x) (chirp_scaled_expansion). Each chirp family is R-linearly independent under q * 1_R != 0 (chirp_linear_indep) and forms an R-basis of R^q with unique coordinates under the explicit scalar-invertibility term S.mul invQ (natMul q) = S.one (chirp_basis_expansion, chirp_basis_unique; std_basis_expansion, std_basis_unique). Records the corrected version of OWE-3003 under the invertibility term and the counterexample to the original general spanning assertion, discharges OWE-3127 in exact zero-float Rust for q in {3,5,7,9,11,13,25,27,49}, and together with DER-11516 (PhaseKernels.PrimeGaussSignLaw) discharges OWE-3123. Inhabited fixtures and countermodels: GF(9) into Z[omega] (gf9_gauss_norm_example, gf9_mub_example), GF(9)/Z[omega] non-spanning counterexample under omega -> 1 mod 3 giving rank-1 reduced chirp matrices (gf9_chirp_entry_mod3, gf9_chirp_not_eisenstein_basis), degenerate-radical countermodel on Z/9 with F(x) = omega^(x^2 mod 3) and B(y,w) = omega^(2 y w mod 3) giving radical size 3 and |G|^2 = 27 != 9 (z9_degenerate_radical_norm_27), plus Rust controls for a = 0, GF(4), GF(8), Z/9, Z/15, extreme i64 coefficients, and reducible polynomials. Six real-Lean statement mutations fail to compile.",
       "holds_on": [
         "S0_lean_core_host"
       ],
@@ -173605,6 +174104,713 @@
         "rust_modules": [
           "code/rust/src/spine/information/phase_kernels/gauss_norm.rs",
           "code/rust/src/spine/information/phase_kernels/ring.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-44977",
+      "code": "COMP-WITNESSED-DIFFERENCE-ERASURE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Witnessed-Difference Erasure Threshold, Punctured-Fano x5 Context Compression, and Clocked Machine Reduction",
+      "statement": "In lean4/Computation/WitnessedDifferenceErasure.lean (core-only Lean 4.33.0, 27 public theorems, 10 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): over two fixed readout poles (Bool), erasing one witness bit from a 3-occurrence marked difference report yields Monotone NAE-3-SAT (forget_marks, mixedBit_iff, mixedBit_eq_nae). Retaining that witness bit reduces compatibility to negative-edge balance in SignedGraphBalance (DER-155) and 2-colourability in TagColouring (DER-192) (marked_iff_gauge, marked_sat_iff_two_colourable, marked_sat_implies_even_closed). Seven Fano reports have no two-pole readout (seven_impossible, fanoComplete_unsat), while six punctured Fano reports force boundary agreement a = b = c with exact interior multiplicity 5 on 000 and 111 and 0 elsewhere (six_forces_agreement, six_realizes_agreement, boundary_iff, extension_count), yielding exact arbitrary-context satisfiability and x5 counting compression on boundary-agreeing ambient assignments (rho a = rho b = rho c, equivalently on a quotiented single boundary coordinate; empty-context countModels 7 fanoPatch = 10 = 5 x 2 vs countModels 3 [] = 8) (replace_in_context, replace_fano_in_reports, countModels_fano_compression). A 7-report strictly linear punctured-Fano negation gadget (negGadget_forces_opposite, negGadget_uniform_and_linear) compiles signed NAE-3-SAT (DER-16210) and clocked LocalTableau.Machine acceptance (DER-16200) to pure monotone 3-occurrence AllMixed reports of exact length 22 * nClauses (signedToMonotone_length, signed_nae_iff_monotone_mixed, local_machine_iff_monotone_mixed), retaining repeated-port triples such as (flag, bot, bot) from SATGraphGadgets.cnf_to_nae. Scope: does not settle OWE-51 and establishes no super-polynomial lower bound.",
+      "research_map_refs": [
+        "N01",
+        "N21"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/WitnessedDifferenceErasure.lean",
+        "lean_module": "Computation.WitnessedDifferenceErasure",
+        "receipt_json": "dag/derivations/29_computation/evidence/lean_receipts/computation_witnessed_difference_erasure_verification.json",
+        "lean_theorems": [
+          "forget_marks",
+          "mixedBit_iff",
+          "mixedBit_eq_nae",
+          "six_forces_agreement",
+          "six_realizes_agreement",
+          "boundary_iff",
+          "replace_in_context",
+          "seven_impossible",
+          "extension_count",
+          "allMixed_append",
+          "fanoPatch_iff_six",
+          "fanoComplete_unsat",
+          "mergePort_eq_of_agree",
+          "replace_fano_in_reports",
+          "countModels_fano_compression",
+          "marked_iff_gauge",
+          "marked_sat_iff_two_colourable",
+          "marked_sat_implies_even_closed",
+          "negGadget_length",
+          "negGadget_forces_opposite",
+          "negGadget_satisfied_by_lift",
+          "tripleToMonotone_length",
+          "signedToMonotone_length",
+          "signed_nae_iff_monotone_mixed",
+          "local_machine_iff_monotone_mixed",
+          "negGadget_eq_ofFn",
+          "negGadget_uniform_and_linear"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/29_computation/der_44977_witnessed_difference_erasure.md",
+          "experiments/computation/witnessed_difference_erasure/paper.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-44978",
+      "code": "COMP-DIFFERENCE-PATCH-ALGEBRA",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Exact Classification of Boundary Relations Realized by Witnessed-Difference Patches",
+      "statement": "In lean4/Computation/DifferencePatchAlgebra.lean (core-only Lean 4.33.0, 15 public theorems, 4 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): a decidable k-ary Boolean relation R is boundary-realizable by a finite monotone 3-occurrence witnessed-difference patch (BoundaryRealized, permitting repeated ports) iff R is invariant under global pole flip b -> !b (mixed_flip, allMixed_flip, boundaryRealized_poleFlip_invariant, splitNae_spec, chainSplits_spec, poleFlip_invariant_boundaryRealized, boundary_relation_classification). Concrete multiplicity contrasts show a 5-vertex non-linear patch forcing binary equality EQ_2 with interior multiplicity 4 (eq2NonLinear_boundary_iff, eq2NonLinear_count) and a 2-edge tree on 4 boundary ports forbidding (0,0,1,1) and (1,1,0,0) with non-uniform multiplicity histogram 0:2, 1:10, 2:4 (twoEdgeTree_boundary_iff, twoEdgeTree_count_histogram). The baseline Fano-gadget ternary census classifies 9 constructions as linear and 7 as non-linear (upgraded to all 16 strictly linear x1 and arbitrary arity k in DER-44982). Scope: characterizes realizable relations without claiming patch-size minimality; OWE-51 stays open.",
+      "research_map_refs": [
+        "N01",
+        "N21"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/DifferencePatchAlgebra.lean",
+        "lean_module": "Computation.DifferencePatchAlgebra",
+        "receipt_json": "dag/derivations/29_computation/evidence/lean_receipts/computation_difference_patch_algebra_verification.json",
+        "lean_theorems": [
+          "mixed_flip",
+          "allMixed_flip",
+          "boundaryRealized_poleFlip_invariant",
+          "splitNae_mono",
+          "splitNae_vars_lt",
+          "splitNae_spec",
+          "antipodalLits_maxVarLt",
+          "chainSplits_spec",
+          "decode_encodeMonoPort",
+          "poleFlip_invariant_boundaryRealized",
+          "boundary_relation_classification",
+          "eq2NonLinear_boundary_iff",
+          "eq2NonLinear_count",
+          "twoEdgeTree_boundary_iff",
+          "twoEdgeTree_count_histogram"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/29_computation/der_44978_difference_patch_algebra.md",
+          "experiments/computation/witnessed_difference_erasure/paper.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-44979",
+      "code": "COMP-LOCAL-REPLACEMENT-OBSTRUCTIONS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Local Replacement Obstructions, Parsimonious Double-Punctured AG(2,3), and Hyperforest 3-Boundary Transparency",
+      "statement": "In lean4/Computation/LocalReplacementObstructions.lean (core-only Lean 4.33.0, 17 public theorems, 7 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): punctured-Fano replacement misses Fano-free unsatisfiable cores, witnessed by non-linear K_5^(3) (k5_unsat) and the strictly linear 9-vertex 12-line affine plane AG(2,3) / STS(9) (ag23_uniform_and_linear, ag23_unsat, ag23_eleven_impossible), in which every 7-vertex subset spans at most 5 lines (ag23_no_7v_6e_subpatch). Deleting two intersecting lines of AG(2,3) yields a 10-line linear Fano-free patch ag23TenPatch forcing a = b = c with unique interior realization (a, !a, !a, a, !a, !a) and exact x1 parsimonious counting compression on boundary-agreeing ambient assignments (empty-context countModels 9 ag23TenPatch = 2) (ten_forces_agreement, ten_realizes_agreement, ten_boundary_iff, ten_interior_unique, ten_extension_count, countModels_ten_parsimonious). On Boolean support (excluding a boundary assignment when the boundary contains no whole hyperedge), every finite 3-uniform hyperforest is satisfiable and 3-boundary transparent on any 3 distinct non-edge ports (hyperforest_distinct_ports, hyperforest_three_boundary_transparent, hyperforest_sat, hyperforest_forces_no_binary_relation, hyperforest_forces_no_nonedge_ternary_relation), fixing |B| = 4 as the exact threshold for acyclic Boolean-support exclusion (whereas exact multiplicity already detects structure at |B| = 2, DER-44984). Scope: high-girth 3-chromatic hypergraph existence is imported; OWE-51 stays open.",
+      "research_map_refs": [
+        "N01",
+        "N21"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/LocalReplacementObstructions.lean",
+        "lean_module": "Computation.LocalReplacementObstructions",
+        "receipt_json": "dag/derivations/29_computation/evidence/lean_receipts/computation_local_replacement_obstructions_verification.json",
+        "lean_theorems": [
+          "k5Check_false",
+          "k5_unsat",
+          "ag23_uniform_and_linear",
+          "ag23_no_7v_6e_subpatch",
+          "ten_forces_agreement",
+          "ten_realizes_agreement",
+          "ten_boundary_iff",
+          "ten_interior_unique",
+          "ten_extension_count",
+          "ag23_eleven_impossible",
+          "ag23_unsat",
+          "countModels_ten_parsimonious",
+          "hyperforest_distinct_ports",
+          "hyperforest_three_boundary_transparent",
+          "hyperforest_sat",
+          "hyperforest_forces_no_binary_relation",
+          "hyperforest_forces_no_nonedge_ternary_relation"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/29_computation/der_44979_local_replacement_obstructions.md",
+          "experiments/computation/witnessed_difference_erasure/paper.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-44980",
+      "code": "COMP-ERASURE-COUNTING-AND-BARRIERS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Global Pole-Flip Involution, Sign Cancellation, and Modular Counting Blindness",
+      "statement": "In lean4/Computation/ErasureCountingAndBarriers.lean (core-only Lean 4.33.0, 16 public theorems, 1 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): global pole negation flipVec is a fixed-point-free involution on nonempty bitvectors preserving AllMixed (flipVec_invol, flipVec_ne_self_of_nonempty, checkAllMixed_flipVec, allBitsHead_map_flip), forcing totalCountHead = 2 * halfCount and evenness mod 2 (totalCountHead_eq_two_mul_halfCount, totalCountHead_mod_two_zero). Instantiating SignCancellation.involution_cancel (DER-12901) shows every flip-sign-reversing sum vanishes (signed_sum_vanishes). Finite countermodels show mod-2 half-count blindness between satisfiable eq2NonLinear (4) and unsatisfiable fanoComplete (0) (mod2_blindness_countermodel) and mod-5 blindness between fanoPatch (5) and fanoComplete (0) (mod5_blindness_countermodel), contrasting with ag23Ten_halfCount_one (1) and hypertree_small_counts. Scope: does not establish #P-hardness; OWE-51 stays open.",
+      "research_map_refs": [
+        "N01",
+        "N21"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/ErasureCountingAndBarriers.lean",
+        "lean_module": "Computation.ErasureCountingAndBarriers",
+        "receipt_json": "dag/derivations/29_computation/evidence/lean_receipts/computation_erasure_counting_and_barriers_verification.json",
+        "lean_theorems": [
+          "flipVec_invol",
+          "flipVec_length",
+          "flipVec_ne_self_of_nonempty",
+          "evalList_flipVec",
+          "checkAllMixed_flipVec",
+          "allBitsHead_length",
+          "allBitsHead_nodup",
+          "flipVec_mem_allBitsHead",
+          "allBitsHead_map_flip",
+          "totalCountHead_eq_two_mul_halfCount",
+          "totalCountHead_mod_two_zero",
+          "signed_sum_vanishes",
+          "mod2_blindness_countermodel",
+          "mod5_blindness_countermodel",
+          "ag23Ten_halfCount_one",
+          "hypertree_small_counts"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/29_computation/der_44980_erasure_counting_and_barriers.md",
+          "experiments/computation/witnessed_difference_erasure/paper.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-44981",
+      "code": "COMP-COST-MODEL-INDEPENDENCE-BOUNDED-ORACLE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Cost-Model Independence of PEqualsNP via a Constructive Bounded-Query Oracle Algebra",
+      "statement": "In lean4/Computation/CostModelIndependence.lean (core-only Lean 4.33.0, 23 public theorems, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): constructs a finite-AST adaptive bounded-query oracle algebra OProg satisfying the CostModel size law, static per-program query budget, and exact query locality (evalWithLog_size_law, queries_le_budget, evalWithLog_agree) and instantiating CostModel, PairLen, Projection, and PairTransport over tpair for every oracle O. For every O, searchLang O lies in NP (oModel O) tpair (searchLang_in_NP). Using total coding/decoding (decode_encodeOProg) and constructive pigeonhole choice (firstUnqueried_some), stage diagonalization constructs a single computable oracle diagOracle (diagOracle_eq_stage) such that no OProg decides searchLang diagOracle (no_oprog_decides_diag, searchLang_not_in_P_diag, diag_not_PEqualsNP). Paired with fnModel_PEqualsNP (DER-191), PEqualsNP is independent of the four abstract PolyTimeClasses structures (pequalsnp_independent_of_costmodel_laws). Scope: bounded-query-per-program oracle algebra, not full unbounded-loop oracle Turing machines on StandardTapeClasses; OWE-51 stays open.",
+      "research_map_refs": [
+        "N01",
+        "N21"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/CostModelIndependence.lean",
+        "lean_module": "Computation.CostModelIndependence",
+        "receipt_json": "dag/derivations/29_computation/evidence/lean_receipts/computation_cost_model_independence_verification.json",
+        "lean_theorems": [
+          "factor2_pairPos",
+          "fst_factor2_lt",
+          "snd_factor2_lt",
+          "decode_encodeWord",
+          "evalWithLog_size_law",
+          "queries_le_budget",
+          "evalWithLog_agree",
+          "searchLang_in_NP",
+          "decode_encodeOProg",
+          "firstUnqueried_some",
+          "stage_len_lt_succ",
+          "stage_len_mono",
+          "stage_len_gt_index",
+          "stage_pos_subset",
+          "stage_pos_mono",
+          "stage_new_ge",
+          "stage_pos_lt_bound",
+          "stage_stable_below",
+          "diagOracle_eq_stage",
+          "no_oprog_decides_diag",
+          "searchLang_not_in_P_diag",
+          "diag_not_PEqualsNP",
+          "pequalsnp_independent_of_costmodel_laws"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/29_computation/der_44981_cost_model_independence.md",
+          "experiments/computation/witnessed_difference_erasure/paper.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-44982",
+      "code": "COMP-PARSIMONIOUS-PATCH-ALGEBRA",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Arbitrary-Arity Strictly Linear Parsimonious (x1) Witnessed-Difference Patch Algebra",
+      "statement": "In lean4/Computation/ParsimoniousPatchAlgebra.lean (core-only Lean 4.33.0, 20 public theorems, 4 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): upgrades DER-44978 to strict 3-uniform linearity (StrictlyLinear: 3 distinct ports per report and at most 1 shared port between distinct reports) and exact x1 parsimony (unique interior realization on every allowed tuple, zero on every forbidden tuple). At arity 3, all 16 pole-flip-invariant masks are explicitly realized on 27 vertices with 30 to 34 strictly linear triples (ternaryPatch27_strictlyLinear_all16, ternaryPatch27_exact_one). Using the deterministic self-dual 3-to-1 gate relOr3 forced by 3 distinct-variable signed NAE-3 clauses (relOr3_flip, relOr3_eq_anchor_iff, detGate_iff), width-k antipodal splitting (antipodalSplitClauses_distinct, antipodalSplitClauses_iff), and an ag23TenPatch variable-chain compiler (compileLinear_strictlyLinear, compileLinear_allMixed_iff), every decidable k-ary Boolean relation R on Fin k -> Bool is strictly linearly x1 parsimoniously realizable iff R (!b) = R b for all b (arbitrary_arity_linear_parsimonious). Scope: characterizes expressible boundary relations without claiming minimum patch size; OWE-51 stays open.",
+      "research_map_refs": [
+        "N01",
+        "N21"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/ParsimoniousPatchAlgebra.lean",
+        "lean_module": "Computation.ParsimoniousPatchAlgebra",
+        "receipt_json": "dag/derivations/29_computation/evidence/lean_receipts/computation_parsimonious_patch_algebra_verification.json",
+        "lean_theorems": [
+          "shareAtMostOne_of_subset_singleton",
+          "shareAtMostOne_of_disjoint",
+          "ag23TenFin_strictlyLinear",
+          "uniform3_mapReport",
+          "shareAtMostOne_mapReport",
+          "strictlyLinear_map",
+          "ag23TenFin_allMixed_iff",
+          "ternaryPatch27_strictlyLinear_all16",
+          "ternaryPatch27_exact_one",
+          "relOr3_flip",
+          "relOr3_eq_anchor_iff",
+          "detGate_iff",
+          "chainPortMap_injective",
+          "compileLinear_strictlyLinear",
+          "compileLinear_allMixed_iff",
+          "mem_allSplitVars",
+          "antipodalSplitClauses_distinct",
+          "antipodalSplitClauses_iff",
+          "mem_allVecs",
+          "arbitrary_arity_linear_parsimonious"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/29_computation/der_44982_parsimonious_patch_algebra.md",
+          "experiments/computation/witnessed_difference_erasure/paper.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-44983",
+      "code": "COMP-FANO-RETRACTION-AND-MATCHGATES",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Fano Dual-Interface Retraction, Matchgate Crossing Algebra, and Exponential Affine-Cover Lower Bound",
+      "statement": "In lean4/Computation/FanoRetractionAndMatchgates.lean (core-only Lean 4.33.0, 29 public theorems, 11 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): mechanizes the Holographic Retraction Gambit and its exact extensions. The surviving-line interface of fanoPatch realizes mixedBit directly (present_line_iff, all_rows_lift_iff) and three parallel rotations scale exact counts by 3^m (three_rotations, total_rotated_count). Under explicit PolyTimeClasses finite-test and recoding hypotheses (DER-191), polynomial-time reduction of every NP language to the fixed 3-bit deleted-line Fano target is equivalent to PEqualsNP (encoder_spec, reduces_iff_inP, universality_iff_pequalsnp). Under the pole-flip-invariant exchange sign, an explicit constant-size section coexists with failed LGGR.PrimitiveDifference.DeltaCongruent (DER-16038) (section_and_failed_sign_descent, no_binary_exchange_factor), while odd fibre cardinality 5 blocks per-fibre +/-1 cancellation (odd_fibre_survives_signs). The Walsh-Hadamard NAE table is [6, 0, -2, 0] (walsh_nae_table), 4-terminal ordinary crossing X has Pfaffian residual 1250 repaired by X = F + 50P (crossing_residuals, crossing_and_correction, closed_cancellation), unit-wire crossings satisfy F o P = P o F = -P and P o P = P so consecutive same-pair crossings cancel 4 -> 1 in every external linear closure (unit_crossing_algebra, double_crossing_cancels_in_any_closure), k-crossing single-wire fans collapse 2^k -> 2 (crossing_fan_two_terms), contrasting with disjoint pairs (disjoint_crossings_closure). On the linearly decidable m-link loose NAE chain (easy_chain_linear_witness, chainRelReadouts_legal), every cover of the 2*3^m legal readouts by binary affine subspaces inside the support satisfies 3^m <= sectors.length * 2^m (affine_subspace_chain_card_le, easy_chain_affine_cover_lower_bound). Scope: planar matchgate contraction is imported; OWE-51 stays open.",
+      "research_map_refs": [
+        "N01",
+        "N21"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/FanoRetractionAndMatchgates.lean",
+        "lean_module": "Computation.FanoRetractionAndMatchgates",
+        "receipt_json": "dag/derivations/29_computation/evidence/lean_receipts/computation_fano_retraction_and_matchgates_verification.json",
+        "lean_theorems": [
+          "encoder_spec",
+          "reduces_iff_inP",
+          "universality_iff_pequalsnp",
+          "canonical_present_line",
+          "present_line_iff",
+          "all_rows_lift_iff",
+          "present_line_count",
+          "three_rotations",
+          "fixed_readout_weight",
+          "total_rotated_count",
+          "exchange_global_flip",
+          "section_and_failed_sign_descent",
+          "no_binary_exchange_factor",
+          "odd_fibre_survives_signs",
+          "walsh_nae_table",
+          "wire_is_weighted_equality",
+          "crossing_residuals",
+          "crossing_and_correction",
+          "closed_cancellation",
+          "unit_crossing_algebra",
+          "double_crossing_cancels_in_any_closure",
+          "crossing_fan_two_terms",
+          "disjoint_crossings_closure",
+          "chainLinkTuples_length",
+          "chainRelReadouts_length",
+          "easy_chain_linear_witness",
+          "chainRelReadouts_legal",
+          "affine_subspace_chain_card_le",
+          "easy_chain_affine_cover_lower_bound"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/29_computation/der_44983_fano_retraction_and_matchgates.md",
+          "experiments/computation/witnessed_difference_erasure/paper.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-44984",
+      "code": "COMP-REPLACEMENT-COST-AND-REVERSAL-BARRIER",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Local-Replacement Cost Systems (SupportDeriv vs CountDeriv) and Bounded-Degree Graph Reversal Defect Barrier",
+      "statement": "In lean4/Computation/ReplacementCostAndReversalBarrier.lean (core-only Lean 4.33.0, 26 public theorems, 3 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): formalizes two explicit local-replacement systems SupportDeriv (Boolean support) and CountDeriv (natural-number weights, positive on satisfying assignments; repeated projection can overcount) with declared peakArity and totalEntries cost measures (supportDeriv_sound, supportDeriv_refutation_sound, countDeriv_sound, countDeriv_refutation_sound, supportDeriv_local), separates them on single-edge NAE(0,1,2) (flat true vs (1,2,2,1) at peakArity 3 and totalEntries 12, singleEdge_support_vs_count, singleEdge_two_system_fixture), lifts DER-44979 hyperforest transparency into SupportDeriv blindness on any 3 non-edge boundary ports (supportDeriv_hyperforest_le3_trivial), and refutes fanoComplete at peakArity 7 and totalEntries 599 (fano_support_refutation). Checks all 5 Review526 witnesses (empty_context_counts, chain_route, hub_flip_cost, hub_sum, star_peak), upgrades all-length t-copy chain gluing to an inductive theorem for every t : Nat with simultaneous defect <= 2 (chain_reversal_peak_le_two), and establishes the bounded-degree graph/expander single-port reversal defect barrier (cross_edge_has_defect, graphDefect_ge_cutSize, graph_discrete_ivt, graph_expander_reversal_barrier), instantiated on the 3-regular Petersen graph (10 vertices, 15 edges, 150 reports, max occurrence degree <= 9, exhaustive bisection >= 5 over all 1024 cuts, forcing >= 5 simultaneous defects vs the 15-block chain's <= 2, petersen_3regular, petersen_bisection_ge_five, petersen_reversal_barrier). Scope: charges local table-replacement and single-flip reconfiguration costs without settling OWE-51.",
+      "research_map_refs": [
+        "N01",
+        "N21"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/ReplacementCostAndReversalBarrier.lean",
+        "lean_module": "Computation.ReplacementCostAndReversalBarrier",
+        "receipt_json": "dag/derivations/29_computation/evidence/lean_receipts/computation_replacement_cost_and_reversal_barrier_verification.json",
+        "lean_theorems": [
+          "singleEdge_support_vs_count",
+          "supportDeriv_sound",
+          "supportDeriv_refutation_sound",
+          "countDeriv_sound",
+          "countDeriv_refutation_sound",
+          "supportDeriv_local",
+          "singleEdge_two_system_fixture",
+          "supportDeriv_hyperforest_le3_trivial",
+          "fano_support_refutation",
+          "empty_context_counts",
+          "chain_route",
+          "hub_flip_cost",
+          "hub_sum",
+          "star_peak",
+          "totalDefect_append",
+          "chainAssembly_length",
+          "chainPoleVal_complement",
+          "flipWalk_trans",
+          "chain_reversal_peak_le_two",
+          "cross_edge_has_defect",
+          "graphDefect_ge_cutSize",
+          "graph_discrete_ivt",
+          "graph_expander_reversal_barrier",
+          "petersen_3regular",
+          "petersen_bisection_ge_five",
+          "petersen_reversal_barrier"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/29_computation/der_44984_replacement_cost_and_reversal_barrier.md",
+          "experiments/computation/witnessed_difference_erasure/paper.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-44985",
+      "code": "COMP-WITNESSED-OCCURRENCE-COST-AND-ERASURE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Second-End Erasure Equivalence, Grammar vs Run-Charge Separation, and Shared-First-End Two-Target Symmetry",
+      "statement": "In lean4/Computation/WitnessedOccurrenceCost.lean (core-only Lean 4.33.0, 21 public theorems, 10 at 0 axioms [], all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): establishes directly from InP, NP, and PEqualsNP that for a declared calculus (M, pair), P equals NP precisely when erasing a polynomially bounded second end from any polynomially checkable relation leaves a relation decidable in polynomial cost (pequalsnp_iff_second_end_erasure, pequalsnp_iff_paired_second_end_erasure, accepted_pair_settles_first_end, eraseRelSecondEnd_in_NP, all 0 axioms []). Holding run charge fixed at exact output length on every run (SameRunChargeAsOutputLength), fnModel (Word -> Word) has InP and NP both constructively equivalent to Nonempty (DecidablePred L) while retaining distinct occurrences and opposite verdicts (fnModel_inP_iff_decidablePred, fnModel_np_iff_decidablePred, fnModel_retains_distinct_occurrences_and_opposite_verdicts), whereas equipping OProg and diagOracle with the exact same output-length charge and same tpair (oOutLenModel diagOracle) still places searchLang diagOracle in NP (1 oracle query when y is supplied) and outside P (grammar_vs_output_length_charge_separation), separating admitted program grammar from run charge. On SmallestSharedFirstEnd, a deterministic section exists while no deterministic section respects record-exchange symmetry swap (shared_first_end_two_targets, fano_two_witness_shared_first_end, 0 axioms []), separating recognizing lift existence from returning a symmetry-respecting lift. OWE-51 stays open.",
+      "research_map_refs": [
+        "N01",
+        "N21"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/WitnessedOccurrenceCost.lean",
+        "lean_module": "Computation.WitnessedOccurrenceCost",
+        "receipt_json": "dag/derivations/29_computation/evidence/lean_receipts/computation_witnessed_occurrence_cost_verification.json",
+        "lean_theorems": [
+          "accepted_pair_settles_first_end",
+          "eraseRelSecondEnd_in_NP",
+          "pequalsnp_iff_second_end_erasure",
+          "pequalsnp_iff_paired_second_end_erasure",
+          "fnModel_charge_eq_output_length",
+          "fnModel_inP_iff_decidablePred",
+          "fnModel_np_iff_decidablePred",
+          "fnModel_retains_distinct_occurrences_and_opposite_verdicts",
+          "oOutLenModel_charge_eq_output_length",
+          "querySameLen_single_query_on_supplied_second_end",
+          "searchLang_in_NP_outLen",
+          "no_oprog_decides_diag_outLen",
+          "searchLang_not_in_P_diag_outLen",
+          "diag_outLen_not_PEqualsNP",
+          "grammar_vs_output_length_charge_separation",
+          "section_exists_on_shared_first_end",
+          "no_section_on_two_fibre_respects_swap",
+          "no_section_respects_swap",
+          "no_section_fixed_by_swap",
+          "shared_first_end_two_targets",
+          "fano_two_witness_shared_first_end"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/29_computation/der_44985_witnessed_occurrence_cost.md",
+          "experiments/computation/witnessed_difference_erasure/paper.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-44986",
+      "code": "COMP-LINEAR-MACHINE-COMPILER",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Strictly 3-Uniform Linear Monotone Compiler Directly on LocalTableau.Machine",
+      "statement": "In lean4/Computation/LinearMachineCompiler.lean (core-only Lean 4.33.0, 20 public theorems, 0 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): replaces the repeated-port pipeline of DER-44977 (which inherited (flag, bot, bot) from SATGraphGadgets.cnf_to_nae) with a direct strictly 3-uniform linear compiler on LocalTableau.Machine (DER-16200). Introduces three distinct constant reference wires ref0, ref1, ref2 forced equal by 4 distinct-variable signed NAE-3 clauses (refEqClauses_distinct, refEqClauses_iff), compiles every CNF clause of width 0, 1, 2, or >= 3 into distinct-variable signed NAE-3 clauses (cnfToDistinctSigned_distinct, cnfToDistinctSigned_length, cnfToDistinctSigned_iff), and pipes them through compileLinear (DER-44982) into a strictly 3-uniform, strictly linear pure monotone AllMixed hypergraph (compileLinear_length, cnfToLinearMonotone_strictlyLinear, cnfToLinearMonotone_iff, cnfToLinearMonotone_length). Over the exact finite tableau carrier BoundedTableauVar w t ((t + 1) * w + t base variables, boundedFormula_iff, boundedFormula_size), every clocked LocalTableau.Machine w with tap arity <= k compiles to compileMachineLinear m s t satisfying StrictlyLinear, exact acceptance equisatisfiability, clause count <= w + t * (w * 2^(k + 1)) + 1, max clause width <= k + 2, and exact closed-form report count (local_machine_to_strictly_linear_monotone). Scope: establishes equisatisfiability and strict linearity without asserting exact x1 witness-count parsimony across CNF Tseitin splits or settling OWE-51.",
+      "research_map_refs": [
+        "N01",
+        "N21"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/LinearMachineCompiler.lean",
+        "lean_module": "Computation.LinearMachineCompiler",
+        "receipt_json": "dag/derivations/29_computation/evidence/lean_receipts/computation_linear_machine_compiler_verification.json",
+        "lean_theorems": [
+          "mem_allFinLinVars",
+          "allFinLinVars_length",
+          "refEqClauses_distinct",
+          "refEqClauses_iff",
+          "chainDistinct_length",
+          "chainDistinct_distinct",
+          "topClauseDistinct_distinct",
+          "le_maxClauseLen",
+          "cnfToDistinctSigned_distinct",
+          "cnfToDistinctSigned_length",
+          "cnfToDistinctSigned_iff",
+          "compileLinear_length",
+          "cnfToLinearMonotone_strictlyLinear",
+          "cnfToLinearMonotone_iff",
+          "cnfToLinearMonotone_length",
+          "mem_allBoundedTableauVars",
+          "allBoundedTableauVars_length",
+          "boundedFormula_iff",
+          "boundedFormula_size",
+          "local_machine_to_strictly_linear_monotone"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/29_computation/der_44986_linear_machine_compiler.md",
+          "experiments/computation/witnessed_difference_erasure/paper.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-44987",
+      "code": "COMP-ORACLE-TAPE-BGS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Unbounded-Loop Oracle-Tape Extension of StandardTapeClasses and Baker-Gill-Solovay Separating Oracle",
+      "statement": "In lean4/Computation/OracleTapeBGS.lean (core-only Lean 4.33.0, 21 public theorems, 0 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): extends StandardTapeClasses (DER-16233) with an explicit write/clear/query oracle tape supporting unbounded loops and adaptive polynomial-time oracle queries (otmSeg_trans, otmSeg_to_run, otmTrace_steps_le, otmRun_trace, otmTrace_agree). Establishes conservative inclusion and exact equivalence at the empty oracle O = fun _ => false (standardP_subset_oracleP, standardNP_subset_oracleNP, oracleP_empty_iff_standardP, oracleNP_empty_iff_standardNP, oraclePEqualsNP_empty_iff). Constructs an explicit 20-state quadratic-time oracle-TM verifier placing oracleSearchLang O x := exists y, y.length = x.length and O y = true inside OracleNP O for every oracle O (matchActive_tpair, searchVerifier_in_OracleP, searchLang_in_OracleNP). Encodes every oracle-TM decider specification (n, p, start, accept, c, d) via total Cantor coding (decode_encodeNatList, decode_encodeInstr, decodeSpec_encodeSpec) and constructs a computable stage-diagonalizing oracle bgsOracle (prev_lt_diagLength, poly_lt_two_pow_diagLength, bgsOracle_eq_stage) such that no polynomial-time unbounded-loop oracle TM decides oracleSearchLang bgsOracle (no_otm_decides_bgs, bgs_separating_oracle). Scope: establishes the relativized separation side for unbounded-loop oracle TMs without constructing a collapsing PSPACE oracle or settling unrelativized OWE-51.",
+      "research_map_refs": [
+        "N01",
+        "N21"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/OracleTapeBGS.lean",
+        "lean_module": "Computation.OracleTapeBGS",
+        "receipt_json": "dag/derivations/29_computation/evidence/lean_receipts/computation_oracle_tape_bgs_verification.json",
+        "lean_theorems": [
+          "otmSeg_trans",
+          "otmSeg_to_run",
+          "otmTrace_steps_le",
+          "otmRun_trace",
+          "otmTrace_agree",
+          "standardP_subset_oracleP",
+          "standardNP_subset_oracleNP",
+          "oracleP_empty_iff_standardP",
+          "oracleNP_empty_iff_standardNP",
+          "oraclePEqualsNP_empty_iff",
+          "matchActive_tpair",
+          "searchVerifier_in_OracleP",
+          "searchLang_in_OracleNP",
+          "decode_encodeNatList",
+          "decode_encodeInstr",
+          "decodeSpec_encodeSpec",
+          "prev_lt_diagLength",
+          "poly_lt_two_pow_diagLength",
+          "bgsOracle_eq_stage",
+          "no_otm_decides_bgs",
+          "bgs_separating_oracle"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/29_computation/der_44987_oracle_tape_bgs.md",
+          "experiments/computation/witnessed_difference_erasure/paper.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-44988",
+      "code": "COMP-COUNT-DERIV-LOWER-BOUNDS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Treewidth Balanced-Cut and Exact-Integer Factor-Rank Lower Bounds on CountDeriv",
+      "statement": "In lean4/Computation/CountDerivLowerBounds.lean (core-only Lean 4.33.0, 34 public theorems, 2 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): establishes treewidth and factor-rank lower bounds for natural-number weighted local replacement CountDeriv (DER-44984) alongside an explicit constant-arity chain upper bound. (1) Every complete read-once ContractionDeriv absorbing all reports of rs (|rs| >= 2) has a 1/3-2/3 balanced subtree whose live ports contain every boundary port shared across the cut (ContractionDeriv.leaves_nodup, shared_port_mem_ports, contraction_balanced_subtree), forcing peakArity >= b and totalEntries >= 2^b whenever every balanced subset has >= b boundary ports (contraction_lower_bound_of_balanced_boundary). (2) Using exhaustive interior connectivity of ag23TenPatch over all 1024 report subsets (ag23Ten_interior_connected), any bounded-degree graph assembly (deg <= D, 2E = Dn) with [n/16, 15n/16] cut expansion >= cCut forces >= min (E/12) (min (n/16) (cCut/D)) boundary ports on every balanced report subset (graphAssembly_balanced_boundary_from_cut), contrasting with chainAssembly (t + 1) which admits an explicit CountDeriv at peakArity <= 9 and totalEntries <= 9020 * (t + 1) for every t : Nat (chainBlockCountDeriv_eval, chain_countDeriv_bounded_arity). (3) Via exact Int Gaussian elimination (int_linear_dep_of_lt, identity_factor_rank_ge), any general CountDeriv permitting arbitrary report reuse that computes k-wire parallel equality across ports 0..k-1 vs k..2k-1 has factor-rank >= 2^k (parallel_eq_factor_rank_ge_two_pow) bounded above by 2^|leftPorts| and 2^|rightPorts| (countDeriv_factorRank_le_left, countDeriv_factorRank_le_right), forcing ports.length >= 2k, peakArity >= 2k, and totalEntries >= 2^(2k) (parallel_eq_countDeriv_ports_ge). Scope: bounds local weighted derivations without ruling out non-read-once 0-port scalar refutations or settling OWE-51.",
+      "research_map_refs": [
+        "N01",
+        "N21"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/CountDerivLowerBounds.lean",
+        "lean_module": "Computation.CountDerivLowerBounds",
+        "receipt_json": "dag/derivations/29_computation/evidence/lean_receipts/computation_count_deriv_lower_bounds_verification.json",
+        "lean_theorems": [
+          "nodup_subset_length",
+          "countDeriv_ports_le_peakArity",
+          "countDeriv_pow_ports_le_totalEntries",
+          "countDeriv_local",
+          "ContractionDeriv.leaves_nodup",
+          "shared_port_mem_ports",
+          "contraction_balanced_subtree",
+          "contraction_lower_bound_of_balanced_boundary",
+          "ag23Ten_interior_connected",
+          "graphPortNat_injective",
+          "graphAssemblyNat_length",
+          "graphAssemblyNat_get",
+          "graphAssembly_balanced_boundary_from_cut",
+          "chainBlockCountDeriv_eval",
+          "chain_countDeriv_bounded_arity",
+          "finSum_congr",
+          "finSum_zero",
+          "finSum_add",
+          "finSum_mul_left",
+          "finSum_mul_right",
+          "finSum_swap",
+          "finSum_delta",
+          "hasFactorRank_mul",
+          "hasFactorRank_project_left",
+          "hasFactorRank_project_right",
+          "int_linear_dep_of_lt",
+          "identity_factor_rank_ge",
+          "bitsOfFin_finOfBits",
+          "bitsOfFin_injective",
+          "eqAssign_eq_true_iff",
+          "parallel_eq_factor_rank_ge_two_pow",
+          "countDeriv_factorRank_le_left",
+          "countDeriv_factorRank_le_right",
+          "parallel_eq_countDeriv_ports_ge"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/29_computation/der_44988_count_deriv_lower_bounds.md",
+          "experiments/computation/witnessed_difference_erasure/paper.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-44989",
+      "code": "COMP-EXPLICIT-EXPANDER-FAMILY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Explicit Infinite Constant-Degree Zig-Zag Expander Family Lifting Reversal and ContractionDeriv Barriers to Omega(N_t) and 2^Omega(N_t)",
+      "statement": "In lean4/Computation/ExplicitExpanderFamily.lean (core-only Lean 4.33.0, 61 public theorems, 16 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): mechanizes an explicit infinite constant-degree spectral expander family 100% over exact Int arithmetic (zero floats, zero Mathlib). Formalizes rotation-map graphs RotGraph N D, exact integer inner products and Cauchy-Schwarz (cauchy_schwarz, sq_finSum_le, weighted_sum_normSq_le), symmetric adjacency contraction (adjOp_symm, adjOp_contraction), integer spectral expansion SpectralBound G p q, Cheeger edge-expansion (cheeger_cutSize_ge), graph squaring and cubing (spectralBound_sq, spectralBound_cube), Reingold-Vadhan-Wigderson zig-zag product spectral bound (spectralBound_zigzag), and finite-field affine plane expanders H(F_Q) with lambda <= 1/sqrt(Q) (affineFieldGraph_spectralBound) instantiated concretely on F_37 (field37, baseH2_spectral: lambda <= 1/6) and F_37[sqrt(2)] = F_1369 (field1369, baseH1_spectral: lambda <= 1/36). Builds baseB = H1 (z) H2 and baseH4 = baseB (z) H2 (|V| = 37^8 = expanderD^2, deg = 37^2, lambda <= 101/300) and iterates G_0 = rotSq baseB, G_(t+1) = rotZigZag (rotSq (expanderG t)) baseH4 with fixed uniform degree expanderD = 37^4 = 1,874,161 (vertex incidence <= 3,748,322 independent of t, expanderG_bounded_degree), unbounded vertex count N_t = 37^(6 + 8t), and uniform SpectralBound (expanderG t) 3 5 for every t : Nat (expanderG_spectralBound). Derives linear bisection >= 370,000 * N_t (expanderG_bisection_linear) and [N_t/16, 15N_t/16] cut >= 87,850 * N_t (expanderG_balanced16_linear), lifting DER-44984's Petersen reversal witness (>= 5) to >= 370,000 * N_t simultaneous defects for every t : Nat (infinite_bounded_degree_expander_reversal_barrier) and instantiating DER-44988's read-once ContractionDeriv lower bound to peakArity >= N_t / 43 and totalEntries >= 2^(N_t / 43) (expander_contraction_lower_bound). Scope: charges single-port reversal defect and read-once contraction arity/entries without settling OWE-51.",
+      "research_map_refs": [
+        "N01",
+        "N21"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/ExplicitExpanderFamily.lean",
+        "lean_module": "Computation.ExplicitExpanderFamily",
+        "receipt_json": "dag/derivations/29_computation/evidence/lean_receipts/computation_explicit_expander_family_verification.json",
+        "lean_theorems": [
+          "finSum_bijection",
+          "finSum_const",
+          "finSum_sub",
+          "finSum_nonneg",
+          "finSum_le_finSum",
+          "finSum_eq_zero_of_nonneg",
+          "finSum_prod_pair",
+          "finSum_pair_bijection",
+          "normSq_nonneg",
+          "inner_comm",
+          "inner_add_left",
+          "inner_add_right",
+          "inner_sub_left",
+          "inner_mul_left",
+          "inner_mul_right",
+          "normSq_scale",
+          "normSq_add",
+          "normSq_sub",
+          "cauchy_schwarz",
+          "sq_finSum_le",
+          "weighted_sum_normSq_le",
+          "rot_double_sum_inv",
+          "adjOp_sum",
+          "adjOp_symm",
+          "adjOp_contraction",
+          "spectralBound_mono",
+          "edgesOfRot_length",
+          "edgesOfRot_degree_le",
+          "cheeger_cutSize_ge",
+          "adjOp_rotCube",
+          "spectralBound_cube",
+          "spectralBound_zigzag",
+          "FinField.zero_add",
+          "FinField.neg_add",
+          "FinField.add_cancel_left",
+          "FinField.neg_neg",
+          "FinField.sub_sub_self",
+          "FinField.sub_eq_zero_iff",
+          "FinField.mul_zero",
+          "FinField.mul_neg",
+          "FinField.mul_sub",
+          "FinField.sub_mul",
+          "FinField.sub_add_cancel",
+          "FinField.add_sub_cancel",
+          "FinField.sub_sub_cancel",
+          "affineFieldGraph_spectralBound",
+          "adjOp_rotSq",
+          "spectralBound_sq",
+          "spectralBound_rotCastV",
+          "baseH2_spectral",
+          "baseH1_spectral",
+          "baseB_spectral",
+          "baseH4_spectral",
+          "expanderN_pos",
+          "expanderN_ge_base",
+          "expanderG_spectralBound",
+          "expanderG_bounded_degree",
+          "expanderG_bisection_linear",
+          "expanderG_balanced16_linear",
+          "infinite_bounded_degree_expander_reversal_barrier",
+          "expander_contraction_lower_bound"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/29_computation/der_44989_explicit_expander_family.md",
+          "experiments/computation/witnessed_difference_erasure/paper.md"
         ]
       }
     },
@@ -224583,7 +225789,7 @@
       "from": "DER-16303",
       "to": "OWE-3003",
       "kind": "extends_to",
-      "note": "Historical original-host proof registered at DER-16303; native core-Lean 4.33.0 discharge is now supplied by DER-11515 (Gram identities over any StarScalars domain, R-basis spanning/uniqueness under explicit q-invertibility)."
+      "note": "Historical original-host record retained at DER-16303. DER-11515 compares its scope with the native Gram identities, corrected basis theorem, and counterexample."
     },
     {
       "from": "OWE-01",
@@ -240327,7 +241533,7 @@
       "from": "DER-11515",
       "to": "OWE-3003",
       "kind": "extends_to",
-      "note": "Supplies the native core-Lean 4.33.0 discharge of OWE-3003: orthogonality and cross-family Gram identities over any commutative involutive domain, plus R-basis spanning/uniqueness under explicit invertibility of q (with GF(9)/Z[omega] non-spanning counterexample)."
+      "note": "Supplies native Gram and orthogonality identities and supplies the corrected basis theorem under q-invertibility. The GF(9)/Z[omega] counterexample refutes the broader spanning claim."
     },
     {
       "from": "DER-11515",
@@ -240358,6 +241564,372 @@
       "to": "OWE-3123",
       "kind": "extends_to",
       "note": "Supplies the prime-field sign law g_p^2 = (-1)^((p-1)/2) p and reality biconditional discharging OWE-3123."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44977",
+      "kind": "supplies_terms",
+      "note": "DER-44977 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44978",
+      "kind": "supplies_terms",
+      "note": "DER-44978 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44979",
+      "kind": "supplies_terms",
+      "note": "DER-44979 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44980",
+      "kind": "supplies_terms",
+      "note": "DER-44980 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44981",
+      "kind": "supplies_terms",
+      "note": "DER-44981 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "DER-155",
+      "to": "DER-44977",
+      "kind": "derives",
+      "note": "imports SignedGraphBalance to connect retained 1-bit witness marks to negative edges and even closed walks."
+    },
+    {
+      "from": "DER-192",
+      "to": "DER-44977",
+      "kind": "derives",
+      "note": "imports TagColouring to equate satisfiability of marked reports with 2-colourability."
+    },
+    {
+      "from": "DER-16200",
+      "to": "DER-44977",
+      "kind": "derives",
+      "note": "imports LocalTableau to lift clocked local Boolean machine acceptance into monotone AllMixed."
+    },
+    {
+      "from": "DER-16210",
+      "to": "DER-44977",
+      "kind": "derives",
+      "note": "imports SATGraphGadgets to compile signed NAE-3-SAT to pure monotone AllMixed via negGadget."
+    },
+    {
+      "from": "DER-44977",
+      "to": "DER-44978",
+      "kind": "derives",
+      "note": "uses negGadget and AllMixed from DER-44977 to realize arbitrary pole-flip-invariant boundary relations."
+    },
+    {
+      "from": "DER-44977",
+      "to": "DER-44979",
+      "kind": "derives",
+      "note": "uses AllMixed, mergePort, and countModels from DER-44977 to establish Fano-free obstructions, parsimonious AG(2,3) compression, and hyperforest transparency."
+    },
+    {
+      "from": "DER-44978",
+      "to": "DER-44979",
+      "kind": "derives",
+      "note": "uses twoEdgeTree boundary forcing from DER-44978 alongside hyperforest 3-boundary transparency to mark the exact |B| = 4 threshold."
+    },
+    {
+      "from": "DER-12901",
+      "to": "DER-44980",
+      "kind": "derives",
+      "note": "imports SignCancellation.involution_cancel to show global pole-flip sign-reversing sums vanish."
+    },
+    {
+      "from": "DER-44977",
+      "to": "DER-44980",
+      "kind": "derives",
+      "note": "counts satisfying assignments of fanoPatch and fanoComplete under global pole-flip involution."
+    },
+    {
+      "from": "DER-44978",
+      "to": "DER-44980",
+      "kind": "derives",
+      "note": "uses eq2NonLinear from DER-44978 as a mod-2 half-count blindness countermodel."
+    },
+    {
+      "from": "DER-44979",
+      "to": "DER-44980",
+      "kind": "derives",
+      "note": "contrasts ag23Ten half-count 1 against mod-2 and mod-5 blindness countermodels."
+    },
+    {
+      "from": "DER-191",
+      "to": "DER-44981",
+      "kind": "derives",
+      "note": "imports PolyTimeClasses structures and pairs fnModel_PEqualsNP with diag_not_PEqualsNP to establish independence."
+    },
+    {
+      "from": "DER-44980",
+      "to": "DER-44981",
+      "kind": "derives",
+      "note": "imports allBitsHead and allBitsHead_nodup for constructive pigeonhole choice in stage diagonalization."
+    },
+    {
+      "from": "DER-44977",
+      "to": "OWE-51",
+      "kind": "motivates_bridge",
+      "note": "Isolates the 1-bit witness-erasure threshold between bipartite parity checking and clocked nondeterministic computation without settling OWE-51."
+    },
+    {
+      "from": "DER-44978",
+      "to": "OWE-51",
+      "kind": "motivates_bridge",
+      "note": "Characterizes all boundary relations forced by finite difference patches as the pole-flip-invariant clone without settling OWE-51."
+    },
+    {
+      "from": "DER-44979",
+      "to": "OWE-51",
+      "kind": "motivates_bridge",
+      "note": "Establishes Fano-free linear obstructions, parsimonious x1 double-punctured AG(2,3) compression, and hyperforest 3-boundary transparency without settling OWE-51."
+    },
+    {
+      "from": "DER-44980",
+      "to": "OWE-51",
+      "kind": "motivates_bridge",
+      "note": "Connects pole-flip involution doubling and modular blindness to difference-erasure counting without settling OWE-51."
+    },
+    {
+      "from": "DER-44981",
+      "to": "OWE-51",
+      "kind": "motivates_bridge",
+      "note": "Shows PEqualsNP is independent of the four abstract PolyTimeClasses laws via a bounded-query oracle algebra without settling OWE-51."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44982",
+      "kind": "supplies_terms",
+      "note": "DER-44982 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44983",
+      "kind": "supplies_terms",
+      "note": "DER-44983 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44984",
+      "kind": "supplies_terms",
+      "note": "DER-44984 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "DER-44977",
+      "to": "DER-44982",
+      "kind": "derives",
+      "note": "uses AllMixed and mixedBit_iff from DER-44977."
+    },
+    {
+      "from": "DER-44978",
+      "to": "DER-44982",
+      "kind": "derives",
+      "note": "upgrades DER-44978 boundary classification to strict 3-uniform linearity and exact x1 parsimony."
+    },
+    {
+      "from": "DER-44979",
+      "to": "DER-44982",
+      "kind": "derives",
+      "note": "uses ag23TenPatch, ten_interior_unique, and ag23_unsat from DER-44979 to build the strictly linear x1 variable-chain compiler."
+    },
+    {
+      "from": "DER-191",
+      "to": "DER-44983",
+      "kind": "derives",
+      "note": "imports PolyTimeClasses structures to establish conditional fixed-target completeness equivalence with PEqualsNP."
+    },
+    {
+      "from": "DER-16038",
+      "to": "DER-44983",
+      "kind": "derives",
+      "note": "imports LGGR.PrimitiveDifference to exhibit a legal section coexisting with failed DeltaCongruent."
+    },
+    {
+      "from": "DER-44977",
+      "to": "DER-44983",
+      "kind": "derives",
+      "note": "imports punctured Fano patch predicates from DER-44977 for surviving-line cover, matchgate crossing algebra, and easy-chain affine cover bounds."
+    },
+    {
+      "from": "DER-44979",
+      "to": "DER-44984",
+      "kind": "derives",
+      "note": "imports ag23TenPatch, ten_forces_agreement, and Hyperforest 3-boundary transparency from DER-44979 for SupportDeriv blindness and reversal barriers."
+    },
+    {
+      "from": "DER-44982",
+      "to": "OWE-51",
+      "kind": "motivates_bridge",
+      "note": "Upgrades boundary realizability to strict 3-uniform linearity and exact x1 parsimony for all arities without settling OWE-51."
+    },
+    {
+      "from": "DER-44983",
+      "to": "OWE-51",
+      "kind": "motivates_bridge",
+      "note": "Establishes dual-interface Fano covers, matchgate crossing cancellation, and exponential easy-chain affine-cover lower bounds without settling OWE-51."
+    },
+    {
+      "from": "DER-44984",
+      "to": "OWE-51",
+      "kind": "motivates_bridge",
+      "note": "Separates SupportDeriv from CountDeriv and establishes all-length chain vs bounded-degree graph reversal defect barriers without settling OWE-51."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44985",
+      "kind": "supplies_terms",
+      "note": "DER-44985 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "DER-191",
+      "to": "DER-44985",
+      "kind": "derives",
+      "note": "Unfolds InP, NP, and PEqualsNP for the 0-axiom second-end erasure equivalence and qualifies fnModel by Nonempty (DecidablePred L)."
+    },
+    {
+      "from": "DER-44977",
+      "to": "DER-44985",
+      "kind": "derives",
+      "note": "Instantiates shared-first-end two-target symmetry on Marked difference witnesses and punctured-Fano six_realizes_agreement."
+    },
+    {
+      "from": "DER-44981",
+      "to": "DER-44985",
+      "kind": "derives",
+      "note": "Equips OProg and diagOracle with exact output-length run charge (oOutLenModel diagOracle) to separate admitted grammar from run charge."
+    },
+    {
+      "from": "DER-44985",
+      "to": "OWE-51",
+      "kind": "motivates_bridge",
+      "note": "Characterizes PEqualsNP via second-end erasure (0 axioms), separates admitted grammar from output-length run charge, and splits Fano lift recognition from swap-equivariant selection without settling OWE-51."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44986",
+      "kind": "supplies_terms",
+      "note": "DER-44986 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44987",
+      "kind": "supplies_terms",
+      "note": "DER-44987 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44988",
+      "kind": "supplies_terms",
+      "note": "DER-44988 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44989",
+      "kind": "supplies_terms",
+      "note": "DER-44989 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "DER-16200",
+      "to": "DER-44986",
+      "kind": "derives",
+      "note": "imports LocalTableau.Machine and gate specs from DER-16200 for finite-carrier tableau compilation."
+    },
+    {
+      "from": "DER-44977",
+      "to": "DER-44986",
+      "kind": "derives",
+      "note": "imports AllMixed and Report from DER-44977 as the monotone witnessed-difference target."
+    },
+    {
+      "from": "DER-44982",
+      "to": "DER-44986",
+      "kind": "derives",
+      "note": "imports StrictlyLinear and compileLinear from DER-44982 to eliminate repeated-port machine clauses."
+    },
+    {
+      "from": "DER-16233",
+      "to": "DER-44987",
+      "kind": "derives",
+      "note": "extends StandardTapeClasses (DER-16233) with an explicit oracle tape and establishes exact empty-oracle equivalence."
+    },
+    {
+      "from": "DER-44981",
+      "to": "DER-44987",
+      "kind": "derives",
+      "note": "reuses Cantor pair coding and constructive firstUnqueried witness selection from DER-44981 for unbounded-loop BGS diagonalization."
+    },
+    {
+      "from": "DER-44979",
+      "to": "DER-44988",
+      "kind": "derives",
+      "note": "imports ag23TenPatch from DER-44979 to verify exhaustive interior connectivity and chain upper bounds."
+    },
+    {
+      "from": "DER-44984",
+      "to": "DER-44988",
+      "kind": "derives",
+      "note": "imports CountDeriv, chainAssembly, and graphAssembly from DER-44984 to establish treewidth and factor-rank lower bounds."
+    },
+    {
+      "from": "DER-44984",
+      "to": "DER-44989",
+      "kind": "derives",
+      "note": "instantiates graph_expander_reversal_barrier from DER-44984 on the explicit infinite constant-degree expander family."
+    },
+    {
+      "from": "DER-44988",
+      "to": "DER-44989",
+      "kind": "derives",
+      "note": "instantiates contraction_lower_bound_of_balanced_boundary and graphAssembly_balanced_boundary_from_cut from DER-44988 on expanderG t."
+    },
+    {
+      "from": "DER-44986",
+      "to": "OWE-51",
+      "kind": "motivates_bridge",
+      "note": "Upgrades the LocalTableau machine reduction to strict 3-uniform linearity without settling OWE-51."
+    },
+    {
+      "from": "DER-44987",
+      "to": "OWE-51",
+      "kind": "motivates_bridge",
+      "note": "Formalizes the Baker-Gill-Solovay relativized separation barrier on StandardTapeClasses without settling unrelativized OWE-51."
+    },
+    {
+      "from": "DER-44988",
+      "to": "OWE-51",
+      "kind": "motivates_bridge",
+      "note": "Establishes treewidth and exact-integer factor-rank lower bounds on CountDeriv contrasting with constant-arity chains without settling OWE-51."
+    },
+    {
+      "from": "DER-44989",
+      "to": "OWE-51",
+      "kind": "motivates_bridge",
+      "note": "Constructs an explicit infinite constant-degree expander family lifting reversal defect to Omega(N_t) and read-once contraction entries to 2^Omega(N_t) without settling OWE-51."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-36410",
+      "kind": "supplies_terms",
+      "note": "Checked under the pinned constructive Lean core host."
+    },
+    {
+      "from": "DER-36310",
+      "to": "DER-36410",
+      "kind": "derives",
+      "note": "Reuses the preceding constructive result on these terms."
+    },
+    {
+      "from": "DER-36410",
+      "to": "OWE-4710",
+      "kind": "extends_to",
+      "note": "Checked reduction on the named inputs."
     },
     {
       "from": "OWE-01",
@@ -240534,7 +242106,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 2072,
+      "count": 2086,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -240547,9 +242119,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 2072 derived results (checked by 22546 constructive Lean 4.33.0 theorems across 944 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 2086 derived results (checked by 22977 constructive Lean 4.33.0 theorems across 958 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
     "does_not_support": "Any claim that the 1348 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 4773-node derivation DAG is explicitly typed as DERIVED (2072), OWED (2691), or IMAGINED (10), all 22546 theorems across 944 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 4787-node derivation DAG is explicitly typed as DERIVED (2086), OWED (2691), or IMAGINED (10), all 22977 theorems across 958 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   },
   "source_graphs": {

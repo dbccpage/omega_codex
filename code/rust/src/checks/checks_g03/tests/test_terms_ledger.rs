@@ -113,7 +113,7 @@ fn stage_10_numbers_retirements_and_row_invariants() -> Result<(), String> {
     let ledger = build_ledger(&dag, &spine).map_err(|e| e.to_string())?;
     let s = &ledger.summary;
 
-    assert_eq!(s.main_line_nodes, 475);
+    assert_eq!(s.main_line_nodes, 476);
     assert_eq!(s.main_line_distinct_terms, 75);
     assert_eq!(s.main_line_open_terms, 54);
     assert_eq!(s.main_line_retired_terms, 21);
@@ -214,10 +214,10 @@ fn stage_10_numbers_retirements_and_row_invariants() -> Result<(), String> {
     assert_eq!(s.catalog_terms, 116);
     assert_eq!(s.catalog_open_terms, 90);
     assert_eq!(s.catalog_retired_terms, 26);
-    assert_eq!(s.s0_lean_core_host_holders, 2197);
+    assert_eq!(s.s0_lean_core_host_holders, 2214);
     assert_eq!(s.recovered_claim_intake_holders, 2401);
-    assert_eq!(s.open_obligations, 1353);
-    assert_eq!(s.ready_obligations, 1069);
+    assert_eq!(s.open_obligations, 1350);
+    assert_eq!(s.ready_obligations, 1067);
 
     assert_eq!(ledger.rows.len(), 116);
     let mut main_line_row_count: usize = 0;

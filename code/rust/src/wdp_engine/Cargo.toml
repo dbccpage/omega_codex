@@ -43,6 +43,7 @@ engine_solvers = { path = "../solvers" }
 engine_category_theory = { path = "../category_theory" }
 engine_general_relativity = { package = "omega_general_relativity", path = "../omega_general_relativity" }
 engine_replay = { path = "../core/replay" }
+omega_ooutwire_primitives = { path = "../core/ooutwire_primitives" }
 
 [build-dependencies]
 governance = { path = "../governance" }
@@ -51,6 +52,10 @@ governance = { path = "../governance" }
 engine_homology = { path = "../homology" }
 engine_majorana = { path = "../majorana" }
 serde_yaml = "0.9"
+
+[[bin]]
+name = "obl04_correspondence"
+path = "src/bin/obl04_correspondence.rs"
 
 [[example]]
 name = "balance_preserving_edits"

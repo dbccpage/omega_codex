@@ -1,0 +1,1173 @@
+{
+  "all_checks_passed": true,
+  "confluent_cases": {
+    "adjacent_1212": {
+      "all_paths_converge_to_unique_nf": true,
+      "canonical_causal_dag": {
+        "edges": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        ],
+        "events": [
+          {
+            "event_id": 0,
+            "lhs": "",
+            "rhs": "1212",
+            "rule_id": "INIT"
+          },
+          {
+            "event_id": 1,
+            "lhs": "12",
+            "rhs": "21",
+            "rule_id": "R_swap"
+          },
+          {
+            "event_id": 2,
+            "lhs": "12",
+            "rhs": "21",
+            "rule_id": "R_swap"
+          },
+          {
+            "event_id": 3,
+            "lhs": "12",
+            "rhs": "21",
+            "rule_id": "R_swap"
+          }
+        ]
+      },
+      "causal_dag_isomorphism_all_paths": true,
+      "diamond_commutations_checked": 2,
+      "diamond_commutations_passed": 2,
+      "edge_count": 5,
+      "foliation_witnesses": [
+        {
+          "isomorphism_to_canonical": {
+            "0": 0,
+            "1": 1,
+            "2": 2,
+            "3": 3
+          },
+          "normal_form": "2211",
+          "steps": [
+            {
+              "after": "2112",
+              "before": "1212",
+              "event_id": 1,
+              "pos": 0,
+              "rule_id": "R_swap"
+            },
+            {
+              "after": "2121",
+              "before": "2112",
+              "event_id": 2,
+              "pos": 2,
+              "rule_id": "R_swap"
+            },
+            {
+              "after": "2211",
+              "before": "2121",
+              "event_id": 3,
+              "pos": 1,
+              "rule_id": "R_swap"
+            }
+          ]
+        },
+        {
+          "isomorphism_to_canonical": {
+            "0": 0,
+            "1": 2,
+            "2": 1,
+            "3": 3
+          },
+          "normal_form": "2211",
+          "steps": [
+            {
+              "after": "1221",
+              "before": "1212",
+              "event_id": 1,
+              "pos": 2,
+              "rule_id": "R_swap"
+            },
+            {
+              "after": "2121",
+              "before": "1221",
+              "event_id": 2,
+              "pos": 0,
+              "rule_id": "R_swap"
+            },
+            {
+              "after": "2211",
+              "before": "2121",
+              "event_id": 3,
+              "pos": 1,
+              "rule_id": "R_swap"
+            }
+          ]
+        }
+      ],
+      "normal_forms": [
+        "2211"
+      ],
+      "path_count": 2,
+      "rules": [
+        {
+          "id": "R_swap",
+          "lhs": "12",
+          "rhs": "21"
+        }
+      ],
+      "start_word": "1212",
+      "state_count": 5,
+      "truncated": false
+    },
+    "causal_chain_abdabd": {
+      "all_paths_converge_to_unique_nf": true,
+      "canonical_causal_dag": {
+        "edges": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              5
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              5,
+              0
+            ]
+          ],
+          [
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          [
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              1
+            ]
+          ]
+        ],
+        "events": [
+          {
+            "event_id": 0,
+            "lhs": "",
+            "rhs": "abdabd",
+            "rule_id": "INIT"
+          },
+          {
+            "event_id": 1,
+            "lhs": "ab",
+            "rhs": "c",
+            "rule_id": "R_ab"
+          },
+          {
+            "event_id": 2,
+            "lhs": "cd",
+            "rhs": "e",
+            "rule_id": "R_cd"
+          },
+          {
+            "event_id": 3,
+            "lhs": "ab",
+            "rhs": "c",
+            "rule_id": "R_ab"
+          },
+          {
+            "event_id": 4,
+            "lhs": "cd",
+            "rhs": "e",
+            "rule_id": "R_cd"
+          },
+          {
+            "event_id": 5,
+            "lhs": "ee",
+            "rhs": "f",
+            "rule_id": "R_ee"
+          }
+        ]
+      },
+      "causal_dag_isomorphism_all_paths": true,
+      "diamond_commutations_checked": 8,
+      "diamond_commutations_passed": 8,
+      "edge_count": 13,
+      "foliation_witnesses": [
+        {
+          "isomorphism_to_canonical": {
+            "0": 0,
+            "1": 1,
+            "2": 2,
+            "3": 3,
+            "4": 4,
+            "5": 5
+          },
+          "normal_form": "f",
+          "steps": [
+            {
+              "after": "cdabd",
+              "before": "abdabd",
+              "event_id": 1,
+              "pos": 0,
+              "rule_id": "R_ab"
+            },
+            {
+              "after": "eabd",
+              "before": "cdabd",
+              "event_id": 2,
+              "pos": 0,
+              "rule_id": "R_cd"
+            },
+            {
+              "after": "ecd",
+              "before": "eabd",
+              "event_id": 3,
+              "pos": 1,
+              "rule_id": "R_ab"
+            },
+            {
+              "after": "ee",
+              "before": "ecd",
+              "event_id": 4,
+              "pos": 1,
+              "rule_id": "R_cd"
+            },
+            {
+              "after": "f",
+              "before": "ee",
+              "event_id": 5,
+              "pos": 0,
+              "rule_id": "R_ee"
+            }
+          ]
+        },
+        {
+          "isomorphism_to_canonical": {
+            "0": 0,
+            "1": 1,
+            "2": 3,
+            "3": 2,
+            "4": 4,
+            "5": 5
+          },
+          "normal_form": "f",
+          "steps": [
+            {
+              "after": "cdabd",
+              "before": "abdabd",
+              "event_id": 1,
+              "pos": 0,
+              "rule_id": "R_ab"
+            },
+            {
+              "after": "cdcd",
+              "before": "cdabd",
+              "event_id": 2,
+              "pos": 2,
+              "rule_id": "R_ab"
+            },
+            {
+              "after": "ecd",
+              "before": "cdcd",
+              "event_id": 3,
+              "pos": 0,
+              "rule_id": "R_cd"
+            },
+            {
+              "after": "ee",
+              "before": "ecd",
+              "event_id": 4,
+              "pos": 1,
+              "rule_id": "R_cd"
+            },
+            {
+              "after": "f",
+              "before": "ee",
+              "event_id": 5,
+              "pos": 0,
+              "rule_id": "R_ee"
+            }
+          ]
+        },
+        {
+          "isomorphism_to_canonical": {
+            "0": 0,
+            "1": 1,
+            "2": 3,
+            "3": 4,
+            "4": 2,
+            "5": 5
+          },
+          "normal_form": "f",
+          "steps": [
+            {
+              "after": "cdabd",
+              "before": "abdabd",
+              "event_id": 1,
+              "pos": 0,
+              "rule_id": "R_ab"
+            },
+            {
+              "after": "cdcd",
+              "before": "cdabd",
+              "event_id": 2,
+              "pos": 2,
+              "rule_id": "R_ab"
+            },
+            {
+              "after": "cde",
+              "before": "cdcd",
+              "event_id": 3,
+              "pos": 2,
+              "rule_id": "R_cd"
+            },
+            {
+              "after": "ee",
+              "before": "cde",
+              "event_id": 4,
+              "pos": 0,
+              "rule_id": "R_cd"
+            },
+            {
+              "after": "f",
+              "before": "ee",
+              "event_id": 5,
+              "pos": 0,
+              "rule_id": "R_ee"
+            }
+          ]
+        },
+        {
+          "isomorphism_to_canonical": {
+            "0": 0,
+            "1": 3,
+            "2": 1,
+            "3": 2,
+            "4": 4,
+            "5": 5
+          },
+          "normal_form": "f",
+          "steps": [
+            {
+              "after": "abdcd",
+              "before": "abdabd",
+              "event_id": 1,
+              "pos": 3,
+              "rule_id": "R_ab"
+            },
+            {
+              "after": "cdcd",
+              "before": "abdcd",
+              "event_id": 2,
+              "pos": 0,
+              "rule_id": "R_ab"
+            },
+            {
+              "after": "ecd",
+              "before": "cdcd",
+              "event_id": 3,
+              "pos": 0,
+              "rule_id": "R_cd"
+            },
+            {
+              "after": "ee",
+              "before": "ecd",
+              "event_id": 4,
+              "pos": 1,
+              "rule_id": "R_cd"
+            },
+            {
+              "after": "f",
+              "before": "ee",
+              "event_id": 5,
+              "pos": 0,
+              "rule_id": "R_ee"
+            }
+          ]
+        },
+        {
+          "isomorphism_to_canonical": {
+            "0": 0,
+            "1": 3,
+            "2": 1,
+            "3": 4,
+            "4": 2,
+            "5": 5
+          },
+          "normal_form": "f",
+          "steps": [
+            {
+              "after": "abdcd",
+              "before": "abdabd",
+              "event_id": 1,
+              "pos": 3,
+              "rule_id": "R_ab"
+            },
+            {
+              "after": "cdcd",
+              "before": "abdcd",
+              "event_id": 2,
+              "pos": 0,
+              "rule_id": "R_ab"
+            },
+            {
+              "after": "cde",
+              "before": "cdcd",
+              "event_id": 3,
+              "pos": 2,
+              "rule_id": "R_cd"
+            },
+            {
+              "after": "ee",
+              "before": "cde",
+              "event_id": 4,
+              "pos": 0,
+              "rule_id": "R_cd"
+            },
+            {
+              "after": "f",
+              "before": "ee",
+              "event_id": 5,
+              "pos": 0,
+              "rule_id": "R_ee"
+            }
+          ]
+        },
+        {
+          "isomorphism_to_canonical": {
+            "0": 0,
+            "1": 3,
+            "2": 4,
+            "3": 1,
+            "4": 2,
+            "5": 5
+          },
+          "normal_form": "f",
+          "steps": [
+            {
+              "after": "abdcd",
+              "before": "abdabd",
+              "event_id": 1,
+              "pos": 3,
+              "rule_id": "R_ab"
+            },
+            {
+              "after": "abde",
+              "before": "abdcd",
+              "event_id": 2,
+              "pos": 3,
+              "rule_id": "R_cd"
+            },
+            {
+              "after": "cde",
+              "before": "abde",
+              "event_id": 3,
+              "pos": 0,
+              "rule_id": "R_ab"
+            },
+            {
+              "after": "ee",
+              "before": "cde",
+              "event_id": 4,
+              "pos": 0,
+              "rule_id": "R_cd"
+            },
+            {
+              "after": "f",
+              "before": "ee",
+              "event_id": 5,
+              "pos": 0,
+              "rule_id": "R_ee"
+            }
+          ]
+        }
+      ],
+      "normal_forms": [
+        "f"
+      ],
+      "path_count": 6,
+      "rules": [
+        {
+          "id": "R_ab",
+          "lhs": "ab",
+          "rhs": "c"
+        },
+        {
+          "id": "R_cd",
+          "lhs": "cd",
+          "rhs": "e"
+        },
+        {
+          "id": "R_ee",
+          "lhs": "ee",
+          "rhs": "f"
+        }
+      ],
+      "start_word": "abdabd",
+      "state_count": 10,
+      "truncated": false
+    },
+    "disjoint_gap_12012": {
+      "all_paths_converge_to_unique_nf": true,
+      "canonical_causal_dag": {
+        "edges": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              4
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        ],
+        "events": [
+          {
+            "event_id": 0,
+            "lhs": "",
+            "rhs": "12012",
+            "rule_id": "INIT"
+          },
+          {
+            "event_id": 1,
+            "lhs": "12",
+            "rhs": "21",
+            "rule_id": "R_swap"
+          },
+          {
+            "event_id": 2,
+            "lhs": "12",
+            "rhs": "21",
+            "rule_id": "R_swap"
+          }
+        ]
+      },
+      "causal_dag_isomorphism_all_paths": true,
+      "diamond_commutations_checked": 2,
+      "diamond_commutations_passed": 2,
+      "edge_count": 4,
+      "foliation_witnesses": [
+        {
+          "isomorphism_to_canonical": {
+            "0": 0,
+            "1": 1,
+            "2": 2
+          },
+          "normal_form": "21021",
+          "steps": [
+            {
+              "after": "21012",
+              "before": "12012",
+              "event_id": 1,
+              "pos": 0,
+              "rule_id": "R_swap"
+            },
+            {
+              "after": "21021",
+              "before": "21012",
+              "event_id": 2,
+              "pos": 3,
+              "rule_id": "R_swap"
+            }
+          ]
+        },
+        {
+          "isomorphism_to_canonical": {
+            "0": 0,
+            "1": 2,
+            "2": 1
+          },
+          "normal_form": "21021",
+          "steps": [
+            {
+              "after": "12021",
+              "before": "12012",
+              "event_id": 1,
+              "pos": 3,
+              "rule_id": "R_swap"
+            },
+            {
+              "after": "21021",
+              "before": "12021",
+              "event_id": 2,
+              "pos": 0,
+              "rule_id": "R_swap"
+            }
+          ]
+        }
+      ],
+      "normal_forms": [
+        "21021"
+      ],
+      "path_count": 2,
+      "rules": [
+        {
+          "id": "R_swap",
+          "lhs": "12",
+          "rhs": "21"
+        }
+      ],
+      "start_word": "12012",
+      "state_count": 4,
+      "truncated": false
+    },
+    "disjoint_three_12012012": {
+      "all_paths_converge_to_unique_nf": true,
+      "canonical_causal_dag": {
+        "edges": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              4
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              6
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              7
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        ],
+        "events": [
+          {
+            "event_id": 0,
+            "lhs": "",
+            "rhs": "12012012",
+            "rule_id": "INIT"
+          },
+          {
+            "event_id": 1,
+            "lhs": "12",
+            "rhs": "21",
+            "rule_id": "R_swap"
+          },
+          {
+            "event_id": 2,
+            "lhs": "12",
+            "rhs": "21",
+            "rule_id": "R_swap"
+          },
+          {
+            "event_id": 3,
+            "lhs": "12",
+            "rhs": "21",
+            "rule_id": "R_swap"
+          }
+        ]
+      },
+      "causal_dag_isomorphism_all_paths": true,
+      "diamond_commutations_checked": 12,
+      "diamond_commutations_passed": 12,
+      "edge_count": 12,
+      "foliation_witnesses": [
+        {
+          "isomorphism_to_canonical": {
+            "0": 0,
+            "1": 1,
+            "2": 2,
+            "3": 3
+          },
+          "normal_form": "21021021",
+          "steps": [
+            {
+              "after": "21012012",
+              "before": "12012012",
+              "event_id": 1,
+              "pos": 0,
+              "rule_id": "R_swap"
+            },
+            {
+              "after": "21021012",
+              "before": "21012012",
+              "event_id": 2,
+              "pos": 3,
+              "rule_id": "R_swap"
+            },
+            {
+              "after": "21021021",
+              "before": "21021012",
+              "event_id": 3,
+              "pos": 6,
+              "rule_id": "R_swap"
+            }
+          ]
+        },
+        {
+          "isomorphism_to_canonical": {
+            "0": 0,
+            "1": 1,
+            "2": 3,
+            "3": 2
+          },
+          "normal_form": "21021021",
+          "steps": [
+            {
+              "after": "21012012",
+              "before": "12012012",
+              "event_id": 1,
+              "pos": 0,
+              "rule_id": "R_swap"
+            },
+            {
+              "after": "21012021",
+              "before": "21012012",
+              "event_id": 2,
+              "pos": 6,
+              "rule_id": "R_swap"
+            },
+            {
+              "after": "21021021",
+              "before": "21012021",
+              "event_id": 3,
+              "pos": 3,
+              "rule_id": "R_swap"
+            }
+          ]
+        },
+        {
+          "isomorphism_to_canonical": {
+            "0": 0,
+            "1": 2,
+            "2": 1,
+            "3": 3
+          },
+          "normal_form": "21021021",
+          "steps": [
+            {
+              "after": "12021012",
+              "before": "12012012",
+              "event_id": 1,
+              "pos": 3,
+              "rule_id": "R_swap"
+            },
+            {
+              "after": "21021012",
+              "before": "12021012",
+              "event_id": 2,
+              "pos": 0,
+              "rule_id": "R_swap"
+            },
+            {
+              "after": "21021021",
+              "before": "21021012",
+              "event_id": 3,
+              "pos": 6,
+              "rule_id": "R_swap"
+            }
+          ]
+        },
+        {
+          "isomorphism_to_canonical": {
+            "0": 0,
+            "1": 2,
+            "2": 3,
+            "3": 1
+          },
+          "normal_form": "21021021",
+          "steps": [
+            {
+              "after": "12021012",
+              "before": "12012012",
+              "event_id": 1,
+              "pos": 3,
+              "rule_id": "R_swap"
+            },
+            {
+              "after": "12021021",
+              "before": "12021012",
+              "event_id": 2,
+              "pos": 6,
+              "rule_id": "R_swap"
+            },
+            {
+              "after": "21021021",
+              "before": "12021021",
+              "event_id": 3,
+              "pos": 0,
+              "rule_id": "R_swap"
+            }
+          ]
+        },
+        {
+          "isomorphism_to_canonical": {
+            "0": 0,
+            "1": 3,
+            "2": 1,
+            "3": 2
+          },
+          "normal_form": "21021021",
+          "steps": [
+            {
+              "after": "12012021",
+              "before": "12012012",
+              "event_id": 1,
+              "pos": 6,
+              "rule_id": "R_swap"
+            },
+            {
+              "after": "21012021",
+              "before": "12012021",
+              "event_id": 2,
+              "pos": 0,
+              "rule_id": "R_swap"
+            },
+            {
+              "after": "21021021",
+              "before": "21012021",
+              "event_id": 3,
+              "pos": 3,
+              "rule_id": "R_swap"
+            }
+          ]
+        },
+        {
+          "isomorphism_to_canonical": {
+            "0": 0,
+            "1": 3,
+            "2": 2,
+            "3": 1
+          },
+          "normal_form": "21021021",
+          "steps": [
+            {
+              "after": "12012021",
+              "before": "12012012",
+              "event_id": 1,
+              "pos": 6,
+              "rule_id": "R_swap"
+            },
+            {
+              "after": "12021021",
+              "before": "12012021",
+              "event_id": 2,
+              "pos": 3,
+              "rule_id": "R_swap"
+            },
+            {
+              "after": "21021021",
+              "before": "12021021",
+              "event_id": 3,
+              "pos": 0,
+              "rule_id": "R_swap"
+            }
+          ]
+        }
+      ],
+      "normal_forms": [
+        "21021021"
+      ],
+      "path_count": 6,
+      "rules": [
+        {
+          "id": "R_swap",
+          "lhs": "12",
+          "rhs": "21"
+        }
+      ],
+      "start_word": "12012012",
+      "state_count": 8,
+      "truncated": false
+    }
+  },
+  "module": "multiway_causal_check",
+  "non_confluent_countermodels": {
+    "colliding_two_rules_abc": {
+      "colliding_redex_witness": {
+        "redex_a": {
+          "lhs": "ab",
+          "pos": 0,
+          "rule_id": "R_ab"
+        },
+        "redex_b": {
+          "lhs": "bc",
+          "pos": 1,
+          "rule_id": "R_bc"
+        },
+        "shared_word": "abc"
+      },
+      "is_confluent": false,
+      "normal_forms": [
+        "ay",
+        "xc"
+      ],
+      "rules": [
+        {
+          "id": "R_ab",
+          "lhs": "ab",
+          "rhs": "x"
+        },
+        {
+          "id": "R_bc",
+          "lhs": "bc",
+          "rhs": "y"
+        }
+      ],
+      "start_word": "abc"
+    },
+    "self_overlap_single_rule_aaa": {
+      "colliding_redex_witness": {
+        "redex_a": {
+          "lhs": "aa",
+          "pos": 0,
+          "rule_id": "R_aa"
+        },
+        "redex_b": {
+          "lhs": "aa",
+          "pos": 1,
+          "rule_id": "R_aa"
+        },
+        "shared_word": "aaa"
+      },
+      "is_confluent": false,
+      "normal_forms": [
+        "ab",
+        "ba"
+      ],
+      "rules": [
+        {
+          "id": "R_aa",
+          "lhs": "aa",
+          "rhs": "b"
+        }
+      ],
+      "start_word": "aaa"
+    }
+  },
+  "non_terminating_guard": {
+    "max_depth": 4,
+    "normal_forms": [],
+    "rule": {
+      "id": "R_grow",
+      "lhs": "a",
+      "rhs": "ab"
+    },
+    "start_word": "a",
+    "states_visited": 5,
+    "truncated": true
+  },
+  "schema_version": "1.0.0",
+  "scope_fence": {
+    "does_not_support": "Unbounded infinite string-rewriting termination or full physical spacetime continuum claims.",
+    "narrowest_claim": "Checks exact finite multiway state graphs, disjoint-redex diamonds, labeled causal DAG isomorphism, and overlapping-redex non-confluence countermodels.",
+    "supports": "Finite multiway causal invariance witnesses and non-confluence countermodels aligned with Computation.R7DisjointInterchange."
+  },
+  "terms": [
+    "Bounded depth and path budget exploration over finite string-rewrite systems.",
+    "Token-provenance causal dependency tracking across length-changing rewrites.",
+    "Zero floats and zero true division; exact deterministic UTF-8 JSON."
+  ],
+  "zero_float_mode": true
+}

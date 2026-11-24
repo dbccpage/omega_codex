@@ -131,6 +131,9 @@ pub struct EngineMetadata {
     pub properties: HashMap<String, String>,
 }
 
+/// Compatibility alias matching Anomalon's `omega_types::ir::OmegaMetadata`.
+pub type OmegaMetadata = EngineMetadata;
+
 #[derive(Debug, Clone, Serialize, Deserialize, PartialEq, Eq)]
 pub struct Span {
     pub line_start: usize,

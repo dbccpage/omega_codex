@@ -1,0 +1,6 @@
+{"version": "1.2.0",
+ "packagesDir": ".lake/packages",
+ "packages": [],
+ "name": "from_u0_to_computation",
+ "lakeDir": ".lake",
+ "fixedToolchain": false}

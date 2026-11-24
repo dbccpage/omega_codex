@@ -1,0 +1,106 @@
+{
+  "verified": true,
+  "source": "lean4/Computation/FanoRetractionAndMatchgates.lean",
+  "source_sha256": "9fc96ae383d31e6353b8033dda24dd5f580e7906c72486beb109d4ba26412439",
+  "direct_imports": {
+    "lean4/Computation/PolyTimeClasses.lean": "7469254ee23b8ff969efac6ce73c772975c510ac086f3cdf99c29a13b1dc1135",
+    "lean4/Computation/WitnessedDifferenceErasure.lean": "a3f5e5fb19f94a0ff27f992c4ddbd5603646fa7cb5b20763db25dbb23052d262",
+    "lean4/LGGR/PrimitiveDifference.lean": "3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b"
+  },
+  "import_closure": {
+    "lean4/Computation/LocalTableau.lean": "58fa1b5ac538c78448d41aab4d42a4c1295f4875475d9a49ba8550a668f523ec",
+    "lean4/Computation/PolyTimeClasses.lean": "7469254ee23b8ff969efac6ce73c772975c510ac086f3cdf99c29a13b1dc1135",
+    "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13",
+    "lean4/Computation/SATGraphGadgets.lean": "7b4b6970c4ed6b0189d7db76c03fd467ad5f62ca07a94a8eba4e846e81fa5578",
+    "lean4/Computation/TagColouring.lean": "0d42f81f274267a6942a822e1884edb09d35c7eaf28d3e05fe7343e0d0d027a1",
+    "lean4/Computation/WitnessedDifferenceErasure.lean": "a3f5e5fb19f94a0ff27f992c4ddbd5603646fa7cb5b20763db25dbb23052d262",
+    "lean4/LGGR/PrimitiveDifference.lean": "3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b",
+    "lean4/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 29,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "encoder_spec": [
+      "propext"
+    ],
+    "reduces_iff_inP": [
+      "propext",
+      "Quot.sound"
+    ],
+    "universality_iff_pequalsnp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "canonical_present_line": [],
+    "present_line_iff": [
+      "propext"
+    ],
+    "all_rows_lift_iff": [
+      "propext"
+    ],
+    "present_line_count": [],
+    "three_rotations": [],
+    "fixed_readout_weight": [
+      "propext"
+    ],
+    "total_rotated_count": [
+      "propext"
+    ],
+    "exchange_global_flip": [],
+    "section_and_failed_sign_descent": [],
+    "no_binary_exchange_factor": [
+      "Quot.sound"
+    ],
+    "odd_fibre_survives_signs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "walsh_nae_table": [],
+    "wire_is_weighted_equality": [],
+    "crossing_residuals": [],
+    "crossing_and_correction": [],
+    "closed_cancellation": [],
+    "unit_crossing_algebra": [],
+    "double_crossing_cancels_in_any_closure": [
+      "Quot.sound"
+    ],
+    "crossing_fan_two_terms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "disjoint_crossings_closure": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chainLinkTuples_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chainRelReadouts_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "easy_chain_linear_witness": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chainRelReadouts_legal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "affine_subspace_chain_card_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "easy_chain_affine_cover_lower_bound": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

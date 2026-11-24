@@ -1,0 +1,3666 @@
+{
+ "authority_effect": "None",
+ "cases": [
+  {
+   "case": {
+    "case_id": "cycle",
+    "challenge": "c011",
+    "claims": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "edges": [
+     [
+      "a",
+      "b"
+     ],
+     [
+      "b",
+      "c"
+     ],
+     [
+      "c",
+      "a"
+     ]
+    ],
+    "nodes": [
+     "a",
+     "b",
+     "c"
+    ],
+    "weights": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    }
+   },
+   "result": {
+    "dual": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "phi1": "3",
+    "potential": {
+     "a": "0",
+     "b": "0",
+     "c": "0"
+    },
+    "repair": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "status": "SOLVED"
+   },
+   "scope": {
+    "ok": []
+   },
+   "verdict": {
+    "case_id": "cycle",
+    "challenge_id": "c011",
+    "error": null,
+    "passed": true,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "case_id": "cycle",
+    "challenge": "c011",
+    "claims": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "edges": [
+     [
+      "a",
+      "b"
+     ],
+     [
+      "b",
+      "c"
+     ],
+     [
+      "c",
+      "a"
+     ]
+    ],
+    "nodes": [
+     "a",
+     "b",
+     "c"
+    ],
+    "weights": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    }
+   },
+   "result": {
+    "dual": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "phi1": "3",
+    "potential": {
+     "a": "0",
+     "b": "1",
+     "c": "0"
+    },
+    "repair": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "status": "SOLVED"
+   },
+   "scope": {
+    "ok": []
+   },
+   "verdict": {
+    "case_id": "cycle",
+    "challenge_id": "c011",
+    "error": "Primal feasibility violated on a->b",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "case_id": "cycle",
+    "challenge": "c011",
+    "claims": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "edges": [
+     [
+      "a",
+      "b"
+     ],
+     [
+      "b",
+      "c"
+     ],
+     [
+      "c",
+      "a"
+     ]
+    ],
+    "nodes": [
+     "a",
+     "b",
+     "c"
+    ],
+    "weights": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    }
+   },
+   "result": {
+    "dual": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "phi1": "3",
+    "potential": {
+     "a": "0",
+     "b": "0",
+     "c": "0"
+    },
+    "repair": {
+     "a->b": "0",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "status": "SOLVED"
+   },
+   "scope": {
+    "ok": []
+   },
+   "verdict": {
+    "case_id": "cycle",
+    "challenge_id": "c011",
+    "error": "Primal feasibility violated on a->b",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "case_id": "cycle",
+    "challenge": "c011",
+    "claims": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "edges": [
+     [
+      "a",
+      "b"
+     ],
+     [
+      "b",
+      "c"
+     ],
+     [
+      "c",
+      "a"
+     ]
+    ],
+    "nodes": [
+     "a",
+     "b",
+     "c"
+    ],
+    "weights": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    }
+   },
+   "result": {
+    "dual": {
+     "a->b": "2",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "phi1": "3",
+    "potential": {
+     "a": "0",
+     "b": "0",
+     "c": "0"
+    },
+    "repair": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "status": "SOLVED"
+   },
+   "scope": {
+    "ok": []
+   },
+   "verdict": {
+    "case_id": "cycle",
+    "challenge_id": "c011",
+    "error": "Dual bound violated on a->b",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "case_id": "cycle",
+    "challenge": "c011",
+    "claims": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "edges": [
+     [
+      "a",
+      "b"
+     ],
+     [
+      "b",
+      "c"
+     ],
+     [
+      "c",
+      "a"
+     ]
+    ],
+    "nodes": [
+     "a",
+     "b",
+     "c"
+    ],
+    "weights": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    }
+   },
+   "result": {
+    "dual": {
+     "a->b": "0",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "phi1": "3",
+    "potential": {
+     "a": "0",
+     "b": "0",
+     "c": "0"
+    },
+    "repair": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "status": "SOLVED"
+   },
+   "scope": {
+    "ok": []
+   },
+   "verdict": {
+    "case_id": "cycle",
+    "challenge_id": "c011",
+    "error": "Dual circulation condition violated at a",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "case_id": "cycle",
+    "challenge": "c011",
+    "claims": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "edges": [
+     [
+      "a",
+      "b"
+     ],
+     [
+      "b",
+      "c"
+     ],
+     [
+      "c",
+      "a"
+     ]
+    ],
+    "nodes": [
+     "a",
+     "b",
+     "c"
+    ],
+    "weights": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    }
+   },
+   "result": {
+    "dual": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "phi1": "3",
+    "potential": {
+     "a": "0",
+     "b": "0",
+     "c": "0"
+    },
+    "repair": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1",
+     "invented": "0"
+    },
+    "status": "SOLVED"
+   },
+   "scope": {
+    "ok": []
+   },
+   "verdict": {
+    "case_id": "cycle",
+    "challenge_id": "c011",
+    "error": "Invalid certificate input: Unknown or duplicate repair coordinate: 'invented'",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "case_id": "cycle",
+    "challenge": "c011",
+    "claims": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "edges": [
+     [
+      "a",
+      "b"
+     ],
+     [
+      "b",
+      "c"
+     ],
+     [
+      "c",
+      "a"
+     ]
+    ],
+    "nodes": [
+     "a",
+     "b",
+     "c"
+    ],
+    "weights": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    }
+   },
+   "result": {
+    "dual": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "phi1": "3",
+    "potential": {
+     "a": 0.0,
+     "b": "0",
+     "c": "0"
+    },
+    "repair": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "status": "SOLVED"
+   },
+   "scope": {
+    "ok": []
+   },
+   "verdict": {
+    "case_id": "cycle",
+    "challenge_id": "c011",
+    "error": "Invalid certificate input: Rationals must be canonical strings or exact integers, not floats/bools",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "case_id": "cycle",
+    "challenge": "c011",
+    "claims": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "edges": [
+     [
+      "a",
+      "b"
+     ],
+     [
+      "b",
+      "c"
+     ],
+     [
+      "c",
+      "a"
+     ]
+    ],
+    "nodes": [
+     "a",
+     "b",
+     "c"
+    ],
+    "weights": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    }
+   },
+   "result": {
+    "dual": {
+     "a->b": true,
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "phi1": "3",
+    "potential": {
+     "a": "0",
+     "b": "0",
+     "c": "0"
+    },
+    "repair": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "status": "SOLVED"
+   },
+   "scope": {
+    "ok": []
+   },
+   "verdict": {
+    "case_id": "cycle",
+    "challenge_id": "c011",
+    "error": "Invalid certificate input: Rationals must be canonical strings or exact integers, not floats/bools",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "case_id": "cycle",
+    "challenge": "c011",
+    "claims": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "edges": [
+     [
+      "a",
+      "b"
+     ],
+     [
+      "b",
+      "c"
+     ],
+     [
+      "c",
+      "a"
+     ]
+    ],
+    "nodes": [
+     "a",
+     "b",
+     "c"
+    ],
+    "weights": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    }
+   },
+   "result": {
+    "dual": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "phi1": "3",
+    "potential": {
+     "a": "0",
+     "b": "0",
+     "c": "0"
+    },
+    "repair": {
+     "a->b": "1.0",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "status": "SOLVED"
+   },
+   "scope": {
+    "ok": []
+   },
+   "verdict": {
+    "case_id": "cycle",
+    "challenge_id": "c011",
+    "error": "Invalid certificate input: Noncanonical rational: '1.0'",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "case_id": "cycle",
+    "challenge": "c011",
+    "claims": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "edges": [
+     [
+      "a",
+      "b"
+     ],
+     [
+      "b",
+      "c"
+     ],
+     [
+      "c",
+      "a"
+     ]
+    ],
+    "nodes": [
+     "a",
+     "b",
+     "c"
+    ],
+    "weights": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    }
+   },
+   "result": {
+    "dual": {
+     "a->b": "-1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "phi1": "3",
+    "potential": {
+     "a": "0",
+     "b": "0",
+     "c": "0"
+    },
+    "repair": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "status": "SOLVED"
+   },
+   "scope": {
+    "ok": []
+   },
+   "verdict": {
+    "case_id": "cycle",
+    "challenge_id": "c011",
+    "error": "Dual circulation condition violated at a",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "case_id": "cycle",
+    "challenge": "c011",
+    "claims": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "edges": [
+     [
+      "a",
+      "b"
+     ],
+     [
+      "b",
+      "c"
+     ],
+     [
+      "c",
+      "a"
+     ]
+    ],
+    "nodes": [
+     "a",
+     "b",
+     "c"
+    ],
+    "weights": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    }
+   },
+   "result": {
+    "dual": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "phi1": "3",
+    "potential": {
+     "a": "0",
+     "b": "0",
+     "c": "x/y"
+    },
+    "repair": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "status": "SOLVED"
+   },
+   "scope": {
+    "ok": []
+   },
+   "verdict": {
+    "case_id": "cycle",
+    "challenge_id": "c011",
+    "error": "Invalid certificate input: Invalid rational: 'x/y'",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "case_id": "cycle",
+    "challenge": "c011",
+    "claims": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "edges": [
+     [
+      "a",
+      "b"
+     ],
+     [
+      "b",
+      "c"
+     ],
+     [
+      "c",
+      "a"
+     ]
+    ],
+    "nodes": [
+     "a",
+     "b",
+     "c"
+    ],
+    "weights": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    }
+   },
+   "result": {
+    "dual": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "phi1": "3",
+    "potential": {
+     "a": "0",
+     "b": "0",
+     "c": "1/0"
+    },
+    "repair": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "status": "SOLVED"
+   },
+   "scope": {
+    "ok": []
+   },
+   "verdict": {
+    "case_id": "cycle",
+    "challenge_id": "c011",
+    "error": "Invalid certificate input: Invalid rational: '1/0'",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "case_id": "cycle",
+    "challenge": "c011",
+    "claims": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "edges": [
+     [
+      "a",
+      "b"
+     ],
+     [
+      "b",
+      "c"
+     ],
+     [
+      "c",
+      "a"
+     ]
+    ],
+    "nodes": [
+     "a",
+     "b",
+     "c"
+    ],
+    "weights": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    }
+   },
+   "result": {
+    "dual": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "phi1": "0",
+    "potential": {
+     "a": "0",
+     "b": "0",
+     "c": "0"
+    },
+    "repair": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "status": "SOLVED"
+   },
+   "scope": {
+    "ok": []
+   },
+   "verdict": {
+    "case_id": "cycle",
+    "challenge_id": "c011",
+    "error": "Phi1 mismatch: reported 0 != calculated 3",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "case_id": "cycle",
+    "challenge": "c011",
+    "claims": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "edges": [
+     [
+      "a",
+      "b"
+     ],
+     [
+      "b",
+      "c"
+     ],
+     [
+      "c",
+      "a"
+     ]
+    ],
+    "nodes": [
+     "a",
+     "b",
+     "c"
+    ],
+    "weights": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    }
+   },
+   "result": {
+    "dual": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "phi1": 3.0,
+    "potential": {
+     "a": "0",
+     "b": "0",
+     "c": "0"
+    },
+    "repair": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "status": "SOLVED"
+   },
+   "scope": {
+    "ok": []
+   },
+   "verdict": {
+    "case_id": "cycle",
+    "challenge_id": "c011",
+    "error": "Invalid certificate input: Rationals must be canonical strings or exact integers, not floats/bools",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "case_id": "cycle",
+    "challenge": "c011",
+    "claims": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "edges": [
+     [
+      "a",
+      "b"
+     ],
+     [
+      "b",
+      "c"
+     ],
+     [
+      "c",
+      "a"
+     ]
+    ],
+    "nodes": [
+     "a",
+     "b",
+     "c"
+    ],
+    "weights": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    }
+   },
+   "result": {
+    "dual": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "phi1": true,
+    "potential": {
+     "a": "0",
+     "b": "0",
+     "c": "0"
+    },
+    "repair": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "status": "SOLVED"
+   },
+   "scope": {
+    "ok": []
+   },
+   "verdict": {
+    "case_id": "cycle",
+    "challenge_id": "c011",
+    "error": "Invalid certificate input: Rationals must be canonical strings or exact integers, not floats/bools",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "case_id": "cycle",
+    "challenge": "c011",
+    "claims": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "edges": [
+     [
+      "a",
+      "b"
+     ],
+     [
+      "b",
+      "c"
+     ],
+     [
+      "c",
+      "a"
+     ]
+    ],
+    "nodes": [
+     "a",
+     "b",
+     "c"
+    ],
+    "weights": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    }
+   },
+   "result": {
+    "dual": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "phi1": "3/1",
+    "potential": {
+     "a": "0",
+     "b": "0",
+     "c": "0"
+    },
+    "repair": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "status": "SOLVED"
+   },
+   "scope": {
+    "ok": []
+   },
+   "verdict": {
+    "case_id": "cycle",
+    "challenge_id": "c011",
+    "error": "Invalid certificate input: Noncanonical rational: '3/1'",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "case_id": "cycle",
+    "challenge": "c011",
+    "claims": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "edges": [
+     [
+      "a",
+      "b"
+     ],
+     [
+      "b",
+      "c"
+     ],
+     [
+      "c",
+      "a"
+     ]
+    ],
+    "nodes": [
+     "a",
+     "b",
+     "c"
+    ],
+    "weights": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    }
+   },
+   "result": {
+    "dual": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "phi1": null,
+    "potential": {
+     "a": "0",
+     "b": "0",
+     "c": "0"
+    },
+    "repair": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "status": "SOLVED"
+   },
+   "scope": {
+    "ok": []
+   },
+   "verdict": {
+    "case_id": "cycle",
+    "challenge_id": "c011",
+    "error": "Invalid certificate input: Rationals must be canonical strings or exact integers, not floats/bools",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "case_id": "cycle",
+    "challenge": "c011",
+    "claims": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "edges": [
+     [
+      "a",
+      "b"
+     ],
+     [
+      "b",
+      "c"
+     ],
+     [
+      "c",
+      "a"
+     ]
+    ],
+    "nodes": [
+     "a",
+     "b",
+     "c"
+    ],
+    "weights": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    }
+   },
+   "result": {
+    "dual": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "phi1": "6/2",
+    "potential": {
+     "a": "0",
+     "b": "0",
+     "c": "0"
+    },
+    "repair": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "status": "SOLVED"
+   },
+   "scope": {
+    "ok": []
+   },
+   "verdict": {
+    "case_id": "cycle",
+    "challenge_id": "c011",
+    "error": "Invalid certificate input: Noncanonical rational: '6/2'",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "case_id": "cycle",
+    "challenge": "c011",
+    "claims": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "edges": [
+     [
+      "a",
+      "b"
+     ],
+     [
+      "b",
+      "c"
+     ],
+     [
+      "c",
+      "a"
+     ]
+    ],
+    "nodes": [
+     "a",
+     "b",
+     "c"
+    ],
+    "weights": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    }
+   },
+   "result": {
+    "dual": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "phi1": " 3",
+    "potential": {
+     "a": "0",
+     "b": "0",
+     "c": "0"
+    },
+    "repair": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "status": "SOLVED"
+   },
+   "scope": {
+    "ok": []
+   },
+   "verdict": {
+    "case_id": "cycle",
+    "challenge_id": "c011",
+    "error": "Invalid certificate input: Noncanonical rational: ' 3'",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "case_id": "cycle",
+    "challenge": "c011",
+    "claims": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "edges": [
+     [
+      "a",
+      "b"
+     ],
+     [
+      "b",
+      "c"
+     ],
+     [
+      "c",
+      "a"
+     ]
+    ],
+    "nodes": [
+     "a",
+     "b",
+     "c"
+    ],
+    "weights": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    }
+   },
+   "result": {
+    "dual": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "phi1": "+3",
+    "potential": {
+     "a": "0",
+     "b": "0",
+     "c": "0"
+    },
+    "repair": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "status": "SOLVED"
+   },
+   "scope": {
+    "ok": []
+   },
+   "verdict": {
+    "case_id": "cycle",
+    "challenge_id": "c011",
+    "error": "Invalid certificate input: Noncanonical rational: '+3'",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "case_id": "cycle",
+    "challenge": "c011",
+    "claims": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "edges": [
+     [
+      "a",
+      "b"
+     ],
+     [
+      "b",
+      "c"
+     ],
+     [
+      "c",
+      "a"
+     ]
+    ],
+    "nodes": [
+     "a",
+     "b",
+     "c"
+    ],
+    "weights": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    }
+   },
+   "result": {
+    "dual": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "phi1": "3",
+    "potential": {
+     "a": "0",
+     "b": "0",
+     "c": "0"
+    },
+    "repair": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "status": "SOLVED"
+   },
+   "scope": {
+    "ok": []
+   },
+   "verdict": {
+    "case_id": "cycle",
+    "challenge_id": "c011",
+    "error": null,
+    "passed": true,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "case_id": "cycle",
+    "challenge": "c011",
+    "claims": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "edges": [
+     [
+      "a",
+      "b"
+     ],
+     [
+      "b",
+      "c"
+     ],
+     [
+      "c",
+      "a"
+     ]
+    ],
+    "nodes": [
+     "a",
+     "b",
+     "c"
+    ],
+    "weights": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    }
+   },
+   "result": {
+    "dual": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "potential": {
+     "a": "0",
+     "b": "0",
+     "c": "0"
+    },
+    "repair": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "status": "SOLVED"
+   },
+   "scope": {
+    "ok": []
+   },
+   "verdict": {
+    "case_id": "cycle",
+    "challenge_id": "c011",
+    "error": "Invalid certificate input: 'phi1'",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "case_id": "cycle",
+    "challenge": "c011",
+    "claims": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "edges": [
+     [
+      "a",
+      "b"
+     ],
+     [
+      "b",
+      "c"
+     ],
+     [
+      "c",
+      "a"
+     ]
+    ],
+    "nodes": [
+     "a",
+     "b",
+     "c"
+    ],
+    "weights": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    }
+   },
+   "result": {
+    "dual": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "phi1": "3",
+    "potential": {
+     "a": "0",
+     "b": "0"
+    },
+    "repair": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "status": "SOLVED"
+   },
+   "scope": {
+    "ok": []
+   },
+   "verdict": {
+    "case_id": "cycle",
+    "challenge_id": "c011",
+    "error": "Potential must give an exact value for every node",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "case_id": "cycle",
+    "challenge": "c011",
+    "claims": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "edges": [
+     [
+      "a",
+      "b"
+     ],
+     [
+      "b",
+      "c"
+     ],
+     [
+      "c",
+      "a"
+     ]
+    ],
+    "nodes": [
+     "a",
+     "b",
+     "c"
+    ],
+    "weights": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    }
+   },
+   "result": {
+    "status": "UNKNOWN"
+   },
+   "scope": {
+    "ok": []
+   },
+   "verdict": {
+    "case_id": "cycle",
+    "challenge_id": "c011",
+    "error": "UNKNOWN is a refusal, not a verified certificate",
+    "passed": false,
+    "status": "UNKNOWN"
+   }
+  },
+  {
+   "case": {
+    "case_id": "cycle",
+    "challenge": "c011",
+    "claims": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "edges": [
+     [
+      "a",
+      "b"
+     ],
+     [
+      "b",
+      "c"
+     ],
+     [
+      "c",
+      "a"
+     ]
+    ],
+    "nodes": [
+     "a",
+     "b",
+     "c"
+    ],
+    "weights": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    }
+   },
+   "result": {
+    "status": "OUT_OF_SCOPE"
+   },
+   "scope": {
+    "ok": []
+   },
+   "verdict": {
+    "case_id": "cycle",
+    "challenge_id": "c011",
+    "error": "OUT_OF_SCOPE requires an object witness",
+    "passed": false,
+    "status": "OUT_OF_SCOPE"
+   }
+  },
+  {
+   "case": {
+    "case_id": "cycle",
+    "challenge": "c011",
+    "claims": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "edges": [
+     [
+      "a",
+      "b"
+     ],
+     [
+      "b",
+      "c"
+     ],
+     [
+      "c",
+      "a"
+     ]
+    ],
+    "nodes": [
+     "a",
+     "b",
+     "c"
+    ],
+    "weights": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    }
+   },
+   "result": {
+    "status": "WEIRD"
+   },
+   "scope": {
+    "ok": []
+   },
+   "verdict": {
+    "case_id": "cycle",
+    "challenge_id": "c011",
+    "error": "Unexpected status: WEIRD",
+    "passed": false,
+    "status": "WEIRD"
+   }
+  },
+  {
+   "case": {
+    "case_id": "cycle",
+    "challenge": "c011",
+    "claims": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "edges": [
+     [
+      "a",
+      "b"
+     ],
+     [
+      "b",
+      "c"
+     ],
+     [
+      "c",
+      "a"
+     ]
+    ],
+    "nodes": [
+     "a",
+     "b",
+     "c"
+    ],
+    "weights": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    }
+   },
+   "result": {
+    "status": 3
+   },
+   "scope": {
+    "ok": []
+   },
+   "verdict": {
+    "case_id": "cycle",
+    "challenge_id": "c011",
+    "error": "Invalid certificate input: Status must be a string",
+    "passed": false,
+    "status": "3"
+   }
+  },
+  {
+   "case": {
+    "case_id": "cycle",
+    "challenge": "c011",
+    "claims": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "edges": [
+     [
+      "a",
+      "b"
+     ],
+     [
+      "b",
+      "c"
+     ],
+     [
+      "c",
+      "a"
+     ]
+    ],
+    "nodes": [
+     "a",
+     "b",
+     "c"
+    ],
+    "weights": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    }
+   },
+   "result": {
+    "status": null
+   },
+   "scope": {
+    "ok": []
+   },
+   "verdict": {
+    "case_id": "cycle",
+    "challenge_id": "c011",
+    "error": "Invalid certificate input: Status must be a string",
+    "passed": false,
+    "status": "None"
+   }
+  },
+  {
+   "case": {
+    "case_id": "cycle",
+    "challenge": "c011",
+    "claims": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    },
+    "edges": [
+     [
+      "a",
+      "b"
+     ],
+     [
+      "b",
+      "c"
+     ],
+     [
+      "c",
+      "a"
+     ]
+    ],
+    "nodes": [
+     "a",
+     "b",
+     "c"
+    ],
+    "weights": {
+     "a->b": "1",
+     "b->c": "1",
+     "c->a": "1"
+    }
+   },
+   "result": {
+    "status": [
+     "x"
+    ]
+   },
+   "scope": {
+    "ok": []
+   },
+   "verdict": {
+    "case_id": "cycle",
+    "challenge_id": "c011",
+    "error": "Invalid certificate input: Status must be a string",
+    "passed": false,
+    "status": "['x']"
+   }
+  },
+  {
+   "case": {
+    "challenge": "c011",
+    "edges": [
+     [
+      "a",
+      "a"
+     ],
+     [
+      "a",
+      "z"
+     ]
+    ],
+    "nodes": [
+     "a",
+     "b"
+    ],
+    "weights": {
+     "a->z": "0"
+    }
+   },
+   "result": {
+    "status": "OUT_OF_SCOPE",
+    "witness": {
+     "edge": "a->a",
+     "reason": "SELF_LOOP"
+    }
+   },
+   "scope": {
+    "ok": [
+     {
+      "edge": "a->a",
+      "reason": "SELF_LOOP"
+     },
+     {
+      "edge": "a->z",
+      "reason": "UNKNOWN_ENDPOINT"
+     },
+     {
+      "edge": "a->z",
+      "reason": "NONPOSITIVE_WEIGHT"
+     }
+    ]
+   },
+   "verdict": {
+    "case_id": "unnamed",
+    "challenge_id": "c011",
+    "error": null,
+    "passed": true,
+    "status": "OUT_OF_SCOPE"
+   }
+  },
+  {
+   "case": {
+    "challenge": "c011",
+    "edges": [
+     [
+      "a",
+      "a"
+     ],
+     [
+      "a",
+      "z"
+     ]
+    ],
+    "nodes": [
+     "a",
+     "b"
+    ],
+    "weights": {
+     "a->z": "0"
+    }
+   },
+   "result": {
+    "status": "OUT_OF_SCOPE",
+    "witness": {
+     "edge": "a->z",
+     "reason": "UNKNOWN_ENDPOINT"
+    }
+   },
+   "scope": {
+    "ok": [
+     {
+      "edge": "a->a",
+      "reason": "SELF_LOOP"
+     },
+     {
+      "edge": "a->z",
+      "reason": "UNKNOWN_ENDPOINT"
+     },
+     {
+      "edge": "a->z",
+      "reason": "NONPOSITIVE_WEIGHT"
+     }
+    ]
+   },
+   "verdict": {
+    "case_id": "unnamed",
+    "challenge_id": "c011",
+    "error": null,
+    "passed": true,
+    "status": "OUT_OF_SCOPE"
+   }
+  },
+  {
+   "case": {
+    "challenge": "c011",
+    "edges": [
+     [
+      "a",
+      "a"
+     ],
+     [
+      "a",
+      "z"
+     ]
+    ],
+    "nodes": [
+     "a",
+     "b"
+    ],
+    "weights": {
+     "a->z": "0"
+    }
+   },
+   "result": {
+    "status": "OUT_OF_SCOPE",
+    "witness": {
+     "edge": "a->z",
+     "reason": "NONPOSITIVE_WEIGHT"
+    }
+   },
+   "scope": {
+    "ok": [
+     {
+      "edge": "a->a",
+      "reason": "SELF_LOOP"
+     },
+     {
+      "edge": "a->z",
+      "reason": "UNKNOWN_ENDPOINT"
+     },
+     {
+      "edge": "a->z",
+      "reason": "NONPOSITIVE_WEIGHT"
+     }
+    ]
+   },
+   "verdict": {
+    "case_id": "unnamed",
+    "challenge_id": "c011",
+    "error": null,
+    "passed": true,
+    "status": "OUT_OF_SCOPE"
+   }
+  },
+  {
+   "case": {
+    "challenge": "c011",
+    "edges": [
+     [
+      "a",
+      "a"
+     ],
+     [
+      "a",
+      "z"
+     ]
+    ],
+    "nodes": [
+     "a",
+     "b"
+    ],
+    "weights": {
+     "a->z": "0"
+    }
+   },
+   "result": {
+    "status": "OUT_OF_SCOPE",
+    "witness": {
+     "edge": "b->b",
+     "reason": "SELF_LOOP"
+    }
+   },
+   "scope": {
+    "ok": [
+     {
+      "edge": "a->a",
+      "reason": "SELF_LOOP"
+     },
+     {
+      "edge": "a->z",
+      "reason": "UNKNOWN_ENDPOINT"
+     },
+     {
+      "edge": "a->z",
+      "reason": "NONPOSITIVE_WEIGHT"
+     }
+    ]
+   },
+   "verdict": {
+    "case_id": "unnamed",
+    "challenge_id": "c011",
+    "error": "OUT_OF_SCOPE witness does not match a defect in the input",
+    "passed": false,
+    "status": "OUT_OF_SCOPE"
+   }
+  },
+  {
+   "case": {
+    "challenge": "c011",
+    "edges": [
+     [
+      "a",
+      "a"
+     ],
+     [
+      "a",
+      "z"
+     ]
+    ],
+    "nodes": [
+     "a",
+     "b"
+    ],
+    "weights": {
+     "a->z": "0"
+    }
+   },
+   "result": {
+    "status": "OUT_OF_SCOPE",
+    "witness": {
+     "edge": "a->a",
+     "reason": 1
+    }
+   },
+   "scope": {
+    "ok": [
+     {
+      "edge": "a->a",
+      "reason": "SELF_LOOP"
+     },
+     {
+      "edge": "a->z",
+      "reason": "UNKNOWN_ENDPOINT"
+     },
+     {
+      "edge": "a->z",
+      "reason": "NONPOSITIVE_WEIGHT"
+     }
+    ]
+   },
+   "verdict": {
+    "case_id": "unnamed",
+    "challenge_id": "c011",
+    "error": "OUT_OF_SCOPE witness needs a reason and edge",
+    "passed": false,
+    "status": "OUT_OF_SCOPE"
+   }
+  },
+  {
+   "case": {
+    "challenge": "c011",
+    "edges": [
+     [
+      "a",
+      "a"
+     ],
+     [
+      "a",
+      "z"
+     ]
+    ],
+    "nodes": [
+     "a",
+     "b"
+    ],
+    "weights": {
+     "a->z": "0"
+    }
+   },
+   "result": {
+    "status": "OUT_OF_SCOPE",
+    "witness": "nope"
+   },
+   "scope": {
+    "ok": [
+     {
+      "edge": "a->a",
+      "reason": "SELF_LOOP"
+     },
+     {
+      "edge": "a->z",
+      "reason": "UNKNOWN_ENDPOINT"
+     },
+     {
+      "edge": "a->z",
+      "reason": "NONPOSITIVE_WEIGHT"
+     }
+    ]
+   },
+   "verdict": {
+    "case_id": "unnamed",
+    "challenge_id": "c011",
+    "error": "OUT_OF_SCOPE requires an object witness",
+    "passed": false,
+    "status": "OUT_OF_SCOPE"
+   }
+  },
+  {
+   "case": {
+    "challenge": "c011",
+    "edges": [
+     [
+      "a",
+      "a"
+     ],
+     [
+      "a",
+      "z"
+     ]
+    ],
+    "nodes": [
+     "a",
+     "b"
+    ],
+    "weights": {
+     "a->z": "0"
+    }
+   },
+   "result": {
+    "phi1": "0",
+    "status": "SOLVED"
+   },
+   "scope": {
+    "ok": [
+     {
+      "edge": "a->a",
+      "reason": "SELF_LOOP"
+     },
+     {
+      "edge": "a->z",
+      "reason": "UNKNOWN_ENDPOINT"
+     },
+     {
+      "edge": "a->z",
+      "reason": "NONPOSITIVE_WEIGHT"
+     }
+    ]
+   },
+   "verdict": {
+    "case_id": "unnamed",
+    "challenge_id": "c011",
+    "error": "C011 input is out of scope and cannot be certified SOLVED",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "challenge": "c011",
+    "claims": {
+     "a->b": "1/2"
+    },
+    "edges": [
+     [
+      "a",
+      "b"
+     ]
+    ],
+    "nodes": [
+     "a",
+     "b"
+    ]
+   },
+   "result": {
+    "phi1": "0",
+    "potential": {
+     "a": "0",
+     "b": "1/2"
+    },
+    "status": "SOLVED"
+   },
+   "scope": {
+    "ok": []
+   },
+   "verdict": {
+    "case_id": "unnamed",
+    "challenge_id": "c011",
+    "error": null,
+    "passed": true,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "challenge": "c012",
+    "edges": [
+     [
+      "e0",
+      "v0",
+      "v1"
+     ]
+    ],
+    "restrictions": {
+     "v0<=e0": [
+      [
+       "1"
+      ]
+     ],
+     "v1<=e0": [
+      [
+       "1"
+      ]
+     ]
+    },
+    "stalk_dims_e": {
+     "e0": 1
+    },
+    "stalk_dims_v": {
+     "v0": 1,
+     "v1": 1
+    },
+    "targets": [
+     [
+      "0"
+     ]
+    ],
+    "vertices": [
+     "v0",
+     "v1"
+    ]
+   },
+   "result": {
+    "status": "OUT_OF_SCOPE",
+    "witness": {
+     "edge": "e0",
+     "reason": "MISSING_RESTRICTION_MAP"
+    }
+   },
+   "scope": {
+    "ok": []
+   },
+   "verdict": {
+    "case_id": "unnamed",
+    "challenge_id": "c012",
+    "error": "OUT_OF_SCOPE witness does not match a defect in the input",
+    "passed": false,
+    "status": "OUT_OF_SCOPE"
+   }
+  },
+  {
+   "case": {
+    "challenge": "c012",
+    "edges": [
+     [
+      "e0",
+      "v0",
+      "v1"
+     ]
+    ],
+    "restrictions": {
+     "v0<=e0": [
+      [
+       "1"
+      ]
+     ],
+     "v1<=e0": [
+      [
+       "1"
+      ]
+     ]
+    },
+    "stalk_dims_e": {
+     "e0": 1
+    },
+    "stalk_dims_v": {
+     "v0": 1,
+     "v1": 1
+    },
+    "targets": [
+     [
+      "0"
+     ]
+    ],
+    "vertices": [
+     "v0",
+     "v1"
+    ]
+   },
+   "result": {
+    "status": "SOLVED"
+   },
+   "scope": {
+    "ok": []
+   },
+   "verdict": {
+    "case_id": "unnamed",
+    "challenge_id": "c012",
+    "error": "Independent certificate verification unavailable for c012",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "challenge": "c012",
+    "edges": [
+     [
+      "e0",
+      "v0",
+      "v1"
+     ]
+    ],
+    "restrictions": {
+     "v0<=e0": [
+      [
+       "1"
+      ]
+     ]
+    },
+    "stalk_dims_e": {
+     "e0": 1
+    },
+    "stalk_dims_v": {
+     "v0": 1,
+     "v1": 1
+    },
+    "targets": [
+     [
+      "0"
+     ]
+    ],
+    "vertices": [
+     "v0",
+     "v1"
+    ]
+   },
+   "result": {
+    "status": "OUT_OF_SCOPE",
+    "witness": {
+     "edge": "e0",
+     "reason": "MISSING_RESTRICTION_MAP"
+    }
+   },
+   "scope": {
+    "ok": [
+     {
+      "edge": "e0",
+      "reason": "MISSING_RESTRICTION_MAP"
+     }
+    ]
+   },
+   "verdict": {
+    "case_id": "unnamed",
+    "challenge_id": "c012",
+    "error": null,
+    "passed": true,
+    "status": "OUT_OF_SCOPE"
+   }
+  },
+  {
+   "case": {
+    "challenge": "c012",
+    "edges": [
+     [
+      "e0",
+      "v0",
+      "v1"
+     ]
+    ],
+    "restrictions": {
+     "v0<=e0": [
+      [
+       "1"
+      ]
+     ]
+    },
+    "stalk_dims_e": {
+     "e0": 1
+    },
+    "stalk_dims_v": {
+     "v0": 1,
+     "v1": 1
+    },
+    "targets": [
+     [
+      "0"
+     ]
+    ],
+    "vertices": [
+     "v0",
+     "v1"
+    ]
+   },
+   "result": {
+    "status": "SOLVED"
+   },
+   "scope": {
+    "ok": [
+     {
+      "edge": "e0",
+      "reason": "MISSING_RESTRICTION_MAP"
+     }
+    ]
+   },
+   "verdict": {
+    "case_id": "unnamed",
+    "challenge_id": "c012",
+    "error": "Independent certificate verification unavailable for c012",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "challenge": "c012",
+    "edges": [
+     [
+      "e0",
+      "v0",
+      "v1"
+     ]
+    ],
+    "restrictions": {
+     "v0<=e0": [
+      [
+       "1",
+       "2"
+      ]
+     ],
+     "v1<=e0": [
+      [
+       "1"
+      ]
+     ]
+    },
+    "stalk_dims_e": {
+     "e0": 1
+    },
+    "stalk_dims_v": {
+     "v0": 1,
+     "v1": 1
+    },
+    "targets": [
+     [
+      "0"
+     ]
+    ],
+    "vertices": [
+     "v0",
+     "v1"
+    ]
+   },
+   "result": {
+    "status": "OUT_OF_SCOPE",
+    "witness": {
+     "edge": "e0",
+     "reason": "MISSING_RESTRICTION_MAP"
+    }
+   },
+   "scope": {
+    "ok": [
+     {
+      "edge": "e0",
+      "reason": "RESTRICTION_SHAPE_MISMATCH"
+     }
+    ]
+   },
+   "verdict": {
+    "case_id": "unnamed",
+    "challenge_id": "c012",
+    "error": "OUT_OF_SCOPE witness does not match a defect in the input",
+    "passed": false,
+    "status": "OUT_OF_SCOPE"
+   }
+  },
+  {
+   "case": {
+    "challenge": "c012",
+    "edges": [
+     [
+      "e0",
+      "v0",
+      "v1"
+     ]
+    ],
+    "restrictions": {
+     "v0<=e0": [
+      [
+       "1",
+       "2"
+      ]
+     ],
+     "v1<=e0": [
+      [
+       "1"
+      ]
+     ]
+    },
+    "stalk_dims_e": {
+     "e0": 1
+    },
+    "stalk_dims_v": {
+     "v0": 1,
+     "v1": 1
+    },
+    "targets": [
+     [
+      "0"
+     ]
+    ],
+    "vertices": [
+     "v0",
+     "v1"
+    ]
+   },
+   "result": {
+    "status": "SOLVED"
+   },
+   "scope": {
+    "ok": [
+     {
+      "edge": "e0",
+      "reason": "RESTRICTION_SHAPE_MISMATCH"
+     }
+    ]
+   },
+   "verdict": {
+    "case_id": "unnamed",
+    "challenge_id": "c012",
+    "error": "Independent certificate verification unavailable for c012",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "challenge": "c012",
+    "edges": [
+     [
+      "e0",
+      "v0",
+      "v1"
+     ]
+    ],
+    "restrictions": {
+     "e0": {
+      "v0": [
+       [
+        "1"
+       ]
+      ],
+      "v1": [
+       [
+        "1"
+       ]
+      ]
+     }
+    },
+    "stalk_dims_e": {
+     "e0": 1
+    },
+    "stalk_dims_v": {
+     "v0": 1,
+     "v1": 1
+    },
+    "targets": [
+     [
+      "0"
+     ]
+    ],
+    "vertices": [
+     "v0",
+     "v1"
+    ]
+   },
+   "result": {
+    "status": "OUT_OF_SCOPE",
+    "witness": {
+     "edge": "e0",
+     "reason": "MISSING_RESTRICTION_MAP"
+    }
+   },
+   "scope": {
+    "ok": []
+   },
+   "verdict": {
+    "case_id": "unnamed",
+    "challenge_id": "c012",
+    "error": "OUT_OF_SCOPE witness does not match a defect in the input",
+    "passed": false,
+    "status": "OUT_OF_SCOPE"
+   }
+  },
+  {
+   "case": {
+    "challenge": "c012",
+    "edges": [
+     [
+      "e0",
+      "v0",
+      "v1"
+     ]
+    ],
+    "restrictions": {
+     "e0": {
+      "v0": [
+       [
+        "1"
+       ]
+      ],
+      "v1": [
+       [
+        "1"
+       ]
+      ]
+     }
+    },
+    "stalk_dims_e": {
+     "e0": 1
+    },
+    "stalk_dims_v": {
+     "v0": 1,
+     "v1": 1
+    },
+    "targets": [
+     [
+      "0"
+     ]
+    ],
+    "vertices": [
+     "v0",
+     "v1"
+    ]
+   },
+   "result": {
+    "status": "SOLVED"
+   },
+   "scope": {
+    "ok": []
+   },
+   "verdict": {
+    "case_id": "unnamed",
+    "challenge_id": "c012",
+    "error": "Independent certificate verification unavailable for c012",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "challenge": "c012",
+    "edges": [
+     [
+      "e0",
+      "v0",
+      "v1"
+     ]
+    ],
+    "restrictions": {
+     "e0": {
+      "v0": [
+       [
+        "2"
+       ]
+      ]
+     },
+     "v0<=e0": [
+      [
+       "1"
+      ]
+     ]
+    },
+    "stalk_dims_e": {
+     "e0": 1
+    },
+    "stalk_dims_v": {
+     "v0": 1,
+     "v1": 1
+    },
+    "targets": [
+     [
+      "0"
+     ]
+    ],
+    "vertices": [
+     "v0",
+     "v1"
+    ]
+   },
+   "result": {
+    "status": "OUT_OF_SCOPE",
+    "witness": {
+     "edge": "e0",
+     "reason": "MISSING_RESTRICTION_MAP"
+    }
+   },
+   "scope": {
+    "error": "Conflicting restriction map aliases"
+   },
+   "verdict": {
+    "case_id": "unnamed",
+    "challenge_id": "c012",
+    "error": "Invalid certificate input: Conflicting restriction map aliases",
+    "passed": false,
+    "status": "OUT_OF_SCOPE"
+   }
+  },
+  {
+   "case": {
+    "challenge": "c012",
+    "edges": [
+     [
+      "e0",
+      "v0",
+      "v1"
+     ]
+    ],
+    "restrictions": {
+     "e0": {
+      "v0": [
+       [
+        "2"
+       ]
+      ]
+     },
+     "v0<=e0": [
+      [
+       "1"
+      ]
+     ]
+    },
+    "stalk_dims_e": {
+     "e0": 1
+    },
+    "stalk_dims_v": {
+     "v0": 1,
+     "v1": 1
+    },
+    "targets": [
+     [
+      "0"
+     ]
+    ],
+    "vertices": [
+     "v0",
+     "v1"
+    ]
+   },
+   "result": {
+    "status": "SOLVED"
+   },
+   "scope": {
+    "error": "Conflicting restriction map aliases"
+   },
+   "verdict": {
+    "case_id": "unnamed",
+    "challenge_id": "c012",
+    "error": "Independent certificate verification unavailable for c012",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "challenge": "c012",
+    "edges": [
+     [
+      "e0",
+      "v0",
+      "v1"
+     ]
+    ],
+    "restrictions": {
+     "v0<=e0": [
+      [
+       "1"
+      ]
+     ],
+     "v1<=e0": [
+      [
+       "1"
+      ]
+     ]
+    },
+    "stalk_dims_e": {
+     "e0": 1
+    },
+    "stalk_dims_v": {
+     "v0": 1,
+     "v1": 1
+    },
+    "targets": [
+     [
+      "0",
+      "1"
+     ]
+    ],
+    "vertices": [
+     "v0",
+     "v1"
+    ]
+   },
+   "result": {
+    "status": "OUT_OF_SCOPE",
+    "witness": {
+     "edge": "e0",
+     "reason": "MISSING_RESTRICTION_MAP"
+    }
+   },
+   "scope": {
+    "error": "Target cochain has the wrong dimension"
+   },
+   "verdict": {
+    "case_id": "unnamed",
+    "challenge_id": "c012",
+    "error": "Invalid certificate input: Target cochain has the wrong dimension",
+    "passed": false,
+    "status": "OUT_OF_SCOPE"
+   }
+  },
+  {
+   "case": {
+    "challenge": "c012",
+    "edges": [
+     [
+      "e0",
+      "v0",
+      "v1"
+     ]
+    ],
+    "restrictions": {
+     "v0<=e0": [
+      [
+       "1"
+      ]
+     ],
+     "v1<=e0": [
+      [
+       "1"
+      ]
+     ]
+    },
+    "stalk_dims_e": {
+     "e0": 1
+    },
+    "stalk_dims_v": {
+     "v0": 1,
+     "v1": 1
+    },
+    "targets": [
+     [
+      "0",
+      "1"
+     ]
+    ],
+    "vertices": [
+     "v0",
+     "v1"
+    ]
+   },
+   "result": {
+    "status": "SOLVED"
+   },
+   "scope": {
+    "error": "Target cochain has the wrong dimension"
+   },
+   "verdict": {
+    "case_id": "unnamed",
+    "challenge_id": "c012",
+    "error": "Independent certificate verification unavailable for c012",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "challenge": "c012",
+    "edges": [
+     [
+      "e0",
+      "v0",
+      "v1"
+     ]
+    ],
+    "restrictions": {
+     "v0<=e0": [
+      [
+       "1"
+      ]
+     ],
+     "v1<=e0": [
+      [
+       "1"
+      ]
+     ]
+    },
+    "stalk_dims_e": {
+     "e0": 1
+    },
+    "stalk_dims_v": {
+     "zz": 1
+    },
+    "targets": [
+     [
+      "0"
+     ]
+    ],
+    "vertices": [
+     "v0",
+     "v1"
+    ]
+   },
+   "result": {
+    "status": "OUT_OF_SCOPE",
+    "witness": {
+     "edge": "e0",
+     "reason": "MISSING_RESTRICTION_MAP"
+    }
+   },
+   "scope": {
+    "error": "Stalk dimensions reference unknown vertices or edges"
+   },
+   "verdict": {
+    "case_id": "unnamed",
+    "challenge_id": "c012",
+    "error": "Invalid certificate input: Stalk dimensions reference unknown vertices or edges",
+    "passed": false,
+    "status": "OUT_OF_SCOPE"
+   }
+  },
+  {
+   "case": {
+    "challenge": "c012",
+    "edges": [
+     [
+      "e0",
+      "v0",
+      "v1"
+     ]
+    ],
+    "restrictions": {
+     "v0<=e0": [
+      [
+       "1"
+      ]
+     ],
+     "v1<=e0": [
+      [
+       "1"
+      ]
+     ]
+    },
+    "stalk_dims_e": {
+     "e0": 1
+    },
+    "stalk_dims_v": {
+     "zz": 1
+    },
+    "targets": [
+     [
+      "0"
+     ]
+    ],
+    "vertices": [
+     "v0",
+     "v1"
+    ]
+   },
+   "result": {
+    "status": "SOLVED"
+   },
+   "scope": {
+    "error": "Stalk dimensions reference unknown vertices or edges"
+   },
+   "verdict": {
+    "case_id": "unnamed",
+    "challenge_id": "c012",
+    "error": "Independent certificate verification unavailable for c012",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "challenge": "c012",
+    "edges": [
+     [
+      "e0",
+      "v0",
+      "v1"
+     ]
+    ],
+    "restrictions": {
+     "v0<=e0": [
+      [
+       "1"
+      ]
+     ],
+     "v1<=e0": [
+      [
+       "1"
+      ]
+     ]
+    },
+    "stalk_dims_e": {
+     "e0": 1
+    },
+    "stalk_dims_v": {
+     "v0": "01"
+    },
+    "targets": [
+     [
+      "0"
+     ]
+    ],
+    "vertices": [
+     "v0",
+     "v1"
+    ]
+   },
+   "result": {
+    "status": "OUT_OF_SCOPE",
+    "witness": {
+     "edge": "e0",
+     "reason": "MISSING_RESTRICTION_MAP"
+    }
+   },
+   "scope": {
+    "error": "Stalk dimensions must be nonnegative exact integers: '01'"
+   },
+   "verdict": {
+    "case_id": "unnamed",
+    "challenge_id": "c012",
+    "error": "Invalid certificate input: Stalk dimensions must be nonnegative exact integers: '01'",
+    "passed": false,
+    "status": "OUT_OF_SCOPE"
+   }
+  },
+  {
+   "case": {
+    "challenge": "c012",
+    "edges": [
+     [
+      "e0",
+      "v0",
+      "v1"
+     ]
+    ],
+    "restrictions": {
+     "v0<=e0": [
+      [
+       "1"
+      ]
+     ],
+     "v1<=e0": [
+      [
+       "1"
+      ]
+     ]
+    },
+    "stalk_dims_e": {
+     "e0": 1
+    },
+    "stalk_dims_v": {
+     "v0": "01"
+    },
+    "targets": [
+     [
+      "0"
+     ]
+    ],
+    "vertices": [
+     "v0",
+     "v1"
+    ]
+   },
+   "result": {
+    "status": "SOLVED"
+   },
+   "scope": {
+    "error": "Stalk dimensions must be nonnegative exact integers: '01'"
+   },
+   "verdict": {
+    "case_id": "unnamed",
+    "challenge_id": "c012",
+    "error": "Independent certificate verification unavailable for c012",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "challenge": "c012",
+    "edges": [
+     [
+      "e0",
+      "v0",
+      "v1"
+     ]
+    ],
+    "restrictions": {
+     "v0<=e0": [
+      [
+       "1"
+      ]
+     ],
+     "v1<=e0": [
+      [
+       "1"
+      ]
+     ]
+    },
+    "stalk_dims_e": {
+     "e0": 1
+    },
+    "stalk_dims_v": {
+     "v0": 1,
+     "v1": 1
+    },
+    "targets": [
+     [
+      "0"
+     ]
+    ],
+    "vertex_stalk_dims": {
+     "v0": 2
+    },
+    "vertices": [
+     "v0",
+     "v1"
+    ]
+   },
+   "result": {
+    "status": "OUT_OF_SCOPE",
+    "witness": {
+     "edge": "e0",
+     "reason": "MISSING_RESTRICTION_MAP"
+    }
+   },
+   "scope": {
+    "error": "Conflicting stalk_dims_v/vertex_stalk_dims values"
+   },
+   "verdict": {
+    "case_id": "unnamed",
+    "challenge_id": "c012",
+    "error": "Invalid certificate input: Conflicting stalk_dims_v/vertex_stalk_dims values",
+    "passed": false,
+    "status": "OUT_OF_SCOPE"
+   }
+  },
+  {
+   "case": {
+    "challenge": "c012",
+    "edges": [
+     [
+      "e0",
+      "v0",
+      "v1"
+     ]
+    ],
+    "restrictions": {
+     "v0<=e0": [
+      [
+       "1"
+      ]
+     ],
+     "v1<=e0": [
+      [
+       "1"
+      ]
+     ]
+    },
+    "stalk_dims_e": {
+     "e0": 1
+    },
+    "stalk_dims_v": {
+     "v0": 1,
+     "v1": 1
+    },
+    "targets": [
+     [
+      "0"
+     ]
+    ],
+    "vertex_stalk_dims": {
+     "v0": 2
+    },
+    "vertices": [
+     "v0",
+     "v1"
+    ]
+   },
+   "result": {
+    "status": "SOLVED"
+   },
+   "scope": {
+    "error": "Conflicting stalk_dims_v/vertex_stalk_dims values"
+   },
+   "verdict": {
+    "case_id": "unnamed",
+    "challenge_id": "c012",
+    "error": "Independent certificate verification unavailable for c012",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "challenge": "c012",
+    "edges": [
+     [
+      "v0",
+      "v1",
+      "e0",
+      "x"
+     ]
+    ],
+    "restrictions": {
+     "v0<=e0": [
+      [
+       "1"
+      ]
+     ],
+     "v1<=e0": [
+      [
+       "1"
+      ]
+     ]
+    },
+    "stalk_dims_e": {
+     "e0": 1
+    },
+    "stalk_dims_v": {
+     "v0": 1,
+     "v1": 1
+    },
+    "targets": [
+     [
+      "0"
+     ]
+    ],
+    "vertices": [
+     "v0",
+     "v1"
+    ]
+   },
+   "result": {
+    "status": "OUT_OF_SCOPE",
+    "witness": {
+     "edge": "e0",
+     "reason": "MISSING_RESTRICTION_MAP"
+    }
+   },
+   "scope": {
+    "error": "Each C012 edge must have two endpoints and an optional id"
+   },
+   "verdict": {
+    "case_id": "unnamed",
+    "challenge_id": "c012",
+    "error": "Invalid certificate input: Each C012 edge must have two endpoints and an optional id",
+    "passed": false,
+    "status": "OUT_OF_SCOPE"
+   }
+  },
+  {
+   "case": {
+    "challenge": "c012",
+    "edges": [
+     [
+      "v0",
+      "v1",
+      "e0",
+      "x"
+     ]
+    ],
+    "restrictions": {
+     "v0<=e0": [
+      [
+       "1"
+      ]
+     ],
+     "v1<=e0": [
+      [
+       "1"
+      ]
+     ]
+    },
+    "stalk_dims_e": {
+     "e0": 1
+    },
+    "stalk_dims_v": {
+     "v0": 1,
+     "v1": 1
+    },
+    "targets": [
+     [
+      "0"
+     ]
+    ],
+    "vertices": [
+     "v0",
+     "v1"
+    ]
+   },
+   "result": {
+    "status": "SOLVED"
+   },
+   "scope": {
+    "error": "Each C012 edge must have two endpoints and an optional id"
+   },
+   "verdict": {
+    "case_id": "unnamed",
+    "challenge_id": "c012",
+    "error": "Independent certificate verification unavailable for c012",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "challenge": "c012",
+    "edges": [
+     {
+      "head": "v1",
+      "id": "e0",
+      "tail": "v0"
+     }
+    ],
+    "restrictions": {
+     "v0<=e0": [
+      [
+       "1"
+      ]
+     ],
+     "v1<=e0": [
+      [
+       "1"
+      ]
+     ]
+    },
+    "stalk_dims_e": {
+     "e0": 1
+    },
+    "stalk_dims_v": {
+     "v0": 1,
+     "v1": 1
+    },
+    "targets": [
+     [
+      "0"
+     ]
+    ],
+    "vertices": [
+     "v0",
+     "v1"
+    ]
+   },
+   "result": {
+    "status": "OUT_OF_SCOPE",
+    "witness": {
+     "edge": "e0",
+     "reason": "MISSING_RESTRICTION_MAP"
+    }
+   },
+   "scope": {
+    "ok": []
+   },
+   "verdict": {
+    "case_id": "unnamed",
+    "challenge_id": "c012",
+    "error": "OUT_OF_SCOPE witness does not match a defect in the input",
+    "passed": false,
+    "status": "OUT_OF_SCOPE"
+   }
+  },
+  {
+   "case": {
+    "challenge": "c012",
+    "edges": [
+     {
+      "head": "v1",
+      "id": "e0",
+      "tail": "v0"
+     }
+    ],
+    "restrictions": {
+     "v0<=e0": [
+      [
+       "1"
+      ]
+     ],
+     "v1<=e0": [
+      [
+       "1"
+      ]
+     ]
+    },
+    "stalk_dims_e": {
+     "e0": 1
+    },
+    "stalk_dims_v": {
+     "v0": 1,
+     "v1": 1
+    },
+    "targets": [
+     [
+      "0"
+     ]
+    ],
+    "vertices": [
+     "v0",
+     "v1"
+    ]
+   },
+   "result": {
+    "status": "SOLVED"
+   },
+   "scope": {
+    "ok": []
+   },
+   "verdict": {
+    "case_id": "unnamed",
+    "challenge_id": "c012",
+    "error": "Independent certificate verification unavailable for c012",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "case_id": 0,
+    "challenge": "13",
+    "id": "fallback"
+   },
+   "result": {
+    "status": "SOLVED"
+   },
+   "scope": {
+    "error": "Scope verification unavailable for c013"
+   },
+   "verdict": {
+    "case_id": "fallback",
+    "challenge_id": "c013",
+    "error": "Independent certificate verification unavailable for c013",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "case_id": 0,
+    "challenge": "c014",
+    "id": "fallback"
+   },
+   "result": {
+    "status": "SOLVED"
+   },
+   "scope": {
+    "error": "Scope verification unavailable for c014"
+   },
+   "verdict": {
+    "case_id": "fallback",
+    "challenge_id": "c014",
+    "error": "Independent certificate verification unavailable for c014",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "case_id": 0,
+    "challenge": "c021",
+    "id": "fallback"
+   },
+   "result": {
+    "status": "SOLVED"
+   },
+   "scope": {
+    "error": "Scope verification unavailable for c021"
+   },
+   "verdict": {
+    "case_id": "fallback",
+    "challenge_id": "c021",
+    "error": "Invalid certificate input: Unsupported challenge: c021",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "case_id": 0,
+    "challenge": "abc",
+    "id": "fallback"
+   },
+   "result": {
+    "status": "SOLVED"
+   },
+   "scope": {
+    "error": "Scope verification unavailable for abc"
+   },
+   "verdict": {
+    "case_id": "fallback",
+    "challenge_id": "abc",
+    "error": "Invalid certificate input: Unsupported challenge: abc",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "case_id": 0,
+    "challenge": 15,
+    "id": "fallback"
+   },
+   "result": {
+    "status": "SOLVED"
+   },
+   "scope": {
+    "error": "Scope verification unavailable for c015"
+   },
+   "verdict": {
+    "case_id": "fallback",
+    "challenge_id": "c015",
+    "error": "Independent certificate verification unavailable for c015",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": [],
+   "result": {},
+   "scope": {
+    "error": "case must be an object"
+   },
+   "verdict": {
+    "case_id": "unnamed",
+    "challenge_id": "unknown",
+    "error": "Invalid certificate input: Case and result must be objects",
+    "passed": false,
+    "status": "INVALID"
+   }
+  },
+  {
+   "case": {
+    "nodes": "ab"
+   },
+   "result": {
+    "phi1": "0",
+    "status": "SOLVED"
+   },
+   "scope": {
+    "error": "nodes must be a list"
+   },
+   "verdict": {
+    "case_id": "unnamed",
+    "challenge_id": "c011",
+    "error": "Invalid certificate input: nodes must be a list",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "edges": [],
+    "nodes": [
+     "a",
+     "a"
+    ]
+   },
+   "result": {
+    "phi1": "0",
+    "status": "SOLVED"
+   },
+   "scope": {
+    "error": "Duplicate nodes"
+   },
+   "verdict": {
+    "case_id": "unnamed",
+    "challenge_id": "c011",
+    "error": "Invalid certificate input: Duplicate nodes",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "edges": [],
+    "nodes": [
+     "a",
+     true
+    ]
+   },
+   "result": {
+    "phi1": "0",
+    "status": "SOLVED"
+   },
+   "scope": {
+    "error": "Invalid identifier: True"
+   },
+   "verdict": {
+    "case_id": "unnamed",
+    "challenge_id": "c011",
+    "error": "Invalid certificate input: Invalid identifier: True",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "edges": [
+     [
+      "a",
+      "b"
+     ],
+     [
+      "a",
+      "b"
+     ]
+    ],
+    "nodes": [
+     "a",
+     "b"
+    ]
+   },
+   "result": {
+    "phi1": "0",
+    "status": "SOLVED"
+   },
+   "scope": {
+    "error": "Parallel C011 edges require distinct wire coordinates"
+   },
+   "verdict": {
+    "case_id": "unnamed",
+    "challenge_id": "c011",
+    "error": "Invalid certificate input: Parallel C011 edges require distinct wire coordinates",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "edges": [
+     [
+      "a",
+      "b",
+      "c"
+     ]
+    ],
+    "nodes": [
+     "a",
+     "b"
+    ]
+   },
+   "result": {
+    "phi1": "0",
+    "status": "SOLVED"
+   },
+   "scope": {
+    "error": "Each C011 edge must have exactly two endpoints"
+   },
+   "verdict": {
+    "case_id": "unnamed",
+    "challenge_id": "c011",
+    "error": "Invalid certificate input: Each C011 edge must have exactly two endpoints",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  },
+  {
+   "case": {
+    "claims": null,
+    "edges": [
+     [
+      "a",
+      "b"
+     ]
+    ],
+    "nodes": [
+     "a",
+     "b"
+    ]
+   },
+   "result": {
+    "phi1": "0",
+    "status": "SOLVED"
+   },
+   "scope": {
+    "error": "claims must be an object"
+   },
+   "verdict": {
+    "case_id": "unnamed",
+    "challenge_id": "c011",
+    "error": "Invalid certificate input: claims must be an object",
+    "passed": false,
+    "status": "SOLVED"
+   }
+  }
+ ],
+ "source": "omega_engine_pfp/domain/bounded_contexts/mathematics/cohomology at origin/main"
+}

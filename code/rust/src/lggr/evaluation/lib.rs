@@ -78,6 +78,7 @@ pub mod residual_families;
 pub mod verified_continuation_context_v2;
 pub mod verified_continuation_context_v2_refusal_store;
 pub mod verdict;
+pub mod witnesses;
 
 pub use verified_continuation_context_v2 as v2;
 pub use verified_continuation_context_v2_refusal_store as v2_refusal_store;

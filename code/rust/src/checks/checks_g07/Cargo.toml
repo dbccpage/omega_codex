@@ -585,4 +585,3 @@ required-features = ["grp_c"]
 name = "test_cyclotomic_sqrt_conductor"
 path = "tests/test_cyclotomic_sqrt_conductor.rs"
 required-features = ["grp_c"]
-
