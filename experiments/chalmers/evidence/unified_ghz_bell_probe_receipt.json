@@ -1,13 +1,13 @@
 {
   "AuthorityEffect": "None",
   "status": "PASS",
-  "timestamp_utc": "2026-11-22T04:48:17Z",
-  "command_line": "py -3.12 experiments/chalmers/code/python/unified_ghz_bell_probe.py -v --receipt-out experiments/chalmers/evidence/unified_ghz_bell_probe_receipt.json",
-  "git_commit": "1200a4c63344e42caf93a66b20aa7025c148743f",
+  "timestamp_utc": "2026-11-24T12:06:17Z",
+  "command_line": "py -3.12 experiments/chalmers/code/python/unified_ghz_bell_probe.py --write-receipt experiments/chalmers/evidence/unified_ghz_bell_probe_receipt.json",
+  "git_commit": "95fbaedfda877d5fc77e2c27815e2519a5f38ec7",
   "python_version": "3.12.10",
   "exit_code": 0,
   "sha256": {
-    "experiments/chalmers/docs/unified_experiment_protocol.md": "77445196b6e23fab3f7addd3a250a1ef393b4febde4472fb06209571fea99798",
+    "experiments/chalmers/docs/unified_experiment_protocol.md": "36c4f3a8f577c7125fe3d7e21f895e026e9fb4fd91d788f2b277bf7a32865e02",
     "experiments/chalmers/code/python/unified_ghz_bell_probe.py": "da1f3d6eda81099ab3ed768219b6a59a32645d127f3961b108f1f70ca0160f9c",
     "experiments/chalmers/code/python/correction_carriers.py": "ddaab1884cc11fe0dbbb7b134f6f746925b46d06036b59dcf1bd75f186f840cc",
     "experiments/chalmers/code/python/classical_control.py": "8dfd3a60cfa445930da8f1bab4459360bacb27467ae5d0b99fb8a7a61a4df385"
