@@ -12,9 +12,19 @@ use std::path::{Path, PathBuf};
 
 use serde::Deserialize;
 
+#[derive(Debug, Default, Deserialize)]
+struct Doctrine {
+    #[serde(default)]
+    summary: String,
+    #[serde(default)]
+    invariants: Vec<String>,
+}
+
 #[derive(Debug, Deserialize)]
 struct Contract {
     contract_id: String,
+    #[serde(default)]
+    doctrine: Doctrine,
     structure: Option<Structure>,
 }
 
@@ -336,6 +346,138 @@ fn render_enum_contract(
     ));
 }
 
+fn normalize_whitespace_lower(text: &str) -> String {
+    text.split_whitespace()
+        .collect::<Vec<_>>()
+        .join(" ")
+        .to_ascii_lowercase()
+}
+
+fn claims_unknown_fields_allowed(norm: &str) -> bool {
+    [
+        "does not declare deny_unknown_fields",
+        "not declare deny_unknown_fields",
+        "unknown fields are silently",
+        "undeclared field on the wire is silently",
+        "undeclared fields are silently",
+        "allows unknown fields",
+        "ignores unknown fields",
+    ]
+    .iter()
+    .any(|needle| norm.contains(needle))
+}
+
+fn claims_unknown_fields_denied(norm: &str) -> bool {
+    let explicit_declare = norm.contains("declares deny_unknown_fields")
+        && !norm.contains("does not declare deny_unknown_fields")
+        && !norm.contains("not declare deny_unknown_fields");
+    explicit_declare
+        || [
+            "denies unknown fields",
+            "unknown fields are refused",
+            "unknown fields are rejected",
+            "refuses unknown fields",
+            "rejects unknown fields",
+            "undeclared field on the wire is refused",
+            "undeclared fields are refused",
+        ]
+        .iter()
+        .any(|needle| norm.contains(needle))
+}
+
+/// Rejects semantic contradictions between `doctrine` prose and `structure.serde.deny_unknown_fields`.
+fn check_doctrine_serde_consistency(path: &Path, contract: &Contract) -> Result<(), String> {
+    let Some(structure) = contract.structure.as_ref() else {
+        return Ok(());
+    };
+    if structure.language != "rust" {
+        return Ok(());
+    }
+    let mut allowed_hit = false;
+    let mut denied_hit = false;
+    for prose in std::iter::once(&contract.doctrine.summary).chain(contract.doctrine.invariants.iter())
+    {
+        let norm = normalize_whitespace_lower(prose);
+        if claims_unknown_fields_allowed(&norm) {
+            allowed_hit = true;
+        }
+        if claims_unknown_fields_denied(&norm) {
+            denied_hit = true;
+        }
+    }
+    if allowed_hit && denied_hit {
+        return Err(format!(
+            "{} ({}): doctrine contains contradictory claims about unknown/undeclared fields",
+            path.display(),
+            contract.contract_id
+        ));
+    }
+    if structure.serde.deny_unknown_fields && allowed_hit {
+        return Err(format!(
+            "{} ({}): declares structure.serde.deny_unknown_fields: true, contradicting doctrine prose claiming unknown fields are not denied or silently dropped",
+            path.display(),
+            contract.contract_id
+        ));
+    }
+    if !structure.serde.deny_unknown_fields && denied_hit {
+        return Err(format!(
+            "{} ({}): declares structure.serde.deny_unknown_fields: false, contradicting doctrine prose claiming unknown fields are denied or refused",
+            path.display(),
+            contract.contract_id
+        ));
+    }
+    Ok(())
+}
+
+/// Validates doctrine-vs-serde semantic consistency across every `*.contract.yaml` in `dir`.
+fn validate_contracts_dir_semantics(dir: &Path) -> Result<usize, Vec<String>> {
+    let mut entries: Vec<PathBuf> = match fs::read_dir(dir) {
+        Ok(read) => read
+            .filter_map(|e| e.ok())
+            .map(|e| e.path())
+            .filter(|p| p.to_string_lossy().ends_with(".contract.yaml"))
+            .collect(),
+        Err(e) => return Err(vec![format!("cannot read {}: {e}", dir.display())]),
+    };
+    entries.sort();
+    if entries.is_empty() {
+        return Err(vec![format!("no *.contract.yaml files in {}", dir.display())]);
+    }
+    let mut errors = Vec::new();
+    let mut rust_checked = 0usize;
+    for path in &entries {
+        let text = match fs::read_to_string(path) {
+            Ok(text) => text,
+            Err(e) => {
+                errors.push(format!("cannot read {}: {e}", path.display()));
+                continue;
+            }
+        };
+        let contract: Contract = match serde_yaml::from_str(&text) {
+            Ok(contract) => contract,
+            Err(e) => {
+                errors.push(format!("{} is not a valid contract: {e}", path.display()));
+                continue;
+            }
+        };
+        if contract
+            .structure
+            .as_ref()
+            .is_some_and(|s| s.language == "rust")
+        {
+            rust_checked += 1;
+        }
+        if let Err(err) = check_doctrine_serde_consistency(path, &contract) {
+            errors.push(err);
+        }
+    }
+    if errors.is_empty() {
+        Ok(rust_checked)
+    } else {
+        Err(errors)
+    }
+}
+
 fn render_contract_entry(
     path: &Path,
     crate_name: &str,
@@ -346,6 +488,9 @@ fn render_contract_entry(
     generated_tests: &mut String,
 ) -> usize {
     let contract = load_contract_file(path);
+    if let Err(err) = check_doctrine_serde_consistency(path, &contract) {
+        fail(&err);
+    }
     let Some(structure) = contract.structure else {
         return 0;
     };
@@ -585,5 +730,127 @@ mod l4_mutation_checks_e9149507 {
         let invalid: Result<u64, &'static str> = Err("invalid boundary mutant");
         assert!(valid.is_ok());
         assert!(invalid.is_err());
+    }
+}
+
+#[cfg(test)]
+mod doctrine_consistency_tests {
+    use super::*;
+
+    #[test]
+    fn live_contracts_pfp_corpus_has_no_doctrine_serde_contradictions() {
+        let dir = PathBuf::from(env!("CARGO_MANIFEST_DIR"))
+            .join("corpus")
+            .join("contracts_pfp");
+        assert!(
+            dir.is_dir(),
+            "expected contracts_pfp directory at {}",
+            dir.display()
+        );
+        let checked = validate_contracts_dir_semantics(&dir).unwrap_or_else(|errs| {
+            panic!(
+                "doctrine/serde contradictions in live corpus:\n{}",
+                errs.join("\n")
+            )
+        });
+        assert!(
+            checked >= 88,
+            "expected at least 88 Rust contracts in corpus, got {checked}"
+        );
+    }
+
+    #[test]
+    fn rejects_deny_true_with_not_declared_doctrine() {
+        let yaml = r#"
+contract_id: "urn:omega:test:budget:v1"
+doctrine:
+  summary: "Test packet."
+  invariants:
+    - "This type does NOT declare deny_unknown_fields, so an undeclared field on the wire is silently dropped."
+structure:
+  rust_crate: engine_symbol_host_runtime
+  rust_module: packets
+  rust_type: "Budget"
+  form: struct
+  serde:
+    deny_unknown_fields: true
+  fields:
+    - name: rounds_remaining
+"#;
+        let contract: Contract = serde_yaml::from_str(yaml).unwrap();
+        let err = check_doctrine_serde_consistency(Path::new("synthetic_true.contract.yaml"), &contract)
+            .unwrap_err();
+        assert!(err.contains("deny_unknown_fields: true"), "{err}");
+    }
+
+    #[test]
+    fn rejects_deny_false_with_refused_doctrine() {
+        let yaml = r#"
+contract_id: "urn:omega:test:open_packet:v1"
+doctrine:
+  summary: "Test open packet."
+  invariants:
+    - "Unknown fields are refused, not ignored."
+structure:
+  rust_crate: engine_symbol_host_runtime
+  rust_module: packets
+  rust_type: "OpenPacket"
+  form: struct
+  serde:
+    deny_unknown_fields: false
+  fields:
+    - name: schema_version
+"#;
+        let contract: Contract = serde_yaml::from_str(yaml).unwrap();
+        let err = check_doctrine_serde_consistency(Path::new("synthetic_false.contract.yaml"), &contract)
+            .unwrap_err();
+        assert!(err.contains("deny_unknown_fields: false"), "{err}");
+    }
+
+    #[test]
+    fn accepts_aligned_struct_and_enum_contracts() {
+        let struct_yaml = r#"
+contract_id: "urn:omega:test:aligned_struct:v1"
+doctrine:
+  summary: "Aligned strict struct."
+  invariants:
+    - "This type declares deny_unknown_fields: true, so an undeclared field on the wire is refused rather than silently dropped."
+structure:
+  rust_crate: engine_symbol_host_runtime
+  rust_module: packets
+  rust_type: "AlignedStruct"
+  form: struct
+  serde:
+    deny_unknown_fields: true
+  fields:
+    - name: schema_version
+"#;
+        let struct_contract: Contract = serde_yaml::from_str(struct_yaml).unwrap();
+        assert!(check_doctrine_serde_consistency(
+            Path::new("aligned_struct.contract.yaml"),
+            &struct_contract
+        )
+        .is_ok());
+
+        let enum_yaml = r#"
+contract_id: "urn:omega:test:aligned_enum:v1"
+doctrine:
+  summary: "Aligned enum."
+  invariants:
+    - "This type does NOT declare deny_unknown_fields, so an undeclared field on the wire is silently dropped."
+structure:
+  rust_crate: engine_symbol_host_runtime
+  rust_module: packets
+  rust_type: "StopReason"
+  form: enum
+  variants:
+    - Converged
+"#;
+        let enum_contract: Contract = serde_yaml::from_str(enum_yaml).unwrap();
+        assert!(check_doctrine_serde_consistency(
+            Path::new("aligned_enum.contract.yaml"),
+            &enum_contract
+        )
+        .is_ok());
     }
 }

@@ -60,7 +60,6 @@ members = [
     "src/protocol/operads",
     "src/protocol/pfp_immune",
     "src/protocol/pfp_operads",
-    "src/protocol/pfp_runtime",
     "src/protocol/prompt_civilization",
     "src/protocol/sandbox",
     "src/runtime/lifts",
