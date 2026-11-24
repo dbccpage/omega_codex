@@ -1551,42 +1551,16 @@ theorem repeat_free_minimax (alphabet : Chan → List (List X)) (answer : X → 
 theorem repeat_does_not_lower_cost (alphabet : Chan → List (List X)) (answer : X → Ans)
     (price : Chan → Q) (hp : ∀ i, 0 ≤ price i) {i : Chan}
     {branches : List (List X × @Plan X Chan)} {C : List X} {U : List Chan}
-    (hseen : ∃ sig p, (sig, p) ∈ branches ∧ meet C sig = C ∧ feasible alphabet answer C U p)
-    (hall : ∀ bp, bp ∈ branches → feasible alphabet answer C U bp.2) :
-    ∃ v, value alphabet answer price C U = some v ∧
-      v ≤ planCost price (Plan.query i branches) := by
-  have hne : branches ≠ [] := by
-    intro hempty
-    obtain ⟨_, _, hp, _, _⟩ := hseen
-    rw [hempty] at hp
-    cases hp
-  obtain ⟨v, hv, hleAll⟩ : ∃ v, value alphabet answer price C U = some v ∧
-      ∀ bp, bp ∈ branches → v ≤ planCost price bp.2 := by
-    obtain ⟨sig, p, hpmem, _, hf⟩ := hseen
-    obtain ⟨v, hv, hle⟩ := feasible_value_le alphabet answer price hp (planDepth p) p C U
-      (Nat.le_refl _) hf
-    refine ⟨v, hv, ?_⟩
-    intro bp hbp
-    obtain ⟨v', hv', hle'⟩ := feasible_value_le alphabet answer price hp (planDepth bp.2) bp.2 C U
-      (Nat.le_refl _) (hall bp hbp)
-    have heq : some v = some v' := by rw [← hv, hv']
-    injection heq with h
-    subst h
-    exact hle'
-  have hge : ∀ c ∈ branches.map fun bp => planCost price bp.2, v ≤ c := by
-    intro c hc
-    obtain ⟨bp, hbp, heq⟩ := List.mem_map.mp hc
-    rw [← heq]
-    exact hleAll bp hbp
-  have hcostsNe : branches.map (fun bp => planCost price bp.2) ≠ [] := by
-    intro hempty
-    cases branches with
-    | nil => exact hne rfl
-    | cons _ _ => simp [List.map] at hempty
-  have hworst : v ≤ worst (branches.map fun bp => planCost price bp.2) :=
-    hge _ (worst_mem hcostsNe)
+    (hseen : ∃ sig p, (sig, p) ∈ branches ∧ meet C sig = C ∧
+      feasible alphabet answer (meet C sig) (U.erase i) p) :
+    ∃ p, feasible alphabet answer C (U.erase i) p ∧
+      planCost price p ≤ planCost price (Plan.query i branches) := by
+  obtain ⟨sig, p, hmem, hmeet, hf⟩ := hseen
+  subst hmeet
+  have hmemCost : planCost price p ∈ branches.map fun bp => planCost price bp.2 :=
+    List.mem_map.mpr ⟨(sig, p), hmem, rfl⟩
   rw [planCost, branchWorst_eq]
-  exact ⟨v, hv, Std.le_trans hworst (le_add_of_nonneg_left (hp i))⟩
+  exact ⟨p, hf, Std.le_trans (le_worst_mem hmemCost) (le_add_of_nonneg_left (hp i))⟩
 
 def anySep (lo hi lo' hi' : Chan → Q) : List Chan → Bool
   | [] => false
