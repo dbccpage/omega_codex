@@ -45,3 +45,16 @@ on each of the 88 pairs. The suffix begins with the unary length of the move cou
 Length 5 is not generated. A letter 2 is not generated. On the word \((1)\) and on the word \((2)\), rule zero at offset zero does not apply. The empty word is a row: the empty certificate is accepted, and one bit is the certificate length, inside the square of its instance length plus two.
 
 The receipt `ErasingReach.json` records Lean 4.33.0 and allows `propext` and `Quot.sound`. It lists `propext` on `pairs_append`, and `propext` together with `Quot.sound` on `trace_budget`, `short_certificate`, and `reachable_has_short_witness`. This note does not add a theorem. The bound on every word and every alphabet remains the Lean proof. Whether P and NP agree stays open.
+
+## Atlas summary
+
+Source: [der_16202_erasing_reach.md](../../../atlas/der_16202_erasing_reach.md).
+
+The Lean module `Computation.ErasingReach` is unchanged. The rule list is the single rule that deletes one zero. `pairs_append` is concatenation of the pair-encoding of two move lists. `trace_budget` gives a checked run whose deletion count plus the target length equals the source length, with the pair-encoding at most that deletion count times (source length + 2). `short_certificate` gives a checked certificate whose bit length is at most (encoded instance length + 2)^2. `reachable_has_short_witness` places that certificate inside the cubic witness bound of the same encoding. The receipt allows only `propext` and `Quot.sound`.
+
+The Rust census is `code/rust/src/spine/succession/erasing_reach.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`. It calls `check` and the DER-12902 encoder `enc_instance` / `enc_input`. The certificate bits are the suffix of that encoding. No second encoding is built.
+
+- Task: check every target reached by deleting zeros. Comparison class: words of length 0 through 4 with letters in {0,1}, 31 words. Cost: 121 zero-position masks, then 88 distinct pairs. Each pair pays one `check`, one comparison of deletion count plus target length with the source length, and one comparison of the existing certificate bit length with (encoded instance length + 2)^2. On these 88 pairs the checked run meets the length identity and the bit bound. Length 5 is not a row. A letter outside {0,1} is not a row. Deleting a one is not a step.
+- The same 88 pairs also meet the pair-bit budget read off that suffix, the counted verifier accepts the encoded input, and the cubic short-witness predicate of the same encoder accepts the suffix. Those rows do not extend the claim past this comparison class.
+
+The dossier is `dag/derivations/08_spine/der_16202_erasing_reach.md`. The Lean receipt is `dag/derivations/08_spine/obligation_derivations/evidence/ErasingReach.json`. The bound for every word and every alphabet remains the Lean proof.
