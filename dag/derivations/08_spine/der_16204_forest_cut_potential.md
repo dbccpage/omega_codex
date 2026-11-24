@@ -55,3 +55,17 @@ lists, of which
 meet the cut condition. The census checks `2394` edge differences on those `1219` lists. Each difference equals the stored weight. The subtraction is exact. The potential of the path with weights `1/2` then `1`, using the least mask, is `0` at vertex `0`, `1/2` at vertex `1`, and `3/2` at vertex `2`. The coordinate `3/2` is not one of the seven edge weights.
 
 The receipt `ForestCutPotential.json` records Lean 4.33.0 and allows `propext` and `Quot.sound` on `potential`, `integer_exact`, and `rational_exact`. This note does not add a theorem. The claim on every forest and every weighting remains the Lean proof.
+
+## Atlas summary
+
+Source: [der_16204_forest_cut_potential.md](../../../atlas/der_16204_forest_cut_potential.md).
+
+The Lean module `WitnessedDifference.ForestCutPotential` is unchanged. `potential` builds a value on the vertices by induction on the edge list. The empty list is the zero potential. On a nonempty list the tail potential is already a difference for the tail, a side cuts the head off from the tail, and the true side is translated by the head weight minus the tail difference. `integer_exact` and `rational_exact` are that statement for integer subtraction and for rational subtraction. The receipt allows only `propext` and `Quot.sound`.
+
+The Rust census is `code/rust/src/spine/succession/forest_cut_potential.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`. It uses checked integers and reduced rational pairs. No floating quotient is built.
+
+- Task: check the cut condition and the potential recurrence on a finite set of edge lists. Comparison class: vertices `0` through `2`, and ordered lists of length `0` through `2`. Cost: one search over the eight sides of `{0, 1, 2}` at each occurrence. There are `91` endpoint lists. The empty list, the `6` non-loops, and `24` ordered pairs of non-loops on distinct unordered endpoint pairs meet the cut condition (`31` lists). A loop does not. A repeated direction and a digon do not. Vertex `3` is not a row. Length `3` is not a row.
+- Task: check integer weights on those lists. Comparison class: weights `-2` through `2`, so `45` edges and `2071` lists. Cost: the cut search at each of the `4095` occurrences, then the recurrence and a difference check on each edge of each list that meets the cut (`631` lists, `1230` differences). Each of those differences equals the edge weight. An integer outside `-2` through `2` is not a row.
+- Task: check reduced rational weights on those lists. Comparison class: numerator `-2` through `2` and denominator `1` or `2`, in lowest terms: `-2/1`, `-1/1`, `-1/2`, `0/1`, `1/2`, `1/1`, `2/1`. That is `63` edges and `4033` lists. Cost: the cut search at each of the `8001` occurrences, then the recurrence and a difference check on each edge of each list that meets the cut (`1219` lists, `2394` differences). Each of those differences equals the edge weight. The unreduced spelling `2/2` is not a row. Denominator `3` is not a row. A potential coordinate may leave the weight table: the least-mask potential of the path with weights `1/2` and `1` is `0`, `1/2`, `3/2`.
+
+The dossier is `dag/derivations/08_spine/der_16204_forest_cut_potential.md`. The Lean receipt is `dag/derivations/08_spine/obligation_derivations/evidence/ForestCutPotential.json`. The claim for every forest and every weighting remains the Lean proof.

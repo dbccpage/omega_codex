@@ -66,3 +66,19 @@ The cost is one reciprocal addition per vertex. The envelope inequalities on thi
 \]
 
 All \(\binom{6}{2} = 15\) unordered pairs differ, and every ordered pair of distinct vertices fails the radius-one marked comparison. Every pair of vertices lies within three steps, hence within \(6-1\). No other graph on six vertices is scanned. `asymmetric_iff_told_apart`, the maximizer at every order \(n \ge 6\), and the extension of a component isomorphism stay in Lean. The receipt `marked_graph_bounds_verification.json` records Lean 4.33.0 and allows `propext` and `Quot.sound`. This note does not add a theorem.
+
+## Atlas summary
+
+Source: [der_16041_marked_graph_bounds.md](../../../atlas/der_16041_marked_graph_bounds.md).
+
+The Lean module `WitnessedDifference.MarkedGraphBounds` is unchanged. `within_bound` says a reachable vertex lies within \(n-1\) steps. `two_edge_readings` separates the triangle-tail vertices 0 and 3 at radius one for induced edges and at radius two for traversed edges. `path_first_variety` lists the six squared row distances of the three-vertex path at power one and records two closed walks at the middle vertex. `variety_envelope` places the exact reciprocal-radius score between \(n/(n-1)\) and \(n\). `six_distinguished` separates the six radius-one signatures of one named graph. `six_maximum` attains the score \(6/1\) on that graph. `asymmetric_iff_told_apart` says rigidity and being told apart agree on every finite simple graph. The Rust census does not list every graph, so it does not show that equivalence, and it does not show the envelope or the reach bound as host-wide theorems.
+
+`component_iso_extends`, `maximum_every_large_order`, and `graph_every_large_order` stay in Lean.
+
+The Rust census is `code/rust/src/spine/succession/marked_graph_bounds.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`.
+
+- Task: read the triangle-tail charts. Comparison class: vertices 0 and 3, radii 0, 1, and 2, under the marked decision and both edge policies. Cost: \(b^{a-1}\) maps on each chart, 405 maps in all. The rows are \([\top,\bot,\bot]\), \([\top,\bot,\bot]\), and \([\top,\top,\bot]\). The induced charts split at radius one and the traversed charts split at radius two. Vertex 4 lies at distance three from 0, which is within \(5-1\). A radius above 2 is not a row.
+- Task: read the three-vertex path. Comparison class: the six ordered pairs and the entry at power two on the middle vertex. Cost: one squared gap per pair, plus that entry. The radicands are \([3,0,3,3,0,3]\). Four of them are 3. The census does not evaluate a square root. The middle return is 2. The ends meet at distance two, which is \(3-1\).
+- Task: read the six-vertex score named by `six_maximum`. Comparison class: the one graph `six`, six unit radii, and six radius-one degree histograms. Cost: six reciprocal additions and 15 signature comparisons. The score is \(6/1\). On this score, \(6/5 \le 6/1 \le 6\). The histograms are pairwise distinct, and distinct vertices fail the radius-one marked comparison. Every pair lies within three steps. No other six-vertex graph is scanned.
+
+The dossier is `dag/derivations/06_wdp/der_16041_marked_graph_bounds.md`. The Lean receipt is `dag/derivations/06_wdp/evidence/lean_receipts/marked_graph_bounds_verification.json`. Rigidity on every finite simple graph, the maximizer at every order \(n \ge 6\), and component extension remain the Lean proofs.

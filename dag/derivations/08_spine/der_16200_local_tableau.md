@@ -41,3 +41,16 @@ The cost is one assignment per mask of the formula variables and one run per bra
 and the run count is \(4(1+2+4) = 28\). On each of the twelve rows, a model exists exactly when some branch list accepts, an accepting run's own row assignment models the formula, and every model agrees with the run of its branch bits. The two rejecting rows are clock \(0\) with site \(0\) false. From clock \(1\) onward the last branch can set site \(0\). A clock above \(2\) is not a row, and no second machine is read.
 
 The receipt `LocalTableau.json` records Lean 4.33.0 and allows `propext` and `Quot.sound`. This note does not add a theorem.
+
+## Atlas summary
+
+Source: [der_16200_local_tableau.md](../../../atlas/der_16200_local_tableau.md).
+
+The Lean module `Computation.LocalTableau` is unchanged. `gate_iff` says a gate CNF is modeled exactly when the output bit equals the Boolean function on the input bits. `gate_clauses` counts \(2^n\) clauses on an input list of length \(n\). `gate_width` says each of those clauses has width \(n+1\). `tableau_iff` says the compiled CNF of a clocked machine has a model exactly when some branch sequence accepts. `polynomial_tableau_size` bounds the clause count by \(w + t \cdot w \cdot 2^{k+1} + 1\) when every tap list has length at most \(k\), and each gate clause then has width at most \(k+2\). The Rust census does not range over every machine, so it does not show those three statements as host-wide theorems.
+
+The Rust census is `code/rust/src/spine/succession/local_tableau.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`.
+
+- Task: count gate clauses and read their widths. Comparison class: input lists of length \(0\), \(1\), and \(2\), and every Boolean function on those lists. Cost: one clause per input pattern. The counts are \(2^0 = 1\), \(2^1 = 2\), and \(2^2 = 4\), so the widths are \(1\), \(2\), and \(3\). Across \(2\), \(4\), and \(16\) functions that is \(74\) clauses. The same \(148\) assignments of inputs and output match the gate equation. A list longer than \(2\) is not a row.
+- Task: compare models of one compiled CNF with accepting branch sequences. Comparison class: one machine of width \(2\), tap length at most \(1\), clocks \(0\), \(1\), and \(2\), and all four start rows. Site \(0\) reads itself and returns the XOR of the branch and that bit. Site \(1\) copies the branch. The accepted cell is site \(0\). Cost: \(1168\) assignments of the formula variables and \(28\) branch runs. The clause counts are \(3\), \(9\), and \(15\), and the stated bound at \(k = 1\) is \(3\), \(11\), and \(19\). The longest gate clause has width \(3 = k+2\). A model exists exactly when some branch sequence accepts. Two of the twelve rows reject, both at clock \(0\) with site \(0\) false. No other machine is read.
+
+The dossier is `dag/derivations/08_spine/der_16200_local_tableau.md`. The Lean receipt is `dag/derivations/08_spine/obligation_derivations/evidence/LocalTableau.json`. The equivalence for every bounded-tap machine, and the clause bound for every such machine, remain the Lean proofs.

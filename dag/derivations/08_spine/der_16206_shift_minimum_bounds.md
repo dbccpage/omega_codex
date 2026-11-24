@@ -56,3 +56,18 @@ The total is \(1+7+73=81\). The pairs with a potential in the box are
 On the list `r(0,1)`, `r(1,0)` the excess is \(e(0,1)=e(1,0)=1\) and the loops are zero. Then \(\mathrm{twoWaySum}=2\), the potential \((0,1)\) has \(\phi_1=0\), and every shift sum in the box is at least \(2\). The upper bound at that potential is \(0+2+2\cdot 0=2\), so the box least meets it and is not the loop sum plus twice the oriented objective.
 
 The receipt `ShiftMinimumBounds.json` records Lean 4.33.0 and allows `propext` and `Quot.sound` on `reverse_cost_le` and `minimum_bounds`. This note does not add a theorem. The claim on every state, and the existence of a least integer potential, remain the Lean proof.
+
+## Atlas summary
+
+Source: [der_16206_shift_minimum_bounds.md](../../../atlas/der_16206_shift_minimum_bounds.md).
+
+The Lean module `WitnessedDifference.ShiftMinimumBounds` is unchanged. `reverse_cost_le` says that, at any integer potential, the oriented objective on the reversed cochain `(x,y) ↦ -e(y,x)` is at most the oriented objective on `e` plus the two-way sum. `minimum_bounds` says a least integer shift sum exists and lies between the loop sum plus the two-way sum and that same floor plus twice the oriented objective at every integer potential. The receipt allows only `propext` and `Quot.sound`.
+
+The Rust census is `code/rust/src/spine/succession/shift_minimum_bounds.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`. It calls `St::excess_table` and `shift_sum` from `code/rust/src/spine/information/change_cost.rs`. Those are the mirrors of `PairExcessCost.excess` and `GaugeCostDistance.shiftSum`. `phi1`, `loopSum`, and `twoWaySum` are read off that same table. No second table is built. No floating value is formed.
+
+- Task: check `reverse_cost_le` and the floor `loopSum + twoWaySum ≤ shiftSum` on a finite set of states and potentials. Comparison class: term counts `n` from `0` through `2`; ordered atom lists of length `0` through `2` whose relation is `r` or `s` and whose endpoints both lie strictly below `n`; potentials whose value on each present term lies in `{-1, 0, 1}`. That is `81` lists and `679` pairs. Cost: one existing excess table per list, then one shift sum, one oriented `phi1`, one reversed `phi1`, one loop sum, one two-way sum, and the two comparisons on each pair. Term count `3` is not a row. List length `3` is not a row. An endpoint equal to `n` is not a row. A potential value `2` or `-2` is not a row.
+- Task: check the upper bound for the least shift sum inside that potential box. Comparison class: the same `81` lists, and for each list every potential in its box. Cost: one minimum over the box and one comparison of that minimum with `loopSum + twoWaySum + 2 * phi1(excess, h)` at each of the `679` box potentials. The comparison does not search an integer potential outside the box, and it does not claim that the least value inside the box is the least integer shift sum.
+
+One list inside the class, not a census of every integer table: two terms and the atoms `r(0,1)`, `r(1,0)` have excess `e(0,1) = e(1,0) = 1`. The loop sum is `0`. The two-way sum is `2`. The potential `(0,1)` lies in the box and has oriented objective `0`. The least shift sum inside the box is `2`, so it is not the loop sum plus twice that objective. It does meet `0 + 2 + 2 * 0`. `minimum_bounds` for every integer potential stays the Lean proof.
+
+The dossier is `dag/derivations/08_spine/der_16206_shift_minimum_bounds.md`. The Lean receipt is `dag/derivations/08_spine/obligation_derivations/evidence/ShiftMinimumBounds.json`. The claim for every state, and the existence of a global integer minimizer, remain the Lean proof.
