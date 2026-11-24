@@ -5,9 +5,9 @@
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "build_command": "lake build",
   "audit_command": "lake env lean <temp_probe.lean>",
-  "modules_checked": 5,
-  "total_public_theorems": 203,
-  "total_zero_axiom_theorems": 36,
+  "modules_checked": 6,
+  "total_public_theorems": 276,
+  "total_zero_axiom_theorems": 59,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -740,6 +740,226 @@
           "propext"
         ],
         "FromU0ToComputation.QuantumCircuitBridge.eighth_turn_squares_to_quarter_turn": []
+      }
+    },
+    "FromU0ToComputation.AlgebrizationQueryEvasion": {
+      "source": "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/AlgebrizationQueryEvasion.lean",
+      "source_sha256": "81ec24834e96b0acfd957acbbf7879d10c38dd03bd1abbb9e94fe00b2e056f04",
+      "theorems_checked": 73,
+      "zero_axiom_theorems": 23,
+      "observed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "disallowed_axioms": {},
+      "missing_declarations": [],
+      "dependencies": {
+        "FromU0ToComputation.AlgebrizationQueryEvasion.add_right_neg": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.fSub_self": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.right_distrib": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.add_left_cancel": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.mul_zero": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.zero_mul": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.mul_neg": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.neg_mul": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.neg_zero": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.neg_add": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.fSub_zero": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.mul_fSub_left": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.mul_fSub_right": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.mul_inv_elim": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.fPow_add": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.allFin_length": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.mem_allFin": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.allFin_nodup": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.mem_eraseDec_of_ne": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.length_eraseDec_of_mem": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.nodup_length_le_of_subset": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.filter_partition_length": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.sumList_zero": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.sumList_add": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.sumList_neg": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.sumList_fSub": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.sumList_mul_left": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.sumList_mul_right": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.sumList_append": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.sumList_single": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.prodList_one": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.prodList_eq_zero": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.prodList_mul": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.dot_sub_smul": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.findPivotAux_none": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.freeCols_nodup": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.mem_freeCols_iff": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.freeCols_length_add_rows_ge": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.bitsToNat_lt": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.bitAt_bitsToNat": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.bitsToNat_bitAt": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.bitsOfFin_finOfBits": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.finOfBits_bitsOfFin": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.bitsOfFin_injective": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.evalMonom_zero": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.evalMonom_unit": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.evalMonom_add": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.evalExpanded_map_mul": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.evalExpanded_flatMap_mul": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.evalExpanded_expandPoly": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.expandPoly_deg_le": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.evalPoly_sumPoly": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.evalPoly_prodPoly": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.degOf_sumPoly_le": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.degOf_prodPoly_le_sum": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.foldr_indicator_le_one": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.degOf_cubeFac_le": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.degOf_cubeDelta_le": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.evalPoly_cubeFac_eq": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.evalPoly_cubeDelta": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.degOf_cubeInterp_le": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.evalPoly_cubeInterp_eq_dot": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.evalPoly_cubeInterp_cubePt": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.evasionPoly_deg_le": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.evasionPoly_vanishes_on_queries": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.evasionPoly_indicator_on_cube": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.aaronson_wigderson_query_evasion": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.algebrizing_oracle_flip_evading_queries": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.queried_cube_point_cannot_evade": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.degree_one_cannot_evade_off_cube_f3": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.f3_deg2_witness_checks": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.f3_n2_single_query_evasion_length": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.f3_n2_full_cube_evasion_empty": [
+          "Quot.sound",
+          "propext"
+        ]
       }
     }
   }

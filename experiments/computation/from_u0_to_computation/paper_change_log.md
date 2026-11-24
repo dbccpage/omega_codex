@@ -1,5 +1,12 @@
 # Paper Change Log: From U0 to Computation
 
+## v0.5 — 2026-11-24 (External Lean 4 / Rust Catalog, Live `pequalnp.com` Addendum, and Constructive Algebrization Query Evasion)
+
+- **Living external sources catalog (`atlas/external_lean_sources.md`):** Added a repository-wide catalog of verified external Lean 4 and Rust repositories (`brilliant-hq/pequalnp-proofs`, `cslib-community/cslib-frontier`, `leanprover/cslib`, `leanprover-community/physlib`, `google-deepmind/formal-quantum-computation`, `inQWIRE/LeanQuantum`, `anthropics/formal-math`, `teorth/pfr`, `google-deepmind/formal-conjectures`, `egglog`, `ordeal`, `dashu`, `rustsat`, `lophat`, `tensor4all-rs`, `good_lp`, etc.) with verified SPDX licenses, toolchains, Track A vs. Track B intake policy, and direct DAG mappings.
+- **Constructive Algebrization Query Evasion (`FromU0ToComputation.AlgebrizationQueryEvasion`, `73` theorems, `23` zero-axiom `[]`, `[propext, Quot.sound]`):** Inspired by `brilliant-hq/pequalnp-proofs` `PEqualNP.Library.L063` (`Helpers.QueryEvasion`, `Apache-2.0`), independently reconstructed Aaronson–Wigderson (2009) Lemma 4.3 (`aaronson_wigderson_query_evasion`) plus `algebrizing_oracle_flip_evading_queries`, monomial-expansion degree soundness (`evalExpanded_expandPoly`, `expandPoly_deg_le`), tightness (`queried_cube_point_cannot_evade`), degree-1 necessity countermodel (`degree_one_cannot_evade_off_cube_f3`), and executable `F3` witnesses in zero-Mathlib, choice-free Lean `4.33.0`.
+- **Re-audited `evidence/lean_axiom_audit.json`:** Updated programmatic `#print axioms` audit across all `6` modules (`276` public theorems, `59` zero-axiom `[]`, zero `Classical.choice`, zero `sorryAx`, `NC1`/`NC2` passing, `all_clean: true`).
+- **Updated receipts and prose:** Appended the `2026-11-24` live browser + GitHub API inspection addendum to `sources/perplexity_p_np_2026_11_23_receipt.md`, updated `paper.md` (§4.6, §5, §6, §7.2, §9), added `U0C-35` and `U0C-36` to `paper_claim_ledger.md`, and updated `README.md`.
+
 ## PR #542 review
 
 The paper states the clocked hierarchy in the declared fuel model and distinguishes the Rule 90 stride depth from input query cost. The six Python workers enforce all checks under optimization. The source manifest and evidence files retain their recorded bytes.
