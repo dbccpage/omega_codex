@@ -874,27 +874,41 @@ structure ExtensionPi where
   present : State → Bool
 
 def HasForkAOnPi (E : ExtensionPi) : Prop :=
+  (∃ s : E.State, isEnactedReflectivePi (E.carrier s) = true) ∧
   ∃ (V X : Type) (c : ConstitutiveBridgeCandidate EnactedCarrierPi V X),
     NonCircularTerms c ∧
     ExcludesTwoStateComparator c ∧
     SurvivesNTBijection c ∧
     AllNullQuantified c ∧
     c.bridgePremiseSupplied = true ∧
+    (∀ pi : EnactedCarrierPi, c.isEnacted pi ↔ isEnactedReflectivePi pi = true) ∧
+    (∀ pi : EnactedCarrierPi, c.isComparator pi ↔ isEnactedReflectivePi pi = false) ∧
     (∀ s : E.State, isEnactedReflectivePi (E.carrier s) = true →
-      (E.present s = true ↔ c.antecedent (E.carrier s, E.present s) ∧
-        ¬ CompatibleNullLift c.r c.s c.nullSet (E.carrier s, E.present s)))
+      c.antecedent (E.carrier s, true) ∧
+      ¬ CompatibleNullLift c.r c.s c.nullSet (E.carrier s, true) ∧
+      E.present s = true) ∧
+    (∀ s : E.State, isEnactedReflectivePi (E.carrier s) = false →
+      E.present s = false)
+
+def unrestrictedProductExtension : ExtensionPi where
+  State := EnactedCarrierPi × Bool
+  carrier := Prod.fst
+  present := Prod.snd
+
+def forkALitExtension : ExtensionPi where
+  State := EnactedCarrierPi
+  carrier := id
+  present := isEnactedReflectivePi
+
+def darkOnlyExtension : ExtensionPi where
+  State := EnactedCarrierPi × { b : Bool // b = false }
+  carrier s := s.1
+  present s := s.2.val
 
 structure ReflectiveProductSection (E : ExtensionPi) where
   realize : (pi : EnactedCarrierPi) → PublicOperationalTheoryPi pi → Bool → E.State
   carrier_realize : ∀ pi h b, E.carrier (realize pi h b) = pi
   present_realize : ∀ pi h b, E.present (realize pi h b) = b
-
-def HasForkBOnPi (E : ExtensionPi) : Prop :=
-  ∃ (I O Q : Type) (b : IntrinsicBundleLift E.State EnactedCarrierPi I O)
-    (label : E.State → Q) (view : Q → EnactedCarrierPi) (allow : Q → Prop),
-    b.StepProjectable ∧ b.OutProjectable ∧
-    StrongBlock b label view allow ∧
-    ¬ Nonempty (ReflectiveProductSection E)
 
 def ReflectiveBivalence (E : ExtensionPi) : Prop :=
   ∀ pi : EnactedCarrierPi, PublicOperationalTheoryPi pi →
@@ -902,6 +916,16 @@ def ReflectiveBivalence (E : ExtensionPi) : Prop :=
       E.carrier pos = pi ∧ E.carrier zero = pi ∧
       E.present pos = true ∧ E.present zero = false ∧
       fullPublicTrace (E.carrier pos) = fullPublicTrace (E.carrier zero)
+
+def HasForkBOnPi (E : ExtensionPi) : Prop :=
+  ∃ (I O Q : Type) (b : IntrinsicBundleLift E.State EnactedCarrierPi I O)
+    (label : E.State → Q) (view : Q → EnactedCarrierPi) (allow : Q → Prop),
+    (∀ s : E.State, b.proj s = E.carrier s) ∧
+    (∀ s : E.State, view (label s) = E.carrier s) ∧
+    (∀ s : E.State, allow (label s) ↔ E.present s = true) ∧
+    b.StepProjectable ∧ b.OutProjectable ∧
+    StrongBlock b label view allow ∧
+    ¬ ReflectiveBivalence E
 
 def ClosedFiberView (E : ExtensionPi) : Prop :=
   (∃ s : E.State, E.carrier s = piStarFlat ∧
@@ -915,36 +939,84 @@ inductive QualiaVerdictCertificate (E : ExtensionPi) : Type where
   | forkB : HasForkBOnPi E → QualiaVerdictCertificate E
   | forkC : ReflectiveProductSection E → QualiaVerdictCertificate E
 
+private theorem reflective_product_section_implies_bivalence
+    {E : ExtensionPi} (w : ReflectiveProductSection E) :
+    ReflectiveBivalence E := by
+  intro pi h
+  have hp := w.carrier_realize pi h true
+  have hz := w.carrier_realize pi h false
+  exact ⟨w.realize pi h true, w.realize pi h false, hp, hz,
+    w.present_realize pi h true, w.present_realize pi h false,
+    (congrArg fullPublicTrace hp).trans (congrArg fullPublicTrace hz).symm⟩
+
+private theorem hasForkA_excludes_hasForkB (E : ExtensionPi) :
+    ¬ (HasForkAOnPi E ∧ HasForkBOnPi E) := by
+  rintro ⟨⟨_s0, _V, _X, _c, _nc, _ec, _nt, _an, _bp, _ie, _ic, hs_en, hs_comp⟩,
+    ⟨_I, _O, _Q, _b, label, view, allow, _hproj, hview, hallow, _hsp, _hop, hsb, _hnb⟩⟩
+  apply hsb.2
+  intro x y hxy
+  have hcar : E.carrier x = E.carrier y := (hview x).symm.trans (hxy.trans (hview y))
+  have pres_eq : E.present x = true ↔ E.present y = true := by
+    have step (s : E.State) :
+        E.present s = true ↔ isEnactedReflectivePi (E.carrier s) = true := by
+      cases hs : isEnactedReflectivePi (E.carrier s)
+      · constructor
+        · intro hp
+          have hfalse : E.present s = false := hs_comp s hs
+          rw [hfalse] at hp
+          cases hp
+        · intro ht; cases ht
+      · exact ⟨fun _ => rfl, fun _ => (hs_en s hs).2.2⟩
+    rw [step x, step y, hcar]
+  exact (hallow x).trans (pres_eq.trans (hallow y).symm)
+
+private theorem hasForkA_excludes_bivalence (E : ExtensionPi) :
+    ¬ (HasForkAOnPi E ∧ ReflectiveBivalence E) := by
+  rintro ⟨⟨⟨s0, hs0⟩, _V, _X, _c, _nc, _ec, _nt, _an, _bp, _ie, _ic, hs_en, _hs_comp⟩, hbiv⟩
+  have hpi0 : PublicOperationalTheoryPi (E.carrier s0) :=
+    ⟨hs0, fullPublicTrace (E.carrier s0), rfl, rfl, rfl, rfl⟩
+  rcases hbiv (E.carrier s0) hpi0 with ⟨_pos, zero, _hp, hz, _hpp, hzp, _htr⟩
+  have hzerorefl : isEnactedReflectivePi (E.carrier zero) = true := by
+    rw [hz]
+    exact hs0
+  have htrue : E.present zero = true := (hs_en zero hzerorefl).2.2
+  rw [hzp] at htrue
+  cases htrue
+
+theorem qualia_three_way_pairwise_exclusive (E : ExtensionPi) :
+    ¬ (HasForkAOnPi E ∧ HasForkBOnPi E) ∧
+    ¬ (HasForkAOnPi E ∧ ReflectiveBivalence E) ∧
+    ¬ (HasForkBOnPi E ∧ ReflectiveBivalence E) :=
+  ⟨hasForkA_excludes_hasForkB E,
+    hasForkA_excludes_bivalence E,
+    fun ⟨hB, hbiv⟩ => by
+      rcases hB with ⟨_I, _O, _Q, _b, _label, _view, _allow,
+        _hp, _hv, _ha, _hsp, _hop, _hsb, hnb⟩
+      exact hnb hbiv⟩
+
 theorem qualia_three_way_exhaustion_and_conditional_independence_on_pi
     (E : ExtensionPi) (cert : QualiaVerdictCertificate E) :
-    HasForkAOnPi E ∨ HasForkBOnPi E ∨ (ReflectiveBivalence E ∧ ClosedFiberView E) := by
+    (HasForkAOnPi E ∨ HasForkBOnPi E ∨ (ReflectiveBivalence E ∧ ClosedFiberView E)) ∧
+    ¬ (HasForkAOnPi E ∧ HasForkBOnPi E) ∧
+    ¬ (HasForkAOnPi E ∧ ReflectiveBivalence E) ∧
+    ¬ (HasForkBOnPi E ∧ ReflectiveBivalence E) := by
+  refine ⟨?_, qualia_three_way_pairwise_exclusive E⟩
   cases cert with
   | forkA hA => exact Or.inl hA
   | forkB hB => exact Or.inr (Or.inl hB)
   | forkC w =>
-      refine Or.inr (Or.inr ⟨?_, ?_⟩)
-      · intro pi h
-        have hp := w.carrier_realize pi h true
-        have hz := w.carrier_realize pi h false
-        exact ⟨w.realize pi h true, w.realize pi h false, hp, hz,
-          w.present_realize pi h true, w.present_realize pi h false,
-          (congrArg fullPublicTrace hp).trans (congrArg fullPublicTrace hz).symm⟩
-      · have hFlat : PublicOperationalTheoryPi piStarFlat :=
-          first_person_encounter_terms_uniquely_close_stalk.1
-        have hb : (projectQualia fullShadowTerms closedEncounterTerms piStarFlat).enactedStalkPresent = true := by
-          decide
-        constructor
-        · exact ⟨w.realize piStarFlat hFlat true,
-            w.carrier_realize piStarFlat hFlat true,
-            (w.present_realize piStarFlat hFlat true).trans hb.symm⟩
-        · intro s hc hs
-          have hTrue : E.present s = true := hs.trans hb
-          rw [hc, hTrue]
-
-def darkOnlyExtension : ExtensionPi where
-  State := EnactedCarrierPi × { b : Bool // b = false }
-  carrier s := s.1
-  present s := s.2.val
+      refine Or.inr (Or.inr ⟨reflective_product_section_implies_bivalence w, ?_⟩)
+      have hFlat : PublicOperationalTheoryPi piStarFlat :=
+        first_person_encounter_terms_uniquely_close_stalk.1
+      have hb : (projectQualia fullShadowTerms closedEncounterTerms piStarFlat).enactedStalkPresent = true := by
+        decide
+      constructor
+      · exact ⟨w.realize piStarFlat hFlat true,
+          w.carrier_realize piStarFlat hFlat true,
+          (w.present_realize piStarFlat hFlat true).trans hb.symm⟩
+      · intro s hc hs
+        have hTrue : E.present s = true := hs.trans hb
+        rw [hc, hTrue]
 
 theorem arbitrary_extension_bivalence_fails : ¬ ReflectiveBivalence darkOnlyExtension := by
   intro h
@@ -952,6 +1024,270 @@ theorem arbitrary_extension_bivalence_fails : ¬ ReflectiveBivalence darkOnlyExt
   have hf : darkOnlyExtension.present pos = false := pos.2.property
   have bad : false = true := hf.symm.trans hB.2.2.1
   cases bad
+
+-- Finding 1 regression: `HasForkAOnPi` without `E.present s` self-reference
+theorem fork_a_lit_extension_and_regressions :
+    HasForkAOnPi forkALitExtension ∧
+    ¬ HasForkAOnPi unrestrictedProductExtension ∧
+    ¬ HasForkAOnPi darkOnlyExtension ∧
+    Nonempty (ReflectiveProductSection unrestrictedProductExtension) := by
+  have hunr_sec : ReflectiveProductSection unrestrictedProductExtension :=
+    { realize := fun pi _ b => (pi, b)
+      carrier_realize := fun _ _ _ => rfl
+      present_realize := fun _ _ _ => rfl }
+  refine ⟨⟨⟨piStarFlat, by decide⟩, Qualia4, Bool, forkAPassingCandidate, ?_⟩, ?_, ?_, ⟨hunr_sec⟩⟩
+  · have h4 := fork_a_four_gate_characterization.1
+    refine ⟨h4.1, h4.2.1, h4.2.2.1, h4.2.2.2.1, rfl, fun _ => Iff.rfl, fun _ => Iff.rfl, ?_, fun _ h => h⟩
+    intro s hs
+    have hs' : isEnactedReflectivePi s = true := hs
+    refine ⟨⟨hs', rfl⟩, ?_, hs'⟩
+    rintro ⟨p, hphys, hnull⟩
+    have hr : forkAPassingCandidate.r (s, true) = true := by
+      dsimp [forkAPassingCandidate]
+      rw [hs']
+      rfl
+    have hphys' : p.phys = (s, true) := hphys
+    have hc : (true : Bool) = forkAPassingCandidate.s p.phen :=
+      hr.symm.trans ((congrArg forkAPassingCandidate.r hphys'.symm).trans p.compat)
+    cases hv : p.phen with
+    | bot0 => rw [hv] at hc; cases hc
+    | bot1 => rw [hv] at hc; cases hc
+    | red => rw [hv] at hnull; exact hnull
+    | green => rw [hv] at hnull; exact hnull
+  · intro hA
+    rcases hA with ⟨_s0, _V, _X, _c, _nc, _ec, _nt, _an, _bp, _ie, _ic, hs_en, _⟩
+    have htrue := (hs_en (piStarFlat, false) (by decide)).2.2
+    cases htrue
+  · intro hA
+    rcases hA with ⟨_s0, _V, _X, _c, _nc, _ec, _nt, _an, _bp, _ie, _ic, hs_en, _⟩
+    have htrue := (hs_en (piStarFlat, ⟨false, rfl⟩) (by decide)).2.2
+    cases htrue
+
+-- Finding 2 regression: positive `HasForkBOnPi` witness & constant-carrier dark rejection
+def forkBQuiddityExtension : ExtensionPi where
+  State := Option EnactedCarrierPi
+  carrier s := match s with | some pi => pi | none => piStarFlat
+  present s := match s with | some _ => false | none => true
+
+def constantCarrierDarkExtension : ExtensionPi where
+  State := EnactedCarrierPi
+  carrier _ := piStarFlat
+  present _ := false
+
+theorem fork_b_quiddity_witness_and_constant_carrier_rejection :
+    HasForkBOnPi forkBQuiddityExtension ∧
+    ¬ HasForkBOnPi constantCarrierDarkExtension ∧
+    ¬ HasForkAOnPi constantCarrierDarkExtension ∧
+    ¬ ReflectiveBivalence constantCarrierDarkExtension := by
+  let bQ : IntrinsicBundleLift forkBQuiddityExtension.State EnactedCarrierPi Unit Unit :=
+    { proj := forkBQuiddityExtension.carrier
+      stepE := fun s _ => some (forkBQuiddityExtension.carrier s)
+      stepU := fun pi _ => pi
+      outE := fun _ => ()
+      outU := fun _ => ()
+      surj := fun pi => ⟨some pi, rfl⟩ }
+  have hbQ_pos : HasForkBOnPi forkBQuiddityExtension := by
+    refine ⟨Unit, Unit, forkBQuiddityExtension.State, bQ, id, forkBQuiddityExtension.carrier,
+      (fun s => forkBQuiddityExtension.present s = true),
+      fun _ => rfl, fun _ => rfl, fun _ => Iff.rfl, ?_, fun _ => rfl, ⟨?_, ?_⟩, ?_⟩
+    · intro s _
+      show forkBQuiddityExtension.carrier (some (forkBQuiddityExtension.carrier s)) =
+        forkBQuiddityExtension.carrier s
+      rfl
+    · intro tau tauInv hv
+      have hsome : ∀ pi : EnactedCarrierPi, tau (some pi) = some pi := by
+        intro pi
+        have hstep := hv.2.2.1 (some pi : Option EnactedCarrierPi) ()
+        have hproj : forkBQuiddityExtension.carrier (tau (some pi)) = pi :=
+          hv.2.1 (some pi : Option EnactedCarrierPi)
+        change some (forkBQuiddityExtension.carrier (tau (some pi))) = tau (some pi) at hstep
+        rw [hproj] at hstep
+        exact hstep.symm
+      intro x
+      change Option EnactedCarrierPi at x
+      cases x with
+      | some pi => exact hsome pi
+      | none =>
+          cases htn : tau (none : Option EnactedCarrierPi) with
+          | none => rfl
+          | some q =>
+              have hq : q = piStarFlat := by
+                have hp := hv.2.1 (none : Option EnactedCarrierPi)
+                change forkBQuiddityExtension.carrier (tau none) = piStarFlat at hp
+                rw [htn] at hp
+                exact hp
+              subst hq
+              have hcol : tau (none : Option EnactedCarrierPi) = tau (some piStarFlat) :=
+                htn.trans (hsome piStarFlat).symm
+              have hinv : (none : Option EnactedCarrierPi) = some piStarFlat :=
+                (hv.1.1 (none : Option EnactedCarrierPi)).symm.trans
+                  ((congrArg tauInv hcol).trans (hv.1.1 (some piStarFlat)))
+              cases hinv
+    · intro hstab
+      have hbad := (hstab (none : Option EnactedCarrierPi) (some piStarFlat) rfl).mp rfl
+      cases hbad
+    · intro hbiv
+      let pi2 : EnactedCarrierPi := { piStarFlat with occLeft := 10, occRight := 11, carriedTouch := true }
+      have hpi2 : PublicOperationalTheoryPi pi2 :=
+        ⟨by decide, fullPublicTrace pi2, rfl, rfl, rfl, rfl⟩
+      rcases hbiv pi2 hpi2 with ⟨pos, _zero, hcar, _, hpres, _⟩
+      let posOpt : Option EnactedCarrierPi := pos
+      cases hpopt : posOpt with
+      | some p =>
+          have hpres' : forkBQuiddityExtension.present (some p) = true := by
+            change forkBQuiddityExtension.present posOpt = true at hpres
+            rw [hpopt] at hpres
+            exact hpres
+          cases hpres'
+      | none =>
+          have hcar' : forkBQuiddityExtension.carrier none = pi2 := by
+            change forkBQuiddityExtension.carrier posOpt = pi2 at hcar
+            rw [hpopt] at hcar
+            exact hcar
+          have hoc : piStarFlat.occLeft = pi2.occLeft := congrArg EnactedCarrierPi.occLeft hcar'
+          cases hoc
+  refine ⟨hbQ_pos, ?_, ?_, ?_⟩
+  · rintro ⟨_I, _O, _Q, _b, label, view, allow, _hproj, _hview, hallow, _hsp, _hop, hsb, _hnb⟩
+    apply hsb.2
+    intro x y _
+    exact (hallow x).trans (hallow y).symm
+  · rintro ⟨_s0, _V, _X, _c, _nc, _ec, _nt, _an, _bp, _ie, _ic, hs_en, _⟩
+    have htrue := (hs_en piStarFlat (by decide)).2.2
+    cases htrue
+  · intro hbiv
+    rcases hbiv piStarFlat first_person_encounter_terms_uniquely_close_stalk.1 with ⟨_pos, _zero, _, _, hpres, _⟩
+    cases hpres
+
+-- Finding 3 regression: `FiniteCarrierBase` & exact per-fiber `FiniteFiberBivalence`
+inductive FiniteCarrierBase where
+  | flat
+  | tidal
+  | comparator
+  deriving DecidableEq, Repr
+
+def embedFiniteBase : FiniteCarrierBase → EnactedCarrierPi
+  | .flat => piStarFlat
+  | .tidal => piStarTidal
+  | .comparator => comparatorPiFlat
+
+def isEnactedFiniteBase : FiniteCarrierBase → Bool
+  | .flat => true
+  | .tidal => true
+  | .comparator => false
+
+structure FiniteExtensionBase (n : Nat) where
+  base : Fin n → FiniteCarrierBase
+  present : Fin n → Bool
+
+def FiniteFiberBivalence {n : Nat} (E : FiniteExtensionBase n) : Prop :=
+  ∀ u : FiniteCarrierBase, isEnactedFiniteBase u = true →
+    (∃ s : Fin n, E.base s = u ∧ E.present s = true) ∧
+    (∃ s : Fin n, E.base s = u ∧ E.present s = false)
+
+def flatTrueTidalFalseExtension : FiniteExtensionBase 3 where
+  base i := match i.val with | 0 => .flat | 1 => .comparator | _ => .tidal
+  present i := match i.val with | 0 => true | _ => false
+
+private theorem fin3_cases (i : Fin 3) : i = 0 ∨ i = 1 ∨ i = 2 := by
+  rcases i with ⟨n, hn⟩
+  match n with
+  | 0 => exact Or.inl (Fin.ext rfl)
+  | 1 => exact Or.inr (Or.inl (Fin.ext rfl))
+  | 2 => exact Or.inr (Or.inr (Fin.ext rfl))
+  | k + 3 => exact absurd hn (Nat.not_lt_of_ge (Nat.le_add_left 3 k))
+
+theorem flat_true_tidal_false_not_fiber_bivalent :
+    fullPublicTrace (embedFiniteBase .flat) ≠ fullPublicTrace (embedFiniteBase .tidal) ∧
+    (∃ s, isEnactedFiniteBase (flatTrueTidalFalseExtension.base s) = true ∧
+      flatTrueTidalFalseExtension.present s = true) ∧
+    (∃ s, isEnactedFiniteBase (flatTrueTidalFalseExtension.base s) = true ∧
+      flatTrueTidalFalseExtension.present s = false) ∧
+    ¬ FiniteFiberBivalence flatTrueTidalFalseExtension := by
+  refine ⟨?_, ⟨0, by decide, by decide⟩, ⟨2, by decide, by decide⟩, ?_⟩
+  · intro h
+    have hg : (fullPublicTrace (embedFiniteBase .flat)).gr.assignedHolonomy =
+        (fullPublicTrace (embedFiniteBase .tidal)).gr.assignedHolonomy :=
+      congrArg (fun t => t.gr.assignedHolonomy) h
+    revert hg
+    decide
+  · intro hfib
+    rcases (hfib .flat rfl).2 with ⟨s, hb, hp⟩
+    rcases fin3_cases s with rfl | rfl | rfl
+    · revert hp; decide
+    · revert hb; decide
+    · revert hb; decide
+
+-- Finding 4 regression: `StrongBlock` with a product section shows `¬ ReflectiveBivalence` is independent
+def rigidResetBundle : IntrinsicBundleLift (EnactedCarrierPi × Bool) EnactedCarrierPi Unit Unit where
+  proj := Prod.fst
+  stepE s _ := (s.1, false)
+  stepU u _ := u
+  outE _ := ()
+  outU _ := ()
+  surj u := ⟨(u, false), rfl⟩
+
+theorem rigid_reset_bundle_satisfies_strong_block_with_product_section :
+    (∀ s, rigidResetBundle.proj s = unrestrictedProductExtension.carrier s) ∧
+    (∀ s, Prod.fst (id s) = unrestrictedProductExtension.carrier s) ∧
+    (∀ s, (s.2 = true) ↔ unrestrictedProductExtension.present s = true) ∧
+    rigidResetBundle.StepProjectable ∧
+    rigidResetBundle.OutProjectable ∧
+    StrongBlock rigidResetBundle id Prod.fst (fun s => s.2 = true) ∧
+    Nonempty (ReflectiveProductSection unrestrictedProductExtension) ∧
+    ¬ HasForkBOnPi unrestrictedProductExtension := by
+  refine ⟨fun _ => rfl, fun _ => rfl, fun _ => Iff.rfl, fun _ _ => rfl, fun _ => rfl, ⟨?_, ?_⟩, ?_, ?_⟩
+  · intro tau tauInv hv x
+    rcases x with ⟨u, b⟩
+    have hfalse : tau (u, false) = (u, false) := by
+      have hstep := hv.2.2.1 (u, false) ()
+      have hproj : (tau (u, false)).1 = u := hv.2.1 (u, false)
+      dsimp [rigidResetBundle] at hstep
+      rw [hproj] at hstep
+      exact hstep.symm
+    cases b with
+    | false => exact hfalse
+    | true =>
+        have hfst : (tau (u, true)).1 = u := hv.2.1 (u, true)
+        cases hsnd : (tau (u, true)).2 with
+        | false =>
+            have heq : tau (u, true) = (u, false) := Prod.ext hfst hsnd
+            have hcol : tau (u, true) = tau (u, false) := heq.trans hfalse.symm
+            have hinv : (u, true) = (u, false) :=
+              (hv.1.1 (u, true)).symm.trans ((congrArg tauInv hcol).trans (hv.1.1 (u, false)))
+            have hf : true = false := congrArg Prod.snd hinv
+            cases hf
+        | true => exact Prod.ext hfst hsnd
+  · intro hstab
+    have hbad := (hstab (piStarFlat, true) (piStarFlat, false) rfl).mp rfl
+    cases hbad
+  · exact fork_a_lit_extension_and_regressions.2.2.2
+  · intro hB
+    rcases hB with ⟨_I, _O, _Q, _b, _label, _view, _allow,
+      _hp, _hv, _ha, _hsp, _hop, _hsb, hnb⟩
+    exact hnb (reflective_product_section_implies_bivalence
+      { realize := fun pi _ b => (pi, b)
+        carrier_realize := fun _ _ _ => rfl
+        present_realize := fun _ _ _ => rfl })
+
+-- Finding 5 regression: mismatched supplied `stepU` breaks `StepProjectable` without nondeterminism
+def wrongStepUBundle : IntrinsicBundleLift Bool Bool Unit Unit where
+  proj := id
+  stepE u _ := u
+  stepU u _ := !u
+  outE _ := ()
+  outU _ := ()
+  surj u := ⟨u, rfl⟩
+
+theorem wrong_supplied_stepU_breaks_stepProjectable_without_nondeterminism :
+    ¬ wrongStepUBundle.StepProjectable ∧
+    (∃ d, BundleAgrees wrongStepUBundle d) ∧
+    (∀ x y i, wrongStepUBundle.proj x = wrongStepUBundle.proj y →
+      wrongStepUBundle.proj (wrongStepUBundle.stepE x i) =
+      wrongStepUBundle.proj (wrongStepUBundle.stepE y i)) := by
+  refine ⟨?_, ⟨fun u _ => u, fun _ _ => rfl⟩, fun _ _ _ h => h⟩
+  intro hsp
+  have hbad := hsp false ()
+  cases hbad
 
 -- Explicit 4th-pillar `UM-06` closure uniting QM, SR, GR, Mind, and Qualia stalk/acquaintance
 theorem um06_four_pillar_qualia_stalk_and_local_global_obstruction :
@@ -990,6 +1326,12 @@ end Chalmers.QualiaThreeWayVerdict
 #print axioms Chalmers.QualiaThreeWayVerdict.disguised_acquaintance_index_is_equivalent_to_external_terms_row
 #print axioms Chalmers.QualiaThreeWayVerdict.phenomenal_presence_independent_of_public_operational_theory
 #print axioms Chalmers.QualiaThreeWayVerdict.first_person_encounter_terms_uniquely_close_stalk
+#print axioms Chalmers.QualiaThreeWayVerdict.qualia_three_way_pairwise_exclusive
 #print axioms Chalmers.QualiaThreeWayVerdict.qualia_three_way_exhaustion_and_conditional_independence_on_pi
 #print axioms Chalmers.QualiaThreeWayVerdict.arbitrary_extension_bivalence_fails
+#print axioms Chalmers.QualiaThreeWayVerdict.fork_a_lit_extension_and_regressions
+#print axioms Chalmers.QualiaThreeWayVerdict.fork_b_quiddity_witness_and_constant_carrier_rejection
+#print axioms Chalmers.QualiaThreeWayVerdict.flat_true_tidal_false_not_fiber_bivalent
+#print axioms Chalmers.QualiaThreeWayVerdict.rigid_reset_bundle_satisfies_strong_block_with_product_section
+#print axioms Chalmers.QualiaThreeWayVerdict.wrong_supplied_stepU_breaks_stepProjectable_without_nondeterminism
 #print axioms Chalmers.QualiaThreeWayVerdict.um06_four_pillar_qualia_stalk_and_local_global_obstruction

@@ -783,13 +783,13 @@ def verify_wave2_python_receipts(
     m4_post_chk = m4_payload.get("post_write_binding_check")
     m4_replay_meta = m4_payload.get("full_suite_replay")
     if (
-        m4_gen_run != 6
-        or m4_gen_passed != 6
+        m4_gen_run != 7
+        or m4_gen_passed != 7
         or not isinstance(m4_post_chk, dict)
         or m4_post_chk.get("verified_target_after_write") is not True
         or not isinstance(m4_replay_meta, dict)
         or m4_replay_meta.get("executed_during_generation") is not False
-        or m4_replay_meta.get("total_test_count") != 8
+        or m4_replay_meta.get("total_test_count") != 9
         or m4_replay_meta.get("replay_only_test_count") != 2
         or m4_replay_tests_ran != m4_replay_meta.get("total_test_count")
     ):
@@ -1870,9 +1870,9 @@ def run_all_python_suites(verify_history: bool) -> dict[str, object]:
         if label == "qualia_three_way_verdict_audit.py":
             combined_out = f"{res['stdout']}\n{res['stderr']}"
             m_ran = re.search(r"Ran\s+(\d+)\s+tests\b", combined_out)
-            if not m_ran or int(m_ran.group(1)) != 8 or "skipped" in combined_out.lower():
+            if not m_ran or int(m_ran.group(1)) != 9 or "skipped" in combined_out.lower():
                 raise PackageGateError(
-                    f"Expected 8 non-skipped tests in qualia_three_way_verdict_audit.py replay, got:\n{combined_out[-300:]}"
+                    f"Expected 9 non-skipped tests in qualia_three_way_verdict_audit.py replay, got:\n{combined_out[-300:]}"
                 )
             m4_verdict_replay_tests_ran = int(m_ran.group(1))
         if label == "test_review_524_preflight.py":

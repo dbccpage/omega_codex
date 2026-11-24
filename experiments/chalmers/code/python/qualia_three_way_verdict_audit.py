@@ -3,8 +3,8 @@
 Fork A 4-gate characterization & N=4 gradual-replacement noticing chains,
 Fork B Russellian non-product bundle & exhaustive Fin 4 -> Fin 2 projectable
 transition enumerator, AB-PHEN-08 acquaintance-vs-Terms equivalence, Fork C
-three-way exhaustion & conditional independence up to finite model size 6,
-and M4 swarm receipt / bundle custody.
+three-way exhaustion & per-fiber FiniteFiberBivalence across 1,554 finite base
+models (n = 1..4), PR #547 review regressions, and M4 swarm receipt / bundle custody.
 
 Standard library only; exact int, bool, and fractions.Fraction arithmetic.
 Zero non-exact numeric AST nodes.
@@ -511,43 +511,86 @@ def audit_ab_phen_08_acquaintance_equivalence() -> dict[str, object]:
     }
 
 
-def audit_fork_c_finite_models_up_to_size_6() -> dict[str, object]:
-    """Verify Fork C three-way exhaustion & conditional independence on finite models up to size 6."""
+FINITE_CARRIER_BASES: tuple[str, ...] = ("flat", "tidal", "comparator")
+ENACTED_FINITE_BASES: tuple[str, ...] = ("flat", "tidal")
+
+
+def is_enacted_finite_base(base_name: str) -> bool:
+    return base_name in ENACTED_FINITE_BASES
+
+
+def is_finite_fiber_bivalent(states: tuple[tuple[str, bool], ...]) -> bool:
+    return all(
+        any(b == u and p for b, p in states) and any(b == u and not p for b, p in states)
+        for u in ENACTED_FINITE_BASES
+    )
+
+
+def audit_finite_carrier_base_models() -> dict[str, object]:
+    """Enumerate all 1,554 exact Fin n -> FiniteCarrierBase x Bool maps (n = 1..4)."""
+    pairs = tuple(product(FINITE_CARRIER_BASES, (False, True)))
+    assert len(pairs) == 6
+
     models_checked = 0
-    fork_a_models = 0
-    fork_b_models = 0
-    fork_c_models = 0
-    restricted_non_bivalent = 0
+    bivalent_by_size: dict[int, int] = {1: 0, 2: 0, 3: 0, 4: 0}
+    coarse_false_positive_bivalent = 0
+    fork_a_count = 0
+    fork_b_candidate_count = 0
+    other_non_bivalent_count = 0
+    pairwise_overlap_count = 0
+    reviewer_counterexample_seen = False
+    reviewer_counterexample = (("flat", True), ("comparator", False), ("tidal", False))
 
-    for size in range(1, 7):
-        carriers = tuple(i % 2 for i in range(size))  # 0 = enacted, 1 = comparator
-        # Enumerate all present assignments on finite ExtensionPi of cardinality `size`
-        for pres in product((False, True), repeat=size):
+    for size in (1, 2, 3, 4):
+        for states in product(pairs, repeat=size):
             models_checked += 1
-            # Test whether a full Fork C ReflectiveProductSection exists over enacted states
-            has_pos = any(carriers[s] == 0 and pres[s] for s in range(size))
-            has_zero = any(carriers[s] == 0 and not pres[s] for s in range(size))
-            has_enacted = any(carriers[s] == 0 for s in range(size))
+            fiber_bivalent = is_finite_fiber_bivalent(states)
+            if fiber_bivalent:
+                bivalent_by_size[size] += 1
 
-            if has_pos and has_zero:
-                # Fork C bivalent realization (or Fork A/B if external bridge/intrinsic block added)
-                fork_c_models += 1
-            elif has_enacted:
-                # Restricted single-fiber extension (dark-only or lit-only): not a full product section,
-                # corresponding either to Fork A external constitutive selection, Fork B intrinsic
-                # restriction, or a non-bivalent subtype (`arbitrary_extension_bivalence_fails`).
-                if all(not pres[s] for s in range(size) if carriers[s] == 0):
-                    restricted_non_bivalent += 1
-                    fork_b_models += 1
-                else:
-                    fork_a_models += 1
-            else:
-                # No enacted reflective locus (comparator-only universe): excluded by PublicOperationalTheoryPi
-                restricted_non_bivalent += 1
+            coarse_enacted_bivalent = (
+                any(is_enacted_finite_base(b) and p for b, p in states)
+                and any(is_enacted_finite_base(b) and not p for b, p in states)
+            )
+            if coarse_enacted_bivalent and not fiber_bivalent:
+                coarse_false_positive_bivalent += 1
+            if states == reviewer_counterexample:
+                assert coarse_enacted_bivalent is True
+                assert fiber_bivalent is False
+                reviewer_counterexample_seen = True
 
-    assert models_checked == sum(1 << k for k in range(1, 7))
-    assert models_checked == 126
-    assert fork_c_models + fork_a_models + restricted_non_bivalent >= models_checked
+            has_enacted = any(is_enacted_finite_base(b) for b, _ in states)
+            finite_fork_a = has_enacted and all(
+                (p if is_enacted_finite_base(b) else not p) for b, p in states
+            )
+            has_non_stable_fiber = any(
+                b1 == b2 and p1 != p2 for b1, p1 in states for b2, p2 in states
+            )
+            finite_fork_b_candidate = has_non_stable_fiber and not fiber_bivalent
+
+            hits = int(finite_fork_a) + int(finite_fork_b_candidate) + int(fiber_bivalent)
+            if hits > 1:
+                pairwise_overlap_count += 1
+            if hits == 0:
+                other_non_bivalent_count += 1
+            if finite_fork_a:
+                fork_a_count += 1
+            if finite_fork_b_candidate:
+                fork_b_candidate_count += 1
+
+    assert models_checked == 6 + 36 + 216 + 1296
+    assert models_checked == 1554
+    assert bivalent_by_size[1] == 0 and bivalent_by_size[2] == 0 and bivalent_by_size[3] == 0
+    assert bivalent_by_size[4] == 24
+    assert pairwise_overlap_count == 0
+    assert reviewer_counterexample_seen is True
+    assert (
+        fork_a_count
+        + fork_b_candidate_count
+        + sum(bivalent_by_size.values())
+        + other_non_bivalent_count
+        == models_checked
+    )
 
     # Verify QualiaShadowView & UM-06 4th pillar on EnactedCarrierPi samples
     assert CLOSED_ENCOUNTER_TERMS.closes_stalk(PI_STAR_FLAT) is True
@@ -557,11 +600,18 @@ def audit_fork_c_finite_models_up_to_size_6() -> dict[str, object]:
     assert PI_STAR_FLAT.public_trace() != PI_STAR_TIDAL.public_trace()
 
     return {
-        "finite_models_checked_up_to_size_6": models_checked,
-        "fork_c_bivalent_models": fork_c_models,
-        "fork_a_single_lit_models": fork_a_models,
-        "fork_b_or_dark_restricted_models": fork_b_models,
-        "restricted_non_bivalent_count": restricted_non_bivalent,
+        "finite_carrier_base_models_checked": models_checked,
+        "finite_fiber_bivalent_n_le_3": (
+            bivalent_by_size[1] + bivalent_by_size[2] + bivalent_by_size[3]
+        ),
+        "finite_fiber_bivalent_at_n4": bivalent_by_size[4],
+        "finite_fiber_bivalent_total": sum(bivalent_by_size.values()),
+        "coarse_false_positive_bivalent_count": coarse_false_positive_bivalent,
+        "finite_fork_a_count": fork_a_count,
+        "finite_fork_b_candidate_count": fork_b_candidate_count,
+        "other_non_bivalent_or_dark_count": other_non_bivalent_count,
+        "pairwise_overlap_count": pairwise_overlap_count,
+        "reviewer_counterexample_verified": reviewer_counterexample_seen,
         "um06_closed_encounter_pi_star_flat": True,
         "um06_public_only_pi_star_flat": False,
         "um06_comparator_excluded": True,
@@ -678,7 +728,7 @@ def build_full_summary() -> dict[str, object]:
         "fork_a": audit_fork_a_n4_and_gates(),
         "fork_b": audit_fork_b_surjective_fin4_to_fin2(),
         "ab_phen_08": audit_ab_phen_08_acquaintance_equivalence(),
-        "fork_c": audit_fork_c_finite_models_up_to_size_6(),
+        "fork_c": audit_finite_carrier_base_models(),
         "m4_swarm": {
             "receipt_sha256": m4_swarm["receipt_sha256"],
             "manifest_sha256": m4_swarm["manifest_sha256"],
@@ -691,7 +741,7 @@ def build_full_summary() -> dict[str, object]:
 
 
 # ============================================================================
-# 3. Unit Test Suite (6 Generation Tests + 2 Replay-Only Receipt Tests)
+# 3. Unit Test Suite (7 Generation Tests + 2 Replay-Only Receipt Tests)
 # ============================================================================
 
 
@@ -737,11 +787,17 @@ class QualiaThreeWayVerdictTests(unittest.TestCase):
         self.assertEqual(res["finite_predicates_checked"], 84)
         self.assertEqual(res["exact_equivalence_positive_count"], 3)
 
-    def test_04_fork_c_finite_models_up_to_size_6_and_um06(self) -> None:
-        res = audit_fork_c_finite_models_up_to_size_6()
-        self.assertEqual(res["finite_models_checked_up_to_size_6"], 126)
-        self.assertGreater(res["fork_c_bivalent_models"], 0)
-        self.assertGreater(res["restricted_non_bivalent_count"], 0)
+    def test_04_fork_c_finite_carrier_base_models_and_um06(self) -> None:
+        res = audit_finite_carrier_base_models()
+        self.assertEqual(res["finite_carrier_base_models_checked"], 1554)
+        self.assertEqual(res["finite_fiber_bivalent_n_le_3"], 0)
+        self.assertEqual(res["finite_fiber_bivalent_at_n4"], 24)
+        self.assertEqual(res["finite_fiber_bivalent_total"], 24)
+        self.assertGreater(res["coarse_false_positive_bivalent_count"], 0)
+        self.assertGreater(res["finite_fork_a_count"], 0)
+        self.assertGreater(res["finite_fork_b_candidate_count"], 0)
+        self.assertEqual(res["pairwise_overlap_count"], 0)
+        self.assertTrue(res["reviewer_counterexample_verified"])
         self.assertTrue(res["um06_closed_encounter_pi_star_flat"])
         self.assertFalse(res["um06_public_only_pi_star_flat"])
         self.assertTrue(res["um06_comparator_excluded"])
@@ -776,6 +832,106 @@ class QualiaThreeWayVerdictTests(unittest.TestCase):
                     receipt.write_text(json.dumps(payload), encoding="utf-8")
                     with self.assertRaisesRegex(ValueError, error):
                         verify_m4_swarm_receipt(receipt)
+
+    def test_06_pr547_review_regressions(self) -> None:
+        def is_finite_fork_a(states: tuple[tuple[str, bool], ...]) -> bool:
+            return any(is_enacted_finite_base(b) for b, _ in states) and all(
+                (p if is_enacted_finite_base(b) else not p) for b, p in states
+            )
+
+        # Regression 1 [P1 #1]: HasForkAOnPi without self-reference separates lit vs unrestricted & dark-only
+        fork_a_lit = (("flat", True), ("tidal", True), ("comparator", False))
+        unrestricted_product = (
+            ("flat", False),
+            ("flat", True),
+            ("tidal", False),
+            ("tidal", True),
+            ("comparator", False),
+            ("comparator", True),
+        )
+        dark_only = (("flat", False), ("tidal", False))
+        self.assertTrue(is_finite_fork_a(fork_a_lit))
+        self.assertFalse(is_finite_fork_a(unrestricted_product))
+        self.assertFalse(is_finite_fork_a(dark_only))
+
+        # Regression 2 [P1 #2]: forkBQuiddityExtension positive witness & constantCarrierDark rejection
+        quiddity_states = (
+            ("flat", False),
+            ("tidal", False),
+            ("comparator", False),
+            ("flat", True),
+        )
+        quiddity_proj = tuple(b for b, _ in quiddity_states)
+        quiddity_step_e = (0, 1, 2, 0)
+        quiddity_aut = [
+            perm
+            for perm in permutations(range(4))
+            if all(quiddity_proj[perm[e]] == quiddity_proj[e] for e in range(4))
+            and all(quiddity_step_e[perm[e]] == perm[quiddity_step_e[e]] for e in range(4))
+        ]
+        self.assertEqual(quiddity_aut, [(0, 1, 2, 3)])
+        self.assertEqual(quiddity_proj[0], quiddity_proj[3])
+        self.assertNotEqual(quiddity_states[0][1], quiddity_states[3][1])
+        self.assertFalse(is_finite_fiber_bivalent(quiddity_states))
+
+        constant_carrier_dark = (("flat", False), ("flat", False))
+        self.assertFalse(any(b1 == b2 and p1 != p2 for b1, p1 in constant_carrier_dark for b2, p2 in constant_carrier_dark))
+        self.assertFalse(is_finite_fork_a(constant_carrier_dark))
+        self.assertFalse(is_finite_fiber_bivalent(constant_carrier_dark))
+
+        # Regression 3 [P2 #3]: Reviewer counterexample fails exact FiniteFiberBivalence while passing coarse check
+        counterex = (("flat", True), ("comparator", False), ("tidal", False))
+        self.assertNotEqual(PI_STAR_FLAT.public_trace(), PI_STAR_TIDAL.public_trace())
+        self.assertTrue(
+            any(is_enacted_finite_base(b) and p for b, p in counterex)
+            and any(is_enacted_finite_base(b) and not p for b, p in counterex)
+        )
+        self.assertFalse(is_finite_fiber_bivalent(counterex))
+
+        # Regression 4 [P2 #4]: 24-permutation Bool x Bool rigidReset enumeration shows StrongBlock + product section coexist
+        reset_states = (
+            ("flat", False),
+            ("flat", True),
+            ("tidal", False),
+            ("tidal", True),
+        )
+        reset_proj = tuple(b for b, _ in reset_states)
+        reset_step_e = (0, 0, 2, 2)  # (u, b) -> (u, False)
+        self.assertTrue(
+            all(
+                reset_proj[reset_step_e[e]] == reset_proj[e]
+                for e in range(4)
+            )
+        )
+        reset_aut = [
+            perm
+            for perm in permutations(range(4))
+            if all(reset_proj[perm[e]] == reset_proj[e] for e in range(4))
+            and all(reset_step_e[perm[e]] == perm[reset_step_e[e]] for e in range(4))
+        ]
+        self.assertEqual(len(list(permutations(range(4)))), 24)
+        self.assertEqual(reset_aut, [(0, 1, 2, 3)])
+        self.assertEqual(reset_proj[0], reset_proj[1])
+        self.assertNotEqual(reset_states[0][1], reset_states[1][1])
+        self.assertTrue(is_finite_fiber_bivalent(reset_states))
+
+        # Regression 5 [P2 #5]: Wrong supplied stepU breaks StepProjectable without nondeterminism
+        wrong_proj = (0, 1)
+        wrong_step_e = (0, 1)
+        supplied_step_u = (1, 0)
+        forward_deterministic = all(
+            wrong_proj[wrong_step_e[x]] == wrong_proj[wrong_step_e[y]]
+            for x in range(2)
+            for y in range(2)
+            if wrong_proj[x] == wrong_proj[y]
+        )
+        self.assertTrue(forward_deterministic)
+        self.assertFalse(
+            all(
+                wrong_proj[wrong_step_e[e]] == supplied_step_u[wrong_proj[e]]
+                for e in range(2)
+            )
+        )
 
     def test_semantic_mutants_rejected(self) -> None:
         # Mutant 1: Publicly grounded candidate smuggling Bool discrimination fails NonCircularTerms
@@ -819,8 +975,8 @@ class QualiaThreeWayVerdictTests(unittest.TestCase):
             custom_out = tmp_root / "custom_m4_receipt.json"
             written = write_receipt(custom_out, verbosity=0)
             self.assertEqual(written["status"], "PASS")
-            self.assertEqual(written["generation_tests_run"], 6)
-            self.assertEqual(written["generation_tests_passed"], 6)
+            self.assertEqual(written["generation_tests_run"], 7)
+            self.assertEqual(written["generation_tests_passed"], 7)
             verify_receipt_file(custom_out)
             self.assertNotIn(b"\r", custom_out.read_bytes())
 

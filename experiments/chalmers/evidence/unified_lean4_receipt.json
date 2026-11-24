@@ -2,7 +2,7 @@
   "AuthorityEffect": "None",
   "schema": "chalmers_unified_lean4_receipt_v1",
   "status": "PASS",
-  "generated_at_utc": "2026-11-24T07:52:05Z",
+  "generated_at_utc": "2026-11-24T09:00:11Z",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "build_mode": "standalone_direct_lean_with_ephemeral_chalmers_core_olean",
   "allowed_axioms": [
@@ -10,12 +10,12 @@
     "Quot.sound"
   ],
   "readme_path": "experiments/chalmers/lean4/README.md",
-  "readme_sha256": "f28c189653f31ef67baa58ed101d4c6e669b17373559695e2e60d64eeb5e706b",
+  "readme_sha256": "20ac99bf555aa52c0a0d3677d8ff26820f0fedb301b2d79bb046975c95fc232e",
   "totals": {
     "module_count": 13,
-    "theorem_count": 286,
-    "axiom_free_theorem_count": 158,
-    "propext_only_theorem_count": 95,
+    "theorem_count": 292,
+    "axiom_free_theorem_count": 159,
+    "propext_only_theorem_count": 100,
     "propext_and_quot_sound_theorem_count": 33,
     "disallowed_axiom_theorem_count": 0,
     "all_exit_zero": true
@@ -2050,14 +2050,14 @@
     {
       "module": "QualiaThreeWayVerdict",
       "source_path": "experiments/chalmers/lean4/QualiaThreeWayVerdict.lean",
-      "sha256": "f434ec2e1bc075218e857b6fa07b94d0d4a40131aabaaa997379f3dabd245e2e",
+      "sha256": "8f9280ed1196fb358f3682d5bf383195fb4023d0ded695c49b774d7d38770305",
       "command": "LEAN_PATH=<ephemeral_chalmers_core_dir> lean experiments/chalmers/lean4/QualiaThreeWayVerdict.lean",
       "exit_code": 0,
       "imports": [
         "Init",
         "ChalmersCore"
       ],
-      "theorem_count": 20,
+      "theorem_count": 26,
       "theorems": [
         "Chalmers.QualiaThreeWayVerdict.publicly_grounded_bridge_cannot_separate_dark_twin",
         "Chalmers.QualiaThreeWayVerdict.separation_requires_supplied_bridge_premise",
@@ -2076,8 +2076,14 @@
         "Chalmers.QualiaThreeWayVerdict.disguised_acquaintance_index_is_equivalent_to_external_terms_row",
         "Chalmers.QualiaThreeWayVerdict.phenomenal_presence_independent_of_public_operational_theory",
         "Chalmers.QualiaThreeWayVerdict.first_person_encounter_terms_uniquely_close_stalk",
+        "Chalmers.QualiaThreeWayVerdict.qualia_three_way_pairwise_exclusive",
         "Chalmers.QualiaThreeWayVerdict.qualia_three_way_exhaustion_and_conditional_independence_on_pi",
         "Chalmers.QualiaThreeWayVerdict.arbitrary_extension_bivalence_fails",
+        "Chalmers.QualiaThreeWayVerdict.fork_a_lit_extension_and_regressions",
+        "Chalmers.QualiaThreeWayVerdict.fork_b_quiddity_witness_and_constant_carrier_rejection",
+        "Chalmers.QualiaThreeWayVerdict.flat_true_tidal_false_not_fiber_bivalent",
+        "Chalmers.QualiaThreeWayVerdict.rigid_reset_bundle_satisfies_strong_block_with_product_section",
+        "Chalmers.QualiaThreeWayVerdict.wrong_supplied_stepU_breaks_stepProjectable_without_nondeterminism",
         "Chalmers.QualiaThreeWayVerdict.um06_four_pillar_qualia_stalk_and_local_global_obstruction"
       ],
       "missing_axiom_prints": [],
@@ -2169,6 +2175,12 @@
           ]
         },
         {
+          "theorem": "Chalmers.QualiaThreeWayVerdict.qualia_three_way_pairwise_exclusive",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
           "theorem": "Chalmers.QualiaThreeWayVerdict.qualia_three_way_exhaustion_and_conditional_independence_on_pi",
           "axioms": [
             "propext"
@@ -2179,6 +2191,34 @@
           "axioms": [
             "propext"
           ]
+        },
+        {
+          "theorem": "Chalmers.QualiaThreeWayVerdict.fork_a_lit_extension_and_regressions",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.QualiaThreeWayVerdict.fork_b_quiddity_witness_and_constant_carrier_rejection",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.QualiaThreeWayVerdict.flat_true_tidal_false_not_fiber_bivalent",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.QualiaThreeWayVerdict.rigid_reset_bundle_satisfies_strong_block_with_product_section",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.QualiaThreeWayVerdict.wrong_supplied_stepU_breaks_stepProjectable_without_nondeterminism",
+          "axioms": []
         },
         {
           "theorem": "Chalmers.QualiaThreeWayVerdict.um06_four_pillar_qualia_stalk_and_local_global_obstruction",
@@ -2205,8 +2245,14 @@
         "'Chalmers.QualiaThreeWayVerdict.disguised_acquaintance_index_is_equivalent_to_external_terms_row' depends on axioms: [propext]",
         "'Chalmers.QualiaThreeWayVerdict.phenomenal_presence_independent_of_public_operational_theory' depends on axioms: [propext]",
         "'Chalmers.QualiaThreeWayVerdict.first_person_encounter_terms_uniquely_close_stalk' depends on axioms: [propext]",
+        "'Chalmers.QualiaThreeWayVerdict.qualia_three_way_pairwise_exclusive' depends on axioms: [propext]",
         "'Chalmers.QualiaThreeWayVerdict.qualia_three_way_exhaustion_and_conditional_independence_on_pi' depends on axioms: [propext]",
         "'Chalmers.QualiaThreeWayVerdict.arbitrary_extension_bivalence_fails' depends on axioms: [propext]",
+        "'Chalmers.QualiaThreeWayVerdict.fork_a_lit_extension_and_regressions' depends on axioms: [propext]",
+        "'Chalmers.QualiaThreeWayVerdict.fork_b_quiddity_witness_and_constant_carrier_rejection' depends on axioms: [propext]",
+        "'Chalmers.QualiaThreeWayVerdict.flat_true_tidal_false_not_fiber_bivalent' depends on axioms: [propext]",
+        "'Chalmers.QualiaThreeWayVerdict.rigid_reset_bundle_satisfies_strong_block_with_product_section' depends on axioms: [propext]",
+        "'Chalmers.QualiaThreeWayVerdict.wrong_supplied_stepU_breaks_stepProjectable_without_nondeterminism' does not depend on any axioms",
         "'Chalmers.QualiaThreeWayVerdict.um06_four_pillar_qualia_stalk_and_local_global_obstruction' depends on axioms: [propext]"
       ]
     },
