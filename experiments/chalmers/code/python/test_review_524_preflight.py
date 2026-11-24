@@ -1,0 +1,323 @@
+#!/usr/bin/env python3
+"""Offline zero-float preflight gate for PR #524 review remediations & pre-M3 readiness.
+
+Verifies with zero network/API calls and with git-ignored runs/ absent:
+  1. Both P1 tabletop schedule exploits (8x cloned first condition on M-ORB-PAD;
+     empty schedule rows across M-ORB-PAD, C-RIM-FRESH, and SD-04B) fail closed.
+  2. Strict run_chalmers_derivation_swarm.py --mode verify exits 0 on all 3 Wave-1
+     swarm receipts (15, 21, 18 = 54 artifacts resolved from wave1_swarm_runs_bundle.tar.gz
+     when experiments/chalmers/runs/ is absent).
+  3. m3_unified_carrier_pi_manifest.json passes preflight: all 4 Lean-bearing packets
+     allow ChalmersCore, compile downstream snippets referencing Chalmers.Core.EnactedCarrierPi
+     through check_lean4_module, target UM-06A (keeping UM-06 CANDIDATE), and replace
+     "drop_gr_connection_collapses_tidal_holonomy_to_zero" with connection-erasure non-recovery.
+  4. ClosedInterferometerRegge.lean's erased_connection_loses_holonomy_and_detector_readout_recovery
+     compiles with at most [propext] (zero Quot.sound, zero Classical.choice, zero sorryAx).
+"""
+
+from __future__ import annotations
+
+from dataclasses import replace
+import json
+import os
+from pathlib import Path
+import re
+import subprocess
+import sys
+import unittest
+
+SCRIPT_PATH = Path(__file__).resolve()
+PYTHON_DIR = SCRIPT_PATH.parent
+CHALMERS_ROOT = SCRIPT_PATH.parents[2]
+REPO_ROOT = SCRIPT_PATH.parents[4]
+
+if str(PYTHON_DIR) not in sys.path:
+    sys.path.insert(0, str(PYTHON_DIR))
+
+import preregistered_tabletop_harness as m5_harness  # noqa: E402
+from run_chalmers_derivation_swarm import (  # noqa: E402
+    DEFAULT_WAVE1_BUNDLE_RELPATH,
+    check_lean4_module,
+    load_tar_gz_bundle,
+    parse_manifest,
+)
+
+
+def _find_lean_bin() -> str:
+    elan_lean = Path.home() / ".elan" / "bin" / ("lean.exe" if os.name == "nt" else "lean")
+    if elan_lean.is_file():
+        return str(elan_lean)
+    return "lean"
+
+
+class Review524PreflightTests(unittest.TestCase):
+    def test_01_p1_schedule_cloning_and_empty_rows_fail_closed(self) -> None:
+        # 1a. M-ORB-PAD: 8 copies of condition 0 rejected under original digest & seals
+        # and also rejected under freshly recomputed digest & seals.
+        sched_orb = m5_harness.issue_synthetic_schedule("M-ORB-PAD", block_id=101)
+        sub_orb = m5_harness._build_clean_submission(sched_orb)
+        self.assertTrue(m5_harness.verify_issued_schedule(sched_orb))
+        self.assertTrue(m5_harness.dry_run_trial_arm_gate(sched_orb, sub_orb))
+
+        first_cond = sched_orb.orb_pad_cases[0]
+        cloned_cases = (first_cond,) * len(sched_orb.rows)
+        base_row_0 = m5_harness.canonical_schedule_row_payload(sched_orb.rows[0])
+        cloned_rows_list: list[dict[str, object]] = []
+        for slot_i in range(len(sched_orb.rows)):
+            r_copy = dict(base_row_0)
+            r_copy["slot"] = slot_i
+            cloned_rows_list.append(r_copy)
+
+        sched_case_only = replace(sched_orb, orb_pad_cases=cloned_cases)
+        forged_same_digest = replace(
+            sched_orb,
+            orb_pad_cases=cloned_cases,
+            rows=tuple(cloned_rows_list),
+        )
+        sub_cloned_orig = replace(sub_orb, orb_pad_trials=cloned_cases)
+        self.assertFalse(m5_harness.verify_issued_schedule(sched_case_only))
+        self.assertFalse(m5_harness.verify_issued_schedule(forged_same_digest))
+        self.assertFalse(
+            m5_harness.dry_run_trial_arm_gate(sched_case_only, sub_cloned_orig)
+        )
+        self.assertFalse(
+            m5_harness.dry_run_trial_arm_gate(forged_same_digest, sub_cloned_orig)
+        )
+
+        rehashed_cloned = m5_harness.rebuild_schedule_with_recomputed_digest(
+            forged_same_digest
+        )
+        self.assertEqual(
+            rehashed_cloned.schedule_digest,
+            m5_harness.compute_issued_schedule_digest(rehashed_cloned),
+        )
+        sub_cloned_rehashed = replace(
+            m5_harness._build_clean_submission(rehashed_cloned),
+            orb_pad_trials=cloned_cases,
+        )
+        self.assertFalse(m5_harness.verify_issued_schedule(rehashed_cloned))
+        self.assertFalse(
+            m5_harness.dry_run_trial_arm_gate(rehashed_cloned, sub_cloned_rehashed)
+        )
+
+        # 1b. Empty schedule rows rejected across all 3 arms under both original & recomputed digests.
+        for arm, blk_id in (
+            ("M-ORB-PAD", 101),
+            ("C-RIM-FRESH", 202),
+            ("SD-04B", 303),
+        ):
+            base = m5_harness.issue_synthetic_schedule(arm, block_id=blk_id)
+            base_sub = m5_harness._build_clean_submission(base)
+            self.assertTrue(m5_harness.dry_run_trial_arm_gate(base, base_sub))
+
+            empty_rows_nonzero = replace(base, rows=())
+            empty_rows_nonzero_rehashed = (
+                m5_harness.rebuild_schedule_with_recomputed_digest(empty_rows_nonzero)
+            )
+            self.assertFalse(m5_harness.verify_issued_schedule(empty_rows_nonzero))
+            self.assertFalse(
+                m5_harness.verify_issued_schedule(empty_rows_nonzero_rehashed)
+            )
+            self.assertFalse(
+                m5_harness.dry_run_trial_arm_gate(empty_rows_nonzero, base_sub)
+            )
+            self.assertFalse(
+                m5_harness.dry_run_trial_arm_gate(empty_rows_nonzero_rehashed, base_sub)
+            )
+
+            empty_orig = replace(
+                base,
+                planned_slots=0,
+                orb_pad_cases=(),
+                rim_reference_trace=(),
+                sd04b_shift_plan=(),
+                rows=(),
+            )
+            empty_rehashed = m5_harness.rebuild_schedule_with_recomputed_digest(
+                empty_orig
+            )
+            empty_block = m5_harness.ScheduledTrialBlock(
+                issued_slots=0,
+                recorded_slots=0,
+                declared_fallbacks=base.declared_fallbacks,
+                outcomes=(),
+            )
+            empty_sub = m5_harness.TrialArmSubmission(
+                arm=base.arm,
+                declared_protocol=base.protocol_id,
+                block_id=base.block_id,
+                sealed_slots=(),
+                block=empty_block,
+                held_out_cells=base_sub.held_out_cells,
+                conditioned_cell_trials=base_sub.conditioned_cell_trials,
+                orb_pad_trials=() if arm == "M-ORB-PAD" else None,
+                rim_submitted_den=0,
+                rim_word_rows=() if arm == "C-RIM-FRESH" else None,
+                sd04b_replay_rows=() if arm == "SD-04B" else None,
+                live_trials_claimed=0,
+            )
+            self.assertFalse(m5_harness.verify_issued_schedule(empty_orig))
+            self.assertFalse(m5_harness.verify_issued_schedule(empty_rehashed))
+            self.assertFalse(m5_harness.dry_run_trial_arm_gate(empty_orig, empty_sub))
+            self.assertFalse(
+                m5_harness.dry_run_trial_arm_gate(empty_rehashed, empty_sub)
+            )
+
+    def test_02_wave1_swarm_verify_cli_resolves_bundle_without_runs_dir(self) -> None:
+        runs_dir = CHALMERS_ROOT / "runs"
+        self.assertFalse(
+            runs_dir.exists(),
+            f"Expected git-ignored {runs_dir} to be absent during clean-tree verification",
+        )
+        bundle_path = REPO_ROOT / DEFAULT_WAVE1_BUNDLE_RELPATH
+        self.assertTrue(bundle_path.is_file())
+        members = load_tar_gz_bundle(bundle_path)
+        self.assertEqual(len(members), 54)
+        for rel, raw in members.items():
+            self.assertNotIn(b"\r", raw, f"CR byte in bundle member {rel}")
+
+        expected_counts = (
+            ("experiments/chalmers/evidence/m1b_twolook_junction_swarm_receipt.json", 15),
+            ("experiments/chalmers/evidence/m2_sr_gr_holonomy_swarm_receipt.json", 21),
+            ("experiments/chalmers/evidence/m5_tabletop_seal_harness_swarm_receipt.json", 18),
+        )
+        swarm_cli = str(PYTHON_DIR / "run_chalmers_derivation_swarm.py")
+        for rcpt_rel, expected_n in expected_counts:
+            rcpt_obj = json.loads((REPO_ROOT / rcpt_rel).read_text(encoding="utf-8"))
+            rels = {
+                att[k]
+                for pkt in rcpt_obj["packets"]
+                for att in pkt["attempts"]
+                for k in ("prompt_relpath", "raw_output_relpath", "response_relpath")
+            }
+            self.assertEqual(len(rels), expected_n)
+            self.assertTrue(rels.issubset(members.keys()))
+
+            proc = subprocess.run(
+                [sys.executable, swarm_cli, "--mode", "verify", "--receipt", rcpt_rel],
+                cwd=str(REPO_ROOT),
+                capture_output=True,
+                text=True,
+                encoding="utf-8",
+                timeout=60,
+                check=False,
+            )
+            self.assertEqual(
+                proc.returncode,
+                0,
+                f"--mode verify failed on {rcpt_rel}:\n{proc.stdout}\n{proc.stderr}",
+            )
+            self.assertIn("COMPLETED verification", proc.stdout)
+
+    def test_03_m3_manifest_chalmers_core_preflight_and_um06a_split(self) -> None:
+        manifest_path = CHALMERS_ROOT / "manifests" / "m3_unified_carrier_pi_manifest.json"
+        raw_bytes = manifest_path.read_bytes()
+        self.assertNotIn(b"\r", raw_bytes)
+        campaign, specs = parse_manifest(manifest_path)
+        self.assertEqual(campaign, "m3_unified_carrier_pi")
+        self.assertEqual(len(specs), 5)
+
+        lean_specs = [s for s in specs if s.require_lean_check]
+        self.assertEqual(len(lean_specs), 4)
+        self.assertEqual(specs[0].reasoning_effort, "high")
+        self.assertEqual(specs[4].model, "gpt-5.4-mini")
+        self.assertIn("UM-06A", specs[4].prompt)
+        self.assertIn("CANDIDATE", specs[4].prompt)
+
+        for sp in lean_specs:
+            self.assertEqual(sp.allowed_imports, ("Init", "ChalmersCore"))
+            self.assertIn("UM-06A", sp.prompt)
+            self.assertIn("Chalmers.Core.EnactedCarrierPi", sp.prompt)
+            self.assertIn("DO NOT redefine EnactedCarrierPi", sp.instructions)
+
+        pkt03 = specs[2]
+        self.assertEqual(pkt03.packet_id, "03_n2_terms_drop_obstructions_fugu_max")
+        self.assertNotIn(
+            "drop_gr_connection_collapses_tidal_holonomy_to_zero", pkt03.prompt
+        )
+        self.assertIn(
+            "erase_gr_connection_loses_holonomy_and_readout_recovery", pkt03.prompt
+        )
+        self.assertIn("SD-08D", pkt03.prompt)
+
+        # Verify ledger keeps UM-06 CANDIDATE and adds UM-06A CANDIDATE
+        ledger_txt = (CHALMERS_ROOT / "paper_claim_ledger.md").read_text(encoding="utf-8")
+        self.assertRegex(
+            ledger_txt,
+            r"(?m)^\|\s*UM-06\s+<a id=\"um-06\"></a>\s*\|.*\|\s*CANDIDATE\s*\|",
+        )
+        self.assertRegex(
+            ledger_txt,
+            r"(?m)^\|\s*UM-06A\s+<a id=\"um-06a\"></a>\s*\|.*\|\s*CANDIDATE\s*\|",
+        )
+
+        # Compile test snippet importing Init + ChalmersCore against each packet's allowed_imports
+        lean_bin = _find_lean_bin()
+        probe_src = "\n".join(
+            [
+                "import Init",
+                "import ChalmersCore",
+                "",
+                "open Chalmers.Core",
+                "",
+                "theorem m3_preflight_carrier_probe (t : PiShadowTerms) (pi : EnactedCarrierPi) :",
+                "    eraseCarrierConnection piStarFlat = eraseCarrierConnection piStarTidal ∧",
+                "    projectQM t (pi.mindLocalStep false .selfAudit) = projectQM t pi := by",
+                "  exact ⟨rfl, rfl⟩",
+            ]
+        )
+        for sp in lean_specs:
+            ok, census, diag = check_lean4_module(
+                lean_source=probe_src,
+                theorem_names=("m3_preflight_carrier_probe",),
+                allowed_imports=sp.allowed_imports,
+                lean_bin=lean_bin,
+                lean_path_env=None,
+            )
+            self.assertTrue(ok, f"Preflight Lean compile failed for {sp.packet_id}: {diag}")
+            self.assertTrue(set(census["m3_preflight_carrier_probe"]).issubset({"propext"}))
+
+    def test_04_m2_erased_connection_theorem_uses_at_most_propext(self) -> None:
+        m2_lean = CHALMERS_ROOT / "lean4" / "ClosedInterferometerRegge.lean"
+        src = m2_lean.read_text(encoding="utf-8")
+        self.assertIn("theorem erased_connection_loses_holonomy_and_detector_readout_recovery", src)
+
+        lean_bin = _find_lean_bin()
+        env = dict(os.environ)
+        proc = subprocess.run(
+            [lean_bin, str(m2_lean)],
+            cwd=str(REPO_ROOT),
+            env=env,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            timeout=120,
+            check=False,
+        )
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        target = (
+            "Chalmers.ClosedInterferometerRegge."
+            "erased_connection_loses_holonomy_and_detector_readout_recovery"
+        )
+        matched_axioms: list[str] | None = None
+        for line in proc.stdout.splitlines():
+            s = line.strip()
+            if s == f"'{target}' does not depend on any axioms":
+                matched_axioms = []
+                break
+            m = re.fullmatch(
+                rf"'{re.escape(target)}'\s+depends on axioms:\s+\[([^\]]*)\]", s
+            )
+            if m:
+                matched_axioms = [a.strip() for a in m.group(1).split(",") if a.strip()]
+                break
+        self.assertIsNotNone(matched_axioms, f"Missing #print axioms line for {target}")
+        assert matched_axioms is not None
+        self.assertTrue(
+            set(matched_axioms).issubset({"propext"}),
+            f"Expected at most [propext], got {matched_axioms}",
+        )
+
+
+if __name__ == "__main__":
+    raise SystemExit(unittest.main())

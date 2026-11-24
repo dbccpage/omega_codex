@@ -8,7 +8,7 @@
   "import_closure": {
     "lean4/Computation/BinaryTMClock.lean": "c997a64b5c2b92cd1339d9827ed1b180aa667a8558eb221c1ee852bb6f1e527c",
     "lean4/Computation/CleanProjection.lean": "ef5a0a1565dcf5a8b5add303cd6851d6506634e71740def902fc7f13c06dc01e",
-    "lean4/Computation/PolyTimeClasses.lean": "b5e5ffba8d16e13b6a09e39e855f27338469f556b139afa6a572ab1c10dfd1dd",
+    "lean4/Computation/PolyTimeClasses.lean": "7469254ee23b8ff969efac6ce73c772975c510ac086f3cdf99c29a13b1dc1135",
     "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13",
     "lean4/Computation/TMClassCorrespondence.lean": "db5904d9c42dad9a351bd63203ca704663a99fe22e9637a4a4bf5a10611c0dc4",
     "lean4/Computation/TMProjection.lean": "aedfbd3a4129dc5d482eb32b52d77ec02eeb13376c97f2f271a0240d072dbe5d",

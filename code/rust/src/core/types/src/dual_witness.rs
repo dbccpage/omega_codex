@@ -7,10 +7,11 @@
 //!   authority.
 //! - `is_circulation` and `is_bounded` on that path are inherited from the exact
 //!   verifier, not recomputed here. See [`DualWitness::from_verified`].
-//! - `try_from_claimed_evaluation` enforces the finite dual-norm bound and
-//!   pairing identity for an unsealed pairing. It does not mint authority.
+//! - `try_from_claimed_evaluation` enforces the dual-norm bound and pairing
+//!   identity exactly on ℚ for an unsealed pairing. It does not mint authority.
 
 use nalgebra::DVector;
+use num_rational::BigRational;
 use num_traits::ToPrimitive;
 use engine_functional::phi1::VerifiedExactPhi1;
 use serde::{Deserialize, Serialize};
@@ -52,13 +53,7 @@ impl DualWitness {
     /// `verify_exact_certificate`, these fields become false witnesses and must
     /// be dropped with it.
     pub fn from_verified(verified: &VerifiedExactPhi1) -> Self {
-        let phi = DVector::from_iterator(
-            verified.dual_witness().len(),
-            verified
-                .dual_witness()
-                .iter()
-                .map(|v| v.to_f64().unwrap_or(f64::NAN)),
-        );
+        let phi = display_vector(verified.dual_witness());
         let dual_value = verified.value().to_f64().unwrap_or(f64::NAN);
         Self {
             phi,
@@ -68,28 +63,37 @@ impl DualWitness {
         }
     }
 
-    /// Admit a finite pairing whose dual infinity-norm is at most 1 and whose
-    /// claimed evaluation equals ⟨y, x⟩. Does not mint authority.
+    /// Admit a rational pairing whose dual infinity-norm is at most 1 and whose
+    /// claimed evaluation equals ⟨y, x⟩ exactly on ℚ. The display fields are
+    /// rounded once from the exact values. Does not mint authority.
     pub fn try_from_claimed_evaluation(
-        dual: DVector<f64>,
-        primal: DVector<f64>,
-        claimed_evaluation: f64,
+        dual: &[BigRational],
+        primal: &[BigRational],
+        claimed_evaluation: &BigRational,
     ) -> Result<Self, DualWitnessError> {
-        let computed = Phi1Functional::verify_display_dual_pairing(
-            dual.as_slice(),
-            primal.as_slice(),
-            claimed_evaluation,
-        )?;
+        let computed =
+            Phi1Functional::verify_display_dual_pairing(dual, primal, claimed_evaluation)?;
+        let dual_value = computed
+            .to_f64()
+            .filter(|value| value.is_finite())
+            .ok_or(DualWitnessError::DisplayValueOverflow)?;
         Ok(Self {
-            phi: dual,
-            dual_value: computed,
+            phi: display_vector(dual),
+            dual_value,
             is_circulation: false,
             is_bounded: true,
         })
     }
 }
 
-// Origin: code/rust/src/engine/engine_types/src/dual_witness.rs
+fn display_vector(values: &[BigRational]) -> DVector<f64> {
+    DVector::from_iterator(
+        values.len(),
+        values.iter().map(|v| v.to_f64().unwrap_or(f64::NAN)),
+    )
+}
+
+// Origin: code/rust/src/core/types/src/dual_witness.rs
 // Claim: urn:omega:crates_rs:omega-types:dual-witness:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
@@ -186,8 +190,7 @@ impl BoundaryRecord321b2f52 {
 mod tests {
     use super::*;
     use num_bigint::BigInt;
-    use num_rational::BigRational;
-    use engine_functional::phi1::{ExactPhi1Certificate, Phi1Functional};
+    use engine_functional::phi1::ExactPhi1Certificate;
 
     fn r(value: i64) -> BigRational {
         BigRational::from_integer(BigInt::from(value))
@@ -205,46 +208,52 @@ mod tests {
         }
     }
 
+    fn half(value: i64) -> BigRational {
+        BigRational::new(BigInt::from(value), BigInt::from(2))
+    }
+
     #[test]
     fn dual_norm_exceeds_unit_bound() {
-        let dual = DVector::from_vec(vec![1.5]);
-        let primal = DVector::from_vec(vec![1.0]);
         assert_eq!(
-            DualWitness::try_from_claimed_evaluation(dual, primal, 1.5).unwrap_err(),
+            DualWitness::try_from_claimed_evaluation(&[half(3)], &[r(1)], &half(3)).unwrap_err(),
             DualWitnessError::DualNormBoundViolation
         );
-        let dual_ok = DVector::from_vec(vec![1.0]);
-        let primal_ok = DVector::from_vec(vec![1.0]);
         let witness =
-            DualWitness::try_from_claimed_evaluation(dual_ok, primal_ok, 1.0).expect("unit dual");
+            DualWitness::try_from_claimed_evaluation(&[r(1)], &[r(1)], &r(1)).expect("unit dual");
         assert!(witness.is_bounded);
         assert_eq!(witness.dual_value, 1.0);
     }
 
     #[test]
     fn evaluation_pairing_mismatch_must_be_rejected() {
-        let dual = DVector::from_vec(vec![1.0, 0.0]);
-        let primal = DVector::from_vec(vec![2.0, 3.0]);
+        let dual = [r(1), r(0)];
+        let primal = [r(2), r(3)];
         assert_eq!(
-            DualWitness::try_from_claimed_evaluation(dual.clone(), primal.clone(), 0.0)
-                .unwrap_err(),
+            DualWitness::try_from_claimed_evaluation(&dual, &primal, &r(0)).unwrap_err(),
             DualWitnessError::EvaluationMismatch {
-                claimed: 0.0,
-                computed: 2.0,
+                claimed: r(0),
+                computed: r(2),
             }
         );
-        let witness = DualWitness::try_from_claimed_evaluation(dual, primal, 2.0)
+        let witness = DualWitness::try_from_claimed_evaluation(&dual, &primal, &r(2))
             .expect("claimed pairing matches ⟨y,x⟩");
         assert_eq!(witness.dual_value, 2.0);
         assert_eq!(witness.phi.len(), 2);
     }
 
     #[test]
-    fn dual_primal_length_mismatch_must_be_rejected() {
-        let dual = DVector::from_vec(vec![1.0]);
-        let primal = DVector::from_vec(vec![1.0, 0.0]);
+    fn exact_pairing_outside_display_range_is_refused() {
+        let huge = BigRational::from_integer(BigInt::from(10).pow(400));
         assert_eq!(
-            DualWitness::try_from_claimed_evaluation(dual, primal, 1.0).unwrap_err(),
+            DualWitness::try_from_claimed_evaluation(&[r(1)], &[huge.clone()], &huge).unwrap_err(),
+            DualWitnessError::DisplayValueOverflow
+        );
+    }
+
+    #[test]
+    fn dual_primal_length_mismatch_must_be_rejected() {
+        assert_eq!(
+            DualWitness::try_from_claimed_evaluation(&[r(1)], &[r(1), r(0)], &r(1)).unwrap_err(),
             DualWitnessError::DimensionMismatch
         );
     }
@@ -283,7 +292,13 @@ mod l4_boundary_tests_321b2f52 {
         assert!(zero_items.is_err());
         let zero_cap = BoundaryRecord321b2f52::try_admit(1, 0);
         assert!(zero_cap.is_err());
-        assert_eq!(BoundaryError321b2f52::EmptyAdmission.violated_invariant(), "admitted_items >= 1");
-        assert_eq!(BoundaryError321b2f52::CapacityZero.violated_invariant(), "capacity_bound >= 1");
+        assert_eq!(
+            BoundaryError321b2f52::EmptyAdmission.violated_invariant(),
+            "admitted_items >= 1"
+        );
+        assert_eq!(
+            BoundaryError321b2f52::CapacityZero.violated_invariant(),
+            "capacity_bound >= 1"
+        );
     }
 }

@@ -1,0 +1,149 @@
+{
+  "AuthorityEffect": "None",
+  "schema": "omega_codex.chalmers.witnessed_second_end_audit.v1",
+  "status": "PASS",
+  "checked_at_utc": "2026-11-23T06:22:53+00:00",
+  "generation_command": "py -3.12 experiments/chalmers/code/python/witnessed_second_end_audit.py --write-receipt experiments/chalmers/evidence/witnessed_second_end_audit_receipt.json",
+  "command": "py -3.12 experiments/chalmers/code/python/witnessed_second_end_audit.py -v",
+  "python_version": "3.12.10",
+  "arithmetic_domain": "exact_int_bool_tuple_sha256_only",
+  "zero_float_ast_verified": true,
+  "source_path": "experiments/chalmers/code/python/witnessed_second_end_audit.py",
+  "source_sha256": "13720f57f84efc8dd1f35bdfc8677b9547a84b3b572eff40fa5f1609afffa812",
+  "generation_tests_run": 6,
+  "generation_tests_passed": 6,
+  "generation_test_names": [
+    "test_01_declared_calculus_second_end_erasure_equivalence",
+    "test_02_tpair_roundtrip_and_four_pairing_laws",
+    "test_03_fnmodel_vs_bounded_query_same_output_length_charge_separation",
+    "test_04_pigeonhole_oracle_diagonalization_across_query_budgets",
+    "test_05_shared_first_end_fano_two_targets_and_swap_obstruction",
+    "test_semantic_mutants_rejected"
+  ],
+  "post_write_binding_check": {
+    "function": "verify_receipt_file",
+    "verified_target_after_write": true
+  },
+  "full_suite_replay": {
+    "command": "py -3.12 experiments/chalmers/code/python/witnessed_second_end_audit.py -v",
+    "executed_during_generation": false,
+    "total_test_count": 8,
+    "replay_only_test_count": 2,
+    "replay_only_test_names": [
+      "test_receipt_binding_when_present",
+      "test_write_receipt_custom_path_with_stale_default"
+    ],
+    "all_test_names": [
+      "test_01_declared_calculus_second_end_erasure_equivalence",
+      "test_02_tpair_roundtrip_and_four_pairing_laws",
+      "test_03_fnmodel_vs_bounded_query_same_output_length_charge_separation",
+      "test_04_pigeonhole_oracle_diagonalization_across_query_budgets",
+      "test_05_shared_first_end_fano_two_targets_and_swap_obstruction",
+      "test_receipt_binding_when_present",
+      "test_semantic_mutants_rejected",
+      "test_write_receipt_custom_path_with_stale_default"
+    ]
+  },
+  "audit_summary": {
+    "claim_id": "CS-01",
+    "lean_module": "experiments/chalmers/lean4/WitnessedSecondEndErasure.lean",
+    "shared_pairing": "tpair(x, y) = dbl(x) ++ [true, false] ++ y",
+    "shared_run_charge_rule": "exact_output_length_on_every_run",
+    "fnModel_PEqualsNP": true,
+    "bqModel_PEqualsNP": false,
+    "np_verifier_queries": 1,
+    "np_verifier_max_output_length_charge": 1,
+    "owe_51_status": "OPEN",
+    "checked_representative_programs": [
+      {
+        "program": "id",
+        "code": 0,
+        "query_budget": 0,
+        "diag_input_len": 2,
+        "candidate_second_ends": 4,
+        "queries_made": 0,
+        "output_length_charge": 2,
+        "in_L_diag": true,
+        "program_accepted": false
+      },
+      {
+        "program": "const_no",
+        "code": 1,
+        "query_budget": 0,
+        "diag_input_len": 4,
+        "candidate_second_ends": 16,
+        "queries_made": 0,
+        "output_length_charge": 0,
+        "in_L_diag": true,
+        "program_accepted": false
+      },
+      {
+        "program": "proj1",
+        "code": 2,
+        "query_budget": 0,
+        "diag_input_len": 6,
+        "candidate_second_ends": 64,
+        "queries_made": 0,
+        "output_length_charge": 3,
+        "in_L_diag": true,
+        "program_accepted": false
+      },
+      {
+        "program": "querySameLen",
+        "code": 3,
+        "query_budget": 1,
+        "diag_input_len": 9,
+        "candidate_second_ends": 512,
+        "queries_made": 0,
+        "output_length_charge": 0,
+        "in_L_diag": true,
+        "program_accepted": false
+      },
+      {
+        "program": "pmap_id",
+        "code": 4,
+        "query_budget": 0,
+        "diag_input_len": 11,
+        "candidate_second_ends": 2048,
+        "queries_made": 0,
+        "output_length_charge": 12,
+        "in_L_diag": true,
+        "program_accepted": false
+      },
+      {
+        "program": "const_false",
+        "code": 9,
+        "query_budget": 0,
+        "diag_input_len": 17,
+        "candidate_second_ends": 131072,
+        "queries_made": 0,
+        "output_length_charge": 1,
+        "in_L_diag": true,
+        "program_accepted": false
+      },
+      {
+        "program": "comp_id_id",
+        "code": 14,
+        "query_budget": 0,
+        "diag_input_len": 24,
+        "candidate_second_ends": 16777216,
+        "queries_made": 0,
+        "output_length_charge": 24,
+        "in_L_diag": true,
+        "program_accepted": false
+      }
+    ],
+    "fano_shared_first_end_summary": {
+      "occurrence_count": 2,
+      "shared_first_end": true,
+      "distinct_second_ends": true,
+      "fano_target_1_lifts_before_and_after_swap": [
+        2,
+        2
+      ],
+      "fano_target_2_deterministic_section_count": 2,
+      "fano_target_2_swap_equivariant_section_count": 0,
+      "erased_first_end_reconstructions": 0
+    }
+  }
+}

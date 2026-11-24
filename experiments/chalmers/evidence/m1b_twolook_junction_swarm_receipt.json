@@ -1,0 +1,301 @@
+{
+  "AuthorityEffect": "None",
+  "schema_version": "1.0.0",
+  "campaign": "m1b_twolook_junction",
+  "replay_isolated": false,
+  "generated_at_utc": "2026-11-23T00:41:33.591865+00:00",
+  "manifest_relpath": "experiments/chalmers/manifests/m1b_swarm_manifest.json",
+  "manifest_sha256": "7c0b741e36631deeba3da4f723874c0fd48c22003a72351fd99346bcc1ca16c3",
+  "overall_status": "COMPLETED",
+  "packet_count": 3,
+  "verified_count": 3,
+  "packets": [
+    {
+      "packet_id": "01_proposer_fugu_ultra",
+      "milestone": "M1b",
+      "role": "proposer",
+      "provider": "fugu",
+      "model": "fugu-ultra",
+      "status": "VERIFIED",
+      "final_attempt_index": 2,
+      "response_id": "resp-dcf43a4278c0",
+      "prompt_sha256": "e61f068f6a65cda23ab288e9c0eaf3441b23ed22652ee46f63cba0d6c78dc67b",
+      "raw_output_sha256": "8a14f81887b5b25430f7e6385d29451155bb78b9e3e1ef85e4f790520d777910",
+      "attempts": [
+        {
+          "attempt_index": 0,
+          "response_id": "resp-bb9bc225bee0",
+          "prompt_relpath": "experiments/chalmers/runs/m1b_twolook_junction/01_proposer_fugu_ultra/attempt_00/rendered_prompt.json",
+          "prompt_sha256": "ce34421540236dd75d0aafeb5787738d28a6f25f61c3a4d66d0f0cb974e66de9",
+          "raw_output_relpath": "experiments/chalmers/runs/m1b_twolook_junction/01_proposer_fugu_ultra/attempt_00/raw_output.txt",
+          "raw_output_sha256": "52bf3482cba57b42e730145680afee006bde3e6873408148141a40c9377431f9",
+          "response_relpath": "experiments/chalmers/runs/m1b_twolook_junction/01_proposer_fugu_ultra/attempt_00/response.json",
+          "response_sha256": "41f511c3ffd8c84780d334edf6984c4ea1113c8cb633c86e78cd59ee49a84a44",
+          "telemetry": {
+            "input_tokens": 1160,
+            "output_tokens": 17844,
+            "reasoning_tokens": 8839,
+            "orchestration_input_tokens": 31072,
+            "orchestration_output_tokens": 102985,
+            "total_tokens": 19004
+          },
+          "verification": {
+            "passed": false,
+            "checked_theorems": [
+              "fin3_no_fixed_point_free_involution",
+              "fin3_decidable_enumeration",
+              "pathFill_values",
+              "pathFill_properties",
+              "pathFill_no_equivariant",
+              "three_cycle_no_bool_splitter",
+              "four_of_separated",
+              "no_report_of_no_four",
+              "no_report_of_le_three",
+              "small_no_reports",
+              "report_image_exchange_laws",
+              "small_report_zero_counts",
+              "pair_carrier_exactly_four",
+              "pair_report_laws",
+              "pair_map_decidable_enumeration",
+              "pair_split_shape",
+              "split_return_laws",
+              "anchored_eq_return",
+              "anchored_exactly_two",
+              "split_returns_distinct",
+              "bool_split_decidable_enumeration",
+              "bool_pair_split_report_minimal_four_to_two"
+            ],
+            "axiom_census": {},
+            "zero_float_ast_ok": true,
+            "diagnostics": "C:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_j8qw5fn9\\ProposalProbe.lean:38:2: error(lean.synthInstanceFailed): failed to synthesize instance of type class\n  Decidable (∀ (a b : Bool), P (a, b))\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_j8qw5fn9\\ProposalProbe.lean:208:2: error: Tactic `decide` failed for proposition\n  Fin3MapCounts\nbecause its `Decidable` instance\n  instDecidableAnd\ndid not reduce to `isTrue` or `isFalse`.\n\nAfter unfolding the instances `decEq`, `instDecidableAnd`, `instDecidableEqFin`, `instDecidableEqNat`, `instDecidableNot`, `m1bDecEquivariant`, `m1bDecForallFin3`, `m1bDecForallPole`, and `Nat.decEq`, reduction got stuck at the `Decidable` instance\n  match h : (countWhere fin3Maps fun e => EndExchangeEquivariant e pathFill).beq 0 with\n  | true => isTrue ⋯\n  | false => isFalse ⋯\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_j8qw5fn9\\ProposalProbe.lean:250:39: error: Application type mismatch: The argument\n  e\nhas type\n  embed3 h x = embed3 h y\nbut is expected to have type\n  x = y\nin the application\n  congrArg Fin.val e\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_j8qw5fn9\\ProposalProbe.lean:312:2: error: Tactic `decide` failed for proposition\n  SmallReportCounts\nbecause its `Decidable` instance\n  instDecidableAnd\ndid not reduce to `isTrue` or `isFalse`.\n\nAfter unfolding the instances `decEq`, `instDecidableAnd`, `instDecidableEqBool`, `instDecidableEqFin`, `instDecidableEqNat`, `instDecidableNot`, `m1bDecEquivariant`, `m1bDecForallBool`, `m1bDecForallPole`, `m1bDecLocallyDistinct`, `Bool.decEq`, and `Nat.decEq`, reduction got stuck at the `Decidable` instance\n  match h : (reportCount fin2Maps fin2Values).beq 0 with\n  | true => isTrue ⋯\n  | false => isFalse ⋯\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_j8qw5fn9\\ProposalProbe.lean:342:2: error: Tactic `decide` failed for proposition\n  GoodReport pairExch pairSplit ∧ PairBijective pairSplit ∧ PairExchFpfInvolution\nbecause its `Decidable` instance\n  instDecidableAnd\ndid not reduce to `isTrue` or `isFalse`.\n\nAfter unfolding the instances `decEq`, `instDecidableAnd`, `instDecidableEqBool`, `instDecidableEqProd`, `instDecidableNot`, `m1bDecEquivariant`, `m1bDecForallBool`, `m1bDecForallPole`, `m1bDecLocallyDistinct`, and `Bool.decEq`, reduction got stuck at the `Decidable` instance\n  sorry\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_j8qw5fn9\\ProposalProbe.lean:351:2: error(lean.synthInstanceFailed): failed to synthesize instance of type class\n  DecidablePred (EndExchangeEquivariant pairExch)\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_j8qw5fn9\\ProposalProbe.lean:352:2: error(lean.synthInstanceFailed): failed to synthesize instance of type class\n  DecidablePred fun s => EndExchangeEquivariant pairExch s ∧ PairBijective s ∧ ¬Touch s\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_j8qw5fn9\\ProposalProbe.lean:354:2: error(lean.synthInstanceFailed): failed to synthesize instance of type class\n  DecidablePred fun s => EndExchangeEquivariant pairExch s ∧ PairFourToTwo s ∧ Touch s\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_j8qw5fn9\\ProposalProbe.lean:356:2: error(lean.synthInstanceFailed): failed to synthesize instance of type class\n  DecidablePred fun s => EndExchangeEquivariant pairExch s ∧ PairShape s\n\nHint: "
+          }
+        },
+        {
+          "attempt_index": 1,
+          "response_id": "resp-5186fa6b0b90",
+          "prompt_relpath": "experiments/chalmers/runs/m1b_twolook_junction/01_proposer_fugu_ultra/attempt_01/rendered_prompt.json",
+          "prompt_sha256": "0aec12e55756aee5b4b69cf09d02686f7b0343897ecf48973dc0c06b17934650",
+          "raw_output_relpath": "experiments/chalmers/runs/m1b_twolook_junction/01_proposer_fugu_ultra/attempt_01/raw_output.txt",
+          "raw_output_sha256": "9c3fdf7db1377896cd2e8c10e4d4eddc14fb89faeb6fb583d0e93e4c6385b86f",
+          "response_relpath": "experiments/chalmers/runs/m1b_twolook_junction/01_proposer_fugu_ultra/attempt_01/response.json",
+          "response_sha256": "5f5670e1581612b9b99822c46dcb8c21d716e8fb3a8e56ee12317a1a9fee01c7",
+          "telemetry": {
+            "input_tokens": 4240,
+            "output_tokens": 13165,
+            "reasoning_tokens": 4612,
+            "orchestration_input_tokens": 43347,
+            "orchestration_output_tokens": 89842,
+            "total_tokens": 17405
+          },
+          "verification": {
+            "passed": false,
+            "checked_theorems": [
+              "triple_table_repr",
+              "pole_table_repr",
+              "fin3_no_fixed_point_free_involution",
+              "fin3_map_counts",
+              "embed3_inj",
+              "no_small_separated",
+              "no_small_good_report",
+              "small_report_counts",
+              "pair_report_witness",
+              "pair_map_counts",
+              "anchored_bool_exactly_two",
+              "return_bit_classification",
+              "split_return_injective",
+              "split_return_properties",
+              "bool_pair_split_report_minimal_four_to_two"
+            ],
+            "axiom_census": {},
+            "zero_float_ast_ok": true,
+            "diagnostics": "C:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_nbjbkocf\\ProposalProbe.lean:205:2: error: failed to synthesize\n  Decidable (All3 fun a => All3 fun b => All3 fun c => ¬(Fin3Inv (tripleTable a b c) ∧ Fin3Fpf (tripleTable a b c)))\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_nbjbkocf\\ProposalProbe.lean:209:33: error: Function expected at\n  e x\nbut this term has type\n  Fin 3\n\nNote: Expected a function because this term is being applied to the argument\n  x\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_nbjbkocf\\ProposalProbe.lean:253:2: error: failed to synthesize\n  Decidable (All3 fun a => All3 fun b => All3 fun c => All3 fun d => ¬FourDistinct a b c d)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_nbjbkocf\\ProposalProbe.lean:282:48: error: unexpected token '⟩'; expected ')'\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_nbjbkocf\\ProposalProbe.lean:282:21: error: Application type mismatch: The argument\n  true\nhas type\n  Bool\nof sort `Type` but is expected to have type\n  Touch fill\nof sort `Prop` in the application\n  hs.right true\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_nbjbkocf\\ProposalProbe.lean:282:47: error(lean.unknownIdentifier): Unknown identifier `e`\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_nbjbkocf\\ProposalProbe.lean:282:6: error: Application type mismatch: The argument\n  (?m.68, false, ?m.74)\nhas type\n  ?m.63 × Bool × ?m.70\nof sort `Type (max ?u.27 ?u.29)` but is expected to have type\n  embed3 h (fill (false, true)) ≠ embed3 h (fill (true, false)) ∧\n    embed3 h (fill (false, true)) ≠ embed3 h (fill (true, true))\nof sort `Prop` in the application\n  ⟨fun e => hs.right (Exists.intro false (Exists.intro true (embed3_inj h e))), (?m.68, false, ?m.74)⟩\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_nbjbkocf\\ProposalProbe.lean:351:16: error(lean.synthInstanceFailed): failed to synthesize instance of type class\n  Decidable (pairExch (pairExch x✝) = x✝)\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_nbjbkocf\\ProposalProbe.lean:353:16: error(lean.synthInstanceFailed): failed to synthesize instance of type class\n  Decidable (pairExch x✝ ≠ x✝)\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_nbjbkocf\\ProposalProbe.lean:358:2: error: Tactic `decide` failed for proposition\n  GoodReport pairExch pairSplit ∧ PairBijective pairSplit ∧ PairExchParity\nbecause its `Decidable` instance\n  instDecidableAnd\ndid not reduce to `isTrue` or `isFalse`.\n\nAfter unfolding the instances `decAndM`, `decEq`, `decEquivariant`, `decExistsBool`, `decExistsPole`, `decForallBool`, `decForallPole`, `decGoodReport`, `decImpM`, `decLocal`, `decNotM`, `decPairBijective`, `decPairExchParity`, `decTouch`, `instDecidableAnd`, `instDecidableEqBool`, `instDecidableEqProd`, `instDecidableNot`, `poleDecEq`, `Bool.decEq`, and `poleDecEq._aux_1`, reduction got stuck at the `Decidable` instance\n  sorry\n'triple_table_repr' depends on axioms: [propext, Quot.sound]\n'pole_table_repr' depends on axioms: [Quot.sound]\n'fin3_no_fixed_point_free_involution' depends on axioms: [propext, sorryAx, Quot.sound]\n'fin3_map_counts' depends on axioms: [propext]\n'embed3_inj' does not depend on any axioms\n'no_small_separated' depends on axioms: [sorryAx]\n'no_small_good_report' depends on axioms: [sorryAx]\n'small_report_counts' depends on axioms: [propext]\n'pair_report_wi"
+          }
+        },
+        {
+          "attempt_index": 2,
+          "response_id": "resp-dcf43a4278c0",
+          "prompt_relpath": "experiments/chalmers/runs/m1b_twolook_junction/01_proposer_fugu_ultra/attempt_02/rendered_prompt.json",
+          "prompt_sha256": "e61f068f6a65cda23ab288e9c0eaf3441b23ed22652ee46f63cba0d6c78dc67b",
+          "raw_output_relpath": "experiments/chalmers/runs/m1b_twolook_junction/01_proposer_fugu_ultra/attempt_02/raw_output.txt",
+          "raw_output_sha256": "8a14f81887b5b25430f7e6385d29451155bb78b9e3e1ef85e4f790520d777910",
+          "response_relpath": "experiments/chalmers/runs/m1b_twolook_junction/01_proposer_fugu_ultra/attempt_02/response.json",
+          "response_sha256": "da8d903630d799516c1e14adf6b6a717379266f94b95654724d1988263ee1636",
+          "telemetry": {
+            "input_tokens": 7349,
+            "output_tokens": 13568,
+            "reasoning_tokens": 6214,
+            "orchestration_input_tokens": 65281,
+            "orchestration_output_tokens": 104402,
+            "total_tokens": 20917
+          },
+          "verification": {
+            "passed": true,
+            "checked_theorems": [
+              "fin3_no_fixed_point_free_involution",
+              "bool_pair_split_report_minimal_four_to_two",
+              "fin3_involution_parity_bundle",
+              "pathFill_not_equivariant",
+              "fin3_table_no_fpf_involution",
+              "pathFill_table_not_equivariant",
+              "tbl3_repr",
+              "four_to_two_classification",
+              "two_splitters_distinct",
+              "bool_split_not_disjoint"
+            ],
+            "axiom_census": {
+              "bool_pair_split_report_minimal_four_to_two": [
+                "propext"
+              ],
+              "bool_split_not_disjoint": [],
+              "fin3_involution_parity_bundle": [
+                "propext"
+              ],
+              "fin3_no_fixed_point_free_involution": [
+                "propext"
+              ],
+              "fin3_table_no_fpf_involution": [
+                "propext"
+              ],
+              "four_to_two_classification": [],
+              "pathFill_not_equivariant": [
+                "propext"
+              ],
+              "pathFill_table_not_equivariant": [
+                "propext"
+              ],
+              "tbl3_repr": [
+                "propext"
+              ],
+              "two_splitters_distinct": []
+            },
+            "zero_float_ast_ok": true,
+            "diagnostics": "OK"
+          }
+        }
+      ]
+    },
+    {
+      "packet_id": "02_opponent_openai_frontier",
+      "milestone": "M1b",
+      "role": "opponent",
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "status": "VERIFIED",
+      "final_attempt_index": 0,
+      "response_id": "resp_0653c1f71726b015016b037f8c3e1087d283f938893c3abbaf",
+      "prompt_sha256": "29f054a1305648b9cfab21ddfeb1deace4b9ce69379343db3fb1b34f216cf80c",
+      "raw_output_sha256": "5c4d603a0d60cd9564a7fc1f21469e4a16c4de7a3c557617d467622c1a71fa12",
+      "attempts": [
+        {
+          "attempt_index": 0,
+          "response_id": "resp_0653c1f71726b015016b037f8c3e1087d283f938893c3abbaf",
+          "prompt_relpath": "experiments/chalmers/runs/m1b_twolook_junction/02_opponent_openai_frontier/attempt_00/rendered_prompt.json",
+          "prompt_sha256": "29f054a1305648b9cfab21ddfeb1deace4b9ce69379343db3fb1b34f216cf80c",
+          "raw_output_relpath": "experiments/chalmers/runs/m1b_twolook_junction/02_opponent_openai_frontier/attempt_00/raw_output.txt",
+          "raw_output_sha256": "5c4d603a0d60cd9564a7fc1f21469e4a16c4de7a3c557617d467622c1a71fa12",
+          "response_relpath": "experiments/chalmers/runs/m1b_twolook_junction/02_opponent_openai_frontier/attempt_00/response.json",
+          "response_sha256": "c0f38a5cfddfd62d8666ece1f30c56b4f18cc89c141f296793cc73808b8598b8",
+          "telemetry": {
+            "input_tokens": 848,
+            "output_tokens": 11978,
+            "reasoning_tokens": 5761,
+            "orchestration_input_tokens": 0,
+            "orchestration_output_tokens": 0,
+            "total_tokens": 12826
+          },
+          "verification": {
+            "passed": true,
+            "checked_theorems": [
+              "path_fresh_readings_equal",
+              "fixed_verdict_junction_obstruction",
+              "rim_balanced_score_exact",
+              "continuing_correction_homeostat_separation",
+              "gate_blind_static_cap",
+              "gate_two_probes_sync",
+              "distinct_absorbing_halt_targets",
+              "halt_target_is_absorbing",
+              "audit_tracks_regime",
+              "rim_recoil_not_revision",
+              "rim_live_occluded_contrast",
+              "two_look_junction_dark_copy_product_invariant",
+              "rim_lexical_dark_copy",
+              "correction_self_audit_dark_copy",
+              "audit_switch_trace",
+              "bit_coupled_readout_breaks_parity"
+            ],
+            "axiom_census": {
+              "audit_switch_trace": [],
+              "audit_tracks_regime": [],
+              "bit_coupled_readout_breaks_parity": [],
+              "continuing_correction_homeostat_separation": [],
+              "correction_self_audit_dark_copy": [],
+              "distinct_absorbing_halt_targets": [],
+              "fixed_verdict_junction_obstruction": [
+                "propext",
+                "Quot.sound"
+              ],
+              "gate_blind_static_cap": [],
+              "gate_two_probes_sync": [],
+              "halt_target_is_absorbing": [],
+              "path_fresh_readings_equal": [
+                "propext",
+                "Quot.sound"
+              ],
+              "rim_balanced_score_exact": [
+                "propext",
+                "Quot.sound"
+              ],
+              "rim_lexical_dark_copy": [],
+              "rim_live_occluded_contrast": [
+                "propext"
+              ],
+              "rim_recoil_not_revision": [],
+              "two_look_junction_dark_copy_product_invariant": []
+            },
+            "zero_float_ast_ok": true,
+            "diagnostics": "OK"
+          }
+        }
+      ]
+    },
+    {
+      "packet_id": "03_hygiene_gpt54_mini",
+      "milestone": "M1b",
+      "role": "hygiene",
+      "provider": "openai",
+      "model": "gpt-5.4-mini",
+      "status": "VERIFIED",
+      "final_attempt_index": 0,
+      "response_id": "resp_0b739c91049f0ab7016b037f8c3e5887d2b90539df282f845b",
+      "prompt_sha256": "eaaa327a3240ebc4055a93ca8bd0fc028ee520f62ee671cff5aa53a856f2fa45",
+      "raw_output_sha256": "1e2473ab675be566268604d533577db8c434f62e8d5652dc4848d1346d5e8edc",
+      "attempts": [
+        {
+          "attempt_index": 0,
+          "response_id": "resp_0b739c91049f0ab7016b037f8c3e5887d2b90539df282f845b",
+          "prompt_relpath": "experiments/chalmers/runs/m1b_twolook_junction/03_hygiene_gpt54_mini/attempt_00/rendered_prompt.json",
+          "prompt_sha256": "eaaa327a3240ebc4055a93ca8bd0fc028ee520f62ee671cff5aa53a856f2fa45",
+          "raw_output_relpath": "experiments/chalmers/runs/m1b_twolook_junction/03_hygiene_gpt54_mini/attempt_00/raw_output.txt",
+          "raw_output_sha256": "1e2473ab675be566268604d533577db8c434f62e8d5652dc4848d1346d5e8edc",
+          "response_relpath": "experiments/chalmers/runs/m1b_twolook_junction/03_hygiene_gpt54_mini/attempt_00/response.json",
+          "response_sha256": "886110ab4f12b8d47942babd82584fda72de81ad311e200baa5b2059877527d1",
+          "telemetry": {
+            "input_tokens": 552,
+            "output_tokens": 804,
+            "reasoning_tokens": 225,
+            "orchestration_input_tokens": 0,
+            "orchestration_output_tokens": 0,
+            "total_tokens": 1356
+          },
+          "verification": {
+            "passed": true,
+            "checked_theorems": [],
+            "axiom_census": {},
+            "zero_float_ast_ok": true,
+            "diagnostics": "SCHEMA_AND_AST_OK"
+          }
+        }
+      ]
+    }
+  ]
+}

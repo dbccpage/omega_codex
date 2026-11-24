@@ -1,0 +1,53 @@
+{
+  "authority_effect": "None",
+  "carrier_candidates": {
+    "candidates": [
+      "AIT-DTM0",
+      "AIT-PACKET4",
+      "PO-022",
+      "PO-023"
+    ],
+    "scaffold_ceiling_check": "not_rerunnable_po022_po023_sources_not_recovered",
+    "unresolved_evidence": [
+      "coda_university/coda_research/projection_obstruction/022_finite_presentation_calculus_for_computation/finite_presentation_calculus_for_computation.md",
+      "coda_university/coda_research/projection_obstruction/023_halting_as_a_non_faithful_quotient/halting_as_a_non_faithful_quotient.md",
+      "lean4/coda_research/projection_obstruction/022_finite_presentation_calculus_for_computation/finite_presentation_calculus_for_computation.lean",
+      "lean4/coda_research/projection_obstruction/023_halting_as_a_non_faithful_quotient/halting_as_a_non_faithful_quotient.lean",
+      "lean4/genx/lakefile.lean"
+    ]
+  },
+  "packet": {
+    "authority_effect": "None",
+    "evaluation": {
+      "clean_terminal_preserved": true,
+      "control_only_authorization": "open_due_to_inadequate_report",
+      "control_only_counterexample": {
+        "first": "haltedBlank",
+        "report": "stay",
+        "second": "haltedMarked"
+      },
+      "control_only_report_adequate": false,
+      "full_report_adequate": true,
+      "marked_countertraces": [
+        {
+          "source": "runningMarked",
+          "successor": "runningBlank"
+        },
+        {
+          "source": "haltedMarked",
+          "successor": "haltedBlank"
+        }
+      ],
+      "source_claimed_pass_used": false
+    },
+    "formal_replay": "pass",
+    "packet_id": "AIT-G3-FINITE-TRANSITION-REPLAY-V4",
+    "schema_version": "coda.authorization_incompleteness.replay-packet.v1",
+    "source_claimed_pass": true,
+    "source_claimed_pass_used": false,
+    "terminal": "open",
+    "verification_status": "verified"
+  },
+  "elan_version": "elan 4.1.2 (58e8d545e 2025-05-26)",
+  "formal_replay_toolchain": "leanprover/lean4:v4.35.0"
+}

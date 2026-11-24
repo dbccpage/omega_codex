@@ -953,7 +953,20 @@ roots = [
   "Computation.CertificateVerifier",
   "Computation.R7NativeBoundary",
   "Computation.R7DisjointInterchange",
-  "Computation.PhiOneDichotomyFixtures"
+  "Computation.PhiOneDichotomyFixtures",
+  "Computation.WitnessedDifferenceErasure",
+  "Computation.DifferencePatchAlgebra",
+  "Computation.LocalReplacementObstructions",
+  "Computation.ErasureCountingAndBarriers",
+  "Computation.CostModelIndependence",
+  "Computation.ParsimoniousPatchAlgebra",
+  "Computation.FanoRetractionAndMatchgates",
+  "Computation.ReplacementCostAndReversalBarrier",
+  "Computation.WitnessedOccurrenceCost",
+  "Computation.LinearMachineCompiler",
+  "Computation.OracleTapeBGS",
+  "Computation.CountDerivLowerBounds",
+  "Computation.ExplicitExpanderFamily"
 ]
 
 # LGGR/PFP/CW integration wave C (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
@@ -1144,6 +1157,8 @@ srcDir = "lean4"
 roots = [
   "PhaseKernels.QuadraticMassKeeping",
   "PhaseKernels.GaussNorm",
+  "PhaseKernels.FiniteFieldGaussNorm",
+  "PhaseKernels.PrimeGaussSignLaw",
   "PhaseKernels.QuadraticCycle",
   "PhaseKernels.RootOrderForced",
   "PhaseKernels.RootOrderAllModuli",

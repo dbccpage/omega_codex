@@ -391,6 +391,14 @@ fn canonical_rational(value: &Value, infinity: bool) -> Check<Option<BigRational
     Ok(Some(result))
 }
 
+/// Parse a price written as a canonical rational string (`p` or `p/q`, reduced,
+/// no sign, no decimal point or exponent), the form `rational_text` writes.
+/// Host adapters use this so a price never passes through a float.
+pub fn parse_canonical_rational(text: &str) -> Result<BigRational, String> {
+    canonical_rational(&Value::String(text.to_string()), false)?
+        .ok_or_else(|| "certificate costs require canonical rational strings".to_string())
+}
+
 fn exact_int(value: &Value) -> Option<u64> {
     if value.is_boolean() {
         return None;
