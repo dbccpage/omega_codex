@@ -1,0 +1,5 @@
+node_modules/
+dist/
+public/preview/
+.env
+.env.local
