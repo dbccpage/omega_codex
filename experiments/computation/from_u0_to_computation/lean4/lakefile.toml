@@ -11,5 +11,6 @@ roots = [
   "FromU0ToComputation.AlgorithmicComplexity",
   "FromU0ToComputation.CombinatorAndReversibleBasis",
   "FromU0ToComputation.QuantumCircuitBridge",
-  "FromU0ToComputation.AlgebrizationQueryEvasion"
+  "FromU0ToComputation.AlgebrizationQueryEvasion",
+  "FromU0ToComputation.CyclotomicQFT"
 ]

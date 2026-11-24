@@ -1,5 +1,14 @@
 # Paper Change Log: From U0 to Computation
 
+## v0.6 — 2026-11-24 (Finite Cyclotomic QFT Slice in Core Lean 4.33.0)
+
+- **New core Lean 4.33.0 module (`FromU0ToComputation.CyclotomicQFT`, `1,509` lines, `64` public theorems, `24` zero-axiom `[]`, `15` `["propext"]`, `25` `["Quot.sound", "propext"]`, zero `Classical.choice`, zero `sorryAx`, zero Mathlib):**
+  - Inspired by `google-deepmind/formal-quantum-computation` (`Algorithms/QFT/{States,Operators,QFT,Verification}.lean`, commit `489edc7039aa`, `Apache-2.0`), independently reconstructed the exact finite algebraic core of the Quantum Fourier Transform without Mathlib `Real`/`Complex`.
+  - Formalized `CyclotomicRing R N` with honest left-cancellation (`prim_cancel`), arbitrary-$N$ `geom_sum_omega_zero`, `dft_symmetric` (`[]`), `dft_scaled_unitary_left`/`right`, `dft_innerProd_scaled`, `dft_parseval`, arbitrary-$N = r \cdot m$ Shor period-finding comb (`dft_period_comb_peak`, `dft_period_comb_cancel`), and arbitrary-$n$-qubit product-state factorization (`qft_product_state_factorization`).
+  - Instantiated `Int` (`N = 2`, `qft1_eq_hadamard`), `GI = Z[i]` (`N = 4`, `qft2_circuit_eq_dft`, `qft2_circuit_scaled_unitary`), and `Z8 = Z[zeta_8]` (`N = 8`, zero-axiom `sqrt2Z8_sq` `[]`, `qft3_circuit_eq_dft` across all `64` entries via `matMul_diag_left`/`matMul_perm_left`, `qft3_circuit_scaled_unitary`).
+  - Verified zero-axiom `non_primitive_root_breaks_unitarity` (`[]`), `[Quot.sound, propext]` negative controls `qft3_without_swap_ne_dft` and `qft3_without_ct_ne_dft` (connecting 3-qubit QFT to `CheapPhases.EighthTurnBoundary` / `DER-9824`), and concrete `N = 8, r = 2, s = 1` comb spectrum (`qft3_period2_comb_offset1_spectrum`).
+- **Updated audit, manuscript, ledger, README, and external catalog:** Re-audited `evidence/lean_axiom_audit.json` across all `7` modules (`345` public theorems, `85` zero-axiom `[]`, `91` `["propext"]`, `3` `["Quot.sound"]`, `166` `["Quot.sound", "propext"]`, `NC1`/`NC2` passing, `all_clean: true`); added `paper.md` §4.7 and updated Domain 6 / counts, added `U0C-39` and updated `U0C-24`/`U0C-33` in `paper_claim_ledger.md`, updated `README.md`, and marked the cyclotomic QFT blueprint completed in `atlas/external_lean_sources.md`.
+
 ## v0.5 — 2026-11-24 (External Lean 4 / Rust Catalog, Separately Manifested `pequalnp.com` Receipt, Constructive Algebrization Query Evasion, and Review Remediations)
 
 - **Living external sources catalog (`atlas/external_lean_sources.md`):** Added a repository-wide catalog of verified external Lean 4 and Rust repositories with pinned blueprint commits (`brilliant-hq/pequalnp-proofs` `2b6fa22c8415`, `google-deepmind/formal-quantum-computation` `489edc7039aa`), verified SPDX licenses (correcting `c-cube/batsat` to `MIT`, qualifying `rust-or/good_lp` `coin_cbc` vs `microlp`, noting core `grind` in pinned Lean `v4.33.0`), Track A vs. Track B intake policy, and direct DAG mappings.
