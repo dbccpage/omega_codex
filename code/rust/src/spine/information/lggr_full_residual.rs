@@ -373,7 +373,7 @@ mod tests {
                 "env",
                 "lean",
                 "--run",
-                "lean4/DerivationSources/09_information/der_9103/evidence/D3SignedOracle.lean",
+                "lean4/DerivationSources/N09Information/Der9103/Evidence/D3SignedOracle.lean",
             ])
             .current_dir(root)
             .output()
@@ -586,7 +586,7 @@ mod tests {
                 "env",
                 "lean",
                 "--run",
-                "lean4/DerivationSources/09_information/der_9103/evidence/D3Oracle.lean",
+                "lean4/DerivationSources/N09Information/Der9103/Evidence/D3Oracle.lean",
             ])
             .current_dir(&root)
             .output()

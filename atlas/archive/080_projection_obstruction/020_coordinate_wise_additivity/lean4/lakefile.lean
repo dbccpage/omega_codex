@@ -13,7 +13,7 @@ require mathlib from git
 lean_lib «PaperGS003» where
   srcDir := "."
   roots := #[
-    `primitive_difference,
+    `PrimitiveDifference,
     `gs003_core,
     `gs003_coordinate_l1,
     `gs003_su2_curvature,

@@ -1,7 +1,11 @@
-//! Sandboxed execution seam for the Symbol Game (U09).
+//! Fail-closed process isolation seam for the Symbol Game (U09).
 //!
 //! AuthorityEffect: None.
-//! Enforces OS process boundaries, Job Objects (Windows) and resource limits.
+//! Refuses execution via `SandboxOutcome::IsolationUnavailable` on both POSIX
+//! and Windows until full OS security isolation (restricted token/AppContainer,
+//! filesystem ACL policy, handle restrictions, and network isolation) is
+//! implemented. Job Objects alone do not isolate untrusted candidate code from
+//! host user authority.
 
 use serde::{Deserialize, Serialize};
 use std::collections::HashMap;

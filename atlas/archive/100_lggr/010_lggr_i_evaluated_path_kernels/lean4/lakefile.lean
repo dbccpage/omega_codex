@@ -9,7 +9,7 @@ package «LGGR» where
 lean_lib «LGGR» where
   srcDir := "."
   roots := #[
-    `primitive_difference,
+    `PrimitiveDifference,
     `«01_local_green_counterexample»,
     `«02_delta_partition»,
     `«03_kernel_composition»,
@@ -35,5 +35,5 @@ lean_lib «LGGR» where
     `«21_carrier_kernel_quotient»,
     `«22_detector_adequacy»,
     `core,
-    `lggr_i_evaluated_path_kernels
+    `LggrIEvaluatedPathKernels
   ]

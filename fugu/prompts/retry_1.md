@@ -1,2 +1,0 @@
-Can one measurement serve three comparisons?
-A source picks one of three pairs of qutrit states, then chooses its sign fairly. You learn which pair it picked after performing one fixed POVM. The first two pairs are \((|0\rangle\pm|1\rangle)/\sqrt2\) and \((|1\rangle\pm|2\rangle)/\sqrt2\). Your measurement must recover the sign perfectly for both. For the third pair, \((|e\rangle\pm2|1\rangle)/\sqrt5\), where \(|e\rangle=(|0\rangle+|2\rangle)/\sqrt2\), what is the largest sign-recovery probability? Give an attaining POVM and a matching bound in ten lines.

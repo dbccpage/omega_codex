@@ -56408,7 +56408,7 @@
         "role": "Formal Soundness and Mathematical Prose",
         "soundness_critique": "The historical obligation links to DER-10002 and DER-10008 and the corresponding Lean receipt.",
         "prose_vs_code": "A checked result supplies the evidence on the extends_to link from DER-10002 and DER-10008 to OWE-3387.",
-        "boundaries_and_assumptions": "Discharged by DER-10002 and DER-10008. Recovered claim (medium value): Circulation on the 3-cycle is invariant under all potential repairs, so a defect with nonzero circulation cannot be repaired to zero (non_exact_circulation_unrepairable). Read in lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), circulation_invariant_under_repairs, non_exact_circulation_unrepairable. A check exists (normal_forms/BQNF.lean:non_exact_circulation_unrepairable) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed."
+        "boundaries_and_assumptions": "Discharged by DER-10002 and DER-10008. Recovered claim (medium value): Circulation on the 3-cycle is invariant under all potential repairs, so a defect with nonzero circulation cannot be repaired to zero (non_exact_circulation_unrepairable). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/NormalForms/BQNF.lean (sha256 655384d08220), circulation_invariant_under_repairs, non_exact_circulation_unrepairable. A check exists (normal_forms/BQNF.lean:non_exact_circulation_unrepairable) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed."
       },
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
@@ -56458,7 +56458,7 @@
         "role": "Formal Soundness and Mathematical Prose",
         "soundness_critique": "The historical obligation links to DER-10010 and the corresponding Lean receipt.",
         "prose_vs_code": "A checked result supplies the evidence on the extends_to link from DER-10010 to OWE-3388.",
-        "boundaries_and_assumptions": "Discharged by DER-10010. Recovered claim (medium value): The (SUM,COUNT) extension separates these fibres and supports sound insert, update and delete; deleting from an empty (SUM,COUNT) is refused. Read in lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), extended_representation_separates_fibers, extended_*_sound, empty_sum_count_delete_is_refused. A check exists (normal_forms/BQNF.lean:extended_representation_separates_fibers) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed."
+        "boundaries_and_assumptions": "Discharged by DER-10010. Recovered claim (medium value): The (SUM,COUNT) extension separates these fibres and supports sound insert, update and delete; deleting from an empty (SUM,COUNT) is refused. Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/NormalForms/BQNF.lean (sha256 655384d08220), extended_representation_separates_fibers, extended_*_sound, empty_sum_count_delete_is_refused. A check exists (normal_forms/BQNF.lean:extended_representation_separates_fibers) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed."
       },
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
@@ -56508,7 +56508,7 @@
         "role": "Formal Soundness and Mathematical Prose",
         "soundness_critique": "The historical obligation links to DER-10009 and the corresponding Lean receipt.",
         "prose_vs_code": "A checked result supplies the evidence on the extends_to link from DER-10009 to OWE-3389.",
-        "boundaries_and_assumptions": "Discharged by DER-10009. Recovered claim (medium value): Histories {1,5} and {2,3,4} share mean 3 but after inserting 9 have means 5 and 9/2, so no update rule on (mean, inserted value) is sound (report_insufficiency_scalar_mean). Read in lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), report_insufficiency_scalar_mean, updated_means_distinct. A check exists (normal_forms/BQNF.lean:report_insufficiency_scalar_mean) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed."
+        "boundaries_and_assumptions": "Discharged by DER-10009. Recovered claim (medium value): Histories {1,5} and {2,3,4} share mean 3 but after inserting 9 have means 5 and 9/2, so no update rule on (mean, inserted value) is sound (report_insufficiency_scalar_mean). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/NormalForms/BQNF.lean (sha256 655384d08220), report_insufficiency_scalar_mean, updated_means_distinct. A check exists (normal_forms/BQNF.lean:report_insufficiency_scalar_mean) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed."
       },
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
@@ -101031,7 +101031,7 @@
         "role": "Formal Soundness and Mathematical Prose",
         "soundness_critique": "The historical obligation links to DER-10007 and the corresponding Lean receipt.",
         "prose_vs_code": "A checked result supplies the evidence on the extends_to link from DER-10007 to OWE-4546.",
-        "boundaries_and_assumptions": "Discharged by DER-10007. Recovered claim (low value): On the triangle, d1 d0 = 0 (d1_d0_cancellation); potential repairs compose, have identity and preserve d1 (repair_composition, repair_identity, repair_preserves_d1). Read in lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), d1_d0_cancellation, repair_*. A check exists (normal_forms/BQNF.lean:d1_d0_cancellation) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed."
+        "boundaries_and_assumptions": "Discharged by DER-10007. Recovered claim (low value): On the triangle, d1 d0 = 0 (d1_d0_cancellation); potential repairs compose, have identity and preserve d1 (repair_composition, repair_identity, repair_preserves_d1). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/NormalForms/BQNF.lean (sha256 655384d08220), d1_d0_cancellation, repair_*. A check exists (normal_forms/BQNF.lean:d1_d0_cancellation) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed."
       },
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
@@ -101081,7 +101081,7 @@
         "role": "Formal Soundness and Mathematical Prose",
         "soundness_critique": "The historical obligation links to DER-10011 and the corresponding Lean receipt.",
         "prose_vs_code": "A checked result supplies the evidence on the extends_to link from DER-10011 to OWE-4547.",
-        "boundaries_and_assumptions": "Discharged by DER-10011. Recovered claim (low value): A balanced edge defect has zero circulation yet is not cancelled by the zero potential (exact zero circulation is not the zero potential). Read in lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), exact_zero_circulation_is_not_the_zero_potential, zero_potential_does_not_cancel_balanced_defect. A check exists (normal_forms/BQNF.lean:zero_potential_does_not_cancel_balanced_defect) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed."
+        "boundaries_and_assumptions": "Discharged by DER-10011. Recovered claim (low value): A balanced edge defect has zero circulation yet is not cancelled by the zero potential (exact zero circulation is not the zero potential). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/NormalForms/BQNF.lean (sha256 655384d08220), exact_zero_circulation_is_not_the_zero_potential, zero_potential_does_not_cancel_balanced_defect. A check exists (normal_forms/BQNF.lean:zero_potential_does_not_cancel_balanced_defect) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed."
       },
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
@@ -101131,7 +101131,7 @@
         "role": "Formal Soundness and Mathematical Prose",
         "soundness_critique": "The historical obligation links to DER-10012 and the corresponding Lean receipt.",
         "prose_vs_code": "A checked result supplies the evidence on the extends_to link from DER-10012 to OWE-4548.",
-        "boundaries_and_assumptions": "Discharged by DER-10012. Recovered claim (low value): An obstruction routes to the extension, and without extension the remainder is retained (obstruction_routes_to_extension, unextended_obstruction_retains_remainder). Read in lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), obstruction_routes_to_extension. A check exists (normal_forms/BQNF.lean:obstruction_routes_to_extension) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed."
+        "boundaries_and_assumptions": "Discharged by DER-10012. Recovered claim (low value): An obstruction routes to the extension, and without extension the remainder is retained (obstruction_routes_to_extension, unextended_obstruction_retains_remainder). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/NormalForms/BQNF.lean (sha256 655384d08220), obstruction_routes_to_extension. A check exists (normal_forms/BQNF.lean:obstruction_routes_to_extension) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed."
       },
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",

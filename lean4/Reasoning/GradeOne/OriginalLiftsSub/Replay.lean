@@ -95,7 +95,7 @@ private def regulateProfile : Profile where
   ns := `Reasoning.GradeOne.OriginalRegulateMul
   packetDir := "dag/derivations/integration/original_regulate_mul"
   supportDir := "lean4/Reasoning/GradeOne/OriginalRegulateMul"
-  archive := ("lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery" : FilePath) /
+  archive := ("lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery" : FilePath) /
     "018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean"
   archiveBlob := "0df1b376d534f8c30a0b0858fc38b93cc9252207"
   coreBlob := "4cf6895fb811803dc9837538e22a52911039efb4"
@@ -172,7 +172,7 @@ private def runProfile (profile : Profile) (root tmp lean : FilePath) (client : 
   let coreSrc := sysroot / "src/lean"
   let archived := root / profile.archive
   let receipt := "dag/derivations/integration/agent3_grade_one_fixtures/OriginalRationalGates.json"
-  checkOwners profile (root / "lean4/DerivationSources/integration/agent3_grade_one_fixtures/WORKSHEET.tsv") receipt
+  checkOwners profile (root / "lean4/DerivationSources/Integration/Agent3GradeOneFixtures/WORKSHEET.tsv") receipt
   checkBlob (coreSrc / basic) "9722e2373e6d49b7ec3e635a6125af895c9940b0"
   checkBlob (coreSrc / lemmas) "deed71ffd85ff032cc36811c1f33775fa8f6c139"
   checkBlob archived profile.archiveBlob

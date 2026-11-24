@@ -1,250 +1,35 @@
-//! Hostile script tests for omega_sandbox (U09).
+//! Fail-closed isolation seam tests for omega_sandbox (U09).
 
 use omega_sandbox::{run_sandboxed, SandboxConfig, SandboxOutcome};
 use std::collections::HashMap;
 
-#[cfg(windows)]
-fn get_python_args(script: &str) -> Vec<String> {
-    let python = std::env::var("PYTHON").unwrap_or_else(|_| {
-        let local_python = std::path::PathBuf::from(std::env::var("LOCALAPPDATA").unwrap_or_default())
-            .join("Python\\bin\\python.exe");
-        if local_python.is_file() {
-            local_python.to_string_lossy().to_string()
-        } else {
-            "python".to_string()
-        }
-    });
-    vec![python, "-c".to_string(), script.to_string()]
-}
-
-#[cfg(windows)]
 #[test]
-fn test_benign_script_completes() {
+fn empty_command_is_refused() {
     let config = SandboxConfig {
-        command: get_python_args("print('SANDBOX_OK')"),
-        cwd: None,
-        timeout_ms: 5000,
-        memory_limit_bytes: 268_435_456,
-        max_output_bytes: 1_048_576,
-        env: HashMap::new(),
+        command: Vec::new(),
         ..Default::default()
     };
-
-    let outcome = run_sandboxed(&config);
-    match outcome {
-        SandboxOutcome::Completed {
-            exit_code, stdout, ..
-        } => {
-            assert_eq!(exit_code, 0);
-            assert!(stdout.contains("SANDBOX_OK"));
-        }
-        other => panic!("Expected Completed, got {:?}", other),
-    }
+    assert_eq!(
+        run_sandboxed(&config),
+        SandboxOutcome::LaunchRefused("Command cannot be empty".to_string())
+    );
 }
 
-#[cfg(windows)]
 #[test]
-fn test_infinite_loop_script_times_out() {
-    let config = SandboxConfig {
-        command: get_python_args("import time; time.sleep(10)"),
-        cwd: None,
-        timeout_ms: 1000, // 1 second timeout
-        memory_limit_bytes: 268_435_456,
-        max_output_bytes: 1_048_576,
-        env: HashMap::new(),
-        ..Default::default()
-    };
-
-    let outcome = run_sandboxed(&config);
-    assert_eq!(outcome, SandboxOutcome::TimedOut);
-}
-
-#[cfg(windows)]
-#[test]
-fn test_output_flood_script_exceeds_output_limit() {
-    // Print 200,000 characters when limit is 10,000 bytes
-    let config = SandboxConfig {
-        command: get_python_args("print('A' * 200_000)"),
-        cwd: None,
-        timeout_ms: 5000,
-        memory_limit_bytes: 268_435_456,
-        max_output_bytes: 10_000,
-        env: HashMap::new(),
-        ..Default::default()
-    };
-
-    let outcome = run_sandboxed(&config);
-    assert_eq!(outcome, SandboxOutcome::OutputLimitExceeded);
-}
-
-#[cfg(windows)]
-#[test]
-fn test_memory_hog_script_exceeds_memory_limit() {
-    // Attempt to allocate array exceeding memory limit
-    let script = "x = [0] * (10**11)";
-    let config = SandboxConfig {
-        command: get_python_args(script),
-        cwd: None,
-        timeout_ms: 5000,
-        memory_limit_bytes: 67_108_864, // 64 MiB
-        max_output_bytes: 1_048_576,
-        env: HashMap::new(),
-        ..Default::default()
-    };
-
-    let outcome = run_sandboxed(&config);
-    assert_eq!(outcome, SandboxOutcome::MemoryLimitExceeded);
-}
-
-#[cfg(windows)]
-#[test]
-fn test_nonzero_exit_code_preserved() {
-    let config = SandboxConfig {
-        command: get_python_args("import sys; sys.exit(42)"),
-        cwd: None,
-        timeout_ms: 5000,
-        memory_limit_bytes: 268_435_456,
-        max_output_bytes: 1_048_576,
-        env: HashMap::new(),
-        ..Default::default()
-    };
-
-    let outcome = run_sandboxed(&config);
-    match outcome {
-        SandboxOutcome::Completed { exit_code, .. } => {
-            assert_eq!(exit_code, 42);
-        }
-        other => panic!("Expected Completed with exit 42, got {:?}", other),
-    }
-}
-
-#[cfg(windows)]
-#[test]
-fn test_active_process_limit_intercepts_fork_bomb() {
-    let script = "import subprocess, sys\nfor _ in range(5):\n    subprocess.Popen([sys.executable, '-c', 'pass'])";
-    let config = SandboxConfig {
-        command: get_python_args(script),
-        cwd: None,
-        timeout_ms: 5000,
-        memory_limit_bytes: 268_435_456,
-        max_output_bytes: 1_048_576,
-        env: HashMap::new(),
-        active_process_limit: 1,
-        ..Default::default()
-    };
-
-    let outcome = run_sandboxed(&config);
-    assert_eq!(outcome, SandboxOutcome::ProcessLimitExceeded);
-}
-
-#[cfg(windows)]
-#[test]
-fn test_hmac_valid_result_channel_completes() {
-    let key = "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef";
-    let script = "import hmac, sys\nkey = bytes.fromhex(sys.stdin.readline().strip())\npayload = '{\"status\":\"PASSED\"}'\ntag = hmac.new(key, payload.encode('utf-8'), 'sha256').hexdigest()\nprint(f'@@RESULT@@{tag} {payload}')";
-    let config = SandboxConfig {
-        command: get_python_args(script),
-        cwd: None,
-        timeout_ms: 5000,
-        memory_limit_bytes: 268_435_456,
-        max_output_bytes: 1_048_576,
-        env: HashMap::new(),
-        secret_key: Some(key.to_string()),
-        ..Default::default()
-    };
-
-    let outcome = run_sandboxed(&config);
-    match outcome {
-        SandboxOutcome::Completed { stdout, .. } => {
-            assert!(stdout.contains("@@RESULT@@"));
-        }
-        other => panic!("Expected Completed, got {:?}", other),
-    }
-}
-
-#[cfg(windows)]
-#[test]
-fn test_hmac_tampered_result_refused() {
-    let key = "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef";
-    let script = "print('@@RESULT@@0000000000000000000000000000000000000000000000000000000000000000 {\"status\":\"FORGED\"}')";
-    let config = SandboxConfig {
-        command: get_python_args(script),
-        cwd: None,
-        timeout_ms: 5000,
-        memory_limit_bytes: 268_435_456,
-        max_output_bytes: 1_048_576,
-        env: HashMap::new(),
-        secret_key: Some(key.to_string()),
-        ..Default::default()
-    };
-
-    let outcome = run_sandboxed(&config);
-    match outcome {
-        SandboxOutcome::TamperedResultRefused(msg) => {
-            assert!(msg.contains("forged line(s) detected"));
-        }
-        other => panic!("Expected TamperedResultRefused, got {:?}", other),
-    }
-}
-
-#[cfg(windows)]
-#[test]
-fn test_hmac_missing_authentic_line_refused() {
-    let key = "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef";
-    let script = "print('NORMAL_OUTPUT_WITHOUT_RESULT_MARKER')";
-    let config = SandboxConfig {
-        command: get_python_args(script),
-        cwd: None,
-        timeout_ms: 5000,
-        memory_limit_bytes: 268_435_456,
-        max_output_bytes: 1_048_576,
-        env: HashMap::new(),
-        secret_key: Some(key.to_string()),
-        ..Default::default()
-    };
-
-    let outcome = run_sandboxed(&config);
-    match outcome {
-        SandboxOutcome::TamperedResultRefused(msg) => {
-            assert!(msg.contains("expected 1 authentic line, found 0"));
-        }
-        other => panic!("Expected TamperedResultRefused, got {:?}", other),
-    }
-}
-
-#[cfg(windows)]
-#[test]
-fn test_ephemeral_tempdir_isolated() {
-    let script = "import os; print(os.getcwd()); print(os.environ.get('TEMP'))";
-    let config = SandboxConfig {
-        command: get_python_args(script),
-        cwd: None,
-        timeout_ms: 5000,
-        memory_limit_bytes: 268_435_456,
-        max_output_bytes: 1_048_576,
-        env: HashMap::new(),
-        ..Default::default()
-    };
-
-    let outcome = run_sandboxed(&config);
-    match outcome {
-        SandboxOutcome::Completed { stdout, .. } => {
-            let lines: Vec<&str> = stdout.trim().lines().collect();
-            assert_eq!(lines.len(), 2);
-            assert_eq!(lines[0].trim().to_lowercase(), lines[1].trim().to_lowercase());
-            assert!(!lines[0].to_lowercase().contains("upgrade_anomalon_pfp_findings"));
-        }
-        other => panic!("Expected Completed, got {:?}", other),
-    }
-}
-
-#[cfg(not(windows))]
-#[test]
-fn unavailable_posix_isolation_refuses_before_command_execution() {
+fn unavailable_platform_isolation_refuses_before_command_execution() {
     let directory = tempfile::tempdir().unwrap();
     let marker = directory.path().join("must_not_exist");
+    #[cfg(windows)]
+    let command = vec![
+        "cmd".to_string(),
+        "/C".to_string(),
+        format!("echo executed > {}", marker.display()),
+    ];
+    #[cfg(not(windows))]
+    let command = vec!["touch".to_string(), marker.to_string_lossy().into_owned()];
+
     let config = SandboxConfig {
-        command: vec!["touch".to_string(), marker.to_string_lossy().into_owned()],
+        command,
         cwd: None,
         timeout_ms: 1000,
         memory_limit_bytes: 67_108_864,
@@ -260,6 +45,38 @@ fn unavailable_posix_isolation_refuses_before_command_execution() {
         !marker.exists(),
         "unisolated command must never be launched"
     );
+}
+
+#[cfg(windows)]
+#[test]
+fn hmac_framing_checks_refuse_tampering_without_spawning() {
+    use hmac::{Hmac, Mac};
+    use omega_sandbox::windows::{verify_stdout_hmac, RESULT_MARKER};
+    use sha2::Sha256;
+
+    let key_hex = "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef";
+    let key_bytes = hex::decode(key_hex).unwrap();
+    let payload = "{\"status\":\"PASSED\"}";
+    let mut mac = Hmac::<Sha256>::new_from_slice(&key_bytes).unwrap();
+    mac.update(payload.as_bytes());
+    let tag = hex::encode(mac.finalize().into_bytes());
+
+    let authentic = format!("{RESULT_MARKER}{tag} {payload}\n");
+    assert_eq!(
+        verify_stdout_hmac(&authentic, key_hex),
+        Ok(payload.to_string())
+    );
+
+    let forged = format!("{RESULT_MARKER}{} {{\"status\":\"FORGED\"}}\n", "00".repeat(32));
+    assert!(matches!(
+        verify_stdout_hmac(&forged, key_hex),
+        Err(SandboxOutcome::TamperedResultRefused(msg)) if msg.contains("forged line(s) detected")
+    ));
+
+    assert!(matches!(
+        verify_stdout_hmac("NORMAL_OUTPUT_WITHOUT_RESULT_MARKER\n", key_hex),
+        Err(SandboxOutcome::TamperedResultRefused(msg)) if msg.contains("expected 1 authentic line, found 0")
+    ));
 }
 
 // Origin: code/rust/src/protocol/sandbox/tests/hostile_scripts.rs

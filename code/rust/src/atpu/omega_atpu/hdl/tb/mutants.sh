@@ -49,7 +49,7 @@ run_one() {
     if grep -q '^PASS' "$OUT/$name.log"; then
         echo "$name: SURVIVED" > "$OUT/$name.result"
     else
-        echo "$name: killed ($(grep -m1 -E 'MISMATCH|FAIL' "$OUT/$name.log" | cut -c1-90))" > "$OUT/$name.result"
+        echo "$name: killed ($(grep -M1 -E 'MISMATCH|FAIL' "$OUT/$name.log" | cut -c1-90))" > "$OUT/$name.result"
     fi
 }
 

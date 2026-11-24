@@ -4,6 +4,8 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Omega Codex Contributors
 -/
 
+import FromU0ToComputation.CombinatorAndReversibleBasis
+
 set_option autoImplicit false
 
 /-!
@@ -18,14 +20,27 @@ Gaussian integers `GI := Int × Int` (`ℤ[i]`) with dyadic scaling `2^scaleExp2
    - `scaledUnitary_compose`: `ScaledUnitary k₁ A → ScaledUnitary k₂ B → ScaledUnitary (k₁ + k₂) (A B)`
    - `scaledUnitary_normSq`: `‖U v‖² = 2^k · ‖v‖²`
 3. Elementary gates (`X`, `Z`, `S`, `H2`, `CNOT`, `CZ`, `H2All`, `CCZ`, `Toffoli`)
-   and their exact unitarity witnesses.
-4. Full 16-oracle Deutsch–Jozsa 1-query separation (`n = 2` qubits, `N = 4`)
-   contrasted against single-query classical indistinguishability
-   (`classical_single_query_cannot_separate`).
+   and their exact unitarity witnesses, plus the explicit bit-order correspondence
+   between Boolean `CombinatorAndReversibleBasis.toffoli` and `matToffoli`.
+4. Deutsch–Jozsa 1-query separation across all `8` promise functions (`2`
+   constant, `6` balanced) among the `16` two-bit Boolean functions (`n = 2`,
+   `N = 4`; phase-oracle circuit `djMatrix`, `ScaledUnitary 4`, squared weight
+   `16/16` on `|00⟩` for constant vs `0/16` for balanced), contrasted against
+   single-query classical indistinguishability
+   (`classical_single_query_cannot_separate`), plus the exact refinement theorem
+   `dj_python_ancilla_correspondence` linking Lean's 2-qubit phase-oracle state
+   to Python's 3-qubit ancilla state (`ψ_Python(x, b) = (-1)^b ψ_Lean(x)`,
+   ancilla-summed squared weight `32/32`).
 5. Gate-compiled `N = 4` Grover 1-step amplification across all 4 target states
-   (`grover_n4_one_step_all_targets`, `grover_n4_target_normSq_all`), plus a
-   `QSqrt2I` (`ℤ[√2, i]`) eighth-turn check (`T² = S`) illustrating the single
-   quadratic-irrational extension above `ℤ[i]`.
+   (`grover_n4_one_step_all_targets`, `ScaledUnitary 6`, target amplitude `8`,
+   squared weight `64/64`), plus the exact scaling correspondence
+   `grover_lean_eq_two_mul_python` (`ψ_Lean = 2 · ψ_Python`) linking Lean's
+   compiled diffuser (`ScaledUnitary 4`) to Python's reduced-scale diffuser
+   (`ScaledUnitary 2`, target amplitude `4`, squared weight `16/16`).
+6. Integer-coefficient cleared-denominator eighth-turn scalar identity
+   `QSqrt2I` checking `(√2 + i√2)^2 = (2 ζ_8)^2 = 4i` (corresponding to `T² = S`
+   after normalization; does not implement a rational field or a `T`-gate matrix
+   here — see `CyclotomicQFT.lean` for `Z[zeta_8]` and `CT`).
 
 Epistemic scope fence: all Deutsch–Jozsa and Grover witnesses here are
 fixed-width (`n = 2`, `N = 4`) exact algebraic circuits over `ℤ[i]` with cleared
@@ -757,10 +772,184 @@ theorem grover_n4_target_normSq_all :
       vecNormSq (matVec (groverCircuit w) basis0) := by
   decide
 
-/-! ## 6. Algebraic Extension Note (`ℤ[√2, i]`) & Epistemic Scope Fence -/
+/-! ## 6. Cross-Representation Correspondence Theorems -/
 
-/-- Exact element `c0 + c1*i + d0*√2 + d1*i√2` over `ℤ[√2, i]` (with cleared dyadic scale),
-    showing where the eighth-turn `T` gate sits relative to `ℤ[i]` (`CheapPhases.EighthTurnBoundary`). -/
+/-! ### 6.1 Boolean Reversible `toffoli` ↔ Quantum Matrix `matToffoli` -/
+
+/-- Big-endian 3-bit encoding `(a, b, c) ↦ 4*a + 2*b + c : Fin 8`. -/
+def encodeBits3 (t : Bool × Bool × Bool) : Fin 8 :=
+  ⟨4 * t.1.toNat + 2 * t.2.1.toNat + t.2.2.toNat, by
+    cases t.1 <;> cases t.2.1 <;> cases t.2.2 <;> decide⟩
+
+/-- Inverse 3-bit decoder `Fin 8 → Bool × Bool × Bool`. -/
+def decodeBits3 (x : Fin 8) : Bool × Bool × Bool :=
+  (x.val / 4 == 1, (x.val / 2) % 2 == 1, x.val % 2 == 1)
+
+def basisVec8 (i : Fin 8) : QVec 8 :=
+  fun j => if j = i then GI.one else GI.zero
+
+theorem encodeBits3_decodeBits3 : ∀ x : Fin 8, encodeBits3 (decodeBits3 x) = x := by
+  decide
+
+theorem decodeBits3_encodeBits3 : ∀ t : Bool × Bool × Bool, decodeBits3 (encodeBits3 t) = t := by
+  rintro ⟨a, b, c⟩
+  cases a <;> cases b <;> cases c <;> rfl
+
+/-- **Boolean ↔ Quantum Toffoli Correspondence:** Under the explicit 3-bit
+    encoding `encodeBits3`, the permutation matrix `matToffoli : QMat 8`
+    acts on every computational basis vector identically to
+    `CombinatorAndReversibleBasis.toffoli`. -/
+theorem matToffoli_agrees_with_boolean_toffoli :
+    ∀ (t : Bool × Bool × Bool) (y : Fin 8),
+      matVec matToffoli (basisVec8 (encodeBits3 t)) y =
+        basisVec8 (encodeBits3 (CombinatorAndReversibleBasis.toffoli t)) y := by
+  rintro ⟨a, b, c⟩
+  cases a <;> cases b <;> cases c <;> decide
+
+/-! ### 6.2 Lean Phase-Oracle vs. Python 3-Qubit Ancilla Deutsch–Jozsa Correspondence -/
+
+/-- Pack 2-qubit query register `x : Fin 4` and 1-qubit ancilla `b : Fin 2` as `2*x + b : Fin 8`. -/
+def pack21 (x : Fin 4) (b : Fin 2) : Fin 8 :=
+  ⟨2 * x.val + b.val, by
+    have hx := x.isLt
+    have hb := b.isLt
+    omega⟩
+
+/-- 3-qubit reversible Boolean oracle `|x, y⟩ ↦ |x, y ⊕ f(x)⟩` (matching `oracle_matrix_2bit`). -/
+def djOracle3 (f : Fin 4 → Bool) : QMat 8 :=
+  fun i j =>
+    let x : Fin 4 := ⟨j.val / 2, by have hj := j.isLt; omega⟩
+    let y : Nat := j.val % 2
+    let outY : Nat := if f x then 1 - y else y
+    let outIdx : Nat := 2 * x.val + outY
+    if i.val = outIdx then GI.one else GI.zero
+
+/-- Cleared-denominator `H2^{⊗3}` (`ScaledUnitary 3`, matching `kron(kron(H, H), H)`). -/
+def matH2Tensor3 : QMat 8 :=
+  fun i j =>
+    let b0 := (i.val % 2 == 1) && (j.val % 2 == 1)
+    let b1 := ((i.val / 2) % 2 == 1) && ((j.val / 2) % 2 == 1)
+    let b2 := (i.val / 4 == 1) && (j.val / 4 == 1)
+    if (b0 != b1) != b2 then GI.negOne else GI.one
+
+/-- Cleared-denominator `H2^{⊗2} ⊗ I_2` (`ScaledUnitary 2`, matching `kron(kron(H, H), I2)`). -/
+def matH2AllTensorI : QMat 8 :=
+  fun i j =>
+    if i.val % 2 = j.val % 2 then
+      matH2All ⟨i.val / 2, by have hi := i.isLt; omega⟩ ⟨j.val / 2, by have hj := j.isLt; omega⟩
+    else GI.zero
+
+def basis001 : QVec 8 := basisVec8 ⟨1, by decide⟩
+
+/-- 3-qubit ancilla Deutsch–Jozsa output vector matching `exact_qi_circuit_replay.py`
+    (`(H2^{⊗2} ⊗ I_2) · U_f · H2^{⊗3} |001⟩`, total squared norm `32`). -/
+def djStatePython (f : Fin 4 → Bool) : QVec 8 :=
+  matVec matH2AllTensorI (matVec (djOracle3 f) (matVec matH2Tensor3 basis001))
+
+/-- **Exact Lean ↔ Python Deutsch–Jozsa Correspondence:** Across all `16` two-bit
+    Boolean functions `f : Fin 4 → Bool`, Python's 3-qubit ancilla state satisfies
+    `ψ_Python(x, b) = (-1)^b · ψ_Lean(x)`, retaining an unnormalized `|0⟩ - |1⟩`
+    ancilla factor whose squared norm doubles `16` to `32`. -/
+theorem dj_python_ancilla_correspondence :
+    ∀ (f : Fin 4 → Bool) (x : Fin 4) (b : Fin 2),
+      djStatePython f (pack21 x b) =
+        if b = 0 then djState f x else GI.neg (djState f x) := by
+  intro f
+  have hgoal :
+      ∀ (x : Fin 4) (b : Fin 2),
+        djStatePython (fnOf4 (f 0, f 1, f 2, f 3)) (pack21 x b) =
+          if b = 0 then djState (fnOf4 (f 0, f 1, f 2, f 3)) x
+          else GI.neg (djState (fnOf4 (f 0, f 1, f 2, f 3)) x) := by
+    generalize f 0 = b0
+    generalize f 1 = b1
+    generalize f 2 = b2
+    generalize f 3 = b3
+    cases b0 <;> cases b1 <;> cases b2 <;> cases b3 <;> decide
+  rw [fnOf4_eta f]
+  exact hgoal
+
+/-- Ancilla-summed Python squared weight at every 2-bit outcome `x` equals `2 ×`
+    Lean's 2-qubit phase-oracle squared weight (`32` vs `16` total). -/
+theorem dj_python_weight_eq_two_mul_lean (f : Fin 4 → Bool) (x : Fin 4) :
+    GI.normSq (djStatePython f (pack21 x 0)) + GI.normSq (djStatePython f (pack21 x 1)) =
+      2 * GI.normSq (djState f x) := by
+  have h0 := dj_python_ancilla_correspondence f x 0
+  have h1 := dj_python_ancilla_correspondence f x 1
+  simp only [if_true] at h0
+  have h1ne : (1 : Fin 2) ≠ 0 := by decide
+  rw [if_neg h1ne] at h1
+  rw [h0, h1]
+  have hneg : GI.normSq (GI.neg (djState f x)) = GI.normSq (djState f x) := by
+    cases djState f x with
+    | mk r i =>
+      simp only [GI.neg, GI.normSq, Int.neg_mul, Int.mul_neg, Int.neg_neg]
+  rw [hneg]
+  omega
+
+theorem dj_lean_and_python_total_normSq :
+    ∀ f : Fin 4 → Bool,
+      vecNormSq (djState f) = 16 ∧ vecNormSq (djStatePython f) = 32 := by
+  intro f
+  have hgoal :
+      vecNormSq (djState (fnOf4 (f 0, f 1, f 2, f 3))) = 16 ∧
+      vecNormSq (djStatePython (fnOf4 (f 0, f 1, f 2, f 3))) = 32 := by
+    generalize f 0 = b0
+    generalize f 1 = b1
+    generalize f 2 = b2
+    generalize f 3 = b3
+    cases b0 <;> cases b1 <;> cases b2 <;> cases b3 <;> decide
+  rw [fnOf4_eta f]
+  exact hgoal
+
+/-! ### 6.3 Lean Compiled vs. Python Reduced-Scale Grover `N = 4` Correspondence -/
+
+/-- Python reduced-scale `N = 4` Grover diffuser `D_tilde` (`-1` on diagonal,
+    `+1` off-diagonal; `ScaledUnitary 2`, half of `groverDiffuser2`). -/
+def groverDiffuserPython : QMat 4 :=
+  fun i j => if i = j then GI.negOne else GI.one
+
+theorem groverDiffuserPython_scaled_unitary : ScaledUnitary 2 groverDiffuserPython := by
+  constructor <;> decide
+
+/-- Python 1-step Grover circuit `D_tilde · O_w · H2^{⊗2}` (`ScaledUnitary 4`,
+    target amplitude `4`, squared weight `16/16`). -/
+def groverCircuitPython (w : Fin 4) : QMat 4 :=
+  matMul groverDiffuserPython (matMul (phaseOracle (fun x => decide (x = w))) matH2All)
+
+theorem groverCircuitPython_scaled_unitary (w : Fin 4) :
+    ScaledUnitary 4 (groverCircuitPython w) :=
+  scaledUnitary_compose groverDiffuserPython_scaled_unitary
+    (scaledUnitary_compose (phaseOracle_unitary _) matH2All_scaled_unitary)
+
+/-- **Diffuser Scale Correspondence:** Lean's compiled `H2^{⊗2} O_{≠0} H2^{⊗2}`
+    equals `2 · D_tilde` entrywise. -/
+theorem groverDiffuser_lean_eq_two_mul_python :
+    ∀ i j : Fin 4, groverDiffuser2 i j = GI.mul (GI.ofInt 2) (groverDiffuserPython i j) := by
+  decide
+
+/-- **Exact Lean ↔ Python Grover State Correspondence:** Across all `4` marked
+    targets `w : Fin 4`, `ψ_Lean,Grover = 2 · ψ_Python,Grover` (Lean amplitude `8`
+    and squared weight `64/64` vs Python amplitude `4` and squared weight `16/16`). -/
+theorem grover_lean_eq_two_mul_python :
+    ∀ (w y : Fin 4),
+      matVec (groverCircuit w) basis0 y =
+        GI.mul (GI.ofInt 2) (matVec (groverCircuitPython w) basis0 y) := by
+  decide
+
+theorem grover_lean_vs_python_normSq :
+    ∀ w : Fin 4,
+      GI.normSq (matVec (groverCircuit w) basis0 w) = 64 ∧
+      vecNormSq (matVec (groverCircuit w) basis0) = 64 ∧
+      GI.normSq (matVec (groverCircuitPython w) basis0 w) = 16 ∧
+      vecNormSq (matVec (groverCircuitPython w) basis0) = 16 := by
+  decide
+
+/-! ## 7. Cleared-Denominator Integer Eighth-Turn Check & Epistemic Scope Fence -/
+
+/-- Integer-coefficient cleared-denominator tuple `c0 + c1*i + d0*√2 + d1*i√2`
+    checking the scalar eighth-turn identity `(2*ζ_8)^2 = 4*i`; does not
+    implement the rational field `ℚ(√2, i)` or a `T`-gate matrix (see
+    `CyclotomicQFT.lean` for `Z[zeta_8]` and controlled-`T`). -/
 structure QSqrt2I where
   c0 : Int
   c1 : Int

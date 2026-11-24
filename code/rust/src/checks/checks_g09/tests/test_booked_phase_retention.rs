@@ -17,7 +17,7 @@ use std::process::Command;
 
 const DIR: &str = "dag/derivations/10_finite_qm_core/booked_phase/";
 
-const LEAN_DIR: &str = "lean4/DerivationSources/10_finite_qm_core/booked_phase/lean/";
+const LEAN_DIR: &str = "lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/";
 
 fn kept_path(relative: &str) -> String {
     match relative.strip_prefix("lean/") {

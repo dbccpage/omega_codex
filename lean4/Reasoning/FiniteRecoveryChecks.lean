@@ -1,4 +1,4 @@
-import tfqm.PregenesisWdpBridgeObligations
+import Tfqm.PregenesisWdpBridgeObligations
 
 /-! Finite checks from the Agent 4 intake. The accompanying table maps each theorem
 to its original claim. The two tower schedules are separate historical inputs. -/

@@ -39,7 +39,7 @@ mod canon;
 #[path="../../../../../../dag/derivations/09_information/lggr_collision_recovery/source/rust/streaming.rs"]
 mod streaming;
 const DIR: &str = "dag/derivations/06_wdp/lggr_cochain_recovery";
-const LEAN_DIR: &str = "lean4/DerivationSources/06_wdp/lggr_cochain_recovery";
+const LEAN_DIR: &str = "lean4/DerivationSources/N06Wdp/LggrCochainRecovery";
 const INPUTS_SHA: &str = "2ac983ac8da38b8682ba6b05fbd8dc4ccf531350d0b30f5cdc84176af0a101f8";
 fn verify_inputs() {
     let root = repo_root();
@@ -518,18 +518,18 @@ fn native_cochain_proofs_oracle_and_mutants() {
             .unwrap(),
         "canonical dependencies",
     );
-    let src = "lean4/DerivationSources/09_information/lggr_collision_recovery/source/lean4";
+    let src = "lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4";
     let mut audited = 0;
     for (dir, module, names) in [
         (src, "LggrVII", vec![]),
         (src, "LggrVIII", vec![]),
         (
-            "lean4/DerivationSources/09_information/lggr_rational_duality",
+            "lean4/DerivationSources/N09Information/LggrRationalDuality",
             "RationalDuality",
             vec![],
         ),
         (
-            "lean4/DerivationSources/09_information/lggr_minimax_recovery",
+            "lean4/DerivationSources/N09Information/LggrMinimaxRecovery",
             "MinimaxRecovery",
             vec![],
         ),

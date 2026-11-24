@@ -1,7 +1,7 @@
 /- These declarations are opaque and were not elaborated by Lake in this change. -/
 
 import Gluing
-import G1_Orbits
+import G1Orbits
 
 /-!
 # Step 3B: Fourier-landing bypass formulation

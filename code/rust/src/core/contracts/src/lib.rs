@@ -151,3 +151,9 @@ mod three_role_census_tests {
         ));
     }
 }
+
+#[cfg(test)]
+mod contract_shapes_build_gate {
+    #![allow(dead_code)]
+    include!("../build_support/contract_shapes_build.rs");
+}

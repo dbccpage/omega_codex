@@ -163,7 +163,7 @@ pub fn verify(
         return Ok(derived);
     }
     // An answer or a residual exists only for an admitted request: the VM's own
-    // admission contract (moduli, NoPrimes, DuplicatePrime, shapes, cells).
+    // admission Contract (moduli, NoPrimes, DuplicatePrime, shapes, cells).
     admit_op(op, budget)?;
     // The evidence the pair carries, in total, before any of it is checked.
     admit_evidence(outcome_evidence_entries(&run.outcome), budget)?;

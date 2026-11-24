@@ -1,4 +1,4 @@
-import research.unnamed_structure.C2.UnnamedStructure
+import Research.UnnamedStructure.C2.UnnamedStructure
 
 namespace Owe200
 

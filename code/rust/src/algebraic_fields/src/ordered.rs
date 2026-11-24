@@ -735,7 +735,7 @@ mod tests {
         multiply(&lower, &upper).unwrap()
     }
 
-    // ------------------------------------------------------------------ sign contract
+    // ------------------------------------------------------------------ sign Contract
 
     #[test]
     fn bigrational_signum_is_the_sign_of_the_value() {
@@ -1475,7 +1475,7 @@ mod tests {
         assert!(hermitian_is_positive_definite(&not_hermitian).is_err());
     }
 
-    /// A scalar type whose `signum` breaks its contract is refused, not trusted: a value
+    /// A scalar type whose `signum` breaks its Contract is refused, not trusted: a value
     /// outside {-1,0,1}, and a zero sign for a nonzero element.
     #[test]
     fn a_lying_signum_is_a_typed_error() {

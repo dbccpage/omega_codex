@@ -5,13 +5,13 @@ use lggr_custody::input_path as recorded_path;
 use codex_check_common::{repo_root, sha256_hex};
 use checks_g09::lean_mutation::{run_captured, Compiled};
 use std::{env, fs, path::Path, process::Command, time::{Duration, SystemTime, UNIX_EPOCH}};
-const LEAN_DIR: &str = "lean4/DerivationSources/09_information/lggr_carrier_recovery";
+const LEAN_DIR: &str = "lean4/DerivationSources/N09Information/LggrCarrierRecovery";
 const ARCHIVE: &str = "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4";
 // These literals are bound by the standard execution receipt through this test file.
 // Editing a separate manifest cannot silently change the checked proof/oracle/source inputs.
 const PINNED_LF_INPUTS: &[(&str, &str)] = &[
-    ("lean4/DerivationSources/09_information/lggr_carrier_recovery/CarrierRecovery.lean", "a4e38c23434f6cb2d364c18a5a8fa54e46cdb72ac53d9e50554481213a97b34e"),
-    ("lean4/DerivationSources/09_information/lggr_carrier_recovery/Oracle.lean", "ec4fa45b7111d3c93878707446a46b38d762cd435d41a9a2a7d7ea08bc588604"),
+    ("lean4/DerivationSources/N09Information/LggrCarrierRecovery/CarrierRecovery.lean", "a4e38c23434f6cb2d364c18a5a8fa54e46cdb72ac53d9e50554481213a97b34e"),
+    ("lean4/DerivationSources/N09Information/LggrCarrierRecovery/Oracle.lean", "ec4fa45b7111d3c93878707446a46b38d762cd435d41a9a2a7d7ea08bc588604"),
     ("lean4/WitnessedDifference/EvaluatorGluingDefect.lean", "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e"),
     ("lean4/WitnessedDifference/FiberMinimaxAcceptor.lean", "6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b"),
     ("lean4/ZeroEquivalence.lean", "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d"),
@@ -23,7 +23,7 @@ const PINNED_RAW_SOURCES: &[(&str, &str)] = &[
     ("atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean", "76d9f9dc1ddd85ad293f026dbb7f0bc3437e169c2d37bee69ea8ba727926bb69"),
     ("atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean", "0869eecc6941a14259b0718537ef7650bfbd90f175e83bf6ce02f5c9c0c9001e"),
 ];
-const SOURCE_ORDER: &[&str] = &["01_local_green_counterexample", "primitive_difference", "21_carrier_kernel_quotient"];
+const SOURCE_ORDER: &[&str] = &["01_local_green_counterexample", "PrimitiveDifference", "21_carrier_kernel_quotient"];
 fn raw_pins_match_archive() {
     assert_eq!(PINNED_RAW_SOURCES.len(), SOURCE_ORDER.len());
     for ((path, _), name) in PINNED_RAW_SOURCES.iter().zip(SOURCE_ORDER) {

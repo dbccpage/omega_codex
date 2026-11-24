@@ -8,7 +8,7 @@ use tfqm_auth_incompleteness::replay_packet::{self as rp, Refusal};
 type Mutation = (Box<dyn Fn(&mut Value)>, &'static str);
 
 const PACKET: &str = "coda_university/coda_research/authorization_an_incompleteness_theory/code/replay_packet/";
-const ROLES_TO_TAMPER: [&str; 7] = ["contract", "terminal_policy", "evaluator", "verifier", "formal_model", "formal_dependency", "lean_toolchain"];
+const ROLES_TO_TAMPER: [&str; 7] = ["Contract", "terminal_policy", "evaluator", "verifier", "formal_model", "formal_dependency", "lean_toolchain"];
 
 fn repo() -> PathBuf {
     Path::new(env!("CARGO_MANIFEST_DIR")).join("../../../..").canonicalize().unwrap()
@@ -92,7 +92,7 @@ fn case_01_good_packet_verifies() {
     assert_eq!(ev["control_only_report_adequate"], false);
     assert_eq!(ev["control_only_authorization"], "open_due_to_inadequate_report");
     assert_eq!(ev["control_only_counterexample"], json!({"report": "stay", "first": "haltedBlank", "second": "haltedMarked"}));
-    // Both marked-accepting sources step to haltedBlank, which the marked-cell contract rejects.
+    // Both marked-accepting sources step to haltedBlank, which the marked-cell Contract rejects.
     let sources: Vec<&Value> = ev["marked_countertraces"].as_array().unwrap().iter().map(|c| &c["source"]).collect();
     assert_eq!(sources, [&json!("runningMarked"), &json!("haltedMarked")]);
 }
@@ -145,7 +145,7 @@ fn case_06_case_variant_protocol_value() {
 #[test]
 fn case_07_coercible_expected_result() {
     let t = fixture();
-    edit(t.path(), "transition_contract.json", "contract", |c| c["expected"]["clean_terminal_preserved"] = json!(1));
+    edit(t.path(), "transition_contract.json", "Contract", |c| c["expected"]["clean_terminal_preserved"] = json!(1));
     refused(invoke(t.path()), "clean_terminal_preserved must be Boolean");
 }
 
@@ -162,7 +162,7 @@ fn case_09_manifest_path_escape() {
     let m = path(t.path(), "packet_manifest.json");
     let mut manifest = load(&m);
     for a in manifest["artifacts"].as_array_mut().unwrap() {
-        if a["role"] == "contract" {
+        if a["role"] == "Contract" {
             a["path"] = json!("../outside.json");
         }
     }
@@ -198,8 +198,8 @@ fn case_18_proposal_schema_substitution() {
 #[test]
 fn case_19_declared_outcome_substitution() {
     let t = fixture();
-    edit(t.path(), "transition_contract.json", "contract", |c| c["expected"]["control_only_report_adequate"] = json!(true));
-    refused(invoke(t.path()), "evaluator disagrees with the declared control-only adequacy result");
+    edit(t.path(), "transition_contract.json", "Contract", |c| c["expected"]["control_only_report_adequate"] = json!(true));
+    refused(invoke(t.path()), "evaluator disagrees with the declared Control-only adequacy result");
 }
 
 #[test]
@@ -289,7 +289,7 @@ fn manifest_inventory_and_header_refusals() {
         (Box::new(|m| { m["artifacts"].as_array_mut().unwrap().pop(); }), "manifest does not bind the exact artifact inventory"),
         (Box::new(|m| m["artifacts"][1] = m["artifacts"][0].clone()), "manifest contains a duplicate artifact role"),
         (Box::new(|m| m["artifacts"][0]["role"] = json!("oracle")), "manifest names an unlicensed artifact role oracle"),
-        (Box::new(|m| m["artifacts"][0]["kind"] = json!("contract")), "artifact proposal does not use its licensed kind"),
+        (Box::new(|m| m["artifacts"][0]["kind"] = json!("Contract")), "artifact proposal does not use its licensed kind"),
         (Box::new(|m| m["artifacts"][0]["sha256"] = json!("ABC")), "artifact proposal has an invalid SHA-256 digest"),
         (Box::new(|m| m["artifacts"][0]["path"] = m["artifacts"][1]["path"].clone()), "artifact proposal does not use its licensed path"),
     ];
@@ -320,24 +320,24 @@ fn proposal_and_contract_refusals() {
         edit(t.path(), "transition_proposal.json", "proposal", |p| mutate(p));
         refused(invoke(t.path()), needle);
     }
-    let contract: Vec<Mutation> = vec![
-        (Box::new(|c| c["schema_version"] = json!("x")), "contract schema version is not supported"),
-        (Box::new(|c| c["contract_id"] = json!("x")), "contract identifier is not licensed"),
-        (Box::new(|c| c["authority_effect"] = json!("x")), "contract must declare AuthorityEffect None"),
+    let Contract: Vec<Mutation> = vec![
+        (Box::new(|c| c["schema_version"] = json!("x")), "Contract schema version is not supported"),
+        (Box::new(|c| c["contract_id"] = json!("x")), "Contract identifier is not licensed"),
+        (Box::new(|c| c["authority_effect"] = json!("x")), "Contract must declare AuthorityEffect None"),
         (Box::new(|c| c["clean_terminal_rejects"] = json!(["haltedMarked", "haltedMarked"])), "contains duplicate values"),
         (Box::new(|c| c["clean_terminal_rejects"] = json!(["haltedBlank"])), "differs from its declared finite carrier"),
         (Box::new(|c| c["marked_cell_accepts"] = json!(["runningMarked", 1])), "must contain only strings"),
         (Box::new(|c| c["marked_cell_accepts"] = json!("runningMarked")), "must be an array of strings"),
-        (Box::new(|c| c["reports"]["full_report"] = json!("x")), "contract report interfaces are not the declared pair"),
-        (Box::new(|c| c["reports"]["control_only_report"] = json!("x")), "contract report interfaces are not the declared pair"),
+        (Box::new(|c| c["reports"]["full_report"] = json!("x")), "Contract report interfaces are not the declared pair"),
+        (Box::new(|c| c["reports"]["control_only_report"] = json!("x")), "Contract report interfaces are not the declared pair"),
         (Box::new(|c| c["expected"]["required_marked_countertrace"] = json!("haltedMarked")), "required_marked_countertrace is not licensed"),
         (Box::new(|c| c["expected"]["control_only_authorization"] = json!("x")), "control_only_authorization is not licensed"),
         (Box::new(|c| c["expected"]["clean_terminal_preserved"] = json!(false)), "declared clean-terminal result"),
         (Box::new(|c| c["expected"]["full_report_adequate"] = json!(false)), "declared full-report adequacy result"),
     ];
-    for (mutate, needle) in contract {
+    for (mutate, needle) in Contract {
         let t = fixture();
-        edit(t.path(), "transition_contract.json", "contract", |c| mutate(c));
+        edit(t.path(), "transition_contract.json", "Contract", |c| mutate(c));
         refused(invoke(t.path()), needle);
     }
 }
@@ -346,7 +346,7 @@ fn proposal_and_contract_refusals() {
 fn evaluation_follows_the_table() {
     let r = repo();
     let proposal = load(&path(&r, "transition_proposal.json"));
-    let contract = load(&path(&r, "transition_contract.json"));
+    let Contract = load(&path(&r, "transition_contract.json"));
     // Send runningMarked to haltedMarked: clean terminal broken, so the declared result disagrees.
     let mut p = proposal.clone();
     for row in p["transitions"].as_array_mut().unwrap() {
@@ -354,12 +354,12 @@ fn evaluation_follows_the_table() {
             row["to"] = json!("haltedMarked");
         }
     }
-    refused(rp::transition_evaluation(&p, &contract), "declared clean-terminal result");
+    refused(rp::transition_evaluation(&p, &Contract), "declared clean-terminal result");
     let mut c = contract.clone();
     c["expected"]["clean_terminal_preserved"] = json!(false);
     // With the expectation changed, runningMarked is no longer a countertrace.
     refused(rp::transition_evaluation(&p, &c), "did not find the required marked-cell countertrace");
-    // Give every row its own outcome where possible: the control report separates the marked cells.
+    // Give every row its own outcome where possible: the Control report separates the marked cells.
     let mut q = proposal.clone();
     let outcomes = ["advance", "halt", "stay", "advance"];
     for (row, o) in q["transitions"].as_array_mut().unwrap().iter_mut().zip(outcomes) {

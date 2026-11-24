@@ -4,10 +4,10 @@ buildDir = ".lake/agent4_legacy_readouts"
 
 [[lean_lib]]
 name = "OriginalKernel"
-srcDir = "lean4/DerivationSources/integration/recovered_sources/tfqm/legacy"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/Tfqm/Legacy"
 roots = ["PrimitiveDifference"]
 
 [[lean_lib]]
 name = "OriginalPackets"
-srcDir = "lean4/tfqm"
+srcDir = "lean4/Tfqm"
 roots = ["WorldPresentation", "WorldLiftExhaustion", "PointedObstructionClassifier", "PrimitiveObstructionPipeline", "PrimitiveRepairWitness", "PrimitiveAdmissibleRepair", "PrimitiveRepairCertificate", "PrimitiveRepairBoundary", "PrimitiveTerminalPacket"]

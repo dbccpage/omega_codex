@@ -21,7 +21,7 @@
     "lean4/WitnessedDifference/Succession.lean": "5713213024bcd74fdadfb0dd0895b5efb13b35cd198e6a0328f9ad83f0c93223",
     "lean4/WitnessedDifference/SuccessionNaturals.lean": "502cdbb5d111ebe76f39aeddaedfb0713e1d7c718ee133d05adb26b0a0580fed",
     "lean4/WitnessedDifference/TwonessSupply.lean": "512c2c6d699e2440782dc56234a172a615f4ce3adb3a77ec6d8cae3416dbab57",
-    "lean4/research/unnamed_structure/C2/UnnamedStructure.lean": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30"
+    "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

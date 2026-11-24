@@ -4,7 +4,7 @@ This package recovers one minimax family through existing **DER-219**, adding
 no derivation node. DER-219 already computes finite fibre extrema and an
 attaining maximal-gap pair. Its integer-scale theorem did not itself construct
 common-denominator coverage for arbitrary rational data. The
-[transport proof](../../../../lean4/DerivationSources/09_information/lggr_minimax_recovery/MinimaxRecovery.lean) supplies that bridge and integer
+[transport proof](../../../../lean4/DerivationSources/N09Information/LggrMinimaxRecovery/MinimaxRecovery.lean) supplies that bridge and integer
 rounding; it does not duplicate the finite extrema derivation.
 
 ## Exact mathematical scope
@@ -41,7 +41,7 @@ stated carriers; it does not construct a real host or infinite-history result.
 
 ## Source proof reuse
 
-[SourceBridge.lean](../../../../lean4/DerivationSources/09_information/lggr_minimax_recovery/SourceBridge.lean) imports the already preserved
+[SourceBridge.lean](../../../../lean4/DerivationSources/N09Information/LggrMinimaxRecovery/SourceBridge.lean) imports the already preserved
 `LggrVII.lean` and `LggrVIII.lean`, freshly compiled during replay. It translates
 `absInt` into canonical `qabs` and applies the existing source theorem,
 retaining **all four conjuncts** and its even-sum premise. It also derives
@@ -69,7 +69,7 @@ u64 radius, including the full i64 endpoint range.
 
 [The Rust check](../../../../code/rust/checks/checks_g05/tests/test_lggr_minimax_recovery.rs)
 compares the compiled original source, target adapter, independent exact
-pairwise oracle and [native Lean Q calculations](../../../../lean4/DerivationSources/09_information/lggr_minimax_recovery/Oracle.lean). The 2,113 tables
+pairwise oracle and [native Lean Q calculations](../../../../lean4/DerivationSources/N09Information/LggrMinimaxRecovery/Oracle.lean). The 2,113 tables
 include all binary-report tables of length 0 through 3 with targets -2 through
 2, three-state heterogeneous-denominator variants, denominator 2^100, and a
 repeated-row table. It checks 52,825 rational decoder instances. Negative/odd

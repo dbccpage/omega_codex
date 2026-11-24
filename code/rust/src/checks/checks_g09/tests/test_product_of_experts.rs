@@ -6,7 +6,7 @@ use codex_check_common::repo_root;
 use serde_json::Value;
 use std::{fs, process::Command};
 const DIR: &str = "dag/derivations/09_information/der_9128/evidence/";
-const LEAN_DIR: &str = "lean4/DerivationSources/09_information/der_9128/evidence/";
+const LEAN_DIR: &str = "lean4/DerivationSources/N09Information/Der9128/Evidence/";
 fn fraction(n: u64, d: u64) -> String {
     assert!(d > 0);
     let (mut a, mut b) = (n, d);

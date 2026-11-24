@@ -244,7 +244,7 @@ fn actual_lean_reuse_and_count_comparison() {
             "env",
             "lean",
             "--run",
-            "lean4/DerivationSources/09_information/lggr_i_p2_synthetic_figures/P2Oracle.lean",
+            "lean4/DerivationSources/N09Information/LggrIP2SyntheticFigures/P2Oracle.lean",
         ])
         .current_dir(&root)
         .output()

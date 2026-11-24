@@ -1,5 +1,5 @@
 import DerivationDagQMClosure
-import tfqm.CoupledRelationalProjectors
+import Tfqm.CoupledRelationalProjectors
 import Reasoning.GradeOne.FiniteGraphs
 
 namespace Reasoning.GradeTwo.RouteBridges

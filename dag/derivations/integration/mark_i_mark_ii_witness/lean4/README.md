@@ -2,8 +2,8 @@
 
 Pinned toolchain: `leanprover/lean4:v4.33.0`, the repository pin.
 
-`../../../../../lean4/DerivationSources/integration/mark_i_mark_ii_witness/lean4/MarkWitnessFinite.lean` holds the finite relation claims.
-`../../../../../lean4/DerivationSources/integration/mark_i_mark_ii_witness/lean4/ConditionalBookkeeping.lean` holds the propositional skeletons.
+`../../../../../lean4/DerivationSources/Integration/MarkIMarkIiWitness/Lean4/MarkWitnessFinite.lean` holds the finite relation claims.
+`../../../../../lean4/DerivationSources/Integration/MarkIMarkIiWitness/Lean4/ConditionalBookkeeping.lean` holds the propositional skeletons.
 
 From this directory:
 

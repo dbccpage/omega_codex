@@ -67,7 +67,7 @@ fn e3_exact_proof_reuse_and_custody() {
     let active =
         &target[target.find("def singletonAllGreen").unwrap()..target.find("end Source").unwrap()];
     assert_eq!(old.trim(), active.trim());
-    let root_source=norm("lean4/DerivationSources/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean");
+    let root_source=norm("lean4/DerivationSources/N09Information/Der9104/Evidence/Source/LggrIEvaluatedPathKernels.lean");
     let source_e3 = &root_source[root_source
         .find("theorem E3_local_pass_count_does_not_determine_global")
         .unwrap()..root_source.find("/-- E4:").unwrap()];

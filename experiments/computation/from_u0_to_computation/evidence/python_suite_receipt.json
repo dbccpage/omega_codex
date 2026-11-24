@@ -33,7 +33,7 @@
       },
       "exact_qi_circuit_replay": {
         "replay_identical": true,
-        "sha256": "cf650990f1b1be8676ede38977fb3a0f15cb153bf376748fae1762cc77fb221f"
+        "sha256": "b1c8c05cdc92e13e0ec339548d12c6db4652509ba1d4c19ff872486bfb331c56"
       },
       "multiway_causal_check": {
         "replay_identical": true,

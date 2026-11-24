@@ -353,7 +353,7 @@ pub fn load_rulings_jsonl_file(path: &Path) -> Result<Vec<CouncilRuling>, String
 }
 
 pub fn fixtures_dir() -> PathBuf {
-    Path::new(env!("CARGO_MANIFEST_DIR")).join("../../../../documentation/code_arena/fixtures")
+    Path::new(env!("CARGO_MANIFEST_DIR")).join("fixtures")
 }
 
 pub fn load_ruling_fixture(filename: &str) -> Result<CouncilRuling, String> {

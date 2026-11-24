@@ -561,7 +561,7 @@
   },
   {
    "test": "test_wave2_and_projection_obstruction_ast_mutations_are_rejected",
-   "module": "ProjectionObstruction.HigherCell.Theorem41_Idempotence",
+   "module": "ProjectionObstruction.HigherCell.Theorem41Idempotence",
    "accepts_own_regeneration": true,
    "variants": [
     {

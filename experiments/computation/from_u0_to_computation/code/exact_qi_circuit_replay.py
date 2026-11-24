@@ -216,18 +216,55 @@ def oracle_matrix_2bit(truth: tuple[int, int, int, int]) -> Mat:
     return mat
 
 
+def phase_oracle_2bit(truth: tuple[int, int, int, int]) -> Mat:
+    return [
+        [
+            (GI_NEG_ONE if truth[i] == 1 else GI_ONE) if i == j else GI_ZERO
+            for j in range(4)
+        ]
+        for i in range(4)
+    ]
+
+
 def check_deutsch_jozsa_2bit() -> dict[str, Any]:
+    h2 = kron(H_SCALED, H_SCALED)
     h3 = kron(kron(H_SCALED, H_SCALED), H_SCALED)
     h2_i = kron(kron(H_SCALED, H_SCALED), I2)
+    ket00 = basis_vec(4, 0)
     ket001 = basis_vec(8, 1)
 
     constant_results: list[dict[str, Any]] = []
     balanced_results: list[dict[str, Any]] = []
     non_promise_count = 0
     promise_functions: list[tuple[str, tuple[int, int, int, int]]] = []
+    all_16_correspondence = True
 
     for mask in range(16):
         truth = tuple((mask >> x) & 1 for x in range(4))
+        u_f = oracle_matrix_2bit(truth)
+        if not (is_scaled_unitary(u_f, 0)):
+            raise AssertionError
+        psi1 = mat_vec(h3, ket001)
+        psi2 = mat_vec(u_f, psi1)
+        psi3 = mat_vec(h2_i, psi2)
+        total_sq = vec_norm_sq(psi3)
+        if total_sq != 32:
+            raise AssertionError
+
+        o_f = phase_oracle_2bit(truth)
+        if not (is_scaled_unitary(o_f, 0)):
+            raise AssertionError
+        psi_lean = mat_vec(h2, mat_vec(o_f, mat_vec(h2, ket00)))
+        lean_total_sq = vec_norm_sq(psi_lean)
+        if lean_total_sq != 16:
+            raise AssertionError
+        for x in range(4):
+            lx = psi_lean[x]
+            neg_lx = (-lx[0], -lx[1])
+            if psi3[(x << 1) | 0] != lx or psi3[(x << 1) | 1] != neg_lx:
+                all_16_correspondence = False
+                raise AssertionError
+
         wt = sum(truth)
         if wt in (0, 4):
             kind = "constant"
@@ -239,18 +276,13 @@ def check_deutsch_jozsa_2bit() -> dict[str, Any]:
             non_promise_count += 1
             continue
 
-        u_f = oracle_matrix_2bit(truth)
-        if not (is_scaled_unitary(u_f, 0)):
-            raise AssertionError
-        psi1 = mat_vec(h3, ket001)
-        psi2 = mat_vec(u_f, psi1)
-        psi3 = mat_vec(h2_i, psi2)
-        total_sq = vec_norm_sq(psi3)
-        if total_sq != 32:
-            raise AssertionError
         weight_00 = gi_norm_sq(psi3[0]) + gi_norm_sq(psi3[1])
+        lean_weight_00 = gi_norm_sq(psi_lean[0])
 
         rec = {
+            "lean_amp_00": [psi_lean[0][0], psi_lean[0][1]],
+            "lean_total_norm_sq": lean_total_sq,
+            "lean_weight_00_num": lean_weight_00,
             "mask": mask,
             "total_norm_sq": total_sq,
             "truth_table": list(truth),
@@ -258,11 +290,11 @@ def check_deutsch_jozsa_2bit() -> dict[str, Any]:
             "weight_00_num": weight_00,
         }
         if kind == "constant":
-            if weight_00 != 32:
+            if weight_00 != 32 or lean_weight_00 != 16:
                 raise AssertionError
             constant_results.append(rec)
         else:
-            if weight_00 != 0:
+            if weight_00 != 0 or lean_weight_00 != 0:
                 raise AssertionError
             balanced_results.append(rec)
 
@@ -283,13 +315,23 @@ def check_deutsch_jozsa_2bit() -> dict[str, Any]:
         raise AssertionError
 
     return {
+        "all_16_truth_tables_match_lean_ancilla_correspondence": all_16_correspondence,
         "balanced_count": len(balanced_results),
         "balanced_results": balanced_results,
         "classical_1query_separating_positions": separating_positions,
         "constant_count": len(constant_results),
         "constant_results": constant_results,
         "dj_promise_functions_total": len(constant_results) + len(balanced_results),
+        "lean_constant_weight_00_num": 16,
+        "lean_total_norm_sq": 16,
         "non_promise_count": non_promise_count,
+        "python_constant_weight_00_num": 32,
+        "python_total_norm_sq": 32,
+        "representation_and_scale": {
+            "correspondence_identity": "psi_Python_DJ(x, b) = (-1)^b * psi_Lean_DJ(x) across all 16 2-bit Boolean functions",
+            "lean": "2-qubit phase oracle O_f without ancilla; H2^(x2) O_f H2^(x2) |00>; ScaledUnitary 4; total_norm_sq = 16; constant amplitude +-4 (weight 16/16)",
+            "python": "3-qubit reversible Boolean oracle U_f retaining unnormalized |0>-|1> ancilla; (H2^(x2) x I2) U_f H2^(x3) |001>; total_norm_sq = 32; constant ancilla-summed weight 32/32",
+        },
         "separation_exact": True,
         "total_boolean_functions_2bit": 16,
     }
@@ -320,6 +362,7 @@ def check_grover_n4() -> dict[str, Any]:
         raise AssertionError
 
     targets: list[dict[str, Any]] = []
+    lean_scale_matches_all = True
     for marked in range(4):
         r_oracle: Mat = [
             [GI_NEG_ONE if (i == j and i == marked) else (GI_ONE if i == j else GI_ZERO) for j in range(4)]
@@ -329,15 +372,23 @@ def check_grover_n4() -> dict[str, Any]:
             raise AssertionError
         v_oracle = mat_vec(r_oracle, v_uniform)
         v_final = mat_vec(d_tilde, v_oracle)
+        v_lean = mat_vec(h2_z0_h2, v_oracle)
+        if v_lean != [gi_mul((2, 0), c) for c in v_final]:
+            lean_scale_matches_all = False
+            raise AssertionError
         total_sq = vec_norm_sq(v_final)
         target_sq = gi_norm_sq(v_final[marked])
+        lean_total_sq = vec_norm_sq(v_lean)
+        lean_target_sq = gi_norm_sq(v_lean[marked])
         if not (total_sq == 16 and target_sq == 16):
             raise AssertionError
-        if v_final[marked] != (4, 0):
+        if not (lean_total_sq == 64 and lean_target_sq == 64):
+            raise AssertionError
+        if v_final[marked] != (4, 0) or v_lean[marked] != (8, 0):
             raise AssertionError
         for idx in range(4):
             if idx != marked:
-                if v_final[idx] != GI_ZERO:
+                if v_final[idx] != GI_ZERO or v_lean[idx] != GI_ZERO:
                     raise AssertionError
         pct = (100 * target_sq) // total_sq
         if pct != 100:
@@ -345,6 +396,9 @@ def check_grover_n4() -> dict[str, Any]:
         targets.append(
             {
                 "final_vector": [[c[0], c[1]] for c in v_final],
+                "lean_compiled_final_vector": [[c[0], c[1]] for c in v_lean],
+                "lean_compiled_target_weight_sq": lean_target_sq,
+                "lean_compiled_total_norm_sq": lean_total_sq,
                 "marked_state": marked,
                 "target_weight_pct": pct,
                 "target_weight_sq": target_sq,
@@ -362,6 +416,12 @@ def check_grover_n4() -> dict[str, Any]:
         "all_4_targets_100pct": True,
         "diffusion_matches_h2_z0_h2_over_2": True,
         "diffusion_unitary_m2": True,
+        "lean_state_eq_2_times_python_all_4_targets": lean_scale_matches_all,
+        "representation_and_scale": {
+            "correspondence_identity": "psi_Lean_Grover = 2 * psi_Python_Grover across all 4 marked targets",
+            "lean": "Compiled diffuser H2^(x2) O_{!=0} H2^(x2) = 2 * D_tilde (ScaledUnitary 4); circuit ScaledUnitary 6; target amplitude 8; squared weight 64/64",
+            "python": "Reduced-scale diffuser D_tilde (ScaledUnitary 2); circuit ScaledUnitary 4; target amplitude 4; squared weight 16/16",
+        },
         "s_rec_period6": s_rec,
         "targets": targets,
     }

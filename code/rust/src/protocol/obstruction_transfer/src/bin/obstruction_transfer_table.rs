@@ -15,7 +15,9 @@ use std::path::PathBuf;
 use std::process::ExitCode;
 use std::time::Instant;
 
-use omega_obstruction_transfer::{receipt_json, run, Injection, RunConfig, RunOutput};
+use omega_obstruction_transfer::{
+    receipt_json, run, validate_max_n, Injection, RunConfig, RunOutput,
+};
 
 fn document(out: &RunOutput) -> String {
     format!("## Census\n\n{}\n## Table\n\n{}", out.census, out.table)
@@ -44,8 +46,14 @@ fn main() -> ExitCode {
         match args[i].as_str() {
             "--max-n" => {
                 i += 1;
-                match args.get(i).and_then(|s| s.parse().ok()) {
-                    Some(n) => max_n = n,
+                match args.get(i).and_then(|s| s.parse::<usize>().ok()) {
+                    Some(n) => {
+                        if let Err(e) = validate_max_n(n) {
+                            eprintln!("obstruction_transfer_table: {e}");
+                            return ExitCode::from(2);
+                        }
+                        max_n = n;
+                    }
                     None => {
                         eprintln!("obstruction_transfer_table: --max-n needs an integer");
                         return ExitCode::from(2);
@@ -54,11 +62,19 @@ fn main() -> ExitCode {
             }
             "--out" => {
                 i += 1;
-                out_dir = args.get(i).map(PathBuf::from);
+                let Some(val) = args.get(i) else {
+                    eprintln!("obstruction_transfer_table: --out needs a directory");
+                    return ExitCode::from(2);
+                };
+                out_dir = Some(PathBuf::from(val));
             }
             "--check" => {
                 i += 1;
-                check_dir = args.get(i).map(PathBuf::from);
+                let Some(val) = args.get(i) else {
+                    eprintln!("obstruction_transfer_table: --check needs a directory");
+                    return ExitCode::from(2);
+                };
+                check_dir = Some(PathBuf::from(val));
             }
             "--inject-flip-chord-sign" => injection = Injection::FlipFirstChordSign,
             "--inject-flip-tree-edge-sign" => injection = Injection::FlipFirstTreeEdgeSign,
@@ -84,6 +100,10 @@ fn main() -> ExitCode {
             eprintln!("obstruction_transfer_table: receipt has no max_n");
             return ExitCode::from(2);
         };
+        if let Err(e) = validate_max_n(n) {
+            eprintln!("obstruction_transfer_table: {e}");
+            return ExitCode::from(2);
+        }
         max_n = n;
         let cfg = RunConfig {
             max_n,

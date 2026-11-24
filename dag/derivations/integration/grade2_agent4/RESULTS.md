@@ -28,7 +28,7 @@ Direct Gaussian multiplication gives imaginary parts 4, 24, 44, −336 at powers
 
 ### OWE-4448
 
-On D₂ the scaled projectors are J and 2I−J, and on D₃ they are J and 3I−J. Their ranks are the traces divided by the projector scales, since an idempotent splits the space into its image and kernel. Taking the source's tensor sectors gives ranks (1,1), (1,2), (1,1,2,2), (1,2,2,4). The fourth entry for D₃² combines the symmetric and alternating parts of the zero-zero sector. Grouping the three-factor tensor products by the number of mean-zero factors gives (1,6,12,8) on D₃³. The Lean proof evaluates the original projector entries and traces. The counts sum to 2,3,6,9,27. For every d≥2, 2d≤d² implies d−1<d²−1. [Original projectors](../../../../lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean) · [Receipt](QuantumReadouts.json)
+On D₂ the scaled projectors are J and 2I−J, and on D₃ they are J and 3I−J. Their ranks are the traces divided by the projector scales, since an idempotent splits the space into its image and kernel. Taking the source's tensor sectors gives ranks (1,1), (1,2), (1,1,2,2), (1,2,2,4). The fourth entry for D₃² combines the symmetric and alternating parts of the zero-zero sector. Grouping the three-factor tensor products by the number of mean-zero factors gives (1,6,12,8) on D₃³. The Lean proof evaluates the original projector entries and traces. The counts sum to 2,3,6,9,27. For every d≥2, 2d≤d² implies d−1<d²−1. [Original projectors](../../../../lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/CoupledRelationalProjectors.lean) · [Receipt](QuantumReadouts.json)
 
 ### OWE-4456
 

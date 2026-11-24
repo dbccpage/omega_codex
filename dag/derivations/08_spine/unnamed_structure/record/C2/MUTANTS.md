@@ -1,6 +1,6 @@
 # C2 statement mutations
 
-Lean 4.33.0 compiled all 15 refutations in [Mutants.lean](../../../../../../lean4/research/unnamed_structure/C2/Mutants.lean).
+Lean 4.33.0 compiled all 15 refutations in [Mutants.lean](../../../../../../lean4/Research/UnnamedStructure/C2/Mutants.lean).
 A scratch file then assigned each original theorem to the corresponding `Mnn` type.
 Lean exited 1 with exactly 15 type mismatches. The compiled refutations show that
 the amended statements are false independently of assignment failure.

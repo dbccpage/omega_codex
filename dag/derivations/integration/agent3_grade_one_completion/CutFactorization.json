@@ -3,10 +3,10 @@
   "source": "lean4/Reasoning/GradeOne/CutFactorization.lean",
   "source_sha256": "bdcce99cffc320c0e8d5fe627faa4bb182076a1254e94a20b63fbd9c7d2b6384",
   "direct_imports": {
-    "lean4/DerivationSources/integration/recovered_sources/archive/core/core_l025_30_diagonal_shortcut_refusal.lean": "d576c11933fa90bd6ea4677648973590848d65d4d2482b7ac80af0c6ad58caa4"
+    "lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02530DiagonalShortcutRefusal.lean": "d576c11933fa90bd6ea4677648973590848d65d4d2482b7ac80af0c6ad58caa4"
   },
   "import_closure": {
-    "lean4/DerivationSources/integration/recovered_sources/archive/core/core_l025_30_diagonal_shortcut_refusal.lean": "d576c11933fa90bd6ea4677648973590848d65d4d2482b7ac80af0c6ad58caa4"
+    "lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02530DiagonalShortcutRefusal.lean": "d576c11933fa90bd6ea4677648973590848d65d4d2482b7ac80af0c6ad58caa4"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

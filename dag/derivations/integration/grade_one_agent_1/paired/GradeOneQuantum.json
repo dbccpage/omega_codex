@@ -5,8 +5,8 @@
   "direct_imports": {
     "lean4/DerivationDagQMClosure.lean": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154",
     "lean4/WitnessedDifference/BornNormalizationLaws.lean": "33d11e80ec4568641c0fedb446569014cb936087dbff7868e0e49bb927e5a43f",
-    "lean4/tfqm/GleasonCyclotomicObstruction.lean": "1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88",
-    "lean4/tfqm/Imported/LegacyTopLevel/Level21DiscreteRegge.lean": "6fc8ded432297d0fbb90079159e018374eab8f1fa3071009308d18174c61774e"
+    "lean4/Tfqm/GleasonCyclotomicObstruction.lean": "1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88",
+    "lean4/Tfqm/Imported/LegacyTopLevel/Level21DiscreteRegge.lean": "6fc8ded432297d0fbb90079159e018374eab8f1fa3071009308d18174c61774e"
   },
   "import_closure": {
     "lean4/DerivationDagQMClosure.lean": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154",
@@ -41,8 +41,8 @@
     "lean4/WitnessedDifference/SectorCapacity.lean": "14ad581876f1203a60b3a775557951842ffc000030a01bf35a783f88bd961934",
     "lean4/WitnessedDifference/ShadowPhaseBlindDescent.lean": "37308c6c515f21998275fbb0dcd294d21b2673b1bc148965d30ca566bc20e048",
     "lean4/WitnessedDifference/SignedCycleWeightBlocks.lean": "78fd2bed2649401010271de154501cb92f16ad7f60d35671364a76e3a517e466",
-    "lean4/tfqm/GleasonCyclotomicObstruction.lean": "1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88",
-    "lean4/tfqm/Imported/LegacyTopLevel/Level21DiscreteRegge.lean": "6fc8ded432297d0fbb90079159e018374eab8f1fa3071009308d18174c61774e"
+    "lean4/Tfqm/GleasonCyclotomicObstruction.lean": "1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88",
+    "lean4/Tfqm/Imported/LegacyTopLevel/Level21DiscreteRegge.lean": "6fc8ded432297d0fbb90079159e018374eab8f1fa3071009308d18174c61774e"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

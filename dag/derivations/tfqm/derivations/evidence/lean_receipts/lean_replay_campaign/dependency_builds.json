@@ -209,7 +209,7 @@
    "seconds": 62.67
   },
   {
-   "module": "G1_Orbits",
+   "module": "G1Orbits",
    "source": "lean4/G1_Orbits.lean",
    "sha256": "9c9a82d9f0776ba7e5a5bea79b2f17d6a0128a93e45cad87f776e935577d0282",
    "exit_code": 0
@@ -830,8 +830,8 @@
    "exit_code": 0
   },
   {
-   "module": "Imported.CoordinateWiseAdditivity.primitive_difference",
-   "source": "lean4/Imported/CoordinateWiseAdditivity/primitive_difference.lean",
+   "module": "Imported.CoordinateWiseAdditivity.PrimitiveDifference",
+   "source": "lean4/Imported/CoordinateWiseAdditivity/PrimitiveDifference.lean",
    "sha256": "a198bb80d509b5ebafdc9a91b5955e3d6012ffeb2b4d56be96a358a31e554b68",
    "exit_code": 0
   },
@@ -1622,8 +1622,8 @@
    "exit_code": 0
   },
   {
-   "module": "Imported.L1ObstructionFramework.lp_cochains",
-   "source": "lean4/Imported/L1ObstructionFramework/lp_cochains.lean",
+   "module": "Imported.L1ObstructionFramework.LpCochains",
+   "source": "lean4/Imported/L1ObstructionFramework/LpCochains.lean",
    "sha256": "f427a59ab5210a9c67144b5dc12bc249c46f1513715369014003a1708777b7f9",
    "exit_code": 0
   },

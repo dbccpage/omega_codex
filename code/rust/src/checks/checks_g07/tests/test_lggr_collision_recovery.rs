@@ -12,14 +12,14 @@ use serde_json::{json,Value};
 #[path="../../../../../../dag/derivations/09_information/lggr_collision_recovery/source/rust/streaming.rs"] mod streaming;
 pub type Q=num_rational::BigRational;
 pub fn q(n:i64)->Q {Q::from_integer(n.into())}
-const LEAN_DIR: &str = "lean4/DerivationSources/09_information/lggr_collision_recovery";
-const PINS:&[(&str,&str)]=&[("lean4/DerivationSources/09_information/lggr_collision_recovery/source/lean4/LggrVII.lean","bfa2af7f8da648ea0bd4e0a735f1f13ada50e6f25ece0ddf79fe1b2be19bfd6d"),
-("lean4/DerivationSources/09_information/lggr_collision_recovery/source/lean4/LggrVIII.lean","3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f"),
+const LEAN_DIR: &str = "lean4/DerivationSources/N09Information/LggrCollisionRecovery";
+const PINS:&[(&str,&str)]=&[("lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVII.lean","bfa2af7f8da648ea0bd4e0a735f1f13ada50e6f25ece0ddf79fe1b2be19bfd6d"),
+("lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean","3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f"),
 ("dag/derivations/09_information/lggr_collision_recovery/source/rust/canon.rs","88f6f25c9d9c800bb1844a08569d4f38bde43b7e294c81d1be8dc505fca9f2ed"),
 ("dag/derivations/09_information/lggr_collision_recovery/source/rust/descent.rs","a1a8de2cc52fc430bf82724607b49473990d1686b12a9bf9f134613f51355f06"),
 ("dag/derivations/09_information/lggr_collision_recovery/source/rust/streaming.rs","46e3d97c56082498702fa94ece74069bf0e71513eeddd42a0483f2d59b6c107b"),
-("lean4/DerivationSources/09_information/lggr_collision_recovery/CollisionRecovery.lean","8fa87b8fc58ccad2ead47839bda2867ba41bbdb648181f5c7926c976f95c3d98"),
-("lean4/DerivationSources/09_information/lggr_collision_recovery/Oracle.lean","aba91d48a158d4f57df9697640a4811320b67b761783e6d50aa43e7449eb4fed"),
+("lean4/DerivationSources/N09Information/LggrCollisionRecovery/CollisionRecovery.lean","8fa87b8fc58ccad2ead47839bda2867ba41bbdb648181f5c7926c976f95c3d98"),
+("lean4/DerivationSources/N09Information/LggrCollisionRecovery/Oracle.lean","aba91d48a158d4f57df9697640a4811320b67b761783e6d50aa43e7449eb4fed"),
 ("code/rust/src/checks/checks_g07/src/lggr_collision.rs","fd77b67ef59c67b54d3e57cde45ab9a446526da30cf1fc5d8a0165851245b703"),
 ("code/rust/src/checks/checks_g07/Cargo.toml","d5bfb9caae97585732a2ca1b0f527abcb974801911c2a51123e3b857a66f65b8"),
 ("lean4/WitnessedDifference/FiberMinimaxAcceptor.lean","6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b"),

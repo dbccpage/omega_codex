@@ -5,7 +5,7 @@ These nodes register the 18 booked-phase Lean modules kept in
 `booked_phase_round0` at commit `87784a4`). The copies in
 [`lean4/BookedPhase/`](../../../../lean4/BookedPhase) are the same proofs under the
 `BookedPhase.` namespace, so the bare names (`Equiv`, `Choi`, `AQEval`, ...) cannot clash with
-other modules. The [standalone source project](../../../../lean4/DerivationSources/10_finite_qm_core/booked_phase/lean) retains its original build scripts.
+other modules. The [standalone source project](../../../../lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean) retains its original build scripts.
 
 **Status: known results, verified.** The referees found the chain sound and found no new
 mathematics. Booking size is linear rank or strength, the lower bounds are slice-rank criteria,

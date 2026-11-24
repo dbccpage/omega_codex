@@ -11,16 +11,19 @@ set_option autoImplicit false
 
 Mechanizes two complementary parts of the computation bridge:
 1. `SKI` combinator reduction (`skk_identity`, `sk_composition_B`,
-   `mockingbird_replicates`, `omega_self_replicates`, constructive
-   `omega_not_terminating` via a 5-state `Acc` cycle, and explicit argument
-   erasure `k_erases_distinct_arguments`).
+   `mockingbird_replicates`, `omega_self_replicates`, constructive failure of
+   strong normalization `omega_not_terminating` via a 5-state `Acc` cycle, and
+   explicit argument erasure `k_erases_distinct_arguments`).
 2. Reversible Boolean gate basis (`toffoli`, `fredkin`), involutivity,
    injectivity, Hamming-weight conservation, ancilla-based `NAND` / `NOT` / `AND`
    simulation, non-bijectivity of 2-bit `NAND` (`nand_no_two_bit_bijection`),
-   and the choice-free finite `2^k` Landauer fiber-size and sink-cardinality
-   bounds (`prod_erasure_uniform_fiber`, `fin_erasure_uniform_fiber`,
+   choice-free finite `2^k` Landauer fiber-size and sink-cardinality bounds
+   (`prod_erasure_uniform_fiber`, `fin_erasure_uniform_fiber`,
    `landauer_k_bit_erasure_not_injective`, `reversible_sink_cardinality_lower_bound`),
-   seeding `IMG-09` on declared finite state spaces without physical entropy claims.
+   and the exact general characterization `general_reversible_sink_exact_min`
+   (minimum sink cardinality for an injective dilation of any finite report
+   map `f : Fin n → Fin m` equals `max_b |f⁻¹(b)|`), seeding `IMG-09` on
+   declared finite state spaces without physical entropy claims.
 
 Anchors in the root estate: `Computation.BooleFromDifference` (`DER-183`),
 `Computation.Rewriting` (`DER-182`), `Computation.CircuitCounting` (`DER-185`),
@@ -155,8 +158,9 @@ theorem mockingbird_replicates (x : SKI) : SKIPlus (.app skM x) (.app x x) := by
 theorem omega_self_replicates : SKIPlus (.app skM skM) (.app skM skM) :=
   mockingbird_replicates skM
 
-/-- Explicit 5-step cycle witnessing non-termination of `M M` via `Acc` induction
-    with zero classical choice. -/
+/-- Explicit 5-step cycle witnessing failure of strong normalization of `M M`
+    via `Acc` induction with zero classical choice (does not itself assert that
+    every reduction strategy diverges or that no normal form is reachable). -/
 theorem omega_not_terminating : ¬ Acc (fun y x => SKIStep x y) (.app skM skM) := by
   let t0 : SKI := .app skM skM
   let t1 : SKI := .app (.app skI skM) (.app skI skM)
@@ -651,5 +655,172 @@ theorem reversible_fin_sink_lower_bound (k m s : Nat) (hm : 0 < m)
   have hle := reversible_sink_cardinality_lower_bound k m hm
     (finList s) (mem_finList s) U hU_inj hU_proj
   rwa [finList_length] at hle
+
+/-! ### General Exact Sink-Cardinality Theorem (`min_sink = max_b |f⁻¹(b)|`) -/
+
+/-- Maximum element of a list of natural numbers (`0` on empty list). -/
+def maxNatList : List Nat → Nat
+  | [] => 0
+  | x :: xs => max x (maxNatList xs)
+
+theorem le_maxNatList : ∀ (l : List Nat) (a : Nat), a ∈ l → a ≤ maxNatList l
+  | [], _, h => nomatch h
+  | x :: xs, a, h => by
+    cases h with
+    | head => exact Nat.le_max_left x (maxNatList xs)
+    | tail _ ht =>
+      exact Nat.le_trans (le_maxNatList xs a ht) (Nat.le_max_right x (maxNatList xs))
+
+theorem maxNatList_le : ∀ (l : List Nat) (M : Nat), (∀ a, a ∈ l → a ≤ M) → maxNatList l ≤ M
+  | [], _, _ => Nat.zero_le _
+  | x :: xs, M, hall => by
+    have hx : x ≤ M := hall x (List.Mem.head _)
+    have hxs : maxNatList xs ≤ M := maxNatList_le xs M (fun a ha => hall a (List.Mem.tail _ ha))
+    exact Nat.max_le.mpr ⟨hx, hxs⟩
+
+/-- Maximum fiber cardinality `max_b |f⁻¹(b)|` for a finite report map `f : Fin n → Fin m`. -/
+def maxFiber (n m : Nat) (f : Fin n → Fin m) : Nat :=
+  maxNatList ((finList m).map (fiberCount (finList n) f))
+
+theorem fiberCount_le_maxFiber (n m : Nat) (f : Fin n → Fin m) (b : Fin m) :
+    fiberCount (finList n) f b ≤ maxFiber n m f :=
+  le_maxNatList _ _ (List.mem_map.mpr ⟨b, mem_finList m b, rfl⟩)
+
+/-- Within-fiber rank of `x : Fin n`: count of elements `y` in the same fiber with `y.val < x.val`. -/
+def fiberRank (n m : Nat) (f : Fin n → Fin m) (x : Fin n) : Nat :=
+  ((finList n).filter (fun y => decide (f y = f x) && decide (y.val < x.val))).length
+
+theorem fiberRank_lt_fiberCount (n m : Nat) (f : Fin n → Fin m) (x : Fin n) :
+    fiberRank n m f x < fiberCount (finList n) f (f x) := by
+  let sub := (finList n).filter (fun y => decide (f y = f x) && decide (y.val < x.val))
+  let full := (finList n).filter (fun y => decide (f y = f x))
+  have hx_not_sub : x ∉ sub := by
+    intro hm
+    rw [List.mem_filter] at hm
+    have hlt : x.val < x.val := of_decide_eq_true (Bool.and_eq_true_iff.mp hm.2).2
+    exact Nat.lt_irrefl x.val hlt
+  have hnd : (x :: sub).Nodup :=
+    List.nodup_cons.mpr ⟨hx_not_sub, nodup_filter _ (finList_nodup n)⟩
+  have hsub : ∀ y, y ∈ x :: sub → y ∈ full := by
+    intro y hy
+    cases hy with
+    | head =>
+      exact List.mem_filter.mpr ⟨mem_finList n x, decide_eq_true rfl⟩
+    | tail _ hys =>
+      have hys' : y ∈ sub := hys
+      rw [List.mem_filter] at hys'
+      exact List.mem_filter.mpr ⟨hys'.1, (Bool.and_eq_true_iff.mp hys'.2).1⟩
+  have hle := nodup_length_le_of_subset (x :: sub) full hnd hsub
+  rw [List.length_cons] at hle
+  exact hle
+
+theorem fiberRank_lt_of_same_fiber_lt (n m : Nat) (f : Fin n → Fin m)
+    {x₁ x₂ : Fin n} (hf : f x₁ = f x₂) (hlt : x₁.val < x₂.val) :
+    fiberRank n m f x₁ < fiberRank n m f x₂ := by
+  let sub1 := (finList n).filter (fun y => decide (f y = f x₁) && decide (y.val < x₁.val))
+  let sub2 := (finList n).filter (fun y => decide (f y = f x₂) && decide (y.val < x₂.val))
+  have hx1_not_sub1 : x₁ ∉ sub1 := by
+    intro hm
+    rw [List.mem_filter] at hm
+    have hself : x₁.val < x₁.val := of_decide_eq_true (Bool.and_eq_true_iff.mp hm.2).2
+    exact Nat.lt_irrefl x₁.val hself
+  have hnd : (x₁ :: sub1).Nodup :=
+    List.nodup_cons.mpr ⟨hx1_not_sub1, nodup_filter _ (finList_nodup n)⟩
+  have hsub : ∀ y, y ∈ x₁ :: sub1 → y ∈ sub2 := by
+    intro y hy
+    cases hy with
+    | head =>
+      exact List.mem_filter.mpr ⟨mem_finList n x₁,
+        Bool.and_eq_true_iff.mpr ⟨decide_eq_true hf, decide_eq_true hlt⟩⟩
+    | tail _ hys =>
+      have hys' : y ∈ sub1 := hys
+      rw [List.mem_filter] at hys'
+      have hcond := Bool.and_eq_true_iff.mp hys'.2
+      have hfy : f y = f x₂ := (of_decide_eq_true hcond.1).trans hf
+      have hylt : y.val < x₂.val := Nat.lt_trans (of_decide_eq_true hcond.2) hlt
+      exact List.mem_filter.mpr ⟨hys'.1,
+        Bool.and_eq_true_iff.mpr ⟨decide_eq_true hfy, decide_eq_true hylt⟩⟩
+  have hle := nodup_length_le_of_subset (x₁ :: sub1) sub2 hnd hsub
+  rw [List.length_cons] at hle
+  exact hle
+
+/-- Constructive minimum-sink injective dilation `Fin n → Fin m × Fin (maxFiber n m f)`
+    assigning each element its within-fiber rank as residual sink state. -/
+def minSinkDilation (n m : Nat) (f : Fin n → Fin m) (x : Fin n) :
+    Fin m × Fin (maxFiber n m f) :=
+  (f x, ⟨fiberRank n m f x,
+    Nat.lt_of_lt_of_le (fiberRank_lt_fiberCount n m f x) (fiberCount_le_maxFiber n m f (f x))⟩)
+
+theorem minSinkDilation_injective (n m : Nat) (f : Fin n → Fin m) :
+    ∀ x₁ x₂ : Fin n, minSinkDilation n m f x₁ = minSinkDilation n m f x₂ → x₁ = x₂ := by
+  intro x₁ x₂ h
+  have hf : f x₁ = f x₂ := congrArg Prod.fst h
+  have hr : fiberRank n m f x₁ = fiberRank n m f x₂ := congrArg (fun p => p.2.val) h
+  rcases Nat.lt_trichotomy x₁.val x₂.val with hlt | heq | hgt
+  · have hrl := fiberRank_lt_of_same_fiber_lt n m f hf hlt
+    rw [hr] at hrl
+    exact False.elim (Nat.lt_irrefl _ hrl)
+  · exact Fin.ext heq
+  · have hrl := fiberRank_lt_of_same_fiber_lt n m f hf.symm hgt
+    rw [hr] at hrl
+    exact False.elim (Nat.lt_irrefl _ hrl)
+
+/-- General fiber lower bound: any injective dilation of `f : Fin n → Fin m` into
+    `Fin m × Fin s` requires `|f⁻¹(b)| ≤ s` for every `b : Fin m`. -/
+theorem general_reversible_sink_fiber_lower_bound (n m s : Nat) (f : Fin n → Fin m)
+    (U : Fin n → Fin m × Fin s)
+    (hU_inj : ∀ x y, U x = U y → x = y)
+    (hU_proj : ∀ x, (U x).1 = f x)
+    (b : Fin m) :
+    fiberCount (finList n) f b ≤ s := by
+  let fiber : List (Fin n) := (finList n).filter (fun x => decide (f x = b))
+  have hfiber_nd : fiber.Nodup := nodup_filter _ (finList_nodup n)
+  have hsnd_inj : ∀ x₁ x₂, x₁ ∈ fiber → x₂ ∈ fiber → (U x₁).2 = (U x₂).2 → x₁ = x₂ := by
+    intro x₁ x₂ hx₁ hx₂ hsnd
+    rw [List.mem_filter] at hx₁ hx₂
+    have h1 : (U x₁).1 = b := by rw [hU_proj x₁]; exact of_decide_eq_true hx₁.2
+    have h2 : (U x₂).1 = b := by rw [hU_proj x₂]; exact of_decide_eq_true hx₂.2
+    exact hU_inj x₁ x₂ (Prod.ext (h1.trans h2.symm) hsnd)
+  have hmap_nd : ∀ (l : List (Fin n)), l.Nodup →
+      (∀ x₁ x₂, x₁ ∈ l → x₂ ∈ l → (U x₁).2 = (U x₂).2 → x₁ = x₂) →
+      (l.map (fun x => (U x).2)).Nodup := by
+    intro l
+    induction l with
+    | nil => intro _ _; exact List.nodup_nil
+    | cons a rest ih =>
+      intro hnd hloc
+      rw [List.nodup_cons] at hnd
+      rw [List.map_cons, List.nodup_cons]
+      refine ⟨?_, ih hnd.2 (fun x₁ x₂ hx₁ hx₂ heq =>
+        hloc x₁ x₂ (List.Mem.tail _ hx₁) (List.Mem.tail _ hx₂) heq)⟩
+      intro hm_map
+      rw [List.mem_map] at hm_map
+      rcases hm_map with ⟨c, hc, hca⟩
+      have hac : c = a := hloc c a (List.Mem.tail _ hc) (List.Mem.head _) hca
+      exact hnd.1 (hac ▸ hc)
+  have hle := nodup_length_le_of_subset
+    (fiber.map (fun x => (U x).2)) (finList s)
+    (hmap_nd fiber hfiber_nd hsnd_inj)
+    (fun y _ => mem_finList s y)
+  rw [List.length_map, finList_length] at hle
+  exact hle
+
+/-- **Exact Minimum Sink Cardinality Theorem:** For any finite report map
+    `f : Fin n → Fin m`, the minimum sink cardinality admitting an injective
+    dilation `U : Fin n → Fin m × Fin s` with `(U x).1 = f x` is exactly
+    `maxFiber n m f = max_b |f⁻¹(b)|` (matching lower bound and constructive
+    upper-bound realization `minSinkDilation`). -/
+theorem general_reversible_sink_exact_min (n m : Nat) (f : Fin n → Fin m) :
+    (∀ (s : Nat) (U : Fin n → Fin m × Fin s),
+      (∀ x y, U x = U y → x = y) → (∀ x, (U x).1 = f x) → maxFiber n m f ≤ s) ∧
+    (∃ U : Fin n → Fin m × Fin (maxFiber n m f),
+      (∀ x y, U x = U y → x = y) ∧ (∀ x, (U x).1 = f x)) := by
+  refine ⟨?_, ⟨minSinkDilation n m f, minSinkDilation_injective n m f, fun _ => rfl⟩⟩
+  intro s U hU_inj hU_proj
+  apply maxNatList_le
+  intro a ha
+  rw [List.mem_map] at ha
+  rcases ha with ⟨b, _, rfl⟩
+  exact general_reversible_sink_fiber_lower_bound n m s f U hU_inj hU_proj b
 
 end FromU0ToComputation.CombinatorAndReversibleBasis

@@ -3,10 +3,10 @@
   "source": "lean4/Reasoning/GradeOne/LpCochains.lean",
   "source_sha256": "86e5cc9555b575e3cdfeb7bdf56316ab108c9bc24f327573a21cd03ed66ef3d1",
   "direct_imports": {
-    "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/003_l1_obstruction_framework/lean4/lp_cochains.lean": "f629eedc1ec343f72fa878b879fa67c430a58dfc9ebfa8483cb9d602139927b4"
+    "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N003L1ObstructionFramework/Lean4/LpCochains.lean": "f629eedc1ec343f72fa878b879fa67c430a58dfc9ebfa8483cb9d602139927b4"
   },
   "import_closure": {
-    "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/003_l1_obstruction_framework/lean4/lp_cochains.lean": "f629eedc1ec343f72fa878b879fa67c430a58dfc9ebfa8483cb9d602139927b4"
+    "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N003L1ObstructionFramework/Lean4/LpCochains.lean": "f629eedc1ec343f72fa878b879fa67c430a58dfc9ebfa8483cb9d602139927b4"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

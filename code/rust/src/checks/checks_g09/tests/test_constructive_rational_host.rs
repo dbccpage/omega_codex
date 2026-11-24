@@ -318,7 +318,7 @@ fn rational_host_actual_comparison() {
                 "env",
                 "lean",
                 "--run",
-                "lean4/DerivationSources/09_information/der_9124/evidence/RationalHostOracle.lean",
+                "lean4/DerivationSources/N09Information/Der9124/Evidence/RationalHostOracle.lean",
             ])
             .arg(p)
             .current_dir(&root)

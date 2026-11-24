@@ -4,13 +4,13 @@
   "source_sha256": "571d10aad453b014b0a051e3a9ca0fdf6a287f2af7346c02c0f728cb310713a6",
   "direct_imports": {
     "lean4/DerivationDagQMClosure.lean": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154",
-    "lean4/tfqm/CoupledRelationalProjectors.lean": "22fcce9a754950721bc56674fef83ff3910b73d73f8919c6bd576f6e28500d60",
+    "lean4/Tfqm/CoupledRelationalProjectors.lean": "22fcce9a754950721bc56674fef83ff3910b73d73f8919c6bd576f6e28500d60",
     "lean4/Reasoning/GradeOne/FiniteGraphs.lean": "61ba750b18bdb2c0742f587a9b36f04015897cd65abe5b7b63babde13f8c18b2"
   },
   "import_closure": {
     "lean4/DerivationDagQMClosure.lean": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154",
     "lean4/Reasoning/GradeOne/FiniteGraphs.lean": "61ba750b18bdb2c0742f587a9b36f04015897cd65abe5b7b63babde13f8c18b2",
-    "lean4/tfqm/CoupledRelationalProjectors.lean": "22fcce9a754950721bc56674fef83ff3910b73d73f8919c6bd576f6e28500d60"
+    "lean4/Tfqm/CoupledRelationalProjectors.lean": "22fcce9a754950721bc56674fef83ff3910b73d73f8919c6bd576f6e28500d60"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
