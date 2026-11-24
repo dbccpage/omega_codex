@@ -5,8 +5,10 @@ use serde::{Deserialize, Serialize};
 use std::fmt;
 
 use crate::native::exact::d6_exact_curvature_cochain::{inner, ExactVec, D};
+use crate::native::exact::mub6_cyclotomic_enclosure::{cyc24_real_imag_enclosure, SqrtBox};
 use crate::native::exact::mub6_zerorel_variety::{
-    exact_norm_sq_rat, squared_norm, BasisCyc, MuTripleCyc,
+    conservative_signed_rational_bound, enclose_real_cyc24_nonzero_separated, exact_norm_sq_rat,
+    squared_norm, BasisCyc, MuTripleCyc,
 };
 use engine_kernel::interval::{Interval, IntervalBox};
 use engine_number_theory::cyclotomic::Cyc24;
@@ -514,15 +516,12 @@ fn append_basis_mub_relations(
     basis_idx: usize,
     basis: &BasisCyc,
     cand_u: &BasisCyc,
-    one_sixth: &BigRational,
     results: &mut Vec<(MubRelIndex, BigRational)>,
 ) {
     for (row, v_i) in basis.iter().enumerate().take(D) {
         for (col, u_j) in cand_u.iter().enumerate().take(D) {
-            let ip = inner(v_i, u_j);
-            let sq = squared_norm(&ip);
-            let norm_sq = sq.as_rational().unwrap_or_else(|| sq.a[0].clone());
-            let residual = norm_sq - one_sixth;
+            let defect = eval_single_mub_defect_cyc(v_i, u_j);
+            let residual = conservative_signed_rational_bound(&defect);
             results.push((
                 MubRelIndex {
                     basis: basis_idx,
@@ -540,10 +539,9 @@ pub fn eval_108_mub_relations(
     cand_u: &BasisCyc,
 ) -> Vec<(MubRelIndex, BigRational)> {
     let mut results = Vec::with_capacity(TOTAL_MUB_RELATIONS);
-    let one_sixth = rq(1, 6);
     let bases = [&triple.b0, &triple.b1, &triple.b2];
     for (basis_idx, basis) in bases.iter().enumerate() {
-        append_basis_mub_relations(basis_idx, basis, cand_u, &one_sixth, &mut results);
+        append_basis_mub_relations(basis_idx, basis, cand_u, &mut results);
     }
     results
 }
@@ -560,11 +558,48 @@ pub fn eval_single_mub_defect_cyc(v: &ExactVec, u: &ExactVec) -> Cyc24 {
     squared_norm(&ip).sub(&sixth)
 }
 
+pub fn try_eval_single_mub_relation_enclosure(
+    v: &ExactVec,
+    u: &ExactVec,
+) -> Result<Interval, String> {
+    let defect = eval_single_mub_defect_cyc(v, u);
+    enclose_real_cyc24_nonzero_separated(&defect, &rq(1, 1_000_000_000_000))
+}
+
+pub fn eval_single_mub_relation_enclosure(v: &ExactVec, u: &ExactVec) -> Interval {
+    let defect = eval_single_mub_defect_cyc(v, u);
+    match enclose_real_cyc24_nonzero_separated(&defect, &rq(1, 1_000_000_000_000)) {
+        Ok(iv) => iv,
+        Err(_) => cyc24_real_imag_enclosure(&defect, &SqrtBox::standard()).0,
+    }
+}
+
+pub fn eval_108_mub_relation_enclosures(
+    triple: &MuTripleCyc,
+    cand_u: &BasisCyc,
+) -> Vec<(MubRelIndex, Interval)> {
+    let mut results = Vec::with_capacity(TOTAL_MUB_RELATIONS);
+    let bases = [&triple.b0, &triple.b1, &triple.b2];
+    for (basis_idx, basis) in bases.iter().enumerate() {
+        for (row, v_i) in basis.iter().enumerate().take(D) {
+            for (col, u_j) in cand_u.iter().enumerate().take(D) {
+                results.push((
+                    MubRelIndex {
+                        basis: basis_idx,
+                        row,
+                        col,
+                    },
+                    eval_single_mub_relation_enclosure(v_i, u_j),
+                ));
+            }
+        }
+    }
+    results
+}
+
 pub fn eval_single_mub_relation(v: &ExactVec, u: &ExactVec) -> BigRational {
-    try_eval_single_mub_relation(v, u).unwrap_or_else(|_| {
-        let ip = inner(v, u);
-        squared_norm(&ip).a[0].clone() - rq(1, 6)
-    })
+    let defect = eval_single_mub_defect_cyc(v, u);
+    conservative_signed_rational_bound(&defect)
 }
 
 pub fn eval_single_mub_relation_cyc24(v: &[Cyc24; D], u: &[Cyc24; D]) -> BigRational {
@@ -892,5 +927,73 @@ impl SmaleSentry {
         let perturbed_x0: Vec<BigRational> = exact_root.iter().map(|r| r + perturbation).collect();
 
         Self::inspect_candidate_root(system, &perturbed_x0, box_radius)
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use crate::native::exact::d6_exact_curvature_cochain::canonical_triple_exact;
+    use crate::native::exact::mub6_field::inv_sqrt6;
+    use crate::native::exact::mub6_matrix6::Matrix6;
+    use crate::native::exact::mub6_orbit_exhaustiveness::standard_fourier_f6;
+    use crate::native::exact::mub6_zerorel_variety::matrix_to_basis;
+
+    #[test]
+    fn smale_sentry_mub_relations_detect_zero_a0_irrational_defects() {
+        let t0_cols = canonical_triple_exact();
+        let triple = MuTripleCyc {
+            b0: std::array::from_fn(|i| t0_cols[i].clone()),
+            b1: std::array::from_fn(|i| t0_cols[D + i].clone()),
+            b2: std::array::from_fn(|i| t0_cols[2 * D + i].clone()),
+        };
+
+        // 1. Positive irrational defect +sqrt(2)/9 (`defect.a[0] == 0`).
+        let diag_exps = [0_i32, 0, 3, 21, 6, 18];
+        let f6 = standard_fourier_f6();
+        let h_adv: Matrix6 = std::array::from_fn(|r| {
+            let phase = Cyc24::zeta24(diag_exps[r]);
+            std::array::from_fn(|c| phase.mul(&f6[r][c]))
+        });
+        let cand_u_adv = matrix_to_basis(&h_adv, &inv_sqrt6());
+        let defect_flat = eval_single_mub_defect_cyc(&triple.b1[0], &cand_u_adv[0]);
+        assert!(defect_flat.a[0].is_zero());
+        assert!(!defect_flat.is_zero());
+
+        let r_single = eval_single_mub_relation(&triple.b1[0], &cand_u_adv[0]);
+        assert!(r_single > rq(157_134, 1_000_000));
+        let all_108 = eval_108_mub_relations(&triple, &cand_u_adv);
+        let rel_b1_0_0 = all_108
+            .iter()
+            .find(|(idx, _)| idx.basis == 1 && idx.row == 0 && idx.col == 0)
+            .map(|(_, r)| r.clone())
+            .unwrap();
+        assert_eq!(rel_b1_0_0, r_single);
+
+        // 2. Signed positive & negative irrational defects +-sqrt(3)/12 (`defect.a[0] == 0`).
+        let inv_sqrt2 = Cyc24::sqrt2().mul(&Cyc24::rat(rq(1, 2)));
+        let z2 = Cyc24::zeta24(2);
+        let cand_u_pm: BasisCyc = std::array::from_fn(|col| {
+            let mut v: ExactVec = std::array::from_fn(|_| Cyc24::zero());
+            if col == 0 {
+                v[0] = inv_sqrt2.clone();
+                v[1] = z2.mul(&inv_sqrt2);
+            } else if col == 1 {
+                v[0] = inv_sqrt2.clone();
+                v[1] = z2.mul(&inv_sqrt2).neg();
+            } else {
+                v[col] = Cyc24::one();
+            }
+            v
+        });
+        let def_pos = eval_single_mub_defect_cyc(&triple.b1[0], &cand_u_pm[0]);
+        let def_neg = eval_single_mub_defect_cyc(&triple.b1[0], &cand_u_pm[1]);
+        assert!(def_pos.a[0].is_zero() && !def_pos.is_zero());
+        assert!(def_neg.a[0].is_zero() && !def_neg.is_zero());
+
+        let res_pos = eval_single_mub_relation(&triple.b1[0], &cand_u_pm[0]);
+        let res_neg = eval_single_mub_relation(&triple.b1[0], &cand_u_pm[1]);
+        assert!(res_pos > rq(144_337, 1_000_000));
+        assert!(res_neg < rq(-144_337, 1_000_000));
     }
 }

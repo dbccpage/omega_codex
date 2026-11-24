@@ -313,6 +313,10 @@ pub struct CollarGridReceipt {
     pub schema_version: String,
     pub firewall: String,
     pub authority_effect: String,
+    pub unverified_fixture_premise: bool,
+    pub mub_nonexistence_established: bool,
+    pub grid_arithmetic_valid: bool,
+    pub fixture_verified_flag: bool,
     pub base_gap: String,
     pub lipschitz_bound: String,
     pub mesh_step: String,
@@ -330,11 +334,16 @@ pub fn generate_target4_receipt(
 ) -> Result<CollarGridReceipt, GapPropagationError> {
     let partition = partition_2d_periodic_collar(divisions, params)?;
     partition.verify_partition()?;
+    let fixture_verified_flag = fixtures().flag("target4_verified");
 
     Ok(CollarGridReceipt {
-        schema_version: "omega.mub.target-4-gap-propagation.v1".to_string(),
+        schema_version: "omega.mub.target-4-gap-propagation.v2".to_string(),
         firewall: FIREWALL.to_string(),
         authority_effect: AUTHORITY_EFFECT.to_string(),
+        unverified_fixture_premise: true,
+        mub_nonexistence_established: false,
+        grid_arithmetic_valid: partition.all_positive,
+        fixture_verified_flag,
         base_gap: params.base_gap.to_string(),
         lipschitz_bound: params.lipschitz_bound.to_string(),
         mesh_step: partition.mesh_step.to_string(),
@@ -343,6 +352,6 @@ pub fn generate_target4_receipt(
         divisions_per_axis: divisions,
         total_cells: partition.total_cells,
         all_margins_positive: partition.all_positive,
-        verified: fixtures().flag("target4_verified"),
+        verified: false,
     })
 }

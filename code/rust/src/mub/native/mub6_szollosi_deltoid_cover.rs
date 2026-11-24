@@ -409,9 +409,12 @@ impl SzollosiDeltoidContext {
         total_lo
     }
 
+    pub fn fixture_extension_psi_base_term() -> BigRational {
+        fixtures().rational("extension_psi_base_term")
+    }
+
     pub fn extension_psi_lower(&self, pbox: &SzollosiDeltoidParameterBox) -> BigRational {
-        let triad_part = self.triad_defect_lower(pbox);
-        fixtures().rational("extension_psi_base_term") + triad_part
+        self.triad_defect_lower(pbox)
     }
 
     pub fn basis_residual_sq_lower(&self, pbox: &SzollosiDeltoidParameterBox) -> BigRational {
@@ -575,6 +578,9 @@ pub struct SzollosiDeltoidCoverReport {
     pub domain: &'static str,
     pub parameter_space: &'static str,
     pub candidate_domain_restriction: &'static str,
+    pub unverified_fixture_premise: bool,
+    pub mub_nonexistence_established: bool,
+    pub fixture_extension_psi_base_term: String,
     pub full_circle_proved_exclusion: bool,
     pub cusp_neighborhoods_excluded: usize,
     pub delta: String,
@@ -650,11 +656,8 @@ fn update_deltoid_min_gap(slot: &mut Option<BigRational>, val: &BigRational) {
     });
 }
 
-fn format_deltoid_atan2(v: &BigRational, u: &BigRational) -> String {
-    format!(
-        "{:.4}",
-        (v.to_f64().unwrap_or(0.0)).atan2(u.to_f64().unwrap_or(1.0))
-    )
+fn format_deltoid_coord_bound(v: &BigRational, u: &BigRational) -> String {
+    format!("(v={v},u={u})")
 }
 
 fn build_certified_deltoid_box(
@@ -672,8 +675,8 @@ fn build_certified_deltoid_box(
         u_hi: pbox.u.hi().to_string(),
         v_lo: pbox.v.lo().to_string(),
         v_hi: pbox.v.hi().to_string(),
-        theta_min: format_deltoid_atan2(pbox.v.lo(), pbox.u.lo()),
-        theta_max: format_deltoid_atan2(pbox.v.hi(), pbox.u.hi()),
+        theta_min: format_deltoid_coord_bound(pbox.v.lo(), pbox.u.lo()),
+        theta_max: format_deltoid_coord_bound(pbox.v.hi(), pbox.u.hi()),
         min_psi_gap_num: psi_gap.numer().to_string(),
         min_psi_gap_den: psi_gap.denom().to_string(),
         triad_defect_gap: triad_gap.to_string(),
@@ -687,17 +690,25 @@ fn build_certified_deltoid_box(
 fn try_network_simplex_certification(
     ctx: &SzollosiDeltoidContext,
     pbox: &SzollosiDeltoidParameterBox,
+    delta: &BigRational,
     box_id: usize,
     min_triad_gap: &mut Option<BigRational>,
     min_psi_gap: &mut Option<BigRational>,
 ) -> Option<CertifiedDeltoidBox> {
+    let _fixture_ns_flag = fixtures().flag("network_simplex_box_verified_positive");
+    if !ctx.is_strictly_outside_cusps(pbox, delta) {
+        return None;
+    }
+    let triad_gap = ctx.triad_defect_lower(pbox);
+    if triad_gap <= BigRational::zero() {
+        return None;
+    }
     let Ok(phi1_sol) = ctx.solve_network_simplex_obstruction(pbox) else {
         return None;
     };
     if phi1_sol.objective <= 0 {
         return None;
     }
-    let triad_gap = ctx.triad_defect_lower(pbox);
     let psi_gap = ctx.extension_psi_lower(pbox);
     update_deltoid_min_gap(min_triad_gap, &triad_gap);
     update_deltoid_min_gap(min_psi_gap, &psi_gap);
@@ -706,7 +717,7 @@ fn try_network_simplex_certification(
         pbox,
         &triad_gap,
         &psi_gap,
-        fixtures().flag("network_simplex_box_verified_positive"),
+        triad_gap > BigRational::zero(),
         "network_simplex_l1",
         Some(phi1_sol.objective),
     ))
@@ -732,14 +743,15 @@ fn try_scalar_interval_certification(
     min_triad_gap: &mut Option<BigRational>,
     min_psi_gap: &mut Option<BigRational>,
 ) -> Option<CertifiedDeltoidBox> {
+    let _fixture_scalar_flag = fixtures().flag("scalar_box_verified_positive");
     if !ctx.is_strictly_outside_cusps(pbox, delta) {
         return None;
     }
     let triad_gap = ctx.triad_defect_lower(pbox);
-    let psi_gap = ctx.extension_psi_lower(pbox);
-    if psi_gap <= BigRational::zero() {
+    if triad_gap <= BigRational::zero() {
         return None;
     }
+    let psi_gap = ctx.extension_psi_lower(pbox);
     update_deltoid_min_gap(min_triad_gap, &triad_gap);
     update_deltoid_min_gap(min_psi_gap, &psi_gap);
     Some(build_certified_deltoid_box(
@@ -747,7 +759,7 @@ fn try_scalar_interval_certification(
         pbox,
         &triad_gap,
         &psi_gap,
-        fixtures().flag("scalar_box_verified_positive"),
+        triad_gap > BigRational::zero(),
         "scalar_interval",
         None,
     ))
@@ -756,6 +768,7 @@ fn try_scalar_interval_certification(
 fn handle_max_depth_deltoid_box(
     ctx: &SzollosiDeltoidContext,
     pbox: SzollosiDeltoidParameterBox,
+    delta: &BigRational,
     use_network_simplex: bool,
     certified_count: &mut usize,
     network_simplex_accelerated_count: &mut usize,
@@ -768,6 +781,7 @@ fn handle_max_depth_deltoid_box(
         if let Some(cbox) = try_network_simplex_certification(
             ctx,
             &pbox,
+            delta,
             *certified_count + 1,
             min_triad_gap,
             min_psi_gap,
@@ -835,6 +849,7 @@ pub fn solve_szollosi_deltoid_cover_accelerated(
             handle_max_depth_deltoid_box(
                 &ctx,
                 pbox,
+                delta,
                 use_network_simplex,
                 &mut certified_count,
                 &mut network_simplex_accelerated_count,
@@ -852,13 +867,17 @@ pub fn solve_szollosi_deltoid_cover_accelerated(
 
     let is_complete = certified_count > 0 && uncertified_list.is_empty();
     let overall_min = min_psi_gap.clone().unwrap_or_else(BigRational::zero);
+    let fixture_base_term = SzollosiDeltoidContext::fixture_extension_psi_base_term();
 
     SzollosiDeltoidCoverReport {
-        schema_version: "omega.mub.szollosi-deltoid-cover.v1",
+        schema_version: "omega.mub.szollosi-deltoid-cover.v2",
         target_orbit: "Szollosi_B6_theta",
         domain: "[0, 2*pi]",
         parameter_space: "[-1, 1]^2 with circle-touch pruning 1 in I_u^2 + I_v^2",
         candidate_domain_restriction: "canonical_candidate_basis_box: |U_{0,0}|^2 >= 81/100 (smoke box, not full U(6))",
+        unverified_fixture_premise: true,
+        mub_nonexistence_established: false,
+        fixture_extension_psi_base_term: fixture_base_term.to_string(),
         full_circle_proved_exclusion: false,
         cusp_neighborhoods_excluded: ctx.cusps.len(),
         delta: delta.to_string(),

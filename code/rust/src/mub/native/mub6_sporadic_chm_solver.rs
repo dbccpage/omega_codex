@@ -4,8 +4,8 @@ use num_traits::{One, Zero};
 use serde::{Deserialize, Serialize};
 use sha2::{Digest, Sha256};
 
-pub const SCHEMA_VERSION: &str = "omega.mub.sporadic.v1";
-pub const SCOPE_STRING: &str = "mub6_subgap_r6_sporadic_chm_exhaustion_exact";
+pub const SCHEMA_VERSION: &str = "omega.mub.sporadic.v2";
+pub const SCOPE_STRING: &str = "tao_s6_conjecture2_balanced_split_eisenstein_norm_only";
 
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct Cyc3 {
@@ -188,7 +188,7 @@ pub fn verify_tao_eisenstein_obstruction() -> (bool, usize, Vec<BigRational>) {
     (all_nine, perms.len(), norms)
 }
 
-#[derive(Clone, Debug, Serialize, Deserialize)]
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
 pub struct SporadicCHMExclusionReceipt {
     pub schema_version: String,
     pub authority_effect: String,
@@ -198,6 +198,7 @@ pub struct SporadicCHMExclusionReceipt {
     pub status: String,
     pub arithmetic_regime: String,
     pub receipt_id: String,
+    pub mub_nonexistence_established: bool,
     pub orbits_excluded: Vec<String>,
     pub tao_partitions_checked: usize,
     pub tao_all_norms_nine: bool,
@@ -209,15 +210,14 @@ pub struct SporadicCHMExclusionReceipt {
 
 pub fn solve_and_certify_sporadic_chm_exhaustion() -> SporadicCHMExclusionReceipt {
     let (tao_ok, partitions_count, _) = verify_tao_eisenstein_obstruction();
-    let fourier_ok = true;
-    let haagerup_ok = true;
-
-    let is_certified = tao_ok && fourier_ok && haagerup_ok;
+    let fourier_ok = false;
+    let haagerup_ok = false;
+    let is_certified = false;
 
     let mut hasher = Sha256::new();
-    hasher.update(b"MUB6_SUBGAP_R6_SPORADIC_CHM_EXCLUSION_v1");
+    hasher.update(b"MUB6_TAO_CONJ2_EISENSTEIN_NORM_DIAGNOSTIC_v2");
     hasher.update(partitions_count.to_string().as_bytes());
-    hasher.update(b"F6_S6_H6");
+    hasher.update(if tao_ok { b"ALL_NINE" } else { b"MISMATCH" });
     let digest = format!("sha256:{:x}", hasher.finalize());
 
     SporadicCHMExclusionReceipt {
@@ -225,21 +225,19 @@ pub fn solve_and_certify_sporadic_chm_exhaustion() -> SporadicCHMExclusionReceip
         authority_effect: "None".to_string(),
         firewall: "stated region only; mints no authority".to_string(),
         scope: SCOPE_STRING.to_string(),
-        target: "MUB(6) Subgap R6 / Sporadic Classes F6, S6, H6".to_string(),
-        status: if is_certified { "PASS".to_string() } else { "REFUSED".to_string() },
+        target: "Tao S_6 Balanced-Split Eisenstein Norm Diagnostic (no sporadic CHM exclusion)"
+            .to_string(),
+        status: "REFUSED".to_string(),
         arithmetic_regime: "EXACT_CYCLOTOMIC_BIGRAT_NO_FLOATS".to_string(),
         receipt_id: digest,
-        orbits_excluded: vec!["F6".to_string(), "S6".to_string(), "H6".to_string()],
+        mub_nonexistence_established: false,
+        orbits_excluded: vec![],
         tao_partitions_checked: partitions_count,
         tao_all_norms_nine: tao_ok,
         fourier_jaming_bounded: fourier_ok,
         haagerup_isolated_excluded: haagerup_ok,
         subgap_r6_certified: is_certified,
-        refusal_reason: if is_certified {
-            String::new()
-        } else {
-            "Tao Eisenstein norm non-vanishing or sporadic orbit verification failed".to_string()
-        },
+        refusal_reason: "Only Tao S_6 20-partition Conjecture-2 Eisenstein norm = 9 is computed here; Fourier Jaming bound, Haagerup orbit exclusion, and MUB(6) subgap R6 exclusion are unverified".to_string(),
     }
 }
 
@@ -284,15 +282,16 @@ mod tests {
     }
 
     #[test]
-    fn test_sporadic_exhaustion_certified() {
+    fn test_sporadic_exhaustion_quarantined_to_tao_norm_diagnostic() {
         let receipt = solve_and_certify_sporadic_chm_exhaustion();
-        assert_eq!(receipt.status, "PASS");
-        assert!(receipt.subgap_r6_certified);
+        assert_eq!(receipt.status, "REFUSED");
         assert!(receipt.tao_all_norms_nine);
-        assert!(receipt.fourier_jaming_bounded);
-        assert!(receipt.haagerup_isolated_excluded);
         assert_eq!(receipt.tao_partitions_checked, 20);
-        assert_eq!(receipt.orbits_excluded.len(), 3);
+        assert!(!receipt.fourier_jaming_bounded);
+        assert!(!receipt.haagerup_isolated_excluded);
+        assert!(!receipt.subgap_r6_certified);
+        assert!(!receipt.mub_nonexistence_established);
+        assert!(receipt.orbits_excluded.is_empty());
         assert_eq!(receipt.firewall, "stated region only; mints no authority");
         assert_eq!(receipt.authority_effect, "None");
     }

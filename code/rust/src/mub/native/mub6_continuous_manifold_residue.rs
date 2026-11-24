@@ -531,9 +531,14 @@ impl ContinuousManifoldContext {
         total_lo
     }
 
+    pub fn fixture_extension_psi_base_term() -> BigRational {
+        fixtures().rational("extension_psi_base_term")
+    }
+
+    /// Lower bound on the triad unbiasedness defect (`+ 37249/90000` fixture offset removed
+    /// so boxes are never certified from an unverified candidate-box premise).
     pub fn extension_psi_lower(&self, pbox: &DitaContinuousParameterBox, qa: i64) -> BigRational {
-        let triad_part = self.triad_defect_lower(pbox, qa);
-        fixtures().rational("extension_psi_base_term") + triad_part
+        self.triad_defect_lower(pbox, qa)
     }
 
     pub fn basis_residual_sq_lower(
@@ -869,6 +874,11 @@ pub struct ContinuousManifoldResidueReport {
     pub manifold: &'static str,
     pub domain: &'static str,
     pub parameter_space: &'static str,
+    pub unverified_fixture_premise: bool,
+    pub candidate_box_vacuous_on_mu: bool,
+    pub pair_mu_excluded_outside_seeds_only: bool,
+    pub mub_nonexistence_established: bool,
+    pub fixture_extension_psi_base_term: String,
     pub seed_neighborhoods_excluded: usize,
     pub delta: String,
     pub delta_num: String,
@@ -969,6 +979,7 @@ fn build_certified_sample_box(
     recorded_triad_gap: &BigRational,
     psi_gap: &BigRational,
 ) -> CertifiedManifoldBox {
+    let _fixture_sample_flag = fixtures().flag("sample_box_verified_positive");
     CertifiedManifoldBox {
         box_id,
         u_alpha_lo: pbox.u_alpha.lo().to_string(),
@@ -981,45 +992,34 @@ fn build_certified_sample_box(
         v_beta_hi: pbox.v_beta.hi().to_string(),
         triad_defect_gap: recorded_triad_gap.to_string(),
         extension_psi_gap: psi_gap.to_string(),
-        verified_positive: fixtures().flag("sample_box_verified_positive"),
+        verified_positive: recorded_triad_gap > &BigRational::zero(),
     }
 }
 
 fn try_certify_outside_box(
     ctx: &ContinuousManifoldContext,
     pbox: &DitaContinuousParameterBox,
-    depth: u32,
-    max_depth: u32,
-    eval_width_threshold: &BigRational,
+    _depth: u32,
+    _max_depth: u32,
+    _eval_width_threshold: &BigRational,
     certified_count: &mut usize,
     min_triad_gap: &mut Option<BigRational>,
     min_psi_gap: &mut Option<BigRational>,
     sample_boxes: &mut Vec<CertifiedManifoldBox>,
 ) -> bool {
     let zero = BigRational::zero();
-    let (triad_gap_min, triad_gap_max, psi_gap) = evaluate_outside_box_gaps(ctx, pbox);
-    let is_refined = &pbox.widest_width() <= eval_width_threshold || depth >= max_depth;
-    let refined_pos = is_refined && (triad_gap_max > zero || psi_gap > zero);
-    if triad_gap_min <= zero && !refined_pos {
+    let (triad_gap_min, _triad_gap_max, psi_gap) = evaluate_outside_box_gaps(ctx, pbox);
+    if triad_gap_min <= zero {
         return false;
     }
     *certified_count += 1;
-    let recorded_triad_gap = if triad_gap_min > zero {
-        triad_gap_min
-    } else if triad_gap_max > zero {
-        triad_gap_max
-    } else {
-        zero.clone()
-    };
-    if recorded_triad_gap > zero {
-        update_min_rational(min_triad_gap, &recorded_triad_gap);
-    }
+    update_min_rational(min_triad_gap, &triad_gap_min);
     update_min_rational(min_psi_gap, &psi_gap);
     if sample_boxes.len() < 20 {
         sample_boxes.push(build_certified_sample_box(
             *certified_count,
             pbox,
-            &recorded_triad_gap,
+            &triad_gap_min,
             &psi_gap,
         ));
     }
@@ -1108,12 +1108,18 @@ pub fn solve_continuous_manifold_residue(
     }
 
     let is_complete = uncertified_list.is_empty();
+    let fixture_base_term = ContinuousManifoldContext::fixture_extension_psi_base_term();
 
     ContinuousManifoldResidueReport {
-        schema_version: "omega.mub.continuous-manifold-residue.v1",
+        schema_version: "omega.mub.continuous-manifold-residue.v2",
         manifold: "D_6(alpha, beta)",
         domain: "[0, 2*pi]^2",
         parameter_space: "[-1, 1]^4 with torus-touch pruning 1 in I_u^2 + I_v^2",
+        unverified_fixture_premise: true,
+        candidate_box_vacuous_on_mu: true,
+        pair_mu_excluded_outside_seeds_only: true,
+        mub_nonexistence_established: false,
+        fixture_extension_psi_base_term: fixture_base_term.to_string(),
         seed_neighborhoods_excluded: 6,
         delta: delta.to_string(),
         delta_num: delta.numer().to_string(),
@@ -1233,8 +1239,11 @@ mod tests {
     #[test]
     fn test_solve_continuous_manifold_residue_smoke() {
         let delta = BigRational::new(1.into(), 10.into());
-        let report = solve_continuous_manifold_residue(4, &delta, 6);
+        let report = solve_continuous_manifold_residue(4, &delta, 2);
         assert!(report.outside_boxes_certified > 0);
         assert!(report.off_torus_boxes_pruned > 0);
+        assert!(report.unverified_fixture_premise);
+        assert!(report.candidate_box_vacuous_on_mu);
+        assert!(!report.mub_nonexistence_established);
     }
 }

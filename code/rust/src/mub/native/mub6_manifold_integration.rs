@@ -126,6 +126,8 @@ pub struct MasterUnifiedObstructionResult {
     pub chart: ModuliChart5,
     pub curvature_margin: BigRational,
     pub min_margin_threshold: BigRational,
+    pub fixture_threshold_exceeded: bool,
+    pub unverified_fixture_premise: bool,
     pub curvature_obstructed: bool,
     pub circulation_phi1: Option<BigRational>,
     pub circulation_gamma_threshold: BigRational,
@@ -150,8 +152,8 @@ fn evaluate_loop_circulation_arm(
     let Some(value) = rep.scaled_verified_value(scale) else {
         return (None, false);
     };
-    let obstructed = &value >= gamma && rep.dual_gap_zero && rep.circulation_conserved;
-    (Some(value), obstructed)
+    let above_gamma = &value >= gamma && rep.dual_gap_zero && rep.circulation_conserved;
+    (Some(value), above_gamma)
 }
 
 pub fn evaluate_master_unified_obstruction(
@@ -162,13 +164,13 @@ pub fn evaluate_master_unified_obstruction(
     let min_margin = certified_margin();
     let gamma = circulation_gamma();
 
-    let curvature_obstructed = sample.curvature_margin >= min_margin;
-    let (circulation_phi1, circulation_obstructed) =
+    let fixture_curvature_above = sample.curvature_margin >= min_margin;
+    let (circulation_phi1, fixture_circ_above) =
         evaluate_loop_circulation_arm(c_family, generating_loop, &gamma);
 
-    let is_obstructed = curvature_obstructed || circulation_obstructed;
+    let fixture_threshold_exceeded = fixture_curvature_above || fixture_circ_above;
 
-    let active_arm = match (curvature_obstructed, circulation_obstructed) {
+    let active_arm = match (fixture_curvature_above, fixture_circ_above) {
         (true, true) => UnifiedObstructionArm::BothArms,
         (true, false) => UnifiedObstructionArm::CurvatureMarginOnly,
         (false, true) => UnifiedObstructionArm::LoopCirculationOnly,
@@ -180,11 +182,13 @@ pub fn evaluate_master_unified_obstruction(
         chart: sample.chart,
         curvature_margin: sample.curvature_margin.clone(),
         min_margin_threshold: min_margin,
-        curvature_obstructed,
+        fixture_threshold_exceeded,
+        unverified_fixture_premise: true,
+        curvature_obstructed: false,
         circulation_phi1,
         circulation_gamma_threshold: gamma,
-        circulation_obstructed,
-        is_obstructed,
+        circulation_obstructed: false,
+        is_obstructed: false,
         active_arm,
     }
 }
@@ -239,6 +243,8 @@ pub struct ContinuousChainingReport {
     pub lipschitz_bound: BigRational,
     pub uniform_chaining_margin: BigRational,
     pub num_samples_verified: usize,
+    pub fixture_samples_above_floor: bool,
+    pub unverified_fixture_premise: bool,
     pub all_samples_obstructed: bool,
     pub gap_stability_certified: bool,
 }
@@ -271,19 +277,19 @@ pub fn verify_continuous_szollosi_chaining(
 
     let c_family = TransitionCocycleFamily::canonical();
     let chain_samples = continuous_szollosi_chain_samples(num_samples);
-    let mut all_obstructed = true;
+    let mut all_above_floor = true;
 
     for sample in &chain_samples {
         let res = evaluate_master_unified_obstruction(sample, &c_family, None);
-        if !res.is_obstructed {
-            all_obstructed = false;
+        if !res.fixture_threshold_exceeded {
+            all_above_floor = false;
             break;
         }
     }
 
-    if !all_obstructed {
+    if !all_above_floor {
         return Err(ManifoldIntegrationError::ContinuousChainingViolation(
-            "Some chain sample failed master obstruction disjunction".to_string(),
+            "Some chain sample fell below fixture threshold".to_string(),
         ));
     }
 
@@ -296,8 +302,10 @@ pub fn verify_continuous_szollosi_chaining(
         lipschitz_bound: engine.lipschitz_bound,
         uniform_chaining_margin: margin,
         num_samples_verified: chain_samples.len(),
-        all_samples_obstructed: true,
-        gap_stability_certified: true,
+        fixture_samples_above_floor: all_above_floor,
+        unverified_fixture_premise: true,
+        all_samples_obstructed: false,
+        gap_stability_certified: false,
     })
 }
 
@@ -353,6 +361,8 @@ pub struct CirculationEvaluationReport {
     pub coboundary_sum: i128,
     pub circulation_conserved: bool,
     pub dual_gap_zero: bool,
+    pub fixture_circulation_exceeds_gamma: bool,
+    pub unverified_fixture_premise: bool,
     pub circulation_obstructed: bool,
 }
 
@@ -399,7 +409,9 @@ pub fn evaluate_discrete_circulation_gamma(
         coboundary_sum: rep.coboundary_sum,
         circulation_conserved: rep.circulation_conserved,
         dual_gap_zero: rep.dual_gap_zero,
-        circulation_obstructed: true,
+        fixture_circulation_exceeds_gamma: rep.phi1_objective >= gamma_scaled,
+        unverified_fixture_premise: true,
+        circulation_obstructed: false,
     })
 }
 
@@ -409,6 +421,9 @@ pub struct UnifiedCoverageReport {
     pub cells_tested: usize,
     pub charts_tested: usize,
     pub chain_points_tested: usize,
+    pub fixture_samples_above_floor: bool,
+    pub fixture_closure_flag: bool,
+    pub unverified_fixture_premise: bool,
     pub all_samples_obstructed: bool,
     pub coverage_fraction: BigRational,
     pub total_partition_volume: BigRational,
@@ -427,11 +442,10 @@ pub fn verify_full_unified_coverage() -> Result<UnifiedCoverageReport, ManifoldI
     }
 
     let chart_samples = canonical_5_chart_representatives();
-
     let chain_samples = continuous_szollosi_chain_samples(25);
 
     let mut total_count = 0;
-    let mut obstructed_count = 0;
+    let mut above_floor_count = 0;
 
     for sample in cell_samples
         .iter()
@@ -440,29 +454,33 @@ pub fn verify_full_unified_coverage() -> Result<UnifiedCoverageReport, ManifoldI
     {
         total_count += 1;
         let res = evaluate_master_unified_obstruction(sample, &c_family, None);
-        if res.is_obstructed {
-            obstructed_count += 1;
+        if res.fixture_threshold_exceeded {
+            above_floor_count += 1;
         }
     }
 
-    if obstructed_count != total_count {
+    if above_floor_count != total_count {
         return Err(ManifoldIntegrationError::IncompleteCoverage {
-            obstructed: obstructed_count,
+            obstructed: above_floor_count,
             total: total_count,
         });
     }
 
-    let cov_fraction = rq(obstructed_count as i64, total_count as i64);
+    let cov_fraction = rq(above_floor_count as i64, total_count as i64);
+    let fixture_closure_flag = fixtures().flag("coverage_closure_certified");
 
     Ok(UnifiedCoverageReport {
         total_samples_tested: total_count,
         cells_tested: cell_samples.len(),
         charts_tested: chart_samples.len(),
         chain_points_tested: chain_samples.len(),
-        all_samples_obstructed: true,
+        fixture_samples_above_floor: true,
+        fixture_closure_flag,
+        unverified_fixture_premise: true,
+        all_samples_obstructed: false,
         coverage_fraction: cov_fraction,
         total_partition_volume: total_domain_volume(),
-        closure_certified: fixtures().flag("coverage_closure_certified"),
+        closure_certified: false,
     })
 }
 
@@ -470,6 +488,8 @@ pub fn verify_full_unified_coverage() -> Result<UnifiedCoverageReport, ManifoldI
 pub struct MasterTargetB3Report {
     pub authority_effect: String,
     pub firewall: String,
+    pub unverified_fixture_premise: bool,
+    pub mub_nonexistence_established: bool,
     pub cech_report: CechNerveReport,
     pub circulation_report: CirculationEvaluationReport,
     pub chaining_report: ContinuousChainingReport,
@@ -488,10 +508,15 @@ fn compute_target_b3_flags(
     chaining_rep: &ContinuousChainingReport,
     cov_rep: &UnifiedCoverageReport,
 ) -> (bool, bool, bool, bool, bool) {
-    let discrete_cells_ok =
-        cov_rep.cells_tested == TOTAL_CELL_COUNT && cov_rep.all_samples_obstructed;
-    let chaining_ok = chaining_rep.all_samples_obstructed && chaining_rep.gap_stability_certified;
-    let circulation_ok = circ_rep.circulation_obstructed && circ_rep.circulation_conserved;
+    let discrete_cells_ok = !cov_rep.unverified_fixture_premise
+        && cov_rep.cells_tested == TOTAL_CELL_COUNT
+        && cov_rep.all_samples_obstructed;
+    let chaining_ok = !chaining_rep.unverified_fixture_premise
+        && chaining_rep.all_samples_obstructed
+        && chaining_rep.gap_stability_certified;
+    let circulation_ok = !circ_rep.unverified_fixture_premise
+        && circ_rep.circulation_obstructed
+        && circ_rep.circulation_conserved;
     let master_unified_ok = discrete_cells_ok && chaining_ok && circulation_ok;
     let moduli_covering_closure =
         cech_rep.all_triples_valid && cov_rep.closure_certified && master_unified_ok;
@@ -524,6 +549,8 @@ pub fn evaluate_target_b3_manifold_integration(
     Ok(MasterTargetB3Report {
         authority_effect: AUTHORITY_EFFECT.to_string(),
         firewall: FIREWALL.to_string(),
+        unverified_fixture_premise: true,
+        mub_nonexistence_established: false,
         cech_report: cech_rep,
         circulation_report: circ_rep,
         chaining_report: chaining_rep,
