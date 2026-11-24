@@ -1,0 +1,13 @@
+{
+  "sheets": [
+    {"scope": 7, "frame": [60, 62], "edge": [3, 8], "roster": [3, 8]},
+    {"scope": 7, "frame": [60, 62], "edge": [8, 3], "roster": [8, 3]}
+  ],
+  "reading": "history",
+  "left": [3, 8, 3],
+  "right": [3],
+  "renaming": [
+    {"3": "a", "8": "b"},
+    {"3": "a", "8": "b"}
+  ]
+}
