@@ -13,6 +13,11 @@ from typing import Any
 from dotenv import load_dotenv
 from openai import APITimeoutError, OpenAI, RateLimitError
 
+try:
+    from fugu import pfp_record_builder
+except ImportError:
+    import pfp_record_builder
+
 SAKANA_BASE_URL = "https://api.sakana.ai/v1"
 OPENAI_BASE_URL = "https://api.openai.com/v1"
 DEFAULT_PROVIDER = "openai"
@@ -25,6 +30,7 @@ DEFAULT_MAX_RETRIES = 0
 FUGU_DIR = Path(__file__).resolve().parent
 REPO_ROOT = FUGU_DIR.parent
 RESPONSES_DIR = FUGU_DIR / "responses"
+PFP_DATA_DIR = REPO_ROOT / "experiments" / "pfp_data"
 
 
 def load_api_key(provider: str = DEFAULT_PROVIDER) -> tuple[str, str]:
@@ -203,6 +209,9 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         default=DEFAULT_MAX_RETRIES,
         help=f"SDK retry count on timeout/network failure (default: {DEFAULT_MAX_RETRIES}).",
     )
+    parser.add_argument("--prompt-id", type=str, default=None, help="Optional prompt_id for combined PFP Markdown.")
+    parser.add_argument("--generation-id", type=int, default=None, help="Optional generation_id for combined PFP Markdown.")
+    parser.add_argument("--family-name", type=str, default=None, help="Optional lineage family_name for combined PFP Markdown.")
     return parser.parse_args(argv)
 
 
@@ -250,6 +259,18 @@ def main(argv: list[str] | None = None) -> int:
             "error": str(exc),
         }
         receipt_path.write_text(json.dumps(err_receipt, indent=2), encoding="utf-8")
+        record = pfp_record_builder.build_direct_record(
+            args.name,
+            prompt_text,
+            None,
+            err_receipt,
+            prompt_id=args.prompt_id,
+            generation_id=args.generation_id,
+            family_name=args.family_name,
+            system_prompt=args.system,
+            source_files=[pfp_record_builder._rel_path(receipt_path, REPO_ROOT)],
+        )
+        pfp_record_builder.write_combined_record(record, PFP_DATA_DIR / f"{args.name}.md")
         print(f"Rate limit reached ({args.provider}:{args.model}): {exc}", file=sys.stderr, flush=True)
         return 2
     except APITimeoutError as exc:
@@ -262,6 +283,18 @@ def main(argv: list[str] | None = None) -> int:
             "error": str(exc),
         }
         receipt_path.write_text(json.dumps(err_receipt, indent=2), encoding="utf-8")
+        record = pfp_record_builder.build_direct_record(
+            args.name,
+            prompt_text,
+            None,
+            err_receipt,
+            prompt_id=args.prompt_id,
+            generation_id=args.generation_id,
+            family_name=args.family_name,
+            system_prompt=args.system,
+            source_files=[pfp_record_builder._rel_path(receipt_path, REPO_ROOT)],
+        )
+        pfp_record_builder.write_combined_record(record, PFP_DATA_DIR / f"{args.name}.md")
         print(f"Timed out after {args.timeout}s ({args.provider}:{args.model}): {exc}", file=sys.stderr, flush=True)
         return 3
 
@@ -274,6 +307,27 @@ def main(argv: list[str] | None = None) -> int:
         effort=args.effort,
         requested_max_output_tokens=used_max_tokens,
     )
+    saved_receipt = json.loads(receipt_path.read_text(encoding="utf-8"))
+    saved_response_text = response_path.read_text(encoding="utf-8")
+    src_files = []
+    if args.prompt_file is not None:
+        src_files.append(pfp_record_builder._rel_path(args.prompt_file, REPO_ROOT))
+    src_files.extend([
+        pfp_record_builder._rel_path(response_path, REPO_ROOT),
+        pfp_record_builder._rel_path(receipt_path, REPO_ROOT),
+    ])
+    record = pfp_record_builder.build_direct_record(
+        args.name,
+        prompt_text,
+        saved_response_text,
+        saved_receipt,
+        prompt_id=args.prompt_id,
+        generation_id=args.generation_id,
+        family_name=args.family_name,
+        system_prompt=args.system,
+        source_files=src_files,
+    )
+    pfp_record_builder.write_combined_record(record, PFP_DATA_DIR / f"{args.name}.md")
     print(f"Completed in {elapsed:.2f}s", flush=True)
     print(f"Response saved: {response_path}", flush=True)
     print(f"Receipt saved:  {receipt_path}", flush=True)

@@ -10,7 +10,7 @@ All Rust contract, score, and companion documentation records under `code/rust/`
   - `record.contract.score.yaml` — Exact-byte `tfqm.contract-score.v1` contract + score envelope for `code/rust/<rel_path_under_code_rust>`.
   - `record.doc.yaml` — Optional module companion documentation record when present.
 - `retired/`
-  - `pr516_recovered/` — Exact original bytes of the 354 combined records deleted in PR #516.
+  - `pr516_recovered/` — Exact original bytes of the 353 combined records deleted in PR #516 with surviving or mechanized subjects (1 unmechanized `qm/evidence.rs` record removed).
   - `absent_subjects/` — Surviving records whose bound source paths no longer exist in `code/rust/`.
   - `duplicate_siblings/` — Redundant byte-identical duplicate sibling copies retired during consolidation.
 - `history/`
@@ -18,8 +18,6 @@ All Rust contract, score, and companion documentation records under `code/rust/`
   - `tfqm_terminal_assessments.json` — Terminal TFQM assessment snapshot resolved by assessment graph lineage.
 - `manifests/`
   - `pr516_recovery_manifest.json`, `delta_manifest.{csv,json}`, `full_migration_manifest.json`
-- `reviews/pr516/`
-  - `coverage_ledger.json`, `findings_report.md`
 
 ## Resolution Precedence & Terms
 
