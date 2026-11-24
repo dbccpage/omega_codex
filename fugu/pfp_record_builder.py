@@ -102,10 +102,11 @@ def _rel_path(path: Path, repo_root: Path) -> str:
 
 
 def load_packet_index(repo_root: Path = REPO_ROOT) -> dict[str, tuple[str, dict[str, Any]]]:
-    """Load YAML packets from fugu/packets and experiments/chalmers/packets indexed by packet_id."""
+    """Load YAML packets from fugu/packets, experiments/pfp_data, and experiments/chalmers/packets indexed by packet_id."""
     index: dict[str, tuple[str, dict[str, Any]]] = {}
     packet_dirs = (
         repo_root / "fugu" / "packets",
+        repo_root / "experiments" / "pfp_data",
         repo_root / "experiments" / "chalmers" / "packets",
     )
     for directory in packet_dirs:

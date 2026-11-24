@@ -1,2 +1,0 @@
-Can one new dial setting beat the classical control?
-Three separated labs share \((|000\rangle+|111\rangle)/\sqrt2\). Each already measures \(X\) or \(Z\). You may add exactly one binary projective setting at one lab. Can the resulting records violate a Bell inequality? Settings are independent of the source, no messages pass before outputs, and every trial counts. Give one inequality, its classical bound, and its exact quantum value, or prove impossibility.
