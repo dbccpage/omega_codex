@@ -2,6 +2,21 @@
 
 **AuthorityEffect:** None.
 
+## 2026-11-24 (Wave 11: Wave-1 Audit, Wave-2 Compression & Wave-3A/3B Soundness Synthesis)
+
+Executed Waves 1–3B audit remediation, lossless documentation compression, and Four-Shadow synthesis across `experiments/chalmers/` while keeping [`CH-11`][ch11], [`UM-07`][um07], [`SD-08A`][sd08a], [`SD-08C`][sd08c], and [`SD-08D`][sd08d] at `OPEN_BRIDGE` and [`CH-01`][ch01], [`QP-03`][qp03], [`SD-04B`][sd04b], and [`GR-08`][gr08] at `EMPIRICAL_HYPOTHESIS` (`0` live trials):
+
+- **Wave-2 Lossless `.md` Compression (`0466228f7`, `e8fbb64f2`, `95fbaedfd`, `8cfb1ce19`):** Compressed the `21` active Markdown files from `783,050 B` to `403,005 B` (`48.5%` reduction) with zero loss of `(task, class, cost/score)` triples, anchors (`62/62`), or boundary tags.
+- **Wave-3A Lean `4.33.0` Soundness Hardening (`8641c0fac`, `292 -> 308` theorems across `13` modules):**
+  - `F-01` (`ChalmersCore.lean`, `QualiaThreeWayVerdict.lean`): tightened `SurvivesNTBijection` non-null symmetry to `∀ v, ¬ c.nullSet v → c.s (σ v) = c.s v`; added `deceptiveRedGreenCandidate` + `deceptive_red_green_candidate_rejected_by_survives_nt` (`[]`).
+  - `F-02` (`ChalmersCore.lean`, `ManyShadowsUnifiedCarrier.lean`): typed `GRShadowView.erasedLoop : Option ErasedConnectionLoopRecord` gated in `projectGR` on `terms.srCausalTerms && terms.qmPhaseTerms`, and added `core_bare_shadow_terms_zero_leak` / `bare_shadow_terms_full_trace_zero_leak` (`[propext]`).
+  - `F-18` (`ManyShadowsUnifiedCarrier.lean`, `QualiaThreeWayVerdict.lean`): added `ValidTimelikePi` + `valid_timelike_sr_factors` (`[propext, Quot.sound]`) bounding `srWitnessB.holdLeg.validTimelike = false`, plus `drop_encounter_terms_collapses_qualia_stalk`, `n2_five_row_anti_collapse_matrix`, and `qualia_n2_five_row_anti_collapse_matrix` (`[propext]`).
+  - `F-03`, `F-14`, `F-17` (`ClosedInterferometerRegge.lean`, `PreregisteredTabletopSeal.lean`, `QualiaThreeWayVerdict.lean`, `Prop2DarkCopyResolution.lean`, `ContinuingCorrectionJunction.lean`, `ReflectiveRevisionBoundary.lean`, `UnifiedPullbackObstruction.lean`): added nonzero denominator guard (`schwarzschild_zero_denominator_rejected`), `SD-04B` schedule/tick/sign binding (`regression_la03_sd04b_forecast_tick_and_post_shift_sign_rejected`), `fiber_preserving_fixed_point_free_admits_inverted_twin`, `separating_predicate_implies_relabel_invariant`, `phenomenal_presence_independent_unrestricted`, `sd08_basis_iso_roundtrip_preserves_count`, `coherence_law_forces_noticed_shift_when_active`, `no_disjoint_split_without_equivariance`, `pushforward_roundtrip_recovers_model`, and `strict_mirroring_three_occasion_order_trans` (`166 []`, `108 [propext]`, `34 [propext, Quot.sound]`/`[Quot.sound]`, `0 Classical.choice`, `0 sorryAx`).
+- **Wave-3A Python & Gate Hardening (`f16e496d2`, `15/15` AST, `81/81` parity, `19/19` suites):** Expanded `ZERO_FLOAT_PYTHON_FILES` to `15` scripts (zero skip exemptions, `ast.Div` + negative-exponent checks, `4/4` mutant probes rejected), upgraded `check_core_definitional_parity()` to `81` namespace-qualified declarations (`Namespace.name`), enforced `--verify-history` Git blob checks + `0` `\r` bytes + separated `generation_tests_run`/`post_write_binding_check`/`full_suite_replay` across all `10` refreshed audit receipts (`8/10` on `m3`/`m4`, `9/11` on `prop2`, `20/22` on `m5`), and extended `scan_claim_hygiene_and_terms()` across `25` files (including `docs/antibody_catalog.md`).
+- **Wave-3B & Wave-4 Synthesis, `+8` Antibodies (`60 -> 68`), & Five Unification Paths ([`paper.md`][paper], [`paper_claim_ledger.md`][ledger], [`antibody_catalog.md`][doc-ab], [`lean4/README.md`][lean-readme], [`README.md`](README.md), [`five_omega_codex_unification_paths.md`][doc-paths]):** Integrated the unified Four-Shadow Projection-Obstruction Synthesis (`GR`, `SR`, `QM`, `Qualia`), the 5-row `N2` anti-collapse matrix, and `AB-W1-01..08` (`68` antibodies total); authored [`five_omega_codex_unification_paths.md`][doc-paths] specifying `5` typed Omega Codex unification and `M6` graduation routes (`SD-08D`, `ValidTimelikePi` junctions, Čech-to-holonomy cohomology, dyadic `DER-16571` handover, and `OWE-10706` regulator `Terms`); registered it in [`check_unified_package.py`][py-gate]; and synced all theorem (`308`/`13`), parity (`81`), AST (`15`), and suite (`19`) counts.
+
+---
+
 ## 2026-11-24 (Wave-2 Slice `M4`) — Qualia Three-Way Verdict, Conditional Independence & `UM-06` 4th-Pillar Closure
 
 Completed Wave-2 Slice **`M4`** (`feat/chalmers-m4-qualia-verdict`) over shared `Chalmers.Core` M4 types while keeping [`CH-11`][ch11], [`UM-07`][um07], [`SD-08A`][sd08a], [`SD-08C`][sd08c], and [`SD-08D`][sd08d] at `OPEN_BRIDGE` and [`CH-01`][ch01], [`QP-03`][qp03], [`SD-04B`][sd04b], and [`GR-08`][gr08] at `EMPIRICAL_HYPOTHESIS`:
@@ -125,9 +140,9 @@ Relocated `7` files of `experiments/qm_path_integral_projection` (`cb6c5f298`) v
 
 ## Four-Point Claim Hygiene Summary
 
-1. **What this log supports:** An auditable, non-destructive history of Waves 1–10 plus Wave-2 Slices `M3` and `M4` across `experiments/chalmers/`, indexing every commit/PR, Lean theorem expansion (`69 -> 292`), ledger expansion (`32 -> 62`), antibody expansion (`36 -> 60`), and swarm bundle (`5/5` receipts).
+1. **What this log supports:** An auditable, non-destructive history of Waves 1–11 (including Wave-2 compression, Wave-3A soundness hardenings, and Wave-3B synthesis) across `experiments/chalmers/`, indexing every commit/PR, Lean theorem expansion (`69 -> 308`), ledger expansion (`32 -> 62`), antibody expansion (`36 -> 68`), and swarm bundle (`5/5` receipts).
 2. **What this log does not support:** A change-log entry is provenance metadata rather than independent mathematical or empirical evidence; verification resides solely in the executable scripts, Lean modules, and JSON receipts cited above.
-3. **The narrowest defensible claim:** All pre-consolidation files from `chalmers_v1`, `gerunds_reunion_astra`, `qualia_qm_gr_probe`, and `qm_path_integral_projection` retain their original bytes under `sources/`, while the unified package (`92` tracked files, `62`-row ledger, `19` Python suites with `12` AST zero-float verifiers, `13` standalone Lean `4.33.0` modules with `292` public theorems, `5/5` swarm receipts) passes `check_unified_package.py --verify-history` offline with `runs/` absent.
+3. **The narrowest defensible claim:** All pre-consolidation files from `chalmers_v1`, `gerunds_reunion_astra`, `qualia_qm_gr_probe`, and `qm_path_integral_projection` retain their original bytes under `sources/`, while the unified package (`62`-row ledger, `19` Python suites with `15` AST zero-float verifiers, `81` Core parity declarations, `13` standalone Lean `4.33.0` modules with `308` public theorems, `68` antibodies, `5/5` swarm receipts) passes `check_unified_package.py --verify-history` offline with `runs/` absent.
 4. **The next test needed:** Re-run `py -3.12 experiments/chalmers/code/python/check_unified_package.py --verify-history` and `run_chalmers_derivation_swarm.py --mode verify` across all `5/5` receipts (`m1b`, `m2`, `m5`, `m3`, `m4`) after any edit before `M5` tabletop execution or `M6` mainline graduation.
 
 [ch01]: paper_claim_ledger.md#ch-01
@@ -158,6 +173,7 @@ Relocated `7` files of `experiments/qm_path_integral_projection` (`cb6c5f298`) v
 [doc-m3]: docs/many_shadows_one_primitive_model.md
 [doc-m4]: docs/qualia_three_way_verdict.md
 [doc-plan]: docs/monograph_completion_plan.md
+[doc-paths]: docs/five_omega_codex_unification_paths.md
 [doc-ab]: docs/antibody_catalog.md
 [lean-readme]: lean4/README.md
 [lean-core]: lean4/ChalmersCore.lean

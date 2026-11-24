@@ -187,6 +187,7 @@ CLAIM_HYGIENE_MARKDOWN_FILES = (
     "experiments/chalmers/docs/many_shadows_one_primitive_model.md",
     "experiments/chalmers/docs/qualia_three_way_verdict.md",
     "experiments/chalmers/docs/monograph_completion_plan.md",
+    "experiments/chalmers/docs/five_omega_codex_unification_paths.md",
     "experiments/chalmers/docs/antibody_catalog.md",
     "experiments/chalmers/docs/correction_carriers.md",
     "experiments/chalmers/docs/Chalmers_condensed.md",
@@ -213,6 +214,7 @@ LINK_CHECK_EXPLICIT_FILES = (
     "experiments/chalmers/docs/many_shadows_one_primitive_model.md",
     "experiments/chalmers/docs/qualia_three_way_verdict.md",
     "experiments/chalmers/docs/monograph_completion_plan.md",
+    "experiments/chalmers/docs/five_omega_codex_unification_paths.md",
 )
 
 TRACKED_PACKAGE_FILES = (
@@ -246,6 +248,7 @@ TRACKED_PACKAGE_FILES = (
     "experiments/chalmers/docs/many_shadows_one_primitive_model.md",
     "experiments/chalmers/docs/qualia_three_way_verdict.md",
     "experiments/chalmers/docs/monograph_completion_plan.md",
+    "experiments/chalmers/docs/five_omega_codex_unification_paths.md",
     "experiments/chalmers/docs/antibody_catalog.md",
     "experiments/chalmers/docs/correction_carriers.md",
     "experiments/chalmers/docs/Chalmers_condensed.md",
