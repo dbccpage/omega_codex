@@ -7,26 +7,38 @@ Authors: Omega Codex Contributors
 set_option autoImplicit false
 
 /-!
-# Multiway Systems, Mazurkiewicz History Equivalence, and Causal Invariance
+# Multiway Systems, Finite Labeled-Path Equivalence, and Confluence
 
-Formalizes labeled-redex multiway rewriting systems (`MultiwaySys`), type-valued
-causal paths (`MPath`), and Mazurkiewicz trace / causal-history equivalence
-(`HistoryEqv`, the congruence closure of swapping adjacent independent steps).
+Formalizes labeled-redex multiway rewriting systems (`MultiwaySys`), finite
+type-valued labeled paths (`MPath`), and Mazurkiewicz trace / finite-path
+equivalence (`HistoryEqv`, the congruence closure of witnessed commuting
+independent squares).
 
 Main results (on declared `IndepDiamond` and `Orthogonal` terms, without
-assuming termination):
+assuming global termination):
 1. `strip_lemma_history` and `causal_invariance_join_and_history_eqv`: any two
-   paths from a common state join at a common descendant with `HistoryEqv`-equivalent
-   completed paths.
+   finite paths from a common state join at a common descendant with
+   `HistoryEqv`-equivalent completed paths.
 2. `causal_invariance_isConfluent`: multiway confluence on `CanReach`.
-3. `causal_invariance_normal_form_and_foliation`: any two paths reaching normal
+3. `causal_invariance_normal_form_and_foliation` and
+   `causal_invariance_path_length_le_normal_form`: any two paths reaching normal
    forms end at the same state, are `HistoryEqv`-equivalent, have equal length,
-   and have identical event-label multiplicities across all foliations.
-4. `word_disjoint_diamond` and concrete `swap2Sys` on `List Bool`: non-overlapping
-   `[false, true] -> [true, false]` rewriting satisfies `Orthogonal` and
-   `IndepDiamond` globally on all words.
-5. `collideSys`: colliding-redex countermodel exhibiting distinct normal forms,
-   `¬ IsConfluent collideSys`, and `¬ Orthogonal collideSys`.
+   and have identical label multiplicities; moreover, if some path reaches a
+   normal form in `N` steps, every finite path from that state has length `≤ N`.
+4. `word_disjoint_diamond` (list-context associativity equalities) and concrete
+   bubble-swap systems `swap2Sys` (`Fin 3` offsets `0, 1, 2`) and `swap2NatSys`
+   (arbitrary `Nat` offsets) on `List Bool`, satisfying `Orthogonal` and
+   `IndepDiamond`.
+5. Negative controls: `collideSys` (colliding-redex countermodel exhibiting
+   distinct normal forms, `¬ IsConfluent collideSys`, `¬ Orthogonal collideSys`)
+   and `seqSys` (`0 --a--> 1 --b--> 2` showing vacuous `Orthogonal` and
+   `IndepDiamond` do not imply causal reorderability of sequential events).
+
+Scope fence: this module formalizes finite labeled-path equivalence and
+confluence under declared contracts. It does NOT define an event-occurrence
+type, a causal dependency DAG, graph isomorphism, or residual-redex position
+transport for length-changing rewriting (the token-provenance causal-DAG checks
+live in `code/multiway_causal_check.py`).
 
 Anchors in the root estate: `Computation.Rewriting` (`DER-182`),
 `WitnessedDifference.LocalToGlobalConfluence` (`DER-89`),
@@ -285,6 +297,22 @@ theorem causal_invariance_normal_form_and_foliation {S L : Type} [DecidableEq L]
   have hfull : HistoryEqv M p₁ p₂ := .trans hp1 (.trans hEq hp2)
   exact ⟨⟨rfl, hfull⟩, historyEqv_length hfull, fun x => historyEqv_label_count hfull x⟩
 
+/-- Operational length bound: if one finite path `p_nf` from `s` reaches a normal
+    form `n` in `p_nf.length` steps, then every finite path `p` from `s` has
+    length at most `p_nf.length`. -/
+theorem causal_invariance_path_length_le_normal_form {S L : Type}
+    {M : MultiwaySys S L} (hd : IndepDiamond M) (ho : Orthogonal M)
+    {s n t : S} (p_nf : MPath M s n) (hn : IsNormalForm M n) (p : MPath M s t) :
+    p.length ≤ p_nf.length := by
+  rcases causal_invariance_join_and_history_eqv hd ho p p_nf with ⟨u, q₁, q₂, hEq⟩
+  rcases mpath_from_normal_form hn q₂ with ⟨hu, hq₂⟩
+  have hlen := historyEqv_length hEq
+  have hq2len : q₂.length = 0 := by
+    subst hu
+    exact (historyEqv_length hq₂).symm
+  rw [MPath.length_append, MPath.length_append, hq2len, Nat.add_zero] at hlen
+  exact Nat.le.intro hlen
+
 /-! ## Concrete Word-Rewriting Diamond and Global `swap2Sys` Instantiation -/
 
 /-- General disjoint-subword diamond: rewriting two non-overlapping occurrences
@@ -517,5 +545,70 @@ theorem non_confluent_colliding_redex_countermodel :
     rcases hor with heq | hind
     · exact absurd heq (by decide)
     · exact hind
+
+/-- Concrete length-preserving bubble-swap multiway system on `List Bool` for
+    all arbitrary `Nat` offsets (lifting the `Fin 3` restriction of `swap2Sys`). -/
+def swap2NatSys : MultiwaySys (List Bool) Nat where
+  apply i w := replaceAt2 i w
+  indep i j := i + 1 < j ∨ j + 1 < i
+  indep_symm := fun h => by
+    rcases h with h | h
+    · exact Or.inr h
+    · exact Or.inl h
+  indep_irrefl := fun i h => by
+    rcases h with h | h <;> omega
+
+theorem swap2NatSys_orthogonal : Orthogonal swap2NatSys := by
+  intro w a b w₁ w₂ ha hb
+  exact replaceAt2_orthogonal a b w w₁ w₂ ha hb
+
+theorem swap2NatSys_indepDiamond : IndepDiamond swap2NatSys := by
+  intro w a b w₁ w₂ ha hb hab
+  rcases hab with hlt | hgt
+  · exact replaceAt2_diamond_lt a b w w₁ w₂ hlt ha hb
+  · rcases replaceAt2_diamond_lt b a w w₂ w₁ hgt hb ha with ⟨w₃, hw₂, hw₁⟩
+    exact ⟨w₃, hw₁, hw₂⟩
+
+/-- Sequential-enabling countermodel (`0 --false--> 1 --true--> 2`): declaring
+    distinct labels independent satisfies `Orthogonal` and `IndepDiamond`
+    vacuously (never co-enabled), even though `false` must fire to enable `true`.
+    Witnesses that `indep` alone does not enforce causal-order independence. -/
+def seqApply : Bool → Fin 3 → Option (Fin 3)
+  | false, ⟨0, _⟩ => some ⟨1, by decide⟩
+  | true,  ⟨1, _⟩ => some ⟨2, by decide⟩
+  | _,     _      => none
+
+def seqSys : MultiwaySys (Fin 3) Bool where
+  apply := seqApply
+  indep a b := a ≠ b
+  indep_symm h := h.symm
+  indep_irrefl _ h := h rfl
+
+theorem seqSys_orthogonal : Orthogonal seqSys := by
+  intro s a b s₁ s₂ _ _
+  cases a <;> cases b
+  · exact Or.inl rfl
+  · exact Or.inr (fun h => Bool.noConfusion h)
+  · exact Or.inr (fun h => Bool.noConfusion h)
+  · exact Or.inl rfl
+
+theorem seqSys_indepDiamond : IndepDiamond seqSys := by
+  intro s a b s₁ s₂ ha hb hab
+  rcases s with ⟨v, hv⟩
+  match v with
+  | 0 =>
+    cases a <;> cases b <;> simp [seqSys, seqApply] at ha hb hab
+  | 1 =>
+    cases a <;> cases b <;> simp [seqSys, seqApply] at ha hb hab
+  | 2 =>
+    cases a <;> cases b <;> simp [seqSys, seqApply] at ha hb hab
+  | _ + 3 =>
+    exact False.elim (Nat.not_lt.2 (Nat.le_add_left 3 _) hv)
+
+theorem seqSys_sequential_enabling :
+    seqSys.apply false ⟨0, by decide⟩ = some ⟨1, by decide⟩ ∧
+    seqSys.apply true ⟨0, by decide⟩ = none ∧
+    seqSys.apply true ⟨1, by decide⟩ = some ⟨2, by decide⟩ := by
+  exact ⟨rfl, rfl, rfl⟩
 
 end FromU0ToComputation.MultiwayCausalInvariance

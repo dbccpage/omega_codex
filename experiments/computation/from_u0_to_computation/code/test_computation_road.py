@@ -327,9 +327,16 @@ class TestModuleFunctionalInvariants(unittest.TestCase):
         self.assertEqual(dj["balanced_count"], 6)
         self.assertEqual(dj["classical_1query_separating_positions"], 0)
         self.assertTrue(dj["separation_exact"])
+        self.assertTrue(dj["all_16_truth_tables_match_lean_ancilla_correspondence"])
+        self.assertEqual(dj["lean_total_norm_sq"], 16)
+        self.assertEqual(dj["python_total_norm_sq"], 32)
         grover = receipt["grover_n4"]
         self.assertTrue(grover["all_4_targets_100pct"])
+        self.assertTrue(grover["lean_state_eq_2_times_python_all_4_targets"])
         self.assertEqual(len(grover["targets"]), 4)
+        for target in grover["targets"]:
+            self.assertEqual(target["target_weight_sq"], 16)
+            self.assertEqual(target["lean_compiled_target_weight_sq"], 64)
         self.assertEqual(grover["s_rec_period6"], [1, 2, 1, -1, -2, -1, 1])
 
 

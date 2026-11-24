@@ -2,15 +2,15 @@
   "authority_effect": "None",
   "dag_summary": {
     "bucket_counts": {
-      "DERIVED": 2083,
+      "DERIVED": 2086,
       "IMAGINED": 10,
       "OWED": 2691
     },
     "edge_kind_counts": {
-      "derives": 1403,
-      "extends_to": 1966,
+      "derives": 1409,
+      "extends_to": 1969,
       "motivates_bridge": 2826,
-      "supplies_terms": 4959
+      "supplies_terms": 4962
     },
     "layer_counts": {
       "0_HOST_AND_ADMISSIONS": 6,
@@ -22,26 +22,26 @@
       "3_FINITE_OBSTRUCTION_AND_GAUGE": 182,
       "3_POST_SEAL_SEPARATION_AND_RETENTION": 152,
       "4_LOCAL_GLOBAL_AND_L1_GEOMETRY": 228,
-      "5_INTERNAL_METATHEORY": 800,
+      "5_INTERNAL_METATHEORY": 801,
       "6_OWED_BRIDGES": 2852,
       "6_WDP_CANONICAL_CHAPTER": 188,
-      "6_WDP_CANONICAL_REPLAY_AND_BRIDGE": 161,
+      "6_WDP_CANONICAL_REPLAY_AND_BRIDGE": 163,
       "7_IMAGINED_COSMOS_EXTENSION": 10,
       "8_ONE_WAY_OF_SEEING_SEAM": 6,
       "9_COMPUTATION_AND_COMPLEXITY": 65,
       "9_INFORMATION_EVALUATOR_DEFECTS": 71
     },
-    "lean_inventory_modules": 955,
-    "lean_inventory_theorems": 22773,
+    "lean_inventory_modules": 958,
+    "lean_inventory_theorems": 22977,
     "schema_version": "1.0.0",
     "status_detail_counts": {
       "ARCHIVED_UNREPLAYED_PAPER": 19,
       "DERIVED_CONDITIONALLY": 23,
-      "DISCHARGED_PROOF_OBLIGATION": 1276,
-      "LEAN4_AND_RUST_VERIFIED": 955,
-      "LEAN4_VERIFIED": 983,
+      "DISCHARGED_PROOF_OBLIGATION": 1279,
+      "LEAN4_AND_RUST_VERIFIED": 957,
+      "LEAN4_VERIFIED": 984,
       "LEAN4_VERIFIED_WITH_RUST_ARTIFACT_CHECKS": 4,
-      "OPEN_PROOF_OBLIGATION": 1351,
+      "OPEN_PROOF_OBLIGATION": 1348,
       "PLANNED_STAGE": 10,
       "PRICED_PROOF_OBLIGATION": 21,
       "RUST_VERIFIED": 118,
@@ -50,8 +50,8 @@
       "UNRECONSTRUCTED_EMPIRICAL_WORKFLOW": 7
     },
     "terms_catalog_count": 116,
-    "total_edges": 11154,
-    "total_nodes": 4784
+    "total_edges": 11166,
+    "total_nodes": 4787
   },
   "layer_9_computation_and_complexity": {
     "bucket_counts": {
