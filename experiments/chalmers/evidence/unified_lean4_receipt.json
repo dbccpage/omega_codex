@@ -2,7 +2,7 @@
   "AuthorityEffect": "None",
   "schema": "chalmers_unified_lean4_receipt_v1",
   "status": "PASS",
-  "generated_at_utc": "2026-11-23T06:31:23Z",
+  "generated_at_utc": "2026-11-24T04:04:29Z",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "build_mode": "standalone_direct_lean_import_init_only",
   "allowed_axioms": [
@@ -10,12 +10,12 @@
     "Quot.sound"
   ],
   "readme_path": "experiments/chalmers/lean4/README.md",
-  "readme_sha256": "161fdb700866b7537f4a3185f5f3e4b2847fe5af660cc9014cf25c0b331f60f9",
+  "readme_sha256": "daba60358351daf99dae1c416a08f473ba3ee4d4aa79002e0e6bb5fd8371dc1e",
   "totals": {
-    "module_count": 11,
-    "theorem_count": 248,
-    "axiom_free_theorem_count": 142,
-    "propext_only_theorem_count": 74,
+    "module_count": 12,
+    "theorem_count": 264,
+    "axiom_free_theorem_count": 148,
+    "propext_only_theorem_count": 84,
     "propext_and_quot_sound_theorem_count": 32,
     "disallowed_axiom_theorem_count": 0,
     "all_exit_zero": true
@@ -1895,6 +1895,142 @@
         "'Chalmers.WitnessedSecondEndErasure.boundedQuery_outputLength_inNP_not_inP' depends on axioms: [propext, Quot.sound]",
         "'Chalmers.WitnessedSecondEndErasure.shared_first_end_section_exists_no_swap_equivariant_section' does not depend on any axioms",
         "'Chalmers.WitnessedSecondEndErasure.second_end_erasure_instantiates_core_obstruction_schema' does not depend on any axioms"
+      ]
+    },
+    {
+      "module": "ManyShadowsUnifiedCarrier",
+      "source_path": "experiments/chalmers/lean4/ManyShadowsUnifiedCarrier.lean",
+      "sha256": "8dd433de9839b042784a6d3c7839c4e363e94b1b75437f8ab0b8a1bc5dbddfba",
+      "command": "lean experiments/chalmers/lean4/ManyShadowsUnifiedCarrier.lean",
+      "exit_code": 0,
+      "imports": [
+        "Init",
+        "ChalmersCore"
+      ],
+      "theorem_count": 16,
+      "theorems": [
+        "Chalmers.ManyShadowsUnifiedCarrier.pi_concrete_inhabited_and_well_typed",
+        "Chalmers.ManyShadowsUnifiedCarrier.four_shadows_share_local_global_obstruction",
+        "Chalmers.ManyShadowsUnifiedCarrier.obstructions_use_stripped_local_projections",
+        "Chalmers.ManyShadowsUnifiedCarrier.mind_locus_write_preserves_qm_nosignaling",
+        "Chalmers.ManyShadowsUnifiedCarrier.local_frame_regauging_preserves_qm_visibility_and_mind_trace",
+        "Chalmers.ManyShadowsUnifiedCarrier.ghz_and_reflective_separation_coexist_on_pi",
+        "Chalmers.ManyShadowsUnifiedCarrier.disjoint_causal_swap_commutes_across_all_shadows",
+        "Chalmers.ManyShadowsUnifiedCarrier.drop_qm_phase_collapses_to_local_ceiling",
+        "Chalmers.ManyShadowsUnifiedCarrier.drop_sr_causal_collapses_proper_time_asymmetry",
+        "Chalmers.ManyShadowsUnifiedCarrier.erase_gr_connection_loses_holonomy_and_readout_recovery",
+        "Chalmers.ManyShadowsUnifiedCarrier.drop_mind_locus_write_collapses_freshness_retention",
+        "Chalmers.ManyShadowsUnifiedCarrier.n2_no_terms_free_all_shadow_isomorphism",
+        "Chalmers.ManyShadowsUnifiedCarrier.pi_kraus_product_lift_preserves_all_branch_weights",
+        "Chalmers.ManyShadowsUnifiedCarrier.pi_kraus_factors_iff_full_selective_trace_invariant",
+        "Chalmers.ManyShadowsUnifiedCarrier.pi_kraus_event_factors_iff_event_invariant",
+        "Chalmers.ManyShadowsUnifiedCarrier.pi_kraus_example_factors_and_leak_controls"
+      ],
+      "missing_axiom_prints": [],
+      "disallowed_axioms": [],
+      "axiom_census": [
+        {
+          "theorem": "Chalmers.ManyShadowsUnifiedCarrier.pi_concrete_inhabited_and_well_typed",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ManyShadowsUnifiedCarrier.four_shadows_share_local_global_obstruction",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ManyShadowsUnifiedCarrier.obstructions_use_stripped_local_projections",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ManyShadowsUnifiedCarrier.mind_locus_write_preserves_qm_nosignaling",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ManyShadowsUnifiedCarrier.local_frame_regauging_preserves_qm_visibility_and_mind_trace",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ManyShadowsUnifiedCarrier.ghz_and_reflective_separation_coexist_on_pi",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ManyShadowsUnifiedCarrier.disjoint_causal_swap_commutes_across_all_shadows",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ManyShadowsUnifiedCarrier.drop_qm_phase_collapses_to_local_ceiling",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ManyShadowsUnifiedCarrier.drop_sr_causal_collapses_proper_time_asymmetry",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ManyShadowsUnifiedCarrier.erase_gr_connection_loses_holonomy_and_readout_recovery",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ManyShadowsUnifiedCarrier.drop_mind_locus_write_collapses_freshness_retention",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ManyShadowsUnifiedCarrier.n2_no_terms_free_all_shadow_isomorphism",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ManyShadowsUnifiedCarrier.pi_kraus_product_lift_preserves_all_branch_weights",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ManyShadowsUnifiedCarrier.pi_kraus_factors_iff_full_selective_trace_invariant",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ManyShadowsUnifiedCarrier.pi_kraus_event_factors_iff_event_invariant",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ManyShadowsUnifiedCarrier.pi_kraus_example_factors_and_leak_controls",
+          "axioms": [
+            "propext"
+          ]
+        }
+      ],
+      "print_axioms_stdout": [
+        "'Chalmers.ManyShadowsUnifiedCarrier.pi_concrete_inhabited_and_well_typed' depends on axioms: [propext]",
+        "'Chalmers.ManyShadowsUnifiedCarrier.four_shadows_share_local_global_obstruction' depends on axioms: [propext]",
+        "'Chalmers.ManyShadowsUnifiedCarrier.obstructions_use_stripped_local_projections' depends on axioms: [propext]",
+        "'Chalmers.ManyShadowsUnifiedCarrier.mind_locus_write_preserves_qm_nosignaling' depends on axioms: [propext]",
+        "'Chalmers.ManyShadowsUnifiedCarrier.local_frame_regauging_preserves_qm_visibility_and_mind_trace' depends on axioms: [propext]",
+        "'Chalmers.ManyShadowsUnifiedCarrier.ghz_and_reflective_separation_coexist_on_pi' depends on axioms: [propext]",
+        "'Chalmers.ManyShadowsUnifiedCarrier.disjoint_causal_swap_commutes_across_all_shadows' depends on axioms: [propext]",
+        "'Chalmers.ManyShadowsUnifiedCarrier.drop_qm_phase_collapses_to_local_ceiling' does not depend on any axioms",
+        "'Chalmers.ManyShadowsUnifiedCarrier.drop_sr_causal_collapses_proper_time_asymmetry' does not depend on any axioms",
+        "'Chalmers.ManyShadowsUnifiedCarrier.erase_gr_connection_loses_holonomy_and_readout_recovery' depends on axioms: [propext]",
+        "'Chalmers.ManyShadowsUnifiedCarrier.drop_mind_locus_write_collapses_freshness_retention' does not depend on any axioms",
+        "'Chalmers.ManyShadowsUnifiedCarrier.n2_no_terms_free_all_shadow_isomorphism' depends on axioms: [propext]",
+        "'Chalmers.ManyShadowsUnifiedCarrier.pi_kraus_product_lift_preserves_all_branch_weights' does not depend on any axioms",
+        "'Chalmers.ManyShadowsUnifiedCarrier.pi_kraus_factors_iff_full_selective_trace_invariant' does not depend on any axioms",
+        "'Chalmers.ManyShadowsUnifiedCarrier.pi_kraus_event_factors_iff_event_invariant' does not depend on any axioms",
+        "'Chalmers.ManyShadowsUnifiedCarrier.pi_kraus_example_factors_and_leak_controls' depends on axioms: [propext]"
       ]
     },
     {

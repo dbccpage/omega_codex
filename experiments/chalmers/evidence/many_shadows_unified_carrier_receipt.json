@@ -1,0 +1,97 @@
+{
+  "AuthorityEffect": "None",
+  "schema": "omega_codex.chalmers.many_shadows_unified_carrier.v1",
+  "status": "PASS",
+  "checked_at_utc": "2026-11-24T03:58:46+00:00",
+  "generation_command": "py -3.12 experiments/chalmers/code/python/many_shadows_unified_carrier.py --write-receipt experiments/chalmers/evidence/many_shadows_unified_carrier_receipt.json",
+  "command": "py -3.12 experiments/chalmers/code/python/many_shadows_unified_carrier.py -v",
+  "python_version": "3.12.10",
+  "arithmetic_domain": "exact_int_bool_fraction_qsqrt2_qsqrt2i_only",
+  "zero_float_ast_verified": true,
+  "source_path": "experiments/chalmers/code/python/many_shadows_unified_carrier.py",
+  "source_sha256": "6d31194ede0aac523135c13b3959d4b3f7da14ea9a12930d2434026b2a419e6b",
+  "generation_tests_run": 7,
+  "generation_tests_passed": 7,
+  "generation_test_names": [
+    "test_01_concrete_four_shadow_inhabitation_and_obstruction_schema",
+    "test_02_mind_locus_writes_zero_spacelike_qm_signaling_and_causal_swaps",
+    "test_03_exhaustive_1296_s3_4_regauging_invariance",
+    "test_04_n2_all_four_shadow_term_erasure_non_recovery",
+    "test_05_selective_kraus_pi_times_bool_multi_step_trace_invariance",
+    "test_06_m3_swarm_receipt_and_bundle_custody",
+    "test_semantic_mutants_rejected"
+  ],
+  "post_write_binding_check": {
+    "function": "verify_receipt_file",
+    "verified_target_after_write": true
+  },
+  "full_suite_replay": {
+    "command": "py -3.12 experiments/chalmers/code/python/many_shadows_unified_carrier.py -v",
+    "executed_during_generation": false,
+    "total_test_count": 9,
+    "replay_only_test_count": 2,
+    "replay_only_test_names": [
+      "test_receipt_binding_when_present",
+      "test_write_receipt_custom_path_with_stale_default"
+    ],
+    "all_test_names": [
+      "test_01_concrete_four_shadow_inhabitation_and_obstruction_schema",
+      "test_02_mind_locus_writes_zero_spacelike_qm_signaling_and_causal_swaps",
+      "test_03_exhaustive_1296_s3_4_regauging_invariance",
+      "test_04_n2_all_four_shadow_term_erasure_non_recovery",
+      "test_05_selective_kraus_pi_times_bool_multi_step_trace_invariance",
+      "test_06_m3_swarm_receipt_and_bundle_custody",
+      "test_receipt_binding_when_present",
+      "test_semantic_mutants_rejected",
+      "test_write_receipt_custom_path_with_stale_default"
+    ]
+  },
+  "audit_summary": {
+    "claim_id": "UM-06A",
+    "um_06_qualia_clause_status": "CANDIDATE",
+    "lean_module": "experiments/chalmers/lean4/ManyShadowsUnifiedCarrier.lean",
+    "shared_core_carrier": "Chalmers.Core.EnactedCarrierPi",
+    "qm_ghz_num8_flat": [
+      5,
+      1
+    ],
+    "qm_ghz_cap8_flat": [
+      6,
+      0
+    ],
+    "qm_strict_advantage_holds": true,
+    "sr_proper_time_diff_flat": -16,
+    "gr_flat_holonomy_and_4p_plus": [
+      "e",
+      4
+    ],
+    "gr_tidal_holonomy_and_4p_plus": [
+      "c021",
+      2
+    ],
+    "gr_erased_connection_records_collide": true,
+    "mind_full_vs_bare_active_tag": [
+      "faultZ",
+      "direct"
+    ],
+    "s3_two_vertex_regaugings_verified": 36,
+    "s3_four_vertex_regaugings_verified": 1296,
+    "mind_local_step_nosignaling_checks": 24,
+    "kraus_depth3_distinct_traces": 8,
+    "kraus_depth3_total_mass": "1",
+    "preserved_open_boundaries": {
+      "UM-06": "CANDIDATE",
+      "SD-08A": "OPEN_BRIDGE",
+      "SD-08C": "OPEN_BRIDGE",
+      "SD-08D": "OPEN_BRIDGE",
+      "CH-11": "OPEN_BRIDGE",
+      "UM-07": "OPEN_BRIDGE",
+      "OWE-10704": "OPEN",
+      "OWE-51": "OPEN",
+      "CH-01": "EMPIRICAL_HYPOTHESIS",
+      "QP-03": "EMPIRICAL_HYPOTHESIS",
+      "SD-04B": "EMPIRICAL_HYPOTHESIS",
+      "GR-08": "EMPIRICAL_HYPOTHESIS"
+    }
+  }
+}

@@ -803,6 +803,13 @@ def check_zero_float_python_ast(py_source: str) -> tuple[bool, str]:
 DEFAULT_WAVE1_BUNDLE_RELPATH: str = (
     "experiments/chalmers/evidence/wave1_swarm_runs_bundle.tar.gz"
 )
+DEFAULT_M3_BUNDLE_RELPATH: str = (
+    "experiments/chalmers/evidence/m3_swarm_runs_bundle.tar.gz"
+)
+DEFAULT_SWARM_BUNDLE_RELPATHS = (
+    DEFAULT_WAVE1_BUNDLE_RELPATH,
+    DEFAULT_M3_BUNDLE_RELPATH,
+)
 _CORE_OLEAN_CACHE: dict[tuple[str, str], str] = {}
 
 
@@ -1280,15 +1287,25 @@ def verify_swarm_receipt(
     if not receipt_path.is_file():
         return False, [f"Receipt file not found: {receipt_path}"]
 
-    effective_bundle = bundle_path
-    if effective_bundle is None:
-        default_bundle = repo_root / DEFAULT_WAVE1_BUNDLE_RELPATH
-        if default_bundle.is_file():
-            effective_bundle = default_bundle
-    try:
-        bundle_members = load_tar_gz_bundle(effective_bundle)
-    except Exception as exc:
-        return False, [f"Failed to read swarm bundle {effective_bundle}: {exc}"]
+    bundles = (
+        [bundle_path]
+        if bundle_path is not None
+        else [
+            repo_root / rel
+            for rel in DEFAULT_SWARM_BUNDLE_RELPATHS
+            if (repo_root / rel).is_file()
+        ]
+    )
+    bundle_members: dict[str, bytes] = {}
+    for bundle in bundles:
+        try:
+            members = load_tar_gz_bundle(bundle)
+        except Exception as exc:
+            return False, [f"Failed to read swarm bundle {bundle}: {exc}"]
+        for rel in bundle_members.keys() & members.keys():
+            if bundle_members[rel] != members[rel]:
+                return False, [f"Conflicting swarm bundle bytes for {rel} in {bundle}"]
+        bundle_members.update(members)
 
     raw_receipt_bytes = receipt_path.read_bytes()
     if b"\r" in raw_receipt_bytes:
