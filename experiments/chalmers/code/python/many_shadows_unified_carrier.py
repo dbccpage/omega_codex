@@ -42,6 +42,7 @@ _DEFAULT_RECEIPT_PATH = (
 _DEFAULT_SWARM_RECEIPT_PATH = (
     _CHALMERS_ROOT / "evidence" / "m3_unified_carrier_pi_swarm_receipt.json"
 )
+_M3_MANIFEST_RELPATH = "experiments/chalmers/manifests/m3_unified_carrier_pi_manifest.json"
 _DEFAULT_M3_BUNDLE_PATH = (
     _CHALMERS_ROOT / "evidence" / "m3_swarm_runs_bundle.tar.gz"
 )
@@ -673,6 +674,8 @@ def verify_m3_swarm_receipt(
     if b"\r" in raw:
         raise ValueError(f"CR byte detected in M3 swarm receipt: {receipt_path}")
     payload = json.loads(raw.decode("utf-8"))
+    if not isinstance(payload, dict):
+        raise ValueError("M3 swarm receipt root must be an object")
     if payload.get("AuthorityEffect") != "None":
         raise ValueError("M3 swarm receipt AuthorityEffect != 'None'")
     if payload.get("campaign") != "m3_unified_carrier_pi":
@@ -684,8 +687,8 @@ def verify_m3_swarm_receipt(
     pkt_count = payload.get("packet_count")
     ver_count = payload.get("verified_count")
     if (
-        isinstance(pkt_count, bool)
-        or isinstance(ver_count, bool)
+        type(pkt_count) is not int
+        or type(ver_count) is not int
         or pkt_count != 5
         or ver_count != 5
     ):
@@ -694,6 +697,60 @@ def verify_m3_swarm_receipt(
         )
 
     swarm_mod = _load_swarm_module()
+    manifest_path = _REPO_ROOT / _M3_MANIFEST_RELPATH
+    manifest_sha = swarm_mod.sha256_lf_str(manifest_path.read_text(encoding="utf-8"))
+    if (
+        payload.get("manifest_relpath") != _M3_MANIFEST_RELPATH
+        or payload.get("manifest_sha256") != manifest_sha
+    ):
+        raise ValueError("M3 swarm receipt manifest binding mismatch")
+    campaign, specs = swarm_mod.parse_manifest(manifest_path)
+    packets = payload.get("packets")
+    if (
+        campaign != payload["campaign"]
+        or not isinstance(packets, list)
+        or len(packets) != 5
+        or len(specs) != 5
+        or len({spec.packet_id for spec in specs}) != 5
+    ):
+        raise ValueError("Expected five distinct M3 manifest and receipt packet rows")
+    for spec, packet in zip(specs, packets, strict=True):
+        binding = {
+            "packet_id": spec.packet_id,
+            "milestone": spec.milestone,
+            "role": spec.role.value,
+            "provider": spec.provider.value,
+            "model": spec.model,
+            "status": "VERIFIED",
+        }
+        if not isinstance(packet, dict) or any(
+            packet.get(key) != value for key, value in binding.items()
+        ):
+            raise ValueError(f"M3 swarm receipt packet binding mismatch for {spec.packet_id}")
+        attempts = packet.get("attempts")
+        if not isinstance(attempts, list) or not attempts:
+            raise ValueError(f"M3 swarm receipt missing attempts for {spec.packet_id}")
+        for index, attempt in enumerate(attempts):
+            if (
+                not isinstance(attempt, dict)
+                or type(attempt.get("attempt_index")) is not int
+                or attempt["attempt_index"] != index
+            ):
+                raise ValueError(f"M3 swarm receipt invalid attempts for {spec.packet_id}")
+        final = attempts[-1]
+        verification = final.get("verification")
+        if (
+            type(packet.get("final_attempt_index")) is not int
+            or packet["final_attempt_index"] != final["attempt_index"]
+            or not isinstance(verification, dict)
+            or verification.get("passed") is not True
+            or any(
+                packet.get(key) != final.get(key)
+                for key in ("response_id", "prompt_sha256", "raw_output_sha256")
+            )
+        ):
+            raise ValueError(f"M3 swarm receipt final attempt mismatch for {spec.packet_id}")
+
     _endpoints, guard = swarm_mod.resolve_env_endpoints(_REPO_ROOT)
     bundle_arg = _DEFAULT_M3_BUNDLE_PATH if _DEFAULT_M3_BUNDLE_PATH.is_file() else None
     ok, errs = swarm_mod.verify_swarm_receipt(
@@ -1039,6 +1096,15 @@ class ManyShadowsUnifiedCarrierTests(unittest.TestCase):
         self.assertIsNone(sr_drop_flat.proper_time_diff)
         self.assertEqual(PI_STAR_FLAT.proper_time_diff(), -16)
         self.assertEqual(SR_WITNESS_B.proper_time_diff(), -8)
+        self.assertTrue(PI_STAR_FLAT.hold_leg.valid_timelike())
+        self.assertFalse(SR_WITNESS_B.hold_leg.valid_timelike())
+        for pi in (PI_STAR_FLAT, SR_WITNESS_B):
+            legs = project_gr(BARE_SHADOW_TERMS, pi).erased_loop
+            recovered = (
+                legs.split_leg.dtau + legs.upper_travel_leg.dtau
+                - legs.hold_leg.dtau - legs.lower_recomb_leg.dtau
+            )
+            self.assertEqual(recovered, pi.proper_time_diff())
 
         # 3. Erase GR connection -> identical ErasedConnectionLoopRecord & GRShadowView,
         # while holonomy (.e vs .c021) and 4*p_+ (4 vs 2) differ (keeping SD-08D OPEN_BRIDGE)
@@ -1138,6 +1204,30 @@ class ManyShadowsUnifiedCarrierTests(unittest.TestCase):
         self.assertEqual(info["verified_packets"], 5)
         self.assertIsInstance(info["receipt_sha256"], str)
         self.assertEqual(len(str(info["receipt_sha256"])), 64)
+
+        original = _DEFAULT_SWARM_RECEIPT_PATH.read_bytes()
+        with tempfile.TemporaryDirectory() as scratch:
+            receipt = Path(scratch) / "m3_swarm_receipt.json"
+            for mutation, error in (
+                ("missing", "five distinct"),
+                ("duplicate", "packet binding mismatch"),
+                ("failed", "final attempt mismatch"),
+                ("unbound", "manifest binding mismatch"),
+            ):
+                with self.subTest(mutation=mutation):
+                    payload = json.loads(original)
+                    packets = payload["packets"]
+                    if mutation == "missing":
+                        packets.pop()
+                    elif mutation == "duplicate":
+                        packets[-1] = packets[0]
+                    elif mutation == "failed":
+                        packets[-1]["attempts"][-1]["verification"]["passed"] = False
+                    else:
+                        del payload["manifest_sha256"]
+                    receipt.write_text(json.dumps(payload), encoding="utf-8")
+                    with self.assertRaisesRegex(ValueError, error):
+                        verify_m3_swarm_receipt(receipt)
 
     def test_semantic_mutants_rejected(self) -> None:
         """Verify 5 hostile semantic mutations across QM, GR, N2, and Kraus lifts are rejected."""

@@ -51,6 +51,7 @@ def mindStrippedTerms : PiShadowTerms := { fullShadowTerms with mindLocusTerms :
 def qmWitnessB : EnactedCarrierPi :=
   { piStarFlat with qmGhzQuantumNum8 := ⟨6, 0⟩ }
 
+/-- An unchecked record with the same coordinates and an inconsistent stored hold-leg duration. -/
 def srWitnessB : EnactedCarrierPi :=
   { piStarFlat with holdLeg := ⟨65, -25, 52⟩ }
 
@@ -213,9 +214,10 @@ theorem drop_sr_causal_collapses_proper_time_asymmetry (pi : EnactedCarrierPi) :
     projectSR srStrippedTerms piStarFlat = projectSR srStrippedTerms srWitnessB ∧
     piStarFlat.properTimeDiff = -16 ∧
     srWitnessB.properTimeDiff = -8 ∧
+    srWitnessB.holdLeg.validTimelike = false ∧
     ¬ ∃ f : SRShadowView → Int,
         ∀ p : EnactedCarrierPi, f (projectSR srStrippedTerms p) = p.properTimeDiff := by
-  refine ⟨rfl, rfl, by decide, by decide, ?_⟩
+  refine ⟨rfl, rfl, by decide, by decide, by decide, ?_⟩
   rintro ⟨f, hf⟩
   have hs : projectSR srStrippedTerms piStarFlat = projectSR srStrippedTerms srWitnessB := rfl
   have hp : piStarFlat.properTimeDiff = srWitnessB.properTimeDiff :=

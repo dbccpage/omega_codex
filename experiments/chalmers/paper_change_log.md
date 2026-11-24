@@ -2,7 +2,9 @@
 
 **AuthorityEffect:** None.
 
-## 2026-11-23 (Wave-2 Slice `M3`) — "Many Shadows, One Primitive Model" Unified Carrier `Π` (`UM-06A: CANDIDATE -> LEAN4_CHECKED`, PR #517 Gap 3 Closure & Retrievable `M3` Bundle)
+## 2026-11-23 (Wave-2 Slice `M3`) — "Many Shadows, One Primitive Model" Unified Carrier `Π` (`UM-06A: CANDIDATE -> LEAN4_CHECKED`, PR #517 Gap 3 Weighted Kernels & Retrievable `M3` Bundle)
+
+The review bound the five swarm receipt rows to the manifest and their final verified attempts. The SR collision uses an unchecked hold-leg duration, and the combined views retain that duration through the GR projection. The adaptive theorem operates on ordered lists of weighted transitions.
 
 Completed Wave-2 Slice **`M3`** (`feat/chalmers-m3-unified-carrier-pi`) directly over `Chalmers.Core.EnactedCarrierPi` and `Chalmers.Core.PiShadowTerms` while preserving [`UM-06`](paper_claim_ledger.md#um-06) (`CANDIDATE`, Qualia stalk/acquaintance clause reserved for `M4`) and all Wave-1 `Join1` open and empirical boundaries:
 

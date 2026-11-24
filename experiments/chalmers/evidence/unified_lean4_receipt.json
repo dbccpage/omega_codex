@@ -2,7 +2,7 @@
   "AuthorityEffect": "None",
   "schema": "chalmers_unified_lean4_receipt_v1",
   "status": "PASS",
-  "generated_at_utc": "2026-11-24T02:00:12Z",
+  "generated_at_utc": "2026-11-24T04:04:29Z",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "build_mode": "standalone_direct_lean_import_init_only",
   "allowed_axioms": [
@@ -10,7 +10,7 @@
     "Quot.sound"
   ],
   "readme_path": "experiments/chalmers/lean4/README.md",
-  "readme_sha256": "531016bda431689e0685cba7408ce76968d56e0c2c15b5d7c42fc9b380fc4dae",
+  "readme_sha256": "daba60358351daf99dae1c416a08f473ba3ee4d4aa79002e0e6bb5fd8371dc1e",
   "totals": {
     "module_count": 12,
     "theorem_count": 264,
@@ -1900,7 +1900,7 @@
     {
       "module": "ManyShadowsUnifiedCarrier",
       "source_path": "experiments/chalmers/lean4/ManyShadowsUnifiedCarrier.lean",
-      "sha256": "caf02e726729383c17b1eb4307956229da45480071381b81382df0bcdedb9b4a",
+      "sha256": "8dd433de9839b042784a6d3c7839c4e363e94b1b75437f8ab0b8a1bc5dbddfba",
       "command": "lean experiments/chalmers/lean4/ManyShadowsUnifiedCarrier.lean",
       "exit_code": 0,
       "imports": [
