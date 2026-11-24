@@ -17,7 +17,7 @@ doctest = false
 linear_algebra = { path = "../../linear_algebra" }
 engine_kernel = { path = "../../core/kernel" }
 engine_operad_theory = { path = "../../operad_theory" }
-engine_prompt_evolution = { path = "../prompt_evolution" }
+engine_prompt_evolution = { package = "omega_prompt_civilization", path = "../../protocol/prompt_civilization" }
 engine_wdp = { path = "../../wdp_engine" }
 engine_functional = { path = "../../functional" }
 engine_quantum_physics = { path = "../../quantum_physics" }

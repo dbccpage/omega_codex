@@ -53,7 +53,16 @@ members = [
     "src/core/certifiers",
     "src/core/ooutwire_primitives",
     "src/wdp_engine",
-    "src/runtime/prompt_evolution",
+    "src/protocol/epistemic_immune_system",
+    "src/protocol/intelligence",
+    "src/protocol/obstruction_transfer",
+    "src/protocol/operad_canon",
+    "src/protocol/operads",
+    "src/protocol/pfp_immune",
+    "src/protocol/pfp_operads",
+    "src/protocol/pfp_runtime",
+    "src/protocol/prompt_civilization",
+    "src/protocol/sandbox",
     "src/runtime/lifts",
     "src/runtime/pipelines",
     "src/runtime/runtime",
@@ -67,6 +76,10 @@ members = [
     "src/tools/energy_slope_harness",
     "src/tools/first_things_review",
     "src/least_action_replay",
+    "src/sciences/biology",
+    "src/sciences/chemistry",
+    "src/sciences/economics",
+    "src/sciences/machine_learning",
     "tests/e2e_campaign",
 ]
 default-members = [
@@ -103,7 +116,7 @@ engine_solvers = { path = "src/solvers" }
 constants = { path = "src/core/constants" }
 engine_kernel = { path = "src/core/kernel" }
 engine_wire_primitives = { path = "src/core/wire_primitives" }
-engine_prompt_evolution = { path = "src/runtime/prompt_evolution" }
+engine_prompt_evolution = { package = "omega_prompt_civilization", path = "src/protocol/prompt_civilization" }
 engine_combinatorics = { path = "src/combinatorics" }
 engine_lie_theory = { path = "src/lie_theory" }
 omega_general_relativity = { path = "src/omega_general_relativity" }

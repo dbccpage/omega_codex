@@ -29,7 +29,7 @@
     "chunks_per_cover": 64
   },
   "sources_sha256": {
-    "code/rust/Cargo.lock": "1045e8e12bdb88e1a8c03203024bda0616858e5ea7e1df545392a2097638397e",
+    "code/rust/Cargo.lock": "dffdc73eb78152e1e9566285fdec5ebaf4e872a1f153bb23ea4da12dc25fd5cd",
     "code/rust/src/core/kernel/src/interval.rs": "8ef0038d21954d85580e75a863c3c5c212b05b234eba3470f0d28368334f10db",
     "code/rust/src/mub/dita_torus_replay.rs": "87c4412f558aed886640672e7514b4b5f336dfd09211ada915a633694f8ee99d",
     "code/rust/src/mub/native/d6_exact_curvature_cochain.rs": "6bc54bfe8df3a0d066eb37d010fa1a314576e4fd08a2e784d28a342fd6fdf287",

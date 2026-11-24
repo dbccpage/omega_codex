@@ -1,0 +1,145 @@
+   Compiling omega_codex_kernels v0.1.0 (<workspace>\code\rust\src\core\omega_codex_kernels)
+warning: unused variable: `m`
+   --> src\core\omega_codex_kernels\..\..\spine\succession\marked_graph_bounds.rs:226:5
+    |
+226 |     m: usize,
+    |     ^ help: if this is intentional, prefix it with an underscore: `_m`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: trait `CutWeight` is more private than the item `cut_potential`
+   --> src\core\omega_codex_kernels\..\..\spine\succession\forest_cut_potential.rs:191:1
+    |
+191 | pub fn cut_potential<W: CutWeight>(edges: &[Edge<W>]) -> Option<[W; 3]> {
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ function `cut_potential` is reachable at visibility `pub`
+    |
+note: but trait `CutWeight` is only usable at visibility `pub(self)`
+   --> src\core\omega_codex_kernels\..\..\spine\succession\forest_cut_potential.rs:97:1
+    |
+ 97 | trait CutWeight: Copy + PartialEq {
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    = note: `#[warn(private_bounds)]` on by default
+
+warning: trait `CutWeight` is more private than the item `edge_differences_match`
+   --> src\core\omega_codex_kernels\..\..\spine\succession\forest_cut_potential.rs:216:1
+    |
+216 | pub fn edge_differences_match<W: CutWeight>(edges: &[Edge<W>]) -> bool {
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ function `edge_differences_match` is reachable at visibility `pub`
+    |
+note: but trait `CutWeight` is only usable at visibility `pub(self)`
+   --> src\core\omega_codex_kernels\..\..\spine\succession\forest_cut_potential.rs:97:1
+    |
+ 97 | trait CutWeight: Copy + PartialEq {
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type `kleene_deciders::Code` is more private than the item `code_row`
+   --> src\core\omega_codex_kernels\..\..\spine\succession\kleene_deciders.rs:222:1
+    |
+222 | pub fn code_row(code: &Code) -> bool {
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ function `code_row` is reachable at visibility `pub`
+    |
+note: but type `kleene_deciders::Code` is only usable at visibility `pub(self)`
+   --> src\core\omega_codex_kernels\..\..\spine\succession\kleene_deciders.rs:120:1
+    |
+120 | enum Code {
+    | ^^^^^^^^^
+    = note: `#[warn(private_interfaces)]` on by default
+
+warning: function `gcd` is never used
+   --> src\core\omega_codex_kernels\..\..\spine\succession\quadratic_path_sum.rs:115:4
+    |
+115 | fn gcd(a: i128, b: i128) -> i128 {
+    |    ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: variant `Neg` is never constructed
+   --> src\core\omega_codex_kernels\..\..\spine\succession\cyclotomic_charts.rs:220:5
+    |
+215 | enum Term {
+    |      ---- variant in this enum
+...
+220 |     Neg(Box<Term>),
+    |     ^^^
+    |
+    = note: `Term` has derived impls for the traits `Debug` and `Clone`, but these are intentionally ignored during dead code analysis
+
+warning: function `pair_coord_row` is never used
+   --> src\core\omega_codex_kernels\..\..\spine\succession\kleene_arithmetic.rs:271:4
+    |
+271 | fn pair_coord_row(a: u32, b: u32) -> bool {
+    |    ^^^^^^^^^^^^^^
+
+warning: function `unpair_row` is never used
+   --> src\core\omega_codex_kernels\..\..\spine\succession\kleene_arithmetic.rs:275:4
+    |
+275 | fn unpair_row(n: u32) -> bool {
+    |    ^^^^^^^^^^
+
+warning: function `add_row` is never used
+   --> src\core\omega_codex_kernels\..\..\spine\succession\kleene_arithmetic.rs:279:4
+    |
+279 | fn add_row(a: u32, k: u32) -> bool {
+    |    ^^^^^^^
+
+warning: function `mul_row` is never used
+   --> src\core\omega_codex_kernels\..\..\spine\succession\kleene_arithmetic.rs:283:4
+    |
+283 | fn mul_row(a: u32, k: u32) -> bool {
+    |    ^^^^^^^
+
+warning: function `branch_row` is never used
+   --> src\core\omega_codex_kernels\..\..\spine\succession\kleene_arithmetic.rs:287:4
+    |
+287 | fn branch_row(a: u32, b: u32, test: u32) -> bool {
+    |    ^^^^^^^^^^
+
+warning: function `half_row` is never used
+   --> src\core\omega_codex_kernels\..\..\spine\succession\kleene_arithmetic.rs:291:4
+    |
+291 | fn half_row(n: u32) -> bool {
+    |    ^^^^^^^^
+
+warning: function `const_row` is never used
+   --> src\core\omega_codex_kernels\..\..\spine\succession\kleene_arithmetic.rs:295:4
+    |
+295 | fn const_row(k: u32, input: u32) -> bool {
+    |    ^^^^^^^^^
+
+warning: `omega_codex_kernels` (lib) generated 13 warnings (run `cargo fix --lib -p omega_codex_kernels` to apply 1 suggestion)
+    Finished `test` profile [unoptimized] target(s) in 1m 23s
+     Running ..\..\..\tests\e2e\test_trimodal_pipeline_e2e.rs (<cargo-target>\debug\deps\e2e_trimodal_pipeline-1ff76b86c39d1bdc.exe)
+
+running 1 test
+test test_end_to_end_genesis_to_obstruction_and_projection_pipeline ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running ..\..\..\tests\integration\test_wdp_po_integration.rs (<cargo-target>\debug\deps\integration_wdp_po-c9780f37dc1f8244.exe)
+
+running 1 test
+test test_l1_weak_and_strong_duality_on_frustrated_triangle ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running ..\..\..\tests\mutation\test_adversarial_mutations.rs (<cargo-target>\debug\deps\mutation_adversarial-740bdfe8b7898ad7.exe)
+
+running 1 test
+test test_adversarial_mutations_refused_fail_closed ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running ..\..\..\tests\unit\test_kernels_unit.rs (<cargo-target>\debug\deps\unit_kernels-b81a1b8b2ad6f08f.exe)
+
+running 8 tests
+test test_exact_rat_256bit_comparison_and_overflow_guards ... ok
+test test_exact_rat_equality_agrees_with_order ... ok
+test test_coboundary_exactness_d1_d0_is_zero ... ok
+test test_exact_rat_reduction_and_arithmetic ... ok
+test test_higher_cell_projection_idempotence_and_marginal_preservation ... ok
+test test_multi_ledger_replay_acceptance_and_budget ... ok
+test test_prime_triad_router_bijection_mod_30 ... ok
+test test_exact_rat_new_reduced_refuses_unreduced - should panic ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
