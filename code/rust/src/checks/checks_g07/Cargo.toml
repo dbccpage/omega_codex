@@ -30,6 +30,7 @@ omega_codex_kernels = { path = "../../core/omega_codex_kernels" }
 
 [dev-dependencies]
 engine_number_theory = { path = "../../number_theory" }
+omega_general_relativity = { path = "../../omega_general_relativity" }
 
 [[bin]]
 name = "check_probe_acquisition_census"
@@ -584,4 +585,9 @@ required-features = ["grp_c"]
 [[test]]
 name = "test_cyclotomic_sqrt_conductor"
 path = "tests/test_cyclotomic_sqrt_conductor.rs"
+required-features = ["grp_c"]
+
+[[test]]
+name = "test_chalmers_path1_path2_mainline"
+path = "tests/test_chalmers_path1_path2_mainline.rs"
 required-features = ["grp_c"]
