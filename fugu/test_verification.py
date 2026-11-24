@@ -14,8 +14,11 @@ from fugu import ask_fugu, pfp_record_builder, symbol_game
 
 class RunnerTests(unittest.TestCase):
     def test_only_complete_schema_valid_answers_are_published(self):
-        packet = Path(symbol_game.FUGU_DIR, "packets/owe200_seed_01_fork_defeq_soundness.yaml")
-        example = Path(symbol_game.FUGU_DIR, "runs/owe200_s1_openai_gpt62_sol/response.json").read_text(encoding="utf-8")
+        packet = pfp_record_builder.DEFAULT_PFP_DATA_DIR / "owe200_seed_01_fork_defeq_soundness.yaml"
+        example_rec = pfp_record_builder.extract_record_json(
+            (pfp_record_builder.DEFAULT_PFP_DATA_DIR / "owe200_s1_openai_gpt62_sol.md").read_text(encoding="utf-8")
+        )
+        example = json.dumps(example_rec["response"]["parsed"], indent=2, ensure_ascii=False) + "\n"
         cases = (
             ("ok", example, "completed", True),
             ("invalid-json", "{", "completed", False),
@@ -90,9 +93,12 @@ class RunnerTests(unittest.TestCase):
     def test_pfp_data_export_completeness_and_json_roundtrip(self):
         pfp_dir = pfp_record_builder.DEFAULT_PFP_DATA_DIR
         self.assertTrue(pfp_dir.is_dir())
-        entries = sorted(pfp_dir.iterdir())
-        self.assertTrue(all(p.is_file() and p.suffix == ".md" for p in entries))
+        all_entries = sorted(pfp_dir.iterdir())
+        self.assertTrue(all(p.is_file() and p.suffix in {".md", ".yaml"} for p in all_entries))
+        entries = sorted(pfp_dir.glob("*.md"))
+        yaml_entries = sorted(pfp_dir.glob("*.yaml"))
         self.assertEqual(len(entries), 28)
+        self.assertEqual(len(yaml_entries), 5)
 
         for md_path in entries:
             text = md_path.read_text(encoding="utf-8")
