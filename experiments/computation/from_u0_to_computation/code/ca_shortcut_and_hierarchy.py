@@ -48,7 +48,8 @@ def naive_evolve(rule: int, state: tuple[int, ...], steps: int, boundary: str) -
 
 
 def xor_states(a: tuple[int, ...], b: tuple[int, ...]) -> tuple[int, ...]:
-    assert len(a) == len(b)
+    if len(a) != len(b):
+        raise AssertionError
     return tuple(x ^ y for x, y in zip(a, b))
 
 
@@ -89,11 +90,13 @@ def check_rule90_shortcuts() -> tuple[dict[str, Any], dict[str, Any]]:
             steps = 1 << k
             naive_a = naive_evolve(90, seed_a, steps, "periodic")
             short_a = rule90_dyadic_periodic(seed_a, k)
-            assert naive_a == short_a
+            if naive_a != short_a:
+                raise AssertionError
 
             naive_b = naive_evolve(90, seed_b, steps, "periodic")
             naive_xor = naive_evolve(90, seed_xor, steps, "periodic")
-            assert naive_xor == xor_states(naive_a, naive_b)
+            if naive_xor != xor_states(naive_a, naive_b):
+                raise AssertionError
             total_comparisons += 2
             periodic_checks.append(
                 {
@@ -113,14 +116,16 @@ def check_rule90_shortcuts() -> tuple[dict[str, Any], dict[str, Any]]:
             if naive_evolve(90, state, steps, "periodic") != rule90_dyadic_periodic(state, k):
                 w5_matched = False
             total_comparisons += 1
-    assert w5_matched
+    if not (w5_matched):
+        raise AssertionError
 
     arbitrary_t_checks: list[dict[str, Any]] = []
     for width in (5, 7, 11, 16):
         seed = make_seed(width, "center_one")
         naive_13 = naive_evolve(90, seed, 13, "periodic")
         short_13 = rule90_arbitrary_t_periodic(seed, 13)
-        assert naive_13 == short_13
+        if naive_13 != short_13:
+            raise AssertionError
         total_comparisons += 1
         arbitrary_t_checks.append(
             {"matched": True, "steps": 13, "width": width}
@@ -138,7 +143,8 @@ def check_rule90_shortcuts() -> tuple[dict[str, Any], dict[str, Any]]:
             padded[margin + i - steps] ^ padded[margin + i + steps] for i in range(w_core)
         )
         actual_center = evolved[margin : margin + w_core]
-        assert actual_center == shortcut_center
+        if actual_center != shortcut_center:
+            raise AssertionError
         total_comparisons += 1
         lightcone_checks.append(
             {
@@ -157,9 +163,12 @@ def check_rule90_shortcuts() -> tuple[dict[str, Any], dict[str, Any]]:
         for i in range(4)
     )
     mismatch_indices = [i for i in range(4) if actual_zp[i] != unreflected[i]]
-    assert actual_zp == (1, 0, 1, 0)
-    assert unreflected == (0, 0, 1, 0)
-    assert mismatch_indices == [0]
+    if actual_zp != (1, 0, 1, 0):
+        raise AssertionError
+    if unreflected != (0, 0, 1, 0):
+        raise AssertionError
+    if mismatch_indices != [0]:
+        raise AssertionError
 
     shortcut_summary = {
         "all_matched": True,
@@ -191,10 +200,12 @@ def check_non_additive_cas() -> dict[str, Any]:
         step_y = step_eca(rule, y, "periodic")
         step_sum = step_eca(rule, xor_states(x, y), "periodic")
         xor_steps = xor_states(step_x, step_y)
-        assert step_sum != xor_steps
+        if step_sum == xor_steps:
+            raise AssertionError
         t2_actual = naive_evolve(rule, x, 2, "periodic")
         t2_rule90_formula = rule90_dyadic_periodic(x, 1)
-        assert t2_actual != t2_rule90_formula
+        if t2_actual == t2_rule90_formula:
+            raise AssertionError
         results[f"rule_{rule}"] = {
             "dyadic_t2_actual": list(t2_actual),
             "dyadic_t2_rule90_formula": list(t2_rule90_formula),
@@ -480,21 +491,25 @@ def check_diagonal_hierarchy() -> dict[str, Any]:
     for prog in library:
         code = encode_tm0(prog)
         decoded, _ = decode_tm0(code)
-        assert decoded is not None and decoded.transitions == prog.transitions
+        if not (decoded is not None and decoded.transitions == prog.transitions):
+            raise AssertionError
         n = len(code)
         t_budget = n + 4
         big_t_budget = 6 * n + 24
 
         target_halted, target_verdict, target_steps = run_tm0(prog, code, t_budget)
         diag_res = simulate_diagonalizer(code, t_budget, big_t_budget)
-        assert diag_res["diag_completed"] is True
-        assert diag_res["diag_steps"] <= big_t_budget
+        if diag_res["diag_completed"] is not True:
+            raise AssertionError
+        if not (diag_res["diag_steps"] <= big_t_budget):
+            raise AssertionError
 
         separated = False
         if target_halted:
             within_t_total += 1
             separated = diag_res["diag_verdict"] != target_verdict
-            assert separated
+            if not (separated):
+                raise AssertionError
             within_t_separated += 1
 
         results.append(
@@ -512,7 +527,8 @@ def check_diagonal_hierarchy() -> dict[str, Any]:
             }
         )
 
-    assert within_t_total == 6 and within_t_separated == 6
+    if not (within_t_total == 6 and within_t_separated == 6):
+        raise AssertionError
 
     # Negative control: running D with insufficient budget T_bad(n) = t(n) fails to complete.
     probe_prog = library[0]
@@ -520,8 +536,10 @@ def check_diagonal_hierarchy() -> dict[str, Any]:
     n_probe = len(probe_code)
     t_probe = n_probe + 4
     neg_res = simulate_diagonalizer(probe_code, t_probe, t_probe)
-    assert neg_res["diag_completed"] is False
-    assert neg_res["timed_out_interpreter"] is True
+    if neg_res["diag_completed"] is not False:
+        raise AssertionError
+    if neg_res["timed_out_interpreter"] is not True:
+        raise AssertionError
 
     return {
         "fast_budget_formula": "t(n) = n + 4",

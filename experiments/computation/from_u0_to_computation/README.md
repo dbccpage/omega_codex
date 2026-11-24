@@ -16,7 +16,7 @@ Second computation research paper workspace under `experiments/computation/`, fo
 
 - [`paper.md`](paper.md) — Main manuscript tracing the 7-rung road from `U0` to computation, the 8-domain Completeness Audit, the `2026-11-23` Perplexity P=NP receipt & ETH analysis, stale-reference reconciliation, and 4-part Claim Hygiene Summary.
 - [`paper_claim_ledger.md`](paper_claim_ledger.md) — Claim-to-evidence ledger (`U0C-01`–`U0C-34`) binding every claim to epistemic status, DAG nodes, Lean 4.33.0 / Python witnesses, and axiom footprints.
-- [`paper_change_log.md`](paper_change_log.md) — Reverse-chronological revision and provenance log (`v0.1`–`v0.3`).
+- [`paper_change_log.md`](paper_change_log.md) — Reverse-chronological revision and provenance log (`v0.1`–`v0.4`).
 - [`sources/SHA256_MANIFEST.json`](sources/SHA256_MANIFEST.json) — Verbatim SHA-256 provenance manifest for [`sources/computation_proofs.md`](sources/computation_proofs.md), [`sources/from_first_mark_to_quantum_computing.md`](sources/from_first_mark_to_quantum_computing.md), and [`sources/p_vs_np_and_eth_from_genesis.md`](sources/p_vs_np_and_eth_from_genesis.md) (originals left intact), plus [`sources/perplexity_p_np_2026_11_23_receipt.md`](sources/perplexity_p_np_2026_11_23_receipt.md).
 - [`lean4/FromU0ToComputation.lean`](lean4/FromU0ToComputation.lean) — Lean 4.33.0 root library importing the five core modules (`MultiwayCausalInvariance`, `IrreducibilityAndHierarchy`, `AlgorithmicComplexity`, `CombinatorAndReversibleBasis`, `QuantumCircuitBridge`).
 - [`code/test_computation_road.py`](code/test_computation_road.py) — Zero-float exact `unittest` / AST / Claim-Hygiene / double-run determinism suite covering all six Python workers in `code/`.
@@ -45,8 +45,9 @@ Run from the repository root (`from_u0_to_computation`):
 # 1. Build all 5 Lean 4.33.0 core modules in this package
 lake -d experiments/computation/from_u0_to_computation/lean4 build
 
-# 2. Run the deterministic zero-float Python suite (AST, Claim Hygiene, terms, and double-run replay)
+# 2. Replay with standard and optimized Python
 py -3.12 experiments/computation/from_u0_to_computation/code/test_computation_road.py --check
+py -3.12 -O experiments/computation/from_u0_to_computation/code/test_computation_road.py --check
 py -3.12 -m unittest discover -s experiments/computation/from_u0_to_computation/code/tests -p "test_*.py"
 
 # 3. Verify each of the 6 worker scripts independently in check mode

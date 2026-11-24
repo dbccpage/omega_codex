@@ -138,34 +138,49 @@ def classical_toffoli_mat() -> Mat:
 
 
 def check_gate_unitarity_and_booked_phase() -> tuple[dict[str, Any], dict[str, Any]]:
-    assert is_scaled_unitary(I2, 0)
-    assert is_scaled_unitary(X_GATE, 0) and mat_mul(X_GATE, X_GATE) == I2
-    assert is_scaled_unitary(Z_GATE, 0) and mat_mul(Z_GATE, Z_GATE) == I2
-    assert is_scaled_unitary(S_GATE, 0)
+    if not (is_scaled_unitary(I2, 0)):
+        raise AssertionError
+    if not (is_scaled_unitary(X_GATE, 0) and mat_mul(X_GATE, X_GATE) == I2):
+        raise AssertionError
+    if not (is_scaled_unitary(Z_GATE, 0) and mat_mul(Z_GATE, Z_GATE) == I2):
+        raise AssertionError
+    if not (is_scaled_unitary(S_GATE, 0)):
+        raise AssertionError
     s_sq = mat_mul(S_GATE, S_GATE)
-    assert s_sq == Z_GATE
-    assert mat_mul(s_sq, s_sq) == I2
-    assert is_scaled_unitary(H_SCALED, 1) and mat_mul(H_SCALED, H_SCALED) == scalar_eye(2, 2)
-    assert is_scaled_unitary(CNOT_GATE, 0) and mat_mul(CNOT_GATE, CNOT_GATE) == scalar_eye(4, 1)
-    assert is_scaled_unitary(CCZ_GATE, 0) and mat_mul(CCZ_GATE, CCZ_GATE) == scalar_eye(8, 1)
+    if s_sq != Z_GATE:
+        raise AssertionError
+    if mat_mul(s_sq, s_sq) != I2:
+        raise AssertionError
+    if not (is_scaled_unitary(H_SCALED, 1) and mat_mul(H_SCALED, H_SCALED) == scalar_eye(2, 2)):
+        raise AssertionError
+    if not (is_scaled_unitary(CNOT_GATE, 0) and mat_mul(CNOT_GATE, CNOT_GATE) == scalar_eye(4, 1)):
+        raise AssertionError
+    if not (is_scaled_unitary(CCZ_GATE, 0) and mat_mul(CCZ_GATE, CCZ_GATE) == scalar_eye(8, 1)):
+        raise AssertionError
 
     i_i_h = kron(kron(I2, I2), H_SCALED)
     toffoli_scaled = mat_mul(mat_mul(i_i_h, CCZ_GATE), i_i_h)
-    assert is_scaled_unitary(toffoli_scaled, 2)
+    if not (is_scaled_unitary(toffoli_scaled, 2)):
+        raise AssertionError
     toffoli_2x = [[gi_mul((2, 0), entry) for entry in row] for row in classical_toffoli_mat()]
-    assert toffoli_scaled == toffoli_2x
+    if toffoli_scaled != toffoli_2x:
+        raise AssertionError
 
     h3 = kron(kron(H_SCALED, H_SCALED), H_SCALED)
     hcczh = mat_mul(mat_mul(h3, CCZ_GATE), h3)
-    assert is_scaled_unitary(hcczh, 6)
+    if not (is_scaled_unitary(hcczh, 6)):
+        raise AssertionError
     ket000 = basis_vec(8, 0)
     hcczh_ket000 = mat_vec(hcczh, ket000)
-    assert hcczh_ket000[0] == (6, 0)
+    if hcczh_ket000[0] != (6, 0):
+        raise AssertionError
 
     hsh = mat_mul(mat_mul(H_SCALED, S_GATE), H_SCALED)
-    assert is_scaled_unitary(hsh, 2)
+    if not (is_scaled_unitary(hsh, 2)):
+        raise AssertionError
     hsh_ket0 = mat_vec(hsh, basis_vec(2, 0))
-    assert hsh_ket0 == [(1, 1), (1, -1)]
+    if hsh_ket0 != [(1, 1), (1, -1)]:
+        raise AssertionError
 
     gate_unitarity = {
         "CCZ": {"dim": 8, "scale_factor_sq": 1, "scale_m": 0, "unitary_scaled": True},
@@ -225,12 +240,14 @@ def check_deutsch_jozsa_2bit() -> dict[str, Any]:
             continue
 
         u_f = oracle_matrix_2bit(truth)
-        assert is_scaled_unitary(u_f, 0)
+        if not (is_scaled_unitary(u_f, 0)):
+            raise AssertionError
         psi1 = mat_vec(h3, ket001)
         psi2 = mat_vec(u_f, psi1)
         psi3 = mat_vec(h2_i, psi2)
         total_sq = vec_norm_sq(psi3)
-        assert total_sq == 32
+        if total_sq != 32:
+            raise AssertionError
         weight_00 = gi_norm_sq(psi3[0]) + gi_norm_sq(psi3[1])
 
         rec = {
@@ -241,15 +258,20 @@ def check_deutsch_jozsa_2bit() -> dict[str, Any]:
             "weight_00_num": weight_00,
         }
         if kind == "constant":
-            assert weight_00 == 32
+            if weight_00 != 32:
+                raise AssertionError
             constant_results.append(rec)
         else:
-            assert weight_00 == 0
+            if weight_00 != 0:
+                raise AssertionError
             balanced_results.append(rec)
 
-    assert len(constant_results) == 2
-    assert len(balanced_results) == 6
-    assert non_promise_count == 8
+    if len(constant_results) != 2:
+        raise AssertionError
+    if len(balanced_results) != 6:
+        raise AssertionError
+    if non_promise_count != 8:
+        raise AssertionError
 
     separating_positions = 0
     for qx in range(4):
@@ -257,7 +279,8 @@ def check_deutsch_jozsa_2bit() -> dict[str, Any]:
         bal_vals = {truth[qx] for kind, truth in promise_functions if kind == "balanced"}
         if const_vals.isdisjoint(bal_vals):
             separating_positions += 1
-    assert separating_positions == 0
+    if separating_positions != 0:
+        raise AssertionError
 
     return {
         "balanced_count": len(balanced_results),
@@ -275,14 +298,17 @@ def check_deutsch_jozsa_2bit() -> dict[str, Any]:
 def check_grover_n4() -> dict[str, Any]:
     h2 = kron(H_SCALED, H_SCALED)
     v_uniform = mat_vec(h2, basis_vec(4, 0))
-    assert v_uniform == [GI_ONE, GI_ONE, GI_ONE, GI_ONE]
-    assert vec_norm_sq(v_uniform) == 4
+    if v_uniform != [GI_ONE, GI_ONE, GI_ONE, GI_ONE]:
+        raise AssertionError
+    if vec_norm_sq(v_uniform) != 4:
+        raise AssertionError
 
     d_tilde: Mat = [
         [GI_NEG_ONE if i == j else GI_ONE for j in range(4)]
         for i in range(4)
     ]
-    assert is_scaled_unitary(d_tilde, 2)
+    if not (is_scaled_unitary(d_tilde, 2)):
+        raise AssertionError
 
     z0: Mat = [
         [GI_ONE if (i == j and i == 0) else (GI_NEG_ONE if i == j else GI_ZERO) for j in range(4)]
@@ -290,7 +316,8 @@ def check_grover_n4() -> dict[str, Any]:
     ]
     h2_z0_h2 = mat_mul(mat_mul(h2, z0), h2)
     two_d_tilde = [[gi_mul((2, 0), entry) for entry in row] for row in d_tilde]
-    assert h2_z0_h2 == two_d_tilde
+    if h2_z0_h2 != two_d_tilde:
+        raise AssertionError
 
     targets: list[dict[str, Any]] = []
     for marked in range(4):
@@ -298,18 +325,23 @@ def check_grover_n4() -> dict[str, Any]:
             [GI_NEG_ONE if (i == j and i == marked) else (GI_ONE if i == j else GI_ZERO) for j in range(4)]
             for i in range(4)
         ]
-        assert is_scaled_unitary(r_oracle, 0)
+        if not (is_scaled_unitary(r_oracle, 0)):
+            raise AssertionError
         v_oracle = mat_vec(r_oracle, v_uniform)
         v_final = mat_vec(d_tilde, v_oracle)
         total_sq = vec_norm_sq(v_final)
         target_sq = gi_norm_sq(v_final[marked])
-        assert total_sq == 16 and target_sq == 16
-        assert v_final[marked] == (4, 0)
+        if not (total_sq == 16 and target_sq == 16):
+            raise AssertionError
+        if v_final[marked] != (4, 0):
+            raise AssertionError
         for idx in range(4):
             if idx != marked:
-                assert v_final[idx] == GI_ZERO
+                if v_final[idx] != GI_ZERO:
+                    raise AssertionError
         pct = (100 * target_sq) // total_sq
-        assert pct == 100
+        if pct != 100:
+            raise AssertionError
         targets.append(
             {
                 "final_vector": [[c[0], c[1]] for c in v_final],
@@ -323,7 +355,8 @@ def check_grover_n4() -> dict[str, Any]:
     s_rec = [1, 2]
     for _ in range(5):
         s_rec.append(s_rec[-1] - s_rec[-2])
-    assert s_rec == [1, 2, 1, -1, -2, -1, 1]
+    if s_rec != [1, 2, 1, -1, -2, -1, 1]:
+        raise AssertionError
 
     return {
         "all_4_targets_100pct": True,

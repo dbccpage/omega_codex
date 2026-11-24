@@ -106,6 +106,14 @@ def scan_source_ast_exactness(source: str, filename: str = "<memory>") -> list[d
             violations.append(
                 {"detail": repr(node.value), "kind": "float_or_complex_literal", "line": node.lineno}
             )
+        elif isinstance(node, ast.Assert):
+            violations.append(
+                {
+                    "detail": "assert is removed by optimized Python",
+                    "kind": "optimization_disabled_check",
+                    "line": node.lineno,
+                }
+            )
         elif isinstance(node, ast.Call):
             if isinstance(node.func, ast.Name) and node.func.id in {"float", "complex", "Decimal"}:
                 violations.append(
@@ -201,8 +209,12 @@ def parse_json_strict_no_floats(raw_bytes: bytes) -> Any:
 
 def run_worker_stdout(module_name: str) -> bytes:
     script_path = CODE_DIR.joinpath(f"{module_name}.py")
+    command = [sys.executable]
+    if sys.flags.optimize:
+        command.append("-" + "O" * sys.flags.optimize)
+    command.extend([str(script_path), "--stdout"])
     proc = subprocess.run(
-        [sys.executable, str(script_path), "--stdout"],
+        command,
         cwd=str(PACKAGE_DIR),
         capture_output=True,
         check=False,
@@ -334,13 +346,14 @@ class TestZeroFloatASTScanner(unittest.TestCase):
                 self.assertEqual(violations, [], f"AST violations in {py_path.name}: {violations}")
 
     def test_negative_control_rejects_float_div_and_math_import(self) -> None:
-        bad_code = "import math\nx = 1.5\ny = 1 / 2\nz = float(1)\n"
+        bad_code = "import math\nx = 1.5\ny = 1 / 2\nz = float(1)\nassert True\n"
         violations = scan_source_ast_exactness(bad_code, "<negative_control>")
         kinds = {v["kind"] for v in violations}
         self.assertIn("forbidden_import", kinds)
         self.assertIn("float_or_complex_literal", kinds)
         self.assertIn("true_division", kinds)
         self.assertIn("forbidden_call", kinds)
+        self.assertIn("optimization_disabled_check", kinds)
 
     def test_negative_control_rejects_builtins_float_bypasses(self) -> None:
         attr_violations = scan_source_ast_exactness('import builtins\nx = builtins.float("1")\ny = builtins.complex("1")\n', "<neg_attr>")

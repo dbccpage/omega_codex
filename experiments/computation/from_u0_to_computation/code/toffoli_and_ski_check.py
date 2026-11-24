@@ -143,35 +143,49 @@ def check_ski_reducer() -> dict[str, Any]:
     g = Var("g")
 
     skk_x = reduce_bounded(App(I_COMB, x), 10)
-    assert skk_x["halted"] is True
-    assert skk_x["steps_executed"] == 2
-    assert skk_x["final_term"] == "x"
+    if skk_x["halted"] is not True:
+        raise AssertionError
+    if skk_x["steps_executed"] != 2:
+        raise AssertionError
+    if skk_x["final_term"] != "x":
+        raise AssertionError
 
     skk_compound = reduce_bounded(App(I_COMB, App(App(K_ATOM, a), b)), 10)
-    assert skk_compound["halted"] is True
-    assert skk_compound["steps_executed"] == 3
-    assert skk_compound["final_term"] == "a"
+    if skk_compound["halted"] is not True:
+        raise AssertionError
+    if skk_compound["steps_executed"] != 3:
+        raise AssertionError
+    if skk_compound["final_term"] != "a":
+        raise AssertionError
 
     b_comb = App(App(S_ATOM, App(K_ATOM, S_ATOM)), K_ATOM)
     b_fgx = reduce_bounded(App(App(App(b_comb, f), g), x), 10)
-    assert b_fgx["halted"] is True
-    assert b_fgx["steps_executed"] == 4
-    assert b_fgx["final_term"] == "f (g x)"
+    if b_fgx["halted"] is not True:
+        raise AssertionError
+    if b_fgx["steps_executed"] != 4:
+        raise AssertionError
+    if b_fgx["final_term"] != "f (g x)":
+        raise AssertionError
 
     true_comb = K_ATOM
     false_comb = App(K_ATOM, I_COMB)
     true_ab = reduce_bounded(App(App(true_comb, a), b), 10)
     false_ab = reduce_bounded(App(App(false_comb, a), b), 10)
-    assert true_ab["halted"] is True and true_ab["steps_executed"] == 1 and true_ab["final_term"] == "a"
-    assert false_ab["halted"] is True and false_ab["steps_executed"] == 3 and false_ab["final_term"] == "b"
+    if not (true_ab["halted"] is True and true_ab["steps_executed"] == 1 and true_ab["final_term"] == "a"):
+        raise AssertionError
+    if not (false_ab["halted"] is True and false_ab["steps_executed"] == 3 and false_ab["final_term"] == "b"):
+        raise AssertionError
 
     omega_omega = reduce_bounded(App(OMEGA_COMB, OMEGA_COMB), 15)
-    assert omega_omega["halted"] is False
+    if omega_omega["halted"] is not False:
+        raise AssertionError
     checkpoint_steps = [k * (k + 2) for k in range(4)]
     checkpoints = [omega_omega["trace"][idx]["node_count"] for idx in checkpoint_steps]
-    assert checkpoints == [27, 33, 39, 45]
+    if checkpoints != [27, 33, 39, 45]:
+        raise AssertionError
     for k, size in enumerate(checkpoints):
-        assert size == 27 + 6 * k
+        if size != 27 + 6 * k:
+            raise AssertionError
 
     return {
         "composition_b_fgx": {
@@ -229,18 +243,28 @@ def rev_embed_nand(a: int, b: int, y: int) -> tuple[int, int, int]:
 
 def check_reversible_gates() -> dict[str, Any]:
     tof_images = {toffoli(*x) for x in BITS3}
-    assert len(tof_images) == 8
-    assert all(toffoli(*toffoli(*x)) == x for x in BITS3)
-    assert all(toffoli(a, b, 1)[2] == nand_bit(a, b) for a, b in BITS2)
-    assert all(toffoli(1, 1, c)[2] == (1 ^ c) for c in (0, 1))
-    assert all(toffoli(a, 1, 0)[2] == a for a in (0, 1))
+    if len(tof_images) != 8:
+        raise AssertionError
+    if not (all(toffoli(*toffoli(*x)) == x for x in BITS3)):
+        raise AssertionError
+    if not (all(toffoli(a, b, 1)[2] == nand_bit(a, b) for a, b in BITS2)):
+        raise AssertionError
+    if not (all(toffoli(1, 1, c)[2] == (1 ^ c) for c in (0, 1))):
+        raise AssertionError
+    if not (all(toffoli(a, 1, 0)[2] == a for a in (0, 1))):
+        raise AssertionError
 
     fred_images = {fredkin(*x) for x in BITS3}
-    assert len(fred_images) == 8
-    assert all(fredkin(*fredkin(*x)) == x for x in BITS3)
-    assert all(sum(fredkin(*x)) == sum(x) for x in BITS3)
-    assert all(fredkin(a, b, 0)[2] == (a & b) for a, b in BITS2)
-    assert all(fredkin(a, 0, 1) == (a, a, 1 ^ a) for a in (0, 1))
+    if len(fred_images) != 8:
+        raise AssertionError
+    if not (all(fredkin(*fredkin(*x)) == x for x in BITS3)):
+        raise AssertionError
+    if not (all(sum(fredkin(*x)) == sum(x) for x in BITS3)):
+        raise AssertionError
+    if not (all(fredkin(a, b, 0)[2] == (a & b) for a, b in BITS2)):
+        raise AssertionError
+    if not (all(fredkin(a, 0, 1) == (a, a, 1 ^ a) for a in (0, 1))):
+        raise AssertionError
 
     return {
         "fredkin": {
@@ -266,7 +290,8 @@ def check_nand_ancilla_embedding() -> dict[str, Any]:
     truth_table: list[dict[str, int]] = []
     for a, b in BITS2:
         oa, ob, onand = toffoli(a, b, 1)
-        assert onand == nand_bit(a, b)
+        if onand != nand_bit(a, b):
+            raise AssertionError
         truth_table.append(
             {
                 "a": a,
@@ -278,8 +303,10 @@ def check_nand_ancilla_embedding() -> dict[str, Any]:
             }
         )
 
-    assert all(rev_embed_nand(*rev_embed_nand(*x)) == x for x in BITS3)
-    assert all(rev_embed_nand(a, b, 0)[2] == nand_bit(a, b) for a, b in BITS2)
+    if not (all(rev_embed_nand(*rev_embed_nand(*x)) == x for x in BITS3)):
+        raise AssertionError
+    if not (all(rev_embed_nand(a, b, 0)[2] == nand_bit(a, b) for a, b in BITS2)):
+        raise AssertionError
 
     for a, b, c in BITS3:
         w1 = 0
@@ -290,8 +317,10 @@ def check_nand_ancilla_embedding() -> dict[str, Any]:
         out = out ^ w2
         _, _, w2 = toffoli(w1, c, w2)
         _, _, w1 = toffoli(a, b, w1)
-        assert w1 == 0 and w2 == 0
-        assert out == (a & b & c)
+        if not (w1 == 0 and w2 == 0):
+            raise AssertionError
+        if out != a & b & c:
+            raise AssertionError
 
     return {
         "bennett_uncompute_3and": {
@@ -331,12 +360,16 @@ def check_erasure_census() -> dict[str, Any]:
             min_f = min(sizes)
             max_f = max(sizes)
             expected_f = 1 << k
-            assert min_f == expected_f and max_f == expected_f
-            assert len(fibers) == (1 << (n - k))
+            if not (min_f == expected_f and max_f == expected_f):
+                raise AssertionError
+            if len(fibers) != 1 << (n - k):
+                raise AssertionError
             min_ancilla = min_bits_for_capacity(max_f)
-            assert min_ancilla == k
+            if min_ancilla != k:
+                raise AssertionError
             if k >= 1:
-                assert (1 << (k - 1)) < expected_f
+                if not ((1 << (k - 1)) < expected_f):
+                    raise AssertionError
             uniform_table.append(
                 {
                     "expected_fiber": expected_f,
@@ -358,12 +391,16 @@ def check_erasure_census() -> dict[str, Any]:
 
     nand_max = max(nand_fibers.values())
     xor_max = max(xor_fibers.values())
-    assert nand_fibers == {"0": 1, "1": 3} and nand_max == 3
-    assert xor_fibers == {"0": 2, "1": 2} and xor_max == 2
+    if not (nand_fibers == {"0": 1, "1": 3} and nand_max == 3):
+        raise AssertionError
+    if not (xor_fibers == {"0": 2, "1": 2} and xor_max == 2):
+        raise AssertionError
     nand_sink = min_bits_for_capacity(nand_max)
     xor_sink = min_bits_for_capacity(xor_max)
-    assert nand_sink == 2
-    assert xor_sink == 1
+    if nand_sink != 2:
+        raise AssertionError
+    if xor_sink != 1:
+        raise AssertionError
 
     return {
         "gate_fibers": {

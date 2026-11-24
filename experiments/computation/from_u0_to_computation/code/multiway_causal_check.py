@@ -86,7 +86,8 @@ def apply_redex(
     pos = match.pos
     lhs_len = len(match.rule.lhs)
     consumed = tokens[pos : pos + lhs_len]
-    assert tuple(t.symbol for t in consumed) == match.rule.lhs
+    if tuple(t.symbol for t in consumed) != match.rule.lhs:
+        raise AssertionError
     new_edges = tuple(
         ((tok.creator_event, tok.creator_slot), (event_id, in_slot))
         for in_slot, tok in enumerate(consumed)
@@ -106,7 +107,8 @@ def are_disjoint(m1: RedexMatch, m2: RedexMatch) -> bool:
 
 
 def shift_disjoint_redex(first: RedexMatch, second: RedexMatch) -> RedexMatch:
-    assert are_disjoint(first, second)
+    if not (are_disjoint(first, second)):
+        raise AssertionError
     if second.pos < first.pos:
         return second
     delta = len(first.rule.rhs) - len(first.rule.lhs)
@@ -203,8 +205,10 @@ def explore_multiway(
                     m1_shifted = shift_disjoint_redex(m2, m1)
                     w21, e21 = apply_redex(w2, m1_shifted, 1)
 
-                    assert str_from_tokens(w12) == str_from_tokens(w21)
-                    assert set(e1) | set(e12) == set(e2) | set(e21)
+                    if str_from_tokens(w12) != str_from_tokens(w21):
+                        raise AssertionError
+                    if set(e1) | set(e12) != set(e2) | set(e21):
+                        raise AssertionError
                     diamonds_passed += 1
                 elif colliding_witness is None and i < j:
                     colliding_witness = {
@@ -307,9 +311,12 @@ def serialize_dag(dag: CausalDAG) -> dict[str, Any]:
 
 def run_confluent_case(name: str, start_word: str, rules: tuple[Rule, ...]) -> dict[str, Any]:
     res = explore_multiway(start_word, rules, max_depth=12, max_paths=64)
-    assert res["truncated"] is False, f"{name} truncated unexpectedly"
-    assert len(res["normal_forms"]) == 1, f"{name} expected unique normal form, got {res['normal_forms']}"
-    assert res["diamond_commutations_checked"] == res["diamond_commutations_passed"]
+    if res["truncated"] is not False:
+        raise AssertionError(f"{name} truncated unexpectedly")
+    if len(res["normal_forms"]) != 1:
+        raise AssertionError(f"{name} expected unique normal form, got {res['normal_forms']}")
+    if res["diamond_commutations_checked"] != res["diamond_commutations_passed"]:
+        raise AssertionError
 
     foliations = res["foliations"]
     canonical_dag: CausalDAG = foliations[0]["causal_dag"]
@@ -326,7 +333,8 @@ def run_confluent_case(name: str, start_word: str, rules: tuple[Rule, ...]) -> d
                 "steps": fol["steps"],
             }
         )
-    assert all_iso, f"{name} failed causal DAG isomorphism across foliations"
+    if not (all_iso):
+        raise AssertionError(f"{name} failed causal DAG isomorphism across foliations")
 
     return {
         "all_paths_converge_to_unique_nf": True,
@@ -349,9 +357,12 @@ def run_confluent_case(name: str, start_word: str, rules: tuple[Rule, ...]) -> d
 
 def run_non_confluent_case(name: str, start_word: str, rules: tuple[Rule, ...]) -> dict[str, Any]:
     res = explore_multiway(start_word, rules, max_depth=10, max_paths=32)
-    assert res["truncated"] is False
-    assert len(res["normal_forms"]) >= 2, f"{name} expected non-confluent split"
-    assert res["colliding_redex_witness"] is not None
+    if res["truncated"] is not False:
+        raise AssertionError
+    if not (len(res["normal_forms"]) >= 2):
+        raise AssertionError(f"{name} expected non-confluent split")
+    if res["colliding_redex_witness"] is None:
+        raise AssertionError
     return {
         "colliding_redex_witness": res["colliding_redex_witness"],
         "is_confluent": False,
@@ -378,14 +389,22 @@ def build_receipt() -> dict[str, Any]:
         "disjoint_three_12012012": run_confluent_case("disjoint_three_12012012", "12012012", swap_rules),
     }
 
-    assert confluent_cases["disjoint_gap_12012"]["normal_forms"] == ["21021"]
-    assert confluent_cases["disjoint_gap_12012"]["path_count"] == 2
-    assert confluent_cases["disjoint_three_12012012"]["normal_forms"] == ["21021021"]
-    assert confluent_cases["disjoint_three_12012012"]["path_count"] == 6
-    assert confluent_cases["adjacent_1212"]["normal_forms"] == ["2211"]
-    assert confluent_cases["adjacent_1212"]["state_count"] == 5
-    assert confluent_cases["causal_chain_abdabd"]["normal_forms"] == ["f"]
-    assert confluent_cases["causal_chain_abdabd"]["path_count"] == 6
+    if confluent_cases["disjoint_gap_12012"]["normal_forms"] != ["21021"]:
+        raise AssertionError
+    if confluent_cases["disjoint_gap_12012"]["path_count"] != 2:
+        raise AssertionError
+    if confluent_cases["disjoint_three_12012012"]["normal_forms"] != ["21021021"]:
+        raise AssertionError
+    if confluent_cases["disjoint_three_12012012"]["path_count"] != 6:
+        raise AssertionError
+    if confluent_cases["adjacent_1212"]["normal_forms"] != ["2211"]:
+        raise AssertionError
+    if confluent_cases["adjacent_1212"]["state_count"] != 5:
+        raise AssertionError
+    if confluent_cases["causal_chain_abdabd"]["normal_forms"] != ["f"]:
+        raise AssertionError
+    if confluent_cases["causal_chain_abdabd"]["path_count"] != 6:
+        raise AssertionError
 
     non_confluent_countermodels = {
         "colliding_two_rules_abc": run_non_confluent_case(
@@ -405,9 +424,12 @@ def build_receipt() -> dict[str, Any]:
 
     guard_rule = Rule("R_grow", word_from_str("a"), word_from_str("ab"))
     guard_res = explore_multiway("a", (guard_rule,), max_depth=4, max_paths=32)
-    assert guard_res["truncated"] is True
-    assert guard_res["normal_forms"] == []
-    assert guard_res["state_count"] == 5
+    if guard_res["truncated"] is not True:
+        raise AssertionError
+    if guard_res["normal_forms"] != []:
+        raise AssertionError
+    if guard_res["state_count"] != 5:
+        raise AssertionError
 
     return {
         "all_checks_passed": True,

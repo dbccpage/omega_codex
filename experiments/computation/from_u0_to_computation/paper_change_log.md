@@ -1,5 +1,9 @@
 # Paper Change Log: From U0 to Computation
 
+## PR #542 review
+
+The paper states the clocked hierarchy in the declared fuel model and distinguishes the Rule 90 stride depth from input query cost. The six Python workers enforce all checks under optimization. The source manifest and evidence files retain their recorded bytes.
+
 ## v0.4 — 2026-11-24 (Tier-5 Review & Hygiene Remediation)
 
 - **Manuscript & Claim Hygiene remediation (`paper.md`):**
@@ -18,7 +22,7 @@
   - `README.md`: Added experiment summary, epistemic boundary keeping `OWE-51` (`COMP-P-VERSUS-NP-OPEN`) open, package layout with relative POSIX links, summary of landed DAG/Lean/Python/cleanup artifacts, and reproduction commands.
   - `paper.md`: Composed the full 7-rung manuscript tracing `U0` (`DER-01`) -> `OmegaOne` / `UCode` / `WCodeSuccession` -> rewriting & `TM0` (`DER-182`–`187`, `ExternalHosts.FixedInterpreter`) -> halting & authorization (`DER-188`–`190`, `OWE-4264`, `ReachCheckerAsReach`) -> complexity, `P`/`NP`, `StandardTapeClasses`, witnessed-difference erasure (`DER-44977`–`44989`), BGS, `CountDeriv`, expanders -> multiway causal invariance & Ruliad (`MultiwayCausalInvariance.lean`) -> irreducibility, Rule-90 dyadic shortcut & clocked hierarchy (`IrreducibilityAndHierarchy.lean`) -> Algorithmic Information Theory (`AlgorithmicComplexity.lean`, `SourceCoding`) -> `SKI` combinators & reversible/finite Landauer erasure (`CombinatorAndReversibleBasis.lean`, `IMG-09` seed) -> quantum info, `BookedPhase` (`405` theorems across `19` modules), `CheapPhases` (`79` theorems across `5` modules), `RationalCircuitError`, `FaultToleranceRecurrences`, `BlochDecay`, and `QuantumCircuitBridge.lean`. Included the 8-domain Completeness Audit table, the `2026-11-23` Perplexity P=NP negative receipt and Oct–Nov 2026 ETH `REPORTED / UNCHECKED` provenance, the stale-reference reconciliation table for the three folded source essays, the M1 worktree/branch cleanup summary, and the 4-part Claim Hygiene Summary.
   - `paper_claim_ledger.md`: Bound all `34` claims (`U0C-01`–`U0C-34`) to epistemic statuses, DAG nodes, Lean declarations, Python receipts, and axiom footprints.
-  - [experiments/README.md](../../README.md): Linked `[From U0 to Computation](computation/from_u0_to_computation/README.md)` (this package's [README.md](README.md)) while leaving all existing rows and top-level `experiments/computation/*.md` files untouched.
+  - [experiments/README.md](../../README.md): Linked [From U0 to Computation](README.md) while leaving all existing rows and top-level `experiments/computation/*.md` files untouched.
 - **Atlas selection packets & pre-PR E2E checks:** Generated 3,000-token Atlas selection packets in `packets/` and verified all Tier 1–4 E2E checks, Claim Hygiene, `"terms"` terminology, zero-float Python replay, and Lean 4.33.0 axiom audits.
 
 ## v0.2 — 2026-11-24 (Five Core Lean 4.33.0 Modules, Zero-Float Python Suite, and Live DAG Census)

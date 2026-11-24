@@ -379,12 +379,18 @@ def build_receipt(repo_root: Path = REPO_ROOT) -> dict[str, Any]:
     registered_modules = comp_receipt_modules + bp_summary["receipt_count"] + cp_summary["receipt_count"]
     registered_theorems = comp_receipt_theorems + bp_summary["total_theorems"] + cp_summary["total_theorems"]
 
-    assert r29_summary["all_verified"] and not r29_summary["disallowed_axioms"]
-    assert r08_core_summary["all_verified"] and not r08_core_summary["disallowed_axioms"]
-    assert other_comp_summary["all_verified"] and not other_comp_summary["disallowed_axioms"]
-    assert bp_summary["all_verified"] and not bp_summary["disallowed_axioms"]
-    assert cp_summary["all_verified"] and not cp_summary["disallowed_axioms"]
-    assert r08_ext_summary["classical_choice_theorems"] == 22
+    if not (r29_summary["all_verified"] and not r29_summary["disallowed_axioms"]):
+        raise AssertionError
+    if not (r08_core_summary["all_verified"] and not r08_core_summary["disallowed_axioms"]):
+        raise AssertionError
+    if not (other_comp_summary["all_verified"] and not other_comp_summary["disallowed_axioms"]):
+        raise AssertionError
+    if not (bp_summary["all_verified"] and not bp_summary["disallowed_axioms"]):
+        raise AssertionError
+    if not (cp_summary["all_verified"] and not cp_summary["disallowed_axioms"]):
+        raise AssertionError
+    if r08_ext_summary["classical_choice_theorems"] != 22:
+        raise AssertionError
 
     return {
         "authority_effect": "None",

@@ -61,16 +61,20 @@ def all_binary_strings(length: int) -> list[str]:
 
 def check_depth3_census() -> dict[str, Any]:
     tables = enumerate_prefix_free_trees("", 3)
-    assert len(tables) == 677
-    assert ("",) in tables
-    assert () in tables
+    if len(tables) != 677:
+        raise AssertionError
+    if ("",) not in tables:
+        raise AssertionError
+    if () not in tables:
+        raise AssertionError
 
     all_pf = True
     all_kraft_le_one = True
     kraft_tight_count = 0
     for tbl in tables:
         pf = is_prefix_free(tbl)
-        assert pf == is_prefix_free_pairwise(tbl)
+        if pf != is_prefix_free_pairwise(tbl):
+            raise AssertionError
         if not pf:
             all_pf = False
         ks = kraft_sum_fraction(tbl)
@@ -79,16 +83,20 @@ def check_depth3_census() -> dict[str, Any]:
         if ks == Fraction(1, 1):
             kraft_tight_count += 1
 
-    assert all_pf is True
-    assert all_kraft_le_one is True
-    assert kraft_tight_count == 26
+    if all_pf is not True:
+        raise AssertionError
+    if all_kraft_le_one is not True:
+        raise AssertionError
+    if kraft_tight_count != 26:
+        raise AssertionError
 
     pigeonhole_bounds: list[dict[str, Any]] = []
     for m in (1, 2, 3, 4):
         max_short = max(sum(1 for c in tbl if len(c) < m) for tbl in tables)
         cap_strict = 1 << m
         cap_floor = 1 << (m - 1)
-        assert max_short <= cap_floor < cap_strict
+        if not (max_short <= cap_floor < cap_strict):
+            raise AssertionError
         pigeonhole_bounds.append(
             {
                 "bound_holds": True,
@@ -161,8 +169,10 @@ def check_invariance_witnesses(machines: dict[str, list[tuple[str, str]]]) -> di
         progs = [p for p, _ in pairs]
         pf = is_prefix_free(progs)
         ks = kraft_sum_fraction(progs)
-        assert pf is True, f"{name} is not prefix-free"
-        assert ks <= Fraction(1, 1), f"{name} Kraft sum {ks} > 1"
+        if pf is not True:
+            raise AssertionError(f"{name} is not prefix-free")
+        if not (ks <= Fraction(1, 1)):
+            raise AssertionError(f"{name} Kraft sum {ks} > 1")
         machine_summaries[name] = {
             "kraft_sum": frac_record(ks),
             "prefix_free": pf,
@@ -179,7 +189,8 @@ def check_invariance_witnesses(machines: dict[str, list[tuple[str, str]]]) -> di
         for out, kv_len in k_v.items():
             ku_len = k_u[out]
             gap = ku_len - kv_len
-            assert gap <= c_val, f"{guest_name} invariance violated on {out}: {ku_len} > {kv_len} + {c_val}"
+            if not (gap <= c_val):
+                raise AssertionError(f"{guest_name} invariance violated on {out}: {ku_len} > {kv_len} + {c_val}")
             if max_gap is None or gap > max_gap:
                 max_gap = gap
         translations[f"{guest_name}_to_U"] = {
@@ -190,9 +201,12 @@ def check_invariance_witnesses(machines: dict[str, list[tuple[str, str]]]) -> di
             "tag": tag,
         }
 
-    assert k_u["000000"] == 2
-    assert k_u["111111"] == 5
-    assert k_u["010101"] == 5
+    if k_u["000000"] != 2:
+        raise AssertionError
+    if k_u["111111"] != 5:
+        raise AssertionError
+    if k_u["010101"] != 5:
+        raise AssertionError
 
     return {
         "machines": machine_summaries,
@@ -222,8 +236,10 @@ def build_tight_machine_for_n(n: int) -> list[tuple[str, str]]:
             code = "111" + format(j, f"0{extra_bits}b")
             pairs.append((code, strings[len(short_codes) + j]))
     progs = [p for p, _ in pairs]
-    assert is_prefix_free(progs)
-    assert kraft_sum_fraction(progs) <= Fraction(1, 1)
+    if not (is_prefix_free(progs)):
+        raise AssertionError
+    if not (kraft_sum_fraction(progs) <= Fraction(1, 1)):
+        raise AssertionError
     return pairs
 
 
@@ -241,9 +257,12 @@ def compute_incompressibility_table(
             incompressible = [s for s in strings if k_map[s] >= threshold]
             strict_bound = 1 << threshold
             prefix_floor = (1 << (threshold - 1)) if threshold >= 1 else 0
-            assert len(compressible) <= prefix_floor < strict_bound
-            assert len(incompressible) == (1 << n) - len(compressible)
-            assert len(incompressible) >= 1
+            if not (len(compressible) <= prefix_floor < strict_bound):
+                raise AssertionError
+            if len(incompressible) != (1 << n) - len(compressible):
+                raise AssertionError
+            if not (len(incompressible) >= 1):
+                raise AssertionError
             rows.append(
                 {
                     "bound_holds": True,
@@ -278,13 +297,17 @@ def check_incompressibility_census(machines: dict[str, list[tuple[str, str]]]) -
 
 def check_negative_controls() -> dict[str, Any]:
     collision = ["0", "01"]
-    assert is_prefix_free(collision) is False
+    if is_prefix_free(collision) is not False:
+        raise AssertionError
 
     over_kraft = ["0", "10", "11", "00"]
     ks_over = kraft_sum_fraction(over_kraft)
-    assert is_prefix_free(over_kraft) is False
-    assert ks_over == Fraction(5, 4)
-    assert ks_over > Fraction(1, 1)
+    if is_prefix_free(over_kraft) is not False:
+        raise AssertionError
+    if ks_over != Fraction(5, 4):
+        raise AssertionError
+    if not (ks_over > Fraction(1, 1)):
+        raise AssertionError
 
     return {
         "kraft_sum_gt_one": {
