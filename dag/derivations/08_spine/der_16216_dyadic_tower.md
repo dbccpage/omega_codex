@@ -39,3 +39,17 @@ The square relation is the stage form of `compatible`, not an equality inside th
 `PrimitiveRoot` in the imported interface asks for a positive order, a power at that order equal to one, and no smaller positive exponent equal to one. The five checked levels meet that shape. `DyadicRoots` asks for it at every \(n\). This census stops at \(n=4\).
 
 The receipt `DyadicTower.json` records Lean 4.33.0. It allows `propext` and `Quot.sound`. This note does not add a theorem. The claim at every level remains the Lean proof.
+
+## Atlas summary
+
+Source: [der_16216_dyadic_tower.md](../../../atlas/der_16216_dyadic_tower.md).
+
+The Lean module `FiniteToContinuum.DyadicTower` is unchanged, and so is `FiniteToContinuum.DyadicCharacterStabilization`. Starting from the five-element field, the carrier of each checked quadratic stage is the set of pairs from the stage before it. That carrier order squares. The order that doubles is the order of zeta. The receipt allows only `propext` and `Quot.sound`. This census does not claim the direct limit, and it does not claim `PrimitiveRoot` at every level.
+
+The Rust census is `code/rust/src/spine/succession/dyadic_tower.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`. Residues stay integers modulo 5. No floating value is formed.
+
+- Task: check the domain law, anisotropy of the parameter 2, the square `2 * 2 = 4 = -1`, embed into the 25-element stage, the norm, the domain law and anisotropy of the new root there, the ring laws on that stage, the 625-element carrier and its embed and root square, and the orders of zeta for `n` from 0 through 4. Comparison class: residues modulo 5. Stage 0 is all 5 residues. Stage 1 is all 25 pairs. Stage 2 is those pairs of pairs, 625 elements, and is not a product table. Zeta levels are 0 through 4 only. Cost: 25 stage-0 products, 25 anisotropy pairs, 5 negations, 25 embed pairs, 625 stage-1 products, 625 norm pairs, 625 anisotropy pairs, 15625 triples, 625 stage-2 elements with no product scan, 25 embedded predecessors, and 31 positive zeta powers. A sixth residue is not a row. A stage-3 element, whose carrier would have 390625 elements, is not a row.
+
+On this class the carrier orders are 5, 25, and 625. Each is the square of the one before it, and neither step is a doubling. Zeta at levels 0 through 4 has orders 1, 2, 4, 8, and 16. Each positive power through that order equals one only at the order, and zeta at the next level squares to the current one for levels 0 through 3, after embed when the two values sit in different stages. Zeta 3 is `(0, 1)` in the 25-element stage. Zeta 4 is the root in the 625-element stage. The residue 4 is not the residue 1, so the order-2 value is not the order-1 value. The parameter 1 is not anisotropic: `1 * 1 = 1 * (1 * 1)`.
+
+The dossier is `dag/derivations/08_spine/der_16216_dyadic_tower.md`. The Lean receipt is `dag/derivations/08_spine/obligation_derivations/evidence/DyadicTower.json`. The direct limit, `Tail`, the quotient, `NoZeroDivisors` of the limit, `domain_step` and `anis_step` beyond the checked stage, and `PrimitiveRoot` at every `n` stay the Lean proof.
