@@ -22,7 +22,10 @@ from __future__ import annotations
 import argparse
 import ast
 import hashlib
+import importlib
+import importlib.util
 import json
+import re
 import sys
 import tempfile
 import unittest
@@ -30,6 +33,7 @@ from datetime import datetime, timezone
 from fractions import Fraction
 from itertools import product
 from pathlib import Path
+from types import ModuleType
 from typing import Any
 
 SCRIPT_PATH = Path(__file__).resolve()
@@ -39,15 +43,35 @@ REPO_ROOT = SCRIPT_PATH.parents[4]
 DEFAULT_RECEIPT_PATH = CHALMERS_ROOT / "evidence" / "prop2_dark_copy_audit_receipt.json"
 SWARM_RECEIPT_PATH = CHALMERS_ROOT / "evidence" / "prop2_dark_copy_swarm_receipt.json"
 
-if str(PYTHON_DIR) not in sys.path:
-    sys.path.insert(0, str(PYTHON_DIR))
 
-import run_prop2_dark_copy_swarm as swarm  # noqa: E402
-from self_awareness_revision_audit import (  # noqa: E402
-    RULE_FAULT_Z,
-    SIGMA_6,
-    build_reflective_and_mimic_systems,
-)
+def _load_sibling(mod_name: str) -> ModuleType:
+    for key in (f"experiments.chalmers.code.python.{mod_name}", mod_name):
+        existing = sys.modules.get(key)
+        if existing is not None:
+            return existing
+    try:
+        return importlib.import_module(f"experiments.chalmers.code.python.{mod_name}")
+    except ImportError:
+        pass
+    mod_path = PYTHON_DIR / f"{mod_name}.py"
+    spec = importlib.util.spec_from_file_location(mod_name, mod_path)
+    if spec is None or spec.loader is None:
+        raise ImportError(f"Unable to load {mod_path}")
+    mod = importlib.util.module_from_spec(spec)
+    sys.modules[mod_name] = mod
+    try:
+        spec.loader.exec_module(mod)
+    except Exception:
+        sys.modules.pop(mod_name, None)
+        raise
+    return mod
+
+
+swarm = _load_sibling("run_prop2_dark_copy_swarm")
+_sa_mod = _load_sibling("self_awareness_revision_audit")
+RULE_FAULT_Z = _sa_mod.RULE_FAULT_Z
+SIGMA_6 = _sa_mod.SIGMA_6
+build_reflective_and_mimic_systems = _sa_mod.build_reflective_and_mimic_systems
 
 ZERO = Fraction(0, 1)
 ONE = Fraction(1, 1)
@@ -109,6 +133,18 @@ def audit_pullback_non_factoring_equivalence() -> dict[str, Any]:
         ):
             lit_nonnull_with_both_null_excluded_count += 1
 
+    # Negative control: unreachable null-bot s_const = {"bot": 2, "vivid": 0} never separates null availability even on non-factoring r_map
+    s_const = {"bot": 2, "vivid": 0}
+    const_s_separating = 0
+    for r_vals in product((0, 1), repeat=4):
+        r_map_c = dict(zip(uxb, r_vals))
+        if any(
+            any(v in v_null and r_map_c[(u, 0)] == s_const[v] for v in v_elems)
+            and not any(v in v_null and r_map_c[(u, 1)] == s_const[v] for v in v_elems)
+            for u in u_elems
+        ):
+            const_s_separating += 1
+
     return {
         "total_stalks_checked": total_stalks,
         "u_factoring_stalks": u_factoring_count,
@@ -117,6 +153,7 @@ def audit_pullback_non_factoring_equivalence() -> dict[str, Any]:
         "equivalence_holds": equivalence_holds,
         "excluding_dark_retaining_lit_null_count": excluding_dark_retaining_lit_null_count,
         "lit_nonnull_with_both_null_excluded_count": lit_nonnull_with_both_null_excluded_count,
+        "constant_s_map_separating_stalks": const_s_separating,
     }
 
 
@@ -284,6 +321,9 @@ def audit_gr_bind_and_sd08_cross_basis() -> dict[str, Any]:
     dark_lit_a_equal = all(
         lifted_a[(a_id, 0)] == lifted_a[(a_id, 1)] for a_id in basis_a
     )
+    distinct_a_counts = len(set(basis_a.values())) == len(basis_a)
+    if not distinct_a_counts:
+        raise ValueError("SD-08 basis_a entries must all carry distinct 5-component count tuples")
     dark_lit_b_equal = all(
         lifted_b[lift_iso_a_to_b((a_id, 0))] == lifted_b[lift_iso_a_to_b((a_id, 1))]
         and lifted_b[lift_iso_a_to_b((a_id, 0))] == lifted_a[(a_id, 0)]
@@ -551,12 +591,49 @@ class Prop2DarkCopyAuditTests(unittest.TestCase):
     def test_zero_float_ast_hygiene(self) -> None:
         source = SCRIPT_PATH.read_text(encoding="utf-8")
         tree = ast.parse(source, filename=str(SCRIPT_PATH))
-        forbidden_names = ("fl" + "oat", "complex")
+        forbidden_ids = {
+            "fl" + "oat",
+            "comp" + "lex",
+            "ev" + "al",
+            "ex" + "ec",
+            "get" + "attr",
+            "__imp" + "ort__",
+        }
+        gate_spans = [
+            (m.lineno, m.end_lineno or m.lineno)
+            for m in ast.walk(tree)
+            if isinstance(m, ast.FunctionDef) and m.name == "test_zero_float_ast_hygiene"
+        ]
         for node in ast.walk(tree):
+            lineno = node.lineno if hasattr(node, "lineno") else -1
+            if any(lo <= lineno <= hi for lo, hi in gate_spans):
+                continue
             if isinstance(node, ast.Constant):
-                self.assertNotIn(type(node.value).__name__, forbidden_names)
+                self.assertNotIn(type(node.value).__name__, ("fl" + "oat", "comp" + "lex"))
             if isinstance(node, ast.Name):
-                self.assertNotIn(node.id, forbidden_names)
+                self.assertNotIn(node.id, forbidden_ids)
+            if isinstance(node, ast.Attribute):
+                self.assertNotIn(node.attr, forbidden_ids)
+            if isinstance(node, ast.BinOp) and isinstance(node.op, ast.Pow):
+                rhs = node.right
+                is_neg_int = (
+                    isinstance(rhs, ast.Constant) and type(rhs.value) is int and rhs.value < 0
+                ) or (
+                    isinstance(rhs, ast.UnaryOp)
+                    and isinstance(rhs.op, ast.USub)
+                    and isinstance(rhs.operand, ast.Constant)
+                    and type(rhs.operand.value) is int
+                )
+                self.assertFalse(is_neg_int, f"Forbidden negative-int power at line {node.lineno}")
+            if isinstance(node, ast.BinOp) and isinstance(node.op, ast.Div):
+                for side in (node.left, node.right):
+                    cur = side
+                    while isinstance(cur, ast.UnaryOp) and isinstance(cur.op, (ast.UAdd, ast.USub)):
+                        cur = cur.operand
+                    self.assertFalse(
+                        isinstance(cur, ast.Constant) and type(cur.value) is int,
+                        f"Forbidden true-division with int literal at line {node.lineno}",
+                    )
 
     def test_pullback_non_factoring_equivalence(self) -> None:
         res = audit_pullback_non_factoring_equivalence()
@@ -567,6 +644,11 @@ class Prop2DarkCopyAuditTests(unittest.TestCase):
         self.assertTrue(res["equivalence_holds"])
         self.assertEqual(res["excluding_dark_retaining_lit_null_count"], 7)
         self.assertEqual(res["lit_nonnull_with_both_null_excluded_count"], 7)
+        self.assertEqual(res["constant_s_map_separating_stalks"], 0)
+        self.assertEqual(
+            res["separating_stalks"] + res["u_factoring_stalks"] + res["non_u_factoring_non_separating_stalks"],
+            16,
+        )
 
     def test_reprobe_comparator_horn(self) -> None:
         res = audit_reprobe_comparator_horn()
@@ -595,6 +677,41 @@ class Prop2DarkCopyAuditTests(unittest.TestCase):
         self.assertTrue(res["sd08_bijection_roundtrips"])
         self.assertTrue(res["sd08_counts_preserved_across_iso"])
         self.assertTrue(res["sd08_lifted_dark_lit_equal"])
+
+    def test_adaptive_2input_protocol_physical_factors_iff_full_trace_invariant(self) -> None:
+        """Finite |I|=2 multi-input adaptive protocol check for PhysicalFactors <-> FullTraceInvariant."""
+        u_space = (0, 1)
+        inputs = (0, 1)
+
+        def _full_trace_invariant_2in(step_fn, out_fn) -> bool:
+            for u0 in u_space:
+                for inp_seq in product(inputs, repeat=3):
+                    s0, s1 = (u0, 0), (u0, 1)
+                    for inp in inp_seq:
+                        o0, o1 = out_fn(inp, *s0), out_fn(inp, *s1)
+                        if (s0[0], o0) != (s1[0], o1):
+                            return False
+                        s0, s1 = step_fn(inp, *s0), step_fn(inp, *s1)
+                    if s0[0] != s1[0]:
+                        return False
+            return True
+
+        # Witness A: Physically factoring 2-input protocol (e flips on inp=1)
+        def step_fac(inp: int, u: int, e: int) -> tuple[int, int]:
+            return ((u ^ inp) & 1, e ^ inp)
+
+        def out_fac(inp: int, u: int, _e: int) -> int:
+            return u ^ inp
+
+        # Witness B: Hidden-state e-coupled 2-input protocol (identical on inp=0, diverges on inp=1)
+        def step_coupled(inp: int, u: int, e: int) -> tuple[int, int]:
+            return (((u ^ e) if inp == 1 else u), e)
+
+        def out_coupled(inp: int, u: int, _e: int) -> int:
+            return u ^ inp
+
+        self.assertTrue(_full_trace_invariant_2in(step_fac, out_fac))
+        self.assertFalse(_full_trace_invariant_2in(step_coupled, out_coupled))
 
     def test_lexical_revision_fading_qualia_and_non_product(self) -> None:
         res = audit_lexical_revision_qualia_coherence_and_non_product()
@@ -830,16 +947,132 @@ class Prop2DarkCopyAuditTests(unittest.TestCase):
             DEFAULT_RECEIPT_PATH.exists(),
             f"Missing audit receipt: {DEFAULT_RECEIPT_PATH}",
         )
-        payload = json.loads(DEFAULT_RECEIPT_PATH.read_text(encoding="utf-8"))
-        self.assertEqual(payload.get("AuthorityEffect"), "None")
-        self.assertEqual(payload.get("status"), "PASS")
-        self.assertEqual(payload.get("source_sha256"), sha256_file(SCRIPT_PATH))
-        self.assertGreater(int(payload.get("tests_run", 0)), 0)
-        self.assertEqual(payload.get("tests_passed"), payload.get("tests_run"))
-        self.assertEqual(
-            payload.get("audit_summary"),
-            json.loads(json.dumps(build_audit_summary())),
-        )
+        verify_receipt_file(DEFAULT_RECEIPT_PATH)
+
+    def test_write_receipt_custom_path_with_stale_default(self) -> None:
+        global DEFAULT_RECEIPT_PATH
+        orig_default = DEFAULT_RECEIPT_PATH
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            tmp_root = Path(tmp_dir)
+            stale_path = tmp_root / "stale_default.json"
+            stale_path.write_text('{"status": "BROKEN"}\n', encoding="utf-8", newline="\n")
+            custom_out = tmp_root / "custom_prop2_receipt.json"
+            DEFAULT_RECEIPT_PATH = stale_path
+            try:
+                written = write_receipt(custom_out)
+            finally:
+                DEFAULT_RECEIPT_PATH = orig_default
+            self.assertEqual(written["status"], "PASS")
+            verify_receipt_file(custom_out)
+            self.assertNotIn(b"\r", custom_out.read_bytes())
+
+
+_RECEIPT_REPLAY_ONLY_TESTS = frozenset(
+    {
+        "test_audit_receipt_binding_when_present",
+        "test_write_receipt_custom_path_with_stale_default",
+    }
+)
+
+
+def _discover_test_partition() -> tuple[list[str], list[str], list[str]]:
+    all_names = sorted(
+        name for name in dir(Prop2DarkCopyAuditTests) if name.startswith("test_")
+    )
+    if not _RECEIPT_REPLAY_ONLY_TESTS.issubset(all_names):
+        raise RuntimeError("Missing declared replay-only tests")
+    gen_names = [n for n in all_names if n not in _RECEIPT_REPLAY_ONLY_TESTS]
+    replay_names = [n for n in all_names if n in _RECEIPT_REPLAY_ONLY_TESTS]
+    return all_names, gen_names, replay_names
+
+
+def _has_raw_host_path(cmd: str, repo_root: Path) -> bool:
+    if str(repo_root) in cmd or repo_root.as_posix() in cmd:
+        return True
+    if re.search(r"[A-Za-z]:[\\/]", cmd):
+        return True
+    return any(tok in cmd for tok in ("/tmp/", "/var/", "/Users/", "/home/"))
+
+
+def verify_receipt_file(receipt_path: Path) -> None:
+    if not receipt_path.is_file():
+        raise ValueError(f"Missing Prop2 audit receipt: {receipt_path}")
+    raw_bytes = receipt_path.read_bytes()
+    if b"\r" in raw_bytes:
+        raise ValueError(f"CR byte detected in {receipt_path}")
+    payload = json.loads(raw_bytes.decode("utf-8"))
+    if (
+        payload.get("AuthorityEffect") != "None"
+        or payload.get("schema") != "omega_codex.chalmers.prop2_dark_copy_audit.v1"
+        or payload.get("status") != "PASS"
+        or payload.get("arithmetic_domain") != "exact_int_bool_fraction_only"
+        or payload.get("zero_float_ast_verified") is not True
+    ):
+        raise ValueError(f"Receipt {receipt_path} header/status invalid")
+    checked_at = payload.get("checked_at_utc")
+    if not isinstance(checked_at, str) or not re.fullmatch(
+        r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:Z|\+00:00)", checked_at
+    ):
+        raise ValueError(f"Receipt {receipt_path} checked_at_utc invalid")
+    py_ver = payload.get("python_version")
+    if not isinstance(py_ver, str) or not re.fullmatch(
+        r"\d+\.\d+\.\d+(?:[a-z0-9.+-]*)", py_ver
+    ):
+        raise ValueError(f"Receipt {receipt_path} python_version invalid")
+    for legacy_key in ("tests_run", "tests_passed", "test_names"):
+        if legacy_key in payload:
+            raise ValueError(f"Receipt {receipt_path} contains legacy key {legacy_key!r}")
+    rel_src = SCRIPT_PATH.relative_to(REPO_ROOT).as_posix()
+    expected_replay_cmd = f"py -3.12 {rel_src} -v"
+    expected_gen_prefix = f"py -3.12 {rel_src} --write-receipt "
+    if payload.get("command") != expected_replay_cmd:
+        raise ValueError(f"Receipt {receipt_path} command mismatch")
+    gen_cmd = payload.get("generation_command")
+    if (
+        not isinstance(gen_cmd, str)
+        or not gen_cmd.startswith(expected_gen_prefix)
+        or not gen_cmd[len(expected_gen_prefix) :].strip()
+        or _has_raw_host_path(gen_cmd, REPO_ROOT)
+    ):
+        raise ValueError(f"Receipt {receipt_path} generation_command invalid")
+    if payload.get("source_path") != rel_src:
+        raise ValueError(f"Receipt {receipt_path} source_path mismatch")
+    if payload.get("source_sha256") != sha256_file(SCRIPT_PATH):
+        raise ValueError(f"Receipt {receipt_path} source_sha256 mismatch")
+
+    all_names, gen_names, replay_names = _discover_test_partition()
+    gen_run = payload.get("generation_tests_run")
+    gen_passed = payload.get("generation_tests_passed")
+    if (
+        type(gen_run) is not int
+        or type(gen_passed) is not int
+        or gen_run != len(gen_names)
+        or gen_passed != len(gen_names)
+        or payload.get("generation_test_names") != gen_names
+    ):
+        raise ValueError(f"Receipt {receipt_path} generation test metadata mismatch")
+    post_chk = payload.get("post_write_binding_check")
+    if (
+        not isinstance(post_chk, dict)
+        or post_chk.get("function") != "verify_receipt_file"
+        or post_chk.get("verified_target_after_write") is not True
+    ):
+        raise ValueError(f"Receipt {receipt_path} post_write_binding_check invalid")
+    replay_info = payload.get("full_suite_replay")
+    if (
+        not isinstance(replay_info, dict)
+        or replay_info.get("command") != expected_replay_cmd
+        or replay_info.get("executed_during_generation") is not False
+        or type(replay_info.get("total_test_count")) is not int
+        or replay_info.get("total_test_count") != len(all_names)
+        or type(replay_info.get("replay_only_test_count")) is not int
+        or replay_info.get("replay_only_test_count") != len(replay_names)
+        or replay_info.get("replay_only_test_names") != replay_names
+        or replay_info.get("all_test_names") != all_names
+    ):
+        raise ValueError(f"Receipt {receipt_path} full_suite_replay mismatch")
+    if payload.get("audit_summary") != json.loads(json.dumps(build_audit_summary())):
+        raise ValueError(f"Receipt {receipt_path} audit_summary mismatch")
 
 
 def build_audit_summary() -> dict[str, Any]:
@@ -855,63 +1088,87 @@ def build_audit_summary() -> dict[str, Any]:
 
 
 def write_receipt(receipt_path: Path = DEFAULT_RECEIPT_PATH) -> dict[str, Any]:
-    all_test_names = sorted(
-        name for name in dir(Prop2DarkCopyAuditTests) if name.startswith("test_")
-    )
-    pre_suite = unittest.TestSuite(
-        Prop2DarkCopyAuditTests(name)
-        for name in all_test_names
-        if name != "test_audit_receipt_binding_when_present"
-    )
+    rel_src = SCRIPT_PATH.relative_to(REPO_ROOT).as_posix()
+    all_names, gen_names, replay_names = _discover_test_partition()
+    pre_suite = unittest.TestSuite(Prop2DarkCopyAuditTests(name) for name in gen_names)
     runner = unittest.TextTestRunner(verbosity=0, stream=sys.stderr)
     pre_result = runner.run(pre_suite)
-    if not pre_result.wasSuccessful() or pre_result.skipped or pre_result.testsRun != len(all_test_names) - 1:
+    if not pre_result.wasSuccessful() or pre_result.skipped or pre_result.testsRun != len(gen_names):
         raise RuntimeError(
             "prop2_dark_copy_audit functional tests failed; refusing receipt generation"
         )
+
+    try:
+        rel_out = receipt_path.resolve().relative_to(REPO_ROOT).as_posix()
+    except ValueError:
+        rel_out = "<custom_path>"
 
     payload = {
         "AuthorityEffect": "None",
         "schema": "omega_codex.chalmers.prop2_dark_copy_audit.v1",
         "status": "PASS",
         "checked_at_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "command": "py -3.12 experiments/chalmers/code/python/prop2_dark_copy_audit.py -v",
+        "generation_command": f"py -3.12 {rel_src} --write-receipt {rel_out}",
+        "command": f"py -3.12 {rel_src} -v",
         "python_version": ".".join(str(x) for x in sys.version_info[:3]),
         "arithmetic_domain": "exact_int_bool_fraction_only",
         "zero_float_ast_verified": True,
-        "source_path": SCRIPT_PATH.relative_to(REPO_ROOT).as_posix(),
+        "source_path": rel_src,
         "source_sha256": sha256_file(SCRIPT_PATH),
-        "tests_run": len(all_test_names),
-        "tests_passed": len(all_test_names),
-        "test_names": all_test_names,
+        "generation_tests_run": len(gen_names),
+        "generation_tests_passed": len(gen_names),
+        "generation_test_names": gen_names,
+        "post_write_binding_check": {
+            "function": "verify_receipt_file",
+            "verified_target_after_write": True,
+        },
+        "full_suite_replay": {
+            "command": f"py -3.12 {rel_src} -v",
+            "executed_during_generation": False,
+            "total_test_count": len(all_names),
+            "replay_only_test_count": len(replay_names),
+            "replay_only_test_names": replay_names,
+            "all_test_names": all_names,
+        },
         "audit_summary": build_audit_summary(),
     }
     receipt_path.parent.mkdir(parents=True, exist_ok=True)
-    receipt_path.write_text(
-        json.dumps(payload, indent=2) + "\n", encoding="utf-8", newline="\n"
-    )
-
-    if receipt_path.resolve() == DEFAULT_RECEIPT_PATH.resolve():
-        full_suite = unittest.defaultTestLoader.loadTestsFromTestCase(
-            Prop2DarkCopyAuditTests
-        )
-        full_result = runner.run(full_suite)
-        if not full_result.wasSuccessful() or full_result.skipped or full_result.testsRun != len(all_test_names):
-            raise RuntimeError(
-                "Post-write full audit verification failed against sealed receipt"
-            )
+    with tempfile.NamedTemporaryFile(
+        mode="w",
+        encoding="utf-8",
+        newline="\n",
+        dir=receipt_path.parent,
+        prefix=f".{receipt_path.name}.",
+        suffix=".tmp",
+        delete=False,
+    ) as tmp_f:
+        tmp_f.write(json.dumps(payload, indent=2) + "\n")
+        tmp_path = Path(tmp_f.name)
+    try:
+        verify_receipt_file(tmp_path)
+        tmp_path.replace(receipt_path)
+        verify_receipt_file(receipt_path)
+    finally:
+        tmp_path.unlink(missing_ok=True)
 
     return payload
 
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--write-receipt", action="store_true", help="Write evidence/prop2_dark_copy_audit_receipt.json.")
+    parser.add_argument(
+        "--write-receipt",
+        nargs="?",
+        const=str(DEFAULT_RECEIPT_PATH),
+        default=None,
+        help="Write AB-PHEN-12 audit receipt JSON (default: evidence/prop2_dark_copy_audit_receipt.json).",
+    )
     parser.add_argument("-v", "--verbose", action="store_true", help="Verbose unittest output.")
-    args, remaining = parser.parse_known_args(argv)
+    args = parser.parse_args(argv)
 
-    if args.write_receipt:
-        payload = write_receipt()
+    if args.write_receipt is not None:
+        dest = Path(args.write_receipt)
+        payload = write_receipt(dest)
         print(json.dumps(payload, indent=2))
         return 0
 

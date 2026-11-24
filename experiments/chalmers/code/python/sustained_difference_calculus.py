@@ -388,7 +388,7 @@ def pauli_2q_coords(op: tuple[tuple[QSqrt2I, ...], ...]) -> tuple[Fraction, ...]
         tr = qmat_trace(qmat_mul(pauli_mat, op))
         if tr.b != ZERO or tr.c != ZERO or tr.d != ZERO:
             raise ValueError("Operator is not Hermitian with rational Pauli coordinates")
-        coords.append(tr.a / 4)
+        coords.append(tr.a * Fraction(1, 4))
     return tuple(coords)
 
 
@@ -850,7 +850,11 @@ def _pi_marginal_product(rho: tuple[tuple[QSqrt2I, ...], ...]) -> tuple[tuple[QS
 
 
 def _bad_pi_dephase_q_mutant(rho: tuple[tuple[QSqrt2I, ...], ...]) -> tuple[tuple[QSqrt2I, ...], ...]:
-    """Semantic mutant: dephases Q marginal in Z-basis before forming rho_Q tensor rho_W."""
+    """Semantic mutant: dephases Q marginal in Z-basis before forming rho_Q tensor rho_W.
+
+    Note: EnactedProcessCalculus.lean (badPiDephase) dephases both Q and W marginals;
+    both variants break covariance under H_Q tensor I_W on |00><00|.
+    """
     rho_q = partial_trace_qubits(rho, 2, (0,))
     rho_q_dephased = (
         (rho_q[0][0], C_ZERO),
@@ -858,6 +862,15 @@ def _bad_pi_dephase_q_mutant(rho: tuple[tuple[QSqrt2I, ...], ...]) -> tuple[tupl
     )
     rho_w = partial_trace_qubits(rho, 2, (1,))
     return qmat_kron(rho_q_dephased, rho_w)
+
+
+def _bad_pi_dephase_qw_mutant(rho: tuple[tuple[QSqrt2I, ...], ...]) -> tuple[tuple[QSqrt2I, ...], ...]:
+    """Lean-aligned badPiDephase mutant: dephases both Q and W marginals in Z-basis."""
+    rho_q = partial_trace_qubits(rho, 2, (0,))
+    rho_w = partial_trace_qubits(rho, 2, (1,))
+    rho_q_dephased = ((rho_q[0][0], C_ZERO), (C_ZERO, rho_q[1][1]))
+    rho_w_dephased = ((rho_w[0][0], C_ZERO), (C_ZERO, rho_w[1][1]))
+    return qmat_kron(rho_q_dephased, rho_w_dephased)
 
 
 def _selective_branch_probs_2q(
@@ -1066,13 +1079,14 @@ def verify_advance3_targets_a_and_b() -> dict[str, object]:
                 if lhs != rhs:
                     raise ValueError("Pi failed covariance under factorized local unitary on non-maximally-mixed state")
 
-    # Confirm badPi dephasing mutant breaks covariance on |00><00| under H_Q tensor I_W (<X_Q> 0 vs 1)
+    # Confirm badPi dephasing mutants (Q-only and Lean-aligned Q+W) break covariance on |00><00| under H_Q tensor I_W (<X_Q> 0 vs 1)
     u_hq_iw = qmat_kron(H2_Q, I2_Q)
-    bad_lhs = _bad_pi_dephase_q_mutant(qmat_conj(u_hq_iw, rho_00))
-    bad_rhs = qmat_conj(u_hq_iw, _bad_pi_dephase_q_mutant(rho_00))
     xq_2q = qmat_kron(X2_Q, I2_Q)
-    if qmat_trace(qmat_mul(xq_2q, bad_lhs)) != C_ZERO or qmat_trace(qmat_mul(xq_2q, bad_rhs)) != C_ONE:
-        raise ValueError("Expected badPi dephasing mutant to break covariance (<X_Q> 0 vs 1)")
+    for bad_fn in (_bad_pi_dephase_q_mutant, _bad_pi_dephase_qw_mutant):
+        bad_lhs = bad_fn(qmat_conj(u_hq_iw, rho_00))
+        bad_rhs = qmat_conj(u_hq_iw, bad_fn(rho_00))
+        if qmat_trace(qmat_mul(xq_2q, bad_lhs)) != C_ZERO or qmat_trace(qmat_mul(xq_2q, bad_rhs)) != C_ONE:
+            raise ValueError("Expected badPi dephasing mutant to break covariance (<X_Q> 0 vs 1)")
 
     # Active 2-probe recalibration vs passive transcript under correlated drift, independent drift, and readout noise
     passive_hits = 0
@@ -1441,14 +1455,19 @@ def verify_advance4_and_5_transport_and_action() -> dict[str, object]:
     if interferometer_forward_p_plus(id_proc) != R_ONE or interferometer_shadow_p_plus(id_proc) != R_ONE:
         raise ValueError("Identity holonomy control must yield p_+ = 1")
 
-    # Unified calculated 5-way relativistic transport separation (5 chosen examples, matching Lean)
+    # Unified calculated 5-way relativistic transport separation (5 chosen examples, matching EnactedProcessCalculus.lean)
     transport_witnesses = {
         "synchronization_coboundary": TransportWitness(ONE, ZERO, ZERO, e_id, e_id),
         "flat_twin_turnaround": TransportWitness(ZERO, Fraction(2), ONE, e_id, e_id),
-        "rindler_static_hold": TransportWitness(ONE, ONE, ONE, e_id, e_id),
-        "flat_noncontractible_holonomy": TransportWitness(ZERO, ONE, ZERO, e_id, comm_s3),
+        "rindler_static_hold": TransportWitness(ONE, ONE, Fraction(4), e_id, e_id),
+        "flat_noncontractible_holonomy": TransportWitness(ZERO, ONE, ZERO, e_id, t_a),
         "local_plaquette_curvature": TransportWitness(ZERO, ONE, ZERO, comm_s3, comm_s3),
     }
+    if (
+        transport_witnesses["rindler_static_hold"].proper_accel_sq != Fraction(4)
+        or transport_witnesses["flat_noncontractible_holonomy"].global_loop_hol != t_a
+    ):
+        raise ValueError("TransportWitness definitions drifted from EnactedProcessCalculus.lean")
     five_way_signatures = {name: diagnose_witness(w) for name, w in transport_witnesses.items()}
     expected_signatures = {
         "synchronization_coboundary": (True, False, False, False, False),
@@ -1619,9 +1638,11 @@ def verify_advance6_continuity_and_adverbial() -> dict[str, object]:
     # (2 start states x 4 transition functions x 4 readouts = 32; 16 with fixed s0 = 0)
     reread_word = ("a", "a")
     fresh_word = ("a", "a")
+    short_word = ("a",)
     token_2state_total = 0
     token_2state_fixed_s0 = 0
     token_2state_separations = 0
+    token_2state_distinct_separations = 0
     for s0 in (0, 1):
         for trans_a in product((0, 1), repeat=2):
             for readout in product((0, 1), repeat=2):
@@ -1630,9 +1651,17 @@ def verify_advance6_continuity_and_adverbial() -> dict[str, object]:
                     token_2state_fixed_s0 += 1
                 reread_out = _run_token_machine(s0, trans_a, readout, reread_word)
                 fresh_out = _run_token_machine(s0, trans_a, readout, fresh_word)
+                short_out = _run_token_machine(s0, trans_a, readout, short_word)
                 if reread_out != fresh_out:
                     token_2state_separations += 1
-    if token_2state_total != 32 or token_2state_fixed_s0 != 16 or token_2state_separations != 0:
+                if short_out != fresh_out:
+                    token_2state_distinct_separations += 1
+    if (
+        token_2state_total != 32
+        or token_2state_fixed_s0 != 16
+        or token_2state_separations != 0
+        or token_2state_distinct_separations != 4
+    ):
         raise ValueError("Single-token 2-state automata enumeration mismatch")
 
     # Enacted locus-write vs passive read counter separation (1-bit locus ID + 1 writable bit per locus)
@@ -1668,6 +1697,7 @@ def verify_advance6_continuity_and_adverbial() -> dict[str, object]:
         "token_2state_machines_enumerated_total": token_2state_total,
         "token_2state_machines_fixed_s0": token_2state_fixed_s0,
         "token_2state_reread_separations": token_2state_separations,
+        "token_2state_distinct_length_separations": token_2state_distinct_separations,
         "enacted_locus_reread_vs_fresh": [reread_count, fresh_count],
         "freshness_resource_bits": {"locus_id_bits_for_2_loci": 1, "writable_stamp_bits_per_locus": 1},
         "freeze_thaw_separates_from_reload": freeze_preserved,
@@ -1791,6 +1821,7 @@ class SustainedDifferenceCalculusTests(unittest.TestCase):
         self.assertEqual(res["token_2state_machines_enumerated_total"], 32)
         self.assertEqual(res["token_2state_machines_fixed_s0"], 16)
         self.assertEqual(res["token_2state_reread_separations"], 0)
+        self.assertEqual(res["token_2state_distinct_length_separations"], 4)
         self.assertEqual(res["enacted_locus_reread_vs_fresh"], [1, 2])
         self.assertTrue(res["freeze_thaw_separates_from_reload"])
         self.assertTrue(res["adverbial_3modes_2scalar_all_collide"])
@@ -1859,10 +1890,21 @@ class SustainedDifferenceCalculusTests(unittest.TestCase):
             _selective_branch_probs_2q(rho_m, u_hch, u_hch),
         )
 
-        # Mutant 4: swapped witness & broken mass-proportionality ratio
+        # Mutant 4: swapped witness, Lean-aligned Rindler/flat-holonomy witness constraints, & broken mass-proportionality ratio
+        t_a = (1, 0, 2)
         w_sync = TransportWitness(ONE, ZERO, ZERO, e_id, e_id)
+        w_twin = TransportWitness(ZERO, Fraction(2), ONE, e_id, e_id)
+        w_rindler = TransportWitness(ONE, ONE, Fraction(4), e_id, e_id)
+        w_flat_topo = TransportWitness(ZERO, ONE, ZERO, e_id, t_a)
         w_curved = TransportWitness(ZERO, ONE, ZERO, comm_s3, comm_s3)
-        self.assertNotEqual(diagnose_witness(w_sync), diagnose_witness(w_curved))
+        witnesses = (w_sync, w_twin, w_rindler, w_flat_topo, w_curved)
+        self.assertEqual(len({diagnose_witness(w) for w in witnesses}), 5)
+        self.assertEqual(diagnose_witness(w_rindler), (True, True, True, False, False))
+        self.assertEqual(diagnose_witness(w_flat_topo), (False, True, False, False, True))
+        self.assertNotEqual(
+            diagnose_witness(TransportWitness(ZERO, ONE, Fraction(4), e_id, e_id)),
+            diagnose_witness(w_rindler),
+        )
         alpha, kappa0, tau = Fraction(4), Fraction(5), Fraction(3)
         k_a = kappa0 - Fraction(2) * tau / alpha
         k_b = kappa0 - Fraction(4) * tau / alpha
@@ -1870,12 +1912,53 @@ class SustainedDifferenceCalculusTests(unittest.TestCase):
 
     def test_zero_float_and_test_hygiene_ast(self) -> None:
         tree = ast.parse(_HERE.read_text(encoding="utf-8"), filename=str(_HERE))
-        forbidden_ids = ("fl" + "oat", "comp" + "lex")
+        forbidden_ids = {
+            "fl" + "oat",
+            "comp" + "lex",
+            "ev" + "al",
+            "ex" + "ec",
+            "get" + "attr",
+            "__imp" + "ort__",
+        }
         for node in ast.walk(tree):
-            if isinstance(node, ast.Constant) and type(node.value).__name__ in forbidden_ids:
-                self.fail(f"Non-exact constant found at line {getattr(node, 'lineno', '?')}")
+            if isinstance(node, ast.FunctionDef) and node.name == "test_zero_float_and_test_hygiene_ast":
+                continue
+            if isinstance(node, ast.Constant) and type(node.value).__name__ in ("fl" + "oat", "comp" + "lex"):
+                in_gate = any(
+                    isinstance(m, ast.FunctionDef)
+                    and m.name == "test_zero_float_and_test_hygiene_ast"
+                    and m.lineno <= node.lineno <= (m.end_lineno or m.lineno)
+                    for m in ast.walk(tree)
+                )
+                if not in_gate:
+                    self.fail(f"Non-exact constant found at line {node.lineno}")
             if isinstance(node, ast.Name) and node.id in forbidden_ids:
-                self.fail(f"Forbidden type identifier found at line {getattr(node, 'lineno', '?')}")
+                in_gate = any(
+                    isinstance(m, ast.FunctionDef)
+                    and m.name == "test_zero_float_and_test_hygiene_ast"
+                    and m.lineno <= node.lineno <= (m.end_lineno or m.lineno)
+                    for m in ast.walk(tree)
+                )
+                if not in_gate:
+                    self.fail(f"Forbidden identifier '{node.id}' at line {node.lineno}")
+            if isinstance(node, ast.Attribute) and node.attr in forbidden_ids:
+                self.fail(f"Forbidden attribute '.{node.attr}' at line {node.lineno}")
+            if isinstance(node, ast.BinOp) and isinstance(node.op, ast.Pow):
+                rhs = node.right
+                if (isinstance(rhs, ast.Constant) and type(rhs.value) is int and rhs.value < 0) or (
+                    isinstance(rhs, ast.UnaryOp)
+                    and isinstance(rhs.op, ast.USub)
+                    and isinstance(rhs.operand, ast.Constant)
+                    and type(rhs.operand.value) is int
+                ):
+                    self.fail(f"Forbidden negative-int power at line {node.lineno}")
+            if isinstance(node, ast.BinOp) and isinstance(node.op, ast.Div):
+                for side in (node.left, node.right):
+                    cur = side
+                    while isinstance(cur, ast.UnaryOp) and isinstance(cur.op, (ast.UAdd, ast.USub)):
+                        cur = cur.operand
+                    if isinstance(cur, ast.Constant) and type(cur.value) is int:
+                        self.fail(f"Forbidden true-division with int literal at line {node.lineno}")
         for top in tree.body:
             if isinstance(top, ast.ClassDef) and top.name == "SustainedDifferenceCalculusTests":
                 for method in top.body:
@@ -1888,7 +1971,7 @@ class SustainedDifferenceCalculusTests(unittest.TestCase):
             elif isinstance(top, (ast.FunctionDef, ast.AsyncFunctionDef, ast.ClassDef)):
                 for sub in ast.walk(top):
                     if isinstance(sub, ast.Assert):
-                        self.fail(f"Non-test assert at line {getattr(sub, 'lineno', '?')}")
+                        self.fail(f"Non-test assert at line {sub.lineno}")
 
     def test_receipt_binding_when_present(self) -> None:
         self.assertTrue(
@@ -1980,8 +2063,17 @@ def _discover_test_partition() -> tuple[list[str], list[str], list[str]]:
     return all_names, gen_names, replay_names
 
 
+_LOCAL_DEPENDENCY_REL_PATHS = (
+    "experiments/chalmers/code/python/unified_ghz_bell_probe.py",
+    "experiments/chalmers/sources/qm_path_integral_projection/code/finite_projection.py",
+)
+
+
 def verify_receipt_file(receipt_path: Path) -> None:
-    payload = json.loads(receipt_path.read_text(encoding="utf-8"))
+    raw_bytes = receipt_path.read_bytes()
+    if b"\r" in raw_bytes:
+        raise ValueError(f"Receipt {receipt_path} contains forbidden CR/CRLF bytes")
+    payload = json.loads(raw_bytes.decode("utf-8"))
     if payload.get("AuthorityEffect") != "None":
         raise ValueError(f"Receipt {receipt_path} AuthorityEffect != 'None'")
     if payload.get("schema") != "omega_codex.chalmers.sustained_difference_calculus.v1":
@@ -2023,6 +2115,13 @@ def verify_receipt_file(receipt_path: Path) -> None:
     self_sha = hashlib.sha256(_HERE.read_bytes()).hexdigest()
     if payload.get("source_sha256") != self_sha:
         raise ValueError(f"Receipt {receipt_path} source_sha256 mismatch")
+    dep_sha = payload.get("local_dependency_sha256")
+    if not isinstance(dep_sha, dict) or set(dep_sha) != set(_LOCAL_DEPENDENCY_REL_PATHS):
+        raise ValueError(f"Receipt {receipt_path} local_dependency_sha256 keyset mismatch")
+    for dep_rel in _LOCAL_DEPENDENCY_REL_PATHS:
+        dep_file = repo_root / dep_rel
+        if not dep_file.is_file() or hashlib.sha256(dep_file.read_bytes()).hexdigest() != dep_sha[dep_rel]:
+            raise ValueError(f"Receipt {receipt_path} dependency SHA-256 mismatch on {dep_rel}")
     all_names, gen_names, replay_names = _discover_test_partition()
     gen_run = payload.get("generation_tests_run")
     gen_passed = payload.get("generation_tests_passed")
@@ -2094,6 +2193,10 @@ def write_receipt(out_path: Path, *, verbosity: int = 0) -> dict[str, object]:
         "zero_float_ast_verified": True,
         "source_path": rel_src,
         "source_sha256": hashlib.sha256(_HERE.read_bytes()).hexdigest(),
+        "local_dependency_sha256": {
+            dep_rel: hashlib.sha256((repo_root / dep_rel).read_bytes()).hexdigest()
+            for dep_rel in _LOCAL_DEPENDENCY_REL_PATHS
+        },
         "generation_tests_run": result.testsRun,
         "generation_tests_passed": gen_passed,
         "generation_test_names": gen_names,
@@ -2115,6 +2218,7 @@ def write_receipt(out_path: Path, *, verbosity: int = 0) -> dict[str, object]:
     with tempfile.NamedTemporaryFile(
         mode="w",
         encoding="utf-8",
+        newline="\n",
         dir=out_path.parent,
         prefix=f".{out_path.name}.",
         suffix=".tmp",

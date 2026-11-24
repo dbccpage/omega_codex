@@ -2,17 +2,18 @@
   "AuthorityEffect": "None",
   "schema": "omega_codex.chalmers.many_shadows_unified_carrier.v1",
   "status": "PASS",
-  "checked_at_utc": "2026-11-24T03:58:46+00:00",
+  "checked_at_utc": "2026-11-24T12:49:01+00:00",
   "generation_command": "py -3.12 experiments/chalmers/code/python/many_shadows_unified_carrier.py --write-receipt experiments/chalmers/evidence/many_shadows_unified_carrier_receipt.json",
   "command": "py -3.12 experiments/chalmers/code/python/many_shadows_unified_carrier.py -v",
   "python_version": "3.12.10",
   "arithmetic_domain": "exact_int_bool_fraction_qsqrt2_qsqrt2i_only",
   "zero_float_ast_verified": true,
   "source_path": "experiments/chalmers/code/python/many_shadows_unified_carrier.py",
-  "source_sha256": "6d31194ede0aac523135c13b3959d4b3f7da14ea9a12930d2434026b2a419e6b",
-  "generation_tests_run": 7,
-  "generation_tests_passed": 7,
+  "source_sha256": "164758b6733c970d16742bde57c27674da65182b33b4360f7f810afaa5d1f946",
+  "generation_tests_run": 8,
+  "generation_tests_passed": 8,
   "generation_test_names": [
+    "test_00_zero_float_ast_hygiene",
     "test_01_concrete_four_shadow_inhabitation_and_obstruction_schema",
     "test_02_mind_locus_writes_zero_spacelike_qm_signaling_and_causal_swaps",
     "test_03_exhaustive_1296_s3_4_regauging_invariance",
@@ -28,13 +29,14 @@
   "full_suite_replay": {
     "command": "py -3.12 experiments/chalmers/code/python/many_shadows_unified_carrier.py -v",
     "executed_during_generation": false,
-    "total_test_count": 9,
+    "total_test_count": 10,
     "replay_only_test_count": 2,
     "replay_only_test_names": [
       "test_receipt_binding_when_present",
       "test_write_receipt_custom_path_with_stale_default"
     ],
     "all_test_names": [
+      "test_00_zero_float_ast_hygiene",
       "test_01_concrete_four_shadow_inhabitation_and_obstruction_schema",
       "test_02_mind_locus_writes_zero_spacelike_qm_signaling_and_causal_swaps",
       "test_03_exhaustive_1296_s3_4_regauging_invariance",
@@ -48,7 +50,7 @@
   },
   "audit_summary": {
     "claim_id": "UM-06A",
-    "um_06_qualia_clause_status": "CANDIDATE",
+    "um_06_qualia_clause_status": "LEAN4_CHECKED",
     "lean_module": "experiments/chalmers/lean4/ManyShadowsUnifiedCarrier.lean",
     "shared_core_carrier": "Chalmers.Core.EnactedCarrierPi",
     "qm_ghz_num8_flat": [
@@ -80,7 +82,7 @@
     "kraus_depth3_distinct_traces": 8,
     "kraus_depth3_total_mass": "1",
     "preserved_open_boundaries": {
-      "UM-06": "CANDIDATE",
+      "UM-06": "LEAN4_CHECKED",
       "SD-08A": "OPEN_BRIDGE",
       "SD-08C": "OPEN_BRIDGE",
       "SD-08D": "OPEN_BRIDGE",

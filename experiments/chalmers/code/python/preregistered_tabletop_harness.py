@@ -219,13 +219,15 @@ def compute_issued_schedule_digest(schedule: IssuedSchedule) -> str:
     )
 
 
-def derive_orb_pad_cases_from_rows(
+def derive_orb_pad_xy_cases_from_rows(
     rows: tuple[dict[str, object], ...] | list[dict[str, object]],
-) -> tuple[tuple[int, int, int], ...] | None:
-    """Derive M-ORB-PAD (h, b, d) sequence from issued rows and enforce full 8-case coverage."""
+) -> tuple[tuple[int, int, int, int, int], ...] | None:
+    """Derive M-ORB-PAD (x, y, h, b, d) sequence from issued rows and enforce full 8-case and 4-cell coverage."""
     if not isinstance(rows, (tuple, list)) or len(rows) < 8:
         return None
-    derived: list[tuple[int, int, int]] = []
+    derived_xy: list[tuple[int, int, int, int, int]] = []
+    hbd_seen: set[tuple[int, int, int]] = set()
+    xy_counts: dict[tuple[int, int], int] = {}
     for idx, row in enumerate(rows):
         if not isinstance(row, dict):
             return None
@@ -257,21 +259,45 @@ def derive_orb_pad_cases_from_rows(
             sv = row.get(stream_key)
             if type(sv) is not int or sv not in (-1, 1):
                 return None
-        derived.append((h_val, b_val, d_val))
-    if set(derived) != ALL_EIGHT_HBD_CASES:
+        xy_counts[(x_val, y_val)] = xy_counts.get((x_val, y_val), 0) + 1
+        hbd_seen.add((h_val, b_val, d_val))
+        derived_xy.append((x_val, y_val, h_val, b_val, d_val))
+    if hbd_seen != ALL_EIGHT_HBD_CASES:
         return None
-    return tuple(derived)
+    if set(xy_counts) != {(0, 0), (0, 1), (1, 0), (1, 1)} or len(set(xy_counts.values())) != 1:
+        return None
+    return tuple(derived_xy)
+
+
+def derive_orb_pad_cases_from_rows(
+    rows: tuple[dict[str, object], ...] | list[dict[str, object]],
+) -> tuple[tuple[int, int, int], ...] | None:
+    """Derive M-ORB-PAD (h, b, d) sequence from issued rows after full (x, y, h, b, d) validation."""
+    derived_xy = derive_orb_pad_xy_cases_from_rows(rows)
+    if derived_xy is None:
+        return None
+    return tuple((h_val, b_val, d_val) for _x, _y, h_val, b_val, d_val in derived_xy)
+
+
+VALID_RIM_CONDITIONS: frozenset[tuple[str, str]] = frozenset(
+    {
+        ("live_access", "bright_rim"),
+        ("occluded_caption", "bright_rim"),
+        ("occluded_caption", "dim_control"),
+    }
+)
 
 
 def derive_rim_reference_trace_from_rows(
     rows: tuple[dict[str, object], ...] | list[dict[str, object]],
 ) -> tuple[tuple[int, int], ...] | None:
-    """Derive C-RIM-FRESH (slot, word_code) trace from issued rows and enforce fresh/occluded coverage."""
+    """Derive C-RIM-FRESH (slot, word_code) trace from issued rows and enforce 3-variant RimCondition exclusivity."""
     if not isinstance(rows, (tuple, list)) or len(rows) < 2:
         return None
     derived: list[tuple[int, int]] = []
     modes_seen: set[str] = set()
     rims_seen: set[str] = set()
+    pairs_seen: set[tuple[str, str]] = set()
     words_seen: set[int] = set()
     for idx, row in enumerate(rows):
         if not isinstance(row, dict):
@@ -294,17 +320,20 @@ def derive_rim_reference_trace_from_rows(
             or any(type(v) is not int or v not in (0, 1) for v in occ)
             or type(rim_cond) is not str
             or rim_cond not in ("bright_rim", "dim_control")
+            or (mode, rim_cond) not in VALID_RIM_CONDITIONS
             or type(word_code) is not int
             or word_code < 0
         ):
             return None
         modes_seen.add(mode)
         rims_seen.add(rim_cond)
+        pairs_seen.add((mode, rim_cond))
         words_seen.add(word_code)
         derived.append((slot, word_code))
     if (
         modes_seen != {"live_access", "occluded_caption"}
         or rims_seen != {"bright_rim", "dim_control"}
+        or pairs_seen != VALID_RIM_CONDITIONS
         or len(words_seen) < 2
     ):
         return None
@@ -370,7 +399,8 @@ def verify_issued_schedule(schedule: IssuedSchedule) -> bool:
         not schedule.declared_fallbacks
         or not schedule.planned_held_out_cells
         or _require_exact_int(schedule.min_pairs_per_cell, "min_pairs_per_cell") < 2
-        or len(schedule.planned_report_cells) < 1
+        or len(schedule.planned_report_cells) != len(DEFAULT_PLANNED_REPORT_CELLS)
+        or frozenset(schedule.planned_report_cells) != frozenset(DEFAULT_PLANNED_REPORT_CELLS)
     ):
         return False
     if type(schedule.schedule_digest) is not str:
@@ -385,25 +415,26 @@ def verify_issued_schedule(schedule: IssuedSchedule) -> bool:
     for idx, row in enumerate(schedule.rows):
         if not isinstance(row, dict) or row.get("slot") != idx:
             return False
-        if "slot_salt_sha256" in row:
-            salt_hex = row["slot_salt_sha256"]
-            if type(salt_hex) is not str:
-                return False
-            try:
-                row_salt = bytes.fromhex(salt_hex)
-            except ValueError:
-                return False
-            expected_salt = derive_slot_salt(
-                schedule_id=schedule.schedule_id,
-                schedule_digest=schedule.schedule_digest,
-                arm=schedule.arm,
-                block_id=schedule.block_id,
-                speaker=schedule.expected_speaker,
-                event=schedule.expected_event,
-                slot_id=idx,
-            )
-            if not hmac.compare_digest(row_salt, expected_salt):
-                return False
+        if "slot_salt_sha256" not in row:
+            return False
+        salt_hex = row["slot_salt_sha256"]
+        if type(salt_hex) is not str:
+            return False
+        try:
+            row_salt = bytes.fromhex(salt_hex)
+        except ValueError:
+            return False
+        expected_salt = derive_slot_salt(
+            schedule_id=schedule.schedule_id,
+            schedule_digest=schedule.schedule_digest,
+            arm=schedule.arm,
+            block_id=schedule.block_id,
+            speaker=schedule.expected_speaker,
+            event=schedule.expected_event,
+            slot_id=idx,
+        )
+        if not hmac.compare_digest(row_salt, expected_salt):
+            return False
 
     if schedule.arm == "M-ORB-PAD":
         derived_orb = derive_orb_pad_cases_from_rows(schedule.rows)
@@ -888,9 +919,11 @@ def postselection_free_block(block: ScheduledTrialBlock) -> bool:
     actual_ids = tuple(r.slot for r in block.outcomes)
     if actual_ids != expected_ids:
         return False
-    return all(
+    if not all(
         slot_record_valid(block.declared_fallbacks, r) for r in block.outcomes
-    )
+    ):
+        return False
+    return any(r.clicked for r in block.outcomes)
 
 
 # ---------------------------------------------------------------------------
@@ -1201,19 +1234,27 @@ def sd04b_replay_gate(
     shift_plan: tuple[tuple[int, int], ...],
     rows: tuple[tuple[int, int, int, int, int | None], ...] | None,
 ) -> bool:
-    """Reject missing/empty replay traces, early-cue leakage, and late forecasts on SD-04B."""
+    """Reject missing/empty replay traces, negative ticks/forecasts, early-cue leakage, and late forecasts on SD-04B."""
     if rows is None or len(shift_plan) < 2 or len(rows) != len(shift_plan):
         return False
-    if tuple((slot_id, s_tick) for slot_id, s_tick, _, _, _ in rows) != shift_plan:
-        return False
-    early_cues = sum(
-        1
-        for _, s_tick, _, _, cue_tick in rows
-        if cue_tick is not None and cue_tick < s_tick
-    )
-    if early_cues != 0:
-        return False
-    return all(f_tick < s_tick for _, s_tick, f_tick, _, _ in rows)
+    for (slot_id, s_tick, f_tick, forecast, cue_tick), (exp_slot, exp_s_tick) in zip(
+        rows, shift_plan, strict=True
+    ):
+        if (
+            type(slot_id) is not int
+            or type(s_tick) is not int
+            or type(f_tick) is not int
+            or type(forecast) is not int
+            or (slot_id, s_tick) != (exp_slot, exp_s_tick)
+            or f_tick < 0
+            or f_tick >= s_tick
+            or forecast < 0
+        ):
+            return False
+        if cue_tick is not None:
+            if type(cue_tick) is not int or cue_tick < s_tick:
+                return False
+    return True
 
 
 def c_rim_word_gate(
@@ -1296,9 +1337,11 @@ def trial_arm_structural_gate(
     ):
         return False
 
-    # Enforce full-denominator sealed response verification (yes, no, and cannotTell admitted)
+    # Enforce full-denominator sealed response verification (yes, no, and cannotTell admitted, rejecting 100% cannotTell)
     admitted = unseal_all_scheduled_slots(schedule, sub.sealed_slots, key=key)
     if admitted is None or len(admitted) != schedule.planned_slots:
+        return False
+    if not any(resp in (RESP_BINARY_TRUE, RESP_BINARY_FALSE) for resp in admitted):
         return False
 
     # Enforce planned held-out cells with min_pairs_per_cell >= 2 and exact zero covariance
@@ -1331,6 +1374,11 @@ def trial_arm_structural_gate(
         if derived_sd04b is None or not sd04b_replay_gate(
             derived_sd04b, sub.sd04b_replay_rows
         ):
+            return False
+        assert_rows = sub.sd04b_replay_rows
+        if assert_rows is None or tuple(
+            (r["slot"], r["forecast_tick"]) for r in schedule.rows
+        ) != tuple((slot_id, f_tick) for slot_id, _, f_tick, _, _ in assert_rows):
             return False
     else:
         return False
@@ -1488,6 +1536,8 @@ def verify_m5_swarm_receipt_custody(
     swarm_receipt_path: Path = _SWARM_RECEIPT_PATH,
     manifest_path: Path = _MANIFEST_PATH,
     repo_root: Path = _REPO_ROOT,
+    *,
+    require_local_artifacts: bool = False,
 ) -> dict[str, object]:
     """Verify M5 off-context swarm receipt metadata, LF bytes, and manifest binding."""
     if not swarm_receipt_path.is_file():
@@ -1563,6 +1613,8 @@ def verify_m5_swarm_receipt_custody(
                     f_bytes = disk_file.read_bytes()
                     if b"\r" in f_bytes or sha256_hex(f_bytes) != sha_val:
                         raise ValueError(f"Artifact byte/digest mismatch on {rel_val}")
+                elif require_local_artifacts:
+                    raise FileNotFoundError(f"Required local run artifact missing on disk: {rel_val}")
 
     return {
         "campaign": "m5_tabletop_seal_harness",
@@ -2068,7 +2120,10 @@ class PreregisteredTabletopHarnessTests(unittest.TestCase):
         for shift_sign in (-1, 1):
             for b_orig in (-1, 1):
                 b_after = shift_sign * b_orig
-                if b_after == b_after:
+                active_pred = shift_sign * b_orig
+                if shift_sign == -1:
+                    self.assertEqual(b_after, -b_orig)
+                if active_pred == b_after:
                     active_hits += 1
                 if b_orig == b_after:
                     passive_hits += 1
@@ -2475,6 +2530,64 @@ class PreregisteredTabletopHarnessTests(unittest.TestCase):
             )
         )
 
+    def test_20_m10_m13_adversarial_bypasses_rejected(self) -> None:
+        """Kill M10 (5 bypass attacks) and M13 (x,y swap) attacks fail-closed."""
+        # Attack A: missing slot_salt_sha256 rejected
+        sched_orb = issue_synthetic_schedule("M-ORB-PAD", block_id=101)
+        rows_no_salt = tuple({k: v for k, v in r.items() if k != "slot_salt_sha256"} for r in sched_orb.rows)
+        self.assertFalse(verify_issued_schedule(replace(sched_orb, rows=rows_no_salt)))
+
+        # Attack B: disallowed RimCondition cross-pairings rejected
+        sched_rim = issue_synthetic_schedule("C-RIM-FRESH", block_id=202)
+        bad_rim_rows = list(dict(r) for r in sched_rim.rows)
+        bad_rim_rows[0]["viewing_mode"] = "live_access"
+        bad_rim_rows[0]["second_rim_condition"] = "dim_control"
+        sched_bad_rim = rebuild_schedule_with_recomputed_digest(
+            replace(sched_rim, rows=tuple(bad_rim_rows))
+        )
+        self.assertFalse(verify_issued_schedule(sched_bad_rim))
+
+        # Attack C: forged negative f_tick / forecast / mismatched forecast_tick rejected
+        sched_sd = issue_synthetic_schedule("SD-04B", block_id=303)
+        sub_sd = _build_clean_submission(sched_sd)
+        forged_sd_rows = tuple((i, s_t, -999, -12345, None) for i, s_t in sched_sd.sd04b_shift_plan)
+        self.assertFalse(dry_run_trial_arm_gate(sched_sd, replace(sub_sd, sd04b_replay_rows=forged_sd_rows)))
+        mismatch_ftick_rows = tuple((i, s_t, 4, 10, None) for i, s_t in sched_sd.sd04b_shift_plan)
+        self.assertFalse(dry_run_trial_arm_gate(sched_sd, replace(sub_sd, sd04b_replay_rows=mismatch_ftick_rows)))
+
+        # Attack D: shrunk planned_report_cells rejected
+        sched_shrunk = rebuild_schedule_with_recomputed_digest(
+            replace(sched_orb, planned_report_cells=((-1, -1),))
+        )
+        self.assertFalse(verify_issued_schedule(sched_shrunk))
+
+        # Attack E: 100% cannotTell or 100% missed clicks rejected
+        sub_orb = _build_clean_submission(sched_orb)
+        all_ct = _build_clean_submission(
+            sched_orb, answers=tuple(ANSWER_CANNOT_TELL for _ in range(sched_orb.planned_slots))
+        )
+        self.assertFalse(dry_run_trial_arm_gate(sched_orb, all_ct))
+        all_missed_blk = ScheduledTrialBlock(
+            issued_slots=sched_orb.planned_slots,
+            recorded_slots=sched_orb.planned_slots,
+            declared_fallbacks=sched_orb.declared_fallbacks,
+            outcomes=tuple(
+                SlotOutcomeRecord(slot=i, clicked=False, fallback=sched_orb.declared_fallbacks[0])
+                for i in range(sched_orb.planned_slots)
+            ),
+        )
+        self.assertFalse(dry_run_trial_arm_gate(sched_orb, replace(sub_orb, block=all_missed_blk)))
+
+        # M13: x,y retention in derive_orb_pad_xy_cases_from_rows detects swapped (x, y)
+        xy_orig = derive_orb_pad_xy_cases_from_rows(sched_orb.rows)
+        self.assertIsNotNone(xy_orig)
+        swapped_rows = list(dict(r) for r in sched_orb.rows)
+        swapped_rows[0]["x"], swapped_rows[1]["x"] = swapped_rows[1]["x"], swapped_rows[0]["x"]
+        swapped_rows[0]["y"], swapped_rows[1]["y"] = swapped_rows[1]["y"], swapped_rows[0]["y"]
+        xy_swapped = derive_orb_pad_xy_cases_from_rows(swapped_rows)
+        self.assertNotEqual(xy_orig, xy_swapped)
+        self.assertFalse(verify_issued_schedule(replace(sched_orb, rows=tuple(swapped_rows))))
+
     def test_19_empty_schedule_rows_rejected_all_three_arms(self) -> None:
         """(R7) Removing every schedule row is rejected across M-ORB-PAD, C-RIM-FRESH, and SD-04B."""
         for arm_name, blk_id in (
@@ -2565,8 +2678,8 @@ class PreregisteredTabletopHarnessTests(unittest.TestCase):
             custom_out = tmp_root / "custom_m5_receipt.json"
             written = write_receipt(custom_out, verbosity=0)
             self.assertEqual(written["status"], "PASS")
-            self.assertEqual(written["generation_tests_run"], 19)
-            self.assertEqual(written["generation_tests_passed"], 19)
+            self.assertEqual(written["generation_tests_run"], 20)
+            self.assertEqual(written["generation_tests_passed"], 20)
             verify_receipt_file(custom_out)
             self.assertNotIn(b"\r", custom_out.read_bytes())
 
@@ -2614,6 +2727,11 @@ def verify_receipt_file(receipt_path: Path) -> None:
         r"\d+\.\d+\.\d+(?:[a-z0-9.+-]*)", py_ver
     ):
         raise ValueError(f"Receipt {receipt_path} python_version invalid")
+    checked_at = payload.get("checked_at_utc")
+    if not isinstance(checked_at, str) or not re.fullmatch(
+        r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:Z|\+00:00)", checked_at
+    ):
+        raise ValueError(f"Receipt {receipt_path} checked_at_utc invalid")
 
     for legacy_key in ("tests_run", "tests_passed", "test_names"):
         if legacy_key in payload:

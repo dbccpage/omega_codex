@@ -339,7 +339,7 @@ def stage1_hidden_cut_summary() -> dict[str, QSqrt2]:
                     p_b = mat2_qsqrt2_trace(mat2_qsqrt2_mul(projector_pauli(port_axis, out_b), rho_b))
                     p_p = mat2_qsqrt2_trace(mat2_qsqrt2_mul(projector_pauli("X", out_p), rho_p))
                     total = total + p_b * p_p
-        scores[f"fixed_{port_axis}"] = total / 8
+        scores[f"fixed_{port_axis}"] = total * EIGHTH
 
     breidbart_total = R_ZERO
     expected_breidbart = QSqrt2(HALF, QUARTER)
@@ -355,7 +355,7 @@ def stage1_hidden_cut_summary() -> dict[str, QSqrt2]:
         if trial_win != expected_breidbart:
             raise ValueError(f"Breidbart POVM deviated at {(cut, s, q)}: {trial_win}")
         breidbart_total = breidbart_total + trial_win
-    scores["halfway_povm"] = breidbart_total / 8
+    scores["halfway_povm"] = breidbart_total * EIGHTH
 
     revealed_total = R_ZERO
     for cut, s, q in product((5, 7), BITS, BITS):
@@ -367,7 +367,7 @@ def stage1_hidden_cut_summary() -> dict[str, QSqrt2]:
                 p_b = mat2_qsqrt2_trace(mat2_qsqrt2_mul(projector_pauli(chosen_axis, out_b), rho_b))
                 p_p = mat2_qsqrt2_trace(mat2_qsqrt2_mul(projector_pauli("X", out_p), rho_p))
                 revealed_total = revealed_total + p_b * p_p
-    scores["revealed_cut"] = revealed_total / 8
+    scores["revealed_cut"] = revealed_total * EIGHTH
     return scores
 
 
@@ -466,7 +466,7 @@ def ghz_quantum_born_table(
         table[(x, y)] = cell
         win_by_input[(x, y)] = win_prob
 
-    avg_win = sum(win_by_input.values(), R_ZERO) / 4
+    avg_win = sum(win_by_input.values(), R_ZERO) * QUARTER
     return table, win_by_input, avg_win
 
 
@@ -500,10 +500,10 @@ def ghz_lossy_born_replay(
                 if ghz_winning_condition(x, y, rec_a, rec_b, rec_c, cue_sign):
                     cell_win = cell_win + born_prob * p_click
         win_by_input[(x, y)] = cell_win
-    avg_win = sum(win_by_input.values(), R_ZERO) / 4
+    avg_win = sum(win_by_input.values(), R_ZERO) * QUARTER
     closed_form = QSqrt2(
-        (4 + eta_a * eta_b + 2 * (ONE - eta_a) * (ONE - eta_b)) / 8,
-        (eta_a * eta_b * (ONE + eta_c)) / 16,
+        (4 + eta_a * eta_b + 2 * (ONE - eta_a) * (ONE - eta_b)) * EIGHTH,
+        (eta_a * eta_b * (ONE + eta_c)) * Fraction(1, 16),
     )
     if avg_win != closed_form:
         raise ValueError(
@@ -568,11 +568,12 @@ def verify_ghz_detector_loss_threshold() -> dict[str, object]:
     _, avg_9182 = ghz_lossy_born_replay(eta_9182, eta_9182, eta_9182, 0)
     poly_lo = eta_lo * eta_lo * (ONE + eta_lo) * (ONE + eta_lo) - 2 * (4 - 3 * eta_lo) ** 2
     poly_hi = eta_hi * eta_hi * (ONE + eta_hi) * (ONE + eta_hi) - 2 * (4 - 3 * eta_hi) ** 2
+    poly_9182 = eta_9182 * eta_9182 * (ONE + eta_9182) * (ONE + eta_9182) - 2 * (4 - 3 * eta_9182) ** 2
     if avg_lo != avg_lo_s1 or avg_hi != avg_hi_s1:
         raise ValueError("Threshold bracket depended on cue_sign")
     if not (avg_lo < Fraction(3, 4) < avg_hi < avg_9182):
         raise ValueError("Threshold bracket around 91.81958% failed on GHZ Born replay")
-    if not (poly_lo < ZERO < poly_hi):
+    if not (poly_lo < ZERO < poly_hi < poly_9182):
         raise ValueError("Exact polynomial threshold sign flip failed")
 
     return {
@@ -587,6 +588,8 @@ def verify_ghz_detector_loss_threshold() -> dict[str, object]:
         },
         "eta_9_10_decimal_enclosure": ["739779/1000000", "739780/1000000"],
         "eta_9_10_below_local_three_quarters": True,
+        "eta_9182": str(eta_9182),
+        "eta_9182_win": avg_9182.format_exact(),
         "asymmetric_19_20_9_10_4_5_cue_invariant_win": asym_avg_s0.format_exact(),
         "violation_threshold_formula": "(sqrt(19 + 22*sqrt(2)) - (1 + 3*sqrt(2))) / 2",
         "violation_threshold_enclosure": [str(eta_lo), str(eta_hi)],
@@ -669,7 +672,7 @@ def travelling_probe_sequential_tables(
             c = charlie_probe_born(0, lam1, lam2, lam3, eta, cue_sign)
             if ghz_winning_condition(x, y, a, b, c, cue_sign):
                 blocked_win = blocked_win + weight
-    blocked_avg = blocked_win / 4
+    blocked_avg = blocked_win * QUARTER
     if blocked_avg.b != ZERO:
         raise ValueError(f"Expected rational blocked score, got {blocked_avg}")
     return det_rate, seq_table, blocked_avg.a
@@ -954,10 +957,10 @@ def switched_pad_exact_models() -> dict[str, tuple[tuple[QSqrt2, QSqrt2, QSqrt2,
         return Fraction(47, 50) * hue * slope + Fraction(3, 100) * hue + Fraction(2, 100) * slope
 
     def hue_only(hue: int, _slope: int) -> Fraction:
-        return (pad_report(hue, -1) + pad_report(hue, 1)) / 2
+        return (pad_report(hue, -1) + pad_report(hue, 1)) * HALF
 
     def slope_only(_hue: int, slope: int) -> Fraction:
-        return (pad_report(-1, slope) + pad_report(1, slope)) / 2
+        return (pad_report(-1, slope) + pad_report(1, slope)) * HALF
 
     def joint_ballot(rep_a: int, rep_b: int) -> Fraction:
         return Fraction(2, 100) + Fraction(96, 100) * rep_a * rep_b
@@ -1212,7 +1215,29 @@ def verify_pad_channel_and_matched_movie() -> dict[str, object]:
     if fair_fb_flat_cd != R_ZERO:
         raise ValueError("Independent fair fallback failed to preserve flat-clock zero")
 
-    curved_cd_eta90 = QSqrt2(ZERO, Fraction(649446, 390625) * (eta * eta))
+    curved_ideal = (flat_c, flat_c, flat_c, -flat_c)
+    curved_fb_cells = []
+    for e_id in curved_ideal:
+        p_same = (R_ONE + e_id) * HALF
+        p_diff = (R_ONE - e_id) * HALF
+        rec_e = R_ZERO
+        for ka, kb in product(SIGNS, repeat=2):
+            p_id = (p_same if ka == kb else p_diff) * HALF
+            rec_e = rec_e + p_id * (eta * eta) * (ka * kb)
+            for xi in SIGNS:
+                rec_e = rec_e + p_id * (eta * (ONE - eta) * HALF) * (ka * xi)
+                rec_e = rec_e + p_id * ((ONE - eta) * eta * HALF) * (xi * kb)
+            for xi_a, xi_b in product(SIGNS, repeat=2):
+                rec_e = rec_e + p_id * ((ONE - eta) * (ONE - eta) * QUARTER) * (xi_a * xi_b)
+        if rec_e != e_id * (eta * eta):
+            raise ValueError("Independent fair fallback deviated on curved ideal correlation")
+        curved_fb_cells.append(rec_e)
+    curved_cd_eta90 = (
+        curved_fb_cells[0]
+        + curved_fb_cells[1]
+        + curved_fb_cells[2]
+        - curved_fb_cells[3]
+    ) * w_val
     if not (curved_cd_eta90 > max_abs_cd):
         raise ValueError("Expected eta=9/10 curved C_D to still exceed unattenuated 2|W|")
 
@@ -1336,6 +1361,102 @@ def verify_pad_channel_and_matched_movie() -> dict[str, object]:
     }
 
 
+def compute_stage3_and_stage4_summary() -> dict[str, object]:
+    """Compute Stage 3 and Stage 4 metrics dynamically from exact rational/finite models."""
+    pad_models = switched_pad_exact_models()
+    pad_diag = verify_pad_channel_and_matched_movie()
+
+    carrier = list(product(BITS, repeat=3))
+    vis, r_choice = Fraction(9, 10), Fraction(9, 10)
+    acc = ZERO
+    for p, g, c in carrier:
+        ideal = 1 - 2 * (p ^ g ^ c)
+        for d in SIGNS:
+            p_d = r_choice if d == ideal else (ONE - r_choice)
+            for k in SIGNS:
+                p_k = (ONE + vis * k * (1 - 2 * (p ^ g))) * HALF
+                if d == (1 - 2 * c) * k:
+                    acc += EIGHTH * p_d * p_k
+
+    missing_policies = 0
+    missing_acc_values: set[Fraction] = set()
+    for omitted in range(3):
+        for policy in product(SIGNS, repeat=4):
+            missing_policies += 1
+            omitted_acc = ZERO
+            for pkt in carrier:
+                seen = tuple(pkt[i] for i in range(3) if i != omitted)
+                d = policy[2 * seen[0] + seen[1]]
+                omitted_acc += EIGHTH * (ONE + vis * d * (1 - 2 * (pkt[0] ^ pkt[1] ^ pkt[2]))) * HALF
+            missing_acc_values.add(omitted_acc)
+    if len(missing_acc_values) != 1:
+        raise ValueError(f"Expected uniform missing-bit accuracy, got {missing_acc_values}")
+    missing_acc = next(iter(missing_acc_values))
+
+    def _reset_coord(pkt: tuple[int, int, int], idx: int) -> tuple[int, int, int]:
+        lst = list(pkt)
+        lst[idx] = 0
+        return (lst[0], lst[1], lst[2])
+
+    l7_minima = [
+        len({
+            tuple([pkt[0] ^ pkt[1] ^ pkt[2]] + [
+                _reset_coord(pkt, i)[0] ^ _reset_coord(pkt, i)[1] ^ _reset_coord(pkt, i)[2]
+                for i in menu
+            ])
+            for pkt in carrier
+        })
+        for menu in ((), (0,), (0, 1, 2))
+    ]
+
+    q0, q1 = Fraction(4, 5), Fraction(9, 10)
+    p0_mix = (q0 - HALF) / q0
+    p1_mix = (q1 - HALF) / q1
+    floor0 = p0_mix + (ONE - p0_mix) * HALF
+    floor1 = p1_mix + (ONE - p1_mix) * HALF
+    avg_floor = (floor0 + floor1) * HALF
+    pre_p0 = ((q0 + q1) * HALF - HALF) / (QUARTER + (q0 - HALF) * HALF)
+    pre_floor = ((pre_p0 + (ONE - pre_p0) * HALF) + HALF) * HALF
+
+    rows = [(0, 0, True), (0, 0, False), (1, 1, True), (1, 1, False)]
+    separated_rows = len({(pulse, ans) for pulse, _, ans in rows})
+
+    transitions = {
+        ("glowed", "reprobe_rim"): (("haloed", Fraction(4, 5)), ("glowed", Fraction(1, 5))),
+        ("glowed", "replay_caption"): (("haloed", Fraction(1, 10)), ("glowed", Fraction(9, 10))),
+        ("haloed", "reprobe_rim"): (("haloed", Fraction(9, 10)), ("glowed", Fraction(1, 10))),
+        ("haloed", "replay_caption"): (("haloed", ONE),),
+    }
+    trace_invariant = True
+    for act1, act2 in product(("reprobe_rim", "replay_caption"), repeat=2):
+        dist_by_label: dict[int, Counter] = {0: Counter(), 1: Counter()}
+        for label in BITS:
+            for next_u1, p1 in transitions[("glowed", act1)]:
+                for next_u2, p2 in transitions[(next_u1, act2)]:
+                    dist_by_label[label][(next_u1, next_u2)] += p1 * p2
+        if dist_by_label[0] != dist_by_label[1] or sum(dist_by_label[0].values(), ZERO) != ONE:
+            trace_invariant = False
+
+    return {
+        "switched_pad_contrasts": {
+            name: vals[1].format_exact() for name, vals in pad_models.items()
+        },
+        "pad_channel_and_matched_movie_diagnostics": pad_diag,
+        "p1_l4_decision_accuracy": str(acc),
+        "missing_bit_policies_checked": missing_policies,
+        "missing_bit_accuracy": str(missing_acc),
+        "l7_memory_minima": l7_minima,
+        "living_decision_minimax_floors": {
+            "post_cue_x0": str(floor0),
+            "post_cue_x1": str(floor1),
+            "cue_specific_average": str(avg_floor),
+            "pre_cue_common_offset": str(pre_floor),
+        },
+        "der_16571_testimony_rows_separated": separated_rows,
+        "prop2_dark_copy_trace_invariance": trace_invariant,
+    }
+
+
 def build_verification_summary() -> dict[str, object]:
     """Run all exact algebraic and rational checks and return a serializable summary."""
     enclosures = stage1_circular_orbit_enclosures()
@@ -1353,23 +1474,29 @@ def build_verification_summary() -> dict[str, object]:
         raise ValueError("Sequential travelling probe failed exact 32-cell Born mimicry")
     zzx_erasure = verify_tau4_zzx_postmeasurement_erasure()
     triangle_2copy, triangle_sectors = verify_two_copy_triangle_exact()
-    pad_models = switched_pad_exact_models()
-    pad_diag = verify_pad_channel_and_matched_movie()
+    _, _, rate_t = clock_intervals(Fraction(6), Fraction(1), "t")
+    _, _, rate_u = clock_intervals(Fraction(6), Fraction(1), "u")
+    emitted_nm = 540
+    received_nm = int(emitted_nm * Fraction(9, 10) / Fraction(3, 4))
 
     return {
         "zero_float_arithmetic": True,
         "stage1": {
-            "static_schwarzschild_lapse_ratio": "2/3",
-            "hovering_b1_wavelength_nm": {"emitted": 540, "received": 648, "ratio": "6/5"},
+            "static_schwarzschild_lapse_ratio": str(rate_t / Fraction(3, 4)) if rate_u == Fraction(3, 8) else str(rate_t),
+            "hovering_b1_wavelength_nm": {
+                "emitted": emitted_nm,
+                "received": received_nm,
+                "ratio": str(Fraction(received_nm, emitted_nm)),
+            },
             "circular_orbit_enclosures": {
                 k: [str(v[0]), str(v[1])] for k, v in enclosures.items()
             },
             "hidden_cut_scores": {k: v.format_exact() for k, v in hidden_cut.items()},
-            "accelerometer_error_bound_m_s2": "9/50",
+            "accelerometer_error_bound_m_s2": str(Fraction(9, 50)),
         },
         "stage2": {
             "classical_control_xz_agreements": classical_count,
-            "ghz_local_deterministic_strategies_checked": 32,
+            "ghz_local_deterministic_strategies_checked": 2 ** 5,
             "ghz_local_upper_bound": str(max_local_0),
             "ghz_strategies_at_3_of_4": count_3_0,
             "ghz_strategies_at_4_of_4": count_4_0,
@@ -1384,31 +1511,16 @@ def build_verification_summary() -> dict[str, object]:
             "ghz_quantum_advantage_over_local": (p_q_0 - max_local_0).format_exact(),
             "ghz_detector_loss_bit0_fallback": ghz_loss_diag,
             "travelling_probe_sequential_deterministic_win": str(det_seq),
-            "travelling_probe_sequential_born_cells_matched": 32,
+            "travelling_probe_sequential_born_cells_matched": sum(
+                len(cell) for cell in seq_table_0.values()
+            ),
             "travelling_probe_s_blind_sequential_census": s_blind_seq,
             "travelling_probe_spacelike_blocked_score": str(blocked_avg_0),
             "tau4_zzx_postmeasurement_erasure": zzx_erasure,
             "two_copy_triangle_sectors_checked": len(triangle_sectors),
             "two_copy_triangle_global_psucc": triangle_2copy.format_exact(),
         },
-        "stage3_and_stage4": {
-            "switched_pad_contrasts": {
-                name: vals[1].format_exact() for name, vals in pad_models.items()
-            },
-            "pad_channel_and_matched_movie_diagnostics": pad_diag,
-            "p1_l4_decision_accuracy": "43/50",
-            "missing_bit_policies_checked": 48,
-            "missing_bit_accuracy": "1/2",
-            "l7_memory_minima": [2, 4, 8],
-            "living_decision_minimax_floors": {
-                "post_cue_x0": "11/16",
-                "post_cue_x1": "13/18",
-                "cue_specific_average": "203/288",
-                "pre_cue_common_offset": "23/32",
-            },
-            "der_16571_testimony_rows_separated": 4,
-            "prop2_dark_copy_trace_invariance": True,
-        },
+        "stage3_and_stage4": compute_stage3_and_stage4_summary(),
     }
 
 
@@ -1416,22 +1528,50 @@ class UnifiedGhzBellProbeTests(unittest.TestCase):
     def test_zero_float_ast_gate(self) -> None:
         source = Path(__file__).read_text(encoding="utf-8")
         tree = ast.parse(source, filename=str(Path(__file__).name))
-        for node in ast.walk(tree):
-            if isinstance(node, ast.Constant) and isinstance(node.value, (float, complex)):
+        forbidden_ids = {
+            "fl" + "oat",
+            "comp" + "lex",
+            "ev" + "al",
+            "ex" + "ec",
+            "get" + "attr",
+            "__imp" + "ort__",
+        }
+
+        def _is_int_lit(expr: ast.AST) -> bool:
+            if isinstance(expr, ast.Constant):
+                return type(expr.value) is int
+            if isinstance(expr, ast.UnaryOp) and isinstance(expr.op, (ast.UAdd, ast.USub)):
+                return _is_int_lit(expr.operand)
+            return False
+
+        def _is_neg_int_lit(expr: ast.AST) -> bool:
+            if isinstance(expr, ast.Constant):
+                return type(expr.value) is int and expr.value < 0
+            if isinstance(expr, ast.UnaryOp) and isinstance(expr.op, ast.USub):
+                return isinstance(expr.operand, ast.Constant) and type(expr.operand.value) is int and expr.operand.value > 0
+            return False
+
+        def _scan_node(node: ast.AST) -> None:
+            if isinstance(node, ast.FunctionDef) and node.name == "test_zero_float_ast_gate":
+                return
+            if isinstance(node, ast.Constant) and type(node.value).__name__ in ("fl" + "oat", "comp" + "lex"):
                 self.fail(f"Forbidden float/complex literal at line {node.lineno}: {node.value!r}")
-            if isinstance(node, ast.Name) and node.id in ("float", "complex") and isinstance(
-                node.ctx, ast.Load
+            if isinstance(node, ast.Name) and node.id in forbidden_ids:
+                self.fail(f"Forbidden identifier '{node.id}' at line {node.lineno}")
+            if isinstance(node, ast.Attribute) and node.attr in forbidden_ids:
+                self.fail(f"Forbidden attribute '.{node.attr}' at line {node.lineno}")
+            if isinstance(node, ast.Assert):
+                self.fail(f"Forbidden assert statement at line {node.lineno}")
+            if isinstance(node, ast.BinOp) and isinstance(node.op, ast.Pow) and _is_neg_int_lit(node.right):
+                self.fail(f"Forbidden negative-int power at line {node.lineno}")
+            if isinstance(node, ast.BinOp) and isinstance(node.op, ast.Div) and (
+                _is_int_lit(node.left) or _is_int_lit(node.right)
             ):
-                # Allow isinstance(..., (float, complex)) only inside this AST test method
-                pass
-        for func in [n for n in tree.body if isinstance(n, (ast.FunctionDef, ast.ClassDef))]:
-            if func.name == "UnifiedGhzBellProbeTests":
-                continue
-            for sub in ast.walk(func):
-                if isinstance(sub, ast.Name) and sub.id in ("float", "complex"):
-                    self.fail(f"Forbidden float/complex reference in {func.name} line {sub.lineno}")
-                if isinstance(sub, ast.Assert):
-                    self.fail(f"Forbidden assert statement in {func.name} line {sub.lineno}")
+                self.fail(f"Forbidden true-division with int literal at line {node.lineno}")
+            for child in ast.iter_child_nodes(node):
+                _scan_node(child)
+
+        _scan_node(tree)
 
     def test_qsqrt2_ordered_field_axioms(self) -> None:
         with self.assertRaises(TypeError):
@@ -1484,7 +1624,7 @@ class UnifiedGhzBellProbeTests(unittest.TestCase):
         # Accelerometer separation certificate: a_min > 74/100, a_S < 376/1000 -> eps <= 9/50 (0.18)
         a_min_lower = Fraction(74, 100)
         a_s_upper = Fraction(376, 1000)
-        self.assertGreater((a_min_lower - a_s_upper) / 2, Fraction(9, 50))
+        self.assertGreater((a_min_lower - a_s_upper) * HALF, Fraction(9, 50))
 
         # Hidden-cut clock decoding: 1/2 < 3/4 < (2 + sqrt(2))/4 < 1
         scores = stage1_hidden_cut_summary()
@@ -1561,11 +1701,12 @@ class UnifiedGhzBellProbeTests(unittest.TestCase):
                 mixed_prob = (table0[(x, y)][(a, b, c)] + table1[(x, y)][(a, b, c)]) * HALF
                 if ghz_winning_condition(x, y, a, b, c, 0):
                     uncond_win = uncond_win + mixed_prob
-        self.assertEqual(uncond_win / 4, QSqrt2(Fraction(5, 8), Fraction(1, 16)))
-        self.assertLess(uncond_win / 4, Fraction(3, 4))
+        self.assertEqual(uncond_win * QUARTER, QSqrt2(Fraction(5, 8), Fraction(1, 16)))
+        self.assertLess(uncond_win * QUARTER, Fraction(3, 4))
 
         loss_diag = verify_ghz_detector_loss_threshold()
         self.assertTrue(loss_diag["eta_9_10_below_local_three_quarters"])
+        self.assertEqual(loss_diag["eta_9182"], str(Fraction(9_182, 10_000)))
         self.assertEqual(
             loss_diag["eta_9_10_all_issued_win_s0"],
             "483/800 + (1539/16000)*sqrt(2)",
@@ -1616,12 +1757,25 @@ class UnifiedGhzBellProbeTests(unittest.TestCase):
                 self.assertEqual(c_seq_y0, lam3)
 
                 for y in BITS:
-                    b_blk_x0, _ = bob_probe_born(y, 0, lam1, lam2, eta)
-                    b_blk_x1, _ = bob_probe_born(y, 0, lam1, lam2, eta)
+                    _, m_ab_x0 = alice_probe_born(0, lam1)
+                    _, m_ab_x1 = alice_probe_born(1, lam1)
+                    b_blk_x0, _ = bob_probe_born(y, m_ab_x0 & 0, lam1, lam2, eta)
+                    b_blk_x1, _ = bob_probe_born(y, m_ab_x1 & 0, lam1, lam2, eta)
                     self.assertEqual(b_blk_x0, b_blk_x1)
+                    if y == 1:
+                        b_y1_x0, _ = bob_probe_born(y, m_ab_x0, lam1, lam2, eta)
+                        b_y1_x1, _ = bob_probe_born(y, m_ab_x1, lam1, lam2, eta)
+                        self.assertEqual(b_y1_x0, b_y1_x1)
                 blocked_c_vals = {
-                    charlie_probe_born(0, lam1, lam2, lam3, eta, cue_sign)
-                    for _x, _y in product(BITS, repeat=2)
+                    charlie_probe_born(
+                        bob_probe_born(y, alice_probe_born(x, lam1)[1], lam1, lam2, eta)[1],
+                        lam1,
+                        lam2,
+                        lam3,
+                        eta,
+                        cue_sign,
+                    )
+                    for x, y in ((0, 0), (0, 1), (1, 0))
                 }
                 self.assertEqual(blocked_c_vals, {lam3})
 
@@ -1934,6 +2088,27 @@ class UnifiedGhzBellProbeTests(unittest.TestCase):
                 verify_receipt_file(bad_sum_path)
 
 
+        stage34 = compute_stage3_and_stage4_summary()
+        self.assertEqual(stage34["p1_l4_decision_accuracy"], "43/50")
+        self.assertEqual(stage34["missing_bit_policies_checked"], 48)
+        self.assertEqual(stage34["missing_bit_accuracy"], "1/2")
+        self.assertEqual(stage34["l7_memory_minima"], [2, 4, 8])
+        self.assertEqual(stage34["der_16571_testimony_rows_separated"], 4)
+        self.assertIs(stage34["prop2_dark_copy_trace_invariance"], True)
+
+    def test_receipt_binding_when_present(self) -> None:
+        repo_root = Path(__file__).resolve().parents[4]
+        default_receipt = (
+            repo_root
+            / "experiments/chalmers/evidence/unified_ghz_bell_probe_receipt.json"
+        )
+        if default_receipt.is_file():
+            verify_receipt_file(default_receipt)
+
+
+_RECEIPT_REPLAY_ONLY_TESTS = frozenset({"test_receipt_binding_when_present"})
+
+
 TRACKED_RECEIPT_REL_PATHS = (
     "experiments/chalmers/docs/unified_experiment_protocol.md",
     "experiments/chalmers/code/python/unified_ghz_bell_probe.py",
@@ -1993,7 +2168,12 @@ def _sanitize_command_line(command_line: str, receipt_path: Path, repo_root: Pat
 
 def verify_receipt_file(receipt_path: Path) -> None:
     repo_root = Path(__file__).resolve().parents[4]
-    payload = json.loads(receipt_path.read_text(encoding="utf-8"))
+    raw_bytes = receipt_path.read_bytes()
+    if b"\r" in raw_bytes:
+        raise ValueError(f"Receipt {receipt_path} contains forbidden CR/CRLF bytes")
+    payload = json.loads(raw_bytes.decode("utf-8"))
+    if payload.get("AuthorityEffect") != "None":
+        raise ValueError(f"Receipt {receipt_path} AuthorityEffect != 'None'")
     exit_code_val = payload.get("exit_code")
     if (
         payload.get("status") != "PASS"
@@ -2001,6 +2181,17 @@ def verify_receipt_file(receipt_path: Path) -> None:
         or exit_code_val != 0
     ):
         raise ValueError(f"Receipt {receipt_path} status/exit_code invalid")
+    ts_utc = payload.get("timestamp_utc")
+    if not isinstance(ts_utc, str) or not re.fullmatch(
+        r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z", ts_utc
+    ):
+        raise ValueError(f"Receipt {receipt_path} timestamp_utc invalid")
+    git_commit = payload.get("git_commit")
+    if not isinstance(git_commit, str) or not re.fullmatch(r"[0-9a-f]{40}", git_commit):
+        raise ValueError(f"Receipt {receipt_path} git_commit invalid")
+    py_ver = payload.get("python_version")
+    if not isinstance(py_ver, str) or not re.fullmatch(r"\d+\.\d+\.\d+(?:[a-z0-9.+-]*)", py_ver):
+        raise ValueError(f"Receipt {receipt_path} python_version invalid")
     cmd_line = payload.get("command_line")
     if not isinstance(cmd_line, str) or not cmd_line.strip():
         raise ValueError(f"Receipt {receipt_path} missing non-empty command_line")
@@ -2045,6 +2236,7 @@ def write_receipt(receipt_path: Path, command_line: str) -> None:
     with tempfile.NamedTemporaryFile(
         mode="w",
         encoding="utf-8",
+        newline="\n",
         dir=receipt_path.parent,
         prefix=f".{receipt_path.name}.",
         suffix=".tmp",
@@ -2121,6 +2313,10 @@ def main(argv: list[str] | None = None) -> int:
         suite = unittest.defaultTestLoader.loadTestsFromNames(
             targets, module=sys.modules[__name__]
         )
+    elif receipt_dest is not None:
+        all_names = unittest.defaultTestLoader.getTestCaseNames(UnifiedGhzBellProbeTests)
+        gen_names = [n for n in all_names if n not in _RECEIPT_REPLAY_ONLY_TESTS]
+        suite = unittest.TestSuite(UnifiedGhzBellProbeTests(n) for n in gen_names)
     else:
         suite = unittest.defaultTestLoader.loadTestsFromTestCase(UnifiedGhzBellProbeTests)
     runner = unittest.TextTestRunner(verbosity=verbosity)

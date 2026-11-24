@@ -18,6 +18,7 @@ Emit receipt:
 from __future__ import annotations
 
 import argparse
+import ast
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from fractions import Fraction
@@ -212,11 +213,13 @@ class ConstitutiveBridgeCandidate:
         non_null = tuple(v for v in self.v_universe if v not in self.null_set)
         if len(non_null) < 2:
             return False
-        # Check invariance across all null-preserving permutations sigma of V
+        # Check invariance across all null-preserving permutations sigma of V (F-01: s(sigma(v)) == s(v) on non-null V)
         for perm in permutations(self.v_universe):
             sigma = dict(zip(self.v_universe, perm))
             if not all((sigma[v] in self.null_set) == (v in self.null_set) for v in self.v_universe):
                 continue
+            if not all(self.s_fn(sigma[v]) == self.s_fn(v) for v in non_null):
+                return False
             inv_sigma = {val: key for key, val in sigma.items()}
             for pi in SAMPLE_CARRIERS:
                 for b in (False, True):
@@ -256,6 +259,7 @@ class ConstitutiveBridgeCandidate:
 QUALIA4 = ("bot0", "bot1", "red", "green")
 NULL_QUALIA4 = frozenset({"bot0", "bot1"})
 S_QUALIA4 = {"bot0": False, "bot1": False, "red": True, "green": True}
+S_DECEPTIVE_QUALIA4 = {"bot0": False, "bot1": False, "red": True, "green": False}
 
 
 def make_fork_a_candidates() -> dict[str, ConstitutiveBridgeCandidate]:
@@ -266,6 +270,15 @@ def make_fork_a_candidates() -> dict[str, ConstitutiveBridgeCandidate]:
             null_set=NULL_QUALIA4,
             r_fn=lambda pi, b: pi.is_enacted_reflective() and b,
             s_fn=lambda v: S_QUALIA4[v],
+            antecedent_fn=lambda pi, b: pi.is_enacted_reflective() and b,
+            bridge_premise_supplied=True,
+        ),
+        "deceptive_red_green": ConstitutiveBridgeCandidate(
+            name="deceptive_red_green",
+            v_universe=QUALIA4,
+            null_set=NULL_QUALIA4,
+            r_fn=lambda pi, b: pi.is_enacted_reflective() and b,
+            s_fn=lambda v: S_DECEPTIVE_QUALIA4[v],
             antecedent_fn=lambda pi, b: pi.is_enacted_reflective() and b,
             bridge_premise_supplied=True,
         ),
@@ -460,6 +473,7 @@ def audit_fork_b_surjective_fin4_to_fin2() -> dict[str, object]:
     step_6 = (2, 3, 1, 0, 1, 0)
     spin_6 = (1, 0, 3, 2, 5, 4)
     assert all(base_6[spin_6[x]] == base_6[x] for x in range(6))
+    assert all(base_6[step_6[x]] == 1 - base_6[x] for x in range(6))
     assert all(spin_6[step_6[x]] == step_6[spin_6[x]] for x in range(6))
     assert all(spin_6[x] != x and spin_6[spin_6[x]] == x for x in range(6))
     assert base_6.count(0) == 2 and base_6.count(1) == 4  # blocks Bool x F product typing
@@ -746,6 +760,52 @@ def build_full_summary() -> dict[str, object]:
 
 
 class QualiaThreeWayVerdictTests(unittest.TestCase):
+    def test_00_zero_float_ast_hygiene(self) -> None:
+        tree = ast.parse(_HERE.read_text(encoding="utf-8"), filename=str(_HERE))
+        forbidden_ids = {
+            "fl" + "oat",
+            "comp" + "lex",
+            "ev" + "al",
+            "ex" + "ec",
+            "get" + "attr",
+            "__imp" + "ort__",
+        }
+        gate_spans = [
+            (m.lineno, m.end_lineno or m.lineno)
+            for m in ast.walk(tree)
+            if isinstance(m, ast.FunctionDef) and m.name == "test_00_zero_float_ast_hygiene"
+        ]
+        for node in ast.walk(tree):
+            lineno = node.lineno if hasattr(node, "lineno") else -1
+            if any(lo <= lineno <= hi for lo, hi in gate_spans):
+                continue
+            if isinstance(node, ast.Constant):
+                self.assertNotIn(type(node.value).__name__, ("fl" + "oat", "comp" + "lex"))
+            if isinstance(node, ast.Name):
+                self.assertNotIn(node.id, forbidden_ids)
+            if isinstance(node, ast.Attribute):
+                self.assertNotIn(node.attr, forbidden_ids)
+            if isinstance(node, ast.BinOp) and isinstance(node.op, ast.Pow):
+                rhs = node.right
+                is_neg_int = (
+                    isinstance(rhs, ast.Constant) and type(rhs.value) is int and rhs.value < 0
+                ) or (
+                    isinstance(rhs, ast.UnaryOp)
+                    and isinstance(rhs.op, ast.USub)
+                    and isinstance(rhs.operand, ast.Constant)
+                    and type(rhs.operand.value) is int
+                )
+                self.assertFalse(is_neg_int, f"Forbidden negative-int power at line {node.lineno}")
+            if isinstance(node, ast.BinOp) and isinstance(node.op, ast.Div):
+                for side in (node.left, node.right):
+                    cur = side
+                    while isinstance(cur, ast.UnaryOp) and isinstance(cur.op, (ast.UAdd, ast.USub)):
+                        cur = cur.operand
+                    self.assertFalse(
+                        isinstance(cur, ast.Constant) and type(cur.value) is int,
+                        f"Forbidden true-division with int literal at line {node.lineno}",
+                    )
+
     def test_01_fork_a_n4_256_trajectories_and_four_gates(self) -> None:
         res = audit_fork_a_n4_and_gates()
         self.assertEqual(res["n4_trajectories_checked"], 256)
@@ -761,6 +821,12 @@ class QualiaThreeWayVerdictTests(unittest.TestCase):
         self.assertTrue(passing["all_null_quantified"])
         self.assertFalse(passing["lit_null_lift"])
         self.assertTrue(passing["dark_null_lift"])
+
+        deceptive = gt["deceptive_red_green"]
+        self.assertTrue(deceptive["non_circular"])
+        self.assertTrue(deceptive["excludes_comparator"])
+        self.assertTrue(deceptive["all_null_quantified"])
+        self.assertFalse(deceptive["survives_nt"])
 
         pg = gt["publicly_grounded"]
         self.assertTrue(pg["non_circular"])
@@ -793,14 +859,17 @@ class QualiaThreeWayVerdictTests(unittest.TestCase):
         self.assertEqual(res["finite_fiber_bivalent_n_le_3"], 0)
         self.assertEqual(res["finite_fiber_bivalent_at_n4"], 24)
         self.assertEqual(res["finite_fiber_bivalent_total"], 24)
-        self.assertGreater(res["coarse_false_positive_bivalent_count"], 0)
-        self.assertGreater(res["finite_fork_a_count"], 0)
-        self.assertGreater(res["finite_fork_b_candidate_count"], 0)
+        self.assertEqual(res["coarse_false_positive_bivalent_count"], 880)
+        self.assertEqual(res["finite_fork_a_count"], 116)
+        self.assertEqual(res["finite_fork_b_candidate_count"], 906)
+        self.assertEqual(res["other_non_bivalent_or_dark_count"], 508)
         self.assertEqual(res["pairwise_overlap_count"], 0)
         self.assertTrue(res["reviewer_counterexample_verified"])
         self.assertTrue(res["um06_closed_encounter_pi_star_flat"])
         self.assertFalse(res["um06_public_only_pi_star_flat"])
         self.assertTrue(res["um06_comparator_excluded"])
+        self.assertFalse(FirstPersonEncounterTerms(True, False, True).closes_stalk(PI_STAR_FLAT))
+        self.assertFalse(FirstPersonEncounterTerms(True, True, False).closes_stalk(PI_STAR_FLAT))
 
     def test_05_m4_swarm_receipt_and_bundle_custody(self) -> None:
         info = verify_m4_swarm_receipt()
@@ -975,8 +1044,8 @@ class QualiaThreeWayVerdictTests(unittest.TestCase):
             custom_out = tmp_root / "custom_m4_receipt.json"
             written = write_receipt(custom_out, verbosity=0)
             self.assertEqual(written["status"], "PASS")
-            self.assertEqual(written["generation_tests_run"], 7)
-            self.assertEqual(written["generation_tests_passed"], 7)
+            self.assertEqual(written["generation_tests_run"], 8)
+            self.assertEqual(written["generation_tests_passed"], 8)
             verify_receipt_file(custom_out)
             self.assertNotIn(b"\r", custom_out.read_bytes())
 
@@ -1024,6 +1093,11 @@ def verify_receipt_file(receipt_path: Path) -> dict[str, object]:
         r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:Z|\+00:00)", checked_at
     ):
         raise ValueError(f"Receipt {receipt_path} checked_at_utc invalid")
+    py_ver = payload.get("python_version")
+    if not isinstance(py_ver, str) or not re.fullmatch(
+        r"\d+\.\d+\.\d+(?:[a-z0-9.+-]*)", py_ver
+    ):
+        raise ValueError(f"Receipt {receipt_path} python_version invalid")
 
     rel_src = _HERE.relative_to(_REPO_ROOT).as_posix()
     expected_replay_cmd = f"py -3.12 {rel_src} -v"
