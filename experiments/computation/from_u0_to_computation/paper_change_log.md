@@ -1,5 +1,17 @@
 # Paper Change Log: From U0 to Computation
 
+## v0.7 — 2026-11-24 (Five-Module Source Review Remediations and Cross-Representation Correspondence Proofs)
+
+- **Rule-90 query-cost remediation (`P2`, `IrreducibilityAndHierarchy.lean`, `+6` theorems -> `37` total):** Replaced the `O(log t)` binary-exponentiation comment with exact logarithmic recursion depth and `2^(popcount t)` tape reads, and mechanized `rule90FastReads_eq_two_pow_popcount`, `popcount_pow2`, `rule90FastReads_pow2` (`2` reads at `2^k`), `popcount_mersenne`, `rule90FastReads_mersenne` (`2^k` reads at `2^k - 1`), and `rule90FastReads_7` (`8` reads at `t = 7`). Documented exact-fuel `DTIME` semantics in `paper.md` §4.2.
+- **Lean ↔ Python quantum representation & Boolean-Toffoli correspondences (`P2` & `P3`, `QuantumCircuitBridge.lean`, `+11` theorems -> `77` total; `exact_qi_circuit_replay.py`):**
+  - Mechanized `dj_python_ancilla_correspondence` (`ψ_Python,DJ(x, b) = (-1)^b · ψ_Lean,DJ(x)` across all `16` two-bit Boolean functions), `dj_python_weight_eq_two_mul_lean`, and `dj_lean_and_python_total_normSq` (`16` vs `32`).
+  - Mechanized `groverDiffuser_lean_eq_two_mul_python`, `grover_lean_eq_two_mul_python` (`ψ_Lean,Grover = 2 · ψ_Python,Grover`), and `grover_lean_vs_python_normSq` (`64/64` vs `16/16`).
+  - Mechanized `encodeBits3_decodeBits3`, `decodeBits3_encodeBits3` (`[]`), and `matToffoli_agrees_with_boolean_toffoli` linking `CombinatorAndReversibleBasis.toffoli` directly to `matToffoli : QMat 8`.
+  - Updated `exact_qi_circuit_replay.py`, `evidence/quantum_bridge_receipt.json` (`sha256: b1c8c0...1c56`), `test_computation_road.py`, `evidence/python_suite_receipt.json`, `paper.md` §4.5, and `paper_claim_ledger.md` (`U0C-21`/`U0C-22`) with side-by-side Lean vs Python representations/scales and corrected `QSqrt2I` (`P3`) to integer-coefficient cleared-denominator scalar identity `(2*zeta_8)^2 = 4i`.
+- **Multiway finite labeled-path scope & strengthenings (`P2`, `MultiwayCausalInvariance.lean`, `+6` theorems -> `28` total):** Separated Lean's finite labeled-path equivalence and confluence from Python's token-provenance causal-DAG isomorphism checks in `paper.md` §4.1 and `U0C-13`; added operational normal-form path-length upper bound `causal_invariance_path_length_le_normal_form`, all-offset `swap2NatSys` (`swap2NatSys_orthogonal`, `swap2NatSys_indepDiamond`), and the vacuous sequential-enabling countermodel `seqSys` (`0 --false--> 1 --true--> 2`, `seqSys_orthogonal`, `seqSys_indepDiamond`, `seqSys_sequential_enabling`).
+- **General exact minimum sink cardinality & strong-normalization wording (`CombinatorAndReversibleBasis.lean`, `+8` theorems -> `51` total):** Refined `omega_not_terminating` prose to failure of strong normalization and mechanized `general_reversible_sink_exact_min` (`min_sink = max_b |f⁻¹(b)|` with matching lower bound and constructive within-fiber-rank dilation `minSinkDilation`).
+- **Re-audited `evidence/lean_axiom_audit.json`:** `7` modules, `376` public theorems (`89` `[]`, `99` `["propext"]`, `3` `["Quot.sound"]`, `185` `["Quot.sound", "propext"]`), zero `Classical.choice`, zero `sorryAx`, `NC1`/`NC2` passing, `all_clean: true`.
+
 ## v0.6 — 2026-11-24 (Finite Cyclotomic QFT Slice in Core Lean 4.33.0)
 
 - **New core Lean 4.33.0 module (`FromU0ToComputation.CyclotomicQFT`, `1,509` lines, `64` public theorems, `24` zero-axiom `[]`, `15` `["propext"]`, `25` `["Quot.sound", "propext"]`, zero `Classical.choice`, zero `sorryAx`, zero Mathlib):**

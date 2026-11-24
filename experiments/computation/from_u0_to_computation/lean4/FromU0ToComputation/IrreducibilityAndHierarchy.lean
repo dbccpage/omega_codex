@@ -21,9 +21,12 @@ resource-bounded hierarchy:
      `same_clock_no_separation`.
 2. **Exact 1D Cellular Automaton Shortcuts vs. Non-Additivity**:
    - `Int → Bool` Rule 90 (`F_2`-linear CA): `rule90_dyadic_shortcut` (`2^k`
-     steps in closed form), `rule90Fast_eq` (`O(log t)` binary-exponentiation
-     shortcut for arbitrary `t`), `rule90_isAdditive`, `rule90_iter_additive`,
-     and finite cyclic `Fin 8` witness `rule90Fin8_shortcut_4`.
+     steps from `2` tape reads in closed form), `rule90Fast_eq` (binary-
+     decomposition evaluator with logarithmic recursion depth and
+     `2^(popcount t)` tape reads — `2` reads at `t = 2^k` and `t + 1` reads
+     at `t = 2^k - 1`, formalized in `rule90FastReads_eq_two_pow_popcount`),
+     `rule90_isAdditive`, `rule90_iter_additive`, and finite cyclic `Fin 8`
+     witness `rule90Fin8_shortcut_4`.
    - Non-additive CA separation: `rule110_not_additive`, `rule30_not_additive`,
      and `rule110_breaks_dyadic_shortcut`.
 
@@ -770,7 +773,10 @@ theorem rule90_dyadic_shortcut (k : Nat) (s : Tape) (i : Int) :
     rw [hsub, hmid1, hmid2, hadd]
     exact xor_middle_cancel _ _ _
 
-/-- `O(log t)` binary-exponentiation evaluator for Rule 90 at arbitrary step count `t`. -/
+/-- Binary-decomposition evaluator for Rule 90 at arbitrary step count `t`.
+    Recursion depth is logarithmic (`⌊log₂ t⌋ + 1`), while each odd step count
+    makes two recursive calls, yielding `R(t) = 2^(popcount t)` tape reads
+    (`2` reads at dyadic `t = 2^k`, and `t + 1` distinct reads at `t = 2^k - 1`). -/
 def rule90FastAux (d : Int) (t : Nat) (s : Tape) (i : Int) : Bool :=
   if h : t = 0 then s i
   else
@@ -819,6 +825,91 @@ theorem rule90FastAux_eq (t : Nat) (d : Int) (s : Tape) (i : Int) :
 theorem rule90Fast_eq (t : Nat) (s : Tape) (i : Int) :
     rule90Fast t s i = caIter rule90Step t s i :=
   rule90FastAux_eq t 1 s i
+
+/-- Binary popcount (number of `1`-bits in `t`). -/
+def popcount (t : Nat) : Nat :=
+  if h : t = 0 then 0
+  else
+    have : t / 2 < t := Nat.div_lt_self (Nat.pos_of_ne_zero h) (by decide)
+    popcount (t / 2) + t % 2
+termination_by t
+
+/-- Exact number of supplied-tape reads executed by `rule90Fast t s i`:
+    `R(0) = 1`, `R(2m) = R(m)` (`m > 0`), `R(2m + 1) = 2 * R(m)`. -/
+def rule90FastReads (t : Nat) : Nat :=
+  if h : t = 0 then 1
+  else
+    have : t / 2 < t := Nat.div_lt_self (Nat.pos_of_ne_zero h) (by decide)
+    if t % 2 = 0 then rule90FastReads (t / 2) else 2 * rule90FastReads (t / 2)
+termination_by t
+
+/-- Exact read-count identity: `rule90Fast t` performs `2^(popcount t)` tape reads. -/
+theorem rule90FastReads_eq_two_pow_popcount (t : Nat) :
+    rule90FastReads t = 2 ^ popcount t := by
+  refine Nat.strongRecOn (motive := fun n => rule90FastReads n = 2 ^ popcount n) t ?_
+  intro n ih
+  rw [rule90FastReads, popcount]
+  by_cases h0 : n = 0
+  · subst h0; rfl
+  · rw [dif_neg h0, dif_neg h0]
+    dsimp only
+    have hlt : n / 2 < n := Nat.div_lt_self (Nat.pos_of_ne_zero h0) (by decide)
+    have hih := ih (n / 2) hlt
+    by_cases heven : n % 2 = 0
+    · rw [if_pos heven, heven, Nat.add_zero, hih]
+    · have hodd : n % 2 = 1 := by omega
+      rw [if_neg heven, hodd, Nat.pow_succ, Nat.mul_comm, hih]
+
+private theorem popcount_zero : popcount 0 = 0 := by
+  rw [popcount]
+  rfl
+
+theorem popcount_pow2 : ∀ k : Nat, popcount (2 ^ k) = 1
+  | 0 => by
+    rw [Nat.pow_zero, popcount, dif_neg (by decide)]
+    dsimp only
+    rw [show (1 : Nat) / 2 = 0 from rfl, popcount_zero]
+  | k + 1 => by
+    have hpos : 0 < 2 ^ (k + 1) := Nat.pow_pos (by decide)
+    have hne : 2 ^ (k + 1) ≠ 0 := Nat.ne_of_gt hpos
+    have hdiv : 2 ^ (k + 1) / 2 = 2 ^ k := by
+      rw [Nat.pow_succ, Nat.mul_div_cancel _ (by decide)]
+    have hmod : 2 ^ (k + 1) % 2 = 0 := by
+      rw [Nat.pow_succ, Nat.mul_mod_left]
+    rw [popcount, dif_neg hne]
+    dsimp only
+    rw [hdiv, hmod, Nat.add_zero]
+    exact popcount_pow2 k
+
+/-- Dyadic step counts `t = 2^k` perform exactly `2` tape reads. -/
+theorem rule90FastReads_pow2 (k : Nat) : rule90FastReads (2 ^ k) = 2 := by
+  rw [rule90FastReads_eq_two_pow_popcount, popcount_pow2]
+
+theorem popcount_mersenne : ∀ k : Nat, popcount (2 ^ k - 1) = k
+  | 0 => popcount_zero
+  | k + 1 => by
+    have hpow : 1 ≤ 2 ^ k := Nat.pow_pos (by decide)
+    have hform : 2 ^ (k + 1) - 1 = 2 * (2 ^ k - 1) + 1 := by
+      rw [Nat.pow_succ]
+      omega
+    have hne : 2 ^ (k + 1) - 1 ≠ 0 := by rw [hform]; exact Nat.succ_ne_zero _
+    have hdiv : (2 ^ (k + 1) - 1) / 2 = 2 ^ k - 1 := by
+      rw [hform, Nat.mul_add_div (by decide : 0 < 2)]
+      rfl
+    have hmod : (2 ^ (k + 1) - 1) % 2 = 1 := by
+      rw [hform, Nat.mul_add_mod]
+    rw [popcount, dif_neg hne]
+    dsimp only
+    rw [hdiv, hmod, popcount_mersenne k]
+
+/-- Mersenne step counts `t = 2^k - 1` read `2^k = t + 1` distinct tape cells. -/
+theorem rule90FastReads_mersenne (k : Nat) : rule90FastReads (2 ^ k - 1) = 2 ^ k := by
+  rw [rule90FastReads_eq_two_pow_popcount, popcount_mersenne]
+
+/-- Concrete check at `t = 7`: `rule90Fast 7` reads all `8` parity-sensitive offsets
+    `i ± 1, i ± 3, i ± 5, i ± 7`. -/
+theorem rule90FastReads_7 : rule90FastReads 7 = 8 :=
+  rule90FastReads_mersenne 3
 
 /-- `F_2`-linearity (XOR additivity) of a 1D CA transition operator. -/
 def IsAdditive (step : Tape → Tape) : Prop :=

@@ -6,8 +6,8 @@
   "build_command": "lake build",
   "audit_command": "lake env lean <temp_probe.lean>",
   "modules_checked": 7,
-  "total_public_theorems": 345,
-  "total_zero_axiom_theorems": 85,
+  "total_public_theorems": 376,
+  "total_zero_axiom_theorems": 89,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -31,9 +31,9 @@
   "modules": {
     "FromU0ToComputation.MultiwayCausalInvariance": {
       "source": "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/MultiwayCausalInvariance.lean",
-      "source_sha256": "dfaf76fcfc4b4c7be2e0201b7ebecef769c2b986086ec307fbf0a996bfbbf921",
-      "theorems_checked": 22,
-      "zero_axiom_theorems": 4,
+      "source_sha256": "c826e219454c54405a857ec05ae75fd31ce6392b2c29c4adf486fdc1b539710b",
+      "theorems_checked": 28,
+      "zero_axiom_theorems": 6,
       "observed_axioms": [
         "Quot.sound",
         "propext"
@@ -81,6 +81,10 @@
           "Quot.sound",
           "propext"
         ],
+        "FromU0ToComputation.MultiwayCausalInvariance.causal_invariance_path_length_le_normal_form": [
+          "Quot.sound",
+          "propext"
+        ],
         "FromU0ToComputation.MultiwayCausalInvariance.word_disjoint_diamond": [
           "propext"
         ],
@@ -111,13 +115,26 @@
         "FromU0ToComputation.MultiwayCausalInvariance.non_confluent_colliding_redex_countermodel": [
           "Quot.sound",
           "propext"
-        ]
+        ],
+        "FromU0ToComputation.MultiwayCausalInvariance.swap2NatSys_orthogonal": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.MultiwayCausalInvariance.swap2NatSys_indepDiamond": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.MultiwayCausalInvariance.seqSys_orthogonal": [],
+        "FromU0ToComputation.MultiwayCausalInvariance.seqSys_indepDiamond": [
+          "propext"
+        ],
+        "FromU0ToComputation.MultiwayCausalInvariance.seqSys_sequential_enabling": []
       }
     },
     "FromU0ToComputation.IrreducibilityAndHierarchy": {
       "source": "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/IrreducibilityAndHierarchy.lean",
-      "source_sha256": "8f4f77ef279551491c83af0ed0ad748102e4e1ecfbdd8c9e729c09e3e95ba023",
-      "theorems_checked": 31,
+      "source_sha256": "5abccfda7eb6f51813c3c1ca4fe147da30405eaeef7daf26bb1f201146a16767",
+      "theorems_checked": 37,
       "zero_axiom_theorems": 6,
       "observed_axioms": [
         "Quot.sound",
@@ -209,6 +226,30 @@
           "propext"
         ],
         "FromU0ToComputation.IrreducibilityAndHierarchy.rule90Fast_eq": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.rule90FastReads_eq_two_pow_popcount": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.popcount_pow2": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.rule90FastReads_pow2": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.popcount_mersenne": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.rule90FastReads_mersenne": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.rule90FastReads_7": [
           "Quot.sound",
           "propext"
         ],
@@ -396,8 +437,8 @@
     },
     "FromU0ToComputation.CombinatorAndReversibleBasis": {
       "source": "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/CombinatorAndReversibleBasis.lean",
-      "source_sha256": "b2cfbf3745573de696b4a2f97c5f553b0b450afc746c0078857b9b7382189829",
-      "theorems_checked": 43,
+      "source_sha256": "b6d8e88d3df01bea93c8eb232a34f93d72b4371b58a1157d03307efc4ad26115",
+      "theorems_checked": 51,
       "zero_axiom_theorems": 22,
       "observed_axioms": [
         "Quot.sound",
@@ -506,14 +547,44 @@
         "FromU0ToComputation.CombinatorAndReversibleBasis.reversible_fin_sink_lower_bound": [
           "Quot.sound",
           "propext"
+        ],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.le_maxNatList": [
+          "propext"
+        ],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.maxNatList_le": [
+          "propext"
+        ],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.fiberCount_le_maxFiber": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.fiberRank_lt_fiberCount": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.fiberRank_lt_of_same_fiber_lt": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.minSinkDilation_injective": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.general_reversible_sink_fiber_lower_bound": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.general_reversible_sink_exact_min": [
+          "Quot.sound",
+          "propext"
         ]
       }
     },
     "FromU0ToComputation.QuantumCircuitBridge": {
       "source": "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/QuantumCircuitBridge.lean",
-      "source_sha256": "a6a22b334703e6bbad1f3b598729b497529c576e37c49fc201ca83e3b924b29c",
-      "theorems_checked": 66,
-      "zero_axiom_theorems": 3,
+      "source_sha256": "4b5d920be9594b424927c95d6a507cd1d02b5654a152d336b7f83d192f25377c",
+      "theorems_checked": 77,
+      "zero_axiom_theorems": 5,
       "observed_axioms": [
         "Quot.sound",
         "propext"
@@ -737,6 +808,39 @@
           "propext"
         ],
         "FromU0ToComputation.QuantumCircuitBridge.grover_n4_target_normSq_all": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.encodeBits3_decodeBits3": [],
+        "FromU0ToComputation.QuantumCircuitBridge.decodeBits3_encodeBits3": [],
+        "FromU0ToComputation.QuantumCircuitBridge.matToffoli_agrees_with_boolean_toffoli": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.dj_python_ancilla_correspondence": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.dj_python_weight_eq_two_mul_lean": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.dj_lean_and_python_total_normSq": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.groverDiffuserPython_scaled_unitary": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.groverCircuitPython_scaled_unitary": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.groverDiffuser_lean_eq_two_mul_python": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.grover_lean_eq_two_mul_python": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.grover_lean_vs_python_normSq": [
           "propext"
         ],
         "FromU0ToComputation.QuantumCircuitBridge.eighth_turn_squares_to_quarter_turn": []
