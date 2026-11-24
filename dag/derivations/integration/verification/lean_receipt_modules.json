@@ -6045,6 +6045,32 @@
       "receipt": "dag/derivations/10_finite_qm_core/phase_kernels/prime_gauss_sign_law/evidence/lean.json"
     },
     {
+      "module": "PhaseKernels.TraceCharacterGauss",
+      "namespace": "PhaseKernels.TraceCharacterGauss.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "PhaseKernels.PrimeGaussSignLaw",
+        "PhaseKernels.RootOrderAllModuli"
+      ],
+      "receipt": "dag/derivations/10_finite_qm_core/phase_kernels/trace_character_gauss/evidence/lean.json"
+    },
+    {
+      "module": "PhaseKernels.CyclotomicQuadraticSqrt",
+      "namespace": "PhaseKernels.CyclotomicQuadraticSqrt.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "PhaseKernels.PrimeGaussSignLaw",
+        "PhaseKernels.RootOrderAllModuli"
+      ],
+      "receipt": "dag/derivations/10_finite_qm_core/phase_kernels/cyclotomic_sqrt_conductor/evidence/lean.json"
+    },
+    {
       "module": "PhaseKernels.QuadraticCycle",
       "namespace": "QuadraticCycle.",
       "allowed_axioms": [

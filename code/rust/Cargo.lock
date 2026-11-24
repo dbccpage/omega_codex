@@ -350,6 +350,7 @@ version = "0.1.0"
 dependencies = [
  "checks_g09",
  "codex_check_common",
+ "engine_number_theory",
  "num-bigint",
  "num-integer",
  "num-rational",

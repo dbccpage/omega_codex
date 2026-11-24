@@ -1,0 +1,200 @@
+{
+  "verified": true,
+  "source": "lean4/PhaseKernels/TraceCharacterGauss.lean",
+  "source_sha256": "51f4b8614818dd16ba37f7fa7c10a4cb39c140402e97ca527bb6f9fd628d2d5b",
+  "direct_imports": {
+    "lean4/PhaseKernels/PrimeGaussSignLaw.lean": "a67fb7ad816bdc4ee046d98bb91c09e8b1d8b910f51b703fea595f3e56132c21",
+    "lean4/PhaseKernels/RootOrderAllModuli.lean": "08f8205c5c16593b6d1cda40c4d3384558923a3c9e21dc6cf6f6cc81b2b4fd02"
+  },
+  "import_closure": {
+    "lean4/PhaseKernels/FiniteFieldGaussNorm.lean": "aecc38a26cfcaa389034b023325b488ce2507d6dfc211fb846b448a0dea6a0c7",
+    "lean4/PhaseKernels/GaussNorm.lean": "00b266b92ac92857d18e351417c399645787f24d9d618dde040a7d132013577f",
+    "lean4/PhaseKernels/PrimeGaussSignLaw.lean": "a67fb7ad816bdc4ee046d98bb91c09e8b1d8b910f51b703fea595f3e56132c21",
+    "lean4/PhaseKernels/QuadraticMassKeeping.lean": "faa03378423ce17a95852f288f9b56fef0ec6c5379de32b87b9b70d2d7c63762",
+    "lean4/PhaseKernels/RootOrderAllModuli.lean": "08f8205c5c16593b6d1cda40c4d3384558923a3c9e21dc6cf6f6cc81b2b4fd02"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 48,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "finField_noZeroDivisors": [],
+    "finField_card_pos": [],
+    "prodList_perm": [
+      "propext"
+    ],
+    "prodList_map_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_unitsFieldList": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unitsFieldList_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unitsFieldList_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "prodList_ne_zero_of_all_ne_zero": [
+      "propext"
+    ],
+    "finField_pow_sub_one_eq_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "finField_pow_card_eq_self": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumTo_congr_lt": [
+      "propext"
+    ],
+    "sumTo_peel_zero": [
+      "propext"
+    ],
+    "mul_sumTo_right": [
+      "propext"
+    ],
+    "mul_natMulK_right": [
+      "propext"
+    ],
+    "add_pow_binom": [
+      "propext",
+      "Quot.sound"
+    ],
+    "char_p_add_pow": [
+      "propext",
+      "Quot.sound"
+    ],
+    "euclid_nat_of_int": [
+      "propext"
+    ],
+    "frob_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "frob_iter_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "frob_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "frob_sumTo": [
+      "propext",
+      "Quot.sound"
+    ],
+    "absTrace_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "absTrace_frob_eq_self": [
+      "propext",
+      "Quot.sound"
+    ],
+    "linearTrace_map_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "linearTrace_map_natMul": [
+      "propext"
+    ],
+    "trace_surjective": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_traceFiber": [
+      "propext"
+    ],
+    "trace_fiber_eq_ker_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countEq_map_eq_filter_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "list_map_const_sum": [
+      "propext"
+    ],
+    "trace_ker_mul_prime_eq_card": [
+      "propext",
+      "Quot.sound"
+    ],
+    "trace_fiber_uniform_prime_pow": [
+      "propext",
+      "Quot.sound"
+    ],
+    "star_pow": [
+      "propext"
+    ],
+    "star_sumTo": [
+      "propext"
+    ],
+    "trace_linear_char_sum_dichotomy": [
+      "propext",
+      "Quot.sound"
+    ],
+    "trace_quad_gauss_norm_sq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "star_zp_eq_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "star_gaussSum_eq_partner": [
+      "propext",
+      "Quot.sound"
+    ],
+    "prime_gauss_sum_norm_and_sq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "omegaExactOrder3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "omegaStar_eq_zp_neg_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gf9_trace_eq_absTrace": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gf9_trace_fibers_eq_3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gf9_trace_gauss_norm_9": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gf27_trace_eq_absTrace": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gf27_trace_fibers_eq_9": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gf27_trace_gauss_norm_27": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zero_trace_countermodel": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
