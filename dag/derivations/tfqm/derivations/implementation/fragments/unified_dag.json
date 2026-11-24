@@ -5047,7 +5047,7 @@
       ],
       "sources": [
         "atlas/archive/papers/core/fsp/theory_of_finite_fsp.md:571-583",
-        "atlas/archive/papers/core/fsp/lean4/regge_wdw_core.lean:806-810"
+        "atlas/archive/papers/core/fsp/lean4/ReggeWdwCore.lean:806-810"
       ],
       "audit": "Cited NonAbelianGaugeSigns.lean::nicolai_map_exact_sign_elimination does not exist. Nearest local declaration regge_wdw_core.lean::nicolai_map_eliminates_sign_fluctuations is rfl on NicolaiMapSignSuppressionPredicate t t, which unfolds to t = t: a placeholder; the file is also not a lakefile root and is never built. nicolai_map_jacobian_identity is absent from cdt_susy_witten_evaluator.py.",
       "see_also": [],
@@ -5085,7 +5085,7 @@
       ],
       "sources": [
         "atlas/archive/papers/core/fsp/theory_of_finite_fsp.md:584-597",
-        "atlas/archive/papers/core/fsp/lean4/regge_wdw_core.lean:796-800",
+        "atlas/archive/papers/core/fsp/lean4/ReggeWdwCore.lean:796-800",
         "dag/derivations/independent/fsp-witten-index-invariance.md",
         "dag/derivations/evidence/lean_receipts/campaign_fsp-witten-index-invariance_lean_replay.json"
       ],
@@ -5510,7 +5510,7 @@
       ],
       "sources": [
         "atlas/archive/papers/core/fsp/theory_of_finite_fsp.md:720-733",
-        "atlas/archive/papers/core/fsp/lean4/regge_wdw_core.lean:548-562"
+        "atlas/archive/papers/core/fsp/lean4/ReggeWdwCore.lean:548-562"
       ],
       "audit": "Cited ReggePachnerWdw.lean::dirac_kahler_fermion_positivity does not exist. regge_wdw_core.lean::kahler_dirac_bundle_dim_eq_16 is rfl on 1+4+6+4+1 = 16 and fermion_doubling_species_ratio is 16/4 = 4, in an unbuilt file. CdtKdDoublingEvaluator is absent from cdt_kd_doubling_evaluator.py.",
       "see_also": [],

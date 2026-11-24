@@ -9,4 +9,4 @@ roots = ["Reasoning.GradeTwo.Colourings", "Reasoning.GradeTwo.ProjectorKernels",
 
 [[lean_lib]]
 name = "CoupledRelationalProjectors"
-srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics"

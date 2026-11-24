@@ -80,7 +80,7 @@ def source_documents():
     return {row["source"]: row["source_blob"] for row in source_map["documents"]}
 
 
-SOURCE_PREFIX = "lean4/DerivationSources/tfqm/"
+SOURCE_PREFIX = "lean4/DerivationSources/Tfqm/"
 
 
 def tracked_files(*roots):

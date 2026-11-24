@@ -3,10 +3,10 @@
   "source": "lean4/Reasoning/FiniteNormalFormObligations.lean",
   "source_sha256": "ad99e41a47b950af82957d409828e46eb37011434645b49a8cf9ad8957607d3b",
   "direct_imports": {
-    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/NormalFormsCore.lean": "41d66f85238b6c49fccfb472ea0957bc3a1c64ca746e2329ff90daffe6f05e1a"
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/NormalFormsCore.lean": "41d66f85238b6c49fccfb472ea0957bc3a1c64ca746e2329ff90daffe6f05e1a"
   },
   "import_closure": {
-    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/NormalFormsCore.lean": "41d66f85238b6c49fccfb472ea0957bc3a1c64ca746e2329ff90daffe6f05e1a"
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/NormalFormsCore.lean": "41d66f85238b6c49fccfb472ea0957bc3a1c64ca746e2329ff90daffe6f05e1a"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

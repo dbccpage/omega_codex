@@ -10,15 +10,15 @@ roots = ["AdmissionReplay", "Computation.TagColouring", "Handoffs.LggrForest.For
 
 [[lean_lib]]
 name = "RationalForest"
-srcDir = "lean4/DerivationSources/06_wdp/lggr_cochain_recovery"
+srcDir = "lean4/DerivationSources/N06Wdp/LggrCochainRecovery"
 roots = ["RationalForest"]
 
 [[lean_lib]]
 name = "MinimaxRecovery"
-srcDir = "lean4/DerivationSources/09_information/lggr_minimax_recovery"
+srcDir = "lean4/DerivationSources/N09Information/LggrMinimaxRecovery"
 roots = ["MinimaxRecovery"]
 
 [[lean_lib]]
 name = "AtpuC5Circuit"
-srcDir = "lean4/atpu"
+srcDir = "lean4/Atpu"
 roots = ["AtpuC5Circuit"]

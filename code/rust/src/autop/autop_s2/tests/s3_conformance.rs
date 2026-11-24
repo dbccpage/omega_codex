@@ -556,7 +556,7 @@ fn lean_core_conformance_and_boundary_corpus() {
             "env",
             "lean",
             "--run",
-            "lean4/autop/AutoPFiniteCensus.lean",
+            "lean4/AutoP/AutoPFiniteCensus.lean",
         ])
         .current_dir(&repo)
         .stdin(Stdio::from(fs::File::open(&path).unwrap()))

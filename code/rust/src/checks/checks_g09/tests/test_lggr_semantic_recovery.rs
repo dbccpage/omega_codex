@@ -2,7 +2,7 @@
 use codex_check_common::recorded_path;
 use codex_check_common::{repo_root, sha256_hex};
 use std::{fs, process::{Command, Output}, time::{SystemTime, UNIX_EPOCH}};
-const PROOF: &str = "lean4/DerivationSources/09_information/lggr_semantic_recovery/BooleanRecovery.lean";
+const PROOF: &str = "lean4/DerivationSources/N09Information/LggrSemanticRecovery/BooleanRecovery.lean";
 fn checked(output: Output, stage: &str) -> String {
     assert!(output.status.success(), "{stage}: {}\n{}", String::from_utf8_lossy(&output.stdout), String::from_utf8_lossy(&output.stderr));
     String::from_utf8(output.stdout).unwrap().replace("\r\n", "\n")

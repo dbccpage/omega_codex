@@ -3,10 +3,10 @@
   "source": "lean4/Reasoning/GradeOne/OperatorProposals.lean",
   "source_sha256": "f80a9daa788b5903678775a187c1f481812cd8893e9bbff2165e8a029f298441",
   "direct_imports": {
-    "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/026_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean": "cc3cef35e1133abd161489354d3c4043111268abaa1bfbb4afac8c27719e620a"
+    "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N026OperatorProposalLayerForFiniteL1ObstructionSystems/Lean4/Proposal.lean": "cc3cef35e1133abd161489354d3c4043111268abaa1bfbb4afac8c27719e620a"
   },
   "import_closure": {
-    "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/026_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean": "cc3cef35e1133abd161489354d3c4043111268abaa1bfbb4afac8c27719e620a"
+    "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N026OperatorProposalLayerForFiniteL1ObstructionSystems/Lean4/Proposal.lean": "cc3cef35e1133abd161489354d3c4043111268abaa1bfbb4afac8c27719e620a"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

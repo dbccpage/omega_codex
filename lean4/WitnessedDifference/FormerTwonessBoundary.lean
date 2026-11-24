@@ -1,5 +1,5 @@
 import WitnessedDifference.FormerClosure
-import research.unnamed_structure.C2.UnnamedStructure
+import Research.UnnamedStructure.C2.UnnamedStructure
 
 /-!
 # FormerTwonessBoundary: one-point former closure vs two-ness entry boundaries (DER-14101, OWE-201)

@@ -1,5 +1,5 @@
-import l1c_lp_strict_uniqueness
-import l1c_t02_quotient_norm
+import L1cLpStrictUniqueness
+import L1cT02QuotientNorm
 
 namespace Reasoning.CycleGaugeBounds
 

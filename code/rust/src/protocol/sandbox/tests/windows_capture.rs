@@ -1,137 +1,86 @@
-//! Native Windows process/pipe regressions: no interpreter or scratch dependency.
+//! Fail-closed Windows boundary and CLI regressions: no host-token execution.
 #![cfg(windows)]
 
-use omega_sandbox::{run_sandboxed, SandboxConfig, SandboxOutcome};
+use omega_sandbox::{run_sandboxed, run_sandboxed_observed, SandboxConfig, SandboxOutcome};
 use std::collections::HashMap;
+use std::io::Write;
 use std::process::{Command, Stdio};
-use std::time::{Duration, Instant};
 
-fn fixture_args() -> Vec<String> {
-    vec![
-        std::env::current_exe()
-            .unwrap()
-            .to_string_lossy()
-            .into_owned(),
-        "--exact".into(),
-        "sandbox_child_fixture".into(),
-        "--ignored".into(),
-        "--nocapture".into(),
-        "--test-threads=1".into(),
-    ]
-}
-
-#[test]
-#[ignore = "native child fixture launched by the capture regressions"]
-fn sandbox_child_fixture() {
-    let mode = std::env::var("OMEGA_CAPTURE_MODE").unwrap();
-    match mode.as_str() {
-        "late_parent" | "bounded_parent" | "holding_parent" | "stderr_parent" => {
-            let args = fixture_args();
-            let next = match mode.as_str() {
-                "late_parent" => "late_output",
-                "bounded_parent" => "bounded_output",
-                "stderr_parent" => "stderr_output",
-                _ => "hold_pipe",
-            };
-            Command::new(&args[0])
-                .args(&args[1..])
-                .env("OMEGA_CAPTURE_MODE", next)
-                .stdout(Stdio::inherit())
-                .stderr(Stdio::inherit())
-                .spawn()
-                .unwrap();
-        }
-        "late_output" | "stderr_output" => {
-            std::thread::sleep(Duration::from_millis(1500));
-            if mode == "stderr_output" {
-                eprintln!("{}", "x".repeat(131_072));
-            } else {
-                println!("{}", "x".repeat(131_072));
-            }
-        }
-        "bounded_output" => {
-            std::thread::sleep(Duration::from_millis(1500));
-            println!("LATE_OK");
-        }
-        "hold_pipe" => std::thread::sleep(Duration::from_secs(5)),
-        "nonzero" => {
-            println!("BENIGN_OK");
-            std::process::exit(42);
-        }
-        other => panic!("unknown fixture mode: {other}"),
-    }
-}
-
-fn run(mode: &str, timeout_ms: u64) -> SandboxOutcome {
-    run_sandboxed(&SandboxConfig {
-        command: fixture_args(),
+fn marker_command(marker: &std::path::Path) -> SandboxConfig {
+    SandboxConfig {
+        command: vec![
+            "cmd".into(),
+            "/C".into(),
+            format!("echo RAN > {}", marker.display()),
+        ],
         cwd: None,
-        timeout_ms,
+        timeout_ms: 5000,
         memory_limit_bytes: 256 * 1024 * 1024,
         max_output_bytes: 65_536,
-        env: HashMap::from([("OMEGA_CAPTURE_MODE".into(), mode.into())]),
+        env: HashMap::new(),
         ..Default::default()
-    })
-}
-
-#[test]
-fn delayed_descendant_overflow_is_not_success() {
-    assert_eq!(
-        run("late_parent", 5000),
-        SandboxOutcome::OutputLimitExceeded
-    );
-}
-
-#[test]
-fn delayed_stderr_overflow_is_not_success() {
-    assert_eq!(
-        run("stderr_parent", 5000),
-        SandboxOutcome::OutputLimitExceeded
-    );
-}
-
-#[test]
-fn inherited_pipe_timeout_is_not_success() {
-    let start = Instant::now();
-    assert_eq!(run("holding_parent", 450), SandboxOutcome::TimedOut);
-    assert!(
-        start.elapsed() < Duration::from_secs(3),
-        "capture exceeded the run deadline"
-    );
-}
-
-#[test]
-fn expired_deadline_is_not_success() {
-    assert_eq!(run("nonzero", 0), SandboxOutcome::TimedOut);
-}
-
-#[test]
-fn delayed_bounded_descendant_output_is_captured() {
-    match run("bounded_parent", 5000) {
-        SandboxOutcome::Completed {
-            exit_code,
-            stdout,
-            duration_ms,
-            ..
-        } => {
-            assert_eq!(exit_code, 0);
-            assert!(stdout.contains("LATE_OK"));
-            assert!(duration_ms >= 1500, "duration must include pipe capture");
-        }
-        outcome => panic!("bounded descendant output refused: {outcome:?}"),
     }
 }
 
 #[test]
-fn benign_output_and_nonzero_exit_are_preserved() {
-    match run("nonzero", 5000) {
-        SandboxOutcome::Completed {
-            exit_code, stdout, ..
-        } => {
-            assert_eq!(exit_code, 42);
-            assert!(stdout.contains("BENIGN_OK"));
+fn windows_run_sandboxed_refuses_execution_fail_closed() {
+    let dir = tempfile::tempdir().unwrap();
+    let marker = dir.path().join("must_not_execute");
+    let outcome = run_sandboxed(&marker_command(&marker));
+    assert!(matches!(outcome, SandboxOutcome::IsolationUnavailable(_)));
+    assert!(!marker.exists(), "unisolated Windows command must not execute");
+}
+
+#[test]
+fn windows_run_sandboxed_observed_refuses_with_isolation_applied_false() {
+    let dir = tempfile::tempdir().unwrap();
+    let marker = dir.path().join("must_not_execute_observed");
+    let observed = run_sandboxed_observed(&marker_command(&marker));
+    assert!(matches!(
+        observed.outcome,
+        SandboxOutcome::IsolationUnavailable(_)
+    ));
+    assert!(!observed.observation.isolation_applied);
+    assert!(observed.observation.task_pid.is_none());
+    assert!(observed.observation.memory_bytes.is_none());
+    assert_eq!(
+        observed.observation.measurement_error.as_deref(),
+        Some("ISOLATION_UNAVAILABLE")
+    );
+    assert!(!marker.exists(), "unisolated Windows command must not execute");
+}
+
+#[test]
+fn windows_cli_binary_refuses_execution_and_reports_isolation_unavailable() {
+    let dir = tempfile::tempdir().unwrap();
+    let marker = dir.path().join("must_not_execute_cli");
+    let cfg_json = serde_json::to_string(&marker_command(&marker)).unwrap();
+
+    for extra_args in [&[][..], &["--observe-resources"][..]] {
+        let mut child = Command::new(env!("CARGO_BIN_EXE_omega-sandbox-run"))
+            .args(extra_args)
+            .stdin(Stdio::piped())
+            .stdout(Stdio::piped())
+            .spawn()
+            .unwrap();
+        child
+            .stdin
+            .take()
+            .unwrap()
+            .write_all(cfg_json.as_bytes())
+            .unwrap();
+        let output = child.wait_with_output().unwrap();
+        assert!(output.status.success(), "{extra_args:?}");
+        let parsed: serde_json::Value = serde_json::from_slice(&output.stdout).unwrap();
+        if extra_args.is_empty() {
+            assert_eq!(parsed["outcome"], "IsolationUnavailable");
+        } else {
+            assert_eq!(parsed["outcome"]["outcome"], "IsolationUnavailable");
+            assert_eq!(parsed["observation"]["isolation_applied"], false);
+            assert!(parsed["observation"]["task_pid"].is_null());
+            assert!(parsed["observation"]["memory_bytes"].is_null());
         }
-        outcome => panic!("benign command refused: {outcome:?}"),
+        assert!(!marker.exists(), "CLI must not execute unisolated command");
     }
 }
 

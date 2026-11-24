@@ -1,4 +1,4 @@
-import research.unnamed_structure.C6.OrientationPrice
+import Research.UnnamedStructure.C6.OrientationPrice
 
 /-!
 # ChoicePrinciplePrices: choice, decidability, and logic prices on U0 and Z/2-models (DER-14102)

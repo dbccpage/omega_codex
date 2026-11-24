@@ -2,7 +2,7 @@ Work in dbccpage/omega_codex. The audit baseline is bb729bda59a7a25071440f5d85a9
 
 Resolve these 15 Grade 1 obligations constructively on their original input domains. There are two source files and fifteen declarations. The line numbers below refer to the audit baseline.
 
-lean4/tfqm/Imported/OperatorLifts/Lifts.lean
+lean4/Tfqm/Imported/OperatorLifts/Lifts.lean
   OWE-4640   221  guardrail_rejects_before_primary
   OWE-4643   233  primary_decrease_accepts
   OWE-4644   240  primary_increase_rejects

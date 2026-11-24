@@ -25,8 +25,8 @@ pub fn lean_module_source(module: &str) -> String {
         "PointedObstructionClassifier" | "PrimitiveAdmissibleRepair" | "PrimitiveLiftCandidate" |
         "PrimitiveLiftCertificate" | "PrimitiveObstructionPipeline" | "PrimitiveRepairBoundary" |
         "PrimitiveRepairCertificate" | "PrimitiveRepairWitness" | "PrimitiveSpineSummary" |
-        "PrimitiveTerminalPacket" => Some("lean4/tfqm"),
-        _ if module.starts_with("Imported.LegacyTopLevel.") => Some("lean4/tfqm"),
+        "PrimitiveTerminalPacket" => Some("lean4/Tfqm"),
+        _ if module.starts_with("Imported.LegacyTopLevel.") => Some("lean4/Tfqm"),
         "AnswerKeeping" | "BoundAxioms" | "BudgetedReleases" | "ConfirmedRuns" | "CycleWords" |
         "DualEndpoints" | "FaceProducts" | "HingeDeficits" | "IsolatedRoots" | "JointPayoffs" |
         "LoopProducts" | "MirrorPairs" | "NamedFrames" | "OrderedLog" | "OutwardBounds" |
@@ -34,59 +34,59 @@ pub fn lean_module_source(module: &str) -> String {
         "ScaleSteps" | "ScopeFence" | "SignedCells" | "SignedTotals" | "SizeKeeping" |
         "StableProfiles" | "StepWeights" | "TablePolynomial" | "TableRoots" | "UnitRows" |
         "UseOnceTerms" | "WeightedUpdate" | "WitnessedTriples" =>
-            Some("lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine"),
+            Some("lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine"),
         "AuthorityGap" =>
-            Some("lean4/DerivationSources/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/005_the_authority_gap/lean4"),
+            Some("lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N005TheAuthorityGap/Lean4"),
         "AuthorityResidual" | "ExceptionPipeline" | "QuotientBoundary" | "RoleFailure" =>
-            Some("lean4/DerivationSources/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/004_role_non_impersonation_and_authority_preservation/lean4"),
+            Some("lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N004RoleNonImpersonationAndAuthorityPreservation/Lean4"),
         "BoundedStabilization" =>
-            Some("lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/prompt_civilization"),
+            Some("lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/PromptCivilization"),
         "Braided" | "CoherenceTheorems" | "CompactlyGenerated" | "DendroidalSet" | "DoubleCategory" |
         "Enriched" | "ModelCategory" | "OperadicNerve" | "Ribbon" | "SimplicialSet" |
         "StableInfinityCategory" =>
-            Some("lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory"),
+            Some("lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory"),
         "Family" | "GrammarCeiling" | "GrammarDepthCeiling" | "Level17HodgeDecomposition" | "Level18ZeroFloatLaw" |
         "LiftPatchSemantics" | "OperationTreeFold" | "RuntimeLimits" | "Sweeper" | "TokenFrontier" |
         "TowerZeta" | "TriggerNotLicense" | "TypedPacketShadow" =>
-            Some("lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4"),
+            Some("lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4"),
         "FiniteBoundary" =>
-            Some("lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/029_the_anomalon_boundary/lean4"),
+            Some("lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N029TheAnomalonBoundary/Lean4"),
         "IdentityTypes" | "TotalUnimodularity" =>
-            Some("lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/publication/author_review_2026_10_23/004/lean4"),
+            Some("lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/Publication/AuthorReview20261023/N004/Lean4"),
         "Kernel" | "Semantics" | "Syntax" =>
-            Some("lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/simplex/autop"),
+            Some("lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Simplex/AutoP"),
         "Level20AutopoieticCohomology" =>
-            Some("lean4/DerivationSources/integration/recovered_sources/tfqm/legacy"),
+            Some("lean4/DerivationSources/Integration/RecoveredSources/Tfqm/Legacy"),
         "Representation" =>
-            Some("lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/003_representation_abundance_is_not_physical_authority/lean4"),
+            Some("lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N003RepresentationAbundanceIsNotPhysicalAuthority/Lean4"),
         "Topology50" =>
-            Some("lean4/DerivationSources/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/publication/author_review_2026_10_23/004/lean4"),
-        "core_l025_30_diagonal_shortcut_refusal" =>
-            Some("lean4/DerivationSources/integration/recovered_sources/archive/core"),
-        "l1c_lp_duality" | "l1c_t04_complementary_slackness" =>
-            Some("lean4/DerivationSources/integration/recovered_sources/l1_native_cohomology"),
-        "legacy.PrimitiveDifference" =>
-            Some("lean4/DerivationSources/integration/recovered_sources/tfqm"),
-        "lp_cochains" =>
-            Some("lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/003_l1_obstruction_framework/lean4"),
-        _ if module.starts_with("AutoPFinite.") => Some("lean4/autop"),
-        "AtpuC5Circuit" => Some("lean4/atpu"),
-        "RationalForest" => Some("lean4/DerivationSources/06_wdp/lggr_cochain_recovery"),
-        "MinimaxRecovery" => Some("lean4/DerivationSources/09_information/lggr_minimax_recovery"),
-        "l1c_t03_weak_duality" | "l1c_general_certificate" | "l1c_t01_attainment" | "l1c_t02_quotient_norm" | "l1c_lp_cochains" | "l1c_lp_strict_uniqueness" =>
-            Some("lean4/DerivationSources/integration/recovered_sources/l1_native_cohomology"),
+            Some("lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/Publication/AuthorReview20261023/N004/Lean4"),
+        "CoreL02530DiagonalShortcutRefusal" =>
+            Some("lean4/DerivationSources/Integration/RecoveredSources/Archive/Core"),
+        "L1cLpDuality" | "L1cT04ComplementarySlackness" =>
+            Some("lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology"),
+        "Legacy.PrimitiveDifference" =>
+            Some("lean4/DerivationSources/Integration/RecoveredSources/Tfqm"),
+        "LpCochains" =>
+            Some("lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N003L1ObstructionFramework/Lean4"),
+        _ if module.starts_with("AutoPFinite.") => Some("lean4/AutoP"),
+        "AtpuC5Circuit" => Some("lean4/Atpu"),
+        "RationalForest" => Some("lean4/DerivationSources/N06Wdp/LggrCochainRecovery"),
+        "MinimaxRecovery" => Some("lean4/DerivationSources/N09Information/LggrMinimaxRecovery"),
+        "L1cT03WeakDuality" | "L1cGeneralCertificate" | "L1cT01Attainment" | "L1cT02QuotientNorm" | "L1cLpCochains" | "L1cLpStrictUniqueness" =>
+            Some("lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology"),
         "FiniteAuthority" =>
-            Some("lean4/DerivationSources/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/028_finite_authority_and_non_terminal_computation/lean4"),
+            Some("lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N028FiniteAuthorityAndNonTerminalComputation/Lean4"),
         "Regulate" =>
-            Some("lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4"),
+            Some("lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N018ConstraintLevelRegulationViaMultiChannelObstructionDiagnostics/Lean4"),
         "DegreeSeparation" =>
-            Some("lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/004_degree_wise_dsl/lean4"),
+            Some("lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N004DegreeWiseDsl/Lean4"),
         "Proposal" =>
-            Some("lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/026_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4"),
+            Some("lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N026OperatorProposalLayerForFiniteL1ObstructionSystems/Lean4"),
         "ResidualNonCreation" =>
-            Some("lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4"),
-        "Diagonalization" => Some("lean4/DerivationSources/integration/recovered_sources/19L57G1"),
-        "ObserverHierarchy" | "SeparationCapacity" => Some("lean4/DerivationSources/integration/shortlist_44/observer"),
+            Some("lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N027TheAuthorityFirewallAMachineCheckedSeparationOfEvidenceFromAuthorityInFiniteSystems/Lean4"),
+        "Diagonalization" => Some("lean4/DerivationSources/Integration/RecoveredSources/N19L57G1"),
+        "ObserverHierarchy" | "SeparationCapacity" => Some("lean4/DerivationSources/Integration/Shortlist44/Observer"),
         "RelationalRsiNoGo" | "RsiImpossible" | "ReviewCountermodels" =>
             Some("atlas/archive/100_cognitive_warfare/010_relational_reasoning_and_rsi_impossibility/lean4"),
         _ => None,
@@ -94,21 +94,21 @@ pub fn lean_module_source(module: &str) -> String {
     if let Some(dir) = recovered_dir {
         return format!("{dir}/{suffix}");
     }
-    let archive = "lean4/DerivationSources/integration/recovered_sources/external_sources";
+    let archive = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources";
     let directory = match module {
-        _ if module.starts_with("Derivation.") => "19L57G1/lean4",
+        _ if module.starts_with("Derivation.") => "N19L57G1/Lean4",
         "AntimorphicInvolution" | "Demo3ProtocolInvariants" | "Expressivity"
         | "ConfluenceFlip" | "FidelityAdequacy" | "NormalFormsCore" | "SLevel"
-        | "ExactRat" | "ExactRat.Basic" | "ExactRat.Laws" | "ExactRat.Linear" | "ExactRat.Poly" => "anomalon/lean4",
+        | "ExactRat" | "ExactRat.Basic" | "ExactRat.Laws" | "ExactRat.Linear" | "ExactRat.Poly" => "Anomalon/Lean4",
         "ClassOperations" | "ClosedFaces" | "CommutingChecks" | "DistanceForm" | "FarBlind" | "FilteredPages"
         | "ForcedDifferences" | "JointRank" | "OrderedSplits" | "SideReduction" | "SplitWeights" | "SquareOne"
-        | "RefinedSums" => "anomalon/lean4/research_programs/level_engine",
+        | "RefinedSums" => "Anomalon/Lean4/ResearchPrograms/LevelEngine",
         "ProtectedRewrite" | "ConcretePromptRewrite" | "ConcreteHintDPO" | "GateIdeal"
         | "PlanarTree" | "SlotSelection" | "ExplicitInputAction" | "ExplicitGraftLaws"
-        | "SymmetricGateQuotient" => "anomalon/lean4/research_programs/woland",
-        "C750Definitions" | "C750Purity" | "C750Reduction" | "CoupledRelationalProjectors" => "anomalon/lean4/quantum_mechanics",
+        | "SymmetricGateQuotient" => "Anomalon/Lean4/ResearchPrograms/Woland",
+        "C750Definitions" | "C750Purity" | "C750Reduction" | "CoupledRelationalProjectors" => "Anomalon/Lean4/QuantumMechanics",
         "Bicategory" | "DGCategory" | "DerivedCategory" | "HigherFunctor" | "HigherNaturalTransformation"
-        | "Monoidal" | "Regression" | "Triangulated" | "TwoCategory" => "anomalon/lean4/research_programs/higher_category_theory",
+        | "Monoidal" | "Regression" | "Triangulated" | "TwoCategory" => "Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory",
         _ => return format!("lean4/{suffix}"),
     };
     format!("{archive}/{directory}/{suffix}")

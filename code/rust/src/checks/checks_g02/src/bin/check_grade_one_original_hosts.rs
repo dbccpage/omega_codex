@@ -6,7 +6,7 @@ use std::fs;
 
 const DIR: &str = "dag/derivations/integration/agent3_grade_one_fixtures";
 const MODULES: &[(&str, &[&str])] = &[
-    ("OriginalRationalGates", &["tfqm.Imported.OperatorLifts.Lifts", "Regulate"]),
+    ("OriginalRationalGates", &["Tfqm.Imported.OperatorLifts.Lifts", "Regulate"]),
     ("OriginalTopology", &["Topology50"]),
 ];
 
@@ -16,7 +16,7 @@ fn check_worksheet(root: &std::path::Path, config: &ModuleConfig, worksheet_rece
     use checks_g02::lean_checker::{module_source_rel, theorem_full_names};
     use std::collections::BTreeMap;
 
-    let index = fs::read_to_string(root.join("lean4/DerivationSources/integration/agent3_grade_one_fixtures/WORKSHEET.tsv")).map_err(|e| e.to_string())?;
+    let index = fs::read_to_string(root.join("lean4/DerivationSources/Integration/Agent3GradeOneFixtures/WORKSHEET.tsv")).map_err(|e| e.to_string())?;
     let mut expected = BTreeMap::new();
     for line in index.lines().skip(1) {
         let fields: Vec<_> = line.split('\t').collect();

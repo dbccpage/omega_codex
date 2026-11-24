@@ -1,7 +1,7 @@
 import ProfilePreorderAndGenerator
 import WitnessedDifference.Descent
 import WitnessedDifference.TraceAndGluing
-import research.unnamed_structure.C4.ContextualModels
+import Research.UnnamedStructure.C4.ContextualModels
 
 namespace WitnessedDifference.ProbeAndLiftSelection
 

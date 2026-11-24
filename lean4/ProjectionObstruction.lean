@@ -6,8 +6,8 @@ import ProjectionObstruction.CAQD.ShortTimeRate
 import ProjectionObstruction.CAQD.AxiomAudit
 
 import ProjectionObstruction.HigherCell.Core
-import ProjectionObstruction.HigherCell.Theorem41_Idempotence
-import ProjectionObstruction.HigherCell.Theorem42_Isolation
+import ProjectionObstruction.HigherCell.Theorem41Idempotence
+import ProjectionObstruction.HigherCell.Theorem42Isolation
 import ProjectionObstruction.HigherCell.AxiomAudit
 
 import ProjectionObstruction.DualWitness.DiscreteLinearSystem

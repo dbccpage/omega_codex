@@ -3,12 +3,12 @@
   "source": "lean4/Reasoning/GradeOne/OriginalRationalGates.lean",
   "source_sha256": "c3d8d2e265dc06955f961094b32e82d48903278c57d00014241bb38c1b519507",
   "direct_imports": {
-    "lean4/tfqm/Imported/OperatorLifts/Lifts.lean": "3ea819f651d74f0f8ab63d4cedb40e89a4c1719ebfd304cc5f301f8ceccc3f82",
+    "lean4/Tfqm/Imported/OperatorLifts/Lifts.lean": "3ea819f651d74f0f8ab63d4cedb40e89a4c1719ebfd304cc5f301f8ceccc3f82",
     "dag/derivations/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean": "ae143c0e9942f083c10cb45fb511fdd0f434bbae40574d6b0f53647b71979aec"
   },
   "import_closure": {
     "dag/derivations/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean": "ae143c0e9942f083c10cb45fb511fdd0f434bbae40574d6b0f53647b71979aec",
-    "lean4/tfqm/Imported/OperatorLifts/Lifts.lean": "3ea819f651d74f0f8ab63d4cedb40e89a4c1719ebfd304cc5f301f8ceccc3f82"
+    "lean4/Tfqm/Imported/OperatorLifts/Lifts.lean": "3ea819f651d74f0f8ab63d4cedb40e89a4c1719ebfd304cc5f301f8ceccc3f82"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

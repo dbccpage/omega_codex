@@ -4,10 +4,10 @@ The repaired Lean 4.33.0 build checks all four theorems at their original public
 
 | Obligation and historical statement | What the gate does on these terms | Historical proof with only the core repair | Repaired proposition and proof |
 | --- | --- | --- | --- |
-| [OWE-4640 · guardrail_rejects_before_primary](../../../../lean4/tfqm/Imported/OperatorLifts/Lifts.lean#L221) | Given primary descent, refuse a nonfinite ratio or an RCL above the cap. | Pass | [Both pass](axioms.txt#L47) |
-| [OWE-4643 · primary_decrease_accepts](../../../../lean4/tfqm/Imported/OperatorLifts/Lifts.lean#L233) | With a finite ratio inside the cap, accept a primary decrease beyond the tolerance. | Pass | [Both pass](axioms.txt#L49) |
-| [OWE-4644 · primary_increase_rejects](../../../../lean4/tfqm/Imported/OperatorLifts/Lifts.lean#L240) | With a finite ratio inside the cap and nonnegative tolerance, refuse a strict primary increase. | Uses choice | [Both pass](axioms.txt#L51) |
-| [OWE-4645 · secondary_increase_rejects](../../../../lean4/tfqm/Imported/OperatorLifts/Lifts.lean#L249) | With the guards satisfied and primary score between the tolerated lower bound and the current score, refuse a strict secondary increase. The tolerance is nonnegative. | Uses choice | [Both pass](axioms.txt#L53) |
+| [OWE-4640 · guardrail_rejects_before_primary](../../../../lean4/Tfqm/Imported/OperatorLifts/Lifts.lean#L221) | Given primary descent, refuse a nonfinite ratio or an RCL above the cap. | Pass | [Both pass](axioms.txt#L47) |
+| [OWE-4643 · primary_decrease_accepts](../../../../lean4/Tfqm/Imported/OperatorLifts/Lifts.lean#L233) | With a finite ratio inside the cap, accept a primary decrease beyond the tolerance. | Pass | [Both pass](axioms.txt#L49) |
+| [OWE-4644 · primary_increase_rejects](../../../../lean4/Tfqm/Imported/OperatorLifts/Lifts.lean#L240) | With a finite ratio inside the cap and nonnegative tolerance, refuse a strict primary increase. | Uses choice | [Both pass](axioms.txt#L51) |
+| [OWE-4645 · secondary_increase_rejects](../../../../lean4/Tfqm/Imported/OperatorLifts/Lifts.lean#L249) | With the guards satisfied and primary score between the tolerated lower bound and the current score, refuse a strict secondary increase. The tolerance is nonnegative. | Uses choice | [Both pass](axioms.txt#L53) |
 
 ## Arithmetic and proof terms
 

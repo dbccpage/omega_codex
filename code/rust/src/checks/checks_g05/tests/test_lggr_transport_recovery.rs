@@ -30,7 +30,7 @@ mod linear;
 mod source;
 use linear::Matrix;
 const DIR: &str = "dag/derivations/06_wdp/lggr_transport_recovery";
-const LEAN_DIR: &str = "lean4/DerivationSources/06_wdp/lggr_transport_recovery";
+const LEAN_DIR: &str = "lean4/DerivationSources/N06Wdp/LggrTransportRecovery";
 const INPUTS_SHA: &str = "d5d3c1444852432e8e5b8cd4980e953d888f64279ecf1bf5163eb502b44a858b";
 
 fn verify_inputs() {
@@ -385,7 +385,7 @@ fn native_transport_proofs_oracle_and_mutants() {
             .unwrap(),
         "canonical dependencies",
     );
-    let srcdir = "lean4/DerivationSources/09_information/lggr_collision_recovery/source/lean4";
+    let srcdir = "lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4";
     for (dir, module) in [
         (srcdir, "LggrVII"),
         (srcdir, "LggrVIII"),

@@ -35,7 +35,7 @@ const MAP: [(&str, &str); 15] = [
 /// number keeps its title and takes the new number: `003_representation_…`
 /// is `090_representation_…` on disk, not `090_003_representation_…`.
 const LGGR_PAPERS: &[(&str, &str)] = &[
-    ("lggr_i_evaluated_path_kernels", "010_lggr_i_evaluated_path_kernels"),
+    ("LggrIEvaluatedPathKernels", "010_lggr_i_evaluated_path_kernels"),
     ("lggr_ii_organizational_gluing", "020_lggr_ii_organizational_gluing"),
     ("lggr_iii_epk_gtla_overlay", "030_lggr_iii_epk_gtla_overlay"),
     ("lggr_iv_finite_presentations_completion_relative", "040_lggr_iv_finite_presentations_completion_relative"),
@@ -109,7 +109,7 @@ fn unmap_paper(p: &str) -> Option<String> {
 pub fn map(p: &str) -> String {
     if p.ends_with(".lean") {
         if let Some(source) = p.strip_prefix("dag/derivations/") {
-            return format!("lean4/DerivationSources/lggr/{source}");
+            return format!("lean4/DerivationSources/Lggr/{source}");
         }
     }
     if let Some(path) = map_paper(p) {
@@ -120,7 +120,7 @@ pub fn map(p: &str) -> String {
 
 /// Omega Codex path -> original LGGR path (longest Omega prefix first).
 pub fn unmap(p: &str) -> String {
-    if let Some(source) = p.strip_prefix("lean4/DerivationSources/lggr/") {
+    if let Some(source) = p.strip_prefix("lean4/DerivationSources/Lggr/") {
         return format!("dag/derivations/{source}");
     }
     if let Some(path) = unmap_paper(p) {
@@ -165,7 +165,7 @@ mod tests {
             assert_eq!(unmap(&map(p)), p, "{p}");
         }
         let lean = "dag/derivations/11_archive_papers/volume_i/ReuseExamples.lean";
-        let relocated = "lean4/DerivationSources/lggr/11_archive_papers/volume_i/ReuseExamples.lean";
+        let relocated = "lean4/DerivationSources/Lggr/N11ArchivePapers/VolumeI/ReuseExamples.lean";
         assert_eq!(map(lean), relocated);
         assert_eq!(unmap(relocated), lean);
         assert_eq!(map("atlas/archive/papers"), "atlas/archive/100_lggr");

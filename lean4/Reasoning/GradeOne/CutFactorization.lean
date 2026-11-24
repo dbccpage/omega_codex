@@ -1,4 +1,4 @@
-import core_l025_30_diagonal_shortcut_refusal
+import CoreL02530DiagonalShortcutRefusal
 
 namespace Reasoning.GradeOne.CutFactorization
 

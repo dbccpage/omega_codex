@@ -32,7 +32,7 @@ doctrine:
     GateReceiptV1, a wire type on the Symbol Game code_change surface.
   invariants:
     - "The shape declared here is the shape in code_change.rs, enforced at compile time by an exhaustive destructure."
-    - "This type does NOT declare deny_unknown_fields, so an undeclared field on the wire is silently dropped. Recorded here as a known gap rather than implied to be closed."
+    - "This type declares deny_unknown_fields: true, so an undeclared field on the wire is refused rather than silently dropped."
   non_roles:
     - "authority_source"
     - "promotion_granter"
