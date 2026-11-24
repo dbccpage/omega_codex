@@ -69,10 +69,14 @@ verify_m5_harness_receipt_file = _m5_harness_mod.verify_receipt_file
 verify_m5_swarm_receipt_custody = _m5_harness_mod.verify_m5_swarm_receipt_custody
 _wse_audit_mod = _load_sibling_module("witnessed_second_end_audit")
 verify_wse_receipt_file = _wse_audit_mod.verify_receipt_file
+_m3_carrier_mod = _load_sibling_module("many_shadows_unified_carrier")
+verify_m3_receipt_file = _m3_carrier_mod.verify_receipt_file
+verify_m3_swarm_receipt = _m3_carrier_mod.verify_m3_swarm_receipt
 _swarm_mod = _load_sibling_module("run_chalmers_derivation_swarm")
 verify_swarm_receipt_bundle_aware = _swarm_mod.verify_swarm_receipt
 resolve_swarm_env_endpoints = _swarm_mod.resolve_env_endpoints
 DEFAULT_WAVE1_BUNDLE_RELPATH = str(_swarm_mod.DEFAULT_WAVE1_BUNDLE_RELPATH)
+DEFAULT_M3_BUNDLE_RELPATH = str(_swarm_mod.DEFAULT_M3_BUNDLE_RELPATH)
 
 SCRIPT_PATH = Path(__file__).resolve()
 CHALMERS_ROOT = SCRIPT_PATH.parents[2]
@@ -106,6 +110,7 @@ LEAN_MODULES = (
     "experiments/chalmers/lean4/ClosedInterferometerRegge.lean",
     "experiments/chalmers/lean4/PreregisteredTabletopSeal.lean",
     "experiments/chalmers/lean4/WitnessedSecondEndErasure.lean",
+    "experiments/chalmers/lean4/ManyShadowsUnifiedCarrier.lean",
     "experiments/chalmers/sources/qm_path_integral_projection/lean4/FiniteProjection.lean",
 )
 
@@ -118,6 +123,7 @@ PRESERVED_STD_LEAN_MODULES = frozenset(
 CORE_DEPENDENT_LEAN_MODULES: frozenset[str] = frozenset(
     {
         "experiments/chalmers/lean4/WitnessedSecondEndErasure.lean",
+        "experiments/chalmers/lean4/ManyShadowsUnifiedCarrier.lean",
     }
 )
 
@@ -142,6 +148,7 @@ ZERO_FLOAT_PYTHON_FILES = (
     "experiments/chalmers/code/python/closed_interferometer_regge_audit.py",
     "experiments/chalmers/code/python/preregistered_tabletop_harness.py",
     "experiments/chalmers/code/python/witnessed_second_end_audit.py",
+    "experiments/chalmers/code/python/many_shadows_unified_carrier.py",
     "experiments/chalmers/code/python/test_review_524_preflight.py",
     "experiments/chalmers/code/python/check_unified_package.py",
 )
@@ -162,6 +169,7 @@ CLAIM_HYGIENE_MARKDOWN_FILES = (
     "experiments/chalmers/docs/closed_interferometer_and_multi_hinge_regge.md",
     "experiments/chalmers/docs/preregistered_tabletop_execution_guide.md",
     "experiments/chalmers/docs/witnessed_second_end_computation_shadow.md",
+    "experiments/chalmers/docs/many_shadows_one_primitive_model.md",
     "experiments/chalmers/docs/monograph_completion_plan.md",
     "experiments/chalmers/packets/chalmers_stalk_adversary.yaml",
     "experiments/chalmers/packets/ultimate_mystery_four_pillar_audit.yaml",
@@ -182,6 +190,7 @@ LINK_CHECK_EXPLICIT_FILES = (
     "experiments/chalmers/docs/closed_interferometer_and_multi_hinge_regge.md",
     "experiments/chalmers/docs/preregistered_tabletop_execution_guide.md",
     "experiments/chalmers/docs/witnessed_second_end_computation_shadow.md",
+    "experiments/chalmers/docs/many_shadows_one_primitive_model.md",
     "experiments/chalmers/docs/monograph_completion_plan.md",
 )
 
@@ -203,6 +212,7 @@ TRACKED_PACKAGE_FILES = (
     "experiments/chalmers/lean4/ClosedInterferometerRegge.lean",
     "experiments/chalmers/lean4/PreregisteredTabletopSeal.lean",
     "experiments/chalmers/lean4/WitnessedSecondEndErasure.lean",
+    "experiments/chalmers/lean4/ManyShadowsUnifiedCarrier.lean",
     "experiments/chalmers/docs/unified_experiment_protocol.md",
     "experiments/chalmers/docs/ultimate_mystery_synthesis.md",
     "experiments/chalmers/docs/sustained_witnessed_difference_program.md",
@@ -211,6 +221,7 @@ TRACKED_PACKAGE_FILES = (
     "experiments/chalmers/docs/closed_interferometer_and_multi_hinge_regge.md",
     "experiments/chalmers/docs/preregistered_tabletop_execution_guide.md",
     "experiments/chalmers/docs/witnessed_second_end_computation_shadow.md",
+    "experiments/chalmers/docs/many_shadows_one_primitive_model.md",
     "experiments/chalmers/docs/monograph_completion_plan.md",
     "experiments/chalmers/docs/antibody_catalog.md",
     "experiments/chalmers/docs/correction_carriers.md",
@@ -236,6 +247,7 @@ TRACKED_PACKAGE_FILES = (
     "experiments/chalmers/code/python/closed_interferometer_regge_audit.py",
     "experiments/chalmers/code/python/preregistered_tabletop_harness.py",
     "experiments/chalmers/code/python/witnessed_second_end_audit.py",
+    "experiments/chalmers/code/python/many_shadows_unified_carrier.py",
     "experiments/chalmers/code/python/test_review_524_preflight.py",
     "experiments/chalmers/code/python/run_prop2_dark_copy_swarm.py",
     "experiments/chalmers/code/python/run_chalmers_derivation_swarm.py",
@@ -253,7 +265,10 @@ TRACKED_PACKAGE_FILES = (
     "experiments/chalmers/evidence/preregistered_tabletop_harness_receipt.json",
     "experiments/chalmers/evidence/m5_tabletop_seal_harness_swarm_receipt.json",
     "experiments/chalmers/evidence/witnessed_second_end_audit_receipt.json",
+    "experiments/chalmers/evidence/many_shadows_unified_carrier_receipt.json",
+    "experiments/chalmers/evidence/m3_unified_carrier_pi_swarm_receipt.json",
     "experiments/chalmers/evidence/wave1_swarm_runs_bundle.tar.gz",
+    "experiments/chalmers/evidence/m3_swarm_runs_bundle.tar.gz",
     "experiments/chalmers/evidence/unified_lean4_receipt.json",
     "experiments/chalmers/sources/chalmers_v1/paper_v1.md",
     "experiments/chalmers/sources/gerunds_reunion_astra/paper.md",
@@ -415,6 +430,7 @@ def verify_wave2_python_receipts(
     m2_replay_tests_ran: int,
     m5_replay_tests_ran: int,
     wse_replay_tests_ran: int,
+    m3_replay_tests_ran: int,
 ) -> dict[str, object]:
     ghz_receipt_path = CHALMERS_ROOT / "evidence" / "unified_ghz_bell_probe_receipt.json"
     sa_receipt_path = (
@@ -665,6 +681,55 @@ def verify_wave2_python_receipts(
             "Invalid generation vs full-replay test accounting in witnessed_second_end_audit_receipt.json"
         )
 
+    m3_receipt_path = (
+        CHALMERS_ROOT / "evidence" / "many_shadows_unified_carrier_receipt.json"
+    )
+    m3_swarm_receipt_path = (
+        CHALMERS_ROOT / "evidence" / "m3_unified_carrier_pi_swarm_receipt.json"
+    )
+    m3_bundle_path = REPO_ROOT / DEFAULT_M3_BUNDLE_RELPATH
+    if not m3_bundle_path.is_file():
+        raise PackageGateError(f"Missing Wave-2 M3 swarm bundle: {m3_bundle_path}")
+    for label_name, rpath in (
+        ("Wave 10 M3 carrier receipt", m3_receipt_path),
+        ("Wave 10 M3 swarm receipt", m3_swarm_receipt_path),
+    ):
+        if not rpath.exists():
+            raise PackageGateError(f"Missing {label_name}: {rpath}")
+        if b"\r" in rpath.read_bytes():
+            raise PackageGateError(f"CR/CRLF byte detected in {rpath}")
+    try:
+        m3_payload = verify_m3_receipt_file(m3_receipt_path)
+        m3_swarm_info = verify_m3_swarm_receipt(m3_swarm_receipt_path)
+    except ValueError as exc:
+        raise PackageGateError(str(exc)) from exc
+    m3_sw_ok, m3_sw_errs = verify_swarm_receipt_bundle_aware(
+        m3_swarm_receipt_path, REPO_ROOT, swarm_guard, bundle_path=m3_bundle_path
+    )
+    if not m3_sw_ok:
+        raise PackageGateError(
+            f"Full artifact/bundle swarm verification failed on {m3_swarm_receipt_path.name}: "
+            + "; ".join(m3_sw_errs)
+        )
+    m3_gen_run = m3_payload.get("generation_tests_run")
+    m3_gen_passed = m3_payload.get("generation_tests_passed")
+    m3_post_chk = m3_payload.get("post_write_binding_check")
+    m3_replay_meta = m3_payload.get("full_suite_replay")
+    if (
+        m3_gen_run != 7
+        or m3_gen_passed != 7
+        or not isinstance(m3_post_chk, dict)
+        or m3_post_chk.get("verified_target_after_write") is not True
+        or not isinstance(m3_replay_meta, dict)
+        or m3_replay_meta.get("executed_during_generation") is not False
+        or m3_replay_meta.get("total_test_count") != 9
+        or m3_replay_meta.get("replay_only_test_count") != 2
+        or m3_replay_tests_ran != m3_replay_meta.get("total_test_count")
+    ):
+        raise PackageGateError(
+            "Invalid generation vs full-replay test accounting in many_shadows_unified_carrier_receipt.json"
+        )
+
     return {
         "ghz_receipt_sha256": sha256_file(ghz_receipt_path),
         "self_awareness_receipt_sha256": sha256_file(sa_receipt_path),
@@ -699,8 +764,16 @@ def verify_wave2_python_receipts(
         "witnessed_second_end_generation_tests_passed": int(wse_gen_passed),
         "witnessed_second_end_post_write_binding_verified": True,
         "witnessed_second_end_full_replay_tests_passed": int(wse_replay_tests_ran),
+        "many_shadows_unified_carrier_receipt_sha256": sha256_file(m3_receipt_path),
+        "many_shadows_unified_carrier_generation_tests_passed": int(m3_gen_passed),
+        "many_shadows_unified_carrier_post_write_binding_verified": True,
+        "many_shadows_unified_carrier_full_replay_tests_passed": int(m3_replay_tests_ran),
+        "m3_swarm_receipt_sha256": str(m3_swarm_info["receipt_sha256"]),
+        "m3_swarm_verified_packets": int(m3_swarm_info["verified_packets"]),
         "wave1_swarm_runs_bundle_sha256": sha256_file(wave1_bundle_path),
         "wave1_swarm_bundle_full_verify": True,
+        "m3_swarm_runs_bundle_sha256": sha256_file(m3_bundle_path),
+        "m3_swarm_bundle_full_verify": True,
     }
 
 
@@ -1567,6 +1640,14 @@ def run_all_python_suites(verify_history: bool) -> dict[str, object]:
                 ],
             ),
             (
+                "many_shadows_unified_carrier.py",
+                [
+                    py,
+                    "experiments/chalmers/code/python/many_shadows_unified_carrier.py",
+                    "-v",
+                ],
+            ),
+            (
                 "test_review_524_preflight.py",
                 [
                     py,
@@ -1604,6 +1685,7 @@ def run_all_python_suites(verify_history: bool) -> dict[str, object]:
     closed_interferometer_replay_tests_ran = 0
     m5_harness_replay_tests_ran = 0
     wse_audit_replay_tests_ran = 0
+    m3_carrier_replay_tests_ran = 0
     for label, argv in commands:
         res = run_checked_command(label, argv, REPO_ROOT)
         if label == "reunion_check_paper.py":
@@ -1672,6 +1754,14 @@ def run_all_python_suites(verify_history: bool) -> dict[str, object]:
                     f"Expected 8 non-skipped tests in witnessed_second_end_audit.py replay, got:\n{combined_out[-300:]}"
                 )
             wse_audit_replay_tests_ran = int(m_ran.group(1))
+        if label == "many_shadows_unified_carrier.py":
+            combined_out = f"{res['stdout']}\n{res['stderr']}"
+            m_ran = re.search(r"Ran\s+(\d+)\s+tests\b", combined_out)
+            if not m_ran or int(m_ran.group(1)) != 9 or "skipped" in combined_out.lower():
+                raise PackageGateError(
+                    f"Expected 9 non-skipped tests in many_shadows_unified_carrier.py replay, got:\n{combined_out[-300:]}"
+                )
+            m3_carrier_replay_tests_ran = int(m_ran.group(1))
         if label == "test_review_524_preflight.py":
             combined_out = f"{res['stdout']}\n{res['stderr']}"
             m_ran = re.search(r"Ran\s+(\d+)\s+tests\b", combined_out)
@@ -1699,6 +1789,7 @@ def run_all_python_suites(verify_history: bool) -> dict[str, object]:
         "closed_interferometer_replay_tests_ran": closed_interferometer_replay_tests_ran,
         "m5_harness_replay_tests_ran": m5_harness_replay_tests_ran,
         "wse_audit_replay_tests_ran": wse_audit_replay_tests_ran,
+        "m3_carrier_replay_tests_ran": m3_carrier_replay_tests_ran,
         "suites": executed,
     }
 
@@ -1876,6 +1967,7 @@ def main(argv: list[str] | None = None) -> int:
             m2_replay_tests_ran=int(python_suites["closed_interferometer_replay_tests_ran"]),
             m5_replay_tests_ran=int(python_suites["m5_harness_replay_tests_ran"]),
             wse_replay_tests_ran=int(python_suites["wse_audit_replay_tests_ran"]),
+            m3_replay_tests_ran=int(python_suites["m3_carrier_replay_tests_ran"]),
         )
         lean_gate = check_standalone_lean_modules(
             write_lean_receipt=bool(args.write_lean_receipt)

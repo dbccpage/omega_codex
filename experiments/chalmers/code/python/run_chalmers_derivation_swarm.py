@@ -694,14 +694,26 @@ def dispatch_http_call(
                     ),
                 )
             time.sleep(min(float(max(1, poll_interval_sec)), remaining))
-            polled = _http_json_request(
-                url=poll_url,
-                api_key=endpoint.api_key,
-                method="GET",
-                body_bytes=None,
-                timeout_sec=min(60.0, max(5.0, float(timeout_sec) - (time.monotonic() - started))),
-                guard=guard,
+            polled: dict[str, JsonValue] | WireCallFailure = WireCallFailure(
+                error_kind="POLL_UNINITIALIZED", detail=""
             )
+            for poll_try in range(3):
+                polled = _http_json_request(
+                    url=poll_url,
+                    api_key=endpoint.api_key,
+                    method="GET",
+                    body_bytes=None,
+                    timeout_sec=min(
+                        60.0,
+                        max(5.0, float(timeout_sec) - (time.monotonic() - started)),
+                    ),
+                    guard=guard,
+                )
+                if not isinstance(polled, WireCallFailure):
+                    break
+                if polled.error_kind not in ("URL_ERROR", "IO_ERROR", "TIMEOUT") or poll_try == 2:
+                    break
+                time.sleep(2.0 * (poll_try + 1))
             if isinstance(polled, WireCallFailure):
                 return polled
             resp_dict = polled
@@ -802,6 +814,13 @@ def check_zero_float_python_ast(py_source: str) -> tuple[bool, str]:
 
 DEFAULT_WAVE1_BUNDLE_RELPATH: str = (
     "experiments/chalmers/evidence/wave1_swarm_runs_bundle.tar.gz"
+)
+DEFAULT_M3_BUNDLE_RELPATH: str = (
+    "experiments/chalmers/evidence/m3_swarm_runs_bundle.tar.gz"
+)
+DEFAULT_SWARM_BUNDLE_RELPATHS: tuple[str, ...] = (
+    DEFAULT_WAVE1_BUNDLE_RELPATH,
+    DEFAULT_M3_BUNDLE_RELPATH,
 )
 _CORE_OLEAN_CACHE: dict[tuple[str, str], str] = {}
 
@@ -1280,15 +1299,22 @@ def verify_swarm_receipt(
     if not receipt_path.is_file():
         return False, [f"Receipt file not found: {receipt_path}"]
 
-    effective_bundle = bundle_path
-    if effective_bundle is None:
-        default_bundle = repo_root / DEFAULT_WAVE1_BUNDLE_RELPATH
-        if default_bundle.is_file():
-            effective_bundle = default_bundle
-    try:
-        bundle_members = load_tar_gz_bundle(effective_bundle)
-    except Exception as exc:
-        return False, [f"Failed to read swarm bundle {effective_bundle}: {exc}"]
+    bundle_members: dict[str, bytes] = {}
+    if bundle_path is not None:
+        try:
+            bundle_members.update(load_tar_gz_bundle(bundle_path))
+        except Exception as exc:
+            return False, [f"Failed to read swarm bundle {bundle_path}: {exc}"]
+    else:
+        for default_rel in DEFAULT_SWARM_BUNDLE_RELPATHS:
+            cand_bundle = repo_root / default_rel
+            if cand_bundle.is_file():
+                try:
+                    bundle_members.update(load_tar_gz_bundle(cand_bundle))
+                except Exception as exc:
+                    return False, [
+                        f"Failed to read swarm bundle {cand_bundle}: {exc}"
+                    ]
 
     raw_receipt_bytes = receipt_path.read_bytes()
     if b"\r" in raw_receipt_bytes:
@@ -1598,6 +1624,11 @@ def main(argv: Sequence[str] | None = None) -> int:
         action="store_true",
         help="Isolate outputs into runs/<campaign>_replay/ to preserve primary evidence.",
     )
+    parser.add_argument(
+        "--resume-verified",
+        action="store_true",
+        help="Reuse already-VERIFIED packet entries from an existing campaign receipt.",
+    )
     parser.add_argument("--max-workers", type=int, default=4)
     parser.add_argument("--lean-bin", type=str, default="lean")
     parser.add_argument("--lean-path", type=str, default=None)
@@ -1666,32 +1697,60 @@ def main(argv: Sequence[str] | None = None) -> int:
     receipt_suffix = "_replay_swarm_receipt.json" if args.replay else "_swarm_receipt.json"
     receipt_out = chalmers_root / "evidence" / f"{campaign}{receipt_suffix}"
 
-    results_by_id: dict[str, PacketReceipt] = {}
-    with ThreadPoolExecutor(max_workers=max(1, args.max_workers)) as pool:
-        future_map: dict[Future[PacketReceipt], PacketSpec] = {
-            pool.submit(
-                execute_packet_with_repair_loop,
-                spec=s,
-                endpoint=endpoints[s.provider],
-                run_root=run_root,
-                repo_root=repo_root,
-                guard=guard,
-                lean_bin=args.lean_bin,
-                lean_path_env=args.lean_path,
-            ): s
-            for s in specs
-        }
-        for fut in as_completed(future_map):
-            pkt_receipt = fut.result()
-            results_by_id[pkt_receipt.packet_id] = pkt_receipt
-            print(
-                f"[{pkt_receipt.status}] {pkt_receipt.packet_id} "
-                f"({pkt_receipt.provider}:{pkt_receipt.model}, "
-                f"attempts={len(pkt_receipt.attempts)})"
-            )
+    preverified_json_by_id: dict[str, JsonObject] = {}
+    if args.resume_verified and receipt_out.is_file():
+        existing_data = as_dict(
+            json.loads(receipt_out.read_text(encoding="utf-8"))
+        )
+        if existing_data is not None and isinstance(
+            existing_data.get("packets"), list
+        ):
+            for p_raw in existing_data["packets"]:  # type: ignore[union-attr]
+                p_dict = as_dict(p_raw)
+                if p_dict is not None and p_dict.get("status") == "VERIFIED":
+                    pid_str = str(p_dict.get("packet_id", ""))
+                    if pid_str:
+                        preverified_json_by_id[pid_str] = p_dict
+                        print(f"[RESUMED_VERIFIED] {pid_str}")
 
-    ordered_receipts = [results_by_id[s.packet_id] for s in specs]
-    all_verified = all(r.status == "VERIFIED" for r in ordered_receipts)
+    pending_specs = [
+        s for s in specs if s.packet_id not in preverified_json_by_id
+    ]
+    results_by_id: dict[str, PacketReceipt] = {}
+    if pending_specs:
+        with ThreadPoolExecutor(max_workers=max(1, args.max_workers)) as pool:
+            future_map: dict[Future[PacketReceipt], PacketSpec] = {
+                pool.submit(
+                    execute_packet_with_repair_loop,
+                    spec=s,
+                    endpoint=endpoints[s.provider],
+                    run_root=run_root,
+                    repo_root=repo_root,
+                    guard=guard,
+                    lean_bin=args.lean_bin,
+                    lean_path_env=args.lean_path,
+                ): s
+                for s in pending_specs
+            }
+            for fut in as_completed(future_map):
+                pkt_receipt = fut.result()
+                results_by_id[pkt_receipt.packet_id] = pkt_receipt
+                print(
+                    f"[{pkt_receipt.status}] {pkt_receipt.packet_id} "
+                    f"({pkt_receipt.provider}:{pkt_receipt.model}, "
+                    f"attempts={len(pkt_receipt.attempts)})"
+                )
+
+    ordered_packet_jsons: list[JsonObject] = [
+        preverified_json_by_id[s.packet_id]
+        if s.packet_id in preverified_json_by_id
+        else results_by_id[s.packet_id].to_json()
+        for s in specs
+    ]
+    verified_count = sum(
+        1 for pj in ordered_packet_jsons if pj.get("status") == "VERIFIED"
+    )
+    all_verified = verified_count == len(ordered_packet_jsons)
 
     swarm_receipt_obj: JsonObject = {
         "AuthorityEffect": "None",
@@ -1704,9 +1763,9 @@ def main(argv: Sequence[str] | None = None) -> int:
             manifest_path.read_text(encoding="utf-8")
         ),
         "overall_status": "COMPLETED" if all_verified else "PARTIAL_OR_FAILED",
-        "packet_count": len(ordered_receipts),
-        "verified_count": sum(1 for r in ordered_receipts if r.status == "VERIFIED"),
-        "packets": [r.to_json() for r in ordered_receipts],
+        "packet_count": len(ordered_packet_jsons),
+        "verified_count": verified_count,
+        "packets": ordered_packet_jsons,
     }
 
     write_lf_artifact(

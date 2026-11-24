@@ -36,6 +36,7 @@ if str(PYTHON_DIR) not in sys.path:
 
 import preregistered_tabletop_harness as m5_harness  # noqa: E402
 from run_chalmers_derivation_swarm import (  # noqa: E402
+    DEFAULT_M3_BUNDLE_RELPATH,
     DEFAULT_WAVE1_BUNDLE_RELPATH,
     check_lean4_module,
     load_tar_gz_bundle,
@@ -176,10 +177,19 @@ class Review524PreflightTests(unittest.TestCase):
         for rel, raw in members.items():
             self.assertNotIn(b"\r", raw, f"CR byte in bundle member {rel}")
 
+        m3_bundle_path = REPO_ROOT / DEFAULT_M3_BUNDLE_RELPATH
+        self.assertTrue(m3_bundle_path.is_file())
+        m3_members = load_tar_gz_bundle(m3_bundle_path)
+        self.assertEqual(len(m3_members), 21)
+        for rel, raw in m3_members.items():
+            self.assertNotIn(b"\r", raw, f"CR byte in M3 bundle member {rel}")
+        combined_members = {**members, **m3_members}
+
         expected_counts = (
             ("experiments/chalmers/evidence/m1b_twolook_junction_swarm_receipt.json", 15),
             ("experiments/chalmers/evidence/m2_sr_gr_holonomy_swarm_receipt.json", 21),
             ("experiments/chalmers/evidence/m5_tabletop_seal_harness_swarm_receipt.json", 18),
+            ("experiments/chalmers/evidence/m3_unified_carrier_pi_swarm_receipt.json", 21),
         )
         swarm_cli = str(PYTHON_DIR / "run_chalmers_derivation_swarm.py")
         for rcpt_rel, expected_n in expected_counts:
@@ -191,7 +201,7 @@ class Review524PreflightTests(unittest.TestCase):
                 for k in ("prompt_relpath", "raw_output_relpath", "response_relpath")
             }
             self.assertEqual(len(rels), expected_n)
-            self.assertTrue(rels.issubset(members.keys()))
+            self.assertTrue(rels.issubset(combined_members.keys()))
 
             proc = subprocess.run(
                 [sys.executable, swarm_cli, "--mode", "verify", "--receipt", rcpt_rel],
@@ -240,7 +250,7 @@ class Review524PreflightTests(unittest.TestCase):
         )
         self.assertIn("SD-08D", pkt03.prompt)
 
-        # Verify ledger keeps UM-06 CANDIDATE and adds UM-06A CANDIDATE
+        # Verify ledger keeps UM-06 CANDIDATE while promoting UM-06A to LEAN4_CHECKED in M3
         ledger_txt = (CHALMERS_ROOT / "paper_claim_ledger.md").read_text(encoding="utf-8")
         self.assertRegex(
             ledger_txt,
@@ -248,7 +258,7 @@ class Review524PreflightTests(unittest.TestCase):
         )
         self.assertRegex(
             ledger_txt,
-            r"(?m)^\|\s*UM-06A\s+<a id=\"um-06a\"></a>\s*\|.*\|\s*CANDIDATE\s*\|",
+            r"(?m)^\|\s*UM-06A\s+<a id=\"um-06a\"></a>\s*\|.*\|\s*LEAN4_CHECKED\s*\|",
         )
 
         # Compile test snippet importing Init + ChalmersCore against each packet's allowed_imports
