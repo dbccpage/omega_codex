@@ -37,7 +37,7 @@ All `18,030` documents across both stores have `status=completed` (`0` in-progre
 ### 2.1 Vector Store Capacity & Snapshot Allocation
 
 | Store Role | Store ID (`name`) | Completed Files | Total Bytes | Headroom Before Auto-Rollover (`9,950`) | Primary Contents |
-|---|---|---:|---:|---:|---|
+| --- | --- | ---: | ---: | ---: | --- |
 | Primary (Store 1) | `vs_6afe8c5b70008191b26eb42c46186f49` (`anomalon_vec_store_001`) | `9,950` | `1,808,376,243` | `0` (full by cap) | `C:\.ana\library` (`7,577`), `omega_codex` `dag_derivations` / `code` / `lean4` |
 | Overflow (Store 2) | `vs_6aff20e304608191aae6483eab1d590b` (`anomalon_vec_store_002`) | `8,080` | `503,296,842` | `1,870` slots open | Remaining `C:\.ana\library` (`1,429`), `omega_codex` `atlas` + `atlas_archive` + `code`/`lean4`, all `tfqm` |
 | **Combined** | **2 Active Stores** | **`18,030`** | **`2,311,673,085`** | **`1,870` slots open** | **`100%` of the 6 audited directory scopes (`missing = 0`)** |
@@ -45,7 +45,7 @@ All `18,030` documents across both stores have `status=completed` (`0` in-progre
 ### 2.2 Corpus Breakdown & Disk Coverage
 
 | Corpus Tag | On-Disk Scope & Pinned Revision | Files in Stores | Coverage Status | Known Query Caveat |
-|---|---|---:|---|---|
+| --- | --- | ---: | --- | --- |
 | `ana_library` + `preexisting_literature` | `C:\.ana\library` (recursive, all subfolders) | `9,006` (`6,545` + `2,461`) | `9,006 / 9,006` (`0` missing) | `2,461` early Store 1 attachments have `attributes={}`; query all literature with `--corpus literature`, not `--section 02_formal_verification` |
 | `omega_codex` | Commit `591be97e7832fdd69ca10eff9d95fe0559487361`: `dag_derivations` (`2,041`), `atlas_archive` (`1,591`), `code` (`1,547`), `lean4` (`791`), `atlas` (`8`) | `5,978` | `1,575/1,575` `dag/derivations/*.md`; `1,591/1,591` `atlas/archive/*.md`; `8/8` `atlas/*.md` | `sync` currently skips existing filenames; edited repo files are not re-uploaded without a refresh pass |
 | `tfqm` | `theory_of_finite_quantum_mechanics` at `f80d98a507de34edfb3e77527ffd59ffc73ae73b`: `dag_derivations` (`2,780`), `atlas_archive` (`266`) | `3,046` | `2,780/2,780` `dag/derivations/*.md`; `266/266` `atlas/archive/*.md` | Stored entirely in Store 2 (`--corpus tfqm`) |
@@ -69,7 +69,7 @@ flowchart LR
 ```
 
 | Tier | Command / API Surface | LLM Token Cost | Best Used For | Why It Prevents Waste |
-|---|---|---:|---|---|
+| --- | --- | ---: | --- | --- |
 | **Tier 0** | Query `vector_store_documents.tsv` + prior `triage_ledger.jsonl` | `0` | Checking whether a paper was already reviewed and pinned | Eliminates monthly re-reading of already-triaged papers |
 | **Tier 1** | `python operations/vector_store/vector_store_workflow.py search --corpus ...` | `0` | Finding exact chunk passages and `(store_id, file_id)` pointers | Semantic retrieval without paying for model generation |
 | **Tier 2** | `python operations/vector_store/vector_store_workflow.py read --file-id ...` | `0` | Inspecting parsed text of a single candidate source before coding | Fetches 1 vetted file instead of dumping 20 docs into context |
@@ -98,7 +98,7 @@ To stop reading the same core papers repeatedly across sprints:
 Two independent pilots ran the full retrieval + `gpt-6.2-astra` + Lean `4.33.0` + zero-float Rust + `anomalon` Woland pipeline against open `omega_codex` nodes:
 
 | Pilot & Report | Retrieved `file_id`s | Astra Tokens | End-to-End Wall Time | Host-Reproduced Failures | Verified Core Deliverables | Self-Digestion Verdict |
-|---|---:|---:|---:|---:|---|---|
+| --- | ---: | ---: | ---: | ---: | --- | --- |
 | **Pilot 1 (`tfq_2520`)** | `43` | `43,984` | `91.7847785 s` | `2` (`LIB-001079` Sec. 4 subscript; `(2,2,4)` `F_Z`/`F_{Z_2}` vanishing w/ `NCF=0`) | `20` Lean theorems (`<= {propext, Quot.sound}`), `8/8` Rust tests | `woland-cech-vanishing-not-global-section`: `CANDIDATE` (`SINGLE_RUN_SUPPORT`, `1/2`) |
 | **Pilot 2 (`DER-10568` / `M17`)** | `26` | `40,944` | `71.5957362 s` | `3` on `derivation_unit_catalogue.json` (`27,073` vs `27,109` gap; `259` singleton `source_group`s; `0` `graph_links`) | `20` Lean theorems (`no axioms` / `[propext]`), `8/8` Rust tests (`136` `CW-M*` nodes checked) | `woland-catalogue-header-prose-not-row-invariant`: `CANDIDATE` (`1/2`) + `CANDIDATE_ANTIBODY` |
 | **2-Pilot Combined** | `69` logged refs | mean `42,464` | median `81.69025735 s` | `5` total (`0` false alarms, Wilson 95% CI `["0.342380227506", "1"]`) | `40` Lean core theorems, `16/16` offline Rust tests | `woland-unverified-source-claim-fails-host-check`: **`ADMITTED`** (`HOST_REPLAY_CONSISTENT`, `fires_in=2/4`) |
@@ -121,7 +121,7 @@ Across `PROGRESS.md` (`M17`–`M23` [`DER-10568`–`DER-10574`], `M30`–`M35` [
 ### 5.2 Four Concrete Decisions Requested Today
 
 | # | Decision Topic | Context Observed in Repo | Recommendation & Status |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | **1** | **Home for Python tooling (`operations/vector_store/`)** | `AGENTS.md` and `CONTRIBUTING.md` specify `omega_codex` is Rust and Lean only; `operations/vector_store/` is operational. | **Approved:** Relocate `vector_store_workflow.py` + state tooling to `operations/vector_store/`, keeping `omega_codex` Lean and Rust clean. |
 | **2** | **Metadata backfill & `triage_status` tagging** | `2,461` preexisting Store 1 files carry `attributes={}`, so `--section` queries skip them. | **Approved:** Run `vector_stores.files.update` metadata backfill (zero re-upload/re-embed) adding `corpus`, `section`, and `triage_status`. |
 | **3** | **Ingesting the `+1,000` new URLs & `--refresh-changed`** | Store 2 (`vs_6aff20e3...`) holds `8,080` of `9,950` allowed slots (`1,870` free); `sync` currently skips existing filenames. | **Approved:** Upload next papers into Store 2 (`<= 9,080` total) and add SHA-256 diff `--refresh-changed` flag. |

@@ -1,8 +1,0 @@
-{
-  "schema": "omega_codex.hypothesis_h_publication_verification_pending/1",
-  "status": "PENDING_FULL_WORKSPACE_CHECK",
-  "authority_effect": "None",
-  "integration_base": "176ac73aaa1d14a0c18083ca6b1b29a96efa88a1",
-  "clean_h_source_commit": "479fea01b95e5edde722f5d11f9255056ebd9a01",
-  "scope": "Draft record for the integrated source snapshot. This file reports no successful full integrated workspace result. The completed record will be written only after that command passes, and this draft will be retained separately."
-}

@@ -17,7 +17,3 @@ omega_codex_kernels = { path = "../../core/omega_codex_kernels" }
 name = "lean_receipt_closure"
 path = "../../tools/lean_receipt_closure.rs"
 
-[[bin]]
-name = "verify_source_review"
-path = "../../tools/verify_source_review.rs"
-
