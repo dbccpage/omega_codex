@@ -1,12 +1,24 @@
 # Paper Change Log: From U0 to Computation
 
+## v0.4 — 2026-11-24 (Tier-5 Review & Hygiene Remediation)
+
+- **Manuscript & Claim Hygiene remediation (`paper.md`):**
+  - Replaced `2` lexical Claim Hygiene violations flagged against `FORBIDDEN_HYPE_PHRASES` / `FORBIDDEN_PHRASES` (`§2.1` line 54 -> `establishing forward/backward step correspondence`; `§4.4` line 140 -> `SKIPlus` `derive` `skk_identity`).
+  - Updated Lean module line counts in `§4.1` and `§4.4` after M4 namespace wrapping (`517` -> `521` lines for `FromU0ToComputation.MultiwayCausalInvariance`; `647` -> `655` lines for `FromU0ToComputation.CombinatorAndReversibleBasis`).
+- **Claim ledger consistency (`paper_claim_ledger.md`):**
+  - Updated `U0C-12` (line 18) to remove `OWE-9000` (peeling candidates) from open obligations and note explicitly that `OWE-9000` is `DISCHARGED_PROOF_OBLIGATION` via `DER-11000`/`DER-16214` (matching `paper.md` §§3.1 & 5 and `dag/derivation_dag.json`), while `OWE-51` and $\Phi_1$ over $\mathbb{Z}/p$ ($p > 2$) on 2-complexes remain open.
+- **Change log link & PR `#542` description repair:**
+  - Fixed the broken relative Markdown link in `v0.3` (`experiments/README.md` link target backticked alongside `[experiments/README.md](../../README.md)` and `[README.md](README.md)`).
+  - Rewrote PR `#542` body via UTF-8 LF `--body-file` (eliminating PowerShell escape control characters/truncation, correcting `test_computation_road.py` count to `13` `unittest` cases, and ensuring clean `ClaimHygieneAuditor`, `scan_text_claim_hygiene`, `terms`, and ETH provenance checks).
+- **Verification after remediation:** `test_computation_road.py --check` (`exit 0`), `scan_text_claim_hygiene` + `ClaimHygieneAuditor` + `HandWavingLint` + `check_terms_vs_admission` across all `6` authored `.md` files (`0` violations), and `run_e2e.py --tier 1..3` (`174/174` PASS).
+
 ## v0.3 — 2026-11-24 (Unified Manuscript, Claim Ledger, Index Integration, and Pre-PR Verification)
 
 - **Authored unified paper quartet in `experiments/computation/from_u0_to_computation/`:**
   - `README.md`: Added experiment summary, epistemic boundary keeping `OWE-51` (`COMP-P-VERSUS-NP-OPEN`) open, package layout with relative POSIX links, summary of landed DAG/Lean/Python/cleanup artifacts, and reproduction commands.
   - `paper.md`: Composed the full 7-rung manuscript tracing `U0` (`DER-01`) -> `OmegaOne` / `UCode` / `WCodeSuccession` -> rewriting & `TM0` (`DER-182`–`187`, `ExternalHosts.FixedInterpreter`) -> halting & authorization (`DER-188`–`190`, `OWE-4264`, `ReachCheckerAsReach`) -> complexity, `P`/`NP`, `StandardTapeClasses`, witnessed-difference erasure (`DER-44977`–`44989`), BGS, `CountDeriv`, expanders -> multiway causal invariance & Ruliad (`MultiwayCausalInvariance.lean`) -> irreducibility, Rule-90 dyadic shortcut & clocked hierarchy (`IrreducibilityAndHierarchy.lean`) -> Algorithmic Information Theory (`AlgorithmicComplexity.lean`, `SourceCoding`) -> `SKI` combinators & reversible/finite Landauer erasure (`CombinatorAndReversibleBasis.lean`, `IMG-09` seed) -> quantum info, `BookedPhase` (`405` theorems across `19` modules), `CheapPhases` (`79` theorems across `5` modules), `RationalCircuitError`, `FaultToleranceRecurrences`, `BlochDecay`, and `QuantumCircuitBridge.lean`. Included the 8-domain Completeness Audit table, the `2026-11-23` Perplexity P=NP negative receipt and Oct–Nov 2026 ETH `REPORTED / UNCHECKED` provenance, the stale-reference reconciliation table for the three folded source essays, the M1 worktree/branch cleanup summary, and the 4-part Claim Hygiene Summary.
   - `paper_claim_ledger.md`: Bound all `34` claims (`U0C-01`–`U0C-34`) to epistemic statuses, DAG nodes, Lean declarations, Python receipts, and axiom footprints.
-  - `experiments/README.md`: Linked `[From U0 to Computation](computation/from_u0_to_computation/README.md)` while leaving all existing rows and top-level `experiments/computation/*.md` files untouched.
+  - [experiments/README.md](../../README.md): Linked `[From U0 to Computation](computation/from_u0_to_computation/README.md)` (this package's [README.md](README.md)) while leaving all existing rows and top-level `experiments/computation/*.md` files untouched.
 - **Atlas selection packets & pre-PR E2E checks:** Generated 3,000-token Atlas selection packets in `packets/` and verified all Tier 1–4 E2E checks, Claim Hygiene, `"terms"` terminology, zero-float Python replay, and Lean 4.33.0 axiom audits.
 
 ## v0.2 — 2026-11-24 (Five Core Lean 4.33.0 Modules, Zero-Float Python Suite, and Live DAG Census)
