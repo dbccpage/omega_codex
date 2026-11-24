@@ -62,6 +62,9 @@ pub enum HaagerupError {
     InvalidParameter(String),
 }
 
+/// Returns the 4th-root 2-circulant Diţă-type representative over `Q(i)` (`(b,c,e,f) = (1, i, 1, -1)`).
+/// Note: historically named `haagerup_h6_matrix` in this module; exact entries are preserved
+/// for cross-ratio registry compatibility (`[(0,30), (6,60), (12,75), (18,60)]`).
 pub fn haagerup_h6_matrix() -> Matrix6 {
     let one = Cyc24::rat(ri(1));
     let b = Cyc24::zeta24(0);
@@ -205,6 +208,19 @@ impl CrossRatioSpectrum {
             .keys()
             .all(|&k| k == 0 || k == 6 || k == 12 || k == 18)
     }
+
+    /// Inversion/transpose-invariant unordered conjugate-pair spectrum `(r <-> r^{-1})`,
+    /// mapping each `24`th-root exponent `k` to `min(k mod 24, (-k) mod 24)`.
+    pub fn unordered_conjugate_pair_signature(&self) -> BTreeMap<i64, usize> {
+        let mut sig = BTreeMap::new();
+        for (&k, &cnt) in &self.exponent_counts {
+            let m = k.rem_euclid(24);
+            let inv = (24 - m).rem_euclid(24);
+            let key = m.min(inv);
+            *sig.entry(key).or_insert(0) += cnt;
+        }
+        sig
+    }
 }
 
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
@@ -261,9 +277,12 @@ pub fn verify_orbit_isolation_f6(
     let spec_h6 = CrossRatioSpectrum::from_exponents(h6_exps);
     let spec_f6 = CrossRatioSpectrum::from_exponents(f6_exps);
 
-    if spec_h6.exponent_counts == spec_f6.exponent_counts {
+    if spec_h6.total_count == spec_f6.total_count
+        && spec_h6.unordered_conjugate_pair_signature()
+            == spec_f6.unordered_conjugate_pair_signature()
+    {
         return Err(HaagerupError::OrbitIsolationFailed(
-            "Haagerup and Fourier spectra must not be identical".to_string(),
+            "Haagerup and Fourier unordered cross-ratio pair spectra must not coincide".to_string(),
         ));
     }
 
@@ -289,9 +308,12 @@ pub fn verify_orbit_isolation_b6(
     let spec_h6 = CrossRatioSpectrum::from_exponents(h6_exps);
     let spec_b6 = CrossRatioSpectrum::from_exponents(b6_exps);
 
-    if spec_h6.exponent_counts == spec_b6.exponent_counts {
+    if spec_h6.total_count == spec_b6.total_count
+        && spec_h6.unordered_conjugate_pair_signature()
+            == spec_b6.unordered_conjugate_pair_signature()
+    {
         return Err(HaagerupError::OrbitIsolationFailed(
-            "Haagerup and B_6 spectra must not be identical".to_string(),
+            "Haagerup and B_6 unordered cross-ratio pair spectra must not coincide".to_string(),
         ));
     }
 
@@ -367,6 +389,8 @@ pub struct HaagerupCirculationCert {
     pub coboundary_sum: i128,
     pub circulation_conserved: bool,
     pub dual_gap_zero: bool,
+    pub fixture_certified_flag: bool,
+    pub unverified_fixture_premise: bool,
     pub certified: bool,
 }
 
@@ -415,6 +439,7 @@ pub fn certify_haagerup_cycle_circulation(
         });
     }
 
+    let fixture_certified_flag = fixtures().flag("circulation_certified");
     Ok(HaagerupCirculationCert {
         scale,
         edge_cochain: omega,
@@ -424,7 +449,9 @@ pub fn certify_haagerup_cycle_circulation(
         coboundary_sum: d_alpha_sum,
         circulation_conserved: d_alpha_sum == 0,
         dual_gap_zero,
-        certified: fixtures().flag("circulation_certified"),
+        fixture_certified_flag,
+        unverified_fixture_premise: true,
+        certified: false,
     })
 }
 
@@ -433,6 +460,10 @@ pub struct HaagerupOrbitReceipt {
     pub schema_version: String,
     pub firewall: String,
     pub authority_effect: String,
+    pub unverified_fixture_premise: bool,
+    pub mub_nonexistence_established: bool,
+    pub fixture_verified_flag: bool,
+    pub matrix_family_note: String,
     pub matrix_name: String,
     pub is_exact_chm: bool,
     pub z1_plus_z2_zero: bool,
@@ -492,10 +523,15 @@ pub fn certify_haagerup_full_orbit(
         spectrum_str_map.insert(format!("exponent_{k}"), v);
     }
 
+    let fixture_verified_flag = fixtures().flag("receipt_verified");
     Ok(HaagerupOrbitReceipt {
-        schema_version: "omega.mub.target-a9-haagerup.v1".to_string(),
+        schema_version: "omega.mub.target-a9-haagerup.v2".to_string(),
         firewall: FIREWALL.to_string(),
         authority_effect: AUTHORITY_EFFECT.to_string(),
+        unverified_fixture_premise: true,
+        mub_nonexistence_established: false,
+        fixture_verified_flag,
+        matrix_family_note: "4th-root 2-circulant Dita-type CHM representative over Q(i); circulation uses fixture margin 12133/30000".to_string(),
         matrix_name: "Haagerup_H6_2circulant".to_string(),
         is_exact_chm: true,
         z1_plus_z2_zero: true,
@@ -513,6 +549,6 @@ pub fn certify_haagerup_full_orbit(
         integer_phi1_objective: circ_cert.phi1_objective,
         net_circulation: circ_cert.net_circulation,
         circulation_conserved: circ_cert.circulation_conserved,
-        verified: fixtures().flag("receipt_verified"),
+        verified: false,
     })
 }

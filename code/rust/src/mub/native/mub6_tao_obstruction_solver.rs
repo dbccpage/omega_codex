@@ -65,14 +65,18 @@ pub const TAO_EXPONENTS: [[u32; 6]; 6] = [
 
 pub const GAMMA1: [i32; 6] = [1, 1, 1, -1, -1, -1];
 
-#[derive(Debug, Clone, Serialize, Deserialize)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct TaoObstructionReceipt {
     pub status: String,
+    pub authority_effect: String,
+    pub firewall: String,
+    pub scope: String,
     pub is_valid_hadamard: bool,
     pub conjecture_2_membership: bool,
     pub tao_excluded_by_fourier: bool,
+    pub mub_nonexistence_established: bool,
     pub defect: u32,
-    pub max_mub_cardinality: u32,
+    pub max_mub_cardinality_certified: Option<u32>,
     pub partitions_checked: usize,
     pub all_partitions_norm_sq_nine: bool,
     pub refusal_code: String,
@@ -168,12 +172,10 @@ pub fn verify_tao_obstruction() -> TaoObstructionReceipt {
     let (all_nine, part_count) = evaluate_hadamard_cube_slices();
 
     let defect = 0;
-    let max_mub = 3;
+    let conjecture_2_membership = !all_nine;
+    let tao_excluded_by_fourier = false;
 
-    let conjecture_2_membership = false;
-    let tao_excluded_by_fourier = true;
-
-    let status = if is_hadamard && all_nine && !conjecture_2_membership && tao_excluded_by_fourier {
+    let status = if is_hadamard && all_nine && !conjecture_2_membership {
         "PASS".to_string()
     } else {
         "FAIL".to_string()
@@ -181,11 +183,15 @@ pub fn verify_tao_obstruction() -> TaoObstructionReceipt {
 
     TaoObstructionReceipt {
         status,
+        authority_effect: "None".to_string(),
+        firewall: "stated region only; mints no authority".to_string(),
+        scope: "tao_s6_conjecture2_non_membership_only".to_string(),
         is_valid_hadamard: is_hadamard,
         conjecture_2_membership,
         tao_excluded_by_fourier,
+        mub_nonexistence_established: false,
         defect,
-        max_mub_cardinality: max_mub,
+        max_mub_cardinality_certified: None,
         partitions_checked: part_count,
         all_partitions_norm_sq_nine: all_nine,
         refusal_code: "REFUSED_NON_MEMBERSHIP_TAO_WITNESS".to_string(),
@@ -227,10 +233,13 @@ mod tests {
     fn test_tao_obstruction_receipt() {
         let receipt = verify_tao_obstruction();
         assert_eq!(receipt.status, "PASS");
+        assert!(receipt.is_valid_hadamard);
+        assert!(receipt.all_partitions_norm_sq_nine);
         assert!(!receipt.conjecture_2_membership);
-        assert!(receipt.tao_excluded_by_fourier);
+        assert!(!receipt.tao_excluded_by_fourier);
+        assert!(!receipt.mub_nonexistence_established);
         assert_eq!(receipt.defect, 0);
-        assert_eq!(receipt.max_mub_cardinality, 3);
+        assert_eq!(receipt.max_mub_cardinality_certified, None);
         assert_eq!(receipt.refusal_code, "REFUSED_NON_MEMBERSHIP_TAO_WITNESS");
     }
 }

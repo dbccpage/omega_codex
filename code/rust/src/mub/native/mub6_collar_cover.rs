@@ -328,6 +328,8 @@ pub struct CollarCellCertificate {
     pub area: String,
     pub obstruction_type: String,
     pub margin: String,
+    pub conditional_margin_positive: bool,
+    pub unverified_fixture_premise: bool,
     pub certified: bool,
 }
 
@@ -337,6 +339,9 @@ pub struct CollarPartitionCoverReport {
     pub scope: String,
     pub authority_effect: String,
     pub firewall: String,
+    pub unverified_fixture_premise: bool,
+    pub mub_nonexistence_established: bool,
+    pub certified: bool,
     pub total_leaves: usize,
     pub total_area: String,
     pub area_conserved: bool,
@@ -359,8 +364,10 @@ pub fn generate_collar_cover_report(tree: &CollarBisectionTree) -> CollarPartiti
                     (b.bounds[1].0.to_string(), b.bounds[1].1.to_string()),
                 ],
                 area: b.area().to_string(),
-                obstruction_type: "TransverseCollarBarrier".to_string(),
-                certified: margin > BigRational::zero(),
+                obstruction_type: "ConditionalFixtureBarrierModel".to_string(),
+                conditional_margin_positive: margin > BigRational::zero(),
+                unverified_fixture_premise: true,
+                certified: false,
                 margin: margin.to_string(),
             }
         })
@@ -372,15 +379,20 @@ pub fn generate_collar_cover_report(tree: &CollarBisectionTree) -> CollarPartiti
         .unwrap_or_else(BigRational::zero);
 
     CollarPartitionCoverReport {
-        schema_version: "collar_partition_cover.v2".to_string(),
-        scope: "periodic_collar_slice_theta1_theta2".to_string(),
+        schema_version: "collar_partition_cover.v3".to_string(),
+        scope: "conditional_fixture_barrier_model_theta1_theta2".to_string(),
         authority_effect: AUTHORITY_EFFECT.to_string(),
         firewall: FIREWALL.to_string(),
+        unverified_fixture_premise: true,
+        mub_nonexistence_established: false,
+        certified: false,
         total_leaves: leaves.len(),
         total_area: total_area.to_string(),
         area_conserved: total_area == BigRational::one(),
         all_margins_positive: !certificates.is_empty()
-            && certificates.iter().all(|cert| cert.certified),
+            && certificates
+                .iter()
+                .all(|cert| cert.conditional_margin_positive),
         min_margin: min_margin.to_string(),
         certificates,
     }

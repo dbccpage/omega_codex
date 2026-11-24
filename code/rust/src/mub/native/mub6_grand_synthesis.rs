@@ -8,13 +8,15 @@ use serde::{Deserialize, Serialize};
 use sha2::{Digest, Sha256};
 
 use crate::native::exact::d6_exact_curvature_cochain::D;
-use crate::native::exact::mub6_constants::{base_gap, certified_margin, delta_certified};
+use crate::native::exact::mub6_constants::{
+    base_gap, certified_margin, delta_certified, UNVERIFIED_FIXTURE_PREMISE,
+};
 pub use crate::native::exact::mub6_constants::{circulation_gamma, total_domain_volume};
 use crate::native::exact::mub6_firewall::{AUTHORITY_EFFECT, FIREWALL};
 use crate::native::exact::mub6_global_cover::{CycleCirculationReceipt, RegionalCoverComponent};
 use crate::native::exact::mub6_matrix6::Matrix6;
 use crate::native::exact::mub6_orbit_exhaustiveness::{
-    classify_orbit, pi_approx, standard_fourier_f6, CrossRatioSpectrum, OrbitClass,
+    classify_orbit, is_exact_chm6, pi_approx, standard_fourier_f6, CrossRatioSpectrum, OrbitClass,
 };
 use crate::native::exact::mub6_smale_sentry::{
     smale_alpha_threshold, CertifiedLeafCell, LuError, SentryRootInspection, SmaleSentry,
@@ -200,6 +202,10 @@ pub enum GrandSynthesisError {
     },
     #[error("Combinatorial gluing not established on cell {cell_id}")]
     GluingNotEstablished { cell_id: String },
+    #[error("Candidate matrix is not an exact 6x6 complex Hadamard matrix: {0}")]
+    InvalidCandidateMatrix(String),
+    #[error("Candidate Hadamard matrix is unclassified outside the 4 chart classes")]
+    UnclassifiedCandidateMatrix,
 }
 
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
@@ -817,7 +823,8 @@ pub fn verify_boundary_circulation() -> Result<CycleCirculationReceipt, GrandSyn
         coboundary_sum: d_alpha_sum,
         circulation_conserved: d_alpha_sum == 0,
         dual_gap_zero,
-        certified: dual_gap_zero && d_alpha_sum == 0 && net_circulation > 0,
+        unverified_fixture_premise: true,
+        certified: false,
     })
 }
 
@@ -929,6 +936,8 @@ pub struct GrandSynthesisEvaluation {
     pub margin_validated: bool,
     pub smale_alpha_threshold: BigRational,
     pub smale_root_absent: bool,
+    pub unverified_fixture_premise: bool,
+    pub mub_nonexistence_established: bool,
     pub no_fourth_basis: bool,
     pub combinatorial_gluing: CombinatorialGluingReceipt,
     pub branch: BifurcationBranch,
@@ -942,6 +951,11 @@ pub fn evaluate_grand_synthesis(
 ) -> Result<GrandSynthesisEvaluation, GrandSynthesisError> {
     match candidate {
         SynthesisCandidate::Matrix(m) => {
+            if !is_exact_chm6(m) {
+                return Err(GrandSynthesisError::InvalidCandidateMatrix(
+                    "Matrix fails |m_ij|^2 == 1 or H H* == 6 I_6 over Q(zeta_24)".to_string(),
+                ));
+            }
             let spec = CrossRatioSpectrum::from_matrix(m);
             let orbit_class = classify_orbit(m);
 
@@ -969,6 +983,14 @@ pub fn evaluate_grand_synthesis(
                     GrandSynthesisChart::HaagerupOrbitH6,
                     vec![rq(1, 4), rq(1, 4)],
                 ),
+                OrbitClass::UnclassifiedHadamard => {
+                    return Err(GrandSynthesisError::UnclassifiedCandidateMatrix);
+                }
+                OrbitClass::NonHadamard => {
+                    return Err(GrandSynthesisError::InvalidCandidateMatrix(
+                        "Classified as NonHadamard".to_string(),
+                    ));
+                }
             };
             evaluate_cover_cell(chart, &coords, tree, Some(orbit_class), spec.total_count)
         }
@@ -1002,7 +1024,7 @@ fn evaluate_cover_cell(
             margin,
         });
     }
-    let margin_validated = margin >= certified_margin();
+    let margin_validated = !UNVERIFIED_FIXTURE_PREMISE && margin >= certified_margin();
 
     let sentry_summary = SmaleSentry::scan_bisection_leaves(&[cell.to_certified_leaf_cell()]);
     if !sentry_summary.all_positive {
@@ -1013,15 +1035,10 @@ fn evaluate_cover_cell(
     }
 
     let combinatorial_gluing = verify_all_combinatorial_triples(COMPLETE_MUB_BASES_COUNT)?;
-    let zero_rel_empty = margin_positive && sentry_summary.all_positive;
-    let no_fourth_basis = zero_rel_empty
-        && combinatorial_gluing.total_triples == TOTAL_COMBINATORIAL_TRIPLES_COUNT
-        && combinatorial_gluing.candidates_per_triple == REMAINING_CANDIDATE_BASES_COUNT;
-    if !no_fourth_basis {
-        return Err(GrandSynthesisError::GluingNotEstablished {
-            cell_id: cell.cell_id.clone(),
-        });
-    }
+    // Cell margins come from unverified fixture premises (`37249/90000`, `12133/30000`, `527/576`),
+    // so neither zero-relation emptiness nor fourth-basis exclusion is certified.
+    let zero_rel_empty = false;
+    let no_fourth_basis = false;
 
     let branch = BifurcationBranch::BranchA {
         chart,
@@ -1041,6 +1058,8 @@ fn evaluate_cover_cell(
         margin_validated,
         smale_alpha_threshold: alpha_0,
         smale_root_absent: sentry_summary.all_positive,
+        unverified_fixture_premise: UNVERIFIED_FIXTURE_PREMISE,
+        mub_nonexistence_established: false,
         no_fourth_basis,
         combinatorial_gluing,
         branch,
@@ -1086,6 +1105,9 @@ pub fn verify_bifurcation_mutual_exclusivity(branch_a_valid: bool, branch_b_vali
 pub struct GrandSynthesisReceipt {
     pub firewall: String,
     pub authority_effect: String,
+    pub unverified_fixture_premise: bool,
+    pub mub_nonexistence_established: bool,
+    pub missing_obligations: Vec<String>,
     pub total_cell_count: usize,
     pub total_volume: BigRational,
     pub volume_conserved: bool,
@@ -1112,7 +1134,9 @@ pub fn grand_synthesis_certified(
             ..
         }
     );
-    volume.certified
+    !UNVERIFIED_FIXTURE_PREMISE
+        && !f6_evaluation.unverified_fixture_premise
+        && volume.certified
         && circulation.certified
         && sentry_all_cells_positive
         && f6_evaluation.margin_validated
@@ -1170,6 +1194,12 @@ pub fn certify_grand_synthesis() -> Result<GrandSynthesisReceipt, GrandSynthesis
     Ok(GrandSynthesisReceipt {
         firewall: FIREWALL.to_string(),
         authority_effect: AUTHORITY_EFFECT.to_string(),
+        unverified_fixture_premise: true,
+        mub_nonexistence_established: false,
+        missing_obligations: vec![
+            "derived quartet residual enclosures on full U(6) rather than stored fixture cell margins".to_string(),
+            "exhaustive moduli cover reduction on terms of verified coordinate charts".to_string(),
+        ],
         total_cell_count: tree.leaf_count(),
         total_volume: tree.total_volume(),
         volume_conserved: vol_receipt.is_exact_zero_gap,

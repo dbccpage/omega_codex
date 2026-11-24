@@ -109,6 +109,26 @@
         "target_verdict": false
       }
     ],
+    "malformed_code_budget_boundary": {
+      "budget_eq_decode_cost": {
+        "diag_completed": false,
+        "diag_steps": 1,
+        "diag_verdict": false,
+        "timed_out_interpreter": true
+      },
+      "budget_eq_decode_cost_plus_one": {
+        "diag_completed": true,
+        "diag_steps": 2,
+        "diag_verdict": false,
+        "timed_out_interpreter": false
+      },
+      "empty_code_zero_budget": {
+        "diag_completed": false,
+        "diag_steps": 0,
+        "diag_verdict": false,
+        "timed_out_interpreter": true
+      }
+    },
     "sim_step_multiplier": 4,
     "within_t_machines_separated": 6,
     "within_t_machines_total": 6

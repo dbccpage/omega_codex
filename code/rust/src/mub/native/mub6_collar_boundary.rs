@@ -932,6 +932,9 @@ pub struct CollarBoundaryReceipt {
     pub schema_version: String,
     pub firewall: String,
     pub authority_effect: String,
+    pub unverified_fixture_premise: bool,
+    pub mub_nonexistence_established: bool,
+    pub arithmetic_consistency_checked: bool,
     pub base_gap: String,
     pub lipschitz_bound: String,
     pub mesh_step: String,
@@ -1009,12 +1012,16 @@ pub fn certify_collar_boundary_overlap(
 
     let (min_phi1, all_pos, all_dual_zero, all_coboundary_zero) = summarize_cycle_certs(&certs);
     let partition_ok = partition.boundary_gap_empty && partition.all_margins_positive;
-    let verified = partition_ok && all_pos && all_dual_zero && all_coboundary_zero;
+    let arithmetic_consistency_checked =
+        partition_ok && all_pos && all_dual_zero && all_coboundary_zero;
 
     Ok(CollarBoundaryReceipt {
-        schema_version: "omega.mub.target-a8-collar-boundary.v1".to_string(),
+        schema_version: "omega.mub.target-a8-collar-boundary.v2".to_string(),
         firewall: FIREWALL.to_string(),
         authority_effect: AUTHORITY_EFFECT.to_string(),
+        unverified_fixture_premise: true,
+        mub_nonexistence_established: false,
+        arithmetic_consistency_checked,
         base_gap: base_gap().to_string(),
         lipschitz_bound: lipschitz_bound().to_string(),
         mesh_step: delta_certified().to_string(),
@@ -1022,7 +1029,7 @@ pub fn certify_collar_boundary_overlap(
         karlsson_volume_margin: karlsson_volume_margin().to_string(),
         interface_margin: interface_margin().to_string(),
         boundary_depth: delta_certified().to_string(),
-        overlap_region_certified: partition.overlap_box_count > 0 && partition.all_margins_positive,
+        overlap_region_certified: false,
         boundary_gap_empty: partition.boundary_gap_empty,
         num_interface_boxes: partition.boxes.len(),
         total_interface_volume: partition.total_volume.to_string(),
@@ -1031,6 +1038,6 @@ pub fn certify_collar_boundary_overlap(
         min_cycle_phi1: min_phi1,
         coboundary_sum_zero: all_coboundary_zero,
         dual_gap_zero: all_dual_zero,
-        verified,
+        verified: false,
     })
 }

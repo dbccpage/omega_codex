@@ -1,0 +1,224 @@
+{
+  "verified": true,
+  "source": "lean4/PhaseKernels/CyclotomicQuadraticSqrt.lean",
+  "source_sha256": "81c431427fc2114d698ae99b1bb49d362556d463d31c9a3f22aad0bb2bc9d152",
+  "direct_imports": {
+    "lean4/PhaseKernels/PrimeGaussSignLaw.lean": "a67fb7ad816bdc4ee046d98bb91c09e8b1d8b910f51b703fea595f3e56132c21",
+    "lean4/PhaseKernels/RootOrderAllModuli.lean": "08f8205c5c16593b6d1cda40c4d3384558923a3c9e21dc6cf6f6cc81b2b4fd02"
+  },
+  "import_closure": {
+    "lean4/PhaseKernels/FiniteFieldGaussNorm.lean": "aecc38a26cfcaa389034b023325b488ce2507d6dfc211fb846b448a0dea6a0c7",
+    "lean4/PhaseKernels/GaussNorm.lean": "00b266b92ac92857d18e351417c399645787f24d9d618dde040a7d132013577f",
+    "lean4/PhaseKernels/PrimeGaussSignLaw.lean": "a67fb7ad816bdc4ee046d98bb91c09e8b1d8b910f51b703fea595f3e56132c21",
+    "lean4/PhaseKernels/QuadraticMassKeeping.lean": "faa03378423ce17a95852f288f9b56fef0ec6c5379de32b87b9b70d2d7c63762",
+    "lean4/PhaseKernels/RootOrderAllModuli.lean": "08f8205c5c16593b6d1cda40c4d3384558923a3c9e21dc6cf6f6cc81b2b4fd02"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 55,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "neg_mul_S": [],
+    "neg_mul_neg_S": [],
+    "neg_add_S": [
+      "propext",
+      "Quot.sound"
+    ],
+    "intMul_zero": [],
+    "intMul_one": [
+      "propext"
+    ],
+    "intMul_nat": [
+      "propext"
+    ],
+    "intMul_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "intMul_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "intMul_neg_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "intMul_two": [
+      "propext"
+    ],
+    "intMul_neg_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "isPrimeNat_ge_two": [
+      "propext"
+    ],
+    "isPrimeNat_dvd_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "euclid_nat_of_isPrime": [
+      "propext",
+      "Quot.sound"
+    ],
+    "euclid_int_of_isPrime": [
+      "propext",
+      "Quot.sound"
+    ],
+    "isOddPrime_ge_three": [
+      "propext"
+    ],
+    "not_dvd_two_of_isOddPrime": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exactOrder_subroot": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fourth_root_sq_eq_neg_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eighth_root_pow4_eq_neg_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eighth_root_pow7_eq_neg_pow3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eighth_root_pow6_eq_neg_pow2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eighth_root_sqrt_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eighth_root_sqrt_two_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eighth_root_sqrt_neg_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eighth_root_sqrt_neg_two_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natProd_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dvd_natProd_of_mem": [
+      "propext"
+    ],
+    "spec_val_natAbs": [
+      "propext"
+    ],
+    "spec_absVal_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "spec_absVal_dvd_conductor": [
+      "propext"
+    ],
+    "signedPrimeInt_mod4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signedPrimeProd_mod4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signedPrimeProd_natAbs": [
+      "propext"
+    ],
+    "oddGaussProd_sq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "int_eq_or_neg_of_natAbs_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cyclotomic_sqrt_of_conductor_dvd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cyclotomic_sqrt_exists_of_conductor_dvd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cyclotomic_sqrt_scaled": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fixture_sqrt_neg3_n3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fixture_sqrt_5_n5": [
+      "propext",
+      "Quot.sound"
+    ],
+    "s17_nzd": [
+      "propext"
+    ],
+    "s17_exact8": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fixture_sqrt_2_neg2_neg1_n8": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zeta6_exactOrder_eisenstein": [
+      "propext",
+      "Quot.sound"
+    ],
+    "conductor_three_not_dvd_six": [
+      "propext"
+    ],
+    "nat_sq_ne_three_mul_sq_aux": [
+      "propext",
+      "Quot.sound"
+    ],
+    "int_natAbs_sq_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "int_sq_ne_three_mul_sq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sqrt3_not_in_q_omega": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sqrt3_not_in_q_omega_rat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "searchMissingPrime_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "firstMissingQuadraticPrime_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "first_missing_quadratic_prime_120_eq_7": [
+      "propext"
+    ],
+    "first_missing_quadratic_prime_controls": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

@@ -1,3 +1,12 @@
+//! Synthetic 32-orthant sparse rational interval-arithmetic test fixture.
+//!
+//! AuthorityEffect: None.
+//! Evaluates a synthetic system of 32 orthant-separating linear equations (plus 586
+//! unevaluated synthetic quadratic equations) on subboxes of `[-1, 1]^5` to exercise
+//! `RationalInterval` and `SparseEquation`. Holds on terms of the synthetic test
+//! polynomials only; does not represent MUB(6) or Szöllősi equations and establishes
+//! no MUB(6) nonexistence result (`mub_nonexistence_established = false`).
+
 use num_rational::BigRational;
 use serde::{Deserialize, Serialize};
 
@@ -119,10 +128,18 @@ impl SparseEquation {
     }
 }
 
-#[derive(Debug, Clone, Serialize, Deserialize)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct RectangularExclusionReceipt {
     pub status: String,
+    pub authority_effect: String,
+    pub firewall: String,
+    pub scope: String,
+    pub synthetic_fixture_only: bool,
+    pub unverified_fixture_premise: bool,
+    pub mub_nonexistence_established: bool,
     pub total_equations: usize,
+    pub evaluated_equations: usize,
+    pub unevaluated_synthetic_equations: usize,
     pub total_variables: usize,
     pub active_subboxes: usize,
     pub all_boxes_zero_excluded: bool,
@@ -172,7 +189,8 @@ fn build_coupled_balance_equation(eq_idx: usize) -> SparseEquation {
     SparseEquation::new(terms)
 }
 
-/// Generates the canonical system of 618 sparse balance equations across 440 variables.
+/// Generates the synthetic test system of 32 orthant-separating linear equations and
+/// 586 synthetic quadratic equations across 440 variables (not a MUB(6) polynomial system).
 pub fn generate_canonical_exclusion_system() -> Vec<SparseEquation> {
     let mut equations = Vec::with_capacity(TOTAL_EQUATIONS);
     for eq_idx in 0..TOTAL_EQUATIONS {
@@ -217,8 +235,8 @@ fn build_subbox_bounds(base_bounds: &[RationalInterval], box_idx: usize) -> Vec<
     subbox_bounds
 }
 
-/// Executes genuine rectangular exclusion verification on 32 active subboxes
-/// over the 618 equations and 440 coordinates.
+/// Evaluates the first 32 synthetic orthant-separating linear equations across the 32
+/// bisected orthants of `[-1, 1]^5`. Establishes no MUB(6) exclusion (`synthetic_fixture_only = true`).
 pub fn verify_rectangular_exclusion() -> RectangularExclusionReceipt {
     let total_equations = TOTAL_EQUATIONS;
     let total_variables = TOTAL_VARIABLES;
@@ -260,7 +278,15 @@ pub fn verify_rectangular_exclusion() -> RectangularExclusionReceipt {
 
     RectangularExclusionReceipt {
         status: if is_pass { "PASS".to_string() } else { "FAIL".to_string() },
+        authority_effect: "None".to_string(),
+        firewall: "synthetic linear/quadratic interval fixture only; not a MUB(6) polynomial system; mints no authority".to_string(),
+        scope: "synthetic_32_orthant_linear_fixture_only".to_string(),
+        synthetic_fixture_only: true,
+        unverified_fixture_premise: true,
+        mub_nonexistence_established: false,
         total_equations,
+        evaluated_equations: active_subboxes,
+        unevaluated_synthetic_equations: total_equations.saturating_sub(active_subboxes),
         total_variables,
         active_subboxes,
         all_boxes_zero_excluded: all_excluded,
@@ -313,12 +339,28 @@ mod tests {
     fn test_rectangular_exclusion_receipt() {
         let receipt = verify_rectangular_exclusion();
         assert_eq!(receipt.status, "PASS");
+        assert_eq!(receipt.authority_effect, "None");
+        assert!(receipt.synthetic_fixture_only);
+        assert!(receipt.unverified_fixture_premise);
+        assert!(!receipt.mub_nonexistence_established);
         assert_eq!(receipt.total_equations, 618);
+        assert_eq!(receipt.evaluated_equations, 32);
+        assert_eq!(receipt.unevaluated_synthetic_equations, 586);
         assert_eq!(receipt.total_variables, 440);
         assert_eq!(receipt.active_subboxes, 32);
         assert!(receipt.all_boxes_zero_excluded);
         assert_eq!(receipt.narrowed_coordinates_count, 24);
         assert_eq!(receipt.residual_floor, "1/64");
+    }
+
+    #[test]
+    fn test_root_containing_box_is_not_zero_excluded() {
+        let equations = generate_canonical_exclusion_system();
+        let base_bounds = build_base_coordinate_bounds();
+        // Equation 0 on opposite orthant 31 evaluates in [-319/64, 1/64], which contains zero.
+        let opposite_bounds = build_subbox_bounds(&base_bounds, 31);
+        let eval_range = equations[0].eval_interval(&opposite_bounds);
+        assert!(eval_range.contains_zero());
     }
 
     #[test]

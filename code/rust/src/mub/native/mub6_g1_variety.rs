@@ -3,14 +3,16 @@ use num_rational::BigRational;
 use num_traits::{One, Signed, Zero};
 use serde::{Deserialize, Serialize};
 use sha2::{Digest, Sha256};
-use std::path::PathBuf;
 
-use crate::native::exact::d6_exact_curvature_cochain::D;
+use crate::native::exact::d6_exact_curvature_cochain::{cmp_exact_real, D};
+use crate::native::exact::mub6_cyclotomic_enclosure::{cyc24_real_imag_enclosure, SqrtBox};
 use crate::native::exact::mub6_haagerup::haagerup_h6_matrix;
 use crate::native::exact::mub6_matrix6::{matrix_adjoint, Matrix6};
 use crate::native::exact::mub6_orbit_exhaustiveness::standard_fourier_f6;
 use crate::native::exact::mub6_tao_chart::tao_s6_matrix;
+use crate::native::exact::mub6_zerorel_variety::enclose_real_cyc24_nonzero_separated;
 use crate::native::exact::szollosi_triad_solver::szollosi_dephased_b6;
+use engine_kernel::interval::Interval;
 use engine_number_theory::cyclotomic::Cyc24;
 use engine_number_theory::rational::ri;
 use engine_number_theory::rational::rq;
@@ -349,10 +351,18 @@ pub struct CirculationResult {
     pub triad: String,
     pub circulation_phi1: BigRational,
     pub threshold_gamma: BigRational,
+    pub fixture_inequality_holds: bool,
+    pub fixture_duality_gap_zero_flag: bool,
     pub is_obstructed: bool,
     pub duality_gap_zero: bool,
+    pub unverified_fixture_premise: bool,
+    pub mub_nonexistence_established: bool,
 }
 
+/// Evaluates stored historical circulation fixture literals (`mub6_g1_variety.json`)
+/// for diagnostic custody only. Because these rationals are fixture values rather than
+/// derived cochain or dual-LP bounds, `is_obstructed` and `duality_gap_zero` are
+/// quarantined to `false` (`unverified_fixture_premise = true`).
 pub fn verify_cross_orbit_triad_circulation(triad: CrossOrbitTriad) -> CirculationResult {
     let gamma = fixtures().rational("circulation_gamma");
     let phi1 = fixtures().rational(match triad {
@@ -361,13 +371,18 @@ pub fn verify_cross_orbit_triad_circulation(triad: CrossOrbitTriad) -> Circulati
         CrossOrbitTriad::SzollosiSzollosi => "circulation_phi1_szollosi_szollosi",
         CrossOrbitTriad::HaagerupTao => "circulation_phi1_haagerup_tao",
     });
-    let is_obstructed = phi1 >= gamma;
+    let fixture_duality_gap_zero_flag = fixtures().flag("circulation_duality_gap_zero");
+    let fixture_inequality_holds = phi1 >= gamma;
     CirculationResult {
         triad: format!("{triad:?}"),
         circulation_phi1: phi1,
         threshold_gamma: gamma,
-        is_obstructed,
-        duality_gap_zero: fixtures().flag("circulation_duality_gap_zero"),
+        fixture_inequality_holds,
+        fixture_duality_gap_zero_flag,
+        is_obstructed: false,
+        duality_gap_zero: false,
+        unverified_fixture_premise: true,
+        mub_nonexistence_established: false,
     }
 }
 
@@ -461,45 +476,98 @@ pub struct MatolcsiSingleMatrixReport {
     pub satisfies_conjecture2: bool,
     pub max_g1_mod_sq_rat: String,
     pub max_g2_prod_mod_sq_rat: String,
+    pub max_g1_mod_sq_enclosure: Interval,
+    pub max_g2_prod_mod_sq_enclosure: Interval,
 }
 
-fn evaluate_gamma1_stats(h: &Matrix6) -> (usize, BigRational) {
+fn enclose_nonneg_cyc24(z: &Cyc24) -> Interval {
+    match enclose_real_cyc24_nonzero_separated(z, &rq(1, 1_000_000_000_000)) {
+        Ok(iv) => iv,
+        Err(_) => cyc24_real_imag_enclosure(z, &SqrtBox::standard()).0,
+    }
+}
+
+fn try_evaluate_gamma1_stats(h: &Matrix6) -> Result<(usize, Interval), String> {
     let gamma1_all = canonical_gamma1_permutations();
     let mut g1_zeros = 0usize;
-    let mut max_g1 = BigRational::zero();
+    let mut max_g1_cyc = Cyc24::zero();
     for g1 in &gamma1_all {
-        let rat = evaluate_matolcsi_gh_sq(h, g1).a[0].clone();
-        if rat.is_zero() {
+        let gh_sq = evaluate_matolcsi_gh_sq(h, g1);
+        if gh_sq.is_zero() {
             g1_zeros += 1;
         }
-        if rat > max_g1 {
-            max_g1 = rat;
+        if cmp_exact_real(&gh_sq, &max_g1_cyc) == std::cmp::Ordering::Greater {
+            max_g1_cyc = gh_sq;
         }
     }
-    (g1_zeros, max_g1)
+    let iv = enclose_real_cyc24_nonzero_separated(&max_g1_cyc, &rq(1, 1_000_000_000_000))?;
+    Ok((g1_zeros, iv))
 }
 
-fn evaluate_gamma2_stats(h: &Matrix6, h_star: &Matrix6) -> (usize, usize, BigRational) {
+fn evaluate_gamma1_stats(h: &Matrix6) -> (usize, Interval) {
+    let gamma1_all = canonical_gamma1_permutations();
+    let mut g1_zeros = 0usize;
+    let mut max_g1_cyc = Cyc24::zero();
+    for g1 in &gamma1_all {
+        let gh_sq = evaluate_matolcsi_gh_sq(h, g1);
+        if gh_sq.is_zero() {
+            g1_zeros += 1;
+        }
+        if cmp_exact_real(&gh_sq, &max_g1_cyc) == std::cmp::Ordering::Greater {
+            max_g1_cyc = gh_sq;
+        }
+    }
+    (g1_zeros, enclose_nonneg_cyc24(&max_g1_cyc))
+}
+
+fn try_evaluate_gamma2_stats(
+    h: &Matrix6,
+    h_star: &Matrix6,
+) -> Result<(usize, usize, Interval), String> {
     let gamma2_all = canonical_gamma2_permutations();
     let mut g2_zeros = 0usize;
     let mut g2_prod_zeros = 0usize;
-    let mut max_g2_prod = BigRational::zero();
+    let mut max_prod_cyc = Cyc24::zero();
     for g2 in &gamma2_all {
-        let rat_h = evaluate_matolcsi_gh_sq(h, g2).a[0].clone();
-        let rat_hstar = evaluate_matolcsi_gh_sq(h_star, g2).a[0].clone();
-        let prod_rat = &rat_h * &rat_hstar;
+        let gh_sq = evaluate_matolcsi_gh_sq(h, g2);
+        let ghstar_sq = evaluate_matolcsi_gh_sq(h_star, g2);
+        let prod_cyc = gh_sq.mul(&ghstar_sq);
 
-        if rat_h.is_zero() {
+        if gh_sq.is_zero() {
             g2_zeros += 1;
         }
-        if prod_rat.is_zero() {
+        if prod_cyc.is_zero() {
             g2_prod_zeros += 1;
         }
-        if prod_rat > max_g2_prod {
-            max_g2_prod = prod_rat;
+        if cmp_exact_real(&prod_cyc, &max_prod_cyc) == std::cmp::Ordering::Greater {
+            max_prod_cyc = prod_cyc;
         }
     }
-    (g2_zeros, g2_prod_zeros, max_g2_prod)
+    let iv = enclose_real_cyc24_nonzero_separated(&max_prod_cyc, &rq(1, 1_000_000_000_000))?;
+    Ok((g2_zeros, g2_prod_zeros, iv))
+}
+
+fn evaluate_gamma2_stats(h: &Matrix6, h_star: &Matrix6) -> (usize, usize, Interval) {
+    let gamma2_all = canonical_gamma2_permutations();
+    let mut g2_zeros = 0usize;
+    let mut g2_prod_zeros = 0usize;
+    let mut max_prod_cyc = Cyc24::zero();
+    for g2 in &gamma2_all {
+        let gh_sq = evaluate_matolcsi_gh_sq(h, g2);
+        let ghstar_sq = evaluate_matolcsi_gh_sq(h_star, g2);
+        let prod_cyc = gh_sq.mul(&ghstar_sq);
+
+        if gh_sq.is_zero() {
+            g2_zeros += 1;
+        }
+        if prod_cyc.is_zero() {
+            g2_prod_zeros += 1;
+        }
+        if cmp_exact_real(&prod_cyc, &max_prod_cyc) == std::cmp::Ordering::Greater {
+            max_prod_cyc = prod_cyc;
+        }
+    }
+    (g2_zeros, g2_prod_zeros, enclose_nonneg_cyc24(&max_prod_cyc))
 }
 
 fn has_unit_entries(h: &Matrix6) -> bool {
@@ -537,17 +605,48 @@ fn row_inner_product_with_adj(h: &Matrix6, h_star: &Matrix6, j: usize, k: usize)
     acc
 }
 
+pub fn try_evaluate_matolcsi_conjecture2_matrix(
+    matrix_name: &str,
+    h: &Matrix6,
+) -> Result<MatolcsiSingleMatrixReport, String> {
+    let h_star = matrix_adjoint(h);
+    let (g1_zeros, max_g1_iv) = try_evaluate_gamma1_stats(h)?;
+    let (g2_zeros, g2_prod_zeros, max_g2_prod_iv) = try_evaluate_gamma2_stats(h, &h_star)?;
+    let is_chm = has_unit_entries(h) && has_orthogonal_rows_with_adjoint(h, &h_star);
+    let satisfies =
+        g1_zeros == NUM_GAMMA_PERMUTATIONS_20 && g2_prod_zeros == NUM_GAMMA_PERMUTATIONS_20;
+    let max_g1 = max_g1_iv.hi();
+    let max_g2_prod = max_g2_prod_iv.hi();
+
+    Ok(MatolcsiSingleMatrixReport {
+        matrix_name: matrix_name.to_string(),
+        is_chm,
+        gamma1_zero_count: g1_zeros,
+        gamma1_total: NUM_GAMMA_PERMUTATIONS_20,
+        gamma2_zero_count: g2_zeros,
+        gamma2_prod_zero_count: g2_prod_zeros,
+        gamma2_total: NUM_GAMMA_PERMUTATIONS_20,
+        satisfies_conjecture2: satisfies,
+        max_g1_mod_sq_rat: format!("{}/{}", max_g1.numer(), max_g1.denom()),
+        max_g2_prod_mod_sq_rat: format!("{}/{}", max_g2_prod.numer(), max_g2_prod.denom()),
+        max_g1_mod_sq_enclosure: max_g1_iv,
+        max_g2_prod_mod_sq_enclosure: max_g2_prod_iv,
+    })
+}
+
 pub fn evaluate_matolcsi_conjecture2_matrix(
     matrix_name: &str,
     h: &Matrix6,
 ) -> MatolcsiSingleMatrixReport {
     let h_star = matrix_adjoint(h);
-    let (g1_zeros, max_g1) = evaluate_gamma1_stats(h);
-    let (g2_zeros, g2_prod_zeros, max_g2_prod) = evaluate_gamma2_stats(h, &h_star);
+    let (g1_zeros, max_g1_iv) = evaluate_gamma1_stats(h);
+    let (g2_zeros, g2_prod_zeros, max_g2_prod_iv) = evaluate_gamma2_stats(h, &h_star);
     let is_chm = has_unit_entries(h) && has_orthogonal_rows_with_adjoint(h, &h_star);
 
     let satisfies =
         g1_zeros == NUM_GAMMA_PERMUTATIONS_20 && g2_prod_zeros == NUM_GAMMA_PERMUTATIONS_20;
+    let max_g1 = max_g1_iv.hi();
+    let max_g2_prod = max_g2_prod_iv.hi();
 
     MatolcsiSingleMatrixReport {
         matrix_name: matrix_name.to_string(),
@@ -560,6 +659,8 @@ pub fn evaluate_matolcsi_conjecture2_matrix(
         satisfies_conjecture2: satisfies,
         max_g1_mod_sq_rat: format!("{}/{}", max_g1.numer(), max_g1.denom()),
         max_g2_prod_mod_sq_rat: format!("{}/{}", max_g2_prod.numer(), max_g2_prod.denom()),
+        max_g1_mod_sq_enclosure: max_g1_iv,
+        max_g2_prod_mod_sq_enclosure: max_g2_prod_iv,
     }
 }
 
@@ -570,6 +671,8 @@ pub struct MatolcsiG1CertificationReceipt {
     pub firewall_line: String,
     pub discipline: String,
     pub target: String,
+    pub unverified_fixture_premise: bool,
+    pub mub_nonexistence_established: bool,
     pub ideal_55_poly_status: String,
     pub ideal_membership_verdict: String,
     pub tao_s6_obstruction_witness: MatolcsiSingleMatrixReport,
@@ -659,6 +762,8 @@ pub fn certify_matolcsi_conjecture2_g1() -> Result<MatolcsiG1CertificationReceip
             "100% exact rational arithmetic over Cyc24 / BigRational. Zero float permitted."
                 .to_string(),
         target: "TARGET_G1_MATOLCSI_CONJECTURE2".to_string(),
+        unverified_fixture_premise: true,
+        mub_nonexistence_established: false,
         ideal_55_poly_status: fixtures().text("g1_ideal_55_poly_status"),
         ideal_membership_verdict: fixtures().text("g1_ideal_membership_verdict"),
         tao_s6_obstruction_witness: rep_tao,
@@ -670,13 +775,6 @@ pub fn certify_matolcsi_conjecture2_g1() -> Result<MatolcsiG1CertificationReceip
         mathematical_synthesis: synthesis,
         sha256_digest,
     };
-
-    let manifest_dir = PathBuf::from(env!("CARGO_MANIFEST_DIR"));
-    let artifact_path = manifest_dir
-        .join("../../../omega_engine_atlas/coda_atlas/F004_papers/010_mub6/artifacts/mub_target_g1_matolcsi_conjecture2_receipt.json");
-    if let Ok(json_str) = serde_json::to_string_pretty(&receipt) {
-        let _ = std::fs::write(&artifact_path, json_str);
-    }
 
     Ok(receipt)
 }
@@ -767,10 +865,17 @@ mod tests {
     #[test]
     fn test_cross_orbit_triad_circulation() {
         let r1 = verify_cross_orbit_triad_circulation(CrossOrbitTriad::TaoSzollosi);
-        assert!(r1.is_obstructed);
+        assert!(r1.fixture_inequality_holds);
+        assert!(r1.unverified_fixture_premise);
+        assert!(!r1.mub_nonexistence_established);
+        assert!(!r1.is_obstructed);
+        assert!(!r1.duality_gap_zero);
         assert!(r1.circulation_phi1 >= r1.threshold_gamma);
         let r2 = verify_cross_orbit_triad_circulation(CrossOrbitTriad::TaoTao);
-        assert!(r2.is_obstructed);
+        assert!(r2.fixture_inequality_holds);
+        assert!(r2.unverified_fixture_premise);
+        assert!(!r2.mub_nonexistence_established);
+        assert!(!r2.is_obstructed);
     }
 
     #[test]
@@ -845,9 +950,25 @@ mod tests {
             "REFUSED_NON_MEMBERSHIP_TAO_WITNESS"
         );
         assert_eq!(receipt.tao_s6_obstruction_witness.max_g1_mod_sq_rat, "9/1");
+        assert!(receipt.unverified_fixture_premise);
+        assert!(!receipt.mub_nonexistence_established);
         assert!(receipt.fourier_f6_report.satisfies_conjecture2);
         assert!(receipt.szollosi_b6_report.satisfies_conjecture2);
         assert!(receipt.haagerup_h6_report.satisfies_conjecture2);
         assert!(receipt.dita_all_satisfy_conjecture2);
+    }
+
+    #[test]
+    fn test_matolcsi_conjecture2_encloses_irrational_unimodular_norms() {
+        let h_uni: Matrix6 = std::array::from_fn(|j| {
+            std::array::from_fn(|k| Cyc24::zeta24((j * k) as i32))
+        });
+        let rep = evaluate_matolcsi_conjecture2_matrix("H_uni", &h_uni);
+        // True max |G_H(gamma_1)|^2 = 8 + 3*sqrt(2) + 4*sqrt(3) + 5*sqrt(6) > 29 (not 8).
+        assert!(*rep.max_g1_mod_sq_enclosure.lo() > ri(29));
+        // True max |G_H(gamma_2)|^2 * |G_H*(gamma_2)|^2 = (2 + sqrt(2))^2 = 6 + 4*sqrt(2) > 11 (not 4).
+        assert!(*rep.max_g2_prod_mod_sq_enclosure.lo() > ri(11));
+        assert_ne!(rep.max_g1_mod_sq_rat, "8/1");
+        assert_ne!(rep.max_g2_prod_mod_sq_rat, "4/1");
     }
 }

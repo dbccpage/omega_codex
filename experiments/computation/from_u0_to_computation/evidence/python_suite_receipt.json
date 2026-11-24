@@ -25,7 +25,7 @@
     "modules": {
       "ca_shortcut_and_hierarchy": {
         "replay_identical": true,
-        "sha256": "d10304aeca0b644101a353834d528ab4529a836551b198bee9d9a04c29ed648c"
+        "sha256": "e6286af2fbd732fb1cc32f12ef3fc4f25cd1f3c6b13453d59fb9b021fa2249ba"
       },
       "dag_computation_census": {
         "replay_identical": true,
@@ -76,6 +76,10 @@
         "status": "pass"
       },
       {
+        "id": "TestClaimHygieneAndTerms.test_source_manifests_byte_identical",
+        "status": "pass"
+      },
+      {
         "id": "TestDoubleRunReplayDeterminism.test_all_six_workers_double_run_byte_identical",
         "status": "pass"
       },
@@ -120,6 +124,6 @@
         "status": "pass"
       }
     ],
-    "tests_run": 13
+    "tests_run": 14
   }
 }

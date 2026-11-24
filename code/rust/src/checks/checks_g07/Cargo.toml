@@ -28,6 +28,9 @@ num-traits = "0.2"
 num-integer = "0.1"
 omega_codex_kernels = { path = "../../core/omega_codex_kernels" }
 
+[dev-dependencies]
+engine_number_theory = { path = "../../number_theory" }
+
 [[bin]]
 name = "check_probe_acquisition_census"
 path = "src/bin/check_probe_acquisition_census.rs"
@@ -571,4 +574,14 @@ required-features = ["grp_c"]
 [[test]]
 name = "test_prime_gauss_sign_law"
 path = "tests/test_prime_gauss_sign_law.rs"
+required-features = ["grp_c"]
+
+[[test]]
+name = "test_trace_character_gauss"
+path = "tests/test_trace_character_gauss.rs"
+required-features = ["grp_c"]
+
+[[test]]
+name = "test_cyclotomic_sqrt_conductor"
+path = "tests/test_cyclotomic_sqrt_conductor.rs"
 required-features = ["grp_c"]

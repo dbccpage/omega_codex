@@ -6,10 +6,11 @@ use std::collections::BTreeMap;
 
 use crate::native::exact::d6_exact_curvature_cochain::D;
 use crate::native::exact::mub6_firewall::{AUTHORITY_EFFECT, FIREWALL};
-use crate::native::exact::mub6_matrix6::{matrix_zero, Matrix6};
+use crate::native::exact::mub6_matrix6::{matrix_adjoint, matrix_zero, Matrix6};
 pub use crate::native::exact::mub6_matrix6::{
     enumerate_225_submatrices, root24_exponent, Submatrix2Index, NUM_SUBMATRICES_225,
 };
+use crate::native::exact::mub6_normalized_triples::is_unscaled_hadamard;
 use engine_number_theory::cyclotomic::Cyc24;
 use engine_number_theory::rational::ri;
 use engine_number_theory::rational::rq;
@@ -35,6 +36,9 @@ pub fn circ3(c0: &Cyc24, c1: &Cyc24, c2: &Cyc24) -> [[Cyc24; 3]; 3] {
 pub fn cross_ratio_at(m: &Matrix6, idx: &Submatrix2Index) -> Cyc24 {
     let num = m[idx.r0][idx.c0].mul(&m[idx.r1][idx.c1]);
     let den = m[idx.r0][idx.c1].mul(&m[idx.r1][idx.c0]);
+    if den.is_zero() {
+        return Cyc24::zero();
+    }
     num.mul(&den.inv())
 }
 
@@ -236,6 +240,46 @@ pub enum OrbitClass {
     Szollosi { theta_approx: BigRational },
     Tao,
     Haagerup,
+    UnclassifiedHadamard,
+    NonHadamard,
+}
+
+pub fn is_exact_chm6(m: &Matrix6) -> bool {
+    is_unscaled_hadamard(m) && is_unscaled_hadamard(&matrix_adjoint(m))
+}
+
+pub fn is_two_circulant_deltoid_chm(m: &Matrix6) -> bool {
+    if !is_exact_chm6(m) {
+        return false;
+    }
+    let a = &m[0][0];
+    let b = &m[0][1];
+    let c = &m[0][2];
+    let d = &m[0][3];
+    let e = &m[0][4];
+    let f = &m[0][5];
+    let a_blk = circ3(a, b, c);
+    let b_blk = circ3(d, e, f);
+    for i in 0..3 {
+        for j in 0..3 {
+            if m[i][j] != a_blk[i][j]
+                || m[i][j + 3] != b_blk[i][j]
+                || m[i + 3][j] != b_blk[j][i].conj()
+                || m[i + 3][j + 3] != a_blk[j][i].conj().neg()
+            {
+                return false;
+            }
+        }
+    }
+    let z1 = a
+        .mul(&c.conj())
+        .add(&b.mul(&a.conj()))
+        .add(&c.mul(&b.conj()));
+    let z2 = d
+        .mul(&f.conj())
+        .add(&e.mul(&d.conj()))
+        .add(&f.mul(&e.conj()));
+    z1.add(&z2).is_zero()
 }
 
 pub fn extract_szollosi_theta_approx(m: &Matrix6) -> BigRational {
@@ -260,6 +304,10 @@ pub fn extract_szollosi_theta_approx(m: &Matrix6) -> BigRational {
 }
 
 pub fn classify_orbit(m: &Matrix6) -> OrbitClass {
+    if !is_exact_chm6(m) {
+        return OrbitClass::NonHadamard;
+    }
+
     let spec = CrossRatioSpectrum::from_matrix(m);
 
     if spec.haagerup_imaginary_spectrum_test() {
@@ -274,8 +322,12 @@ pub fn classify_orbit(m: &Matrix6) -> OrbitClass {
         return OrbitClass::Fourier;
     }
 
-    let theta_approx = extract_szollosi_theta_approx(m);
-    OrbitClass::Szollosi { theta_approx }
+    if is_two_circulant_deltoid_chm(m) {
+        let theta_approx = extract_szollosi_theta_approx(m);
+        return OrbitClass::Szollosi { theta_approx };
+    }
+
+    OrbitClass::UnclassifiedHadamard
 }
 
 #[derive(Clone, Debug)]
@@ -302,12 +354,17 @@ pub struct CatalogExhaustivenessReport {
     pub schema_version: String,
     pub firewall: String,
     pub authority_effect: String,
+    pub unverified_fixture_premise: bool,
+    pub mub_nonexistence_established: bool,
     pub total_candidates_tested: usize,
     pub fourier_count: usize,
     pub tao_count: usize,
     pub haagerup_count: usize,
     pub szollosi_count: usize,
+    pub unclassified_hadamard_count: usize,
+    pub non_hadamard_count: usize,
     pub unassigned_residual_count: usize,
+    pub sampled_catalog_all_matched: bool,
     pub is_exhaustive: bool,
     pub candidate_results: Vec<CandidateClassificationResult>,
 }
@@ -446,6 +503,8 @@ pub fn certify_catalog_exhaustiveness(catalog: &[CatalogCandidate]) -> CatalogEx
     let mut tao_count = 0;
     let mut haagerup_count = 0;
     let mut szollosi_count = 0;
+    let mut unclassified_hadamard_count = 0;
+    let mut non_hadamard_count = 0;
     let mut results = Vec::with_capacity(catalog.len());
 
     for cand in catalog {
@@ -458,6 +517,8 @@ pub fn certify_catalog_exhaustiveness(catalog: &[CatalogCandidate]) -> CatalogEx
             OrbitClass::Tao => tao_count += 1,
             OrbitClass::Haagerup => haagerup_count += 1,
             OrbitClass::Szollosi { .. } => szollosi_count += 1,
+            OrbitClass::UnclassifiedHadamard => unclassified_hadamard_count += 1,
+            OrbitClass::NonHadamard => non_hadamard_count += 1,
         }
 
         results.push(CandidateClassificationResult {
@@ -482,16 +543,21 @@ pub fn certify_catalog_exhaustiveness(catalog: &[CatalogCandidate]) -> CatalogEx
     let all_match = results.iter().all(|r| r.matches_expected);
 
     CatalogExhaustivenessReport {
-        schema_version: "omega.mub6.orbit-catalog-exhaustiveness.v1".to_string(),
+        schema_version: "omega.mub6.orbit-catalog-exhaustiveness.v2".to_string(),
         firewall: FIREWALL.to_string(),
         authority_effect: AUTHORITY_EFFECT.to_string(),
+        unverified_fixture_premise: true,
+        mub_nonexistence_established: false,
         total_candidates_tested: total,
         fourier_count,
         tao_count,
         haagerup_count,
         szollosi_count,
+        unclassified_hadamard_count,
+        non_hadamard_count,
         unassigned_residual_count: unassigned,
-        is_exhaustive: unassigned == 0 && all_match,
+        sampled_catalog_all_matched: unassigned == 0 && all_match,
+        is_exhaustive: false,
         candidate_results: results,
     }
 }
