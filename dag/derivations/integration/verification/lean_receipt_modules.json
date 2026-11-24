@@ -178,6 +178,19 @@
       "scoped_project": true
     },
     {
+      "module": "Reasoning.GradeTwo.IntervalRecurrence",
+      "namespace": "Reasoning.GradeTwo.IntervalRecurrence",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Reasoning.GradeTwo.EndpointCoverage"
+      ],
+      "receipt": "dag/derivations/integration/grade_two_nine_row_follow_up/recurrence/IntervalRecurrence.json",
+      "scoped_project": true
+    },
+    {
       "module": "Reasoning.GradeTwo.V6Cyclotomic",
       "namespace": "Reasoning.GradeTwo.V6Cyclotomic",
       "allowed_axioms": [
