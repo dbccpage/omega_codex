@@ -7,6 +7,7 @@
 
   Inspiration provenance:
   - Blueprint inspired by `brilliant-hq/pequalnp-proofs` (`Apache-2.0`,
+    commit `2b6fa22c84152fa166864e3063b738dc25911ed9`,
     `PEqualNP.Library.L063` / `PEqualNP.Library.Helpers.QueryEvasion`), which
     formalizes Lemma 4.3 on Mathlib `Field`, `MvPolynomial`, `Module.finrank`,
     and `classical` / `noncomputable` definitions.
@@ -137,6 +138,18 @@ theorem mul_inv_elim (a c : F) (hc : c ≠ DecField.zero) :
     fSub a (DecField.mul (DecField.mul a (DecField.inv c)) c) = DecField.zero := by
   rw [DecField.mul_assoc, DecField.mul_comm (DecField.inv c) c,
     DecField.mul_inv_cancel c hc, DecField.mul_one, fSub_self]
+
+theorem eq_of_fSub_eq_zero {a b : F} (h : fSub a b = DecField.zero) : a = b := by
+  have h1 := congrArg (fun x => DecField.add x b) h
+  unfold fSub at h1
+  rw [DecField.add_assoc, DecField.add_left_neg, DecField.add_zero, DecField.zero_add] at h1
+  exact h1
+
+theorem mul_eq_zero_left {a c : F} (hc : c ≠ DecField.zero)
+    (h : DecField.mul a c = DecField.zero) : a = DecField.zero := by
+  have h1 := congrArg (fun x => DecField.mul x (DecField.inv c)) h
+  rw [DecField.mul_assoc, DecField.mul_inv_cancel c hc, DecField.mul_one, zero_mul] at h1
+  exact h1
 
 def fPow (a : F) : Nat → F
   | 0 => DecField.one
@@ -406,9 +419,35 @@ theorem dot_sub_smul {k : Nat} (r v u : Fin k → F) (c : F) :
     rw [mul_fSub_left, ← DecField.mul_assoc, DecField.mul_comm (r j) c, DecField.mul_assoc]
   rw [hterm, sumList_fSub, sumList_mul_left]
 
+theorem dot_smul {k : Nat} (r v : Fin k → F) (c : F) :
+    dot r (fun j => DecField.mul c (v j)) = DecField.mul c (dot r v) := by
+  unfold dot
+  rw [sumList_mul_left]
+  congr 1
+  funext j
+  rw [← DecField.mul_assoc, DecField.mul_comm (r j) c, DecField.mul_assoc]
+
+theorem dot_sumList {k : Nat} {α : Type} (r : Fin k → F) :
+    ∀ (l : List α) (f : α → Fin k → F),
+      dot r (fun j => sumList l (fun a => f a j)) = sumList l (fun a => dot r (f a))
+  | [], _ => by
+    unfold dot
+    exact sumList_zero (allFin k) _ (fun _ _ => mul_zero _)
+  | a :: as, f => by
+    have ih := dot_sumList r as f
+    unfold dot at ih ⊢
+    simp only [sumList]
+    have hterm :
+        (fun j => DecField.mul (r j) (DecField.add (f a j) (sumList as (fun x => f x j)))) =
+        (fun j => DecField.add (DecField.mul (r j) (f a j)) (DecField.mul (r j) (sumList as (fun x => f x j)))) := by
+      funext j
+      exact DecField.left_distrib _ _ _
+    rw [hterm, sumList_add, ih]
+
 /-- Constructive kernel basis for a finite list of linear constraints `rows` on `Fin k -> F`.
 Every non-pivot (free) coordinate `w` carries an explicit nullspace vector `vec w hw`
-satisfying `vec w hw w = 1`, zero on all other free coordinates, and orthogonal to `rows`. -/
+satisfying `vec w hw w = 1`, zero on all other free coordinates, orthogonal to `rows`,
+and `vec_complete` (uniqueness / spanning completeness of the nullspace). -/
 structure KernelBasis (F : Type) [DecField F] (k : Nat) (rows : List (Fin k → F)) where
   pivots : List (Fin k)
   pivots_nodup : pivots.Nodup
@@ -417,6 +456,11 @@ structure KernelBasis (F : Type) [DecField F] (k : Nat) (rows : List (Fin k → 
   vec_diag : ∀ w hw, vec w hw w = DecField.one
   vec_free_zero : ∀ w hw u, u ∉ pivots → u ≠ w → vec w hw u = DecField.zero
   vec_orth : ∀ r ∈ rows, ∀ w hw, dot r (vec w hw) = DecField.zero
+  vec_complete :
+    ∀ v : Fin k → F,
+      (∀ r ∈ rows, dot r v = DecField.zero) →
+      (∀ u : Fin k, u ∉ pivots → v u = DecField.zero) →
+      ∀ j : Fin k, v j = DecField.zero
 
 def emptyKernelBasis (k : Nat) : KernelBasis F k [] where
   pivots := []
@@ -426,6 +470,7 @@ def emptyKernelBasis (k : Nat) : KernelBasis F k [] where
   vec_diag := fun w _ => by simp
   vec_free_zero := fun w _ u _ hne => by simp [hne]
   vec_orth := fun _ hmem => by cases hmem
+  vec_complete := fun v _ hfree j => hfree j (by simp)
 
 structure PivotWitness {k : Nat} {rs : List (Fin k → F)} (r : Fin k → F)
     (kb : KernelBasis F k rs) where
@@ -491,7 +536,10 @@ def extendKernelBasis {k : Nat} {rs : List (Fin k → F)} (r : Fin k → F)
           rw [heq]
           exact findPivotAux_none r kb (allFin k) hfind w (mem_allFin w) hw
         | inr hrs =>
-          exact kb.vec_orth r' hrs w hw }
+          exact kb.vec_orth r' hrs w hw
+      vec_complete := by
+        intro v horth hfree j
+        exact kb.vec_complete v (fun r' hr' => horth r' (List.mem_cons_of_mem r hr')) hfree j }
   | some pw =>
     { pivots := pw.col :: kb.pivots
       pivots_nodup := List.nodup_cons.2 ⟨pw.not_pivot, kb.pivots_nodup⟩
@@ -527,7 +575,39 @@ def extendKernelBasis {k : Nat} {rs : List (Fin k → F)} (r : Fin k → F)
           exact mul_inv_elim (dot r (kb.vec w hw')) (dot r (kb.vec pw.col pw.not_pivot)) pw.dot_ne
         | inr hrs =>
           rw [dot_sub_smul, kb.vec_orth r' hrs w hw',
-            kb.vec_orth r' hrs pw.col pw.not_pivot, mul_zero, fSub_zero] }
+            kb.vec_orth r' hrs pw.col pw.not_pivot, mul_zero, fSub_zero]
+      vec_complete := by
+        intro v horth hfree j
+        let d : Fin k → F :=
+          fun i => fSub (v i) (DecField.mul (v pw.col) (kb.vec pw.col pw.not_pivot i))
+        have hd_orth : ∀ r' ∈ rs, dot r' d = DecField.zero := by
+          intro r' hr'
+          dsimp [d]
+          rw [dot_sub_smul, horth r' (List.mem_cons_of_mem r hr'),
+            kb.vec_orth r' hr' pw.col pw.not_pivot, mul_zero, fSub_zero]
+        have hd_free : ∀ u : Fin k, u ∉ kb.pivots → d u = DecField.zero := by
+          intro u hu
+          dsimp [d]
+          by_cases hup : u = pw.col
+          · subst hup
+            rw [kb.vec_diag pw.col pw.not_pivot, DecField.mul_one, fSub_self]
+          · have hu' : u ∉ pw.col :: kb.pivots := by
+              intro hmem
+              simp only [List.mem_cons] at hmem
+              cases hmem with
+              | inl heq => exact hup heq
+              | inr hrest => exact hu hrest
+            rw [hfree u hu', kb.vec_free_zero pw.col pw.not_pivot u hu hup, mul_zero, fSub_zero]
+        have hv_eq : v = fun i => DecField.mul (v pw.col) (kb.vec pw.col pw.not_pivot i) := by
+          funext i
+          exact eq_of_fSub_eq_zero (kb.vec_complete d hd_orth hd_free i)
+        have hdot0 : DecField.mul (v pw.col) (dot r (kb.vec pw.col pw.not_pivot)) = DecField.zero := by
+          have hrv := horth r (List.mem_cons_self ..)
+          rw [hv_eq, dot_smul] at hrv
+          exact hrv
+        have hvp : v pw.col = DecField.zero := mul_eq_zero_left pw.dot_ne hdot0
+        have hvj := congrFun hv_eq j
+        rw [hvj, hvp, zero_mul] }
 
 /-- Constructive Gaussian elimination producing an explicit kernel basis for any finite
 list of linear constraints on `Fin k -> F`. -/
@@ -565,6 +645,63 @@ theorem freeCols_length_add_rows_ge {k : Nat} {rows : List (Fin k → F)}
   have hle_rows : kb.pivots.length ≤ rows.length := kb.pivots_le
   unfold freeCols
   omega
+
+/-- Linear combination of the free-column kernel basis vectors weighted by `v`'s free coordinates. -/
+def kernelLinearComb {k : Nat} {rows : List (Fin k → F)} (kb : KernelBasis F k rows)
+    (v : Fin k → F) (j : Fin k) : F :=
+  sumList (freeCols kb) fun w =>
+    if hw : w ∉ kb.pivots then DecField.mul (v w) (kb.vec w hw j) else DecField.zero
+
+/-- **Kernel Spanning Completeness:** Every vector `v : Fin k -> F` orthogonal to all
+rows in `rows` equals the unique linear combination of the constructive `KernelBasis`
+vectors weighted by `v`'s free-column coordinates. -/
+theorem kernelBasis_span_completeness {k : Nat} {rows : List (Fin k → F)}
+    (kb : KernelBasis F k rows) (v : Fin k → F)
+    (horth : ∀ r ∈ rows, dot r v = DecField.zero) :
+    ∀ j : Fin k, v j = kernelLinearComb kb v j := by
+  let d : Fin k → F := fun i => fSub (v i) (kernelLinearComb kb v i)
+  have hd_orth : ∀ r ∈ rows, dot r d = DecField.zero := by
+    intro r hr
+    have hdot_comb : dot r (kernelLinearComb kb v) = DecField.zero := by
+      unfold kernelLinearComb
+      rw [dot_sumList]
+      refine sumList_zero (freeCols kb) _ ?_
+      intro w _
+      by_cases hw : w ∉ kb.pivots
+      · have hfn :
+            (fun j => if hw' : w ∉ kb.pivots then DecField.mul (v w) (kb.vec w hw' j) else DecField.zero) =
+            (fun j => DecField.mul (v w) (kb.vec w hw j)) := by
+          funext j
+          simp [hw]
+        rw [hfn, dot_smul, kb.vec_orth r hr w hw, mul_zero]
+      · have hfn :
+            (fun j => if hw' : w ∉ kb.pivots then DecField.mul (v w) (kb.vec w hw' j) else DecField.zero) =
+            (fun _ => DecField.zero) := by
+          funext j
+          simp [hw]
+        rw [hfn]
+        unfold dot
+        exact sumList_zero (allFin k) _ (fun _ _ => mul_zero _)
+    have hfn_d : d = fun i => fSub (v i) (DecField.mul DecField.one (kernelLinearComb kb v i)) := by
+      funext i
+      simp [d, DecField.one_mul]
+    rw [hfn_d, dot_sub_smul, horth r hr, hdot_comb, mul_zero, fSub_zero]
+  have hd_free : ∀ u : Fin k, u ∉ kb.pivots → d u = DecField.zero := by
+    intro u hu
+    dsimp [d]
+    unfold kernelLinearComb
+    have hmem : u ∈ freeCols kb := (mem_freeCols_iff kb u).2 hu
+    have hsingle := sumList_single (freeCols kb) u
+      (fun w => if hw : w ∉ kb.pivots then DecField.mul (v w) (kb.vec w hw u) else DecField.zero)
+      (freeCols_nodup kb) hmem
+      (by
+        intro w _ hne
+        by_cases hw : w ∉ kb.pivots
+        · rw [dif_pos hw, kb.vec_free_zero w hw u hu (Ne.symm hne), mul_zero]
+        · rw [dif_neg hw])
+    rw [hsingle, dif_pos hu, kb.vec_diag u hu, DecField.mul_one, fSub_self]
+  intro j
+  exact eq_of_fSub_eq_zero (kb.vec_complete d hd_orth hd_free j)
 
 end KernelElimination
 
@@ -1226,15 +1363,17 @@ theorem f3_deg2_witness_checks :
     evalPoly (fun _ => (⟨2, by decide⟩ : Fin 3)) f3Deg2Witness = ⟨0, by decide⟩ := by
   decide
 
-/-- **Executable `n = 2` Evasion Set Witness over `F3` (Zero Axioms):**
+/-- **Executable `n = 2` Evasion Set Witness over `F3` (Core Footprint: `[Quot.sound, propext]`):**
 With `n = 2` and single off-cube query `Y = [(2, 2)]` over `F3`, the constructive RREF
-engine returns `3` evading cube points (`4 <= 3 + 1`). -/
+engine returns `3` evading cube points (`4 <= 3 + 1`). Executable kernel check within the
+permitted core footprint (depends on `[Quot.sound, propext]` via evaluated helpers). -/
 theorem f3_n2_single_query_evasion_length :
     (evasionCubePoints (F := Fin 3) (n := 2) [fun _ => ⟨2, by decide⟩]).length = 3 := by
   decide
 
-/-- **Executable `n = 2` Full-Cube Exhaustion Witness over `F3` (Zero Axioms):**
-Querying all `4` Boolean cube points leaves `0` evading points (`4 <= 0 + 4` is tight). -/
+/-- **Executable `n = 2` Full-Cube Exhaustion Witness over `F3` (Core Footprint: `[Quot.sound, propext]`):**
+Querying all `4` Boolean cube points leaves `0` evading points (`4 <= 0 + 4` is tight).
+Executable kernel check within the permitted core footprint (`[Quot.sound, propext]`). -/
 theorem f3_n2_full_cube_evasion_empty :
     (evasionCubePoints (F := Fin 3) (n := 2)
       ((allFin 4).map fun m => cubePt (F := Fin 3) (bitsOfFin 2 m))).length = 0 := by

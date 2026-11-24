@@ -6,8 +6,8 @@
   "build_command": "lake build",
   "audit_command": "lake env lean <temp_probe.lean>",
   "modules_checked": 6,
-  "total_public_theorems": 276,
-  "total_zero_axiom_theorems": 59,
+  "total_public_theorems": 281,
+  "total_zero_axiom_theorems": 61,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -744,9 +744,9 @@
     },
     "FromU0ToComputation.AlgebrizationQueryEvasion": {
       "source": "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/AlgebrizationQueryEvasion.lean",
-      "source_sha256": "81ec24834e96b0acfd957acbbf7879d10c38dd03bd1abbb9e94fe00b2e056f04",
-      "theorems_checked": 73,
-      "zero_axiom_theorems": 23,
+      "source_sha256": "b2b20a72c9b4ae34547e4d41d6ee534e95b24895e94c9f11674968f013f6e14c",
+      "theorems_checked": 78,
+      "zero_axiom_theorems": 25,
       "observed_axioms": [
         "Quot.sound",
         "propext"
@@ -768,6 +768,8 @@
         "FromU0ToComputation.AlgebrizationQueryEvasion.mul_fSub_left": [],
         "FromU0ToComputation.AlgebrizationQueryEvasion.mul_fSub_right": [],
         "FromU0ToComputation.AlgebrizationQueryEvasion.mul_inv_elim": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.eq_of_fSub_eq_zero": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.mul_eq_zero_left": [],
         "FromU0ToComputation.AlgebrizationQueryEvasion.fPow_add": [
           "propext"
         ],
@@ -826,6 +828,13 @@
           "Quot.sound",
           "propext"
         ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.dot_smul": [
+          "Quot.sound"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.dot_sumList": [
+          "Quot.sound",
+          "propext"
+        ],
         "FromU0ToComputation.AlgebrizationQueryEvasion.findPivotAux_none": [
           "propext"
         ],
@@ -838,6 +847,10 @@
           "propext"
         ],
         "FromU0ToComputation.AlgebrizationQueryEvasion.freeCols_length_add_rows_ge": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.kernelBasis_span_completeness": [
           "Quot.sound",
           "propext"
         ],

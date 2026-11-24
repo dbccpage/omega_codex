@@ -320,6 +320,12 @@ def decode_tm0(code_bits: str) -> tuple[TM0Program | None, int]:
 
 
 def run_tm0(prog: TM0Program, input_bits: str, max_steps: int) -> tuple[bool, bool, int]:
+    """Execute a TM0 program for up to `max_steps` fuel steps.
+
+    Fuel convention: halting is checked at the start of each loop iteration, so a
+    transition entering a halting configuration on step `max_steps` requires at
+    least `max_steps + 1` fuel to be observed as halted.
+    """
     left: list[int | None] = []
     head: int | None = None
     right: list[int | None] = [int(ch) for ch in input_bits]
@@ -363,9 +369,17 @@ def simulate_diagonalizer(
 
     prog, _ = decode_tm0(code_bits)
     if prog is None:
+        reject_steps = decode_cost + 1
+        if reject_steps > interpreter_budget:
+            return {
+                "diag_completed": False,
+                "diag_steps": interpreter_budget,
+                "diag_verdict": False,
+                "timed_out_interpreter": True,
+            }
         return {
             "diag_completed": True,
-            "diag_steps": decode_cost + 1,
+            "diag_steps": reject_steps,
             "diag_verdict": False,
             "timed_out_interpreter": False,
         }
@@ -541,6 +555,23 @@ def check_diagonal_hierarchy() -> dict[str, Any]:
     if neg_res["timed_out_interpreter"] is not True:
         raise AssertionError
 
+    # Malformed-code budget boundary checks: rejection step must stay within interpreter_budget.
+    malformed_eq = simulate_diagonalizer("1", target_budget=4, interpreter_budget=1)
+    malformed_plus_one = simulate_diagonalizer("1", target_budget=4, interpreter_budget=2)
+    malformed_empty_zero = simulate_diagonalizer("", target_budget=4, interpreter_budget=0)
+    if malformed_eq["diag_completed"] is not False or malformed_eq["timed_out_interpreter"] is not True:
+        raise AssertionError
+    if malformed_eq["diag_steps"] != 1:
+        raise AssertionError
+    if malformed_plus_one["diag_completed"] is not True or malformed_plus_one["timed_out_interpreter"] is not False:
+        raise AssertionError
+    if malformed_plus_one["diag_steps"] != 2 or malformed_plus_one["diag_verdict"] is not False:
+        raise AssertionError
+    if malformed_empty_zero["diag_completed"] is not False or malformed_empty_zero["timed_out_interpreter"] is not True:
+        raise AssertionError
+    if malformed_empty_zero["diag_steps"] != 0:
+        raise AssertionError
+
     return {
         "fast_budget_formula": "t(n) = n + 4",
         "hierarchy_budget_formula": "T(n) = 6 * n + 24",
@@ -553,6 +584,11 @@ def check_diagonal_hierarchy() -> dict[str, Any]:
             "timed_out_interpreter": neg_res["timed_out_interpreter"],
         },
         "machine_library_results": results,
+        "malformed_code_budget_boundary": {
+            "budget_eq_decode_cost": malformed_eq,
+            "budget_eq_decode_cost_plus_one": malformed_plus_one,
+            "empty_code_zero_budget": malformed_empty_zero,
+        },
         "sim_step_multiplier": SIM_STEP_MULTIPLIER,
         "within_t_machines_separated": within_t_separated,
         "within_t_machines_total": within_t_total,
