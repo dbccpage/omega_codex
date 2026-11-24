@@ -37,6 +37,7 @@ if str(PYTHON_DIR) not in sys.path:
 import preregistered_tabletop_harness as m5_harness  # noqa: E402
 from run_chalmers_derivation_swarm import (  # noqa: E402
     DEFAULT_M3_BUNDLE_RELPATH,
+    DEFAULT_M4_BUNDLE_RELPATH,
     DEFAULT_WAVE1_BUNDLE_RELPATH,
     check_lean4_module,
     load_tar_gz_bundle,
@@ -250,11 +251,11 @@ class Review524PreflightTests(unittest.TestCase):
         )
         self.assertIn("SD-08D", pkt03.prompt)
 
-        # Verify ledger keeps UM-06 CANDIDATE while promoting UM-06A to LEAN4_CHECKED in M3
+        # Verify ledger records both UM-06 (upgraded in M4) and UM-06A as LEAN4_CHECKED
         ledger_txt = (CHALMERS_ROOT / "paper_claim_ledger.md").read_text(encoding="utf-8")
         self.assertRegex(
             ledger_txt,
-            r"(?m)^\|\s*UM-06\s+<a id=\"um-06\"></a>\s*\|.*\|\s*CANDIDATE\s*\|",
+            r"(?m)^\|\s*UM-06\s+<a id=\"um-06\"></a>\s*\|.*\|\s*LEAN4_CHECKED\s*\|",
         )
         self.assertRegex(
             ledger_txt,
@@ -327,6 +328,158 @@ class Review524PreflightTests(unittest.TestCase):
             set(matched_axioms).issubset({"propext"}),
             f"Expected at most [propext], got {matched_axioms}",
         )
+
+    def test_05_m4_manifest_bundle_and_open_bridge_guards(self) -> None:
+        manifest_path = CHALMERS_ROOT / "manifests" / "m4_dark_copy_fork_manifest.json"
+        raw_bytes = manifest_path.read_bytes()
+        self.assertNotIn(b"\r", raw_bytes)
+        raw_text = raw_bytes.decode("utf-8")
+
+        hygiene_pats = (
+            r"\bproves\b",
+            r"\bprove\b",
+            r"\bproved\b",
+            r"\bproving\b",
+            r"\bguarantees\b",
+            r"\bmathematically\s+verifies\b",
+            r"\bfundamentally\b",
+            r"\btrue\s+intelligence\b",
+            r"\bimpossible\b",
+            r"\buniversal\b",
+            r"\bflawless\b",
+            r"\bperfectly\b",
+            r"\bclearly\b",
+            r"\bobviously\b",
+            r"\bsimply\b",
+            r"\bmerely\b",
+            r"\bweaponized\b",
+            r"\badmission\b",
+            r"\badmissions\b",
+            r"\bpresupposition\b",
+            r"\bpresuppositions\b",
+            r"\bknown\s+condition\b",
+            r"\bfirst\s+principles\b",
+            r"\btranscendental\b",
+        )
+        for pat in hygiene_pats:
+            self.assertIsNone(
+                re.search(pat, raw_text, flags=re.IGNORECASE),
+                f"Forbidden hygiene/Terms pattern {pat!r} matched in m4_dark_copy_fork_manifest.json",
+            )
+
+        campaign, specs = parse_manifest(manifest_path)
+        self.assertEqual(campaign, "m4_dark_copy_fork")
+        self.assertEqual(len(specs), 5)
+
+        lean_specs = [s for s in specs if s.require_lean_check]
+        self.assertEqual(len(lean_specs), 4)
+        self.assertEqual(specs[0].reasoning_effort, "high")
+        self.assertEqual(specs[2].reasoning_effort, "high")
+        self.assertEqual(specs[4].model, "gpt-5.4-mini")
+        self.assertEqual(specs[4].reasoning_effort, "low")
+        for sp in lean_specs:
+            self.assertEqual(sp.allowed_imports, ("Init", "ChalmersCore"))
+            self.assertIn("ChalmersCore", sp.instructions)
+
+        lean_bin = _find_lean_bin()
+        probe_src = "\n".join(
+            [
+                "import Init",
+                "import ChalmersCore",
+                "",
+                "open Chalmers.Core",
+                "",
+                "theorem m4_preflight_core_probe :",
+                "    ¬ FactorsThrough piEncounterTermsObstruction.localProj piEncounterTermsObstruction.globalTarget ∧",
+                "    (projectQualia fullShadowTerms closedEncounterTerms piStarFlat).enactedStalkPresent = true ∧",
+                "    (projectQualia fullShadowTerms publicOnlyEncounterTerms piStarFlat).enactedStalkPresent = false := by",
+                "  exact ⟨core_qualia_stalk_schema_and_encounter_terms.2.1,",
+                "    core_qualia_stalk_schema_and_encounter_terms.2.2.1,",
+                "    core_qualia_stalk_schema_and_encounter_terms.2.2.2⟩",
+            ]
+        )
+        for sp in lean_specs:
+            ok, census, diag = check_lean4_module(
+                lean_source=probe_src,
+                theorem_names=("m4_preflight_core_probe",),
+                allowed_imports=sp.allowed_imports,
+                lean_bin=lean_bin,
+                lean_path_env=None,
+            )
+            self.assertTrue(ok, f"M4 preflight Lean compile failed for {sp.packet_id}: {diag}")
+            self.assertTrue(set(census["m4_preflight_core_probe"]).issubset({"propext"}))
+
+        runs_dir = CHALMERS_ROOT / "runs"
+        self.assertFalse(
+            runs_dir.exists(),
+            f"Expected git-ignored {runs_dir} to be absent during clean-tree verification",
+        )
+        m4_bundle_path = REPO_ROOT / DEFAULT_M4_BUNDLE_RELPATH
+        self.assertTrue(m4_bundle_path.is_file())
+        m4_members = load_tar_gz_bundle(m4_bundle_path)
+        self.assertEqual(len(m4_members), 21)
+        for rel, raw in m4_members.items():
+            self.assertNotIn(b"\r", raw, f"CR byte in M4 bundle member {rel}")
+
+        all_bundle_members = {
+            **load_tar_gz_bundle(REPO_ROOT / DEFAULT_WAVE1_BUNDLE_RELPATH),
+            **load_tar_gz_bundle(REPO_ROOT / DEFAULT_M3_BUNDLE_RELPATH),
+            **m4_members,
+        }
+        swarm_cli = str(PYTHON_DIR / "run_chalmers_derivation_swarm.py")
+        all_receipts = (
+            ("experiments/chalmers/evidence/m1b_twolook_junction_swarm_receipt.json", 15),
+            ("experiments/chalmers/evidence/m2_sr_gr_holonomy_swarm_receipt.json", 21),
+            ("experiments/chalmers/evidence/m5_tabletop_seal_harness_swarm_receipt.json", 18),
+            ("experiments/chalmers/evidence/m3_unified_carrier_pi_swarm_receipt.json", 21),
+            ("experiments/chalmers/evidence/m4_dark_copy_fork_swarm_receipt.json", 21),
+        )
+        for rcpt_rel, expected_n in all_receipts:
+            rcpt_obj = json.loads((REPO_ROOT / rcpt_rel).read_text(encoding="utf-8"))
+            rels = {
+                att[k]
+                for pkt in rcpt_obj["packets"]
+                for att in pkt["attempts"]
+                for k in ("prompt_relpath", "raw_output_relpath", "response_relpath")
+            }
+            self.assertEqual(len(rels), expected_n)
+            self.assertTrue(rels.issubset(all_bundle_members.keys()))
+            proc = subprocess.run(
+                [sys.executable, swarm_cli, "--mode", "verify", "--receipt", rcpt_rel],
+                cwd=str(REPO_ROOT),
+                capture_output=True,
+                text=True,
+                encoding="utf-8",
+                timeout=60,
+                check=False,
+            )
+            self.assertEqual(
+                proc.returncode,
+                0,
+                f"5/5 --mode verify failed on {rcpt_rel}:\n{proc.stdout}\n{proc.stderr}",
+            )
+            self.assertIn("COMPLETED verification", proc.stdout)
+
+        ledger_txt = (CHALMERS_ROOT / "paper_claim_ledger.md").read_text(encoding="utf-8")
+        for cid, aid, status in (
+            ("CH-12", "ch-12", "LEAN4_CHECKED"),
+            ("UM-09", "um-09", "LEAN4_CHECKED"),
+            ("UM-06", "um-06", "LEAN4_CHECKED"),
+            ("UM-06A", "um-06a", "LEAN4_CHECKED"),
+            ("CH-11", "ch-11", "OPEN_BRIDGE"),
+            ("UM-07", "um-07", "OPEN_BRIDGE"),
+            ("SD-08A", "sd-08a", "OPEN_BRIDGE"),
+            ("SD-08C", "sd-08c", "OPEN_BRIDGE"),
+            ("SD-08D", "sd-08d", "OPEN_BRIDGE"),
+            ("CH-01", "ch-01", "EMPIRICAL_HYPOTHESIS"),
+            ("QP-03", "qp-03", "EMPIRICAL_HYPOTHESIS"),
+            ("SD-04B", "sd-04b", "EMPIRICAL_HYPOTHESIS"),
+            ("GR-08", "gr-08", "EMPIRICAL_HYPOTHESIS"),
+        ):
+            self.assertRegex(
+                ledger_txt,
+                rf'(?m)^\|\s*{cid}\s+<a id="{aid}"></a>\s*\|.*\|\s*{status}\s*\|',
+            )
 
 
 if __name__ == "__main__":

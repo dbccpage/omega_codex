@@ -2,21 +2,21 @@
   "AuthorityEffect": "None",
   "schema": "chalmers_unified_lean4_receipt_v1",
   "status": "PASS",
-  "generated_at_utc": "2026-11-24T04:04:29Z",
+  "generated_at_utc": "2026-11-24T07:52:05Z",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "build_mode": "standalone_direct_lean_import_init_only",
+  "build_mode": "standalone_direct_lean_with_ephemeral_chalmers_core_olean",
   "allowed_axioms": [
     "propext",
     "Quot.sound"
   ],
   "readme_path": "experiments/chalmers/lean4/README.md",
-  "readme_sha256": "daba60358351daf99dae1c416a08f473ba3ee4d4aa79002e0e6bb5fd8371dc1e",
+  "readme_sha256": "f28c189653f31ef67baa58ed101d4c6e669b17373559695e2e60d64eeb5e706b",
   "totals": {
-    "module_count": 12,
-    "theorem_count": 264,
-    "axiom_free_theorem_count": 148,
-    "propext_only_theorem_count": 84,
-    "propext_and_quot_sound_theorem_count": 32,
+    "module_count": 13,
+    "theorem_count": 286,
+    "axiom_free_theorem_count": 158,
+    "propext_only_theorem_count": 95,
+    "propext_and_quot_sound_theorem_count": 33,
     "disallowed_axiom_theorem_count": 0,
     "all_exit_zero": true
   },
@@ -24,17 +24,19 @@
     {
       "module": "ChalmersCore",
       "source_path": "experiments/chalmers/lean4/ChalmersCore.lean",
-      "sha256": "b018a04c65cab2cd4887a8da921f95f00ee0c2107cec6cc01af8a680b9202bdc",
+      "sha256": "487c4be0d434f23a44ea7f912516cc976693bccb66c2ba2e0842fe299bfd88fa",
       "command": "lean experiments/chalmers/lean4/ChalmersCore.lean",
       "exit_code": 0,
       "imports": [
         "Init"
       ],
-      "theorem_count": 3,
+      "theorem_count": 5,
       "theorems": [
         "Chalmers.Core.core_schema_fiber_constancy_iff",
         "Chalmers.Core.core_mRefl_108_transition_count",
-        "Chalmers.Core.core_enacted_carrier_pi_shadow_commutation_and_erasure"
+        "Chalmers.Core.core_enacted_carrier_pi_shadow_commutation_and_erasure",
+        "Chalmers.Core.core_publicly_grounded_bridge_preserves_null_lifts",
+        "Chalmers.Core.core_qualia_stalk_schema_and_encounter_terms"
       ],
       "missing_axiom_prints": [],
       "disallowed_axioms": [],
@@ -54,12 +56,24 @@
           "axioms": [
             "propext"
           ]
+        },
+        {
+          "theorem": "Chalmers.Core.core_publicly_grounded_bridge_preserves_null_lifts",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.Core.core_qualia_stalk_schema_and_encounter_terms",
+          "axioms": [
+            "propext"
+          ]
         }
       ],
       "print_axioms_stdout": [
         "'Chalmers.Core.core_schema_fiber_constancy_iff' does not depend on any axioms",
         "'Chalmers.Core.core_mRefl_108_transition_count' depends on axioms: [propext]",
-        "'Chalmers.Core.core_enacted_carrier_pi_shadow_commutation_and_erasure' depends on axioms: [propext]"
+        "'Chalmers.Core.core_enacted_carrier_pi_shadow_commutation_and_erasure' depends on axioms: [propext]",
+        "'Chalmers.Core.core_publicly_grounded_bridge_preserves_null_lifts' does not depend on any axioms",
+        "'Chalmers.Core.core_qualia_stalk_schema_and_encounter_terms' depends on axioms: [propext]"
       ]
     },
     {
@@ -1846,7 +1860,7 @@
       "module": "WitnessedSecondEndErasure",
       "source_path": "experiments/chalmers/lean4/WitnessedSecondEndErasure.lean",
       "sha256": "2d6ccd17becb6d6b0a79ad5a1181615525776991a04415c17abb777bad8ce655",
-      "command": "lean experiments/chalmers/lean4/WitnessedSecondEndErasure.lean",
+      "command": "LEAN_PATH=<ephemeral_chalmers_core_dir> lean experiments/chalmers/lean4/WitnessedSecondEndErasure.lean",
       "exit_code": 0,
       "imports": [
         "Init",
@@ -1901,7 +1915,7 @@
       "module": "ManyShadowsUnifiedCarrier",
       "source_path": "experiments/chalmers/lean4/ManyShadowsUnifiedCarrier.lean",
       "sha256": "8dd433de9839b042784a6d3c7839c4e363e94b1b75437f8ab0b8a1bc5dbddfba",
-      "command": "lean experiments/chalmers/lean4/ManyShadowsUnifiedCarrier.lean",
+      "command": "LEAN_PATH=<ephemeral_chalmers_core_dir> lean experiments/chalmers/lean4/ManyShadowsUnifiedCarrier.lean",
       "exit_code": 0,
       "imports": [
         "Init",
@@ -2031,6 +2045,169 @@
         "'Chalmers.ManyShadowsUnifiedCarrier.pi_kraus_factors_iff_full_selective_trace_invariant' does not depend on any axioms",
         "'Chalmers.ManyShadowsUnifiedCarrier.pi_kraus_event_factors_iff_event_invariant' does not depend on any axioms",
         "'Chalmers.ManyShadowsUnifiedCarrier.pi_kraus_example_factors_and_leak_controls' depends on axioms: [propext]"
+      ]
+    },
+    {
+      "module": "QualiaThreeWayVerdict",
+      "source_path": "experiments/chalmers/lean4/QualiaThreeWayVerdict.lean",
+      "sha256": "f434ec2e1bc075218e857b6fa07b94d0d4a40131aabaaa997379f3dabd245e2e",
+      "command": "LEAN_PATH=<ephemeral_chalmers_core_dir> lean experiments/chalmers/lean4/QualiaThreeWayVerdict.lean",
+      "exit_code": 0,
+      "imports": [
+        "Init",
+        "ChalmersCore"
+      ],
+      "theorem_count": 20,
+      "theorems": [
+        "Chalmers.QualiaThreeWayVerdict.publicly_grounded_bridge_cannot_separate_dark_twin",
+        "Chalmers.QualiaThreeWayVerdict.separation_requires_supplied_bridge_premise",
+        "Chalmers.QualiaThreeWayVerdict.no_zero_step_replacement_chain",
+        "Chalmers.QualiaThreeWayVerdict.noticing_sync_iff_cross_fiber_term",
+        "Chalmers.QualiaThreeWayVerdict.gradual_replacement_fading_qualia_requires_noticing_bridge_term",
+        "Chalmers.QualiaThreeWayVerdict.fork_a_four_gate_characterization",
+        "Chalmers.QualiaThreeWayVerdict.non_projectable_intrinsic_step_breaks_physical_determinism_or_signals",
+        "Chalmers.QualiaThreeWayVerdict.bundle_trace_descends",
+        "Chalmers.QualiaThreeWayVerdict.projectable_bundle_with_fiber_involution_admits_inverted_twin",
+        "Chalmers.QualiaThreeWayVerdict.twisted_non_product_bundle_admits_deck_inversion",
+        "Chalmers.QualiaThreeWayVerdict.carrier_factors_iff_stable",
+        "Chalmers.QualiaThreeWayVerdict.russellian_intrinsic_monism_blocks_product_typing_iff_quiddity_coupled",
+        "Chalmers.QualiaThreeWayVerdict.rigid_intrinsic_bundle_criterion_and_comparator_separation",
+        "Chalmers.QualiaThreeWayVerdict.rigid_deterministic_lift_isomorphic_to_quotient_or_has_dead_states",
+        "Chalmers.QualiaThreeWayVerdict.disguised_acquaintance_index_is_equivalent_to_external_terms_row",
+        "Chalmers.QualiaThreeWayVerdict.phenomenal_presence_independent_of_public_operational_theory",
+        "Chalmers.QualiaThreeWayVerdict.first_person_encounter_terms_uniquely_close_stalk",
+        "Chalmers.QualiaThreeWayVerdict.qualia_three_way_exhaustion_and_conditional_independence_on_pi",
+        "Chalmers.QualiaThreeWayVerdict.arbitrary_extension_bivalence_fails",
+        "Chalmers.QualiaThreeWayVerdict.um06_four_pillar_qualia_stalk_and_local_global_obstruction"
+      ],
+      "missing_axiom_prints": [],
+      "disallowed_axioms": [],
+      "axiom_census": [
+        {
+          "theorem": "Chalmers.QualiaThreeWayVerdict.publicly_grounded_bridge_cannot_separate_dark_twin",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.QualiaThreeWayVerdict.separation_requires_supplied_bridge_premise",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.QualiaThreeWayVerdict.no_zero_step_replacement_chain",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.QualiaThreeWayVerdict.noticing_sync_iff_cross_fiber_term",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.QualiaThreeWayVerdict.gradual_replacement_fading_qualia_requires_noticing_bridge_term",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.QualiaThreeWayVerdict.fork_a_four_gate_characterization",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.QualiaThreeWayVerdict.non_projectable_intrinsic_step_breaks_physical_determinism_or_signals",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.QualiaThreeWayVerdict.bundle_trace_descends",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.QualiaThreeWayVerdict.projectable_bundle_with_fiber_involution_admits_inverted_twin",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.QualiaThreeWayVerdict.twisted_non_product_bundle_admits_deck_inversion",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.QualiaThreeWayVerdict.carrier_factors_iff_stable",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.QualiaThreeWayVerdict.russellian_intrinsic_monism_blocks_product_typing_iff_quiddity_coupled",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.QualiaThreeWayVerdict.rigid_intrinsic_bundle_criterion_and_comparator_separation",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.QualiaThreeWayVerdict.rigid_deterministic_lift_isomorphic_to_quotient_or_has_dead_states",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "Chalmers.QualiaThreeWayVerdict.disguised_acquaintance_index_is_equivalent_to_external_terms_row",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.QualiaThreeWayVerdict.phenomenal_presence_independent_of_public_operational_theory",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.QualiaThreeWayVerdict.first_person_encounter_terms_uniquely_close_stalk",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.QualiaThreeWayVerdict.qualia_three_way_exhaustion_and_conditional_independence_on_pi",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.QualiaThreeWayVerdict.arbitrary_extension_bivalence_fails",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.QualiaThreeWayVerdict.um06_four_pillar_qualia_stalk_and_local_global_obstruction",
+          "axioms": [
+            "propext"
+          ]
+        }
+      ],
+      "print_axioms_stdout": [
+        "'Chalmers.QualiaThreeWayVerdict.publicly_grounded_bridge_cannot_separate_dark_twin' does not depend on any axioms",
+        "'Chalmers.QualiaThreeWayVerdict.separation_requires_supplied_bridge_premise' does not depend on any axioms",
+        "'Chalmers.QualiaThreeWayVerdict.no_zero_step_replacement_chain' does not depend on any axioms",
+        "'Chalmers.QualiaThreeWayVerdict.noticing_sync_iff_cross_fiber_term' does not depend on any axioms",
+        "'Chalmers.QualiaThreeWayVerdict.gradual_replacement_fading_qualia_requires_noticing_bridge_term' does not depend on any axioms",
+        "'Chalmers.QualiaThreeWayVerdict.fork_a_four_gate_characterization' does not depend on any axioms",
+        "'Chalmers.QualiaThreeWayVerdict.non_projectable_intrinsic_step_breaks_physical_determinism_or_signals' does not depend on any axioms",
+        "'Chalmers.QualiaThreeWayVerdict.bundle_trace_descends' depends on axioms: [propext]",
+        "'Chalmers.QualiaThreeWayVerdict.projectable_bundle_with_fiber_involution_admits_inverted_twin' depends on axioms: [propext]",
+        "'Chalmers.QualiaThreeWayVerdict.twisted_non_product_bundle_admits_deck_inversion' depends on axioms: [propext]",
+        "'Chalmers.QualiaThreeWayVerdict.carrier_factors_iff_stable' does not depend on any axioms",
+        "'Chalmers.QualiaThreeWayVerdict.russellian_intrinsic_monism_blocks_product_typing_iff_quiddity_coupled' does not depend on any axioms",
+        "'Chalmers.QualiaThreeWayVerdict.rigid_intrinsic_bundle_criterion_and_comparator_separation' depends on axioms: [propext]",
+        "'Chalmers.QualiaThreeWayVerdict.rigid_deterministic_lift_isomorphic_to_quotient_or_has_dead_states' depends on axioms: [propext, Quot.sound]",
+        "'Chalmers.QualiaThreeWayVerdict.disguised_acquaintance_index_is_equivalent_to_external_terms_row' depends on axioms: [propext]",
+        "'Chalmers.QualiaThreeWayVerdict.phenomenal_presence_independent_of_public_operational_theory' depends on axioms: [propext]",
+        "'Chalmers.QualiaThreeWayVerdict.first_person_encounter_terms_uniquely_close_stalk' depends on axioms: [propext]",
+        "'Chalmers.QualiaThreeWayVerdict.qualia_three_way_exhaustion_and_conditional_independence_on_pi' depends on axioms: [propext]",
+        "'Chalmers.QualiaThreeWayVerdict.arbitrary_extension_bivalence_fails' depends on axioms: [propext]",
+        "'Chalmers.QualiaThreeWayVerdict.um06_four_pillar_qualia_stalk_and_local_global_obstruction' depends on axioms: [propext]"
       ]
     },
     {

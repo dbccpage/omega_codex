@@ -806,9 +806,13 @@ DEFAULT_WAVE1_BUNDLE_RELPATH: str = (
 DEFAULT_M3_BUNDLE_RELPATH: str = (
     "experiments/chalmers/evidence/m3_swarm_runs_bundle.tar.gz"
 )
+DEFAULT_M4_BUNDLE_RELPATH: str = (
+    "experiments/chalmers/evidence/m4_swarm_runs_bundle.tar.gz"
+)
 DEFAULT_SWARM_BUNDLE_RELPATHS = (
     DEFAULT_WAVE1_BUNDLE_RELPATH,
     DEFAULT_M3_BUNDLE_RELPATH,
+    DEFAULT_M4_BUNDLE_RELPATH,
 )
 _CORE_OLEAN_CACHE: dict[tuple[str, str], str] = {}
 
@@ -1581,7 +1585,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     )
     parser.add_argument(
         "--mode",
-        choices=("run", "verify", "emit-sample-manifest"),
+        choices=("run", "verify", "dry-run", "emit-sample-manifest"),
         default="verify",
     )
     parser.add_argument(
@@ -1655,6 +1659,50 @@ def main(argv: Sequence[str] | None = None) -> int:
                 print(f"[FAIL] {e}", file=sys.stderr)
             return 1
         print(f"COMPLETED verification: {rcpt} (exact LF byte & digest parity)")
+        return 0
+
+    if args.mode == "dry-run":
+        manifest_path = (
+            args.manifest
+            if args.manifest.is_absolute()
+            else repo_root / args.manifest
+        )
+        raw_manifest = manifest_path.read_bytes()
+        if b"\r" in raw_manifest:
+            print(
+                f"CR/CRLF byte detected in manifest: {manifest_path}",
+                file=sys.stderr,
+            )
+            return 1
+        campaign, specs = parse_manifest(manifest_path)
+        seen_ids: set[str] = set()
+        needs_core = False
+        for s in specs:
+            if s.packet_id in seen_ids:
+                print(f"Duplicate packet_id in manifest: {s.packet_id}", file=sys.stderr)
+                return 1
+            seen_ids.add(s.packet_id)
+            wire_payload = build_wire_payload(s, s.prompt, s.wire)
+            rendered = json.dumps(wire_payload, ensure_ascii=False, indent=2, sort_keys=True)
+            guard.assert_clean(rendered, f"dry-run:{s.packet_id}")
+            if "ChalmersCore" in s.allowed_imports:
+                needs_core = True
+            cred_ok = s.provider in endpoints
+            print(
+                f"[DRY-RUN OK] {s.packet_id} role={s.role.value} "
+                f"{s.provider.value}:{s.model} effort={s.reasoning_effort} "
+                f"imports={list(s.allowed_imports)} creds_configured={cred_ok}"
+            )
+        if needs_core:
+            core_dir, core_err = ensure_chalmers_core_lean_path(args.lean_bin, repo_root)
+            if core_dir is None:
+                print(f"[DRY-RUN WARN] ChalmersCore precompile check: {core_err}")
+            else:
+                print(f"[DRY-RUN OK] ChalmersCore.olean precompiled via {args.lean_bin}")
+        print(
+            f"COMPLETED dry-run: campaign={campaign} packets={len(specs)} "
+            f"manifest={manifest_path.relative_to(repo_root).as_posix()}"
+        )
         return 0
 
     # --mode run
