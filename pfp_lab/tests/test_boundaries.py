@@ -30,7 +30,7 @@ WEB_ONLY = {"fastapi", "starlette", "uvicorn"}
 ALLOWED = {"pfp_lab", "pydantic"}
 # Assembled from pieces so this file does not itself contain the names it bans.
 FORBIDDEN = re.compile("|".join(["om" + "ega", "anom" + "alon"]), re.IGNORECASE)
-NEW_TREES = ("pfp_lab", "governance", "csharp", "contracts", "docs/plans")
+NEW_TREES = ("pfp_lab", "governance", "contracts", "docs/plans")
 ARCHIVE_INPUT_PREFIXES = ("atlas/archive/", "papers/")
 SKIP_PARTS = frozenset({"bin", "obj", "__pycache__", "node_modules", ".vs"})
 
@@ -217,26 +217,3 @@ def test_upstream_name_check_catches_active_violations(tmp_path: Path) -> None:
     }
     (tmp_path / "governance" / "baseline.json").write_text(json.dumps(active_baseline_leak), encoding="utf-8")
     assert "governance/baseline.json" in upstream_name_hits(tmp_path)
-
-
-CSHARP_SOURCES = sorted(
-    path for path in (REPO / "csharp").rglob("*.cs") if not {"bin", "obj", "PfpLab.Tests"}.intersection(path.parts)
-)
-# A postfix "!" after an identifier, call or index, that is not part of "!=".
-NULL_FORGIVING = re.compile(r"(?<=[\w)\]])!(?!=)")
-STRING_LITERAL = re.compile(r'"(?:[^"\\]|\\.)*"')
-
-
-@pytest.mark.parametrize("path", CSHARP_SOURCES, ids=rel)
-def test_csharp_has_no_null_forgiving_operator(path: Path) -> None:
-    """RULE_CS_002: ``x!`` silences the compiler without checking anything at run time."""
-    hits = [
-        number
-        for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), start=1)
-        if not line.lstrip().startswith("//") and NULL_FORGIVING.search(STRING_LITERAL.sub('""', line))
-    ]
-    assert hits == [], f"{rel(path)} uses the null-forgiving operator at lines {hits}"
-
-
-def test_csharp_sources_were_found() -> None:
-    assert len(CSHARP_SOURCES) >= 7

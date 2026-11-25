@@ -8,13 +8,12 @@ A scenario declares a weighted constraint graph and a list of proposals
 or refuses each proposal, and seals the run into a SHA-256 receipt that anyone
 can replay.
 
-There are three front ends over one Python core:
+There are two front ends over one Python core:
 
 | Front end | Start it | Notes |
 | --- | --- | --- |
 | Command line | `pfp-lab --help` | Scenario files in, tables or JSON receipts out |
 | Web page | `pfp-lab-web`, then open <http://127.0.0.1:8765> | Loopback only unless `--allow-remote` |
-| Windows app | `dotnet run --project csharp/PfpLab.Desktop` | Starts `python -m pfp_lab stdio` and talks JSON-RPC to it |
 
 ## Install
 
@@ -24,9 +23,6 @@ From the repository root, with Python 3.12 or newer:
 python -m venv .venv
 .venv\Scripts\python -m pip install -e ".[dev]"
 ```
-
-The Windows app finds `.venv\Scripts\python.exe` above its own folder. Set
-`PFP_LAB_PYTHON` to use another interpreter.
 
 ## Try it
 
