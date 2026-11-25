@@ -38,7 +38,7 @@ PR #134 (`feat/eis-caller-feedback-loop`, commit `6b20865053f2175f685ab1488655d5
 
 ## 3. PFP and Core Engine Development & Matching Roadmap
 
-To keep `proposal_fidelity_protocol_pfp` and the private engine repository synchronized for head-to-head comparison once the core engine finishes porting PR #134 (via `docs/prompts/core_engine_eis_caller_feedback_implementation_prompt.md`):
+To keep `proposal_fidelity_protocol_pfp` and the private engine repository synchronized for head-to-head comparison once the core engine finishes porting PR #134:
 
 ### Wave 1 — Parity Lock on Shared Caller Feedback (PR #134 Baseline)
 - **Scope**: Shared `screen_caller_turn` across wild single-seat turns and Act III swarm sieves; byte-bound `LearningEvidencePreimageV1`; operator-gated `admit_antibody_by_operator`; bounded hop `1..10` Lamarckian inheritance and `verify_lineage_cure`.
