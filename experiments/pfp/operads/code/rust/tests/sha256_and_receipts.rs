@@ -33,6 +33,12 @@ fn canonical_json_is_sorted_compact_and_roundtrips() {
         r#"{"a":{"a":1,"b":2},"z":[1,-2,true,null,"hi\n"]}"#
     );
     assert_eq!(parse_json(&canonical).unwrap(), parsed);
+
+    // U+007F must escape as \u007f to match Python json.dumps(..., ensure_ascii=True).
+    let del_val = pfp_operads::json::JsonValue::Str("\x7f".to_string());
+    let del_json = del_val.to_canonical_json_ascii();
+    assert_eq!(del_json, r#""\u007f""#);
+    assert_eq!(parse_json(&del_json).unwrap(), del_val);
 }
 
 #[test]

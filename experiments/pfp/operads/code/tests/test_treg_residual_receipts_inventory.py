@@ -319,6 +319,176 @@ class TestTregResidualReceiptsInventory(unittest.TestCase):
             parsed = json.loads(buf.getvalue())
             self.assertEqual(parsed["authority_effect"], "None")
 
+    def test_checked_fp_direct_construction_and_intake_bypass_rejected(self) -> None:
+        with self.assertRaises(ValueError):
+            CheckedFalsePositive(
+                target_operation="gate",
+                subject_sha256="not-a-hash-0",
+                checker_id="gate",
+                evidence_sha256="no-evidence",
+            )
+
+        sup = TregSupervisor()
+        for i in range(3):
+            forged = object.__new__(CheckedFalsePositive)
+            object.__setattr__(forged, "target_operation", "gate")
+            object.__setattr__(forged, "subject_sha256", f"not-a-hash-{i}")
+            object.__setattr__(forged, "checker_id", "gate")
+            object.__setattr__(forged, "evidence_sha256", "no-evidence")
+
+            res = sup.record_step(
+                "gate",
+                suppressed=True,
+                danger_confirmed=False,
+                false_positive=forged,
+                learned_detector=True,
+            )
+            self.assertIsInstance(res, Refusal)
+            assert isinstance(res, Refusal)
+            self.assertEqual(res.code, RefusalCode.INVALID_FALSE_POSITIVE)
+
+        self.assertFalse(sup.is_downgraded("gate"))
+        self.assertEqual(sup.authority_level("gate"), AuthorityLevel.BLOCKING_GATE)
+        status = sup.record_step("gate", suppressed=False, danger_confirmed=False, learned_detector=True)
+        self.assertIsInstance(status, Ok)
+        assert isinstance(status, Ok)
+        self.assertEqual(status.value.sample_count, 0)
+        self.assertEqual(status.value.false_positive_count, 0)
+
+    def test_treg_inconsistent_learned_detector_sequence_refused(self) -> None:
+        sup = TregSupervisor()
+        r1 = sup.record_step(
+            "gate_seq", True, False, false_positive=_fp("gate_seq", "s1"), learned_detector=True
+        )
+        r2 = sup.record_step(
+            "gate_seq", True, False, false_positive=_fp("gate_seq", "s2"), learned_detector=True
+        )
+        self.assertIsInstance(r1, Ok)
+        self.assertIsInstance(r2, Ok)
+
+        r3_bad = sup.record_step("gate_seq", True, True, learned_detector=False)
+        self.assertIsInstance(r3_bad, Refusal)
+        assert isinstance(r3_bad, Refusal)
+        self.assertEqual(r3_bad.code, RefusalCode.INVALID_FALSE_POSITIVE)
+        self.assertFalse(sup.is_downgraded("gate_seq"))
+        self.assertEqual(sup.authority_level("gate_seq"), AuthorityLevel.BLOCKING_GATE)
+
+        # Prior state remained at N=2, U=2; consistent step 3 completes downgrade.
+        r3_ok = sup.record_step("gate_seq", True, True, learned_detector=True)
+        self.assertIsInstance(r3_ok, Ok)
+        assert isinstance(r3_ok, Ok)
+        self.assertTrue(r3_ok.value.downgraded_now)
+        self.assertEqual(r3_ok.value.sample_count, 3)
+        self.assertEqual(r3_ok.value.false_positive_count, 2)
+        self.assertEqual(r3_ok.value.authority_level, AuthorityLevel.DIAGNOSTIC_ONLY)
+
+    def test_consistently_hashed_malformed_receipt_refused(self) -> None:
+        base_res = DeliberationReceipt.create(
+            receipt_id="r-base",
+            op_ids=["lint_code"],
+            input_colours=[Colour.CODE],
+            output_colour=Colour.AUDIT,
+            input_digest="0" * 64,
+            inventory_digest="1" * 64,
+            tree_digest="2" * 64,
+            outcome="OK",
+            terms=Terms(holds_on=("closed_c10",)),
+        )
+        assert isinstance(base_res, Ok)
+        base = base_res.value
+        bad_payload_dict = {
+            "authority_effect": "None",
+            "input_colours": ["Code"],
+            "input_digest": "0" * 64,
+            "inventory_digest": "1" * 64,
+            "op_ids": ["lint_code"],
+            "outcome": "REFUSED",
+            "output_colour": "Audit",
+            "receipt_id": "r-base",
+            "refusal_code": None,
+            "terms": ["closed_c10"],
+            "tree_digest": "2" * 64,
+        }
+        recomputed_payload = json.dumps(bad_payload_dict, sort_keys=True, separators=(",", ":"))
+        recomputed_digest = sha256_canonical(bad_payload_dict)
+        malformed = replace(
+            base,
+            outcome="REFUSED",
+            refusal_code=None,
+            canonical_payload=recomputed_payload,
+            digest_sha256=recomputed_digest,
+        )
+        v_res = verify_receipt(malformed)
+        self.assertIsInstance(v_res, Refusal)
+        assert isinstance(v_res, Refusal)
+        self.assertEqual(v_res.code, RefusalCode.RECEIPT_TAMPERED)
+
+    def test_cli_emit_receipt_binds_live_inventory_digest(self) -> None:
+        def _inv(compile_cost: int, extra_term: str) -> dict:
+            return {
+                "authority_effect": "None",
+                "colours": list(CANONICAL_COLOURS),
+                "ops": [
+                    {
+                        "capability_slice": "TECHNE",
+                        "cost": 1,
+                        "inputs": ["Code"],
+                        "op_id": "lint_code",
+                        "output": "Audit",
+                        "polarity": "PLUS",
+                        "residual_effect": "contractive",
+                        "terms": ["closed_c10"],
+                    },
+                    {
+                        "capability_slice": "TECHNE",
+                        "cost": compile_cost,
+                        "inputs": ["Audit", "State"],
+                        "op_id": "compile_receipt",
+                        "output": "Receipt",
+                        "polarity": "PLUS",
+                        "residual_effect": "neutral",
+                        "terms": ["closed_c10", extra_term],
+                    },
+                ],
+                "schema_version": "pfp.operads.inventory.v0",
+                "status": "SETTLED",
+            }
+
+        with tempfile.TemporaryDirectory() as tmp:
+            inv_a = pathlib.Path(tmp) / "inv_a.json"
+            inv_b = pathlib.Path(tmp) / "inv_b.json"
+            inv_a.write_text(json.dumps(_inv(1, "term_a")), encoding="utf-8")
+            inv_b.write_text(json.dumps(_inv(101, "term_b")), encoding="utf-8")
+
+            outs = {}
+            for key, inv_path, inputs in (
+                ("ok_a", inv_a, "Code,State"),
+                ("ok_b", inv_b, "Code,State"),
+                ("ref_a", inv_a, "State,Code"),
+                ("ref_b", inv_b, "State,Code"),
+            ):
+                buf = io.StringIO()
+                with redirect_stdout(buf):
+                    rc = cli_main(
+                        [
+                            "emit-receipt",
+                            "--inputs",
+                            inputs,
+                            "--goal",
+                            "Receipt",
+                            "--inventory",
+                            str(inv_path),
+                        ]
+                    )
+                self.assertEqual(rc, 0)
+                outs[key] = json.loads(buf.getvalue())
+
+        self.assertEqual(outs["ok_a"]["tree_digest"], outs["ok_b"]["tree_digest"])
+        self.assertNotEqual(outs["ok_a"]["inventory_digest"], outs["ok_b"]["inventory_digest"])
+        self.assertNotEqual(outs["ok_a"]["digest_sha256"], outs["ok_b"]["digest_sha256"])
+        self.assertNotEqual(outs["ref_a"]["inventory_digest"], outs["ref_b"]["inventory_digest"])
+        self.assertNotEqual(outs["ref_a"]["digest_sha256"], outs["ref_b"]["digest_sha256"])
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -323,6 +323,92 @@ def generate_parity_vectors() -> dict[str, Any]:
         "refused_receipt",
     )
 
+    def _run_treg_transition_case(
+        op_name: str, steps: list[tuple[bool, bool, str | None, bool]]
+    ) -> dict[str, Any]:
+        sup = TregSupervisor(tau_threshold=Fraction(2, 5), min_suppressions=3)
+        step_results: list[dict[str, Any]] = []
+        input_steps: list[dict[str, Any]] = []
+        for idx, (suppressed, danger, fp_seed, learned) in enumerate(steps):
+            fp = None
+            subj_hash: str | None = None
+            ev_hash: str | None = None
+            if fp_seed is not None:
+                subj_hash = sha256_canonical({"idx": idx, "seed": fp_seed})
+                ev_hash = sha256_canonical({"evidence": fp_seed, "idx": idx})
+                fp = _unwrap_ok(
+                    CheckedFalsePositive.create(
+                        target_operation=op_name,
+                        subject_sha256=subj_hash,
+                        checker_id="independent_checker",
+                        evidence_sha256=ev_hash,
+                    ),
+                    f"tseq_fp_{op_name}_{idx}",
+                )
+            input_steps.append(
+                {
+                    "danger_confirmed": danger,
+                    "evidence_sha256": ev_hash,
+                    "learned_detector": learned,
+                    "subject_sha256": subj_hash,
+                    "suppressed": suppressed,
+                }
+            )
+            res = sup.record_step(
+                op_name,
+                suppressed=suppressed,
+                danger_confirmed=danger,
+                false_positive=fp,
+                learned_detector=learned,
+            )
+            if isinstance(res, Ok):
+                step_results.append(
+                    {
+                        "authority_level": res.value.authority_level.value,
+                        "downgraded_now": res.value.downgraded_now,
+                        "false_positive_count": res.value.false_positive_count,
+                        "outcome": "OK",
+                        "sample_count": res.value.sample_count,
+                        "toxicity": format_fraction(res.value.toxicity),
+                    }
+                )
+            else:
+                step_results.append(
+                    {
+                        "outcome": "REFUSED",
+                        "refusal_code": res.code.value,
+                    }
+                )
+        emitted = sup.receipt_for(op_name)
+        return {
+            "final_authority_level": sup.authority_level(op_name).value,
+            "final_downgraded": sup.is_downgraded(op_name),
+            "operation_name": op_name,
+            "receipt_hash": emitted.receipt_hash if emitted else None,
+            "step_results": step_results,
+            "steps": input_steps,
+        }
+
+    treg_transition_consistent = _run_treg_transition_case(
+        "anti_seq_ok",
+        [
+            (True, False, "seq_a", True),
+            (True, False, "seq_b", True),
+            (True, True, None, True),
+        ],
+    )
+    treg_transition_inconsistent = _run_treg_transition_case(
+        "anti_seq_bad",
+        [
+            (True, False, "inc_a", True),
+            (True, False, "inc_b", True),
+            (True, True, None, False),
+        ],
+    )
+
+    json_edge_del_obj = {"text": "\x7f"}
+    json_edge_mixed_obj = {"text": "a\x00b\x1fc\x7fd\u00e9"}
+
     return {
         "anti_ops": [
             {
@@ -337,6 +423,16 @@ def generate_parity_vectors() -> dict[str, Any]:
         ],
         "authority_effect": AUTHORITY_EFFECT_NONE,
         "canonical_colours": list(CANONICAL_COLOURS),
+        "canonical_json_edge_cases": {
+            "control_and_unicode": {
+                "canonical_json": canonical_json(json_edge_mixed_obj),
+                "sha256": sha256_canonical(json_edge_mixed_obj),
+            },
+            "del_u007f": {
+                "canonical_json": canonical_json(json_edge_del_obj),
+                "sha256": sha256_canonical(json_edge_del_obj),
+            },
+        },
         "composition": {
             "composed_tree_canonical": tree_canonical_json(composed_tree),
             "composed_tree_sha256": tree_digest(composed_tree),
@@ -461,6 +557,10 @@ def generate_parity_vectors() -> dict[str, Any]:
             "n5_exact_boundary": treg_n5_exact_boundary,
             "n5_over_boundary": treg_n5_over_boundary,
         },
+        "treg_transition_sequences": {
+            "consistent_downgrade_2_of_3": treg_transition_consistent,
+            "inconsistent_learned_flag_refused": treg_transition_inconsistent,
+        },
     }
 
 
@@ -500,6 +600,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     p_rcpt.add_argument("--receipt-id", default="rcpt-cli-001")
     p_rcpt.add_argument("--inputs", default="Code,State")
     p_rcpt.add_argument("--goal", default="Receipt")
+    p_rcpt.add_argument("--inventory", default=None, help="Optional JSON/YAML inventory path")
 
     p_parity = sub.add_parser("parity-dump", help="Dump canonical JSON parity vectors for Rust.")
     p_parity.add_argument("--out", default=None, help="Optional output file path")
@@ -630,12 +731,20 @@ def main(argv: Sequence[str] | None = None) -> int:
         return 0
 
     if args.command == "emit-receipt":
-        operad = build_default_parity_operad()
+        if args.inventory:
+            inv_res = load_inventory_file(args.inventory)
+            if inv_res.is_refusal:
+                sys.stdout.write(canonical_json(inv_res.to_dict()) + "\n")
+                return 2
+            operad = inv_res.value.operad
+        else:
+            operad = build_default_parity_operad()
         in_cols = _parse_colour_list(args.inputs)
         goal_res = Colour.parse(args.goal)
         if goal_res.is_refusal:
             sys.stdout.write(canonical_json(goal_res.to_dict()) + "\n")
             return 2
+        inv_digest = operad.inventory_digest()
         res = OpResolver(operad).resolve(in_cols, goal_res.value)
         if res.is_refusal:
             rcpt_res = DeliberationReceipt.create(
@@ -644,7 +753,7 @@ def main(argv: Sequence[str] | None = None) -> int:
                 input_colours=in_cols,
                 output_colour=goal_res.value,
                 input_digest=sha256_canonical([c.value for c in in_cols]),
-                inventory_digest=sha256_canonical({"inventory": "default"}),
+                inventory_digest=inv_digest,
                 tree_digest=sha256_canonical({"empty": True}),
                 outcome="REFUSED",
                 refusal_code=res.code,
@@ -657,7 +766,7 @@ def main(argv: Sequence[str] | None = None) -> int:
                 input_colours=in_cols,
                 output_colour=goal_res.value,
                 input_digest=sha256_canonical([c.value for c in in_cols]),
-                inventory_digest=sha256_canonical({"inventory": "default"}),
+                inventory_digest=inv_digest,
                 tree_digest=res.value.tree_sha256,
                 outcome="OK",
                 refusal_code=None,

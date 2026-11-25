@@ -15,6 +15,9 @@ use crate::ratio::Ratio;
 use crate::sha256::sha256_hex;
 use crate::slices::SwarmWing;
 
+/// Maximum representable operation cost (bounded to non-negative `i64` for canonical JSON parity).
+pub const MAX_OP_COST: u64 = i64::MAX as u64;
+
 /// A typed multi-input operation in the coloured planar operad.
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct OperadOp {
@@ -92,6 +95,15 @@ impl OperadOp {
                 "operation op_id must be non-empty",
             ));
         }
+        if self.cost > MAX_OP_COST {
+            return Err(OpError::new(
+                RefusalCode::InvalidRational,
+                format!(
+                    "operation '{}' cost {} exceeds representable domain {}",
+                    self.op_id, self.cost, MAX_OP_COST
+                ),
+            ));
+        }
         if self.is_identity {
             if self.inputs.len() != 1 || self.inputs[0] != self.output {
                 return Err(OpError::new(
@@ -108,6 +120,15 @@ impl OperadOp {
                     format!("identity op '{}' must have PLUS polarity", self.op_id),
                 ));
             }
+            if self.residual_effect != ResidualEffect::Neutral {
+                return Err(OpError::new(
+                    RefusalCode::InvalidIdentity,
+                    format!(
+                        "identity op '{}' must have NEUTRAL residual_effect",
+                        self.op_id
+                    ),
+                ));
+            }
             if self.cost != 0 {
                 return Err(OpError::new(
                     RefusalCode::InvalidIdentity,
@@ -118,13 +139,22 @@ impl OperadOp {
         Ok(())
     }
 
-    pub fn to_json(&self) -> JsonValue {
+    pub fn to_json(&self) -> Result<JsonValue, OpError> {
+        let cost_i64 = i64::try_from(self.cost).map_err(|_| {
+            OpError::new(
+                RefusalCode::InvalidRational,
+                format!(
+                    "operation '{}' cost {} exceeds representable JSON i64 domain",
+                    self.op_id, self.cost
+                ),
+            )
+        })?;
         let mut map = BTreeMap::new();
         map.insert(
             "capability_slice".to_string(),
             JsonValue::Str(self.capability_slice.as_str().to_string()),
         );
-        map.insert("cost".to_string(), JsonValue::Int(self.cost as i64));
+        map.insert("cost".to_string(), JsonValue::Int(cost_i64));
         map.insert(
             "inputs".to_string(),
             JsonValue::Array(
@@ -149,7 +179,7 @@ impl OperadOp {
             JsonValue::Str(self.residual_effect.as_str().to_string()),
         );
         map.insert("terms".to_string(), self.terms.to_json());
-        JsonValue::Object(map)
+        Ok(JsonValue::Object(map))
     }
 }
 
@@ -247,12 +277,31 @@ impl PlanarTree {
         }
     }
 
-    /// Total cost summed once per node across the tree.
-    pub fn total_cost(&self) -> u64 {
+    /// Total cost summed once per node across the tree with overflow & domain checking.
+    pub fn total_cost(&self) -> Result<u64, OpError> {
         match self {
-            Self::Leaf(_) => 0,
+            Self::Leaf(_) => Ok(0),
             Self::Node { op, children } => {
-                op.cost + children.iter().map(Self::total_cost).sum::<u64>()
+                if op.cost > MAX_OP_COST {
+                    return Err(OpError::new(
+                        RefusalCode::InvalidRational,
+                        format!(
+                            "operation '{}' cost {} exceeds representable domain {}",
+                            op.op_id, op.cost, MAX_OP_COST
+                        ),
+                    ));
+                }
+                let mut acc = op.cost;
+                for ch in children {
+                    let sub = ch.total_cost()?;
+                    acc = acc.checked_add(sub).filter(|&s| s <= MAX_OP_COST).ok_or_else(|| {
+                        OpError::new(
+                            RefusalCode::InvalidRational,
+                            "tree total_cost exceeds representable i64 domain",
+                        )
+                    })?;
+                }
+                Ok(acc)
             }
         }
     }

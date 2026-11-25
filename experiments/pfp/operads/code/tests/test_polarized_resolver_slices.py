@@ -227,6 +227,43 @@ class TestPolarizedResolverAndSlices(unittest.TestCase):
         assert isinstance(conf, Refusal)
         self.assertEqual(conf.code, RefusalCode.SLICE_VIOLATION)
 
+    def test_op_local_screening_monotone_vs_whole_tree_counterexample(self) -> None:
+        from pfp_operads import compose_at
+
+        op_f = OperadOp(op_id="f", inputs=(Colour.CODE,), output=Colour.AUDIT)
+        op_g = OperadOp(op_id="g", inputs=(Colour.AUDIT,), output=Colour.PAPER)
+        guard_f = AntiOpGuard(
+            anti_op_id="guard_f",
+            target_op_id="f",
+            slot=0,
+            inspects=Colour.CODE,
+        )
+        operad = PolarizedOperad(constructive_ops=(op_f, op_g), anti_ops=(guard_f,))
+        tree_f = corolla(op_f)
+        grafted_res = compose_at(corolla(op_g), 0, tree_f)
+        self.assertIsInstance(grafted_res, Ok)
+        assert isinstance(grafted_res, Ok)
+        tree_gf = grafted_res.value
+
+        # Op-local screening (matching Lean checkOp) preserves refusal monotonically under grafting.
+        op_det = {"guard_f": lambda op: op.op_id == "f"}
+        r_f = operad.screen_tree_ops(tree_f, op_det)
+        r_gf = operad.screen_tree_ops(tree_gf, op_det)
+        self.assertIsInstance(r_f, Refusal)
+        self.assertIsInstance(r_gf, Refusal)
+        assert isinstance(r_f, Refusal) and isinstance(r_gf, Refusal)
+        self.assertEqual(r_f.code, RefusalCode.POLARITY_BLOCKED)
+        self.assertEqual(r_gf.code, RefusalCode.POLARITY_BLOCKED)
+
+        # Contrast: a whole-tree predicate checking root op clears g(f(x)) even though f(x) was blocked.
+        def _root_is_f(subj: object) -> bool:
+            return isinstance(subj, Node) and subj.op.op_id == "f"
+
+        w_f = operad.screen_tree(tree_f, {"guard_f": _root_is_f}, tree_f)
+        w_gf = operad.screen_tree(tree_gf, {"guard_f": _root_is_f}, tree_gf)
+        self.assertIsInstance(w_f, Refusal)
+        self.assertIsInstance(w_gf, Ok)
+
 
 if __name__ == "__main__":
     unittest.main()

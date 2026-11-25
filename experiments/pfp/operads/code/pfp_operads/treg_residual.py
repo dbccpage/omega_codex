@@ -132,6 +132,11 @@ class CheckedFalsePositive:
     checker_id: str
     evidence_sha256: str
 
+    def __post_init__(self) -> None:
+        res = validate_checked_false_positive(self)
+        if res.is_refusal:
+            raise ValueError(res.message)
+
     @classmethod
     def create(
         cls,
@@ -173,6 +178,41 @@ class CheckedFalsePositive:
                 evidence_sha256=evidence_sha256,
             )
         )
+
+
+def validate_checked_false_positive(fp: object) -> Result[CheckedFalsePositive]:
+    """Validate an existing CheckedFalsePositive instance at supervisor intake."""
+    if not isinstance(fp, CheckedFalsePositive):
+        return Refusal(
+            code=RefusalCode.INVALID_FALSE_POSITIVE,
+            message="false_positive must be a CheckedFalsePositive instance",
+        )
+    if type(fp.target_operation) is not str or not fp.target_operation.strip():
+        return Refusal(
+            code=RefusalCode.INVALID_FALSE_POSITIVE,
+            message="target_operation must be a non-empty str",
+        )
+    if type(fp.checker_id) is not str or not fp.checker_id.strip():
+        return Refusal(
+            code=RefusalCode.INVALID_FALSE_POSITIVE,
+            message="checker_id must be a non-empty str",
+        )
+    if fp.checker_id == fp.target_operation:
+        return Refusal(
+            code=RefusalCode.INVALID_FALSE_POSITIVE,
+            message="INDEPENDENT_CHECKER_REQUIRED: checker_id cannot equal target_operation",
+        )
+    if type(fp.subject_sha256) is not str or not _HEX64_RE.match(fp.subject_sha256):
+        return Refusal(
+            code=RefusalCode.INVALID_FALSE_POSITIVE,
+            message="CHECKED_EVIDENCE_REQUIRED: subject_sha256 must be 64 lowercase hex chars",
+        )
+    if type(fp.evidence_sha256) is not str or not _HEX64_RE.match(fp.evidence_sha256):
+        return Refusal(
+            code=RefusalCode.INVALID_FALSE_POSITIVE,
+            message="CHECKED_EVIDENCE_REQUIRED: evidence_sha256 must be 64 lowercase hex chars",
+        )
+    return Ok(fp)
 
 
 @dataclass(frozen=True)
@@ -241,6 +281,7 @@ class TregSupervisor:
         self._suppressed_counts: dict[str, int] = {}
         self._false_positive_counts: dict[str, int] = {}
         self._seen_subjects: set[tuple[str, str]] = set()
+        self._learned_status: dict[str, bool] = {}
         self._downgraded_ops: set[str] = set()
         self._receipts: dict[str, TregReceipt] = {}
 
@@ -291,7 +332,10 @@ class TregSupervisor:
             return Ok(self._current_decision(operation_name, downgraded_now=False, receipt=None))
 
         if false_positive is not None:
-            if not learned_detector or not isinstance(false_positive, CheckedFalsePositive):
+            fp_check = validate_checked_false_positive(false_positive)
+            if fp_check.is_refusal:
+                return fp_check
+            if not learned_detector:
                 return Refusal(
                     code=RefusalCode.INVALID_FALSE_POSITIVE,
                     message="LEARNED_CHECKED_DETECTOR_REQUIRED",
@@ -306,6 +350,19 @@ class TregSupervisor:
                     code=RefusalCode.INVALID_FALSE_POSITIVE,
                     message="CONTRADICTORY_FALSE_POSITIVE",
                 )
+
+        prev_learned = self._learned_status.get(operation_name)
+        if prev_learned is not None and prev_learned != learned_detector:
+            return Refusal(
+                code=RefusalCode.INVALID_FALSE_POSITIVE,
+                message=(
+                    f"INCONSISTENT_DETECTOR_STATUS: learned_detector={learned_detector} "
+                    f"conflicts with prior status {prev_learned} for {operation_name!r}"
+                ),
+            )
+        self._learned_status[operation_name] = learned_detector
+
+        if false_positive is not None:
             dedup_key = (operation_name, false_positive.subject_sha256)
             if dedup_key in self._seen_subjects:
                 return Ok(

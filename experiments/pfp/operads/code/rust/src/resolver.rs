@@ -26,8 +26,15 @@ pub struct OpResolver {
 
 impl OpResolver {
     pub fn new(ops: Vec<OperadOp>) -> Result<Self, OpError> {
+        let mut seen = BTreeSet::new();
         for op in &ops {
             op.validate()?;
+            if !seen.insert(op.op_id.as_str()) {
+                return Err(OpError::new(
+                    RefusalCode::DuplicateOperation,
+                    format!("duplicate operation id '{}'", op.op_id),
+                ));
+            }
         }
         let mut sorted = ops;
         sorted.sort_by(|a, b| a.op_id.cmp(&b.op_id));

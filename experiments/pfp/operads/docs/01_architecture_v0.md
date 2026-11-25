@@ -39,9 +39,9 @@ Every operation in the v0.0 kernel is a typed, ordered-input, single-output morp
 | `polarity` | `Polarity` (`"PLUS"` \| `"MINUS"`) | `"PLUS"` = constructive (`O^+`, `CONSTRUCTIVE`); `"MINUS"` = interrogative (`O^-`, `INTERROGATIVE`). (`CORRECTIVE` and `GATE` are reserved v1.0RC extensions.) |
 | `residual_effect` | `ResidualEffect` | Closed 4-value enum: `"unknown"` \| `"contractive"` \| `"neutral"` \| `"dilative"`. Defaults to `"unknown"`; non-identity ops do not self-certify as `"contractive"`. |
 | `capability_slice` | `SwarmWing` | Owning swarm wing: `"TECHNE"` \| `"PANEPISTIMION"` \| `"OOUTWIRE"` \| `"THANATOS"`. |
-| `cost` | `Nat` (non-negative int) | Exact integer operation cost (`0` for identity ops). |
+| `cost` | `Nat` (non-negative int) | Exact integer operation cost (`0` for identity ops; bounded to representable signed 64-bit domain `0..=2^63 - 1`, `MAX_OP_COST`), accumulated with checked arithmetic (`INVALID_RATIONAL` on exceedance or overflow). |
 | `terms` | `Terms` (`{"authority_effect": "None", "holds_on": [...]}`) | Explicit `holds_on` terms required for this operation's output to count between parties, always carrying `authority_effect: "None"`. |
-| `is_identity` | `Bool` | **Explicit structural tag** (default `false`). Never inferred from an `id_*` string prefix. Valid only when `inputs == [c]`, `output == c`, `polarity == "PLUS"`, and `residual_effect == "neutral"`. |
+| `is_identity` | `Bool` | **Explicit structural tag** (default `false`). Never inferred from an `id_*` string prefix. Valid only when `inputs == [c]`, `output == c`, `polarity == "PLUS"`, `residual_effect == "neutral"`, and `cost == 0`. |
 
 ### Explicit Identity Operation (`id_c`)
 
@@ -143,10 +143,10 @@ An anti-op does **not** act as an algebraic inverse `f^{-1}`. It inspects a targ
   - `EDGE`: guards a composition seam `f o_i g` at `seam_index = i`.
   - `TREE`: guards a complete composed `PlanarTree` (boundary, slice, and cycle checks).
 - **Fail-closed screening rule:** When evaluating a constructive tree guarded by a set of active `O^-` detectors:
-  - Every guard's target op and slot index is checked **before** any executor runs (`GUARD_SLOT_INVALID` if out of bounds or mismatched colour).
+  - Every named guard's target op existence and slot index are checked **at registration and preflight** (`GUARD_SLOT_INVALID` on unknown named target, out-of-bounds slot, or mismatched colour; explicit global guards in Rust keep `target_op_id = None, slot = None`).
   - An unavailable or crashing detector returns a typed refusal (`DETECTOR_UNAVAILABLE` / `DETECTOR_FAILED`) and **never** counts as cleared.
   - If **any** active `BLOCKING_GATE` anti-op fires, evaluation halts immediately with a typed refusal (`POLARITY_BLOCKED` or the detector's declared refusal code) and performs zero downstream constructive effects.
-  - **Refusal monotonicity:** Composing a refused branch into a larger tree never launders the refusal into a pass.
+  - **Refusal monotonicity boundary:** Operation-local screening (`screen_tree_ops` in Python, `gate_tree_ops` in Rust, and `NodeAntiOp.checkOp` in Lean) inspects each individual `OperadOp` and preserves refusals monotonically under grafting. Whole-tree / arbitrary-`subject` screening (`screen_tree` / `gate_tree`) preserves refusal under grafting only when the detector/subject is invariant or monotone under grafting (a root-only tree predicate can clear `g(f(x))` even when `f(x)` fired).
   - **Subject preservation:** Anti-ops inspect read-only views and return findings/refusals only; they never mutate subjects or confer authority.
 - **Exact rational somatic decay:** Antibody weights `w` evolve solely in exact rationals (`Fraction` in Python, `Ratio { num: i64, den: u64 }` in Rust, cleared integers in Lean) using rational decay steps `w' = w * decay_num / decay_den` (`0 < decay_num <= decay_den`). Floating-point decay weights are forbidden.
 
@@ -158,23 +158,23 @@ An anti-op does **not** act as an algebraic inverse `f^{-1}`. It inspects a targ
 | `ARITY_MISMATCH` | `len(children) != len(op.inputs)` or leaf value count mismatch. |
 | `COLOUR_MISMATCH` | Child output colour does not equal parent slot colour. |
 | `SLOT_OUT_OF_RANGE` | Graft index `i < 0` or `i >= len(leaves(t))` (Lean: `outOfBoundsSlot`). |
-| `INVALID_IDENTITY` | `is_identity == true` with `inputs != [output]`, `polarity != "PLUS"`, or `residual_effect != "neutral"`. |
+| `INVALID_IDENTITY` | `is_identity == true` with `inputs != [output]`, `polarity != "PLUS"`, `residual_effect != "neutral"`, or `cost != 0`. |
 | `EMPTY_OP_ID` | Empty `op_id` rejected in Rust `colours.rs` (Python rejects empty `op_id` with `INVENTORY_DRIFT` / `RECEIPT_TAMPERED`). |
-| `DUPLICATE_OPERATION` | Duplicate `op_id` registered in an inventory/operad. |
+| `DUPLICATE_OPERATION` | Duplicate `op_id` (or `anti_op_id` collision) rejected in `PolarizedOperad`, `OpResolver::new`, and inventories. |
 | `COMPOSITION_LIMIT` | Input count exceeds bound (`> 128`) or `max_ops` exceeds declared bound. |
 | `NO_ADMISSIBLE_PATH` | Resolver found no well-typed planar tree within budget from `inputs` to `goal`. |
 | `POLARITY_BLOCKED` | An active `BLOCKING_GATE` `O^-` anti-op fired on the subject, seam, or tree (or invalid polarity string). |
-| `GUARD_SLOT_INVALID` | Anti-op targets unknown op, invalid slot index, or mismatched slot colour. |
+| `GUARD_SLOT_INVALID` | Anti-op targets unknown named op, invalid slot index, invalid `(None, Some(slot))` global binding, or mismatched slot colour. |
 | `DETECTOR_FAILED` / `DETECTOR_UNAVAILABLE` | Detector raised an error (`DETECTOR_FAILED` in Python & Rust) or was unavailable at preflight (`DETECTOR_UNAVAILABLE` in Rust `colours.rs`). |
 | `EXECUTOR_FAILED` | Executor raised an error or op lacks a registered executor. |
 | `SLICE_VIOLATION` | Tree contains an op, input colour, or output colour outside the caller's `AgentSlice`. |
 | `NON_CONTRACTIVE` | Observed `DeltaPhi > 0` (`dilative`) where contractivity (`DeltaPhi <= 0`) is required (Rust `RefusalCode::NonContractive`; Python `ResidualStatus.NON_CONTRACTIVE`). |
 | `PROTECTED_GATE` | Treg downgrade attempted on a mandatory (`protected == true`) gate. |
-| `INVALID_FALSE_POSITIVE` | Treg false-positive report fails independent-checker (`checker_id == target_operation`; Lean: `independentCheckerRequired`) or 64-lowercase-hex SHA-256 evidence validation. |
+| `INVALID_FALSE_POSITIVE` | Treg false-positive report fails independent-checker (`checker_id == target_operation`; Lean defines `independentCheckerRequired`), 64-lowercase-hex SHA-256 evidence validation at construction or intake, or attempts to change an existing operation's `learned_detector` status. |
 | `AUTHORITY_VIOLATION` | Attempt to construct a receipt or term object with `authority_effect != "None"`. |
-| `INVALID_RATIONAL` | Zero denominator, negative denominator, boolean passed as integer, or float input. |
+| `INVALID_RATIONAL` | Zero denominator, negative denominator, boolean passed as integer, float input, or integer cost outside `0..=MAX_OP_COST` (`2^63 - 1`) / overflow. |
 | `INVENTORY_DRIFT` | Inventory schema/enum violation or undeclared `PROPOSED`/unknown residual or port drift. |
-| `RECEIPT_TAMPERED` | Receipt payload fails independent canonical JSON / `digest_sha256` replay or outcome/refusal consistency checks. |
+| `RECEIPT_TAMPERED` | Receipt payload fails schema invariants (`receipt_id`, `outcome`/`refusal_code`, non-empty `op_ids`) or independent canonical JSON / `digest_sha256` replay. |
 
 ---
 
@@ -275,9 +275,11 @@ Prevents autoimmune paralysis by monitoring over-aggressive learned `O^-` anti-o
 - **Observation rules:**
   - `protected == true` gates refuse Treg downgrade (`PROTECTED_GATE`).
   - False-positive reports carry `CheckedFalsePositive(target_operation, subject_sha256, checker_id, evidence_sha256)`:
-    - Must satisfy `checker_id != target_operation` (`INVALID_FALSE_POSITIVE` in Python & Rust; Lean: `independentCheckerRequired`).
+    - Enforced **both** on construction (`CheckedFalsePositive.create` / `__post_init__` / `CheckedFalsePositive::new`) and at supervisor intake (`TregSupervisor.record_step` / `record_event`) before updating deduplication or counters.
+    - Must satisfy `checker_id != target_operation` (`INVALID_FALSE_POSITIVE`).
     - Both hashes must be 64-character lowercase hex strings (`INVALID_FALSE_POSITIVE`).
     - Deduplicated per `(target_operation, subject_sha256)` so repeated reports on one subject cannot inflate toxicity.
+  - Per-operation `learned_detector` status is pinned on the first non-protected observation for `target_operation`; conflicting transitions refuse with `INVALID_FALSE_POSITIVE` without mutating state.
   - Non-suppressed or uncorroborated steps do not dilute or inflate `total_suppressed`.
 - **Exact downgrade criterion (strict inequality):**
   Let $N = N_{\mathrm{suppressed}}$ and $U = N_{\mathrm{false\_positive}} = N - N_{\mathrm{danger\_confirmed}}$ (with $0 \le U \le N$).
@@ -305,7 +307,7 @@ To ensure byte-identical digests across Python and standalone Rust without exter
 
 1. **Key ordering:** Object keys sorted lexicographically by Unicode code point (ASCII keys in v0.0).
 2. **Separators:** Compact `","` between items and `":"` between key and value (no insignificant whitespace).
-3. **Encoding:** UTF-8 without BOM; standard JSON string escaping.
+3. **Encoding:** UTF-8 without BOM; standard JSON string escaping where ASCII control chars `< 0x20`, `U+007F` (`\u007f`), and code points `> 0x7f` are escaped to match Python `ensure_ascii=True`.
 4. **Numbers & rationals:** Integers serialized as JSON integers; exact rationals serialized as canonical reduced strings `"<num>/<den>"` (e.g., `"2/5"`, `"1/1"`, `"3/32"`, matching `parity_vectors.json`). Zero floats.
 5. **Digest:** Lowercase 64-hex SHA-256 (`digest_sha256`) computed over the UTF-8 bytes of the canonical JSON payload **excluding** the `digest_sha256` field itself.
 

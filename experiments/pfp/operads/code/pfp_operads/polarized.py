@@ -8,6 +8,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 from enum import Enum
 from fractions import Fraction
+import hashlib
 from typing import Any, Callable, Mapping
 
 from .colours import (
@@ -18,6 +19,7 @@ from .colours import (
     Refusal,
     RefusalCode,
     Result,
+    canonical_json,
     format_fraction,
     require_fraction,
 )
@@ -108,6 +110,7 @@ class AntiOpGuard:
 
 
 DetectorFn = Callable[[Any], bool]
+OpDetectorFn = Callable[[OperadOp], bool]
 
 
 @dataclass(frozen=True)
@@ -201,6 +204,116 @@ class PolarizedOperad:
             if self._anti_ops[k].target_op_id == op_id
         )
 
+    def to_inventory_dict(self) -> dict[str, Any]:
+        """Serialize the full registered operad inventory deterministically."""
+        return {
+            "anti_ops": [
+                {
+                    "anti_op_id": g.anti_op_id,
+                    "graft_site": g.graft_site.value,
+                    "inspects": g.inspects.value,
+                    "refusal_code": g.refusal_code.value,
+                    "slot": g.slot,
+                    "somatic_weight": g.somatic_weight.to_dict(),
+                    "summary": g.summary,
+                    "target_op_id": g.target_op_id,
+                }
+                for g in self.anti_ops
+            ],
+            "authority_effect": AUTHORITY_EFFECT_NONE,
+            "ops": [op.to_dict() for op in self.constructive_ops],
+        }
+
+    def inventory_digest(self) -> str:
+        """Compute SHA-256 over the canonical JSON of the live registered inventory."""
+        return hashlib.sha256(
+            canonical_json(self.to_inventory_dict()).encode("utf-8")
+        ).hexdigest()
+
+    def screen_tree_ops(
+        self,
+        tree: PlanarTree,
+        op_detectors: Mapping[str, OpDetectorFn],
+        *,
+        downgraded_anti_ops: frozenset[str] = frozenset(),
+    ) -> Result[ScreeningOutcome]:
+        """Run operation-local anti-op checks matching Lean `NodeAntiOp.checkOp`.
+
+        Each detector receives only the individual `OperadOp` (never the surrounding
+        tree), so pure op-local refusals remain monotone under planar grafting.
+        """
+        checked = validate_tree(tree)
+        if checked.is_refusal:
+            return checked
+
+        tree_ops = collect_ops(tree)
+        for op in tree_ops:
+            if op.polarity is Polarity.MINUS:
+                return Refusal(
+                    code=RefusalCode.POLARITY_BLOCKED,
+                    message=f"Tree contains MINUS polarity op {op.op_id!r}",
+                    detail={"op_id": op.op_id},
+                )
+
+        cleared: list[str] = []
+        seen_guard_ids: set[str] = set()
+        for op in tree_ops:
+            for guard in self.guards_for_op(op.op_id):
+                detector = op_detectors.get(guard.anti_op_id)
+                if detector is None:
+                    return Refusal(
+                        code=RefusalCode.DETECTOR_FAILED,
+                        message=f"Missing detector for anti-op {guard.anti_op_id!r}",
+                        detail={"anti_op_id": guard.anti_op_id, "target_op_id": op.op_id},
+                    )
+                try:
+                    fired = detector(op)
+                except Exception as exc:
+                    return Refusal(
+                        code=RefusalCode.DETECTOR_FAILED,
+                        message=(
+                            f"Detector for {guard.anti_op_id!r} raised "
+                            f"{type(exc).__name__}: {exc}"
+                        ),
+                        detail={"anti_op_id": guard.anti_op_id, "exception": type(exc).__name__},
+                    )
+
+                if type(fired) is not bool:
+                    return Refusal(
+                        code=RefusalCode.DETECTOR_FAILED,
+                        message=(
+                            f"Detector for {guard.anti_op_id!r} returned non-bool "
+                            f"{type(fired).__name__}"
+                        ),
+                        detail={"anti_op_id": guard.anti_op_id},
+                    )
+
+                if fired and guard.anti_op_id not in downgraded_anti_ops:
+                    return Refusal(
+                        code=guard.refusal_code,
+                        message=(
+                            f"Anti-op {guard.anti_op_id!r} blocked {op.op_id!r} "
+                            f"at slot {guard.slot} ({guard.graft_site.value})"
+                        ),
+                        detail={
+                            "anti_op_id": guard.anti_op_id,
+                            "graft_site": guard.graft_site.value,
+                            "slot": guard.slot,
+                            "target_op_id": op.op_id,
+                            "weight": format_fraction(guard.somatic_weight.weight),
+                        },
+                    )
+                if guard.anti_op_id not in seen_guard_ids:
+                    seen_guard_ids.add(guard.anti_op_id)
+                    cleared.append(guard.anti_op_id)
+
+        return Ok(
+            ScreeningOutcome(
+                cleared_anti_ops=tuple(cleared),
+                authority_effect=AUTHORITY_EFFECT_NONE,
+            )
+        )
+
     def screen_tree(
         self,
         tree: PlanarTree,
@@ -215,12 +328,21 @@ class PolarizedOperad:
           unless that guard is explicitly marked DIAGNOSTIC_ONLY via `downgraded_anti_ops`.
         - A missing or raising detector fails closed with DETECTOR_FAILED (never silently cleared).
         - Subject is never mutated by screening (Prime Law 1).
+        - Refusal monotonicity under grafting requires `detector(subject)` to be invariant
+          under surrounding-tree grafting (for strict op-local monotonicity, use `screen_tree_ops`).
         """
         checked = validate_tree(tree)
         if checked.is_refusal:
             return checked
 
         tree_ops = collect_ops(tree)
+        for op in tree_ops:
+            if op.polarity is Polarity.MINUS:
+                return Refusal(
+                    code=RefusalCode.POLARITY_BLOCKED,
+                    message=f"Tree contains MINUS polarity op {op.op_id!r}",
+                    detail={"op_id": op.op_id},
+                )
         cleared: list[str] = []
         seen_guard_ids: set[str] = set()
 

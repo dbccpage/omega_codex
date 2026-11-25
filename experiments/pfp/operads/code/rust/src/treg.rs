@@ -168,10 +168,10 @@ impl AuthorityLevel {
 /// Checked false-positive witness with independent checker and 64-hex SHA-256 digests.
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct CheckedFalsePositive {
-    pub target_operation: String,
-    pub subject_sha256: String,
-    pub checker_id: String,
-    pub evidence_sha256: String,
+    target_operation: String,
+    subject_sha256: String,
+    checker_id: String,
+    evidence_sha256: String,
 }
 
 fn is_valid_sha256_hex(s: &str) -> bool {
@@ -185,38 +185,55 @@ impl CheckedFalsePositive {
         checker_id: impl Into<String>,
         evidence_sha256: impl Into<String>,
     ) -> Result<Self, OpError> {
-        let target = target_operation.into();
-        let subject = subject_sha256.into();
-        let checker = checker_id.into();
-        let evidence = evidence_sha256.into();
+        let candidate = Self {
+            target_operation: target_operation.into(),
+            subject_sha256: subject_sha256.into(),
+            checker_id: checker_id.into(),
+            evidence_sha256: evidence_sha256.into(),
+        };
+        candidate.validate()?;
+        Ok(candidate)
+    }
 
-        if target.trim().is_empty() {
+    pub fn validate(&self) -> Result<(), OpError> {
+        if self.target_operation.trim().is_empty() {
             return Err(OpError::new(
                 RefusalCode::InvalidFalsePositive,
                 "target_operation must be non-empty",
             ));
         }
-        if checker.trim().is_empty() || checker == target {
+        if self.checker_id.trim().is_empty() || self.checker_id == self.target_operation {
             return Err(OpError::new(
                 RefusalCode::InvalidFalsePositive,
                 format!(
                     "INDEPENDENT_CHECKER_REQUIRED: checker '{}' must be non-empty and distinct from target '{}'",
-                    checker, target
+                    self.checker_id, self.target_operation
                 ),
             ));
         }
-        if !is_valid_sha256_hex(&subject) || !is_valid_sha256_hex(&evidence) {
+        if !is_valid_sha256_hex(&self.subject_sha256) || !is_valid_sha256_hex(&self.evidence_sha256) {
             return Err(OpError::new(
                 RefusalCode::InvalidFalsePositive,
                 "CHECKED_EVIDENCE_REQUIRED: subject_sha256 and evidence_sha256 must be 64-char lowercase hex digests",
             ));
         }
-        Ok(Self {
-            target_operation: target,
-            subject_sha256: subject,
-            checker_id: checker,
-            evidence_sha256: evidence,
-        })
+        Ok(())
+    }
+
+    pub fn target_operation(&self) -> &str {
+        &self.target_operation
+    }
+
+    pub fn subject_sha256(&self) -> &str {
+        &self.subject_sha256
+    }
+
+    pub fn checker_id(&self) -> &str {
+        &self.checker_id
+    }
+
+    pub fn evidence_sha256(&self) -> &str {
+        &self.evidence_sha256
     }
 }
 
@@ -327,7 +344,7 @@ pub struct TregVerdict {
 struct OpTregState {
     total_suppressed: u64,
     fp_subjects: BTreeSet<String>,
-    learned_detector: bool,
+    learned_detector: Option<bool>,
     downgraded: bool,
 }
 
@@ -463,13 +480,14 @@ impl TregSupervisor {
             ));
         }
         if let Some(fp) = &event.false_positive {
+            fp.validate()?;
             if !event.learned_detector {
                 return Err(OpError::new(
                     RefusalCode::InvalidFalsePositive,
                     "LEARNED_CHECKED_DETECTOR_REQUIRED",
                 ));
             }
-            if fp.target_operation != event.target_operation {
+            if fp.target_operation() != event.target_operation {
                 return Err(OpError::new(
                     RefusalCode::InvalidFalsePositive,
                     "FALSE_POSITIVE_TARGET_MISMATCH",
@@ -483,6 +501,25 @@ impl TregSupervisor {
             }
         }
 
+        if let Some(existing) = self.states.get(&event.target_operation) {
+            if let Some(prev) = existing.learned_detector {
+                if prev != event.learned_detector {
+                    return Err(OpError::new(
+                        RefusalCode::InvalidFalsePositive,
+                        format!(
+                            "INCONSISTENT_DETECTOR_STATUS: learned_detector={} conflicts with prior status {} for '{}'",
+                            event.learned_detector, prev, event.target_operation
+                        ),
+                    ));
+                }
+            }
+        }
+
+        self.states
+            .entry(event.target_operation.clone())
+            .or_default()
+            .learned_detector = Some(event.learned_detector);
+
         if !event.suppressed || (!event.danger_confirmed && event.false_positive.is_none()) {
             return self.current_verdict(&event.target_operation, false, None);
         }
@@ -491,7 +528,6 @@ impl TregSupervisor {
             .states
             .entry(event.target_operation.clone())
             .or_default();
-        state.learned_detector = state.learned_detector || event.learned_detector;
 
         if let Some(fp) = event.false_positive {
             if !state.fp_subjects.insert(fp.subject_sha256) {
@@ -510,7 +546,7 @@ impl TregSupervisor {
 
         let mut downgraded_now = false;
         let mut receipt = None;
-        if state.learned_detector
+        if state.learned_detector == Some(true)
             && total >= self.min_suppressions
             && toxicity > self.tau_threshold
             && !state.downgraded
@@ -569,5 +605,40 @@ impl TregSupervisor {
     /// Evaluates accumulated corroborated state for `target_operation`.
     pub fn evaluate(&self, target_operation: &str) -> Result<TregVerdict, OpError> {
         self.current_verdict(target_operation, false, None)
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn direct_struct_literal_malformed_false_positives_are_rejected_at_intake() {
+        let mut sup = TregSupervisor::default();
+        for i in 0..3 {
+            let forged = CheckedFalsePositive {
+                target_operation: "gate".to_string(),
+                subject_sha256: format!("not-a-hash-{i}"),
+                checker_id: "gate".to_string(),
+                evidence_sha256: "no-evidence".to_string(),
+            };
+            let err = sup
+                .record_event(SuppressionEvent {
+                    target_operation: "gate".to_string(),
+                    suppressed: true,
+                    danger_confirmed: false,
+                    false_positive: Some(forged),
+                    learned_detector: true,
+                    protected: false,
+                })
+                .unwrap_err();
+            assert_eq!(err.code, RefusalCode::InvalidFalsePositive);
+        }
+
+        let verdict = sup.evaluate("gate").unwrap();
+        assert_eq!(verdict.authority_level, AuthorityLevel::BlockingGate);
+        assert_eq!(verdict.total_suppressed, 0);
+        assert_eq!(verdict.false_positives, 0);
+        assert!(!verdict.downgraded);
     }
 }

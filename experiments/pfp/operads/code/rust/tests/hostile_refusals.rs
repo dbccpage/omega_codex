@@ -1,9 +1,9 @@
 use pfp_operads::colours::{Colour, Polarity, RefusalCode, ResidualEffect, Terms};
 use pfp_operads::json::parse_json;
-use pfp_operads::planar::{compose_at, validate_tree, OperadOp, PlanarTree};
+use pfp_operads::planar::{compose_at, validate_tree, OperadOp, PlanarTree, MAX_OP_COST};
 use pfp_operads::polarized::{somatic_decay, AntiOp, AntiOpVerdict, GraftSite, PolarizedOperad};
 use pfp_operads::ratio::{Ratio, RatioError};
-use pfp_operads::receipt::DeliberationReceipt;
+use pfp_operads::receipt::{sha256_hex, DeliberationReceipt};
 use pfp_operads::resolver::OpResolver;
 use pfp_operads::slices::{AgentSlice, SwarmWing};
 use pfp_operads::treg::{
@@ -419,5 +419,333 @@ fn invalid_authority_effect_and_tampered_receipt_refused() {
     assert_eq!(
         receipt.verify().unwrap_err().code,
         RefusalCode::ReceiptTampered
+    );
+
+    // Consistently-hashed malformed receipts MUST still fail schema validation on verify().
+    let malformed_cases = [
+        ("r-1", vec!["op1".to_string()], "REFUSED", None),
+        (
+            "r-2",
+            vec!["op1".to_string()],
+            "OK",
+            Some(RefusalCode::PolarityBlocked),
+        ),
+        ("r-3", vec!["op1".to_string()], "UNKNOWN", None),
+        ("   ", vec!["op1".to_string()], "OK", None),
+        ("r-4", vec!["  ".to_string()], "OK", None),
+    ];
+    for (rid, ops, outcome, refusal) in malformed_cases {
+        let mut forged = receipt.clone();
+        forged.receipt_id = rid.to_string();
+        forged.op_ids = ops;
+        forged.outcome = outcome.to_string();
+        forged.refusal_code = refusal;
+        forged.canonical_payload = forged.canonical_payload_json();
+        forged.digest_sha256 = sha256_hex(forged.canonical_payload.as_bytes());
+        assert_eq!(
+            forged.verify().unwrap_err().code,
+            RefusalCode::ReceiptTampered,
+            "malformed consistently-hashed receipt '{rid}' must fail verify()"
+        );
+    }
+}
+
+#[test]
+fn unknown_guard_target_duplicate_op_and_op_local_monotonicity() {
+    let mut operad = PolarizedOperad::new();
+    let f = mk_op("f", vec![Colour::Code], Colour::Audit, SwarmWing::Techne);
+    let g = mk_op("g", vec![Colour::Audit], Colour::Paper, SwarmWing::Techne);
+    operad.register_positive(f.clone()).unwrap();
+    operad.register_positive(g.clone()).unwrap();
+
+    // Finding 5: duplicate operation ID in PolarizedOperad & OpResolver must refuse.
+    let f_dup = OperadOp::with_cost(
+        "f",
+        vec![Colour::Code],
+        Colour::Audit,
+        Polarity::Plus,
+        ResidualEffect::Unknown,
+        SwarmWing::Techne,
+        Terms::default(),
+        42,
+    )
+    .unwrap();
+    assert_eq!(
+        operad.register_positive(f_dup.clone()).unwrap_err().code,
+        RefusalCode::DuplicateOperation
+    );
+    assert_eq!(
+        operad
+            .positive_ops()
+            .into_iter()
+            .find(|o| o.op_id == "f")
+            .unwrap()
+            .cost,
+        1
+    );
+    assert_eq!(
+        OpResolver::new(vec![f.clone(), f_dup]).unwrap_err().code,
+        RefusalCode::DuplicateOperation
+    );
+
+    // Finding 2: nonexistent named guard target refused (no silent bypass).
+    let typo_guard = AntiOp::new(
+        "typo_guard",
+        Some("ff".to_string()),
+        Some(0),
+        GraftSite::Vertex,
+        Ratio::ONE,
+        Ratio::new(1, 2).unwrap(),
+        false,
+    )
+    .unwrap();
+    assert_eq!(
+        operad.register_anti_op(typo_guard).unwrap_err().code,
+        RefusalCode::GuardSlotInvalid
+    );
+
+    // Explicit global guard (None, None) cannot carry a slot, and when valid IS invoked.
+    assert_eq!(
+        AntiOp::new(
+            "bad_global",
+            None,
+            Some(0),
+            GraftSite::Tree,
+            Ratio::ONE,
+            Ratio::new(1, 2).unwrap(),
+            false,
+        )
+        .unwrap_err()
+        .code,
+        RefusalCode::GuardSlotInvalid
+    );
+
+    let mut global_operad = PolarizedOperad::new();
+    global_operad.register_positive(f.clone()).unwrap();
+    global_operad
+        .register_anti_op(
+            AntiOp::new(
+                "global_tree_guard",
+                None,
+                None,
+                GraftSite::Tree,
+                Ratio::ONE,
+                Ratio::new(1, 2).unwrap(),
+                false,
+            )
+            .unwrap(),
+        )
+        .unwrap();
+    let tf = PlanarTree::corolla(f.clone()).unwrap();
+    assert_eq!(
+        global_operad
+            .gate_tree(&tf, &mut |_, _| AntiOpVerdict::Unavailable {
+                reason: "global check unavailable".to_string()
+            })
+            .unwrap_err()
+            .code,
+        RefusalCode::DetectorUnavailable
+    );
+
+    // Duplicate anti-op ID or collision with constructive op ID refused.
+    assert_eq!(
+        operad
+            .register_anti_op(
+                AntiOp::new(
+                    "f",
+                    Some("g".to_string()),
+                    Some(0),
+                    GraftSite::Vertex,
+                    Ratio::ONE,
+                    Ratio::new(1, 2).unwrap(),
+                    false,
+                )
+                .unwrap()
+            )
+            .unwrap_err()
+            .code,
+        RefusalCode::DuplicateOperation
+    );
+
+    // Finding 3: op-local gate_tree_ops preserves refusal monotonically under grafting.
+    operad
+        .register_anti_op(
+            AntiOp::new(
+                "guard_f",
+                Some("f".to_string()),
+                Some(0),
+                GraftSite::Vertex,
+                Ratio::ONE,
+                Ratio::new(1, 2).unwrap(),
+                false,
+            )
+            .unwrap(),
+        )
+        .unwrap();
+    let tg = PlanarTree::corolla(g).unwrap();
+    let t_gf = compose_at(&tg, 0, &tf).unwrap();
+    let mut op_local_det = |_: &AntiOp, op: &OperadOp| {
+        if op.op_id == "f" {
+            AntiOpVerdict::Fired {
+                reason: "op f refused".to_string(),
+            }
+        } else {
+            AntiOpVerdict::Cleared
+        }
+    };
+    assert_eq!(
+        operad.gate_tree_ops(&tf, &mut op_local_det).unwrap_err().code,
+        RefusalCode::PolarityBlocked
+    );
+    assert_eq!(
+        operad
+            .gate_tree_ops(&t_gf, &mut op_local_det)
+            .unwrap_err()
+            .code,
+        RefusalCode::PolarityBlocked
+    );
+
+    // Contrast whole-tree gate_tree with a root-inspecting predicate.
+    let mut root_only = |_: &AntiOp, t: &PlanarTree| match t {
+        PlanarTree::Node { op, .. } if op.op_id == "f" => AntiOpVerdict::Fired {
+            reason: "root is f".to_string(),
+        },
+        _ => AntiOpVerdict::Cleared,
+    };
+    assert_eq!(
+        operad.gate_tree(&tf, &mut root_only).unwrap_err().code,
+        RefusalCode::PolarityBlocked
+    );
+    assert!(operad.gate_tree(&t_gf, &mut root_only).is_ok());
+}
+
+#[test]
+fn treg_inconsistent_learned_status_and_identity_and_cost_bounds() {
+    // Finding 7: inconsistent learned_detector transition refused without downgrading.
+    let mut sup = TregSupervisor::default();
+    let fp_a = CheckedFalsePositive::new("det_seq", hex64('1'), "chk", hex64('2')).unwrap();
+    let fp_b = CheckedFalsePositive::new("det_seq", hex64('3'), "chk", hex64('4')).unwrap();
+    sup.record_event(SuppressionEvent {
+        target_operation: "det_seq".to_string(),
+        suppressed: true,
+        danger_confirmed: false,
+        false_positive: Some(fp_a),
+        learned_detector: true,
+        protected: false,
+    })
+    .unwrap();
+    sup.record_event(SuppressionEvent {
+        target_operation: "det_seq".to_string(),
+        suppressed: true,
+        danger_confirmed: false,
+        false_positive: Some(fp_b),
+        learned_detector: true,
+        protected: false,
+    })
+    .unwrap();
+    let inc_err = sup
+        .record_event(SuppressionEvent {
+            target_operation: "det_seq".to_string(),
+            suppressed: true,
+            danger_confirmed: true,
+            false_positive: None,
+            learned_detector: false,
+            protected: false,
+        })
+        .unwrap_err();
+    assert_eq!(inc_err.code, RefusalCode::InvalidFalsePositive);
+    let post = sup.evaluate("det_seq").unwrap();
+    assert_eq!(post.authority_level, AuthorityLevel::BlockingGate);
+    assert_eq!(post.total_suppressed, 2);
+    assert_eq!(post.false_positives, 2);
+    assert!(!post.downgraded);
+
+    // Finding 8: non-neutral residual on identity op refused in validate() and validate_tree().
+    let bad_neutral_id = OperadOp {
+        op_id: "id_dil".to_string(),
+        inputs: vec![Colour::Code],
+        output: Colour::Code,
+        polarity: Polarity::Plus,
+        residual_effect: ResidualEffect::Dilative,
+        capability_slice: SwarmWing::Techne,
+        terms: Terms::default(),
+        is_identity: true,
+        cost: 0,
+    };
+    assert_eq!(
+        bad_neutral_id.validate().unwrap_err().code,
+        RefusalCode::InvalidIdentity
+    );
+    let bad_tree = PlanarTree::Node {
+        op: bad_neutral_id,
+        children: vec![PlanarTree::Leaf(Colour::Code)],
+    };
+    assert_eq!(
+        validate_tree(&bad_tree).unwrap_err().code,
+        RefusalCode::InvalidIdentity
+    );
+
+    // Boundary Defect B: u64::MAX cost refused without negative i64 serialization or panic.
+    assert_eq!(
+        OperadOp::with_cost(
+            "too_big",
+            vec![Colour::Code],
+            Colour::Audit,
+            Polarity::Plus,
+            ResidualEffect::Unknown,
+            SwarmWing::Techne,
+            Terms::default(),
+            u64::MAX,
+        )
+        .unwrap_err()
+        .code,
+        RefusalCode::InvalidRational
+    );
+    let forged_max = OperadOp {
+        op_id: "forged_max".to_string(),
+        inputs: vec![Colour::Code],
+        output: Colour::Audit,
+        polarity: Polarity::Plus,
+        residual_effect: ResidualEffect::Unknown,
+        capability_slice: SwarmWing::Techne,
+        terms: Terms::default(),
+        is_identity: false,
+        cost: u64::MAX,
+    };
+    assert_eq!(forged_max.validate().unwrap_err().code, RefusalCode::InvalidRational);
+    assert_eq!(forged_max.to_json().unwrap_err().code, RefusalCode::InvalidRational);
+
+    // Two valid MAX_OP_COST nodes composed MUST return Err(InvalidRational), never panic.
+    let c_max_1 = OperadOp::with_cost(
+        "cmax1",
+        vec![Colour::Code],
+        Colour::Audit,
+        Polarity::Plus,
+        ResidualEffect::Neutral,
+        SwarmWing::Techne,
+        Terms::default(),
+        MAX_OP_COST,
+    )
+    .unwrap();
+    let c_max_2 = OperadOp::with_cost(
+        "cmax2",
+        vec![Colour::Audit],
+        Colour::Paper,
+        Polarity::Plus,
+        ResidualEffect::Neutral,
+        SwarmWing::Techne,
+        Terms::default(),
+        1,
+    )
+    .unwrap();
+    let t_overflow = compose_at(
+        &PlanarTree::corolla(c_max_2).unwrap(),
+        0,
+        &PlanarTree::corolla(c_max_1).unwrap(),
+    )
+    .unwrap();
+    assert_eq!(
+        t_overflow.total_cost().unwrap_err().code,
+        RefusalCode::InvalidRational
     );
 }

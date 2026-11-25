@@ -28,7 +28,7 @@ from .colours import (
     canonical_json,
     make_exact_fraction,
 )
-from .planar import OperadOp
+from .planar import MAX_OP_COST, OperadOp
 from .polarized import AntiOpGuard, GraftSite, PolarizedOperad, SomaticWeight
 from .slices import SwarmWing
 
@@ -168,8 +168,11 @@ def parse_inventory_dict(data: object) -> Result[LoadedInventory]:
             return Refusal(RefusalCode.INVALID_IDENTITY, f"Op {op_id!r} is_identity must be bool")
 
         cost = entry.get("cost", 0 if is_id else 1)
-        if type(cost) is not int or cost < 0:
-            return Refusal(RefusalCode.INVALID_RATIONAL, f"Op {op_id!r} cost must be non-negative int")
+        if type(cost) is not int or cost < 0 or cost > MAX_OP_COST:
+            return Refusal(
+                RefusalCode.INVALID_RATIONAL,
+                f"Op {op_id!r} cost must be int in 0..={MAX_OP_COST}",
+            )
 
         try:
             op = OperadOp(

@@ -32,6 +32,9 @@ from .colours import (
 )
 
 
+MAX_OP_COST: int = (1 << 63) - 1
+
+
 @dataclass(frozen=True)
 class OperadOp:
     """Typed multi-input planar operad operation."""
@@ -61,8 +64,8 @@ class OperadOp:
             raise TypeError("terms must be a Terms value object")
         if type(self.is_identity) is not bool:
             raise TypeError("is_identity must be a bool")
-        if type(self.cost) is not int or self.cost < 0:
-            raise ValueError("cost must be a non-negative int")
+        if type(self.cost) is not int or self.cost < 0 or self.cost > MAX_OP_COST:
+            raise ValueError(f"cost must be an int in 0..={MAX_OP_COST}")
         inputs_tuple = tuple(self.inputs)
         for col in inputs_tuple:
             if not isinstance(col, Colour):
@@ -76,6 +79,8 @@ class OperadOp:
                 )
             if self.polarity is not Polarity.PLUS:
                 raise ValueError("Identity op must have polarity PLUS")
+            if self.residual_effect is not ResidualEffect.NEUTRAL:
+                raise ValueError("Identity op must have residual_effect NEUTRAL")
             if self.cost != 0:
                 raise ValueError("Identity op must have cost == 0")
 
@@ -238,8 +243,18 @@ def validate_tree(tree: PlanarTree) -> Result[PlanarTree]:
         return Refusal(RefusalCode.COLOUR_MISMATCH, "Tree must be Leaf or Node")
 
     op = tree.op
+    if type(op.cost) is not int or op.cost < 0 or op.cost > MAX_OP_COST:
+        return Refusal(
+            RefusalCode.INVALID_RATIONAL,
+            f"Op {op.op_id!r} cost exceeds representable domain 0..={MAX_OP_COST}",
+        )
     if op.is_identity:
-        if op.inputs != (op.output,) or op.cost != 0:
+        if (
+            op.inputs != (op.output,)
+            or op.polarity is not Polarity.PLUS
+            or op.residual_effect is not ResidualEffect.NEUTRAL
+            or op.cost != 0
+        ):
             return Refusal(
                 RefusalCode.INVALID_IDENTITY,
                 f"Identity op {op.op_id!r} violates structural identity signature",

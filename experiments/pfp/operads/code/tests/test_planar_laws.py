@@ -11,6 +11,7 @@ if str(_CODE_ROOT) not in sys.path:
     sys.path.insert(0, str(_CODE_ROOT))
 
 from pfp_operads import (
+    MAX_OP_COST,
     Colour,
     Leaf,
     Node,
@@ -18,6 +19,7 @@ from pfp_operads import (
     OperadOp,
     Refusal,
     RefusalCode,
+    ResidualEffect,
     compose_at,
     corolla,
     evaluate_tree,
@@ -222,6 +224,42 @@ class TestPlanarOperadLaws(unittest.TestCase):
                 output=Colour.AUDIT,
                 is_identity=True,
                 cost=0,
+            )
+
+        # Non-neutral residual on is_identity=True rejected at construction and tree validation
+        with self.assertRaises(ValueError):
+            OperadOp(
+                op_id="bad_id_dilative",
+                inputs=(Colour.CODE,),
+                output=Colour.CODE,
+                residual_effect=ResidualEffect.DILATIVE,
+                is_identity=True,
+                cost=0,
+            )
+
+        forged_id = object.__new__(OperadOp)
+        object.__setattr__(forged_id, "op_id", "forged_id")
+        object.__setattr__(forged_id, "inputs", (Colour.CODE,))
+        object.__setattr__(forged_id, "output", Colour.CODE)
+        object.__setattr__(forged_id, "polarity", identity_op(Colour.CODE).polarity)
+        object.__setattr__(forged_id, "residual_effect", ResidualEffect.DILATIVE)
+        object.__setattr__(forged_id, "capability_slice", "TECHNE")
+        object.__setattr__(forged_id, "terms", identity_op(Colour.CODE).terms)
+        object.__setattr__(forged_id, "is_identity", True)
+        object.__setattr__(forged_id, "cost", 0)
+        forged_tree = corolla(forged_id)
+        for check_res in (validate_tree(forged_tree), normalise_tree(forged_tree)):
+            self.assertIsInstance(check_res, Refusal)
+            assert isinstance(check_res, Refusal)
+            self.assertEqual(check_res.code, RefusalCode.INVALID_IDENTITY)
+
+        # Out-of-domain cost > MAX_OP_COST refused
+        with self.assertRaises(ValueError):
+            OperadOp(
+                op_id="too_expensive",
+                inputs=(Colour.CODE,),
+                output=Colour.AUDIT,
+                cost=MAX_OP_COST + 1,
             )
 
 

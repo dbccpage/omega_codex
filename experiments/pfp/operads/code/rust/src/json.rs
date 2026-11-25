@@ -136,7 +136,7 @@ fn write_json_string(out: &mut String, s: &str, ensure_ascii: bool) {
             c if (c as u32) < 0x20 => {
                 out.push_str(&format!("\\u{:04x}", c as u32));
             }
-            c if ensure_ascii && (c as u32) > 0x7f => {
+            c if ensure_ascii && (c as u32) >= 0x7f => {
                 let code = c as u32;
                 if code <= 0xffff {
                     out.push_str(&format!("\\u{:04x}", code));

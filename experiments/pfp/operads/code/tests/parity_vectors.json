@@ -22,6 +22,16 @@
     "Receipt",
     "State"
   ],
+  "canonical_json_edge_cases": {
+    "control_and_unicode": {
+      "canonical_json": "{\"text\":\"a\\u0000b\\u001fc\\u007fd\\u00e9\"}",
+      "sha256": "c0e934da28e5a6e3c77aab1509e1a64944772a88a00caeb1baefe5409bfd6739"
+    },
+    "del_u007f": {
+      "canonical_json": "{\"text\":\"\\u007f\"}",
+      "sha256": "184974d3c8a62e7135d9a5e29522efd28a17e96dbe2668629f01d6291458e351"
+    }
+  },
   "composition": {
     "composed_tree_canonical": "{\"children\":[{\"children\":[{\"colour\":\"Code\",\"kind\":\"leaf\"}],\"inputs\":[\"Code\"],\"is_identity\":false,\"kind\":\"node\",\"op_id\":\"lint_code\",\"output\":\"Audit\"},{\"colour\":\"State\",\"kind\":\"leaf\"}],\"inputs\":[\"Audit\",\"State\"],\"is_identity\":false,\"kind\":\"node\",\"op_id\":\"compile_receipt\",\"output\":\"Receipt\"}",
     "composed_tree_sha256": "3f86f60bf98a64820925d41b8bb0a66c92a077c60fa7e5d85667f7ddcc213ade",
@@ -539,6 +549,114 @@
         }
       ],
       "toxicity": "3/5"
+    }
+  },
+  "treg_transition_sequences": {
+    "consistent_downgrade_2_of_3": {
+      "final_authority_level": "DIAGNOSTIC_ONLY",
+      "final_downgraded": true,
+      "operation_name": "anti_seq_ok",
+      "receipt_hash": "d6e634434c41a07b391c275dcae69074b90c9329065120848158f79d6da82ac1",
+      "step_results": [
+        {
+          "authority_level": "BLOCKING_GATE",
+          "downgraded_now": false,
+          "false_positive_count": 1,
+          "outcome": "OK",
+          "sample_count": 1,
+          "toxicity": "1/1"
+        },
+        {
+          "authority_level": "BLOCKING_GATE",
+          "downgraded_now": false,
+          "false_positive_count": 2,
+          "outcome": "OK",
+          "sample_count": 2,
+          "toxicity": "1/1"
+        },
+        {
+          "authority_level": "DIAGNOSTIC_ONLY",
+          "downgraded_now": true,
+          "false_positive_count": 2,
+          "outcome": "OK",
+          "sample_count": 3,
+          "toxicity": "2/3"
+        }
+      ],
+      "steps": [
+        {
+          "danger_confirmed": false,
+          "evidence_sha256": "3749a1b902bd9300fbdfe4480015af1b68c620a933311b37b00804cd559fecc9",
+          "learned_detector": true,
+          "subject_sha256": "d7c232df9d8ef4d5f7dfe1bfc6ca64cadc24372bd78d7edcc56131363de11d0b",
+          "suppressed": true
+        },
+        {
+          "danger_confirmed": false,
+          "evidence_sha256": "f6cf82e95cf7e983040607c9e78df120c2870e40cb695e92c2f8eb9ecfcfd32a",
+          "learned_detector": true,
+          "subject_sha256": "dcbd7856e6f40b867374fdb27a9235e63962163d07097e245071992f70705c8e",
+          "suppressed": true
+        },
+        {
+          "danger_confirmed": true,
+          "evidence_sha256": null,
+          "learned_detector": true,
+          "subject_sha256": null,
+          "suppressed": true
+        }
+      ]
+    },
+    "inconsistent_learned_flag_refused": {
+      "final_authority_level": "BLOCKING_GATE",
+      "final_downgraded": false,
+      "operation_name": "anti_seq_bad",
+      "receipt_hash": null,
+      "step_results": [
+        {
+          "authority_level": "BLOCKING_GATE",
+          "downgraded_now": false,
+          "false_positive_count": 1,
+          "outcome": "OK",
+          "sample_count": 1,
+          "toxicity": "1/1"
+        },
+        {
+          "authority_level": "BLOCKING_GATE",
+          "downgraded_now": false,
+          "false_positive_count": 2,
+          "outcome": "OK",
+          "sample_count": 2,
+          "toxicity": "1/1"
+        },
+        {
+          "outcome": "REFUSED",
+          "refusal_code": "INVALID_FALSE_POSITIVE"
+        }
+      ],
+      "steps": [
+        {
+          "danger_confirmed": false,
+          "evidence_sha256": "63cf2dbf50384c492250dc74127c12bc80316909580e283150b91cb1bac39748",
+          "learned_detector": true,
+          "subject_sha256": "a26bccd1385ccf5c70c12fedc22c0cd6f5940695dbd20f5ce2ea5d76baafac04",
+          "suppressed": true
+        },
+        {
+          "danger_confirmed": false,
+          "evidence_sha256": "866b4c154b7849b95d5fe97e209349182bb66c84b5c909beca7e9b17aa185d80",
+          "learned_detector": true,
+          "subject_sha256": "f5116e447fd4eb091b0974df39fc730a46af780bc33a9028d54c8086a4d43d21",
+          "suppressed": true
+        },
+        {
+          "danger_confirmed": true,
+          "evidence_sha256": null,
+          "learned_detector": false,
+          "subject_sha256": null,
+          "suppressed": true
+        }
+      ]
     }
   }
 }

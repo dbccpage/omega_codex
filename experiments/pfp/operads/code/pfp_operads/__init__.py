@@ -29,6 +29,7 @@ from .inventory import (
     parse_inventory_dict,
 )
 from .planar import (
+    MAX_OP_COST,
     EvaluationOutcome,
     Leaf,
     Node,
@@ -47,6 +48,7 @@ from .planar import (
 from .polarized import (
     AntiOpGuard,
     GraftSite,
+    OpDetectorFn,
     PolarizedOperad,
     ScreeningOutcome,
     SomaticWeight,
@@ -75,6 +77,7 @@ from .treg_residual import (
     TregDecision,
     TregReceipt,
     TregSupervisor,
+    validate_checked_false_positive,
 )
 
 __all__ = [
@@ -92,8 +95,10 @@ __all__ = [
     "GraftSite",
     "Leaf",
     "LoadedInventory",
+    "MAX_OP_COST",
     "Node",
     "Ok",
+    "OpDetectorFn",
     "OpResolver",
     "OperadOp",
     "PlanarTree",
@@ -130,6 +135,7 @@ __all__ = [
     "sha256_canonical",
     "tree_canonical_json",
     "tree_digest",
+    "validate_checked_false_positive",
     "validate_tree",
     "verify_receipt",
     "verify_tree_confinement",

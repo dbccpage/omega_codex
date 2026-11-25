@@ -32,6 +32,52 @@ pub struct DeliberationReceipt {
 }
 
 impl DeliberationReceipt {
+    /// Validates receipt structure and non-authority invariants independent of hashing.
+    pub fn validate_schema(&self) -> Result<(), OpError> {
+        if self.authority_effect != AUTHORITY_EFFECT_NONE {
+            return Err(OpError::new(
+                RefusalCode::AuthorityViolation,
+                format!(
+                    "authority_effect must be exactly 'None', got '{}'",
+                    self.authority_effect
+                ),
+            ));
+        }
+        if self.receipt_id.trim().is_empty() {
+            return Err(OpError::new(
+                RefusalCode::ReceiptTampered,
+                "receipt_id must be non-empty",
+            ));
+        }
+        if self.outcome != "OK" && self.outcome != "REFUSED" {
+            return Err(OpError::new(
+                RefusalCode::ReceiptTampered,
+                format!("outcome must be 'OK' or 'REFUSED', got '{}'", self.outcome),
+            ));
+        }
+        if self.outcome == "OK" && self.refusal_code.is_some() {
+            return Err(OpError::new(
+                RefusalCode::ReceiptTampered,
+                "OK receipt cannot carry a refusal_code",
+            ));
+        }
+        if self.outcome == "REFUSED" && self.refusal_code.is_none() {
+            return Err(OpError::new(
+                RefusalCode::ReceiptTampered,
+                "REFUSED receipt must carry a refusal_code",
+            ));
+        }
+        for op_id in &self.op_ids {
+            if op_id.trim().is_empty() {
+                return Err(OpError::new(
+                    RefusalCode::ReceiptTampered,
+                    "op_ids must contain non-empty strings",
+                ));
+            }
+        }
+        Ok(())
+    }
+
     /// Constructs a digest-bound `DeliberationReceipt`.
     ///
     /// Fails closed with `AuthorityViolation` if `authority_effect != "None"`,
@@ -50,68 +96,22 @@ impl DeliberationReceipt {
         terms: Terms,
         authority_effect: impl Into<String>,
     ) -> Result<Self, OpError> {
-        let authority_effect = authority_effect.into();
-        if authority_effect != AUTHORITY_EFFECT_NONE {
-            return Err(OpError::new(
-                RefusalCode::AuthorityViolation,
-                format!(
-                    "authority_effect must be exactly 'None', got '{authority_effect}'"
-                ),
-            ));
-        }
-
-        let receipt_id = receipt_id.into();
-        if receipt_id.trim().is_empty() {
-            return Err(OpError::new(
-                RefusalCode::ReceiptTampered,
-                "receipt_id must be non-empty",
-            ));
-        }
-
-        let outcome = outcome.into();
-        if outcome != "OK" && outcome != "REFUSED" {
-            return Err(OpError::new(
-                RefusalCode::ReceiptTampered,
-                format!("outcome must be 'OK' or 'REFUSED', got '{outcome}'"),
-            ));
-        }
-        if outcome == "OK" && refusal_code.is_some() {
-            return Err(OpError::new(
-                RefusalCode::ReceiptTampered,
-                "OK receipt cannot carry a refusal_code",
-            ));
-        }
-        if outcome == "REFUSED" && refusal_code.is_none() {
-            return Err(OpError::new(
-                RefusalCode::ReceiptTampered,
-                "REFUSED receipt must carry a refusal_code",
-            ));
-        }
-
-        for op_id in &op_ids {
-            if op_id.trim().is_empty() {
-                return Err(OpError::new(
-                    RefusalCode::ReceiptTampered,
-                    "op_ids must contain non-empty strings",
-                ));
-            }
-        }
-
         let mut draft = Self {
-            receipt_id,
+            receipt_id: receipt_id.into(),
             op_ids,
             input_colours,
             output_colour,
             input_digest: input_digest.into(),
             inventory_digest: inventory_digest.into(),
             tree_digest: tree_digest.into(),
-            outcome,
+            outcome: outcome.into(),
             refusal_code,
             terms,
-            authority_effect,
+            authority_effect: authority_effect.into(),
             canonical_payload: String::new(),
             digest_sha256: String::new(),
         };
+        draft.validate_schema()?;
         let payload = draft.canonical_payload_json();
         draft.digest_sha256 = sha256_hex(payload.as_bytes());
         draft.canonical_payload = payload;
@@ -201,17 +201,9 @@ impl DeliberationReceipt {
         val.to_canonical_json_ascii()
     }
 
-    /// Independently replays the `authority_effect == "None"` invariant and SHA-256 digest.
+    /// Independently replays schema invariants, `authority_effect == "None"`, and SHA-256 digest.
     pub fn verify(&self) -> Result<(), OpError> {
-        if self.authority_effect != AUTHORITY_EFFECT_NONE {
-            return Err(OpError::new(
-                RefusalCode::AuthorityViolation,
-                format!(
-                    "authority_effect invariant violated: expected 'None', got '{}'",
-                    self.authority_effect
-                ),
-            ));
-        }
+        self.validate_schema()?;
         let expected_payload = self.canonical_payload_json();
         let expected_digest = sha256_hex(expected_payload.as_bytes());
         if self.canonical_payload != expected_payload || self.digest_sha256 != expected_digest {

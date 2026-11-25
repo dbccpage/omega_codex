@@ -157,7 +157,7 @@ fn parity_colours_and_composition_match_python_byte_for_byte() {
         comp.get("output").unwrap().as_str().unwrap()
     );
     assert_eq!(
-        composed.total_cost(),
+        composed.total_cost().unwrap(),
         comp.get("total_cost").unwrap().as_i64().unwrap() as u64
     );
 }
@@ -442,4 +442,130 @@ fn parity_receipt_canonical_json_and_sha256_match_python_byte_for_byte() {
         );
         receipt.verify().unwrap();
     }
+}
+
+#[test]
+fn parity_treg_transition_sequences_and_json_edge_cases_match_python() {
+    let root = load_parity_vectors();
+
+    let seqs = root
+        .get("treg_transition_sequences")
+        .unwrap()
+        .as_object()
+        .unwrap();
+    assert_eq!(seqs.len(), 2);
+    for (name, case) in seqs {
+        let mut sup = TregSupervisor::default();
+        let op_name = case.get("operation_name").unwrap().as_str().unwrap();
+        let steps = case.get("steps").unwrap().as_array().unwrap();
+        let expected_results = case.get("step_results").unwrap().as_array().unwrap();
+        assert_eq!(steps.len(), expected_results.len());
+
+        let mut last_receipt_hash: Option<String> = None;
+        for (idx, (step, exp)) in steps.iter().zip(expected_results.iter()).enumerate() {
+            let suppressed = step.get("suppressed").unwrap().as_bool().unwrap();
+            let danger_confirmed = step.get("danger_confirmed").unwrap().as_bool().unwrap();
+            let learned_detector = step.get("learned_detector").unwrap().as_bool().unwrap();
+            let fp = match (
+                step.get("subject_sha256").unwrap().as_str(),
+                step.get("evidence_sha256").unwrap().as_str(),
+            ) {
+                (Some(subj), Some(ev)) => Some(
+                    CheckedFalsePositive::new(op_name, subj, "independent_checker", ev).unwrap(),
+                ),
+                _ => None,
+            };
+            let res = sup.record_event(SuppressionEvent {
+                target_operation: op_name.to_string(),
+                suppressed,
+                danger_confirmed,
+                false_positive: fp,
+                learned_detector,
+                protected: false,
+            });
+            match exp.get("outcome").unwrap().as_str().unwrap() {
+                "OK" => {
+                    let v = res.unwrap_or_else(|e| panic!("{name}[{idx}] failed: {e}"));
+                    assert_eq!(
+                        v.authority_level.as_str(),
+                        exp.get("authority_level").unwrap().as_str().unwrap()
+                    );
+                    assert_eq!(
+                        v.downgraded_now,
+                        exp.get("downgraded_now").unwrap().as_bool().unwrap()
+                    );
+                    assert_eq!(
+                        v.total_suppressed,
+                        exp.get("sample_count").unwrap().as_i64().unwrap() as u64
+                    );
+                    assert_eq!(
+                        v.false_positives,
+                        exp.get("false_positive_count").unwrap().as_i64().unwrap() as u64
+                    );
+                    assert_eq!(
+                        v.toxicity.to_fraction_string(),
+                        exp.get("toxicity").unwrap().as_str().unwrap()
+                    );
+                    if let Some(rcpt) = v.receipt {
+                        last_receipt_hash = Some(rcpt.receipt_hash);
+                    }
+                }
+                "REFUSED" => {
+                    let err = res.expect_err(&format!("{name}[{idx}] expected refusal"));
+                    assert_eq!(
+                        err.code.as_str(),
+                        exp.get("refusal_code").unwrap().as_str().unwrap()
+                    );
+                }
+                other => panic!("unexpected step outcome {other}"),
+            }
+        }
+        let final_eval = sup.evaluate(op_name).unwrap();
+        assert_eq!(
+            final_eval.authority_level.as_str(),
+            case.get("final_authority_level").unwrap().as_str().unwrap()
+        );
+        assert_eq!(
+            final_eval.downgraded,
+            case.get("final_downgraded").unwrap().as_bool().unwrap()
+        );
+        assert_eq!(
+            last_receipt_hash.as_deref(),
+            case.get("receipt_hash").unwrap().as_str()
+        );
+    }
+
+    let edges = root
+        .get("canonical_json_edge_cases")
+        .unwrap()
+        .as_object()
+        .unwrap();
+    let del_case = edges.get("del_u007f").unwrap();
+    let mut del_map = std::collections::BTreeMap::new();
+    del_map.insert("text".to_string(), JsonValue::Str("\x7f".to_string()));
+    let del_canon = JsonValue::Object(del_map).to_canonical_json_ascii();
+    assert_eq!(
+        del_canon,
+        del_case.get("canonical_json").unwrap().as_str().unwrap()
+    );
+    assert_eq!(
+        pfp_operads::receipt::sha256_hex(del_canon.as_bytes()),
+        del_case.get("sha256").unwrap().as_str().unwrap()
+    );
+
+    let mixed_case = edges.get("control_and_unicode").unwrap();
+    let mut mixed_map = std::collections::BTreeMap::new();
+    mixed_map.insert(
+        "text".to_string(),
+        JsonValue::Str("a\x00b\x1fc\x7fd\u{00e9}".to_string()),
+    );
+    let mixed_canon = JsonValue::Object(mixed_map).to_canonical_json_ascii();
+    assert_eq!(
+        mixed_canon,
+        mixed_case.get("canonical_json").unwrap().as_str().unwrap()
+    );
+    assert_eq!(
+        pfp_operads::receipt::sha256_hex(mixed_canon.as_bytes()),
+        mixed_case.get("sha256").unwrap().as_str().unwrap()
+    );
 }
