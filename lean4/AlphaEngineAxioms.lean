@@ -23,6 +23,14 @@ import AlphaEngine.Lift
 #print axioms AlphaEngine.Lift.attach_bd_other
 #print axioms AlphaEngine.Lift.bsum_attach_of_not_mem
 #print axioms AlphaEngine.Lift.d2_zero_new_cell
+#print axioms AlphaEngine.Lift.bdOf_eq_of_indOf_eq
+#print axioms AlphaEngine.Lift.bdOf_reduceSupport
+#print axioms AlphaEngine.Lift.d2_zero_new_cell_any_rep
+#print axioms AlphaEngine.Lift.d2_zero_new_cell_reduced
+#print axioms AlphaEngine.Lift.dupRegression_cycle
+#print axioms AlphaEngine.Lift.dupRegression_attached_empty
+#print axioms AlphaEngine.Lift.dupRegression_d2_zero
+#print axioms AlphaEngine.Lift.dupRegression_naive_mem_fails
 #print axioms AlphaEngine.Lift.replay_single
 #print axioms AlphaEngine.Lift.replay_nil
 #print axioms AlphaEngine.Grades.representation_cannot_support_derivation
