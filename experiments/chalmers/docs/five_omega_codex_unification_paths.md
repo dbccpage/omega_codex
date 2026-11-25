@@ -29,16 +29,19 @@ Wave-3A/3B established the **5-row `N2` anti-collapse matrix** (`DER-15009`) ove
 
 1. **Target Obstruction / Open Bridge:** Narrows [`SD-08D`](../paper_claim_ledger.md#sd-08d) (`OPEN_BRIDGE`). Replaces stipulated `conn : PlaquetteConnection` and `recombPhase : PhaseMu4` in [`ClosedInterferometerRegge.lean`](../lean4/ClosedInterferometerRegge.lean) (`SD-08B`) with rational discrete parallel transport and proper-time phase induced from squared edge lengths on a multi-4-simplex Regge disk, preserving Bianchi `d_2 ∘ d_1 = 0` mod `im B^T` ([`SD-06B`](../paper_claim_ledger.md#sd-06b)), `OWE-10704`, `OWE-10705`, and keeping [`SD-08C`](../paper_claim_ledger.md#sd-08c) (`OWE-10706`) open.
 2. **Formal Carrier & `Terms`:** *Carrier:* `MetricSimplexArmLoop` (4-simplex disk `K`, shared `lSq : Edge K → Rat` satisfying `CayleyMengerSchlafli` Pythagorean/volume checks, timelike arms `dtau² = dt² - dx² > 0`, and boundary `MetricHingeStar` with `≥ 2` non-commuting hinge planes / 6-sector star). *Quotient:* `q := eraseMetricHinges`, preserving arm `(dt, dx)` spans and incidence while dropping interior `lSq` and `clockRate`. *Observable:* `O := (inducedHolonomy lSq, inducedPPlusNum4 lSq clockRate)`, where `MetricHingeTransport` derives rational `(cos θ, sin θ)` pairs via Schur/Gram normal projection (`So4` dihedral transport) and `recombPhase := PhaseMu4.ofQuarterTurns (properTimeDiff * clockRate)`. *`holds_on`:* `S0_lean_core_host`, `simplicial_metric_edge_terms` (`IMG-08`), `lorentzian_interval_terms` (`OWE-10600`), `pythagorean_normal_rotation_terms`, `hinge_orientation_gluing_terms`, `clock_phase_calibration_terms`.
-3. **Candidate Lean 4 Theorem (`0` custom axioms; `{propext, Quot.sound}`):**
+3. **Implemented Mainline Theorem (`0` custom axioms; `{propext, Quot.sound}`):**
 ```lean
-theorem metric_induced_loop_sep (Mf Mc : MetricSimplexArmLoop)
-    (hF : Mf.validPyth) (hC : Mc.validPyth)
-    (hEq : eraseMetricHinges Mf = eraseMetricHinges Mc) :
-    inducedHolonomy Mf = .id ∧ inducedHolonomy Mc ≠ .id ∧
-    (∀ g : VertexFrameGauge, inducedPPlusNum4 (Mc.regauge g) = inducedPPlusNum4 Mc) ∧
-    Mc.bianchiResidual = 0 ∧
-    ¬ ∃ f : CoarseMetricView → S3rep,
-        f (eraseMetricHinges Mf) = .id ∧ f (eraseMetricHinges Mc) = inducedHolonomy Mc
+theorem metric_induced_loop_sep :
+    flatMetricLoop.validPyth ∧ curvedMetricLoop.validPyth ∧
+    eraseMetricHinges flatMetricLoop = eraseMetricHinges curvedMetricLoop ∧
+    inducedHolonomy flatMetricLoop = So4Q.id ∧ inducedHolonomy curvedMetricLoop ≠ So4Q.id ∧
+    inducedPPlusNum4 flatMetricLoop = 4 ∧ inducedPPlusNum4 curvedMetricLoop ≠ 4 ∧
+    (∀ g : VertexFrameGauge, stabilizesE2 g.baseFrame →
+      inducedPPlusNum4 (curvedMetricLoop.regauge g) = inducedPPlusNum4 curvedMetricLoop) ∧
+    flatMetricLoop.bianchiResidual = 0 ∧ curvedMetricLoop.bianchiResidual = 0 ∧
+    ¬ ∃ f : CoarseMetricView → So4Q,
+        f (eraseMetricHinges flatMetricLoop) = So4Q.id ∧
+        f (eraseMetricHinges curvedMetricLoop) = inducedHolonomy curvedMetricLoop
 ```
 4. **Hostile Finite Mimic:** Drop `lSq`/`pythagorean_normal_rotation_terms` → `srLegsWithGrConnLoop` mimics `4 * p_+ = 2` via disconnected `conn`. Drop `clock_phase_calibration_terms` → `srFlatPhasePosILoop` (`posI`, `K = .e`) mimics `4 * p_+ = 2` on a flat disk. Drop `hinge_orientation_gluing_terms` → `six_sector_transport` swaps `W`/`W^T` or projects via `signS3`/trace, collapsing `c021` to `0` or `4`.
 5. **Lower-Bound / Separation Triple:** *task:* separate flat (`= .id`) vs curved (`≠ .id`) loops modulo vertex regaugings via metric transport; *class:* maps via `eraseMetricHinges` or `Hom(G, A)`; *score:* `0/1` stripped/abelian vs `1/1` via `MetricHingeTransport` (`≥ 2` non-commuting planes / 6-sector star).

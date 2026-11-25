@@ -582,7 +582,15 @@ def normalSectorSqTable (l03 l04 l34 : Q) : SqTable 4 where
 
 def flatSectorSqTable : SqTable 4 := normalSectorSqTable 1 1 2
 
-def curved345SectorSqTable : SqTable 4 := normalSectorSqTable 1 25 20
+/-- Symmetric gluable `(3/5, 4/5)` Euclidean 4-simplex sector (`l03 = 1, l04 = 1, l34 = 4/5`):
+both incoming and outgoing shared tetrahedral faces have identical squared edge lengths `(1, 1, 2, 1, 2, 2)`. -/
+def curved345SectorSqTable : SqTable 4 := normalSectorSqTable 1 1 (4 / 5)
+
+/-- Asymmetric `(3/5, 4/5)` sector (`(1, 25)`): short incoming face `(1,1,2,1,2,2)`,
+long outgoing face `(1,1,2,25,26,26)`. Requires alternating pairing to glue cleanly. -/
+def asym345InOutSqTable : SqTable 4 := normalSectorSqTable 1 25 20
+
+def asym345OutInSqTable : SqTable 4 := normalSectorSqTable 25 1 20
 
 def uncertifiedSectorSqTable : SqTable 4 := normalSectorSqTable 1 1 1
 
@@ -618,51 +626,143 @@ def curved345Sector : MetricHingeSector where
   cosSignMatch := by decide
   pyth := by decide
 
+def asym345SectorInOut : MetricHingeSector where
+  sqTable := asym345InOutSqTable
+  cosTheta := 3 / 5
+  sinTheta := 4 / 5
+  g00Pos := by decide
+  tangentPos := by decide
+  gramDetPos := by rw [det_mat4]; decide
+  aaPos := by decide
+  bbPos := by decide
+  normalDiscPos := by decide
+  sinPos := by decide
+  cosSqMatch := by decide
+  cosSignMatch := by decide
+  pyth := by decide
+
+def asym345SectorOutIn : MetricHingeSector where
+  sqTable := asym345OutInSqTable
+  cosTheta := 3 / 5
+  sinTheta := 4 / 5
+  g00Pos := by decide
+  tangentPos := by decide
+  gramDetPos := by rw [det_mat4]; decide
+  aaPos := by decide
+  bbPos := by decide
+  normalDiscPos := by decide
+  sinPos := by decide
+  cosSqMatch := by decide
+  cosSignMatch := by decide
+  pyth := by decide
+
 theorem concrete_sectors_schur_values :
     schurNormalEntry flatSectorSqTable 0 0 = 1 ∧
     schurNormalEntry flatSectorSqTable 1 1 = 1 ∧
     schurNormalEntry flatSectorSqTable 0 1 = 0 ∧
     schurNormalEntry curved345SectorSqTable 0 0 = 1 ∧
-    schurNormalEntry curved345SectorSqTable 1 1 = 25 ∧
-    schurNormalEntry curved345SectorSqTable 0 1 = 3 := by
+    schurNormalEntry curved345SectorSqTable 1 1 = 1 ∧
+    schurNormalEntry curved345SectorSqTable 0 1 = 3 / 5 ∧
+    schurNormalEntry asym345InOutSqTable 0 0 = 1 ∧
+    schurNormalEntry asym345InOutSqTable 1 1 = 25 ∧
+    schurNormalEntry asym345InOutSqTable 0 1 = 3 := by
   decide
 
-/-! ## 3. `MetricHingeStar` -/
+/-! ## 3. Shared-Face Metric Compatibility & `MetricHingeStar` -/
+
+/-- Squared edge-length tuple of the incoming shared tetrahedron `(0, 1, 2, 3)`. -/
+def inTetMetric (T : SqTable 4) : Q × Q × Q × Q × Q × Q :=
+  (T.s 0 1, T.s 0 2, T.s 1 2, T.s 0 3, T.s 1 3, T.s 2 3)
+
+/-- Squared edge-length tuple of the outgoing shared tetrahedron `(0, 1, 2, 4)`. -/
+def outTetMetric (T : SqTable 4) : Q × Q × Q × Q × Q × Q :=
+  (T.s 0 1, T.s 0 2, T.s 1 2, T.s 0 4, T.s 1 4, T.s 2 4)
+
+private def adjGluedAux (firstIn : Q × Q × Q × Q × Q × Q) : List MetricHingeSector → Bool
+  | [] => false
+  | [last] => decide (outTetMetric last.sqTable = firstIn)
+  | s1 :: s2 :: rest =>
+      decide (outTetMetric s1.sqTable = inTetMetric s2.sqTable) &&
+      adjGluedAux firstIn (s2 :: rest)
+
+/-- Cyclic shared-face tetrahedral metric compatibility around a hinge star (`≥ 3` sectors
+with adjacent `(0,1,2,4)` / `(0,1,2,3)` shared-face squared edge tuples matching). -/
+def sectorsMetricCompatibleB (secs : List MetricHingeSector) : Bool :=
+  decide (3 ≤ secs.length) &&
+  match secs with
+  | [] => false
+  | first :: _ => adjGluedAux (inTetMetric first.sqTable) secs
+
+private def adjMismatchCount (firstIn : Q × Q × Q × Q × Q × Q) : List MetricHingeSector → Nat
+  | [] => 1
+  | [last] => if decide (outTetMetric last.sqTable = firstIn) then 0 else 1
+  | s1 :: s2 :: rest =>
+      (if decide (outTetMetric s1.sqTable = inTetMetric s2.sqTable) then 0 else 1) +
+      adjMismatchCount firstIn (s2 :: rest)
+
+def sectorListFaceResidual (secs : List MetricHingeSector) : Int :=
+  if secs.length < 3 then 1
+  else
+    match secs with
+    | [] => 1
+    | first :: _ => Int.ofNat (adjMismatchCount (inTetMetric first.sqTable) secs)
 
 structure MetricHingeStar where
   plane : HingePlane
   sectors : List MetricHingeSector
-  nonempty : sectors ≠ []
+  minThree : 3 ≤ sectors.length
+  glued : sectorsMetricCompatibleB sectors = true
 
 def inducedStarHolonomy (star : MetricHingeStar) : So4Q :=
   star.sectors.foldl (fun acc sec => So4Q.mul (sec.linkSo4 star.plane) acc) So4Q.id
 
 def MetricHingeStar.sectorCycleResidual (star : MetricHingeStar) : Int :=
-  let n := star.sectors.length
-  if n = 0 then 1
-  else
-    let edges := (List.range n).map (fun i => (i, (i + 1) % n))
-    edges.foldl (fun acc (u, v) => acc + (Int.ofNat v - Int.ofNat u)) 0
+  sectorListFaceResidual star.sectors
 
 def flatFourSectorStar (p : HingePlane) : MetricHingeStar where
   plane := p
   sectors := [flatRightSector, flatRightSector, flatRightSector, flatRightSector]
-  nonempty := by decide
+  minThree := by decide
+  glued := by decide
 
 def flatThreeSectorStar (p : HingePlane) : MetricHingeStar where
   plane := p
   sectors := [flatRightSector, flatRightSector, flatRightSector]
-  nonempty := by decide
+  minThree := by decide
+  glued := by decide
 
 def curvedFourSectorStar (p : HingePlane) : MetricHingeStar where
   plane := p
   sectors := [curved345Sector, curved345Sector, curved345Sector, curved345Sector]
-  nonempty := by decide
+  minThree := by decide
+  glued := by decide
 
 def curvedFiveSectorStar (p : HingePlane) : MetricHingeStar where
   plane := p
   sectors := [curved345Sector, curved345Sector, curved345Sector, curved345Sector, curved345Sector]
-  nonempty := by decide
+  minThree := by decide
+  glued := by decide
+
+def curvedAlternatingFourSectorStar (p : HingePlane) : MetricHingeStar where
+  plane := p
+  sectors := [asym345SectorInOut, asym345SectorOutIn, asym345SectorInOut, asym345SectorOutIn]
+  minThree := by decide
+  glued := by decide
+
+def ungluableFiveAsymSectors : List MetricHingeSector :=
+  [asym345SectorInOut, asym345SectorInOut, asym345SectorInOut, asym345SectorInOut, asym345SectorInOut]
+
+/-- Five copies of the asymmetric `(1, 25, 20)` sector have unequal short/long tetrahedral faces
+and fail `sectorsMetricCompatibleB` across all `32 = 2^5` cyclic orientation assignments, whereas
+the four-sector alternating ring `(1, 25)`–`(25, 1)` glues compatibly. -/
+theorem ungluable_five_asymmetric_sectors_rejected :
+    sectorsMetricCompatibleB ungluableFiveAsymSectors = false ∧
+    0 < sectorListFaceResidual ungluableFiveAsymSectors ∧
+    sectorsMetricCompatibleB (curvedAlternatingFourSectorStar .plane12).sectors = true ∧
+    ((List.range 32).filter fun mask =>
+      let pick := fun k => if ((mask >>> k) &&& 1) == 1 then asym345SectorOutIn else asym345SectorInOut
+      sectorsMetricCompatibleB [pick 0, pick 1, pick 2, pick 3, pick 4]).length = 0 := by
+  decide
 
 private theorem planeRot_congr {p : HingePlane} {c1 s1 c2 s2 : Q}
     (hc : c1 = c2) (hs : s1 = s2)
@@ -864,7 +964,8 @@ def MetricSimplexArmLoop.closesB (M : MetricSimplexArmLoop) : Bool :=
 def MetricSimplexArmLoop.starsConsistentB (M : MetricSimplexArmLoop) : Bool :=
   decide (2 ≤ M.stars.length) &&
   (M.starOrientations.length == M.stars.length) &&
-  M.starOrientations.all (fun o => o == 1)
+  M.starOrientations.all (fun o => o == 1) &&
+  M.stars.all (fun st => sectorsMetricCompatibleB st.sectors)
 
 def MetricSimplexArmLoop.validPyth (M : MetricSimplexArmLoop) : Prop :=
   M.armsValidB = true ∧
@@ -1155,6 +1256,7 @@ theorem hostile_drop_hinge_orientation_gluing :
 
 #print axioms det_mat4
 #print axioms concrete_sectors_schur_values
+#print axioms ungluable_five_asymmetric_sectors_rejected
 #print axioms flatFourSectorStar_holonomy
 #print axioms flatThreeSectorStar_holonomy
 #print axioms curvedFourSectorStar_holonomy

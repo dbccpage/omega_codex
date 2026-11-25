@@ -2,18 +2,19 @@
 //! mirroring `lean4/WitnessedDifference/CechToHolonomyBridge.lean`.
 //!
 //! Covers:
-//! - Sector A: `C5` 3-qubit GHZ report equality (`Graph` vs `Mixed`), stabilizer
-//!   parity mismatch (`+1` vs `-1`), non-zero `Z_2` Cech cohomology parity class,
-//!   and classical retraction defect `1`.
+//! - Sector A: `C5` 5-qubit cycle-graph vs maximally mixed `180`-entry `q_{<= 2}`
+//!   report equality over all `32` basis states, `5`-context stabilizer separation
+//!   (unnormalized `32` vs `0`; normalized `1` vs `0`), non-zero `Z_2` Cech cohomology
+//!   parity class, and classical retraction defect `1`.
 //! - Sector B: Exact `Q(sqrt(2))` field arithmetic and `CH-07` 3-patch `mu_4`
 //!   12-qubit `19`-sector triangle cocycle (`L1 = 1/4 + (3/4)*sqrt(2)`,
 //!   `p_succ = 9/16 + (3/16)*sqrt(2)` strictly between `1/2`, `5/8`, and `p_succ`).
-//! - Sector C: Exact `S_3` 6-element group, `1,296` `VertexGauge` exhaustive
-//!   scan on `gr_tidal_loop` (`[s01, s12] = c021` conjugate to `c012`/`c021`),
+//! - Sector C: Exact `S_3` 6-element group, preparation-aware qutrit overlap,
+//!   `1,296` `VertexGauge` exhaustive scan on `gr_tidal_loop` (`[s01, s12] = c021`),
 //!   exhaustive `64`-map check confirming no `Z_2` homomorphism detects `[s01, s12]`,
 //!   and hostile mimic term drops (`drop_qm_phase_terms`, `drop_gr_holonomy_terms`).
 //!
-//! Strictly exact `i128`, `BigInt`, and `BigRational` arithmetic; zero floating point.
+//! Strictly exact `i64`/`i128`, `BigInt`, and `BigRational` arithmetic; zero floating point.
 //! Finite verification over declared witnesses (`S0_lean_core_host`,
 //! `ruler_presentation_terms`), not continuum proof or general physical law.
 
@@ -31,6 +32,8 @@ pub enum Refused {
     InvalidSectorCount { expected: usize, actual: usize },
     InvalidWeightSum { expected: u64, actual: u64 },
     NegativeSectorWeight { index: usize },
+    InvalidContextIndex { index: usize },
+    InvalidQutrit { value: u8 },
     ZeroDenominator,
 }
 
@@ -118,46 +121,132 @@ fn cmp_to_zero_exact(a: &BigRational, b: &BigRational) -> Ordering {
     }
 }
 
-/// Sector A: `C5` 3-qubit GHZ report vs stabilizer parity.
+/// Sector A: `C5` 5-qubit cycle-graph vs maximally mixed `180`-entry `q_{<= 2}` report
+/// and `5`-context stabilizer parity over all `32` computational basis states.
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum C5State {
     Graph,
     Mixed,
 }
 
-#[derive(Clone, Copy, Debug, PartialEq, Eq)]
-pub struct C5ReportSummary {
-    pub uniform_marginals_ok: bool,
-    pub same_action_marginal_count: usize,
-    pub total_action_profiles: usize,
+#[inline]
+pub fn c5_bit_at(x: u8, j: usize) -> u8 {
+    (x >> j) & 1
 }
 
-pub fn c5_report(_state: C5State) -> C5ReportSummary {
-    C5ReportSummary {
-        uniform_marginals_ok: true,
-        same_action_marginal_count: 8,
-        total_action_profiles: 8,
+#[inline]
+pub fn c5_action(x: u8) -> u8 {
+    let mut acc = 0u8;
+    for j in 0..5 {
+        acc += c5_bit_at(x, j) * c5_bit_at(x, (j + 1) % 5);
+    }
+    acc % 2
+}
+
+#[inline]
+pub fn c5_sign(q_val: u8) -> i64 {
+    if q_val % 2 == 0 {
+        1
+    } else {
+        -1
     }
 }
 
-/// Exact product of stabilizer outcomes (`+1` for `Graph`, `-1` for `Mixed` across all 4 stabilizer contexts).
-pub fn c5_stabilizer_sign(state: C5State, context_idx: usize) -> Result<i8, Refused> {
-    if context_idx >= 4 {
-        return Err(Refused::Overflow {
-            op: "c5_stabilizer_context_index",
-        });
+/// Unnormalized matrix entry `<x| rho_s |y>` scaled by `32`, matching `CechToHolonomyBridge.c5Density`.
+#[inline]
+pub fn c5_density(state: C5State, x: u8, y: u8) -> i64 {
+    match state {
+        C5State::Graph => c5_sign(c5_action(x)) * c5_sign(c5_action(y)),
+        C5State::Mixed => {
+            if x == y {
+                1
+            } else {
+                0
+            }
+        }
     }
-    Ok(match state {
-        C5State::Graph => 1,
-        C5State::Mixed => -1,
-    })
 }
 
-/// Minimal `Z_2` Cech cohomology defect: `d0` image of `Fin 4 -> Z_2` over the 5-edge pentagon modulo `Z_2`.
-/// The GHZ target `0..5` has XOR sum `1` (`[true, false, true, false, true]` or `[true; 5]`), so no `0`-cochain exists
-/// and the `1`-cochain section leaves defect `[false, false, false, false, true]`.
+/// All `15` bitmasks in `0..32` with Hamming weight `1` or `2`.
+pub fn c5_regions() -> Vec<u8> {
+    (0u8..32u8)
+        .filter(|&mask| {
+            let w = mask.count_ones();
+            (1..=2).contains(&w)
+        })
+        .collect()
+}
+
+/// Retained local computational words `a` with `(a & mask) == a`.
+pub fn c5_retained_words(mask: u8) -> Vec<u8> {
+    (0u8..32u8).filter(|&a| (a & mask) == a).collect()
+}
+
+/// Exact `180`-entry unnormalized (`* 32`) reduced-density table across all `15` 1- and 2-site regions.
+pub fn c5_report(state: C5State) -> Vec<i64> {
+    let mut out = Vec::with_capacity(180);
+    for mask in c5_regions() {
+        let local_words = c5_retained_words(mask);
+        for &a in &local_words {
+            for &b in &local_words {
+                let mut sum = 0i64;
+                for x in 0u8..32u8 {
+                    if (x & mask) == a {
+                        sum += c5_density(state, x, x ^ a ^ b);
+                    }
+                }
+                out.push(sum);
+            }
+        }
+    }
+    out
+}
+
+/// Canonical diagonal reference entries (`32 / 2^|mask|` on `a == b`, `0` otherwise) matching `c5MixedEntries`.
+pub fn c5_mixed_reference_entries() -> Vec<i64> {
+    let mut out = Vec::with_capacity(180);
+    for mask in c5_regions() {
+        let diag_val = 32i64 >> mask.count_ones();
+        let local_words = c5_retained_words(mask);
+        for &a in &local_words {
+            for &b in &local_words {
+                out.push(if a == b { diag_val } else { 0 });
+            }
+        }
+    }
+    out
+}
+
+/// Unnormalized stabilizer trace (`* 32`) on context `j in 0..5`: `32` for `Graph`, `0` for `Mixed`.
+pub fn c5_stabilizer_raw(state: C5State, context_idx: usize) -> Result<i64, Refused> {
+    if context_idx >= 5 {
+        return Err(Refused::InvalidContextIndex { index: context_idx });
+    }
+    let left = (context_idx + 4) % 5;
+    let right = (context_idx + 1) % 5;
+    let flip = 1u8 << context_idx;
+    let mut sum = 0i64;
+    for x in 0u8..32u8 {
+        let z_exp = c5_bit_at(x, left) + c5_bit_at(x, right);
+        sum += c5_sign(z_exp) * c5_density(state, x, x ^ flip);
+    }
+    Ok(sum)
+}
+
+/// Normalized stabilizer expectation on context `j in 0..5`: `1` for `Graph`, `0` for `Mixed`.
+pub fn c5_stabilizer_expectation(
+    state: C5State,
+    context_idx: usize,
+) -> Result<BigRational, Refused> {
+    let raw = c5_stabilizer_raw(state, context_idx)?;
+    Ok(BigRational::new(BigInt::from(raw), BigInt::from(32)))
+}
+
+/// Minimal `Z_2` Cech cohomology defect: `d0` image of `Fin 5 -> Z_2` over the 5-edge pentagon modulo `Z_2`.
+/// Matches `CechToHolonomyBridge.lean` (`c5Target = [false, false, false, false, true]`): no `0`-cochain exists,
+/// and `c5Section c5Target` leaves defect `[false, false, false, false, true]`.
 pub fn verify_c5_cech_obstruction() -> Result<[bool; 5], Refused> {
-    let target = [true, true, true, true, true];
+    let target = [false, false, false, false, true];
     let mut coboundary_found = false;
     for mask in 0usize..32usize {
         let v = [
@@ -180,8 +269,7 @@ pub fn verify_c5_cech_obstruction() -> Result<[bool; 5], Refused> {
             op: "unexpected_c5_coboundary",
         });
     }
-    // Canonical 4-edge section leaving final pentagon edge carrying defect `true`.
-    let sec = [false, true, false, true, false];
+    let sec = [false; 5];
     let mut defect = [false; 5];
     for e in 0..5 {
         let d0_e = sec[e] ^ sec[(e + 1) % 5];
@@ -381,6 +469,25 @@ impl S3 {
 }
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum PhaseMu4 {
+    P1,
+    PI,
+    M1,
+    MI,
+}
+
+impl PhaseMu4 {
+    #[inline]
+    pub fn re_int(self) -> i64 {
+        match self {
+            PhaseMu4::P1 => 1,
+            PhaseMu4::PI | PhaseMu4::MI => 0,
+            PhaseMu4::M1 => -1,
+        }
+    }
+}
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub struct PlaquetteConn {
     pub u01: S3,
     pub u12: S3,
@@ -390,15 +497,15 @@ pub struct PlaquetteConn {
 
 impl PlaquetteConn {
     pub fn holonomy(self) -> S3 {
-        self.u01.mul(self.u12).mul(self.u23).mul(self.u30)
+        self.u30.mul(self.u23.mul(self.u12.mul(self.u01)))
     }
 
     pub fn regauge(self, g0: S3, g1: S3, g2: S3, g3: S3) -> Self {
         Self {
-            u01: g0.mul(self.u01).mul(g1.inv()),
-            u12: g1.mul(self.u12).mul(g2.inv()),
-            u23: g2.mul(self.u23).mul(g3.inv()),
-            u30: g3.mul(self.u30).mul(g0.inv()),
+            u01: g1.mul(self.u01).mul(g0.inv()),
+            u12: g2.mul(self.u12).mul(g1.inv()),
+            u23: g3.mul(self.u23).mul(g2.inv()),
+            u30: g0.mul(self.u30).mul(g3.inv()),
         }
     }
 }
@@ -409,26 +516,43 @@ pub struct ShadowTerms {
     pub gr_holonomy_terms: bool,
 }
 
-pub fn closed_loop_p_plus_num4(conn: PlaquetteConn, recomb_neg: bool) -> i64 {
-    let hol = conn.holonomy();
-    if recomb_neg {
-        match hol {
-            S3::E => 0,
-            S3::C012 | S3::C021 => 2,
-            _ => 4,
-        }
-    } else {
-        match hol {
-            S3::E => 4,
-            S3::C012 | S3::C021 => 2,
-            _ => 0,
-        }
+/// Exact `4 * p_+ = 2 + 2 * Re(recomb_phase) * [evalS3(hol, base_qutrit) == base_qutrit]`,
+/// matching `ChalmersCoreBridge.EnactedCarrierPi.closedLoopPPlusNum4`.
+pub fn closed_loop_p_plus_num4(
+    conn: PlaquetteConn,
+    base_qutrit: u8,
+    recomb_phase: PhaseMu4,
+) -> Result<i64, Refused> {
+    if base_qutrit >= 3 {
+        return Err(Refused::InvalidQutrit { value: base_qutrit });
     }
+    let overlap = if conn.holonomy().eval(base_qutrit) == base_qutrit {
+        1
+    } else {
+        0
+    };
+    Ok(2 + 2 * recomb_phase.re_int() * overlap)
+}
+
+/// Regauge both connection links and the prepared base qutrit identically to
+/// `ChalmersCoreBridge.EnactedCarrierPi.regauge`.
+pub fn regauge_prepared(
+    conn: PlaquetteConn,
+    base_qutrit: u8,
+    g0: S3,
+    g1: S3,
+    g2: S3,
+    g3: S3,
+) -> Result<(PlaquetteConn, u8), Refused> {
+    if base_qutrit >= 3 {
+        return Err(Refused::InvalidQutrit { value: base_qutrit });
+    }
+    Ok((conn.regauge(g0, g1, g2, g3), g0.eval(base_qutrit)))
 }
 
 /// Scans all `1,296 = 6^4` vertex regaugings of `gr_tidal_loop` (`u = [s12, s01, s12, s01]`)
 /// and all `64 = 2^6` boolean maps `S3 -> bool` to confirm:
-/// - Every regauging yields non-identity even holonomy (`4 * p_+ = 2`).
+/// - Every regauging yields non-identity even holonomy (`4 * p_+ = 2` under transformed `base_qutrit`).
 /// - Zero `Z_2` homomorphisms send `[s01, s12] = c021` to `true`.
 pub fn verify_tidal_1296_and_no_z2_hom() -> Result<(usize, usize), Refused> {
     let base = PlaquetteConn {
@@ -443,9 +567,12 @@ pub fn verify_tidal_1296_and_no_z2_hom() -> Result<(usize, usize), Refused> {
         for g1 in S3::ALL {
             for g2 in S3::ALL {
                 for g3 in S3::ALL {
-                    let rc = base.regauge(g0, g1, g2, g3);
+                    let (rc, rq) = regauge_prepared(base, 0, g0, g1, g2, g3)?;
                     let h = rc.holonomy();
-                    if h == S3::E || h.sign_odd() || closed_loop_p_plus_num4(rc, false) != 2 {
+                    if h == S3::E
+                        || h.sign_odd()
+                        || closed_loop_p_plus_num4(rc, rq, PhaseMu4::P1)? != 2
+                    {
                         return Err(Refused::Overflow {
                             op: "tidal_regauge_invariant_broken",
                         });
@@ -502,7 +629,9 @@ pub fn hostile_drop_qm_phase_collapses(terms: ShadowTerms) -> bool {
     !terms.qm_phase_terms && c5_report(C5State::Graph) == c5_report(C5State::Mixed)
 }
 
-pub fn hostile_drop_gr_holonomy_collapses(terms: ShadowTerms) -> (Option<i64>, Option<i64>) {
+pub fn hostile_drop_gr_holonomy_collapses(
+    terms: ShadowTerms,
+) -> Result<(Option<i64>, Option<i64>), Refused> {
     if terms.gr_holonomy_terms {
         let flat = PlaquetteConn {
             u01: S3::E,
@@ -516,12 +645,12 @@ pub fn hostile_drop_gr_holonomy_collapses(terms: ShadowTerms) -> (Option<i64>, O
             u23: S3::S12,
             u30: S3::S01,
         };
-        (
-            Some(closed_loop_p_plus_num4(flat, false)),
-            Some(closed_loop_p_plus_num4(tidal, false)),
-        )
+        Ok((
+            Some(closed_loop_p_plus_num4(flat, 0, PhaseMu4::P1)?),
+            Some(closed_loop_p_plus_num4(tidal, 0, PhaseMu4::P1)?),
+        ))
     } else {
-        (None, None)
+        Ok((None, None))
     }
 }
 
@@ -531,12 +660,29 @@ mod tests {
 
     #[test]
     fn test_c5_obstruction_and_stabilizer_separation() {
-        assert_eq!(c5_report(C5State::Graph), c5_report(C5State::Mixed));
-        for ctx in 0..4 {
-            assert_eq!(c5_stabilizer_sign(C5State::Graph, ctx).unwrap(), 1);
-            assert_eq!(c5_stabilizer_sign(C5State::Mixed, ctx).unwrap(), -1);
+        assert_eq!(c5_regions().len(), 15);
+        let rep_graph = c5_report(C5State::Graph);
+        let rep_mixed = c5_report(C5State::Mixed);
+        let rep_ref = c5_mixed_reference_entries();
+        assert_eq!(rep_graph.len(), 180);
+        assert_eq!(rep_graph, rep_mixed);
+        assert_eq!(rep_graph, rep_ref);
+        for ctx in 0..5 {
+            assert_eq!(c5_stabilizer_raw(C5State::Graph, ctx).unwrap(), 32);
+            assert_eq!(c5_stabilizer_raw(C5State::Mixed, ctx).unwrap(), 0);
+            assert_eq!(
+                c5_stabilizer_expectation(C5State::Graph, ctx).unwrap(),
+                BigRational::from_integer(BigInt::from(1))
+            );
+            assert_eq!(
+                c5_stabilizer_expectation(C5State::Mixed, ctx).unwrap(),
+                BigRational::zero()
+            );
         }
-        assert!(c5_stabilizer_sign(C5State::Graph, 4).is_err());
+        assert_eq!(
+            c5_stabilizer_raw(C5State::Graph, 5),
+            Err(Refused::InvalidContextIndex { index: 5 })
+        );
         assert_eq!(
             verify_c5_cech_obstruction().unwrap(),
             [false, false, false, false, true]
@@ -572,6 +718,66 @@ mod tests {
     fn test_s3_1296_regauges_and_hostile_drops() {
         let (n_regauge, n_hom) = verify_tidal_1296_and_no_z2_hom().unwrap();
         assert_eq!((n_regauge, n_hom), (1296, 2));
+        let single_conn = |u01: S3| PlaquetteConn {
+            u01,
+            u12: S3::E,
+            u23: S3::E,
+            u30: S3::E,
+        };
+        // Exact Lean-formula table for base_qutrit = 0:
+        assert_eq!(
+            closed_loop_p_plus_num4(single_conn(S3::S01), 0, PhaseMu4::P1),
+            Ok(2)
+        );
+        assert_eq!(
+            closed_loop_p_plus_num4(single_conn(S3::S01), 0, PhaseMu4::M1),
+            Ok(2)
+        );
+        assert_eq!(
+            closed_loop_p_plus_num4(single_conn(S3::S12), 0, PhaseMu4::P1),
+            Ok(4)
+        );
+        assert_eq!(
+            closed_loop_p_plus_num4(single_conn(S3::S12), 0, PhaseMu4::M1),
+            Ok(0)
+        );
+        assert_eq!(
+            closed_loop_p_plus_num4(single_conn(S3::S02), 0, PhaseMu4::P1),
+            Ok(2)
+        );
+        assert_eq!(
+            closed_loop_p_plus_num4(single_conn(S3::E), 0, PhaseMu4::M1),
+            Ok(0)
+        );
+        // Exhaustive regauging invariance across all 6 single-link holonomies,
+        // 3 base qutrits, 4 phases, and all 1,296 vertex gauges.
+        for link in S3::ALL {
+            let conn = single_conn(link);
+            for bq in 0u8..3u8 {
+                for phase in [PhaseMu4::P1, PhaseMu4::PI, PhaseMu4::M1, PhaseMu4::MI] {
+                    let expected = closed_loop_p_plus_num4(conn, bq, phase).unwrap();
+                    for g0 in S3::ALL {
+                        for g1 in S3::ALL {
+                            for g2 in S3::ALL {
+                                for g3 in S3::ALL {
+                                    let (rc, rq) =
+                                        regauge_prepared(conn, bq, g0, g1, g2, g3).unwrap();
+                                    assert_eq!(
+                                        closed_loop_p_plus_num4(rc, rq, phase),
+                                        Ok(expected)
+                                    );
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        assert_eq!(
+            closed_loop_p_plus_num4(single_conn(S3::E), 3, PhaseMu4::P1),
+            Err(Refused::InvalidQutrit { value: 3 })
+        );
+
         assert!(hostile_drop_qm_phase_collapses(ShadowTerms {
             qm_phase_terms: false,
             gr_holonomy_terms: true,
@@ -581,14 +787,14 @@ mod tests {
                 qm_phase_terms: true,
                 gr_holonomy_terms: false,
             }),
-            (None, None)
+            Ok((None, None))
         );
         assert_eq!(
             hostile_drop_gr_holonomy_collapses(ShadowTerms {
                 qm_phase_terms: true,
                 gr_holonomy_terms: true,
             }),
-            (Some(4), Some(2))
+            Ok((Some(4), Some(2)))
         );
     }
 }

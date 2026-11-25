@@ -132,7 +132,9 @@ fn lean_mainline_modules_present_core_only_and_axiom_clean() {
             "HingePlane",
             "So4Q",
             "MetricHingeSector",
+            "sectorsMetricCompatibleB",
             "MetricHingeStar",
+            "ungluable_five_asymmetric_sectors_rejected",
             "MetricSimplexArmLoop",
             "eraseMetricHinges",
             "flatMetricLoop",
@@ -543,6 +545,31 @@ fn path1_metric_induced_regge_holonomy_and_hostile_mimics() {
     assert_ne!(curved_loop.induced_p_plus_num4().expect("curved 4p+"), ri(4));
     assert_eq!(flat_loop.bianchi_residual(), 0);
     assert_eq!(curved_loop.bianchi_residual(), 0);
+
+    // Uniform 5-sector gluable star (1, 1, 4/5) produces exact 5th-power rotation (-237/3125, 3116/3125).
+    let curved_five = build_uniform_four_star(rq(4, 5));
+    let _ = curved_five;
+    let five_cycle = vec![3usize, 4, 5, 6, 7];
+    let mut five_edges = BTreeMap::new();
+    for i in 0..five_cycle.len() {
+        let simplex = [0usize, 1, 2, five_cycle[i], five_cycle[(i + 1) % five_cycle.len()]];
+        for (a, &u) in simplex.iter().enumerate() {
+            for (b, &v) in simplex.iter().enumerate().skip(a + 1) {
+                let len = match (a, b) {
+                    (0, _) => ri(1),
+                    (3, 4) => rq(4, 5),
+                    _ => ri(2),
+                };
+                five_edges.insert((u.min(v), u.max(v)), len);
+            }
+        }
+    }
+    let curved_five_star = MetricHingeStar::new([0, 1, 2], five_cycle, five_edges).expect("5-star");
+    let curved_five_23 =
+        MetricPlaneHingeTransport::new(HingePlane::Plane23, &curved_five_star, &eps).expect("5-23");
+    assert_eq!(curved_five_23.sector_cycle_residual().unwrap(), 0);
+    let hol5 = curved_five_23.holonomy(0, Orientation::Forward).expect("hol5");
+    assert_eq!(hol5.m[2][2], rq(-237, 3125));
 
     // Gauge covariance and trace / e_2-stabilizer invariance
     let g_stab = plane_rotation_so4(HingePlane::Plane03, &rq(3, 5), &rq(4, 5)).expect("g03");

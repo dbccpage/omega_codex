@@ -13698,7 +13698,7 @@
   {
     "dag_id": "DER-16574",
     "code": "CHALMERS-PATH1-METRIC-REGGE",
-    "statement_sha256": "0d5d900fa3571ec7f99a8ee124356798f01ef47e7dd35ff695e8582b4e5c13ff",
+    "statement_sha256": "fc0c39d95ba4246e54c87fc157dae5f6b7403e4b9428fc074da9ead541d688c7",
     "primary": "general-relativity",
     "secondary": [
       "combinatorial-geometry",
@@ -13706,7 +13706,7 @@
     ],
     "role": "construction",
     "slug": "cayley-menger-schur-regge-holonomy",
-    "rationale": "Constructs rational SO(4) star-loop holonomy from Cayley-Menger determinants and Schur-complement inner products on finite hinge stars; general 4D recovery remains open under OWE-10705."
+    "rationale": "Constructs rational SO(4) star-loop holonomy from Cayley-Menger determinants and Schur-complement inner products with cyclic shared-face metric compatibility on finite hinge stars; general 4D recovery remains open under OWE-10705."
   },
   {
     "dag_id": "DER-16575",
@@ -13724,7 +13724,7 @@
   {
     "dag_id": "DER-16576",
     "code": "CHALMERS-PATH3-CECH-HOLONOMY",
-    "statement_sha256": "726fef8ff600b1da38c8f198fffdac29cbd785e3b72f533c23356781720c1970",
+    "statement_sha256": "81632c535d286c976b0f07ba22e9422b1d2ca14fe9404a2e99152a0e5f8c293f",
     "primary": "algebraic-topology",
     "secondary": [
       "quantum-entanglement",
@@ -13732,7 +13732,7 @@
     ],
     "role": "characterization",
     "slug": "cech-parity-to-holonomy-obstruction-bridge",
-    "rationale": "Links four-player parity game bounds, stabilizer report ambiguity, nineteen-sector triangle bounds, and S_3 commutator non-detection on finite carriers."
+    "rationale": "Links C5 five-qubit cycle-graph vs maximally mixed reports and stabilizer expectations, nineteen-sector triangle bounds, and S_3 commutator non-detection on finite carriers."
   },
   {
     "dag_id": "DER-16577",

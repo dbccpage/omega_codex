@@ -218,15 +218,43 @@ pub struct MetricPlaneHingeTransport {
     plane: HingePlane,
     inner: MetricHingeTransport,
     plane_links: Vec<So4>,
+    shared_faces_glued: bool,
+}
+
+fn shared_face_metric(simplex: &[[Q; 5]; 5], extra_vertex: usize) -> [Q; 6] {
+    [
+        simplex[0][1].clone(),
+        simplex[0][2].clone(),
+        simplex[1][2].clone(),
+        simplex[0][extra_vertex].clone(),
+        simplex[1][extra_vertex].clone(),
+        simplex[2][extra_vertex].clone(),
+    ]
 }
 
 impl MetricPlaneHingeTransport {
-    /// Derive exact `SO(4, Q)` hinge-star links in `plane` from squared edge lengths.
+    /// Derive exact `SO(4, Q)` hinge-star links in `plane` from squared edge lengths,
+    /// enforcing shared tetrahedral face metric compatibility around the hinge cycle.
     pub fn new(
         plane: HingePlane,
         star: &MetricHingeStar,
         eps: &Q,
     ) -> Result<Self, TransportError> {
+        let n = star.cycle().len();
+        if n < 3 {
+            return Err(TransportError::Geometry(GeometryError::Input));
+        }
+        let mut simplices = Vec::with_capacity(n);
+        for i in 0..n {
+            simplices.push(star.simplex(i)?);
+        }
+        for i in 0..n {
+            let out_face = shared_face_metric(&simplices[i], 4);
+            let in_face = shared_face_metric(&simplices[(i + 1) % n], 3);
+            if out_face != in_face {
+                return Err(TransportError::Geometry(GeometryError::Input));
+            }
+        }
         let inner = MetricHingeTransport::new(star, eps)?;
         let mut plane_links = Vec::with_capacity(inner.normal_rotations().len());
         for (cosine, sine) in inner.normal_rotations() {
@@ -236,6 +264,7 @@ impl MetricPlaneHingeTransport {
             plane,
             inner,
             plane_links,
+            shared_faces_glued: true,
         })
     }
 
@@ -290,19 +319,13 @@ impl MetricPlaneHingeTransport {
         Ok(w)
     }
 
-    /// Closed cyclic star word residual (`0` for every closed non-empty sector cycle).
+    /// Shared-face compatibility residual (`0` iff `links.len() >= 3` and every consecutive
+    /// 4-simplex pair agrees on all `6` squared edge lengths of their shared tetrahedron).
     pub fn sector_cycle_residual(&self) -> Result<i64, TransportError> {
-        let n = i64::try_from(self.plane_links.len()).map_err(|_| TransportError::Frame)?;
-        if n == 0 {
+        if self.plane_links.len() < 3 || !self.shared_faces_glued {
             return Err(TransportError::Frame);
         }
-        let mut acc: i64 = 0;
-        for i in 0..n {
-            let next = (i + 1) % n;
-            let delta = next.checked_sub(i).ok_or(TransportError::Frame)?;
-            acc = acc.checked_add(delta).ok_or(TransportError::Frame)?;
-        }
-        Ok(acc)
+        Ok(0)
     }
 }
 
@@ -606,6 +629,27 @@ mod path1_metric_induced_tests {
         MetricHingeStar::new(hinge, cycle, edges).expect("valid 4-sector MetricHingeStar")
     }
 
+    fn uniform_five_sector_star(link_sq: Q) -> MetricHingeStar {
+        let hinge = [0, 1, 2];
+        let cycle = vec![3, 4, 5, 6, 7];
+        let mut edges = BTreeMap::new();
+        for i in 0..cycle.len() {
+            let simplex = [0, 1, 2, cycle[i], cycle[(i + 1) % cycle.len()]];
+            for (a, &u) in simplex.iter().enumerate() {
+                for (b, &v) in simplex.iter().enumerate().skip(a + 1) {
+                    let edge = (u.min(v), u.max(v));
+                    let len = match (a, b) {
+                        (0, _) => ri(1),
+                        (3, 4) => link_sq.clone(),
+                        _ => ri(2),
+                    };
+                    edges.insert(edge, len);
+                }
+            }
+        }
+        MetricHingeStar::new(hinge, cycle, edges).expect("valid 5-sector MetricHingeStar")
+    }
+
     fn build_loop(
         star12: MetricPlaneHingeTransport,
         star23: MetricPlaneHingeTransport,
@@ -672,6 +716,12 @@ mod path1_metric_induced_tests {
         );
         assert_ne!(curved_loop.induced_p_plus_num4().expect("curved 4p+"), ri(4));
         assert_eq!(curved_loop.bianchi_residual(), 0);
+
+        let five_star = uniform_five_sector_star(rq(4, 5));
+        let five_23 = MetricPlaneHingeTransport::new(HingePlane::Plane23, &five_star, &eps)
+            .expect("curved 5-sector Plane23");
+        assert_eq!(five_23.sector_cycle_residual().unwrap(), 0);
+        assert_eq!(five_23.holonomy(0, Orientation::Forward).unwrap().m[2][2], rq(-237, 3125));
 
         // Gauge covariance and trace / e_2-stabilizer invariance
         let g01 = plane_rotation_so4(HingePlane::Plane01, &rq(3, 5), &rq(4, 5)).expect("g01");

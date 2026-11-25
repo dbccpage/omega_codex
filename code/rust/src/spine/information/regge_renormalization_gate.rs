@@ -83,7 +83,7 @@ pub fn shape_regularity_negative_controls(
     let tc_pow4 = BigInt::from(n_tc).pow(4);
     let cap_curv = BigRational::new(BigInt::from(4) * tc_pow4, BigInt::from(3));
     let min_lantern_area = BigRational::new(BigInt::from(n_sl), BigInt::from(4));
-    let hem_lo = BigRational::new(BigInt::from(1), BigInt::from(4 * n_hem));
+    let hem_lo = BigRational::new(BigInt::from(1), BigInt::from(4) * BigInt::from(n_hem));
     let hem_hi = BigRational::new(BigInt::from(6), BigInt::from(n_hem));
     Ok((cap_curv, min_lantern_area, (hem_lo, hem_hi)))
 }
@@ -133,6 +133,15 @@ mod tests {
         assert_eq!(cap, BigRational::new(BigInt::from(108), BigInt::from(1)));
         assert_eq!(lantern, BigRational::new(BigInt::from(16), BigInt::from(1)));
         assert!(lo < hi);
+
+        let (_, _, (large_lo, large_hi)) =
+            shape_regularity_negative_controls(3, 64, (1u64 << 62) + 1).unwrap();
+        let expected_large_lo = BigRational::new(
+            BigInt::from(1),
+            BigInt::from(4) * BigInt::from((1u64 << 62) + 1),
+        );
+        assert_eq!(large_lo, expected_large_lo);
+        assert!(large_lo < large_hi);
 
         let free_sq = tri_sq_holonomy_gate(TriSqState {
             tri_hol_mod2: [false, false, false],

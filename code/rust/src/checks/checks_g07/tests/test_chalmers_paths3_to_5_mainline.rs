@@ -15,9 +15,11 @@ use num_bigint::BigInt;
 use num_rational::BigRational;
 use num_traits::Zero;
 use omega_codex_kernels::spine::information::cech_to_holonomy_bridge::{
-    c5_report, c5_stabilizer_sign, ch07_canonical_19_sectors, evaluate_ch07_sectors, q,
-    verify_c5_cech_obstruction, verify_ch07_19_sector_triangle, verify_tidal_1296_and_no_z2_hom,
-    C5State, QSqrt2, Refused as BridgeRefused,
+    c5_mixed_reference_entries, c5_regions, c5_report, c5_stabilizer_expectation,
+    c5_stabilizer_raw, ch07_canonical_19_sectors, closed_loop_p_plus_num4, evaluate_ch07_sectors,
+    q, regauge_prepared, verify_c5_cech_obstruction, verify_ch07_19_sector_triangle,
+    verify_tidal_1296_and_no_z2_hom, C5State, PhaseMu4, PlaquetteConn, QSqrt2,
+    Refused as BridgeRefused, S3,
 };
 use omega_codex_kernels::spine::information::dyadic_encounter_handover::{
     audit_dyadic_handover, check_no_signalling_2x2, coin_table_2x2,
@@ -216,15 +218,30 @@ fn path3_to_5_lean_hygiene_and_declarations_hold() {
 
 #[test]
 fn path3_cech_to_holonomy_replay_and_refusals() {
-    assert_eq!(c5_report(C5State::Graph), c5_report(C5State::Mixed));
-    for ctx in 0..4 {
-        assert_eq!(c5_stabilizer_sign(C5State::Graph, ctx).unwrap(), 1);
-        assert_eq!(c5_stabilizer_sign(C5State::Mixed, ctx).unwrap(), -1);
+    let regions = c5_regions();
+    assert_eq!(regions.len(), 15);
+    let rep_graph = c5_report(C5State::Graph);
+    let rep_mixed = c5_report(C5State::Mixed);
+    let rep_ref = c5_mixed_reference_entries();
+    assert_eq!(rep_graph.len(), 180);
+    assert_eq!(rep_graph, rep_mixed);
+    assert_eq!(rep_graph, rep_ref);
+    for ctx in 0..5 {
+        assert_eq!(c5_stabilizer_raw(C5State::Graph, ctx).unwrap(), 32);
+        assert_eq!(c5_stabilizer_raw(C5State::Mixed, ctx).unwrap(), 0);
+        assert_eq!(
+            c5_stabilizer_expectation(C5State::Graph, ctx).unwrap(),
+            BigRational::from_integer(BigInt::from(1))
+        );
+        assert_eq!(
+            c5_stabilizer_expectation(C5State::Mixed, ctx).unwrap(),
+            BigRational::zero()
+        );
     }
-    assert!(matches!(
-        c5_stabilizer_sign(C5State::Graph, 4),
-        Err(BridgeRefused::Overflow { .. })
-    ));
+    assert_eq!(
+        c5_stabilizer_raw(C5State::Graph, 5),
+        Err(BridgeRefused::InvalidContextIndex { index: 5 })
+    );
     assert_eq!(
         verify_c5_cech_obstruction().unwrap(),
         [false, false, false, false, true]
@@ -246,6 +263,39 @@ fn path3_cech_to_holonomy_replay_and_refusals() {
         Err(BridgeRefused::NegativeSectorWeight { index: 0 })
     ));
     assert_eq!(verify_tidal_1296_and_no_z2_hom().unwrap(), (1296, 2));
+
+    // Finding 5 regression: preparation-aware transposition detector values for base_qutrit = 0
+    // and gauge covariance across regauge_prepared.
+    let single_s01 = PlaquetteConn {
+        u01: S3::S01,
+        u12: S3::E,
+        u23: S3::E,
+        u30: S3::E,
+    };
+    let single_s12 = PlaquetteConn {
+        u01: S3::E,
+        u12: S3::S12,
+        u23: S3::E,
+        u30: S3::E,
+    };
+    assert_eq!(closed_loop_p_plus_num4(single_s01, 0, PhaseMu4::P1), Ok(2));
+    assert_eq!(closed_loop_p_plus_num4(single_s01, 0, PhaseMu4::M1), Ok(2));
+    assert_eq!(closed_loop_p_plus_num4(single_s12, 0, PhaseMu4::P1), Ok(4));
+    assert_eq!(closed_loop_p_plus_num4(single_s12, 0, PhaseMu4::M1), Ok(0));
+    let (rg_s12, rq_s12) =
+        regauge_prepared(single_s12, 0, S3::C012, S3::S01, S3::S12, S3::S02).unwrap();
+    assert_eq!(
+        closed_loop_p_plus_num4(rg_s12, rq_s12, PhaseMu4::P1),
+        Ok(4)
+    );
+    assert_eq!(
+        closed_loop_p_plus_num4(rg_s12, rq_s12, PhaseMu4::M1),
+        Ok(0)
+    );
+    assert_eq!(
+        closed_loop_p_plus_num4(single_s01, 3, PhaseMu4::P1),
+        Err(BridgeRefused::InvalidQutrit { value: 3 })
+    );
 }
 
 #[test]
@@ -260,6 +310,21 @@ fn path4_dyadic_handover_replay_and_refusals() {
     assert_eq!(hostile_drop_survives_nt_bijection_witness(), (true, true));
     assert!(check_no_signalling_2x2(&coin_table_2x2()).unwrap());
     assert!(!check_no_signalling_2x2(&sig_table_2x2()).unwrap());
+    let const_1_0 = [[[[0i64, 0], [1, 0]]; 2]; 2];
+    assert_eq!(check_no_signalling_2x2(&const_1_0), Ok(true));
+    for mask in 0u8..16u8 {
+        let mut t = [[[[0i64; 2]; 2]; 2]; 2];
+        for x in 0..2 {
+            let a = usize::from((mask >> x) & 1);
+            for y in 0..2 {
+                let b = usize::from((mask >> (2 + y)) & 1);
+                t[x][y][a][b] = 1;
+            }
+        }
+        assert_eq!(check_no_signalling_2x2(&t), Ok(true));
+    }
+    let max_table = [[[[i64::MAX; 2]; 2]; 2]; 2];
+    assert_eq!(check_no_signalling_2x2(&max_table), Ok(true));
     assert_eq!(o_coord(CANONICAL_SHEET, MISMATCHED_SHEET, 0).unwrap(), None);
     assert!(matches!(
         q_pub(CANONICAL_SHEET, CANONICAL_SHEET, true, 16),
@@ -285,6 +350,9 @@ fn path5_regge_renorm_and_freudenthal_16_replay() {
     assert_eq!(cap, BigRational::from_integer(BigInt::from(108)));
     assert_eq!(lantern, BigRational::from_integer(BigInt::from(16)));
     assert!(lo < hi);
+    let (_, _, (large_lo, large_hi)) =
+        shape_regularity_negative_controls(3, 64, (1u64 << 62) + 1).unwrap();
+    assert!(large_lo < large_hi);
     assert!(matches!(
         shape_regularity_negative_controls(3, 63, 12),
         Err(RenormRefused::NonRegularParameter { name: "n_sl", .. })

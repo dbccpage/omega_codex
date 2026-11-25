@@ -80,6 +80,11 @@ const MUT_METRIC: &[Mutation] = &[
         "theorem hostile_drop_hinge_orientation_gluing :\n    curvedFlippedOrientLoop.starsConsistentB = false ∧",
         "theorem hostile_drop_hinge_orientation_gluing :\n    curvedFlippedOrientLoop.starsConsistentB = true ∧",
     ),
+    (
+        "M03_accept_ungluable_five_asymmetric_sectors",
+        "theorem ungluable_five_asymmetric_sectors_rejected :\n    sectorsMetricCompatibleB ungluableFiveAsymSectors = false ∧",
+        "theorem ungluable_five_asymmetric_sectors_rejected :\n    sectorsMetricCompatibleB ungluableFiveAsymSectors = true ∧",
+    ),
 ];
 
 const MUT_CORE: &[Mutation] = &[
@@ -149,7 +154,7 @@ fn harness_tables() -> [(&'static Harness, &'static [Mutation]); 6] {
 fn mutation_anchors_occur_exactly_once() {
     let tables = harness_tables();
     let total: usize = tables.iter().map(|(_, m)| m.len()).sum();
-    assert_eq!(total, 12);
+    assert_eq!(total, 13);
     for (h, m) in tables {
         h.assert_table_well_formed(m);
     }

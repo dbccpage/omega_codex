@@ -919,11 +919,9 @@ def postselection_free_block(block: ScheduledTrialBlock) -> bool:
     actual_ids = tuple(r.slot for r in block.outcomes)
     if actual_ids != expected_ids:
         return False
-    if not all(
+    return all(
         slot_record_valid(block.declared_fallbacks, r) for r in block.outcomes
-    ):
-        return False
-    return any(r.clicked for r in block.outcomes)
+    )
 
 
 # ---------------------------------------------------------------------------
@@ -1337,11 +1335,9 @@ def trial_arm_structural_gate(
     ):
         return False
 
-    # Enforce full-denominator sealed response verification (yes, no, and cannotTell admitted, rejecting 100% cannotTell)
+    # Enforce full-denominator sealed response verification (yes, no, and cannotTell all retained in N)
     admitted = unseal_all_scheduled_slots(schedule, sub.sealed_slots, key=key)
     if admitted is None or len(admitted) != schedule.planned_slots:
-        return False
-    if not any(resp in (RESP_BINARY_TRUE, RESP_BINARY_FALSE) for resp in admitted):
         return False
 
     # Enforce planned held-out cells with min_pairs_per_cell >= 2 and exact zero covariance
@@ -1396,6 +1392,37 @@ def dry_run_trial_arm_gate(
         trial_arm_structural_gate(schedule, sub, key=key)
         and _require_exact_int(sub.live_trials_claimed, "live_trials_claimed") == 0
     )
+
+
+def summarize_submission_realized_outcomes(
+    schedule: IssuedSchedule,
+    sub: TrialArmSubmission,
+    *,
+    key: bytes = SYNTHETIC_DRY_RUN_KEY,
+) -> dict[str, object] | None:
+    """Report realized click/fallback and binary/cannotTell counts separately from gate completeness."""
+    if not trial_arm_structural_gate(schedule, sub, key=key):
+        return None
+    admitted = unseal_all_scheduled_slots(schedule, sub.sealed_slots, key=key)
+    if admitted is None:
+        return None
+    clicked_count = sum(1 for r in sub.block.outcomes if r.clicked)
+    fallback_count = len(sub.block.outcomes) - clicked_count
+    binary_count = sum(
+        1 for resp in admitted if resp in (RESP_BINARY_TRUE, RESP_BINARY_FALSE)
+    )
+    cannot_tell_count = sum(
+        1 for resp in admitted if resp == RESP_UNDECIDED_CANNOT_TELL
+    )
+    return {
+        "issued_slots": len(sub.block.outcomes),
+        "clicked_count": clicked_count,
+        "fallback_count": fallback_count,
+        "zero_detections": clicked_count == 0,
+        "binary_response_count": binary_count,
+        "undecided_cannot_tell_count": cannot_tell_count,
+        "all_undecided": binary_count == 0 and cannot_tell_count == len(admitted),
+    }
 
 
 def pad_five_frame_movie(h: int, b: int, d: int) -> tuple[int, int, int, int, int]:
@@ -1937,6 +1964,16 @@ class PreregisteredTabletopHarnessTests(unittest.TestCase):
         good_block = ScheduledTrialBlock(4, 4, (-1, 1), good_outcomes)
         self.assertTrue(postselection_free_block(good_block))
 
+        # Finding 4 regression: complete missed-click block with valid declared fallbacks is accepted
+        # independently of zero detections.
+        all_missed_good = ScheduledTrialBlock(
+            4,
+            4,
+            (-1, 1),
+            tuple(SlotOutcomeRecord(i, False, -1) for i in range(4)),
+        )
+        self.assertTrue(postselection_free_block(all_missed_good))
+
         bad_blocks = (
             ScheduledTrialBlock(0, 0, (-1, 1), ()),
             ScheduledTrialBlock(4, 3, (-1, 1), good_outcomes[:3]),
@@ -2397,6 +2434,22 @@ class PreregisteredTabletopHarnessTests(unittest.TestCase):
         )
         self.assertEqual(Fraction(hits, len(admitted)), Fraction(3, 4))
 
+        # Finding 4 regression: complete 100% cannotTell submission is accepted and summarized separately
+        all_ct_rim = _build_clean_submission(
+            sched, answers=(ANSWER_CANNOT_TELL,) * sched.planned_slots
+        )
+        self.assertTrue(trial_arm_structural_gate(sched, all_ct_rim))
+        self.assertTrue(dry_run_trial_arm_gate(sched, all_ct_rim))
+        ct_admitted = unseal_all_scheduled_slots(sched, all_ct_rim.sealed_slots)
+        self.assertEqual(ct_admitted, (RESP_UNDECIDED_CANNOT_TELL,) * 4)
+        ct_summary = summarize_submission_realized_outcomes(sched, all_ct_rim)
+        self.assertIsNotNone(ct_summary)
+        if ct_summary is None:
+            self.fail("Expected summary dict for valid cannotTell submission")
+        self.assertTrue(ct_summary["all_undecided"])
+        self.assertEqual(ct_summary["binary_response_count"], 0)
+        self.assertEqual(ct_summary["undecided_cannot_tell_count"], 4)
+
         # Dropping the cannotTell row fails AB-PHYS-09 / schedule completeness
         dropped_cannot_tell = replace(
             sub_with_cannot_tell,
@@ -2561,12 +2614,28 @@ class PreregisteredTabletopHarnessTests(unittest.TestCase):
         )
         self.assertFalse(verify_issued_schedule(sched_shrunk))
 
-        # Attack E: 100% cannotTell or 100% missed clicks rejected
+        # E: Complete 100% cannotTell and complete 100% valid-fallback blocks remain accepted and
+        # report realized counts separately, while invalid fallbacks or noticed_later remain rejected.
         sub_orb = _build_clean_submission(sched_orb)
         all_ct = _build_clean_submission(
             sched_orb, answers=tuple(ANSWER_CANNOT_TELL for _ in range(sched_orb.planned_slots))
         )
-        self.assertFalse(dry_run_trial_arm_gate(sched_orb, all_ct))
+        self.assertTrue(dry_run_trial_arm_gate(sched_orb, all_ct))
+        all_ct_summary = summarize_submission_realized_outcomes(sched_orb, all_ct)
+        self.assertIsNotNone(all_ct_summary)
+        if all_ct_summary is None:
+            self.fail("Expected outcome summary for complete all-cannotTell submission")
+        self.assertTrue(all_ct_summary["all_undecided"])
+        self.assertEqual(all_ct_summary["undecided_cannot_tell_count"], sched_orb.planned_slots)
+        self.assertEqual(all_ct_summary["binary_response_count"], 0)
+
+        bad_noticed = _build_clean_submission(
+            sched_orb,
+            answers=(ANSWER_NOTICED_LATER,)
+            + tuple(ANSWER_CANNOT_TELL for _ in range(sched_orb.planned_slots - 1)),
+        )
+        self.assertFalse(dry_run_trial_arm_gate(sched_orb, bad_noticed))
+
         all_missed_blk = ScheduledTrialBlock(
             issued_slots=sched_orb.planned_slots,
             recorded_slots=sched_orb.planned_slots,
@@ -2576,7 +2645,26 @@ class PreregisteredTabletopHarnessTests(unittest.TestCase):
                 for i in range(sched_orb.planned_slots)
             ),
         )
-        self.assertFalse(dry_run_trial_arm_gate(sched_orb, replace(sub_orb, block=all_missed_blk)))
+        sub_all_missed = replace(sub_orb, block=all_missed_blk)
+        self.assertTrue(dry_run_trial_arm_gate(sched_orb, sub_all_missed))
+        all_missed_summary = summarize_submission_realized_outcomes(sched_orb, sub_all_missed)
+        self.assertIsNotNone(all_missed_summary)
+        if all_missed_summary is None:
+            self.fail("Expected outcome summary for complete all-missed valid-fallback block")
+        self.assertTrue(all_missed_summary["zero_detections"])
+        self.assertEqual(all_missed_summary["clicked_count"], 0)
+        self.assertEqual(all_missed_summary["fallback_count"], sched_orb.planned_slots)
+
+        bad_missed_blk = ScheduledTrialBlock(
+            issued_slots=sched_orb.planned_slots,
+            recorded_slots=sched_orb.planned_slots,
+            declared_fallbacks=sched_orb.declared_fallbacks,
+            outcomes=tuple(
+                SlotOutcomeRecord(slot=i, clicked=False, fallback=None if i == 0 else sched_orb.declared_fallbacks[0])
+                for i in range(sched_orb.planned_slots)
+            ),
+        )
+        self.assertFalse(dry_run_trial_arm_gate(sched_orb, replace(sub_orb, block=bad_missed_blk)))
 
         # M13: x,y retention in derive_orb_pad_xy_cases_from_rows detects swapped (x, y)
         xy_orig = derive_orb_pad_xy_cases_from_rows(sched_orb.rows)

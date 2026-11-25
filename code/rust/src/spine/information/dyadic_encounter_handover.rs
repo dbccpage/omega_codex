@@ -100,8 +100,8 @@ pub fn check_no_signalling_2x2(table: &[[[[i64; 2]; 2]; 2]; 2]) -> Result<bool, 
     }
     for x in 0..2 {
         for a in 0..2 {
-            let m0 = table[x][0][a][0] + table[x][0][a][1];
-            let m1 = table[x][1][a][0] + table[x][1][a][1];
+            let m0 = i128::from(table[x][0][a][0]) + i128::from(table[x][0][a][1]);
+            let m1 = i128::from(table[x][1][a][0]) + i128::from(table[x][1][a][1]);
             if m0 != m1 {
                 return Ok(false);
             }
@@ -109,8 +109,8 @@ pub fn check_no_signalling_2x2(table: &[[[[i64; 2]; 2]; 2]; 2]) -> Result<bool, 
     }
     for y in 0..2 {
         for b in 0..2 {
-            let m0 = table[0][y][0][b] + table[0][y][1][0];
-            let m1 = table[1][y][0][b] + table[1][y][1][b];
+            let m0 = i128::from(table[0][y][0][b]) + i128::from(table[0][y][1][b]);
+            let m1 = i128::from(table[1][y][0][b]) + i128::from(table[1][y][1][b]);
             if m0 != m1 {
                 return Ok(false);
             }
@@ -311,6 +311,42 @@ mod tests {
         assert_eq!(hostile_drop_survives_nt_bijection_witness(), (true, true));
         assert!(check_no_signalling_2x2(&coin_table_2x2()).unwrap());
         assert!(!check_no_signalling_2x2(&sig_table_2x2()).unwrap());
+
+        // Finding 1 regression: verify all 16 deterministic local behaviors pass,
+        // including `(a, b) = (1, 0)` constant behavior `[[[[0, 0], [1, 0]]; 2]; 2]`.
+        let const_1_0 = [[[[0i64, 0], [1, 0]]; 2]; 2];
+        assert_eq!(check_no_signalling_2x2(&const_1_0), Ok(true));
+        let mut local_passed = 0usize;
+        for mask in 0u8..16u8 {
+            let mut t = [[[[0i64; 2]; 2]; 2]; 2];
+            for x in 0..2 {
+                let a = usize::from((mask >> x) & 1);
+                for y in 0..2 {
+                    let b = usize::from((mask >> (2 + y)) & 1);
+                    t[x][y][a][b] = 1;
+                }
+            }
+            assert_eq!(check_no_signalling_2x2(&t), Ok(true), "mask={mask}");
+            local_passed += 1;
+        }
+        assert_eq!(local_passed, 16);
+
+        // Signalling deterministic behaviors (`a = y`, `b = 0`) and (`a = 0`, `b = x`) must fail.
+        let mut sig_a_from_y = [[[[0i64; 2]; 2]; 2]; 2];
+        let mut sig_b_from_x = [[[[0i64; 2]; 2]; 2]; 2];
+        for x in 0..2 {
+            for y in 0..2 {
+                sig_a_from_y[x][y][y][0] = 1;
+                sig_b_from_x[x][y][0][x] = 1;
+            }
+        }
+        assert_eq!(check_no_signalling_2x2(&sig_a_from_y), Ok(false));
+        assert_eq!(check_no_signalling_2x2(&sig_b_from_x), Ok(false));
+
+        // Finding 6a regression: i64::MAX marginal additions must widen to i128 without overflow.
+        let max_table = [[[[i64::MAX; 2]; 2]; 2]; 2];
+        assert_eq!(check_no_signalling_2x2(&max_table), Ok(true));
+
         assert_eq!(o_coord(CANONICAL_SHEET, MISMATCHED_SHEET, 0).unwrap(), None);
         assert!(matches!(
             q_pub(CANONICAL_SHEET, CANONICAL_SHEET, true, 16),
