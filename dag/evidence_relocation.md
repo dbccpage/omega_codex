@@ -4,7 +4,7 @@
 
 The [Lean directory](../lean4/) contains the 663 Lean sources formerly under `dag/derivations/` at Omega revision `5644280510ac1d984746fdd5a947d2436e9efcb1`. Scoped projects retain distinct modules with the same name in [DerivationSources](../lean4/DerivationSources/). The [OWE-200 review](derivations/01_pregenesis/owe_200/) documents the byte-pinned review packets. Two identical copies reuse the registered `Owe200/ForkQuotient.lean` and `Owe3095/CalibratedChain.lean` files.
 
-Four later Lean sources from main revision `1ec5acfacd0a67b880f4ed90804824a13fc00eae` bring the total to 667. The rational-gate audit and its [333-row input worksheet](../lean4/DerivationSources/integration/agent3_grade_one_fixtures/WORKSHEET.tsv) retain their relative paths.
+Four later Lean sources from main revision `1ec5acfacd0a67b880f4ed90804824a13fc00eae` bring the total to 667. The rational-gate audit and its [333-row input worksheet](../lean4/DerivationSources/Integration/Agent3GradeOneFixtures/WORKSHEET.tsv) retain their relative paths.
 
 Run `python ops/atlas/verify_derivation_sources.py` at the repository root to compare the working sources with their original Git blobs and replay the 337 recovered-source SHA-256 entries. The external source map and paper inventory are read at their capture revision, `3445e56f`. The native DAG lists the active Lean receipts. Where the relocation table already binds an older registered receipt, its successor lives under `evidence/source_layout/`.
 

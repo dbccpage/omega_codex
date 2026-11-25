@@ -2435,34 +2435,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "pfp_runtime"
-version = "0.1.0"
-dependencies = [
- "blake3",
- "engine_functional",
- "engine_holonomy",
- "engine_homology",
- "engine_kernel",
- "engine_operad_theory",
- "engine_quantum_physics",
- "engine_wdp",
- "hex",
- "linear_algebra",
- "num-bigint",
- "num-integer",
- "num-rational",
- "num-traits",
- "omega_prompt_civilization",
- "ryu",
- "serde",
- "serde_json",
- "serde_yaml",
- "sha2",
- "thiserror",
- "unicode-normalization",
-]
-
-[[package]]
 name = "phf_shared"
 version = "0.11.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"

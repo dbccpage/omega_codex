@@ -1,6 +1,6 @@
 # C5 statement mutations
 
-Lean 4.33.0 compiled the six refutations in [Mutants.lean](../../../../../../lean4/research/unnamed_structure/C5/Mutants.lean).
+Lean 4.33.0 compiled the six refutations in [Mutants.lean](../../../../../../lean4/Research/UnnamedStructure/C5/Mutants.lean).
 A scratch assignment of each original theorem to its mutated type returned
 exit 1 with six type mismatches.
 

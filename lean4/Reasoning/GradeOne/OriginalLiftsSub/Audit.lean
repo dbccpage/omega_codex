@@ -1,5 +1,5 @@
 import Lean
-import tfqm.Imported.OperatorLifts.Lifts
+import Tfqm.Imported.OperatorLifts.Lifts
 
 namespace Reasoning.GradeOne.OriginalLiftsSub
 

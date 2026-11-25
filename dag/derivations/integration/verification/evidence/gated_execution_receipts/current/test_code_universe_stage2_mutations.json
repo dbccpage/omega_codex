@@ -66,7 +66,7 @@
     "lean4/WitnessedDifference/WCodeSuccession.lean": "ad19522302816f36c2ca4a39f184325006eaff870b0b91683bfdfc82ba2767d1",
     "lean4/WitnessedDifference/WdpBatch4.lean": "0ea0236176019259069f1031856180801992c014f04671c668f2c8f8519a0380",
     "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
-    "lean4/research/unnamed_structure/C2/UnnamedStructure.lean": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30"
+    "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30"
   },
   "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

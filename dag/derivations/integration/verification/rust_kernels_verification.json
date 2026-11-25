@@ -5,8 +5,8 @@
   "debug_tests_passed": true,
   "release_tests_passed": true,
   "file_sha256": {
-    "code/rust/Cargo.toml": "a2894be5b3bbbb60e2682844d5a56dd4063ce439ba83950a4c7dee8667261232",
-    "code/rust/Cargo.lock": "f8227744d870e5ed4e9c6e900ab38686d9aa83644e9bcf511649b021aec911d6",
+    "code/rust/Cargo.toml": "38810758bf9fd4ea6f8ca860be581139a5f06cae1e7dea5224c9c4f3167f1239",
+    "code/rust/Cargo.lock": "d53e5e12b7e4511556ff8dcc4602f1d8a58f7d8c3a11f2b09766c78b2f8c679a",
     "code/rust/src/core/omega_codex_kernels/Cargo.toml": "8c2cadf8845a55b04ad6d25b6ed8ef05ae25735e3d2eb706969687b8716011df",
     "code/rust/src/lib.rs": "b9eff3f142f1fc232ffc7c9802e4805043af264ed5b76e507c8a0b61d98c11e2",
     "code/rust/tests/unit/test_kernels_unit.rs": "a75241af9251a57f59111ad725d1f9649796dfa8271b405521c5c189575b7ec9",
@@ -25,7 +25,7 @@
   "scope": "Source-bound verification receipt for Rust 4-tier exact rational kernels in debug and release profiles.",
   "recorded": {
     "date": "2026-11-24",
-    "on_top_of_commit": "5ffcd7c0fc7267ab1a5c6f7b6265716afaeb6723",
+    "on_top_of_commit": "8fd3386c453228de3d7ae66791ff66e09cc9b94b",
     "toolchain": "rustc 1.99.0 (b940084d7 2026-09-28)",
     "commands": [
       "cargo test --offline --locked -j 1 --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test unit_kernels --test integration_wdp_po --test e2e_trimodal_pipeline --test mutation_adversarial",
@@ -41,14 +41,14 @@
       "release": 11
     },
     "execution": {
-      "debug": "dag/derivations/integration/verification/rust_kernels_rerecord_golden_rust_slice3/kernels_debug.txt",
-      "release": "dag/derivations/integration/verification/rust_kernels_rerecord_golden_rust_slice3/kernels_release.txt"
+      "debug": "dag/derivations/integration/verification/rust_kernels_rerecord_pr546_remediation/kernels_debug.txt",
+      "release": "dag/derivations/integration/verification/rust_kernels_rerecord_pr546_remediation/kernels_release.txt"
     },
-    "note": "Executed the four kernel test targets in debug and release profiles after Slice 3 L4 sciences (omega_biology, omega_chemistry, omega_economics, omega_machine_learning) and L5 protocol consolidation (omega_intelligence, omega_sandbox, omega_operad_canon, omega_operads, omega_epistemic_immune_system, omega_prompt_civilization, pfp_immune, pfp_operads, omega_obstruction_transfer, pfp_runtime) and Cargo.lock refresh on top of origin/main (5ffcd7c0f, PR #543). All results hold under the declared verification terms; logs use <workspace> and <cargo-target> for machine-specific paths."
+    "note": "Executed the four kernel test targets in debug and release profiles after PR #546 review remediations on top of origin/main (8fd3386c4): removed duplicate pfp_runtime/contracts_pfp/contract_shapes_build.rs in favor of canonical engine_symbol_host_runtime and src/core/contracts/, restored updated code/rust/ARCHITECTURE.md, fixed 22 contradicting contracts_pfp doctrine invariants with a compile-time semantic gate, made omega_sandbox fail closed via IsolationUnavailable on Windows, bounded omega_obstruction_transfer max_n <= 5 with checked shifts, and refreshed Cargo.lock. All results hold under the declared verification terms; logs use <workspace> and <cargo-target> for machine-specific paths."
   },
   "supersedes": {
-    "path": "dag/derivations/integration/verification/rust_kernels_rerecord_golden_rust_slice3/previous_receipt.json",
-    "sha256": "6ac4e1493f19a02c64a5701ad613cb73d0615778e25431ac65e5df3dd6232b02",
+    "path": "dag/derivations/integration/verification/rust_kernels_rerecord_pr546_remediation/previous_receipt.json",
+    "sha256": "042c4d402286d0a73418617ecc8073a437477be0adb27845c3c4fc7b3798ef58",
     "why": "Retain the prior execution receipt for its recorded manifest."
   }
 }

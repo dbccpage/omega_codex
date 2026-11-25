@@ -1606,7 +1606,7 @@
         {
           "repo": "theory_of_finite_quantum_mechanics",
           "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
-          "path": "lean4/Imported/CoordinateWiseAdditivity/primitive_difference.lean",
+          "path": "lean4/Imported/CoordinateWiseAdditivity/PrimitiveDifference.lean",
           "aliases": 1,
           "blob": "e4a18dc1ec802abfc74fe0d1220dbf169801e2aa",
           "name": "classOf_eq_of_zero",
@@ -1628,7 +1628,7 @@
             {
               "repo": "theory_of_finite_quantum_mechanics",
               "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
-              "path": "lean4/Imported/CoordinateWiseAdditivity/primitive_difference.lean",
+              "path": "lean4/Imported/CoordinateWiseAdditivity/PrimitiveDifference.lean",
               "sha256": "a198bb80d509b5ebafdc9a91b5955e3d6012ffeb2b4d56be96a358a31e554b68",
               "line": 24,
               "end_line": 31,
@@ -1637,7 +1637,7 @@
             {
               "repo": "theory_of_finite_quantum_mechanics",
               "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
-              "path": "lean4/Imported/CoordinateWiseAdditivity/primitive_difference.lean",
+              "path": "lean4/Imported/CoordinateWiseAdditivity/PrimitiveDifference.lean",
               "sha256": "a198bb80d509b5ebafdc9a91b5955e3d6012ffeb2b4d56be96a358a31e554b68",
               "line": 40,
               "end_line": 47,
@@ -1646,7 +1646,7 @@
             {
               "repo": "theory_of_finite_quantum_mechanics",
               "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
-              "path": "lean4/Imported/CoordinateWiseAdditivity/primitive_difference.lean",
+              "path": "lean4/Imported/CoordinateWiseAdditivity/PrimitiveDifference.lean",
               "sha256": "a198bb80d509b5ebafdc9a91b5955e3d6012ffeb2b4d56be96a358a31e554b68",
               "line": 61,
               "end_line": 68,
@@ -1655,7 +1655,7 @@
             {
               "repo": "theory_of_finite_quantum_mechanics",
               "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
-              "path": "lean4/Imported/CoordinateWiseAdditivity/primitive_difference.lean",
+              "path": "lean4/Imported/CoordinateWiseAdditivity/PrimitiveDifference.lean",
               "sha256": "a198bb80d509b5ebafdc9a91b5955e3d6012ffeb2b4d56be96a358a31e554b68",
               "line": 65,
               "end_line": 72,
@@ -1664,7 +1664,7 @@
             {
               "repo": "theory_of_finite_quantum_mechanics",
               "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
-              "path": "lean4/Imported/CoordinateWiseAdditivity/primitive_difference.lean",
+              "path": "lean4/Imported/CoordinateWiseAdditivity/PrimitiveDifference.lean",
               "sha256": "a198bb80d509b5ebafdc9a91b5955e3d6012ffeb2b4d56be96a358a31e554b68",
               "line": 68,
               "end_line": 75,
@@ -12068,7 +12068,7 @@
           {
             "repo": "theory_of_finite_quantum_mechanics",
             "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
-            "path": "lean4/Imported/CoordinateWiseAdditivity/primitive_difference.lean",
+            "path": "lean4/Imported/CoordinateWiseAdditivity/PrimitiveDifference.lean",
             "sha256": "a198bb80d509b5ebafdc9a91b5955e3d6012ffeb2b4d56be96a358a31e554b68",
             "blob": "e4a18dc1ec802abfc74fe0d1220dbf169801e2aa",
             "imports": [],

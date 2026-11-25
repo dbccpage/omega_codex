@@ -3,10 +3,10 @@
   "source": "lean4/WitnessedDifference/FirstThings.lean",
   "source_sha256": "15fd66e016d6dd1bbe145228ee35ec28717fd7ba70b7a2962be3148647833603",
   "direct_imports": {
-    "lean4/research/unnamed_structure/C2/UnnamedStructure.lean": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30"
+    "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30"
   },
   "import_closure": {
-    "lean4/research/unnamed_structure/C2/UnnamedStructure.lean": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30",
+    "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30",
     "lean4/WitnessedDifference/Beginning.lean": "854148c786068400b3ebbe0301d20fca9d0dfa0216c55d17c2738658b72b1ef1",
     "lean4/WitnessedDifference/PointingFloor.lean": "d5951b61764ce8df872c37b3ed29f73bf692c1c8ecaf9079dd8cbedde1207b85",
     "lean4/WitnessedDifference/NineReadings.lean": "55cf3cb997bcf9095bc21cb2d5f010d157ccd7cca64274b232741ab8ee74ae1f",

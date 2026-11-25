@@ -677,7 +677,7 @@ fn required_gates_cover_workspace_builds_and_fisher_tests() {
         list_of(autop, "run").join(" "),
         "cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s1 -- --include-ignored"
     );
-    for path in ["code/rust/src/autop/autop_s1/**", "lean4/autop/AutoPHiddenChordCensus.lean", "lean4/PricedObservation.lean", "lean-toolchain", "lakefile.toml", "dag/derivations/integration/omega_products_2026-11-13/atpu_c5_netlist.tsv"] {
+    for path in ["code/rust/src/autop/autop_s1/**", "lean4/AutoP/AutoPHiddenChordCensus.lean", "lean4/PricedObservation.lean", "lean-toolchain", "lakefile.toml", "dag/derivations/integration/omega_products_2026-11-13/atpu_c5_netlist.tsv"] {
         assert!(list_of(autop, "paths").contains(&path.to_string()), "unwatched S1 dependency: {path}");
     }
     let s2 = by_id("autop_s2");
@@ -692,8 +692,8 @@ fn required_gates_cover_workspace_builds_and_fisher_tests() {
     for path in ["code/rust/src/autop/autop_s2/**", "code/rust/src/autop/autop_s1/**", "operations/cicd/gates.toml", "lakefile.toml", "lean-toolchain", "lean4/WitnessedDifference/**", "dag/derivations/integration/omega_products_2026-11-13/s3/**"] {
         assert!(list_of(s3, "paths").contains(&path.to_string()), "unwatched S3 dependency: {path}");
     }
-    assert!(list_of(by_id("lean_build"), "paths").contains(&"lean4/autop/**".to_string()));
-    assert!(list_of(by_id("lean_build"), "paths").contains(&"lean4/atpu/**".to_string()));
+    assert!(list_of(by_id("lean_build"), "paths").contains(&"lean4/AutoP/**".to_string()));
+    assert!(list_of(by_id("lean_build"), "paths").contains(&"lean4/Atpu/**".to_string()));
     assert_eq!(list_of(by_id("atpu_s4"), "run").join(" "), "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_atpu_c5 -- --include-ignored --test-threads=1");
     assert_eq!(list_of(by_id("atpu_s4_firmware"), "run").join(" "), "cargo build --offline --locked --manifest-path code/rust/Cargo.toml -p omega_atpu_c5_firmware --features device --target thumbv8m.main-none-eabihf --release");
 }

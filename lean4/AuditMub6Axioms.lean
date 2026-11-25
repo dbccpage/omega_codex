@@ -24,7 +24,7 @@ import NonAbelianBfBraiding
 import NonAbelianGaugeSigns
 import NormalFormLaws
 import ReggePachnerWdw
-import regge_wdw_core
+import ReggeWdwCore
 import MajoranaCore
 import FiniteQM
 import DerivationDagQMClosure

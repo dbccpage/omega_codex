@@ -336,28 +336,47 @@ fn automorphisms(g: &Graph, perms: &[Vec<usize>]) -> Vec<Vec<usize>> {
         .collect()
 }
 
+/// Maximum supported vertex count for exhaustive obstruction-transfer enumeration.
+pub const MAX_VERIFIED_N: usize = 5;
+
+/// Validate that `max_n` lies within the verified enumeration domain `1..=MAX_VERIFIED_N`.
+pub fn validate_max_n(max_n: usize) -> Result<usize, String> {
+    if max_n == 0 || max_n > MAX_VERIFIED_N {
+        return Err(format!(
+            "max_n={max_n} is outside the supported domain 1..={MAX_VERIFIED_N}"
+        ));
+    }
+    Ok(max_n)
+}
+
 /// Every connected simple graph with `n <= max_n` and `beta1 in {1, 2}`, one
 /// per isomorphism class (the representative is the canonical edge list).
-pub fn enumerate_graphs(max_n: usize) -> Vec<Graph> {
+pub fn enumerate_graphs(max_n: usize) -> Result<Vec<Graph>, String> {
+    validate_max_n(max_n)?;
     let mut out = Vec::new();
     for n in 1..=max_n {
         let perms = permutations(n);
         let pairs: Vec<(usize, usize)> = (0..n)
             .flat_map(|u| ((u + 1)..n).map(move |v| (u, v)))
             .collect();
+        let pair_bits = u32::try_from(pairs.len())
+            .map_err(|_| format!("edge-pair count {} exceeds u32 bit width", pairs.len()))?;
+        let mask_limit = 1u32
+            .checked_shl(pair_bits)
+            .ok_or_else(|| format!("edge-pair mask 1u32 << {pair_bits} overflows u32"))?;
         for beta in 1..=2usize {
             let m = n + beta - 1;
             if m > pairs.len() {
                 continue;
             }
-            for mask in 0u32..(1u32 << pairs.len()) {
+            for mask in 0u32..mask_limit {
                 if mask.count_ones() as usize != m {
                     continue;
                 }
                 let edges: Vec<(usize, usize)> = pairs
                     .iter()
                     .enumerate()
-                    .filter(|(i, _)| mask & (1 << i) != 0)
+                    .filter(|(i, _)| mask & (1u32 << i) != 0)
                     .map(|(_, &p)| p)
                     .collect();
                 let g = Graph::new(n, &edges);
@@ -367,7 +386,7 @@ pub fn enumerate_graphs(max_n: usize) -> Vec<Graph> {
             }
         }
     }
-    out
+    Ok(out)
 }
 
 /// Every coordinate vector in `{-2..2}^k`, lexicographic.
@@ -388,8 +407,9 @@ pub fn coordinate_vectors(k: usize) -> Vec<Vec<i64>> {
     out
 }
 
-pub fn enumerate_family(max_n: usize) -> Family {
-    let graphs = enumerate_graphs(max_n);
+pub fn enumerate_family(max_n: usize) -> Result<Family, String> {
+    validate_max_n(max_n)?;
+    let graphs = enumerate_graphs(max_n)?;
     let mut weighted = Vec::new();
     let mut instances = Vec::new();
     let mut instance_of = BTreeMap::new();
@@ -400,7 +420,12 @@ pub fn enumerate_family(max_n: usize) -> Family {
         let m = g.edges.len();
         let mask = canonical_tree(g);
         let chord_list = chords(&mask);
-        for bits in 0u32..(1u32 << m) {
+        let edge_bits = u32::try_from(m)
+            .map_err(|_| format!("edge count {m} exceeds u32 bit width"))?;
+        let weight_limit = 1u32
+            .checked_shl(edge_bits)
+            .ok_or_else(|| format!("weight mask 1u32 << {edge_bits} overflows u32"))?;
+        for bits in 0u32..weight_limit {
             let w: Vec<i64> = (0..m).map(|e| 1 + i64::from((bits >> e) & 1)).collect();
             let minimal = auts
                 .iter()
@@ -431,14 +456,14 @@ pub fn enumerate_family(max_n: usize) -> Family {
             }
         }
     }
-    Family {
+    Ok(Family {
         max_n,
         graphs,
         weighted,
         instances,
         instance_of,
         weighted_of,
-    }
+    })
 }
 
 fn fmt_vec(v: &[i64]) -> String {
@@ -1148,7 +1173,8 @@ fn outcome_rank(o: &Outcome) -> (u8, BigRational) {
 
 /// Run the whole family and build the table.
 pub fn run(cfg: RunConfig) -> Result<RunOutput, String> {
-    let family = enumerate_family(cfg.max_n);
+    validate_max_n(cfg.max_n)?;
+    let family = enumerate_family(cfg.max_n)?;
     let (census_text, canonical) = census(&family);
     let pairs = generate_pairs(&family);
     let perms: Vec<Vec<Vec<usize>>> = (0..=cfg.max_n).map(permutations).collect();

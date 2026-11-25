@@ -3607,11 +3607,11 @@
       "sha256": "c11bec912d9119fa5df15d96159249d1b9fb403885b69a396cf9a02caff5daf4"
     },
     {
-      "path": "lean4/ProjectionObstruction/HigherCell/Theorem41_Idempotence.lean",
+      "path": "lean4/ProjectionObstruction/HigherCell/Theorem41Idempotence.lean",
       "sha256": "ca167cf8a07c5785ecb631cd793f90bd642f6bfc32b1cfdfe2a11ef02e0608c5"
     },
     {
-      "path": "lean4/ProjectionObstruction/HigherCell/Theorem42_Isolation.lean",
+      "path": "lean4/ProjectionObstruction/HigherCell/Theorem42Isolation.lean",
       "sha256": "216ae0d734c6584f1bb7e5b26841a25f8d712425af45d3e6967e74ddc83c286d"
     },
     {

@@ -340,7 +340,7 @@ pub(crate) mod tests {
     fn malformed_companion_and_unreadable_source() {
         let repo = Repo::new("malformed");
         repo.write("code/m.rs", b"pub fn m() {}\n");
-        repo.write("code/m.contract.score.yaml", b"{\"schema_version\": \"tfqm.contract-score.v1\" \"x\": 1}");
+        repo.write("code/m.contract.score.yaml", b"{\"schema_version\": \"Tfqm.Contract-score.v1\" \"x\": 1}");
         let file = verify_file(&repo.policy, &Baseline::default(), &repo.root, "code/m.rs").unwrap();
         assert!(matches!(file.violations(), [Violation::MalformedJson { path, .. }] if path == "code/m.contract.score.yaml"));
         let gone = verify_file(&repo.policy, &Baseline::default(), &repo.root, "code/gone.rs").unwrap();
@@ -348,7 +348,7 @@ pub(crate) mod tests {
         assert_eq!(gone.sha256, None);
         let schema = repo.write("code/s.rs", b"pub fn s() {}\n");
         let doc = companion("code/s.rs", &schema, score("code/s.rs", &schema, "L4", [Some("C"); 5], Some("C"), Some("L4C"), true));
-        repo.write("code/s.contract.score.yaml", doc.replace("tfqm.contract-score.v1", "other").as_bytes());
+        repo.write("code/s.contract.score.yaml", doc.replace("Tfqm.Contract-score.v1", "other").as_bytes());
         let file = verify_file(&repo.policy, &Baseline::default(), &repo.root, "code/s.rs").unwrap();
         assert!(matches!(file.violations(), [Violation::Schema { field, .. }] if field == "schema_version"));
     }

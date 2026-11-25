@@ -59,7 +59,7 @@ import FlatMomentProjectorExtraction
 import FlatMomentBasisRelations
 import FourierLandingBypass
 import FramePotentialObstruction
-import G1_Orbits
+import G1Orbits
 import GlobalGaugeChaining
 import Gluing
 import GrandUnifiedMasterSynthesis

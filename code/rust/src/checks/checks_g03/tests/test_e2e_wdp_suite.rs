@@ -1174,7 +1174,7 @@ fn tier1_f13_all_receipt_files_marked_verified() {
     // proofs import modules from dag/ and research/, outside the default closure.
     let mut expected: BTreeSet<&str> = inventory().iter()
         .filter(|entry| text(entry.g("source")).starts_with("lean4/")
-            && !text(entry.g("module")).starts_with("research.unnamed_structure."))
+            && !text(entry.g("module")).starts_with("Research.UnnamedStructure."))
         .map(|entry| text(entry.g("module")))
         .collect();
     for scoped in [

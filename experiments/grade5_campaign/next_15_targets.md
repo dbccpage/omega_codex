@@ -56,7 +56,7 @@ A completed target should link either its checked statement on the stated terms,
 [routes]: ../../dag/derivations/integration/grade5_directed_search/campaign_evidence/source_routes.md
 [walk]: ../../dag/derivations/owe_10601_scalar_walk_terms/reachable_observations.md
 [walklean]: ../../lean4/WitnessedDifference/WalkReachableObservations.lean
-[c4]: ../../lean4/research/unnamed_structure/C4/ContextualModels.lean
+[c4]: ../../lean4/Research/UnnamedStructure/C4/ContextualModels.lean
 [growth]: ../../dag/derivations/owe_10_carriers_and_completion/reachable_dyadic_growth.md
 [states]: ../../dag/derivations/owe_10_carriers_and_completion/original_state_criteria.md
 [threads]: ../../lean4/FiniteToContinuum/DyadicDualThreads.lean

@@ -97,7 +97,7 @@ fn e2_exact_source_correspondence_and_custody() {
     let active =
         &target[target.find("def isLocalGreenTriple").unwrap()..target.find("end Source").unwrap()];
     assert_eq!(copied.trim(), active.trim());
-    let source_root=norm("lean4/DerivationSources/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean");
+    let source_root=norm("lean4/DerivationSources/N09Information/Der9104/Evidence/Source/LggrIEvaluatedPathKernels.lean");
     let statement = |s: &str| {
         let tail = &s[s.find("theorem E2_count_gap_eq_delta_sum").unwrap()..];
         tail[..tail.find(":=").unwrap()]

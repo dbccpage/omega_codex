@@ -680,7 +680,7 @@
    "ledger_rows": [
     "PO034-A1"
    ],
-   "lean_module": "ProjectionObstruction.HigherCell.Theorem41_Idempotence",
+   "lean_module": "ProjectionObstruction.HigherCell.Theorem41Idempotence",
    "lean_theorems": [
     "ProjectionObstruction.HigherCell.theorem41_marginal_preservation",
     "ProjectionObstruction.HigherCell.theorem41_idempotence"

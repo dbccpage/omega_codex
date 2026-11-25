@@ -5,7 +5,7 @@ defaultTargets = ["TransitionCorrespondence"]
 [[lean_lib]]
 name = "RecoveredAuthorization"
 srcDir = "../../../../../atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal"
-roots = ["tape_control_authorization_models", "tape_transition_invariant_models"]
+roots = ["TapeControlAuthorizationModels", "TapeTransitionInvariantModels"]
 
 [[lean_lib]]
 name = "Computation"

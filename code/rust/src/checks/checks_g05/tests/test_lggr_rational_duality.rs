@@ -51,7 +51,7 @@ pub fn q_from_json(v: &serde_json::Value) -> Result<Q, String> {
 pub fn q(i: i64) -> Q {
     Q::from_integer(num_bigint::BigInt::from(i))
 }
-const LEAN_DIR: &str = "lean4/DerivationSources/09_information/lggr_rational_duality";
+const LEAN_DIR: &str = "lean4/DerivationSources/N09Information/LggrRationalDuality";
 const INPUTS_SHA: &str = "a8983ffe1f3a2c119132a89105f7e17b406efd962af8f762ae25848e79ab697b";
 fn verify_inputs() {
     let root = repo_root();

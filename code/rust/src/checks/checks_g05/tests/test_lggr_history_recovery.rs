@@ -26,7 +26,7 @@ mod streaming;
 #[path="../../../../../../dag/derivations/08_succession/lggr_history_recovery/source/rust/history.rs"]
 mod source;
 const DIR: &str = "dag/derivations/08_succession/lggr_history_recovery";
-const LEAN_DIR: &str = "lean4/DerivationSources/08_succession/lggr_history_recovery";
+const LEAN_DIR: &str = "lean4/DerivationSources/N08Succession/LggrHistoryRecovery";
 const INPUTS_SHA: &str = "871e6ab10d574dc40fff7d74ee67c0835d277bd4cd57ac06d93f87cf9aacec57";
 fn verify_inputs() {
     let root = repo_root();
@@ -303,7 +303,7 @@ fn native_history_proofs_oracle_and_mutants() {
             .unwrap(),
         "canonical dependencies",
     );
-    let srcdir = "lean4/DerivationSources/09_information/lggr_collision_recovery/source/lean4";
+    let srcdir = "lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4";
     for (dir, module) in [
         (srcdir, "LggrVII"),
         (srcdir, "LggrVIII"),

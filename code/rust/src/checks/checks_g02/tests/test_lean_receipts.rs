@@ -250,7 +250,7 @@ mod with_dag_validator {
             .map(|node| (node["id"].as_str().unwrap(), node)).collect();
         let edges = dag["edges"].as_array().unwrap();
         let statements = std::fs::read_to_string(repo_path(
-            "lean4/DerivationSources/integration/parallel_50_4305_4354/Statements.lean"
+            "lean4/DerivationSources/Integration/Parallel5043054354/Statements.lean"
         )).unwrap();
         let groups: Vec<_> = statements.split("\n-- OWE-").skip(1).collect();
         assert_eq!(groups.len(), 50);
@@ -375,7 +375,7 @@ fn test_closure_parser_follows_every_import_form() {
         let closure: Vec<String> = import_closure(tmp.path(), "ScratchRoot").into_keys().collect();
         assert_eq!(closure, ["lean4/ScratchLeaf.lean", "lean4/ScratchMiddle.lean"], "{form}");
     }
-    assert_eq!(lean_imported_modules("import «l1c_lp_cochains»"), ["l1c_lp_cochains"]);
+    assert_eq!(lean_imported_modules("import «l1c_lp_cochains»"), ["L1cLpCochains"]);
     assert_eq!(lean_imported_modules("import A B.C -- D\nimport all\n-- import E\nimporting F\n"), ["A", "B.C"]);
 }
 

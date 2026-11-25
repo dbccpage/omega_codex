@@ -80,28 +80,28 @@ srcDir = "lean4"
 
 [[lean_lib]]
 name = "AutoPHiddenChordCensus"
-srcDir = "lean4/autop"
+srcDir = "lean4/AutoP"
 
 [[lean_lib]]
 name = "AutoPFiniteCore"
-srcDir = "lean4/autop"
+srcDir = "lean4/AutoP"
 roots = ["AutoPFinite.Values", "AutoPFinite.Relations", "AutoPFinite.Core", "AutoPFinite.Boundary", "AutoPFinite.Semantics", "AutoPFiniteCore"]
 
 [[lean_lib]]
 name = "AtpuC5Circuit"
-srcDir = "lean4/atpu"
+srcDir = "lean4/Atpu"
 
 [[lean_exe]]
 name = "AtpuC5Census"
 root = "AtpuC5Census"
-srcDir = "lean4/atpu"
+srcDir = "lean4/Atpu"
 
 # Test transport uses Lean's JSON implementation; it is outside the proof library.
 # The S3 gate builds +AutoPFiniteCensus:olean and runs it with `lean --run`.
 [[lean_exe]]
 name = "AutoPFiniteCensus"
 root = "AutoPFiniteCensus"
-srcDir = "lean4/autop"
+srcDir = "lean4/AutoP"
 
 [[lean_lib]]
 name = "MirrorNonIdentification"
@@ -166,7 +166,7 @@ srcDir = "lean4"
 [[lean_lib]]
 name = "UnnamedStructureC2"
 srcDir = "lean4"
-roots = ["research.unnamed_structure.C2.UnnamedStructure", "research.unnamed_structure.C1.Yardstick", "research.unnamed_structure.C2.Presentations", "research.unnamed_structure.C3.ApartFirst", "research.unnamed_structure.C3.ApartnessFibres", "research.unnamed_structure.C4.LocalDifference", "research.unnamed_structure.C4.ContextualModels", "research.unnamed_structure.C4.QuantumFork", "research.unnamed_structure.C4.HalfExchangeExtension", "research.unnamed_structure.C5.Reflective", "research.unnamed_structure.C5.ReflectionBridges", "research.unnamed_structure.C6.Rebuild", "research.unnamed_structure.C6.OrientationPrice"]
+roots = ["Research.UnnamedStructure.C2.UnnamedStructure", "Research.UnnamedStructure.C1.Yardstick", "Research.UnnamedStructure.C2.Presentations", "Research.UnnamedStructure.C3.ApartFirst", "Research.UnnamedStructure.C3.ApartnessFibres", "Research.UnnamedStructure.C4.LocalDifference", "Research.UnnamedStructure.C4.ContextualModels", "Research.UnnamedStructure.C4.QuantumFork", "Research.UnnamedStructure.C4.HalfExchangeExtension", "Research.UnnamedStructure.C5.Reflective", "Research.UnnamedStructure.C5.ReflectionBridges", "Research.UnnamedStructure.C6.Rebuild", "Research.UnnamedStructure.C6.OrientationPrice"]
 
 [[lean_lib]]
 name = "WitnessedDifference"
@@ -793,8 +793,8 @@ roots = [
   "ProjectionObstruction.CAQD.ShortTimeRate",
   "ProjectionObstruction.CAQD.AxiomAudit",
   "ProjectionObstruction.HigherCell.Core",
-  "ProjectionObstruction.HigherCell.Theorem41_Idempotence",
-  "ProjectionObstruction.HigherCell.Theorem42_Isolation",
+  "ProjectionObstruction.HigherCell.Theorem41Idempotence",
+  "ProjectionObstruction.HigherCell.Theorem42Isolation",
   "ProjectionObstruction.HigherCell.AxiomAudit",
   "ProjectionObstruction.DualWitness.DiscreteLinearSystem",
   "ProjectionObstruction.DualWitness.WeakDuality",
@@ -1058,7 +1058,7 @@ roots = [
   "CognitiveWarfare.Source.WholeFiberAcceptance"
 ]
 
-# Booked-phase intake: namespaced copies of lean4/DerivationSources/10_finite_qm_core/booked_phase/lean
+# Booked-phase intake: namespaced copies of lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean
 # (booked_phase_round0@87784a4). Known results; core only, axioms within propext and Quot.sound.
 [[lean_lib]]
 name = "BookedPhase"
@@ -1212,7 +1212,7 @@ srcDir = "lean4"
 
 [[lean_lib]]
 name = "RecoveryRegime"
-srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
 roots = [
   "Derivation.Apartness",
   "Derivation.Attachment",
@@ -1266,34 +1266,34 @@ roots = [
 
 [[lean_lib]]
 name = "RecoveryExactRat"
-srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4"
 roots = ["ExactRat", "ExactRat.Basic", "ExactRat.Laws", "ExactRat.Linear", "ExactRat.Poly"]
 
 [[lean_lib]]
 name = "RecoveryRefinedSums"
-srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine"
 roots = ["RefinedSums"]
 
 [[lean_lib]]
 name = "RecoveryWoland"
-srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland"
 roots = ["ProtectedRewrite", "ConcretePromptRewrite", "ConcreteHintDPO", "GateIdeal", "PlanarTree", "SlotSelection", "ExplicitInputAction", "ExplicitGraftLaws", "SymmetricGateQuotient"]
 
 [[lean_lib]]
 name = "RationalForest"
-srcDir = "lean4/DerivationSources/06_wdp/lggr_cochain_recovery"
+srcDir = "lean4/DerivationSources/N06Wdp/LggrCochainRecovery"
 
 [[lean_lib]]
 name = "MinimaxRecovery"
-srcDir = "lean4/DerivationSources/09_information/lggr_minimax_recovery"
+srcDir = "lean4/DerivationSources/N09Information/LggrMinimaxRecovery"
 
 [[lean_lib]]
 name = "Diagonalization"
-srcDir = "lean4/DerivationSources/integration/recovered_sources/19L57G1"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/N19L57G1"
 
 [[lean_lib]]
 name = "ObserverHierarchySources"
-srcDir = "lean4/DerivationSources/integration/shortlist_44/observer"
+srcDir = "lean4/DerivationSources/Integration/Shortlist44/Observer"
 roots = [
   "ObserverHierarchy",
   "SeparationCapacity"
@@ -1306,7 +1306,7 @@ roots = ["LGGR.PrimitiveDifference", "LGGR.LggrVIII"]
 
 [[lean_lib]]
 name = "RecoveredFiniteProjectors"
-srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics"
 roots = [
   "C750Definitions",
   "C750Purity",
@@ -1316,7 +1316,7 @@ roots = [
 
 [[lean_lib]]
 name = "RecoveredHigherCategories"
-srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory"
 roots = [
   "Bicategory",
   "DGCategory",
@@ -1331,7 +1331,7 @@ roots = [
 
 [[lean_lib]]
 name = "RecoveredReadoutSources"
-srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4"
 roots = [
   "ConfluenceFlip",
   "FidelityAdequacy",
@@ -1341,7 +1341,7 @@ roots = [
 
 [[lean_lib]]
 name = "RecoveredMeasurementTables"
-srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine"
 roots = [
   "ClassOperations",
   "ClosedFaces",
@@ -1359,25 +1359,25 @@ roots = [
 
 [[lean_lib]]
 name = "RecoveredCycleCochains"
-srcDir = "lean4/DerivationSources/integration/recovered_sources/l1_native_cohomology"
-roots = ["l1c_t03_weak_duality", "l1c_general_certificate", "l1c_t01_attainment", "l1c_t02_quotient_norm", "l1c_lp_cochains", "l1c_lp_strict_uniqueness"]
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology"
+roots = ["L1cT03WeakDuality", "L1cGeneralCertificate", "L1cT01Attainment", "L1cT02QuotientNorm", "L1cLpCochains", "L1cLpStrictUniqueness"]
 
 [[lean_lib]]
 name = "RecoveredFiniteAuthority"
-srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/028_finite_authority_and_non_terminal_computation/lean4"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N028FiniteAuthorityAndNonTerminalComputation/Lean4"
 roots = ["FiniteAuthority"]
 
 [[lean_lib]]
 name = "RecoveredDegreeSeparation"
-srcDir = "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/004_degree_wise_dsl/lean4"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N004DegreeWiseDsl/Lean4"
 roots = ["DegreeSeparation"]
 
 [[lean_lib]]
 name = "RecoveredProposal"
-srcDir = "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/026_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N026OperatorProposalLayerForFiniteL1ObstructionSystems/Lean4"
 roots = ["Proposal"]
 
 [[lean_lib]]
 name = "RecoveredResidualNonCreation"
-srcDir = "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N027TheAuthorityFirewallAMachineCheckedSeparationOfEvidenceFromAuthorityInFiniteSystems/Lean4"
 roots = ["ResidualNonCreation"]

@@ -156,7 +156,7 @@ fn run_table(text:&str)->(bool,String) {
  let root=repo_root();let p=root.join(".lake/f3-check-table.tsv");
  std::fs::write(&p,text).unwrap();
  let mut cmd=std::process::Command::new("lake");
- cmd.args(["env","lean","--run","lean4/DerivationSources/09_information/der_9127/evidence/CrossingOracle.lean"]).arg(&p).current_dir(&root);
+ cmd.args(["env","lean","--run","lean4/DerivationSources/N09Information/Der9127/Evidence/CrossingOracle.lean"]).arg(&p).current_dir(&root);
  let r=run_captured(cmd,Some(Duration::from_secs(180)));(r.ok(),r.out)
 }
 #[test] fn actual_lean_comparison_and_corruptions() {

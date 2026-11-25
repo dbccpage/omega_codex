@@ -96,7 +96,7 @@ carrier rows, 64 pair rows, all 256 Boolean functions on eight inputs and all
 6561 ternary functions. Four Boolean and nine ternary functions descend. Signed
 values -1,0,1 use the injective code delta+1 for the existing unsigned finite
 factor implementation; the actual signed values are checked separately. The
-[Lean oracle](../../../lean4/DerivationSources/09_information/der_9108/evidence/E4Oracle.lean) executes the registered quotient
+[Lean oracle](../../../lean4/DerivationSources/N09Information/Der9108/Evidence/E4Oracle.lean) executes the registered quotient
 maps and both local quotient readouts, checks source/Omega global and signed
 values, and separately tests relation constancy and representative-factor
 reconstruction for every function. It validates row identity, order and coverage

@@ -3,10 +3,10 @@
   "source": "lean4/Reasoning/GradeOne/Representation.lean",
   "source_sha256": "0692d5e9c7e23d5249991639d0c3724aca7986404028ccb235be2f28d13e4e7a",
   "direct_imports": {
-    "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/003_representation_abundance_is_not_physical_authority/lean4/Representation.lean": "f7e513883be1f5a7f2b64da2ec35b4ad4fc0fe406abf5c1e35c743c0be32cf85"
+    "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N003RepresentationAbundanceIsNotPhysicalAuthority/Lean4/Representation.lean": "f7e513883be1f5a7f2b64da2ec35b4ad4fc0fe406abf5c1e35c743c0be32cf85"
   },
   "import_closure": {
-    "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/003_representation_abundance_is_not_physical_authority/lean4/Representation.lean": "f7e513883be1f5a7f2b64da2ec35b4ad4fc0fe406abf5c1e35c743c0be32cf85"
+    "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N003RepresentationAbundanceIsNotPhysicalAuthority/Lean4/Representation.lean": "f7e513883be1f5a7f2b64da2ec35b4ad4fc0fe406abf5c1e35c743c0be32cf85"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

@@ -80,7 +80,7 @@ list theorem has no sample-length bound and uses unbounded integers.
 
 The [table](der_9106/evidence/comparison.tsv) covers all 37449 lists of length
 zero through five over the eight Boolean triples. For every row, the actual
-[Lean oracle](../../../lean4/DerivationSources/09_information/der_9106/evidence/E2Oracle.lean) evaluates both the retained source
+[Lean oracle](../../../lean4/DerivationSources/N09Information/Der9106/Evidence/E2Oracle.lean) evaluates both the retained source
 and current Omega counters and sums, then compares them with fresh independent
 Rust output. It checks local count, global count, integer gap, defect sum,
 every ordered pointwise defect, sample identity/order and total row coverage.

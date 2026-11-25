@@ -3,14 +3,14 @@
   "source": "lean4/Reasoning/GradeOne/EntropyReduction.lean",
   "source_sha256": "e8503fa966f69e44bed42655525e8061cb044be64d84906879d07d13716052a2",
   "direct_imports": {
-    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/C750Definitions.lean": "ec4b5008fc003236e4e42f326f6b8b34556cadd4c9b79fc95664b630d8f417c6",
-    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/C750Purity.lean": "43bbd574a2d674e3f7938943da4fd1f0f04a87a003a2560776c4fafaf930b471",
-    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/C750Reduction.lean": "ce9554012ab905acc827cf58f7c4487724e54096bc6e1f2dfb7f953887e43f93"
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/C750Definitions.lean": "ec4b5008fc003236e4e42f326f6b8b34556cadd4c9b79fc95664b630d8f417c6",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/C750Purity.lean": "43bbd574a2d674e3f7938943da4fd1f0f04a87a003a2560776c4fafaf930b471",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/C750Reduction.lean": "ce9554012ab905acc827cf58f7c4487724e54096bc6e1f2dfb7f953887e43f93"
   },
   "import_closure": {
-    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/C750Definitions.lean": "ec4b5008fc003236e4e42f326f6b8b34556cadd4c9b79fc95664b630d8f417c6",
-    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/C750Purity.lean": "43bbd574a2d674e3f7938943da4fd1f0f04a87a003a2560776c4fafaf930b471",
-    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/C750Reduction.lean": "ce9554012ab905acc827cf58f7c4487724e54096bc6e1f2dfb7f953887e43f93"
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/C750Definitions.lean": "ec4b5008fc003236e4e42f326f6b8b34556cadd4c9b79fc95664b630d8f417c6",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/C750Purity.lean": "43bbd574a2d674e3f7938943da4fd1f0f04a87a003a2560776c4fafaf930b471",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/C750Reduction.lean": "ce9554012ab905acc827cf58f7c4487724e54096bc6e1f2dfb7f953887e43f93"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

@@ -63,7 +63,7 @@ Path abbreviations:
 - **How it is settled (see §9.1):** `mu2_unique_general` (`9_oq01_to_oq04.lean:258-369`) and `mu2_unique_F_general` (`9_oq01_to_oq04.lean:374-475`) establish in Lean 4 (with zero `Classical.choice` and zero `sorry`) that for **any** weight function `φ : Nat → Nat` satisfying `∀ k, 2 ≤ k → φ 1 < φ k`, every 2-item valid separating response `[a, b]` on `R2L` (resp. `R2F`) with `phiSum φ [a, b] ≤ φ 1` yields a regime isomorphic to `U0` (resp. `U0F`). Concrete corollaries `mu2_unique_linear`, `mu2_unique_singleHole`, and `mu2_unique_multiHole` (`9_oq01_to_oq04.lean:541-558`) instantiate the theorem for all three cost formulas.
 
 ### 5. `OQ-05` — Multi-Round Closure Theorem in WDP (`GEN-WDP-O03` / `A21`)
-- **Tag:** `Derived` + `Witnessed` (`DER-08` + `DER-24`, settled in `lean/MinimalSeparation.lean:662-1394`, `../../../../../../lean4/DerivationSources/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08.lean`, and `11_oq05_to_oq08_checks.py` `[1]`; see §11.1)
+- **Tag:** `Derived` + `Witnessed` (`DER-08` + `DER-24`, settled in `lean/MinimalSeparation.lean:662-1394`, `../../../../../../lean4/DerivationSources/N01Pregenesis/Der19/Evidence/MinimalChain/N11Oq05ToOq08.lean`, and `11_oq05_to_oq08_checks.py` `[1]`; see §11.1)
 - **Where recorded:** `B/wdp/bridge_reg.md:27,37` (`GEN-WDP-07`, `GEN-WDP-O03`), `B/wdp/programme.md:159-162` (`G3`), `3_regime_fields.md:49,160-166`, `lean/MinimalSeparation.lean:662-1394`.
 - **What was unsettled:** Genesis §8 establishes `closedRun_round_bound` ($2(|Q_0|+m) \le n(n-1)$) and `mark_progress` (`A/lean4/Derivation/Rounds.lean:452-468`, `Progress.lean:75-190`), whereas WDP Chapter 3 has no multi-round theorem. Moreover, `3_regime_deletions.py` `[6]` shows that on $n=3$, a single unary predicate separating `(0, 1)` automatically separates either `(0, 2)` or `(1, 2)`, so the maximum number of rounds when each step strictly increases the number of equivalence classes on a fixed carrier of size $n$ is $n - 1$ (not $\binom{n}{2}$).
 - **How it is settled (`DER-08` + `DER-24`, see §11.1):**
@@ -93,7 +93,7 @@ Path abbreviations:
 
 ---
 
-## 9. Formal Resolution of `OQ-01` through `OQ-04` (`../../../../../../lean4/DerivationSources/01_pregenesis/der_19/evidence/minimal_chain/9_oq01_to_oq04.lean` and `9_oq01_to_oq04_checks.py`)
+## 9. Formal Resolution of `OQ-01` through `OQ-04` (`../../../../../../lean4/DerivationSources/N01Pregenesis/Der19/Evidence/MinimalChain/N9Oq01ToOq04.lean` and `9_oq01_to_oq04_checks.py`)
 
 ### 9.1 `OQ-04` (`GEN-WDP-O01` / `A19`) — General Strictly Increasing Arity Weights (`mu2_unique_general`)
 - **Tag:** `Derived` + `Witnessed`
@@ -218,7 +218,7 @@ Pasted output:
 
 ---
 
-## 11. Formal Scope and Conditional / Owed Decomposition of `OQ-05` through `OQ-08` (`../../../../../../lean4/DerivationSources/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08.lean`, `InternalMetatheory.lean`, and `11_oq05_to_oq08_checks.py`)
+## 11. Formal Scope and Conditional / Owed Decomposition of `OQ-05` through `OQ-08` (`../../../../../../lean4/DerivationSources/N01Pregenesis/Der19/Evidence/MinimalChain/N11Oq05ToOq08.lean`, `InternalMetatheory.lean`, and `11_oq05_to_oq08_checks.py`)
 
 ### 11.1 `OQ-05` (`GEN-WDP-O03` / `A21`) — Multi-Round Arithmetic Round Bound (`DER-08`) and General `Regime4` Transition-to-Class-Count Growth Bridge (`DER-24`)
 - **Tag:** `Derived` + `Witnessed` (`DER-08` + `DER-24`)

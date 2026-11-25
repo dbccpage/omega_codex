@@ -23,7 +23,7 @@ fn triangle(c: [i64; 3], w: [i64; 3]) -> Instance {
 #[test]
 fn census_matches_known_graph_counts() {
     // Connected unicyclic graphs: 1, 2, 5 for n = 3, 4, 5; bicyclic: 0, 1, 5.
-    let graphs = enumerate_graphs(5);
+    let graphs = enumerate_graphs(5).unwrap();
     let count = |n, b| {
         graphs
             .iter()
@@ -68,7 +68,7 @@ fn score_counterexamples_from_the_definitions() {
 
 #[test]
 fn class_invariance_on_every_small_instance() {
-    let family = enumerate_family(4);
+    let family = enumerate_family(4).unwrap();
     for inst in &family.instances {
         let base = certify_phi1(inst).unwrap().value;
         for psi in [[0, 1, -1, 0], [0, -1, 1, 1], [0, 0, 0, 1]] {
@@ -186,4 +186,61 @@ fn committed_n4_receipt_reproduces_byte_for_byte() {
     );
     let doc = format!("## Census\n\n{}\n## Table\n\n{}", out.census, out.table);
     assert_eq!(doc, include_str!("../receipts/max_n_4/table.md"));
+}
+
+#[test]
+fn out_of_range_max_n_is_refused_without_panic() {
+    for bad_n in [0usize, MAX_VERIFIED_N + 1, 9, usize::MAX] {
+        let g_err = enumerate_graphs(bad_n).unwrap_err();
+        assert!(g_err.contains("supported domain 1..=5"), "{bad_n}: {g_err}");
+        let f_err = enumerate_family(bad_n).unwrap_err();
+        assert!(f_err.contains("supported domain 1..=5"), "{bad_n}: {f_err}");
+        let r_err = run(RunConfig {
+            max_n: bad_n,
+            injection: Injection::None,
+        })
+        .unwrap_err();
+        assert!(r_err.contains("supported domain 1..=5"), "{bad_n}: {r_err}");
+    }
+}
+
+#[test]
+fn cli_refuses_out_of_range_max_n_and_check_receipt() {
+    struct TempDirGuard(std::path::PathBuf);
+    impl Drop for TempDirGuard {
+        fn drop(&mut self) {
+            let _ = std::fs::remove_dir_all(&self.0);
+        }
+    }
+
+    let exe = env!("CARGO_BIN_EXE_obstruction_transfer_table");
+    for arg in ["0", "6", "9"] {
+        let out = std::process::Command::new(exe)
+            .args(["--max-n", arg])
+            .output()
+            .unwrap();
+        assert_eq!(out.status.code(), Some(2), "arg={arg}");
+        let stderr = String::from_utf8_lossy(&out.stderr);
+        assert!(
+            stderr.contains("supported domain 1..=5"),
+            "arg={arg} stderr={stderr}"
+        );
+    }
+
+    let temp_dir = std::env::temp_dir().join(format!(
+        "omega_obstruction_transfer_bad_receipt_{}",
+        std::process::id()
+    ));
+    let _guard = TempDirGuard(temp_dir.clone());
+    std::fs::create_dir_all(&temp_dir).unwrap();
+    std::fs::write(temp_dir.join("receipt.json"), "{\n  \"max_n\": 9\n}\n").unwrap();
+    std::fs::write(temp_dir.join("table.md"), "").unwrap();
+
+    let check_out = std::process::Command::new(exe)
+        .args(["--check", temp_dir.to_str().unwrap()])
+        .output()
+        .unwrap();
+    assert_eq!(check_out.status.code(), Some(2));
+    let stderr = String::from_utf8_lossy(&check_out.stderr);
+    assert!(stderr.contains("supported domain 1..=5"), "{stderr}");
 }

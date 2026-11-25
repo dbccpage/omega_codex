@@ -42,13 +42,13 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `atlas/archive/papers/core/fsp/lean4/regge_wdw_core.lean`
+### Lean: `atlas/archive/papers/core/fsp/lean4/ReggeWdwCore.lean`
 
-- file: [atlas/archive/papers/core/fsp/lean4/regge_wdw_core.lean](../../../../../../atlas/archive/papers/core/fsp/lean4/regge_wdw_core.lean)
+- file: [atlas/archive/papers/core/fsp/lean4/ReggeWdwCore.lean](../../../../../../atlas/archive/papers/core/fsp/lean4/ReggeWdwCore.lean)
 - sha256 (`bytes`): `8f20ead1eb7c40441e6ccee48c7b5c828d0d93319928ea2df7ec322226e164b9`
 - cited in: node.source
 - replay: `none`
-- check: `cd lean4 && lake build   # the library that contains atlas/archive/papers/core/fsp/lean4/regge_wdw_core.lean`
+- check: `cd lean4 && lake build   # the library that contains atlas/archive/papers/core/fsp/lean4/ReggeWdwCore.lean`
 - counts toward the grade: yes
 
 ### Lean: `lean4/WittenPairing.lean`

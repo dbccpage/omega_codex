@@ -354,7 +354,7 @@
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
         "lean4/DerivationDagQMClosure.lean",
-        "lean4/Imported/L1ObstructionFramework/lp_general_certificate.lean"
+        "lean4/Imported/L1ObstructionFramework/LpGeneralCertificate.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [

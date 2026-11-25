@@ -547,7 +547,7 @@
       "statement": "Under H1-H5 the aggregate seminorm is an edgewise weighted l1 sum (Thm 1), with orbit-constant weights under graph symmetry (Thm 2); with edge-transitivity the weights collapse to unweighted l1 (Thm 3). Counterexamples CE1-CE5 show each axiom is used.",
       "source": [
         "atlas/projection_obstruction/coordinate_wise_additivity/coordinate_wise_additivity_claim_ledger.md",
-        "lean4/Imported/CoordinateWiseAdditivity/gs003_coordinate_l1.lean:255"
+        "lean4/Imported/CoordinateWiseAdditivity/Gs003CoordinateL1.lean:255"
       ],
       "lean": [
         "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gs000_edgewise_l1_and_symmetry_collapse",
@@ -801,10 +801,10 @@
       "statement": "For integer lists of equal length: if a dual vector z is annihilated by every coboundary (z . (coboundary p') = 0 for all p'), satisfies the capacity bound |z_i| <= w_i, and closes the gap (sum w_i |r_i| = z . omega), then sum w_i |r_i| is a lower bound: sum w_i |r_i| <= sum w_i |(omega + coboundary(p'))_i| for every p'. The theorem does not assume that r is feasible (r = omega + coboundary(p) for some p); only a feasible r attains the minimum. Without feasibility the conclusion can hold for a non-feasible r: omega = [1], coboundary = 0, w = [1], z = [0], r = [0] meets every hypothesis, yet the only feasible residual is [1].",
       "source": [
         "external:sha256:fd65bc148e80462c1c467b0b5a483e5691a901b95d2789ac25425bb5da64eb19",
-        "lean4/Imported/L1ObstructionFramework/lp_general_certificate.lean:123"
+        "lean4/Imported/L1ObstructionFramework/LpGeneralCertificate.lean:123"
       ],
       "lean": [
-        "lean4/Imported/L1ObstructionFramework/lp_general_certificate.lean::general_finite_certificate_optimality",
+        "lean4/Imported/L1ObstructionFramework/LpGeneralCertificate.lean::general_finite_certificate_optimality",
         "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_collapse_barrier_protected_questions_and_l1_kkt_trace_embed"
       ],
       "rust": [
@@ -814,7 +814,7 @@
         "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche5_full_dag_177_node_coverage_witness"
       ],
       "imported_structure": [],
-      "bottleneck": "Stated over integer lists in lean4/Imported/L1ObstructionFramework/lp_general_certificate.lean (general_finite_certificate_optimality). The real-vector version is weak LP duality and is not in Lean. The 3-step iterator in the same paper is REFUTED per its ledger.",
+      "bottleneck": "Stated over integer lists in lean4/Imported/L1ObstructionFramework/LpGeneralCertificate.lean (general_finite_certificate_optimality). The real-vector version is weak LP duality and is not in Lean. The 3-step iterator in the same paper is REFUTED per its ledger.",
       "tags": [],
       "pfp_review": {
         "review": "dag/derivations/evidence/results/L1-FRAMEWORK-KKT-CERT/reviews/20261019_l1_import_audit/delivery_review_result.json",
@@ -940,7 +940,7 @@
       "output": "L1-FRAMEWORK-KKT-CERT",
       "status": "DERIVED_LEAN",
       "source": [
-        "lean4/Imported/L1ObstructionFramework/lp_general_certificate.lean:123",
+        "lean4/Imported/L1ObstructionFramework/LpGeneralCertificate.lean:123",
         "lean4/DerivationDagQMClosure.lean",
         "dag/derivation_dag_operads.binding.yaml"
       ]
@@ -1436,24 +1436,24 @@
       "destination": "lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch5.contract.score.yaml",
       "destination_blob": "97ab85def519e2d687f544552f309f126bf3a3e7"
     },
-    "lean4/Imported/L1ObstructionFramework/lp_general_certificate.lean": {
+    "lean4/Imported/L1ObstructionFramework/LpGeneralCertificate.lean": {
       "source_blob": "817bd43003ecad6062427027800a02ff3b8d7bca",
-      "destination": "lean4/Imported/L1ObstructionFramework/lp_general_certificate.lean",
+      "destination": "lean4/Imported/L1ObstructionFramework/LpGeneralCertificate.lean",
       "destination_blob": "817bd43003ecad6062427027800a02ff3b8d7bca"
     },
-    "lean4/Imported/L1ObstructionFramework/lp_general_certificate.contract.score.yaml": {
+    "lean4/Imported/L1ObstructionFramework/LpGeneralCertificate.contract.score.yaml": {
       "source_blob": "0d4b31be7aa1ff0d0c199769c5a0ab064a6053b0",
-      "destination": "lean4/Imported/L1ObstructionFramework/lp_general_certificate.contract.score.yaml",
+      "destination": "lean4/Imported/L1ObstructionFramework/LpGeneralCertificate.contract.score.yaml",
       "destination_blob": "0d4b31be7aa1ff0d0c199769c5a0ab064a6053b0"
     },
-    "lean4/Imported/CoordinateWiseAdditivity/gs003_coordinate_l1.lean": {
+    "lean4/Imported/CoordinateWiseAdditivity/Gs003CoordinateL1.lean": {
       "source_blob": "e95788280e8b5fc2b2b9d1b87ead4963ddecca99",
-      "destination": "lean4/Imported/CoordinateWiseAdditivity/gs003_coordinate_l1.lean",
+      "destination": "lean4/Imported/CoordinateWiseAdditivity/Gs003CoordinateL1.lean",
       "destination_blob": "e95788280e8b5fc2b2b9d1b87ead4963ddecca99"
     },
-    "lean4/Imported/CoordinateWiseAdditivity/gs003_coordinate_l1.contract.score.yaml": {
+    "lean4/Imported/CoordinateWiseAdditivity/Gs003CoordinateL1.contract.score.yaml": {
       "source_blob": "154bcc58af68934dfd9d6e7bf836745e36c395de",
-      "destination": "lean4/Imported/CoordinateWiseAdditivity/gs003_coordinate_l1.contract.score.yaml",
+      "destination": "lean4/Imported/CoordinateWiseAdditivity/Gs003CoordinateL1.contract.score.yaml",
       "destination_blob": "154bcc58af68934dfd9d6e7bf836745e36c395de"
     },
     "lean4/Imported/WitnessedDifference/WitnessedDifference/Core.lean": {
@@ -1466,24 +1466,24 @@
       "destination": "lean4/Imported/WitnessedDifference/WitnessedDifference/Core.contract.score.yaml",
       "destination_blob": "c5cce22200647b1c8bc32a8c99742f2b46f81add"
     },
-    "lean4/Imported/L1ObstructionFramework/lp_cochains.lean": {
+    "lean4/Imported/L1ObstructionFramework/LpCochains.lean": {
       "source_blob": "8567d9cd25c3972f73df18037e76fb3702beb2bd",
-      "destination": "lean4/Imported/L1ObstructionFramework/lp_cochains.lean",
+      "destination": "lean4/Imported/L1ObstructionFramework/LpCochains.lean",
       "destination_blob": "8567d9cd25c3972f73df18037e76fb3702beb2bd"
     },
-    "lean4/Imported/L1ObstructionFramework/lp_cochains.contract.score.yaml": {
+    "lean4/Imported/L1ObstructionFramework/LpCochains.contract.score.yaml": {
       "source_blob": "1250dece49aaa86d60c50c15d79629506012f44f",
-      "destination": "lean4/Imported/L1ObstructionFramework/lp_cochains.contract.score.yaml",
+      "destination": "lean4/Imported/L1ObstructionFramework/LpCochains.contract.score.yaml",
       "destination_blob": "1250dece49aaa86d60c50c15d79629506012f44f"
     },
-    "lean4/Imported/CoordinateWiseAdditivity/primitive_difference.lean": {
+    "lean4/Imported/CoordinateWiseAdditivity/PrimitiveDifference.lean": {
       "source_blob": "e4a18dc1ec802abfc74fe0d1220dbf169801e2aa",
-      "destination": "lean4/Imported/CoordinateWiseAdditivity/primitive_difference.lean",
+      "destination": "lean4/Imported/CoordinateWiseAdditivity/PrimitiveDifference.lean",
       "destination_blob": "e4a18dc1ec802abfc74fe0d1220dbf169801e2aa"
     },
-    "lean4/Imported/CoordinateWiseAdditivity/primitive_difference.contract.score.yaml": {
+    "lean4/Imported/CoordinateWiseAdditivity/PrimitiveDifference.contract.score.yaml": {
       "source_blob": "915e09579d0fca512e64ebb8d561640264c4a81a",
-      "destination": "lean4/Imported/CoordinateWiseAdditivity/primitive_difference.contract.score.yaml",
+      "destination": "lean4/Imported/CoordinateWiseAdditivity/PrimitiveDifference.contract.score.yaml",
       "destination_blob": "915e09579d0fca512e64ebb8d561640264c4a81a"
     },
     "dag/derivations/evidence/lean_receipts/campaign_l1-gs001-gauge-l1_lean_replay.json": {
@@ -1595,8 +1595,8 @@
   "lean": {
     "direct": [
       "lean4/DerivationDagQMClosure.lean",
-      "lean4/Imported/CoordinateWiseAdditivity/gs003_coordinate_l1.lean",
-      "lean4/Imported/L1ObstructionFramework/lp_general_certificate.lean",
+      "lean4/Imported/CoordinateWiseAdditivity/Gs003CoordinateL1.lean",
+      "lean4/Imported/L1ObstructionFramework/LpGeneralCertificate.lean",
       "lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch5.lean",
       "lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch8.lean",
       "lean4/L1ReplicaScale.lean",
@@ -1604,10 +1604,10 @@
     ],
     "closure": [
       "lean4/DerivationDagQMClosure.lean",
-      "lean4/Imported/CoordinateWiseAdditivity/gs003_coordinate_l1.lean",
-      "lean4/Imported/CoordinateWiseAdditivity/primitive_difference.lean",
-      "lean4/Imported/L1ObstructionFramework/lp_cochains.lean",
-      "lean4/Imported/L1ObstructionFramework/lp_general_certificate.lean",
+      "lean4/Imported/CoordinateWiseAdditivity/Gs003CoordinateL1.lean",
+      "lean4/Imported/CoordinateWiseAdditivity/PrimitiveDifference.lean",
+      "lean4/Imported/L1ObstructionFramework/LpCochains.lean",
+      "lean4/Imported/L1ObstructionFramework/LpGeneralCertificate.lean",
       "lean4/Imported/WitnessedDifference/WitnessedDifference/Core.lean",
       "lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch5.lean",
       "lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch8.lean",
@@ -1632,13 +1632,13 @@
         "reported_declarations": 11
       },
       {
-        "module": "lean4/Imported/CoordinateWiseAdditivity/gs003_coordinate_l1.lean",
+        "module": "lean4/Imported/CoordinateWiseAdditivity/Gs003CoordinateL1.lean",
         "receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_emergence.json",
         "sha256": "07ccbbad40edfdf33388fed09c701273fb3ef1e3ce3ae4ab7557d038dd17a42a",
         "reported_declarations": 125
       },
       {
-        "module": "lean4/Imported/L1ObstructionFramework/lp_general_certificate.lean",
+        "module": "lean4/Imported/L1ObstructionFramework/LpGeneralCertificate.lean",
         "receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_emergence.json",
         "sha256": "f0364fa7b80f8bd494d99da2e9703461b1bf0b88d33e605e175c19fc58f325f7",
         "reported_declarations": 1

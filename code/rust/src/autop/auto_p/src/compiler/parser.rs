@@ -599,7 +599,7 @@ pub struct AlgebraDecl {
     pub name: String,
     pub carrier: TypeExpr,
     pub operations: Vec<(String, TypeExpr)>,
-    pub axioms: Vec<(String, String)>,
+    pub Axioms: Vec<(String, String)>,
     pub proofs: Vec<ProofDecl>,
     pub span: Span,
 }
@@ -1212,7 +1212,7 @@ fn parse_decl_fallback(c: &mut Cursor) -> Result<Declaration, ParseError> {
     match c.peek_token() {
         // Quarantined (§15) - fail-closed
         Some(Token::Metric) | Some(Token::Repair) => Err(ParseError {
-            message: "Quarantined keyword: AutoP forbids optimization metrics and repair control policies (Section 15 Quarantine invariant, §15)".to_string(),
+            message: "Quarantined keyword: AutoP forbids optimization metrics and repair Control policies (Section 15 Quarantine invariant, §15)".to_string(),
             span: Some(c.current_span()),
         }),
         Some(tok) => Err(ParseError {
@@ -2491,7 +2491,7 @@ fn parse_algebra_step(
     c: &mut Cursor,
     carrier: &mut TypeExpr,
     operations: &mut Vec<(String, TypeExpr)>,
-    axioms: &mut Vec<(String, String)>,
+    Axioms: &mut Vec<(String, String)>,
     proofs: &mut Vec<ProofDecl>,
 ) -> Result<bool, ParseError> {
     if is_ident_named(c.peek_token(), "carrier") {
@@ -2532,9 +2532,9 @@ fn parse_algebra(c: &mut Cursor) -> Result<AlgebraDecl, ParseError> {
         c.advance();
     }
     let mut operations = Vec::new();
-    let mut axioms = Vec::new();
+    let mut Axioms = Vec::new();
     let mut proofs = Vec::new();
-    while parse_algebra_step(c, &mut carrier, &mut operations, &mut axioms, &mut proofs)? {}
+    while parse_algebra_step(c, &mut carrier, &mut operations, &mut Axioms, &mut proofs)? {}
     let end = proofs
         .last()
         .map(|p| p.span.end)
@@ -2543,7 +2543,7 @@ fn parse_algebra(c: &mut Cursor) -> Result<AlgebraDecl, ParseError> {
         name,
         carrier,
         operations,
-        axioms,
+        Axioms,
         proofs,
         span: start..end,
     })
@@ -4493,7 +4493,7 @@ fn token_str_g14(tok: &Token) -> Option<&'static str> {
 fn token_str_g15(tok: &Token) -> Option<&'static str> {
     match tok {
         Token::Tolerance => Some("tolerance"),
-        Token::Contract => Some("contract"),
+        Token::Contract => Some("Contract"),
         Token::Obligation => Some("obligation"),
         Token::Invalid => Some("invalid"),
         Token::IfKw => Some("if"),
@@ -5742,7 +5742,7 @@ orbit event_loop : State -> State where
                 failure_mode TearDetected
                 proof p : exact_integral
 
-            contract ExactSequence where
+            Contract ExactSequence where
                 obligation ob1 : im_eq_ker
                 proof p : diagram_chase
         "#;

@@ -1,5 +1,6 @@
 use omega_sandbox::{run_sandboxed, run_sandboxed_observed, SandboxConfig, SandboxOutcome};
 use std::collections::HashMap;
+
 fn config(code: &str) -> SandboxConfig {
     SandboxConfig {
         command: vec![
@@ -15,6 +16,7 @@ fn config(code: &str) -> SandboxConfig {
         ..Default::default()
     }
 }
+
 #[test]
 fn legacy_wire_has_no_new_measurements() {
     let result = run_sandboxed(&SandboxConfig {
@@ -26,55 +28,35 @@ fn legacy_wire_has_no_new_measurements() {
         serde_json::json!({"outcome":"LaunchRefused","detail":"Command cannot be empty"})
     );
 }
+
 #[cfg(windows)]
 #[test]
-fn actual_child_pid_raw_bytes_and_job_metric() {
-    let result = run_sandboxed_observed(&config(
-        "import os,sys; print(os.getpid(),flush=True); sys.stderr.buffer.write(b'bad\\xff')",
-    ));
-    let SandboxOutcome::Completed {
-        stdout, exit_code, ..
-    } = result.outcome
-    else {
-        panic!("{:?}", result);
+fn unsupported_windows_isolation_is_unavailable_not_executed() {
+    let dir = tempfile::tempdir().unwrap();
+    let marker = dir.path().join("must_not_exist");
+    let cfg = SandboxConfig {
+        command: vec![
+            "cmd".into(),
+            "/C".into(),
+            format!("echo RAN > {}", marker.display()),
+        ],
+        ..config("")
     };
-    assert_eq!(exit_code, 0);
-    assert_eq!(
-        Some(stdout.trim().parse::<u32>().unwrap()),
-        result.observation.task_pid
-    );
-    assert_eq!(result.observation.stderr_hex.as_deref(), Some("626164ff"));
-    assert_eq!(
-        result.observation.memory_metric,
-        "windows_job_peak_committed_bytes"
-    );
-    assert!(result.observation.memory_bytes.unwrap() > 0);
-    assert!(result.observation.isolation_applied);
-    assert!(result.observation.measurement_error.is_none());
-}
-#[cfg(windows)]
-#[test]
-fn timeout_keeps_pid_without_invented_memory() {
-    let result = run_sandboxed_observed(&SandboxConfig {
-        timeout_ms: 100,
-        ..config("import time; time.sleep(5)")
-    });
-    assert_eq!(result.outcome, SandboxOutcome::TimedOut);
-    assert!(result.observation.task_pid.unwrap() > 0);
-    assert!(result.observation.elapsed_ms >= 100);
+    let result = run_sandboxed_observed(&cfg);
+    assert!(matches!(
+        result.outcome,
+        SandboxOutcome::IsolationUnavailable(_)
+    ));
+    assert!(result.observation.task_pid.is_none());
     assert!(result.observation.memory_bytes.is_none());
-    assert!(result.observation.measurement_error.is_some());
+    assert!(!result.observation.isolation_applied);
+    assert_eq!(
+        result.observation.measurement_error.as_deref(),
+        Some("ISOLATION_UNAVAILABLE")
+    );
+    assert!(!marker.exists(), "unisolated command must never execute");
 }
-#[cfg(windows)]
-#[test]
-fn actual_memory_cap_is_retained() {
-    let result = run_sandboxed_observed(&SandboxConfig {
-        memory_limit_bytes: 67_108_864,
-        ..config("x = [0] * (10**11)")
-    });
-    assert_eq!(result.outcome, SandboxOutcome::MemoryLimitExceeded);
-    assert!(result.observation.task_pid.unwrap() > 0);
-}
+
 #[cfg(not(windows))]
 #[test]
 fn unsupported_platform_is_unavailable_not_zero() {

@@ -284,7 +284,7 @@ mod tests {
                     "env",
                     "lean",
                     "--run",
-                    "lean4/DerivationSources/09_information/der_9122/evidence/E18Oracle.lean",
+                    "lean4/DerivationSources/N09Information/Der9122/Evidence/E18Oracle.lean",
                 ])
                 .arg(x)
                 .arg(y)

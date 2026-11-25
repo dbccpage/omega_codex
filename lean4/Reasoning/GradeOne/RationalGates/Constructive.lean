@@ -1,6 +1,6 @@
 import Reasoning.GradeOne.RationalGates.Rational
 import Reasoning.GradeOne.RationalGates.Unicode
-import tfqm.Imported.OperatorLifts.Lifts
+import Tfqm.Imported.OperatorLifts.Lifts
 import Regulate
 
 namespace Reasoning.GradeOne.RationalGates

@@ -38,8 +38,8 @@ Actual Lean executes both quotient-factor pairs, the enum maps and source/target
 ## Evidence
 
 - [Lean](../../../lean4/WitnessedDifference/LggrIDefectKindNormalForm.lean), [receipt](der_9119/evidence/lean.json) and [types and axioms](der_9119/evidence/theorem_types.txt).
-- [Source custody](der_9119/evidence/source_custody.json), [historical proof replay](../../../lean4/DerivationSources/09_information/der_9119/evidence/LegacyProofAudit.lean) and [original axiom log](der_9119/evidence/legacy_proof_audit.txt).
-- [Rust](../../../code/rust/src/spine/information/lggr_defect_kind.rs), [mutation and custody checks](../../../code/rust/checks/checks_g09/tests/test_lggr_defect_kind.rs), [fixture](der_9119/evidence/comparison.tsv) and [Lean oracle](../../../lean4/DerivationSources/09_information/der_9119/evidence/E15Oracle.lean).
+- [Source custody](der_9119/evidence/source_custody.json), [historical proof replay](../../../lean4/DerivationSources/N09Information/Der9119/Evidence/LegacyProofAudit.lean) and [original axiom log](der_9119/evidence/legacy_proof_audit.txt).
+- [Rust](../../../code/rust/src/spine/information/lggr_defect_kind.rs), [mutation and custody checks](../../../code/rust/checks/checks_g09/tests/test_lggr_defect_kind.rs), [fixture](der_9119/evidence/comparison.tsv) and [Lean oracle](../../../lean4/DerivationSources/N09Information/Der9119/Evidence/E15Oracle.lean).
 - [Numerical execution](der_9119/evidence/numerical_execution.json), [validation](der_9119/evidence/validation.json), [author review](der_9119/evidence/author_review.md) and [gated execution](../integration/verification/evidence/gated_execution_receipts/test_lggr_defect_kind.json).
 - [Atlas](../../../atlas/atlas.md), [ledger](../../../atlas/atlas_claim_ledger.md#der-9119), [DAG](../../derivation_dag.json) and [spine](../../codex_spine.json).
 

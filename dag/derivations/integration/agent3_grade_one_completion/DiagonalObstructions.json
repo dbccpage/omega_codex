@@ -3,10 +3,10 @@
   "source": "lean4/Reasoning/GradeOne/DiagonalObstructions.lean",
   "source_sha256": "cd9f8d1e54aa952b6710806ddfe31d215db53551bd7e24810561c23bc60c6abb",
   "direct_imports": {
-    "lean4/DerivationSources/integration/recovered_sources/tfqm/legacy/Level20AutopoieticCohomology.lean": "6e50436e479a18c0741a65ea6fb8d008e5409efe0fb7712cdb3fba27bc13ad20"
+    "lean4/DerivationSources/Integration/RecoveredSources/Tfqm/Legacy/Level20AutopoieticCohomology.lean": "6e50436e479a18c0741a65ea6fb8d008e5409efe0fb7712cdb3fba27bc13ad20"
   },
   "import_closure": {
-    "lean4/DerivationSources/integration/recovered_sources/tfqm/legacy/Level20AutopoieticCohomology.lean": "6e50436e479a18c0741a65ea6fb8d008e5409efe0fb7712cdb3fba27bc13ad20"
+    "lean4/DerivationSources/Integration/RecoveredSources/Tfqm/Legacy/Level20AutopoieticCohomology.lean": "6e50436e479a18c0741a65ea6fb8d008e5409efe0fb7712cdb3fba27bc13ad20"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

@@ -5,7 +5,7 @@ fn root() -> PathBuf {
     PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../../../..")
 }
 const DIR: &str = "dag/derivations/09_information/lggr_i_p3_reference_engine";
-const LEAN_DIR: &str = "lean4/DerivationSources/09_information/lggr_i_p3_reference_engine";
+const LEAN_DIR: &str = "lean4/DerivationSources/N09Information/LggrIP3ReferenceEngine";
 fn reference() -> Value {
     serde_json::from_slice(&fs::read(root().join(DIR).join("original_reference.json")).unwrap())
         .unwrap()
