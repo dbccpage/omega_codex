@@ -1,6 +1,5 @@
 ---
 paths:
-  - "education/**"
   - "pfp/**"
 ---
 

@@ -38,8 +38,7 @@ of their exact bytes, and `workflows/` joined the same way after PR #15 (5,958
 files in all). A listed file is grandfathered only while
 its bytes are unchanged: edit it and it needs a completed score at its floor.
 `.gitattributes` keeps these sources LF on every checkout so the hashes hold on
-any platform. The screen of what scoring them would find is in
-[`docs/governance/imported_trees.md`](../docs/governance/imported_trees.md).
+any platform.
 
 ## Tools
 

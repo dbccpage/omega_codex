@@ -1,6 +1,5 @@
 ---
 paths:
-  - "education/**/atlas/**"
   - "ops/research_papers/**"
   - "**/papers/**"
   - "**/*.tex"

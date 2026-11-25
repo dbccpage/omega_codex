@@ -1,8 +1,3 @@
----
-paths:
-  - "education/**"
----
-
 # Rule: Education Documentation Naming
 
 **AuthorityEffect:** None.

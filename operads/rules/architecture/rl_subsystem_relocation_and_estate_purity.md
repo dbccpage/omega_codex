@@ -1,7 +1,6 @@
 ---
 paths:
   - "ops/operations/**"
-  - "education/**"
   - ".github/**"
 ---
 
