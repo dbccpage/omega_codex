@@ -1,0 +1,246 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/information/cech_to_holonomy_bridge.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment for mainline Chalmers Rust module.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/information/cech_to_holonomy_bridge.rs",
+      "sha256": "e2e40b3135858a1bad83cf879b265fabe1fe84a143813a44365424fc5e59e952"
+    },
+    "boundaries": [
+      "Static complexity extraction and linked verification evidence for code/rust/src/spine/information/cech_to_holonomy_bridge.rs at live SHA-256.",
+      "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+    ],
+    "contract_urn": "urn:omega-codex:source:code/rust/src/spine/information/cech_to_holonomy_bridge.rs",
+    "evidence": [
+      {
+        "path": "code/rust/src/spine/information/cech_to_holonomy_bridge.rs",
+        "sha256": "e2e40b3135858a1bad83cf879b265fabe1fe84a143813a44365424fc5e59e952"
+      },
+      {
+        "path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_cech_to_holonomy_bridge_verification.json",
+        "sha256": "bd00592f8a88dd7ed7477f09300d0d8dfbbf035ee725d81dc1af4ce3d2a1583a"
+      },
+      {
+        "path": "code/rust/src/checks/checks_g07/tests/test_chalmers_paths3_to_5_mainline.rs",
+        "sha256": "86a58a9255ad426927e77d8e3dc11134869906b8190e783a6ca9d0b20aded5a9"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive from static inspection, complexity metrics, and observed tests/receipts."
+    ],
+    "purpose": "Exact Cech-to-holonomy bridge, S3 base-qutrit plaquette transport, and five-qubit C5 reduced density/stabilizer calculations.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Refused",
+      "q",
+      "QSqrt2",
+      "zero",
+      "from_rat",
+      "new",
+      "add",
+      "sub",
+      "mul",
+      "cmp_exact",
+      "lt",
+      "C5State",
+      "c5_bit_at",
+      "c5_action",
+      "c5_sign",
+      "c5_density",
+      "c5_regions",
+      "c5_retained_words",
+      "c5_report",
+      "c5_mixed_reference_entries",
+      "c5_stabilizer_raw",
+      "c5_stabilizer_expectation",
+      "verify_c5_cech_obstruction",
+      "SectorEntry",
+      "ch07_canonical_19_sectors",
+      "evaluate_ch07_sectors",
+      "verify_ch07_19_sector_triangle",
+      "S3",
+      "ALL",
+      "eval",
+      "from_triple",
+      "inv",
+      "sign_odd",
+      "commutator",
+      "PhaseMu4",
+      "re_int",
+      "PlaquetteConn",
+      "holonomy",
+      "regauge",
+      "ShadowTerms",
+      "closed_loop_p_plus_num4",
+      "regauge_prepared",
+      "verify_tidal_1296_and_no_z2_hom",
+      "hostile_drop_qm_phase_collapses",
+      "hostile_drop_gr_holonomy_collapses"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2530,
+      "original_paths": [
+        "code/rust/src/spine/information/cech_to_holonomy_bridge.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/cech_to_holonomy_bridge.rs\",\n    \"sha256\": \"e2e40b3135858a1bad83cf879b265fabe1fe84a143813a44365424fc5e59e952\"\n  },\n  \"boundaries\": [\n    \"Static complexity extraction and linked verification evidence for code/rust/src/spine/information/cech_to_holonomy_bridge.rs at live SHA-256.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/spine/information/cech_to_holonomy_bridge.rs\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/information/cech_to_holonomy_bridge.rs\",\n      \"sha256\": \"e2e40b3135858a1bad83cf879b265fabe1fe84a143813a44365424fc5e59e952\"\n    },\n    {\n      \"path\": \"dag/derivations/08_spine/evidence/lean_receipts/wdp_cech_to_holonomy_bridge_verification.json\",\n      \"sha256\": \"bd00592f8a88dd7ed7477f09300d0d8dfbbf035ee725d81dc1af4ce3d2a1583a\"\n    },\n    {\n      \"path\": \"code/rust/src/checks/checks_g07/tests/test_chalmers_paths3_to_5_mainline.rs\",\n      \"sha256\": \"86a58a9255ad426927e77d8e3dc11134869906b8190e783a6ca9d0b20aded5a9\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive from static inspection, complexity metrics, and observed tests/receipts.\"\n  ],\n  \"purpose\": \"Exact Cech-to-holonomy bridge, S3 base-qutrit plaquette transport, and five-qubit C5 reduced density/stabilizer calculations.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Refused\",\n    \"q\",\n    \"QSqrt2\",\n    \"zero\",\n    \"from_rat\",\n    \"new\",\n    \"add\",\n    \"sub\",\n    \"mul\",\n    \"cmp_exact\",\n    \"lt\",\n    \"C5State\",\n    \"c5_bit_at\",\n    \"c5_action\",\n    \"c5_sign\",\n    \"c5_density\",\n    \"c5_regions\",\n    \"c5_retained_words\",\n    \"c5_report\",\n    \"c5_mixed_reference_entries\",\n    \"c5_stabilizer_raw\",\n    \"c5_stabilizer_expectation\",\n    \"verify_c5_cech_obstruction\",\n    \"SectorEntry\",\n    \"ch07_canonical_19_sectors\",\n    \"evaluate_ch07_sectors\",\n    \"verify_ch07_19_sector_triangle\",\n    \"S3\",\n    \"ALL\",\n    \"eval\",\n    \"from_triple\",\n    \"inv\",\n    \"sign_odd\",\n    \"commutator\",\n    \"PhaseMu4\",\n    \"re_int\",\n    \"PlaquetteConn\",\n    \"holonomy\",\n    \"regauge\",\n    \"ShadowTerms\",\n    \"closed_loop_p_plus_num4\",\n    \"regauge_prepared\",\n    \"verify_tidal_1296_and_no_z2_hom\",\n    \"hostile_drop_qm_phase_collapses\",\n    \"hostile_drop_gr_holonomy_collapses\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/cech_to_holonomy_bridge.rs",
+          "sha256": "e2e40b3135858a1bad83cf879b265fabe1fe84a143813a44365424fc5e59e952"
+        },
+        "boundaries": [
+          "Static complexity extraction and linked verification evidence for code/rust/src/spine/information/cech_to_holonomy_bridge.rs at live SHA-256.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/spine/information/cech_to_holonomy_bridge.rs",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/information/cech_to_holonomy_bridge.rs",
+            "sha256": "e2e40b3135858a1bad83cf879b265fabe1fe84a143813a44365424fc5e59e952"
+          },
+          {
+            "path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_cech_to_holonomy_bridge_verification.json",
+            "sha256": "bd00592f8a88dd7ed7477f09300d0d8dfbbf035ee725d81dc1af4ce3d2a1583a"
+          },
+          {
+            "path": "code/rust/src/checks/checks_g07/tests/test_chalmers_paths3_to_5_mainline.rs",
+            "sha256": "86a58a9255ad426927e77d8e3dc11134869906b8190e783a6ca9d0b20aded5a9"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive from static inspection, complexity metrics, and observed tests/receipts."
+        ],
+        "purpose": "Exact Cech-to-holonomy bridge, S3 base-qutrit plaquette transport, and five-qubit C5 reduced density/stabilizer calculations.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Refused",
+          "q",
+          "QSqrt2",
+          "zero",
+          "from_rat",
+          "new",
+          "add",
+          "sub",
+          "mul",
+          "cmp_exact",
+          "lt",
+          "C5State",
+          "c5_bit_at",
+          "c5_action",
+          "c5_sign",
+          "c5_density",
+          "c5_regions",
+          "c5_retained_words",
+          "c5_report",
+          "c5_mixed_reference_entries",
+          "c5_stabilizer_raw",
+          "c5_stabilizer_expectation",
+          "verify_c5_cech_obstruction",
+          "SectorEntry",
+          "ch07_canonical_19_sectors",
+          "evaluate_ch07_sectors",
+          "verify_ch07_19_sector_triangle",
+          "S3",
+          "ALL",
+          "eval",
+          "from_triple",
+          "inv",
+          "sign_odd",
+          "commutator",
+          "PhaseMu4",
+          "re_int",
+          "PlaquetteConn",
+          "holonomy",
+          "regauge",
+          "ShadowTerms",
+          "closed_loop_p_plus_num4",
+          "regauge_prepared",
+          "verify_tidal_1296_and_no_z2_hom",
+          "hostile_drop_qm_phase_collapses",
+          "hostile_drop_gr_holonomy_collapses"
+        ]
+      },
+      "sha256": "0799945a59ab47819c5bcd401eb82c8ea646e87b40a5ffd5d0c90a9173738df8"
+    }
+  ],
+  "current_contract": "0799945a59ab47819c5bcd401eb82c8ea646e87b40a5ffd5d0c90a9173738df8",
+  "current_scoring": "55b47c514b1630f0cdaf81e57ea8e99dff242f449b7b9f64dea1a1e6b183ecc5",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1880,
+      "original_paths": [
+        "code/rust/src/spine/information/cech_to_holonomy_bridge.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/cech_to_holonomy_bridge.rs\",\n    \"sha256\": \"e2e40b3135858a1bad83cf879b265fabe1fe84a143813a44365424fc5e59e952\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and symbols bound to live SHA-256.\",\n    \"G2\": \"Declared profile Exact static inspection without float arithmetic in primary path.\",\n    \"G3\": \"Zero production unwrap/panic/unsafe issues flagged on scoped module.\",\n    \"G4\": \"Paired Lean verification receipts and 3 local #[test] checks executed.\",\n    \"G5\": \"SCORING.md \\u00a73.5 ceiling on file_max_ccn=23 -> D.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-25T07:29:11Z\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/information/cech_to_holonomy_bridge.rs\",\n      \"sha256\": \"e2e40b3135858a1bad83cf879b265fabe1fe84a143813a44365424fc5e59e952\"\n    },\n    {\n      \"path\": \"dag/derivations/08_spine/evidence/lean_receipts/wdp_cech_to_holonomy_bridge_verification.json\",\n      \"sha256\": \"bd00592f8a88dd7ed7477f09300d0d8dfbbf035ee725d81dc1af4ce3d2a1583a\"\n    },\n    {\n      \"path\": \"code/rust/src/checks/checks_g07/tests/test_chalmers_paths3_to_5_mainline.rs\",\n      \"sha256\": \"86a58a9255ad426927e77d8e3dc11134869906b8190e783a6ca9d0b20aded5a9\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"C\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"attributed_external_tests\": 0,\n    \"cognitive_upper_bound\": 107,\n    \"file_max_ccn\": 23,\n    \"file_nloc\": 694,\n    \"max_nesting\": 0,\n    \"own_tests\": 3\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/cech_to_holonomy_bridge.rs",
+          "sha256": "e2e40b3135858a1bad83cf879b265fabe1fe84a143813a44365424fc5e59e952"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and symbols bound to live SHA-256.",
+          "G2": "Declared profile Exact static inspection without float arithmetic in primary path.",
+          "G3": "Zero production unwrap/panic/unsafe issues flagged on scoped module.",
+          "G4": "Paired Lean verification receipts and 3 local #[test] checks executed.",
+          "G5": "SCORING.md \u00a73.5 ceiling on file_max_ccn=23 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-25T07:29:11Z",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/information/cech_to_holonomy_bridge.rs",
+            "sha256": "e2e40b3135858a1bad83cf879b265fabe1fe84a143813a44365424fc5e59e952"
+          },
+          {
+            "path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_cech_to_holonomy_bridge_verification.json",
+            "sha256": "bd00592f8a88dd7ed7477f09300d0d8dfbbf035ee725d81dc1af4ce3d2a1583a"
+          },
+          {
+            "path": "code/rust/src/checks/checks_g07/tests/test_chalmers_paths3_to_5_mainline.rs",
+            "sha256": "86a58a9255ad426927e77d8e3dc11134869906b8190e783a6ca9d0b20aded5a9"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "C",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 107,
+          "file_max_ccn": 23,
+          "file_nloc": 694,
+          "max_nesting": 0,
+          "own_tests": 3
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "55b47c514b1630f0cdaf81e57ea8e99dff242f449b7b9f64dea1a1e6b183ecc5"
+    }
+  ]
+}

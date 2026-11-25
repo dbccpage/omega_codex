@@ -56,7 +56,7 @@ def test_f6_100pct_coverage_4756_rs_plus_8_py(
     rust_py_sources: dict[str, str],
     rust_records_loaded: dict[str, Any],
 ) -> None:
-    assert len(rust_py_sources) == 4696, f"Expected 4696 (.rs + .py) sources, got {len(rust_py_sources)}"
+    assert len(rust_py_sources) == 4702, f"Expected 4702 (.rs + .py) sources, got {len(rust_py_sources)}"
     by_source = rust_records_loaded["by_source"]
     missing = [
         (src, expected_rust_record_rel(src))
@@ -81,8 +81,8 @@ def test_f6_all_rust_records_valid_envelope_and_sha256_history(
         f"Non-JSON outer YAML Rust companions: {rust_records_loaded['non_outer_json'][:5]}"
     )
     by_source = rust_records_loaded["by_source"]
-    assert len(by_source) >= 4696, (
-        f"Incomplete Rust/Python coverage: {len(by_source)} < 4696"
+    assert len(by_source) >= 4702, (
+        f"Incomplete Rust/Python coverage: {len(by_source)} < 4702"
     )
     baseline_entries = gov_baseline.get("entries", {})
     is_outer_json = rust_records_loaded["is_outer_json"]

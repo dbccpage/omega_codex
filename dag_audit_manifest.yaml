@@ -1,6 +1,6 @@
 schema_version: omega_codex.dag_audit_manifest.v1
-generated_at_utc: '2026-11-25T02:06:01Z'
-git_head: 7b3d9e6962b3b1019ed32f3aaa056080eba6f86e
+generated_at_utc: '2026-11-25T07:44:33Z'
+git_head: 835c7d2c4e58903c33e70ae1f4286d9631b033dc
 preservation_policy: NO_FILES_DELETED; read-only audit per AGENTS.md preservation rules
 scope: dag/ outside dag/derivations/ (15 tracked files) + lean4/**/*.lean.doc.yaml (123 files)
 summary:
@@ -14,8 +14,8 @@ summary:
   lean4_doc_yaml_orphans: 7
 dag_files:
 - path: dag/README.md
-  size_bytes: 69581
-  sha256: a285b557d3dfa5fe94a7fdc3055dd7e8412c577f44e12847ecd8b7c781bab7ab
+  size_bytes: 69594
+  sha256: 58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c
   classification: PROTECTED_LIVE
   git_worktree_status: clean
   role: Human & machine-checked summary of derivation_dag.json counts, conditional nodes, and bridge nodes
@@ -1325,8 +1325,8 @@ dag_files:
     status: CONSUMED_LIVE
   deletion_safety_note: DO NOT DELETE. Active spine map consumed by checks_g03, checks_g08, apps/codex_reader, apps/codex_search.
 - path: dag/derivation_dag.json
-  size_bytes: 16893534
-  sha256: b16cc879eee5e9495fc7b0fb19ff0dfb88fc7d12e0ccb997ab5a517de207d3f1
+  size_bytes: 16915881
+  sha256: 30a9157dbf30105146cbeda8294a6908206e2ba2194159ef8980bcd52dafae28
   classification: PROTECTED_LIVE
   git_worktree_status: clean
   role: Master derivation DAG (4,787 nodes, 11,166 edges, 958 Lean modules, 22,977 theorems, 116 terms_catalog entries)
@@ -1594,8 +1594,8 @@ dag_files:
     python_apps_and_ci: []
     note: 'Added in PRs #560/#563 under dag/taxonomy/.'
 - path: dag/taxonomy/artifact_references.tsv
-  size_bytes: 916971
-  sha256: 1bfc6d165f74ef4afaaf2c2daa6f0065cb7fa47e21f131dacf7e8a1a6dcfa143
+  size_bytes: 921047
+  sha256: 5cc01016364baf703b2501865e42551fd1a9038fef2b0b0b53e4417b32fe2e57
   classification: PROTECTED_LIVE
   git_worktree_status: clean
   role: 'DAG subject catalogue and discharge-link taxonomy artifact (dag/taxonomy/artifact_references.tsv, added in PRs #560/#563)'
@@ -1642,8 +1642,8 @@ dag_files:
     python_apps_and_ci: []
     note: 'Added in PRs #560/#563 under dag/taxonomy/.'
 - path: dag/taxonomy/dag_subjects.tsv
-  size_bytes: 2089232
-  sha256: a3db770af6387a9ac7f5739baaa89afe716f061f3f1fbe182f61e8a1db0d9069
+  size_bytes: 2092575
+  sha256: ad8117dd5690a80db494e35f08993435ebcb8f58c388a21488dcd5128ed6f0c1
   classification: PROTECTED_LIVE
   git_worktree_status: clean
   role: 'DAG subject catalogue and discharge-link taxonomy artifact (dag/taxonomy/dag_subjects.tsv, added in PRs #560/#563)'
@@ -1654,8 +1654,8 @@ dag_files:
     python_apps_and_ci: []
     note: 'Added in PRs #560/#563 under dag/taxonomy/.'
 - path: dag/taxonomy/derivation_folders.tsv
-  size_bytes: 301760
-  sha256: bd2df9e4278ec4d8c6330cf42ff8d36c66eb3e5ada2ff7ea84cb7a446d0d8010
+  size_bytes: 302000
+  sha256: dc30e91838f4e1d97901710dc8b512a3b5cba730499703e950438f39da7960c7
   classification: PROTECTED_LIVE
   git_worktree_status: clean
   role: 'DAG subject catalogue and discharge-link taxonomy artifact (dag/taxonomy/derivation_folders.tsv, added in PRs #560/#563)'
@@ -1666,8 +1666,8 @@ dag_files:
     python_apps_and_ci: []
     note: 'Added in PRs #560/#563 under dag/taxonomy/.'
 - path: dag/taxonomy/estate_folders.tsv
-  size_bytes: 925275
-  sha256: b56fb6fa0fb67188426b3fb5d50493648634041c8feb85e1184923ba5b86efec
+  size_bytes: 959883
+  sha256: 76764f5181682da6a276a5874981c0fac11997b2164936639bd29f46f6c9fcdb
   classification: PROTECTED_LIVE
   git_worktree_status: clean
   role: 'DAG subject catalogue and discharge-link taxonomy artifact (dag/taxonomy/estate_folders.tsv, added in PRs #560/#563)'
@@ -1678,8 +1678,8 @@ dag_files:
     python_apps_and_ci: []
     note: 'Added in PRs #560/#563 under dag/taxonomy/.'
 - path: dag/taxonomy/file_estate.tsv
-  size_bytes: 4543933
-  sha256: 30d349667bbf9ae14139a50b3cdca96c4125209eba92f6a6bdde1b12ca54a8fb
+  size_bytes: 4525609
+  sha256: 7e7bcc5e81588317a92ccacb7d826b178d575b90e1a3c466fff1283b08735bc1
   classification: PROTECTED_LIVE
   git_worktree_status: clean
   role: 'DAG subject catalogue and discharge-link taxonomy artifact (dag/taxonomy/file_estate.tsv, added in PRs #560/#563)'
@@ -1738,8 +1738,8 @@ dag_files:
     python_apps_and_ci: []
     note: 'Added in PRs #560/#563 under dag/taxonomy/.'
 - path: dag/taxonomy/lean_source_bindings.tsv
-  size_bytes: 382174
-  sha256: d8c4afa4b2ef870aeadf0eb298c860e0b3ff37f5ebb04f8b6f8bcda00e3a581f
+  size_bytes: 384666
+  sha256: 42c27c682b6dda16e0ba9cb686e8797d52ddc37fc28692ba5f0ad4d38b6dda74
   classification: PROTECTED_LIVE
   git_worktree_status: clean
   role: 'DAG subject catalogue and discharge-link taxonomy artifact (dag/taxonomy/lean_source_bindings.tsv, added in PRs #560/#563)'
@@ -1762,8 +1762,8 @@ dag_files:
     python_apps_and_ci: []
     note: 'Added in PRs #560/#563 under dag/taxonomy/.'
 - path: dag/taxonomy/reviews.json
-  size_bytes: 2460281
-  sha256: df595b6e448c646517724141ae4dcb8ee4e74fdbf306b9f2cccd657708f2b335
+  size_bytes: 2463661
+  sha256: f479b512ae6a56cd10b8d518c4ef1ae46149aee068d25ef31e3c13cd5b8c2e12
   classification: PROTECTED_LIVE
   git_worktree_status: clean
   role: 'DAG subject catalogue and discharge-link taxonomy artifact (dag/taxonomy/reviews.json, added in PRs #560/#563)'
@@ -1798,8 +1798,8 @@ dag_files:
     python_apps_and_ci: []
     note: 'Added in PRs #560/#563 under dag/taxonomy/.'
 - path: dag/taxonomy/subject_claims.tsv
-  size_bytes: 5693299
-  sha256: eadbf2901502def49c0f73495d836afd1fd45daa6d385c600f3755853c38ba71
+  size_bytes: 5707625
+  sha256: 2a4575552ed6d9d2165d83f69155744f358d3343a99274b61148313d0d1cba56
   classification: PROTECTED_LIVE
   git_worktree_status: clean
   role: 'DAG subject catalogue and discharge-link taxonomy artifact (dag/taxonomy/subject_claims.tsv, added in PRs #560/#563)'
@@ -1811,7 +1811,7 @@ dag_files:
     note: 'Added in PRs #560/#563 under dag/taxonomy/.'
 - path: dag/taxonomy/summary.json
   size_bytes: 1249
-  sha256: db7217dd85d76dd1ae642969b9f8e8155bb36a5cdc746685a274e4c202d779b9
+  sha256: a2d7b911a7daef91a5dbf786ee32dd279be24b00398ade7d74dc946b4c84fed9
   classification: PROTECTED_LIVE
   git_worktree_status: clean
   role: 'DAG subject catalogue and discharge-link taxonomy artifact (dag/taxonomy/summary.json, added in PRs #560/#563)'
@@ -1858,8 +1858,8 @@ dag_files:
     python_apps_and_ci: []
     note: 'Added in PRs #560/#563 under dag/taxonomy/.'
 - path: dag/terms_ledger.md
-  size_bytes: 12648
-  sha256: 1ae7769e546d59a5ae1faac970b06e1b1ffb61be16fd33d21576d5c92eaa0ed9
+  size_bytes: 12654
+  sha256: 661d866a945e1869beaf26ccdd44a9448238d15fc79d51310f6a7443513015e4
   classification: STALE_REFERENCED
   git_worktree_status: clean
   role: 'Generated terms ledger report (snapshot: 475 main-line / 2,197 S0 / 1,353 open vs live 476 / 2,216 / 1,348)'
@@ -1885,8 +1885,8 @@ dag_files:
     status: DRIFTED_BYTE_EQUALITY_CHECK
   deletion_safety_note: DO NOT DELETE. Strictly byte-compared by checks_g03::test_terms_ledger.
 - path: dag/test_gap_catalog.json
-  size_bytes: 10002359
-  sha256: 1e723f0cb3795a04f630e938a34b72de42ff6d8d70dcfa357c19a9dfb00b9dd1
+  size_bytes: 10050342
+  sha256: acd901c9bd7179486dd0bc93bbf65981f9260a77daa205e22c36b6cd789340a8
   classification: STALE_REFERENCED
   git_worktree_status: clean
   role: Adversarial test gap catalog snapshot (4,768 nodes, missing 19 live DAG nodes)
@@ -1912,8 +1912,8 @@ dag_files:
     status: DRIFTED (expects 4,769 == catalog_ids)
   deletion_safety_note: DO NOT DELETE. Actively read by checks_g02, checks_g03, checks_g05, checks_g07.
 - path: dag/test_gap_catalog.md
-  size_bytes: 5541230
-  sha256: 25f8c3b22ea0c02710b303dc08d61c57e56cf14cb9e7e09532d9ed9c8774744d
+  size_bytes: 5561214
+  sha256: b41cbe35943426d2e534248384cc0f0be20e04d624381d06cd232e3e92a91dd0
   classification: DUPLICATE_DERIVED
   git_worktree_status: clean
   role: Markdown rendering of dag/test_gap_catalog.json (same stale 4,768-node snapshot)
@@ -1959,8 +1959,8 @@ dag_files:
     status: EMBEDDED_AT_GENERATION
   deletion_safety_note: DO NOT DELETE. Read by checks_g05/src/test_gap_catalog.rs and listed in golden_rust_audit.json.
 - path: dag/tripartite_correspondence_audit.json
-  size_bytes: 12099085
-  sha256: 5a10ebcca0c69129347e017d07ef085de9284f38493a2b80b6226293213184c4
+  size_bytes: 12222219
+  sha256: cc7a6013c1734e2010c9c1ebb290a1d333ae54e6e88ce51096957336207f26d7
   classification: STALE_REFERENCED
   git_worktree_status: clean
   role: Tri-partite Lean/Rust/prose audit snapshot (4,769 nodes array, 4,768 summary total; missing 18 live DAG nodes)
@@ -1993,8 +1993,8 @@ dag_files:
     status: DRIFTED (expects 4,768 == dag_ids)
   deletion_safety_note: DO NOT DELETE. Actively read by checks_g02, checks_g03, checks_g04, checks_g05, checks_g07, checks_g09, and atlas.
 - path: dag/tripartite_correspondence_audit.md
-  size_bytes: 1756171
-  sha256: c71bdf89c6d3ea4a83ed16013a0cf39ed224c92d330d76a9048895eda52a3557
+  size_bytes: 1773570
+  sha256: b1fd6cb4cbd40fcec3613fef3f99a03a66a62c09fb700b051a3d55e2cd3f939b
   classification: DUPLICATE_DERIVED
   git_worktree_status: clean
   role: Markdown rendering of dag/tripartite_correspondence_audit.json (same stale 4,768-node snapshot)

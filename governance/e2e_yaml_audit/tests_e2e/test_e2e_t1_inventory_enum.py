@@ -100,7 +100,7 @@ def test_f1_rare_and_binary_fixture_extensions(
     require_deliverable(code_inventory_loaded, "code_inventory.yaml", repo_root / "code_inventory.yaml")
     counts = Counter(e.get("extension") for e in code_inventory_index.values())
     expected_subset = {
-        ".rs": 4688,
+        ".rs": 4694,
         ".yaml": 569,
         ".json": 163,
         ".toml": 107,

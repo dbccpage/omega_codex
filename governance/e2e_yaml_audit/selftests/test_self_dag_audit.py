@@ -113,7 +113,9 @@ def _write_valid_protected_dag_tree(root: Path) -> None:
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text("{}", encoding="utf-8")
 
-    (root / "dag/README.md").write_text("# Omega Codex DAG\nContains 4,790 nodes.\n", encoding="utf-8")
+    (root / "dag/README.md").write_text(
+        f"# Omega Codex DAG\nContains {EXPECTED_DAG_COUNTS['nodes']:,} nodes.\n", encoding="utf-8"
+    )
     (root / "dag/codex_spine.json").write_text(
         json.dumps({"rungs": [{}] * 7, "bands": [{}] * 7}), encoding="utf-8"
     )
@@ -263,11 +265,13 @@ def test_self_dag_closes_c6_c7_c8_bypasses(tmp_path: Path) -> None:
     errs_c6 = validate_dag_master_extract(c6_extract, dag_json, spine_json, wdp_json, 2045)
     assert any("missing metric for 'nodes'" in e for e in errs_c6)
 
-    # C7: unanchored substring '147900' in dag/README.md must fail 4,790 reference check
+    # C7: unanchored substring wrapping node count in dag/README.md must fail reference check
     _write_valid_protected_dag_tree(tmp_path)
-    (tmp_path / "dag/README.md").write_text("# Fake README referencing bug 147900.\n", encoding="utf-8")
+    (tmp_path / "dag/README.md").write_text(
+        f"# Fake README referencing bug 1{EXPECTED_DAG_COUNTS['nodes']}0.\n", encoding="utf-8"
+    )
     errs_c7 = validate_dag_protected_files_intact(tmp_path)
-    assert any("README.md missing 4,790 node reference" in e for e in errs_c7)
+    assert any(f"README.md missing {EXPECTED_DAG_COUNTS['nodes']:,} node reference" in e for e in errs_c7)
 
     # C8: empty consumers list or empty dict consumers on PROTECTED_DAG_LIVE_FILES must fail
     c8_list = copy.deepcopy(build_valid_dag_manifest())

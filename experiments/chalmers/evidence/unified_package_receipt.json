@@ -2,9 +2,9 @@
   "AuthorityEffect": "None",
   "schema": "omega_codex.chalmers.unified_package_receipt.v1",
   "status": "PASS",
-  "generated_at_utc": "2026-11-25T05:30:06Z",
+  "generated_at_utc": "2026-11-25T07:34:05Z",
   "command_line": "py -3.12 experiments/chalmers/code/python/check_unified_package.py --write-receipt --verify-history",
-  "git_commit": "88d29d73b1bf69221d1261024fdca02b0fa79f3f",
+  "git_commit": "835c7d2c4e58903c33e70ae1f4286d9631b033dc",
   "python_version": "3.12.10",
   "verify_history_checked": true,
   "tracked_file_count": 93,
@@ -39,7 +39,7 @@
     "experiments/chalmers/docs/many_shadows_one_primitive_model.md": "e7b0958dca224e3eb8a121eb62445b24ab35b0242fa1ac026d48e4d2f6de6376",
     "experiments/chalmers/docs/qualia_three_way_verdict.md": "21d066e5fb8117323f1ff7e2a133baf12c212a0c5aea5ebe4313a816f957dbfa",
     "experiments/chalmers/docs/monograph_completion_plan.md": "01a2298fa261bb6bf3aa7b2d2c1adeb4fb72df17ebc7c69d68b7f889b8c071dc",
-    "experiments/chalmers/docs/five_omega_codex_unification_paths.md": "caabfc692a3135b1d037da6a024c7797782d41ff3e920eef6913fa21d4ac834a",
+    "experiments/chalmers/docs/five_omega_codex_unification_paths.md": "f259a9a09dead035e0208c050f226dd2788961c4fe6d1d0c8de1f93e467ee460",
     "experiments/chalmers/docs/antibody_catalog.md": "de25d147bb07a6259cae7b9ea37624c40c2a48db065a6a0ba7841aac8ee80c21",
     "experiments/chalmers/docs/correction_carriers.md": "1f6cc70958cb8b4da94015372c349f56a913f9db70a24ac4d678f95d1b1bd1cc",
     "experiments/chalmers/docs/Chalmers_condensed.md": "0d9b3c95fe78519300609f7bccf0ab208818379e721dc7b18c46524f4c7b2b5a",
@@ -316,7 +316,7 @@
         "experiments/chalmers/docs/ultimate_mystery_synthesis.md",
         "experiments/chalmers/docs/unified_experiment_protocol.md"
       ],
-      "relative_links_verified": 711
+      "relative_links_verified": 710
     },
     "claim_hygiene_and_terms_gate": {
       "files_scanned": [

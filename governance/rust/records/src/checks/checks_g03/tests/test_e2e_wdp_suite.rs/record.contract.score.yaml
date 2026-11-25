@@ -6,13 +6,19 @@
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/checks/checks_g03/tests/test_e2e_wdp_suite.rs",
-      "sha256": "9d924906eb13cc798a1c9d1e7fe064a8d816c7627cb8168978ae9a42ba253557"
+      "sha256": "1e9c8dffc19f3103fab8d8b86d1e0fa04cabfe232182b9d2b23f6fc2caf1e1c5"
     },
     "boundaries": [
       "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
       "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
     ],
     "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g03/tests/test_e2e_wdp_suite.rs",
+    "evidence": [
+      {
+        "path": "code/rust/src/checks/checks_g03/tests/test_e2e_wdp_suite.rs",
+        "sha256": "1e9c8dffc19f3103fab8d8b86d1e0fa04cabfe232182b9d2b23f6fc2caf1e1c5"
+      }
+    ],
     "owned_invariants": [
       "The companion identifies one source path and its exact current SHA-256 digest.",
       "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
@@ -433,10 +439,236 @@
         ]
       },
       "sha256": "ad9376cdf694203c1a7a52e2a464744b1efe8e4e3055605b7b907d097b77f1c4"
+    },
+    {
+      "bytes": 9178,
+      "original_paths": [
+        "code/rust/src/checks/checks_g03/tests/test_e2e_wdp_suite.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g03/tests/test_e2e_wdp_suite.rs\",\n    \"sha256\": \"1e9c8dffc19f3103fab8d8b86d1e0fa04cabfe232182b9d2b23f6fc2caf1e1c5\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/checks_g03/tests/test_e2e_wdp_suite.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"End-to-end suite over the WDP artifacts: small exact models defined in this file (Trotter response matrix on a 4-site Fock space, budget compensation arithmetic, a data/form/instance world and its projection, a five-gate schedule, formal di\",\n  \"role\": \"test or verification harness\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"r\",\n    \"big\",\n    \"rat_zero\",\n    \"rat_eye\",\n    \"rat_add\",\n    \"rat_smul\",\n    \"rat_mul\",\n    \"rat_trace\",\n    \"rat_pow\",\n    \"charpoly_faddeev_leverrier\",\n    \"eval_poly\",\n    \"trotter_closed_form_m1\",\n    \"trotter_closed_form_m2\",\n    \"car_fock_operators\",\n    \"build_trotter_response_matrix\",\n    \"tenth\",\n    \"trotter_m1\",\n    \"costs\",\n    \"evaluate_budget_compensation\",\n    \"comp\",\n    \"new\",\n    \"to_represented\",\n    \"step_hworld\",\n    \"step_represented\",\n    \"instance\",\n    \"is_prefix_safe\",\n    \"execute\",\n    \"words\",\n    \"pair\",\n    \"simplify_pair\",\n    \"are_equivalent\",\n    \"formal_add\",\n    \"g_conj\",\n    \"g_mul\",\n    \"g_add\",\n    \"sesquilinear_pairing\",\n    \"gram_matrix\",\n    \"dagger_element\",\n    \"d0\",\n    \"d1\",\n    \"bianchi_sum\",\n    \"equilateral_regge_deficit_in_thirds_of_pi\",\n    \"mat2\",\n    \"hundredths\",\n    \"transport_step\",\n    \"operator_norm_inf\",\n    \"load\",\n    \"artifacts\",\n    \"dag\",\n    \"audit\",\n    \"inventory\",\n    \"receipt_of\",\n    \"text\",\n    \"sha_of\",\n    \"check_dag_cycles\",\n    \"dag_order\",\n    \"scan_forbidden_terms\",\n    \"bucket_counts\",\n    \"admission_edges\",\n    \"summary\",\n    \"id_set\",\n    \"classification\",\n    \"no_forbidden_axiom_in_any_receipt\",\n    \"tier1_f01_trotter_calculator_dimension_and_trace\",\n    \"tier1_f01_trotter_closed_form_m1\",\n    \"tier1_f01_trotter_closed_form_m2\",\n    \"tier1_f01_trotter_response_matrix_is_symmetric\",\n    \"tier1_f01_trotter_staggered_rayleigh_quotient\",\n    \"tier1_f02_m1_characteristic_polynomial_roots\",\n    \"tier1_f03_budget_compensation_identity\",\n    \"tier1_f03_positive_cost_trace_admissibility\",\n    \"tier1_f03_auxiliary_cost_linear_scaling\",\n    \"tier1_f03_zero_cost_baseline_equivalence\",\n    \"tier1_f03_budget_inequality_saturation\",\n    \"tier1_f04_hworld_to_represented_commutation\",\n    \"tier1_f04_multi_round_step_invariance\",\n    \"tier1_f04_event_trace_projection_preservation\",\n    \"tier1_f04_projection_keeps_the_data_count\",\n    \"tier1_f04_refusal_sequence_exact_agreement\",\n    \"tier1_f05_five_gate_guard_schedule_execution\",\n    \"tier1_f05_two_state_retention_automaton\",\n    \"tier1_f05_capacity_decrement_safety\",\n    \"tier1_f05_prefix_safe_criterion_evaluation\",\n    \"tier1_f05_schedule_endpoint_ordering\",\n    \"tier1_f06_cancellation_property_simulation\",\n    \"tier1_f06_grothendieck_group_equivalence_classes\",\n    \"tier1_f06_formal_inverse_addition\",\n    \"tier1_f06_embedding_of_positive_elements\",\n    \"tier1_f07_dagger_involution_identity\",\n    \"tier1_f07_sesquilinear_pairing_additivity\",\n    \"tier1_f07_conjugate_symmetry_property\",\n    \"tier1_f07_gram_matrix_of_an_orthonormal_pair\",\n    \"tier1_f07_zero_vector_pairs_to_zero\",\n    \"tier1_f08_exactness_d1_circ_d0_eq_zero\",\n    \"tier1_f08_discrete_bianchi_identity\",\n    \"tier1_f08_regge_deficit_equilateral_formula\",\n    \"tier1_f08_discrete_gauss_bonnet_tetrahedron\",\n    \"tier1_f09_batch_transport_composition_associativity\",\n    \"tier1_f09_identity_transport_preservation\",\n    \"tier1_f09_thirteen_steps_scale_the_total_by_the_column_sum\",\n    \"tier1_f09_transport_norm_contraction_bound\",\n    \"tier1_f10_canonical_dag_is_acyclic\",\n    \"tier1_f10_bucket_counts_exact_partition\",\n    \"tier1_f10_admission_edges_exact_count\",\n    \"tier1_f10_total_edges_exact_count\",\n    \"tier1_f11_source_to_receipt_sha256_binding\",\n    \"tier1_f11_direct_imports_hash_validation\",\n    \"tier1_f11_allowed_axioms_within_propext_and_quot_sound\",\n    \"tier1_f11_theorem_census_exact_enumeration\",\n    \"tier1_f11_every_inventory_receipt_is_marked_verified\",\n    \"tier1_f12_dag_and_audit_hold_the_same_nodes\",\n    \"tier1_f12_perfected_nodes_exact_count\",\n    \"tier1_f12_conditional_nodes_exact_enumeration\",\n    \"tier1_f12_non_perfected_nodes_exact_count\",\n    \"tier1_f12_owed_nodes_exact_enumeration\",\n    \"tier1_f12_intake_bridge_census\",\n    \"tier1_f13_module_receipt_census\",\n    \"tier1_f13_audit_theorem_total\",\n    \"tier1_f13_no_sorry_axiom_in_any_receipt\",\n    \"tier1_f13_no_classical_choice_in_any_receipt\",\n    \"tier1_f13_all_receipt_files_marked_verified\",\n    \"tier1_f14_no_forbidden_terms_in_dag_text\",\n    \"tier1_f14_no_forbidden_terms_in_audit_text\",\n    \"tier1_f14_no_forbidden_terms_in_gap_catalog\",\n    \"tier1_f14_narrowest_defensible_claim_presence\",\n    \"tier1_f14_eight_bridge_obligations_are_not_perfected\",\n    \"tier2_f01_trotter_boundary_zero_and_negative_m\",\n    \"tier2_f01_trotter_boundary_singular_coupling\",\n    \"tier2_f01_trotter_boundary_zero_coupling_limit\",\n    \"tier2_f02_negative_variance_decays_from_m1_to_m2\",\n    \"tier2_f02_staggered_rayleigh_quotient_is_negative\",\n    \"tier2_f02_number_operator_trace_on_fock_space\",\n    \"tier2_f03_boundary_zero_budget_rejection\",\n    \"tier2_f03_boundary_negative_cost_rejection\",\n    \"tier2_f03_boundary_extreme_large_costs\",\n    \"tier2_f03_boundary_empty_trace_preservation\",\n    \"tier2_f03_boundary_budget_exhaustion_at_exact_step\",\n    \"tier2_f04_boundary_empty_world_projection\",\n    \"tier2_f04_boundary_single_event_spends_the_whole_budget\",\n    \"tier2_f04_boundary_instance_without_forms_is_refused\",\n    \"tier2_f04_boundary_hundred_rounds\",\n    \"tier2_f04_boundary_alternating_accept_refuse\",\n    \"tier2_f05_boundary_zero_initial_supply\",\n    \"tier2_f05_boundary_capacity_overflow_refusal\",\n    \"tier2_f05_boundary_illegal_bypass_attempt\",\n    \"tier2_f05_boundary_negative_capacity_refusal\",\n    \"tier2_f06_boundary_equal_sides_cancel\",\n    \"tier2_f06_boundary_distinct_differences_are_not_equivalent\",\n    \"tier2_f06_boundary_zero_plus_zero\",\n    \"tier2_f06_boundary_fifty_distinct_words_do_not_cancel\",\n    \"tier2_f06_boundary_adding_zero_changes_nothing\",\n    \"tier2_f07_boundary_anti_linear_scalar_scaling\",\n    \"tier2_f07_boundary_orthogonal_vectors\",\n    \"tier2_f07_boundary_squared_norm_of_the_identity\",\n    \"tier2_f08_boundary_constant_potential_has_zero_differences\",\n    \"tier2_f08_boundary_single_vertex_potential_is_closed\",\n    \"tier2_f09_boundary_identity_step\",\n    \"tier2_f09_boundary_singular_transport_operator\",\n    \"tier2_f09_boundary_norm_of_a_permutation_is_one\",\n    \"tier2_f09_boundary_composition_does_not_commute\",\n    \"tier2_f09_boundary_swap_squared_is_the_identity\",\n    \"tier2_f10_mutation_back_edge_and_self_loop_are_cycles\",\n    \"tier2_f11_unregistered_module_is_not_in_the_inventory\",\n    \"tier2_f12_boundary_perfected_and_conditional_lists_are_disjoint\",\n    \"tier2_f12_boundary_no_node_named_owe_99\",\n    \"tier2_f12_boundary_terms_catalog_providers_are_owe_or_img\",\n    \"tier2_f12_boundary_audit_summary_total\",\n    \"tier2_f13_boundary_corrupted_json_is_refused\",\n    \"tier2_f13_boundary_missing_receipt_file\",\n    \"tier2_f13_boundary_every_module_has_at_least_one_theorem\",\n    \"tier2_f14_boundary_case_insensitive_forbidden_terms\",\n    \"tier2_f14_boundary_word_boundary_detection\",\n    \"tier2_f14_boundary_unhedged_claim_fails_closed\",\n    \"tier2_f14_boundary_continuum_claim_refusal\",\n    \"tier2_f14_boundary_owe_12_is_not_perfected\",\n    \"tier3_cross01_trotter_matrix_feeds_its_characteristic_polynomial\",\n    \"tier3_cross02_compensated_budget_under_step_transitions\",\n    \"tier3_cross03_schedule_state_and_one_transport_step\",\n    \"tier3_cross04_simplified_pair_sizes_a_gram_entry\",\n    \"tier3_cross06_acyclic_dag_matches_the_audit_node_census\",\n    \"tier3_cross07_first_ten_receipts_count_and_axioms\",\n    \"tier3_cross08_audit_node_titles_pass_claim_hygiene\",\n    \"tier3_cross09_owe_12_is_owed_and_non_perfected_in_the_audit\",\n    \"tier3_cross10_scope_says_constructive_and_refuses_the_continuum\",\n    \"tier4_scenario01_dag_and_tripartite_audit_census\",\n    \"tier4_scenario02_budget_compensated_replay\",\n    \"tier4_scenario03_trotter_zero_modes_and_closed_forms\",\n    \"tier4_scenario04_transport_composition_and_cochain_identities\",\n    \"tier4_scenario05_claim_hygiene_and_receipt_gate\",\n    \"tier4_scenario06_wdp_lean_files_and_education_levels\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/checks/checks_g03/tests/test_e2e_wdp_suite.rs\",\n      \"sha256\": \"1e9c8dffc19f3103fab8d8b86d1e0fa04cabfe232182b9d2b23f6fc2caf1e1c5\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g03/tests/test_e2e_wdp_suite.rs",
+          "sha256": "1e9c8dffc19f3103fab8d8b86d1e0fa04cabfe232182b9d2b23f6fc2caf1e1c5"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g03/tests/test_e2e_wdp_suite.rs",
+        "evidence": [
+          {
+            "path": "code/rust/src/checks/checks_g03/tests/test_e2e_wdp_suite.rs",
+            "sha256": "1e9c8dffc19f3103fab8d8b86d1e0fa04cabfe232182b9d2b23f6fc2caf1e1c5"
+          }
+        ],
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "End-to-end suite over the WDP artifacts: small exact models defined in this file (Trotter response matrix on a 4-site Fock space, budget compensation arithmetic, a data/form/instance world and its projection, a five-gate schedule, formal di",
+        "role": "test or verification harness",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "r",
+          "big",
+          "rat_zero",
+          "rat_eye",
+          "rat_add",
+          "rat_smul",
+          "rat_mul",
+          "rat_trace",
+          "rat_pow",
+          "charpoly_faddeev_leverrier",
+          "eval_poly",
+          "trotter_closed_form_m1",
+          "trotter_closed_form_m2",
+          "car_fock_operators",
+          "build_trotter_response_matrix",
+          "tenth",
+          "trotter_m1",
+          "costs",
+          "evaluate_budget_compensation",
+          "comp",
+          "new",
+          "to_represented",
+          "step_hworld",
+          "step_represented",
+          "instance",
+          "is_prefix_safe",
+          "execute",
+          "words",
+          "pair",
+          "simplify_pair",
+          "are_equivalent",
+          "formal_add",
+          "g_conj",
+          "g_mul",
+          "g_add",
+          "sesquilinear_pairing",
+          "gram_matrix",
+          "dagger_element",
+          "d0",
+          "d1",
+          "bianchi_sum",
+          "equilateral_regge_deficit_in_thirds_of_pi",
+          "mat2",
+          "hundredths",
+          "transport_step",
+          "operator_norm_inf",
+          "load",
+          "artifacts",
+          "dag",
+          "audit",
+          "inventory",
+          "receipt_of",
+          "text",
+          "sha_of",
+          "check_dag_cycles",
+          "dag_order",
+          "scan_forbidden_terms",
+          "bucket_counts",
+          "admission_edges",
+          "summary",
+          "id_set",
+          "classification",
+          "no_forbidden_axiom_in_any_receipt",
+          "tier1_f01_trotter_calculator_dimension_and_trace",
+          "tier1_f01_trotter_closed_form_m1",
+          "tier1_f01_trotter_closed_form_m2",
+          "tier1_f01_trotter_response_matrix_is_symmetric",
+          "tier1_f01_trotter_staggered_rayleigh_quotient",
+          "tier1_f02_m1_characteristic_polynomial_roots",
+          "tier1_f03_budget_compensation_identity",
+          "tier1_f03_positive_cost_trace_admissibility",
+          "tier1_f03_auxiliary_cost_linear_scaling",
+          "tier1_f03_zero_cost_baseline_equivalence",
+          "tier1_f03_budget_inequality_saturation",
+          "tier1_f04_hworld_to_represented_commutation",
+          "tier1_f04_multi_round_step_invariance",
+          "tier1_f04_event_trace_projection_preservation",
+          "tier1_f04_projection_keeps_the_data_count",
+          "tier1_f04_refusal_sequence_exact_agreement",
+          "tier1_f05_five_gate_guard_schedule_execution",
+          "tier1_f05_two_state_retention_automaton",
+          "tier1_f05_capacity_decrement_safety",
+          "tier1_f05_prefix_safe_criterion_evaluation",
+          "tier1_f05_schedule_endpoint_ordering",
+          "tier1_f06_cancellation_property_simulation",
+          "tier1_f06_grothendieck_group_equivalence_classes",
+          "tier1_f06_formal_inverse_addition",
+          "tier1_f06_embedding_of_positive_elements",
+          "tier1_f07_dagger_involution_identity",
+          "tier1_f07_sesquilinear_pairing_additivity",
+          "tier1_f07_conjugate_symmetry_property",
+          "tier1_f07_gram_matrix_of_an_orthonormal_pair",
+          "tier1_f07_zero_vector_pairs_to_zero",
+          "tier1_f08_exactness_d1_circ_d0_eq_zero",
+          "tier1_f08_discrete_bianchi_identity",
+          "tier1_f08_regge_deficit_equilateral_formula",
+          "tier1_f08_discrete_gauss_bonnet_tetrahedron",
+          "tier1_f09_batch_transport_composition_associativity",
+          "tier1_f09_identity_transport_preservation",
+          "tier1_f09_thirteen_steps_scale_the_total_by_the_column_sum",
+          "tier1_f09_transport_norm_contraction_bound",
+          "tier1_f10_canonical_dag_is_acyclic",
+          "tier1_f10_bucket_counts_exact_partition",
+          "tier1_f10_admission_edges_exact_count",
+          "tier1_f10_total_edges_exact_count",
+          "tier1_f11_source_to_receipt_sha256_binding",
+          "tier1_f11_direct_imports_hash_validation",
+          "tier1_f11_allowed_axioms_within_propext_and_quot_sound",
+          "tier1_f11_theorem_census_exact_enumeration",
+          "tier1_f11_every_inventory_receipt_is_marked_verified",
+          "tier1_f12_dag_and_audit_hold_the_same_nodes",
+          "tier1_f12_perfected_nodes_exact_count",
+          "tier1_f12_conditional_nodes_exact_enumeration",
+          "tier1_f12_non_perfected_nodes_exact_count",
+          "tier1_f12_owed_nodes_exact_enumeration",
+          "tier1_f12_intake_bridge_census",
+          "tier1_f13_module_receipt_census",
+          "tier1_f13_audit_theorem_total",
+          "tier1_f13_no_sorry_axiom_in_any_receipt",
+          "tier1_f13_no_classical_choice_in_any_receipt",
+          "tier1_f13_all_receipt_files_marked_verified",
+          "tier1_f14_no_forbidden_terms_in_dag_text",
+          "tier1_f14_no_forbidden_terms_in_audit_text",
+          "tier1_f14_no_forbidden_terms_in_gap_catalog",
+          "tier1_f14_narrowest_defensible_claim_presence",
+          "tier1_f14_eight_bridge_obligations_are_not_perfected",
+          "tier2_f01_trotter_boundary_zero_and_negative_m",
+          "tier2_f01_trotter_boundary_singular_coupling",
+          "tier2_f01_trotter_boundary_zero_coupling_limit",
+          "tier2_f02_negative_variance_decays_from_m1_to_m2",
+          "tier2_f02_staggered_rayleigh_quotient_is_negative",
+          "tier2_f02_number_operator_trace_on_fock_space",
+          "tier2_f03_boundary_zero_budget_rejection",
+          "tier2_f03_boundary_negative_cost_rejection",
+          "tier2_f03_boundary_extreme_large_costs",
+          "tier2_f03_boundary_empty_trace_preservation",
+          "tier2_f03_boundary_budget_exhaustion_at_exact_step",
+          "tier2_f04_boundary_empty_world_projection",
+          "tier2_f04_boundary_single_event_spends_the_whole_budget",
+          "tier2_f04_boundary_instance_without_forms_is_refused",
+          "tier2_f04_boundary_hundred_rounds",
+          "tier2_f04_boundary_alternating_accept_refuse",
+          "tier2_f05_boundary_zero_initial_supply",
+          "tier2_f05_boundary_capacity_overflow_refusal",
+          "tier2_f05_boundary_illegal_bypass_attempt",
+          "tier2_f05_boundary_negative_capacity_refusal",
+          "tier2_f06_boundary_equal_sides_cancel",
+          "tier2_f06_boundary_distinct_differences_are_not_equivalent",
+          "tier2_f06_boundary_zero_plus_zero",
+          "tier2_f06_boundary_fifty_distinct_words_do_not_cancel",
+          "tier2_f06_boundary_adding_zero_changes_nothing",
+          "tier2_f07_boundary_anti_linear_scalar_scaling",
+          "tier2_f07_boundary_orthogonal_vectors",
+          "tier2_f07_boundary_squared_norm_of_the_identity",
+          "tier2_f08_boundary_constant_potential_has_zero_differences",
+          "tier2_f08_boundary_single_vertex_potential_is_closed",
+          "tier2_f09_boundary_identity_step",
+          "tier2_f09_boundary_singular_transport_operator",
+          "tier2_f09_boundary_norm_of_a_permutation_is_one",
+          "tier2_f09_boundary_composition_does_not_commute",
+          "tier2_f09_boundary_swap_squared_is_the_identity",
+          "tier2_f10_mutation_back_edge_and_self_loop_are_cycles",
+          "tier2_f11_unregistered_module_is_not_in_the_inventory",
+          "tier2_f12_boundary_perfected_and_conditional_lists_are_disjoint",
+          "tier2_f12_boundary_no_node_named_owe_99",
+          "tier2_f12_boundary_terms_catalog_providers_are_owe_or_img",
+          "tier2_f12_boundary_audit_summary_total",
+          "tier2_f13_boundary_corrupted_json_is_refused",
+          "tier2_f13_boundary_missing_receipt_file",
+          "tier2_f13_boundary_every_module_has_at_least_one_theorem",
+          "tier2_f14_boundary_case_insensitive_forbidden_terms",
+          "tier2_f14_boundary_word_boundary_detection",
+          "tier2_f14_boundary_unhedged_claim_fails_closed",
+          "tier2_f14_boundary_continuum_claim_refusal",
+          "tier2_f14_boundary_owe_12_is_not_perfected",
+          "tier3_cross01_trotter_matrix_feeds_its_characteristic_polynomial",
+          "tier3_cross02_compensated_budget_under_step_transitions",
+          "tier3_cross03_schedule_state_and_one_transport_step",
+          "tier3_cross04_simplified_pair_sizes_a_gram_entry",
+          "tier3_cross06_acyclic_dag_matches_the_audit_node_census",
+          "tier3_cross07_first_ten_receipts_count_and_axioms",
+          "tier3_cross08_audit_node_titles_pass_claim_hygiene",
+          "tier3_cross09_owe_12_is_owed_and_non_perfected_in_the_audit",
+          "tier3_cross10_scope_says_constructive_and_refuses_the_continuum",
+          "tier4_scenario01_dag_and_tripartite_audit_census",
+          "tier4_scenario02_budget_compensated_replay",
+          "tier4_scenario03_trotter_zero_modes_and_closed_forms",
+          "tier4_scenario04_transport_composition_and_cochain_identities",
+          "tier4_scenario05_claim_hygiene_and_receipt_gate",
+          "tier4_scenario06_wdp_lean_files_and_education_levels"
+        ]
+      },
+      "sha256": "77997a4e77802e42813dfe03c06babd2eca4a4116e0c543f693aab5970e2fbc7"
     }
   ],
-  "current_contract": "ad9376cdf694203c1a7a52e2a464744b1efe8e4e3055605b7b907d097b77f1c4",
-  "current_scoring": "52175e6a3252c8dc5d3260734365d1a4647431ac8e9ebb42127f2853cb909c72",
+  "current_contract": "77997a4e77802e42813dfe03c06babd2eca4a4116e0c543f693aab5970e2fbc7",
+  "current_scoring": "58c28a3185834a01cf6699b1089ee925a57d0198fa74fffea888c08a5604df4f",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -446,7 +678,7 @@
       "original_paths": [
         "code/rust/src/checks/checks_g03/tests/test_e2e_wdp_suite.rs"
       ],
-      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g03/tests/test_e2e_wdp_suite.rs\",\n    \"sha256\": \"9d924906eb13cc798a1c9d1e7fe064a8d816c7627cb8168978ae9a42ba253557\"\n  },\n  \"basis\": {\n    \"G1\": \"module_doc present and symbols mapped\",\n    \"G2\": \"declared profile Exact static inspection\",\n    \"G3\": \"zero production unwrap/panic/unsafe/todo hits in static scan\",\n    \"G4\": \"own_tests=127, attributed_external_tests=0; no file-bound mutation campaign receipt (capped at D)\",\n    \"G5\": \"SCORING.md §3.5 ceilings on file_max_ccn=17, cognitive_upper_bound=136, max_nesting=5\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/checks/checks_g03/tests/test_e2e_wdp_suite.rs\",\n      \"sha256\": \"9d924906eb13cc798a1c9d1e7fe064a8d816c7627cb8168978ae9a42ba253557\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 136,\n    \"file_max_ccn\": 17,\n    \"file_nloc\": 1446,\n    \"max_nesting\": 5,\n    \"tests_attributed_external\": 0,\n    \"tests_own\": 127,\n    \"tests_total\": 127\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g03/tests/test_e2e_wdp_suite.rs\",\n    \"sha256\": \"9d924906eb13cc798a1c9d1e7fe064a8d816c7627cb8168978ae9a42ba253557\"\n  },\n  \"basis\": {\n    \"G1\": \"module_doc present and symbols mapped\",\n    \"G2\": \"declared profile Exact static inspection\",\n    \"G3\": \"zero production unwrap/panic/unsafe/todo hits in static scan\",\n    \"G4\": \"own_tests=127, attributed_external_tests=0; no file-bound mutation campaign receipt (capped at D)\",\n    \"G5\": \"SCORING.md \u00a73.5 ceilings on file_max_ccn=17, cognitive_upper_bound=136, max_nesting=5\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/checks/checks_g03/tests/test_e2e_wdp_suite.rs\",\n      \"sha256\": \"9d924906eb13cc798a1c9d1e7fe064a8d816c7627cb8168978ae9a42ba253557\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 136,\n    \"file_max_ccn\": 17,\n    \"file_nloc\": 1446,\n    \"max_nesting\": 5,\n    \"tests_attributed_external\": 0,\n    \"tests_own\": 127,\n    \"tests_total\": 127\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
       "record": {
         "AuthorityEffect": "None",
         "artifact": {
@@ -459,7 +691,7 @@
           "G2": "declared profile Exact static inspection",
           "G3": "zero production unwrap/panic/unsafe/todo hits in static scan",
           "G4": "own_tests=127, attributed_external_tests=0; no file-bound mutation campaign receipt (capped at D)",
-          "G5": "SCORING.md §3.5 ceilings on file_max_ccn=17, cognitive_upper_bound=136, max_nesting=5"
+          "G5": "SCORING.md \u00a73.5 ceilings on file_max_ccn=17, cognitive_upper_bound=136, max_nesting=5"
         },
         "composite_grade": "E",
         "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
@@ -497,6 +729,63 @@
         "score_token": "L3E"
       },
       "sha256": "52175e6a3252c8dc5d3260734365d1a4647431ac8e9ebb42127f2853cb909c72"
+    },
+    {
+      "bytes": 1474,
+      "original_paths": [
+        "code/rust/src/checks/checks_g03/tests/test_e2e_wdp_suite.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g03/tests/test_e2e_wdp_suite.rs\",\n    \"sha256\": \"1e9c8dffc19f3103fab8d8b86d1e0fa04cabfe232182b9d2b23f6fc2caf1e1c5\"\n  },\n  \"basis\": {\n    \"G1\": \"module_doc present and symbols mapped\",\n    \"G2\": \"declared profile Exact static inspection\",\n    \"G3\": \"zero production unwrap/panic/unsafe/todo hits in static scan\",\n    \"G4\": \"own_tests=127, attributed_external_tests=0; no file-bound mutation campaign receipt (capped at D)\",\n    \"G5\": \"SCORING.md \\u00a73.5 ceilings on file_max_ccn=17, cognitive_upper_bound=136, max_nesting=5\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-25T07:29:11Z\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/checks/checks_g03/tests/test_e2e_wdp_suite.rs\",\n      \"sha256\": \"1e9c8dffc19f3103fab8d8b86d1e0fa04cabfe232182b9d2b23f6fc2caf1e1c5\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 136,\n    \"file_max_ccn\": 17,\n    \"file_nloc\": 1446,\n    \"max_nesting\": 5,\n    \"tests_attributed_external\": 0,\n    \"tests_own\": 127,\n    \"tests_total\": 127\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g03/tests/test_e2e_wdp_suite.rs",
+          "sha256": "1e9c8dffc19f3103fab8d8b86d1e0fa04cabfe232182b9d2b23f6fc2caf1e1c5"
+        },
+        "basis": {
+          "G1": "module_doc present and symbols mapped",
+          "G2": "declared profile Exact static inspection",
+          "G3": "zero production unwrap/panic/unsafe/todo hits in static scan",
+          "G4": "own_tests=127, attributed_external_tests=0; no file-bound mutation campaign receipt (capped at D)",
+          "G5": "SCORING.md \u00a73.5 ceilings on file_max_ccn=17, cognitive_upper_bound=136, max_nesting=5"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-25T07:29:11Z",
+        "evidence": [
+          {
+            "path": "code/rust/src/checks/checks_g03/tests/test_e2e_wdp_suite.rs",
+            "sha256": "1e9c8dffc19f3103fab8d8b86d1e0fa04cabfe232182b9d2b23f6fc2caf1e1c5"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "cognitive_upper_bound": 136,
+          "file_max_ccn": 17,
+          "file_nloc": 1446,
+          "max_nesting": 5,
+          "tests_attributed_external": 0,
+          "tests_own": 127,
+          "tests_total": 127
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "58c28a3185834a01cf6699b1089ee925a57d0198fa74fffea888c08a5604df4f"
     }
   ]
 }

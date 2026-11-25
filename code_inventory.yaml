@@ -1,7 +1,7 @@
 schema_version: omega.code_inventory.v1
-generated_at_utc: '2026-11-25T02:06:01Z'
+generated_at_utc: '2026-11-25T07:44:33Z'
 root: code
-total_non_build_files: 5714
+total_non_build_files: 5720
 total_directories: 517
 extension_counts:
   .atp: 1
@@ -17,7 +17,7 @@ extension_counts:
   .parked: 1
   .pcf: 1
   .py: 8
-  .rs: 4688
+  .rs: 4694
   .sh: 1
   .template: 2
   .tfqm: 1
@@ -50,13 +50,13 @@ complexity_tools_used:
 test_counting_methodology:
   description: 'Two-pass deterministic CST/AST extraction: Pass 1 counts inline tests defined inside each file (Rust tree-sitter CST #[test]/#[kani::proof]/proptest! excluding comments, string literals, and macro_rules! templates; Python AST def test_* functions). Pass 2 attributes external test files (under rust/tests/, */tests/*, test_*.py, and HDL mutants.sh sed targets) to their tested targets via Cargo/use/include/path/import resolution without double-counting helper support modules.'
   own_test_counts:
-    unit: 11461
-    integration: 6831
+    unit: 11476
+    integration: 6845
     e2e: 228
-    mutation: 1116
-    rust_python_total: 19636
+    mutation: 1122
+    rust_python_total: 19671
     hdl_mutants_from_mutants_sh: 13
-    distinct_tests_total: 19649
+    distinct_tests_total: 19684
   attributed_external_test_totals:
     unit: 64
     integration: 6818
@@ -64,11 +64,11 @@ test_counting_methodology:
     mutation: 979
     total: 8089
   per_file_test_counts_sum:
-    unit: 11326
-    integration: 13220
+    unit: 11334
+    integration: 13227
     e2e: 456
-    mutation: 2051
-    total: 27053
+    mutation: 2054
+    total: 27071
     note: Equals own_test_counts.rust_python_total (19636) + attributed_external_test_totals.total (8089) because Option-1 per-file entries show both own tests on test files and attributed coverage on targets.
   m1_caveat_1_is_test_file_targets:
     total_tests_on_targets: 112
@@ -93,13 +93,13 @@ test_counting_methodology:
   - rust/tests/tfqm_l1_emergence/windows.rs
 dag_master_summary_ref: dag_master_extract.yaml
 dag_useful_data:
-  dag_master_extract_sha256: 2b9ee9e30b70bc8ab91b310127c05f5805b0126299a540fd075cb9e5653dde7e
+  dag_master_extract_sha256: d345c09a4eaa45645b0548d0ef2661bf38dd072a400fda2298bd552e6c3631ae
   dag_audit_manifest_ref: dag_audit_manifest.yaml
-  dag_audit_manifest_sha256: 349006e7413910f2034c0a180214df03b82efe1662307540e016704081137a7a
-  generated_at_utc: '2026-11-25T02:06:01Z'
+  dag_audit_manifest_sha256: 4ed26161d7f72dfadfbc21b877e54edf9184d04e32820b18efae916fb6ca5719
+  generated_at_utc: '2026-11-25T07:44:33Z'
   sources:
   - path: dag/derivation_dag.json
-    sha256: b16cc879eee5e9495fc7b0fb19ff0dfb88fc7d12e0ccb997ab5a517de207d3f1
+    sha256: 30a9157dbf30105146cbeda8294a6908206e2ba2194159ef8980bcd52dafae28
   - path: dag/codex_spine.json
     sha256: f412e0415c8de13246664fec9006a1df03a0d2ea921918abe6dfc14ded450a09
   - path: dag/derivation_layout.tsv
@@ -107,9 +107,9 @@ dag_useful_data:
   - path: dag/wdp_adversarial_critiques.json
     sha256: 789f803fb897a3dc300c6b6a23ed5d15087056a5ac3d3ff7a193a221764c2a15
   - path: dag/tripartite_correspondence_audit.json
-    sha256: 5a10ebcca0c69129347e017d07ef085de9284f38493a2b80b6226293213184c4
+    sha256: cc7a6013c1734e2010c9c1ebb290a1d333ae54e6e88ce51096957336207f26d7
   - path: dag/test_gap_catalog.json
-    sha256: 1e723f0cb3795a04f630e938a34b72de42ff6d8d70dcfa357c19a9dfb00b9dd1
+    sha256: acd901c9bd7179486dd0bc93bbf65981f9260a77daa205e22c36b6cd789340a8
   dag_audit_manifest_summary:
     dag_outside_derivations_total: 40
     classification_counts:
@@ -120,22 +120,22 @@ dag_useful_data:
     lean4_doc_yaml_total: 123
     lean4_doc_yaml_orphans: 7
   derivation_dag_summary:
-    total_nodes: 4790
-    total_edges: 11185
+    total_nodes: 4796
+    total_edges: 11216
     buckets:
-      DERIVED: 2089
+      DERIVED: 2095
       IMAGINED: 10
       OWED: 2691
     id_prefixes:
-      DER: 1916
+      DER: 1922
       IMG: 10
       OWE: 2691
       TFQ: 173
     status_detail_counts:
       ARCHIVED_UNREPLAYED_PAPER: 19
-      DERIVED_CONDITIONALLY: 23
+      DERIVED_CONDITIONALLY: 24
       DISCHARGED_PROOF_OBLIGATION: 1279
-      LEAN4_AND_RUST_VERIFIED: 957
+      LEAN4_AND_RUST_VERIFIED: 962
       LEAN4_VERIFIED: 987
       LEAN4_VERIFIED_WITH_RUST_ARTIFACT_CHECKS: 4
       OPEN_PROOF_OBLIGATION: 1348
@@ -146,14 +146,14 @@ dag_useful_data:
       UNFREEZING_CHOICE: 1
       UNRECONSTRUCTED_EMPIRICAL_WORKFLOW: 7
     edge_kind_counts:
-      derives: 1422
-      extends_to: 1969
+      derives: 1444
+      extends_to: 1971
       motivates_bridge: 2829
-      supplies_terms: 4965
+      supplies_terms: 4972
     claim_hygiene_scope:
-      supports: A machine-readable, acyclicity-checked dependency graph separating 2089 derived results (checked by 23391 constructive Lean 4.33.0 theorems across 961 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.
+      supports: A machine-readable, acyclicity-checked dependency graph separating 2095 derived results (checked by 23520 constructive Lean 4.33.0 theorems across 967 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.
       does_not_support: Any claim that the 1348 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.
-      narrowest_defensible_claim: Every node in the 4790-node derivation DAG is explicitly typed as DERIVED (2089), OWED (2691), or IMAGINED (10), all 23391 theorems across 961 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.
+      narrowest_defensible_claim: Every node in the 4796-node derivation DAG is explicitly typed as DERIVED (2095), OWED (2691), or IMAGINED (10), all 23520 theorems across 967 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.
       next_test_needed: Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source.
     review_checkpoints:
     - id: ARCH-REVIEW-2026-11-13
@@ -537,8 +537,8 @@ dag_useful_data:
     unsorted_nodes_count: 1386
   terms_catalog_count: 116
   lean_inventory_summary:
-    module_count: 961
-    theorems_checked: 23391
+    module_count: 967
+    theorems_checked: 23520
   derivation_layout_summary:
     total_rows: 2045
     source_tsv: dag/derivation_layout.tsv
@@ -576,36 +576,35 @@ dag_useful_data:
   tripartite_audit_and_test_gap_summary:
     tripartite_audit:
       schema_version: 1.0.0
-      staleness_note: 4769 nodes (4768 classified; DER-36410 omitted from classification lists); 18 DAG nodes missing
       summary:
-        total_nodes: 4768
-        perfected_count: 908
-        conditionally_perfected_count: 19
-        non_perfected_count: 3841
+        total_nodes: 4796
+        perfected_count: 942
+        conditionally_perfected_count: 20
+        non_perfected_count: 3834
         bucket_counts:
-          DERIVED: 2067
+          DERIVED: 2095
           OWED: 2691
           IMAGINED: 10
         facet_counts:
-          lean_verified: 1949
+          lean_verified: 1977
           lean_partial: 7
           lean_missing: 2812
-          checks_present: 1133
-          checks_missing: 3635
-          gated_nodes: 331
-          gated_execution_verified: 228
+          checks_present: 1176
+          checks_missing: 3620
+          gated_nodes: 335
+          gated_execution_verified: 223
           gated_recorded_under_python: 103
-          rust_mechanized: 461
-          prose_documented: 4768
+          rust_mechanized: 501
+          prose_documented: 4796
           prose_missing: 0
-          nodes_with_ungated_checks: 1118
-        lean_formalized_total_theorems: 22296
-        lean_formalized_total_modules: 939
-        unique_rust_checks: 677
-        nodes_with_rust_checks_count: 1133
+          nodes_with_ungated_checks: 1161
+        lean_formalized_total_theorems: 23520
+        lean_formalized_total_modules: 967
+        unique_rust_checks: 687
+        nodes_with_rust_checks_count: 1176
         rust_verified: true
-        rust_files_present: 4403
-        rust_mechanized_nodes_count: 461
+        rust_files_present: 4762
+        rust_mechanized_nodes_count: 501
       perfected_scope:
         certifies:
         - a Lean receipt for the node's module that matches the current source, its direct imports and its transitive import closure, with zero sorry and no Classical.choice
@@ -618,17 +617,15 @@ dag_useful_data:
         - 'an independent replay of a gated suite: a receipt is self-reported (attestation SELF_REPORTED_RECEIPT); gated_execution replay (crate checks_g07) re-runs one'
     test_gap_catalog:
       schema_version: 1.0.0
-      generated_at: '2026-11-22T08:59:06.880086+00:00'
-      staleness_note: 4768 nodes; 19 DAG nodes missing
+      generated_at: '2026-11-25T05:54:45.192274+00:00'
       adversarial_review_counts:
-        PENDING: 4173
-        REVIEWED: 595
+        PENDING: 4796
       wdp_critiques_linked: 517
       census_summary:
-        total_nodes_audited: 4768
-        perfected_nodes: 908
-        conditionally_perfected_nodes: 19
-        non_perfected_nodes: 3841
+        total_nodes_audited: 4796
+        perfected_nodes: 942
+        conditionally_perfected_nodes: 20
+        non_perfected_nodes: 3834
         nodes_missing_standalone_rust_mechanization: 29
         zero_assertion_check_scripts_count: 3
         total_missing_unit_tests: 2410
@@ -636,12 +633,9 @@ dag_useful_data:
         total_missing_end_to_end_tests: 1955
         total_missing_mutation_tests: 2018
         total_missing_test_items: 8366
-        existing_tests_with_sufficient_execution_evidence: 332
-        existing_tests_with_insufficient_execution_evidence: 113
-      execution_evidence_status_counts:
-        GATED_RECEIPT_RECORDED_UNDER_PYTHON: 103
-        MUTATION_EXECUTION_VERIFIED: 332
-        UNGATED_NOT_EXECUTED_BY_AUDIT: 10
+        existing_tests_with_sufficient_execution_evidence: 327
+        existing_tests_with_insufficient_execution_evidence: 122
+      execution_evidence_status_counts: {}
       systemic_vulnerabilities:
       - id: VULN-01
         title: Zero-Assertion and Superficial Check Scripts in Audit Suite
@@ -729,10 +723,10 @@ dag_useful_data:
         epistemic_impact: Creates semantic inflation where readers may confuse toy combinatorial models with continuous physical theories.
         remediation: Align mathematical prose strictly with finite discrete structures and explicitly label all continuum descriptions as non-formalized conjectures.
   code_rust_dag_bindings_summary:
-    total_distinct_code_paths: 1222
     missing_on_disk: []
-    unstructured_prose_paths_excluded_count: 40
     scope_note: by_rust_path binds structured fields (rust_module, artifacts.rust_checks/rust_modules/rust_adapters/rust_diagnostics/receipt_checker_after_registration/doc_refs, and tgc.systemic_vulnerabilities.affected_files). 40 additional existing code/rust/ paths (4 Cargo.toml in artifacts.rust_correspondence and 36 .rs in statement prose) remain excluded to preserve structured-binding purity.
+    total_distinct_code_paths: 1224
+    unstructured_prose_paths_excluded_count: 40
 files:
 - folder: rust
   filename: ARCHITECTURE.md
@@ -81491,6 +81485,12 @@ files:
     - DER-162
     - DER-163
     - DER-164
+    - DER-16573
+    - DER-16574
+    - DER-16575
+    - DER-16576
+    - DER-16577
+    - DER-16578
     - DER-17
     - DER-173
     - DER-174
@@ -81998,9 +81998,11 @@ files:
     - WitnessedDifference.CarJordanWigner
     - WitnessedDifference.CarryingMapObstruction
     - WitnessedDifference.CausalOrder
+    - WitnessedDifference.CechToHolonomyBridge
     - WitnessedDifference.CertifiedPreservers
     - WitnessedDifference.CertifiedProgress
     - WitnessedDifference.CfNegativeMassFixtures
+    - WitnessedDifference.ChalmersCoreBridge
     - WitnessedDifference.ChordSquareRepairPrice
     - WitnessedDifference.ChshRepairFloor
     - WitnessedDifference.ClassicalCorner
@@ -82038,6 +82040,7 @@ files:
     - WitnessedDifference.DistinctImageCompletion
     - WitnessedDifference.DropOneImports
     - WitnessedDifference.DyadicCompactOpen
+    - WitnessedDifference.DyadicEncounterHandover
     - WitnessedDifference.DyadicPresentation
     - WitnessedDifference.EffectAckCrash
     - WitnessedDifference.EmpiricalModel
@@ -82133,6 +82136,7 @@ files:
     - WitnessedDifference.MarkedGaugeTransport
     - WitnessedDifference.Measurement
     - WitnessedDifference.MeronThermoLimitConstants
+    - WitnessedDifference.MetricInducedReggeHolonomy
     - WitnessedDifference.MinkowskiRepair
     - WitnessedDifference.MorphismClasses
     - WitnessedDifference.MyrheimMeyer
@@ -82191,6 +82195,7 @@ files:
     - WitnessedDifference.ReconstructionClassification
     - WitnessedDifference.RecordDetermination
     - WitnessedDifference.RefinementFactorization
+    - WitnessedDifference.ReggeRenormalizationGate
     - WitnessedDifference.Regime4Uncollapse
     - WitnessedDifference.RejectionReuse
     - WitnessedDifference.RelabelNoether
@@ -82244,6 +82249,7 @@ files:
     - WitnessedDifference.TwonessSupply
     - WitnessedDifference.UniversalImageDescent
     - WitnessedDifference.UnorderedPointing
+    - WitnessedDifference.ValidTimelikeJunction
     - WitnessedDifference.WalkTransportCovariance
     - WitnessedDifference.WdpBatch10
     - WitnessedDifference.WdpBatch11
@@ -157561,6 +157567,403 @@ files:
       e2e: 0
       mutation: 0
     vuln_ids: []
+- rel_path: rust/src/checks/checks_g07/tests/test_chalmers_path1_path2_mainline.rs
+  folder: rust/src/checks/checks_g07/tests
+  filename: test_chalmers_path1_path2_mainline.rs
+  extension: .rs
+  role_summary: Mainline Rust integration checks for Paths 1 and 2 (ValidTimelikeJunction and MetricInducedReggeHolonomy).
+  tests:
+    unit: 0
+    integration: 3
+    e2e: 0
+    mutation: 0
+  complexity:
+    tool: lizard+tree_sitter_rust
+    file_nloc: 587
+    total_ccn: 93
+    avg_ccn: 4.65
+    max_ccn: 17
+    prod_total_ccn: 81
+    prod_avg_ccn: 4.764706
+    prod_max_ccn: 17
+    max_nesting: 0
+    cognitive_upper_bound: 73
+    test_method_count: 3
+    all_methods_total_ccn: 93
+    methods:
+    - ccn: 14
+      cognitive_upper_bound: 13
+      control_nesting: 0
+      end_line: 54
+      is_test: false
+      name: strip_lean_comments
+      nloc: 35
+      opaque_macros: []
+      params: 1
+      start_line: 20
+      tokens: 232
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 167
+      is_test: true
+      name: lean_mainline_modules_present_core_only_and_axiom_clean
+      nloc: 44
+      opaque_macros: []
+      params: 0
+      start_line: 124
+      tokens: 90
+    - ccn: 17
+      cognitive_upper_bound: 16
+      control_nesting: 0
+      end_line: 201
+      is_test: false
+      name: eval_s3
+      nloc: 21
+      opaque_macros: []
+      params: 2
+      start_line: 181
+      tokens: 187
+    - ccn: 7
+      cognitive_upper_bound: 6
+      control_nesting: 0
+      end_line: 217
+      is_test: false
+      name: mul_s3
+      nloc: 15
+      opaque_macros: []
+      params: 2
+      start_line: 203
+      tokens: 134
+    - ccn: 3
+      cognitive_upper_bound: 2
+      control_nesting: 0
+      end_line: 225
+      is_test: false
+      name: inv_s3
+      nloc: 7
+      opaque_macros: []
+      params: 1
+      start_line: 219
+      tokens: 35
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 229
+      is_test: false
+      name: sign_s3
+      nloc: 3
+      opaque_macros: []
+      params: 1
+      start_line: 227
+      tokens: 28
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 233
+      is_test: false
+      name: fixed_points_s3
+      nloc: 3
+      opaque_macros: []
+      params: 1
+      start_line: 231
+      tokens: 37
+    - ccn: 2
+      cognitive_upper_bound: 1
+      control_nesting: 0
+      end_line: 241
+      is_test: false
+      name: e0_overlap_s3
+      nloc: 7
+      opaque_macros: []
+      params: 1
+      start_line: 235
+      tokens: 27
+    - ccn: 2
+      cognitive_upper_bound: 1
+      control_nesting: 0
+      end_line: 255
+      is_test: false
+      name: closes
+      nloc: 4
+      opaque_macros: []
+      params: 1
+      start_line: 252
+      tokens: 80
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 259
+      is_test: false
+      name: proper_time_diff
+      nloc: 3
+      opaque_macros: []
+      params: 1
+      start_line: 257
+      tokens: 48
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 267
+      is_test: false
+      name: arm_junction_uv
+      nloc: 7
+      opaque_macros: []
+      params: 1
+      start_line: 261
+      tokens: 206
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 275
+      is_test: false
+      name: q_bag_bare
+      nloc: 7
+      opaque_macros: []
+      params: 1
+      start_line: 269
+      tokens: 72
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 282
+      is_test: false
+      name: holonomy
+      nloc: 6
+      opaque_macros: []
+      params: 1
+      start_line: 277
+      tokens: 46
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 294
+      is_test: false
+      name: regauge
+      nloc: 11
+      opaque_macros: []
+      params: 2
+      start_line: 284
+      tokens: 132
+    - ccn: 4
+      cognitive_upper_bound: 3
+      control_nesting: 0
+      end_line: 309
+      is_test: false
+      name: p_plus_num4
+      nloc: 14
+      opaque_macros: []
+      params: 2
+      start_line: 296
+      tokens: 82
+    - ccn: 4
+      cognitive_upper_bound: 3
+      control_nesting: 0
+      end_line: 319
+      is_test: false
+      name: shadow_z2_p_plus_num4
+      nloc: 9
+      opaque_macros: []
+      params: 1
+      start_line: 311
+      tokens: 70
+    - ccn: 5
+      cognitive_upper_bound: 4
+      control_nesting: 0
+      end_line: 419
+      is_test: true
+      name: path2_valid_timelike_junction_and_1296_regauging_replay
+      nloc: 86
+      opaque_macros: []
+      params: 0
+      start_line: 323
+      tokens: 1044
+    - ccn: 6
+      cognitive_upper_bound: 5
+      control_nesting: 0
+      end_line: 440
+      is_test: false
+      name: build_uniform_four_star
+      nloc: 20
+      opaque_macros: []
+      params: 1
+      start_line: 421
+      tokens: 221
+    - ccn: 15
+      cognitive_upper_bound: 14
+      control_nesting: 0
+      end_line: 469
+      is_test: false
+      name: build_curved_345_asymmetric_star
+      nloc: 28
+      opaque_macros: []
+      params: 0
+      start_line: 442
+      tokens: 373
+    - ccn: 6
+      cognitive_upper_bound: 5
+      control_nesting: 0
+      end_line: 647
+      is_test: true
+      name: path1_metric_induced_regge_holonomy_and_hostile_mimics
+      nloc: 160
+      opaque_macros: []
+      params: 0
+      start_line: 472
+      tokens: 1476
+  dag_bindings:
+    binding_roles:
+    - rust_check
+    dag_node_ids:
+    - DER-16573
+    - DER-16574
+    buckets:
+    - DERIVED
+    status_details:
+    - LEAN4_AND_RUST_VERIFIED
+    lean_modules:
+    - WitnessedDifference.MetricInducedReggeHolonomy
+    - WitnessedDifference.ValidTimelikeJunction
+    spine_places: []
+    tca_classifications:
+    - PERFECTED
+    tgc_execution_statuses: []
+    tgc_missing_test_counts:
+      unit: 0
+      integration: 0
+      e2e: 0
+      mutation: 0
+    vuln_ids: []
+- rel_path: rust/src/checks/checks_g07/tests/test_chalmers_paths3_to_5_mainline.rs
+  folder: rust/src/checks/checks_g07/tests
+  filename: test_chalmers_paths3_to_5_mainline.rs
+  extension: .rs
+  role_summary: Mainline Rust integration checks for Paths 3 to 5 (CechToHolonomyBridge, DyadicEncounterHandover, ReggeRenormalizationGate).
+  tests:
+    unit: 0
+    integration: 4
+    e2e: 0
+    mutation: 0
+  complexity:
+    tool: lizard+tree_sitter_rust
+    file_nloc: 375
+    total_ccn: 33
+    avg_ccn: 4.714286
+    max_ccn: 14
+    prod_total_ccn: 22
+    prod_avg_ccn: 7.333333
+    prod_max_ccn: 14
+    max_nesting: 0
+    cognitive_upper_bound: 26
+    test_method_count: 4
+    all_methods_total_ccn: 33
+    methods:
+    - ccn: 14
+      cognitive_upper_bound: 13
+      control_nesting: 0
+      end_line: 69
+      is_test: false
+      name: strip_lean_comments
+      nloc: 35
+      opaque_macros: []
+      params: 1
+      start_line: 35
+      tokens: 232
+    - ccn: 5
+      cognitive_upper_bound: 4
+      control_nesting: 0
+      end_line: 155
+      is_test: false
+      name: det4_exact
+      nloc: 30
+      opaque_macros: []
+      params: 1
+      start_line: 126
+      tokens: 330
+    - ccn: 3
+      cognitive_upper_bound: 2
+      control_nesting: 0
+      end_line: 165
+      is_test: false
+      name: signed_volume_4_exact
+      nloc: 9
+      opaque_macros: []
+      params: 1
+      start_line: 157
+      tokens: 113
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 217
+      is_test: true
+      name: path3_to_5_lean_hygiene_and_declarations_hold
+      nloc: 50
+      opaque_macros: []
+      params: 0
+      start_line: 168
+      tokens: 102
+    - ccn: 2
+      cognitive_upper_bound: 1
+      control_nesting: 0
+      end_line: 299
+      is_test: true
+      name: path3_cech_to_holonomy_replay_and_refusals
+      nloc: 77
+      opaque_macros: []
+      params: 0
+      start_line: 220
+      tokens: 623
+    - ccn: 4
+      cognitive_upper_bound: 3
+      control_nesting: 0
+      end_line: 333
+      is_test: true
+      name: path4_dyadic_handover_replay_and_refusals
+      nloc: 31
+      opaque_macros: []
+      params: 0
+      start_line: 302
+      tokens: 366
+    - ccn: 4
+      cognitive_upper_bound: 3
+      control_nesting: 0
+      end_line: 404
+      is_test: true
+      name: path5_regge_renorm_and_freudenthal_16_replay
+      nloc: 64
+      opaque_macros: []
+      params: 0
+      start_line: 336
+      tokens: 741
+  dag_bindings:
+    binding_roles:
+    - rust_check
+    dag_node_ids:
+    - DER-16575
+    - DER-16576
+    - DER-16577
+    - DER-16578
+    buckets:
+    - DERIVED
+    status_details:
+    - DERIVED_CONDITIONALLY
+    - LEAN4_AND_RUST_VERIFIED
+    lean_modules:
+    - WitnessedDifference.CechToHolonomyBridge
+    - WitnessedDifference.ChalmersCoreBridge
+    - WitnessedDifference.DyadicEncounterHandover
+    - WitnessedDifference.ReggeRenormalizationGate
+    spine_places: []
+    tca_classifications:
+    - CONDITIONALLY_PERFECTED
+    - PERFECTED
+    tgc_execution_statuses: []
+    tgc_missing_test_counts:
+      unit: 0
+      integration: 0
+      e2e: 0
+      mutation: 0
+    vuln_ids: []
 - folder: rust/src/checks/checks_g07/tests
   filename: test_cheap_phases.rs
   extension: .rs
@@ -189310,6 +189713,74 @@ files:
       e2e: 4
       mutation: 4
     vuln_ids: []
+- rel_path: rust/src/checks/checks_g09/tests/test_chalmers_mainline_mutations.rs
+  folder: rust/src/checks/checks_g09/tests
+  filename: test_chalmers_mainline_mutations.rs
+  extension: .rs
+  role_summary: Environment-gated Lean mutation suite rejecting 13 adversarial mutations across WitnessedDifference Path 1-5 modules.
+  tests:
+    unit: 0
+    integration: 0
+    e2e: 0
+    mutation: 3
+  complexity:
+    tool: lizard+tree_sitter_rust
+    file_nloc: 151
+    total_ccn: 7
+    avg_ccn: 1.75
+    max_ccn: 2
+    prod_total_ccn: 1
+    prod_avg_ccn: 1.0
+    prod_max_ccn: 1
+    max_nesting: 0
+    cognitive_upper_bound: 3
+    test_method_count: 3
+    all_methods_total_ccn: 7
+    methods:
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 151
+      is_test: false
+      name: harness_tables
+      nloc: 10
+      opaque_macros: []
+      params: 0
+      start_line: 142
+      tokens: 66
+    - ccn: 2
+      cognitive_upper_bound: 1
+      control_nesting: 0
+      end_line: 161
+      is_test: true
+      name: mutation_anchors_occur_exactly_once
+      nloc: 8
+      opaque_macros: []
+      params: 0
+      start_line: 154
+      tokens: 69
+    - ccn: 2
+      cognitive_upper_bound: 1
+      control_nesting: 0
+      end_line: 168
+      is_test: true
+      name: original_compiles
+      nloc: 5
+      opaque_macros: []
+      params: 0
+      start_line: 164
+      tokens: 24
+    - ccn: 2
+      cognitive_upper_bound: 1
+      control_nesting: 0
+      end_line: 175
+      is_test: true
+      name: mutations_fail_to_compile
+      nloc: 5
+      opaque_macros: []
+      params: 0
+      start_line: 171
+      tokens: 25
 - folder: rust/src/checks/checks_g09/tests
   filename: test_cheap_phases_mutations.rs
   extension: .rs
@@ -209800,16 +210271,16 @@ files:
     e2e: 0
     mutation: 0
   complexity:
-    tool: tfqm_rust_metrics+lizard+tree_sitter
-    file_nloc: 1294
+    tool: lizard+tree_sitter_rust
+    file_nloc: 1286
     total_ccn: 13
     avg_ccn: 1.444444
     max_ccn: 3
     prod_total_ccn: 2
     prod_avg_ccn: 1.0
     prod_max_ccn: 1
-    max_nesting: 1
-    cognitive_upper_bound: 0
+    max_nesting: 0
+    cognitive_upper_bound: 4
     test_method_count: 7
     all_methods_total_ccn: 13
     methods:
@@ -209820,15 +210291,13 @@ files:
       is_test: false
       name: audit
       nloc: 5
-      opaque_macros:
-      - assert:40
-      - assert:41
+      opaque_macros: []
       params: 0
       start_line: 39
       tokens: 46
     - ccn: 1
       cognitive_upper_bound: 0
-      control_nesting: 1
+      control_nesting: 0
       end_line: 47
       is_test: false
       name: id_set
@@ -209869,50 +210338,50 @@ files:
       opaque_macros: []
       params: 0
       start_line: 95
-      tokens: 91
+      tokens: 93
     - ccn: 2
       cognitive_upper_bound: 1
-      control_nesting: 1
-      end_line: 1294
+      control_nesting: 0
+      end_line: 1286
       is_test: true
       name: non_perfected_derived_baseline
-      nloc: 1156
+      nloc: 1148
       opaque_macros: []
       params: 0
       start_line: 102
-      tokens: 2372
+      tokens: 2356
     - ccn: 3
-      cognitive_upper_bound: 3
-      control_nesting: 2
-      end_line: 1334
+      cognitive_upper_bound: 2
+      control_nesting: 0
+      end_line: 1326
       is_test: true
       name: perfected_nodes_have_all_facets_and_zero_bridge_dependencies
       nloc: 33
       opaque_macros: []
       params: 0
-      start_line: 1297
+      start_line: 1289
       tokens: 409
     - ccn: 1
       cognitive_upper_bound: 0
       control_nesting: 0
-      end_line: 1347
+      end_line: 1339
       is_test: true
       name: checked_prices_still_supply_conditional_results
       nloc: 11
       opaque_macros: []
       params: 0
-      start_line: 1337
+      start_line: 1329
       tokens: 133
     - ccn: 2
       cognitive_upper_bound: 1
-      control_nesting: 1
-      end_line: 1356
+      control_nesting: 0
+      end_line: 1348
       is_test: true
       name: claim_hygiene_zero_forbidden_words
       nloc: 7
       opaque_macros: []
       params: 0
-      start_line: 1350
+      start_line: 1342
       tokens: 57
 - folder: rust/src/checks/checks_g09/tests
   filename: test_tseitin_parity_mutations.rs
@@ -594167,145 +594636,497 @@ files:
   rel_path: rust/src/omega_general_relativity/src/metric_hinge_transport.rs
   role_summary: Metric-derived transport in oriented orthonormal hinge-adapted frames. The exact class has rational normal-plane cosines and sines;
   tests:
-    unit: 1
+    unit: 2
     integration: 0
     e2e: 0
     mutation: 0
   complexity:
-    tool: tfqm_rust_metrics+lizard+tree_sitter
-    file_nloc: 136
-    total_ccn: 35
-    avg_ccn: 3.181818
-    max_ccn: 9
-    prod_total_ccn: 34
-    prod_avg_ccn: 3.4
-    prod_max_ccn: 9
-    max_nesting: 3
-    cognitive_upper_bound: 19
-    test_method_count: 1
-    all_methods_total_ccn: 35
+    tool: lizard+tree_sitter_rust
+    file_nloc: 667
+    total_ccn: 154
+    avg_ccn: 3.581395
+    max_ccn: 12
+    prod_total_ccn: 135
+    prod_avg_ccn: 3.552632
+    prod_max_ccn: 12
+    max_nesting: 0
+    cognitive_upper_bound: 111
+    test_method_count: 5
+    all_methods_total_ccn: 154
     methods:
     - ccn: 3
-      cognitive_upper_bound: 1
-      control_nesting: 2
-      end_line: 45
+      cognitive_upper_bound: 2
+      control_nesting: 0
+      end_line: 51
       is_test: false
       name: checked_frame
       nloc: 6
       opaque_macros: []
       params: 1
-      start_line: 40
+      start_line: 46
       tokens: 71
     - ccn: 3
       cognitive_upper_bound: 2
-      control_nesting: 1
-      end_line: 56
+      control_nesting: 0
+      end_line: 62
       is_test: false
       name: loop_product
       nloc: 10
       opaque_macros: []
       params: 2
-      start_line: 47
+      start_line: 53
       tokens: 91
     - ccn: 9
-      cognitive_upper_bound: 9
-      control_nesting: 2
-      end_line: 94
+      cognitive_upper_bound: 8
+      control_nesting: 0
+      end_line: 100
       is_test: false
       name: new
       nloc: 33
       opaque_macros: []
       params: 2
-      start_line: 59
+      start_line: 65
       tokens: 306
-    - ccn: 1
-      cognitive_upper_bound: 0
-      control_nesting: 0
-      end_line: 97
-      is_test: false
-      name: deficit
-      nloc: 3
-      opaque_macros: []
-      params: 1
-      start_line: 95
-      tokens: 15
-    - ccn: 1
-      cognitive_upper_bound: 0
-      control_nesting: 0
-      end_line: 100
-      is_test: false
-      name: normal_rotations
-      nloc: 3
-      opaque_macros: []
-      params: 1
-      start_line: 98
-      tokens: 21
     - ccn: 1
       cognitive_upper_bound: 0
       control_nesting: 0
       end_line: 103
       is_test: false
-      name: links
+      name: deficit
       nloc: 3
       opaque_macros: []
       params: 1
       start_line: 101
+      tokens: 15
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 106
+      is_test: false
+      name: normal_rotations
+      nloc: 3
+      opaque_macros: []
+      params: 1
+      start_line: 104
+      tokens: 21
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 109
+      is_test: false
+      name: links
+      nloc: 3
+      opaque_macros: []
+      params: 1
+      start_line: 107
       tokens: 17
-    - ccn: 4
-      cognitive_upper_bound: 1
-      control_nesting: 1
-      end_line: 111
+    - ccn: 3
+      cognitive_upper_bound: 2
+      control_nesting: 0
+      end_line: 117
       is_test: false
       name: holonomy
       nloc: 7
       opaque_macros: []
       params: 3
-      start_line: 104
+      start_line: 110
       tokens: 60
     - ccn: 3
-      cognitive_upper_bound: 1
-      control_nesting: 1
-      end_line: 124
+      cognitive_upper_bound: 2
+      control_nesting: 0
+      end_line: 130
       is_test: false
       name: gauged_links
       nloc: 13
       opaque_macros: []
       params: 2
-      start_line: 112
+      start_line: 118
       tokens: 148
     - ccn: 6
-      cognitive_upper_bound: 1
-      control_nesting: 1
-      end_line: 136
+      cognitive_upper_bound: 5
+      control_nesting: 0
+      end_line: 142
       is_test: false
       name: gauged_holonomy
       nloc: 12
       opaque_macros: []
       params: 3
-      start_line: 125
+      start_line: 131
       tokens: 116
     - ccn: 3
-      cognitive_upper_bound: 4
-      control_nesting: 3
-      end_line: 144
+      cognitive_upper_bound: 2
+      control_nesting: 0
+      end_line: 150
       is_test: false
       name: observed_defect
       nloc: 6
       opaque_macros: []
       params: 2
-      start_line: 139
+      start_line: 145
       tokens: 97
+    - ccn: 6
+      cognitive_upper_bound: 5
+      control_nesting: 0
+      end_line: 175
+      is_test: false
+      name: axes
+      nloc: 10
+      opaque_macros: []
+      params: 1
+      start_line: 166
+      tokens: 77
+    - ccn: 5
+      cognitive_upper_bound: 4
+      control_nesting: 0
+      end_line: 197
+      is_test: false
+      name: plane_rotation_so4
+      nloc: 18
+      opaque_macros: []
+      params: 3
+      start_line: 180
+      tokens: 186
+    - ccn: 2
+      cognitive_upper_bound: 1
+      control_nesting: 0
+      end_line: 206
+      is_test: false
+      name: so4_trace
+      nloc: 7
+      opaque_macros: []
+      params: 1
+      start_line: 200
+      tokens: 45
     - ccn: 1
       cognitive_upper_bound: 0
       control_nesting: 0
-      end_line: 161
+      end_line: 211
+      is_test: false
+      name: so4_commutator
+      nloc: 3
+      opaque_macros: []
+      params: 2
+      start_line: 209
+      tokens: 43
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 233
+      is_test: false
+      name: shared_face_metric
+      nloc: 10
+      opaque_macros: []
+      params: 2
+      start_line: 224
+      tokens: 102
+    - ccn: 9
+      cognitive_upper_bound: 8
+      control_nesting: 0
+      end_line: 269
+      is_test: false
+      name: new
+      nloc: 32
+      opaque_macros: []
+      params: 3
+      start_line: 238
+      tokens: 231
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 273
+      is_test: false
+      name: plane
+      nloc: 3
+      opaque_macros: []
+      params: 1
+      start_line: 271
+      tokens: 13
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 277
+      is_test: false
+      name: deficit
+      nloc: 3
+      opaque_macros: []
+      params: 1
+      start_line: 275
+      tokens: 18
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 281
+      is_test: false
+      name: normal_rotations
+      nloc: 3
+      opaque_macros: []
+      params: 1
+      start_line: 279
+      tokens: 24
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 285
+      is_test: false
+      name: links
+      nloc: 3
+      opaque_macros: []
+      params: 1
+      start_line: 283
+      tokens: 17
+    - ccn: 3
+      cognitive_upper_bound: 2
+      control_nesting: 0
+      end_line: 293
+      is_test: false
+      name: holonomy
+      nloc: 7
+      opaque_macros: []
+      params: 3
+      start_line: 287
+      tokens: 60
+    - ccn: 3
+      cognitive_upper_bound: 2
+      control_nesting: 0
+      end_line: 307
+      is_test: false
+      name: gauged_links
+      nloc: 13
+      opaque_macros: []
+      params: 2
+      start_line: 295
+      tokens: 148
+    - ccn: 6
+      cognitive_upper_bound: 5
+      control_nesting: 0
+      end_line: 320
+      is_test: false
+      name: gauged_holonomy
+      nloc: 12
+      opaque_macros: []
+      params: 3
+      start_line: 309
+      tokens: 116
+    - ccn: 3
+      cognitive_upper_bound: 2
+      control_nesting: 0
+      end_line: 329
+      is_test: false
+      name: sector_cycle_residual
+      nloc: 6
+      opaque_macros: []
+      params: 1
+      start_line: 324
+      tokens: 44
+    - ccn: 2
+      cognitive_upper_bound: 1
+      control_nesting: 0
+      end_line: 348
+      is_test: false
+      name: try_new
+      nloc: 7
+      opaque_macros: []
+      params: 3
+      start_line: 342
+      tokens: 57
+    - ccn: 3
+      cognitive_upper_bound: 2
+      control_nesting: 0
+      end_line: 359
+      is_test: false
+      name: valid_timelike
+      nloc: 9
+      opaque_macros: []
+      params: 1
+      start_line: 351
+      tokens: 73
+    - ccn: 4
+      cognitive_upper_bound: 3
+      control_nesting: 0
+      end_line: 380
+      is_test: false
+      name: from_quarter_turns
+      nloc: 8
+      opaque_macros: []
+      params: 1
+      start_line: 373
+      tokens: 44
+    - ccn: 3
+      cognitive_upper_bound: 2
+      control_nesting: 0
+      end_line: 389
+      is_test: false
+      name: real_cos_q
+      nloc: 7
+      opaque_macros: []
+      params: 1
+      start_line: 383
+      tokens: 60
+    - ccn: 12
+      cognitive_upper_bound: 11
+      control_nesting: 0
+      end_line: 464
+      is_test: false
+      name: try_new
+      nloc: 45
+      opaque_macros: []
+      params: 7
+      start_line: 420
+      tokens: 289
+    - ccn: 3
+      cognitive_upper_bound: 2
+      control_nesting: 0
+      end_line: 480
+      is_test: false
+      name: proper_time_diff
+      nloc: 15
+      opaque_macros: []
+      params: 1
+      start_line: 466
+      tokens: 80
+    - ccn: 3
+      cognitive_upper_bound: 2
+      control_nesting: 0
+      end_line: 488
+      is_test: false
+      name: recomb_phase
+      nloc: 7
+      opaque_macros: []
+      params: 1
+      start_line: 482
+      tokens: 54
+    - ccn: 2
+      cognitive_upper_bound: 1
+      control_nesting: 0
+      end_line: 493
+      is_test: false
+      name: star_holonomy
+      nloc: 4
+      opaque_macros: []
+      params: 2
+      start_line: 490
+      tokens: 55
+    - ccn: 3
+      cognitive_upper_bound: 2
+      control_nesting: 0
+      end_line: 502
+      is_test: false
+      name: induced_holonomy
+      nloc: 8
+      opaque_macros: []
+      params: 1
+      start_line: 495
+      tokens: 69
+    - ccn: 3
+      cognitive_upper_bound: 2
+      control_nesting: 0
+      end_line: 509
+      is_test: false
+      name: gauged_holonomy
+      nloc: 5
+      opaque_macros: []
+      params: 2
+      start_line: 505
+      tokens: 59
+    - ccn: 12
+      cognitive_upper_bound: 11
+      control_nesting: 0
+      end_line: 543
+      is_test: false
+      name: gauged_holonomy_from_star_frames
+      nloc: 31
+      opaque_macros: []
+      params: 2
+      start_line: 513
+      tokens: 256
+    - ccn: 3
+      cognitive_upper_bound: 2
+      control_nesting: 0
+      end_line: 551
+      is_test: false
+      name: induced_p_plus_num4
+      nloc: 6
+      opaque_macros: []
+      params: 1
+      start_line: 546
+      tokens: 74
+    - ccn: 5
+      cognitive_upper_bound: 4
+      control_nesting: 0
+      end_line: 571
+      is_test: false
+      name: bianchi_residual
+      nloc: 18
+      opaque_macros: []
+      params: 1
+      start_line: 554
+      tokens: 156
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 584
+      is_test: false
+      name: erase_metric_hinges
+      nloc: 10
+      opaque_macros: []
+      params: 1
+      start_line: 575
+      tokens: 145
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 601
       is_test: true
       name: rejects_invalid_boundary_mutant
       nloc: 6
       opaque_macros: []
       params: 0
-      start_line: 156
+      start_line: 596
       tokens: 60
+    - ccn: 6
+      cognitive_upper_bound: 5
+      control_nesting: 0
+      end_line: 630
+      is_test: true
+      name: uniform_four_sector_star
+      nloc: 20
+      opaque_macros: []
+      params: 1
+      start_line: 611
+      tokens: 221
+    - ccn: 6
+      cognitive_upper_bound: 5
+      control_nesting: 0
+      end_line: 651
+      is_test: true
+      name: uniform_five_sector_star
+      nloc: 20
+      opaque_macros: []
+      params: 1
+      start_line: 632
+      tokens: 223
+    - ccn: 5
+      cognitive_upper_bound: 4
+      control_nesting: 0
+      end_line: 674
+      is_test: true
+      name: build_loop
+      nloc: 22
+      opaque_macros: []
+      params: 4
+      start_line: 653
+      tokens: 128
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 779
+      is_test: true
+      name: flat_vs_curved_noncommuting_two_plane_loops_and_hostile_refusals
+      nloc: 88
+      opaque_macros: []
+      params: 0
+      start_line: 677
+      tokens: 1030
 - folder: rust/src/omega_general_relativity/src
   filename: quantum_group_symmetry.rs
   extension: .rs
@@ -883770,6 +884591,481 @@ files:
       e2e: 0
       mutation: 0
     vuln_ids: []
+- rel_path: rust/src/spine/information/cech_to_holonomy_bridge.rs
+  folder: rust/src/spine/information
+  filename: cech_to_holonomy_bridge.rs
+  extension: .rs
+  role_summary: Exact Cech-to-holonomy bridge, S3 qutrit transport, and five-qubit C5 reduced density/stabilizer calculations.
+  tests:
+    unit: 3
+    integration: 0
+    e2e: 0
+    mutation: 0
+  complexity:
+    tool: lizard+tree_sitter_rust
+    file_nloc: 694
+    total_ccn: 148
+    avg_ccn: 3.609756
+    max_ccn: 23
+    prod_total_ccn: 137
+    prod_avg_ccn: 3.605263
+    prod_max_ccn: 23
+    max_nesting: 0
+    cognitive_upper_bound: 107
+    test_method_count: 3
+    all_methods_total_ccn: 148
+    methods:
+    - ccn: 2
+      cognitive_upper_bound: 1
+      control_nesting: 0
+      end_line: 46
+      is_test: false
+      name: q
+      nloc: 6
+      opaque_macros: []
+      params: 2
+      start_line: 41
+      tokens: 55
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 61
+      is_test: false
+      name: zero
+      nloc: 6
+      opaque_macros: []
+      params: 0
+      start_line: 56
+      tokens: 27
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 68
+      is_test: false
+      name: from_rat
+      nloc: 6
+      opaque_macros: []
+      params: 1
+      start_line: 63
+      tokens: 24
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 72
+      is_test: false
+      name: new
+      nloc: 3
+      opaque_macros: []
+      params: 2
+      start_line: 70
+      tokens: 21
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 79
+      is_test: false
+      name: add
+      nloc: 6
+      opaque_macros: []
+      params: 2
+      start_line: 74
+      tokens: 42
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 86
+      is_test: false
+      name: sub
+      nloc: 6
+      opaque_macros: []
+      params: 2
+      start_line: 81
+      tokens: 42
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 94
+      is_test: false
+      name: mul
+      nloc: 7
+      opaque_macros: []
+      params: 2
+      start_line: 88
+      tokens: 79
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 99
+      is_test: false
+      name: cmp_exact
+      nloc: 4
+      opaque_macros: []
+      params: 2
+      start_line: 96
+      tokens: 37
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 103
+      is_test: false
+      name: lt
+      nloc: 3
+      opaque_macros: []
+      params: 2
+      start_line: 101
+      tokens: 25
+    - ccn: 5
+      cognitive_upper_bound: 4
+      control_nesting: 0
+      end_line: 122
+      is_test: false
+      name: cmp_to_zero_exact
+      nloc: 17
+      opaque_macros: []
+      params: 2
+      start_line: 106
+      tokens: 199
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 135
+      is_test: false
+      name: c5_bit_at
+      nloc: 3
+      opaque_macros: []
+      params: 2
+      start_line: 133
+      tokens: 23
+    - ccn: 2
+      cognitive_upper_bound: 1
+      control_nesting: 0
+      end_line: 144
+      is_test: false
+      name: c5_action
+      nloc: 7
+      opaque_macros: []
+      params: 1
+      start_line: 138
+      tokens: 51
+    - ccn: 2
+      cognitive_upper_bound: 1
+      control_nesting: 0
+      end_line: 153
+      is_test: false
+      name: c5_sign
+      nloc: 7
+      opaque_macros: []
+      params: 1
+      start_line: 147
+      tokens: 25
+    - ccn: 3
+      cognitive_upper_bound: 2
+      control_nesting: 0
+      end_line: 168
+      is_test: false
+      name: c5_density
+      nloc: 12
+      opaque_macros: []
+      params: 3
+      start_line: 157
+      tokens: 60
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 178
+      is_test: false
+      name: c5_regions
+      nloc: 8
+      opaque_macros: []
+      params: 0
+      start_line: 171
+      tokens: 53
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 183
+      is_test: false
+      name: c5_retained_words
+      nloc: 3
+      opaque_macros: []
+      params: 1
+      start_line: 181
+      tokens: 39
+    - ccn: 6
+      cognitive_upper_bound: 5
+      control_nesting: 0
+      end_line: 203
+      is_test: false
+      name: c5_report
+      nloc: 18
+      opaque_macros: []
+      params: 1
+      start_line: 186
+      tokens: 105
+    - ccn: 5
+      cognitive_upper_bound: 4
+      control_nesting: 0
+      end_line: 218
+      is_test: false
+      name: c5_mixed_reference_entries
+      nloc: 13
+      opaque_macros: []
+      params: 0
+      start_line: 206
+      tokens: 84
+    - ccn: 3
+      cognitive_upper_bound: 2
+      control_nesting: 0
+      end_line: 234
+      is_test: false
+      name: c5_stabilizer_raw
+      nloc: 14
+      opaque_macros: []
+      params: 2
+      start_line: 221
+      tokens: 123
+    - ccn: 2
+      cognitive_upper_bound: 1
+      control_nesting: 0
+      end_line: 243
+      is_test: false
+      name: c5_stabilizer_expectation
+      nloc: 7
+      opaque_macros: []
+      params: 2
+      start_line: 237
+      tokens: 53
+    - ccn: 6
+      cognitive_upper_bound: 5
+      control_nesting: 0
+      end_line: 279
+      is_test: false
+      name: verify_c5_cech_obstruction
+      nloc: 32
+      opaque_macros: []
+      params: 0
+      start_line: 248
+      tokens: 224
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 321
+      is_test: false
+      name: ch07_canonical_19_sectors
+      nloc: 32
+      opaque_macros: []
+      params: 0
+      start_line: 290
+      tokens: 377
+    - ccn: 10
+      cognitive_upper_bound: 9
+      control_nesting: 0
+      end_line: 363
+      is_test: false
+      name: evaluate_ch07_sectors
+      nloc: 39
+      opaque_macros: []
+      params: 1
+      start_line: 325
+      tokens: 328
+    - ccn: 10
+      cognitive_upper_bound: 9
+      control_nesting: 0
+      end_line: 396
+      is_test: false
+      name: verify_ch07_19_sector_triangle
+      nloc: 29
+      opaque_macros: []
+      params: 0
+      start_line: 368
+      tokens: 212
+    - ccn: 18
+      cognitive_upper_bound: 17
+      control_nesting: 0
+      end_line: 433
+      is_test: false
+      name: eval
+      nloc: 22
+      opaque_macros: []
+      params: 2
+      start_line: 412
+      tokens: 201
+    - ccn: 6
+      cognitive_upper_bound: 5
+      control_nesting: 0
+      end_line: 444
+      is_test: false
+      name: from_triple
+      nloc: 10
+      opaque_macros: []
+      params: 3
+      start_line: 435
+      tokens: 95
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 452
+      is_test: false
+      name: mul
+      nloc: 7
+      opaque_macros: []
+      params: 2
+      start_line: 446
+      tokens: 54
+    - ccn: 3
+      cognitive_upper_bound: 2
+      control_nesting: 0
+      end_line: 460
+      is_test: false
+      name: inv
+      nloc: 7
+      opaque_macros: []
+      params: 1
+      start_line: 454
+      tokens: 33
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 464
+      is_test: false
+      name: sign_odd
+      nloc: 3
+      opaque_macros: []
+      params: 1
+      start_line: 462
+      tokens: 26
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 468
+      is_test: false
+      name: commutator
+      nloc: 3
+      opaque_macros: []
+      params: 2
+      start_line: 466
+      tokens: 39
+    - ccn: 3
+      cognitive_upper_bound: 2
+      control_nesting: 0
+      end_line: 487
+      is_test: false
+      name: re_int
+      nloc: 7
+      opaque_macros: []
+      params: 1
+      start_line: 481
+      tokens: 36
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 501
+      is_test: false
+      name: holonomy
+      nloc: 3
+      opaque_macros: []
+      params: 1
+      start_line: 499
+      tokens: 33
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 510
+      is_test: false
+      name: regauge
+      nloc: 8
+      opaque_macros: []
+      params: 5
+      start_line: 503
+      tokens: 108
+    - ccn: 3
+      cognitive_upper_bound: 2
+      control_nesting: 0
+      end_line: 535
+      is_test: false
+      name: closed_loop_p_plus_num4
+      nloc: 15
+      opaque_macros: []
+      params: 3
+      start_line: 521
+      tokens: 82
+    - ccn: 2
+      cognitive_upper_bound: 1
+      control_nesting: 0
+      end_line: 551
+      is_test: false
+      name: regauge_prepared
+      nloc: 13
+      opaque_macros: []
+      params: 6
+      start_line: 539
+      tokens: 84
+    - ccn: 23
+      cognitive_upper_bound: 22
+      control_nesting: 0
+      end_line: 624
+      is_test: false
+      name: verify_tidal_1296_and_no_z2_hom
+      nloc: 68
+      opaque_macros: []
+      params: 0
+      start_line: 557
+      tokens: 416
+    - ccn: 2
+      cognitive_upper_bound: 1
+      control_nesting: 0
+      end_line: 630
+      is_test: false
+      name: hostile_drop_qm_phase_collapses
+      nloc: 3
+      opaque_macros: []
+      params: 1
+      start_line: 628
+      tokens: 29
+    - ccn: 4
+      cognitive_upper_bound: 3
+      control_nesting: 0
+      end_line: 655
+      is_test: false
+      name: hostile_drop_gr_holonomy_collapses
+      nloc: 24
+      opaque_macros: []
+      params: 1
+      start_line: 632
+      tokens: 141
+    - ccn: 2
+      cognitive_upper_bound: 1
+      control_nesting: 0
+      end_line: 690
+      is_test: true
+      name: test_c5_obstruction_and_stabilizer_separation
+      nloc: 29
+      opaque_macros: []
+      params: 0
+      start_line: 662
+      tokens: 223
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 715
+      is_test: true
+      name: test_ch07_19_sector_triangle_exact
+      nloc: 23
+      opaque_macros: []
+      params: 0
+      start_line: 693
+      tokens: 170
+    - ccn: 8
+      cognitive_upper_bound: 7
+      control_nesting: 0
+      end_line: 799
+      is_test: true
+      name: test_s3_1296_regauges_and_hostile_drops
+      nloc: 78
+      opaque_macros: []
+      params: 0
+      start_line: 718
+      tokens: 471
 - folder: rust/src/spine/information
   filename: change_cost.rs
   extension: .rs
@@ -889619,6 +890915,173 @@ files:
       e2e: 0
       mutation: 0
     vuln_ids: []
+- rel_path: rust/src/spine/information/dyadic_encounter_handover.rs
+  folder: rust/src/spine/information
+  filename: dyadic_encounter_handover.rs
+  extension: .rs
+  role_summary: Finite dyadic encounter handover tables, exact i128 no-signalling checks, and two-bit sealed report sufficiency checks.
+  tests:
+    unit: 2
+    integration: 0
+    e2e: 0
+    mutation: 0
+  complexity:
+    tool: lizard+tree_sitter_rust
+    file_nloc: 304
+    total_ccn: 59
+    avg_ccn: 4.538462
+    max_ccn: 19
+    prod_total_ccn: 52
+    prod_avg_ccn: 4.727273
+    prod_max_ccn: 19
+    max_nesting: 0
+    cognitive_upper_bound: 46
+    test_method_count: 2
+    all_methods_total_ccn: 59
+    methods:
+    - ccn: 2
+      cognitive_upper_bound: 1
+      control_nesting: 0
+      end_line: 81
+      is_test: false
+      name: pulse
+      nloc: 7
+      opaque_macros: []
+      params: 1
+      start_line: 75
+      tokens: 22
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 86
+      is_test: false
+      name: sealed_answer
+      nloc: 3
+      opaque_macros: []
+      params: 1
+      start_line: 84
+      tokens: 16
+    - ccn: 12
+      cognitive_upper_bound: 11
+      control_nesting: 0
+      end_line: 120
+      is_test: false
+      name: check_no_signalling_2x2
+      nloc: 32
+      opaque_macros: []
+      params: 1
+      start_line: 89
+      tokens: 332
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 124
+      is_test: false
+      name: coin_table_2x2
+      nloc: 3
+      opaque_macros: []
+      params: 0
+      start_line: 122
+      tokens: 41
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 138
+      is_test: false
+      name: sig_table_2x2
+      nloc: 12
+      opaque_macros: []
+      params: 0
+      start_line: 127
+      tokens: 175
+    - ccn: 2
+      cognitive_upper_bound: 1
+      control_nesting: 0
+      end_line: 157
+      is_test: false
+      name: q_pub
+      nloc: 18
+      opaque_macros: []
+      params: 4
+      start_line: 140
+      tokens: 100
+    - ccn: 2
+      cognitive_upper_bound: 1
+      control_nesting: 0
+      end_line: 173
+      is_test: false
+      name: q_sealed
+      nloc: 15
+      opaque_macros: []
+      params: 4
+      start_line: 159
+      tokens: 88
+    - ccn: 3
+      cognitive_upper_bound: 2
+      control_nesting: 0
+      end_line: 189
+      is_test: false
+      name: o_coord
+      nloc: 15
+      opaque_macros: []
+      params: 3
+      start_line: 175
+      tokens: 102
+    - ccn: 4
+      cognitive_upper_bound: 3
+      control_nesting: 0
+      end_line: 196
+      is_test: false
+      name: o_coord_code
+      nloc: 6
+      opaque_macros: []
+      params: 1
+      start_line: 191
+      tokens: 60
+    - ccn: 19
+      cognitive_upper_bound: 18
+      control_nesting: 0
+      end_line: 266
+      is_test: false
+      name: audit_dyadic_handover
+      nloc: 55
+      opaque_macros: []
+      params: 0
+      start_line: 208
+      tokens: 396
+    - ccn: 5
+      cognitive_upper_bound: 4
+      control_nesting: 0
+      end_line: 294
+      is_test: false
+      name: hostile_drop_survives_nt_bijection_witness
+      nloc: 25
+      opaque_macros: []
+      params: 0
+      start_line: 270
+      tokens: 239
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 307
+      is_test: true
+      name: test_dyadic_handover_audits_and_two_bit_lower_bound
+      nloc: 7
+      opaque_macros: []
+      params: 0
+      start_line: 301
+      tokens: 55
+    - ccn: 6
+      cognitive_upper_bound: 5
+      control_nesting: 0
+      end_line: 361
+      is_test: true
+      name: test_five_hostile_mimics_and_refusals
+      nloc: 44
+      opaque_macros: []
+      params: 0
+      start_line: 310
+      tokens: 493
 - folder: rust/src/spine/information
   filename: engine_obstruction_gate.rs
   extension: .rs
@@ -910873,6 +912336,107 @@ files:
       e2e: 8
       mutation: 8
     vuln_ids: []
+- rel_path: rust/src/spine/information/regge_renormalization_gate.rs
+  folder: rust/src/spine/information
+  filename: regge_renormalization_gate.rs
+  extension: .rs
+  role_summary: Exact rational Regge curvature renormalization gate, regulator terms gap check, and hemisphere refinement bounds.
+  tests:
+    unit: 2
+    integration: 0
+    e2e: 0
+    mutation: 0
+  complexity:
+    tool: lizard+tree_sitter_rust
+    file_nloc: 138
+    total_ccn: 18
+    avg_ccn: 2.571429
+    max_ccn: 5
+    prod_total_ccn: 16
+    prod_avg_ccn: 3.2
+    prod_max_ccn: 5
+    max_nesting: 0
+    cognitive_upper_bound: 11
+    test_method_count: 2
+    all_methods_total_ccn: 18
+    methods:
+    - ccn: 2
+      cognitive_upper_bound: 1
+      control_nesting: 0
+      end_line: 34
+      is_test: false
+      name: pow4_u128
+      nloc: 10
+      opaque_macros: []
+      params: 1
+      start_line: 25
+      tokens: 59
+    - ccn: 3
+      cognitive_upper_bound: 2
+      control_nesting: 0
+      end_line: 47
+      is_test: false
+      name: dyadic_ricci_recovered
+      nloc: 11
+      opaque_macros: []
+      params: 3
+      start_line: 37
+      tokens: 65
+    - ccn: 2
+      cognitive_upper_bound: 1
+      control_nesting: 0
+      end_line: 53
+      is_test: false
+      name: irregular_deficit_per_area
+      nloc: 4
+      opaque_macros: []
+      params: 2
+      start_line: 50
+      tokens: 41
+    - ccn: 4
+      cognitive_upper_bound: 3
+      control_nesting: 0
+      end_line: 89
+      is_test: false
+      name: shape_regularity_negative_controls
+      nloc: 33
+      opaque_macros: []
+      params: 3
+      start_line: 57
+      tokens: 245
+    - ccn: 5
+      cognitive_upper_bound: 4
+      control_nesting: 0
+      end_line: 107
+      is_test: false
+      name: tri_sq_holonomy_gate
+      nloc: 9
+      opaque_macros: []
+      params: 1
+      start_line: 99
+      tokens: 69
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 128
+      is_test: true
+      name: test_dyadic_contraction_and_irregular_blowup
+      nloc: 13
+      opaque_macros: []
+      params: 0
+      start_line: 115
+      tokens: 246
+    - ccn: 1
+      cognitive_upper_bound: 0
+      control_nesting: 0
+      end_line: 166
+      is_test: true
+      name: test_shape_regularity_controls_and_tri_sq_gate
+      nloc: 34
+      opaque_macros: []
+      params: 0
+      start_line: 131
+      tokens: 322
 - folder: rust/src/spine/information
   filename: relativity_stage7.rs
   extension: .rs
@@ -1067325,6 +1068889,9 @@ files:
     - DER-157
     - DER-160
     - DER-16107
+    - DER-16576
+    - DER-16577
+    - DER-16578
     - DER-167
     - DER-171
     - DER-184
@@ -1067401,10 +1068968,12 @@ files:
     - WitnessedDifference.AdaptiveQueryBudget
     - WitnessedDifference.AdjointProbing
     - WitnessedDifference.BookkeepingObstruction
+    - WitnessedDifference.CechToHolonomyBridge
     - WitnessedDifference.CountingFailure
     - WitnessedDifference.DecoderMinimax
     - WitnessedDifference.DetectorAdmissionLemmas
     - WitnessedDifference.DiscreteFisher
+    - WitnessedDifference.DyadicEncounterHandover
     - WitnessedDifference.FamilyKnowledge
     - WitnessedDifference.FeedbackRecordCost
     - WitnessedDifference.FiberMinimaxAcceptor
@@ -1067447,6 +1069016,7 @@ files:
     - WitnessedDifference.ProbeAcquisition
     - WitnessedDifference.ReadoutPlurality
     - WitnessedDifference.RecordDetermination
+    - WitnessedDifference.ReggeRenormalizationGate
     - WitnessedDifference.RepresentativeCalibration
     - WitnessedDifference.SignatureCensus
     - WitnessedDifference.TriangleBlindness
