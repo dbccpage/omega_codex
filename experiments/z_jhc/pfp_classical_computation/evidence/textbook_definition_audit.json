@@ -1,5 +1,6 @@
 {
-  "schema_id": "omega.pfp.textbook-definition-audit.v1",
+  "schema_id": "omega.pfp.lexical-gap-audit.v1",
+  "audit_kind": "lexical_substring_gap_audit",
   "authority_effect": "None",
   "source_file": "experiments/z_jhc/classical_computation_definitions.md",
   "source_sha256": "sha256:f627d9509f8decffe254c16a5d6a2e34cc5f63e215b67328bfe443a7dd1403cb",

@@ -8,11 +8,11 @@ tasks:
     prompt: |
       Synthesize a self-contained Lean 4.33.0 module (`import Init` only, NO Mathlib, NO Classical.choice, NO sorry, NO custom axiom) checking an additional classical computational pushforward family:
       Nonnegative rational probabilities `RatPair := Nat × Nat` (numerator, positive-shifted denominator `denomMinusOne : Nat`, or simply nonnegative rationals encoded via `num : Nat` and `add_eq_zero` over fixed common denominator `D + 1 : Nat`, i.e., `ProbMass (D : Nat)` represented by a numerator `n : Nat` with weight `n / (D + 1)`):
-      Prove cleanly inside namespace `LivePfpCandidate`:
-      1. `ZeroSumFreeNat (zero : M) (add : M -> M -> M)`
-      2. For two non-negative normalized masses `w0 w1 : Nat` (representing `w0 / D` and `w1 / D`), `w0 + w1 = 0 -> w0 = 0 ∧ w1 = 0`, AND define `supportProb (n : Nat) : Bool := !(n == 0)` and prove `supportProb (w0 + w1) = (supportProb w0 || supportProb w1)`.
-      3. Construct a concrete 2-path cancellation counterexample in signed rationals `(Int × Nat)` where `(1, 4) + (-1, 4) = (0, 4)`, showing how allowing negative signs in probability amplitudes breaks `ZeroSumFree`.
-      End with `#print axioms` on your three main theorems (`prob_mass_zero_sum_free`, `prob_support_commutes`, `signed_amplitude_cancels`).
+      Prove cleanly inside namespace `LivePfpCandidate` (note: the host appends a fixed verification wrapper requiring these exact theorem signatures and `#print axioms` checks):
+      1. `prob_mass_zero_sum_free : ∀ w0 w1 : Nat, w0 + w1 = 0 → w0 = 0 ∧ w1 = 0`
+      2. Define `supportProb (n : Nat) : Bool := !(n == 0)` and prove `prob_support_commutes : ∀ w0 w1 : Nat, supportProb (w0 + w1) = (supportProb w0 || supportProb w1)`.
+      3. Prove `signed_amplitude_cancels : ∃ a b : Int × Nat, a.1 ≠ 0 ∧ b.1 ≠ 0 ∧ a.2 = b.2 ∧ a.1 + b.1 = 0` (explicit signed rational cancellation witness such as `(1, 4)` and `(-1, 4)` showing negative signs break `ZeroSumFree`).
+      Do not include any `#eval`, `#exec`, `#reduce`, `#check`, `#print`, `sorry`, `admit`, `axiom`, `unsafe`, `IO`, or non-`Init` imports in `lean_code`.
     response_schema:
       name: spk001_lean4331_soundness_packet
       strict: true

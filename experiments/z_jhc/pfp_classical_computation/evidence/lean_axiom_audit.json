@@ -1,13 +1,13 @@
 {
   "schema_id": "omega.pfp.lean-axiom-audit.v1",
   "authority_effect": "None",
-  "lean_version": "4.33.0",
+  "lean_version": "4.33.0,",
   "source_path": "experiments/z_jhc/pfp_classical_computation/lean4/ClassicalComputationDefinitive.lean",
-  "source_sha256": "58aab73fe63a8865fd963310f7298551c86f44f046d4f2e0f2974433d188893a",
+  "source_sha256": "b3d10883aedb38c8bf9e90d6ecf0eb883d1400177a96b15fb92a72ebce18cb9f",
   "exit_code": 0,
   "warning_count": 0,
-  "theorem_count": 38,
-  "zero_axiom_count": 8,
+  "theorem_count": 54,
+  "zero_axiom_count": 10,
   "disallowed_axioms": {},
   "all_clean": true,
   "theorems": {
@@ -16,6 +16,13 @@
       "Quot.sound"
     ],
     "ZjhcClassicalComputation.orbit_covers_iff_two_point_readings": [],
+    "ZjhcClassicalComputation.decodeCarrierBool_encode": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.encodeCarrierBool_decode": [],
+    "ZjhcClassicalComputation.operational_carrier_equiv_bool": [
+      "propext"
+    ],
     "ZjhcClassicalComputation.fin4TwoCycle_inv": [
       "propext",
       "Quot.sound"
@@ -91,6 +98,18 @@
       "propext",
       "Quot.sound"
     ],
+    "ZjhcClassicalComputation.fin_pigeonhole_repeat_succ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.fin_pigeonhole_repeat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.fsGen_product_scan_complete": [
+      "propext",
+      "Quot.sound"
+    ],
     "ZjhcClassicalComputation.evalQ_depends_only_on_queried": [],
     "ZjhcClassicalComputation.evalQ_twinThread_eq": [
       "propext",
@@ -103,11 +122,28 @@
       "propext",
       "Quot.sound"
     ],
-    "ZjhcClassicalComputation.unbounded_ancilla_no_repeat": [
+    "ZjhcClassicalComputation.finite_state_iter_repeats": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.unbounded_counter_no_repeat": [
       "propext",
       "Quot.sound"
     ],
     "ZjhcClassicalComputation.faithful_support_iff_zero_sum_free": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.finSum_zero": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.finSum_congr": [],
+    "ZjhcClassicalComputation.pushforward_comp": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.pushforward_hom": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.pushforward_comm_monoid_support_iff_zero_sum_free": [
       "propext"
     ],
     "ZjhcClassicalComputation.pushforward_support_iff_zero_sum_free": [
@@ -117,12 +153,25 @@
       "propext"
     ],
     "ZjhcClassicalComputation.nat_add_zero_sum_free": [],
+    "ZjhcClassicalComputation.natPair_zero_sum_free": [
+      "propext"
+    ],
     "ZjhcClassicalComputation.tropMin_zero_sum_free": [
       "propext"
     ],
     "ZjhcClassicalComputation.int_add_not_zero_sum_free": [],
     "ZjhcClassicalComputation.xor_not_zero_sum_free": [],
     "ZjhcClassicalComputation.gi_not_zero_sum_free": [],
+    "ZjhcClassicalComputation.nonAssoc3_zero_comm_zsf_but_not_assoc": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.z_vs_natPair_readout_shift": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.swap1212_schedule_vs_class_pushforward": [
+      "propext"
+    ],
     "ZjhcClassicalComputation.classical_computation_terms_soundness": [
       "propext"
     ],

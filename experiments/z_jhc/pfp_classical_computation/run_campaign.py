@@ -47,8 +47,36 @@ from pfp_cc.workflow import (
 G0_TMPL = YAML_DIR / "templates" / "g0_baseline_spk001.yaml"
 G1_TMPL = YAML_DIR / "templates" / "g1_operad_wireframe_copp.yaml"
 G2_TMPL = YAML_DIR / "templates" / "g2_immunized_operad_scratchpad.yaml"
-BUDGET_PATH = EVIDENCE_DIR / "budget_ledger.json"
-LEDGER_PATH = EVIDENCE_DIR / "wf55_failure_rule_ledger.jsonl"
+DEFAULT_CAMPAIGN_ID = "default_campaign"
+_ACTIVE_RUNS_DIR = RUNS_DIR
+_ACTIVE_RECEIPTS_DIR = EVIDENCE_DIR
+
+
+def _configure_campaign_dirs(campaign_id: str) -> tuple[Path, Path, Path, Path]:
+    """Isolate each live campaign into its own runs/ledger directory (never overwriting historical evidence)."""
+    global _ACTIVE_RUNS_DIR, _ACTIVE_RECEIPTS_DIR
+    cdir = RUNS_DIR / "campaigns" / campaign_id
+    cdir.mkdir(parents=True, exist_ok=True)
+    rdir = cdir / "runs"
+    rcpt_dir = cdir / "receipts"
+    rdir.mkdir(parents=True, exist_ok=True)
+    rcpt_dir.mkdir(parents=True, exist_ok=True)
+    _ACTIVE_RUNS_DIR = rdir
+    _ACTIVE_RECEIPTS_DIR = rcpt_dir
+    budget_path = cdir / "budget_ledger.json"
+    ledger_path = cdir / "wf55_failure_rule_ledger.jsonl"
+    if budget_path.exists():
+        bdata = json.loads(budget_path.read_text(encoding="utf-8"))
+        missing_runs = [
+            row["run_name"]
+            for row in bdata.get("attempts", [])
+            if not (rdir / str(row.get("run_name", "")) / "replay_manifest.json").is_file()
+        ]
+        if missing_runs:
+            raise RuntimeError(
+                f"Cannot resume campaign {campaign_id!r}: ledger references missing run artifacts {missing_runs[:5]}"
+            )
+    return rdir, rcpt_dir, budget_path, ledger_path
 
 
 def _load_task_map(pkt_file: str) -> dict[str, dict[str, Any]]:
@@ -56,8 +84,8 @@ def _load_task_map(pkt_file: str) -> dict[str, dict[str, Any]]:
     return {t["task_id"]: t for t in data["tasks"]}
 
 
-def _read_run_summary(run_name: str) -> dict[str, Any]:
-    rd = RUNS_DIR / run_name
+def _read_run_summary(run_name: str, runs_dir: Path | None = None) -> dict[str, Any]:
+    rd = (runs_dir if runs_dir is not None else _ACTIVE_RUNS_DIR) / run_name
     meta = json.loads((rd / "provider_meta.json").read_text(encoding="utf-8"))
     hr = json.loads((rd / "host_receipt.json").read_text(encoding="utf-8"))
     rm = json.loads((rd / "replay_manifest.json").read_text(encoding="utf-8"))
@@ -95,8 +123,10 @@ def _dispatch_if_needed(
     antibody_override: list[dict[str, str]] | None = None,
     vector_store_ids: list[str] | None = None,
     budget: BudgetLedger | None = None,
+    runs_dir: Path | None = None,
 ) -> dict[str, Any]:
-    rd = RUNS_DIR / run_name
+    base_runs = runs_dir if runs_dir is not None else _ACTIVE_RUNS_DIR
+    rd = base_runs / run_name
     if not rd.exists():
         execute_single_dispatch(
             run_name=run_name,
@@ -112,8 +142,9 @@ def _dispatch_if_needed(
             antibody_override=antibody_override,
             vector_store_ids=vector_store_ids,
             budget=budget,
+            runs_dir=base_runs,
         )
-    return _read_run_summary(run_name)
+    return _read_run_summary(run_name, runs_dir=base_runs)
 
 
 def run_wave1(budget: BudgetLedger, ledger: FailureAndRuleLedger) -> dict[str, Any]:
@@ -189,7 +220,7 @@ def run_wave1(budget: BudgetLedger, ledger: FailureAndRuleLedger) -> dict[str, A
         "rejected_count": sum(1 for r in rows if not r["accepted"]),
         "rows": rows,
     }
-    (EVIDENCE_DIR / "wave1_mining_receipt.json").write_text(json.dumps(res, indent=2) + "\n", encoding="utf-8")
+    (_ACTIVE_RECEIPTS_DIR / "wave1_mining_receipt.json").write_text(json.dumps(res, indent=2) + "\n", encoding="utf-8")
     return res
 
 
@@ -235,7 +266,7 @@ def run_wave2(budget: BudgetLedger, ledger: FailureAndRuleLedger) -> dict[str, A
         "steered": seam2_steered,
         "layer2_vs_layer3_note": "Strict json_schema + logit_bias enforces Layer-2 token discipline while Layer-3 Host Oracle remains mandatory to certify partner_descent_exists.",
     }
-    (EVIDENCE_DIR / "seam2_logit_probe_receipt.json").write_text(json.dumps(seam2_receipt, indent=2) + "\n", encoding="utf-8")
+    (_ACTIVE_RECEIPTS_DIR / "seam2_logit_probe_receipt.json").write_text(json.dumps(seam2_receipt, indent=2) + "\n", encoding="utf-8")
 
     # Thymus-tolerated antibodies (excluding AB_OVERBROAD_TRUE_BAN_AUTOIMMUNE!)
     thymus_batch = screen_all_candidates()
@@ -327,7 +358,7 @@ def run_wave2(budget: BudgetLedger, ledger: FailureAndRuleLedger) -> dict[str, A
         "g2_immunized_correct": sum(1 for v in agg_treat.values() if v),
         "rows": trial_rows,
     }
-    (EVIDENCE_DIR / "wave2_paired_trial_receipt.json").write_text(json.dumps(out, indent=2) + "\n", encoding="utf-8")
+    (_ACTIVE_RECEIPTS_DIR / "wave2_paired_trial_receipt.json").write_text(json.dumps(out, indent=2) + "\n", encoding="utf-8")
     return out
 
 
@@ -404,7 +435,7 @@ def run_wave3(budget: BudgetLedger) -> dict[str, Any]:
         readers=(r_miner, r_frontier, r_astra),
         nodes=(n0, n1, n2),
         calls=(
-            CallRecordV1("w3_openai_sol62", "FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION", sha256_bytes((RUNS_DIR / "w3_openai_sol62" / "rendered_prompt.json").read_bytes()), r_frontier.digest(), str(frontier_results[-1]["provider_status"]), str(frontier_results[-1]["cost_source"]), frontier_results[-1]["actual_microusd"], reply_digest=frontier_results[-1]["raw_sha256"]),
+            CallRecordV1("w3_openai_sol62", "FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION", sha256_bytes((_ACTIVE_RUNS_DIR / "w3_openai_sol62" / "rendered_prompt.json").read_bytes()), r_frontier.digest(), str(frontier_results[-1]["provider_status"]), str(frontier_results[-1]["cost_source"]), frontier_results[-1]["actual_microusd"], reply_digest=frontier_results[-1]["raw_sha256"]),
         ),
         steps=(
             RepairStepV1(n0.node_id, n1.node_id, "R", "Open", "Closed", (), FitnessV1(None, None, None, "ACCEPT", "host_oracle_v1")),
@@ -421,7 +452,7 @@ def run_wave3(budget: BudgetLedger) -> dict[str, Any]:
         "terminal_kind": pf.terminal.kind,
         "node_ids": [n.node_id for n in pf.nodes],
     }
-    (EVIDENCE_DIR / "prompt_family_receipt.json").write_text(json.dumps(pf_receipt, indent=2) + "\n", encoding="utf-8")
+    (_ACTIVE_RECEIPTS_DIR / "prompt_family_receipt.json").write_text(json.dumps(pf_receipt, indent=2) + "\n", encoding="utf-8")
 
     out = {
         "schema_id": "omega.pfp.wave3-frontier-receipt.v1",
@@ -431,7 +462,7 @@ def run_wave3(budget: BudgetLedger) -> dict[str, Any]:
         "lean_synthesis": lean_res,
         "prompt_family_receipt": pf_receipt,
     }
-    (EVIDENCE_DIR / "wave3_frontier_receipt.json").write_text(json.dumps(out, indent=2) + "\n", encoding="utf-8")
+    (_ACTIVE_RECEIPTS_DIR / "wave3_frontier_receipt.json").write_text(json.dumps(out, indent=2) + "\n", encoding="utf-8")
     return out
 
 
@@ -556,25 +587,31 @@ def run_wave4(budget: BudgetLedger) -> dict[str, Any]:
         "nv_nemotron120b_16k": nv_16k,
         "lean_sol62_verified": lean_verified,
     }
-    (EVIDENCE_DIR / "wave4_vector_store_receipt.json").write_text(json.dumps(out, indent=2) + "\n", encoding="utf-8")
+    (_ACTIVE_RECEIPTS_DIR / "wave4_vector_store_receipt.json").write_text(json.dumps(out, indent=2) + "\n", encoding="utf-8")
     return out
 
 
-def main() -> int:
-    parser = argparse.ArgumentParser(description="Run WF_ZJHC_CLASSICAL_COMPUTATION live waves.")
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description="Run WF_ZJHC_CLASSICAL_COMPUTATION live waves in an isolated campaign directory.")
+    parser.add_argument("--campaign-id", default=DEFAULT_CAMPAIGN_ID, help="Isolated campaign subdirectory under runs/campaigns/<id>/ (keeps historical evidence/ immutable).")
+    parser.add_argument("--allow-unreported-providers", action="store_true", help="Permit providers with unreported token pricing (nvidia/groq/cerebras) under estimate threshold mode.")
     parser.add_argument("--wave1", action="store_true")
     parser.add_argument("--wave2", action="store_true")
     parser.add_argument("--wave3", action="store_true")
     parser.add_argument("--wave4", action="store_true")
     parser.add_argument("--all", action="store_true")
-    args = parser.parse_args()
+    args = parser.parse_args(argv)
 
-    EVIDENCE_DIR.mkdir(parents=True, exist_ok=True)
     run_static_gates()
-    budget = BudgetLedger(BUDGET_PATH, cap_microusd=4_000_000)
-    ledger = FailureAndRuleLedger(LEDGER_PATH)
+    _rdir, rcpt_dir, budget_path, ledger_path = _configure_campaign_dirs(args.campaign_id)
+    budget = BudgetLedger(
+        budget_path,
+        cap_microusd=4_000_000,
+        allow_unreported_providers=bool(args.allow_unreported_providers or args.wave1 or args.wave2 or args.wave3 or args.wave4 or args.all),
+    )
+    ledger = FailureAndRuleLedger(ledger_path)
 
-    summary: dict[str, Any] = {}
+    summary: dict[str, Any] = {"campaign_id": args.campaign_id}
     if args.wave1 or args.all:
         summary["wave1"] = run_wave1(budget, ledger)
     if args.wave2 or args.all:
@@ -585,8 +622,8 @@ def main() -> int:
         summary["wave4"] = run_wave4(budget)
 
     summary["ledger_entry_count"] = len(ledger.read_entries())
-    summary["budget_snapshot"] = json.loads(BUDGET_PATH.read_text(encoding="utf-8"))
-    (EVIDENCE_DIR / "campaign_summary_receipt.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
+    summary["budget_snapshot"] = json.loads(budget_path.read_text(encoding="utf-8"))
+    (rcpt_dir / "campaign_summary_receipt.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
     print(json.dumps({
         "wave1_ok": summary.get("wave1", {}).get("accepted_count"),
         "wave1_total": summary.get("wave1", {}).get("total_runs"),

@@ -1,4 +1,4 @@
-"""PromptFamilyV1 domain model and cryptographic ReplayManifestV1 offline verification.
+"""PromptFamilyV1 domain model, fail-closed ReplayManifestV1 verification, and explicit revalidation.
 
 Adapted from `proposal_fidelity_protocol_pfp/ops/adversary/domain/prompt_family.py`.
 AuthorityEffect: None.
@@ -10,8 +10,8 @@ from dataclasses import asdict, dataclass
 from pathlib import Path
 from typing import Any
 
-from .canonical import canonical_json_bytes, extract_json_payload, load_json_strict, sha256_bytes
-from .oracles import grade_task_reply
+from .canonical import canonical_json_bytes, load_json_strict, sha256_bytes
+from .oracles import compute_verifier_digest, evaluate_raw_reply
 
 RESIDUAL_COLOURS = ("Open", "Closed", "Exact")
 TERMINAL_KINDS = ("Repaired", "BudgetExhausted", "TypedResidual")
@@ -150,7 +150,7 @@ def validate_prompt_family(family: PromptFamilyV1) -> list[str]:
 
 @dataclass(frozen=True)
 class ReplayManifestV1:
-    """Cryptographic binding of rendered prompt, raw reply, decoding config, checker, and receipt."""
+    """Cryptographic binding of rendered prompt, raw reply, decoding config, verifier, and receipt."""
 
     run_name: str
     task_id: str
@@ -197,16 +197,12 @@ def build_replay_manifest(
     )
 
 
-def replay_run_directory(run_dir: Path) -> dict[str, Any]:
-    """Heremetically replay a saved run directory offline without network calls.
-
-    Recomputes SHA-256 of rendered_prompt.json and raw_output.txt and re-evaluates
-    the sovereign host oracle, returning RECEIPT_DIGEST_MISMATCH on any 1-byte tamper.
-    """
+def _check_bundle_hashes(run_dir: Path) -> tuple[dict[str, Any], dict[str, Any], bytes, dict[str, Any]] | dict[str, Any]:
     manifest = load_json_strict(run_dir / "replay_manifest.json")
     prompt_bytes = (run_dir / "rendered_prompt.json").read_bytes()
     raw_bytes = (run_dir / "raw_output.txt").read_bytes()
     saved_receipt = load_json_strict(run_dir / "host_receipt.json")
+    rendered = load_json_strict(run_dir / "rendered_prompt.json")
 
     actual_prompt_sha = sha256_bytes(prompt_bytes)
     actual_raw_sha = sha256_bytes(raw_bytes)
@@ -218,22 +214,41 @@ def replay_run_directory(run_dir: Path) -> dict[str, Any]:
     saved_receipt_sha = sha256_bytes(canonical_json_bytes(saved_receipt))
     if saved_receipt_sha != manifest.get("receipt_digest"):
         return {"run_name": run_dir.name, "status": "RECEIPT_DIGEST_MISMATCH", "field": "receipt_digest"}
+    return manifest, rendered, raw_bytes, saved_receipt
 
-    # Re-run independent host oracle offline over raw_output.txt
-    try:
-        parsed = extract_json_payload(raw_bytes.decode("utf-8"))
-        rechecked = grade_task_reply(manifest["task_id"], parsed)
-    except Exception as exc:
-        rechecked = {"accepted": False, "errors": [f"PARSE_OR_GRADE_ERR:{type(exc).__name__}"]}
 
-    rechecked_accepted = bool(rechecked.get("accepted"))
-    current_checker_sha = sha256_bytes(Path(__file__).with_name("oracles.py").read_bytes())
-    historical_upgrade = (
-        manifest.get("checker_digest") != current_checker_sha
-        and saved_receipt.get("errors") == [f"UNREGISTERED_CHECKER_ID: {manifest['task_id']}"]
-        and rechecked_accepted is True
+def replay_run_directory(run_dir: Path) -> dict[str, Any]:
+    """Hermetically replay a saved bundle offline through the exact same verification pipeline as dispatch.
+
+    Enforces prompt/raw/receipt digests, exact verifier version (`checker_digest`), and identical
+    host verdict (including isolated Lean compilation for Lean soundness tasks).
+    """
+    loaded = _check_bundle_hashes(run_dir)
+    if isinstance(loaded, dict):
+        return loaded
+    manifest, rendered, raw_bytes, _saved_receipt = loaded
+
+    current_verifier_sha = compute_verifier_digest()
+    if manifest.get("checker_digest") != current_verifier_sha:
+        return {
+            "run_name": run_dir.name,
+            "status": "CHECKER_VERSION_MISMATCH",
+            "field": "checker_digest",
+            "saved": manifest.get("checker_digest"),
+            "current": current_verifier_sha,
+        }
+
+    rs_cfg = rendered.get("response_schema")
+    schema_obj = rs_cfg.get("schema") if isinstance(rs_cfg, dict) else None
+    rechecked = evaluate_raw_reply(
+        manifest["task_id"],
+        raw_bytes.decode("utf-8"),
+        response_schema=schema_obj,
+        task_kind=rendered.get("task_kind"),
+        write_artifacts_dir=None,
     )
-    if rechecked_accepted != bool(manifest.get("host_accepted")) and not historical_upgrade:
+    rechecked_accepted = bool(rechecked.get("accepted"))
+    if rechecked_accepted != bool(manifest.get("host_accepted")):
         return {
             "run_name": run_dir.name,
             "status": "RECEIPT_DIGEST_MISMATCH",
@@ -248,8 +263,46 @@ def replay_run_directory(run_dir: Path) -> dict[str, Any]:
         "run_name": run_dir.name,
         "status": "REPLAY_VERIFIED",
         "task_id": manifest["task_id"],
+        "checker_digest": current_verifier_sha,
         "host_accepted": rechecked_accepted,
-        "historical_unregistered_checker_upgrade": historical_upgrade,
+        "lean_verified": rechecked.get("lean_verified"),
         "network_calls": 0,
     }
 
+
+def revalidate_run_directory(run_dir: Path) -> dict[str, Any]:
+    """Explicitly revalidate an older bundle under the current verifier without rewriting history.
+
+    Preserves the original verdict and checker digest alongside the new evaluation receipt.
+    """
+    loaded = _check_bundle_hashes(run_dir)
+    if isinstance(loaded, dict):
+        return loaded
+    manifest, rendered, raw_bytes, _saved_receipt = loaded
+
+    rs_cfg = rendered.get("response_schema")
+    schema_obj = rs_cfg.get("schema") if isinstance(rs_cfg, dict) else None
+    rechecked = evaluate_raw_reply(
+        manifest["task_id"],
+        raw_bytes.decode("utf-8"),
+        response_schema=schema_obj,
+        task_kind=rendered.get("task_kind"),
+        write_artifacts_dir=None,
+    )
+    orig_accepted = bool(manifest.get("host_accepted"))
+    new_accepted = bool(rechecked.get("accepted"))
+    return {
+        "schema_id": "omega.pfp.revalidation-receipt.v1",
+        "authority_effect": "None",
+        "run_name": run_dir.name,
+        "task_id": manifest["task_id"],
+        "status": "REVALIDATED",
+        "original_checker_digest": manifest.get("checker_digest"),
+        "original_verdict": orig_accepted,
+        "new_checker_digest": compute_verifier_digest(),
+        "revalidated_verdict": new_accepted,
+        "verdict_changed": (orig_accepted != new_accepted),
+        "revalidated_errors": list(rechecked.get("errors", [])),
+        "lean_verified": rechecked.get("lean_verified"),
+        "network_calls": 0,
+    }

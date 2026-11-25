@@ -132,3 +132,77 @@ def check_zero_float_ast(py_path: Path) -> list[str]:
             violations.append(f"line {node.lineno}: call to {node.func.id}()")
     return violations
 
+
+def _matches_json_type(instance: Any, expected: str) -> bool:
+    if expected == "object":
+        return isinstance(instance, dict)
+    if expected == "array":
+        return isinstance(instance, list)
+    if expected == "string":
+        return isinstance(instance, str)
+    if expected == "integer":
+        return is_exact_int(instance)
+    if expected == "boolean":
+        return is_exact_bool(instance)
+    if expected == "null":
+        return instance is None
+    if expected == "number":
+        return is_exact_int(instance)
+    return False
+
+
+def validate_json_schema(instance: Any, schema: dict[str, Any], path: str = "$") -> list[str]:
+    """Deterministic zero-float local JSON Schema validator (strict bool-vs-int separation)."""
+    errs: list[str] = []
+    if not isinstance(schema, dict):
+        return [f"SCHEMA_INTERNAL_ERROR at {path}: schema is not a dict"]
+
+    expected_type = schema.get("type")
+    if isinstance(expected_type, str):
+        if not _matches_json_type(instance, expected_type):
+            errs.append(f"SCHEMA_TYPE_ERROR at {path}: expected {expected_type}, got {type(instance).__name__}")
+            return errs
+    elif isinstance(expected_type, list):
+        if not any(_matches_json_type(instance, t) for t in expected_type):
+            errs.append(f"SCHEMA_TYPE_ERROR at {path}: expected one of {expected_type}, got {type(instance).__name__}")
+            return errs
+
+    if "const" in schema:
+        if type(instance) is not type(schema["const"]) or instance != schema["const"]:
+            errs.append(f"SCHEMA_CONST_ERROR at {path}: expected {schema['const']!r}, got {instance!r}")
+
+    if "enum" in schema:
+        allowed = schema["enum"]
+        if not any(type(instance) is type(a) and instance == a for a in allowed):
+            errs.append(f"SCHEMA_ENUM_ERROR at {path}: {instance!r} not in {allowed!r}")
+
+    if isinstance(instance, str) and "minLength" in schema:
+        if len(instance) < schema["minLength"]:
+            errs.append(f"SCHEMA_MINLEN_ERROR at {path}: length {len(instance)} < {schema['minLength']}")
+
+    if isinstance(instance, dict):
+        req = schema.get("required") or []
+        for k in req:
+            if k not in instance:
+                errs.append(f"SCHEMA_REQUIRED_MISSING at {path}: missing {k!r}")
+        props = schema.get("properties") or {}
+        if schema.get("additionalProperties") is False:
+            extra = sorted(k for k in instance.keys() if k not in props)
+            if extra:
+                errs.append(f"SCHEMA_ADDITIONAL_PROPS at {path}: unexpected keys {extra!r}")
+        for k, sub_schema in props.items():
+            if k in instance:
+                errs.extend(validate_json_schema(instance[k], sub_schema, f"{path}.{k}"))
+
+    if isinstance(instance, list):
+        if "minItems" in schema and len(instance) < schema["minItems"]:
+            errs.append(f"SCHEMA_MINITEMS_ERROR at {path}: {len(instance)} < {schema['minItems']}")
+        if "maxItems" in schema and len(instance) > schema["maxItems"]:
+            errs.append(f"SCHEMA_MAXITEMS_ERROR at {path}: {len(instance)} > {schema['maxItems']}")
+        item_schema = schema.get("items")
+        if isinstance(item_schema, dict):
+            for idx, elem in enumerate(instance):
+                errs.extend(validate_json_schema(elem, item_schema, f"{path}[{idx}]"))
+
+    return errs
+

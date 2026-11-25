@@ -7,41 +7,20 @@ from __future__ import annotations
 
 import argparse
 import json
-import sys
 from pathlib import Path
 from typing import Any
 
 import yaml
 
-from .canonical import (
-    canonical_json_bytes,
-    extract_json_payload,
-    load_json_strict,
-    sha256_bytes,
-)
-from .immune import (
-    SELF_PANEL,
-    THYMUS_CANDIDATE_RULES,
-    FailureAndRuleLedger,
-    screen_all_candidates,
-)
+from .immune import screen_all_candidates
 from .operad_runner import audit_operad_catalog
 from .oracles import (
     audit_textbook_definitions,
-    grade_task_reply,
-    verify_lean_snippet,
+    evaluate_raw_reply,
 )
 from .prompt_family import (
-    CallRecordV1,
-    FitnessV1,
-    PromptFamilyV1,
-    PromptNodeV1,
-    ReaderV1,
-    RepairStepV1,
-    TerminalV1,
     build_replay_manifest,
     replay_run_directory,
-    validate_prompt_family,
 )
 from .providers import BudgetLedger, call_provider, estimate_usage_microusd
 
@@ -50,13 +29,18 @@ REPO_ROOT = PKG_ROOT.parents[2]
 RUNS_DIR = PKG_ROOT / "runs"
 EVIDENCE_DIR = PKG_ROOT / "evidence"
 YAML_DIR = PKG_ROOT / "yaml"
+FIXTURES_DIR = EVIDENCE_DIR / "replay_fixtures"
 
 
 def load_yaml(path: Path) -> dict[str, Any]:
     return yaml.safe_load(path.read_text(encoding="utf-8"))
 
 
-def assemble_prompt(template_path: Path, task: dict[str, Any], antibody_list: list[dict[str, str]] | None = None) -> tuple[str, str, dict[str, Any], int, str]:
+def assemble_prompt(
+    template_path: Path,
+    task: dict[str, Any],
+    antibody_list: list[dict[str, str]] | None = None,
+) -> tuple[str, str, dict[str, Any], int, str]:
     """Compile system_prompt, user_prompt, and schema with zero expected answers."""
     tmpl = load_yaml(template_path)
     lines: list[str] = [
@@ -103,11 +87,12 @@ def execute_single_dispatch(
     antibody_override: list[dict[str, str]] | None = None,
     vector_store_ids: list[str] | None = None,
     budget: BudgetLedger | None = None,
+    runs_dir: Path | None = None,
 ) -> dict[str, Any]:
-    """Render prompt, reserve budget, dispatch once (max_retries=0), grade via Host Oracle, bind ReplayManifestV1."""
-    out_dir = RUNS_DIR / run_name
+    """Render prompt, reserve conservative upper-bound budget, dispatch once, grade via unified pipeline."""
+    base_runs = runs_dir if runs_dir is not None else RUNS_DIR
+    out_dir = base_runs / run_name
     if out_dir.exists():
-        # Reuse existing run directory only via explicit offline replay — never overwrite captured artifacts.
         return replay_run_directory(out_dir)
     out_dir.mkdir(parents=True, exist_ok=False)
 
@@ -115,6 +100,7 @@ def execute_single_dispatch(
     rendered = {
         "run_name": run_name,
         "task_id": task["task_id"],
+        "task_kind": task.get("kind"),
         "prompt_family_id": fam_id,
         "generation_id": gen_id,
         "provider": provider,
@@ -134,16 +120,24 @@ def execute_single_dispatch(
     attempt_id = None
     if budget is not None:
         est_in = len(sys_p) + len(usr_p)
-        est_cost, _ = estimate_usage_microusd(
-            model,
-            {"input_tokens": est_in, "output_tokens": max_output_tokens},
-            file_search_calls=1 if vector_store_ids else 0,
-        )
+        if vector_store_ids:
+            # Conservative multi-call retrieval upper bound: up to 20 file_search calls & retrieved chunks.
+            est_cost, _ = estimate_usage_microusd(
+                model,
+                {"input_tokens": max(est_in, 100_000), "output_tokens": max_output_tokens},
+                file_search_calls=20,
+            )
+        else:
+            est_cost, _ = estimate_usage_microusd(
+                model,
+                {"input_tokens": est_in, "output_tokens": max_output_tokens},
+                file_search_calls=0,
+            )
         attempt_id = budget.reserve(
             run_name=run_name,
             provider=provider,
             model=model,
-            est_microusd=est_cost or 0,
+            est_microusd=est_cost,
         )
 
     res = call_provider(
@@ -191,29 +185,14 @@ def execute_single_dispatch(
             cost_source=cost_source,
         )
 
-    # Independent deterministic Host Oracle grading
-    try:
-        parsed = extract_json_payload(raw_text)
-        host_receipt = grade_task_reply(task["task_id"], parsed)
-        if task.get("kind") == "lean_soundness_eval" and isinstance(parsed, dict):
-            lean_rec = verify_lean_snippet(str(parsed.get("lean_code", "")), list(parsed.get("expected_theorems", [])))
-            (out_dir / "Candidate.lean").write_text(str(parsed.get("lean_code", "")), encoding="utf-8")
-            (out_dir / "lean_receipt.json").write_text(json.dumps(lean_rec, indent=2) + "\n", encoding="utf-8")
-            host_receipt["lean_verified"] = lean_rec["accepted"]
-            if not lean_rec["accepted"]:
-                host_receipt["accepted"] = False
-                host_receipt["terminal"] = "TYPED_REFUSAL"
-                host_receipt["errors"].extend(lean_rec.get("errors", []))
-    except Exception as exc:
-        host_receipt = {
-            "schema_id": "omega.pfp.host-grade-receipt.v1",
-            "authority_effect": "None",
-            "task_id": task["task_id"],
-            "accepted": False,
-            "terminal": "TYPED_REFUSAL",
-            "errors": [f"PARSE_OR_GRADE_EXCEPTION: {type(exc).__name__}: {str(exc)[:180]}"],
-            "checker_sha256": sha256_bytes((PKG_ROOT / "pfp_cc" / "oracles.py").read_bytes()),
-        }
+    schema_obj = schema_cfg.get("schema") if isinstance(schema_cfg, dict) else None
+    host_receipt = evaluate_raw_reply(
+        task["task_id"],
+        raw_text,
+        response_schema=schema_obj,
+        task_kind=task.get("kind"),
+        write_artifacts_dir=out_dir,
+    )
     (out_dir / "host_receipt.json").write_text(json.dumps(host_receipt, indent=2) + "\n", encoding="utf-8")
 
     manifest = build_replay_manifest(
@@ -248,7 +227,7 @@ def execute_single_dispatch(
 
 
 def run_static_gates() -> dict[str, Any]:
-    """Run P0/P1 deterministic host gates: textbook audit, Thymus screening, WF56 operad catalog."""
+    """Run P0/P1 deterministic host gates: lexical gap audit, Thymus selection, WF56 operad catalog."""
     EVIDENCE_DIR.mkdir(parents=True, exist_ok=True)
     tb_audit = audit_textbook_definitions(PKG_ROOT.parent / "classical_computation_definitions.md")
     (EVIDENCE_DIR / "textbook_definition_audit.json").write_text(json.dumps(tb_audit, indent=2) + "\n", encoding="utf-8")
@@ -261,22 +240,38 @@ def run_static_gates() -> dict[str, Any]:
     return {"textbook_audit": tb_audit, "thymus": thymus_batch, "operad_catalog": op_audit}
 
 
-def run_offline_replay_all() -> dict[str, Any]:
-    """Replay every captured run directory in RUNS_DIR with zero network calls."""
-    if not RUNS_DIR.exists():
-        return {"replayed": 0, "all_verified": True, "results": []}
-    results = []
-    for sub in sorted(RUNS_DIR.iterdir()):
-        if sub.is_dir() and (sub / "replay_manifest.json").exists():
-            results.append(replay_run_directory(sub))
+def run_offline_replay_all(target_dir: Path | None = None) -> dict[str, Any]:
+    """Replay every captured run directory in `target_dir` with zero network calls; never passes vacuously."""
+    base = target_dir if target_dir is not None else RUNS_DIR
+    if not base.exists():
+        return {
+            "replayed": 0,
+            "all_verified": False,
+            "status": "NO_LOCAL_RUNS_PRESENT",
+            "target_dir": str(base),
+            "results": [],
+        }
+    manifests = sorted(
+        sub for sub in base.iterdir() if sub.is_dir() and (sub / "replay_manifest.json").exists()
+    )
+    if not manifests:
+        return {
+            "replayed": 0,
+            "all_verified": False,
+            "status": "NO_LOCAL_RUNS_PRESENT",
+            "target_dir": str(base),
+            "results": [],
+        }
+    results = [replay_run_directory(sub) for sub in manifests]
     all_ok = all(r.get("status") == "REPLAY_VERIFIED" for r in results)
-    return {"replayed": len(results), "all_verified": all_ok, "results": results}
+    return {"replayed": len(results), "all_verified": all_ok, "status": "OK" if all_ok else "FAILED", "results": results}
 
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="WF_ZJHC_CLASSICAL_COMPUTATION CLI")
-    parser.add_argument("--static-gates", action="store_true", help="Run textbook audit, Thymus selection, and WF56 operad gate.")
-    parser.add_argument("--replay-all", action="store_true", help="Offline cryptographic replay of all runs in runs/.")
+    parser.add_argument("--static-gates", action="store_true", help="Run lexical audit, Thymus selection, and WF56 operad gate.")
+    parser.add_argument("--replay-all", action="store_true", help="Offline cryptographic replay of all runs in runs/ (fails if empty).")
+    parser.add_argument("--replay-fixtures", action="store_true", help="Offline replay of committed sanitized fixtures in evidence/replay_fixtures/.")
     args = parser.parse_args(argv)
 
     if args.static_gates:
@@ -286,11 +281,14 @@ def main(argv: list[str] | None = None) -> int:
     if args.replay_all:
         rep = run_offline_replay_all()
         print(json.dumps(rep, indent=2))
-        return 0 if rep["all_verified"] else 1
+        return 0 if (rep["replayed"] > 0 and rep["all_verified"]) else 1
+    if args.replay_fixtures:
+        rep = run_offline_replay_all(FIXTURES_DIR)
+        print(json.dumps(rep, indent=2))
+        return 0 if (rep["replayed"] > 0 and rep["all_verified"]) else 1
     parser.print_help()
     return 0
 
 
 if __name__ == "__main__":
     raise SystemExit(main())
-

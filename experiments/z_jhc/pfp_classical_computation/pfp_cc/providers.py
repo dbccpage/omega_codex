@@ -91,19 +91,69 @@ def estimate_usage_microusd(
 
 
 class BudgetLedger:
-    """Durable pre-dispatch cap enforcer (`max_usd_micro` cap, monotonic attempt IDs)."""
+    """Durable pre-dispatch expenditure threshold and reservation tracker across all providers."""
 
-    def __init__(self, path: Path, cap_microusd: int = 4_000_000) -> None:
+    def __init__(
+        self,
+        path: Path,
+        cap_microusd: int = 4_000_000,
+        *,
+        allow_unreported_providers: bool = False,
+    ) -> None:
         self.path = path
         self.cap_microusd = cap_microusd
+        self.allow_unreported_providers = allow_unreported_providers
         self.path.parent.mkdir(parents=True, exist_ok=True)
         if not self.path.exists():
-            self.path.write_text(json.dumps({"cap_microusd": cap_microusd, "spent_microusd": 0, "attempts": []}, indent=2), encoding="utf-8")
+            init_doc = {
+                "cap_microusd": cap_microusd,
+                "cap_mode": (
+                    "ESTIMATE_THRESHOLD_WITH_UNREPORTED_PROVIDERS"
+                    if allow_unreported_providers
+                    else "PRICED_PROVIDERS_RESERVED_BOUND"
+                ),
+                "spent_microusd": 0,
+                "unreported_cost_attempts": 0,
+                "cap_exceeded_after_settlement": False,
+                "attempts": [],
+            }
+            self.path.write_text(json.dumps(init_doc, indent=2) + "\n", encoding="utf-8")
 
-    def reserve(self, *, run_name: str, provider: str, model: str, est_microusd: int) -> int:
+    def open_reserved_microusd(self) -> int:
         data = json.loads(self.path.read_text(encoding="utf-8"))
-        if data["spent_microusd"] + est_microusd > data["cap_microusd"] and provider == "openai":
-            raise RuntimeError(f"Budget cap exceeded for {run_name}")
+        return sum(
+            row["reserved_microusd"]
+            for row in data.get("attempts", [])
+            if row.get("state") == "RESERVED" and type(row.get("reserved_microusd")) is int
+        )
+
+    def reserve(
+        self,
+        *,
+        run_name: str,
+        provider: str,
+        model: str,
+        est_microusd: int | None,
+    ) -> int:
+        data = json.loads(self.path.read_text(encoding="utf-8"))
+        if est_microusd is None:
+            if not self.allow_unreported_providers:
+                raise RuntimeError(f"UNREPORTED_PROVIDER_RATE_REFUSED for {run_name} ({provider}/{model})")
+            reserved_amt = 0
+        else:
+            reserved_amt = int(est_microusd)
+
+        open_reserved = sum(
+            row["reserved_microusd"]
+            for row in data.get("attempts", [])
+            if row.get("state") == "RESERVED" and type(row.get("reserved_microusd")) is int
+        )
+        spent = int(data.get("spent_microusd", 0))
+        cap = int(data.get("cap_microusd", self.cap_microusd))
+        if data.get("cap_exceeded_after_settlement") or spent >= cap or (spent + open_reserved + reserved_amt > cap):
+            raise RuntimeError(
+                f"Budget cap exceeded for {run_name}: spent={spent}, open_reserved={open_reserved}, est={reserved_amt}, cap={cap}"
+            )
         attempt_id = len(data["attempts"]) + 1
         data["attempts"].append(
             {
@@ -112,10 +162,14 @@ class BudgetLedger:
                 "provider": provider,
                 "model": model,
                 "state": "RESERVED",
-                "reserved_microusd": est_microusd,
+                "reserved_microusd": reserved_amt,
                 "actual_microusd": None,
+                "rate_known": est_microusd is not None,
             }
         )
+        if est_microusd is None:
+            data["unreported_cost_attempts"] = int(data.get("unreported_cost_attempts", 0)) + 1
+            data["cap_mode"] = "ESTIMATE_THRESHOLD_WITH_UNREPORTED_PROVIDERS"
         self.path.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
         return attempt_id
 
@@ -126,7 +180,14 @@ class BudgetLedger:
         row["actual_microusd"] = actual_microusd
         row["cost_source"] = cost_source
         if type(actual_microusd) is int:
-            data["spent_microusd"] += actual_microusd
+            row["settlement_exceeded_reservation"] = actual_microusd > int(row.get("reserved_microusd", 0))
+            data["spent_microusd"] = int(data.get("spent_microusd", 0)) + actual_microusd
+        else:
+            row["settlement_exceeded_reservation"] = False
+            if row.get("rate_known", True):
+                data["unreported_cost_attempts"] = int(data.get("unreported_cost_attempts", 0)) + 1
+                data["cap_mode"] = "ESTIMATE_THRESHOLD_WITH_UNREPORTED_PROVIDERS"
+        data["cap_exceeded_after_settlement"] = int(data.get("spent_microusd", 0)) > int(data.get("cap_microusd", self.cap_microusd))
         self.path.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
 
 

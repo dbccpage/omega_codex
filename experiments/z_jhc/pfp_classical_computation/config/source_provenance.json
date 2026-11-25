@@ -3,15 +3,15 @@
   "authority_effect": "None",
   "repositories": {
     "omega_codex": {
-      "path": "c:\\Users\\a343o\\source\\repos\\omega_codex",
+      "repo": "github.com/dbccpage/omega_codex",
       "head": "35026df902a17f0933a3c6ff3ec39d2f9ea2b9dc"
     },
     "anomalon": {
-      "path": "C:\\Users\\a343o\\source\\repos\\anomalon",
+      "repo": "github.com/dbccpage/anomalon",
       "head": "ac4370501c60a8c1dc61d41063eaecc88799a4b1"
     },
     "proposal_fidelity_protocol_pfp": {
-      "path": "C:\\Users\\a343o\\source\\repos\\proposal_fidelity_protocol_pfp",
+      "repo": "github.com/dbccpage/proposal_fidelity_protocol_pfp",
       "head": "b81d9270c2145d3f77cbfb7ae2444c1c623bcd80"
     }
   },

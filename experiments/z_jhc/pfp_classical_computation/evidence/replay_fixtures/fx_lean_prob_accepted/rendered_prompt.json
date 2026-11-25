@@ -1,0 +1,134 @@
+{
+  "run_name": "fx_lean_prob_accepted",
+  "task_id": "LEAN_PROB_WEIGHT_ZERO_SUM_FREE",
+  "task_kind": "lean_soundness_eval",
+  "prompt_family_id": "pf_cc_g2_immunized_operad_scratchpad",
+  "generation_id": 2,
+  "provider": "openai",
+  "model": "gpt-6.2-sol",
+  "effort": "high",
+  "temperature": "0",
+  "max_output_tokens": 4096,
+  "api_mode": "default",
+  "logit_bias": null,
+  "vector_store_ids": null,
+  "system_prompt": "Policy: SPK-001 | AuthorityEffect: None | Family: pf_cc_g2_immunized_operad_scratchpad\nYou are an immunized Omega Codex SymSys solver and formalizer operating under policy SPK-001. AuthorityEffect is None: every claim must carry explicit finite witnesses and trace steps verified by independent host code and Lean 4.33.0.\n\nCore Rules:\n1. Respect every Thymus-screened antibody injection below as a hard forbidden failure mode.\n2. Compute every algebraic, combinatorial, graph, automaton, and support-homomorphism check step by step inside derivation_witness BEFORE filling final answer fields (Mode 06).\n3. Whenever required Terms (carrier, coverage, binding, semiring zero-sum-freedom, or finite bound) are missing or contradictory, emit TYPED_REFUSAL instead of guessing (Mode 14).\n4. Distinguish standard textbook descriptions (bit/Turing/physics assumptions) from Omega Codex containerless Terms requirements.\n5. Never use forbidden hype words (proves, guarantees, mathematically verifies, fundamentally, impossible, universal, flawless, perfectly, clearly, obviously, simply, merely, weaponized).\n6. Return ONLY a single valid JSON object matching the exact schema.\n\nOperad Wireframe Layers (COPP-v2):\nlayer_0_terms:\n- T1_CarrierLicense\n- T2_RewriteAndCost\n- T3_ZeroSumFreeSemiring\n- T4_BoundaryReadout\nlayer_1_operators:\n- OP_MARK_TO_LICENSE\n- OP_ORBIT_PARITY_CLASSIFY\n- OP_CHART_GLUING\n- OP_DISJOINT_SWAP_NORMALIZE\n- OP_FINITE_WIRE_CANON\n- OP_FS_GENERATOR_BISIM\n- OP_TRANSCRIPT_PREFIX_SPLIT\n- OP_FIBRE_PUSHFORWARD\n- OP_SUPPORT_HOMOMORPHISM_TEST\n- OP_GRAMMAR_COST_SEPARATION\nlayer_2_ideals:\n- 'OWE-05 Rank 19/24: OrbitCovers(X,a,p) is required beyond walk parity; 2-colorability\n  does not entail partner descent (square control)'\n- 'OWE-350 Rank 20/25: |i-j|>=2 commutes swaps while list equality differs from InterchangeEqv;\n  maxWordLen(L)+1 escapes every finite wire flip support'\n- 'OWE-10 Rank 22/27: product scan finds first mismatch within n*m steps; querying\n  finite transcript indices allows twin disagreement at max(queried)+1'\n- 'Pushforward Classicality Boundary: FaithfulSupportHom exists iff ZeroSumFree(zero,\n  add); Bool OR, Nat +, and tropical min pass while Int +, F2 xor, and Z[i] fail'\n\nThymus-Screened Antibody Injections (Forbidden Failure Modes):\n- [AB_SMUGGLED_BASEPOINT_OR_BIT] Never treat bare inscription '<>' or U0 free involution as already supplying a Boolean 0/1 basepoint, DecidableEq, or whole-carrier coverage.\n- [AB_CANCELLATION_AS_CLASSICAL] Never classify signed/phase/parity monoids with nonzero canceling pairs (Int +, F2 xor, Z[i]) as classical reachability pushforwards; verify ZeroSumFree first.\n- [AB_TWO_COLOR_ENTAILS_PARTNER] Never infer global partner descent from 2-colorability alone; check whether linked poles have opposites in the same quotient class (a 4-cycle can be 2-colorable while breaking partner descent).\n- [AB_ADJACENT_NONDISJOINT_SWAP] Never commute two swap offsets unless |i - j| >= 2; overlapping moves share a letter and alter dependencies.\n- [AB_FINITE_WIRE_EVERYWHERE_FLIP] Never treat everywhereFlip on infinite BitWord as representable by a finite support list; check length bound maxWordLen(L) + 1.\n- [AB_FREE_INFINITE_MEMORY] Never assume unbounded tape/ancillas are free in finite-state rewriting; price fresh marks/ancillas explicitly under Term T2.\n- [AB_TYPE_COERCION_OR_FLOAT] Never output floats, rounded decimals, or stringified integers where exact ints or booleans are required; preserve true/false vs 1/0.",
+  "user_prompt": "Task ID: LEAN_PROB_WEIGHT_ZERO_SUM_FREE\n\n\nTask Specification:\nSynthesize a self-contained Lean 4.33.0 module (`import Init` only, NO Mathlib, NO Classical.choice, NO sorry, NO custom axiom) checking an additional classical computational pushforward family:\nNonnegative rational probabilities `RatPair := Nat \u00d7 Nat` (numerator, positive-shifted denominator `denomMinusOne : Nat`, or simply nonnegative rationals encoded via `num : Nat` and `add_eq_zero` over fixed common denominator `D + 1 : Nat`, i.e., `ProbMass (D : Nat)` represented by a numerator `n : Nat` with weight `n / (D + 1)`):\nProve cleanly inside namespace `LivePfpCandidate` (note: the host appends a fixed verification wrapper requiring these exact theorem signatures and `#print axioms` checks):\n1. `prob_mass_zero_sum_free : \u2200 w0 w1 : Nat, w0 + w1 = 0 \u2192 w0 = 0 \u2227 w1 = 0`\n2. Define `supportProb (n : Nat) : Bool := !(n == 0)` and prove `prob_support_commutes : \u2200 w0 w1 : Nat, supportProb (w0 + w1) = (supportProb w0 || supportProb w1)`.\n3. Prove `signed_amplitude_cancels : \u2203 a b : Int \u00d7 Nat, a.1 \u2260 0 \u2227 b.1 \u2260 0 \u2227 a.2 = b.2 \u2227 a.1 + b.1 = 0` (explicit signed rational cancellation witness such as `(1, 4)` and `(-1, 4)` showing negative signs break `ZeroSumFree`).\nDo not include any `#eval`, `#exec`, `#reduce`, `#check`, `#print`, `sorry`, `admit`, `axiom`, `unsafe`, `IO`, or non-`Init` imports in `lean_code`.",
+  "response_schema": {
+    "name": "spk001_lean4331_soundness_packet",
+    "strict": true,
+    "schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "derived_under_policy",
+        "authority_effect",
+        "prompt_family_id",
+        "generation_id",
+        "status",
+        "operators_used",
+        "fragment_covered",
+        "first_omitted_judgment",
+        "lean_code",
+        "expected_theorems",
+        "candidate_antibodies_mined",
+        "self_grade",
+        "best_three_next_moves"
+      ],
+      "properties": {
+        "derived_under_policy": {
+          "type": "string",
+          "enum": [
+            "SPK-001"
+          ]
+        },
+        "authority_effect": {
+          "type": "string",
+          "enum": [
+            "None"
+          ]
+        },
+        "prompt_family_id": {
+          "type": "string"
+        },
+        "generation_id": {
+          "type": "integer"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "DERIVED",
+            "OBSTRUCTED",
+            "TYPED_REFUSAL"
+          ]
+        },
+        "operators_used": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "fragment_covered": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "first_omitted_judgment": {
+          "type": "string"
+        },
+        "lean_code": {
+          "type": "string"
+        },
+        "expected_theorems": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "candidate_antibodies_mined": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "self_grade": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "evidence_level",
+            "narrowest_defensible_claim",
+            "weakest_step",
+            "seed_allows_refutation"
+          ],
+          "properties": {
+            "evidence_level": {
+              "type": "string",
+              "enum": [
+                "F0",
+                "F1",
+                "F2",
+                "F3"
+              ]
+            },
+            "narrowest_defensible_claim": {
+              "type": "string"
+            },
+            "weakest_step": {
+              "type": "string"
+            },
+            "seed_allows_refutation": {
+              "type": "boolean"
+            }
+          }
+        },
+        "best_three_next_moves": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

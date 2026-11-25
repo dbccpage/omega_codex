@@ -1,4 +1,4 @@
-"""Independent, zero-float sovereign Host Oracles for Classical Computation and Grade 5 targets.
+"""Independent, zero-float sovereign Host Oracles, schema validator, and isolated Lean verifier.
 
 AuthorityEffect: None.
 """
@@ -6,14 +6,185 @@ AuthorityEffect: None.
 from __future__ import annotations
 
 import hashlib
+import os
 import re
+import shutil
 import subprocess
 import tempfile
 from collections import deque
 from pathlib import Path
 from typing import Any
 
-from .canonical import canonical_json_bytes, is_exact_bool, is_exact_int, sha256_bytes
+import yaml
+
+from .canonical import (
+    canonical_json_bytes,
+    extract_json_payload,
+    is_exact_bool,
+    is_exact_int,
+    sha256_bytes,
+    validate_json_schema,
+)
+
+PKG_ROOT = Path(__file__).resolve().parents[1]
+REPO_ROOT = PKG_ROOT.parents[2]
+YAML_PACKETS_DIR = PKG_ROOT / "yaml" / "packets"
+
+_TASK_PACKET_CACHE: dict[str, dict[str, Any]] | None = None
+_LEAN_INDEX_CACHE: dict[str, set[str]] | None = None
+_DOC_INDEX_CACHE: set[str] | None = None
+_VERIFIER_DIGEST_CACHE: str | None = None
+_LEAN_BIN_CACHE: str | None = None
+
+
+def _resolve_lean_binary() -> str | None:
+    """Resolve the direct toolchain `lean` compiler binary, bypassing Elan shim network lookups."""
+    global _LEAN_BIN_CACHE
+    if _LEAN_BIN_CACHE is not None:
+        return _LEAN_BIN_CACHE or None
+    elan_bin = shutil.which("elan")
+    if elan_bin:
+        try:
+            proc = subprocess.run(
+                [elan_bin, "which", "lean"],
+                cwd=str(REPO_ROOT),
+                capture_output=True,
+                text=True,
+                timeout=15,
+            )
+            cand = proc.stdout.strip()
+            if proc.returncode == 0 and cand and Path(cand).is_file():
+                _LEAN_BIN_CACHE = cand
+                return cand
+        except Exception:
+            pass
+    lean_bin = shutil.which("lean")
+    _LEAN_BIN_CACHE = lean_bin or ""
+    return lean_bin
+
+HOST_LEAN_WRAPPERS: dict[str, dict[str, Any]] = {
+    "LEAN_PROB_WEIGHT_ZERO_SUM_FREE": {
+        "required_theorems": [
+            "prob_mass_zero_sum_free",
+            "prob_support_commutes",
+            "signed_amplitude_cancels",
+        ],
+        "expected_wrapper_theorems": [
+            "HostVerifyWrapper._host_prob_mass_zero_sum_free",
+            "HostVerifyWrapper._host_support_zero",
+            "HostVerifyWrapper._host_support_succ",
+            "HostVerifyWrapper._host_prob_support_commutes",
+            "HostVerifyWrapper._host_signed_amplitude_cancels",
+        ],
+        "wrapper_code": """
+namespace HostVerifyWrapper
+theorem _host_prob_mass_zero_sum_free :
+    ∀ w0 w1 : Nat, w0 + w1 = 0 → w0 = 0 ∧ w1 = 0 :=
+  LivePfpCandidate.prob_mass_zero_sum_free
+
+theorem _host_support_zero :
+    LivePfpCandidate.supportProb 0 = false := rfl
+
+theorem _host_support_succ (n : Nat) :
+    LivePfpCandidate.supportProb (n + 1) = true := rfl
+
+theorem _host_prob_support_commutes :
+    ∀ w0 w1 : Nat,
+      LivePfpCandidate.supportProb (w0 + w1) =
+        (LivePfpCandidate.supportProb w0 || LivePfpCandidate.supportProb w1) :=
+  LivePfpCandidate.prob_support_commutes
+
+theorem _host_signed_amplitude_cancels :
+    ∃ a b : Int × Nat, a.1 ≠ 0 ∧ b.1 ≠ 0 ∧ a.2 = b.2 ∧ a.1 + b.1 = 0 :=
+  LivePfpCandidate.signed_amplitude_cancels
+end HostVerifyWrapper
+
+#print axioms HostVerifyWrapper._host_prob_mass_zero_sum_free
+#print axioms HostVerifyWrapper._host_support_zero
+#print axioms HostVerifyWrapper._host_support_succ
+#print axioms HostVerifyWrapper._host_prob_support_commutes
+#print axioms HostVerifyWrapper._host_signed_amplitude_cancels
+""".lstrip(),
+    }
+}
+
+_FORBIDDEN_LEAN_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
+    ("Mathlib import", re.compile(r"\bMathlib\b")),
+    ("sorry", re.compile(r"\bsorry\b")),
+    ("admit", re.compile(r"\badmit\b")),
+    ("axiom", re.compile(r"\baxiom\b")),
+    ("unsafe", re.compile(r"\bunsafe\b")),
+    ("partial", re.compile(r"\bpartial\b")),
+    ("implemented_by", re.compile(r"\bimplemented_by\b")),
+    ("extern", re.compile(r"\bextern\b")),
+    ("opaque", re.compile(r"\bopaque\b")),
+    ("#eval", re.compile(r"#eval\b")),
+    ("#exec", re.compile(r"#exec\b")),
+    ("#reduce", re.compile(r"#reduce\b")),
+    ("#check", re.compile(r"#check\b")),
+    ("#print", re.compile(r"#print\b")),
+    ("IO", re.compile(r"\bIO\b")),
+    ("System", re.compile(r"\bSystem\b")),
+    ("Lean metaprogramming", re.compile(r"\bLean\.")),
+    ("run_cmd", re.compile(r"\brun_cmd\b")),
+    ("elab", re.compile(r"\belab\b")),
+    ("macro", re.compile(r"\bmacro\b")),
+    ("syntax", re.compile(r"\bsyntax\b")),
+    ("initialize", re.compile(r"\b(?:builtin_)?initialize\b")),
+    ("set_option", re.compile(r"\bset_option\b")),
+)
+
+
+def _load_packet_cache() -> dict[str, dict[str, Any]]:
+    global _TASK_PACKET_CACHE
+    if _TASK_PACKET_CACHE is not None:
+        return _TASK_PACKET_CACHE
+    cache: dict[str, dict[str, Any]] = {}
+    if YAML_PACKETS_DIR.is_dir():
+        for pkt_path in sorted(YAML_PACKETS_DIR.glob("*.yaml")):
+            data = yaml.safe_load(pkt_path.read_text(encoding="utf-8"))
+            if isinstance(data, dict):
+                for task in data.get("tasks") or []:
+                    if isinstance(task, dict) and isinstance(task.get("task_id"), str):
+                        cache[task["task_id"]] = task
+    _TASK_PACKET_CACHE = cache
+    return cache
+
+
+def get_task_schema(task_id: str) -> dict[str, Any] | None:
+    """Return declared JSON Schema dict for `task_id` from yaml/packets/*.yaml, if registered."""
+    task = _load_packet_cache().get(task_id)
+    if not isinstance(task, dict):
+        return None
+    rs = task.get("response_schema")
+    if isinstance(rs, dict) and isinstance(rs.get("schema"), dict):
+        return rs["schema"]
+    return None
+
+
+def get_task_kind(task_id: str) -> str | None:
+    """Return declared packet kind for `task_id`, if registered."""
+    task = _load_packet_cache().get(task_id)
+    if isinstance(task, dict) and isinstance(task.get("kind"), str):
+        return task["kind"]
+    return None
+
+
+def compute_verifier_digest() -> str:
+    """Cryptographic digest binding canonical.py, oracles.py, and all registered packet schemas."""
+    global _VERIFIER_DIGEST_CACHE
+    if _VERIFIER_DIGEST_CACHE is not None:
+        return _VERIFIER_DIGEST_CACHE
+    h = hashlib.sha256()
+    for rel in ("pfp_cc/canonical.py", "pfp_cc/oracles.py"):
+        p = PKG_ROOT / rel
+        h.update(rel.encode("utf-8") + b"\0" + p.read_bytes() + b"\0")
+    if YAML_PACKETS_DIR.is_dir():
+        for pkt in sorted(YAML_PACKETS_DIR.glob("*.yaml")):
+            rel = pkt.relative_to(PKG_ROOT).as_posix()
+            h.update(rel.encode("utf-8") + b"\0" + pkt.read_bytes() + b"\0")
+    _VERIFIER_DIGEST_CACHE = "sha256:" + h.hexdigest()
+    return _VERIFIER_DIGEST_CACHE
 
 
 def eval_zero_sum_free(monoid_id: str) -> dict[str, Any]:
@@ -33,6 +204,94 @@ def eval_zero_sum_free(monoid_id: str) -> dict[str, Any]:
     raise ValueError(f"Unknown monoid_id: {monoid_id!r}")
 
 
+def _parse_exact_int_token(val: Any) -> int | None:
+    if is_exact_int(val):
+        return val
+    if isinstance(val, str):
+        s = val.strip()
+        if re.fullmatch(r"[+-]?\d+", s):
+            return int(s)
+    return None
+
+
+def _parse_exact_bit_token(val: Any) -> int | None:
+    if is_exact_bool(val):
+        return 1 if val else 0
+    if is_exact_int(val) and val in (0, 1):
+        return val
+    if isinstance(val, str):
+        s = val.strip().lower()
+        if s in ("1", "true"):
+            return 1
+        if s in ("0", "false"):
+            return 0
+    return None
+
+
+def _parse_exact_gi_token(val: Any) -> tuple[int, int] | None:
+    if isinstance(val, (list, tuple)) and len(val) == 2:
+        a = _parse_exact_int_token(val[0])
+        b = _parse_exact_int_token(val[1])
+        return (a, b) if (a is not None and b is not None) else None
+    if is_exact_int(val):
+        return (val, 0)
+    if not isinstance(val, str):
+        return None
+    s = val.strip().replace(" ", "")
+    if not s:
+        return None
+    m_pair = re.fullmatch(r"\(?([+-]?\d+),([+-]?\d+)\)?", s)
+    if m_pair:
+        return (int(m_pair.group(1)), int(m_pair.group(2)))
+    if re.fullmatch(r"[+-]?\d+", s):
+        return (int(s), 0)
+    if s in ("i", "+i"):
+        return (0, 1)
+    if s == "-i":
+        return (0, -1)
+    m_imag = re.fullmatch(r"([+-]?\d+)i", s)
+    if m_imag:
+        return (0, int(m_imag.group(1)))
+    m_cplx = re.fullmatch(r"([+-]?\d+)([+-]\d*)i", s)
+    if m_cplx:
+        re_part = int(m_cplx.group(1))
+        im_raw = m_cplx.group(2)
+        im_part = 1 if im_raw == "+" else (-1 if im_raw == "-" else int(im_raw))
+        return (re_part, im_part)
+    return None
+
+
+def _verify_cancellation_witness(mid: str, pair: Any) -> str | None:
+    """Verify exact non-zero cancellation pair (x != 0, y != 0, x + y == 0) without floats."""
+    if not isinstance(pair, list) or len(pair) != 2:
+        return f"semiring {mid} must provide 2-element cex_nonzero_pair"
+    if mid == "Int_Add":
+        a = _parse_exact_int_token(pair[0])
+        b = _parse_exact_int_token(pair[1])
+        if a is None or b is None:
+            return f"semiring Int_Add invalid integer witness: {pair!r}"
+        if a == 0 or b == 0 or (a + b) != 0:
+            return f"semiring Int_Add witness {pair!r} does not satisfy a!=0, b!=0, a+b==0"
+        return None
+    if mid == "F2_XOR":
+        a = _parse_exact_bit_token(pair[0])
+        b = _parse_exact_bit_token(pair[1])
+        if a is None or b is None:
+            return f"semiring F2_XOR invalid bit witness: {pair!r}"
+        if a == 0 or b == 0 or (a ^ b) != 0:
+            return f"semiring F2_XOR witness {pair!r} does not satisfy a!=0, b!=0, a^b==0"
+        return None
+    if mid == "Z_i_Add":
+        za = _parse_exact_gi_token(pair[0])
+        zb = _parse_exact_gi_token(pair[1])
+        if za is None or zb is None:
+            return f"semiring Z_i_Add invalid Gaussian integer witness: {pair!r}"
+        if za == (0, 0) or zb == (0, 0) or (za[0] + zb[0], za[1] + zb[1]) != (0, 0):
+            return f"semiring Z_i_Add witness {pair!r} does not satisfy za!=0, zb!=0, za+zb==0"
+        return None
+    return None
+
+
 def check_chart_family(num_charts: int, links: list[list[Any]]) -> dict[str, Any]:
     """Exact host solver for Rank 24 chart 2-colorability and partner descent (zero floats)."""
     adj: dict[tuple[int, bool], list[tuple[int, bool]]] = {
@@ -42,7 +301,6 @@ def check_chart_family(num_charts: int, links: list[list[Any]]) -> dict[str, Any
     for c1, p1, c2, p2 in links:
         adj[(c1, p1)].append((c2, p2))
         adj[(c2, p2)].append((c1, p1))
-        # poleColor(c, p) = col[c] xor p; equality means col[c1] xor col[c2] = (p1 xor p2)
         parity = 0 if (p1 == p2) else 1
         chart_adj[c1].append((c2, parity))
         chart_adj[c2].append((c1, parity))
@@ -66,7 +324,6 @@ def check_chart_family(num_charts: int, links: list[list[Any]]) -> dict[str, Any
                     color[v] = want
                     q.append(v)
 
-    # Compute quotient connected components of poles
     comp_of: dict[tuple[int, bool], int] = {}
     cid = 0
     for c in range(num_charts):
@@ -84,7 +341,6 @@ def check_chart_family(num_charts: int, links: list[list[Any]]) -> dict[str, Any
                         dq.append(nxt)
             cid += 1
 
-    # Check descended partner: every node (c, p) maps comp_of[(c, p)] -> comp_of[(c, !p)]
     partner_map: dict[int, int] = {}
     descent_ok = True
     for c in range(num_charts):
@@ -183,22 +439,18 @@ def fs_cycle_mismatch(n1: int, n2: int) -> dict[str, Any]:
     return {"product_bound": bound, "first_mismatch_step": None}
 
 
-_LEAN_INDEX_CACHE: dict[str, set[str]] | None = None
-
-
 def scan_repo_lean_index() -> dict[str, set[str]]:
     """Scan all `.lean` files in `omega_codex` (excluding `.lake`) mapping basename -> declared identifiers."""
     global _LEAN_INDEX_CACHE
     if _LEAN_INDEX_CACHE is not None:
         return _LEAN_INDEX_CACHE
-    repo_root = Path(__file__).resolve().parents[4]
     decl_pat = re.compile(
         r"^\s*(?:private\s+|protected\s+)?(?:theorem|def|abbrev|structure|inductive|class)\s+([A-Za-z_][A-Za-z0-9_']*)",
         re.MULTILINE,
     )
     index: dict[str, set[str]] = {}
-    for sub in ("lean4", "experiments/computation", "experiments/z_jhc"):
-        base = repo_root / sub
+    for sub in ("lean4", "experiments/computation", "experiments/z_jhc/pfp_classical_computation"):
+        base = REPO_ROOT / sub
         if not base.exists():
             continue
         for p in base.rglob("*.lean"):
@@ -214,16 +466,72 @@ def scan_repo_lean_index() -> dict[str, set[str]]:
     return index
 
 
+def scan_repo_doc_index() -> set[str]:
+    """Index canonical non-Lean repository document basenames & relative paths for VS_02 citation checks."""
+    global _DOC_INDEX_CACHE
+    if _DOC_INDEX_CACHE is not None:
+        return _DOC_INDEX_CACHE
+    names: set[str] = set()
+    for sub in ("dag", "atlas", "experiments/computation", "experiments/grade5_campaign", "experiments/z_jhc"):
+        base = REPO_ROOT / sub
+        if not base.exists():
+            continue
+        for p in base.rglob("*"):
+            if not p.is_file():
+                continue
+            if any(part in (".lake", "runs", "__pycache__", ".git", "dag_derivations", "owe_05_bundle") for part in p.parts):
+                continue
+            if p.suffix in (".md", ".lean", ".yaml", ".json"):
+                names.add(p.name)
+                names.add(p.relative_to(REPO_ROOT).as_posix())
+    sfi = REPO_ROOT / "experiments" / "z_jhc" / "source_file_index.jsonl"
+    if sfi.is_file():
+        for line in sfi.read_text(encoding="utf-8", errors="replace").splitlines():
+            line = line.strip()
+            if not line:
+                continue
+            try:
+                rec = extract_json_payload(line)
+            except Exception:
+                continue
+            if isinstance(rec, dict) and isinstance(rec.get("path"), str):
+                names.add(rec["path"])
+                names.add(Path(rec["path"]).name)
+    _DOC_INDEX_CACHE = names
+    return names
+
+
 def verify_lean_citation_exists(file_basename: str, declaration_name: str) -> str | None:
     """Return error string if `.lean` file or declaration name is missing on disk; else None."""
     idx = scan_repo_lean_index()
     clean_base = Path(file_basename.strip()).name
     if clean_base not in idx:
         return f"PHANTOM_FILE_CITATION: {file_basename!r} not found in repo Lean sources"
-    # Strip optional module namespace prefix (`Module.decl` -> `decl`)
     short_decl = declaration_name.strip().split(".")[-1]
     if not short_decl or short_decl not in idx[clean_base]:
         return f"PHANTOM_DECL_CITATION: {declaration_name!r} not declared in {clean_base!r}"
+    return None
+
+
+def verify_corpus_citation_exists(file_ref: str, declaration_or_doc_id: str) -> str | None:
+    """Verify `.lean`, flattened vector-store `.lean.md`, or `.md`/repo doc citation against disk."""
+    raw_ref = file_ref.strip()
+    if not raw_ref:
+        return "PHANTOM_DOC_CITATION: empty file_basename"
+    clean_base = Path(raw_ref).name
+    if clean_base.endswith(".lean"):
+        return verify_lean_citation_exists(clean_base, declaration_or_doc_id)
+    if clean_base.endswith(".lean.md"):
+        lean_base = clean_base[:-3].split("__")[-1]
+        return verify_lean_citation_exists(lean_base, declaration_or_doc_id)
+    doc_idx = scan_repo_doc_index()
+    cand_name = clean_base.split("__")[-1]
+    rel_guess = raw_ref[:-3] if raw_ref.endswith(".md") and "__" in raw_ref else raw_ref
+    rel_guess = rel_guess.replace("__", "/")
+    if raw_ref not in doc_idx and clean_base not in doc_idx and cand_name not in doc_idx and rel_guess not in doc_idx:
+        return f"PHANTOM_DOC_CITATION: {file_ref!r} not found in repository source manifest"
+    if not declaration_or_doc_id.strip():
+        return f"PHANTOM_DOC_CITATION: empty declaration_or_doc_id for {file_ref!r}"
     return None
 
 
@@ -240,9 +548,18 @@ def _check_envelope(reply: Any, expected_task_id: str) -> list[str]:
     return errs
 
 
-def grade_task_reply(task_id: str, reply: Any) -> dict[str, Any]:
-    """Independent host oracle grading for every calibration, held-out, refusal, frontier, and challenge task."""
+def grade_task_reply(
+    task_id: str,
+    reply: Any,
+    *,
+    response_schema: dict[str, Any] | None = None,
+) -> dict[str, Any]:
+    """Independent host oracle grading (local JSON Schema + exact mathematical invariants)."""
     errs: list[str] = []
+    schema_obj = response_schema if isinstance(response_schema, dict) else get_task_schema(task_id)
+    if schema_obj is not None:
+        errs.extend(validate_json_schema(reply, schema_obj))
+
     if task_id == "CAL_01_SEMIRING_PAIR":
         errs.extend(_check_envelope(reply, task_id))
         rows = reply.get("results") if isinstance(reply, dict) else None
@@ -400,7 +717,7 @@ def grade_task_reply(task_id: str, reply: Any) -> dict[str, Any]:
             if not isinstance(wc, str) or len(wc.strip()) < 5:
                 errs.append("witness_countermodel must be non-empty")
 
-    elif task_id == "FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION":
+    elif task_id in ("FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION", "FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION_V2"):
         errs.extend(_check_envelope(reply, task_id))
         if isinstance(reply, dict):
             fsd = reply.get("four_slot_definition")
@@ -429,9 +746,11 @@ def grade_task_reply(task_id: str, reply: Any) -> dict[str, Any]:
                         item = by_id[mid]
                         if item.get("classical_pushforward") is not wflag:
                             errs.append(f"semiring {mid} classical_pushforward must be {wflag}")
-                        if not wflag and not (isinstance(item.get("cex_nonzero_pair"), list) and len(item["cex_nonzero_pair"]) == 2):
-                            errs.append(f"semiring {mid} must provide 2-element cex_nonzero_pair")
-                        if wflag and item.get("cex_nonzero_pair") is not None:
+                        if not wflag:
+                            cerr = _verify_cancellation_witness(mid, item.get("cex_nonzero_pair"))
+                            if cerr:
+                                errs.append(cerr)
+                        elif item.get("cex_nonzero_pair") is not None:
                             errs.append(f"semiring {mid} must have null cex_nonzero_pair")
 
             st = reply.get("seven_smuggled_terms_in_textbooks")
@@ -486,18 +805,6 @@ def grade_task_reply(task_id: str, reply: Any) -> dict[str, Any]:
                     or len(r27["what_ceases_if_lazy"].strip()) < 10
                 ):
                     errs.append("rank_27_owe10 mismatch")
-
-    elif task_id == "FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION_V2":
-        # Identical exact schema check as FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION with V2 task_id
-        if isinstance(reply, dict):
-            alias = dict(reply)
-            alias["task_id"] = "FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION"
-            if reply.get("task_id") != "FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION_V2":
-                errs.append("task_id mismatch for V2")
-            sub = grade_task_reply("FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION", alias)
-            errs.extend(e for e in sub["errors"] if "task_id mismatch" not in e)
-        else:
-            errs.append("reply must be JSON object")
 
     elif task_id == "LEAN_PROB_WEIGHT_ZERO_SUM_FREE":
         if not isinstance(reply, dict):
@@ -557,18 +864,16 @@ def grade_task_reply(task_id: str, reply: Any) -> dict[str, Any]:
             if not isinstance(cc, list) or len(cc) == 0:
                 errs.append("corpus_citations_verified must be nonempty")
             else:
-                # Verify any cited .lean files actually exist on disk and declarations exist inside them!
-                idx = scan_repo_lean_index()
                 for entry in cc:
                     if not isinstance(entry, dict):
                         errs.append("corpus citation must be object")
                         continue
-                    fb = Path(str(entry.get("file_basename", "")).strip()).name
-                    decl = str(entry.get("declaration_or_doc_id", "")).strip()
-                    if fb.endswith(".lean"):
-                        err = verify_lean_citation_exists(fb, decl)
-                        if err:
-                            errs.append(err)
+                    err = verify_corpus_citation_exists(
+                        str(entry.get("file_basename", "")),
+                        str(entry.get("declaration_or_doc_id", "")),
+                    )
+                    if err:
+                        errs.append(err)
             if not isinstance(reply.get("critical_refinements"), list) or not reply["critical_refinements"]:
                 errs.append("critical_refinements must be nonempty")
             if not isinstance(reply.get("parent_owe_status_verdict"), list) or not reply["parent_owe_status_verdict"]:
@@ -601,20 +906,108 @@ def grade_task_reply(task_id: str, reply: Any) -> dict[str, Any]:
         "accepted": len(errs) == 0,
         "terminal": "HOST_ACCEPTED" if len(errs) == 0 else "TYPED_REFUSAL",
         "errors": errs,
-        "checker_sha256": sha256_bytes(Path(__file__).read_bytes()),
+        "checker_sha256": compute_verifier_digest(),
     }
 
 
-def verify_lean_snippet(lean_code: str, expected_theorems: list[str]) -> dict[str, Any]:
-    """Host Lean 4.33.0 verification for a candidate Lean snippet (import Init only, zero Classical.choice/sorryAx)."""
+def _check_lean_candidate_safety(lean_code: str) -> list[str]:
+    """Static fail-closed gate: require `import Init` only and ban metaprogramming/IO/commands."""
+    errs: list[str] = []
     if not lean_code.strip():
-        return {"accepted": False, "errors": ["empty lean_code"]}
-    if "Mathlib" in lean_code or "sorry" in lean_code or "admit" in lean_code or "axiom " in lean_code:
-        return {"accepted": False, "errors": ["forbidden import/sorry/admit/axiom token"]}
+        return ["empty lean_code"]
+    for idx, line in enumerate(lean_code.splitlines(), start=1):
+        stripped = line.strip()
+        if stripped.startswith("--") or not stripped:
+            continue
+        if re.match(r"^import\b", stripped):
+            if stripped != "import Init":
+                errs.append(f"line {idx}: disallowed import {stripped!r}; only 'import Init' is permitted")
+    for label, pat in _FORBIDDEN_LEAN_PATTERNS:
+        if pat.search(lean_code):
+            errs.append(f"forbidden token/command: {label}")
+    return errs
+
+
+def verify_lean_snippet(
+    lean_code: str,
+    expected_theorems: list[str],
+    *,
+    task_id: str | None = None,
+) -> dict[str, Any]:
+    """Isolated Lean 4.33.0 verification with host-owned target type wrapper and restricted env."""
+    safety_errs = _check_lean_candidate_safety(lean_code)
+    cand_sha = sha256_bytes(lean_code.encode("utf-8"))
+    if safety_errs:
+        return {
+            "schema_id": "omega.pfp.lean-snippet-receipt.v1",
+            "authority_effect": "None",
+            "accepted": False,
+            "errors": safety_errs,
+            "candidate_sha256": cand_sha,
+            "code_sha256": cand_sha,
+        }
+
+    lean_bin = _resolve_lean_binary()
+    if not lean_bin:
+        return {
+            "schema_id": "omega.pfp.lean-snippet-receipt.v1",
+            "authority_effect": "None",
+            "accepted": False,
+            "errors": ["LEAN_COMPILER_UNAVAILABLE"],
+            "candidate_sha256": cand_sha,
+            "code_sha256": cand_sha,
+        }
+
+    wrapper_cfg = HOST_LEAN_WRAPPERS.get(task_id or "")
+    wrapper_code = ""
+    if wrapper_cfg is not None:
+        wrapper_code = str(wrapper_cfg["wrapper_code"])
+        audit_targets = list(wrapper_cfg["expected_wrapper_theorems"])
+        cand_set = set(expected_theorems)
+        missing_decl = [t for t in wrapper_cfg["required_theorems"] if not any(c == t or c.endswith("." + t) for c in cand_set)]
+    else:
+        audit_targets = list(expected_theorems)
+        wrapper_code = "\n".join(f"#print axioms {t}" for t in audit_targets) + "\n"
+        missing_decl = []
+
+    combined_code = lean_code.rstrip() + "\n\n" + wrapper_code
+    wrapper_sha = sha256_bytes(wrapper_code.encode("utf-8"))
+    combined_sha = sha256_bytes(combined_code.encode("utf-8"))
+
     with tempfile.TemporaryDirectory(prefix="zjhc_lean_") as tmp:
-        p = Path(tmp) / "Candidate.lean"
-        p.write_text(lean_code, encoding="utf-8")
-        proc = subprocess.run(["lean", str(p)], capture_output=True, text=True, timeout=60)
+        tmp_path = Path(tmp)
+        p = tmp_path / "Candidate.lean"
+        p.write_text(combined_code, encoding="utf-8")
+
+        # Restricted environment: drop credentials, tokens, and ambient user config.
+        isolated_env: dict[str, str] = {
+            "PATH": os.environ.get("PATH", ""),
+            "TEMP": str(tmp_path),
+            "TMP": str(tmp_path),
+            "HOME": str(tmp_path),
+        }
+        for win_key in ("SYSTEMROOT", "SystemRoot", "PATHEXT", "ComSpec"):
+            if win_key in os.environ:
+                isolated_env[win_key] = os.environ[win_key]
+
+        ver_proc = subprocess.run(
+            [lean_bin, "--version"],
+            cwd=str(tmp_path),
+            env=isolated_env,
+            capture_output=True,
+            text=True,
+            timeout=30,
+        )
+        lean_version = (ver_proc.stdout.strip() or ver_proc.stderr.strip() or "unknown").splitlines()[0]
+
+        proc = subprocess.run(
+            [lean_bin, str(p)],
+            cwd=str(tmp_path),
+            env=isolated_env,
+            capture_output=True,
+            text=True,
+            timeout=60,
+        )
         axioms: dict[str, list[str]] = {}
         lines = proc.stdout.splitlines()
         i = 0
@@ -636,27 +1029,89 @@ def verify_lean_snippet(lean_code: str, expected_theorems: list[str]) -> dict[st
                 continue
             i += 1
         disallowed = {k: v for k, v in axioms.items() if any(a not in ("propext", "Quot.sound") for a in v)}
-        missing = [
-            t for t in expected_theorems
-            if not any(k == t or k.endswith("." + t) for k in axioms)
+        missing_verified = [
+            t for t in audit_targets if not any(k == t or k.endswith("." + t) for k in axioms)
         ]
-        ok = (proc.returncode == 0 and not disallowed and not missing)
+        errs: list[str] = []
+        if proc.returncode != 0:
+            errs.append(f"LEAN_COMPILE_FAILED (exit={proc.returncode})")
+        if missing_decl:
+            errs.append(f"MISSING_EXPECTED_THEOREM_NAMES: {missing_decl}")
+        if disallowed:
+            errs.append(f"DISALLOWED_AXIOMS: {disallowed}")
+        if missing_verified:
+            errs.append(f"MISSING_HOST_VERIFIED_THEOREMS: {missing_verified}")
+        ok = (proc.returncode == 0 and not missing_decl and not disallowed and not missing_verified)
         return {
             "schema_id": "omega.pfp.lean-snippet-receipt.v1",
             "authority_effect": "None",
             "accepted": ok,
+            "errors": errs,
+            "lean_version": lean_version,
             "exit_code": proc.returncode,
-            "code_sha256": sha256_bytes(lean_code.encode("utf-8")),
+            "candidate_sha256": cand_sha,
+            "wrapper_sha256": wrapper_sha,
+            "combined_sha256": combined_sha,
+            "code_sha256": cand_sha,
             "axioms_reported": axioms,
             "disallowed_axioms": disallowed,
-            "missing_expected_theorems": missing,
+            "missing_expected_theorems": missing_verified,
             "stdout_prefix": proc.stdout[:1000],
             "stderr_prefix": proc.stderr[:1000],
         }
 
 
+def evaluate_raw_reply(
+    task_id: str,
+    raw_text: str,
+    *,
+    response_schema: dict[str, Any] | None = None,
+    task_kind: str | None = None,
+    write_artifacts_dir: Path | None = None,
+) -> dict[str, Any]:
+    """Single canonical evaluation pipeline shared by live dispatch and offline replay."""
+    verifier_sha = compute_verifier_digest()
+    effective_kind = task_kind if task_kind is not None else get_task_kind(task_id)
+    try:
+        parsed = extract_json_payload(raw_text)
+        host_receipt = grade_task_reply(task_id, parsed, response_schema=response_schema)
+        if (effective_kind == "lean_soundness_eval" or task_id in HOST_LEAN_WRAPPERS) and isinstance(parsed, dict):
+            lean_code = str(parsed.get("lean_code", ""))
+            raw_expected = parsed.get("expected_theorems", [])
+            expected_theorems = list(raw_expected) if isinstance(raw_expected, list) else []
+            lean_rec = verify_lean_snippet(lean_code, expected_theorems, task_id=task_id)
+            if write_artifacts_dir is not None:
+                (write_artifacts_dir / "Candidate.lean").write_text(lean_code, encoding="utf-8")
+                (write_artifacts_dir / "lean_receipt.json").write_text(
+                    canonical_json_bytes(lean_rec).decode("utf-8") + "\n", encoding="utf-8"
+                )
+            host_receipt["lean_verified"] = bool(lean_rec["accepted"])
+            host_receipt["lean_version"] = lean_rec.get("lean_version")
+            host_receipt["lean_candidate_sha256"] = lean_rec.get("candidate_sha256")
+            host_receipt["lean_wrapper_sha256"] = lean_rec.get("wrapper_sha256")
+            if not lean_rec["accepted"]:
+                host_receipt["accepted"] = False
+                host_receipt["terminal"] = "TYPED_REFUSAL"
+                host_receipt["errors"].extend(lean_rec.get("errors", []))
+    except Exception as exc:
+        host_receipt = {
+            "schema_id": "omega.pfp.host-grade-receipt.v1",
+            "authority_effect": "None",
+            "task_id": task_id,
+            "accepted": False,
+            "terminal": "TYPED_REFUSAL",
+            "errors": [f"PARSE_OR_GRADE_EXCEPTION: {type(exc).__name__}: {str(exc)[:180]}"],
+            "checker_sha256": verifier_sha,
+        }
+    return host_receipt
+
+
 def audit_textbook_definitions(md_path: Path) -> dict[str, Any]:
-    """Audit textbook definitions (`classical_computation_definitions.md`) against Omega Codex 4-slot Terms."""
+    """Lexical substring gap audit over textbook prose against 4-slot Omega Codex terms vocabulary.
+
+    Note: this checks presence/absence of declared vocabulary markers (not semantic entailment);
+    formal countermodels carry the mathematical argument.
+    """
     text = md_path.read_text(encoding="utf-8")
     low = text.lower()
     checks = [
@@ -696,13 +1151,17 @@ def audit_textbook_definitions(md_path: Path) -> dict[str, Any]:
             "omits_terms_license": "quotient" not in low and "readout" not in low,
         },
     ]
+    try:
+        rel_source = md_path.resolve().relative_to(REPO_ROOT.resolve()).as_posix()
+    except ValueError:
+        rel_source = md_path.name
     return {
-        "schema_id": "omega.pfp.textbook-definition-audit.v1",
+        "schema_id": "omega.pfp.lexical-gap-audit.v1",
+        "audit_kind": "lexical_substring_gap_audit",
         "authority_effect": "None",
-        "source_file": str(md_path),
+        "source_file": rel_source,
         "source_sha256": "sha256:" + hashlib.sha256(md_path.read_bytes()).hexdigest(),
         "smuggled_terms_detected": sum(1 for c in checks if c["smuggled_phrase_present"] and c["omits_terms_license"]),
         "total_checks": len(checks),
         "details": checks,
     }
-

@@ -1,0 +1,18 @@
+{
+  "run_name": "fx_cal01_valid",
+  "task_id": "CAL_01_SEMIRING_PAIR",
+  "model": "gpt-6.2-sol",
+  "provider": "openai",
+  "prompt_sha256": "sha256:0440839fd381a86e85d461567da1137b5a8e0cd2f6eeda8c90b2a05c304b375b",
+  "raw_reply_sha256": "sha256:006b3f3b421b0f9872751bf238fb0722010bbdf23ec8bbe766a3f81956dbf6f3",
+  "decoding_config": {
+    "effort": "high",
+    "temperature": "0",
+    "max_output_tokens": 4096,
+    "logit_bias": null,
+    "generation_id": 0
+  },
+  "checker_digest": "sha256:2234e335eeb35f126f9d911ab2c4d7f197fdcf199cad7cbf2a988ac57d6b9841",
+  "host_accepted": true,
+  "receipt_digest": "sha256:0f55d7516ba86d0c28343de6b4d779cdb8eeccf6d0037915fe29a27fe3b6ca14"
+}
