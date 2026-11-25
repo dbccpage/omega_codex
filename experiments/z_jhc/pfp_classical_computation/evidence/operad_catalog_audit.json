@@ -7,7 +7,6 @@
   "colour_errors": [],
   "planar_graft_check": {
     "composed_name": "OP_SUPPORT_HOMOMORPHISM_TEST(leaf_0=OP_MARK_TO_LICENSE)",
-    "valid_graft_accepted": true,
     "sources": [
       "State",
       "Contract",

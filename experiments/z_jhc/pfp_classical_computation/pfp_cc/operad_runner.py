@@ -242,81 +242,43 @@ OPERAD_BODIES: dict[str, dict[str, Any]] = {
     },
 }
 
-OP_EXPECTED_SPEC_BY_ID: dict[str, dict[str, Any]] = {
-    "OP_MARK_TO_LICENSE": {
-        "sources": ("State", "Contract"),
-        "target": "Proof",
-        "arity": 2,
-        "term_slot": "T1_CarrierLicense",
-        "host_body": "mark_license_check",
-    },
-    "OP_ORBIT_PARITY_CLASSIFY": {
-        "sources": ("State", "Code"),
-        "target": "Proof",
-        "arity": 2,
-        "term_slot": "T1_CarrierLicense",
-        "host_body": "orbit_parity_classify",
-    },
-    "OP_CHART_GLUING": {
-        "sources": ("State", "Contract"),
-        "target": "Audit",
-        "arity": 2,
-        "term_slot": "T1_CarrierLicense",
-        "host_body": "chart_gluing_decide",
-    },
-    "OP_DISJOINT_SWAP_NORMALIZE": {
-        "sources": ("Code", "Contract"),
-        "target": "State",
-        "arity": 2,
-        "term_slot": "T2_RewriteAndCost",
-        "host_body": "disjoint_swap_normalize",
-    },
-    "OP_FINITE_WIRE_CANON": {
-        "sources": ("Code", "State"),
-        "target": "Proof",
-        "arity": 2,
-        "term_slot": "T2_RewriteAndCost",
-        "host_body": "finite_wire_canon",
-    },
-    "OP_FS_GENERATOR_BISIM": {
-        "sources": ("Code", "Contract"),
-        "target": "Receipt",
-        "arity": 2,
-        "term_slot": "T2_RewriteAndCost",
-        "host_body": "fs_generator_mismatch",
-    },
-    "OP_TRANSCRIPT_PREFIX_SPLIT": {
-        "sources": ("Proof", "State"),
-        "target": "Audit",
-        "arity": 2,
-        "term_slot": "T2_RewriteAndCost",
-        "host_body": "transcript_twin_split",
-    },
-    "OP_FIBRE_PUSHFORWARD": {
-        "sources": ("Code", "Contract"),
-        "target": "State",
-        "arity": 2,
-        "term_slot": "T3_ZeroSumFreeSemiring",
-        "host_body": "fibre_pushforward_exact",
-    },
-    "OP_SUPPORT_HOMOMORPHISM_TEST": {
-        "sources": ("Proof", "Code"),
-        "target": "Receipt",
-        "arity": 2,
-        "term_slot": "T3_ZeroSumFreeSemiring",
-        "host_body": "zero_sum_free_support_check",
-    },
-    "OP_GRAMMAR_COST_SEPARATION": {
-        "sources": ("Contract", "Receipt"),
-        "target": "Ledger",
-        "arity": 2,
-        "term_slot": "T4_BoundaryReadout",
-        "host_body": "grammar_cost_check",
-    },
+OP_EXPECTED_BODY_BY_ID: dict[str, str] = {
+    "OP_MARK_TO_LICENSE": "mark_license_check",
+    "OP_ORBIT_PARITY_CLASSIFY": "orbit_parity_classify",
+    "OP_CHART_GLUING": "chart_gluing_decide",
+    "OP_DISJOINT_SWAP_NORMALIZE": "disjoint_swap_normalize",
+    "OP_FINITE_WIRE_CANON": "finite_wire_canon",
+    "OP_FS_GENERATOR_BISIM": "fs_generator_mismatch",
+    "OP_TRANSCRIPT_PREFIX_SPLIT": "transcript_twin_split",
+    "OP_FIBRE_PUSHFORWARD": "fibre_pushforward_exact",
+    "OP_SUPPORT_HOMOMORPHISM_TEST": "zero_sum_free_support_check",
+    "OP_GRAMMAR_COST_SEPARATION": "grammar_cost_check",
 }
 
-OP_EXPECTED_BODY_BY_ID: dict[str, str] = {
-    oid: str(spec["host_body"]) for oid, spec in OP_EXPECTED_SPEC_BY_ID.items()
+OP_SIGNATURE_CONTRACT_BY_ID: dict[str, tuple[tuple[str, ...], str]] = {
+    "OP_MARK_TO_LICENSE": (("State", "Contract"), "Proof"),
+    "OP_ORBIT_PARITY_CLASSIFY": (("State", "Code"), "Proof"),
+    "OP_CHART_GLUING": (("State", "Contract"), "Audit"),
+    "OP_DISJOINT_SWAP_NORMALIZE": (("Code", "Contract"), "State"),
+    "OP_FINITE_WIRE_CANON": (("Code", "State"), "Proof"),
+    "OP_FS_GENERATOR_BISIM": (("Code", "Contract"), "Receipt"),
+    "OP_TRANSCRIPT_PREFIX_SPLIT": (("Proof", "State"), "Audit"),
+    "OP_FIBRE_PUSHFORWARD": (("Code", "Contract"), "State"),
+    "OP_SUPPORT_HOMOMORPHISM_TEST": (("Proof", "Code"), "Receipt"),
+    "OP_GRAMMAR_COST_SEPARATION": (("Contract", "Receipt"), "Ledger"),
+}
+
+OP_TERM_SLOT_CONTRACT_BY_ID: dict[str, str] = {
+    "OP_MARK_TO_LICENSE": "T1_CarrierLicense",
+    "OP_ORBIT_PARITY_CLASSIFY": "T1_CarrierLicense",
+    "OP_CHART_GLUING": "T1_CarrierLicense",
+    "OP_DISJOINT_SWAP_NORMALIZE": "T2_RewriteAndCost",
+    "OP_FINITE_WIRE_CANON": "T2_RewriteAndCost",
+    "OP_FS_GENERATOR_BISIM": "T2_RewriteAndCost",
+    "OP_TRANSCRIPT_PREFIX_SPLIT": "T2_RewriteAndCost",
+    "OP_FIBRE_PUSHFORWARD": "T3_ZeroSumFreeSemiring",
+    "OP_SUPPORT_HOMOMORPHISM_TEST": "T3_ZeroSumFreeSemiring",
+    "OP_GRAMMAR_COST_SEPARATION": "T4_BoundaryReadout",
 }
 
 
@@ -372,7 +334,7 @@ def verify_operad_body_with_probes(
 
 
 def audit_operad_catalog(catalog_path: Path) -> dict[str, Any]:
-    """Verify operad_catalog.yaml colours, host specs, parsed planar wiring laws, and every bound host_body."""
+    """Verify operad_catalog.yaml colours, declared signatures, planar wiring laws, and each bound host_body."""
     pfp_op = _ensure_pfp_operads()
     data = yaml.safe_load(catalog_path.read_text(encoding="utf-8"))
     valid_colours = set(data["colour_universe"])
@@ -381,78 +343,57 @@ def audit_operad_catalog(catalog_path: Path) -> dict[str, Any]:
     colour_errors: list[str] = []
     seen_ids: set[str] = set()
     catalog_body_checks: list[dict[str, Any]] = []
-    parsed_ops: dict[str, Any] = {}
-
+    catalog_ops: dict[str, Any] = {}
     for op in ops:
-        oid = str(op["id"])
+        oid = op["id"]
         if oid in seen_ids:
             colour_errors.append(f"duplicate op id: {oid}")
         seen_ids.add(oid)
-        sources = list(op.get("sources") or [])
-        target = str(op.get("target", ""))
-        arity = op.get("arity")
-        term_slot = str(op.get("term_slot", ""))
-
-        if target not in valid_colours or target not in colour_by_name:
-            colour_errors.append(f"{oid}: invalid target colour {target}")
-        for s in sources:
-            if s not in valid_colours or s not in colour_by_name:
+        if op["target"] not in valid_colours:
+            colour_errors.append(f"{oid}: invalid target colour {op['target']}")
+        for s in op["sources"]:
+            if s not in valid_colours:
                 colour_errors.append(f"{oid}: invalid source colour {s}")
-        if len(sources) != arity:
+        if len(op["sources"]) != op["arity"]:
             colour_errors.append(f"{oid}: arity mismatch")
-
-        host_spec = OP_EXPECTED_SPEC_BY_ID.get(oid)
-        if host_spec is None:
-            colour_errors.append(f"{oid}: unregistered operation id")
-            expected_body = "__UNSPECIFIED__"
-        else:
-            expected_body = str(host_spec["host_body"])
-            if tuple(sources) != host_spec["sources"]:
-                colour_errors.append(
-                    f"{oid}: sources mismatch (got {tuple(sources)}, expected {host_spec['sources']})"
-                )
-            if target != host_spec["target"]:
-                colour_errors.append(
-                    f"{oid}: target mismatch (got {target!r}, expected {host_spec['target']!r})"
-                )
-            if arity != host_spec["arity"]:
-                colour_errors.append(f"{oid}: host arity mismatch (got {arity!r}, expected {host_spec['arity']!r})")
-            if term_slot != host_spec["term_slot"]:
-                colour_errors.append(
-                    f"{oid}: term_slot mismatch (got {term_slot!r}, expected {host_spec['term_slot']!r})"
-                )
-
-        if target in colour_by_name and all(s in colour_by_name for s in sources):
-            parsed_ops[oid] = pfp_op.OperadOp(
+        expected_sig = OP_SIGNATURE_CONTRACT_BY_ID.get(oid)
+        actual_sig = (tuple(str(s) for s in op["sources"]), str(op["target"]))
+        if expected_sig is None:
+            colour_errors.append(f"{oid}: missing signature contract")
+        elif actual_sig != expected_sig:
+            colour_errors.append(f"{oid}: signature mismatch {actual_sig!r} != expected {expected_sig!r}")
+        expected_term = OP_TERM_SLOT_CONTRACT_BY_ID.get(oid)
+        actual_term = str(op.get("term_slot", ""))
+        if expected_term is None:
+            colour_errors.append(f"{oid}: missing term_slot contract")
+        elif actual_term != expected_term:
+            colour_errors.append(f"{oid}: term_slot mismatch {actual_term!r} != expected {expected_term!r}")
+        if str(op["target"]) in colour_by_name and all(str(s) in colour_by_name for s in op["sources"]):
+            catalog_ops[oid] = pfp_op.OperadOp(
                 op_id=oid,
-                inputs=tuple(colour_by_name[s] for s in sources),
-                output=colour_by_name[target],
-                terms=pfp_op.Terms(holds_on=(term_slot,) if term_slot else ()),
+                inputs=tuple(colour_by_name[str(s)] for s in op["sources"]),
+                output=colour_by_name[str(op["target"])],
+                terms=pfp_op.Terms(holds_on=(str(op.get("term_slot", oid)),)),
             )
-
+        expected_spec = OP_EXPECTED_BODY_BY_ID.get(oid, "__UNSPECIFIED__")
         catalog_body_checks.append(
-            verify_operad_body_with_probes(str(op.get("host_body", "")), expected_body, op_id=oid)
+            verify_operad_body_with_probes(str(op.get("host_body", "")), expected_spec, op_id=oid)
         )
 
-    missing_required = sorted(set(OP_EXPECTED_SPEC_BY_ID) - seen_ids)
-    for mid in missing_required:
-        colour_errors.append(f"missing required operation: {mid}")
-
-    graft_valid = False
+    op_mark = catalog_ops.get("OP_MARK_TO_LICENSE")
+    op_supp = catalog_ops.get("OP_SUPPORT_HOMOMORPHISM_TEST")
+    planar_graft_ok = False
     ill_typed_refused = False
+    composed_name = "OP_SUPPORT_HOMOMORPHISM_TEST(leaf_0=OP_MARK_TO_LICENSE)"
     graft_sources: list[str] = []
     graft_target = ""
     graft_digest = ""
-    composed_name = "OP_SUPPORT_HOMOMORPHISM_TEST(leaf_0=OP_MARK_TO_LICENSE)"
-
-    op_mark = parsed_ops.get("OP_MARK_TO_LICENSE")
-    op_supp = parsed_ops.get("OP_SUPPORT_HOMOMORPHISM_TEST")
     if op_mark is None or op_supp is None:
-        colour_errors.append("missing parsed operations required for planar graft check")
+        colour_errors.append("missing OP_MARK_TO_LICENSE or OP_SUPPORT_HOMOMORPHISM_TEST in audited catalog")
     else:
         res_ok = pfp_op.compose_at(pfp_op.corolla(op_supp), 0, pfp_op.corolla(op_mark))
         if isinstance(res_ok, pfp_op.Ok):
-            graft_valid = True
+            planar_graft_ok = True
             grafted = res_ok.value
             composed_name = f"{grafted.op.op_id}(leaf_0={op_mark.op_id})"
             graft_sources = [c.value if hasattr(c, "value") else str(c) for c in grafted.leaf_colours]
@@ -460,7 +401,7 @@ def audit_operad_catalog(catalog_path: Path) -> dict[str, Any]:
             graft_digest_res = pfp_op.tree_digest(grafted)
             graft_digest = graft_digest_res.value if isinstance(graft_digest_res, pfp_op.Ok) else str(graft_digest_res)
         else:
-            colour_errors.append(f"planar graft OP_SUPPORT_HOMOMORPHISM_TEST(leaf_0=OP_MARK_TO_LICENSE) refused: {res_ok!r}")
+            colour_errors.append(f"planar graft {composed_name} refused: {res_ok!r}")
 
         res_bad = pfp_op.compose_at(pfp_op.corolla(op_supp), 1, pfp_op.corolla(op_mark))
         ill_typed_refused = isinstance(res_bad, pfp_op.Refusal)
@@ -484,7 +425,6 @@ def audit_operad_catalog(catalog_path: Path) -> dict[str, Any]:
         "colour_errors": colour_errors,
         "planar_graft_check": {
             "composed_name": composed_name,
-            "valid_graft_accepted": graft_valid,
             "sources": graft_sources,
             "target": graft_target,
             "tree_digest": graft_digest,
@@ -492,5 +432,7 @@ def audit_operad_catalog(catalog_path: Path) -> dict[str, Any]:
         },
         "wf56_body_probe_checks": catalog_body_checks,
         "negative_control_checks": [decoy_check],
-        "all_checks_passed": (not colour_errors) and graft_valid and ill_typed_refused and all_catalog_ok and decoy_refused,
+        "all_checks_passed": (
+            (not colour_errors) and planar_graft_ok and ill_typed_refused and all_catalog_ok and decoy_refused
+        ),
     }

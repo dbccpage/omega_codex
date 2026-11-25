@@ -4,7 +4,7 @@ Runs Wave 1 (cheap mining on calibration_public + adversarial refusal),
 Wave 2 (Seam 2 logit_bias + WF55 held-out paired baseline vs immunized operad),
 and Wave 3 (Frontier diversity synthesis + Astra P4_CHALLENGE + live Lean synthesis).
 
-AuthorityEffect: None. Hard OpenAI budget cap $4.00 USD (`4_000_000` micro-USD), max_retries=0.
+AuthorityEffect: None. $4.00 USD (`4_000_000` micro-USD) pre-dispatch spending threshold (with reservation bounds where supported), max_retries=0.
 """
 
 from __future__ import annotations
@@ -19,7 +19,7 @@ PKG_ROOT = Path(__file__).resolve().parent
 if str(PKG_ROOT) not in sys.path:
     sys.path.insert(0, str(PKG_ROOT))
 
-from pfp_cc.canonical import load_json_strict, sha256_bytes
+from pfp_cc.canonical import sha256_bytes
 from pfp_cc.immune import FailureAndRuleLedger, THYMUS_CANDIDATE_RULES, screen_all_candidates
 from pfp_cc.prompt_family import (
     CallRecordV1,
@@ -108,6 +108,47 @@ def _read_run_summary(run_name: str, runs_dir: Path | None = None) -> dict[str, 
     }
 
 
+def _verify_resume_dispatch_identity(
+    *,
+    run_dir: Path,
+    run_name: str,
+    template_path: Path,
+    task: dict[str, Any],
+    provider: str,
+    model: str,
+    effort: str,
+    max_output_tokens: int,
+    api_mode_override: str | None,
+    logit_bias: dict[str, int] | None,
+    antibody_override: list[dict[str, str]] | None,
+    vector_store_ids: list[str] | None,
+) -> None:
+    """Ensure a resumed run directory matches the exact requested dispatch identity and prompt bytes."""
+    rendered_path = run_dir / "rendered_prompt.json"
+    saved = json.loads(rendered_path.read_text(encoding="utf-8"))
+    sys_p, usr_p, schema_cfg, gen_id, fam_id = assemble_prompt(template_path, task, antibody_override)
+    expected = {
+        "task_id": task["task_id"],
+        "prompt_family_id": fam_id,
+        "generation_id": gen_id,
+        "provider": provider,
+        "model": model,
+        "effort": effort,
+        "max_output_tokens": max_output_tokens,
+        "api_mode": api_mode_override or "default",
+        "logit_bias": logit_bias,
+        "vector_store_ids": vector_store_ids,
+        "system_prompt": sys_p,
+        "user_prompt": usr_p,
+        "response_schema": schema_cfg,
+    }
+    mismatches = [k for k, v in expected.items() if saved.get(k) != v]
+    if mismatches:
+        raise RuntimeError(
+            f"CAMPAIGN_RESUME_IDENTITY_MISMATCH for {run_name!r}: mismatched fields {mismatches}"
+        )
+
+
 def _dispatch_if_needed(
     *,
     run_name: str,
@@ -127,40 +168,26 @@ def _dispatch_if_needed(
 ) -> dict[str, Any]:
     base_runs = runs_dir if runs_dir is not None else _ACTIVE_RUNS_DIR
     rd = base_runs / run_name
-    if rd.exists():
-        if not (rd / "replay_manifest.json").is_file() or not (rd / "provider_meta.json").is_file():
-            raise RuntimeError(f"CAMPAIGN_RESUME_INCOMPLETE_RUN_DIR for {run_name}: missing manifest or provider_meta")
+    manifest_path = rd / "replay_manifest.json"
+    if manifest_path.is_file():
         rep = replay_run_directory(rd)
         if rep.get("status") != "REPLAY_VERIFIED":
-            raise RuntimeError(f"CAMPAIGN_RESUME_REPLAY_FAILED for {run_name}: {rep}")
-        rendered = load_json_strict(rd / "rendered_prompt.json")
-        mismatches: list[str] = []
-        if rendered.get("task_id") != task.get("task_id"):
-            mismatches.append(f"task_id={rendered.get('task_id')!r} != {task.get('task_id')!r}")
-        if rendered.get("provider") != provider:
-            mismatches.append(f"provider={rendered.get('provider')!r} != {provider!r}")
-        if rendered.get("model") != model:
-            mismatches.append(f"model={rendered.get('model')!r} != {model!r}")
-        if rendered.get("effort") != effort:
-            mismatches.append(f"effort={rendered.get('effort')!r} != {effort!r}")
-        if rendered.get("max_output_tokens") != max_output_tokens:
-            mismatches.append(f"max_output_tokens={rendered.get('max_output_tokens')!r} != {max_output_tokens!r}")
-        if rendered.get("api_mode") != (api_mode_override or "default"):
-            mismatches.append(f"api_mode={rendered.get('api_mode')!r} != {(api_mode_override or 'default')!r}")
-        if rendered.get("logit_bias") != logit_bias:
-            mismatches.append("logit_bias mismatch")
-        if rendered.get("vector_store_ids") != vector_store_ids:
-            mismatches.append("vector_store_ids mismatch")
-        if template_path.is_file() and "prompt" in task and "response_schema" in task:
-            exp_sys, exp_usr, _, exp_gen, exp_fam = assemble_prompt(template_path, task, antibody_override)
-            if rendered.get("system_prompt") != exp_sys or rendered.get("user_prompt") != exp_usr:
-                mismatches.append("rendered prompt text mismatch")
-            if rendered.get("generation_id") != exp_gen or rendered.get("prompt_family_id") != exp_fam:
-                mismatches.append("prompt family/generation mismatch")
-        if mismatches:
-            raise RuntimeError(f"CAMPAIGN_RESUME_IDENTITY_MISMATCH for {run_name}: {'; '.join(mismatches)}")
+            raise RuntimeError(f"Existing run {run_name!r} failed replay verification: {rep}")
+        _verify_resume_dispatch_identity(
+            run_dir=rd,
+            run_name=run_name,
+            template_path=template_path,
+            task=task,
+            provider=provider,
+            model=model,
+            effort=effort,
+            max_output_tokens=max_output_tokens,
+            api_mode_override=api_mode_override,
+            logit_bias=logit_bias,
+            antibody_override=antibody_override,
+            vector_store_ids=vector_store_ids,
+        )
         return _read_run_summary(run_name, runs_dir=base_runs)
-
     execute_single_dispatch(
         run_name=run_name,
         template_path=template_path,
@@ -624,11 +651,6 @@ def run_wave4(budget: BudgetLedger) -> dict[str, Any]:
     return out
 
 
-def _unreported_providers_allowed(args: argparse.Namespace) -> bool:
-    """Unpriced providers stay off unless the explicit flag is set. A wave flag is not that flag."""
-    return bool(args.allow_unreported_providers)
-
-
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Run WF_ZJHC_CLASSICAL_COMPUTATION live waves in an isolated campaign directory.")
     parser.add_argument("--campaign-id", default=DEFAULT_CAMPAIGN_ID, help="Isolated campaign subdirectory under runs/campaigns/<id>/ (keeps historical evidence/ immutable).")
@@ -641,16 +663,15 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
 
     _rdir, rcpt_dir, budget_path, ledger_path = _configure_campaign_dirs(args.campaign_id)
-    gate_out = run_static_gates(rcpt_dir)
+    gate_out = run_static_gates(receipts_dir=rcpt_dir)
     if not gate_out.get("all_static_gates_passed", False):
         print(
             json.dumps(
                 {
-                    "campaign_id": args.campaign_id,
                     "status": "STATIC_GATES_FAILED",
+                    "campaign_id": args.campaign_id,
                     "operad_ok": gate_out.get("operad_catalog", {}).get("all_checks_passed"),
-                    "operad_errors": gate_out.get("operad_catalog", {}).get("colour_errors", []),
-                    "receipts_dir": str(rcpt_dir),
+                    "thymus_retired": gate_out.get("thymus", {}).get("retired_ids"),
                 },
                 indent=2,
             )
@@ -659,7 +680,7 @@ def main(argv: list[str] | None = None) -> int:
     budget = BudgetLedger(
         budget_path,
         cap_microusd=4_000_000,
-        allow_unreported_providers=_unreported_providers_allowed(args),
+        allow_unreported_providers=bool(args.allow_unreported_providers),
     )
     ledger = FailureAndRuleLedger(ledger_path)
 

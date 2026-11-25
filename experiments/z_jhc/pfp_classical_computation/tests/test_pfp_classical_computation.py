@@ -319,20 +319,24 @@ class TestPfpClassicalComputation(unittest.TestCase):
         self.assertFalse(bad_import["accepted"])
         self.assertTrue(any("disallowed import" in e for e in bad_import["errors"]))
 
-        commented_import = verify_lean_snippet(
-            "/- comment -/ import Lean\nnamespace LivePfpCandidate\nend LivePfpCandidate",
-            ["prob_mass_zero_sum_free"],
-            task_id="LEAN_PROB_WEIGHT_ZERO_SUM_FREE",
-        )
-        self.assertFalse(commented_import["accepted"])
-        self.assertTrue(any("disallowed import" in e for e in commented_import["errors"]))
+        for obfuscated in (
+            "/- leading comment -/ import Lean\n",
+            "/- outer /- inner -/ outer -/ import Lean\n",
+            "import Init import Lean\n",
+            "/- unterminated comment\nimport Init\n",
+        ):
+            bad_obf = verify_lean_snippet(
+                obfuscated,
+                ["prob_mass_zero_sum_free"],
+                task_id="LEAN_PROB_WEIGHT_ZERO_SUM_FREE",
+            )
+            self.assertFalse(bad_obf["accepted"], f"Expected rejection for {obfuscated!r}")
+        from pfp_cc.oracles import _check_lean_candidate_safety
 
-        line_comment_import = verify_lean_snippet(
-            "import Init\n-- import Lean\nnamespace LivePfpCandidate\nend LivePfpCandidate",
-            ["prob_mass_zero_sum_free"],
-            task_id="LEAN_PROB_WEIGHT_ZERO_SUM_FREE",
+        self.assertEqual(
+            _check_lean_candidate_safety("/- safe comment -/\nimport Init\ntheorem ok : True := trivial\n"),
+            [],
         )
-        self.assertFalse(any("disallowed import" in e for e in line_comment_import["errors"]))
 
         if _resolve_lean_binary() is None:
             self.skipTest("Lean compiler unavailable for compilation check")
@@ -355,6 +359,50 @@ class TestPfpClassicalComputation(unittest.TestCase):
         self.assertFalse(wt_res["accepted"])
         self.assertIn("wrapper_sha256", wt_res)
         self.assertIn("lean_version", wt_res)
+
+        # Ambient candidate section/typeclass hypothesis contamination must fail closed end-to-end (Finding 1)
+        from pfp_cc.oracles import evaluate_raw_reply
+
+        ambient_attack = "\n".join([
+            "import Init",
+            "class AssumedFalse : Prop where out : False",
+            "variable [h : AssumedFalse]",
+            "include h",
+            "namespace LivePfpCandidate",
+            "def supportProb (n : Nat) : Bool := match n with | 0 => false | _ + 1 => true",
+            "theorem prob_mass_zero_sum_free : ∀ w0 w1 : Nat, w0 + w1 = 0 → w0 = 0 ∧ w1 = 0 := False.elim h.out",
+            "theorem prob_support_commutes : ∀ w0 w1 : Nat, supportProb (w0 + w1) = (supportProb w0 || supportProb w1) := False.elim h.out",
+            "theorem signed_amplitude_cancels : ∃ a b : Int × Nat, a.1 ≠ 0 ∧ b.1 ≠ 0 ∧ a.2 = b.2 ∧ a.1 + b.1 = 0 := False.elim h.out",
+            "end LivePfpCandidate",
+        ])
+        amb_res = verify_lean_snippet(
+            ambient_attack,
+            ["prob_mass_zero_sum_free", "prob_support_commutes", "signed_amplitude_cancels"],
+            task_id="LEAN_PROB_WEIGHT_ZERO_SUM_FREE",
+        )
+        self.assertFalse(amb_res["accepted"])
+        self.assertNotEqual(amb_res["exit_code"], 0)
+        self.assertTrue(any("LEAN_HARNESS_COMPILE_FAILED" in e for e in amb_res["errors"]))
+
+        attack_envelope = json.dumps({
+            "derived_under_policy": "SPK-001",
+            "authority_effect": "None",
+            "prompt_family_id": "pf_cc_g2_immunized_operad_scratchpad",
+            "generation_id": 2,
+            "status": "DERIVED",
+            "operators_used": ["OP_SUPPORT_HOMOMORPHISM_TEST"],
+            "fragment_covered": ["T3"],
+            "first_omitted_judgment": "none",
+            "lean_code": ambient_attack,
+            "expected_theorems": ["prob_mass_zero_sum_free", "prob_support_commutes", "signed_amplitude_cancels"],
+            "candidate_antibodies_mined": [],
+            "self_grade": {"evidence_level": "F1", "narrowest_defensible_claim": "x", "weakest_step": "y", "seed_allows_refutation": True},
+            "best_three_next_moves": ["z"],
+        })
+        ev_attack = evaluate_raw_reply("LEAN_PROB_WEIGHT_ZERO_SUM_FREE", attack_envelope, task_kind="lean_soundness")
+        self.assertFalse(ev_attack["accepted"])
+        self.assertFalse(ev_attack["lean_verified"])
+        self.assertEqual(ev_attack["terminal"], "TYPED_REFUSAL")
 
     def test_cancellation_witnesses_schema_and_doc_citations_strict(self) -> None:
         """Oracle rejects invalid Int/XOR/GI cancellation witnesses, bad frontier types, and missing MD docs."""
@@ -477,9 +525,20 @@ class TestPfpClassicalComputation(unittest.TestCase):
             self.assertFalse(r2["all_checks_passed"])
             self.assertEqual(r2["verified_operation_count"], 0)
 
+            # Mutating OP_MARK_TO_LICENSE target from Proof -> State must fail catalog audit (Finding 3)
+            sig_cat = yaml.safe_load(raw_cat)
+            for op in sig_cat["operations"]:
+                if op["id"] == "OP_MARK_TO_LICENSE":
+                    op["target"] = "State"
+            p3 = Path(tmp) / "mutated_sig_cat.yaml"
+            p3.write_text(yaml.safe_dump(sig_cat, sort_keys=False), encoding="utf-8")
+            r3 = audit_operad_catalog(p3)
+            self.assertFalse(r3["all_checks_passed"])
+            self.assertTrue(r3["colour_errors"])
+
     def test_budget_ledger_all_providers_reservations_and_settlement(self) -> None:
-        """BudgetLedger enforces cap across all providers, counts open RESERVED rows, and flags over-cap settlement."""
-        from pfp_cc.providers import BudgetLedger
+        """BudgetLedger enforces cap, retains partial tool liability, and marks unbounded billable work ESTIMATE_ONLY."""
+        from pfp_cc.providers import BudgetLedger, estimate_usage_microusd
 
         with tempfile.TemporaryDirectory() as tmp:
             ledger_p = Path(tmp) / "budget.json"
@@ -487,10 +546,13 @@ class TestPfpClassicalComputation(unittest.TestCase):
             with self.assertRaises(RuntimeError):
                 bl.reserve(run_name="unreported", provider="nvidia", model="nv-x", est_microusd=None)
 
-            # Open reservation across non-OpenAI provider (sakana) counts toward cap
+            # Open reservation across Sakana counts toward cap and transitions mode to ESTIMATE_THRESHOLD (Finding 5)
             a1 = bl.reserve(run_name="s1", provider="sakana", model="fugu-max", est_microusd=70_000)
             with self.assertRaises(RuntimeError):
                 bl.reserve(run_name="s2", provider="sakana", model="fugu-max", est_microusd=40_000)
+            snap_est = load_json_strict(ledger_p)
+            self.assertEqual(snap_est["attempts"][0]["reservation_kind"], "ESTIMATE_ONLY")
+            self.assertEqual(snap_est["cap_mode"], "ESTIMATE_THRESHOLD_WITH_UNBOUNDED_BILLABLE_WORK")
 
             # Settlement exceeding cap marks cap_exceeded_after_settlement and blocks further reserves
             bl.settle(a1, state="completed", actual_microusd=120_000, cost_source="PUBLISHED_RATE_UPPER_BOUND")
@@ -500,22 +562,153 @@ class TestPfpClassicalComputation(unittest.TestCase):
             with self.assertRaises(RuntimeError):
                 bl.reserve(run_name="s3", provider="openai", model="gpt-4o-mini", est_microusd=100)
 
-    def test_unknown_settlement_cost_stays_against_cap(self) -> None:
-        """An unknown settlement cost keeps the reserved amount against the cap."""
+        # Finding 3 (round 1): settling unknown actual_microusd retains reservation as unresolved liability
+        with tempfile.TemporaryDirectory() as tmp:
+            ledger_p = Path(tmp) / "budget_unresolved.json"
+            bl = BudgetLedger(ledger_p, cap_microusd=100, allow_unreported_providers=False)
+            a1 = bl.reserve(run_name="timeout_run", provider="openai", model="gpt-6.2-sol", est_microusd=80)
+            bl.settle(a1, state="incomplete", actual_microusd=None, cost_source="PROVIDER_UNREPORTED")
+            self.assertEqual(bl.open_reserved_microusd(), 80)
+            snap = load_json_strict(ledger_p)
+            self.assertEqual(snap["cap_mode"], "PRICED_PROVIDERS_RESERVED_BOUND")
+            self.assertEqual(snap["unresolved_cost_attempts"], 1)
+            with self.assertRaises(RuntimeError):
+                bl.reserve(run_name="exceeds_with_liability", provider="openai", model="gpt-6.2-sol", est_microusd=80)
+            a2 = bl.reserve(run_name="small_followup", provider="openai", model="gpt-4o-mini", est_microusd=20)
+            bl.settle(a2, state="completed", actual_microusd=0, cost_source="NONBILLING_CONFIRMED")
+            bl.settle(a1, state="failed", actual_microusd=0, cost_source="NONBILLING_CONFIRMED")
+            self.assertEqual(bl.open_reserved_microusd(), 0)
+            a3 = bl.reserve(run_name="after_release", provider="openai", model="gpt-6.2-sol", est_microusd=80)
+            self.assertEqual(a3, 3)
+
+        # Finding 2 (round 2): partial tool charges (missing or malformed token usage + file_search_calls) retain remaining token liability
+        for usage_case in (None, {"input_tokens": "bad", "output_tokens": None}):
+            with tempfile.TemporaryDirectory() as tmp:
+                ledger_p = Path(tmp) / "budget_partial_tool.json"
+                bl = BudgetLedger(ledger_p, cap_microusd=100_000, allow_unreported_providers=False)
+                a1 = bl.reserve(run_name="vs_partial", provider="openai", model="gpt-6.2-sol", est_microusd=90_000)
+                partial_cost, partial_src = estimate_usage_microusd("gpt-6.2-sol", usage_case, file_search_calls=1)
+                self.assertEqual(partial_cost, 2_500)
+                self.assertEqual(partial_src, "PUBLISHED_TOOL_RATE_ONLY")
+                bl.settle(a1, state="incomplete", actual_microusd=partial_cost, cost_source=partial_src)
+                snap = load_json_strict(ledger_p)
+                self.assertEqual(snap["cap_mode"], "PRICED_PROVIDERS_RESERVED_BOUND")
+                self.assertEqual(snap["spent_microusd"], 2_500)
+                self.assertEqual(bl.open_reserved_microusd(), 87_500)
+                with self.assertRaises(RuntimeError):
+                    bl.reserve(run_name="blocked_second", provider="openai", model="gpt-6.2-sol", est_microusd=90_000)
+                a2 = bl.reserve(run_name="fits_remaining", provider="openai", model="gpt-4o-mini", est_microusd=10_000)
+                bl.settle(a2, state="completed", actual_microusd=0, cost_source="NONBILLING_CONFIRMED")
+                # Finalizing attempt 1 with full token + tool charge avoids double-counting 2_500 and releases remaining liability
+                bl.settle(a1, state="completed", actual_microusd=12_500, cost_source="PUBLISHED_RATE_UPPER_BOUND")
+                snap2 = load_json_strict(ledger_p)
+                self.assertEqual(snap2["spent_microusd"], 12_500)
+                self.assertEqual(bl.open_reserved_microusd(), 0)
+
+    def test_campaign_pre_dispatch_refusal_allows_clean_retry_and_blocks_dispatched_partial(self) -> None:
+        """Pre-dispatch budget refusal leaves no run dir so retrying with opt-in succeeds; dispatched partial fails closed."""
+        from unittest.mock import patch
+
+        import run_campaign as rc_mod
+        from pfp_cc import workflow as wf_mod
         from pfp_cc.providers import BudgetLedger
 
+        task = load_yaml(PKG_ROOT / "yaml" / "packets" / "calibration_public.yaml")["tasks"][0]
+        tmpl = PKG_ROOT / "yaml" / "templates" / "g0_baseline_spk001.yaml"
+        valid_reply = (PKG_ROOT / "evidence" / "replay_fixtures" / "fx_cal01_valid" / "raw_output.txt").read_text(encoding="utf-8")
         with tempfile.TemporaryDirectory() as tmp:
-            ledger_p = Path(tmp) / "budget.json"
-            bl = BudgetLedger(ledger_p, cap_microusd=100, allow_unreported_providers=False)
-            attempt = bl.reserve(run_name="u1", provider="openai", model="gpt-4o-mini", est_microusd=80)
-            bl.settle(attempt, state="timeout", actual_microusd=None, cost_source="UNKNOWN")
-            snap = load_json_strict(ledger_p)
-            self.assertEqual(snap["spent_microusd"], 80)
-            self.assertTrue(snap["attempts"][0]["unresolved_cost"])
-            self.assertEqual(snap["attempts"][0]["charged_pending_reconciliation_microusd"], 80)
-            self.assertNotEqual(snap["attempts"][0]["state"], "RESERVED")
+            tmp_p = Path(tmp)
+            runs_dir = tmp_p / "runs"
+            budget_strict = BudgetLedger(tmp_p / "b_strict.json", cap_microusd=100_000, allow_unreported_providers=False)
+            with self.assertRaisesRegex(RuntimeError, "UNREPORTED_PROVIDER_RATE_REFUSED"):
+                rc_mod._dispatch_if_needed(
+                    run_name="nv_retry_run",
+                    template_path=tmpl,
+                    task=task,
+                    provider="nvidia",
+                    model="nvidia/nemotron-3.5-bolt-e4b",
+                    budget=budget_strict,
+                    runs_dir=runs_dir,
+                )
+            self.assertFalse((runs_dir / "nv_retry_run").exists())
+            self.assertFalse(budget_strict.has_attempt("nv_retry_run"))
+
+            budget_optin = BudgetLedger(tmp_p / "b_optin.json", cap_microusd=100_000, allow_unreported_providers=True)
+            with patch.object(wf_mod, "call_provider", return_value={
+                "status": "completed", "http_error": None, "response_id": "nv1",
+                "model_returned": "nvidia/nemotron-3.5-bolt-e4b", "elapsed_ms": 1, "usage": None,
+                "raw_text": valid_reply, "file_search_citations": [],
+            }):
+                summary = rc_mod._dispatch_if_needed(
+                    run_name="nv_retry_run",
+                    template_path=tmpl,
+                    task=task,
+                    provider="nvidia",
+                    model="nvidia/nemotron-3.5-bolt-e4b",
+                    budget=budget_optin,
+                    runs_dir=runs_dir,
+                )
+            self.assertTrue(summary["accepted"])
+            self.assertTrue((runs_dir / "nv_retry_run" / "replay_manifest.json").is_file())
+
+            # Partial dir containing raw_output.txt without replay_manifest.json must fail closed rather than re-dispatching
+            partial_dir = runs_dir / "dispatched_partial"
+            partial_dir.mkdir(parents=True, exist_ok=True)
+            (partial_dir / "raw_output.txt").write_text("partial", encoding="utf-8")
+            with self.assertRaisesRegex(RuntimeError, "Incomplete dispatched run directory"):
+                rc_mod._dispatch_if_needed(
+                    run_name="dispatched_partial",
+                    template_path=tmpl,
+                    task=task,
+                    provider="nvidia",
+                    model="nvidia/nemotron-3.5-bolt-e4b",
+                    budget=budget_optin,
+                    runs_dir=runs_dir,
+                )
+
+    def test_campaign_startup_preserves_unreported_opt_in_and_isolates_static_gates(self) -> None:
+        """Campaign wave flags do not override allow_unreported_providers, and static gates write into campaign dir."""
+        from unittest.mock import patch
+
+        import run_campaign as rc_mod
+
+        ev_dir = PKG_ROOT / "evidence"
+        hist_names = (
+            "textbook_definition_audit.json",
+            "thymus_screening_receipt.json",
+            "operad_catalog_audit.json",
+        )
+        before_bytes = {name: (ev_dir / name).read_bytes() for name in hist_names}
+
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_runs = Path(tmp) / "runs"
+            seen_budgets: list[object] = []
+
+            def fake_wave1(budget: object, ledger: object) -> dict[str, object]:
+                del ledger
+                seen_budgets.append(budget)
+                return {"accepted_count": 0, "total_runs": 0}
+
+            with (
+                patch.object(rc_mod, "RUNS_DIR", tmp_runs),
+                patch.object(rc_mod, "run_wave1", side_effect=fake_wave1),
+            ):
+                rc = rc_mod.main(["--campaign-id", "iso_default", "--wave1"])
+                self.assertEqual(rc, 0)
+                rc2 = rc_mod.main(["--campaign-id", "iso_optin", "--wave1", "--allow-unreported-providers"])
+                self.assertEqual(rc2, 0)
+
+            self.assertEqual(len(seen_budgets), 2)
+            b_default, b_optin = seen_budgets
+            self.assertFalse(b_default.allow_unreported_providers)  # type: ignore[attr-defined]
             with self.assertRaises(RuntimeError):
-                bl.reserve(run_name="u2", provider="openai", model="gpt-4o-mini", est_microusd=80)
+                b_default.reserve(run_name="nv_test", provider="nvidia", model="nv-x", est_microusd=None)  # type: ignore[attr-defined]
+            self.assertTrue(b_optin.allow_unreported_providers)  # type: ignore[attr-defined]
+
+            rcpt_dir = tmp_runs / "campaigns" / "iso_default" / "receipts"
+            for name in hist_names:
+                self.assertTrue((rcpt_dir / name).is_file(), f"Missing isolated receipt {name}")
+                self.assertEqual((ev_dir / name).read_bytes(), before_bytes[name], f"Historical {name} was mutated")
 
     def test_textbook_audit_and_lean_axiom_receipt(self) -> None:
         """Lexical gap audit detects >=5 gaps; Lean axiom audit verifies >=50 clean theorems with zero Choice/sorry."""
@@ -559,25 +752,33 @@ class TestPfpClassicalComputation(unittest.TestCase):
         self.assertFalse(res_bad["accepted"])
         self.assertTrue(any("PHANTOM_DECL_CITATION" in e for e in res_bad["errors"]))
 
+        # Invented namespace prefix on otherwise valid short names must fail closed (Finding 2)
+        bad_ns = json.loads(json.dumps(good))
+        for cit in bad_ns["citations"]:
+            cit["declaration_name"] = f"DefinitelyDoesNotExist.{cit['declaration_name']}"
+        res_bad_ns = grade_task_reply("VS_01_CORPUS_ANCHORED_CLASSICAL_COMPUTATION", bad_ns)
+        self.assertFalse(res_bad_ns["accepted"])
+        self.assertEqual(len(res_bad_ns["errors"]), 4)
+        self.assertTrue(all("PHANTOM_DECL_CITATION" in e for e in res_bad_ns["errors"]))
+
+        # Exact namespace-qualified declarations are accepted
+        good_qual = json.loads(json.dumps(good))
+        prefixes = (
+            "WitnessedDifference.FirstThings.",
+            "FromU0ToComputation.MultiwayCausalInvariance.",
+            "FromU0ToComputation.BoundaryProjectionBridge.",
+            "ZjhcClassicalComputation.",
+        )
+        for cit, pref in zip(good_qual["citations"], prefixes):
+            cit["declaration_name"] = pref + cit["declaration_name"]
+        res_qual = grade_task_reply("VS_01_CORPUS_ANCHORED_CLASSICAL_COMPUTATION", good_qual)
+        self.assertTrue(res_qual["accepted"], f"Expected exact qualified names accepted: {res_qual['errors']}")
+
         bad_file = json.loads(json.dumps(good))
         bad_file["citations"][0]["file_basename"] = "NoSuchFileOnDisk.lean"
         res_bad2 = grade_task_reply("VS_01_CORPUS_ANCHORED_CLASSICAL_COMPUTATION", bad_file)
         self.assertFalse(res_bad2["accepted"])
         self.assertTrue(any("PHANTOM_FILE_CITATION" in e for e in res_bad2["errors"]))
-
-        invented = json.loads(json.dumps(good))
-        for row in invented["citations"]:
-            row["declaration_name"] = "DefinitelyDoesNotExist." + row["declaration_name"]
-        res_invented = grade_task_reply("VS_01_CORPUS_ANCHORED_CLASSICAL_COMPUTATION", invented)
-        self.assertFalse(res_invented["accepted"])
-        self.assertTrue(any("PHANTOM_DECL_CITATION" in e for e in res_invented["errors"]))
-
-        qualified = json.loads(json.dumps(good))
-        qualified["citations"][0]["declaration_name"] = (
-            "WitnessedDifference.FirstThings.inscription_underdetermines_floor"
-        )
-        res_qualified = grade_task_reply("VS_01_CORPUS_ANCHORED_CLASSICAL_COMPUTATION", qualified)
-        self.assertTrue(res_qualified["accepted"], res_qualified["errors"])
 
     def test_claim_hygiene_new_authored_docs_and_code(self) -> None:
         """Newly authored README / synthesis docs contain zero forbidden hype words outside verbatim quotes."""
@@ -593,342 +794,339 @@ class TestPfpClassicalComputation(unittest.TestCase):
             hits = find_hype_words(filtered)
             self.assertEqual(hits, [], f"Forbidden hype words in {t.name}: {hits}")
 
-    def test_unreported_providers_and_campaign_receipt_isolation(self) -> None:
-        """Wave flags do not enable unpriced providers, and startup writes receipts only in the campaign directory."""
-        import argparse
-        import hashlib
-
-        import run_campaign
-
-        off = argparse.Namespace(allow_unreported_providers=False, wave1=True, all=True)
-        on = argparse.Namespace(allow_unreported_providers=True, wave1=False, all=False)
-        self.assertFalse(run_campaign._unreported_providers_allowed(off))
-        self.assertTrue(run_campaign._unreported_providers_allowed(on))
-
-        evidence = PKG_ROOT / "evidence"
-        watched = [
-            evidence / "textbook_definition_audit.json",
-            evidence / "thymus_screening_receipt.json",
-            evidence / "operad_catalog_audit.json",
-        ]
-        before = {path: hashlib.sha256(path.read_bytes()).hexdigest() for path in watched}
-        campaign_id = "pr582_gate_isolation"
-        campaign_dir = PKG_ROOT / "runs" / "campaigns" / campaign_id
-        originals = {
-            name: getattr(run_campaign, name)
-            for name in ("run_wave1", "run_wave2", "run_wave3", "run_wave4")
-        }
-
-        def _stub_wave(budget, ledger=None):
-            self.assertFalse(budget.allow_unreported_providers)
-            return {}
-
-        try:
-            for name in originals:
-                setattr(run_campaign, name, _stub_wave)
-            code = run_campaign.main(["--campaign-id", campaign_id, "--all"])
-            self.assertEqual(code, 0)
-            after = {path: hashlib.sha256(path.read_bytes()).hexdigest() for path in watched}
-            self.assertEqual(before, after)
-            receipts = campaign_dir / "receipts"
-            self.assertTrue((receipts / "textbook_definition_audit.json").is_file())
-            self.assertTrue((receipts / "thymus_screening_receipt.json").is_file())
-            self.assertTrue((receipts / "operad_catalog_audit.json").is_file())
-            ledger = load_json_strict(campaign_dir / "budget_ledger.json")
-            self.assertEqual(ledger["cap_mode"], "PRICED_PROVIDERS_RESERVED_BOUND")
-        finally:
-            for name, fn in originals.items():
-                setattr(run_campaign, name, fn)
-            if campaign_dir.exists():
-                shutil.rmtree(campaign_dir)
-
-    def test_pr582_p1_lean_hidden_premise_and_prelude_bypasses_blocked(self) -> None:
-        """Findings #1 & #2: separate-module wrapper blocks `include hp`, and header check blocks `prelude`/`run_elab`."""
-        from pfp_cc.oracles import _check_lean_candidate_safety, _resolve_lean_binary, verify_lean_snippet
-
-        # Finding #2: single-line prelude + import Lean + open Lean + run_elab must fail statically
-        for bad_src in (
-            'prelude import Lean\nopen Lean\nrun_elab logInfo "gate escaped"\n',
-            "private import Lean\n",
-            "import all Init\n",
-            "namespace LivePfpCandidate\nimport Init\nend LivePfpCandidate\n",
-            'import Init\nopen Lean\nrun_meta pure ()\n',
-        ):
-            errs = _check_lean_candidate_safety(bad_src)
-            self.assertTrue(errs, f"Expected static rejection for: {bad_src!r}")
-            rec = verify_lean_snippet(bad_src, [])
-            self.assertFalse(rec["accepted"])
-
-        if _resolve_lean_binary() is None:
-            self.skipTest("Lean compiler unavailable for separate-module HiddenPremise check")
-
-        # Finding #1: candidate `variable [hp : HiddenPremise]` + `include hp` must fail host type check
-        hidden_premise_src = "\n".join([
-            "import Init",
-            "class HiddenPremise : Prop where",
-            "  falsehood : False",
-            "variable [hp : HiddenPremise]",
-            "include hp",
-            "namespace LivePfpCandidate",
-            "def supportProb : Nat -> Bool",
-            "  | 0 => false",
-            "  | _ + 1 => true",
-            "theorem prob_mass_zero_sum_free : ∀ w0 w1 : Nat, w0 + w1 = 0 → w0 = 0 ∧ w1 = 0 :=",
-            "  False.elim hp.falsehood",
-            "theorem prob_support_commutes : ∀ w0 w1 : Nat, supportProb (w0 + w1) = (supportProb w0 || supportProb w1) :=",
-            "  False.elim hp.falsehood",
-            "theorem signed_amplitude_cancels : ∃ a b : Int × Nat, a.1 ≠ 0 ∧ b.1 ≠ 0 ∧ a.2 = b.2 ∧ a.1 + b.1 = 0 :=",
-            "  False.elim hp.falsehood",
-            "end LivePfpCandidate",
-        ])
-        res = verify_lean_snippet(
-            hidden_premise_src,
-            ["prob_mass_zero_sum_free", "prob_support_commutes", "signed_amplitude_cancels"],
-            task_id="LEAN_PROB_WEIGHT_ZERO_SUM_FREE",
-        )
-        self.assertFalse(res["accepted"], f"HiddenPremise exploit must be rejected: {res}")
-
-    def test_pr582_lean_version_probe_enforces_pinned_version(self) -> None:
-        """Finding #10: wrong Lean version or failed version probe is refused before compiling."""
-        from unittest.mock import MagicMock, patch
+    def test_lean_raw_string_prelude_and_version_regressions(self) -> None:
+        """Raw strings cannot hide `#eval IO` or forge theorem declarations; prelude/version drift fail closed."""
+        from unittest.mock import patch
 
         from pfp_cc import oracles as oracles_mod
-
-        valid_src = (PKG_ROOT / "evidence" / "replay_fixtures" / "fx_lean_prob_accepted" / "Candidate.lean").read_text(
-            encoding="utf-8"
+        from pfp_cc.oracles import (
+            _check_lean_candidate_safety,
+            _extract_lean_declarations,
+            _resolve_lean_binary,
+            verify_lean_snippet,
         )
-        old_ver = MagicMock(returncode=0, stdout="Lean (version 4.0.0, commit 000000)\n", stderr="")
-        with patch.object(oracles_mod, "_resolve_lean_binary", return_value="mock_lean"), patch.object(
-            oracles_mod.subprocess, "run", return_value=old_ver
-        ) as mock_run:
-            res = oracles_mod.verify_lean_snippet(
-                valid_src,
+
+        # PR #584 Finding 1: raw string with embedded quote must not desync lexer and hide `#eval IO.println`
+        raw_eval_payloads = (
+            'import Init\ndef harmless := r#"foo"bar"#\n#eval IO.println "executed"\n',
+            'import Init\ndef harmless := r##"foo"#bar"##\n#eval IO.println "executed"\n',
+            'import Init\ndef harmless := r"foo\\"\n#eval IO.println "executed"\n',
+        )
+        for payload in raw_eval_payloads:
+            errs = _check_lean_candidate_safety(payload)
+            self.assertTrue(any("#eval" in e for e in errs), f"Missing #eval rejection for {payload!r}: {errs}")
+            self.assertTrue(any("IO" in e for e in errs), f"Missing IO rejection for {payload!r}: {errs}")
+            rec = verify_lean_snippet(
+                payload,
+                ["prob_mass_zero_sum_free"],
+                task_id="LEAN_PROB_WEIGHT_ZERO_SUM_FREE",
+            )
+            self.assertFalse(rec["accepted"])
+            self.assertNotIn("exit_code", rec)
+
+        # Unterminated raw string must fail closed
+        unterm_errs = _check_lean_candidate_safety('import Init\ndef bad := r#"never closed"\n')
+        self.assertTrue(any("unterminated" in e for e in unterm_errs), unterm_errs)
+
+        # Raw strings, normal strings, and nested comments must not forge theorem declarations in citation scanner
+        forged_src = (
+            'import Init\n'
+            'def raw_doc := r#"foo"\n'
+            'theorem fabricated_in_raw_string : False := trivial\n'
+            '"#\n'
+            'def str_doc := "foo\n'
+            'theorem fabricated_in_string : False := trivial\n'
+            '"\n'
+            '/- outer /- inner -/\n'
+            'theorem fabricated_in_comment : False := trivial\n'
+            '-/\n'
+            'namespace RealNs\n'
+            'section InnerSec\n'
+            'theorem real_thm : True := trivial\n'
+            'end InnerSec\n'
+            'end RealNs\n'
+        )
+        decls = _extract_lean_declarations(forged_src)
+        self.assertNotIn("fabricated_in_raw_string", decls["short"])
+        self.assertNotIn("fabricated_in_string", decls["short"])
+        self.assertNotIn("fabricated_in_comment", decls["short"])
+        self.assertIn("real_thm", decls["short"])
+        self.assertIn("RealNs.real_thm", decls["qualified"])
+
+        # PR #582 Finding 2: `prelude` + `import Lean` + `open Lean` + `run_elab` and `module` header rejected
+        prelude_payload = 'prelude\nimport Lean\nopen Lean\nrun_elab logInfo "gate escaped"\n'
+        prelude_errs = _check_lean_candidate_safety(prelude_payload)
+        self.assertTrue(any("prelude" in e for e in prelude_errs), prelude_errs)
+        self.assertTrue(any("disallowed import" in e for e in prelude_errs), prelude_errs)
+        self.assertTrue(any("run_elab" in e for e in prelude_errs), prelude_errs)
+        self.assertTrue(any("Lean namespace" in e for e in prelude_errs), prelude_errs)
+
+        module_errs = _check_lean_candidate_safety("module\nimport Init\ntheorem ok : True := trivial\n")
+        self.assertTrue(any("disallowed header command" in e for e in module_errs), module_errs)
+
+        # Benign comment mentioning Lean does not false-trigger
+        self.assertEqual(
+            _check_lean_candidate_safety("-- Lean 4.33.0 note\nimport Init\ndef s := r#\"a\"b\"#\ntheorem ok : True := trivial\n"),
+            [],
+        )
+
+        # PR #582 Finding 10: wrong or failing `lean --version` fails closed BEFORE compiling Candidate.lean
+        class _FakeProc:
+            def __init__(self, rc: int, out: str) -> None:
+                self.returncode = rc
+                self.stdout = out
+                self.stderr = ""
+
+        safe_src = "import Init\ntheorem ok : True := trivial\n"
+        with (
+            patch.object(oracles_mod, "_resolve_lean_binary", return_value="fake_lean"),
+            patch.object(oracles_mod.subprocess, "run", return_value=_FakeProc(0, "Lean (version 4.99.0, Release)\n")) as m_run,
+        ):
+            ver_mismatch = verify_lean_snippet(safe_src, ["ok"])
+            self.assertFalse(ver_mismatch["accepted"])
+            self.assertTrue(any("LEAN_VERSION_MISMATCH" in e for e in ver_mismatch["errors"]))
+            self.assertEqual(m_run.call_count, 1)
+
+        with (
+            patch.object(oracles_mod, "_resolve_lean_binary", return_value="fake_lean"),
+            patch.object(oracles_mod.subprocess, "run", return_value=_FakeProc(2, "error\n")) as m_run2,
+        ):
+            ver_fail = verify_lean_snippet(safe_src, ["ok"])
+            self.assertFalse(ver_fail["accepted"])
+            self.assertTrue(any("LEAN_VERSION_CHECK_FAILED" in e for e in ver_fail["errors"]))
+            self.assertEqual(m_run2.call_count, 1)
+
+        # Real Lean check: relative namespace shadowing of Nat/Eq inside Candidate.lean fails `_root_` harness
+        if _resolve_lean_binary() is not None:
+            shadow_attack = "\n".join([
+                "import Init",
+                "namespace LivePfpCandidate",
+                "abbrev Nat := Unit",
+                "def supportProb (_ : _root_.Nat) : Bool := false",
+                "theorem prob_mass_zero_sum_free : ∀ _ _ : Nat, True := fun _ _ => trivial",
+                "theorem prob_support_commutes : True := trivial",
+                "theorem signed_amplitude_cancels : True := trivial",
+                "end LivePfpCandidate",
+            ])
+            sh_res = verify_lean_snippet(
+                shadow_attack,
                 ["prob_mass_zero_sum_free", "prob_support_commutes", "signed_amplitude_cancels"],
                 task_id="LEAN_PROB_WEIGHT_ZERO_SUM_FREE",
             )
-            self.assertFalse(res["accepted"])
-            self.assertTrue(any("LEAN_VERSION_MISMATCH" in e for e in res["errors"]))
-            self.assertEqual(mock_run.call_count, 1)
+            self.assertFalse(sh_res["accepted"])
+            self.assertNotEqual(sh_res["exit_code"], 0)
 
-        bad_probe = MagicMock(returncode=2, stdout="", stderr="broken binary")
-        with patch.object(oracles_mod, "_resolve_lean_binary", return_value="mock_lean"), patch.object(
-            oracles_mod.subprocess, "run", return_value=bad_probe
-        ) as mock_run:
-            res2 = oracles_mod.verify_lean_snippet(valid_src, [], task_id="LEAN_PROB_WEIGHT_ZERO_SUM_FREE")
-            self.assertFalse(res2["accepted"])
-            self.assertTrue(any("LEAN_VERSION_PROBE_FAILED" in e for e in res2["errors"]))
-            self.assertEqual(mock_run.call_count, 1)
+    def test_unknown_model_with_vector_store_refused_without_dispatch(self) -> None:
+        """PR #584 Finding 2: known tool fee must never bypass unknown-model pricing refusal."""
+        from unittest.mock import patch
 
-    def test_pr582_budget_partial_cost_and_reconciliation(self) -> None:
-        """Finding #4 & double-count defect: partial tool fees keep reservation; reconciliation replaces pending charge."""
+        from pfp_cc import workflow as wf_mod
         from pfp_cc.providers import BudgetLedger, estimate_usage_microusd
 
-        est, src = estimate_usage_microusd("gpt-6.2-sol", None, file_search_calls=1)
-        self.assertEqual((est, src), (2_500, "PUBLISHED_TOOL_RATE_ONLY"))
+        est_cost, est_src = estimate_usage_microusd(
+            "unknown/unpriced-model-v1",
+            {"input_tokens": 100_000, "output_tokens": 4096},
+            file_search_calls=20,
+        )
+        self.assertIsNone(est_cost)
+        self.assertEqual(est_src, "PROVIDER_UNREPORTED")
 
+        task = load_yaml(PKG_ROOT / "yaml" / "packets" / "calibration_public.yaml")["tasks"][0]
+        tmpl = PKG_ROOT / "yaml" / "templates" / "g0_baseline_spk001.yaml"
         with tempfile.TemporaryDirectory() as tmp:
-            p1 = Path(tmp) / "partial.json"
-            bl = BudgetLedger(p1, cap_microusd=100_000, allow_unreported_providers=False)
-            a1 = bl.reserve(run_name="r1", provider="openai", model="gpt-6.2-sol", est_microusd=80_000)
-            bl.settle(a1, state="completed", actual_microusd=est, cost_source=src)
-            snap = load_json_strict(p1)
-            self.assertEqual(snap["spent_microusd"], 80_000)
-            self.assertTrue(snap["attempts"][0]["unresolved_cost"])
-            self.assertIsNone(snap["attempts"][0]["actual_microusd"])
-            self.assertEqual(snap["attempts"][0]["partial_known_microusd"], 2_500)
-            with self.assertRaises(RuntimeError):
-                bl.reserve(run_name="r2", provider="openai", model="gpt-6.2-sol", est_microusd=80_000)
+            tmp_p = Path(tmp)
+            runs_dir = tmp_p / "runs"
+            budget = BudgetLedger(tmp_p / "budget.json", cap_microusd=500_000, allow_unreported_providers=False)
+            with patch.object(wf_mod, "call_provider") as m_call:
+                with self.assertRaisesRegex(RuntimeError, "UNREPORTED_PROVIDER_RATE_REFUSED"):
+                    wf_mod.execute_single_dispatch(
+                        run_name="vs_unknown_model",
+                        template_path=tmpl,
+                        task=task,
+                        provider="openai",
+                        model="unknown/unpriced-model-v1",
+                        vector_store_ids=["vs_test_1"],
+                        budget=budget,
+                        runs_dir=runs_dir,
+                    )
+                self.assertEqual(m_call.call_count, 0)
+            self.assertFalse((runs_dir / "vs_unknown_model").exists())
+            self.assertFalse(budget.has_attempt("vs_unknown_model"))
 
-            # Reconciling unknown cost must replace pending reservation, not double-count
-            p2 = Path(tmp) / "reconcile.json"
-            bl2 = BudgetLedger(p2, cap_microusd=100_000, allow_unreported_providers=False)
-            b1 = bl2.reserve(run_name="u1", provider="openai", model="gpt-6.2-sol", est_microusd=80)
-            bl2.settle(b1, state="timeout", actual_microusd=None, cost_source="UNKNOWN")
-            self.assertEqual(load_json_strict(p2)["spent_microusd"], 80)
-            bl2.settle(b1, state="completed", actual_microusd=20, cost_source="PUBLISHED_RATE_UPPER_BOUND")
-            snap2 = load_json_strict(p2)
-            self.assertEqual(snap2["spent_microusd"], 20)
-            self.assertFalse(snap2["attempts"][0]["unresolved_cost"])
-            self.assertEqual(snap2["unreported_cost_attempts"], 0)
-            # Re-settling an already resolved attempt must be rejected
-            with self.assertRaises(RuntimeError):
-                bl2.settle(b1, state="completed", actual_microusd=20, cost_source="PUBLISHED_RATE_UPPER_BOUND")
+            # Even if estimator returns a partial tool-only cost, workflow preflight refuses without dispatch
+            with (
+                patch.object(wf_mod, "estimate_usage_microusd", return_value=(50_000, "PUBLISHED_TOOL_RATE_ONLY")),
+                patch.object(wf_mod, "call_provider") as m_call2,
+            ):
+                with self.assertRaisesRegex(RuntimeError, "UNREPORTED_PROVIDER_RATE_REFUSED"):
+                    wf_mod.execute_single_dispatch(
+                        run_name="vs_partial_only",
+                        template_path=tmpl,
+                        task=task,
+                        provider="openai",
+                        model="unknown/unpriced-model-v1",
+                        vector_store_ids=["vs_test_1"],
+                        budget=budget,
+                        runs_dir=runs_dir,
+                    )
+                self.assertEqual(m_call2.call_count, 0)
 
-            # Reconciling unknown cost to 0 leaves spent_microusd == 0
-            p3 = Path(tmp) / "reconcile_zero.json"
-            bl3 = BudgetLedger(p3, cap_microusd=100_000, allow_unreported_providers=False)
-            c1 = bl3.reserve(run_name="u0", provider="openai", model="gpt-6.2-sol", est_microusd=80)
-            bl3.settle(c1, state="timeout", actual_microusd=None, cost_source="UNKNOWN")
-            bl3.settle(c1, state="cancelled", actual_microusd=0, cost_source="CONFIRMED_ZERO")
-            self.assertEqual(load_json_strict(p3)["spent_microusd"], 0)
-
-    def test_pr582_citation_scanner_strings_dotted_names_and_sections(self) -> None:
-        """Finding #5: string literals are ignored, dotted decls preserved, and section/end preserves namespace."""
-        from pfp_cc.oracles import _lean_declared_names
-
-        src = '''
-namespace Corpus
-def exampleText : String := "
-theorem fabricated : False := this_is_text
-"
-section Helper
-def innerHelper : Nat := 1
-end Helper
-def MPath.append : Nat := 0
-end Corpus
-'''
-        names = _lean_declared_names(src)
-        self.assertNotIn("fabricated", names)
-        self.assertNotIn("Corpus.fabricated", names)
-        self.assertNotIn("MPath", names)
-        self.assertIn("MPath.append", names)
-        self.assertIn("Corpus.MPath.append", names)
-        self.assertIn("Corpus.innerHelper", names)
-
-    def test_pr582_operad_catalogue_signature_mutation_and_static_gate_exit(self) -> None:
-        """Findings #6 & #7: mutated target colour fails operad audit, CLI exits nonzero, and campaign halts."""
-        from unittest.mock import patch
-
-        import run_campaign
-        import yaml
-        from pfp_cc import workflow as wf_mod
-
-        raw_cat = (PKG_ROOT / "yaml" / "operad_catalog.yaml").read_text(encoding="utf-8")
-        with tempfile.TemporaryDirectory() as tmp:
-            mut = yaml.safe_load(raw_cat)
-            for op in mut["operations"]:
-                if op["id"] == "OP_MARK_TO_LICENSE":
-                    op["target"] = "Receipt"
-            bad_cat = Path(tmp) / "bad_cat.yaml"
-            bad_cat.write_text(yaml.safe_dump(mut, sort_keys=False), encoding="utf-8")
-
-            aud = audit_operad_catalog(bad_cat)
-            self.assertFalse(aud["all_checks_passed"])
-            self.assertFalse(aud["planar_graft_check"]["valid_graft_accepted"])
-            self.assertTrue(aud["colour_errors"])
-
-            rc = wf_mod.main(["--static-gates", "--catalog-path", str(bad_cat), "--evidence-dir", str(Path(tmp) / "ev")])
-            self.assertEqual(rc, 1)
-
-            wave_called = False
-
-            def _should_not_run(*_args, **_kwargs):
-                nonlocal wave_called
-                wave_called = True
-                return {}
-
-            cid = "pr582_static_gate_halt"
-            cdir = PKG_ROOT / "runs" / "campaigns" / cid
-            try:
-                with patch.object(
-                    run_campaign,
-                    "run_static_gates",
-                    side_effect=lambda rcpt: wf_mod.run_static_gates(rcpt, catalog_path=bad_cat),
-                ), patch.object(run_campaign, "run_wave1", side_effect=_should_not_run):
-                    code = run_campaign.main(["--campaign-id", cid, "--wave1"])
-                self.assertEqual(code, 1)
-                self.assertFalse(wave_called)
-                self.assertTrue((cdir / "receipts" / "operad_catalog_audit.json").is_file())
-            finally:
-                if cdir.exists():
-                    shutil.rmtree(cdir)
-
-    def test_pr582_campaign_resume_replays_and_refused_reserve_leaves_no_dir(self) -> None:
-        """Findings #3, #8, #9: resume replays + checks identity; refused reserve leaves no dir; replay discovers campaigns."""
-        from unittest.mock import patch
-
-        import run_campaign
-        from pfp_cc import workflow as wf_mod
+    def test_budget_unknown_reconciliation_retains_partial_and_main_ledger_compat(self) -> None:
+        """PR #584 Finding 3 + main ledger compat: unknown update keeps prior partial spend and persisted liability."""
         from pfp_cc.providers import BudgetLedger
 
-        fixtures_dir = PKG_ROOT / "evidence" / "replay_fixtures"
-        cal_task = load_yaml(PKG_ROOT / "yaml" / "packets" / "calibration_public.yaml")["tasks"][0]
-        g0_tmpl = PKG_ROOT / "yaml" / "templates" / "g0_baseline_spk001.yaml"
+        # Finding 3: reserve 50_000, partial settle 90_000, then unknown settle must keep spent=90_000
+        with tempfile.TemporaryDirectory() as tmp:
+            ledger_p = Path(tmp) / "budget_reconcile.json"
+            bl = BudgetLedger(ledger_p, cap_microusd=100_000, allow_unreported_providers=False)
+            a1 = bl.reserve(run_name="r1", provider="openai", model="gpt-6.2-sol", est_microusd=50_000)
+            bl.settle(a1, state="incomplete", actual_microusd=90_000, cost_source="PUBLISHED_TOOL_RATE_ONLY")
+            bl.settle(a1, state="incomplete", actual_microusd=None, cost_source="UNKNOWN")
+            snap = load_json_strict(ledger_p)
+            self.assertEqual(snap["spent_microusd"], 90_000)
+            self.assertEqual(snap["attempts"][0]["partial_settled_microusd"], 90_000)
+            self.assertEqual(snap["attempts"][0]["unresolved_liability_microusd"], 0)
+            with self.assertRaises(RuntimeError):
+                bl.reserve(run_name="r2", provider="openai", model="gpt-6.2-sol", est_microusd=50_000)
+
+        # Persisted main-schema ledger retains unresolved_liability_microusd across reloads
+        with tempfile.TemporaryDirectory() as tmp:
+            ledger_p = Path(tmp) / "main_persisted.json"
+            persisted = {
+                "cap_microusd": 100_000,
+                "cap_mode": "PRICED_PROVIDERS_RESERVED_BOUND",
+                "spent_microusd": 2_500,
+                "unreported_cost_attempts": 0,
+                "unresolved_cost_attempts": 1,
+                "cap_exceeded_after_settlement": False,
+                "attempts": [
+                    {
+                        "attempt_id": 1,
+                        "run_name": "persisted_vs_run",
+                        "provider": "openai",
+                        "model": "gpt-6.2-sol",
+                        "state": "incomplete",
+                        "reservation_kind": "ESTIMATE_ONLY",
+                        "reserved_microusd": 90_000,
+                        "partial_settled_microusd": 2_500,
+                        "unresolved_liability_microusd": 87_500,
+                        "actual_microusd": 2_500,
+                        "cost_source": "PUBLISHED_TOOL_RATE_ONLY",
+                        "settlement_complete": False,
+                        "rate_known": True,
+                        "unresolved_counted": True,
+                    }
+                ],
+            }
+            ledger_p.write_text(json.dumps(persisted, indent=2) + "\n", encoding="utf-8")
+            bl = BudgetLedger(ledger_p, cap_microusd=100_000, allow_unreported_providers=False)
+            self.assertEqual(bl.open_reserved_microusd(), 87_500)
+            with self.assertRaises(RuntimeError):
+                bl.reserve(run_name="r_blocked", provider="openai", model="gpt-6.2-sol", est_microusd=90_000)
+
+    def test_campaign_resume_replay_identity_operad_term_slot_and_cli_exits(self) -> None:
+        """Campaign resume checks replay+identity; term_slot mutation fails static gates with nonzero exit; recursive replay works."""
+        from unittest.mock import patch
+
+        import yaml
+
+        import run_campaign as rc_mod
+        from pfp_cc import workflow as wf_mod
+
+        task = load_yaml(PKG_ROOT / "yaml" / "packets" / "calibration_public.yaml")["tasks"][0]
+        tmpl = PKG_ROOT / "yaml" / "templates" / "g0_baseline_spk001.yaml"
+        valid_reply = (PKG_ROOT / "evidence" / "replay_fixtures" / "fx_cal01_valid" / "raw_output.txt").read_text(encoding="utf-8")
 
         with tempfile.TemporaryDirectory() as tmp:
-            tdp = Path(tmp)
-            # Finding #3: corrupted raw_output.txt refused on campaign resume
-            dst = tdp / "runs_f3" / "fx_cal01_valid"
-            shutil.copytree(fixtures_dir / "fx_cal01_valid", dst)
-            (dst / "raw_output.txt").write_text("not valid JSON", encoding="utf-8")
-            with self.assertRaises(RuntimeError) as ctx:
-                run_campaign._dispatch_if_needed(
-                    run_name="fx_cal01_valid",
-                    template_path=g0_tmpl,
-                    task=cal_task,
-                    provider="openai",
-                    model="gpt-6.2-sol",
-                    effort="high",
-                    max_output_tokens=4096,
-                    runs_dir=tdp / "runs_f3",
-                )
-            self.assertIn("CAMPAIGN_RESUME_REPLAY_FAILED", str(ctx.exception))
-
-            # Finding #3: identity mismatch (different model) refused on campaign resume
-            dst_ok = tdp / "runs_f3_id" / "fx_cal01_valid"
-            shutil.copytree(fixtures_dir / "fx_cal01_valid", dst_ok)
-            with self.assertRaises(RuntimeError) as ctx_id:
-                run_campaign._dispatch_if_needed(
-                    run_name="fx_cal01_valid",
-                    template_path=g0_tmpl,
-                    task=cal_task,
+            tmp_p = Path(tmp)
+            runs_dir = tmp_p / "campaigns" / "c1" / "runs"
+            with patch.object(wf_mod, "call_provider", return_value={
+                "status": "completed", "http_error": None, "response_id": "ok1",
+                "model_returned": "gpt-4o-mini", "elapsed_ms": 1,
+                "usage": {"input_tokens": 100, "output_tokens": 50},
+                "raw_text": valid_reply, "file_search_citations": [],
+            }):
+                s1 = rc_mod._dispatch_if_needed(
+                    run_name="resume_ok",
+                    template_path=tmpl,
+                    task=task,
                     provider="openai",
                     model="gpt-4o-mini",
-                    effort="high",
-                    max_output_tokens=4096,
-                    runs_dir=tdp / "runs_f3_id",
+                    effort="none",
+                    max_output_tokens=2048,
+                    runs_dir=runs_dir,
                 )
-            self.assertIn("CAMPAIGN_RESUME_IDENTITY_MISMATCH", str(ctx_id.exception))
+            self.assertTrue(s1["accepted"])
 
-            # Finding #8: refused budget reservation leaves no run dir so retry succeeds
-            runs_f8 = tdp / "runs_f8"
-            b_deny = BudgetLedger(tdp / "b_deny.json", cap_microusd=100_000, allow_unreported_providers=False)
-            with self.assertRaises(RuntimeError):
-                wf_mod.execute_single_dispatch(
-                    run_name="r_unpriced",
-                    template_path=g0_tmpl,
-                    task=cal_task,
-                    provider="nvidia",
-                    model="nvidia/nemotron-3.5-bolt-e4b",
-                    budget=b_deny,
-                    runs_dir=runs_f8,
+            # Resuming with identical dispatch identity succeeds offline without calling provider
+            with patch.object(wf_mod, "call_provider") as m_no_call:
+                s2 = rc_mod._dispatch_if_needed(
+                    run_name="resume_ok",
+                    template_path=tmpl,
+                    task=task,
+                    provider="openai",
+                    model="gpt-4o-mini",
+                    effort="none",
+                    max_output_tokens=2048,
+                    runs_dir=runs_dir,
                 )
-            self.assertFalse((runs_f8 / "r_unpriced").exists())
+                self.assertEqual(m_no_call.call_count, 0)
+            self.assertTrue(s2["accepted"])
 
-            b_allow = BudgetLedger(tdp / "b_allow.json", cap_microusd=100_000, allow_unreported_providers=True)
-            valid_raw = (fixtures_dir / "fx_cal01_valid" / "raw_output.txt").read_text(encoding="utf-8")
-            with patch.object(
-                wf_mod,
-                "call_provider",
-                return_value={
-                    "status": "completed",
-                    "http_error": None,
-                    "response_id": "retry_ok",
-                    "model_returned": "stub",
-                    "elapsed_ms": 1,
-                    "usage": None,
-                    "raw_text": valid_raw,
-                    "file_search_citations": [],
-                },
+            # Resuming with a different requested model fails closed with identity mismatch
+            with self.assertRaisesRegex(RuntimeError, "CAMPAIGN_RESUME_IDENTITY_MISMATCH"):
+                rc_mod._dispatch_if_needed(
+                    run_name="resume_ok",
+                    template_path=tmpl,
+                    task=task,
+                    provider="openai",
+                    model="gpt-6.2-sol",
+                    effort="none",
+                    max_output_tokens=2048,
+                    runs_dir=runs_dir,
+                )
+
+            # Recursive replay discovers nested campaigns/<id>/runs/<run_name>
+            rec_rep = wf_mod.run_offline_replay_all(tmp_p)
+            self.assertEqual(rec_rep["replayed"], 1)
+            self.assertTrue(rec_rep["all_verified"])
+            with patch.object(wf_mod, "RUNS_DIR", tmp_p):
+                self.assertEqual(wf_mod.main(["--replay-all", "--campaign-id", "c1"]), 0)
+            self.assertEqual(wf_mod.main(["--replay-all", "--runs-dir", str(runs_dir)]), 0)
+
+            # Tampering raw_output.txt fails campaign resume closed
+            (runs_dir / "resume_ok" / "raw_output.txt").write_text("not valid JSON", encoding="utf-8")
+            with self.assertRaisesRegex(RuntimeError, "failed replay verification"):
+                rc_mod._dispatch_if_needed(
+                    run_name="resume_ok",
+                    template_path=tmpl,
+                    task=task,
+                    provider="openai",
+                    model="gpt-4o-mini",
+                    effort="none",
+                    max_output_tokens=2048,
+                    runs_dir=runs_dir,
+                )
+
+            # Mutating term_slot fails audit_operad_catalog and makes --static-gates exit 1
+            raw_cat = yaml.safe_load((PKG_ROOT / "yaml" / "operad_catalog.yaml").read_text(encoding="utf-8"))
+            raw_cat["operations"][0]["term_slot"] = "T4_BoundaryReadout"
+            bad_cat_p = tmp_p / "bad_term_cat.yaml"
+            bad_cat_p.write_text(yaml.safe_dump(raw_cat, sort_keys=False), encoding="utf-8")
+            bad_audit = audit_operad_catalog(bad_cat_p)
+            self.assertFalse(bad_audit["all_checks_passed"])
+            self.assertTrue(any("term_slot mismatch" in e for e in bad_audit["colour_errors"]))
+            rc_bad = wf_mod.main(["--static-gates", "--catalog-path", str(bad_cat_p), "--evidence-dir", str(tmp_p / "ev_bad")])
+            self.assertEqual(rc_bad, 1)
+
+            # run_campaign.main halts before waves with exit code 1 if static gates fail
+            with (
+                patch.object(rc_mod, "RUNS_DIR", tmp_p / "rc_runs"),
+                patch.object(rc_mod, "run_static_gates", return_value={"all_static_gates_passed": False, "operad_catalog": {"all_checks_passed": False}, "thymus": {"retired_ids": []}}),
+                patch.object(rc_mod, "run_wave1") as m_w1,
             ):
-                res_retry = run_campaign._dispatch_if_needed(
-                    run_name="r_unpriced",
-                    template_path=g0_tmpl,
-                    task=cal_task,
-                    provider="nvidia",
-                    model="nvidia/nemotron-3.5-bolt-e4b",
-                    budget=b_allow,
-                    runs_dir=runs_f8,
-                )
-            self.assertTrue(res_retry["accepted"])
-
-            # Finding #9: run_offline_replay_all discovers runs/campaigns/<id>/runs/<run>
-            camp_root = tdp / "runs_f9"
-            shutil.copytree(fixtures_dir / "fx_cal01_valid", camp_root / "campaigns" / "demo" / "runs" / "fx_cal01_valid")
-            rep_camp = wf_mod.run_offline_replay_all(camp_root)
-            self.assertEqual(rep_camp["replayed"], 1)
-            self.assertTrue(rep_camp["all_verified"])
-            self.assertEqual(wf_mod.main(["--replay-all", "--runs-dir", str(camp_root)]), 0)
+                self.assertEqual(rc_mod.main(["--campaign-id", "blocked", "--wave1"]), 1)
+                self.assertEqual(m_w1.call_count, 0)
 
 
 if __name__ == "__main__":

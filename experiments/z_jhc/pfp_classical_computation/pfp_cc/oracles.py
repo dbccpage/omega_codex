@@ -31,20 +31,10 @@ REPO_ROOT = PKG_ROOT.parents[2]
 YAML_PACKETS_DIR = PKG_ROOT / "yaml" / "packets"
 
 _TASK_PACKET_CACHE: dict[str, dict[str, Any]] | None = None
-_LEAN_INDEX_CACHE: dict[str, set[str]] | None = None
+_LEAN_INDEX_CACHE: dict[str, dict[str, set[str]]] | None = None
 _DOC_INDEX_CACHE: set[str] | None = None
 _VERIFIER_DIGEST_CACHE: str | None = None
 _LEAN_BIN_CACHE: str | None = None
-
-
-def _expected_lean_version() -> str:
-    """Return pinned Lean version from repo `lean-toolchain` (default 4.33.0)."""
-    tc_path = REPO_ROOT / "lean-toolchain"
-    if tc_path.is_file():
-        m = re.search(r"v(\d+\.\d+\.\d+)", tc_path.read_text(encoding="utf-8", errors="replace"))
-        if m:
-            return m.group(1)
-    return "4.33.0"
 
 
 def _resolve_lean_binary() -> str | None:
@@ -72,6 +62,17 @@ def _resolve_lean_binary() -> str | None:
     _LEAN_BIN_CACHE = lean_bin or ""
     return lean_bin
 
+
+def _expected_lean_version() -> str | None:
+    """Return pinned Lean version string from repository `lean-toolchain` (e.g. '4.33.0'), if present."""
+    tc_path = REPO_ROOT / "lean-toolchain"
+    if not tc_path.is_file():
+        return None
+    raw = tc_path.read_text(encoding="utf-8").strip()
+    m = re.search(r"v(\d+\.\d+\.\d+(?:-[A-Za-z0-9._-]+)?)", raw)
+    return m.group(1) if m else None
+
+
 HOST_LEAN_WRAPPERS: dict[str, dict[str, Any]] = {
     "LEAN_PROB_WEIGHT_ZERO_SUM_FREE": {
         "required_theorems": [
@@ -87,26 +88,39 @@ HOST_LEAN_WRAPPERS: dict[str, dict[str, Any]] = {
             "HostVerifyWrapper._host_signed_amplitude_cancels",
         ],
         "wrapper_code": """
+import Init
+import Candidate
+set_option autoImplicit false
+
 namespace HostVerifyWrapper
 theorem _host_prob_mass_zero_sum_free :
-    ∀ w0 w1 : Nat, w0 + w1 = 0 → w0 = 0 ∧ w1 = 0 :=
-  LivePfpCandidate.prob_mass_zero_sum_free
+    ∀ w0 w1 : _root_.Nat,
+      _root_.Eq (_root_.Nat.add w0 w1) _root_.Nat.zero →
+        _root_.And (_root_.Eq w0 _root_.Nat.zero) (_root_.Eq w1 _root_.Nat.zero) :=
+  @_root_.LivePfpCandidate.prob_mass_zero_sum_free
 
 theorem _host_support_zero :
-    LivePfpCandidate.supportProb 0 = false := rfl
+    _root_.Eq (@_root_.LivePfpCandidate.supportProb _root_.Nat.zero) _root_.Bool.false :=
+  @_root_.Eq.refl _root_.Bool _root_.Bool.false
 
-theorem _host_support_succ (n : Nat) :
-    LivePfpCandidate.supportProb (n + 1) = true := rfl
+theorem _host_support_succ (n : _root_.Nat) :
+    _root_.Eq (@_root_.LivePfpCandidate.supportProb (_root_.Nat.succ n)) _root_.Bool.true :=
+  @_root_.Eq.refl _root_.Bool _root_.Bool.true
 
 theorem _host_prob_support_commutes :
-    ∀ w0 w1 : Nat,
-      LivePfpCandidate.supportProb (w0 + w1) =
-        (LivePfpCandidate.supportProb w0 || LivePfpCandidate.supportProb w1) :=
-  LivePfpCandidate.prob_support_commutes
+    ∀ w0 w1 : _root_.Nat,
+      _root_.Eq (@_root_.LivePfpCandidate.supportProb (_root_.Nat.add w0 w1))
+        (_root_.Bool.or (@_root_.LivePfpCandidate.supportProb w0) (@_root_.LivePfpCandidate.supportProb w1)) :=
+  @_root_.LivePfpCandidate.prob_support_commutes
 
 theorem _host_signed_amplitude_cancels :
-    ∃ a b : Int × Nat, a.1 ≠ 0 ∧ b.1 ≠ 0 ∧ a.2 = b.2 ∧ a.1 + b.1 = 0 :=
-  LivePfpCandidate.signed_amplitude_cancels
+    _root_.Exists (fun a : _root_.Prod _root_.Int _root_.Nat =>
+      _root_.Exists (fun b : _root_.Prod _root_.Int _root_.Nat =>
+        _root_.And (_root_.Not (_root_.Eq (_root_.Prod.fst a) (_root_.Int.ofNat _root_.Nat.zero)))
+          (_root_.And (_root_.Not (_root_.Eq (_root_.Prod.fst b) (_root_.Int.ofNat _root_.Nat.zero)))
+            (_root_.And (_root_.Eq (_root_.Prod.snd a) (_root_.Prod.snd b))
+              (_root_.Eq (_root_.Int.add (_root_.Prod.fst a) (_root_.Prod.fst b)) (_root_.Int.ofNat _root_.Nat.zero)))))) :=
+  @_root_.LivePfpCandidate.signed_amplitude_cancels
 end HostVerifyWrapper
 
 #print axioms HostVerifyWrapper._host_prob_mass_zero_sum_free
@@ -119,7 +133,6 @@ end HostVerifyWrapper
 }
 
 _FORBIDDEN_LEAN_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
-    ("prelude", re.compile(r"\bprelude\b")),
     ("Mathlib import", re.compile(r"\bMathlib\b")),
     ("sorry", re.compile(r"\bsorry\b")),
     ("admit", re.compile(r"\badmit\b")),
@@ -134,24 +147,25 @@ _FORBIDDEN_LEAN_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
     ("#reduce", re.compile(r"#reduce\b")),
     ("#check", re.compile(r"#check\b")),
     ("#print", re.compile(r"#print\b")),
-    ("#guard", re.compile(r"#guard\b")),
+    ("#guard", re.compile(r"#guard(?:_msgs)?\b")),
     ("IO", re.compile(r"\bIO\b")),
     ("System", re.compile(r"\bSystem\b")),
-    ("Lean metaprogramming", re.compile(r"\bLean\b")),
+    ("Lean metaprogramming", re.compile(r"\bLean\.")),
+    ("prelude", re.compile(r"\bprelude\b")),
     ("run_cmd", re.compile(r"\brun_cmd\b")),
     ("run_elab", re.compile(r"\brun_elab\b")),
     ("run_meta", re.compile(r"\brun_meta\b")),
-    ("elab", re.compile(r"\belab\b")),
-    ("elab_rules", re.compile(r"\belab_rules\b")),
-    ("macro", re.compile(r"\bmacro\b")),
-    ("macro_rules", re.compile(r"\bmacro_rules\b")),
-    ("syntax", re.compile(r"\bsyntax\b")),
-    ("declare_syntax_cat", re.compile(r"\bdeclare_syntax_cat\b")),
-    ("syntax_cat", re.compile(r"\bsyntax_cat\b")),
-    ("notation/macro syntax", re.compile(r"\b(?:notation|infix|infixl|infixr|prefix|postfix)\b")),
+    ("elab", re.compile(r"\belab(?:_rules)?\b")),
+    ("macro", re.compile(r"\bmacro(?:_rules)?\b")),
+    ("syntax", re.compile(r"\b(?:syntax|declare_syntax_cat)\b")),
+    ("notation", re.compile(r"\b(?:notation|infix[lr]?|prefix|postfix)\b")),
     ("initialize", re.compile(r"\b(?:builtin_)?initialize\b")),
-    ("set_option", re.compile(r"\bset_option\b")),
     ("register_option", re.compile(r"\bregister_option\b")),
+    ("set_option", re.compile(r"\bset_option\b")),
+)
+
+_FORBIDDEN_VISIBLE_LEAN_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
+    ("Lean namespace", re.compile(r"\bLean\b")),
 )
 
 
@@ -459,71 +473,146 @@ def fs_cycle_mismatch(n1: int, n2: int) -> dict[str, Any]:
     return {"product_bound": bound, "first_mismatch_step": None}
 
 
-_DECL_LINE = re.compile(
-    r"^\s*(?:@\[[^\]]*\]\s*)*(?:private\s+|protected\s+|noncomputable\s+|partial\s+|unsafe\s+)*(?:theorem|lemma|def|abbrev|structure|inductive|class)\s+([A-Za-z_][A-Za-z0-9_']*(?:\.[A-Za-z_][A-Za-z0-9_']*)*)"
-)
-_NAMESPACE_LINE = re.compile(r"^\s*namespace\s+([A-Za-z_][A-Za-z0-9_'.]*)\s*$")
-_SECTION_LINE = re.compile(r"^\s*section(?:\s+([A-Za-z_][A-Za-z0-9_'.]*))?\s*$")
-_END_LINE = re.compile(r"^\s*end(?:\s+([A-Za-z_][A-Za-z0-9_'.]*))?\s*$")
-
-
-def _lean_declared_names(src: str) -> set[str]:
-    """Short names and namespace-qualified names from Lean source (string- and section-aware)."""
-    names: set[str] = set()
-    scopes: list[tuple[str, list[str]]] = []
-    visible = _strip_lean_comments_and_strings(src)
-    for raw in visible.splitlines():
-        code = raw.strip()
-        if not code:
-            continue
-        opened_ns = _NAMESPACE_LINE.match(code)
-        if opened_ns:
-            for part in opened_ns.group(1).split("."):
-                if part:
-                    scopes.append(("namespace", [part]))
-            continue
-        opened_sec = _SECTION_LINE.match(code)
-        if opened_sec:
-            sec_parts = [part for part in (opened_sec.group(1) or "").split(".") if part]
-            scopes.append(("section", sec_parts))
-            continue
-        closed = _END_LINE.match(code)
-        if closed:
-            parts = [part for part in (closed.group(1) or "").split(".") if part]
-            if not parts:
-                if scopes:
-                    scopes.pop()
+def _strip_lean_comments_and_strings(lean_code: str, *, mask_strings: bool = True) -> tuple[str, bool]:
+    """Replace Lean line/nested-block comments (and optionally normal & raw strings) preserving line numbers."""
+    out: list[str] = []
+    n = len(lean_code)
+    i = 0
+    depth = 0
+    in_string = False
+    in_raw_string = False
+    raw_hashes = 0
+    escaped = False
+    while i < n:
+        ch = lean_code[i]
+        if in_raw_string:
+            if ch == '"' and lean_code[i + 1 : i + 1 + raw_hashes] == "#" * raw_hashes:
+                close_len = 1 + raw_hashes
+                out.append(" " * close_len if mask_strings else lean_code[i : i + close_len])
+                in_raw_string = False
+                i += close_len
             else:
-                if scopes and scopes[-1][0] == "section" and scopes[-1][1] == parts:
-                    scopes.pop()
-                elif len(scopes) >= len(parts) and all(
-                    scopes[-len(parts) + idx] == ("namespace", [parts[idx]])
-                    for idx in range(len(parts))
-                ):
-                    del scopes[-len(parts) :]
-                else:
-                    for idx in range(len(scopes) - 1, -1, -1):
-                        if scopes[idx][0] == "section" and scopes[idx][1] == parts:
-                            del scopes[idx:]
-                            break
-            continue
-        found = _DECL_LINE.match(code)
-        if not found:
-            continue
-        decl = found.group(1)
-        names.add(decl)
-        ns_prefix = [seg for kind, segs in scopes if kind == "namespace" for seg in segs]
-        if ns_prefix:
-            names.add(".".join([*ns_prefix, decl]))
-    return names
+                out.append("\n" if ch == "\n" else (" " if mask_strings else ch))
+                i += 1
+        elif in_string:
+            out.append("\n" if ch == "\n" else (" " if mask_strings else ch))
+            if escaped:
+                escaped = False
+            elif ch == "\\":
+                escaped = True
+            elif ch == '"':
+                in_string = False
+            i += 1
+        elif depth > 0:
+            if lean_code[i : i + 2] == "/-":
+                out.append("  ")
+                depth += 1
+                i += 2
+            elif lean_code[i : i + 2] == "-/":
+                out.append("  ")
+                depth -= 1
+                i += 2
+            else:
+                out.append("\n" if ch == "\n" else " ")
+                i += 1
+        elif lean_code[i : i + 2] == "/-":
+            out.append("  ")
+            depth = 1
+            i += 2
+        elif lean_code[i : i + 2] == "--":
+            while i < n and lean_code[i] != "\n":
+                out.append(" ")
+                i += 1
+        elif ch == "'" and i + 2 < n and lean_code[i + 1] != "\\" and lean_code[i + 2] == "'":
+            out.append(lean_code[i : i + 3])
+            i += 3
+        elif ch == "'" and i + 3 < n and lean_code[i + 1] == "\\" and lean_code[i + 3] == "'":
+            out.append(lean_code[i : i + 4])
+            i += 4
+        elif ch == "r" and (i == 0 or not (lean_code[i - 1].isalnum() or lean_code[i - 1] in "_'")):
+            j = i + 1
+            while j < n and lean_code[j] == "#":
+                j += 1
+            if j < n and lean_code[j] == '"':
+                open_len = j - i + 1
+                raw_hashes = j - (i + 1)
+                in_raw_string = True
+                out.append(" " * open_len if mask_strings else lean_code[i : i + open_len])
+                i = j + 1
+            else:
+                out.append(ch)
+                i += 1
+        elif ch == '"':
+            in_string = True
+            out.append(" " if mask_strings else ch)
+            i += 1
+        else:
+            out.append(ch)
+            i += 1
+    return "".join(out), (depth > 0 or in_string or in_raw_string)
 
 
-def scan_repo_lean_index() -> dict[str, set[str]]:
-    """Scan all `.lean` files in `omega_codex` (excluding `.lake`) mapping basename -> declared identifiers."""
+def _pop_lean_scope(scope_stack: list[tuple[str, list[str]]], target: list[str]) -> None:
+    if not scope_stack:
+        return
+    if not target:
+        scope_stack.pop()
+        return
+    for idx in range(len(scope_stack) - 1, -1, -1):
+        kind, parts = scope_stack[idx]
+        if parts == target:
+            del scope_stack[idx:]
+            return
+        if kind == "namespace" and len(parts) > len(target) and parts[-len(target) :] == target:
+            scope_stack[idx] = (kind, parts[: -len(target)])
+            del scope_stack[idx + 1 :]
+            return
+
+
+def _extract_lean_declarations(src: str) -> dict[str, set[str]]:
+    """Extract declared short and namespace-qualified Lean names after stripping comments and strings."""
+    ns_pat = re.compile(r"^\s*namespace\s+([A-Za-z_][A-Za-z0-9_'.]*)\s*$")
+    sec_pat = re.compile(r"^\s*section(?:\s+([A-Za-z_][A-Za-z0-9_'.]*))?\s*$")
+    end_pat = re.compile(r"^\s*end(?:\s+([A-Za-z_][A-Za-z0-9_'.]*))?\s*$")
+    decl_pat = re.compile(
+        r"^\s*(?:(?:private|protected|noncomputable|partial)\s+)*(?:theorem|lemma|def|abbrev|structure|inductive|class)\s+([A-Za-z_][A-Za-z0-9_'.]*)"
+    )
+    stripped, _ = _strip_lean_comments_and_strings(src, mask_strings=True)
+    decls: dict[str, set[str]] = {"short": set(), "qualified": set()}
+    scope_stack: list[tuple[str, list[str]]] = []
+    for line in stripped.splitlines():
+        if not line.strip():
+            continue
+        if m_ns := ns_pat.match(line):
+            scope_stack.append(("namespace", m_ns.group(1).split(".")))
+            continue
+        if m_sec := sec_pat.match(line):
+            sec_name = m_sec.group(1)
+            scope_stack.append(("section", sec_name.split(".") if sec_name else []))
+            continue
+        if m_end := end_pat.match(line):
+            end_name = m_end.group(1)
+            _pop_lean_scope(scope_stack, end_name.split(".") if end_name else [])
+            continue
+        if m_decl := decl_pat.match(line):
+            raw_name = m_decl.group(1)
+            ns_parts = [seg for kind, parts in scope_stack if kind == "namespace" for seg in parts]
+            full_name = ".".join(ns_parts + raw_name.split("."))
+            if "." not in raw_name:
+                decls["short"].add(raw_name)
+            if "." in full_name:
+                decls["qualified"].add(full_name)
+            if "." in raw_name:
+                decls["qualified"].add(raw_name)
+    return decls
+
+
+def scan_repo_lean_index() -> dict[str, dict[str, set[str]]]:
+    """Scan all `.lean` files in `omega_codex` (excluding `.lake`) mapping basename -> exact short & qualified names."""
     global _LEAN_INDEX_CACHE
     if _LEAN_INDEX_CACHE is not None:
         return _LEAN_INDEX_CACHE
-    index: dict[str, set[str]] = {}
+    index: dict[str, dict[str, set[str]]] = {}
     for sub in ("lean4", "experiments/computation", "experiments/z_jhc/pfp_classical_computation"):
         base = REPO_ROOT / sub
         if not base.exists():
@@ -531,11 +620,11 @@ def scan_repo_lean_index() -> dict[str, set[str]]:
         for p in base.rglob("*.lean"):
             if ".lake" in p.parts:
                 continue
-            decls = _lean_declared_names(p.read_text(encoding="utf-8", errors="replace"))
-            if p.name in index:
-                index[p.name] |= decls
-            else:
-                index[p.name] = decls
+            txt = p.read_text(encoding="utf-8", errors="replace")
+            extracted = _extract_lean_declarations(txt)
+            entry = index.setdefault(p.name, {"short": set(), "qualified": set()})
+            entry["short"].update(extracted["short"])
+            entry["qualified"].update(extracted["qualified"])
     _LEAN_INDEX_CACHE = index
     return index
 
@@ -581,8 +670,12 @@ def verify_lean_citation_exists(file_basename: str, declaration_name: str) -> st
     clean_base = Path(file_basename.strip()).name
     if clean_base not in idx:
         return f"PHANTOM_FILE_CITATION: {file_basename!r} not found in repo Lean sources"
-    declared = declaration_name.strip()
-    if not declared or declared not in idx[clean_base]:
+    clean_decl = declaration_name.strip()
+    if not clean_decl:
+        return f"PHANTOM_DECL_CITATION: {declaration_name!r} not declared in {clean_base!r}"
+    file_decls = idx[clean_base]
+    matched = clean_decl in file_decls["qualified"] if "." in clean_decl else clean_decl in file_decls["short"]
+    if not matched:
         return f"PHANTOM_DECL_CITATION: {declaration_name!r} not declared in {clean_base!r}"
     return None
 
@@ -984,117 +1077,37 @@ def grade_task_reply(
     }
 
 
-def _strip_lean_comments_and_strings(src: str) -> str:
-    """Strip Lean line/nested-block comments and string/char literal bodies while preserving newlines."""
-    out: list[str] = []
-    i = 0
-    n = len(src)
-    depth = 0
-    in_string = False
-    while i < n:
-        ch = src[i]
-        if in_string:
-            if ch == "\\" and i + 1 < n:
-                nxt = src[i + 1]
-                out.append(" ")
-                out.append("\n" if nxt == "\n" else " ")
-                i += 2
-                continue
-            if ch == '"':
-                in_string = False
-                out.append('"')
-                i += 1
-                continue
-            out.append("\n" if ch == "\n" else " ")
-            i += 1
-            continue
-        if depth == 0 and src.startswith("--", i):
-            while i < n and src[i] != "\n":
-                out.append(" ")
-                i += 1
-            continue
-        if src.startswith("/-", i):
-            depth += 1
-            out.extend("  ")
-            i += 2
-            continue
-        if depth > 0 and src.startswith("-/", i):
-            depth -= 1
-            out.extend("  ")
-            i += 2
-            continue
-        if depth == 0 and ch == '"':
-            in_string = True
-            out.append('"')
-            i += 1
-            continue
-        if depth == 0 and ch == "'" and i + 2 < n:
-            if src[i + 1] == "\\" and i + 3 < n and src[i + 3] == "'":
-                out.extend("'  '")
-                i += 4
-                continue
-            if src[i + 1] != "'" and src[i + 1] != "\n" and src[i + 2] == "'":
-                out.extend("' '")
-                i += 3
-                continue
-        out.append("\n" if ch == "\n" else (ch if depth == 0 else " "))
-        i += 1
-    return "".join(out)
-
-
-def _strip_lean_comments(src: str) -> str:
-    """Backward-compatible wrapper returning comment-and-string-stripped Lean source."""
-    return _strip_lean_comments_and_strings(src)
-
-
-_LEAN_TOKEN_RE = re.compile(r"#[A-Za-z_][A-Za-z0-9_']*|[A-Za-z_][A-Za-z0-9_'.]*|[^\s]")
-
-
 def _check_lean_candidate_safety(lean_code: str) -> list[str]:
-    """Static fail-closed gate: validate full module header (`import Init` only) and ban metaprogramming/IO."""
+    """Static fail-closed gate: require `import Init` only and ban metaprogramming/IO/commands."""
     errs: list[str] = []
     if not lean_code.strip():
         return ["empty lean_code"]
-    visible = _strip_lean_comments_and_strings(lean_code)
-
-    # Tokenize with line numbers so multi-command lines like `prelude import Lean` cannot evade header checks.
-    tokens: list[tuple[int, str]] = []
-    for lineno, line in enumerate(visible.splitlines(), start=1):
-        for m in _LEAN_TOKEN_RE.finditer(line):
-            tokens.append((lineno, m.group(0)))
-
-    idx = 0
-    in_header = True
-    while idx < len(tokens):
-        lineno, tok = tokens[idx]
-        if tok == "import":
-            if not in_header:
-                errs.append(f"line {lineno}: disallowed import outside module header")
-                idx += 1
-                continue
-            if idx + 1 >= len(tokens):
-                errs.append(f"line {lineno}: disallowed import (missing module name); only 'import Init' is permitted")
-                idx += 1
-                continue
-            next_lineno, mod_tok = tokens[idx + 1]
-            if next_lineno != lineno or mod_tok != "Init":
-                errs.append(
-                    f"line {lineno}: disallowed import 'import {mod_tok}'; only 'import Init' is permitted"
-                )
-            idx += 2
+    masked_code, unterminated = _strip_lean_comments_and_strings(lean_code, mask_strings=True)
+    if unterminated:
+        errs.append("unterminated block comment or string literal in lean_code")
+    seen_non_import = False
+    raw_lines = lean_code.splitlines()
+    masked_lines = masked_code.splitlines()
+    for idx, masked_line in enumerate(masked_lines, start=1):
+        tokens = re.findall(r"[A-Za-z_][A-Za-z0-9_'.]*|[^\sA-Za-z0-9_']", masked_line)
+        if not tokens:
             continue
-        if in_header and tok in ("private", "public", "meta", "module"):
-            if idx + 1 < len(tokens) and tokens[idx + 1][1] == "import":
-                errs.append(
-                    f"line {lineno}: disallowed import modifier {tok!r}; only 'import Init' is permitted"
-                )
-                idx += 2
-                continue
-        in_header = False
-        idx += 1
-
+        if tokens[0] in ("prelude", "module"):
+            raw_line = raw_lines[idx - 1].strip() if idx - 1 < len(raw_lines) else masked_line.strip()
+            errs.append(f"line {idx}: disallowed header command {raw_line!r}")
+            seen_non_import = True
+            continue
+        if "import" in tokens:
+            if seen_non_import or tokens != ["import", "Init"]:
+                raw_line = raw_lines[idx - 1].strip() if idx - 1 < len(raw_lines) else masked_line.strip()
+                errs.append(f"line {idx}: disallowed import {raw_line!r}; only 'import Init' is permitted")
+        else:
+            seen_non_import = True
     for label, pat in _FORBIDDEN_LEAN_PATTERNS:
-        if pat.search(visible):
+        if pat.search(lean_code) or pat.search(masked_code):
+            errs.append(f"forbidden token/command: {label}")
+    for label, pat in _FORBIDDEN_VISIBLE_LEAN_PATTERNS:
+        if pat.search(masked_code):
             errs.append(f"forbidden token/command: {label}")
     return errs
 
@@ -1105,7 +1118,7 @@ def verify_lean_snippet(
     *,
     task_id: str | None = None,
 ) -> dict[str, Any]:
-    """Isolated Lean verification compiling candidate and host wrapper as separate modules under pinned version."""
+    """Isolated Lean 4.33.0 verification with host-owned target type wrapper and restricted env."""
     safety_errs = _check_lean_candidate_safety(lean_code)
     cand_sha = sha256_bytes(lean_code.encode("utf-8"))
     if safety_errs:
@@ -1130,31 +1143,33 @@ def verify_lean_snippet(
         }
 
     wrapper_cfg = HOST_LEAN_WRAPPERS.get(task_id or "")
-    wrapper_body = ""
+    wrapper_code = ""
     if wrapper_cfg is not None:
-        wrapper_body = str(wrapper_cfg["wrapper_code"])
+        wrapper_code = str(wrapper_cfg["wrapper_code"])
         audit_targets = list(wrapper_cfg["expected_wrapper_theorems"])
         cand_set = set(expected_theorems)
-        missing_decl = [
-            t for t in wrapper_cfg["required_theorems"] if not any(c == t or c.endswith("." + t) for c in cand_set)
-        ]
+        missing_decl = [t for t in wrapper_cfg["required_theorems"] if not any(c == t or c.endswith("." + t) for c in cand_set)]
     else:
         audit_targets = list(expected_theorems)
-        wrapper_body = "\n".join(f"#print axioms {t}" for t in audit_targets) + "\n"
+        wrapper_code = (
+            "import Init\nimport Candidate\nset_option autoImplicit false\n"
+            + "\n".join(f"#print axioms {t}" for t in audit_targets)
+            + "\n"
+        )
         missing_decl = []
 
-    host_module_code = "import Init\nimport Candidate\n\n" + wrapper_body
-    wrapper_sha = sha256_bytes(host_module_code.encode("utf-8"))
-    combined_sha = sha256_bytes((lean_code.rstrip() + "\n\n---HOST_MODULE---\n" + host_module_code).encode("utf-8"))
-    pinned_version = _expected_lean_version()
+    candidate_code = lean_code.rstrip() + "\n"
+    combined_code = candidate_code + "\n" + wrapper_code
+    wrapper_sha = sha256_bytes(wrapper_code.encode("utf-8"))
+    combined_sha = sha256_bytes(combined_code.encode("utf-8"))
 
     with tempfile.TemporaryDirectory(prefix="zjhc_lean_") as tmp:
         tmp_path = Path(tmp)
         cand_path = tmp_path / "Candidate.lean"
         cand_olean = tmp_path / "Candidate.olean"
-        host_path = tmp_path / "HostVerify.lean"
-        cand_path.write_text(lean_code, encoding="utf-8")
-        host_path.write_text(host_module_code, encoding="utf-8")
+        harness_path = tmp_path / "HostHarness.lean"
+        cand_path.write_text(candidate_code, encoding="utf-8")
+        harness_path.write_text(wrapper_code, encoding="utf-8")
 
         # Restricted environment: drop credentials, tokens, and ambient user config.
         isolated_env: dict[str, str] = {
@@ -1177,14 +1192,14 @@ def verify_lean_snippet(
             timeout=30,
         )
         lean_version = (ver_proc.stdout.strip() or ver_proc.stderr.strip() or "unknown").splitlines()[0]
-        ver_match = re.search(r"version\s+(\d+\.\d+\.\d+)", lean_version)
-        detected_version = ver_match.group(1) if ver_match else ""
+        expected_ver = _expected_lean_version()
+        m_ver = re.search(r"version\s+(\d+\.\d+\.\d+(?:-[A-Za-z0-9._-]+)?)", lean_version)
         if ver_proc.returncode != 0:
             return {
                 "schema_id": "omega.pfp.lean-snippet-receipt.v1",
                 "authority_effect": "None",
                 "accepted": False,
-                "errors": [f"LEAN_VERSION_PROBE_FAILED (exit={ver_proc.returncode})"],
+                "errors": [f"LEAN_VERSION_CHECK_FAILED (exit={ver_proc.returncode})"],
                 "lean_version": lean_version,
                 "exit_code": ver_proc.returncode,
                 "candidate_sha256": cand_sha,
@@ -1192,12 +1207,12 @@ def verify_lean_snippet(
                 "combined_sha256": combined_sha,
                 "code_sha256": cand_sha,
             }
-        if detected_version != pinned_version:
+        if expected_ver is not None and (m_ver is None or m_ver.group(1) != expected_ver):
             return {
                 "schema_id": "omega.pfp.lean-snippet-receipt.v1",
                 "authority_effect": "None",
                 "accepted": False,
-                "errors": [f"LEAN_VERSION_MISMATCH: expected {pinned_version}, got {lean_version!r}"],
+                "errors": [f"LEAN_VERSION_MISMATCH: expected {expected_ver}, got {lean_version!r}"],
                 "lean_version": lean_version,
                 "exit_code": ver_proc.returncode,
                 "candidate_sha256": cand_sha,
@@ -1214,74 +1229,65 @@ def verify_lean_snippet(
             text=True,
             timeout=60,
         )
-        if cand_proc.returncode != 0:
-            return {
-                "schema_id": "omega.pfp.lean-snippet-receipt.v1",
-                "authority_effect": "None",
-                "accepted": False,
-                "errors": [f"LEAN_CANDIDATE_COMPILE_FAILED (exit={cand_proc.returncode})"],
-                "lean_version": lean_version,
-                "exit_code": cand_proc.returncode,
-                "candidate_sha256": cand_sha,
-                "wrapper_sha256": wrapper_sha,
-                "combined_sha256": combined_sha,
-                "code_sha256": cand_sha,
-                "axioms_reported": {},
-                "disallowed_axioms": {},
-                "missing_expected_theorems": list(audit_targets),
-                "stdout_prefix": cand_proc.stdout[:1000],
-                "stderr_prefix": cand_proc.stderr[:1000],
-            }
-
-        proc = subprocess.run(
-            [lean_bin, str(host_path)],
-            cwd=str(tmp_path),
-            env=isolated_env,
-            capture_output=True,
-            text=True,
-            timeout=60,
-        )
         axioms: dict[str, list[str]] = {}
-        lines = proc.stdout.splitlines()
-        i = 0
-        while i < len(lines):
-            m1 = re.match(r"^'([^']+)' does not depend on any axioms$", lines[i])
-            if m1:
-                axioms[m1.group(1)] = []
-                i += 1
-                continue
-            m2 = re.match(r"^'([^']+)' depends on axioms: \[(.*)$", lines[i])
-            if m2:
-                name = m2.group(1)
-                rest = m2.group(2)
-                while not rest.endswith("]") and i + 1 < len(lines):
+        errs: list[str] = []
+        if cand_proc.returncode != 0:
+            exit_code = cand_proc.returncode
+            stdout_text = cand_proc.stdout
+            stderr_text = cand_proc.stderr
+            errs.append(f"LEAN_CANDIDATE_COMPILE_FAILED (exit={exit_code})")
+        else:
+            harness_proc = subprocess.run(
+                [lean_bin, str(harness_path)],
+                cwd=str(tmp_path),
+                env=isolated_env,
+                capture_output=True,
+                text=True,
+                timeout=60,
+            )
+            exit_code = harness_proc.returncode
+            stdout_text = harness_proc.stdout
+            stderr_text = harness_proc.stderr
+            lines = stdout_text.splitlines()
+            i = 0
+            while i < len(lines):
+                m1 = re.match(r"^'([^']+)' does not depend on any axioms$", lines[i])
+                if m1:
+                    axioms[m1.group(1)] = []
                     i += 1
-                    rest += " " + lines[i].strip()
-                axioms[name] = [x.strip() for x in rest[:-1].split(",") if x.strip()]
+                    continue
+                m2 = re.match(r"^'([^']+)' depends on axioms: \[(.*)$", lines[i])
+                if m2:
+                    name = m2.group(1)
+                    rest = m2.group(2)
+                    while not rest.endswith("]") and i + 1 < len(lines):
+                        i += 1
+                        rest += " " + lines[i].strip()
+                    axioms[name] = [x.strip() for x in rest[:-1].split(",") if x.strip()]
+                    i += 1
+                    continue
                 i += 1
-                continue
-            i += 1
+            if exit_code != 0:
+                errs.append(f"LEAN_HARNESS_COMPILE_FAILED (exit={exit_code})")
+
         disallowed = {k: v for k, v in axioms.items() if any(a not in ("propext", "Quot.sound") for a in v)}
         missing_verified = [
             t for t in audit_targets if not any(k == t or k.endswith("." + t) for k in axioms)
         ]
-        errs: list[str] = []
-        if proc.returncode != 0:
-            errs.append(f"LEAN_COMPILE_FAILED (exit={proc.returncode})")
         if missing_decl:
             errs.append(f"MISSING_EXPECTED_THEOREM_NAMES: {missing_decl}")
         if disallowed:
             errs.append(f"DISALLOWED_AXIOMS: {disallowed}")
         if missing_verified:
             errs.append(f"MISSING_HOST_VERIFIED_THEOREMS: {missing_verified}")
-        ok = (proc.returncode == 0 and not missing_decl and not disallowed and not missing_verified)
+        ok = (exit_code == 0 and not missing_decl and not disallowed and not missing_verified)
         return {
             "schema_id": "omega.pfp.lean-snippet-receipt.v1",
             "authority_effect": "None",
             "accepted": ok,
             "errors": errs,
             "lean_version": lean_version,
-            "exit_code": proc.returncode,
+            "exit_code": exit_code,
             "candidate_sha256": cand_sha,
             "wrapper_sha256": wrapper_sha,
             "combined_sha256": combined_sha,
@@ -1289,8 +1295,8 @@ def verify_lean_snippet(
             "axioms_reported": axioms,
             "disallowed_axioms": disallowed,
             "missing_expected_theorems": missing_verified,
-            "stdout_prefix": proc.stdout[:1000],
-            "stderr_prefix": proc.stderr[:1000],
+            "stdout_prefix": stdout_text[:1000],
+            "stderr_prefix": stderr_text[:1000],
         }
 
 

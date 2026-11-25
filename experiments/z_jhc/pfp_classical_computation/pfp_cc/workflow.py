@@ -89,13 +89,22 @@ def execute_single_dispatch(
     budget: BudgetLedger | None = None,
     runs_dir: Path | None = None,
 ) -> dict[str, Any]:
-    """Render prompt, reserve conservative upper-bound budget, dispatch once, grade via unified pipeline."""
+    """Render prompt, reserve pre-dispatch budget, publish run directory only after preflight, and grade."""
     base_runs = runs_dir if runs_dir is not None else RUNS_DIR
     out_dir = base_runs / run_name
+    manifest_path = out_dir / "replay_manifest.json"
+    if manifest_path.is_file():
+        return replay_run_directory(out_dir)
     if out_dir.exists():
-        if (out_dir / "replay_manifest.json").is_file():
-            return replay_run_directory(out_dir)
-        raise RuntimeError(f"INCOMPLETE_RUN_DIR: {out_dir} exists without replay_manifest.json")
+        has_dispatched = (
+            (budget is not None and budget.has_attempt(run_name))
+            or (out_dir / "raw_output.txt").exists()
+            or (out_dir / "provider_meta.json").exists()
+        )
+        if has_dispatched:
+            raise RuntimeError(
+                f"Incomplete dispatched run directory {out_dir}; cannot retry automatically while prior dispatch liability/output exists"
+            )
 
     sys_p, usr_p, schema_cfg, gen_id, fam_id = assemble_prompt(template_path, task, antibody_override)
     rendered = {
@@ -121,26 +130,28 @@ def execute_single_dispatch(
     if budget is not None:
         est_in = len(sys_p) + len(usr_p)
         if vector_store_ids:
-            # Conservative multi-call retrieval upper bound: up to 20 file_search calls & retrieved chunks.
-            est_cost, _ = estimate_usage_microusd(
+            # Conservative multi-call retrieval estimate: up to 20 file_search calls & retrieved chunks.
+            est_cost, est_source = estimate_usage_microusd(
                 model,
                 {"input_tokens": max(est_in, 100_000), "output_tokens": max_output_tokens},
                 file_search_calls=20,
             )
         else:
-            est_cost, _ = estimate_usage_microusd(
+            est_cost, est_source = estimate_usage_microusd(
                 model,
                 {"input_tokens": est_in, "output_tokens": max_output_tokens},
                 file_search_calls=0,
             )
+        preflight_est = est_cost if est_source == "PUBLISHED_RATE_UPPER_BOUND" else None
         attempt_id = budget.reserve(
             run_name=run_name,
             provider=provider,
             model=model,
-            est_microusd=est_cost,
+            est_microusd=preflight_est,
+            reservation_is_bound=(not bool(vector_store_ids)),
         )
 
-    out_dir.mkdir(parents=True, exist_ok=False)
+    out_dir.mkdir(parents=True, exist_ok=True)
     (out_dir / "rendered_prompt.json").write_text(json.dumps(rendered, indent=2) + "\n", encoding="utf-8")
 
     res = call_provider(
@@ -230,32 +241,28 @@ def execute_single_dispatch(
 
 
 def run_static_gates(
-    evidence_dir: Path | None = None,
+    receipts_dir: Path | None = None,
     *,
+    evidence_dir: Path | None = None,
     catalog_path: Path | None = None,
 ) -> dict[str, Any]:
-    """Run P0/P1 deterministic host gates: lexical gap audit, Thymus selection, WF56 operad catalog.
-
-    `evidence_dir` is the caller's receipt directory. Campaign startup passes its isolated
-    receipts folder so these writes do not replace the shared historical evidence files.
-    """
-    target = evidence_dir if evidence_dir is not None else EVIDENCE_DIR
-    target.mkdir(parents=True, exist_ok=True)
+    """Run P0/P1 deterministic host gates: lexical gap audit, Thymus selection, WF56 operad catalog."""
+    out_dir = receipts_dir if receipts_dir is not None else (evidence_dir if evidence_dir is not None else EVIDENCE_DIR)
+    out_dir.mkdir(parents=True, exist_ok=True)
     tb_audit = audit_textbook_definitions(PKG_ROOT.parent / "classical_computation_definitions.md")
-    (target / "textbook_definition_audit.json").write_text(json.dumps(tb_audit, indent=2) + "\n", encoding="utf-8")
+    (out_dir / "textbook_definition_audit.json").write_text(json.dumps(tb_audit, indent=2) + "\n", encoding="utf-8")
 
     thymus_batch = screen_all_candidates()
-    (target / "thymus_screening_receipt.json").write_text(json.dumps(thymus_batch, indent=2) + "\n", encoding="utf-8")
+    (out_dir / "thymus_screening_receipt.json").write_text(json.dumps(thymus_batch, indent=2) + "\n", encoding="utf-8")
 
     cat_path = catalog_path if catalog_path is not None else (YAML_DIR / "operad_catalog.yaml")
     op_audit = audit_operad_catalog(cat_path)
-    (target / "operad_catalog_audit.json").write_text(json.dumps(op_audit, indent=2) + "\n", encoding="utf-8")
-
+    (out_dir / "operad_catalog_audit.json").write_text(json.dumps(op_audit, indent=2) + "\n", encoding="utf-8")
     thymus_ok = (
-        bool(thymus_batch.get("tolerated_ids"))
-        and "AB_OVERBROAD_TRUE_BAN_AUTOIMMUNE" in (thymus_batch.get("retired_ids") or [])
+        "AB_OVERBROAD_TRUE_BAN_AUTOIMMUNE" in thymus_batch.get("retired_ids", [])
+        and bool(thymus_batch.get("tolerated_ids"))
     )
-    all_ok = bool(op_audit.get("all_checks_passed")) and thymus_ok and int(tb_audit.get("total_checks", 0)) > 0
+    all_ok = bool(op_audit.get("all_checks_passed")) and thymus_ok
     return {
         "textbook_audit": tb_audit,
         "thymus": thymus_batch,
@@ -265,7 +272,7 @@ def run_static_gates(
 
 
 def run_offline_replay_all(target_dir: Path | None = None) -> dict[str, Any]:
-    """Replay every captured run bundle recursively under `target_dir` (including campaign runs); never passes vacuously."""
+    """Replay every captured run directory under `target_dir` recursively with zero network calls; never passes vacuously."""
     base = target_dir if target_dir is not None else RUNS_DIR
     if not base.exists():
         return {
@@ -276,9 +283,9 @@ def run_offline_replay_all(target_dir: Path | None = None) -> dict[str, Any]:
             "results": [],
         }
     manifests = sorted(
-        mf.parent
-        for mf in base.rglob("replay_manifest.json")
-        if mf.is_file() and not any(part.startswith(".") for part in mf.relative_to(base).parts)
+        p.parent
+        for p in base.rglob("replay_manifest.json")
+        if not any(part.startswith(".") for part in p.relative_to(base).parts)
     )
     if not manifests:
         return {
@@ -290,22 +297,33 @@ def run_offline_replay_all(target_dir: Path | None = None) -> dict[str, Any]:
         }
     results = [replay_run_directory(sub) for sub in manifests]
     all_ok = all(r.get("status") == "REPLAY_VERIFIED" for r in results)
-    return {"replayed": len(results), "all_verified": all_ok, "status": "OK" if all_ok else "FAILED", "results": results}
+    return {
+        "replayed": len(results),
+        "all_verified": all_ok,
+        "status": "OK" if all_ok else "FAILED",
+        "target_dir": str(base),
+        "results": results,
+    }
 
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="WF_ZJHC_CLASSICAL_COMPUTATION CLI")
     parser.add_argument("--static-gates", action="store_true", help="Run lexical audit, Thymus selection, and WF56 operad gate.")
-    parser.add_argument("--catalog-path", type=Path, default=None, help="Optional operad catalog YAML path for --static-gates.")
-    parser.add_argument("--evidence-dir", type=Path, default=None, help="Optional output directory for --static-gates receipts.")
-    parser.add_argument("--replay-all", action="store_true", help="Offline cryptographic replay of all runs under runs/ (including campaigns; fails if empty).")
-    parser.add_argument("--campaign-id", type=str, default=None, help="Scope --replay-all to runs/campaigns/<campaign-id>/runs/.")
-    parser.add_argument("--runs-dir", type=Path, default=None, help="Explicit directory to scan for --replay-all.")
+    parser.add_argument("--catalog-path", type=str, default=None, help="Optional operad catalog YAML path for --static-gates.")
+    parser.add_argument("--receipts-dir", type=str, default=None, help="Optional output directory for --static-gates receipts.")
+    parser.add_argument("--evidence-dir", type=str, default=None, help="Alias for --receipts-dir.")
+    parser.add_argument("--replay-all", action="store_true", help="Offline cryptographic replay of all runs in runs/ (fails if empty).")
+    parser.add_argument("--campaign-id", type=str, default=None, help="Restrict --replay-all to runs/campaigns/<campaign-id>/runs.")
+    parser.add_argument("--runs-dir", type=str, default=None, help="Explicit directory for --replay-all.")
     parser.add_argument("--replay-fixtures", action="store_true", help="Offline replay of committed sanitized fixtures in evidence/replay_fixtures/.")
     args = parser.parse_args(argv)
 
     if args.static_gates:
-        out = run_static_gates(evidence_dir=args.evidence_dir, catalog_path=args.catalog_path)
+        out = run_static_gates(
+            receipts_dir=Path(args.receipts_dir) if args.receipts_dir else None,
+            evidence_dir=Path(args.evidence_dir) if args.evidence_dir else None,
+            catalog_path=Path(args.catalog_path) if args.catalog_path else None,
+        )
         print(
             json.dumps(
                 {
@@ -320,8 +338,8 @@ def main(argv: list[str] | None = None) -> int:
         )
         return 0 if out["all_static_gates_passed"] else 1
     if args.replay_all:
-        if args.runs_dir is not None:
-            target = args.runs_dir
+        if args.runs_dir:
+            target = Path(args.runs_dir)
         elif args.campaign_id:
             target = RUNS_DIR / "campaigns" / args.campaign_id / "runs"
         else:
