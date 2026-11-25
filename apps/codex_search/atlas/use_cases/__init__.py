@@ -26,6 +26,7 @@ from .query_memory import (
     SearchMemoryUseCase,
     WorkQueueUseCase,
 )
+from .sync_postgres import SyncPostgresUseCase
 
 __all__ = [
     "BuildDagFileIndexUseCase",
@@ -47,6 +48,7 @@ __all__ = [
     "PackageWallAtlasUseCase",
     "RefreshWallAtlasUseCase",
     "SearchMemoryUseCase",
+    "SyncPostgresUseCase",
     "VerifyDerivationSourcesUseCase",
     "WorkQueueUseCase",
 ]

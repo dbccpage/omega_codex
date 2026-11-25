@@ -15,16 +15,19 @@ from .external_tools_port import (
 )
 from .filesystem_port import ArchiveWriterPort, FileSystemPort, YamlParserPort
 from .git_repository_port import GitRepositoryPort
+from .postgres_sync_port import EmbeddingProviderPort, PostgresMemorySyncPort
 from .research_memory_port import ResearchMemoryStorePort
 
 __all__ = [
     "ArchiveWriterPort",
     "BrowserExportPort",
+    "EmbeddingProviderPort",
     "ExportBundleReaderPort",
     "ExportBundleWriterPort",
     "FileSystemPort",
     "GitRepositoryPort",
     "OpenAIVectorStorePort",
+    "PostgresMemorySyncPort",
     "ResearchMemoryStorePort",
     "ScriptRunnerPort",
     "SvgToPdfPort",

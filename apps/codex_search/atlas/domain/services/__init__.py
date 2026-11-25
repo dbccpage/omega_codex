@@ -2,6 +2,11 @@
 
 from __future__ import annotations
 
+from .claim_embedding import (
+    CLAIM_EMBEDDING_DIM,
+    compute_claim_content_sha256,
+    format_claim_embedding_text,
+)
 from .edition_rules import (
     FILE_INDEX_FIELDS,
     build_dag_inventory_rows,
@@ -60,6 +65,7 @@ __all__ = [
     "CARD_FIELD",
     "CARD_FIELDS",
     "CARD_HEADING",
+    "CLAIM_EMBEDDING_DIM",
     "FILE_INDEX_FIELDS",
     "WITNESS_LINE",
     "add_source_pointer",
@@ -76,12 +82,14 @@ __all__ = [
     "card_fields",
     "classify_section_claims",
     "classify_source_file",
+    "compute_claim_content_sha256",
     "compute_term_cluster",
     "dag_file_kind",
     "dag_source_lines",
     "encode_embedded_payload",
     "extract_added_spine_claims",
     "extract_embedded_payload",
+    "format_claim_embedding_text",
     "has_verified_lean_receipt",
     "normalize_claim_token",
     "parse_atlas_relocations_tsv",
