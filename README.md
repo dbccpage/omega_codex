@@ -158,7 +158,6 @@ checkers and evidence; the integer-sum examples establish that finite integratio
 | Area | Contents |
 | --- | --- |
 | [`atlas/`](atlas/README.md) | The research record: the atlas paper, its claim ledger and change log, and [`archive/`](atlas/archive/README.md), the source manuscripts with their claim ledgers, implementations, reproduction instructions and publication records. |
-| [`education/`](education/) | Learning routes for PFP, operads, EIS and Prompt Civilization, including mathematical foundations and worked exercises. |
 | [`workflows/`](workflows/README.md) | **Every workflow, numbered WF1–WF49** (`wf01_…` to `wf49_…`), each with a README: how to run and replay it, its check, and links to its code. Also `tasks/` (the offline examples and 50 certified challenges the workflows run on), the dependency graph and the evidence library. Former `pilots/` experiments live inside their workflow folders. |
 | [`pfp/`](pfp/), [`operads/`](operads/), [`eis/`](eis/), [`pciv/`](pciv/) | The protocol, composition, immune and evolution systems described above. |
 | [`ops/`](ops/) | Execution, adversarial panels, provider/accounting adapters, governance and host infrastructure. |

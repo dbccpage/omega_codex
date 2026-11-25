@@ -211,7 +211,6 @@ rules:
     ROP placement (`RULE_ROP_CANONICAL_PLACEMENT_AND_LEGACY_KERNEL_RETIREMENT_001`).
   load_paths:
   - ops/operations/**
-  - education/**
   - .github/**
   invariants:
   - id: RULE_CANON_ONLY_HOST_MIRROR_EXCLUSION_001
@@ -481,7 +480,6 @@ rules:
   summary: Nine-Layer CODA Stack identities, autonomous difference primitives, canonical
     nomenclature anti-hallucination, and normal form chase confluence.
   load_paths:
-  - education/**/atlas/**
   - code/rust/**
   - '**/*coda*/**'
   - '**/*prime*/**'
@@ -572,7 +570,6 @@ rules:
     tie-out, four-line centered header, Single-Version Unicode Word standard
     for `descriptions.md`, and deposit boundary fences.
   load_paths:
-  - education/**/atlas/**
   - ops/research_papers/**
   - '**/papers/**'
   - '**/*.tex'
@@ -601,7 +598,6 @@ rules:
   summary: Canonical paper template harmonization, companion notebook determinism,
     demo failure propagation, native CLI input strictness, and custody manifest reconciliation.
   load_paths:
-  - education/**/atlas/**
   - ops/research_papers/**
   - '**/papers/**'
   - '**/*.tex'
@@ -615,7 +611,6 @@ rules:
     parity, diagnostic parameter strictness, XeLaTeX log preservation, and 5-step
     package re-certification sequence.
   load_paths:
-  - education/**/atlas/**
   - ops/research_papers/**
   - '**/papers/**'
   - '**/*.tex'
@@ -628,7 +623,6 @@ rules:
   summary: Evidence dependency closure, transport and theorem scope, exact release bytes,
     claim-pointer quarantine, supplement review codification, and hermetic release integrity.
   load_paths:
-  - education/**/atlas/**
   - ops/research_papers/**
   - '**/papers/**'
   - '**/*.tex'
@@ -657,7 +651,6 @@ rules:
   summary: Hermetic paper package verification, code generator authority, Lean 4
     proof kernel census standards, exact mathematical solvers, and claim-code mapping.
   load_paths:
-  - education/**/atlas/**
   - ops/research_papers/**
   - '**/papers/**'
   - '**/*.tex'
@@ -677,7 +670,6 @@ rules:
     census, line-ending checksum stability, Zenodo related identifiers, non-vacuous
     docs bundles, and multi-component license declarations.
   load_paths:
-  - education/**/atlas/**
   - ops/research_papers/**
   - '**/papers/**'
   - '**/*.tex'
@@ -709,7 +701,6 @@ rules:
     custody counts, packaged receipt path sanitization, Win32 MAX_PATH depth fences,
     and deposit verifier attestation honesty.
   load_paths:
-  - education/**/atlas/**
   - ops/research_papers/**
   - '**/papers/**'
   - '**/*.tex'
@@ -731,7 +722,6 @@ rules:
   summary: Preprint namespace de-slop, categorical functorial purity, mechanism inventory
     discipline, and evaluator supremacy across papers and monographs.
   load_paths:
-  - education/**/atlas/**
   - ops/research_papers/**
   - '**/papers/**'
   - '**/*.tex'
@@ -761,7 +751,6 @@ rules:
     discovery, 6-step harmonization pipeline, deterministic zip bundling, Lean 4 axiom
     totality.
   load_paths:
-  - education/**/atlas/**
   - ops/research_papers/**
   - '**/papers/**'
   - '**/*.tex'
@@ -782,7 +771,7 @@ rules:
   summary: EADC decimal classification (`EA:FFF.SSS.BBB`), 6-section chapter structure,
     source retention, companion notebook naming.
   load_paths:
-  - education/**/atlas/**
+  - atlas/**
   invariants: []
 - path: docs/rl_documentation_estate_and_submodule_layout.md
   topic: Documentation Estate & Submodule Layout
@@ -793,7 +782,6 @@ rules:
     education docs submodule layout (`RULE_EDUCATION_DOCS_SUBMODULE_LAYOUT_001`),
     dynamic test root resolution, and relative Markdown link discipline.
   load_paths:
-  - education/**
   - '**/_docs/**'
   invariants:
   - id: RULE_BOUNDED_CONTEXT_DOCS_001
@@ -816,8 +804,7 @@ rules:
   - governance-pedagogy
   summary: Snake-case filenames, numbered PFP content directories, the four-directory
     lesson layout, and package rename synchronization.
-  load_paths:
-  - education/**
+  load_paths: []
   invariants:
   - id: RULE_CURRICULUM_4DIR_001
     status: CANDIDATE
@@ -853,7 +840,6 @@ rules:
   summary: Only genuine provider dispatches in live_runs/, the mandatory P* round
     anatomy, and methodical round-by-round execution.
   load_paths:
-  - education/**
   - pfp/**
   invariants:
   - id: RULE_PFP_DEMO_ROUND_ANATOMY_AND_RECEIPT_INTEGRITY_001
@@ -957,7 +943,7 @@ rules:
   - governance-clean-arch
   summary: Fail-Closed Epistemic Verification invariants.
   load_paths:
-  - education/**/atlas/**
+  - atlas/**
   invariants:
   - id: RULE_FAIL_CLOSED_FORMAL_TOOLCHAIN_001
     status: CANDIDATE

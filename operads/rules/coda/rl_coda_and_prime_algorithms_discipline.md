@@ -1,6 +1,5 @@
 ---
 paths:
-  - "education/**/atlas/**"
   - "code/rust/**"
   - "**/*coda*/**"
   - "**/*prime*/**"

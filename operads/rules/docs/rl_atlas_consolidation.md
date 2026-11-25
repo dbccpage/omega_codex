@@ -1,6 +1,6 @@
 ---
 paths:
-  - "education/**/atlas/**"
+  - "atlas/**"
 ---
 
 # Rule: Atlas Consolidation & EADC Addressing
