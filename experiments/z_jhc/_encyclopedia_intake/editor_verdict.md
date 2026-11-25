@@ -18,6 +18,8 @@ Second review: the `der_44989` block now states `|V| = 37^6` for `baseB`, with d
 
 Checked blocks match the sources, including `tfq_1312_comp_c8_binary_coding.md` and `tfq_2607_comp_p_vs_np_open.md`.
 
-## Reader E — PASS
+## Reader E — PASS (Local Intake; 3 of 4 Files Absent from Repository)
 
-Checked blocks match the sources, including `fugu.md`, `chatgpt_vs_jeremy_what_is_a_computation.md`, `gemini_carbon_high.md`, and `classical_computation_definitions.md`.
+Checked blocks match the local intake sources, including `fugu.md`, `chatgpt_vs_jeremy_what_is_a_computation.md`, `gemini_carbon_high.md`, and `classical_computation_definitions.md`.
+
+**Repository Verification Scope Note:** In `source_pin_manifest.json`, only `classical_computation_definitions.md` is tracked in this repository; `fugu.md`, `chatgpt_vs_jeremy_what_is_a_computation.md`, and `gemini_carbon_high.md` are marked `"located": "absent"`, so Reader E's verdict on those three absent files cannot be independently re-checked from the pinned repository alone.

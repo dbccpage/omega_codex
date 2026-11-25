@@ -67,18 +67,18 @@ A separate lexical substring gap audit ([textbook_definition_audit.json](pfp_cla
 
 ---
 
-## 3. Grade 5 Campaign Solutions (`OWE-05`, `OWE-350`, `OWE-10` — Ranks 19, 20, 22, 24, 25, 27)
+## 3. Grade 5 Campaign Checked Subclaims (`OWE-05`, `OWE-350`, `OWE-10` — Ranks 19, 20, 22, 24, 25, 27)
 
-All six aligned finite targets from [next_15_targets.md](../grade5_campaign/next_15_targets.md) are checked constructively in [ClassicalComputationDefinitive.lean](pfp_classical_computation/lean4/ClassicalComputationDefinitive.lean) and executable host oracles. Parent `OWE` tracks stay **`OPEN`** as independently confirmed in `gpt-6.2-astra`'s vector-store red-team review ([wave4_vector_store_receipt.json](pfp_classical_computation/evidence/wave4_vector_store_receipt.json)).
+Checked subclaims and finite witnesses for the six aligned ranks from [next_15_targets.md](../grade5_campaign/next_15_targets.md) live in [ClassicalComputationDefinitive.lean](pfp_classical_computation/lean4/ClassicalComputationDefinitive.lean) and executable host oracles. Two explicit acceptance items in `next_15_targets.md` remain **unfinished**: **Rank 20 completeness** (completeness of adjacent independent interchange for arbitrary same-endpoint accepted paths, or a separating pair and invariant) and **Rank 25 unambiguous boundary support codec + both round-trip lemmas on canonical supports**. Parent `OWE` tracks stay **`OPEN`** as independently confirmed in `gpt-6.2-astra`'s vector-store red-team review ([wave4_vector_store_receipt.json](pfp_classical_computation/evidence/wave4_vector_store_receipt.json)).
 
-| Track & Rank | Target Summary | Concrete Witness & Lean Status | Parent Track Status |
+| Track & Rank | Target Summary | Checked Subclaim & Remaining Target Gap | Parent Track Status |
 |---|---|---|---|
-| **OWE-05 / Rank 19** | `fin4TwoCycle` orbit parity vs `OrbitCovers` | `step 6 = 0`, `step 7 = 1`, `orbitCovers_fin4 = false` (`fin4TwoCycle_orbit_unreached`); operational decoder added (`operational_carrier_equiv_bool`). | **OPEN** — native whole-$X$ coverage and reading binding. |
-| **OWE-05 / Rank 24** | 2-colorability vs partner descent | Triangle `(F, F)`, Square `(T, F)`, Isolated `(T, T)` (`squareCompetingFam_no_descended_partner`). | **OPEN** — same parent `OWE-05` gap. |
-| **OWE-350 / Rank 20** | Local `Swap2` interchange & overlap | `"1212"` moves `[0,2]`/`[2,0]` give `"2121"` (`lists_equal=false`, `InterchangeEqv=true`), composed in `swap1212_schedule_vs_class_pushforward`; `"1122"` pair `(1,2)` `commutes=false`. | **OPEN** — native `R7` primitive transport & encode/decode. |
-| **OWE-350 / Rank 25** | Finite wire support vs `everywhereFlip` | `["101","01","101","11","01"]` canonizes to `["11"]`; `"0000"` escapes `M = 3` (`everywhereFlip_not_finite_wire`). | **OPEN** — same `OWE-350` transport gap. |
-| **OWE-10 / Rank 22** | Finite-state generator scan & completeness | Prefix `[0..14]` divergence at `15`; `g6`/`g4` mismatch at `3` within `24`; `fsGen_product_scan_complete` establishes `∀ k` equality when `m * n` scan returns `none`. | **OPEN** — unrestricted ambient thread completion. |
-| **OWE-10 / Rank 27** | Finite transcript vs twin thread | Queried `[0,3,5,9]` gives minimal beyond-query flip `10` (`no_finite_transcript_realizer`); lazy thread retention defeats this specific obstruction. | **OPEN** — requires completeness/continuity/shrinking prefix fibres. |
+| **OWE-05 / Rank 19** | `fin4TwoCycle` orbit parity vs `OrbitCovers` | Checked: `step 6 = 0`, `step 7 = 1`, `orbitCovers_fin4 = false` (`fin4TwoCycle_orbit_unreached`); operational decoder added (`operational_carrier_equiv_bool`). | **OPEN** — native whole-$X$ coverage and reading binding. |
+| **OWE-05 / Rank 24** | 2-colorability vs partner descent | Checked: Triangle `(F, F)`, Square `(T, F)`, Isolated `(T, T)` (`squareCompetingFam_no_descended_partner`). | **OPEN** — same parent `OWE-05` gap. |
+| **OWE-350 / Rank 20** | Local `Swap2` interchange & overlap | Checked subclaim: `"1212"` moves `[0,2]`/`[2,0]` reach `"2121"` (`lists_equal=false`, `InterchangeEqv=true`), composed in `swap1212_schedule_vs_class_pushforward`; `"1122"` pair `(1,2)` `commutes=false`; `normalize_examples` on fixed lists. **Unfinished:** general completeness of independent interchange for same-endpoint accepted paths (or a separating pair + invariant). | **OPEN** — native `R7` primitive transport & encode/decode. |
+| **OWE-350 / Rank 25** | Finite wire support vs `everywhereFlip` | Checked subclaim: `["101","01","101","11","01"]` canonizes to `["11"]` (`canonSupport_preserves_action`); `"0000"` escapes `M = 3` (`everywhereFlip_not_finite_wire`). **Unfinished:** unambiguous boundary support codec and both round-trip lemmas on canonical sorted duplicate-free supports. | **OPEN** — same `OWE-350` transport gap. |
+| **OWE-10 / Rank 22** | Finite-state generator scan & completeness | Checked: Prefix `[0..14]` divergence at `15`; `g6`/`g4` mismatch at `3` within `24`; `fsGen_product_scan_complete` establishes `∀ k` equality when `m * n` scan returns `none`. | **OPEN** — unrestricted ambient thread completion. |
+| **OWE-10 / Rank 27** | Finite transcript vs twin thread | Checked: Queried `[0,3,5,9]` gives minimal beyond-query flip `10` (`no_finite_transcript_realizer`); lazy thread retention defeats this specific obstruction. | **OPEN** — requires completeness/continuity/shrinking prefix fibres. |
 
 ---
 

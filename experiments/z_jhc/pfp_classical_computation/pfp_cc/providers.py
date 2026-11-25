@@ -15,8 +15,6 @@ from typing import Any
 from dotenv import dotenv_values
 from openai import APITimeoutError, BadRequestError, OpenAI, RateLimitError
 
-from .canonical import canonical_json_bytes, sha256_bytes
-
 REPO_ROOT = Path(__file__).resolve().parents[4]
 
 
@@ -77,7 +75,7 @@ def estimate_usage_microusd(
         return (tool_microusd, "PUBLISHED_TOOL_RATE_ONLY") if file_search_calls > 0 else (None, "PROVIDER_UNREPORTED")
     rate = RATES_PER_M.get(model)
     if rate is None:
-        return None, "PROVIDER_UNREPORTED"
+        return (tool_microusd, "PUBLISHED_TOOL_RATE_ONLY") if file_search_calls > 0 else (None, "PROVIDER_UNREPORTED")
     extra_in = 0
     extra_out = 0
     in_det = usage.get("input_tokens_details")
@@ -176,21 +174,46 @@ class BudgetLedger:
     def settle(self, attempt_id: int, *, state: str, actual_microusd: int | None, cost_source: str) -> None:
         data = json.loads(self.path.read_text(encoding="utf-8"))
         row = data["attempts"][attempt_id - 1]
+        was_settled = row.get("state") != "RESERVED"
+        was_unresolved = bool(row.get("unresolved_cost", False))
+        if was_settled and not was_unresolved:
+            raise RuntimeError(f"Attempt {attempt_id} ({row.get('run_name')}) is already settled and resolved")
+        prev_charged = int(row.get("ledger_charged_microusd", 0))
+        if was_settled and prev_charged == 0 and was_unresolved:
+            prev_charged = int(row.get("charged_pending_reconciliation_microusd", 0))
+
         row["state"] = state
-        row["actual_microusd"] = actual_microusd
         row["cost_source"] = cost_source
-        if type(actual_microusd) is int:
-            row["settlement_exceeded_reservation"] = actual_microusd > int(row.get("reserved_microusd", 0))
+        src_upper = str(cost_source).upper()
+        cost_is_partial = (
+            type(actual_microusd) is not int
+            or src_upper in ("PUBLISHED_TOOL_RATE_ONLY", "PROVIDER_UNREPORTED", "UNKNOWN")
+            or "PARTIAL" in src_upper
+        )
+        reserved_raw = row.get("reserved_microusd")
+        reserved_int = int(reserved_raw) if type(reserved_raw) is int else 0
+
+        if not cost_is_partial and type(actual_microusd) is int:
+            row["actual_microusd"] = actual_microusd
+            row["settlement_exceeded_reservation"] = actual_microusd > reserved_int
             row["unresolved_cost"] = False
-            data["spent_microusd"] = int(data.get("spent_microusd", 0)) + actual_microusd
+            row["charged_pending_reconciliation_microusd"] = 0
+            row["ledger_charged_microusd"] = actual_microusd
+            data["spent_microusd"] = int(data.get("spent_microusd", 0)) - prev_charged + actual_microusd
+            if was_unresolved:
+                data["unreported_cost_attempts"] = max(0, int(data.get("unreported_cost_attempts", 0)) - 1)
         else:
-            reserved = row.get("reserved_microusd")
-            charged = int(reserved) if type(reserved) is int else 0
-            row["settlement_exceeded_reservation"] = False
+            known_partial = actual_microusd if type(actual_microusd) is int else 0
+            retained = max(reserved_int, known_partial)
+            row["actual_microusd"] = None
+            row["partial_known_microusd"] = known_partial
+            row["settlement_exceeded_reservation"] = known_partial > reserved_int
             row["unresolved_cost"] = True
-            row["charged_pending_reconciliation_microusd"] = charged
-            data["spent_microusd"] = int(data.get("spent_microusd", 0)) + charged
-            data["unreported_cost_attempts"] = int(data.get("unreported_cost_attempts", 0)) + 1
+            row["charged_pending_reconciliation_microusd"] = retained
+            row["ledger_charged_microusd"] = retained
+            data["spent_microusd"] = int(data.get("spent_microusd", 0)) - prev_charged + retained
+            if not was_unresolved:
+                data["unreported_cost_attempts"] = int(data.get("unreported_cost_attempts", 0)) + 1
             data["cap_mode"] = "ESTIMATE_THRESHOLD_WITH_UNREPORTED_PROVIDERS"
         data["cap_exceeded_after_settlement"] = int(data.get("spent_microusd", 0)) > int(data.get("cap_microusd", self.cap_microusd))
         self.path.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")

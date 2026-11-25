@@ -34,7 +34,7 @@ If the number of NAND straight-line circuits on `n` inputs with `s` gates is str
 
 A fixed composite TM0 halts from the stated start exactly when `Code.eval` is defined, and the reachable marks lie in a finite set that includes 1250 tape marks (`tfq_1305_comp_c6_tm0_halting_equivalence.md`, `tfq_1306_comp_c6_finite_marks.md`). The output form on that tape is a different claim and is open (`tfq_1307_comp_c6_tm0_output_form_open.md`).
 
-`der_191_poly_time_classes.md` defines P and NP over a declared cost model. `PEqualsNP` holds in the degenerate `fnModel`, and the file says that is not the Clay question. The Turing-machine instance of the cost-model laws is owed.
+`der_191_poly_time_classes.md` defines P and NP over a declared cost model; `PEqualsNP` holds in the degenerate `fnModel`, and that older note says it is not the Clay question and records the Turing-machine cost-model instance as owed. At this article's pinned commit `9a4cf3e`, that Turing-machine construction is already implemented (as summarized in `dag_derivations/08_spine/obligation_derivations/computation.md`): `TMSequencing.model` constructs a `CostModel` from clean-program runs, `TapeWitnessGuard.transport` and `machine_laws` supply pairing, projection, and transport, and `StandardTapeClasses.p_iff` and `np_iff` state the standard state-acceptance correspondences. P versus NP itself stays open.
 
 `der_702_reach_certificate_checker.md` and `der_703_checker_inputs_are_words.md` give one reach checker, sound and complete for the supplied rule system and for encoded inputs. The node is not the Omega engine.
 

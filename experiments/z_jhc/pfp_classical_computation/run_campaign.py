@@ -19,9 +19,8 @@ PKG_ROOT = Path(__file__).resolve().parent
 if str(PKG_ROOT) not in sys.path:
     sys.path.insert(0, str(PKG_ROOT))
 
-from pfp_cc.canonical import sha256_bytes
+from pfp_cc.canonical import load_json_strict, sha256_bytes
 from pfp_cc.immune import FailureAndRuleLedger, THYMUS_CANDIDATE_RULES, screen_all_candidates
-from pfp_cc.oracles import grade_task_reply
 from pfp_cc.prompt_family import (
     CallRecordV1,
     FitnessV1,
@@ -31,6 +30,7 @@ from pfp_cc.prompt_family import (
     RepairStepV1,
     ShapeV1,
     TerminalV1,
+    replay_run_directory,
     validate_prompt_family,
 )
 from pfp_cc.providers import BudgetLedger
@@ -127,23 +127,56 @@ def _dispatch_if_needed(
 ) -> dict[str, Any]:
     base_runs = runs_dir if runs_dir is not None else _ACTIVE_RUNS_DIR
     rd = base_runs / run_name
-    if not rd.exists():
-        execute_single_dispatch(
-            run_name=run_name,
-            template_path=template_path,
-            task=task,
-            provider=provider,
-            model=model,
-            effort=effort,
-            max_output_tokens=max_output_tokens,
-            timeout_s=timeout_s,
-            api_mode_override=api_mode_override,
-            logit_bias=logit_bias,
-            antibody_override=antibody_override,
-            vector_store_ids=vector_store_ids,
-            budget=budget,
-            runs_dir=base_runs,
-        )
+    if rd.exists():
+        if not (rd / "replay_manifest.json").is_file() or not (rd / "provider_meta.json").is_file():
+            raise RuntimeError(f"CAMPAIGN_RESUME_INCOMPLETE_RUN_DIR for {run_name}: missing manifest or provider_meta")
+        rep = replay_run_directory(rd)
+        if rep.get("status") != "REPLAY_VERIFIED":
+            raise RuntimeError(f"CAMPAIGN_RESUME_REPLAY_FAILED for {run_name}: {rep}")
+        rendered = load_json_strict(rd / "rendered_prompt.json")
+        mismatches: list[str] = []
+        if rendered.get("task_id") != task.get("task_id"):
+            mismatches.append(f"task_id={rendered.get('task_id')!r} != {task.get('task_id')!r}")
+        if rendered.get("provider") != provider:
+            mismatches.append(f"provider={rendered.get('provider')!r} != {provider!r}")
+        if rendered.get("model") != model:
+            mismatches.append(f"model={rendered.get('model')!r} != {model!r}")
+        if rendered.get("effort") != effort:
+            mismatches.append(f"effort={rendered.get('effort')!r} != {effort!r}")
+        if rendered.get("max_output_tokens") != max_output_tokens:
+            mismatches.append(f"max_output_tokens={rendered.get('max_output_tokens')!r} != {max_output_tokens!r}")
+        if rendered.get("api_mode") != (api_mode_override or "default"):
+            mismatches.append(f"api_mode={rendered.get('api_mode')!r} != {(api_mode_override or 'default')!r}")
+        if rendered.get("logit_bias") != logit_bias:
+            mismatches.append("logit_bias mismatch")
+        if rendered.get("vector_store_ids") != vector_store_ids:
+            mismatches.append("vector_store_ids mismatch")
+        if template_path.is_file() and "prompt" in task and "response_schema" in task:
+            exp_sys, exp_usr, _, exp_gen, exp_fam = assemble_prompt(template_path, task, antibody_override)
+            if rendered.get("system_prompt") != exp_sys or rendered.get("user_prompt") != exp_usr:
+                mismatches.append("rendered prompt text mismatch")
+            if rendered.get("generation_id") != exp_gen or rendered.get("prompt_family_id") != exp_fam:
+                mismatches.append("prompt family/generation mismatch")
+        if mismatches:
+            raise RuntimeError(f"CAMPAIGN_RESUME_IDENTITY_MISMATCH for {run_name}: {'; '.join(mismatches)}")
+        return _read_run_summary(run_name, runs_dir=base_runs)
+
+    execute_single_dispatch(
+        run_name=run_name,
+        template_path=template_path,
+        task=task,
+        provider=provider,
+        model=model,
+        effort=effort,
+        max_output_tokens=max_output_tokens,
+        timeout_s=timeout_s,
+        api_mode_override=api_mode_override,
+        logit_bias=logit_bias,
+        antibody_override=antibody_override,
+        vector_store_ids=vector_store_ids,
+        budget=budget,
+        runs_dir=base_runs,
+    )
     return _read_run_summary(run_name, runs_dir=base_runs)
 
 
@@ -608,7 +641,21 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
 
     _rdir, rcpt_dir, budget_path, ledger_path = _configure_campaign_dirs(args.campaign_id)
-    run_static_gates(rcpt_dir)
+    gate_out = run_static_gates(rcpt_dir)
+    if not gate_out.get("all_static_gates_passed", False):
+        print(
+            json.dumps(
+                {
+                    "campaign_id": args.campaign_id,
+                    "status": "STATIC_GATES_FAILED",
+                    "operad_ok": gate_out.get("operad_catalog", {}).get("all_checks_passed"),
+                    "operad_errors": gate_out.get("operad_catalog", {}).get("colour_errors", []),
+                    "receipts_dir": str(rcpt_dir),
+                },
+                indent=2,
+            )
+        )
+        return 1
     budget = BudgetLedger(
         budget_path,
         cap_microusd=4_000_000,
