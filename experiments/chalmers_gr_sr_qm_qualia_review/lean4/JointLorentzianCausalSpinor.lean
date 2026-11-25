@@ -8,24 +8,27 @@ Constructive Lean 4.33.0 core module (`set_option autoImplicit false`, zero Math
 zero `Classical.choice`, zero `sorry`, `#print axioms` within `{propext, Quot.sound}`).
 
 Formalizes:
-1. **Vector vs. Spinor Period-2 Lift Obstruction (`spin_obstruction`, `lift_receipt`):**
-   On the normal rotation plane, the covering map `s ↦ s^2` maps both preimages `(0, 1)` and `(0, -1)`
-   of the vector half-turn `(-1, 0)` (`diag(1, 1, -1, -1)`) to elements of order 4 (`s^2 = -1 ≠ 1`),
-   whereas a persistent 1-bit sheet tag (`LiftedState`, `one_bit_lower_bound`, `one_bit_upper_bound`)
-   restores report descent across the 6-sector `[2,2,2,2,2,2]` vs `[4/5,2/5,2,4/5,2/5,2]` collision.
-2. **Shared 1+3 Simplicial Cauchy Sandwich (`Shared1P3SimplicialLoop`, `tilt_receipt`, `finite_certificates`):**
+1. **Vector vs. Spinor Period-2 Lift Obstruction (`spin_obstruction`, `lift_receipt`, `stepLift_covers_turn`, `spinAmp_traverseSpin`, `traverseSpin_order4`):**
+   On the normal rotation plane, the covering map `cover s = s^2` maps both preimages `(0, 1)` and `(0, -1)`
+   of the vector half-turn `(-1, 0)` (`diag(1, 1, -1, -1)`) to elements of order 4 (`s^2 = -1 ≠ 1`).
+   `Spin2LiftState` couples the base vector orientation (`cover (spinAmp x) = baseVec x`) to a 1-bit sheet tag
+   via the order-4 cover-compatible transition `traverseSpin` driven by `starLoop : HingeStar6 → Shared1P3SimplicialLoop`,
+   matching the quadratic readout sequence `[4, 2, 0, 2, 4]` (`spin_traversal_readouts`) and establishing the
+   1-bit lower and upper report-descent bounds (`one_bit_lower_bound`, `one_bit_upper_bound`).
+2. **Shared 1+3 Simplicial Complex, 24-Cell `(3,1)` Inertia Check & Lapse-Tilt / `(2,2)` Falsifiers (`Shared1P3SimplicialLoop`, `hasLorentzianCellsB`, `tilt_receipt`, `tampered_2_2_rejected`, `finite_certificates`):**
    One shared rational squared-interval table `lSq : Vertex → Vertex → Q` over 6 base tetrahedra extruded
-   into 24 pentachora (`cell`) simultaneously determines vertical worldline proper-time (`hasTimelikeTracksB`),
-   3-minor spatial slice positivity (`isSpacelikeSliceB`), and 6-sector hinge holonomy (`starB`, `turn`).
-   Exhibits the non-uniform lapse counterexample `tilted` where `hasTimelikeTracksB tilted = true`
-   yet `isSpacelikeSliceB tilted = false` (`tilted.lSq (hi .a) (hi (.rim 0)) = -3`).
+   into 24 pentachora (`cell`) determines symmetry/zero-diagonal (`isSymmetricZeroDiagB`), vertical worldline
+   proper-time (`hasTimelikeTracksB`), 3-minor spatial slice positivity (`isSpacelikeSliceB`), all 24
+   4-simplex Gram leading-minor `(3,1)` Lorentzian inertia certificates (`hasLorentzianCellsB`), and 6-sector
+   hinge holonomy (`starB`, `turn`). Exhibits both the non-uniform lapse counterexample `tilted` (`isSpacelikeSliceB tilted = false`)
+   and the off-diagonal `(2,2)` signature counterexample `tampered22` (`tampered_2_2_rejected`, rejected by `validPyth` via `hasLorentzianCellsB`).
 3. **Subtype-Preserving Frame-Covariant Regauging (`validPyth_regauge`, `covariant_readout`, `legacy_regauge_always_invalid`):**
    Pushing a frame `g : So4Q` onto `frames` and rotating `detAxis ↦ g.m * detAxis` preserves `validPyth`
    (`assignedOverride = none`) and keeps the detector inner product invariant for all `g : So4Q` without
    requiring `stabilizesE2`.
 4. **Non-Cartesian Joint Constraint (`recombiner_receipt`, `proper_image`):**
    Derives `num4 k true + num4 k false = 4` and `num4 k true = 2 + 2 * clockSign k * dot4 e2 (planeM (turn k) * e2)`
-   from quadratic weight `sq u.1 + sq u.2`, and proves that the joint image in `SR × GR × QM` is a strictly
+   from quadratic weight `sq u.1 + sq u.2`, and shows in this calibrated finite family that the joint image in `SR × GR × QM` is a strictly
    proper subset of the Cartesian product of sector marginals (`⟨1, negP, 4⟩` is marginal-admissible in each
    sector individually but excluded by the joint law).
 -/
@@ -458,7 +461,9 @@ def lo (v : Site) : Vertex := (false, v)
 def hi (v : Site) : Vertex := (true, v)
 def nxt (i : Fin 6) : Fin 6 := ⟨(i.val + 1) % 6, Nat.mod_lt _ (by decide)⟩
 def sectors : List (Fin 6) := [⟨0, by decide⟩, ⟨1, by decide⟩, ⟨2, by decide⟩, ⟨3, by decide⟩, ⟨4, by decide⟩, ⟨5, by decide⟩]
+def cuts : List (Fin 4) := [⟨0, by decide⟩, ⟨1, by decide⟩, ⟨2, by decide⟩, ⟨3, by decide⟩]
 def sites : List Site := [.a, .b] ++ sectors.map Site.rim
+def allVertices : List Vertex := sites.map lo ++ sites.map hi
 
 def orderedSite (i : Fin 6) (j : Nat) : Site :=
   match j with
@@ -476,6 +481,40 @@ structure Shared1P3SimplicialLoop where
 
 def gram2 (k : Shared1P3SimplicialLoop) (o x y : Vertex) : Q :=
   k.lSq o x + k.lSq o y - k.lSq x y
+
+def isSymmetricZeroDiagB (k : Shared1P3SimplicialLoop) : Bool :=
+  allVertices.all (fun x =>
+    decide (k.lSq x x = 0) &&
+    allVertices.all (fun y => decide (k.lSq x y = k.lSq y x)))
+
+def cellGram2 (k : Shared1P3SimplicialLoop) (i : Fin 6) (cut : Fin 4) : Mat :=
+  let o := cell i cut ⟨0, by decide⟩
+  let vs : Fin 4 → Vertex := fun r => cell i cut r.succ
+  fun r c => gram2 k o (vs r) (vs c)
+
+def cellLeadingMinors (m : Mat) : Q × Q × Q × Q :=
+  let d1 := m 0 0
+  let d2 := m 0 0 * m 1 1 - m 0 1 * m 1 0
+  let d3 := minor3 (m 0 0) (m 0 1) (m 0 2)
+                   (m 1 0) (m 1 1) (m 1 2)
+                   (m 2 0) (m 2 1) (m 2 2)
+  let d4 := det4 m
+  (d1, d2, d3, d4)
+
+def isLorentz31MinorsB (d1 d2 d3 d4 : Q) : Bool :=
+  let negCount : Nat :=
+    (if d1 < 0 then 1 else 0) +
+    (if d1 * d2 < 0 then 1 else 0) +
+    (if d2 * d3 < 0 then 1 else 0) +
+    (if d3 * d4 < 0 then 1 else 0)
+  decide (d1 ≠ 0) && decide (d2 ≠ 0) && decide (d3 ≠ 0) && decide (d4 < 0) && decide (negCount = 1)
+
+def cellLorentz31B (k : Shared1P3SimplicialLoop) (i : Fin 6) (cut : Fin 4) : Bool :=
+  let (d1, d2, d3, d4) := cellLeadingMinors (cellGram2 k i cut)
+  isLorentz31MinorsB d1 d2 d3 d4
+
+def hasLorentzianCellsB (k : Shared1P3SimplicialLoop) : Bool :=
+  sectors.all (fun i => cuts.all (cellLorentz31B k i))
 
 def trackSq (k : Shared1P3SimplicialLoop) (s : Site) : Q :=
   -(k.lSq (lo s) (hi s))
@@ -576,10 +615,26 @@ def planeM (p : P) : Mat := fun i j =>
   | _, _ => 0
 
 theorem finite_certificates (b l : Bool) :
+    isSymmetricZeroDiagB (uniform b l) = true ∧
     hasTimelikeTracksB (uniform b l) = true ∧
     isSpacelikeSliceB (uniform b l) = true ∧
+    hasLorentzianCellsB (uniform b l) = true ∧
     starB (uniform b l) = true := by
-  cases b <;> cases l <;> exact ⟨by decide, by decide, by decide⟩
+  cases b <;> cases l <;>
+    exact ⟨by decide, by decide, by decide, by decide, by decide⟩
+
+def setSymEdge (k : Shared1P3SimplicialLoop) (u v : Vertex) (val : Q) :
+    Shared1P3SimplicialLoop where
+  lSq x y := if (x = u ∧ y = v) ∨ (x = v ∧ y = u) then val else k.lSq x y
+
+def tampered22 : Shared1P3SimplicialLoop :=
+  setSymEdge (uniform true false) (lo (.rim ⟨0, by decide⟩)) (hi .a) 3
+
+theorem tampered_2_2_witness_minors :
+    cellLeadingMinors (cellGram2 tampered22 ⟨0, by decide⟩ ⟨1, by decide⟩) =
+      (4, -8, -14, 8) ∧
+    cellLorentz31B tampered22 ⟨0, by decide⟩ ⟨1, by decide⟩ = false := by
+  exact ⟨by decide, by decide⟩
 
 private theorem fin4_all {P : Fin 4 → Prop}
     (h0 : P 0) (h1 : P 1) (h2 : P 2) (h3 : P 3) :
@@ -644,8 +699,13 @@ structure MetricSimplexArmLoop where
   assignedOverride : Option Mat := none
 
 def MetricSimplexArmLoop.validPyth (m : MetricSimplexArmLoop) : Prop :=
-  hasTimelikeTracksB m.data = true ∧ isSpacelikeSliceB m.data = true ∧
-  starB m.data = true ∧ 0 < m.clockRate ∧ m.assignedOverride = none
+  isSymmetricZeroDiagB m.data = true ∧
+  hasTimelikeTracksB m.data = true ∧
+  isSpacelikeSliceB m.data = true ∧
+  hasLorentzianCellsB m.data = true ∧
+  starB m.data = true ∧
+  0 < m.clockRate ∧
+  m.assignedOverride = none
 
 def MetricSimplexArmLoop.regaugeCovariant (m : MetricSimplexArmLoop)
     (g : So4Q) : MetricSimplexArmLoop :=
@@ -661,8 +721,29 @@ def MetricSimplexArmLoop.regaugeLegacyOverride (m : MetricSimplexArmLoop)
 theorem legacy_regauge_always_invalid (m : MetricSimplexArmLoop) (h : Mat) :
     ¬ (m.regaugeLegacyOverride h).validPyth := by
   intro hv
-  have hNone : (some h : Option Mat) = none := hv.2.2.2.2
+  have hNone : (some h : Option Mat) = none := hv.2.2.2.2.2.2
   cases hNone
+
+def tampered22Loop : MetricSimplexArmLoop where
+  data := tampered22
+  frames := []
+  detAxis := e2
+  unitAxis := by decide
+  clockRate := 1
+  assignedOverride := none
+
+theorem tampered_2_2_rejected :
+    isSymmetricZeroDiagB tampered22 = true ∧
+    hasTimelikeTracksB tampered22 = true ∧
+    isSpacelikeSliceB tampered22 = true ∧
+    starB tampered22 = true ∧
+    hasLorentzianCellsB tampered22 = false ∧
+    ¬ tampered22Loop.validPyth := by
+  refine ⟨by decide, by decide, by decide, by decide, by decide, ?_⟩
+  intro hv
+  have hBad : hasLorentzianCellsB tampered22 = true := hv.2.2.2.1
+  have hFalse : (false : Bool) = true := (by decide : hasLorentzianCellsB tampered22 = false).symm.trans hBad
+  cases hFalse
 
 structure Hol where
   m : Mat
@@ -691,8 +772,11 @@ def shifted : Shared1P3SimplicialLoop :=
 
 theorem leg_receipt :
     trackSq shifted .a = sq 4 ∧ trackSq shifted .a + sq 3 = sq 5 ∧
-    hasTimelikeTracksB shifted = true ∧ isSpacelikeSliceB shifted = true :=
-  by decide
+    isSymmetricZeroDiagB shifted = true ∧
+    hasTimelikeTracksB shifted = true ∧
+    isSpacelikeSliceB shifted = true ∧
+    hasLorentzianCellsB shifted = true :=
+  ⟨by decide, by decide, by decide, by decide, by decide, by decide⟩
 
 def clockSign (k : Shared1P3SimplicialLoop) : Q :=
   if trackSq k .a = 1 then 1 else -1
@@ -778,36 +862,96 @@ theorem proper_image :
       cases b <;> cases l <;> revert h <;> decide
 
 -- ============================================================================
--- 6. 1-Bit Persistent Sheet Memory Lower and Upper Bound
+-- 6. Cover-Compatible Spin(2) Double-Cover Lift & 1-Bit Sheet Memory Bound
 -- ============================================================================
 
 inductive HingeStar6 where
   | equilateral | flat
   deriving DecidableEq
 
-def isHalfTurn6 : HingeStar6 → Bool
-  | .equilateral => true
-  | .flat => false
+def starLoop : HingeStar6 → Shared1P3SimplicialLoop
+  | .equilateral => uniform true false
+  | .flat => uniform false false
+
+def stepLift : HingeStar6 → P
+  | .equilateral => (0, 1)
+  | .flat => (1, 0)
+
+theorem stepLift_covers_turn (s : HingeStar6) :
+    cover (stepLift s) = turn (starLoop s) := by
+  cases s
+  · simpa [stepLift, starLoop, turn_uniform] using (by decide : cover (0, 1) = negP)
+  · simpa [stepLift, starLoop, turn_uniform] using (by decide : cover (1, 0) = oneP)
 
 def edgeCount6 : HingeStar6 → Nat
   | _ => 6
 
-structure LiftedState where
+structure Spin2LiftState where
   star : HingeStar6
+  baseNeg : Bool
   sheetBit : Bool
   deriving DecidableEq
 
-def traverse6 (x : LiftedState) : LiftedState :=
-  { x with sheetBit := if isHalfTurn6 x.star then !x.sheetBit else x.sheetBit }
+def spinAmp (x : Spin2LiftState) : P :=
+  match x.baseNeg, x.sheetBit with
+  | false, false => (1, 0)
+  | true, false => (0, 1)
+  | false, true => (-1, 0)
+  | true, true => (0, -1)
 
-theorem traverse6_twice (x : LiftedState) : traverse6 (traverse6 x) = x := by
-  cases x with
-  | mk s b => cases s <;> cases b <;> rfl
+def baseVec (x : Spin2LiftState) : P :=
+  if x.baseNeg then negP else oneP
 
-def oneLoop6 (s : HingeStar6) : LiftedState := traverse6 ⟨s, false⟩
+theorem cover_spinAmp (x : Spin2LiftState) :
+    cover (spinAmp x) = baseVec x := by
+  rcases x with ⟨s, b, sh⟩
+  cases s <;> cases b <;> cases sh <;> decide
 
-def pOfSheet (b : Bool) : Int := if b then 0 else 4
-def pPlus6 (x : LiftedState) : Int := pOfSheet x.sheetBit
+def traverseSpin (x : Spin2LiftState) : Spin2LiftState :=
+  match x.star with
+  | .flat => x
+  | .equilateral =>
+      { x with
+        baseNeg := !x.baseNeg
+        sheetBit := if x.baseNeg then !x.sheetBit else x.sheetBit }
+
+theorem spinAmp_traverseSpin (x : Spin2LiftState) :
+    spinAmp (traverseSpin x) = pm (stepLift x.star) (spinAmp x) := by
+  rcases x with ⟨s, b, sh⟩
+  cases s <;> cases b <;> cases sh <;> decide
+
+theorem traverseSpin_order4 (x : Spin2LiftState) :
+    traverseSpin (traverseSpin (traverseSpin (traverseSpin x))) = x := by
+  rcases x with ⟨s, b, sh⟩
+  cases s <;> cases b <;> cases sh <;> rfl
+
+theorem traverseSpin_twice_not_id :
+    let x0 : Spin2LiftState := ⟨.equilateral, false, false⟩
+    traverseSpin (traverseSpin x0) ≠ x0 ∧
+    spinAmp (traverseSpin (traverseSpin x0)) = negP ∧
+    cover (spinAmp (traverseSpin (traverseSpin x0))) = oneP := by
+  refine ⟨by decide, by decide, by decide⟩
+
+def spinReadoutNum4 (x : Spin2LiftState) : Q :=
+  weight (oneP.1 + (spinAmp x).1, oneP.2 + (spinAmp x).2)
+
+theorem spin_traversal_readouts :
+    let x0 : Spin2LiftState := ⟨.equilateral, false, false⟩
+    let x1 := traverseSpin x0
+    let x2 := traverseSpin x1
+    let x3 := traverseSpin x2
+    let x4 := traverseSpin x3
+    spinAmp x0 = (1, 0) ∧ spinReadoutNum4 x0 = 4 ∧
+    spinAmp x1 = (0, 1) ∧ spinReadoutNum4 x1 = 2 ∧
+    spinAmp x2 = (-1, 0) ∧ spinReadoutNum4 x2 = 0 ∧
+    spinAmp x3 = (0, -1) ∧ spinReadoutNum4 x3 = 2 ∧
+    spinAmp x4 = (1, 0) ∧ spinReadoutNum4 x4 = 4 := by
+  exact ⟨by decide, by decide, by decide, by decide, by decide, by decide,
+         by decide, by decide, by decide, by decide⟩
+
+/-- Coarse report retaining both star choice and projected base vector `cover (spinAmp x) = baseVec x`. -/
+def qBaseVec (x : Spin2LiftState) : HingeStar6 × P :=
+  (x.star, cover (spinAmp x))
 
 def TranslationCollision {X C R : Type} (q : X → C) (p : X → R) : Prop :=
   ∃ x y : X, q x = q y ∧ p x ≠ p y
@@ -821,48 +965,47 @@ theorem collision_blocks_descent {X C R : Type} {q : X → C} {p : X → R}
   rcases hd with ⟨decode, hdecode⟩
   exact hp ((hdecode x).symm.trans ((congrArg decode hq).trans (hdecode y)))
 
-def ErasesSheet {C : Type} (q : LiftedState → C) : Prop :=
-  ∀ s : HingeStar6, q ⟨s, false⟩ = q ⟨s, true⟩
+theorem qBaseVec_collision :
+    TranslationCollision qBaseVec spinReadoutNum4 := by
+  let x0 : Spin2LiftState := ⟨.equilateral, false, false⟩
+  let x2 : Spin2LiftState := traverseSpin (traverseSpin x0)
+  exact ⟨x0, x2, by decide, by decide⟩
 
-def IdentifiesByEdgeCount {C : Type} (q : LiftedState → C) : Prop :=
-  ∀ s t : HingeStar6, edgeCount6 s = edgeCount6 t → q (oneLoop6 s) = q (oneLoop6 t)
-
-theorem oneLoop6_collision {C : Type} (q : LiftedState → C)
-    (h : ErasesSheet q ∨ IdentifiesByEdgeCount q) :
-    TranslationCollision q pPlus6 := by
-  cases h with
-  | inl he => exact ⟨⟨.flat, false⟩, ⟨.flat, true⟩, he .flat, by decide⟩
-  | inr hc => exact ⟨oneLoop6 .flat, oneLoop6 .equilateral, hc .flat .equilateral rfl, by decide⟩
-
-def addTag {C : Type} {n : Nat} (q : LiftedState → C)
-    (tag : LiftedState → Fin n → Bool) (x : LiftedState) : C × (Fin n → Bool) :=
+def addTag {C : Type} {n : Nat} (q : Spin2LiftState → C)
+    (tag : Spin2LiftState → Fin n → Bool) (x : Spin2LiftState) : C × (Fin n → Bool) :=
   (q x, tag x)
 
-theorem one_bit_lower_bound {C : Type} (q : LiftedState → C)
-    (h : ErasesSheet q ∨ IdentifiesByEdgeCount q)
-    {n : Nat} (tag : LiftedState → Fin n → Bool)
-    (hd : Descends (addTag q tag) pPlus6) : 1 ≤ n := by
+theorem one_bit_lower_bound {n : Nat} (tag : Spin2LiftState → Fin n → Bool)
+    (hd : Descends (addTag qBaseVec tag) spinReadoutNum4) : 1 ≤ n := by
   cases n with
   | zero =>
     exfalso
-    rcases oneLoop6_collision q h with ⟨x, y, hq, hp⟩
+    rcases qBaseVec_collision with ⟨x, y, hq, hp⟩
     have ht : tag x = tag y := by funext i; exact Fin.elim0 i
-    have hqt : addTag q tag x = addTag q tag y := by
-      change (q x, tag x) = (q y, tag y); rw [hq, ht]
+    have hqt : addTag qBaseVec tag x = addTag qBaseVec tag y := by
+      change (qBaseVec x, tag x) = (qBaseVec y, tag y); rw [hq, ht]
     exact collision_blocks_descent ⟨x, y, hqt, hp⟩ hd
   | succ n => exact Nat.succ_le_succ (Nat.zero_le n)
 
-def sheetTag (x : LiftedState) (_ : Fin 1) : Bool := x.sheetBit
+def sheetTag (x : Spin2LiftState) (_ : Fin 1) : Bool := x.sheetBit
 
-theorem one_bit_upper_bound {C : Type} (q : LiftedState → C) :
-    Descends (addTag q sheetTag) pPlus6 :=
-  ⟨fun r => pOfSheet (r.2 ⟨0, by decide⟩), fun _ => rfl⟩
+theorem one_bit_upper_bound :
+    Descends (addTag qBaseVec sheetTag) spinReadoutNum4 := by
+  refine ⟨fun r =>
+    let v := r.1.2
+    let sh := r.2 ⟨0, by decide⟩
+    if v = negP then 2 else if sh then 0 else 4, ?_⟩
+  intro x
+  rcases x with ⟨s, b, sh⟩
+  cases s <;> cases b <;> cases sh <;> decide
 
 #print axioms mmV
 #print axioms spin_obstruction
 #print axioms lift_receipt
 #print axioms tilt_receipt
 #print axioms finite_certificates
+#print axioms tampered_2_2_witness_minors
+#print axioms tampered_2_2_rejected
 #print axioms sector_receipt
 #print axioms legacy_regauge_always_invalid
 #print axioms validPyth_regauge
@@ -870,7 +1013,12 @@ theorem one_bit_upper_bound {C : Type} (q : LiftedState → C) :
 #print axioms leg_receipt
 #print axioms recombiner_receipt
 #print axioms proper_image
-#print axioms traverse6_twice
+#print axioms stepLift_covers_turn
+#print axioms cover_spinAmp
+#print axioms spinAmp_traverseSpin
+#print axioms traverseSpin_order4
+#print axioms traverseSpin_twice_not_id
+#print axioms spin_traversal_readouts
 #print axioms one_bit_lower_bound
 #print axioms one_bit_upper_bound
 

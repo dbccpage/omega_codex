@@ -1,7 +1,7 @@
 {
   "verified": true,
   "source": "lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean",
-  "source_sha256": "805cf5d593b48856b21d3bd91adcd58298e0f8d2cdfc6658fe1b6e215257539e",
+  "source_sha256": "0adc8758e8cc259b58635fab0572b899558db7da2061df7d83be424b8c70d3b1",
   "direct_imports": {
     "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
     "lean4/WitnessedDifference/CayleyMengerSchlafli.lean": "1ddab1dd12a8435e066676c9ba09aa42e7ac0ce6f764f56fb0f8d57461247737",
@@ -23,7 +23,7 @@
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 71,
+  "theorems_checked": 80,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -85,6 +85,26 @@
       "Quot.sound"
     ],
     "So4Q.e22_conj_of_stabilizesE2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "matVec4_e2_entry": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dot4_matVec4_transpose": [
+      "propext",
+      "Quot.sound"
+    ],
+    "matVec4_matMul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "matVec4_matId4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "So4Q.detector_invariance": [
       "propext",
       "Quot.sound"
     ],
@@ -269,6 +289,22 @@
       "Quot.sound"
     ],
     "star_holonomy_examples": [
+      "propext",
+      "Quot.sound"
+    ],
+    "MetricSimplexArmLoop.legacy_regauge_escapes_validPyth": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CovariantMetricLoop.validPyth_regaugeCovariant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CovariantMetricLoop.inducedPPlus_regaugeCovariant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CovariantMetricLoop.ofBase_pPlus_eq": [
       "propext",
       "Quot.sound"
     ],

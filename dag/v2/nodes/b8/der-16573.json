@@ -48,7 +48,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "083c36eee375925bcdab41dcd329a2fd59d797d97021f4ca4c846a7e0dbe4e53",
+      "bound_sha256": "fbcc9eb6f910921e626840aaa1ec0e64e3ebef1d81f9f8921bc7e2c03fa22559",
       "crate": "checks_g07",
       "file": "code/rust/src/checks/checks_g07/tests/test_chalmers_path1_path2_mainline.rs",
       "kind": "rust_check",

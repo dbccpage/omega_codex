@@ -1,6 +1,6 @@
 {
   "workflow": "WF-CHALMERS-SURVIVAL-AUDIT",
-  "timestamp_utc": "2026-11-25T19:38:00Z",
+  "timestamp_utc": "2026-11-25T22:45:00Z",
   "toolchain": "leanprover/lean4:v4.33.0",
   "status": "PASS",
   "lean_constraints": {
@@ -18,6 +18,9 @@
       "path": "lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean",
       "sha256": "0adc8758e8cc259b58635fab0572b899558db7da2061df7d83be424b8c70d3b1",
       "command": "lake build WitnessedDifference.MetricInducedReggeHolonomy",
+      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_metric_induced_regge_holonomy_verification.json",
+      "receipt_verified_command": "cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module WitnessedDifference.MetricInducedReggeHolonomy --verify-receipt",
+      "theorems_checked": 80,
       "exit_code": 0,
       "new_theorems": [
         "So4Q.detector_invariance",
@@ -33,7 +36,7 @@
     },
     {
       "path": "experiments/chalmers_gr_sr_qm_qualia_review/lean4/JointLorentzianCausalSpinor.lean",
-      "sha256": "23e4c433b7ced3167c64b7a51f0518ee797cb8b93e2413f74b0b1b627585d044",
+      "sha256": "e18e98f92b99dd47a4d4ea9e7e1044a83142b5e4c8358d05b915ca5e8f6b9ee4",
       "command": "lake env lean experiments/chalmers_gr_sr_qm_qualia_review/lean4/JointLorentzianCausalSpinor.lean",
       "exit_code": 0,
       "theorems": [
@@ -42,6 +45,8 @@
         "lift_receipt",
         "tilt_receipt",
         "finite_certificates",
+        "tampered_2_2_witness_minors",
+        "tampered_2_2_rejected",
         "sector_receipt",
         "legacy_regauge_always_invalid",
         "validPyth_regauge",
@@ -49,7 +54,12 @@
         "leg_receipt",
         "recombiner_receipt",
         "proper_image",
-        "traverse6_twice",
+        "stepLift_covers_turn",
+        "cover_spinAmp",
+        "spinAmp_traverseSpin",
+        "traverseSpin_order4",
+        "traverseSpin_twice_not_id",
+        "spin_traversal_readouts",
         "one_bit_lower_bound",
         "one_bit_upper_bound"
       ],
