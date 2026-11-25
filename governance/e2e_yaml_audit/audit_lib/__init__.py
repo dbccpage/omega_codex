@@ -1,6 +1,10 @@
 """Reusable opaque-box validators and discovery utilities for the Omega Codex E2E YAML audit."""
 
-from audit_lib.claim_hygiene import FORBIDDEN_PHRASES, find_forbidden_phrases, validate_role_summary
+from audit_lib.claim_hygiene import (
+    FORBIDDEN_PHRASES,
+    find_forbidden_phrases,
+    validate_role_summary,
+)
 from audit_lib.dag_validators import (
     EXPECTED_DAG_NON_DERIVATION_FILES,
     VALID_DISPOSITIONS,

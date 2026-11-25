@@ -6,7 +6,6 @@ from pathlib import Path
 from typing import Any
 
 import pytest
-
 from audit_lib.fixtures_factory import make_baseline, make_companion_doc, make_policy
 from audit_lib.governance_validators import (
     PINNED_BOILERPLATE_SHA256,
@@ -22,7 +21,6 @@ from audit_lib.governance_validators import (
 from audit_lib.repo_discovery import BUILD_SKIP_DIRS
 from audit_lib.yaml_fastload import parse_structured_text, sha256_file
 from tests_e2e.conftest import expected_lean_record_rel
-
 
 # --- F6 Boundaries (6 tests) ---
 

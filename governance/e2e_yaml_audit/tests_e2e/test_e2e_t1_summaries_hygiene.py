@@ -6,7 +6,6 @@ from pathlib import Path
 from typing import Any
 
 import pytest
-
 from audit_lib.claim_hygiene import find_forbidden_phrases, validate_role_summary
 from audit_lib.inventory_validators import validate_inventory_summaries
 from tests_e2e.conftest import require_deliverable

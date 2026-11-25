@@ -2,15 +2,14 @@
 
 from __future__ import annotations
 
-from collections import Counter
 import json
-from pathlib import Path
 import re
 import subprocess
+from collections import Counter
+from pathlib import Path
 from typing import Any
 
 import pytest
-
 from audit_lib.claim_hygiene import find_forbidden_phrases
 from audit_lib.governance_validators import (
     MIGRATION_BASELINE_COMMIT,
@@ -313,7 +312,7 @@ def test_t5_f5_sha256_and_dag_bindings_parity(
     }
     ext_raw = extract["code_rust_dag_bindings"]["by_rust_path"]
     ext_bindings = {
-        (k[len("code/") :] if k.startswith("code/") else k): v
+        (k.removeprefix("code/")): v
         for k, v in ext_raw.items()
     }
     assert len(inv_bindings) == 1224
@@ -377,9 +376,12 @@ def test_t5_f6_01_g5_complexity_ceiling_and_file_max_ccn_consistency(
             and rec_rel in head_rust_records
             and not ts.startswith("2026-11-24")
         )
-        if not is_grandfathered and not is_untouched_finite_prob:
-            if (score_obj.get("gates") or {}).get("G5") is None:
-                g5_none_violations.append(src)
+        if (
+            not is_grandfathered
+            and not is_untouched_finite_prob
+            and (score_obj.get("gates") or {}).get("G5") is None
+        ):
+            g5_none_violations.append(src)
 
     assert violations == [], f"G5 complexity ceiling violations ({len(violations)}): {violations[:10]}"
     assert ccn_mismatches == [], f"Non-HEAD/M3 test file_max_ccn mismatches ({len(ccn_mismatches)}): {ccn_mismatches[:10]}"

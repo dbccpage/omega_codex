@@ -2,15 +2,18 @@
 
 from __future__ import annotations
 
-from concurrent.futures import ThreadPoolExecutor
 import csv
 import os
+from collections.abc import Sequence
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
-from typing import Any, Sequence
+from typing import Any
 
 import pytest
-
-from audit_lib.governance_validators import canonical_lean_record_path, canonical_rust_record_path
+from audit_lib.governance_validators import (
+    canonical_lean_record_path,
+    canonical_rust_record_path,
+)
 from audit_lib.repo_discovery import (
     BUILD_SKIP_DIRS,
     canonicalize_git_case,

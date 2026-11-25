@@ -3,8 +3,8 @@
 from __future__ import annotations
 
 import re
-from typing import Any
 import unicodedata
+from typing import Any
 
 # Matches checks_g09/tests/test_tripartite_correspondence_audit.rs:15-37
 FORBIDDEN_PHRASES: tuple[str, ...] = (

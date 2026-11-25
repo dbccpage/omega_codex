@@ -9,7 +9,6 @@ from pathlib import Path
 from typing import Any
 
 import pytest
-
 from audit_lib.dag_validators import (
     EXPECTED_DAG_COUNTS,
     EXPECTED_DAG_NON_DERIVATION_FILES,

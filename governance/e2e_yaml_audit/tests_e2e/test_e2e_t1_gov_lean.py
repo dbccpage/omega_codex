@@ -5,7 +5,6 @@ from __future__ import annotations
 from typing import Any
 
 import pytest
-
 from audit_lib.governance_validators import (
     validate_companion_document,
     verify_source_governance,

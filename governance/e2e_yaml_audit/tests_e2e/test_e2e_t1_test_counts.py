@@ -6,7 +6,6 @@ from pathlib import Path
 from typing import Any
 
 import pytest
-
 from audit_lib.inventory_validators import validate_inventory_test_counts
 from tests_e2e.conftest import require_deliverable
 

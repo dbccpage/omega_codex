@@ -4,10 +4,10 @@ from __future__ import annotations
 
 import ast
 import os
-from pathlib import Path
 import re
 import subprocess
-from typing import Iterable
+from collections.abc import Iterable
+from pathlib import Path
 
 BUILD_SKIP_DIRS: frozenset[str] = frozenset(
     {
