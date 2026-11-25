@@ -7,7 +7,9 @@ import json
 import os
 from pathlib import Path, PurePosixPath
 import re
-from typing import Any, Callable, Sequence
+import sys
+import tempfile
+from typing import Any, Callable, Mapping, Sequence
 
 from audit_lib.repo_discovery import (
     BUILD_SKIP_DIRS,
@@ -41,6 +43,42 @@ VALID_PROFILES: frozenset[str] = frozenset(
     {"Exact", "Quantized", "Numerical", "Symbolic/Formal", "Non-Numeric"}
 )
 COLLISION_SUFFIXES: tuple[str, ...] = (".py", ".rs", ".lean")
+
+# Pinned immutable commits for the PR #565 migration history audit.
+# Shallow checkouts must fetch both commits explicitly to replay Tier 5 history checks:
+#   git fetch origin 7b3d9e6962b3b1019ed32f3aaa056080eba6f86e 0dfe007a1a966c889953e37d950466f38e28b5f8
+MIGRATION_BASELINE_COMMIT: str = "7b3d9e6962b3b1019ed32f3aaa056080eba6f86e"
+MIGRATION_PRE_PR557_COMMIT: str = "0dfe007a1a966c889953e37d950466f38e28b5f8"
+
+# Closed table of the 5 legacy Lean records whose raw_utf8 was altered by PR #557,
+# pinned to their immutable pre-#557 paths and original declared history digests.
+PR557_REPAIRED_LEAN_HISTORIES: dict[str, dict[str, Any]] = {
+    "lean4/Imported/CoordinateWiseAdditivity/Gs003CoordinateL1.contract.score.yaml": {
+        "pre_pr557_path": "lean4/Imported/CoordinateWiseAdditivity/gs003_coordinate_l1.contract.score.yaml",
+        "contract_history": ("d7e3519715cbfdc989ffc7a7d11d6018d1120803bad6f05d87d721e9d79775e7",),
+        "scoring_history": ("ca128d52d97531bd0e089609dcfedee44481d4bc4faa03518c6fe85643314a19",),
+    },
+    "lean4/Imported/CoordinateWiseAdditivity/PrimitiveDifference.contract.score.yaml": {
+        "pre_pr557_path": "lean4/Imported/CoordinateWiseAdditivity/primitive_difference.contract.score.yaml",
+        "contract_history": ("14243543f8e79c3252002523b97876eea9e30d4a82dd00522e63a72dcdf468bf",),
+        "scoring_history": ("9da6b4c4b57a8b41ce25172128584cc7b904f3bb911b3464bd036755832ab98a",),
+    },
+    "lean4/Imported/L1ObstructionFramework/LpCochains.contract.score.yaml": {
+        "pre_pr557_path": "lean4/Imported/L1ObstructionFramework/lp_cochains.contract.score.yaml",
+        "contract_history": ("685dbfc6d92dbef9952ff7223246e43f815b7a0741b832770959bcf1ad99cb9c",),
+        "scoring_history": ("58a63ca20ab7190ea666742a034f34ca3e625b23d1e5cd484960e8a19ff2e807",),
+    },
+    "lean4/Imported/L1ObstructionFramework/LpGeneralCertificate.contract.score.yaml": {
+        "pre_pr557_path": "lean4/Imported/L1ObstructionFramework/lp_general_certificate.contract.score.yaml",
+        "contract_history": ("e3213f25cea9890e6930ce99a6a304b56c5f399708982f4208e71907753ad376",),
+        "scoring_history": ("ea4414b14af18688154824c342fb31e44dc2bb8da144f0154d0300a4f33a6b37",),
+    },
+    "lean4/Tfqm/regge_wdw_core.contract.score.yaml": {
+        "pre_pr557_path": "lean4/tfqm/regge_wdw_core.contract.score.yaml",
+        "contract_history": ("b00f7eab78a4b04b8e37a13c1d0eab5535145fe9d98932e5c971b588685d107b",),
+        "scoring_history": ("26231b9fafd89b446e36ef379af2fb163dc5dbe1a5ab56f39345b62b02cebe4c",),
+    },
+}
 
 
 def g5_ccn_ceiling(max_ccn: int) -> str:
@@ -734,6 +772,127 @@ def check_history_prefix_immutable(
                     f"{companion_path}: {hist_key}[{idx}] mutated relative to baseline"
                 )
     return errors
+
+
+def check_repaired_history_prefix(
+    baseline_doc: dict[str, Any],
+    current_doc: dict[str, Any],
+    companion_path: str,
+    *,
+    baseline_rel: str,
+    recovered_baseline_doc: dict[str, Any] | None = None,
+) -> list[str]:
+    """Verify a PR-#557-repaired companion keeps its exact recovered historical prefix."""
+    spec = PR557_REPAIRED_LEAN_HISTORIES.get(baseline_rel)
+    if spec is None:
+        return [
+            f"{companion_path}: unexpected baseline repair exception for unlisted path {baseline_rel!r}"
+        ]
+
+    errors = validate_companion_document(
+        current_doc,
+        companion_path,
+        require_all_history_hashes=True,
+        require_json_raw_utf8=True,
+        require_tail_pointers=True,
+        source_is_outer_json=True,
+    )
+
+    for hist_key in ("contract_history", "scoring_history"):
+        expected_shas: tuple[str, ...] = spec[hist_key]
+        base_entries = baseline_doc.get(hist_key)
+        base_shas = (
+            [e.get("sha256") for e in base_entries if isinstance(e, dict)]
+            if isinstance(base_entries, list)
+            else []
+        )
+        if base_shas != list(expected_shas):
+            errors.append(
+                f"{companion_path}: baseline {hist_key} digests {base_shas!r} != pinned {list(expected_shas)!r}"
+            )
+
+        cur_entries = current_doc.get(hist_key)
+        if not isinstance(cur_entries, list):
+            errors.append(f"{companion_path}: {hist_key} missing list")
+            continue
+        if len(cur_entries) < len(expected_shas):
+            errors.append(
+                f"{companion_path}: repaired {hist_key} truncated ({len(cur_entries)} < {len(expected_shas)})"
+            )
+            continue
+
+        cur_prefix_shas = [
+            e.get("sha256") if isinstance(e, dict) else None for e in cur_entries[: len(expected_shas)]
+        ]
+        if cur_prefix_shas != list(expected_shas):
+            errors.append(
+                f"{companion_path}: repaired {hist_key} prefix digests {cur_prefix_shas!r} != expected {list(expected_shas)!r}"
+            )
+            continue
+
+        for idx, exp_sha in enumerate(expected_shas):
+            entry = cur_entries[idx]
+            raw_utf8 = entry.get("raw_utf8") if isinstance(entry, dict) else None
+            if not isinstance(raw_utf8, str) or sha256_bytes(raw_utf8.encode("utf-8")) != exp_sha:
+                errors.append(
+                    f"{companion_path}: repaired {hist_key}[{idx}] raw_utf8 fails digest {exp_sha}"
+                )
+
+    if recovered_baseline_doc is not None:
+        errors.extend(
+            check_history_prefix_immutable(recovered_baseline_doc, current_doc, companion_path)
+        )
+    return errors
+
+
+def find_governance_check_binary(
+    repo_root: Path,
+    *,
+    env: Mapping[str, str] | None = None,
+    platform_name: str | None = None,
+    require_executable: bool = True,
+) -> tuple[Path | None, list[Path]]:
+    """Locate a prebuilt `governance-check` binary across Windows, Linux, and macOS."""
+    active_env = os.environ if env is None else env
+    plat = (platform_name if platform_name is not None else sys.platform).lower()
+    is_win = plat.startswith("win")
+    bin_name = "governance-check.exe" if is_win else "governance-check"
+
+    raw_candidates: list[Path] = []
+    explicit = active_env.get("GOVERNANCE_CHECK_BIN", "").strip()
+    if explicit:
+        raw_candidates.append(Path(explicit))
+
+    target_dirs: list[Path] = []
+    cargo_target = active_env.get("CARGO_TARGET_DIR", "").strip()
+    if cargo_target:
+        target_dirs.append(Path(cargo_target))
+    target_dirs.append(repo_root / "code/rust/target")
+    temp_root = (
+        active_env.get("TMPDIR")
+        or active_env.get("TEMP")
+        or active_env.get("TMP")
+        or (tempfile.gettempdir() if env is None else "")
+    ).strip()
+    if temp_root:
+        target_dirs.append(Path(temp_root) / "target_gov_inv")
+
+    for tdir in target_dirs:
+        raw_candidates.append(tdir / "debug" / bin_name)
+        raw_candidates.append(tdir / "release" / bin_name)
+
+    candidates: list[Path] = []
+    seen: set[str] = set()
+    for cand in raw_candidates:
+        key = str(cand)
+        if key not in seen:
+            seen.add(key)
+            candidates.append(cand)
+
+    for cand in candidates:
+        if cand.is_file() and (is_win or not require_executable or os.access(cand, os.X_OK)):
+            return cand, candidates
+    return None, candidates
 
 
 def check_exact_profile_float_usage(

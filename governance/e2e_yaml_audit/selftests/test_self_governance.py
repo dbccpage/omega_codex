@@ -4,20 +4,26 @@ from __future__ import annotations
 
 import copy
 import json
+import os
 from pathlib import Path
+import subprocess
 
 import pytest
 import yaml
 
 from audit_lib.fixtures_factory import make_baseline, make_companion_doc, make_policy
 from audit_lib.governance_validators import (
+    MIGRATION_BASELINE_COMMIT,
     PINNED_BOILERPLATE_SHA256,
+    PR557_REPAIRED_LEAN_HISTORIES,
     canonical_lean_record_path,
     canonical_rust_record_path,
     check_exact_profile_float_usage,
     check_g5_complexity_ceiling,
     check_history_prefix_immutable,
     check_lean_sorry_and_incomplete_g4,
+    check_repaired_history_prefix,
+    find_governance_check_binary,
     find_stray_lean_record_files,
     find_stray_rust_record_files,
     find_stray_score_yamls,
@@ -611,3 +617,167 @@ def test_self_gov_closes_gap_r2_1_2_4_lean_char_rust_array_known_e_and_ts() -> N
     )
     assert any("only permit composite_grade='E'" in e for e in errs_known_e_bad)
     assert any("require score_token='L3E'" in e for e in errs_known_e_bad)
+
+
+@pytest.mark.selftest
+def test_self_gov_repaired_history_prefix_rejects_deleted_recovery_entries() -> None:
+    """Negative control: deleting recovered prefix entries from repaired Lean records must fail."""
+    baseline_rel = "lean4/Imported/CoordinateWiseAdditivity/Gs003CoordinateL1.contract.score.yaml"
+    spec = PR557_REPAIRED_LEAN_HISTORIES[baseline_rel]
+    base_corrupted = {
+        "schema_version": "tfqm.contract-score.v1",
+        "artifact": "lean4/Imported/CoordinateWiseAdditivity/Gs003CoordinateL1.lean",
+        "contract_history": [{"sha256": spec["contract_history"][0], "raw_utf8": "corrupted", "bytes": 9}],
+        "scoring_history": [{"sha256": spec["scoring_history"][0], "raw_utf8": "corrupted", "bytes": 9}],
+    }
+    lean_rel = "lean4/Imported/CoordinateWiseAdditivity/Gs003CoordinateL1.lean"
+    cur_doc = make_companion_doc(
+        lean_rel,
+        b"theorem g : True := trivial\n",
+        "Lean 4",
+        level="L3",
+        gates={"G1": "C", "G2": "C", "G3": "C", "G4": None, "G5": "A"},
+        is_complete=False,
+        composite_grade=None,
+        score_token=None,
+    )
+    # Construct synthetic repaired head whose index 0 holds the pinned historical digest
+    # using a mock hash mismatch test via check_repaired_history_prefix mutant detection:
+    mutant = copy.deepcopy(cur_doc)
+    mutant["contract_history"] = mutant["contract_history"][-1:]
+    mutant["scoring_history"] = mutant["scoring_history"][-1:]
+    # Mutant alone passes internal document validation (0 structural errors)...
+    assert validate_companion_document(mutant, baseline_rel, source_is_outer_json=True) == []
+    # ...but check_repaired_history_prefix strictly rejects the missing/mismatched recovered digests!
+    errs = check_repaired_history_prefix(
+        base_corrupted,
+        mutant,
+        "governance/lean4/Imported/CoordinateWiseAdditivity/Gs003CoordinateL1.contract.score.yaml",
+        baseline_rel=baseline_rel,
+    )
+    assert any("prefix digests" in e or "truncated" in e for e in errs)
+    assert any("contract_history" in e for e in errs)
+    assert any("scoring_history" in e for e in errs)
+
+    # Unlisted repair exception paths are refused unconditionally
+    errs_unlisted = check_repaired_history_prefix(
+        base_corrupted,
+        mutant,
+        "governance/lean4/Unlisted.contract.score.yaml",
+        baseline_rel="lean4/Unlisted.contract.score.yaml",
+    )
+    assert any("unexpected baseline repair exception" in e for e in errs_unlisted)
+
+
+@pytest.mark.selftest
+def test_self_gov_migration_baseline_audit_invariant_to_moving_origin_main(tmp_path: Path) -> None:
+    """Regression: pinning immutable baseline SHA keeps history audit stable when origin/main advances."""
+    repo = tmp_path / "repo"
+    repo.mkdir()
+    git_env = {
+        **os.environ,
+        "GIT_AUTHOR_NAME": "audit-test",
+        "GIT_AUTHOR_EMAIL": "audit@example.invalid",
+        "GIT_COMMITTER_NAME": "audit-test",
+        "GIT_COMMITTER_EMAIL": "audit@example.invalid",
+    }
+
+    def _git(*args: str) -> str:
+        return subprocess.check_output(
+            ["git", "-C", str(repo), "-c", "commit.gpgsign=false", "-c", "core.autocrlf=false", *args],
+            env=git_env,
+        ).decode("utf-8", errors="strict").strip()
+
+    _git("init", "-q", "-b", "main")
+    rust_rec = repo / "governance/rust/records/src/a.rs/record.contract.score.yaml"
+    rust_rec.parent.mkdir(parents=True)
+    rust_doc_v1 = make_companion_doc("code/rust/src/a.rs", b"pub fn a() {}\n", "Rust")
+    rust_rec.write_text(json.dumps(rust_doc_v1), encoding="utf-8")
+
+    lean_leg = repo / "lean4/Foo.contract.score.yaml"
+    lean_leg.parent.mkdir(parents=True)
+    lean_doc_v1 = make_companion_doc(
+        "lean4/Foo.lean",
+        b"def foo : Nat := 1\n",
+        "Lean 4",
+        level="L3",
+        gates={"G1": "C", "G2": "C", "G3": "C", "G4": None, "G5": "A"},
+        is_complete=False,
+        composite_grade=None,
+        score_token=None,
+    )
+    lean_leg.write_text(json.dumps(lean_doc_v1), encoding="utf-8")
+    _git("add", "-A")
+    _git("commit", "-q", "-m", "baseline commit")
+    pinned_sha = _git("rev-parse", "HEAD")
+    _git("update-ref", "refs/remotes/origin/main", pinned_sha)
+
+    # Simulate post-merge state advancing origin/main: add 2nd Rust record and relocate Lean companion
+    rust_rec2 = repo / "governance/rust/records/src/b.rs/record.contract.score.yaml"
+    rust_rec2.parent.mkdir(parents=True)
+    rust_rec2.write_text(
+        json.dumps(make_companion_doc("code/rust/src/b.rs", b"pub fn b() {}\n", "Rust")),
+        encoding="utf-8",
+    )
+    lean_canon = repo / "governance/lean4/Foo.contract.score.yaml"
+    lean_canon.parent.mkdir(parents=True)
+    lean_canon.write_bytes(lean_leg.read_bytes())
+    lean_leg.unlink()
+    _git("add", "-A")
+    _git("commit", "-q", "-m", "post-merge state")
+    _git("update-ref", "refs/remotes/origin/main", _git("rev-parse", "HEAD"))
+
+    # Moving origin/main now reports post-merge counts (2 Rust, 0 legacy lean4/)...
+    om_rust = _git("ls-tree", "-r", "--name-only", "origin/main", "--", "governance/rust/records").splitlines()
+    om_lean = _git("ls-tree", "-r", "--name-only", "origin/main", "--", "lean4").splitlines()
+    assert len(om_rust) == 2 and len(om_lean) == 0
+
+    # ...while pinned_sha retains exact baseline counts and passes history prefix check!
+    pin_rust = _git("ls-tree", "-r", "--name-only", pinned_sha, "--", "governance/rust/records").splitlines()
+    pin_lean = _git("ls-tree", "-r", "--name-only", pinned_sha, "--", "lean4").splitlines()
+    assert len(pin_rust) == 1 and len(pin_lean) == 1
+    assert MIGRATION_BASELINE_COMMIT != ""
+    base_lean_doc = json.loads(_git("show", f"{pinned_sha}:lean4/Foo.contract.score.yaml"))
+    cur_lean_doc = json.loads(lean_canon.read_text(encoding="utf-8"))
+    assert check_history_prefix_immutable(base_lean_doc, cur_lean_doc, "governance/lean4/Foo.contract.score.yaml") == []
+
+
+@pytest.mark.selftest
+def test_self_gov_binary_discovery_cross_platform_and_override(tmp_path: Path) -> None:
+    """Regression: binary discovery resolves Linux/macOS/Windows names and GOVERNANCE_CHECK_BIN."""
+    repo = tmp_path / "repo"
+    unix_bin = repo / "code/rust/target/debug/governance-check"
+    unix_bin.parent.mkdir(parents=True)
+    unix_bin.write_bytes(b"#!/bin/sh\nexit 0\n")
+
+    for plat in ("linux", "darwin"):
+        found, cands = find_governance_check_binary(
+            repo, env={}, platform_name=plat, require_executable=False
+        )
+        assert found == unix_bin
+        assert all(not str(c).endswith(".exe") for c in cands)
+
+    # An .exe-only tree must NOT satisfy Linux/macOS discovery
+    unix_bin.unlink()
+    win_bin = repo / "code/rust/target/debug/governance-check.exe"
+    win_bin.write_bytes(b"MZ")
+    found_unix_missing, _ = find_governance_check_binary(
+        repo, env={}, platform_name="linux", require_executable=False
+    )
+    assert found_unix_missing is None
+
+    found_win, cands_win = find_governance_check_binary(
+        repo, env={}, platform_name="win32", require_executable=False
+    )
+    assert found_win == win_bin
+    assert all(str(c).endswith(".exe") for c in cands_win)
+
+    custom = tmp_path / "custom-gov"
+    custom.write_bytes(b"bin")
+    found_override, _ = find_governance_check_binary(
+        repo,
+        env={"GOVERNANCE_CHECK_BIN": str(custom)},
+        platform_name="darwin",
+        require_executable=False,
+    )
+    assert found_override == custom

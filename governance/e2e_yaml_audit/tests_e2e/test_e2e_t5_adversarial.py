@@ -4,22 +4,25 @@ from __future__ import annotations
 
 from collections import Counter
 import json
-import os
 from pathlib import Path
 import re
 import subprocess
-import tempfile
 from typing import Any
 
 import pytest
 
 from audit_lib.claim_hygiene import find_forbidden_phrases
 from audit_lib.governance_validators import (
+    MIGRATION_BASELINE_COMMIT,
+    MIGRATION_PRE_PR557_COMMIT,
+    PR557_REPAIRED_LEAN_HISTORIES,
     _current_history_entry,
     check_exact_profile_float_usage,
     check_g5_complexity_ceiling,
     check_history_prefix_immutable,
     check_lean_sorry_and_incomplete_g4,
+    check_repaired_history_prefix,
+    find_governance_check_binary,
     find_residual_cache_dirs,
     find_stray_lean_record_files,
     find_stray_rust_record_files,
@@ -47,8 +50,22 @@ _GOVERNANCE_SUMMARY_RE = re.compile(
 )
 
 
-def _git_head_paths(repo_root: Path, pathspec: str, ref: str = "origin/main") -> set[str]:
-    """Return POSIX paths tracked at `ref` (default `origin/main`) under `pathspec`."""
+def _require_git_commit(repo_root: Path, commit: str) -> None:
+    """Ensure immutable `commit` exists locally (fail with shallow-fetch instructions if absent)."""
+    proc = subprocess.run(
+        ["git", "-C", str(repo_root), "cat-file", "-e", f"{commit}^{{commit}}"],
+        capture_output=True,
+        check=False,
+    )
+    if proc.returncode != 0:
+        raise AssertionError(
+            f"Pinned migration baseline commit {commit} is missing in this clone; "
+            f"for shallow checkouts run: git fetch origin {MIGRATION_BASELINE_COMMIT} {MIGRATION_PRE_PR557_COMMIT}"
+        )
+
+
+def _git_ref_paths(repo_root: Path, pathspec: str, *, ref: str) -> set[str]:
+    """Return POSIX paths tracked at an explicit immutable Git `ref` under `pathspec`."""
     proc = subprocess.run(
         ["git", "-C", str(repo_root), "ls-tree", "-r", "--name-only", "-z", ref, "--", pathspec],
         capture_output=True,
@@ -315,7 +332,10 @@ def test_t5_f6_01_g5_complexity_ceiling_and_file_max_ccn_consistency(
     assert code_inventory_loaded[0] is not None
     by_source = rust_records_loaded["by_source"]
     baseline_entries = gov_baseline.get("entries", {})
-    head_rust_records = _git_head_paths(repo_root, "governance/rust/records")
+    _require_git_commit(repo_root, MIGRATION_BASELINE_COMMIT)
+    head_rust_records = _git_ref_paths(
+        repo_root, "governance/rust/records", ref=MIGRATION_BASELINE_COMMIT
+    )
     untouched_head_exceptions = {"rust/src/gleason_checks/src/ks_no_colouring.rs"}
     violations: list[str] = []
     ccn_mismatches: list[str] = []
@@ -386,20 +406,31 @@ def test_t5_f6_f7_02_exhaustive_git_index_history_prefix_immutability(
     lean_corpus: dict[str, Any],
     lean_records_loaded: dict[str, Any],
 ) -> None:
+    """Verify append-only history against pinned immutable baseline commits (not moving origin/main).
+
+    Shallow checkouts must fetch `MIGRATION_BASELINE_COMMIT` and `MIGRATION_PRE_PR557_COMMIT`.
+    """
+    _require_git_commit(repo_root, MIGRATION_BASELINE_COMMIT)
+    _require_git_commit(repo_root, MIGRATION_PRE_PR557_COMMIT)
+
     rust_idx_paths = sorted(
         p
-        for p in _git_head_paths(repo_root, "governance/rust/records")
+        for p in _git_ref_paths(repo_root, "governance/rust/records", ref=MIGRATION_BASELINE_COMMIT)
         if p.endswith("record.contract.score.yaml")
     )
     lean_idx_paths = sorted(
         p
-        for p in _git_head_paths(repo_root, "lean4")
+        for p in _git_ref_paths(repo_root, "lean4", ref=MIGRATION_BASELINE_COMMIT)
         if p.endswith(".contract.score.yaml")
     )
     assert len(rust_idx_paths) == 400
     assert len(lean_idx_paths) == 1172
 
-    blobs = _git_cat_file_batch_ref(repo_root, "origin/main", rust_idx_paths + lean_idx_paths)
+    blobs = _git_cat_file_batch_ref(repo_root, MIGRATION_BASELINE_COMMIT, rust_idx_paths + lean_idx_paths)
+    pre557_paths = sorted(
+        {spec["pre_pr557_path"] for spec in PR557_REPAIRED_LEAN_HISTORIES.values()}
+    )
+    pre557_blobs = _git_cat_file_batch_ref(repo_root, MIGRATION_PRE_PR557_COMMIT, pre557_paths)
 
     rust_errors: list[str] = []
     by_source = rust_records_loaded["by_source"]
@@ -410,11 +441,11 @@ def test_t5_f6_f7_02_exhaustive_git_index_history_prefix_immutability(
             cur_rel, cur_doc = by_source[art]
         else:
             disk_path = repo_root / idx_rel
-            assert disk_path.is_file(), f"Missing Rust record for HEAD:{idx_rel}"
+            assert disk_path.is_file(), f"Missing Rust record for baseline:{idx_rel}"
             cur_rel = idx_rel
             cur_doc = load_strict_json_object_file(disk_path, reject_bom=False)
         rust_errors.extend(check_history_prefix_immutable(base_doc, cur_doc, cur_rel))
-    assert rust_errors == [], f"Rust HEAD history prefix mutations ({len(rust_errors)}): {rust_errors[:10]}"
+    assert rust_errors == [], f"Rust baseline history prefix mutations ({len(rust_errors)}): {rust_errors[:10]}"
 
     sibling_set = set(lean_corpus["git_lean_all"])
     lean_by_norm = {re.sub(r"[^a-z0-9/]", "", s.lower()): s for s in sibling_set if s.endswith(".lean")}
@@ -429,28 +460,41 @@ def test_t5_f6_f7_02_exhaustive_git_index_history_prefix_immutability(
         cand = stem if stem.endswith(".lean") else f"{stem}.lean"
         if cand in sibling_set:
             canon_rel = expected_lean_record_rel(cand, sibling_set)
-            assert canon_rel in by_rel, f"Missing canonical Lean record {canon_rel} for HEAD:{idx_rel}"
+            assert canon_rel in by_rel, f"Missing canonical Lean record {canon_rel} for baseline:{idx_rel}"
             cur_rel, cur_doc = canon_rel, by_rel[canon_rel]
         elif Path(idx_rel).name in retired_by_name:
             cur_rel, cur_doc = retired_by_name[Path(idx_rel).name]
         else:
             art = base_doc.get("artifact")
-            assert isinstance(art, str), f"No artifact path for HEAD:{idx_rel}"
+            assert isinstance(art, str), f"No artifact path for baseline:{idx_rel}"
             mapped = art if art in sibling_set else lean_by_norm.get(re.sub(r"[^a-z0-9/]", "", art.lower()))
-            assert mapped is not None, f"Could not resolve HEAD:{idx_rel} ({art}) to live Lean source"
+            assert mapped is not None, f"Could not resolve baseline:{idx_rel} ({art}) to live Lean source"
             canon_rel = expected_lean_record_rel(mapped, sibling_set)
-            assert canon_rel in by_rel, f"Missing relocated Lean record {canon_rel} for HEAD:{idx_rel}"
+            assert canon_rel in by_rel, f"Missing relocated Lean record {canon_rel} for baseline:{idx_rel}"
             cur_rel, cur_doc = canon_rel, by_rel[canon_rel]
 
         if validate_companion_document(base_doc, idx_rel, require_json_raw_utf8=False) != []:
+            assert idx_rel in PR557_REPAIRED_LEAN_HISTORIES, (
+                f"Unexpected corrupted baseline record {idx_rel!r} outside PR557_REPAIRED_LEAN_HISTORIES"
+            )
             repaired_pr557_blobs.append(idx_rel)
+            pre_path = PR557_REPAIRED_LEAN_HISTORIES[idx_rel]["pre_pr557_path"]
+            pre557_doc = json.loads(pre557_blobs[pre_path])
             lean_errors.extend(
-                validate_companion_document(cur_doc, cur_rel, source_is_outer_json=True)
+                check_repaired_history_prefix(
+                    base_doc,
+                    cur_doc,
+                    cur_rel,
+                    baseline_rel=idx_rel,
+                    recovered_baseline_doc=pre557_doc,
+                )
             )
             continue
         lean_errors.extend(check_history_prefix_immutable(base_doc, cur_doc, cur_rel))
-    assert len(repaired_pr557_blobs) <= 5, f"Unexpected corrupted HEAD blobs: {repaired_pr557_blobs}"
-    assert lean_errors == [], f"Lean HEAD history prefix mutations ({len(lean_errors)}): {lean_errors[:10]}"
+    assert set(repaired_pr557_blobs) == set(PR557_REPAIRED_LEAN_HISTORIES), (
+        f"Expected exact 5 repaired baselines, got {repaired_pr557_blobs}"
+    )
+    assert lean_errors == [], f"Lean baseline history prefix mutations ({len(lean_errors)}): {lean_errors[:10]}"
 
 
 @pytest.mark.tier5
@@ -561,18 +605,11 @@ def test_t5_f6_f7_06_governance_check_binary_parity(
     gov_policy: dict[str, Any],
     gov_baseline: dict[str, Any],
 ) -> None:
-    candidates: list[Path] = []
-    if os.environ.get("CARGO_TARGET_DIR"):
-        candidates.append(Path(os.environ["CARGO_TARGET_DIR"]) / "debug/governance-check.exe")
-    candidates.extend(
-        [
-            Path(tempfile.gettempdir()) / "target_gov_inv/debug/governance-check.exe",
-            repo_root / "code/rust/target/debug/governance-check.exe",
-            repo_root / "code/rust/target/release/governance-check.exe",
-        ]
+    binary, candidates = find_governance_check_binary(repo_root)
+    assert binary is not None, (
+        "Missing prebuilt governance-check executable (set GOVERNANCE_CHECK_BIN, "
+        f"CARGO_TARGET_DIR, or build into code/rust/target); checked: {candidates}"
     )
-    binary = next((p for p in candidates if p.is_file()), None)
-    assert binary is not None, f"Missing prebuilt governance-check.exe in {candidates}"
 
     list_proc = subprocess.run(
         [str(binary), "--root", str(repo_root), "list"],
@@ -605,7 +642,7 @@ def test_t5_f6_f7_06_governance_check_binary_parity(
     structural_lines = [ln for ln in lines[1:] if any(tag in ln for tag in bad_tags)]
     assert structural_lines == [], f"Unexpected structural errors from governance-check: {structural_lines[:10]}"
 
-    # Compare exact parity with Python verify_source_governance across all 8,412 sources
+    # Compare exact parity with Python verify_source_governance across all 8,347 sources
     py_counts: Counter[str] = Counter()
     by_source = rust_records_loaded["by_source"]
     for src, src_sha in rust_py_sources.items():
