@@ -199,7 +199,8 @@ def main(argv: list[str] | None = None) -> int:
             candidate_pool=args.candidate_pool,
         )
         out = {"query": args.query, "hits": hits}
-    elif args.cmd == "stats":
+    exit_code = 0
+    if args.cmd == "stats":
         out = get_library_stats(uri)
     elif args.cmd == "import-openai-stores":
         api_key = os.environ.get("OPENAI_API_KEY", "").strip()
@@ -212,11 +213,14 @@ def main(argv: list[str] | None = None) -> int:
             max_files=args.max_files,
             ledger_path=Path(args.ledger_path) if args.ledger_path else None,
         )
+        failed_count = int((out.get("totals") or {}).get("failed") or 0)
+        if out.get("status") != "OK" or failed_count > 0:
+            exit_code = 1
     else:
         raise ValueError(f"Unknown command: {args.cmd}")
 
     print(json.dumps(out, indent=2, ensure_ascii=False))
-    return 0
+    return exit_code
 
 
 if __name__ == "__main__":

@@ -172,24 +172,68 @@ def _infer_title(path: Path, ext: str, text: str) -> str:
     return path.stem[:240]
 
 
-def chunk_text_words(text: str, chunk_words: int = 320, overlap_words: int = 24) -> list[str]:
-    """Split text into deterministic overlapping word windows suitable for 384-d embeddings."""
+def _split_oversized_word(word: str, max_bytes: int) -> list[str]:
+    if len(word.encode("utf-8")) <= max_bytes:
+        return [word]
+    pieces: list[str] = []
+    cur_chars: list[str] = []
+    cur_bytes = 0
+    for ch in word:
+        ch_bytes = len(ch.encode("utf-8"))
+        if cur_chars and cur_bytes + ch_bytes > max_bytes:
+            pieces.append("".join(cur_chars))
+            cur_chars = []
+            cur_bytes = 0
+        cur_chars.append(ch)
+        cur_bytes += ch_bytes
+    if cur_chars:
+        pieces.append("".join(cur_chars))
+    return pieces
+
+
+def chunk_text_words(
+    text: str,
+    chunk_words: int = 320,
+    overlap_words: int = 24,
+    max_chunk_bytes: int = API_ITEM_MAX_EST_TOKENS,
+) -> list[str]:
+    """Split text into overlapping windows bounded by both word count and UTF-8 byte cap."""
     if chunk_words <= 0:
         raise ValueError("chunk_words must be positive")
     if overlap_words < 0 or overlap_words >= chunk_words:
         raise ValueError("overlap_words must satisfy 0 <= overlap_words < chunk_words")
-    words = text.split()
-    if not words:
+    if max_chunk_bytes <= 0:
+        raise ValueError("max_chunk_bytes must be positive")
+
+    raw_words = text.split()
+    if not raw_words:
         return []
-    step = chunk_words - overlap_words
+    words: list[str] = []
+    for tok in raw_words:
+        if len(tok.encode("utf-8")) > max_chunk_bytes:
+            words.extend(_split_oversized_word(tok, max_chunk_bytes))
+        else:
+            words.append(tok)
+
     out: list[str] = []
-    for start in range(0, len(words), step):
-        window = words[start : start + chunk_words]
-        if not window:
+    start = 0
+    n_words = len(words)
+    while start < n_words:
+        end = start
+        cur_bytes = 0
+        while end < n_words and (end - start) < chunk_words:
+            w_bytes = len(words[end].encode("utf-8"))
+            sep_bytes = 1 if end > start else 0
+            if end > start and cur_bytes + sep_bytes + w_bytes > max_chunk_bytes:
+                break
+            cur_bytes += sep_bytes + w_bytes
+            end += 1
+        out.append(" ".join(words[start:end]))
+        if end >= n_words:
             break
-        out.append(" ".join(window))
-        if start + chunk_words >= len(words):
-            break
+        win_len = end - start
+        kept_overlap = min(overlap_words, max(0, win_len - 1))
+        start += max(1, win_len - kept_overlap)
     return out
 
 
@@ -500,8 +544,8 @@ def resolve_embedding_model_name(provider: str, model_name: str | None = None) -
     raise ValueError(f"Unsupported embedding provider: {provider}")
 
 
-def _count_api_tokens(text: str, *, provider: str, model_name: str) -> int:
-    """Count exact tokens via tiktoken when available for OpenAI, else use a 1-byte/token upper bound."""
+def _estimate_api_tokens(text: str, *, provider: str, model_name: str) -> tuple[int, bool]:
+    """Return `(token_count, is_exact)` using tiktoken for OpenAI when available, else UTF-8 byte upper bound."""
     if provider == "openai":
         try:
             import tiktoken
@@ -513,10 +557,14 @@ def _count_api_tokens(text: str, *, provider: str, model_name: str) -> int:
                 except KeyError:
                     enc = tiktoken.get_encoding("cl100k_base")
                 _TIKTOKEN_ENCODERS[model_name] = enc
-            return max(1, len(enc.encode(text, disallowed_special=())))
+            return max(1, len(enc.encode(text, disallowed_special=()))), True
         except ImportError:
             pass
-    return max(1, len(text.encode("utf-8")))
+    return max(1, len(text.encode("utf-8"))), False
+
+
+def _count_api_tokens(text: str, *, provider: str, model_name: str) -> int:
+    return _estimate_api_tokens(text, provider=provider, model_name=model_name)[0]
 
 
 def _iter_api_batches(
@@ -532,8 +580,8 @@ def _iter_api_batches(
     current: list[str] = []
     current_tokens = 0
     for text in texts:
-        est_tokens = _count_api_tokens(text, provider=provider, model_name=model_name)
-        if est_tokens > API_ITEM_MAX_EST_TOKENS:
+        est_tokens, is_exact = _estimate_api_tokens(text, provider=provider, model_name=model_name)
+        if (is_exact and est_tokens > API_ITEM_MAX_EST_TOKENS) or est_tokens > API_BATCH_MAX_EST_TOKENS:
             raise ValueError(
                 f"Input text exceeds per-item token cap ({est_tokens} tokens > {API_ITEM_MAX_EST_TOKENS})"
             )
@@ -801,6 +849,59 @@ def backfill_embeddings(
 
             hashes = [str(r[0]) for r in pending_rows]
             texts = [str(r[1]) for r in pending_rows]
+            if provider in {"openai", "nvidia"}:
+                oversized_hashes: list[str] = []
+                for h, txt in zip(hashes, texts):
+                    est_tok, is_exact = _estimate_api_tokens(txt, provider=provider, model_name=target_model)
+                    if (is_exact and est_tok > API_ITEM_MAX_EST_TOKENS) or est_tok > API_BATCH_MAX_EST_TOKENS:
+                        oversized_hashes.append(h)
+                if oversized_hashes:
+                    with conn.transaction():
+                        conn.execute("SET LOCAL statement_timeout = '0'")
+                        conn.execute("SELECT pg_advisory_xact_lock(%s)", (_EMBEDDING_CONFIG_LOCK_KEY,))
+                        rows_to_split = conn.execute(
+                            """
+                            SELECT chunk_id, doc_sha256, corpus, section, chunk_ordinal, total_chunks, text
+                              FROM omega_library.chunks
+                             WHERE embedding IS NULL
+                               AND embedding_text_sha256 = ANY(%s)
+                            """,
+                            (oversized_hashes,),
+                        ).fetchall()
+                        for old_cid, doc_sha, c_corpus, c_section, c_ord, c_total, c_text in rows_to_split:
+                            split_cap = min(API_ITEM_MAX_EST_TOKENS, 4000)
+                            sub_windows = chunk_text_words(
+                                str(c_text),
+                                chunk_words=320,
+                                overlap_words=24,
+                                max_chunk_bytes=split_cap,
+                            )
+                            if len(sub_windows) <= 1:
+                                continue
+                            conn.execute("DELETE FROM omega_library.chunks WHERE chunk_id = %s", (old_cid,))
+                            for sub_idx, sub_txt in enumerate(sub_windows):
+                                conn.execute(
+                                    """
+                                    INSERT INTO omega_library.chunks (
+                                        chunk_id, doc_sha256, corpus, section, chunk_ordinal, total_chunks,
+                                        word_count, embedding_text_sha256, text
+                                    ) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s)
+                                    ON CONFLICT (chunk_id) DO NOTHING
+                                    """,
+                                    (
+                                        f"{old_cid}:p{sub_idx:02d}",
+                                        doc_sha,
+                                        c_corpus,
+                                        c_section,
+                                        int(c_ord),
+                                        max(int(c_total), len(sub_windows)),
+                                        len(sub_txt.split()),
+                                        _sha256_text(sub_txt),
+                                        sub_txt,
+                                    ),
+                                )
+                    continue
+
             vecs, cached_model = embed_texts_with_provider(
                 texts,
                 provider=provider,

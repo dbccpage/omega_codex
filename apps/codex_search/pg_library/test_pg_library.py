@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import importlib.util
 import json
 import os
 import secrets
@@ -114,10 +115,12 @@ class PgLibraryUnitTests(unittest.TestCase):
             self.assertEqual(len(vecs_8b), 1)
             self.assertEqual(seen_calls[0]["req"]["model"], "nvidia/nemotron-3.5-embed-8b")  # type: ignore[index]
 
-            # Batch by aggregate token cap even when batch_size is huge
+            # Deterministic token-budget batching independent of optional tiktoken
             seen_calls.clear()
-            with patch.object(pg_lib, "API_BATCH_MAX_EST_TOKENS", 10), patch.object(
-                pg_lib, "API_ITEM_MAX_EST_TOKENS", 100
+            with (
+                patch.object(pg_lib, "API_BATCH_MAX_EST_TOKENS", 10),
+                patch.object(pg_lib, "API_ITEM_MAX_EST_TOKENS", 100),
+                patch.object(pg_lib, "_estimate_api_tokens", side_effect=lambda t, **_: (max(1, len(t) // 3), True)),
             ):
                 vecs2, _ = pg_lib.embed_texts_with_provider(
                     ["x" * 21, "y" * 21, "z" * 21],
@@ -128,24 +131,116 @@ class PgLibraryUnitTests(unittest.TestCase):
             self.assertEqual(len(vecs2), 3)
             self.assertEqual(len(seen_calls), 3)
 
-            # Reviewer P2-3 counterexample: 64 numeric-array chunks (5,760 bytes each, ~348k cl100k tokens)
-            # must split below OpenAI's 300,000 aggregate token limit.
+            # Byte-bound fallback path (when tiktoken is absent or provider='nvidia'):
+            # 1) 64 numeric-array chunks split cleanly below 150k UTF-8 bytes
+            # 2) Valid 320-DOI chunk (10,559 bytes) is split by chunk_text_words AND accepted directly by embedder
             numeric_chunks = [
                 " ".join([f"[{i},1,2,3,4,5,6,7]"] + ["[0,1,2,3,4,5,6,7]"] * 319)
                 for i in range(64)
             ]
+            doi_chunk = " ".join(f"https://doi.org/10.1000/{i:08d}" for i in range(320))
+            split_doi = pg_lib.chunk_text_words(doi_chunk)
+            self.assertGreaterEqual(len(split_doi), 2)
+            self.assertTrue(all(len(c.encode("utf-8")) <= pg_lib.API_ITEM_MAX_EST_TOKENS for c in split_doi))
+
+            pg_lib._TIKTOKEN_ENCODERS.clear()
             seen_calls.clear()
-            num_vecs, _ = pg_lib.embed_texts_with_provider(
+            with patch.dict("sys.modules", {"tiktoken": None}):
+                num_vecs, _ = pg_lib.embed_texts_with_provider(
+                    numeric_chunks,
+                    provider="openai",
+                    batch_size=64,
+                    api_key="sk-test",
+                )
+                self.assertEqual(len(num_vecs), 64)
+                self.assertGreaterEqual(len(seen_calls), 3)
+                for call in seen_calls:
+                    batch_inputs = call["req"]["input"]  # type: ignore[index]
+                    self.assertLessEqual(sum(len(s.encode("utf-8")) for s in batch_inputs), pg_lib.API_BATCH_MAX_EST_TOKENS)
+
+                seen_calls.clear()
+                doi_oai_vecs, _ = pg_lib.embed_texts_with_provider(
+                    [doi_chunk],
+                    provider="openai",
+                    api_key="sk-test",
+                )
+                self.assertEqual(len(doi_oai_vecs), 1)
+                doi_nv_vecs, _ = pg_lib.embed_texts_with_provider(
+                    [doi_chunk],
+                    provider="nvidia",
+                    api_key="nvapi-test",
+                )
+                self.assertEqual(len(doi_nv_vecs), 1)
+                self.assertEqual(len(seen_calls), 2)
+
+    def test_openai_batching_with_real_tiktoken(self) -> None:
+        if importlib.util.find_spec("tiktoken") is None:
+            self.skipTest("tiktoken is not installed")
+        import tiktoken
+
+        enc = tiktoken.get_encoding("cl100k_base")
+        seen_calls: list[list[str]] = []
+
+        class _FakeClient:
+            def __init__(self, **kwargs: object) -> None:
+                del kwargs
+                self.embeddings = self
+
+            def create(self, **kwargs: object) -> SimpleNamespace:
+                items = list(kwargs["input"])  # type: ignore[arg-type]
+                seen_calls.append(items)
+                return SimpleNamespace(
+                    data=[SimpleNamespace(index=i, embedding=[0.01] * 384) for i in range(len(items))]
+                )
+
+        pg_lib._TIKTOKEN_ENCODERS.clear()
+        numeric_chunks = [
+            " ".join([f"[{i},1,2,3,4,5,6,7]"] + ["[0,1,2,3,4,5,6,7]"] * 319)
+            for i in range(64)
+        ]
+        doi_chunk = " ".join(f"https://doi.org/10.1000/{i:08d}" for i in range(320))
+        with patch.dict("sys.modules", {"openai": SimpleNamespace(OpenAI=_FakeClient)}):
+            vecs, _ = pg_lib.embed_texts_with_provider(
                 numeric_chunks,
                 provider="openai",
                 batch_size=64,
                 api_key="sk-test",
             )
-            self.assertEqual(len(num_vecs), 64)
+            self.assertEqual(len(vecs), 64)
             self.assertGreaterEqual(len(seen_calls), 3)
-            for call in seen_calls:
-                batch_inputs = call["req"]["input"]  # type: ignore[index]
-                self.assertLessEqual(sum(len(s.encode("utf-8")) for s in batch_inputs), pg_lib.API_BATCH_MAX_EST_TOKENS)
+            self.assertEqual(sum(len(b) for b in seen_calls), 64)
+            for batch in seen_calls:
+                tok_total = sum(len(enc.encode(s, disallowed_special=())) for s in batch)
+                self.assertLessEqual(tok_total, pg_lib.API_BATCH_MAX_EST_TOKENS)
+                self.assertLess(tok_total, 300_000)
+
+            seen_calls.clear()
+            doi_vecs, _ = pg_lib.embed_texts_with_provider(
+                [doi_chunk],
+                provider="openai",
+                api_key="sk-test",
+            )
+            self.assertEqual(len(doi_vecs), 1)
+            self.assertEqual(len(seen_calls), 1)
+
+    def test_cli_import_openai_stores_exit_codes(self) -> None:
+        with (
+            patch.object(pg_cli, "import_openai_vector_stores", return_value={"status": "OK", "totals": {"failed": 0}}),
+            patch("builtins.print"),
+        ):
+            rc_ok = pg_cli.main(["--postgres-uri", "postgresql://u:p@localhost/db", "import-openai-stores", "--stores", "vs_1"])
+            self.assertEqual(rc_ok, 0)
+
+        with (
+            patch.object(
+                pg_cli,
+                "import_openai_vector_stores",
+                return_value={"status": "PARTIAL_WITH_FAILURES", "totals": {"failed": 1, "imported_new_docs": 0}},
+            ),
+            patch("builtins.print"),
+        ):
+            rc_fail = pg_cli.main(["--postgres-uri", "postgresql://u:p@localhost/db", "import-openai-stores", "--stores", "vs_1"])
+            self.assertEqual(rc_fail, 1)
 
         # Stdlib HTTPS fallback when `openai` SDK is not installed
         seen_http: list[dict[str, object]] = []
@@ -456,6 +551,7 @@ class PgLibraryIntegrationTests(unittest.TestCase):
                 )
                 content_calls: list[str] = []
                 fail_once = {"done": False}
+                meta_fail_once = {"done": False}
 
                 def fake_oai_get(path: str, api_key: str) -> dict[str, object]:
                     del api_key
@@ -470,6 +566,13 @@ class PgLibraryIntegrationTests(unittest.TestCase):
                             ],
                             "has_more": False,
                         }
+                    if path == "/files/file-user-data":
+                        return {"id": "file-user-data", "filename": "UserDataPaper.pdf", "bytes": 4096, "purpose": "user_data"}
+                    if path == "/files/file-meta-err":
+                        if not meta_fail_once["done"]:
+                            meta_fail_once["done"] = True
+                            raise RuntimeError("Metadata lookup 404")
+                        return {"id": "file-meta-err", "filename": "RecoveredMeta.pdf", "bytes": 512, "purpose": "user_data"}
                     if path == "/vector_stores/vs_a":
                         return {"id": "vs_a", "name": "store_a"}
                     if path == "/vector_stores/vs_b":
@@ -482,6 +585,8 @@ class PgLibraryIntegrationTests(unittest.TestCase):
                                 {"id": "file-text-dup"},
                                 {"id": "file-bad-signin"},
                                 {"id": "file-transient-err"},
+                                {"id": "file-user-data"},
+                                {"id": "file-meta-err"},
                             ],
                             "has_more": False,
                         }
@@ -513,6 +618,12 @@ class PgLibraryIntegrationTests(unittest.TestCase):
                             fail_once["done"] = True
                             raise RuntimeError("Transient 503")
                         return {"data": [{"text": "# Recovered OpenAI Doc\nSecond run recovers."}], "has_more": False}
+                    if "/files/file-user-data/content" in path:
+                        content_calls.append(path)
+                        return {"data": [{"text": "# User Data Paper\nCatalog miss recovered real filename."}], "has_more": False}
+                    if "/files/file-meta-err/content" in path:
+                        content_calls.append(path)
+                        return {"data": [{"text": "# Delayed Meta Paper\nImported after metadata succeeds."}], "has_more": False}
                     raise AssertionError(f"Unexpected path: {path}")
 
                 with patch.object(pg_oai, "openai_get_json", side_effect=fake_oai_get):
@@ -526,11 +637,32 @@ class PgLibraryIntegrationTests(unittest.TestCase):
                         apply_schema_first=True,
                     )
                     self.assertEqual(imp1["status"], "PARTIAL_WITH_FAILURES")
-                    self.assertEqual(imp1["totals"]["imported_new_docs"], 1)
+                    self.assertEqual(imp1["totals"]["imported_new_docs"], 2)
                     self.assertEqual(imp1["totals"]["dedup_existing_sha"], 3)
                     self.assertEqual(imp1["totals"]["quarantined"], 1)
-                    self.assertEqual(imp1["totals"]["failed"], 1)
+                    self.assertEqual(imp1["totals"]["failed"], 2)
                     self.assertFalse(any("file-ledger-dup" in p for p in content_calls))
+
+                    with psycopg.connect(test_uri, autocommit=True) as conn:
+                        ud_row = conn.execute(
+                            """
+                            SELECT o.filename, o.openai_bytes, d.rel_path, d.orig_ext
+                              FROM omega_library.openai_file_imports o
+                              JOIN omega_library.documents d ON d.doc_sha256 = o.doc_sha256
+                             WHERE o.openai_file_id = 'file-user-data'
+                            """
+                        ).fetchone()
+                        self.assertEqual(ud_row, ("UserDataPaper.pdf", 4096, "UserDataPaper.pdf", ".pdf"))
+                        me_row = conn.execute(
+                            """
+                            SELECT import_status, error_detail, doc_sha256
+                              FROM omega_library.openai_file_imports
+                             WHERE openai_file_id = 'file-meta-err'
+                            """
+                        ).fetchone()
+                        self.assertEqual(me_row[0], "failed")
+                        self.assertIn("Metadata retrieval failed", me_row[1])
+                        self.assertIsNone(me_row[2])
 
                     imp2 = pg_oai.import_openai_vector_stores(
                         test_uri,
@@ -542,8 +674,8 @@ class PgLibraryIntegrationTests(unittest.TestCase):
                         apply_schema_first=False,
                     )
                     self.assertEqual(imp2["status"], "OK")
-                    self.assertEqual(imp2["totals"]["skipped_already_processed"], 5)
-                    self.assertEqual(imp2["totals"]["imported_new_docs"], 1)
+                    self.assertEqual(imp2["totals"]["skipped_already_processed"], 6)
+                    self.assertEqual(imp2["totals"]["imported_new_docs"], 2)
                     self.assertEqual(imp2["totals"]["failed"], 0)
 
                 oai_hits = pg_lib.search_chunks(test_uri, "Generic Associated Types", query_embedding=None, limit=3)

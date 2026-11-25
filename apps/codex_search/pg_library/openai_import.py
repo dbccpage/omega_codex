@@ -85,25 +85,38 @@ def openai_get_json(path: str, api_key: str, *, max_retries: int = 6) -> dict[st
 
 
 def fetch_openai_files_catalog(api_key: str) -> dict[str, dict[str, Any]]:
-    """Paginate `/v1/files?purpose=assistants` into `{file_id: metadata}`."""
+    """Paginate `/v1/files` across all purposes (`assistants`, `user_data`, etc.) into `{file_id: metadata}`."""
     catalog: dict[str, dict[str, Any]] = {}
     after: str | None = None
     while True:
-        q = "/files?purpose=assistants&limit=10000" + (f"&after={urllib.parse.quote(after)}" if after else "")
+        q = "/files?limit=10000" + (f"&after={urllib.parse.quote(after)}" if after else "")
         page = openai_get_json(q, api_key)
         data = page.get("data") or []
         for item in data:
             if not isinstance(item, dict) or not item.get("id"):
                 continue
             fid = str(item["id"])
+            raw_fname = str(item.get("filename") or "").strip()
             catalog[fid] = {
-                "filename": str(item.get("filename") or f"{fid}.txt"),
+                "filename": raw_fname,
                 "bytes": int(item["bytes"]) if item.get("bytes") is not None else None,
             }
         if not page.get("has_more") or not data:
             break
         after = str(data[-1]["id"])
     return catalog
+
+
+def fetch_openai_file_metadata(api_key: str, file_id: str) -> dict[str, Any]:
+    """Retrieve single-file metadata from `/v1/files/{file_id}` on catalog miss."""
+    item = openai_get_json(f"/files/{urllib.parse.quote(file_id)}", api_key)
+    filename = str(item.get("filename") or "").strip()
+    if not filename:
+        raise RuntimeError(f"OpenAI /files/{file_id} metadata response missing filename")
+    return {
+        "filename": filename,
+        "bytes": int(item["bytes"]) if item.get("bytes") is not None else None,
+    }
 
 
 def list_vector_store_files(api_key: str, vector_store_id: str) -> tuple[str, list[str]]:
@@ -208,15 +221,38 @@ def _flush_openai_import_batch(
                 )
 
 
-def _download_worker(
-    args: tuple[str, str, str, str, int | None],
-) -> tuple[str, str, str | None, str | None, int, str | None]:
-    api_key, vs_id, file_id, filename, oai_bytes = args
+def _resolve_file_metadata(
+    api_key: str,
+    catalog: dict[str, dict[str, Any]],
+    file_id: str,
+) -> tuple[dict[str, Any] | None, str | None]:
+    meta = catalog.get(file_id)
+    if meta and str(meta.get("filename") or "").strip():
+        return meta, None
     try:
-        text, page_count = fetch_vector_store_file_content(api_key, vs_id, file_id)
-        return (file_id, filename, text, None, page_count, None if oai_bytes is None else str(oai_bytes))
+        fetched = fetch_openai_file_metadata(api_key, file_id)
     except (http.client.HTTPException, OSError, TimeoutError, ValueError, RuntimeError) as exc:
-        return (file_id, filename, None, f"{type(exc).__name__}: {exc}"[:300], 0, None)
+        return None, f"Metadata retrieval failed: {type(exc).__name__}: {exc}"[:300]
+    catalog[file_id] = fetched
+    return fetched, None
+
+
+def _download_worker(
+    args: tuple[str, str, str, str | None, int | None],
+) -> tuple[str, str | None, int | None, str | None, str | None, int]:
+    api_key, vs_id, file_id, filename, oai_bytes = args
+    resolved_name = filename
+    resolved_bytes = oai_bytes
+    try:
+        if not resolved_name:
+            fetched = fetch_openai_file_metadata(api_key, file_id)
+            resolved_name = str(fetched["filename"])
+            resolved_bytes = fetched["bytes"]
+        text, page_count = fetch_vector_store_file_content(api_key, vs_id, file_id)
+        return (file_id, resolved_name, resolved_bytes, text, None, page_count)
+    except (http.client.HTTPException, OSError, TimeoutError, ValueError, RuntimeError) as exc:
+        prefix = "Metadata retrieval failed: " if not resolved_name else ""
+        return (file_id, resolved_name, resolved_bytes, None, f"{prefix}{type(exc).__name__}: {exc}"[:300], 0)
 
 
 def import_openai_vector_stores(
@@ -295,7 +331,7 @@ def import_openai_vector_stores(
             }
             totals["total_listed"] += len(file_ids)
 
-            pending_fetch: list[tuple[str, str, str, str, int | None]] = []
+            pending_fetch: list[tuple[str, str, str, str | None, int | None]] = []
             pending_imports: list[tuple[Any, ...]] = []
             pending_docs: list[tuple[Any, ...]] = []
             pending_chunks: list[tuple[Any, ...]] = []
@@ -309,12 +345,26 @@ def import_openai_vector_stores(
                 if remaining_budget is not None and remaining_budget <= 0:
                     break
 
-                meta = catalog.get(fid, {})
-                filename = str(meta.get("filename") or f"{fid}.txt")
-                oai_bytes = meta.get("bytes")
+                cached_meta = catalog.get(fid)
+                filename: str | None = (
+                    str(cached_meta["filename"]).strip() if cached_meta and cached_meta.get("filename") else None
+                )
+                oai_bytes: int | None = cached_meta.get("bytes") if cached_meta else None
 
                 known_sha = known_file_sha.get(fid) or ledger_shas.get(fid)
                 if known_sha and known_sha in existing_indexed_shas:
+                    resolved_meta, meta_err = _resolve_file_metadata(key, catalog, fid)
+                    if meta_err is not None or resolved_meta is None:
+                        store_stats["failed"] += 1
+                        totals["failed"] += 1
+                        pending_imports.append(
+                            (vs_id, fid, vs_name, fid, oai_bytes, None, "failed", meta_err or "Missing metadata", 0)
+                        )
+                        if remaining_budget is not None:
+                            remaining_budget -= 1
+                        continue
+                    filename = str(resolved_meta["filename"])
+                    oai_bytes = resolved_meta["bytes"]
                     completed_pairs.add((vs_id, fid))
                     known_file_sha.setdefault(fid, known_sha)
                     pending_imports.append(
@@ -344,16 +394,18 @@ def import_openai_vector_stores(
                 for start in range(0, len(pending_fetch), commit_every):
                     batch = pending_fetch[start : start + commit_every]
                     results = list(pool.map(_download_worker, batch))
-                    for (fid, filename, raw_text, err_detail, page_count, _) in results:
-                        meta = catalog.get(fid, {})
-                        oai_bytes = meta.get("bytes")
-                        if err_detail is not None or raw_text is None:
+                    for fid, resolved_name, resolved_bytes, raw_text, err_detail, page_count in results:
+                        if resolved_name:
+                            catalog[fid] = {"filename": resolved_name, "bytes": resolved_bytes}
+                        if err_detail is not None or raw_text is None or not resolved_name:
                             store_stats["failed"] += 1
                             totals["failed"] += 1
                             pending_imports.append(
-                                (vs_id, fid, vs_name, filename, oai_bytes, None, "failed", err_detail or "Unknown error", 0)
+                                (vs_id, fid, vs_name, resolved_name or fid, resolved_bytes, None, "failed", err_detail or "Missing file metadata", 0)
                             )
                             continue
+                        filename = resolved_name
+                        oai_bytes = resolved_bytes
 
                         cleaned = _B64_IMAGE_RE.sub("embedded-image-omitted", raw_text).replace("\x00", "")
                         raw_bytes = cleaned.encode("utf-8")
