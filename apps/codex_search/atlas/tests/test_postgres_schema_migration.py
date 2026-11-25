@@ -3,13 +3,13 @@
 from __future__ import annotations
 
 import importlib.util
-import json
 import os
-from pathlib import Path
+import re
 import shutil
 import subprocess
 import tempfile
 import unittest
+from pathlib import Path
 from unittest.mock import MagicMock, patch
 
 from apps.codex_search.atlas.controllers import build_memory_parser
@@ -17,10 +17,11 @@ from apps.codex_search.atlas.domain.models import SnapshotRevision
 from apps.codex_search.atlas.verify_postgres_schema_migration import (
     CURRENT_SCHEMA_PATH,
     PRE_TAXONOMY_SCHEMA_PATH,
-    main as verifier_cli_main,
-    run_ephemeral_verification,
     run_migration_verification_on_uri,
     run_negative_control_mutations_on_uri,
+)
+from apps.codex_search.atlas.verify_postgres_schema_migration import (
+    main as verifier_cli_main,
 )
 
 VERIFIER_SCRIPT = Path(__file__).resolve().parents[1] / "verify_postgres_schema_migration.py"
@@ -71,26 +72,53 @@ class PostgresSchemaMigrationTests(unittest.TestCase):
         fake_psycopg = MagicMock()
         fake_psycopg.connect.return_value = fake_ctx
 
-        with patch.dict("sys.modules", {"psycopg": fake_psycopg}):
-            with self.assertRaisesRegex(RuntimeError, "Refusing to run destructive fixture verification"):
-                verifier_cli_main(["--postgres-uri", "postgresql://localhost/existing_db", "--use-empty-target-db"])
+        with (
+            patch.dict("sys.modules", {"psycopg": fake_psycopg}),
+            self.assertRaisesRegex(RuntimeError, "Refusing to run destructive fixture verification"),
+        ):
+            verifier_cli_main(["--postgres-uri", "postgresql://localhost/existing_db", "--use-empty-target-db"])
 
         self.assertEqual(len(executed_sql), 1)
         self.assertIn("information_schema.schemata", executed_sql[0])
         self.assertFalse(any("DROP" in s.upper() for s in executed_sql))
 
     def test_workflow_doc_commands_and_licensing_match_repository(self) -> None:
-        """PR #572 review regressions 3 & 4:
+        """PR #572 review regressions 3, 4, and Round-2 P3 nits:
         - `GEMINI_RESEARCH_MEMORY_WORKFLOW.md` must never pass `--snapshot HEAD` to `omega_memory.py`.
         - Its documented `embedding-delta` command must parse cleanly with valid hex `--from-snapshot`.
-        - It must cite Apache License 2.0 (`LICENSE`) for `omega_codex` separately from `anomalon`'s
-          `PolyForm-Noncommercial-1.0.0`.
+        - It must cite Apache License 2.0 (`../../LICENSE`) for `omega_codex` separately from `anomalon`'s
+          `PolyForm-Noncommercial-1.0.0`, and every relative Markdown link in `apps/codex_search` docs must resolve.
+        - It must document four negative-control schema mutations matching the verifier's mutation suite.
         """
         doc = WORKFLOW_DOC.read_text(encoding="utf-8")
         self.assertNotIn("--snapshot HEAD", doc)
         self.assertNotIn("--snapshot <HEAD>", doc)
         self.assertIn("Apache License 2.0", doc)
         self.assertIn("PolyForm-Noncommercial-1.0.0", doc)
+        self.assertIn("[LICENSE](../../LICENSE)", doc)
+        self.assertNotIn("[LICENSE](../LICENSE)", doc)
+        self.assertIn("four negative-control schema mutations", doc)
+        self.assertNotIn("three negative-control", doc)
+
+        link_pattern = re.compile(r"(?<!!)\[[^\]]+\]\(([^)]+)\)")
+        for md_path in (
+            WORKFLOW_DOC,
+            WORKFLOW_DOC.parent / "README.md",
+            WORKFLOW_DOC.parent / "atlas" / "README.md",
+        ):
+            md_text = md_path.read_text(encoding="utf-8")
+            for raw_target in link_pattern.findall(md_text):
+                target = raw_target.strip().split()[0]
+                if target.startswith(("http://", "https://", "mailto:", "#")):
+                    continue
+                rel_path = target.split("#", 1)[0]
+                if not rel_path:
+                    continue
+                resolved = (md_path.parent / rel_path).resolve()
+                self.assertTrue(
+                    resolved.exists(),
+                    f"Broken relative link in {md_path.relative_to(REPO_ROOT)}: {raw_target!r} -> {resolved}",
+                )
 
         parser = build_memory_parser()
         args = parser.parse_args(["embedding-delta", "--from-snapshot", "d023168a7", "--limit", "50"])

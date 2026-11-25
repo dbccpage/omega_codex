@@ -217,7 +217,7 @@ When designing or hardening an Omega Engine subsystem (for example, a cochain ob
 
 4. **Respect Repository-Specific Licensing & Clean Packaging Boundaries:**
    Cite and check each repository's governing license files separately before moving code or prose into downstream packages:
-   - **`omega_codex`:** Root [LICENSE](../LICENSE) is **Apache License 2.0**, while imported Anomalon subtrees inside this checkout carry their own source licenses (for example, [apps/codex_papers/LICENSE](../codex_papers/LICENSE) and [.agents/LICENSE](../../.agents/LICENSE) under `PolyForm-Noncommercial-1.0.0`, plus source-specific provenance and per-package `LICENSE` files recorded under `atlas/PROVENANCE.json` and `atlas/archive/`).
+   - **`omega_codex`:** Root [LICENSE](../../LICENSE) is **Apache License 2.0**, while imported Anomalon subtrees inside this checkout carry their own source licenses (for example, [apps/codex_papers/LICENSE](../codex_papers/LICENSE) and [.agents/LICENSE](../../.agents/LICENSE) under `PolyForm-Noncommercial-1.0.0`, plus source-specific provenance and per-package `LICENSE` files recorded under `atlas/PROVENANCE.json` and `atlas/archive/`).
    - **`anomalon` (Omega Engine):** Root `LICENSE` and `LICENSING.md` govern repository code under **`PolyForm-Noncommercial-1.0.0`** and paper prose/figures under **`CC BY 4.0`** (with per-package exceptions documented in `anomalon/LICENSING.md`).
    Keep Apache-2.0 components, `PolyForm-Noncommercial-1.0.0` subtrees, and separately author-licensed commercial deliverables distinct during product packaging.
 
@@ -232,7 +232,7 @@ Before enabling or updating hosted Supabase / PostgreSQL synchronization from a 
    uv run --offline --python 3.12 --with pgserver --with "psycopg[binary]" `
      python apps/codex_search/atlas/verify_postgres_schema_migration.py --ephemeral
    ```
-   This spins up an ephemeral PostgreSQL 16 + `pgvector` server, loads the pre-taxonomy schema (`269e72a22`), populates multi-snapshot rows and embeddings, upgrades via `supabase_research_memory_schema.sql`, verifies `fts_doc`, `snapshot_seq`, `hybrid_search_claims_filtered`, and non-superuser RLS (`anon` / `authenticated` / `service_role`), re-applies the schema a second time to check zero index/column churn, and runs three negative-control schema mutations.
+   This spins up an ephemeral PostgreSQL 16 + `pgvector` server, loads the pre-taxonomy schema (`269e72a22`), populates multi-snapshot rows and embeddings, upgrades via `supabase_research_memory_schema.sql`, verifies `fts_doc`, `snapshot_seq`, `hybrid_search_claims_filtered`, and non-superuser RLS (`anon` / `authenticated` / `service_role`), re-applies the schema a second time to check zero index/column churn, and runs four negative-control schema mutations. When running `--postgres-uri` against a hosted staging server, confirm `"role_attributes_verified_non_bypass": true` alongside `"status": "PASS"` in the JSON receipt so the RLS check reflects non-superuser, non-`BYPASSRLS` roles.
 
 2. **Export the Committed Snapshot & Compute Only Changed Embedding Hashes:**
    ```powershell

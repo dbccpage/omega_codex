@@ -43,11 +43,11 @@ from __future__ import annotations
 
 import argparse
 import json
-from pathlib import Path
 import secrets
 import shutil
 import sys
 import tempfile
+from pathlib import Path
 from typing import Any
 
 ATLAS_DIR = Path(__file__).resolve().parent
