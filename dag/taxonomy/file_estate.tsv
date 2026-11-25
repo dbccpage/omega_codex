@@ -8796,6 +8796,7 @@ code/rust/src/checks/checks_g03/src/bin/build_dag.rs	rust	snake-case	no-direct-r
 code/rust/src/checks/checks_g03/src/bin/check_cf_negative_mass.rs	rust	snake-case	direct-reference	DER-94,DER-16808	contextuality,enumeration,linear-algebra,optimization,quantum-formalism
 code/rust/src/checks/checks_g03/src/bin/check_finite_product_fixtures.rs	rust	snake-case	direct-reference	DER-24246,DER-24247,DER-24248,DER-24253,DER-24254,DER-24255,DER-24260	circuit-complexity,codes,computational-complexity,databases,enumeration,finite-state-behavior,formal-verification,mechanized-proof,type-theory
 code/rust/src/checks/checks_g03/src/bin/check_ftc_discretization_defect.rs	rust	snake-case	direct-reference	DER-180	numerical-analysis,real-analysis
+code/rust/src/checks/checks_g03/src/bin/dag_v2_gate.rs	rust	snake-case	no-direct-reference		
 code/rust/src/checks/checks_g03/src/bin/migrate_dag_to_rust_checks.rs	rust	snake-case	no-direct-reference		
 code/rust/src/checks/checks_g03/src/bin/next_owed.rs	rust	snake-case	no-direct-reference		
 code/rust/src/checks/checks_g03/src/bin/terms_ledger.rs	rust	snake-case	no-direct-reference		
@@ -8806,6 +8807,12 @@ code/rust/src/checks/checks_g03/src/build_dag.rs	rust	snake-case	no-direct-refer
 code/rust/src/checks/checks_g03/src/cf_negative_mass.rs	rust	snake-case	direct-reference	DER-9161	contextuality,optimization,probability
 code/rust/src/checks/checks_g03/src/claim_alignment.rs	rust	snake-case	no-direct-reference		
 code/rust/src/checks/checks_g03/src/claim_terms.rs	rust	snake-case	direct-reference	DER-13000	formal-verification,mechanized-proof
+code/rust/src/checks/checks_g03/src/dag_v2/gate.rs	rust	snake-case	no-direct-reference		
+code/rust/src/checks/checks_g03/src/dag_v2/hash.rs	rust	snake-case	no-direct-reference		
+code/rust/src/checks/checks_g03/src/dag_v2/locators.rs	rust	snake-case	no-direct-reference		
+code/rust/src/checks/checks_g03/src/dag_v2/mod.rs	rust	snake-case	no-direct-reference		
+code/rust/src/checks/checks_g03/src/dag_v2/model.rs	rust	snake-case	no-direct-reference		
+code/rust/src/checks/checks_g03/src/dag_v2/store.rs	rust	snake-case	no-direct-reference		
 code/rust/src/checks/checks_g03/src/evidence_class.rs	rust	snake-case	no-direct-reference		
 code/rust/src/checks/checks_g03/src/ftc_defect.rs	rust	snake-case	direct-reference	DER-16382	inequalities,numerical-analysis
 code/rust/src/checks/checks_g03/src/lib.rs	rust	snake-case	no-direct-reference		
@@ -8828,6 +8835,7 @@ code/rust/src/checks/checks_g03/tests/test_check_ftc_python_slices.rs	rust	snake
 code/rust/src/checks/checks_g03/tests/test_claim_terms.rs	rust	snake-case	direct-reference	DER-13000	formal-verification,mechanized-proof
 code/rust/src/checks/checks_g03/tests/test_dag_evidence_class.rs	rust	snake-case	no-direct-reference		
 code/rust/src/checks/checks_g03/tests/test_dag_mutations.rs	rust	snake-case	no-direct-reference		
+code/rust/src/checks/checks_g03/tests/test_dag_v2_gate.rs	rust	snake-case	no-direct-reference		
 code/rust/src/checks/checks_g03/tests/test_e2e_wdp_suite.rs	rust	snake-case	no-direct-reference		
 code/rust/src/checks/checks_g03/tests/test_first_50_steps_note.rs	rust	snake-case	direct-reference	DER-333	category-theory,graph-theory,relational-structures
 code/rust/src/checks/checks_g03/tests/test_observation_identity.rs	rust	snake-case	direct-reference	DER-13001	enumeration,epistemology,formal-verification
@@ -28435,27 +28443,6 @@ experiments/grade5_campaign/__main__.py	experiments		no-direct-reference
 experiments/grade5_campaign/consult.py	experiments		no-direct-reference		
 experiments/grade5_campaign/fugu_stream.py	experiments		no-direct-reference		
 experiments/grade5_campaign/next_15_targets.md	experiments		no-direct-reference		
-experiments/grade5_campaign/omegaone/OmegaOne.agda	experiments		no-direct-reference		
-experiments/grade5_campaign/omegaone/README.md	experiments		no-direct-reference		
-experiments/grade5_campaign/omegaone/TruncatedEdge.agda	experiments		no-direct-reference		
-experiments/grade5_campaign/omegaone/fugu_prompt.md	experiments		no-direct-reference		
-experiments/grade5_campaign/omegaone/fugu_receipt.json	experiments		no-direct-reference		
-experiments/grade5_campaign/omegaone/fugu_reply.json	experiments		no-direct-reference		
-experiments/grade5_campaign/omegaone/omega_paths.py	experiments		no-direct-reference		
-experiments/grade5_campaign/omegaone/omega_subst.py	experiments		no-direct-reference		
-experiments/grade5_campaign/omegaone/omegaone.py	experiments		no-direct-reference		
-experiments/grade5_campaign/omegaone/replay.lean	experiments		no-direct-reference		
-experiments/grade5_campaign/omegaone/replay.py	experiments		no-direct-reference		
-experiments/grade5_campaign/omegaone/replay_paths.lean	experiments		no-direct-reference		
-experiments/grade5_campaign/omegaone/replay_paths.py	experiments		no-direct-reference		
-experiments/grade5_campaign/omegaone/replay_paths.sha256	experiments		no-direct-reference		
-experiments/grade5_campaign/omegaone/replay_subst.lean	experiments		no-direct-reference		
-experiments/grade5_campaign/omegaone/replay_subst.py	experiments		no-direct-reference		
-experiments/grade5_campaign/omegaone/replay_subst.sha256	experiments		no-direct-reference		
-experiments/grade5_campaign/omegaone/roundtrip.json	experiments		no-direct-reference		
-experiments/grade5_campaign/omegaone/subst_merge.json	experiments		no-direct-reference		
-experiments/grade5_campaign/omegaone/subst_valid.json	experiments		no-direct-reference		
-experiments/grade5_campaign/omegaone/support.smt2	experiments		no-direct-reference		
 experiments/grade5_campaign/packet.py	experiments		no-direct-reference		
 experiments/grade5_campaign/pilot_gate.py	experiments		no-direct-reference		
 experiments/grade5_campaign/providers.py	experiments		no-direct-reference		
