@@ -77,26 +77,39 @@ HOST_LEAN_WRAPPERS: dict[str, dict[str, Any]] = {
             "HostVerifyWrapper._host_signed_amplitude_cancels",
         ],
         "wrapper_code": """
+import Init
+import Candidate
+set_option autoImplicit false
+
 namespace HostVerifyWrapper
 theorem _host_prob_mass_zero_sum_free :
-    ∀ w0 w1 : Nat, w0 + w1 = 0 → w0 = 0 ∧ w1 = 0 :=
-  LivePfpCandidate.prob_mass_zero_sum_free
+    ∀ w0 w1 : _root_.Nat,
+      _root_.Eq (_root_.Nat.add w0 w1) _root_.Nat.zero →
+        _root_.And (_root_.Eq w0 _root_.Nat.zero) (_root_.Eq w1 _root_.Nat.zero) :=
+  @_root_.LivePfpCandidate.prob_mass_zero_sum_free
 
 theorem _host_support_zero :
-    LivePfpCandidate.supportProb 0 = false := rfl
+    _root_.Eq (@_root_.LivePfpCandidate.supportProb _root_.Nat.zero) _root_.Bool.false :=
+  @_root_.Eq.refl _root_.Bool _root_.Bool.false
 
-theorem _host_support_succ (n : Nat) :
-    LivePfpCandidate.supportProb (n + 1) = true := rfl
+theorem _host_support_succ (n : _root_.Nat) :
+    _root_.Eq (@_root_.LivePfpCandidate.supportProb (_root_.Nat.succ n)) _root_.Bool.true :=
+  @_root_.Eq.refl _root_.Bool _root_.Bool.true
 
 theorem _host_prob_support_commutes :
-    ∀ w0 w1 : Nat,
-      LivePfpCandidate.supportProb (w0 + w1) =
-        (LivePfpCandidate.supportProb w0 || LivePfpCandidate.supportProb w1) :=
-  LivePfpCandidate.prob_support_commutes
+    ∀ w0 w1 : _root_.Nat,
+      _root_.Eq (@_root_.LivePfpCandidate.supportProb (_root_.Nat.add w0 w1))
+        (_root_.Bool.or (@_root_.LivePfpCandidate.supportProb w0) (@_root_.LivePfpCandidate.supportProb w1)) :=
+  @_root_.LivePfpCandidate.prob_support_commutes
 
 theorem _host_signed_amplitude_cancels :
-    ∃ a b : Int × Nat, a.1 ≠ 0 ∧ b.1 ≠ 0 ∧ a.2 = b.2 ∧ a.1 + b.1 = 0 :=
-  LivePfpCandidate.signed_amplitude_cancels
+    _root_.Exists (fun a : _root_.Prod _root_.Int _root_.Nat =>
+      _root_.Exists (fun b : _root_.Prod _root_.Int _root_.Nat =>
+        _root_.And (_root_.Not (_root_.Eq (_root_.Prod.fst a) (_root_.Int.ofNat _root_.Nat.zero)))
+          (_root_.And (_root_.Not (_root_.Eq (_root_.Prod.fst b) (_root_.Int.ofNat _root_.Nat.zero)))
+            (_root_.And (_root_.Eq (_root_.Prod.snd a) (_root_.Prod.snd b))
+              (_root_.Eq (_root_.Int.add (_root_.Prod.fst a) (_root_.Prod.fst b)) (_root_.Int.ofNat _root_.Nat.zero)))))) :=
+  @_root_.LivePfpCandidate.signed_amplitude_cancels
 end HostVerifyWrapper
 
 #print axioms HostVerifyWrapper._host_prob_mass_zero_sum_free
@@ -128,8 +141,9 @@ _FORBIDDEN_LEAN_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
     ("Lean metaprogramming", re.compile(r"\bLean\.")),
     ("run_cmd", re.compile(r"\brun_cmd\b")),
     ("elab", re.compile(r"\belab\b")),
-    ("macro", re.compile(r"\bmacro\b")),
-    ("syntax", re.compile(r"\bsyntax\b")),
+    ("macro", re.compile(r"\bmacro(?:_rules)?\b")),
+    ("syntax", re.compile(r"\b(?:syntax|declare_syntax_cat)\b")),
+    ("notation", re.compile(r"\b(?:notation|infix[lr]?|prefix|postfix)\b")),
     ("initialize", re.compile(r"\b(?:builtin_)?initialize\b")),
     ("set_option", re.compile(r"\bset_option\b")),
 )
@@ -1076,17 +1090,25 @@ def verify_lean_snippet(
         missing_decl = [t for t in wrapper_cfg["required_theorems"] if not any(c == t or c.endswith("." + t) for c in cand_set)]
     else:
         audit_targets = list(expected_theorems)
-        wrapper_code = "\n".join(f"#print axioms {t}" for t in audit_targets) + "\n"
+        wrapper_code = (
+            "import Init\nimport Candidate\nset_option autoImplicit false\n"
+            + "\n".join(f"#print axioms {t}" for t in audit_targets)
+            + "\n"
+        )
         missing_decl = []
 
-    combined_code = lean_code.rstrip() + "\n\n" + wrapper_code
+    candidate_code = lean_code.rstrip() + "\n"
+    combined_code = candidate_code + "\n" + wrapper_code
     wrapper_sha = sha256_bytes(wrapper_code.encode("utf-8"))
     combined_sha = sha256_bytes(combined_code.encode("utf-8"))
 
     with tempfile.TemporaryDirectory(prefix="zjhc_lean_") as tmp:
         tmp_path = Path(tmp)
-        p = tmp_path / "Candidate.lean"
-        p.write_text(combined_code, encoding="utf-8")
+        cand_path = tmp_path / "Candidate.lean"
+        cand_olean = tmp_path / "Candidate.olean"
+        harness_path = tmp_path / "HostHarness.lean"
+        cand_path.write_text(candidate_code, encoding="utf-8")
+        harness_path.write_text(wrapper_code, encoding="utf-8")
 
         # Restricted environment: drop credentials, tokens, and ambient user config.
         isolated_env: dict[str, str] = {
@@ -1094,6 +1116,7 @@ def verify_lean_snippet(
             "TEMP": str(tmp_path),
             "TMP": str(tmp_path),
             "HOME": str(tmp_path),
+            "LEAN_PATH": str(tmp_path),
         }
         for win_key in ("SYSTEMROOT", "SystemRoot", "PATHEXT", "ComSpec"):
             if win_key in os.environ:
@@ -1109,8 +1132,8 @@ def verify_lean_snippet(
         )
         lean_version = (ver_proc.stdout.strip() or ver_proc.stderr.strip() or "unknown").splitlines()[0]
 
-        proc = subprocess.run(
-            [lean_bin, str(p)],
+        cand_proc = subprocess.run(
+            [lean_bin, "-o", str(cand_olean), str(cand_path)],
             cwd=str(tmp_path),
             env=isolated_env,
             capture_output=True,
@@ -1118,46 +1141,64 @@ def verify_lean_snippet(
             timeout=60,
         )
         axioms: dict[str, list[str]] = {}
-        lines = proc.stdout.splitlines()
-        i = 0
-        while i < len(lines):
-            m1 = re.match(r"^'([^']+)' does not depend on any axioms$", lines[i])
-            if m1:
-                axioms[m1.group(1)] = []
-                i += 1
-                continue
-            m2 = re.match(r"^'([^']+)' depends on axioms: \[(.*)$", lines[i])
-            if m2:
-                name = m2.group(1)
-                rest = m2.group(2)
-                while not rest.endswith("]") and i + 1 < len(lines):
+        errs: list[str] = []
+        if cand_proc.returncode != 0:
+            exit_code = cand_proc.returncode
+            stdout_text = cand_proc.stdout
+            stderr_text = cand_proc.stderr
+            errs.append(f"LEAN_CANDIDATE_COMPILE_FAILED (exit={exit_code})")
+        else:
+            harness_proc = subprocess.run(
+                [lean_bin, str(harness_path)],
+                cwd=str(tmp_path),
+                env=isolated_env,
+                capture_output=True,
+                text=True,
+                timeout=60,
+            )
+            exit_code = harness_proc.returncode
+            stdout_text = harness_proc.stdout
+            stderr_text = harness_proc.stderr
+            lines = stdout_text.splitlines()
+            i = 0
+            while i < len(lines):
+                m1 = re.match(r"^'([^']+)' does not depend on any axioms$", lines[i])
+                if m1:
+                    axioms[m1.group(1)] = []
                     i += 1
-                    rest += " " + lines[i].strip()
-                axioms[name] = [x.strip() for x in rest[:-1].split(",") if x.strip()]
+                    continue
+                m2 = re.match(r"^'([^']+)' depends on axioms: \[(.*)$", lines[i])
+                if m2:
+                    name = m2.group(1)
+                    rest = m2.group(2)
+                    while not rest.endswith("]") and i + 1 < len(lines):
+                        i += 1
+                        rest += " " + lines[i].strip()
+                    axioms[name] = [x.strip() for x in rest[:-1].split(",") if x.strip()]
+                    i += 1
+                    continue
                 i += 1
-                continue
-            i += 1
+            if exit_code != 0:
+                errs.append(f"LEAN_HARNESS_COMPILE_FAILED (exit={exit_code})")
+
         disallowed = {k: v for k, v in axioms.items() if any(a not in ("propext", "Quot.sound") for a in v)}
         missing_verified = [
             t for t in audit_targets if not any(k == t or k.endswith("." + t) for k in axioms)
         ]
-        errs: list[str] = []
-        if proc.returncode != 0:
-            errs.append(f"LEAN_COMPILE_FAILED (exit={proc.returncode})")
         if missing_decl:
             errs.append(f"MISSING_EXPECTED_THEOREM_NAMES: {missing_decl}")
         if disallowed:
             errs.append(f"DISALLOWED_AXIOMS: {disallowed}")
         if missing_verified:
             errs.append(f"MISSING_HOST_VERIFIED_THEOREMS: {missing_verified}")
-        ok = (proc.returncode == 0 and not missing_decl and not disallowed and not missing_verified)
+        ok = (exit_code == 0 and not missing_decl and not disallowed and not missing_verified)
         return {
             "schema_id": "omega.pfp.lean-snippet-receipt.v1",
             "authority_effect": "None",
             "accepted": ok,
             "errors": errs,
             "lean_version": lean_version,
-            "exit_code": proc.returncode,
+            "exit_code": exit_code,
             "candidate_sha256": cand_sha,
             "wrapper_sha256": wrapper_sha,
             "combined_sha256": combined_sha,
@@ -1165,8 +1206,8 @@ def verify_lean_snippet(
             "axioms_reported": axioms,
             "disallowed_axioms": disallowed,
             "missing_expected_theorems": missing_verified,
-            "stdout_prefix": proc.stdout[:1000],
-            "stderr_prefix": proc.stderr[:1000],
+            "stdout_prefix": stdout_text[:1000],
+            "stderr_prefix": stderr_text[:1000],
         }
 
 

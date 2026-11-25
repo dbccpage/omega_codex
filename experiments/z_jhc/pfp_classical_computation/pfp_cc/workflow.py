@@ -89,12 +89,22 @@ def execute_single_dispatch(
     budget: BudgetLedger | None = None,
     runs_dir: Path | None = None,
 ) -> dict[str, Any]:
-    """Render prompt, reserve conservative upper-bound budget, dispatch once, grade via unified pipeline."""
+    """Render prompt, reserve pre-dispatch budget, publish run directory only after preflight, and grade."""
     base_runs = runs_dir if runs_dir is not None else RUNS_DIR
     out_dir = base_runs / run_name
-    if out_dir.exists():
+    manifest_path = out_dir / "replay_manifest.json"
+    if manifest_path.is_file():
         return replay_run_directory(out_dir)
-    out_dir.mkdir(parents=True, exist_ok=False)
+    if out_dir.exists():
+        has_dispatched = (
+            (budget is not None and budget.has_attempt(run_name))
+            or (out_dir / "raw_output.txt").exists()
+            or (out_dir / "provider_meta.json").exists()
+        )
+        if has_dispatched:
+            raise RuntimeError(
+                f"Incomplete dispatched run directory {out_dir}; cannot retry automatically while prior dispatch liability/output exists"
+            )
 
     sys_p, usr_p, schema_cfg, gen_id, fam_id = assemble_prompt(template_path, task, antibody_override)
     rendered = {
@@ -115,13 +125,12 @@ def execute_single_dispatch(
         "user_prompt": usr_p,
         "response_schema": schema_cfg,
     }
-    (out_dir / "rendered_prompt.json").write_text(json.dumps(rendered, indent=2) + "\n", encoding="utf-8")
 
     attempt_id = None
     if budget is not None:
         est_in = len(sys_p) + len(usr_p)
         if vector_store_ids:
-            # Conservative multi-call retrieval upper bound: up to 20 file_search calls & retrieved chunks.
+            # Conservative multi-call retrieval estimate: up to 20 file_search calls & retrieved chunks.
             est_cost, _ = estimate_usage_microusd(
                 model,
                 {"input_tokens": max(est_in, 100_000), "output_tokens": max_output_tokens},
@@ -138,7 +147,11 @@ def execute_single_dispatch(
             provider=provider,
             model=model,
             est_microusd=est_cost,
+            reservation_is_bound=(not bool(vector_store_ids)),
         )
+
+    out_dir.mkdir(parents=True, exist_ok=True)
+    (out_dir / "rendered_prompt.json").write_text(json.dumps(rendered, indent=2) + "\n", encoding="utf-8")
 
     res = call_provider(
         provider=provider,

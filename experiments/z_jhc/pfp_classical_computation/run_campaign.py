@@ -31,6 +31,7 @@ from pfp_cc.prompt_family import (
     RepairStepV1,
     ShapeV1,
     TerminalV1,
+    replay_run_directory,
     validate_prompt_family,
 )
 from pfp_cc.providers import BudgetLedger
@@ -127,23 +128,28 @@ def _dispatch_if_needed(
 ) -> dict[str, Any]:
     base_runs = runs_dir if runs_dir is not None else _ACTIVE_RUNS_DIR
     rd = base_runs / run_name
-    if not rd.exists():
-        execute_single_dispatch(
-            run_name=run_name,
-            template_path=template_path,
-            task=task,
-            provider=provider,
-            model=model,
-            effort=effort,
-            max_output_tokens=max_output_tokens,
-            timeout_s=timeout_s,
-            api_mode_override=api_mode_override,
-            logit_bias=logit_bias,
-            antibody_override=antibody_override,
-            vector_store_ids=vector_store_ids,
-            budget=budget,
-            runs_dir=base_runs,
-        )
+    manifest_path = rd / "replay_manifest.json"
+    if manifest_path.is_file():
+        rep = replay_run_directory(rd)
+        if rep.get("status") != "REPLAY_VERIFIED":
+            raise RuntimeError(f"Existing run {run_name!r} failed replay verification: {rep}")
+        return _read_run_summary(run_name, runs_dir=base_runs)
+    execute_single_dispatch(
+        run_name=run_name,
+        template_path=template_path,
+        task=task,
+        provider=provider,
+        model=model,
+        effort=effort,
+        max_output_tokens=max_output_tokens,
+        timeout_s=timeout_s,
+        api_mode_override=api_mode_override,
+        logit_bias=logit_bias,
+        antibody_override=antibody_override,
+        vector_store_ids=vector_store_ids,
+        budget=budget,
+        runs_dir=base_runs,
+    )
     return _read_run_summary(run_name, runs_dir=base_runs)
 
 
