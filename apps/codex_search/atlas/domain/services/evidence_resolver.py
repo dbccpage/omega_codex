@@ -2,7 +2,9 @@
 
 from __future__ import annotations
 
+import csv
 import hashlib
+import io
 import json
 import re
 from typing import Any, Callable
@@ -12,9 +14,79 @@ from ..models import (
     EvidenceState,
     HumanReviewRecord,
     ResultCard,
+    SubjectClassification,
+    SubjectEntry,
 )
 
 WITNESS_LINE_RE = re.compile(r"^(countermodel|obstructs):\s+(.+)$", re.IGNORECASE)
+
+
+def parse_subject_taxonomy(
+    dag_subjects_tsv: str,
+    vocabulary_raw: list[dict[str, Any]],
+) -> dict[str, SubjectClassification]:
+    """Parse `dag/taxonomy/dag_subjects.tsv` and `vocabulary.json` into domain classifications."""
+    vocab_by_key: dict[str, tuple[str, str, str]] = {}
+    for entry in vocabulary_raw:
+        if isinstance(entry, dict) and entry.get("key"):
+            key = str(entry["key"]).strip()
+            vocab_by_key[key] = (
+                str(entry.get("system", "")).strip(),
+                str(entry.get("code", "")).strip(),
+                str(entry.get("label", "")).strip(),
+            )
+
+    def make_entry(key: str, role: str) -> SubjectEntry:
+        system, code, label = vocab_by_key.get(key, ("LOCAL", key, key))
+        return SubjectEntry(key=key, system=system, code=code, label=label, role=role)
+
+    out: dict[str, SubjectClassification] = {}
+    reader = csv.DictReader(io.StringIO(dag_subjects_tsv), delimiter="\t")
+    for row in reader:
+        dag_id = (row.get("dag_id") or "").strip()
+        if not dag_id:
+            continue
+        prim_key = (row.get("primary") or "").strip()
+        primary = make_entry(prim_key, "primary") if prim_key else None
+        sec_keys = [k.strip() for k in (row.get("secondary") or "").split(",") if k.strip()]
+        secondaries = tuple(make_entry(k, "secondary") for k in sec_keys)
+        out[dag_id] = SubjectClassification(
+            topic_review=(row.get("topic_review") or "").strip(),
+            claim_role=(row.get("claim_role") or "").strip(),
+            role_basis=(row.get("role_basis") or "").strip(),
+            descriptive_slug=(row.get("descriptive_slug") or "").strip(),
+            primary_subject=primary,
+            secondary_subjects=secondaries,
+            source_stage_context=(row.get("source_stage_context") or "").strip(),
+            matching_subject_source=(row.get("matching_subject_source") or "").strip(),
+            reviewed_against=(row.get("reviewed_against") or "").strip(),
+            review_comparison=(row.get("review_comparison") or "").strip(),
+            rationale=(row.get("rationale") or "").strip(),
+        )
+    return out
+
+
+def parse_atlas_relocations_tsv(
+    relocations_tsv: str,
+    tracked_set: set[str] | None = None,
+    git_blob_oid_hex: Callable[[str], str] | None = None,
+) -> dict[str, str]:
+    """Parse `dag/taxonomy/atlas_relocations.tsv` into verified `registered_path -> current_path` mappings."""
+    relocs: dict[str, str] = {}
+    reader = csv.DictReader(io.StringIO(relocations_tsv), delimiter="\t")
+    for row in reader:
+        reg = (row.get("registered_path") or "").strip()
+        cur = (row.get("current_path") or "").strip()
+        expected_blob = (row.get("identical_git_blob") or "").strip().lower()
+        if not reg or not cur:
+            continue
+        if tracked_set is not None and (reg in tracked_set or cur not in tracked_set):
+            continue
+        if git_blob_oid_hex is not None and expected_blob:
+            if git_blob_oid_hex(cur).lower() != expected_blob:
+                continue
+        relocs[reg] = cur
+    return relocs
 
 
 def resolve_discharging_nodes(nid: str, nodes_by_id: dict[str, Any], in_edges: dict[str, list[dict[str, Any]]]) -> list[str]:
@@ -68,7 +140,12 @@ def resolve_evidence_state(
     af = an.get("facets", {})
     lean_af = af.get("lean_4", {})
 
-    doc_refs = tuple(d for d in arts.get("doc_refs", []) if d in tracked_set)
+    resolved_doc_refs: list[str] = []
+    for d in arts.get("doc_refs", []):
+        actual_d = reloc_map.get(d, d)
+        if actual_d in tracked_set and actual_d not in resolved_doc_refs:
+            resolved_doc_refs.append(actual_d)
+    doc_refs = tuple(resolved_doc_refs)
     prose_referenced = len(doc_refs) > 0
 
     lean_file = arts.get("lean_file")
@@ -284,6 +361,7 @@ def build_result_cards(
     commit_sha: str,
     source_spans: dict[str, list[tuple[Any, dict[str, Any]]]] | None = None,
     witnesses: dict[str, list[dict[str, Any]]] | None = None,
+    taxonomy_by_id: dict[str, SubjectClassification] | None = None,
 ) -> list[ResultCard]:
     """Build Layer-2 ResultCard aggregates for every DAG node."""
     cards: list[ResultCard] = []
@@ -441,6 +519,9 @@ def build_result_cards(
             if e.get("kind") not in {"derives", "supplies_terms", "extends_to", "discharges"}
         ]
 
+        tax_obj = (taxonomy_by_id or {}).get(nid)
+        tax_dict = tax_obj.to_dict() if tax_obj is not None else None
+
         content_for_hash = json.dumps(
             {
                 "id": nid,
@@ -450,6 +531,7 @@ def build_result_cards(
                 "status_detail": contract["status_detail"],
                 "statement": stmt,
                 **({"negative_witnesses": recorded_witnesses} if recorded_witnesses else {}),
+                **({"subject_taxonomy": tax_dict} if tax_dict is not None else {}),
                 "holds_on": contract["holds_on"],
                 "discharged_by": contract["discharged_by"],
                 "lean_theorems": arts.get("lean_theorems", []),
@@ -458,6 +540,16 @@ def build_result_cards(
             ensure_ascii=False,
         )
         card_content_sha256 = hashlib.sha256(content_for_hash.encode("utf-8")).hexdigest()
+
+        tax_fields: dict[str, Any] = {}
+        if tax_obj is not None and tax_dict is not None:
+            tax_fields = {
+                "subject_taxonomy": tax_dict,
+                "primary_subject_key": tax_obj.primary_subject.key if tax_obj.primary_subject else "",
+                "primary_subject_code": tax_obj.primary_subject.code if tax_obj.primary_subject else "",
+                "claim_role": tax_obj.claim_role,
+                "descriptive_slug": tax_obj.descriptive_slug,
+            }
 
         cards.append(
             ResultCard(
@@ -503,6 +595,7 @@ def build_result_cards(
                     "counterexamples_and_excluded_scope": excluded_scope,
                     "negative_witnesses": recorded_witnesses,
                     "source_spans": [pointer for _, pointer in pointers],
+                    **tax_fields,
                     "snapshot_revision": commit_sha,
                 }
             )

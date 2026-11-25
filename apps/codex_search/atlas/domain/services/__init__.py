@@ -21,6 +21,8 @@ from .edition_rules import (
 from .evidence_resolver import (
     build_claim_contract,
     build_result_cards,
+    parse_atlas_relocations_tsv,
+    parse_subject_taxonomy,
     resolve_discharging_nodes,
     resolve_evidence_state,
 )
@@ -82,6 +84,8 @@ __all__ = [
     "extract_embedded_payload",
     "has_verified_lean_receipt",
     "normalize_claim_token",
+    "parse_atlas_relocations_tsv",
+    "parse_subject_taxonomy",
     "read_edition_payload",
     "render_file_index_outputs",
     "render_snapshot_html",

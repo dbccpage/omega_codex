@@ -12,10 +12,16 @@ from apps.codex_search.atlas.domain.models import (
     ResultCard,
     Sha256Digest,
     SnapshotRevision,
+    SubjectClassification,
     Terms,
     TokenBudget,
 )
 from apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal, Result, sequence, traverse
+from apps.codex_search.atlas.domain.services import (
+    parse_atlas_relocations_tsv,
+    parse_subject_taxonomy,
+    resolve_evidence_state,
+)
 
 
 class RopMonadTests(unittest.TestCase):
@@ -122,6 +128,64 @@ class DomainValueObjectTests(unittest.TestCase):
         )
         self.assertEqual(card.classify_work_queue().as_tuple(), ("Q1", "lean_source_without_receipt"))
         self.assertTrue(any("neither a verified Lean 4 receipt" in w for w in card.missing_evidence_warnings()))
+
+    def test_subject_taxonomy_parsing_matching_and_relocations(self) -> None:
+        vocab = [
+            {"key": "automata", "system": "MSC2020", "code": "68Q45", "label": "Formal languages and automata"},
+            {"key": "quantum-channels", "system": "PhySH", "code": "Quantum channels", "label": "Quantum channels"},
+        ]
+        tsv = (
+            "dag_id\ttitle\tbucket\tstatus_detail\tdag_layer\tsource_stage\tsource_stage_context\t"
+            "supplies_terms_edges_out\tclaim_role\trole_basis\ttopic_review\tprimary\tsecondary\t"
+            "title_matches\tcode_matches\tlean_module_stem_matches\tdescriptive_slug\tmatching_subject_source\t"
+            "reviewed_against\treview_comparison\trationale\n"
+            "DER-39\tBehavioral Quotient\tDERIVED\tLEAN4_AND_RUST_VERIFIED\t4_TEST\t\t\t0\t"
+            "characterization\tstatement-review\tstatement-reviewed\tautomata\tquantum-channels\t"
+            "automata\t\t\tbehavioral-quotient\t\t\t\tQuotient state characterization.\n"
+        )
+        parsed = parse_subject_taxonomy(tsv, vocab)
+        self.assertIn("DER-39", parsed)
+        tax = parsed["DER-39"]
+        self.assertIsInstance(tax, SubjectClassification)
+        self.assertEqual(tax.primary_subject.code, "68Q45")
+        self.assertEqual(tax.secondary_subjects[0].key, "quantum-channels")
+        self.assertTrue(tax.matches_subject("68Q45"))
+        self.assertTrue(tax.matches_subject("68Q"))
+        self.assertTrue(tax.matches_subject("MSC2020 68Q45"))
+        self.assertTrue(tax.matches_subject("quantum-channels"))
+        self.assertTrue(tax.matches_subject("behavioral-quotient"))
+        self.assertFalse(tax.matches_subject("03B35"))
+        self.assertIn("68Q45", tax.fts_text())
+        self.assertIn("MSC2020 68Q45", tax.compact_dict()["primary"])
+
+        reloc_tsv = (
+            "registered_path\tcurrent_path\tmove_commit\tidentical_git_blob\n"
+            "atlas/der_16200.md\tdag/derivations/08_spine/atlas_summaries/der_16200.md\tabc\t" + ("a" * 40) + "\n"
+            "atlas/tampered.md\tdag/derivations/08_spine/atlas_summaries/tampered.md\tabc\t" + ("b" * 40) + "\n"
+        )
+        tracked = {
+            "dag/derivations/08_spine/atlas_summaries/der_16200.md",
+            "dag/derivations/08_spine/atlas_summaries/tampered.md",
+        }
+        oids = {
+            "dag/derivations/08_spine/atlas_summaries/der_16200.md": "a" * 40,
+            "dag/derivations/08_spine/atlas_summaries/tampered.md": "c" * 40,
+        }
+        relocs = parse_atlas_relocations_tsv(reloc_tsv, tracked_set=tracked, git_blob_oid_hex=oids.__getitem__)
+        self.assertEqual(relocs, {"atlas/der_16200.md": "dag/derivations/08_spine/atlas_summaries/der_16200.md"})
+
+        ev = resolve_evidence_state(
+            nid="DER-16200",
+            nodes_by_id={"DER-16200": {"artifacts": {"doc_refs": ["atlas/der_16200.md", "atlas/tampered.md"]}}},
+            audit_by_id={},
+            in_edges={},
+            tracked_set=tracked,
+            reloc_map=relocs,
+            git_json_loader=lambda _: None,
+            source_digest=lambda _: "",
+        )
+        self.assertTrue(ev.prose_referenced)
+        self.assertEqual(ev.existing_doc_refs, ("dag/derivations/08_spine/atlas_summaries/der_16200.md",))
 
 
 if __name__ == "__main__":

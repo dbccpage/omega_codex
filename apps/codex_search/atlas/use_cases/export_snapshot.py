@@ -24,6 +24,8 @@ from apps.codex_search.atlas.domain.services import (
     classify_source_file,
     dag_source_lines,
     normalize_claim_token,
+    parse_atlas_relocations_tsv,
+    parse_subject_taxonomy,
     resolve_evidence_state,
     section_witnesses,
     slugify,
@@ -84,13 +86,39 @@ class ExportSnapshotUseCase:
         def source_digest(path: str) -> str:
             return hashlib.sha256(read_blob(path)).hexdigest()
 
+        @cache
+        def git_blob_oid(path: str) -> str:
+            raw_oid = blobs.get(path, b"")
+            if len(raw_oid) == 40:
+                try:
+                    int(raw_oid.decode("ascii"), 16)
+                    return raw_oid.decode("ascii").lower()
+                except ValueError:
+                    pass
+            raw_bytes = read_blob(path)
+            return hashlib.sha1(f"blob {len(raw_bytes)}\0".encode("ascii") + raw_bytes).hexdigest()
+
         dag_path = "dag/derivation_dag.json"
         dag_raw = read_blob(dag_path) if dag_path in blobs else b"null"
         dag = json.loads(dag_raw)
         if not isinstance(dag, dict) or not isinstance(dag.get("nodes"), list):
             return Err(Refusal(AtlasErrorCode.INVALID_DAG_SCHEMA, "Snapshot lacks a valid dag/derivation_dag.json"))
         audit = git_show_json("dag/tripartite_correspondence_audit.json") or {}
-        reloc_map = git_show_json("dag/derivations/lean_receipt_relocations.json") or {}
+        reloc_map = dict(git_show_json("dag/derivations/lean_receipt_relocations.json") or {})
+        tracked_set = set(blobs)
+        if "dag/taxonomy/atlas_relocations.tsv" in blobs:
+            atlas_relocs_txt = read_blob("dag/taxonomy/atlas_relocations.tsv").decode("utf-8", errors="replace")
+            for reg_p, cur_p in parse_atlas_relocations_tsv(
+                atlas_relocs_txt, tracked_set=tracked_set, git_blob_oid_hex=git_blob_oid
+            ).items():
+                reloc_map.setdefault(reg_p, cur_p)
+
+        taxonomy_by_id = None
+        if "dag/taxonomy/dag_subjects.tsv" in blobs and "dag/taxonomy/vocabulary.json" in blobs:
+            vocab_raw = json.loads(read_blob("dag/taxonomy/vocabulary.json"))
+            subj_tsv = read_blob("dag/taxonomy/dag_subjects.tsv").decode("utf-8", errors="replace")
+            if isinstance(vocab_raw, list):
+                taxonomy_by_id = parse_subject_taxonomy(subj_tsv, vocab_raw)
 
         nodes_by_id = {n["id"]: n for n in dag.get("nodes", [])}
         audit_by_id = {n["id"]: n for n in audit.get("nodes", [])}
@@ -119,8 +147,11 @@ class ExportSnapshotUseCase:
             arts = n.get("artifacts", {})
             for d in arts.get("doc_refs", []):
                 file_owners[d].add(nid)
+                file_owners[reloc_map.get(d, d)].add(nid)
             if arts.get("derivation_md"):
-                file_owners[arts["derivation_md"]].add(nid)
+                dm = arts["derivation_md"]
+                file_owners[dm].add(nid)
+                file_owners[reloc_map.get(dm, dm)].add(nid)
             if arts.get("lean_file"):
                 file_owners[arts["lean_file"]].add(nid)
                 cited_code_paths.add(arts["lean_file"])
@@ -136,7 +167,6 @@ class ExportSnapshotUseCase:
                 for orig in reloc_rev.get(r, []):
                     file_owners[orig].add(nid)
 
-        tracked_set = set(blobs)
         target_entries: list[tuple[str, bytes]] = []
         for path, blob_sha in blobs.items():
             p_low = path.lower()
@@ -511,6 +541,7 @@ class ExportSnapshotUseCase:
                 commit_sha=commit_sha,
                 source_spans=source_spans,
                 witnesses=witnesses,
+                taxonomy_by_id=taxonomy_by_id,
             )
             for card in cards:
                 streams.write_card(json.dumps(card.to_dict(), ensure_ascii=False, sort_keys=True) + "\n")
@@ -573,6 +604,7 @@ class ExportSnapshotUseCase:
                 "total_exported_sections": total_sections,
                 "total_exported_chunks": total_chunks,
                 "total_result_cards": len(cards),
+                "classified_subject_cards": sum(1 for c in cards if c.subject_taxonomy is not None),
                 "sections_jsonl_sha256": digests["sections"],
                 "chunks_jsonl_sha256": digests["chunks"],
                 "result_cards_jsonl_sha256": digests["cards"],

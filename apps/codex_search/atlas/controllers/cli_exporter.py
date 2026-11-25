@@ -16,7 +16,7 @@ def build_exporter_parser() -> argparse.ArgumentParser:
     parser.add_argument(
         "--output-dir",
         default=None,
-        help="Output directory outside derivation source tree (defaults to <repo_root>/build/omega_memory_export)",
+        help="Output directory outside derivation source tree (defaults to <repo_root>/apps/codex_search)",
     )
     parser.add_argument(
         "--repo-root",
@@ -53,7 +53,7 @@ def run_exporter_cli(argv: Sequence[str] | None = None) -> int:
         cand = Path(__file__).resolve().parents[4]
         repo_root = cand if (cand / ".git").exists() else Path.cwd().resolve()
 
-    out_dir = Path(args.output_dir).resolve() if args.output_dir else (repo_root / "build" / "omega_memory_export")
+    out_dir = Path(args.output_dir).resolve() if args.output_dir else (repo_root / "apps" / "codex_search")
     container = AtlasContainer(repo_root=repo_root)
     summary = unwrap_or_value_error(
         container.export_snapshot().execute(

@@ -110,6 +110,7 @@ def build_result_cards(
     commit_sha: str,
     source_spans: dict[str, list[Any]] | None = None,
     witnesses: dict[str, list[dict[str, Any]]] | None = None,
+    taxonomy_by_id: dict[str, Any] | None = None,
 ) -> list[dict[str, Any]]:
     return [
         c.to_dict()
@@ -124,6 +125,7 @@ def build_result_cards(
             commit_sha=commit_sha,
             source_spans=source_spans,
             witnesses=witnesses,
+            taxonomy_by_id=taxonomy_by_id,
         )
     ]
 

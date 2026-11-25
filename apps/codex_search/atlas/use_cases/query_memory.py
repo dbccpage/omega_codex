@@ -67,7 +67,11 @@ class WorkQueueUseCase:
         self._store = store
 
     def execute(
-        self, snapshot: str | None, queue: str | None, limit: int
+        self,
+        snapshot: str | None,
+        queue: str | None,
+        limit: int,
+        subject: str | None = None,
     ) -> Result[dict[str, Any], Refusal]:
         if limit < 0:
             return Err(Refusal(AtlasErrorCode.INVALID_LIMIT, "Queue limit must be nonnegative"))
@@ -78,7 +82,10 @@ class WorkQueueUseCase:
         queues: dict[str, dict[str, Any]] = {name: {"count": 0, "items": []} for name in ("Q1", "Q2", "Q3", "Q4")}
         unqueued = 0
         for card_dict in cards:
-            assignment = ResultCard.from_dict(card_dict).classify_work_queue()
+            card_obj = ResultCard.from_dict(card_dict)
+            if not card_obj.matches_subject(subject):
+                continue
+            assignment = card_obj.classify_work_queue()
             if assignment is None:
                 unqueued += 1
                 continue
@@ -86,14 +93,20 @@ class WorkQueueUseCase:
             entry = queues[name]
             entry["count"] += 1
             if (queue is None or name == queue) and len(entry["items"]) < limit:
-                entry["items"].append({"result_id": card_dict["result_id"], "reason": reason})
-        return Ok(
-            {
-                "snapshot_revision": snap,
-                "unqueued": unqueued,
-                "queues": queues if queue is None else {queue: queues[queue]},
-            }
-        )
+                item: dict[str, Any] = {"result_id": card_dict["result_id"], "reason": reason}
+                if card_dict.get("primary_subject_code"):
+                    item["primary_subject_code"] = card_dict["primary_subject_code"]
+                if card_dict.get("descriptive_slug"):
+                    item["descriptive_slug"] = card_dict["descriptive_slug"]
+                entry["items"].append(item)
+        out: dict[str, Any] = {
+            "snapshot_revision": snap,
+            "unqueued": unqueued,
+            "queues": queues if queue is None else {queue: queues[queue]},
+        }
+        if subject is not None:
+            out["subject_filter"] = subject
+        return Ok(out)
 
 
 class EmbeddingDeltaUseCase:
@@ -232,5 +245,12 @@ class SearchMemoryUseCase:
         limit: int = 10,
         snapshot: str | None = None,
         include_historical: bool = False,
+        subject: str | None = None,
     ) -> Result[dict[str, Any], Refusal]:
-        return self._store.search(query, limit=limit, snapshot=snapshot, include_historical=include_historical)
+        return self._store.search(
+            query,
+            limit=limit,
+            snapshot=snapshot,
+            include_historical=include_historical,
+            subject=subject,
+        )

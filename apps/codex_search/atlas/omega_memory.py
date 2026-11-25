@@ -100,8 +100,14 @@ def work_queue(card: dict[str, Any]) -> tuple[str, str] | None:
     return assignment.as_tuple() if assignment is not None else None
 
 
-def cmd_work_queue(db_path: Path, snapshot: str | None, queue: str | None, limit: int) -> dict[str, Any]:
-    return unwrap_or_value_error(_container(db_path).work_queue().execute(snapshot, queue, limit))
+def cmd_work_queue(
+    db_path: Path,
+    snapshot: str | None,
+    queue: str | None,
+    limit: int,
+    subject: str | None = None,
+) -> dict[str, Any]:
+    return unwrap_or_value_error(_container(db_path).work_queue().execute(snapshot, queue, limit, subject=subject))
 
 
 def cmd_embedding_delta(db_path: Path, previous: str, current: str | None, limit: int) -> dict[str, Any]:
@@ -120,10 +126,15 @@ def cmd_search(
     limit: int = 10,
     snapshot: str | None = None,
     include_historical: bool = False,
+    subject: str | None = None,
 ) -> dict[str, Any]:
     return unwrap_or_value_error(
         _container(db_path).search_memory().execute(
-            query, limit=limit, snapshot=snapshot, include_historical=include_historical
+            query,
+            limit=limit,
+            snapshot=snapshot,
+            include_historical=include_historical,
+            subject=subject,
         )
     )
 

@@ -2,7 +2,15 @@
 
 from __future__ import annotations
 
-from .claims import ClaimContract, InferenceStep, MotivationLink, ResultCard, StepPremise
+from .claims import (
+    ClaimContract,
+    InferenceStep,
+    MotivationLink,
+    ResultCard,
+    StepPremise,
+    SubjectClassification,
+    SubjectEntry,
+)
 from .corpus import (
     BoundedChunk,
     ExportSummary,
@@ -59,6 +67,8 @@ __all__ = [
     "SourceClassification",
     "SourcePointer",
     "StepPremise",
+    "SubjectClassification",
+    "SubjectEntry",
     "TOKEN_ESTIMATE_METHOD",
     "Terms",
     "TokenBudget",
