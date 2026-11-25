@@ -3,8 +3,8 @@
   "source": "lean4/Computation/WitnessedDifferenceErasure.lean",
   "source_sha256": "a3f5e5fb19f94a0ff27f992c4ddbd5603646fa7cb5b20763db25dbb23052d262",
   "direct_imports": {
-    "lean4/Computation/SATGraphGadgets.lean": "7b4b6970c4ed6b0189d7db76c03fd467ad5f62ca07a94a8eba4e846e81fa5578",
-    "lean4/Computation/TagColouring.lean": "0d42f81f274267a6942a822e1884edb09d35c7eaf28d3e05fe7343e0d0d027a1"
+    "lean4/Computation/TagColouring.lean": "0d42f81f274267a6942a822e1884edb09d35c7eaf28d3e05fe7343e0d0d027a1",
+    "lean4/Computation/SATGraphGadgets.lean": "7b4b6970c4ed6b0189d7db76c03fd467ad5f62ca07a94a8eba4e846e81fa5578"
   },
   "import_closure": {
     "lean4/Computation/LocalTableau.lean": "58fa1b5ac538c78448d41aab4d42a4c1295f4875475d9a49ba8550a668f523ec",
@@ -13,13 +13,15 @@
     "lean4/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 27,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 43,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
   ],
   "dependencies": {
+    "choose_mark": [],
+    "drop_mark": [],
     "forget_marks": [],
     "mixedBit_iff": [],
     "mixedBit_eq_nae": [],
@@ -45,10 +47,39 @@
       "propext",
       "Quot.sound"
     ],
+    "flatMap_filter_length": [
+      "propext"
+    ],
+    "allBits_add_four": [
+      "propext",
+      "Quot.sound"
+    ],
+    "allBits_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "getD_append_left": [
+      "propext"
+    ],
+    "getD_append_four": [
+      "propext",
+      "Quot.sound"
+    ],
+    "checkAllMixed_append_lt": [
+      "propext"
+    ],
+    "block_count_eq": [],
+    "sum_if_five": [
+      "propext"
+    ],
+    "filter_length_eq_of_eq": [
+      "propext"
+    ],
     "countModels_fano_compression": [
       "propext",
       "Quot.sound"
     ],
+    "xor_eq_true_iff_ne": [],
     "marked_iff_gauge": [
       "propext",
       "Quot.sound"
@@ -79,6 +110,8 @@
       "propext",
       "Quot.sound"
     ],
+    "liftAssignment_lit": [],
+    "val_from_opposite": [],
     "signed_nae_iff_monotone_mixed": [
       "propext",
       "Quot.sound"
@@ -89,6 +122,13 @@
     ],
     "negGadget_eq_ofFn": [
       "propext"
+    ],
+    "negGadgetAt_distinct": [
+      "propext"
+    ],
+    "negGadgetAt_linear": [
+      "propext",
+      "Quot.sound"
     ],
     "negGadget_uniform_and_linear": [
       "propext",

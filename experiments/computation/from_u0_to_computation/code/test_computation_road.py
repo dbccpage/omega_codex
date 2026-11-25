@@ -231,8 +231,8 @@ class TestModuleFunctionalInvariants(unittest.TestCase):
         mod = load_sibling_module("dag_computation_census")
         receipt = mod.build_receipt()
         self.assertEqual(receipt["authority_effect"], "None")
-        self.assertGreaterEqual(receipt["dag_summary"]["total_nodes"], 4784)
-        self.assertGreaterEqual(receipt["layer_9_computation_and_complexity"]["count"], 65)
+        self.assertGreaterEqual(receipt["dag_summary"]["total_nodes"], 4790)
+        self.assertGreaterEqual(receipt["layer_9_computation_and_complexity"]["count"], 68)
         owe51 = [
             n for n in receipt["target_node_groups"]["owe_51_to_63"]["nodes"] if n["id"] == "OWE-51"
         ]
@@ -242,7 +242,7 @@ class TestModuleFunctionalInvariants(unittest.TestCase):
         census = receipt["lean_receipts_census"]
         self.assertTrue(census["computation_29"]["all_verified"])
         self.assertEqual(census["computation_29"]["disallowed_axioms"], [])
-        self.assertGreater(census["combined_computation_quantum_totals"]["total_theorems"], 2000)
+        self.assertGreater(census["combined_computation_quantum_totals"]["total_theorems"], 2400)
 
     def test_multiway_causal_check_invariants(self) -> None:
         mod = load_sibling_module("multiway_causal_check")
@@ -260,6 +260,12 @@ class TestModuleFunctionalInvariants(unittest.TestCase):
             self.assertFalse(cm["is_confluent"])
             self.assertGreaterEqual(len(cm["normal_forms"]), 2)
         self.assertTrue(receipt["non_terminating_guard"]["truncated"])
+        bpb = receipt["boundary_projection_bridge"]
+        self.assertTrue(bpb["bool_shadow_commutes_with_nat"])
+        self.assertTrue(bpb["signed_cancels_at_0"])
+        self.assertEqual(bpb["gi_pushforward"], {"0": [0, 0], "1": [0, 2]})
+        self.assertEqual(bpb["diamond_12012"], {"causal_class_count": 1, "schedule_count": 2})
+        self.assertEqual(bpb["disjoint_three_12012012"], {"causal_class_count": 1, "schedule_count": 6})
 
     def test_ca_shortcut_and_hierarchy_invariants(self) -> None:
         mod = load_sibling_module("ca_shortcut_and_hierarchy")

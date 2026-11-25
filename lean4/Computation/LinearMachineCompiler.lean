@@ -28,7 +28,7 @@ nondeterministic `LocalTableau.Machine` (`DER-16200`) without inheriting the rep
    of explicit polynomial size (for fixed tap arity `k`) that is satisfiable iff `m` accepts `s`
    in `t` steps, with deterministic `×1` lift across every `ag23TenPatch` variable chain.
 
-Core-only Lean 4.33.0, axioms within `[propext, Quot.sound]`, zero `Classical.choice`, zero `sorry`.
+Core-only Lean 4.33.0, axioms within `[propext, Quot.sound]`, zero `Classical.choice`, zero `sorryAx`.
 -/
 
 set_option autoImplicit false

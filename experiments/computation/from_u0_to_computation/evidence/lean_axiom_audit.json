@@ -2,12 +2,12 @@
   "AuthorityEffect": "None",
   "schema": "from_u0_to_computation_lean_axiom_audit_v1",
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "build_command": "lake build",
   "audit_command": "lake env lean <temp_probe.lean>",
-  "modules_checked": 7,
-  "total_public_theorems": 376,
-  "total_zero_axiom_theorems": 89,
+  "modules_checked": 8,
+  "total_public_theorems": 387,
+  "total_zero_axiom_theorems": 92,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -1260,6 +1260,51 @@
           "Quot.sound",
           "propext"
         ]
+      }
+    },
+    "FromU0ToComputation.BoundaryProjectionBridge": {
+      "source": "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/BoundaryProjectionBridge.lean",
+      "source_sha256": "14123d0c4919ed242bd1b777c737392c682d5bf46ff13a3f4f74ae1f74ff6e37",
+      "theorems_checked": 11,
+      "zero_axiom_theorems": 3,
+      "observed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "disallowed_axioms": {},
+      "missing_declarations": [],
+      "dependencies": {
+        "sigmaNat_add": [],
+        "finSum_zero": [
+          "propext"
+        ],
+        "finSum_congr": [],
+        "pushforward_comp": [
+          "propext"
+        ],
+        "pushforward_hom": [
+          "propext"
+        ],
+        "support_pushforward_commutes": [
+          "propext"
+        ],
+        "signed_and_gi_cancellation_break_support": [
+          "Quot.sound",
+          "propext"
+        ],
+        "swap2_schedule_vs_history_class_counts": [
+          "Quot.sound",
+          "propext"
+        ],
+        "fibre_descent_vs_fibre_aggregation": [
+          "Quot.sound",
+          "propext"
+        ],
+        "pathListPushforward_length_eq_nat": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ordered_list_pushforward_noncomm_counterexample": []
       }
     }
   }

@@ -253,7 +253,9 @@ def check_shared_first_end_two_targets() -> Dict[str, object]:
     assert valid_marks == [0, 1]
 
     # Punctured Fano 6-report patch: 10 total models partitioned into 5 antipodal pairs under pole flip,
-    # 0 fixed points under pole flip, so 0 pole-flip-equivariant deterministic selectors.
+    # 0 fixed full colorings under global pole flip, while on the actual boundary projection
+    # {10 legal colorings} -> {000, 111} (where global flip exchanges 000 <-> 111 on the base),
+    # there are 5 * 5 = 25 ordinary sections and 5 pole-flip-equivariant sections (picking s(111) = flip(s(000))).
     p_fano = build_fano()[1:]
     sat_models = [
         assign
@@ -263,8 +265,18 @@ def check_shared_first_end_two_targets() -> Dict[str, object]:
     fixed_under_flip = [
         assign for assign in sat_models if tuple(1 - b for b in assign) == assign
     ]
+    fibre_000 = [assign for assign in sat_models if assign[:3] == (0, 0, 0)]
+    fibre_111 = [assign for assign in sat_models if assign[:3] == (1, 1, 1)]
+    ordinary_boundary_sections = list(itertools.product(fibre_000, fibre_111))
+    equivariant_boundary_sections = [
+        (s0, s1)
+        for s0, s1 in ordinary_boundary_sections
+        if tuple(1 - b for b in s0) == s1
+    ]
     assert len(sat_models) == 10
     assert len(fixed_under_flip) == 0
+    assert len(ordinary_boundary_sections) == 25
+    assert len(equivariant_boundary_sections) == 5
 
     return {
         "minimal_shared_first_end_occurrences": 2,
@@ -273,6 +285,8 @@ def check_shared_first_end_two_targets() -> Dict[str, object]:
         "single_report_011_valid_witness_bits": valid_marks,
         "punctured_fano_total_models": len(sat_models),
         "punctured_fano_pole_flip_fixed_points": len(fixed_under_flip),
+        "punctured_fano_boundary_ordinary_sections": len(ordinary_boundary_sections),
+        "punctured_fano_boundary_equivariant_sections": len(equivariant_boundary_sections),
     }
 
 

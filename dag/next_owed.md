@@ -9,7 +9,7 @@ motivates_bridge) is DERIVED. Ready obligations do not depend on each other, so
 each group below can be worked in parallel. The second wave becomes ready once
 the first lands. Start at the top: the main line first, then the bands, then intake.
 
-Open obligations: 1350. Ready now: 1067. Second wave: 0. Still blocked: 283.
+Open obligations: 1348. Ready now: 1065. Second wave: 0. Still blocked: 283.
 
 | Group | Ready now | Second wave |
 |---|---:|---:|
@@ -20,7 +20,7 @@ Open obligations: 1350. Ready now: 1067. Second wave: 0. Still blocked: 283.
 | B-AUDIT | 1 | 0 |
 | B-BRANCH | 1 | 0 |
 | NONE | 51 | 0 |
-| B-INTAKE | 1007 | 0 |
+| B-INTAKE | 1005 | 0 |
 
 ## R2
 
@@ -39,7 +39,7 @@ Open obligations: 1350. Ready now: 1067. Second wave: 0. Still blocked: 283.
 
 | Node | Unblocks | Inputs | Title |
 |---|---:|---:|---|
-| OWE-51 | 0 | 17 | P versus NP relative to a Turing cost model: open |
+| OWE-51 | 0 | 20 | P versus NP relative to a Turing cost model: open |
 
 ## B-GOV
 
@@ -138,4 +138,4 @@ Open obligations: 1350. Ready now: 1067. Second wave: 0. Still blocked: 283.
 | OWE-3056 | 0 | 2 | Any trace-zero Hermitian Y with //Y//_1 <= //X//_1 is reached from X != 0 by an explicit … |
 | OWE-3058 | 0 | 2 | Stabilizer distance from commuting Pauli generators computed by search with logical witness: [[9,1,3]], … |
 
-982 more ready in B-INTAKE.
+980 more ready in B-INTAKE.

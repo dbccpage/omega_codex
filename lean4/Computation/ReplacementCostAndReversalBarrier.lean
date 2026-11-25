@@ -37,7 +37,7 @@ exact `×1` `ag23TenPatch` equality blocks):
      single-flip reversal, strictly separating bounded-degree assemblies from the 15-block chain
      (`150` reports, peak `≤ 2`) at identical boundary support and exact counts.
 
-Core-only Lean 4.33.0, axioms within `[propext, Quot.sound]`, zero `Classical.choice`, zero `sorry`.
+Core-only Lean 4.33.0, axioms within `[propext, Quot.sound]`, zero `Classical.choice`, zero `sorryAx`.
 -/
 
 set_option autoImplicit false

@@ -29,7 +29,7 @@ unique interior realization; every forbidden boundary assignment has zero):
    a finite strictly 3-uniform, strictly linear monotone witnessed-difference patch with exact
    `×1` unique interior extension iff `∀ b, R (fun i => !(b i)) = R b`.
 
-Core-only Lean 4.33.0, axioms within `[propext, Quot.sound]`, zero `Classical.choice`, zero `sorry`.
+Core-only Lean 4.33.0, axioms within `[propext, Quot.sound]`, zero `Classical.choice`, zero `sorryAx`.
 -/
 
 set_option autoImplicit false
@@ -55,16 +55,29 @@ def ShareAtMostOne {α : Type} [DecidableEq α] (r₁ r₂ : Report α) : Prop :
 def StrictlyLinear {α : Type} [DecidableEq α] (rs : List (Report α)) : Prop :=
   (∀ r ∈ rs, Uniform3 r) ∧ ∀ r₁ ∈ rs, ∀ r₂ ∈ rs, r₁ = r₂ ∨ ShareAtMostOne r₁ r₂
 
-/-- Exact `×1` parsimonious strictly linear realization of a `k`-ary Boolean relation `R` over a
-    finite port carrier `P` with explicit boundary embedding `bd : Fin k → P`. -/
+/-- Exact `×1` parsimonious strictly linear realization of a `k`-ary Boolean relation `R` over an
+    explicitly enumerated finite port carrier `(P, allPorts)` with boundary embedding `bd : Fin k → P`. -/
 def LinearParsimoniousRealized {k : Nat} (R : (Fin k → Bool) → Prop) : Prop :=
-  ∃ (P : Type) (_ : DecidableEq P) (bd : Fin k → P) (rs : List (Report P)),
+  ∃ (P : Type) (_ : DecidableEq P) (allPorts : List P) (bd : Fin k → P) (rs : List (Report P)),
+    allPorts.Nodup ∧
+    (∀ p : P, p ∈ allPorts) ∧
     Function.Injective bd ∧
     StrictlyLinear rs ∧
     (∀ b : Fin k → Bool,
       (R b → ∃ r : P → Bool, ((∀ i, r (bd i) = b i) ∧ AllMixed r rs) ∧
         ∀ r' : P → Bool, (∀ i, r' (bd i) = b i) → AllMixed r' rs → r' = r) ∧
       (¬ R b → ¬ ∃ r : P → Bool, (∀ i, r (bd i) = b i) ∧ AllMixed r rs))
+
+/-- Canonical `Fin (k + m)` normal-form presentation of `LinearParsimoniousRealized`, placing the
+    `k` boundary ports at `0..k-1` and `m` interior ports at `k..k+m-1`. -/
+def LinearParsimoniousFin {k : Nat} (R : (Fin k → Bool) → Prop) : Prop :=
+  ∃ (m : Nat) (rs : List (Report (Fin (k + m)))),
+    let bd : Fin k → Fin (k + m) := fun i => ⟨i.val, by omega⟩
+    StrictlyLinear rs ∧
+    (∀ b : Fin k → Bool,
+      (R b → ∃ r : Fin (k + m) → Bool, ((∀ i, r (bd i) = b i) ∧ AllMixed r rs) ∧
+        ∀ r' : Fin (k + m) → Bool, (∀ i, r' (bd i) = b i) → AllMixed r' rs → r' = r) ∧
+      (¬ R b → ¬ ∃ r : Fin (k + m) → Bool, (∀ i, r (bd i) = b i) ∧ AllMixed r rs))
 
 /-- Helper: if two lists of distinct ports share at most 1 element, `ShareAtMostOne` holds. -/
 theorem shareAtMostOne_of_subset_singleton {α : Type} [DecidableEq α]
@@ -277,7 +290,7 @@ def ternaryRelOfMask (mask : Fin 16) (a b c : Bool) : Bool :=
     | false, true, true | true, false, false => ⟨3, by decide⟩
   !(maskForbids mask key)
 
-/-- All 16 pole-flip-invariant ternary relations admit strictly 3-uniform linear patches on
+/-- All 16 pole-flip-invariant ternary relations have strictly 3-uniform linear patches on
     27 vertices with 30–34 triples (`check_526.py` mechanized in core Lean). -/
 theorem ternaryPatch27_strictlyLinear_all16 :
     ∀ mask : Fin 16,
@@ -1223,11 +1236,126 @@ theorem mem_allVecs : ∀ (n : Nat) (v : Fin n → Bool), v ∈ allVecs n := by
     by a finite strictly 3-uniform, strictly linear monotone witnessed-difference patch with
     exact `×1` unique interior extension on every allowed tuple and `0` on every forbidden tuple
     if and only if `R` is invariant under global pole flip `b ↦ !b`. -/
+private theorem nodup_map_inj {α β : Type} {f : α → β} (hinj : Function.Injective f)
+    {xs : List α} (hnd : xs.Nodup) : (xs.map f).Nodup := by
+  induction xs with
+  | nil => exact List.nodup_nil
+  | cons a xs ih =>
+    rw [List.nodup_cons] at hnd
+    rw [List.map_cons, List.nodup_cons]
+    refine ⟨?_, ih hnd.2⟩
+    intro hm
+    obtain ⟨b, hb, heq⟩ := List.mem_map.mp hm
+    exact hnd.1 (hinj heq ▸ hb)
+
+private theorem nodup_flatMap_disj {α β : Type} {xs : List α} (hnd : xs.Nodup)
+    (g : α → List β) (hgnd : ∀ x ∈ xs, (g x).Nodup)
+    (hdisj : ∀ x₁ ∈ xs, ∀ x₂ ∈ xs, x₁ ≠ x₂ → ∀ y, y ∈ g x₁ → y ∉ g x₂) :
+    (xs.flatMap g).Nodup := by
+  induction xs with
+  | nil => exact List.nodup_nil
+  | cons a xs ih =>
+    rw [List.nodup_cons] at hnd
+    rw [List.flatMap_cons, List.nodup_append]
+    refine ⟨hgnd a (List.mem_cons_self ..),
+      ih hnd.2 (fun x hx => hgnd x (List.mem_cons_of_mem a hx))
+        (fun x₁ hx₁ x₂ hx₂ hne => hdisj x₁ (List.mem_cons_of_mem a hx₁) x₂ (List.mem_cons_of_mem a hx₂) hne),
+      fun y₁ hy₁ y₂ hy₂ heq => ?_⟩
+    subst heq
+    obtain ⟨x₂, hx₂, hyx₂⟩ := List.mem_flatMap.mp hy₂
+    exact hdisj a (List.mem_cons_self ..) x₂ (List.mem_cons_of_mem a hx₂)
+      (fun heq => hnd.1 (heq ▸ hx₂)) y₁ hy₁ hyx₂
+
+def allSumPorts (k' m' : Nat) : List (Sum (Fin k') (Fin m')) :=
+  (List.finRange k').map Sum.inl ++ (List.finRange m').map Sum.inr
+
+theorem allSumPorts_nodup (k' m' : Nat) : (allSumPorts k' m').Nodup := by
+  unfold allSumPorts
+  rw [List.nodup_append]
+  refine ⟨nodup_map_inj (fun _ _ h => Sum.inl.inj h) (List.nodup_finRange k'),
+    nodup_map_inj (fun _ _ h => Sum.inr.inj h) (List.nodup_finRange m'),
+    fun a ha b hb hab => ?_⟩
+  obtain ⟨_, _, rfl⟩ := List.mem_map.mp ha
+  obtain ⟨_, _, rfl⟩ := List.mem_map.mp hb
+  exact nomatch hab
+
+theorem mem_allSumPorts (k' m' : Nat) (p : Sum (Fin k') (Fin m')) : p ∈ allSumPorts k' m' := by
+  unfold allSumPorts
+  cases p with
+  | inl i => simp
+  | inr j => simp
+
+theorem allSplitVars_nodup (m C : Nat) : (allSplitVars m C).Nodup := by
+  unfold allSplitVars
+  rw [List.nodup_append]
+  refine ⟨nodup_map_inj (fun _ _ h => by injection h) (List.nodup_finRange (m + 3)),
+    nodup_flatMap_disj (List.nodup_finRange C) (fun c => (List.finRange m).map (SplitVar.aux c))
+      (fun c _ => nodup_map_inj (fun _ _ h => by injection h) (List.nodup_finRange m))
+      (fun c₁ _ c₂ _ hne y hy₁ hy₂ => by
+        obtain ⟨_, _, rfl⟩ := List.mem_map.mp hy₁
+        obtain ⟨_, _, heq⟩ := List.mem_map.mp hy₂
+        injection heq with hc _
+        exact hne hc.symm),
+    fun a ha b hb hab => ?_⟩
+  obtain ⟨_, _, rfl⟩ := List.mem_map.mp ha
+  obtain ⟨_, _, hm⟩ := List.mem_flatMap.mp hb
+  obtain ⟨_, _, rfl⟩ := List.mem_map.mp hm
+  exact nomatch hab
+
+def allChainPorts {V : Type} (vars : List V) (L : Nat) : List (ChainPort V L) :=
+  vars.map ChainPort.root ++
+  vars.flatMap fun v =>
+    (List.finRange L).flatMap fun i =>
+      (List.finRange 8).map (ChainPort.link v i)
+
+theorem allChainPorts_nodup {V : Type} {vars : List V} (hvnd : vars.Nodup) (L : Nat) :
+    (allChainPorts vars L).Nodup := by
+  unfold allChainPorts
+  rw [List.nodup_append]
+  refine ⟨nodup_map_inj (fun _ _ h => by injection h) hvnd,
+    nodup_flatMap_disj hvnd _ (fun v _ =>
+      nodup_flatMap_disj (List.nodup_finRange L) _
+        (fun i _ => nodup_map_inj (fun _ _ h => by injection h) (List.nodup_finRange 8))
+        (fun i₁ _ i₂ _ hne y hy₁ hy₂ => by
+          obtain ⟨_, _, rfl⟩ := List.mem_map.mp hy₁
+          obtain ⟨_, _, heq⟩ := List.mem_map.mp hy₂
+          injection heq with _ hi _
+          exact hne hi.symm))
+      (fun v₁ _ v₂ _ hne y hy₁ hy₂ => by
+        obtain ⟨_, _, hm₁⟩ := List.mem_flatMap.mp hy₁
+        obtain ⟨_, _, rfl⟩ := List.mem_map.mp hm₁
+        obtain ⟨_, _, hm₂⟩ := List.mem_flatMap.mp hy₂
+        obtain ⟨_, _, heq⟩ := List.mem_map.mp hm₂
+        injection heq with hv _ _
+        exact hne hv.symm),
+    fun a ha b hb hab => ?_⟩
+  obtain ⟨_, _, rfl⟩ := List.mem_map.mp ha
+  obtain ⟨_, _, hm₁⟩ := List.mem_flatMap.mp hb
+  obtain ⟨_, _, hm₂⟩ := List.mem_flatMap.mp hm₁
+  obtain ⟨_, _, rfl⟩ := List.mem_map.mp hm₂
+  exact nomatch hab
+
+theorem mem_allChainPorts {V : Type} {vars : List V} (hvars : ∀ v : V, v ∈ vars)
+    {L : Nat} (p : ChainPort V L) : p ∈ allChainPorts vars L := by
+  unfold allChainPorts
+  cases p with
+  | root v => exact List.mem_append_left _ (List.mem_map.mpr ⟨v, hvars v, rfl⟩)
+  | link v i s =>
+    apply List.mem_append_right
+    exact List.mem_flatMap.mpr ⟨v, hvars v,
+      List.mem_flatMap.mpr ⟨i, List.mem_finRange i,
+        List.mem_map.mpr ⟨s, List.mem_finRange s, rfl⟩⟩⟩
+
+/-- **Main Track B Theorem (Arbitrary-Arity Strictly Linear `×1` Parsimonious Realization):**
+    For every arity `k : Nat` and every decidable `R : (Fin k → Bool) → Bool`, `R` is realized
+    by a finite strictly 3-uniform, strictly linear monotone witnessed-difference patch with
+    exact `×1` unique interior extension on every allowed tuple and `0` on every forbidden tuple
+    if and only if `R` is invariant under global pole flip `b ↦ !b`. -/
 theorem arbitrary_arity_linear_parsimonious {k : Nat} (R : (Fin k → Bool) → Bool) :
     LinearParsimoniousRealized (fun b => R b = true) ↔
       ∀ b : Fin k → Bool, R (fun i => !(b i)) = R b := by
   constructor
-  · rintro ⟨P, _, bd, rs, _, _, hreal⟩ b
+  · rintro ⟨P, _, _, bd, rs, _, _, _, _, hreal⟩ b
     cases hRb : R b with
     | true =>
       obtain ⟨r, ⟨hbd, hall⟩, _⟩ := (hreal b).1 hRb
@@ -1251,8 +1379,9 @@ theorem arbitrary_arity_linear_parsimonious {k : Nat} (R : (Fin k → Bool) → 
     -- Helper for `R = false` everywhere: `ag23Complete` on `Fin 9` (0 solutions, strictly linear)
     have hunsat : ∀ (k' : Nat), LinearParsimoniousRealized (k := k') (fun _ => False) := by
       intro k'
-      refine ⟨Sum (Fin k') (Fin 9), inferInstance, Sum.inl,
-        ag23Lines.map (mapReport Sum.inr), fun _ _ h => Sum.inl.inj h, ?_, ?_⟩
+      refine ⟨Sum (Fin k') (Fin 9), inferInstance, allSumPorts k' 9, Sum.inl,
+        ag23Lines.map (mapReport Sum.inr), allSumPorts_nodup k' 9, mem_allSumPorts k' 9,
+        fun _ _ h => Sum.inl.inj h, ?_, ?_⟩
       · exact strictlyLinear_map (fun _ _ h => Sum.inr.inj h) (strictlyLinear_of_bool (by decide))
       · intro b
         refine ⟨fun h => False.elim h, fun _ => ?_⟩
@@ -1263,7 +1392,8 @@ theorem arbitrary_arity_linear_parsimonious {k : Nat} (R : (Fin k → Bool) → 
     -- Helper for `R = true` everywhere: empty report list on `Fin k'` (unique completion = `b`)
     have htrue : ∀ (k' : Nat), LinearParsimoniousRealized (k := k') (fun _ => True) := by
       intro k'
-      refine ⟨Fin k', inferInstance, id, [], fun _ _ h => h,
+      refine ⟨Fin k', inferInstance, List.finRange k', id, [],
+        List.nodup_finRange k', List.mem_finRange, fun _ _ h => h,
         ⟨(fun _ h => nomatch h), (fun _ h => nomatch h)⟩, fun b => ?_⟩
       exact ⟨fun _ => ⟨b, ⟨fun _ => rfl, fun _ h => nomatch h⟩, fun r hbd _ => funext hbd⟩,
              fun h => False.elim (h trivial)⟩
@@ -1325,7 +1455,8 @@ theorem arbitrary_arity_linear_parsimonious {k : Nat} (R : (Fin k → Bool) → 
         rw [heq]; exact hunsat 2
       · -- (false, true): `a ≠ b` -> single `ag23TenFin` with boundary ports `(0, 4)`!
         let bd : Fin 2 → Fin 9 := fun i => if i.val = 0 then ⟨0, by decide⟩ else ⟨4, by decide⟩
-        refine ⟨Fin 9, inferInstance, bd, ag23TenFin, ?_, ag23TenFin_strictlyLinear, fun b => ?_⟩
+        refine ⟨Fin 9, inferInstance, List.finRange 9, bd, ag23TenFin,
+          List.nodup_finRange 9, List.mem_finRange, ?_, ag23TenFin_strictlyLinear, fun b => ?_⟩
         · intro i j hij
           match i, j with
           | ⟨0, _⟩, ⟨0, _⟩ | ⟨1, _⟩, ⟨1, _⟩ => rfl
@@ -1354,7 +1485,8 @@ theorem arbitrary_arity_linear_parsimonious {k : Nat} (R : (Fin k → Bool) → 
             exact hnot (hRb_iff.mpr h4eq)
       · -- (true, false): `a = b` -> single `ag23TenFin` with boundary ports `(0, 1)`!
         let bd : Fin 2 → Fin 9 := fun i => if i.val = 0 then ⟨0, by decide⟩ else ⟨1, by decide⟩
-        refine ⟨Fin 9, inferInstance, bd, ag23TenFin, ?_, ag23TenFin_strictlyLinear, fun b => ?_⟩
+        refine ⟨Fin 9, inferInstance, List.finRange 9, bd, ag23TenFin,
+          List.nodup_finRange 9, List.mem_finRange, ?_, ag23TenFin_strictlyLinear, fun b => ?_⟩
         · intro i j hij
           match i, j with
           | ⟨0, _⟩, ⟨0, _⟩ | ⟨1, _⟩, ⟨1, _⟩ => rfl
@@ -1408,7 +1540,10 @@ theorem arbitrary_arity_linear_parsimonious {k : Nat} (R : (Fin k → Bool) → 
         simp only [cs, List.mem_flatMap, List.mem_finRange, true_and] at hmem
         rcases hmem with ⟨c, hc⟩
         exact antipodalSplitClauses_distinct c (forb.get c) (cs.get i) hc
-      refine ⟨ChainPort (SplitVar m C) cs.length, inferInstance, bd, rs, ?_,
+      refine ⟨ChainPort (SplitVar m C) cs.length, inferInstance,
+        allChainPorts (allSplitVars m C) cs.length, bd, rs,
+        allChainPorts_nodup (allSplitVars_nodup m C) cs.length,
+        mem_allChainPorts mem_allSplitVars, ?_,
         compileLinear_strictlyLinear (allSplitVars m C) cs hdist, fun b => ?_⟩
       · intro i j hij; injection hij with h'; injection h'
       · have hcs_iff : ∀ f : SplitVar m C → Bool,
@@ -1494,5 +1629,180 @@ theorem arbitrary_arity_linear_parsimonious {k : Nat} (R : (Fin k → Bool) → 
           have hfeq : (fun j => r (.root (.bd j))) = b := funext hbd
           rw [hfeq] at hRb'
           exact hnot hRb'
+
+/-! ## Part 6. Canonical `Fin (k + m)` Carrier Reindexing Equivalence -/
+
+private theorem nodup_filter_local {α : Type} (p : α → Bool) {xs : List α} (hnd : xs.Nodup) :
+    (xs.filter p).Nodup := by
+  induction xs with
+  | nil => exact List.nodup_nil
+  | cons a xs ih =>
+    rw [List.nodup_cons] at hnd
+    rw [List.filter_cons]
+    cases hp : p a
+    · simp only [Bool.false_eq_true, if_false]; exact ih hnd.2
+    · simp only [if_true, List.nodup_cons]
+      exact ⟨fun hm => hnd.1 (List.mem_filter.mp hm).1, ih hnd.2⟩
+
+private def indexInList {α : Type} [DecidableEq α] (x : α) :
+    (xs : List α) → (∃ a ∈ xs, a = x) → Fin xs.length
+  | [], h => False.elim (by rcases h with ⟨_, hm, _⟩; exact nomatch hm)
+  | y :: ys, h =>
+    if hyx : y = x then ⟨0, Nat.zero_lt_succ _⟩
+    else
+      let sub := indexInList x ys (by
+        rcases h with ⟨a, hm, rfl⟩
+        rcases List.mem_cons.mp hm with rfl | htail
+        · exact absurd rfl hyx
+        · exact ⟨a, htail, rfl⟩)
+      ⟨sub.val + 1, Nat.succ_lt_succ sub.isLt⟩
+
+private theorem get_indexInList {α : Type} [DecidableEq α] (x : α) :
+    ∀ (xs : List α) (h : ∃ a ∈ xs, a = x), xs.get (indexInList x xs h) = x
+  | [], h => False.elim (by rcases h with ⟨_, hm, _⟩; exact nomatch hm)
+  | y :: ys, h => by
+    unfold indexInList
+    by_cases hyx : y = x
+    · simp [hyx]
+    · simp only [dif_neg hyx]
+      exact get_indexInList x ys _
+
+private theorem indexInList_get_of_nodup {α : Type} [DecidableEq α] :
+    ∀ (xs : List α), xs.Nodup → ∀ (i : Fin xs.length)
+      (h : ∃ a ∈ xs, a = xs.get i), indexInList (xs.get i) xs h = i
+  | [], _, i, _ => Fin.elim0 i
+  | y :: ys, _hnd, ⟨0, _⟩, _ => by
+    unfold indexInList
+    simp
+  | y :: ys, hnd, ⟨i + 1, hi⟩, h => by
+    rw [List.nodup_cons] at hnd
+    have hne : y ≠ (y :: ys).get ⟨i + 1, hi⟩ := by
+      intro heq
+      exact hnd.1 (heq ▸ List.get_mem ys ⟨i, Nat.lt_of_succ_lt_succ hi⟩)
+    unfold indexInList
+    rw [dif_neg hne]
+    exact Fin.ext (by
+      dsimp only
+      have ih := indexInList_get_of_nodup ys hnd.2 ⟨i, Nat.lt_of_succ_lt_succ hi⟩
+        ⟨ys.get ⟨i, Nat.lt_of_succ_lt_succ hi⟩, List.get_mem ys _, rfl⟩
+      exact congrArg (· + 1) (congrArg Fin.val ih))
+
+private theorem get_append_left_local {α : Type} (xs ys : List α) (i : Nat)
+    (hi : i < xs.length) (h : i < (xs ++ ys).length) :
+    (xs ++ ys).get ⟨i, h⟩ = xs.get ⟨i, hi⟩ := by
+  induction xs generalizing i with
+  | nil => exact False.elim (Nat.not_lt_zero i hi)
+  | cons x xs ih =>
+    cases i with
+    | zero => rfl
+    | succ j => exact ih j (Nat.lt_of_succ_lt_succ hi) _
+
+private theorem get_finRange_local (n i : Nat) (hi : i < (List.finRange n).length) :
+    ((List.finRange n).get ⟨i, hi⟩).val = i := by
+  simp [List.finRange]
+
+/-- **Canonical `Fin (k + m)` Carrier Equivalence:**
+    `LinearParsimoniousRealized R` (over any finite type `P` with duplicate-free exhaustive carrier
+    `allPorts`) is equivalent to `LinearParsimoniousFin R` on `Fin (k + m)`. -/
+theorem linearParsimoniousRealized_iff_fin {k : Nat} (R : (Fin k → Bool) → Prop) :
+    LinearParsimoniousRealized R ↔ LinearParsimoniousFin R := by
+  constructor
+  · rintro ⟨P, instDec, allPorts, bd, rs, hnd, hallP, hinj, hsl, hreal⟩
+    let bdList : List P := (List.finRange k).map bd
+    let intPorts : List P := allPorts.filter fun p => !(bdList.contains p)
+    let m := intPorts.length
+    let vecP : List P := bdList ++ intPorts
+    have hbd_nd : bdList.Nodup := nodup_map_inj hinj (List.nodup_finRange k)
+    have hint_nd : intPorts.Nodup := nodup_filter_local _ hnd
+    have hvec_nd : vecP.Nodup := by
+      rw [List.nodup_append]
+      refine ⟨hbd_nd, hint_nd, fun a ha b hb hab => ?_⟩
+      subst hab
+      obtain ⟨_, hnot⟩ := List.mem_filter.mp hb
+      rw [List.contains_iff_mem.mpr ha] at hnot
+      exact Bool.noConfusion hnot
+    have hvec_mem : ∀ p : P, ∃ a ∈ vecP, a = p := by
+      intro p
+      refine ⟨p, ?_, rfl⟩
+      by_cases hc : bdList.contains p = true
+      · exact List.mem_append_left _ (List.contains_iff_mem.mp hc)
+      · apply List.mem_append_right
+        rw [List.mem_filter]
+        refine ⟨hallP p, ?_⟩
+        cases hcb : bdList.contains p with
+        | false => rfl
+        | true => exact absurd hcb hc
+    have hvec_len : vecP.length = k + m := by
+      simp [vecP, bdList, m]
+    let fromP : P → Fin (k + m) := fun p =>
+      let idx := indexInList p vecP (hvec_mem p)
+      ⟨idx.val, hvec_len ▸ idx.isLt⟩
+    let toP : Fin (k + m) → P := fun j =>
+      vecP.get ⟨j.val, hvec_len.symm ▸ j.isLt⟩
+    have hto_from : ∀ p : P, toP (fromP p) = p := fun p =>
+      get_indexInList p vecP (hvec_mem p)
+    have hfrom_to : ∀ j : Fin (k + m), fromP (toP j) = j := by
+      intro j
+      let j' : Fin vecP.length := ⟨j.val, hvec_len.symm ▸ j.isLt⟩
+      have heq := indexInList_get_of_nodup vecP hvec_nd j' (hvec_mem (vecP.get j'))
+      exact Fin.ext (by dsimp only [fromP, toP]; exact congrArg Fin.val heq)
+    have hfrom_inj : Function.Injective fromP := by
+      intro p₁ p₂ heq
+      rw [← hto_from p₁, ← hto_from p₂, heq]
+    have hbd_eq : ∀ i : Fin k, fromP (bd i) = ⟨i.val, by omega⟩ := by
+      intro i
+      have hto_i : toP ⟨i.val, by omega⟩ = bd i := by
+        have hlt : i.val < bdList.length := by simp [bdList, i.isLt]
+        dsimp only [toP, vecP]
+        rw [get_append_left_local bdList intPorts i.val hlt _]
+        simp only [bdList, List.get_eq_getElem, List.getElem_map]
+        congr 1
+        exact Fin.ext (get_finRange_local k i.val (by simp [i.isLt]))
+      rw [← hto_i, hfrom_to]
+    let rsFin : List (Report (Fin (k + m))) := rs.map (mapReport fromP)
+    have hall_iff : ∀ rFin : Fin (k + m) → Bool,
+        AllMixed rFin rsFin ↔ AllMixed (fun p => rFin (fromP p)) rs := by
+      intro rFin
+      constructor
+      · intro h row hrow
+        exact h (mapReport fromP row) (List.mem_map.mpr ⟨row, hrow, rfl⟩)
+      · intro h rowFin hrowFin
+        obtain ⟨row, hrow, rfl⟩ := List.mem_map.mp hrowFin
+        exact h row hrow
+    refine ⟨m, rsFin, strictlyLinear_map hfrom_inj hsl, fun b => ?_⟩
+    constructor
+    · intro hRb
+      obtain ⟨r, ⟨hbd, hall⟩, huniq⟩ := (hreal b).1 hRb
+      refine ⟨fun j => r (toP j), ⟨?_, ?_⟩, ?_⟩
+      · intro i
+        have hi : (⟨i.val, by omega⟩ : Fin (k + m)) = fromP (bd i) := (hbd_eq i).symm
+        change r (toP ⟨i.val, by omega⟩) = b i
+        rw [hi, hto_from, hbd i]
+      · rw [hall_iff]
+        have hcomp : (fun p => r (toP (fromP p))) = r := funext fun p => congrArg r (hto_from p)
+        rwa [hcomp]
+      · intro rFin hbdFin hallFin
+        have hr_eq : (fun p => rFin (fromP p)) = r :=
+          huniq (fun p => rFin (fromP p))
+            (fun i => by change rFin (fromP (bd i)) = b i; rw [hbd_eq i]; exact hbdFin i)
+            ((hall_iff rFin).mp hallFin)
+        funext j
+        have hj := congrFun hr_eq (toP j)
+        rwa [hfrom_to] at hj
+    · intro hnot ⟨rFin, hbdFin, hallFin⟩
+      exact (hreal b).2 hnot
+        ⟨fun p => rFin (fromP p),
+          fun i => by change rFin (fromP (bd i)) = b i; rw [hbd_eq i]; exact hbdFin i,
+          (hall_iff rFin).mp hallFin⟩
+  · rintro ⟨m, rs, hsl, hreal⟩
+    refine ⟨Fin (k + m), inferInstance, List.finRange (k + m),
+      fun i => ⟨i.val, by omega⟩, rs, List.nodup_finRange _, List.mem_finRange,
+      fun i j hij => Fin.ext (by injection hij), hsl, hreal⟩
+
+theorem arbitrary_arity_linear_parsimonious_fin {k : Nat} (R : (Fin k → Bool) → Bool) :
+    LinearParsimoniousFin (fun b => R b = true) ↔
+      ∀ b : Fin k → Bool, R (fun i => !(b i)) = R b :=
+  (linearParsimoniousRealized_iff_fin (fun b => R b = true)).symm.trans
+    (arbitrary_arity_linear_parsimonious R)
 
 end OmegaCodex.Computation.ParsimoniousPatchAlgebra

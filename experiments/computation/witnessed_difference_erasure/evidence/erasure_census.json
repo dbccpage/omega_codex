@@ -283,7 +283,9 @@
       1
     ],
     "punctured_fano_total_models": 10,
-    "punctured_fano_pole_flip_fixed_points": 0
+    "punctured_fano_pole_flip_fixed_points": 0,
+    "punctured_fano_boundary_ordinary_sections": 25,
+    "punctured_fano_boundary_equivariant_sections": 5
   },
   "output_length_charge_stage_check": {
     "stage_word_length": 3,

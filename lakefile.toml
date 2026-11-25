@@ -966,7 +966,10 @@ roots = [
   "Computation.LinearMachineCompiler",
   "Computation.OracleTapeBGS",
   "Computation.CountDerivLowerBounds",
-  "Computation.ExplicitExpanderFamily"
+  "Computation.ExplicitExpanderFamily",
+  "Computation.ShortcutsAndQuantitativeErasure",
+  "Computation.SparseCountingCompiler",
+  "Computation.BoundaryProjectionBridge"
 ]
 
 # LGGR/PFP/CW integration wave C (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.

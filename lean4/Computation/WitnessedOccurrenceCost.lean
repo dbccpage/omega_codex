@@ -448,11 +448,11 @@ theorem shared_first_end_two_targets (P : SmallestSharedFirstEnd) :
    no_section_respects_swap P,
    no_section_fixed_by_swap P⟩
 
-/-- Concrete minimal witness (`Occ = Bool`, `X = Unit`, `swap = Bool.not`) realizing
-    `SmallestSharedFirstEnd`, corresponding both to the two witness bits `w ∈ {false, true}` of a
-    symmetric 3-occurrence report `(false, true, true)` and to the two antipodal realizations of a
-    punctured Fano patch (`six a a a (!a) (!a) (!a) (!a) = true`) over its unnamed difference
-    diagram. -/
+/-- Forgotten-base minimal witness (`Occ = Bool`, `X = Unit`, `swap = Bool.not`) realizing
+    `SmallestSharedFirstEnd`: here the base `X = Unit` carries the trivial action, corresponding to
+    choosing between the two witness bits `w ∈ {false, true}` of `(false, true, true)` or choosing a
+    pole over an unnamed quotient `Unit` (distinct from the actual boundary projection onto
+    `{000, 111}`, formalized below in `fano_boundary_projection_equivariant_sections`). -/
 def minimalBoolSharedFirstEnd : SmallestSharedFirstEnd where
   Occ := Bool
   X := Unit
@@ -473,10 +473,11 @@ def minimalBoolSharedFirstEnd : SmallestSharedFirstEnd where
   swap_o0 := rfl
   swap_o1 := rfl
 
-/-- Concrete Fano / single-report two-witness realization (`[]` — zero axioms): both witness bits
+/-- Concrete forgotten-base two-witness realization (`[]` — zero axioms): both witness bits
     `false` and `true` mark valid differences on `(false, true, true)` (`Marked`), both antipodal
-    boundary poles `false` and `true` satisfy the six-report punctured Fano patch (`six`), and
-    `minimalBoolSharedFirstEnd` exhibits both targets of `shared_first_end_two_targets`. -/
+    boundary poles `false` and `true` satisfy the six-report punctured Fano patch (`six`), and on
+    the forgotten-base projection `Bool → Unit` ordinary selection succeeds while swap-equivariant
+    selection is impossible. -/
 theorem fano_two_witness_shared_first_end :
     Marked id ⟨false, true, true⟩ false ∧
     Marked id ⟨false, true, true⟩ true ∧
@@ -490,6 +491,77 @@ theorem fano_two_witness_shared_first_end :
    six_realizes_agreement true,
    ⟨(shared_first_end_two_targets minimalBoolSharedFirstEnd).1,
     (shared_first_end_two_targets minimalBoolSharedFirstEnd).2.1⟩⟩
+
+/-! ## Part 4. Three Symmetry Targets & Actual Punctured-Fano Boundary Equivariance -/
+
+/-- Target 1 (Decision): deciding whether the fibre over `b : Base` is nonempty. -/
+def FibreDecision {Occ Base : Type} (proj : Occ → Base) (dec : Base → Bool) : Prop :=
+  ∀ b : Base, dec b = true ↔ ∃ o : Occ, proj o = b
+
+/-- Target 3 (Equivariant Selection, with BOTH total-space action `actOcc` and base action `actBase`
+    explicitly named): `s` is a section (`proj (s b) = b`) satisfying `s (actBase b) = actOcc (s b)`. -/
+def IsEquivariantSection {Occ Base : Type}
+    (proj : Occ → Base) (actOcc : Occ → Occ) (actBase : Base → Base) (s : Base → Occ) : Prop :=
+  IsSection proj s ∧ ∀ b : Base, s (actBase b) = actOcc (s b)
+
+/-- Seven-tuple carrier for full punctured-Fano assignments `(a, b, c, u, v, w, z)`. -/
+abbrev FanoTuple7 := Bool × Bool × Bool × Bool × Bool × Bool × Bool
+
+def fanoTupleHolds (t : FanoTuple7) : Bool :=
+  match t with
+  | (a, b, c, u, v, w, z) => six a b c u v w z
+
+def flipFanoTuple7 : FanoTuple7 → FanoTuple7
+  | (a, b, c, u, v, w, z) => (!a, !b, !c, !u, !v, !w, !z)
+
+def allFanoTuples7 : List FanoTuple7 :=
+  let bs : List Bool := [false, true]
+  bs.flatMap fun a => bs.flatMap fun b => bs.flatMap fun c =>
+  bs.flatMap fun u => bs.flatMap fun v => bs.flatMap fun w =>
+  bs.map fun z => (a, b, c, u, v, w, z)
+
+def legalFanoTuples7 : List FanoTuple7 :=
+  allFanoTuples7.filter fanoTupleHolds
+
+def fanoFibre000 : List FanoTuple7 :=
+  legalFanoTuples7.filter fun t => !(t.1)
+
+def fanoFibre111 : List FanoTuple7 :=
+  legalFanoTuples7.filter fun t => t.1
+
+/-- All `5 × 5 = 25` ordinary sections `(s_000, s_111)` of the actual punctured-Fano boundary
+    projection `legalFanoTuples7 → {000, 111}`. -/
+def allFanoBoundarySections : List (FanoTuple7 × FanoTuple7) :=
+  fanoFibre000.flatMap fun t0 => fanoFibre111.map fun t1 => (t0, t1)
+
+/-- Equivariant sections under `(actOcc = flipFanoTuple7, actBase = Bool.not)`: choosing `t0` over
+    `000` forces `t1 = flipFanoTuple7 t0` over `111`. -/
+def equivariantFanoBoundarySections : List (FanoTuple7 × FanoTuple7) :=
+  allFanoBoundarySections.filter fun pair => decide (pair.2 = flipFanoTuple7 pair.1)
+
+/-- **Actual Punctured-Fano Boundary Projection vs Forgotten-Base Symmetry (`0` axioms `[]`):**
+    On the actual boundary projection from the `10` legal colorings of `fanoPatch` onto the legal
+    boundary `{000, 111}` (where global pole flip `flipFanoTuple7` exchanges the two boundary states
+    `000 ↔ 111` rather than acting trivially on `Unit`):
+    1. **Zero** complete legal colorings are fixed by global flip (`0` fixed points).
+    2. **`25`** ordinary sections exist (`5` lifts over `000` × `5` lifts over `111`).
+    3. **`5`** global-flip-equivariant sections exist (`s(111) = ¬ s(000)`), witnessed explicitly in
+       `IsEquivariantSection` as well as exhaustively enumerated.
+    Thus absence of fixed full colorings does NOT imply absence of equivariant sections when the
+    base action exchanges `000` and `111`. -/
+theorem fano_boundary_projection_equivariant_sections :
+    legalFanoTuples7.length = 10 ∧
+    (legalFanoTuples7.filter fun t => decide (flipFanoTuple7 t = t)).length = 0 ∧
+    allFanoBoundarySections.length = 25 ∧
+    equivariantFanoBoundarySections.length = 5 ∧
+    ∃ s : Bool → FanoTuple7,
+      (∀ pole : Bool, fanoTupleHolds (s pole) = true) ∧
+      IsEquivariantSection (fun t : FanoTuple7 => t.1) flipFanoTuple7 Bool.not s := by
+  refine ⟨by decide, by decide, by decide, by decide, ?_⟩
+  refine ⟨fun pole => (pole, pole, pole, !pole, !pole, !pole, !pole), ?_, ?_⟩
+  · intro pole; cases pole <;> decide
+  · refine ⟨fun pole => rfl, fun pole => ?_⟩
+    cases pole <;> rfl
 
 #print axioms accepted_pair_settles_first_end
 #print axioms eraseRelSecondEnd_in_NP
@@ -512,5 +584,6 @@ theorem fano_two_witness_shared_first_end :
 #print axioms no_section_fixed_by_swap
 #print axioms shared_first_end_two_targets
 #print axioms fano_two_witness_shared_first_end
+#print axioms fano_boundary_projection_equivariant_sections
 
 end OmegaCodex.Computation.WitnessedOccurrenceCost
