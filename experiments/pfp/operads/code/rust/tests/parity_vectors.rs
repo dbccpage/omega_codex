@@ -1,0 +1,445 @@
+use std::collections::BTreeSet;
+use std::fs;
+use std::path::PathBuf;
+
+use pfp_operads::colours::{Colour, Polarity, RefusalCode, ResidualEffect, Terms};
+use pfp_operads::json::{parse_json, JsonValue};
+use pfp_operads::planar::{compose_at, OperadOp, PlanarTree};
+use pfp_operads::polarized::{somatic_decay, AntiOp, AntiOpVerdict, GraftSite, PolarizedOperad};
+use pfp_operads::ratio::Ratio;
+use pfp_operads::receipt::{DeliberationReceipt, AUTHORITY_EFFECT_NONE};
+use pfp_operads::resolver::OpResolver;
+use pfp_operads::slices::{AgentSlice, SwarmWing};
+use pfp_operads::treg::{
+    CheckedFalsePositive, ResidualObservation, ResidualTracker, SuppressionEvent, TregSupervisor,
+};
+
+fn load_parity_vectors() -> JsonValue {
+    let mut path = PathBuf::from(env!("CARGO_MANIFEST_DIR"));
+    path.push("..");
+    path.push("tests");
+    path.push("parity_vectors.json");
+    let raw = fs::read_to_string(&path)
+        .unwrap_or_else(|e| panic!("failed to read {}: {e}", path.display()));
+    parse_json(&raw).expect("parity_vectors.json must parse as zero-float canonical JSON")
+}
+
+fn parse_colour_array(val: &JsonValue) -> Vec<Colour> {
+    val.as_array()
+        .expect("expected colour array")
+        .iter()
+        .map(|v| Colour::parse(v.as_str().expect("colour string")).expect("canonical C_10 colour"))
+        .collect()
+}
+
+fn build_operad_from_vectors(root: &JsonValue) -> PolarizedOperad {
+    let mut operad = PolarizedOperad::new();
+
+    for op_val in root.get("ops").unwrap().as_array().unwrap() {
+        let op_id = op_val.get("op_id").unwrap().as_str().unwrap().to_string();
+        let inputs = parse_colour_array(op_val.get("inputs").unwrap());
+        let output = Colour::parse(op_val.get("output").unwrap().as_str().unwrap()).unwrap();
+        let polarity = Polarity::parse(op_val.get("polarity").unwrap().as_str().unwrap()).unwrap();
+        let residual_effect =
+            ResidualEffect::parse(op_val.get("residual_effect").unwrap().as_str().unwrap())
+                .unwrap();
+        let wing =
+            SwarmWing::parse(op_val.get("capability_slice").unwrap().as_str().unwrap()).unwrap();
+        let cost = op_val.get("cost").unwrap().as_i64().unwrap() as u64;
+        let holds_on: Vec<String> = op_val
+            .get("terms")
+            .unwrap()
+            .get("holds_on")
+            .unwrap()
+            .as_array()
+            .unwrap()
+            .iter()
+            .map(|s| s.as_str().unwrap().to_string())
+            .collect();
+        let op = OperadOp::with_cost(
+            op_id,
+            inputs,
+            output,
+            polarity,
+            residual_effect,
+            wing,
+            Terms::holds_ordered(holds_on),
+            cost,
+        )
+        .unwrap();
+        operad.register_positive(op).unwrap();
+    }
+
+    for anti_val in root.get("anti_ops").unwrap().as_array().unwrap() {
+        let anti_op_id = anti_val
+            .get("anti_op_id")
+            .unwrap()
+            .as_str()
+            .unwrap()
+            .to_string();
+        let target_op_id = anti_val
+            .get("target_op_id")
+            .unwrap()
+            .as_str()
+            .unwrap()
+            .to_string();
+        let slot = anti_val.get("slot").unwrap().as_i64().unwrap() as usize;
+        let site = match anti_val.get("graft_site").unwrap().as_str().unwrap() {
+            "VERTEX" => GraftSite::Vertex,
+            "EDGE" => GraftSite::Edge { seam_index: slot },
+            "TREE" => GraftSite::Tree,
+            other => panic!("unexpected graft_site {other}"),
+        };
+        let anti = AntiOp::new(
+            anti_op_id,
+            Some(target_op_id),
+            Some(slot),
+            site,
+            Ratio::ONE,
+            Ratio::new(1, 2).unwrap(),
+            false,
+        )
+        .unwrap();
+        operad.register_anti_op(anti).unwrap();
+    }
+
+    operad
+}
+
+#[test]
+fn parity_colours_and_composition_match_python_byte_for_byte() {
+    let root = load_parity_vectors();
+    assert_eq!(
+        root.get("authority_effect").unwrap().as_str().unwrap(),
+        AUTHORITY_EFFECT_NONE
+    );
+    let json_colours = parse_colour_array(root.get("canonical_colours").unwrap());
+    assert_eq!(json_colours.as_slice(), &Colour::ALL);
+
+    let operad = build_operad_from_vectors(&root);
+    let ops = operad.positive_ops();
+    let op_compile = ops
+        .iter()
+        .find(|o| o.op_id == "compile_receipt")
+        .unwrap()
+        .clone();
+    let op_lint = ops
+        .iter()
+        .find(|o| o.op_id == "lint_code")
+        .unwrap()
+        .clone();
+
+    let composed = compose_at(
+        &PlanarTree::corolla(op_compile).unwrap(),
+        0,
+        &PlanarTree::corolla(op_lint).unwrap(),
+    )
+    .unwrap();
+
+    let comp = root.get("composition").unwrap();
+    assert_eq!(
+        composed.canonical_json(),
+        comp.get("composed_tree_canonical")
+            .unwrap()
+            .as_str()
+            .unwrap()
+    );
+    assert_eq!(
+        composed.tree_digest(),
+        comp.get("composed_tree_sha256").unwrap().as_str().unwrap()
+    );
+    assert_eq!(
+        composed.leaves(),
+        parse_colour_array(comp.get("leaf_colours").unwrap())
+    );
+    assert_eq!(
+        composed.output_colour().as_str(),
+        comp.get("output").unwrap().as_str().unwrap()
+    );
+    assert_eq!(
+        composed.total_cost(),
+        comp.get("total_cost").unwrap().as_i64().unwrap() as u64
+    );
+}
+
+#[test]
+fn parity_resolver_cases_match_python_byte_for_byte() {
+    let root = load_parity_vectors();
+    let operad = build_operad_from_vectors(&root);
+    let resolver = OpResolver::from_polarized(&operad).unwrap();
+
+    let cases = root.get("resolver_cases").unwrap().as_array().unwrap();
+    assert_eq!(cases.len(), 6);
+
+    for case in cases {
+        let case_id = case.get("case_id").unwrap().as_str().unwrap();
+        let inputs = parse_colour_array(case.get("inputs").unwrap());
+        let goal = Colour::parse(case.get("goal").unwrap().as_str().unwrap()).unwrap();
+        let max_ops = case.get("max_ops").unwrap().as_i64().unwrap() as usize;
+        let expected_outcome = case.get("expected_outcome").unwrap().as_str().unwrap();
+
+        let agent_slice = case.get("slice").map(|s| {
+            let agent_id = s.get("agent_id").unwrap().as_str().unwrap().to_string();
+            let wing = SwarmWing::parse(s.get("wing").unwrap().as_str().unwrap()).unwrap();
+            let licensed: Vec<String> = s
+                .get("licensed_operations")
+                .unwrap()
+                .as_array()
+                .unwrap()
+                .iter()
+                .map(|v| v.as_str().unwrap().to_string())
+                .collect();
+            let allowed_inputs = parse_colour_array(s.get("allowed_inputs").unwrap());
+            let allowed_outputs = parse_colour_array(s.get("allowed_outputs").unwrap());
+            AgentSlice::new(agent_id, wing, licensed, allowed_inputs, allowed_outputs)
+        });
+
+        let fired_ids: BTreeSet<String> = case
+            .get("fire_anti_ops")
+            .map(|arr| {
+                arr.as_array()
+                    .unwrap()
+                    .iter()
+                    .map(|v| v.as_str().unwrap().to_string())
+                    .collect()
+            })
+            .unwrap_or_default();
+
+        let result = if !fired_ids.is_empty() {
+            resolver
+                .resolve_and_gate(
+                    &inputs,
+                    goal,
+                    max_ops,
+                    agent_slice.as_ref(),
+                    &operad,
+                    &mut |anti, _| {
+                        if fired_ids.contains(&anti.anti_op_id) {
+                            AntiOpVerdict::Fired {
+                                reason: "parity fixture triggered anti-op".to_string(),
+                            }
+                        } else {
+                            AntiOpVerdict::Cleared
+                        }
+                    },
+                )
+                .map(|(tree, _)| tree)
+        } else {
+            resolver.resolve_with_slice(&inputs, goal, max_ops, agent_slice.as_ref())
+        };
+
+        match expected_outcome {
+            "OK" => {
+                let tree = result.unwrap_or_else(|e| panic!("case {case_id} failed: {e}"));
+                assert_eq!(
+                    tree.canonical_json(),
+                    case.get("expected_tree_canonical")
+                        .unwrap()
+                        .as_str()
+                        .unwrap(),
+                    "case {case_id} canonical JSON mismatch"
+                );
+                assert_eq!(
+                    tree.tree_digest(),
+                    case.get("expected_tree_sha256").unwrap().as_str().unwrap(),
+                    "case {case_id} SHA-256 mismatch"
+                );
+            }
+            "REFUSED" => {
+                let err = result.expect_err(&format!("case {case_id} should have refused"));
+                assert_eq!(
+                    err.code.as_str(),
+                    case.get("expected_refusal").unwrap().as_str().unwrap(),
+                    "case {case_id} refusal code mismatch"
+                );
+            }
+            other => panic!("unexpected expected_outcome {other}"),
+        }
+    }
+}
+
+#[test]
+fn parity_treg_residual_and_somatic_decay_match_python() {
+    let root = load_parity_vectors();
+
+    // 1. Treg cases
+    let treg_cases = root.get("treg_cases").unwrap().as_object().unwrap();
+    assert_eq!(treg_cases.len(), 5);
+    for (name, case) in treg_cases {
+        let mut sup = TregSupervisor::default();
+        let op_name = case.get("operation_name").unwrap().as_str().unwrap();
+        let steps = case.get("steps").unwrap().as_array().unwrap();
+        let mut last_verdict = None;
+        let mut downgrade_receipt_hash: Option<String> = None;
+        for step in steps {
+            let suppressed = step.get("suppressed").unwrap().as_bool().unwrap();
+            let danger_confirmed = step.get("danger_confirmed").unwrap().as_bool().unwrap();
+            let fp = match (
+                step.get("subject_sha256").unwrap().as_str(),
+                step.get("evidence_sha256").unwrap().as_str(),
+            ) {
+                (Some(subj), Some(ev)) => Some(
+                    CheckedFalsePositive::new(op_name, subj, "independent_checker", ev).unwrap(),
+                ),
+                _ => None,
+            };
+            let verdict = sup
+                .record_event(SuppressionEvent {
+                    target_operation: op_name.to_string(),
+                    suppressed,
+                    danger_confirmed,
+                    false_positive: fp,
+                    learned_detector: true,
+                    protected: false,
+                })
+                .unwrap();
+            if let Some(rcpt) = &verdict.receipt {
+                downgrade_receipt_hash = Some(rcpt.receipt_hash.clone());
+            }
+            last_verdict = Some(verdict);
+        }
+        let last = last_verdict.expect("non-empty treg steps");
+        assert_eq!(
+            last.authority_level.as_str(),
+            case.get("authority_level").unwrap().as_str().unwrap(),
+            "treg case {name} authority_level mismatch"
+        );
+        assert_eq!(
+            last.downgraded,
+            case.get("downgraded").unwrap().as_bool().unwrap(),
+            "treg case {name} downgraded mismatch"
+        );
+        assert_eq!(
+            last.false_positives,
+            case.get("false_positive_count").unwrap().as_i64().unwrap() as u64,
+            "treg case {name} false_positive_count mismatch"
+        );
+        assert_eq!(
+            last.total_suppressed,
+            case.get("sample_count").unwrap().as_i64().unwrap() as u64,
+            "treg case {name} sample_count mismatch"
+        );
+        assert_eq!(
+            last.toxicity.to_fraction_string(),
+            case.get("toxicity").unwrap().as_str().unwrap(),
+            "treg case {name} toxicity mismatch"
+        );
+        let expected_hash = case.get("receipt_hash").unwrap().as_str();
+        let actual_hash = downgrade_receipt_hash.as_deref();
+        assert_eq!(
+            actual_hash, expected_hash,
+            "treg case {name} receipt_hash mismatch"
+        );
+    }
+
+    // 2. Residual contractivity cases
+    let mut tracker = ResidualTracker::new();
+    for case in root.get("residual_cases").unwrap().as_array().unwrap() {
+        let op_id = case.get("op_id").unwrap().as_str().unwrap();
+        for obs in case.get("observations").unwrap().as_array().unwrap() {
+            let before = obs.get("before").unwrap().as_array().unwrap();
+            let after = obs.get("after").unwrap().as_array().unwrap();
+            let phi_before = Ratio::new(
+                before[0].as_i64().unwrap(),
+                before[1].as_i64().unwrap() as u64,
+            )
+            .unwrap();
+            let phi_after = Ratio::new(
+                after[0].as_i64().unwrap(),
+                after[1].as_i64().unwrap() as u64,
+            )
+            .unwrap();
+            tracker
+                .record(ResidualObservation::new(op_id, phi_before, phi_after).unwrap())
+                .unwrap();
+        }
+        assert_eq!(
+            tracker.classify(op_id).unwrap().as_str(),
+            case.get("expected_status").unwrap().as_str().unwrap(),
+            "residual case {op_id} status mismatch"
+        );
+    }
+
+    // 3. Somatic decay case
+    let sd = root.get("somatic_decay").unwrap();
+    let initial = Ratio::parse(sd.get("initial_weight").unwrap().as_str().unwrap()).unwrap();
+    let decay = Ratio::new(
+        sd.get("decay_num").unwrap().as_i64().unwrap(),
+        sd.get("decay_den").unwrap().as_i64().unwrap() as u64,
+    )
+    .unwrap();
+    let steps = sd.get("steps").unwrap().as_i64().unwrap() as u32;
+    let decayed = somatic_decay(initial, decay, steps).unwrap();
+    assert_eq!(
+        decayed.to_fraction_string(),
+        sd.get("expected_weight").unwrap().as_str().unwrap()
+    );
+}
+
+#[test]
+fn parity_receipt_canonical_json_and_sha256_match_python_byte_for_byte() {
+    let root = load_parity_vectors();
+    let receipts = root.get("receipts").unwrap().as_object().unwrap();
+    assert_eq!(receipts.len(), 2);
+
+    for (name, entry) in receipts {
+        let fields = entry.get("fields").unwrap();
+        let receipt_id = fields.get("receipt_id").unwrap().as_str().unwrap();
+        let op_ids: Vec<String> = fields
+            .get("op_ids")
+            .unwrap()
+            .as_array()
+            .unwrap()
+            .iter()
+            .map(|v| v.as_str().unwrap().to_string())
+            .collect();
+        let input_colours = parse_colour_array(fields.get("input_colours").unwrap());
+        let output_colour =
+            Colour::parse(fields.get("output_colour").unwrap().as_str().unwrap()).unwrap();
+        let input_digest = fields.get("input_digest").unwrap().as_str().unwrap();
+        let inventory_digest = fields.get("inventory_digest").unwrap().as_str().unwrap();
+        let tree_digest = fields.get("tree_digest").unwrap().as_str().unwrap();
+        let outcome = fields.get("outcome").unwrap().as_str().unwrap();
+        let refusal_code = fields
+            .get("refusal_code")
+            .unwrap()
+            .as_str()
+            .map(|s| RefusalCode::parse(s).unwrap());
+        let terms_list: Vec<String> = fields
+            .get("terms")
+            .unwrap()
+            .as_array()
+            .unwrap()
+            .iter()
+            .map(|v| v.as_str().unwrap().to_string())
+            .collect();
+        let authority_effect = fields.get("authority_effect").unwrap().as_str().unwrap();
+
+        let receipt = DeliberationReceipt::new(
+            receipt_id,
+            op_ids,
+            input_colours,
+            output_colour,
+            input_digest,
+            inventory_digest,
+            tree_digest,
+            outcome,
+            refusal_code,
+            Terms::holds_ordered(terms_list),
+            authority_effect,
+        )
+        .unwrap();
+
+        assert_eq!(
+            receipt.canonical_payload,
+            entry.get("canonical_payload").unwrap().as_str().unwrap(),
+            "receipt {name} canonical payload mismatch"
+        );
+        assert_eq!(
+            receipt.digest_sha256,
+            entry.get("digest_sha256").unwrap().as_str().unwrap(),
+            "receipt {name} SHA-256 digest mismatch"
+        );
+        receipt.verify().unwrap();
+    }
+}

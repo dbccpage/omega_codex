@@ -23,7 +23,7 @@ except ImportError:
 FUGU_DIR = Path(__file__).resolve().parent
 REPO_ROOT = FUGU_DIR.parent
 RUNS_DIR = FUGU_DIR / "runs"
-PFP_DATA_DIR = REPO_ROOT / "experiments" / "pfp_data"
+PFP_DATA_DIR = REPO_ROOT / "experiments" / "pfp" / "pfp_data"
 
 PROVIDER_CONFIGS: dict[str, dict[str, str]] = {
     "sakana": {
