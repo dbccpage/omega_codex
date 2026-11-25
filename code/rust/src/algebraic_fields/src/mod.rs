@@ -165,7 +165,7 @@ pub enum ExactFieldError {
     NotRepresentable { row: usize, col: usize },
 
     /// The scalar type broke an obligation its trait states (see [`laws`]).
-    #[error("{operation}: the scalar type violates its Contract: {violation}")]
+    #[error("{operation}: the scalar type violates its contract: {violation}")]
     ScalarContract {
         operation: &'static str,
         violation: &'static str,

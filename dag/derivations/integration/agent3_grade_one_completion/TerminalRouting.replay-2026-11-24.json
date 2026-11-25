@@ -1,0 +1,28 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/GradeOne/TerminalRouting.lean",
+  "source_sha256": "cff6aeeed63d617ecc675a275a4a9a82d7d46aaeac0391feadf16e658c837ea7",
+  "direct_imports": {
+    "lean4/Reasoning/GradeOne/TerminalPolicy.lean": "5a0141cdb36fedd5a1815c40c8b4ce00edd93f26a552c58d99e83b6d0c772626"
+  },
+  "import_closure": {
+    "lean4/Reasoning/GradeOne/TerminalPolicy.lean": "5a0141cdb36fedd5a1815c40c8b4ce00edd93f26a552c58d99e83b6d0c772626"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 2,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "certificate_implies_every_gate_laws": [
+      "propext"
+    ],
+    "validator_report_exhaustive_laws": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "71a17e63b16a1acb718e5e35a1569760e7df7eec159784b20a8e89417c6880b9"
+}

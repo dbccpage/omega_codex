@@ -1,0 +1,29 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/GradeOne/Incidence.lean",
+  "source_sha256": "d51c36dab8978b5fb7db6d4d070cf4e2da74f23541bc9dfbf1cc700f3091a297",
+  "direct_imports": {
+    "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/Publication/AuthorReview20261023/N004/Lean4/TotalUnimodularity.lean": "2eee3c93124b0eaef2f66258e940d5d4db23135c7ac52e8e2dbe0bdca4ddb21a"
+  },
+  "import_closure": {
+    "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/Publication/AuthorReview20261023/N004/Lean4/TotalUnimodularity.lean": "2eee3c93124b0eaef2f66258e940d5d4db23135c7ac52e8e2dbe0bdca4ddb21a"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 3,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "columnSum_bounded": [],
+    "incidenceEntry_target_laws": [
+      "propext"
+    ],
+    "zero_defect_iff_exact": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "71a17e63b16a1acb718e5e35a1569760e7df7eec159784b20a8e89417c6880b9"
+}

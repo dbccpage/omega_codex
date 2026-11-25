@@ -1,0 +1,29 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/GradeOne/IntegerDifferences.lean",
+  "source_sha256": "1716742c2a2fa1931f34b81ea97eb8313610a53adfbaf96b71f35c3808894261",
+  "direct_imports": {
+    "lean4/LGGR/PrimitiveDifference.lean": "3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b"
+  },
+  "import_closure": {
+    "lean4/LGGR/PrimitiveDifference.lean": "3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 2,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "diff_self_laws": [
+      "propext",
+      "Quot.sound"
+    ],
+    "localGreenGlobalRed_context_obstruction_of_witness": [
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "71a17e63b16a1acb718e5e35a1569760e7df7eec159784b20a8e89417c6880b9"
+}

@@ -87,7 +87,7 @@
         "Reasoning.AgentFour.Legacy.Chains",
         "ReviewCountermodels"
       ],
-      "receipt": "dag/derivations/integration/agent2_grade_two_native_follow_up/probes/Agent2ProbeOwners.json",
+      "receipt": "dag/derivations/integration/agent2_grade_two_native_follow_up/probes/Agent2ProbeOwners.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -187,7 +187,7 @@
       "imports": [
         "Reasoning.GradeTwo.EndpointCoverage"
       ],
-      "receipt": "dag/derivations/integration/grade_two_nine_row_follow_up/recurrence/IntervalRecurrence.json",
+      "receipt": "dag/derivations/integration/grade_two_nine_row_follow_up/recurrence/IntervalRecurrence.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -1247,7 +1247,7 @@
       "receipt": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_gauge_rigidity_discrete_coordinate_l1_verification.json"
     },
     {
-      "module": "ProjectionObstruction.HigherCell.Theorem41_Idempotence",
+      "module": "ProjectionObstruction.HigherCell.Theorem41Idempotence",
       "namespace": "ProjectionObstruction.HigherCell.",
       "allowed_axioms": [
         "Quot.sound",
@@ -1365,7 +1365,7 @@
       "receipt": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_factorization_eval_auth_factor_verification.json"
     },
     {
-      "module": "ProjectionObstruction.HigherCell.Theorem42_Isolation",
+      "module": "ProjectionObstruction.HigherCell.Theorem42Isolation",
       "namespace": "ProjectionObstruction.HigherCell.",
       "allowed_axioms": [
         "Quot.sound",
@@ -1373,9 +1373,9 @@
       ],
       "imports": [
         "ProjectionObstruction.HigherCell.Core",
-        "ProjectionObstruction.HigherCell.Theorem41_Idempotence"
+        "ProjectionObstruction.HigherCell.Theorem41Idempotence"
       ],
-      "receipt": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_higher_cell_theorem42_isolation_verification.json"
+      "receipt": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_higher_cell_theorem42_isolation_verification.replay-2026-11-24.json"
     },
     {
       "module": "WitnessedDifference.AmplitudeBridge",
@@ -4566,7 +4566,7 @@
         "WitnessedDifference.BoundaryReceipt",
         "WitnessedDifference.FirstThings"
       ],
-      "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/receipt_admission_verification.json"
+      "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/receipt_admission_verification.replay-2026-11-24.json"
     },
     {
       "module": "WitnessedDifference.ReceiptPartnerIncidence",
@@ -4579,7 +4579,7 @@
         "WitnessedDifference.ReceiptAdmission",
         "IncidenceIdentity"
       ],
-      "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/receipt_partner_incidence_verification.json"
+      "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/receipt_partner_incidence_verification.replay-2026-11-24.json"
     },
     {
       "module": "WitnessedDifference.PairedPartnerReturn",
@@ -7144,7 +7144,7 @@
         "WitnessedDifference.TwonessSupply",
         "WitnessedDifference.FirstThings"
       ],
-      "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_floor_dependency_ledger_verification.json"
+      "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_floor_dependency_ledger_verification.replay-2026-11-24.json"
     },
     {
       "module": "WitnessedDifference.GaussianQuadraticSelector",
@@ -7354,11 +7354,11 @@
         "Quot.sound"
       ],
       "imports": [
-        "research.unnamed_structure.C6.OrientationPrice",
-        "research.unnamed_structure.C3.ApartnessFibres",
+        "Research.UnnamedStructure.C6.OrientationPrice",
+        "Research.UnnamedStructure.C3.ApartnessFibres",
         "WitnessedDifference.FirstThings"
       ],
-      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_left_tail_minimality_verification.json"
+      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_left_tail_minimality_verification.replay-2026-11-24.json"
     },
     {
       "module": "WitnessedDifference.FormerTwonessBoundary",
@@ -7369,9 +7369,9 @@
       ],
       "imports": [
         "WitnessedDifference.FormerClosure",
-        "research.unnamed_structure.C2.UnnamedStructure"
+        "Research.UnnamedStructure.C2.UnnamedStructure"
       ],
-      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_former_twoness_boundary_verification.json"
+      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_former_twoness_boundary_verification.replay-2026-11-24.json"
     },
     {
       "module": "WitnessedDifference.ChoicePrinciplePrices",
@@ -7381,9 +7381,9 @@
         "Quot.sound"
       ],
       "imports": [
-        "research.unnamed_structure.C6.OrientationPrice"
+        "Research.UnnamedStructure.C6.OrientationPrice"
       ],
-      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_choice_principle_prices_verification.json"
+      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_choice_principle_prices_verification.replay-2026-11-24.json"
     },
     {
       "module": "WitnessedDifference.CodeUniverse",
@@ -7395,7 +7395,7 @@
       "imports": [
         "WitnessedDifference.FormerTwonessBoundary"
       ],
-      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_code_universe_verification.json"
+      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_code_universe_verification.replay-2026-11-24.json"
     },
     {
       "module": "WitnessedDifference.WCodeSuccession",
@@ -7408,7 +7408,7 @@
         "WitnessedDifference.CodeUniverse",
         "WitnessedDifference.SuccessionNaturals"
       ],
-      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_w_code_succession_verification.json"
+      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_w_code_succession_verification.replay-2026-11-24.json"
     },
     {
       "module": "WitnessedDifference.SuccessionTranslationTotals",
@@ -9032,10 +9032,10 @@
         "Quot.sound"
       ],
       "imports": [
-        "l1c_lp_strict_uniqueness",
-        "l1c_t02_quotient_norm"
+        "L1cLpStrictUniqueness",
+        "L1cT02QuotientNorm"
       ],
-      "receipt": "dag/derivations/integration/parallel_50_after_3391/CycleGaugeBounds.json"
+      "receipt": "dag/derivations/integration/parallel_50_after_3391/CycleGaugeBounds.replay-2026-11-24.json"
     },
     {
       "module": "Reasoning.FiniteReadoutLaws",
@@ -9248,7 +9248,7 @@
         "ExactRat.Linear",
         "Expressivity"
       ],
-      "receipt": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+      "receipt": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9263,7 +9263,7 @@
         "AtpuC5Circuit",
         "Diagonalization"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one/FiniteProductObligations.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one/FiniteProductObligations.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9276,7 +9276,7 @@
       "imports": [
         "NormalFormsCore"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one/FiniteNormalFormObligations.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one/FiniteNormalFormObligations.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9291,7 +9291,7 @@
         "DegreeSeparation",
         "ResidualNonCreation"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one/FiniteAuthorityObligations.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one/FiniteAuthorityObligations.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9302,10 +9302,10 @@
         "propext"
       ],
       "imports": [
-        "tfqm.Imported.OperatorLifts.Lifts",
+        "Tfqm.Imported.OperatorLifts.Lifts",
         "Regulate"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one/FiniteGateObligations.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one/FiniteGateObligations.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9362,9 +9362,9 @@
         "propext"
       ],
       "imports": [
-        "tfqm.PregenesisWdpBridgeObligations"
+        "Tfqm.PregenesisWdpBridgeObligations"
       ],
-      "receipt": "dag/derivations/integration/grade_one_agent_4/FiniteRecoveryChecks.json",
+      "receipt": "dag/derivations/integration/grade_one_agent_4/FiniteRecoveryChecks.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9414,7 +9414,7 @@
       "imports": [
         "AuthorityGap"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/AuthorityGaps.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/AuthorityGaps.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9427,7 +9427,7 @@
       "imports": [
         "FiniteBoundary"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/BoundaryRoles.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/BoundaryRoles.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9444,7 +9444,7 @@
         "DendroidalSet",
         "ModelCategory"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/CategoricalConstructions.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/CategoricalConstructions.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9458,7 +9458,7 @@
         "Level17HodgeDecomposition",
         "Level18ZeroFloatLaw"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/CochainArithmetic.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/CochainArithmetic.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9471,9 +9471,9 @@
       "imports": [
         "DerivationDagQMClosure",
         "Level17HodgeDecomposition",
-        "l1c_lp_duality"
+        "L1cLpDuality"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/ConstructiveBounds.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/ConstructiveBounds.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9484,9 +9484,9 @@
         "propext"
       ],
       "imports": [
-        "core_l025_30_diagonal_shortcut_refusal"
+        "CoreL02530DiagonalShortcutRefusal"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/CutFactorization.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/CutFactorization.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9499,7 +9499,7 @@
       "imports": [
         "Level20AutopoieticCohomology"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/DiagonalObstructions.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/DiagonalObstructions.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9514,7 +9514,7 @@
         "C750Purity",
         "C750Reduction"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/EntropyReduction.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/EntropyReduction.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9525,13 +9525,13 @@
         "propext"
       ],
       "imports": [
-        "l1c_lp_cochains",
-        "l1c_lp_strict_uniqueness",
-        "l1c_t01_attainment",
-        "l1c_t02_quotient_norm",
-        "l1c_t04_complementary_slackness"
+        "L1cLpCochains",
+        "L1cLpStrictUniqueness",
+        "L1cT01Attainment",
+        "L1cT02QuotientNorm",
+        "L1cT04ComplementarySlackness"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/FiniteCochainNorms.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/FiniteCochainNorms.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9554,7 +9554,7 @@
         "JointPayoffs",
         "LoopProducts"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/FiniteFixturesA.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/FiniteFixturesA.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9577,7 +9577,7 @@
         "ScaleSteps",
         "ScopeFence"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/FiniteFixturesB.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/FiniteFixturesB.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9600,7 +9600,7 @@
         "WeightedUpdate",
         "WitnessedTriples"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/FiniteFixturesC.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/FiniteFixturesC.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9613,7 +9613,7 @@
       "imports": [
         "DerivationDagQMClosure"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/FiniteQuantumModels.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/FiniteQuantumModels.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9628,7 +9628,7 @@
         "FidelityAdequacy",
         "GrammarDepthCeiling"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/Grammar.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/Grammar.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9641,7 +9641,7 @@
       "imports": [
         "GrammarCeiling"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/GrammarCeilingBound.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/GrammarCeilingBound.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9668,7 +9668,7 @@
         "Triangulated",
         "TwoCategory"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/HigherCategories.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/HigherCategories.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9681,7 +9681,7 @@
       "imports": [
         "IdentityTypes"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/IdentityTypes.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/IdentityTypes.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9694,7 +9694,7 @@
       "imports": [
         "TotalUnimodularity"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/Incidence.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/Incidence.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9707,7 +9707,7 @@
       "imports": [
         "LGGR.PrimitiveDifference"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/IntegerDifferences.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/IntegerDifferences.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9720,7 +9720,7 @@
       "imports": [
         "LGGR.PrimitiveDifference"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/IntegerReadouts.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/IntegerReadouts.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9733,7 +9733,7 @@
       "imports": [
         "LiftPatchSemantics"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/LiftPatches.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/LiftPatches.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9744,9 +9744,9 @@
         "propext"
       ],
       "imports": [
-        "lp_cochains"
+        "LpCochains"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/LpCochains.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/LpCochains.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9762,7 +9762,7 @@
         "SLevel",
         "Sweeper"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/ObserverRuntime.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/ObserverRuntime.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9775,7 +9775,7 @@
       "imports": [
         "Proposal"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/OperatorProposals.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/OperatorProposals.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9788,7 +9788,7 @@
       "imports": [
         "LGGR.PrimitiveDifference"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/QuotientFactors.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/QuotientFactors.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9802,7 +9802,7 @@
         "AuthorityResidual",
         "ExceptionPipeline"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/RefusalRoles.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/RefusalRoles.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9815,7 +9815,7 @@
       "imports": [
         "Representation"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/Representation.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/Representation.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9829,7 +9829,7 @@
         "QuotientBoundary",
         "RoleFailure"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/RoleQuotients.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/RoleQuotients.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9842,7 +9842,7 @@
       "imports": [
         "Imported.LegacyTopLevel.ShadowBoundary"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/ShadowReadouts.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/ShadowReadouts.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9856,7 +9856,7 @@
         "Imported.LegacyTopLevel.LGGR",
         "Imported.LegacyTopLevel.LggrNonFactorization"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/SheafStatus.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/SheafStatus.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9869,7 +9869,7 @@
       "imports": [
         "BoundedStabilization"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/Stabilization.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/Stabilization.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9882,7 +9882,7 @@
       "imports": [
         "Reasoning.GradeOne.TerminalPolicy"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/TerminalRouting.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/TerminalRouting.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9895,7 +9895,7 @@
       "imports": [
         "Topology50"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/Topology.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/Topology.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9908,7 +9908,7 @@
       "imports": [
         "TowerZeta"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/TowerCoordinates.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/TowerCoordinates.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9924,7 +9924,7 @@
         "TriggerNotLicense",
         "TypedPacketShadow"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/TowerReadouts.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/TowerReadouts.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9944,7 +9944,7 @@
         "SlotSelection",
         "SymmetricGateQuotient"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/TreeOperations.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/TreeOperations.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9958,7 +9958,7 @@
         "Kernel",
         "Semantics"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_completion/TypedSyntax.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/TypedSyntax.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9977,7 +9977,7 @@
         "AutoPFinite.Semantics",
         "AutoPFinite.Boundary"
       ],
-      "receipt": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneRetained.json",
+      "receipt": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneRetained.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -9990,10 +9990,10 @@
       "imports": [
         "DerivationDagQMClosure",
         "WitnessedDifference.BornNormalizationLaws",
-        "tfqm.GleasonCyclotomicObstruction",
-        "tfqm.Imported.LegacyTopLevel.Level21DiscreteRegge"
+        "Tfqm.GleasonCyclotomicObstruction",
+        "Tfqm.Imported.LegacyTopLevel.Level21DiscreteRegge"
       ],
-      "receipt": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneQuantum.json",
+      "receipt": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneQuantum.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -10017,7 +10017,7 @@
       "imports": [
         "WitnessedDifference.CancellationCertificate"
       ],
-      "receipt": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneCensus.json",
+      "receipt": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneCensus.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -10030,7 +10030,7 @@
       "imports": [
         "WitnessedDifference.CompletionRelativeObstruction"
       ],
-      "receipt": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneCompletion.json",
+      "receipt": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneCompletion.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -10125,7 +10125,7 @@
         "WitnessedDifference.IdentificationUndo",
         "WitnessedDifference.CancellationCertificate"
       ],
-      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/RegimeControls.json",
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/RegimeControls.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -10138,7 +10138,7 @@
       "imports": [
         "AtpuC5Circuit"
       ],
-      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/OperationalCensus.json",
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/OperationalCensus.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -10219,7 +10219,7 @@
         "MinimaxRecovery",
         "Handoffs.LggrForest.ForestAcyclicity"
       ],
-      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/ArchivedGradeOne.json",
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/ArchivedGradeOne.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -10289,11 +10289,11 @@
         "Derivation.GraphGenesis",
         "Derivation.NoOutsideFidelity",
         "QuotientFiber",
-        "tfqm.GleasonCyclotomicObstruction",
-        "tfqm.Mub4GaloisFieldContextuality",
-        "tfqm.PregenesisWdpPhiWellDefinedL1Duality"
+        "Tfqm.GleasonCyclotomicObstruction",
+        "Tfqm.Mub4GaloisFieldContextuality",
+        "Tfqm.PregenesisWdpPhiWellDefinedL1Duality"
       ],
-      "receipt": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.json",
+      "receipt": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -10306,7 +10306,7 @@
       "imports": [
         "DerivationDagQMClosure"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_fixtures/BudgetGate.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_fixtures/BudgetGate.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -10320,7 +10320,7 @@
         "Lean",
         "Reasoning.FiniteProductObligations"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_fixtures/CircuitCensus.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_fixtures/CircuitCensus.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -10333,7 +10333,7 @@
       "imports": [
         "Topology50"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_fixtures/ConstructiveTopology.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_fixtures/ConstructiveTopology.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -10346,7 +10346,7 @@
       "imports": [
         "Std"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_fixtures/FiniteAlgebra.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_fixtures/FiniteAlgebra.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -10360,7 +10360,7 @@
         "Std",
         "WitnessedDifference.GroupoidCoordinates"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_fixtures/FiniteControls.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_fixtures/FiniteControls.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -10373,7 +10373,7 @@
       "imports": [
         "Std"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_fixtures/FiniteGraphs.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_fixtures/FiniteGraphs.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -10386,7 +10386,7 @@
       "imports": [
         "Std"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_fixtures/FiniteReadouts.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_fixtures/FiniteReadouts.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -10399,7 +10399,7 @@
       "imports": [
         "Std"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_fixtures/FrameIntegrity.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_fixtures/FrameIntegrity.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -10412,7 +10412,7 @@
       "imports": [
         "Std"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_fixtures/ProductRelations.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_fixtures/ProductRelations.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -10425,7 +10425,7 @@
       "imports": [
         "Std"
       ],
-      "receipt": "dag/derivations/integration/agent3_grade_one_fixtures/SmallMatrixFixtures.json",
+      "receipt": "dag/derivations/integration/agent3_grade_one_fixtures/SmallMatrixFixtures.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -10484,7 +10484,7 @@
         "WitnessedDifference.ConstructiveRationalHost",
         "WitnessedDifference.LocalCalculus"
       ],
-      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/ExactRationalReplays.json",
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/ExactRationalReplays.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -10497,7 +10497,7 @@
       "imports": [
         "WitnessedDifference.ConstructiveOrderedField"
       ],
-      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/OrderedPolynomialControls.json",
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/OrderedPolynomialControls.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -10510,7 +10510,7 @@
       "imports": [
         "WitnessedDifference.FiniteHermitianization"
       ],
-      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/PhaseAndAmplitude.json",
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/PhaseAndAmplitude.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -10523,7 +10523,7 @@
       "imports": [
         "WitnessedDifference.ConstructiveOrderedField"
       ],
-      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/DiagonalResidualCounterexample.json",
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/DiagonalResidualCounterexample.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -10534,7 +10534,7 @@
         "propext"
       ],
       "imports": [],
-      "receipt": "dag/derivations/integration/grade_two_agent_5/Chains.json",
+      "receipt": "dag/derivations/integration/grade_two_agent_5/Chains.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -10547,7 +10547,7 @@
       "imports": [
         "WitnessedDifference.FiniteHermitianization"
       ],
-      "receipt": "dag/derivations/integration/grade_two_agent_5/FiniteEvidence.json",
+      "receipt": "dag/derivations/integration/grade_two_agent_5/FiniteEvidence.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -10560,7 +10560,7 @@
       "imports": [
         "WitnessedDifference.ConstructiveRationalHost"
       ],
-      "receipt": "dag/derivations/integration/grade_two_agent_5/Gram.json",
+      "receipt": "dag/derivations/integration/grade_two_agent_5/Gram.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -10576,7 +10576,7 @@
         "IsolatedRoots",
         "WitnessedDifference.LocalToGlobalConfluence"
       ],
-      "receipt": "dag/derivations/integration/grade_two_agent_5/SourceResults.json",
+      "receipt": "dag/derivations/integration/grade_two_agent_5/SourceResults.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -10589,7 +10589,7 @@
       "imports": [
         "ProjectionObstruction.Curvature.CurvedDerivation"
       ],
-      "receipt": "dag/derivations/integration/grade_two_agent_5/Transport.json",
+      "receipt": "dag/derivations/integration/grade_two_agent_5/Transport.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -10602,7 +10602,7 @@
       "imports": [
         "Std"
       ],
-      "receipt": "dag/derivations/integration/grade2_agent4/Colourings.json",
+      "receipt": "dag/derivations/integration/grade2_agent4/Colourings.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -10615,7 +10615,7 @@
       "imports": [
         "Std"
       ],
-      "receipt": "dag/derivations/integration/grade2_agent4/ProjectorKernels.json",
+      "receipt": "dag/derivations/integration/grade2_agent4/ProjectorKernels.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -10629,7 +10629,7 @@
         "DerivationDagQMClosure",
         "CoupledRelationalProjectors"
       ],
-      "receipt": "dag/derivations/integration/grade2_agent4/QuantumReadouts.json",
+      "receipt": "dag/derivations/integration/grade2_agent4/QuantumReadouts.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -10642,7 +10642,7 @@
       "imports": [
         "Std"
       ],
-      "receipt": "dag/derivations/integration/grade2_agent4/StochasticRows.json",
+      "receipt": "dag/derivations/integration/grade2_agent4/StochasticRows.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -10657,7 +10657,7 @@
         "Imported.LegacyTopLevel.FiniteConsequences",
         "GradeTwo.NativeModelBridge"
       ],
-      "receipt": "dag/derivations/integration/grade2_agent2/AgentTwo.json",
+      "receipt": "dag/derivations/integration/grade2_agent2/AgentTwo.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -10713,7 +10713,7 @@
         "Reasoning.AgentFour.MatrixWitnesses",
         "Reasoning.AgentFour.ReportCalculus"
       ],
-      "receipt": "dag/derivations/integration/agent4_final_grade_one/Aliases.json",
+      "receipt": "dag/derivations/integration/agent4_final_grade_one/Aliases.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -10727,7 +10727,7 @@
         "Reasoning.AgentFour.Order",
         "Reasoning.AgentFour.ReportCalculus"
       ],
-      "receipt": "dag/derivations/integration/agent4_final_grade_one/Constructive.json",
+      "receipt": "dag/derivations/integration/agent4_final_grade_one/Constructive.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -10740,7 +10740,7 @@
       "imports": [
         "Reasoning.AgentFour.Order"
       ],
-      "receipt": "dag/derivations/integration/agent4_final_grade_one/ConstructiveMatrices.json",
+      "receipt": "dag/derivations/integration/agent4_final_grade_one/ConstructiveMatrices.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -10753,7 +10753,7 @@
       "imports": [
         "Lean"
       ],
-      "receipt": "dag/derivations/integration/agent4_final_grade_one/RecordFacts.json",
+      "receipt": "dag/derivations/integration/agent4_final_grade_one/RecordFacts.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -10779,7 +10779,7 @@
         "Reasoning.AgentFour.Legacy.ResearchQmBridge.Instance",
         "Reasoning.AgentFour.Legacy.StandingCommitment.Commitment"
       ],
-      "receipt": "dag/derivations/integration/agent4_final_grade_one/UpstreamProofs.json",
+      "receipt": "dag/derivations/integration/agent4_final_grade_one/UpstreamProofs.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -10804,10 +10804,10 @@
       ],
       "imports": [
         "DerivationDagQMClosure",
-        "tfqm.CoupledRelationalProjectors",
+        "Tfqm.CoupledRelationalProjectors",
         "Reasoning.GradeOne.FiniteGraphs"
       ],
-      "receipt": "dag/derivations/integration/grade2_agent3/RouteBridges.json",
+      "receipt": "dag/derivations/integration/grade2_agent3/RouteBridges.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -10818,7 +10818,7 @@
         "propext"
       ],
       "imports": [],
-      "receipt": "dag/derivations/integration/grade2_agent3/SourceChecks.json",
+      "receipt": "dag/derivations/integration/grade2_agent3/SourceChecks.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -10923,7 +10923,7 @@
         "Derivation.RenamingStructure",
         "Derivation.WeightProfile"
       ],
-      "receipt": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+      "receipt": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.replay-2026-11-24.json",
       "scoped_project": true
     },
     {
@@ -11090,6 +11090,164 @@
         "Computation.CountDerivLowerBounds"
       ],
       "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_explicit_expander_family_verification.json"
+    },
+    {
+      "module": "Research.UnnamedStructure.C2.Presentations",
+      "namespace": "Unnamed.Presentations",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Research.UnnamedStructure.C2.UnnamedStructure"
+      ],
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C2_Presentations.replay-2026-11-24.json"
+    },
+    {
+      "module": "Research.UnnamedStructure.C6.Rebuild",
+      "namespace": "Unnamed.Rebuild",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Research.UnnamedStructure.C1.Yardstick"
+      ],
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C6_Rebuild.replay-2026-11-24.json"
+    },
+    {
+      "module": "Research.UnnamedStructure.C6.OrientationPrice",
+      "namespace": "Unnamed.Rebuild",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Research.UnnamedStructure.C6.Rebuild",
+        "Research.UnnamedStructure.C2.Presentations",
+        "Research.UnnamedStructure.C5.ReflectionBridges"
+      ],
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C6_OrientationPrice.replay-2026-11-24.json"
+    },
+    {
+      "module": "Research.UnnamedStructure.C1.Yardstick",
+      "namespace": "UnnamedStructure.C1",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Research.UnnamedStructure.C2.UnnamedStructure",
+        "WitnessedDifference.Beginning",
+        "WitnessedDifference.TwonessSupply"
+      ],
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C1_Yardstick.replay-2026-11-24.json"
+    },
+    {
+      "module": "Research.UnnamedStructure.C3.ApartFirst",
+      "namespace": "Unnamed.ApartFirst",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Research.UnnamedStructure.C2.UnnamedStructure",
+        "WitnessedDifference.TwonessSupply"
+      ],
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C3_ApartFirst.replay-2026-11-24.json"
+    },
+    {
+      "module": "Research.UnnamedStructure.C3.ApartnessFibres",
+      "namespace": "Unnamed.ApartFirst",
+      "allowed_axioms": [],
+      "imports": [
+        "Research.UnnamedStructure.C3.ApartFirst"
+      ],
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C3_ApartnessFibres.replay-2026-11-24.json"
+    },
+    {
+      "module": "Research.UnnamedStructure.C4.QuantumFork",
+      "namespace": "Unnamed.QuantumFork",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Research.UnnamedStructure.C2.UnnamedStructure",
+        "WitnessedDifference.DropOneImports",
+        "WitnessedDifference.ShadowPhaseBlindDescent"
+      ],
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_QuantumFork.replay-2026-11-24.json"
+    },
+    {
+      "module": "Research.UnnamedStructure.C4.HalfExchangeExtension",
+      "namespace": "Unnamed.QuantumFork",
+      "allowed_axioms": [
+        "propext"
+      ],
+      "imports": [
+        "Research.UnnamedStructure.C4.QuantumFork"
+      ],
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_HalfExchangeExtension.replay-2026-11-24.json"
+    },
+    {
+      "module": "Research.UnnamedStructure.C4.LocalDifference",
+      "namespace": "Unnamed.LocalDifference",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Research.UnnamedStructure.C2.UnnamedStructure",
+        "WitnessedDifference.ContextParityCertificates"
+      ],
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_LocalDifference.replay-2026-11-24.json"
+    },
+    {
+      "module": "Research.UnnamedStructure.C4.ContextualModels",
+      "namespace": "Unnamed.LocalDifference",
+      "allowed_axioms": [],
+      "imports": [
+        "Research.UnnamedStructure.C4.LocalDifference",
+        "WitnessedDifference.ChshRepairFloor"
+      ],
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_ContextualModels.replay-2026-11-24.json"
+    },
+    {
+      "module": "Research.UnnamedStructure.C5.Reflective",
+      "namespace": "Unnamed.Reflective",
+      "allowed_axioms": [
+        "propext"
+      ],
+      "imports": [
+        "Research.UnnamedStructure.C2.UnnamedStructure",
+        "WitnessedDifference.TwonessSupply",
+        "Computation.ReachCertificate"
+      ],
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C5_Reflective.replay-2026-11-24.json"
+    },
+    {
+      "module": "Research.UnnamedStructure.C5.ReflectionBridges",
+      "namespace": "Unnamed.Reflective",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Research.UnnamedStructure.C5.Reflective"
+      ],
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C5_ReflectionBridges.replay-2026-11-24.json"
+    },
+    {
+      "module": "WitnessedDifference.FirstThings",
+      "namespace": "WitnessedDifference.FirstThings",
+      "allowed_axioms": [
+        "Quot.sound"
+      ],
+      "imports": [
+        "Research.UnnamedStructure.C2.UnnamedStructure"
+      ],
+      "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/relocation/first_things_verification.replay-2026-11-24.json"
     }
   ]
 }

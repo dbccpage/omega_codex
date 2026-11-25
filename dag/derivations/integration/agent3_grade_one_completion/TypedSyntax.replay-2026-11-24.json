@@ -1,0 +1,34 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/GradeOne/TypedSyntax.lean",
+  "source_sha256": "a7c72351bbbbb3d9f7bf6b3964c30f3531cd8b3af0aa34d7eebf2e1f5367f462",
+  "direct_imports": {
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Simplex/AutoP/Kernel.lean": "01a7caa0a7d623deebeb93aae79af13e863b642b6a73b4a7702329a7db752b77",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Simplex/AutoP/Semantics.lean": "e87e980bee3f3e8138c6e1b40bb83b99d546729727b193fa747fe0f1f4f53c29"
+  },
+  "import_closure": {
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Simplex/AutoP/Kernel.lean": "01a7caa0a7d623deebeb93aae79af13e863b642b6a73b4a7702329a7db752b77",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Simplex/AutoP/Semantics.lean": "e87e980bee3f3e8138c6e1b40bb83b99d546729727b193fa747fe0f1f4f53c29",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Simplex/AutoP/Syntax.lean": "173b8f30426d055c4f298b9f7290838ed68ef6fdb39a08495592de1d0ea119ab"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 3,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "canonical_receipt_deterministic": [
+      "propext"
+    ],
+    "valid_certificate_holds": [
+      "propext"
+    ],
+    "quarantined_implies_not_lawful": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "71a17e63b16a1acb718e5e35a1569760e7df7eec159784b20a8e89417c6880b9"
+}

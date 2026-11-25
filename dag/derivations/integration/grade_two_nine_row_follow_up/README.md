@@ -20,7 +20,7 @@ The earlier statements and receipts remain in their original files. The new code
 
 **Counterexamples / Excluded Scope.** No countermodel is recorded. The cost is the ideal calibrated interval product. Joint report realizability for a physical reading is a separate comparison. Solver caps, an empty signature outside a covering alphabet, and the rank-ordered common-action recurrence are outside this result.
 
-**Lean / Rust / Receipt Pointers.** The checker recorded 101 declarations, with dependencies inside `propext` and `Quot.sound`. [Interval recurrence](../../../../lean4/Reasoning/GradeTwo/IntervalRecurrence.lean) · [Receipt](recurrence/IntervalRecurrence.json) · [Endpoint coverage](../../../../lean4/Reasoning/GradeTwo/EndpointCoverage.lean) · [Rust alphabet and recursion](../../../../code/rust/src/wdp_engine/src/calibrated_reports.rs)
+**Lean / Rust / Receipt Pointers.** The checker recorded 101 declarations, with dependencies inside `propext` and `Quot.sound`. [Interval recurrence](../../../../lean4/Reasoning/GradeTwo/IntervalRecurrence.lean) · [Current receipt](recurrence/IntervalRecurrence.replay-2026-11-24.json) · [Historical receipt](recurrence/IntervalRecurrence.json) · [Endpoint coverage](../../../../lean4/Reasoning/GradeTwo/EndpointCoverage.lean) · [Rust alphabet and recursion](../../../../code/rust/src/wdp_engine/src/calibrated_reports.rs)
 
 ## OWE-4722
 

@@ -70,7 +70,7 @@ theorem pr_no_section : ¬ Nonempty (Section prSupport) := by
   exact boolModel.ends.free (s (true, true)) (h01.symm.trans (h00.symm.trans (h10.symm.trans h11.symm)))
 
 /-- Cover independent of a first point. Identity restrictions on a
-triangle admit a section just as a one-context diagram does. -/
+triangle give a section, as in a one-context diagram. -/
 def untwistedTriangle : Presheaf triangle :=
   ⟨fun _ => boolModel, fun _ => boolModel, fun _ => identityMap boolModel,
     fun _ => identityMap boolModel⟩

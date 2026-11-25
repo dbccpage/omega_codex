@@ -394,7 +394,7 @@ mod tests {
     const POLICY: &str = r#"{"schema_version": "tfqm.governance-policy.v1",
       "level_order": ["L1","L2","L3","L4","L5"], "grade_order": ["E","D","C","B","A","A+"],
       "floor": {"min_level": "L4", "min_grade": "D"},
-      "companion": {"suffix": ".contract.score.yaml", "document_schema": "Tfqm.Contract-score.v1", "score_schema": "2.0.0", "collision_suffixes": [".py", ".rs", ".lean"]},
+      "companion": {"suffix": ".contract.score.yaml", "document_schema": "tfqm.contract-score.v1", "score_schema": "2.0.0", "collision_suffixes": [".py", ".rs", ".lean"]},
       "populations": [{"kind": "rust", "language": "Rust", "globs": ["code/**/*.rs"]}, {"kind": "python", "language": "Python", "globs": ["code/**/*.py"]}],
       "exclusions": {"path_parts": ["target"], "path_globs": []},
       "pinned_boilerplate": [], "enforcement": {"env": "TFQM_GOVERNANCE"}}"#;
@@ -442,7 +442,7 @@ mod tests {
             json!({"sha256": hex(&Sha256::digest(raw.as_bytes())), "bytes": raw.len(), "record": r, "raw_utf8": raw, "original_paths": []})
         };
         let (c, s) = (entry(&contract), entry(&score));
-        json!({"schema_version": "Tfqm.Contract-score.v1", "artifact": rel, "contract": contract, "current_contract": c["sha256"],
+        json!({"schema_version": "tfqm.contract-score.v1", "artifact": rel, "contract": contract, "current_contract": c["sha256"],
                "current_scoring": s["sha256"], "contract_history": [c], "scoring_history": [s]})
         .to_string()
     }

@@ -9,7 +9,7 @@ pub fn domain_invariants_hold() -> Result<(), &'static str> {
     const NAMES: &[&str] = &[
         "cyclotomic_tower",
         "gaussian_rational",
-        "PrimitiveDifference",
+        "primitive_difference",
         "primitives",
     ];
     let mut mass = 0u64;

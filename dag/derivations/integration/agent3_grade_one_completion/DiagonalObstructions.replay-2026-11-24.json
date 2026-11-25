@@ -1,0 +1,29 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/GradeOne/DiagonalObstructions.lean",
+  "source_sha256": "cd9f8d1e54aa952b6710806ddfe31d215db53551bd7e24810561c23bc60c6abb",
+  "direct_imports": {
+    "lean4/DerivationSources/Integration/RecoveredSources/Tfqm/Legacy/Level20AutopoieticCohomology.lean": "6e50436e479a18c0741a65ea6fb8d008e5409efe0fb7712cdb3fba27bc13ad20"
+  },
+  "import_closure": {
+    "lean4/DerivationSources/Integration/RecoveredSources/Tfqm/Legacy/Level20AutopoieticCohomology.lean": "6e50436e479a18c0741a65ea6fb8d008e5409efe0fb7712cdb3fba27bc13ad20"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 3,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "boolean_diagonal_obstruction": [],
+    "godel_break_mandatory_on_self_reflection": [
+      "propext"
+    ],
+    "grounded_evaluation_disjoint_from_godel_break_laws": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "71a17e63b16a1acb718e5e35a1569760e7df7eec159784b20a8e89417c6880b9"
+}

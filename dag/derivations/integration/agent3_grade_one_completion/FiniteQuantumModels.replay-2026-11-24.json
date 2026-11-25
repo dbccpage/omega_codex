@@ -1,0 +1,108 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/GradeOne/FiniteQuantumModels.lean",
+  "source_sha256": "e8d3bb2339e1c100ec758c9119b278c18ea8b0837843084d4dcc00e3e01a24a4",
+  "direct_imports": {
+    "lean4/DerivationDagQMClosure.lean": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154"
+  },
+  "import_closure": {
+    "lean4/DerivationDagQMClosure.lean": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 29,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "four_nonnegative_product_tables": [
+      "propext"
+    ],
+    "ds_qm094_everett_reduced_state_overlap_isometric_refinement_and_collapse_refutation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ds_qm101_threshold_repair_image_monotonicity_and_nogo_suppression_corollary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "l1_qm122_leftover_mnc_eight_extra_finish_table_and_dilation_classifications": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fq_embedding_relativity_and_entropy_baker_dichotomy_closure": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fq_tensor_projection_rival_and_u1_connectedness_shadow_closure": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fq_entropy_purity_and_ds_qm034_051_cayley_clifford_witness": [],
+    "wdp_growth_subcomplex_monotone_laws": [],
+    "ds_qm094_everett_relative_state_and_qm101_threshold_five_obligations": [],
+    "pg_wdp_genesis_bridge_o03_o05_coherence_readout_and_standing_separation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "l1_gs001_and_wdp_ch08_replica_extensivity_vs_homogeneity": [],
+    "fq_gap_tensor_uniqueness_min_vs_max_tensor_and_covariance": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fq_entropy_renyi_purity_dichotomy_and_qm122_six_import_drop_one_census": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ds_qm063_032_034_destructive_interference_and_cayley_vs_euler_norm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "l1_and_ds_imported_assumption_separation_certificates": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qm121_ladder_rungs_2_to_6_certificate": [],
+    "qm030_ungraded_overcount_witness": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qm040_commutator_nonzero_and_trace_zero": [],
+    "qm093_cochain_d1_d0_zero_laws": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qm090_authority_firewall_zero_defect_iff": [
+      "propext"
+    ],
+    "qm110_111_lqg_gr_kinematical_witness": [],
+    "qm212_majorana_clifford_relations": [],
+    "traceObligation_append_laws": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fq_u1_transport_n_torsion_and_sign_separation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fq_gap_u1_circle_pythagorean_half_exponent_obstruction": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fq_qm207_231_finite_map_controls_master_certificate": [],
+    "l1_gs001_replica_and_phi1_quotient_invariance": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fq_gap_stone_aliasing_and_real_embedding_conjugate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "genesis_to_wdp_bridge_preserves_and_reflects": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "71a17e63b16a1acb718e5e35a1569760e7df7eec159784b20a8e89417c6880b9"
+}

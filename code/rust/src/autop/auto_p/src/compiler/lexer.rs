@@ -253,7 +253,7 @@ pub enum Token {
     ErrorBound,
     #[token("tolerance", priority = 3)]
     Tolerance,
-    #[token("Contract", priority = 3)]
+    #[token("contract", priority = 3)]
     Contract,
     #[token("obligation", priority = 3)]
     Obligation,
