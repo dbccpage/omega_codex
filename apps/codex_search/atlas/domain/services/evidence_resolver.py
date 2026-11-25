@@ -66,25 +66,36 @@ def parse_subject_taxonomy(
     return out
 
 
+GIT_BLOB_OID_RE = re.compile(r"^[0-9a-f]{40}$")
+
+
 def parse_atlas_relocations_tsv(
     relocations_tsv: str,
-    tracked_set: set[str] | None = None,
-    git_blob_oid_hex: Callable[[str], str] | None = None,
+    tracked_set: set[str],
+    git_blob_oid_hex: Callable[[str], str],
 ) -> dict[str, str]:
-    """Parse `dag/taxonomy/atlas_relocations.tsv` into verified `registered_path -> current_path` mappings."""
+    """Parse `dag/taxonomy/atlas_relocations.tsv` into verified `registered_path -> current_path` mappings.
+
+    Fail-closed: requires an `identical_git_blob` column with a well-formed 40-hex Git blob SHA-1 on every
+    accepted row, `registered_path` absent from `tracked_set`, `current_path` present in `tracked_set`,
+    and `git_blob_oid_hex(current_path)` equal to `identical_git_blob`.
+    """
     relocs: dict[str, str] = {}
     reader = csv.DictReader(io.StringIO(relocations_tsv), delimiter="\t")
+    if not reader.fieldnames or "identical_git_blob" not in reader.fieldnames:
+        return relocs
     for row in reader:
         reg = (row.get("registered_path") or "").strip()
         cur = (row.get("current_path") or "").strip()
         expected_blob = (row.get("identical_git_blob") or "").strip().lower()
         if not reg or not cur:
             continue
-        if tracked_set is not None and (reg in tracked_set or cur not in tracked_set):
+        if not GIT_BLOB_OID_RE.fullmatch(expected_blob):
             continue
-        if git_blob_oid_hex is not None and expected_blob:
-            if git_blob_oid_hex(cur).lower() != expected_blob:
-                continue
+        if reg in tracked_set or cur not in tracked_set:
+            continue
+        if git_blob_oid_hex(cur).strip().lower() != expected_blob:
+            continue
         relocs[reg] = cur
     return relocs
 

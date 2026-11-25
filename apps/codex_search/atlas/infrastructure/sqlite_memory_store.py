@@ -981,41 +981,49 @@ class SqliteResearchMemoryStore:
                 return hit
 
             card_hits: list[dict[str, Any]] = []
-            if allowed_rids is not None and fts_q == '""':
-                for rid in sorted(allowed_rids)[:limit]:
-                    card_hits.append(_format_card_hit(allowed_cards_by_rid[rid], 0.0))
-            elif fts_q != '""':
-                fts_fetch_limit = max(limit * 2, 200 if allowed_rids is not None else limit * 2)
-                for row in conn.execute(
-                    """
-                    SELECT result_id, bm25(fts_cards) AS score
-                    FROM fts_cards
-                    WHERE snapshot_revision = ? AND fts_cards MATCH ?
-                    ORDER BY score ASC
-                    LIMIT ?
-                    """,
-                    (snap, fts_q, fts_fetch_limit),
-                ).fetchall():
-                    rid, score = row
-                    if allowed_rids is not None and rid not in allowed_rids:
-                        continue
-                    c = allowed_cards_by_rid.get(rid)
-                    if c is None:
+            if limit > 0:
+                if allowed_rids is not None:
+                    if allowed_rids and fts_q == '""':
+                        for rid in sorted(allowed_rids)[:limit]:
+                            card_hits.append(_format_card_hit(allowed_cards_by_rid[rid], 0.0))
+                    elif allowed_rids and fts_q != '""':
+                        cursor_cards = conn.execute(
+                            """
+                            SELECT result_id, bm25(fts_cards) AS score
+                            FROM fts_cards
+                            WHERE snapshot_revision = ? AND fts_cards MATCH ?
+                            ORDER BY score ASC
+                            """,
+                            (snap, fts_q),
+                        )
+                        for rid, score in cursor_cards:
+                            if rid not in allowed_rids:
+                                continue
+                            card_hits.append(_format_card_hit(allowed_cards_by_rid[rid], score))
+                            if len(card_hits) >= limit:
+                                break
+                elif fts_q != '""':
+                    for rid, score in conn.execute(
+                        """
+                        SELECT result_id, bm25(fts_cards) AS score
+                        FROM fts_cards
+                        WHERE snapshot_revision = ? AND fts_cards MATCH ?
+                        ORDER BY score ASC
+                        LIMIT ?
+                        """,
+                        (snap, fts_q, limit),
+                    ).fetchall():
                         crow = conn.execute(
                             "SELECT card_json FROM result_cards WHERE snapshot_revision = ? AND result_id = ?",
                             (snap, rid),
                         ).fetchone()
                         if crow:
-                            c = json.loads(crow[0])
-                    if c is not None:
-                        card_hits.append(_format_card_hit(c, score))
-                        if len(card_hits) >= limit:
-                            break
+                            card_hits.append(_format_card_hit(json.loads(crow[0]), score))
 
             chunk_hits: list[dict[str, Any]] = []
             seen_chunk_shas: set[str] = set()
             inc_hist_flag = 1 if include_historical else 0
-            if fts_q != '""':
+            if limit > 0 and fts_q != '""' and (allowed_rids is None or bool(allowed_rids)):
                 cursor = conn.execute(
                     """
                     SELECT

@@ -642,6 +642,11 @@ class TestExporterAndResearchMemory(unittest.TestCase):
         self.assertIn("ENABLE ROW LEVEL SECURITY;", sql_text)
         self.assertIn("REVOKE ALL ON SCHEMA omega_memory FROM PUBLIC;", sql_text)
         self.assertIn("WHERE s.is_published = TRUE", sql_text)
+        alter_pos = sql_text.index("ALTER TABLE omega_memory.claim_versions ADD COLUMN IF NOT EXISTS primary_subject_code TEXT;")
+        fts_upgrade_pos = sql_text.index("position('primary_subject_code' IN cur_fts_expr) = 0")
+        subj_idx_pos = sql_text.index("CREATE INDEX IF NOT EXISTS idx_claim_versions_subj_code")
+        self.assertLess(alter_pos, subj_idx_pos)
+        self.assertLess(fts_upgrade_pos, subj_idx_pos)
 
         # Execute relational key + foreign-key enforcement test in SQLite with foreign_keys=ON
         conn = sqlite3.connect(":memory:")
@@ -1384,6 +1389,256 @@ class TestExporterAndResearchMemory(unittest.TestCase):
             self.assertEqual(memory_mod.packet_wire_size(pkt), pkt["estimated_tokens_used"])
             self.assertLessEqual(pkt["estimated_tokens_used"], 3000)
             self.assertIn("68Q45", pkt["included_result_cards"][0]["subject_taxonomy"]["primary"])
+
+    def test_subject_search_finds_qualifying_card_ranked_past_200_other_subjects(self):
+        """PR #564 review regression 1:
+        Place a qualifying card (`DER-225`, subject `68Q45`) behind >200 higher-ranked BM25 cards from
+        another subject (`03B`) and verify a small-limit filtered search (`limit=5, subject='68Q45'`) returns it.
+        """
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp = Path(tmpdir)
+            db_path = tmp / "deep_subject.sqlite3"
+            exp_dir = tmp / "exp"
+            exp_dir.mkdir()
+            snap = "3333444455556666"
+
+            cards: list[dict] = []
+            for idx in range(1, 225):
+                rid = f"DER-{idx:03d}"
+                cards.append(
+                    {
+                        "result_id": rid,
+                        "claim_version": snap,
+                        "snapshot_revision": snap,
+                        "code": rid,
+                        "title": f"Logic witness card {idx}",
+                        "layer": "1_TEST",
+                        "bucket": "DERIVED",
+                        "status_detail": "DERIVED",
+                        "effective_status": "ESTABLISHED",
+                        "tripartite_classification": "NON_PERFECTED",
+                        "statement": "witness witness witness",
+                        "holds_on": [],
+                        "holds_on_definitions": {},
+                        "defines_terms": [],
+                        "discharged_by": [],
+                        "incoming_dependencies": [],
+                        "outgoing_dependencies": [],
+                        "lean_module": None,
+                        "lean_file": None,
+                        "lean_theorems": [],
+                        "lean_receipt": None,
+                        "rust_checks": [],
+                        "rust_modules": [],
+                        "doc_refs": [],
+                        "verification_mode": "NONE",
+                        "receipt_binding_scope": "LEAN_OR_PROSE_ONLY",
+                        "counterexamples_and_excluded_scope": [],
+                        "subject_taxonomy": {
+                            "topic_review": "statement-reviewed",
+                            "claim_role": "theorem",
+                            "role_basis": "statement-review",
+                            "descriptive_slug": f"logic-witness-{idx}",
+                            "primary_subject": {
+                                "key": "logic",
+                                "system": "MSC2020",
+                                "code": "03B",
+                                "label": "General logic",
+                                "role": "primary",
+                            },
+                            "secondary_subjects": [],
+                        },
+                    }
+                )
+
+            cards.append(
+                {
+                    "result_id": "DER-225",
+                    "claim_version": snap,
+                    "snapshot_revision": snap,
+                    "code": "DER-225",
+                    "title": "Deep automata card",
+                    "layer": "1_TEST",
+                    "bucket": "DERIVED",
+                    "status_detail": "DERIVED",
+                    "effective_status": "ESTABLISHED",
+                    "tripartite_classification": "NON_PERFECTED",
+                    "statement": "witness " + ("contextpadding " * 180),
+                    "holds_on": [],
+                    "holds_on_definitions": {},
+                    "defines_terms": [],
+                    "discharged_by": [],
+                    "incoming_dependencies": [],
+                    "outgoing_dependencies": [],
+                    "lean_module": None,
+                    "lean_file": None,
+                    "lean_theorems": [],
+                    "lean_receipt": None,
+                    "rust_checks": [],
+                    "rust_modules": [],
+                    "doc_refs": [],
+                    "verification_mode": "NONE",
+                    "receipt_binding_scope": "LEAN_OR_PROSE_ONLY",
+                    "counterexamples_and_excluded_scope": [],
+                    "subject_taxonomy": {
+                        "topic_review": "statement-reviewed",
+                        "claim_role": "characterization",
+                        "role_basis": "statement-review",
+                        "descriptive_slug": "deep-automata-witness",
+                        "primary_subject": {
+                            "key": "automata",
+                            "system": "MSC2020",
+                            "code": "68Q45",
+                            "label": "Formal languages and automata",
+                            "role": "primary",
+                        },
+                        "secondary_subjects": [],
+                    },
+                }
+            )
+
+            cards_raw = "".join(json.dumps(c) + "\n" for c in cards).encode("utf-8")
+            (exp_dir / "result_cards.jsonl").write_bytes(cards_raw)
+            (exp_dir / "vertex_ai_sections.jsonl").write_bytes(b"")
+            (exp_dir / "vertex_ai_chunks.jsonl").write_bytes(b"")
+            (exp_dir / "vertex_ai_manifest.jsonl").write_bytes(b"")
+            (exp_dir / "export_summary.json").write_text(
+                json.dumps(
+                    {
+                        "snapshot_revision": snap,
+                        "declared_input_scope": "test",
+                        "total_result_cards": len(cards),
+                        "total_exported_sections": 0,
+                        "total_exported_chunks": 0,
+                        "manifest_rows": 0,
+                        "result_cards_jsonl_sha256": hashlib.sha256(cards_raw).hexdigest(),
+                        "sections_jsonl_sha256": hashlib.sha256(b"").hexdigest(),
+                        "chunks_jsonl_sha256": hashlib.sha256(b"").hexdigest(),
+                        "manifest_jsonl_sha256": hashlib.sha256(b"").hexdigest(),
+                    }
+                ),
+                encoding="utf-8",
+            )
+            memory_mod.cmd_build_db(exp_dir, db_path)
+
+            unfiltered_top_210 = memory_mod.cmd_search(db_path, "witness", limit=210)
+            self.assertNotIn(
+                "DER-225",
+                [h["result_id"] for h in unfiltered_top_210["result_card_hits"]],
+                "DER-225 must rank past global position 210 so the regression genuinely tests >200 overfetch",
+            )
+
+            filtered_small = memory_mod.cmd_search(db_path, "witness", limit=5, subject="68Q45")
+            self.assertEqual([h["result_id"] for h in filtered_small["result_card_hits"]], ["DER-225"])
+
+            filtered_one = memory_mod.cmd_search(db_path, "witness", limit=1, subject="68Q45")
+            self.assertEqual([h["result_id"] for h in filtered_one["result_card_hits"]], ["DER-225"])
+
+    def test_export_snapshot_rejects_blank_or_missing_relocation_hash_end_to_end(self):
+        """PR #564 review regression 2:
+        Exercise `ExportSnapshotUseCase` with `FileSystemExportBundleWriter` when `atlas_relocations.tsv`
+        has (a) a blank `identical_git_blob` and (b) no `identical_git_blob` column. Neither case may
+        resolve `existing_doc_refs`, emit `reported_by_source`, assign document ownership, or attach an
+        `asserted_section` source pointer on `dag/derivations/unrelated.md`.
+        """
+        from apps.codex_search.atlas.infrastructure import FileSystemExportBundleWriter
+        from apps.codex_search.atlas.use_cases import ExportSnapshotUseCase
+
+        class DummyGit:
+            pass
+
+        unrelated_bytes = b"# Unrelated Note\n\nCompletely unrelated prose naming no claim identifier.\n"
+        unrelated_oid = hashlib.sha1(
+            f"blob {len(unrelated_bytes)}\0".encode("ascii") + unrelated_bytes
+        ).hexdigest().encode("ascii")
+        dag_bytes = json.dumps(
+            {
+                "nodes": [
+                    {
+                        "id": "DER-01",
+                        "code": "DER-01",
+                        "title": "Claim citing absent relocated path",
+                        "bucket": "DERIVED",
+                        "status_detail": "DERIVED",
+                        "layer": "1_TEST",
+                        "statement": "Test claim.",
+                        "holds_on": [],
+                        "defines_terms": [],
+                        "artifacts": {"doc_refs": ["atlas/missing.md"]},
+                    }
+                ],
+                "edges": [],
+            }
+        ).encode("utf-8")
+        dag_oid = hashlib.sha1(f"blob {len(dag_bytes)}\0".encode("ascii") + dag_bytes).hexdigest().encode("ascii")
+
+        cases = {
+            "blank_hash": (
+                "registered_path\tcurrent_path\tmove_commit\tidentical_git_blob\n"
+                "atlas/missing.md\tdag/derivations/unrelated.md\tabc123\t\n"
+            ),
+            "missing_hash_column": (
+                "registered_path\tcurrent_path\tmove_commit\n"
+                "atlas/missing.md\tdag/derivations/unrelated.md\tabc123\n"
+            ),
+        }
+
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp = Path(tmpdir)
+            use_case = ExportSnapshotUseCase(DummyGit(), FileSystemExportBundleWriter())
+            for label, tsv_text in cases.items():
+                with self.subTest(case=label):
+                    tsv_bytes = tsv_text.encode("utf-8")
+                    tsv_oid = hashlib.sha1(
+                        f"blob {len(tsv_bytes)}\0".encode("ascii") + tsv_bytes
+                    ).hexdigest().encode("ascii")
+                    files = {
+                        "dag/derivation_dag.json": dag_bytes,
+                        "dag/derivations/unrelated.md": unrelated_bytes,
+                        "dag/taxonomy/atlas_relocations.tsv": tsv_bytes,
+                    }
+                    blobs = {
+                        "dag/derivation_dag.json": dag_oid,
+                        "dag/derivations/unrelated.md": unrelated_oid,
+                        "dag/taxonomy/atlas_relocations.tsv": tsv_oid,
+                    }
+                    out_dir = tmp / label
+                    res = use_case.export_from_blobs(
+                        commit_sha="4444555566667777",
+                        blobs=blobs,
+                        read_blob=files.__getitem__,
+                        out_dir=out_dir,
+                    )
+                    self.assertTrue(res.is_ok)
+
+                    cards = [
+                        json.loads(line)
+                        for line in (out_dir / "result_cards.jsonl").read_text(encoding="utf-8").splitlines()
+                    ]
+                    self.assertEqual(len(cards), 1)
+                    card = cards[0]
+                    self.assertEqual(card["evidence_state"]["existing_doc_refs"], [])
+                    self.assertFalse(card["evidence_state"]["prose_referenced"])
+                    self.assertNotIn("reported_by_source", card["verification_types"])
+                    self.assertEqual(
+                        [sp for sp in card["source_spans"] if sp["source_path"] == "dag/derivations/unrelated.md"],
+                        [],
+                    )
+
+                    manifest = [
+                        json.loads(line)
+                        for line in (out_dir / "vertex_ai_manifest.jsonl").read_text(encoding="utf-8").splitlines()
+                    ]
+                    unrelated_man = next(m for m in manifest if m["path"] == "dag/derivations/unrelated.md")
+                    self.assertEqual(unrelated_man["owners"], [])
+
+                    sections = [
+                        json.loads(line)
+                        for line in (out_dir / "vertex_ai_sections.jsonl").read_text(encoding="utf-8").splitlines()
+                    ]
+                    self.assertEqual(len(sections), 1)
+                    self.assertEqual(sections[0]["asserted_claims"], [])
+                    self.assertEqual(sections[0]["document_owner_claims"], [])
 
 
 if __name__ == "__main__":

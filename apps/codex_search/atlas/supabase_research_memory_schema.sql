@@ -102,6 +102,59 @@ CREATE TABLE IF NOT EXISTS omega_memory.claim_versions (
     PRIMARY KEY (claim_id, claim_version)
 );
 
+-- Idempotent upgrade migration for existing PostgreSQL / Supabase deployments created before subject taxonomy:
+-- `CREATE TABLE IF NOT EXISTS` leaves an existing `claim_versions` relation unchanged, so add missing columns
+-- and refresh `fts_doc` before creating indexes that reference `primary_subject_code` or `fts_doc`.
+ALTER TABLE omega_memory.claim_versions ADD COLUMN IF NOT EXISTS primary_subject_key TEXT;
+ALTER TABLE omega_memory.claim_versions ADD COLUMN IF NOT EXISTS primary_subject_code TEXT;
+ALTER TABLE omega_memory.claim_versions ADD COLUMN IF NOT EXISTS claim_role TEXT;
+ALTER TABLE omega_memory.claim_versions ADD COLUMN IF NOT EXISTS descriptive_slug TEXT;
+ALTER TABLE omega_memory.claim_versions ADD COLUMN IF NOT EXISTS subject_taxonomy JSONB;
+
+DO $$
+DECLARE
+    has_fts_col BOOLEAN;
+    cur_fts_expr TEXT;
+BEGIN
+    SELECT EXISTS (
+        SELECT 1
+          FROM pg_attribute a
+          JOIN pg_class c ON c.oid = a.attrelid
+          JOIN pg_namespace n ON n.oid = c.relnamespace
+         WHERE n.nspname = 'omega_memory'
+           AND c.relname = 'claim_versions'
+           AND a.attname = 'fts_doc'
+           AND NOT a.attisdropped
+    ) INTO has_fts_col;
+
+    IF has_fts_col THEN
+        SELECT pg_get_expr(d.adbin, d.adrelid)
+          INTO cur_fts_expr
+          FROM pg_attribute a
+          JOIN pg_attrdef d ON d.adrelid = a.attrelid AND d.adnum = a.attnum
+          JOIN pg_class c ON c.oid = a.attrelid
+          JOIN pg_namespace n ON n.oid = c.relnamespace
+         WHERE n.nspname = 'omega_memory'
+           AND c.relname = 'claim_versions'
+           AND a.attname = 'fts_doc'
+           AND NOT a.attisdropped;
+
+        IF cur_fts_expr IS NULL OR position('primary_subject_code' IN cur_fts_expr) = 0 THEN
+            ALTER TABLE omega_memory.claim_versions DROP COLUMN fts_doc;
+            has_fts_col := FALSE;
+        END IF;
+    END IF;
+
+    IF NOT has_fts_col THEN
+        ALTER TABLE omega_memory.claim_versions ADD COLUMN fts_doc TSVECTOR GENERATED ALWAYS AS (
+            setweight(to_tsvector('english', coalesce(claim_id, '') || ' ' || coalesce(code, '') || ' ' || coalesce(primary_subject_code, '') || ' ' || coalesce(descriptive_slug, '')), 'A') ||
+            setweight(to_tsvector('english', coalesce(title, '')), 'A') ||
+            setweight(to_tsvector('english', coalesce(statement, '')), 'B')
+        ) STORED;
+    END IF;
+END
+$$;
+
 CREATE INDEX IF NOT EXISTS idx_claim_versions_fts ON omega_memory.claim_versions USING GIN (fts_doc);
 CREATE INDEX IF NOT EXISTS idx_claim_versions_status ON omega_memory.claim_versions (effective_status);
 CREATE INDEX IF NOT EXISTS idx_claim_versions_ver_types ON omega_memory.claim_versions USING GIN (verification_types);

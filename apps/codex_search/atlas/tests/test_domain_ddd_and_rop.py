@@ -162,21 +162,47 @@ class DomainValueObjectTests(unittest.TestCase):
             "registered_path\tcurrent_path\tmove_commit\tidentical_git_blob\n"
             "atlas/der_16200.md\tdag/derivations/08_spine/atlas_summaries/der_16200.md\tabc\t" + ("a" * 40) + "\n"
             "atlas/tampered.md\tdag/derivations/08_spine/atlas_summaries/tampered.md\tabc\t" + ("b" * 40) + "\n"
+            "atlas/blank_hash.md\tdag/derivations/08_spine/atlas_summaries/blank_hash.md\tabc\t\n"
+            "atlas/bad_hex.md\tdag/derivations/08_spine/atlas_summaries/bad_hex.md\tabc\tnot-a-valid-40-hex-oid\n"
         )
         tracked = {
             "dag/derivations/08_spine/atlas_summaries/der_16200.md",
             "dag/derivations/08_spine/atlas_summaries/tampered.md",
+            "dag/derivations/08_spine/atlas_summaries/blank_hash.md",
+            "dag/derivations/08_spine/atlas_summaries/bad_hex.md",
         }
         oids = {
             "dag/derivations/08_spine/atlas_summaries/der_16200.md": "a" * 40,
             "dag/derivations/08_spine/atlas_summaries/tampered.md": "c" * 40,
+            "dag/derivations/08_spine/atlas_summaries/blank_hash.md": "d" * 40,
+            "dag/derivations/08_spine/atlas_summaries/bad_hex.md": "e" * 40,
         }
         relocs = parse_atlas_relocations_tsv(reloc_tsv, tracked_set=tracked, git_blob_oid_hex=oids.__getitem__)
         self.assertEqual(relocs, {"atlas/der_16200.md": "dag/derivations/08_spine/atlas_summaries/der_16200.md"})
 
+        no_hash_col_tsv = (
+            "registered_path\tcurrent_path\tmove_commit\n"
+            "atlas/der_16200.md\tdag/derivations/08_spine/atlas_summaries/der_16200.md\tabc\n"
+        )
+        self.assertEqual(
+            parse_atlas_relocations_tsv(no_hash_col_tsv, tracked_set=tracked, git_blob_oid_hex=oids.__getitem__),
+            {},
+        )
+
         ev = resolve_evidence_state(
             nid="DER-16200",
-            nodes_by_id={"DER-16200": {"artifacts": {"doc_refs": ["atlas/der_16200.md", "atlas/tampered.md"]}}},
+            nodes_by_id={
+                "DER-16200": {
+                    "artifacts": {
+                        "doc_refs": [
+                            "atlas/der_16200.md",
+                            "atlas/tampered.md",
+                            "atlas/blank_hash.md",
+                            "atlas/bad_hex.md",
+                        ]
+                    }
+                }
+            },
             audit_by_id={},
             in_edges={},
             tracked_set=tracked,
