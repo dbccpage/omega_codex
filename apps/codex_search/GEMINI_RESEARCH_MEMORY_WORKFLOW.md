@@ -165,7 +165,7 @@ LIMIT 10;
 1. Check for active `lake`, `lean`, `cargo`, or `rustc` processes across worktrees before starting a heavy build; run targeted checks (`lake build <Module>`, `cargo test --offline --manifest-path code/rust/Cargo.toml -p <crate> --test <test>`).
 2. Verify axiom dependencies (`propext` and `Quot.sound` ceiling where applicable) via `check_primitive_difference --module <Module> --verify-receipt`.
 3. Update the five-field active dossier heading and check formatting with `omega_memory.py check-card <ID> <PATH>`.
-4. After committing, export the new snapshot, run `build-db`, and run `embedding-delta --from-snapshot <PREV> --snapshot <HEAD>` so **only newly changed `embedding_text_sha256` hashes** are sent to the embedding model before upserting to PostgreSQL.
+4. After committing, export the new snapshot (`export_vertex_ai_markdown.py --revision HEAD`), run `omega_memory.py build-db`, and run `omega_memory.py embedding-delta --from-snapshot <PREV_SHA>` (omitting `--snapshot` so the CLI selects the newly indexed commit SHA, or passing `--snapshot <CURR_HEX_SHA>`—note that `--snapshot` accepts 4–40 hex characters rather than symbolic Git refs like `HEAD`) so **only newly changed `embedding_text_sha256` hashes** are sent to the embedding model before upserting to PostgreSQL.
 
 ---
 
@@ -215,8 +215,11 @@ When designing or hardening an Omega Engine subsystem (for example, a cochain ob
    - **The Rust host disposes:** Gemini's output carries `AuthorityEffect: None`. The compiled Rust evaluator (`omega_symbol_game` / `omega_certifiers`) checks the candidate against the exact relational contract, computes the discrete L1 residual, and either admits a non-increasing/zero-residual step or returns a structured `Refusal` naming the violated constraint.
    - **Closed-loop Flywheel:** Every novel refusal or production edge case encountered in Omega Engine can be logged as an OEEIS antibody and, when it exposes a genuine mathematical boundary, registered back into `omega_codex` as a priced `OWE-*` obligation or `countermodel:` witness.
 
-4. **Respect Repository Licensing & Clean Packaging Boundaries:**
-   Keep `omega_codex` and `anomalon` licensing rules (`PolyForm-Noncommercial-1.0.0` for repository code, `CC BY 4.0` for paper prose/figures; see `LICENSING.md`) explicit when packaging commercial vs research deliverables so author-licensed commercial distributions are cleanly separated from noncommercial research checkouts.
+4. **Respect Repository-Specific Licensing & Clean Packaging Boundaries:**
+   Cite and check each repository's governing license files separately before moving code or prose into downstream packages:
+   - **`omega_codex`:** Root [LICENSE](../LICENSE) is **Apache License 2.0**, while imported Anomalon subtrees inside this checkout carry their own source licenses (for example, [apps/codex_papers/LICENSE](../codex_papers/LICENSE) and [.agents/LICENSE](../../.agents/LICENSE) under `PolyForm-Noncommercial-1.0.0`, plus source-specific provenance and per-package `LICENSE` files recorded under `atlas/PROVENANCE.json` and `atlas/archive/`).
+   - **`anomalon` (Omega Engine):** Root `LICENSE` and `LICENSING.md` govern repository code under **`PolyForm-Noncommercial-1.0.0`** and paper prose/figures under **`CC BY 4.0`** (with per-package exceptions documented in `anomalon/LICENSING.md`).
+   Keep Apache-2.0 components, `PolyForm-Noncommercial-1.0.0` subtrees, and separately author-licensed commercial deliverables distinct during product packaging.
 
 ---
 
@@ -235,8 +238,9 @@ Before enabling or updating hosted Supabase / PostgreSQL synchronization from a 
    ```powershell
    python apps/codex_search/atlas/export_vertex_ai_markdown.py --revision HEAD
    python apps/codex_search/atlas/omega_memory.py build-db
-   python apps/codex_search/atlas/omega_memory.py embedding-delta --from-snapshot <PREV_SHA> --snapshot HEAD --limit 50
+   python apps/codex_search/atlas/omega_memory.py embedding-delta --from-snapshot <PREV_SHA> --limit 50
    ```
+   (`--revision` on the exporter resolves Git refs such as `HEAD`; `--from-snapshot` and optional `--snapshot` on `omega_memory.py` take indexed 4–40 character hex commit prefixes, defaulting `--snapshot` to the latest indexed snapshot.)
    Reuse cached 384-d vectors for every `reused` `embedding_text_sha256` (`92%+` across typical commits), compute embeddings only for `new` digests, and load the new snapshot transactionally using `service_role` credentials stored strictly in environment variables (never committed).
 
 ---
@@ -244,6 +248,6 @@ Before enabling or updating hosted Supabase / PostgreSQL synchronization from a 
 ## 8. Scope and Claim Discipline Summary
 
 1. **What this workflow supports:** Token-bounded retrieval (`2,500–4,000` estimated-token packets), snapshot-pinned separation of `active_codex` claims from `atlas/archive/` historical text, pre-`LIMIT` controlled-subject filtering in both SQLite FTS5 and PostgreSQL `pgvector` RRF (`hybrid_search_claims_filtered`), incremental embedding reuse via `embedding_text_sha256`, and deterministic mapping from verified DAG subgraphs (`holds_on`, `lean_theorems`, `rust_checks`, `negative_witnesses`) to Omega Engine contracts, kernels, and negative-control tests.
-2. **What this workflow does not support:** Treating PostgreSQL rows, FTS matches, vector search hits, or Gemini syntheses as proof certificates (`AuthorityEffect: None`), bypassing `lake build` / `cargo test --offline` / `omega_symbol_game` host verification, or inferring commercial licensing grants without explicit author licensing.
+2. **What this workflow does not support:** Treating PostgreSQL rows, FTS matches, vector search hits, or Gemini syntheses as proof certificates (`AuthorityEffect: None`), bypassing `lake build` / `cargo test --offline` / `omega_symbol_game` host verification, or overriding repository-specific and source-specific license terms (`omega_codex/LICENSE` Apache-2.0 vs `PolyForm-Noncommercial-1.0.0` imported/Anomalon packages).
 3. **Narrowest defensible claim:** Combining snapshot-pinned relational/FTS filtering (`omega_memory`) with `embedding_text_sha256`-deduplicated vector search, isolated subagent archive reading, and mandatory pre-formalization Rust/Lean host probes bounds per-slice prompt context while preserving exact `Terms`, countermodels, and receipt provenance across `omega_codex` and `anomalon`.
 4. **Next test needed:** Measure end-to-end token consumption and wall-clock time on one live Gemini derivation slice (`Q3`/`Q4`) and one Omega Engine crate extraction using `build-packet` + `hybrid_search_claims_filtered` against a populated PostgreSQL 16 + `pgvector` instance synced from `16be51860`.
