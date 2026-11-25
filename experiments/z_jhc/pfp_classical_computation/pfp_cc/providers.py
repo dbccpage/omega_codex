@@ -27,15 +27,29 @@ class ProviderSpec:
     env_key: str
     api_mode: str  # "responses" or "chat"
     fallback_env_key: str = ""
+    billable_work_bounded: bool = True
 
 
 PROVIDERS: dict[str, ProviderSpec] = {
-    "openai": ProviderSpec("openai", "https://api.openai.com/v1", "OPENAI_API_KEY", "responses"),
-    "sakana": ProviderSpec("sakana", "https://api.sakana.ai/v1", "FUGU_API_KEY", "responses", "SAKANA_API_KEY"),
-    "nvidia": ProviderSpec("nvidia", "https://integrate.api.nvidia.com/v1", "NVIDIA_API_KEY", "chat"),
-    "groq": ProviderSpec("groq", "https://api.groq.com/openai/v1", "GROQ_API_KEY", "chat"),
-    "cerebras": ProviderSpec("cerebras", "https://api.cerebras.ai/v1", "CEREBRAS_API_KEY", "chat"),
+    "openai": ProviderSpec("openai", "https://api.openai.com/v1", "OPENAI_API_KEY", "responses", billable_work_bounded=True),
+    "sakana": ProviderSpec(
+        "sakana",
+        "https://api.sakana.ai/v1",
+        "FUGU_API_KEY",
+        "responses",
+        "SAKANA_API_KEY",
+        billable_work_bounded=False,
+    ),
+    "nvidia": ProviderSpec(
+        "nvidia", "https://integrate.api.nvidia.com/v1", "NVIDIA_API_KEY", "chat", billable_work_bounded=False
+    ),
+    "groq": ProviderSpec("groq", "https://api.groq.com/openai/v1", "GROQ_API_KEY", "chat", billable_work_bounded=False),
+    "cerebras": ProviderSpec(
+        "cerebras", "https://api.cerebras.ai/v1", "CEREBRAS_API_KEY", "chat", billable_work_bounded=False
+    ),
 }
+
+PARTIAL_COST_SOURCES = frozenset({"PUBLISHED_TOOL_RATE_ONLY"})
 
 # Standard published short-context integer micro-USD rates per 1M tokens (`Fraction` / int exact).
 RATES_PER_M: dict[str, tuple[int, int] | None] = {
@@ -119,13 +133,21 @@ class BudgetLedger:
             }
             self.path.write_text(json.dumps(init_doc, indent=2) + "\n", encoding="utf-8")
 
+    @staticmethod
+    def _attempt_held_microusd(row: dict[str, Any]) -> int:
+        if row.get("state") == "RESERVED" and type(row.get("reserved_microusd")) is int:
+            return row["reserved_microusd"]
+        if type(row.get("unresolved_liability_microusd")) is int:
+            return row["unresolved_liability_microusd"]
+        return 0
+
+    def has_attempt(self, run_name: str) -> bool:
+        data = json.loads(self.path.read_text(encoding="utf-8"))
+        return any(row.get("run_name") == run_name for row in data.get("attempts", []))
+
     def open_reserved_microusd(self) -> int:
         data = json.loads(self.path.read_text(encoding="utf-8"))
-        return sum(
-            row["reserved_microusd"]
-            for row in data.get("attempts", [])
-            if row.get("state") == "RESERVED" and type(row.get("reserved_microusd")) is int
-        )
+        return sum(BudgetLedger._attempt_held_microusd(row) for row in data.get("attempts", []))
 
     def reserve(
         self,
@@ -134,20 +156,20 @@ class BudgetLedger:
         provider: str,
         model: str,
         est_microusd: int | None,
+        reservation_is_bound: bool = True,
     ) -> int:
         data = json.loads(self.path.read_text(encoding="utf-8"))
         if est_microusd is None:
             if not self.allow_unreported_providers:
                 raise RuntimeError(f"UNREPORTED_PROVIDER_RATE_REFUSED for {run_name} ({provider}/{model})")
             reserved_amt = 0
+            is_bound = False
         else:
             reserved_amt = int(est_microusd)
+            spec = PROVIDERS.get(provider)
+            is_bound = bool(reservation_is_bound) and (spec.billable_work_bounded if spec is not None else False)
 
-        open_reserved = sum(
-            row["reserved_microusd"]
-            for row in data.get("attempts", [])
-            if row.get("state") == "RESERVED" and type(row.get("reserved_microusd")) is int
-        )
+        open_reserved = sum(BudgetLedger._attempt_held_microusd(row) for row in data.get("attempts", []))
         spent = int(data.get("spent_microusd", 0))
         cap = int(data.get("cap_microusd", self.cap_microusd))
         if data.get("cap_exceeded_after_settlement") or spent >= cap or (spent + open_reserved + reserved_amt > cap):
@@ -162,36 +184,76 @@ class BudgetLedger:
                 "provider": provider,
                 "model": model,
                 "state": "RESERVED",
+                "reservation_kind": "RESERVED_BOUND" if is_bound else "ESTIMATE_ONLY",
                 "reserved_microusd": reserved_amt,
+                "partial_settled_microusd": 0,
+                "unresolved_liability_microusd": 0,
                 "actual_microusd": None,
+                "settlement_complete": False,
                 "rate_known": est_microusd is not None,
             }
         )
         if est_microusd is None:
             data["unreported_cost_attempts"] = int(data.get("unreported_cost_attempts", 0)) + 1
             data["cap_mode"] = "ESTIMATE_THRESHOLD_WITH_UNREPORTED_PROVIDERS"
+        elif not is_bound:
+            data["estimate_only_attempts"] = int(data.get("estimate_only_attempts", 0)) + 1
+            if data.get("cap_mode") == "PRICED_PROVIDERS_RESERVED_BOUND":
+                data["cap_mode"] = "ESTIMATE_THRESHOLD_WITH_UNBOUNDED_BILLABLE_WORK"
         self.path.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
         return attempt_id
 
-    def settle(self, attempt_id: int, *, state: str, actual_microusd: int | None, cost_source: str) -> None:
+    def settle(
+        self,
+        attempt_id: int,
+        *,
+        state: str,
+        actual_microusd: int | None,
+        cost_source: str,
+        settlement_complete: bool | None = None,
+    ) -> None:
         data = json.loads(self.path.read_text(encoding="utf-8"))
         row = data["attempts"][attempt_id - 1]
+        if row.get("settlement_complete") is True:
+            raise RuntimeError(f"Attempt {attempt_id} already settled completely")
+        is_complete = (
+            type(actual_microusd) is int and cost_source not in PARTIAL_COST_SOURCES
+            if settlement_complete is None
+            else bool(settlement_complete)
+        )
+        if is_complete and type(actual_microusd) is not int:
+            raise ValueError(f"Complete settlement requires integer actual_microusd, got {actual_microusd!r}")
+
+        prev_partial = int(row.get("partial_settled_microusd", 0))
+        reserved_amt = int(row.get("reserved_microusd", 0))
         row["state"] = state
         row["actual_microusd"] = actual_microusd
         row["cost_source"] = cost_source
-        if type(actual_microusd) is int:
-            row["settlement_exceeded_reservation"] = actual_microusd > int(row.get("reserved_microusd", 0))
-            row["unresolved_cost"] = False
-            data["spent_microusd"] = int(data.get("spent_microusd", 0)) + actual_microusd
+
+        if is_complete:
+            delta = int(actual_microusd) - prev_partial
+            data["spent_microusd"] = int(data.get("spent_microusd", 0)) + delta
+            row["partial_settled_microusd"] = 0
+            row["unresolved_liability_microusd"] = 0
+            row["settlement_complete"] = True
+            row["settlement_exceeded_reservation"] = int(actual_microusd) > reserved_amt
         else:
-            reserved = row.get("reserved_microusd")
-            charged = int(reserved) if type(reserved) is int else 0
-            row["settlement_exceeded_reservation"] = False
-            row["unresolved_cost"] = True
-            row["charged_pending_reconciliation_microusd"] = charged
-            data["spent_microusd"] = int(data.get("spent_microusd", 0)) + charged
-            data["unreported_cost_attempts"] = int(data.get("unreported_cost_attempts", 0)) + 1
-            data["cap_mode"] = "ESTIMATE_THRESHOLD_WITH_UNREPORTED_PROVIDERS"
+            if type(actual_microusd) is int:
+                delta = int(actual_microusd) - prev_partial
+                data["spent_microusd"] = int(data.get("spent_microusd", 0)) + delta
+                row["partial_settled_microusd"] = int(actual_microusd)
+                partial_amt = int(actual_microusd)
+            else:
+                partial_amt = prev_partial
+            row["settlement_complete"] = False
+            row["settlement_exceeded_reservation"] = partial_amt > reserved_amt
+            if row.get("rate_known", True):
+                row["unresolved_liability_microusd"] = max(0, reserved_amt - partial_amt)
+                if not row.get("unresolved_counted"):
+                    data["unresolved_cost_attempts"] = int(data.get("unresolved_cost_attempts", 0)) + 1
+                    row["unresolved_counted"] = True
+            else:
+                row["unresolved_liability_microusd"] = 0
         data["cap_exceeded_after_settlement"] = int(data.get("spent_microusd", 0)) > int(data.get("cap_microusd", self.cap_microusd))
         self.path.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
 

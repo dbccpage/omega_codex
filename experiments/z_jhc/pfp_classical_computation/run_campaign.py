@@ -4,7 +4,7 @@ Runs Wave 1 (cheap mining on calibration_public + adversarial refusal),
 Wave 2 (Seam 2 logit_bias + WF55 held-out paired baseline vs immunized operad),
 and Wave 3 (Frontier diversity synthesis + Astra P4_CHALLENGE + live Lean synthesis).
 
-AuthorityEffect: None. Hard OpenAI budget cap $4.00 USD (`4_000_000` micro-USD), max_retries=0.
+AuthorityEffect: None. $4.00 USD (`4_000_000` micro-USD) pre-dispatch spending threshold (with reservation bounds where supported), max_retries=0.
 """
 
 from __future__ import annotations
@@ -31,6 +31,7 @@ from pfp_cc.prompt_family import (
     RepairStepV1,
     ShapeV1,
     TerminalV1,
+    replay_run_directory,
     validate_prompt_family,
 )
 from pfp_cc.providers import BudgetLedger
@@ -127,23 +128,28 @@ def _dispatch_if_needed(
 ) -> dict[str, Any]:
     base_runs = runs_dir if runs_dir is not None else _ACTIVE_RUNS_DIR
     rd = base_runs / run_name
-    if not rd.exists():
-        execute_single_dispatch(
-            run_name=run_name,
-            template_path=template_path,
-            task=task,
-            provider=provider,
-            model=model,
-            effort=effort,
-            max_output_tokens=max_output_tokens,
-            timeout_s=timeout_s,
-            api_mode_override=api_mode_override,
-            logit_bias=logit_bias,
-            antibody_override=antibody_override,
-            vector_store_ids=vector_store_ids,
-            budget=budget,
-            runs_dir=base_runs,
-        )
+    manifest_path = rd / "replay_manifest.json"
+    if manifest_path.is_file():
+        rep = replay_run_directory(rd)
+        if rep.get("status") != "REPLAY_VERIFIED":
+            raise RuntimeError(f"Existing run {run_name!r} failed replay verification: {rep}")
+        return _read_run_summary(run_name, runs_dir=base_runs)
+    execute_single_dispatch(
+        run_name=run_name,
+        template_path=template_path,
+        task=task,
+        provider=provider,
+        model=model,
+        effort=effort,
+        max_output_tokens=max_output_tokens,
+        timeout_s=timeout_s,
+        api_mode_override=api_mode_override,
+        logit_bias=logit_bias,
+        antibody_override=antibody_override,
+        vector_store_ids=vector_store_ids,
+        budget=budget,
+        runs_dir=base_runs,
+    )
     return _read_run_summary(run_name, runs_dir=base_runs)
 
 
@@ -591,11 +597,6 @@ def run_wave4(budget: BudgetLedger) -> dict[str, Any]:
     return out
 
 
-def _unreported_providers_allowed(args: argparse.Namespace) -> bool:
-    """Unpriced providers stay off unless the explicit flag is set. A wave flag is not that flag."""
-    return bool(args.allow_unreported_providers)
-
-
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Run WF_ZJHC_CLASSICAL_COMPUTATION live waves in an isolated campaign directory.")
     parser.add_argument("--campaign-id", default=DEFAULT_CAMPAIGN_ID, help="Isolated campaign subdirectory under runs/campaigns/<id>/ (keeps historical evidence/ immutable).")
@@ -608,11 +609,11 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
 
     _rdir, rcpt_dir, budget_path, ledger_path = _configure_campaign_dirs(args.campaign_id)
-    run_static_gates(rcpt_dir)
+    run_static_gates(receipts_dir=rcpt_dir)
     budget = BudgetLedger(
         budget_path,
         cap_microusd=4_000_000,
-        allow_unreported_providers=_unreported_providers_allowed(args),
+        allow_unreported_providers=bool(args.allow_unreported_providers),
     )
     ledger = FailureAndRuleLedger(ledger_path)
 

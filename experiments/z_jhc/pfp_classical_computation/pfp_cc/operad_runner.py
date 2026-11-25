@@ -255,6 +255,19 @@ OP_EXPECTED_BODY_BY_ID: dict[str, str] = {
     "OP_GRAMMAR_COST_SEPARATION": "grammar_cost_check",
 }
 
+OP_SIGNATURE_CONTRACT_BY_ID: dict[str, tuple[tuple[str, ...], str]] = {
+    "OP_MARK_TO_LICENSE": (("State", "Contract"), "Proof"),
+    "OP_ORBIT_PARITY_CLASSIFY": (("State", "Code"), "Proof"),
+    "OP_CHART_GLUING": (("State", "Contract"), "Audit"),
+    "OP_DISJOINT_SWAP_NORMALIZE": (("Code", "Contract"), "State"),
+    "OP_FINITE_WIRE_CANON": (("Code", "State"), "Proof"),
+    "OP_FS_GENERATOR_BISIM": (("Code", "Contract"), "Receipt"),
+    "OP_TRANSCRIPT_PREFIX_SPLIT": (("Proof", "State"), "Audit"),
+    "OP_FIBRE_PUSHFORWARD": (("Code", "Contract"), "State"),
+    "OP_SUPPORT_HOMOMORPHISM_TEST": (("Proof", "Code"), "Receipt"),
+    "OP_GRAMMAR_COST_SEPARATION": (("Contract", "Receipt"), "Ledger"),
+}
+
 
 def verify_operad_body_with_probes(
     body_name: str,
@@ -308,14 +321,16 @@ def verify_operad_body_with_probes(
 
 
 def audit_operad_catalog(catalog_path: Path) -> dict[str, Any]:
-    """Verify operad_catalog.yaml colours, planar wiring laws, and every catalog op's bound host_body."""
+    """Verify operad_catalog.yaml colours, declared signatures, planar wiring laws, and each bound host_body."""
     pfp_op = _ensure_pfp_operads()
     data = yaml.safe_load(catalog_path.read_text(encoding="utf-8"))
     valid_colours = set(data["colour_universe"])
+    colour_by_name = {c.value: c for c in pfp_op.Colour}
     ops = data["operations"]
     colour_errors: list[str] = []
     seen_ids: set[str] = set()
     catalog_body_checks: list[dict[str, Any]] = []
+    catalog_ops: dict[str, Any] = {}
     for op in ops:
         oid = op["id"]
         if oid in seen_ids:
@@ -328,39 +343,49 @@ def audit_operad_catalog(catalog_path: Path) -> dict[str, Any]:
                 colour_errors.append(f"{oid}: invalid source colour {s}")
         if len(op["sources"]) != op["arity"]:
             colour_errors.append(f"{oid}: arity mismatch")
+        expected_sig = OP_SIGNATURE_CONTRACT_BY_ID.get(oid)
+        actual_sig = (tuple(str(s) for s in op["sources"]), str(op["target"]))
+        if expected_sig is None:
+            colour_errors.append(f"{oid}: missing signature contract")
+        elif actual_sig != expected_sig:
+            colour_errors.append(f"{oid}: signature mismatch {actual_sig!r} != expected {expected_sig!r}")
+        if str(op["target"]) in colour_by_name and all(str(s) in colour_by_name for s in op["sources"]):
+            catalog_ops[oid] = pfp_op.OperadOp(
+                op_id=oid,
+                inputs=tuple(colour_by_name[str(s)] for s in op["sources"]),
+                output=colour_by_name[str(op["target"])],
+                terms=pfp_op.Terms(holds_on=(str(op.get("term_slot", oid)),)),
+            )
         expected_spec = OP_EXPECTED_BODY_BY_ID.get(oid, "__UNSPECIFIED__")
         catalog_body_checks.append(
             verify_operad_body_with_probes(str(op.get("host_body", "")), expected_spec, op_id=oid)
         )
 
-    c_state = pfp_op.Colour.STATE
-    c_code = pfp_op.Colour.CODE
-    c_contract = pfp_op.Colour.CONTRACT
-    c_proof = pfp_op.Colour.PROOF
-    c_receipt = pfp_op.Colour.RECEIPT
-    op_mark = pfp_op.OperadOp(
-        op_id="OP_MARK_TO_LICENSE",
-        inputs=(c_state, c_contract),
-        output=c_proof,
-        terms=pfp_op.Terms(holds_on=("T1_CarrierLicense",)),
-    )
-    op_supp = pfp_op.OperadOp(
-        op_id="OP_SUPPORT_HOMOMORPHISM_TEST",
-        inputs=(c_proof, c_code),
-        output=c_receipt,
-        terms=pfp_op.Terms(holds_on=("T3_ZeroSumFreeSemiring",)),
-    )
-    res_ok = pfp_op.compose_at(pfp_op.corolla(op_supp), 0, pfp_op.corolla(op_mark))
-    if not isinstance(res_ok, pfp_op.Ok):
-        raise RuntimeError(f"Expected valid planar graft, got {res_ok!r}")
-    grafted = res_ok.value
-    graft_sources = [c.value if hasattr(c, "value") else str(c) for c in grafted.leaf_colours]
-    graft_target = grafted.op.output.value if hasattr(grafted.op.output, "value") else str(grafted.op.output)
-    graft_digest_res = pfp_op.tree_digest(grafted)
-    graft_digest = graft_digest_res.value if isinstance(graft_digest_res, pfp_op.Ok) else str(graft_digest_res)
+    op_mark = catalog_ops.get("OP_MARK_TO_LICENSE")
+    op_supp = catalog_ops.get("OP_SUPPORT_HOMOMORPHISM_TEST")
+    planar_graft_ok = False
+    ill_typed_refused = False
+    composed_name = "OP_SUPPORT_HOMOMORPHISM_TEST(leaf_0=OP_MARK_TO_LICENSE)"
+    graft_sources: list[str] = []
+    graft_target = ""
+    graft_digest = ""
+    if op_mark is None or op_supp is None:
+        colour_errors.append("missing OP_MARK_TO_LICENSE or OP_SUPPORT_HOMOMORPHISM_TEST in audited catalog")
+    else:
+        res_ok = pfp_op.compose_at(pfp_op.corolla(op_supp), 0, pfp_op.corolla(op_mark))
+        if isinstance(res_ok, pfp_op.Ok):
+            planar_graft_ok = True
+            grafted = res_ok.value
+            composed_name = f"{grafted.op.op_id}(leaf_0={op_mark.op_id})"
+            graft_sources = [c.value if hasattr(c, "value") else str(c) for c in grafted.leaf_colours]
+            graft_target = grafted.op.output.value if hasattr(grafted.op.output, "value") else str(grafted.op.output)
+            graft_digest_res = pfp_op.tree_digest(grafted)
+            graft_digest = graft_digest_res.value if isinstance(graft_digest_res, pfp_op.Ok) else str(graft_digest_res)
+        else:
+            colour_errors.append(f"planar graft {composed_name} refused: {res_ok!r}")
 
-    res_bad = pfp_op.compose_at(pfp_op.corolla(op_supp), 1, pfp_op.corolla(op_mark))
-    ill_typed_refused = isinstance(res_bad, pfp_op.Refusal)
+        res_bad = pfp_op.compose_at(pfp_op.corolla(op_supp), 1, pfp_op.corolla(op_mark))
+        ill_typed_refused = isinstance(res_bad, pfp_op.Refusal)
 
     decoy_check = verify_operad_body_with_probes(
         "coincidental_swap_decoy", "disjoint_swap_normalize", op_id="NEGATIVE_CONTROL_DECOY"
@@ -380,7 +405,7 @@ def audit_operad_catalog(catalog_path: Path) -> dict[str, Any]:
         "verified_operation_count": sum(1 for r in catalog_body_checks if r["status"] == "HOST_VERIFIED"),
         "colour_errors": colour_errors,
         "planar_graft_check": {
-            "composed_name": f"{grafted.op.op_id}(leaf_0={op_mark.op_id})",
+            "composed_name": composed_name,
             "sources": graft_sources,
             "target": graft_target,
             "tree_digest": graft_digest,
@@ -388,5 +413,7 @@ def audit_operad_catalog(catalog_path: Path) -> dict[str, Any]:
         },
         "wf56_body_probe_checks": catalog_body_checks,
         "negative_control_checks": [decoy_check],
-        "all_checks_passed": (not colour_errors) and ill_typed_refused and all_catalog_ok and decoy_refused,
+        "all_checks_passed": (
+            (not colour_errors) and planar_graft_ok and ill_typed_refused and all_catalog_ok and decoy_refused
+        ),
     }
