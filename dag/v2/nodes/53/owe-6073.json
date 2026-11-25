@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6073",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6073",
+  "incoming_edge_ids": [
+    "EDGE::DER-157::motivates_bridge::OWE-6073",
+    "EDGE::DER-36073::extends_to::OWE-6073",
+    "EDGE::OWE-3000::supplies_terms::OWE-6073"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-36073. Recovered claim (low value): Toxicity = pattern-only records / all supplied records, inclusive at 1/5; 1 pattern-only, 2 dual, 3 no-signal gives 1/6 vs 1/3 conditional on match; unlabelled corpus gives only 0 or 1. Legacy source: papers/pfp/publication/author_review_2026_10_23/006/paper.md:Sec 8; 006/claim_ledger.md:P6-11. Listed in the legacy claim map legacy_2026-11-10/PFP-23.map.json as PFP-23/toxicity-threshold-denominators; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "185bbe614c863ff047b7fdb646f9e6de972f994155c2c565c677c1664cedeb84",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "62",
+      "key": "statistics",
+      "label": "Statistics",
+      "review_slug": "pattern-only-rate-depends-on-denominator",
+      "role": "primary",
+      "statement_sha256": "185bbe614c863ff047b7fdb646f9e6de972f994155c2c565c677c1664cedeb84",
+      "system": "MSC2020"
+    },
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "pattern-only-rate-depends-on-denominator",
+      "role": "secondary",
+      "statement_sha256": "185bbe614c863ff047b7fdb646f9e6de972f994155c2c565c677c1664cedeb84",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-36073",
+      "edge_note_sha256": "cc2b0f86f79ca0dde8272aec8a0a81cbb009442286b979ac632c7db83316fc78",
+      "statement_sha256": "0bfba1fff72af1afec92a92d0887ff05551e47f8a5abef7f5461930edef7c9cd"
+    },
+    "rationale": "The six rows give an unconditional rate of one sixth and a rate of one third among matches. The exact one-fifth boundary passes the stated inclusive policy.",
+    "reviewed_statement_sha256": "185bbe614c863ff047b7fdb646f9e6de972f994155c2c565c677c1664cedeb84",
+    "slug": "pattern-only-rate-depends-on-denominator",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Toxicity = pattern-only records / all supplied records, inclusive at 1/5; 1 pattern-only, 2 dual, 3 …"
+}

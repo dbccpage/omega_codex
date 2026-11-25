@@ -1,0 +1,64 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "e256fe2c206509342070c8586d528980b269ae23cd60da8a221728153d515f65",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/floor_and_joints/der_11301_corner_holonomy.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "FOLD-TRANSPORT-RULE",
+  "defines_terms": [
+    "fold_transport_receipt"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-9300",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::OWE-9300"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-9300::supplies_terms::DER-11301"
+  ],
+  "research_map_refs": [
+    "N28"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "OWED: DER-11301 takes as its receipt that a frame carried across the fold between two faces of a cube is turned by the quarter turn about the shared line that takes one face normal to the next, crossing back by its transpose, and is not turned inside a face; DER-11301 also reads every fold crossing of the cube as one of the six quarter turns about the coordinate lines. It is the transport of the flattened strip of two squares read back in space. Owed: derive the rule from a declared developing map of two adjacent squares (each face a copy of the unit square, glued along one side), or from shift isometries of DER-9163, so that the turn is computed rather than supplied.",
+  "statement_sha256": "cf1513ed1b8b32834dc473b5a7125838c84e091a8fb0480714450d0d1c77d695",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "52",
+      "key": "combinatorial-geometry",
+      "label": "Convex and discrete geometry",
+      "review_slug": "quarter-turn-across-fold",
+      "role": "primary",
+      "statement_sha256": "cf1513ed1b8b32834dc473b5a7125838c84e091a8fb0480714450d0d1c77d695",
+      "system": "MSC2020"
+    },
+    {
+      "code": "53",
+      "key": "differential-geometry",
+      "label": "Differential geometry",
+      "review_slug": "quarter-turn-across-fold",
+      "role": "secondary",
+      "statement_sha256": "cf1513ed1b8b32834dc473b5a7125838c84e091a8fb0480714450d0d1c77d695",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The rule is supplied in the cube example. The proposed derivation calls for a developing map or specified isometries.",
+    "reviewed_statement_sha256": "cf1513ed1b8b32834dc473b5a7125838c84e091a8fb0480714450d0d1c77d695",
+    "slug": "quarter-turn-across-fold",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Fold transport rule: crossing a fold turns a frame by the quarter turn about the fold line"
+}

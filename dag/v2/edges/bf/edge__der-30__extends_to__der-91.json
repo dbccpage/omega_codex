@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-30::extends_to::DER-91",
+  "edge_terms_docs": [],
+  "from_id": "DER-30",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "The d o d = 0 premise of the Delta^2/Delta^3 exactness theorems is carried on list chains in every dimension; exactness itself is not extended.",
+  "note_sha256": "1054b9224c3ad6e94215c6de21b995774b6c52d751c0b7229067f5ec035e77b4",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-91"
+}

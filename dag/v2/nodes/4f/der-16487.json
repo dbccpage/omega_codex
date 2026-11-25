@@ -1,0 +1,79 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/TreeSubstitutionLaws.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.TreeSubstitutionLaws",
+      "receipt_path": "dag/derivations/integration/parallel_50_after_3391/TreeSubstitutionLaws.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "0e04cac43299997cfcde66eec2512891808bfee445d26b86ab0f56af185d4976",
+      "theorems": [
+        "select_correct",
+        "select_complete",
+        "select_none_iff"
+      ]
+    },
+    {
+      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "QUEUE-PROOF-3411",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16487",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16487"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16487::extends_to::OWE-3411"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A successful tree selection returns a context with the original skeleton and specified index. Every in-range position is selected and selection is absent exactly at out-of-range indices.",
+  "statement_sha256": "17938d9b318b83f0d2db93e81d7762204e540af6357066cc76ce4d07bfa10cef",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "05C05",
+      "key": "graph-trees",
+      "label": "Trees",
+      "review_slug": "numerical-tree-context-selection",
+      "role": "primary",
+      "statement_sha256": "17938d9b318b83f0d2db93e81d7762204e540af6357066cc76ce4d07bfa10cef",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18M60",
+      "key": "operads",
+      "label": "Operads (general)",
+      "review_slug": "numerical-tree-context-selection",
+      "role": "secondary",
+      "statement_sha256": "17938d9b318b83f0d2db93e81d7762204e540af6357066cc76ce4d07bfa10cef",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Selection preserves the given skeleton and index and succeeds exactly at in-range inputs.",
+    "reviewed_statement_sha256": "17938d9b318b83f0d2db93e81d7762204e540af6357066cc76ce4d07bfa10cef",
+    "slug": "numerical-tree-context-selection",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Correctness and completeness of numerical tree selection"
+}

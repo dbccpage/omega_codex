@@ -1,0 +1,148 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/DiscreteNoetherLadder.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.DiscreteNoetherLadder",
+      "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_discrete_noether_ladder_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "923c64c9374be8cacee104242ce44fb8d582e64526128613fe0401bce006c831",
+      "theorems": [
+        "evalD_eq",
+        "ddir_add",
+        "ddir_smul",
+        "ddir_zero",
+        "ddir_ite",
+        "ddir_square_fixture",
+        "varAction_du",
+        "sumTo_two",
+        "edge_du",
+        "action_variation",
+        "stationary_iff_variation",
+        "invariant_iff_dual",
+        "charge_step",
+        "const_of_succ",
+        "charge_const",
+        "d2_central",
+        "d1_central",
+        "d2_aniso",
+        "d1_aniso",
+        "dot_rot_self",
+        "dot_psub_rot",
+        "central_invariant",
+        "central_charge",
+        "charge_nonconstant",
+        "solve_stationary",
+        "solve_charge_const",
+        "conserved_path",
+        "charge_tick",
+        "tick_run_charge",
+        "tick_run_fixture",
+        "aniso_not_invariant",
+        "aniso_next_stationary",
+        "aniso_charge_moves",
+        "nonstationary_charge_moves",
+        "nonstationary_not_stationary",
+        "shift_not_invariant",
+        "shift_invariant_free",
+        "shift_charge_moves",
+        "anisoHist_stationary",
+        "charge_const_needs_invariance",
+        "charge_const_needs_stationarity"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "3700883c87fdfe3dcf7e31ee7910276445e1e9b9cdd96e77ecf974740d1340e2",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_discrete_noether_ladder_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_discrete_noether_ladder_mutations"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "L57-DISCRETE-NOETHER-LADDER-INT-IDENTITY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-107",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-107"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-107::derives::DER-16112",
+    "EDGE::DER-107::extends_to::IMG-06",
+    "EDGE::DER-107::motivates_bridge::DER-33670",
+    "EDGE::DER-107::motivates_bridge::OWE-3670",
+    "EDGE::DER-107::motivates_bridge::OWE-46",
+    "EDGE::DER-107::motivates_bridge::OWE-6010"
+  ],
+  "research_map_refs": [
+    "N29",
+    "N31"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/DiscreteNoetherLadder.lean (core-only reconstruction of 19L57G1@217130a:research/conservation_ladder/lean/ResearchConservationLadder/{Dual,Action,Central,Native}.lean; formal distinction, a finite Int identity with no physics reading): states that dual-number evaluation of an integer polynomial Expr returns the value and exactly the syntactic directional derivative, linear in the direction (evalD_eq, ddir_zero, ddir_add, ddir_smul); that for a two-point weight on Int x Int configurations the first-order part of the action varied at an interior point k is D2L(q_{k-1},q_k)v + D1L(q_k,q_{k+1})v and stationarity at k holds iff every such variation vanishes (action_variation, stationary_iff_variation); that invariance under a supplied generator is the vanishing dual-flow derivative (invariant_iff_dual) and that, with invariance and stationarity at every interior point, the charge D2L.xi is constant along the history (charge_step, charge_const); the central-weight instance with the rotation generator, charge 2(a.x b.y - a.y b.x), and the recurrence q_{k+1}=(2-c)q_k-q_{k-1} being stationary with constant charge for every integer c (central_invariant, central_charge, charge_nonconstant, solve_stationary, solve_charge_const); and conservation along a step function path (conserved_path, tick_run_charge, tick_run_fixture). Negative fixtures, one per premise: an anisotropic weight that breaks the rotation symmetry and whose charge moves 2 to 4 along its own stationary step (aniso_not_invariant, aniso_next_stationary, aniso_charge_moves); a non-stationary history with a moving charge (nonstationary_charge_moves, nonstationary_not_stationary); a second failure of the symmetry premise, a shift generator that is a symmetry for c=0 but not c=1, with its charge moving 2 to 0 along a stationary history (shift_invariant_free, shift_not_invariant, shift_charge_moves); decided fixtures that charge_const fails without the invariance hypothesis and without the stationarity hypothesis (charge_const_needs_invariance, charge_const_needs_stationarity). Differences from the source: own definitions layout and proofs (tangent-per-edge variation, dot/psub closed forms, two-step recursion); Run is a local inductive in place of the legacy native_bridge path, and the legacy passage_conserved_blind statement is not carried. Angular momentum, energy and any physical reading are non-claims. OPEN: the smooth tier (real configurations, differentiable weights, one-parameter groups, symplectic structure) needs an analysis library and is not stated.",
+  "statement_sha256": "fc5c7a4012a7ed377ee66d44fd4187019010c46d3a29c759fa8c2d37551d36a7",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "49",
+      "key": "variational-calculus",
+      "label": "Calculus of variations and optimal control; optimization",
+      "review_slug": "integer-dual-number-discrete-variation",
+      "role": "primary",
+      "statement_sha256": "fc5c7a4012a7ed377ee66d44fd4187019010c46d3a29c759fa8c2d37551d36a7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "integer-dual-number-discrete-variation",
+      "role": "secondary",
+      "statement_sha256": "fc5c7a4012a7ed377ee66d44fd4187019010c46d3a29c759fa8c2d37551d36a7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "integer-dual-number-discrete-variation",
+      "role": "secondary",
+      "statement_sha256": "fc5c7a4012a7ed377ee66d44fd4187019010c46d3a29c759fa8c2d37551d36a7",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Dual-number evaluation gives exact directional derivatives and a finite action variation. The discrete conservation identity uses the supplied variational terms.",
+    "reviewed_statement_sha256": "fc5c7a4012a7ed377ee66d44fd4187019010c46d3a29c759fa8c2d37551d36a7",
+    "slug": "integer-dual-number-discrete-variation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Discrete Noether Ladder over Int Dual Numbers (Finite Identity Only)"
+}

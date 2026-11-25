@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-56::motivates_bridge::OWE-09",
+  "edge_terms_docs": [],
+  "from_id": "DER-56",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Two-orbit fundamental-cycle weight calibration isolates cycle-cost target selection as the remaining premise for OWE-09.",
+  "note_sha256": "8b4dc6beffe8d9a82a40e9f2ce66a62d83c06f13f30e2d352da6d5aceef0dfce",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-09"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-38::derives::DER-51",
+  "edge_terms_docs": [],
+  "from_id": "DER-38",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Contravariant cochain transport connects to H1 repair quotient functoriality.",
+  "note_sha256": "724f7ab36f5ea51ff96180d6639eb694b79fdab255b19eb344b72cb5b3b5e164",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-51"
+}

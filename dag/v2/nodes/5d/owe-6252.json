@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6252",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6252",
+  "incoming_edge_ids": [
+    "EDGE::DER-111::motivates_bridge::OWE-6252",
+    "EDGE::DER-36252::extends_to::OWE-6252",
+    "EDGE::OWE-3000::supplies_terms::OWE-6252"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-36252. Recovered claim (low value): Carrier [0,1,2] with amplitudes (1,1),(1,i),(1,-1): weights carry information 1, with readout 3, and do not know the readout. Legacy source: research/qm_bridge/lean/ResearchQmBridge/Instance.lean:instance_information,instance_not_knows,instance_challenge. Listed in the legacy claim map legacy_2026-11-09/L57-research-16.map.json as L57-research-16/qb-instance; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "6f16747c19e16995325576670e1fc7b8f553379738a24a52d92e7fe6ff2968a4",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "weight-profile-count-and-readout-indeterminacy",
+      "role": "primary",
+      "statement_sha256": "6f16747c19e16995325576670e1fc7b8f553379738a24a52d92e7fe6ff2968a4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "weight-profile-count-and-readout-indeterminacy",
+      "role": "secondary",
+      "statement_sha256": "6f16747c19e16995325576670e1fc7b8f553379738a24a52d92e7fe6ff2968a4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "weight-profile-count-and-readout-indeterminacy",
+      "role": "secondary",
+      "statement_sha256": "6f16747c19e16995325576670e1fc7b8f553379738a24a52d92e7fe6ff2968a4",
+      "system": "PhySH"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-36252",
+      "edge_note_sha256": "105a5eba1a3783f54fee2389a34c166d862d059c285dd75326e16cd2fc6b7c05",
+      "statement_sha256": "5fcab205c27756af9a0d2b36a13ab353a894ab9e48d6b62e2d2712265dd68776"
+    },
+    "rationale": "The recorded information values count distinct profiles on the declared three elements. The readout splits their common weight profile.",
+    "reviewed_statement_sha256": "6f16747c19e16995325576670e1fc7b8f553379738a24a52d92e7fe6ff2968a4",
+    "slug": "weight-profile-count-and-readout-indeterminacy",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Carrier [0,1,2] with amplitudes (1,1),(1,i),(1,-1): weights carry information 1, with readout 3, and do …"
+}

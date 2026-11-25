@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "63408b0222c5dfc2683733c4732c85694f7c515bf5ba1ee323605805ac20f3f7",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/owe_19_probe_acquisition_at_most_n_classes_count.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4186",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4186",
+  "incoming_edge_ids": [
+    "EDGE::OWE-19::motivates_bridge::OWE-4186",
+    "EDGE::OWE-3000::supplies_terms::OWE-4186"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Finite census (DER-171 script): at-most-N value equals N(N-1)/2+(n-N)(N-1) in all 21 cells 1<=N<=n<=6; exactly-N equals it for N<n<=6 and is 0 on the diagonal. Read in dag/derivations/09_information/owe_19_probe_acquisition_at_most_n_classes_count.md (sha256 c59029085f04), §2. The reader could not decide whether a node carries it (DER-171). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "3d40422c6d9ab5c96ddfeabb612fa43adae7558c684ed6e1c979578fd3bdac24",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "91A",
+      "key": "game-theory",
+      "label": "Game theory",
+      "review_slug": "bounded-partition-fixing-query-value-census",
+      "role": "primary",
+      "statement_sha256": "3d40422c6d9ab5c96ddfeabb612fa43adae7558c684ed6e1c979578fd3bdac24",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "bounded-partition-fixing-query-value-census",
+      "role": "secondary",
+      "statement_sha256": "3d40422c6d9ab5c96ddfeabb612fa43adae7558c684ed6e1c979578fd3bdac24",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "bounded-partition-fixing-query-value-census",
+      "role": "secondary",
+      "statement_sha256": "3d40422c6d9ab5c96ddfeabb612fa43adae7558c684ed6e1c979578fd3bdac24",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The at-most-class formula matches twenty-one cells with carrier size through six. The exactly-class promise changes the diagonal values to zero.",
+    "reviewed_statement_sha256": "3d40422c6d9ab5c96ddfeabb612fa43adae7558c684ed6e1c979578fd3bdac24",
+    "slug": "bounded-partition-fixing-query-value-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Finite census (DER-171 script): at-most-N value equals N(N-1)/2+(n-N)(N-1) in all 21 cells 1<=N<=n<=6; …"
+}

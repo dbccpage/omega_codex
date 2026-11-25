@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b55340336e0a7ccd862ab40772f1077ef20157626f8303baf5c6278ab22c1bab",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/recovered_sources/2026-11-06-tower-zeta/rh-local/03_mssn_and_arithmetic.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4282",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4282",
+  "incoming_edge_ids": [
+    "EDGE::DER-51::motivates_bridge::OWE-4282",
+    "EDGE::OWE-3000::supplies_terms::OWE-4282"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Dagger-profunctor 'theorems': RH symmetry not possible on graphs, automatic at trace level; zeros at dagger-unitarity failure; KMS identity; zeta trace uniqueness Read in dag/derivations/integration/recovered_sources/2026-11-06-tower-zeta/rh-local/03_mssn_and_arithmetic.md (sha256 b55340336e0a), Sections 5-8. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "8530fd158fb248751a08dd1a28feb3e20a712892298ecaeaaaa3688169abd0a9",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "dagger-transfer-trace-symmetry-and-kms-candidate-claims",
+      "role": "primary",
+      "statement_sha256": "8530fd158fb248751a08dd1a28feb3e20a712892298ecaeaaaa3688169abd0a9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "47",
+      "key": "operator-theory",
+      "label": "Operator theory",
+      "review_slug": "dagger-transfer-trace-symmetry-and-kms-candidate-claims",
+      "role": "secondary",
+      "statement_sha256": "8530fd158fb248751a08dd1a28feb3e20a712892298ecaeaaaa3688169abd0a9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "37",
+      "key": "dynamical-systems",
+      "label": "Dynamical systems and ergodic theory",
+      "review_slug": "dagger-transfer-trace-symmetry-and-kms-candidate-claims",
+      "role": "secondary",
+      "statement_sha256": "8530fd158fb248751a08dd1a28feb3e20a712892298ecaeaaaa3688169abd0a9",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Several proposed claims about graph versus trace symmetry, dagger-unitarity, KMS and trace uniqueness share this source row. Each depends on its own represented transfer terms.",
+    "reviewed_statement_sha256": "8530fd158fb248751a08dd1a28feb3e20a712892298ecaeaaaa3688169abd0a9",
+    "slug": "dagger-transfer-trace-symmetry-and-kms-candidate-claims",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Dagger-profunctor 'theorems': RH symmetry not possible on graphs, automatic at trace level; zeros at …"
+}

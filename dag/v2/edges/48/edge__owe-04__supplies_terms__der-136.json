@@ -1,0 +1,16 @@
+{
+  "edge_id": "EDGE::OWE-04::supplies_terms::DER-136",
+  "edge_terms_docs": [],
+  "from_id": "OWE-04",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Contexts RungCtx are an indexed family over a regime; wfCtx selects the ones a regime reads. stepRung and replayRung index regimes by event histories (inert replay sections).",
+  "note_sha256": "a11aa24c50d16e72d72a188b1a59b25084baba0d3aee3ab61f4e37a011cbb97d",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "M2_indexed_context_family",
+    "M3_step_history_dynamics"
+  ],
+  "to_id": "DER-136"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-34::derives::DER-251",
+  "edge_terms_docs": [],
+  "from_id": "DER-34",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports FiniteDistinction; shortest_distinguishing_word applies Wd2.shortest_separating_word and word_kernel_agreement to the Nat-coded totalised machine.",
+  "note_sha256": "2e2d6b926850900a3daf6d0e629309b4d0355c49572ad1f0d59798611de288bc",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-251"
+}

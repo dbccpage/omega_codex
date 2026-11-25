@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-02::supplies_terms::DER-92",
+  "edge_terms_docs": [],
+  "from_id": "OWE-02",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "RequirementChannel requires off-diagonal pair witness S1_off_diagonal_pair_witness (reqOkB i != j guard).",
+  "note_sha256": "47ff9f984140cbbf0935a66232a60e7b5625f8c9d025a08cdc51816100d34311",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S1_off_diagonal_pair_witness"
+  ],
+  "to_id": "DER-92"
+}

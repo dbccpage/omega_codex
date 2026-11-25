@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6033",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6033",
+  "incoming_edge_ids": [
+    "EDGE::DER-114::motivates_bridge::OWE-6033",
+    "EDGE::OWE-3000::supplies_terms::OWE-6033"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Rows: claims (1,1,1), pen (1,2,2) -> min 3 via projected (-2,1,1); (1,1,0),(1,1,1) -> 2; (1,-1,0),(1,1,1) -> 0; (1,1,1),(1,2,3) -> 3 (zero-potential cost 6 vs 5). Legacy source: papers/pfp/004_pfp_native_verification_and_evidence_custody/code/tests/test_weighted_cycle_supplement.py; papers/pfp/005_pfp_practitioners_field_manual/paper_claim_ledger.md:G005-02,G005-03. Listed in the legacy claim map legacy_2026-11-10/PFP-17.map.json as PFP-17/weighted-cycle-table-rows; main carries only a special case or weaker form (DER-114). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "fc6eafd820ad5ad5b94572b03e0571250b308770deadeef92bcfff197b726a52",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "weighted-cycle-minimizer-replay-on-four-table-rows",
+      "role": "primary",
+      "statement_sha256": "fc6eafd820ad5ad5b94572b03e0571250b308770deadeef92bcfff197b726a52",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "weighted-cycle-minimizer-replay-on-four-table-rows",
+      "role": "secondary",
+      "statement_sha256": "fc6eafd820ad5ad5b94572b03e0571250b308770deadeef92bcfff197b726a52",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The exact minima are attached to the four supplied cochains and penalties. Substituting a zero-potential cost changes the comparison.",
+    "reviewed_statement_sha256": "fc6eafd820ad5ad5b94572b03e0571250b308770deadeef92bcfff197b726a52",
+    "slug": "weighted-cycle-minimizer-replay-on-four-table-rows",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Rows: claims (1,1,1), pen (1,2,2) -> min 3 via projected (-2,1,1); (1,1,0),(1,1,1) -> 2; (1,-1,0),(1,1,1) …"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-38::extends_to::DER-208",
+  "edge_terms_docs": [],
+  "from_id": "DER-38",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "The C19/C20 recovery package applies DER-38 retraction_reflects_repair and DER-208 chord-drop results; exact-image repair uses right-projection operations. Generic noninjectivity blocks left inverses but is not alone a failure of exactness reflection.",
+  "note_sha256": "b38abefc808c5f7b3527c4e6bd9b54c4bf0473d3d3764fb442b6b6d982610dcb",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-208"
+}

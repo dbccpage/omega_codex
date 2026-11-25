@@ -1,0 +1,84 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/StreamingRecovery.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.StreamingRecovery",
+      "receipt_path": "dag/derivations/integration/next_thousand/StreamingRecovery.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "79c648d9b5ddc90acdd1d435ca5dd62b34c7bf9f9319ab2c9519095877ef39f3",
+      "theorems": [
+        "asymmetric_weighted_policy_relaxation_tie_breaking_vs_unweighted_slack"
+      ]
+    },
+    {
+      "content_sha256": "484d7f9417aaed029f380066d4686ec69af7ccb7ec93e90971227e90e943393a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "FINITE-RECOVERY-16702",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16702",
+  "incoming_edge_ids": [
+    "EDGE::DER-153::derives::DER-16702",
+    "EDGE::OWE-01::supplies_terms::DER-16702"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16702::extends_to::OWE-4101"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The registered theorem asymmetric_weighted_policy_relaxation_tie_breaking_vs_unweighted_slack has the complete type of LGGR.LggrVIII, declaration LggrVIII.asymmetric_weighted_policy_relaxation_tie_breaking_vs_unweighted_slack at lean4/LGGR/LggrVIII.lean line 1797. One conjunct is (∀ d w1 w2 : Int, (d > 0 ∧ w1 < w2) → (d + 0 = 0 + d ∧ w1 * d < w2 * d)). Quantifiers, fixed examples and numerical conventions are those in that declaration.",
+  "statement_sha256": "3f67a31232480ca8cc16e4fadfe2a671cfe059087ed55deec21f0c026aa52c0b",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "weighted-slack-breaks-unweighted-tie",
+      "role": "primary",
+      "statement_sha256": "3f67a31232480ca8cc16e4fadfe2a671cfe059087ed55deec21f0c026aa52c0b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "weighted-slack-breaks-unweighted-tie",
+      "role": "secondary",
+      "statement_sha256": "3f67a31232480ca8cc16e4fadfe2a671cfe059087ed55deec21f0c026aa52c0b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A positive increment ordered by two different weights produces strict weighted separation despite equal unweighted movement. The recorded policies instantiate the comparison.",
+    "reviewed_statement_sha256": "3f67a31232480ca8cc16e4fadfe2a671cfe059087ed55deec21f0c026aa52c0b",
+    "slug": "weighted-slack-breaks-unweighted-tie",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Asymmetric weighted policy relaxation tie breaking vs unweighted slack"
+}

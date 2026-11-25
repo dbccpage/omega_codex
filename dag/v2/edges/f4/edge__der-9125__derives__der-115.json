@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9125::derives::DER-115",
+  "edge_terms_docs": [],
+  "from_id": "DER-9125",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "The rational C14 extension imports LocalCalculus and uses mag, le_mag, mag_mul and mag_nonneg with inherited ConstructiveOrderedField order laws; no limit or real-completeness assumption is used.",
+  "note_sha256": "3aff731045e12cbc3eb1c5705a6b2be6f8f3738600ac6feeabc2e188bae668e5",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-115"
+}

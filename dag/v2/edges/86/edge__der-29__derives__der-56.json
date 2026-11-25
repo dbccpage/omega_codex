@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-29::derives::DER-56",
+  "edge_terms_docs": [],
+  "from_id": "DER-29",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Surjective 3-class pair quotients pairToFin3 and pairToFin3Dual ground pair_quotient_fin3_uniqueness_vs_single_bool_surjection_obstruction.",
+  "note_sha256": "6d87f14280603783d3765ef1c881db68f832d43c44960aa68ed45dcfefa9f48f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-56"
+}

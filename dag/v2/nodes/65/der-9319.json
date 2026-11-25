@@ -1,0 +1,105 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/H3DischargeEighteenth.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.H3DischargeEighteenth",
+      "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_eighteenth.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a73a7f8174abe5891637edb2dcf13c2809575a6e492675d8d868524d4e4bbaa9",
+      "theorems": [
+        "letter_supply_unbounded",
+        "orbit_times_stab_on_two",
+        "named_round_eq_cost"
+      ]
+    },
+    {
+      "bound_sha256": "70fd1fa48fbed5a186afe4e68e667037c98480957f1668bfa73dbadd704f8ad1",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/tests/h3_discharge_eighteenth.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:h3_discharge_eighteenth"
+    },
+    {
+      "content_sha256": "c37a00464dc01a5629de8992e65ca423678165ae22f1b27d3099286693c706b9",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9319_eighteenth.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "H3-EIGHTEENTH-LETTER-SUPPLY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9319",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9319"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_eighteenth."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9319::extends_to::OWE-5015"
+  ],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On the eighteenth pin carrier, an injective letter supply exceeds every bound, the orbit size times the stabilizer size on two letters equals the factorial of that count, and the named removal round equals the anchored cost. Task: compare the orbit-stabilizer product with the factorial, and the named round with the anchored cost. Comparison class: injections from a finite letter supply, and the anchored walk that removes one pair. Cost: the anchored cost of that named round. The Rust check calls the shipped letter_supply at arguments 3, 1, and 25.",
+  "statement_sha256": "7ecd564e5d5b7289ef5263d918b96b0b0418a9ff91ebf89f50110ed72c78602b",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "unbounded-letter-injections-two-letter-orbit-product-and-removal-round",
+      "role": "primary",
+      "statement_sha256": "7ecd564e5d5b7289ef5263d918b96b0b0418a9ff91ebf89f50110ed72c78602b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "unbounded-letter-injections-two-letter-orbit-product-and-removal-round",
+      "role": "secondary",
+      "statement_sha256": "7ecd564e5d5b7289ef5263d918b96b0b0418a9ff91ebf89f50110ed72c78602b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "unbounded-letter-injections-two-letter-orbit-product-and-removal-round",
+      "role": "secondary",
+      "statement_sha256": "7ecd564e5d5b7289ef5263d918b96b0b0418a9ff91ebf89f50110ed72c78602b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The injection exceeds any fixed bound. The two permutations give the finite orbit-stabilizer computation and the named removal round realizes its anchored cost.",
+    "reviewed_statement_sha256": "7ecd564e5d5b7289ef5263d918b96b0b0418a9ff91ebf89f50110ed72c78602b",
+    "slug": "unbounded-letter-injections-two-letter-orbit-product-and-removal-round",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Letter supply, orbit times stabilizer, and the named round"
+}

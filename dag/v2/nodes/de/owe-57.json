@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "82bab9bca64cbc41f8d7edb8b95b5af6e8f95a7ea4ea0c0cc4f0998bebd850fa",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/computation_2026-11-11/REPORT.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c0910e51596cde3575fe31ae14fa518a858e6d713d1bbd7065e47f10950f408c",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "COMP-C6-TM0-OUTPUT-FORM-OPEN",
+  "defines_terms": [
+    "tm0_output_form_open"
+  ],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "fixed_interpreter_in_rewriting_model",
+    "tm0_output_form_open"
+  ],
+  "id": "OWE-57",
+  "incoming_edge_ids": [
+    "EDGE::DER-16219::extends_to::OWE-57",
+    "EDGE::DER-188::motivates_bridge::OWE-57",
+    "EDGE::OWE-55::supplies_terms::OWE-57"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N21"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "OPEN: that the TM0 machine compiled from the TM2 interpreter halts with a tape from which the value of the program can be read off (the output form), not only that it halts exactly when the value is defined. The legacy carries the halting equivalence and the TM2-level output (tm2_computes_eval) but records the TM0 output form as open (TFQM COMP-C6-TM0-OUTPUT-FORM-OPEN); halting equivalence alone must not be quoted as the stronger output theorem. Source: atlas from_first_mark_to_quantum_computing.md section 1. Discharge: an output-decoding theorem for the TM1 to TM0 compiler. Reconstruction: The pinned TFQM interpreter, compiler, output and computability statements and the remaining concrete premises are identified in the import record. Reconstruction: DER-16219 checks the following result. In the projected marked track every finite representative of a terminal singleton output, including any padding and the empty binary numeral for zero, decodes to its natural value. The pinned compiler relations in the derivation transfer this representation to the terminal tape of the fixed machine M0.",
+  "statement_sha256": "fd7cb222912f2e03901da62a248c671a58fdf2fb92e45b16873082b71513ae2c",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03D",
+      "key": "computability",
+      "label": "Computability and recursion theory",
+      "review_slug": "terminal-output-decoding-for-the-fixed-interpreter",
+      "role": "primary",
+      "statement_sha256": "fd7cb222912f2e03901da62a248c671a58fdf2fb92e45b16873082b71513ae2c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "terminal-output-decoding-for-the-fixed-interpreter",
+      "role": "secondary",
+      "statement_sha256": "fd7cb222912f2e03901da62a248c671a58fdf2fb92e45b16873082b71513ae2c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The original question asks for output decoding in addition to halting equivalence. The recorded discharge transfers terminal marked-track representations to the pinned fixed interpreter.",
+    "reviewed_statement_sha256": "fd7cb222912f2e03901da62a248c671a58fdf2fb92e45b16873082b71513ae2c",
+    "slug": "terminal-output-decoding-for-the-fixed-interpreter",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Output decoding of the fixed interpreter at the TM0 level: open"
+}

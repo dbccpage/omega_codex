@@ -1,0 +1,65 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4978",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4978",
+  "incoming_edge_ids": [
+    "EDGE::DER-127::motivates_bridge::OWE-4978",
+    "EDGE::DER-34978::extends_to::OWE-4978",
+    "EDGE::OWE-3000::supplies_terms::OWE-4978"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-34978. Recovered claim (low value): TargetImageInjective value e := e(value x)=e(value y) -> value x=value y. For e2 o e1: holds iff e1 holds and e2 holds on the e1-image of value. Legacy source: lean4/ShadowBoundary.lean:target_image_injective_composition_iff,unsafe_first_stage_blocks_composed_target_image_injective. Listed in the legacy claim map legacy_2026-11-10/PFP-43.map.json as PFP-43/target-image-injective-composition; main carries only a special case or weaker form (DER-127). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "5798b49743ad8e97b5842e1143e29cae3da3cb91b7a05aa94b500dcaf999c7bd",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "composite-encoding-injectivity-on-attained-values",
+      "role": "primary",
+      "statement_sha256": "5798b49743ad8e97b5842e1143e29cae3da3cb91b7a05aa94b500dcaf999c7bd",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-34978",
+      "edge_note_sha256": "cf2fd0c66cfef17e1d70f292a4f5871885eb65a0d97fd36c2015bb23b74f8636",
+      "statement_sha256": "8e3f6f0792c291acf859eb08f1e469c8f86892f092e0b94ba37131010bd6c8ef"
+    },
+    "rationale": "The first encoding must reflect equality of target values. The second must reflect equality on the attained first-stage image.",
+    "reviewed_statement_sha256": "5798b49743ad8e97b5842e1143e29cae3da3cb91b7a05aa94b500dcaf999c7bd",
+    "slug": "composite-encoding-injectivity-on-attained-values",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "TargetImageInjective value e := e(value x)=e(value y) -> value x=value y"
+}

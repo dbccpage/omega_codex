@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-56::motivates_bridge::OWE-07",
+  "edge_terms_docs": [],
+  "from_id": "DER-56",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Autonomous fixed-point and 2-state orbit exhaustion theorems isolate the minimal carrier/invocation premise needed to discharge OWE-07.",
+  "note_sha256": "54232cde2497575ab602061c46c902333f17de0eb0177627dd729f61ce607941",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-07"
+}

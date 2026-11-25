@@ -1,0 +1,67 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "eab72f9ff46af6fdda9113cdd8b42346db44d25730861c3d19061a140b77a1c3",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10525_papers009to014.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "CW-M06-PROSE",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8015",
+  "incoming_edge_ids": [
+    "EDGE::DER-209::motivates_bridge::OWE-8015",
+    "EDGE::OWE-01::supplies_terms::OWE-8015"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Paper 012 repair notes, biological adaptation notes, control-search notes, and institutional presentation notes are social or empirical prose rather than finite Bool or Int identities. The pedagogy note in paper 010 is the same kind of prose. They stay owed because those readings are not finite-carrier statements in CognitiveWarfare.Papers009to014. The finite inquiry fixtures are DER-10527. The fixed-bit side bound stays at DER-209. The obligation sketch beside paper 012 is recorded at DER-10521.",
+  "statement_sha256": "8768102ce9f599d0572539227d64b77c1a2295c7df07a23016dbb3e2b6f317fd",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "epistemology",
+      "key": "epistemology",
+      "label": "Epistemology",
+      "review_slug": "institutional-presentation-and-pedagogy-claims",
+      "role": "primary",
+      "statement_sha256": "8768102ce9f599d0572539227d64b77c1a2295c7df07a23016dbb3e2b6f317fd",
+      "system": "PhilPapers"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "institutional-presentation-and-pedagogy-claims",
+      "role": "secondary",
+      "statement_sha256": "8768102ce9f599d0572539227d64b77c1a2295c7df07a23016dbb3e2b6f317fd",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The repair, adaptation, control and pedagogy prose requires its own interpretation and empirical terms beyond the finite inquiry fixtures.",
+    "reviewed_statement_sha256": "8768102ce9f599d0572539227d64b77c1a2295c7df07a23016dbb3e2b6f317fd",
+    "slug": "institutional-presentation-and-pedagogy-claims",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Repair prose and pedagogy stay unformalized"
+}

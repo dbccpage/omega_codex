@@ -1,0 +1,196 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Source/ReportMemoryHorizonNotes.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Source.ReportMemoryHorizonNotes",
+      "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/report_memory_horizon_notes_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "7bd9c27caefcde594708791a48d1629a47e2f282b7260afde50aab894774ba37",
+      "theorems": [
+        "note_count",
+        "lean_partition",
+        "src_partition",
+        "test_partition",
+        "scan",
+        "remove_slot",
+        "pigeonhole",
+        "compose_prefix",
+        "repeat_blocks",
+        "finite_horizon",
+        "first_by_repeat",
+        "first_in_cover",
+        "n_plus_one_steps",
+        "aba_before",
+        "aba_at",
+        "closed_two",
+        "closed_three",
+        "all_mismatch_triangle",
+        "note_reference_not_check",
+        "citation_does_not_entail_read"
+      ]
+    },
+    {
+      "bound_sha256": "56a7d52aff1d25402e82a7823dcc89bb07d2eec46eb189fa2cb988c0df07160f",
+      "crate": "inquiry-boundary",
+      "file": "code/rust/src/cognitive_warfare/tests/m19_report_memory_notes.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:m19_report_memory_notes"
+    },
+    {
+      "content_sha256": "4cb4fcd6d8dd454761e6b20b8485dcf44066400118314ae7b8a02792f7ce8555",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/adaptive_queries.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "ee59403320f515adf8f42eed5b182b8ac68a31fce8f6aa86cc4d08aa90926f94",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/checked_archive.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "2608e441d6e77c4035217a8d485fad652a01fee747f76011a5be9f60cd2a0b36",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/deficiency_lp/compression.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "a351c6275dba2a8fd00a3ec4c881be4946a272a2fe01ad173a24a976f14b81ed",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/intervention_planning.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "ce682d1bee5280ea85804f0ee431dad7a8cd15b4899e17862512d029683a9918",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/joint_report_stopping.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "1be2b103d505fa0f38a5fc591da037c33d9412fe298a03ac67a55ef8c6ac743c",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/latency_endpoints.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "61d0ab5eeb313434649d64a1fd0c530be7a185c660087fe65e357a13f666826a",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/memory_updates.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "60f8db6ce0f1c4466cd2dd6ebd1a42ce8b1a955c5b68bc46cd19760ee8a6df46",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/minimum_rsi.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "39445e30635dbbfbc1c179cdc13ca614f1f134d269c6e558c2e8b00af0f8b18c",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/report_fibers.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "a6913a77c36e8897a2c750234cdb5c94591736d4a8ecbc44b933cfe42bac9f92",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/report_grounded_ranking.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "62cdb9bf8e2227217d44acb846ecb1e11478fe009459564364b460d79d782ff8",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/shared_report_ranking.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "dd92b2c0f9ff54d7d468823b9445f3f56579a5edc33d5109009decc540ba1a99",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10570_report_memory_horizon_notes.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "77d772e909502d019fb9e197fa4d7a889bfc2f17b9f70f0eb0a7b8650710cbac",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/source/binary_comparison_parity/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4bc1c48eadc594c54872519c4f9bec7425c8fe91442592ad8205561c4c9c21c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "CW-M19-READMES",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10570",
+  "incoming_edge_ids": [
+    "EDGE::DER-10559::motivates_bridge::DER-10570",
+    "EDGE::OWE-01::supplies_terms::DER-10570"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "code/rust/src/cognitive_warfare/tests/m19_report_memory_notes.rs reads all 26 copied M19 READMEs under dag/derivations/cw_migration/source/ and checks their byte lengths, SHA-256 digests, nonempty headings, exact Lean/Rust/test link bindings (10 distinct Lean modules, 11 Rust source files, and 14 cited Rust test targets), and ported target paths. CognitiveWarfare.Source.ReportMemoryHorizonNotes checks the three row partitions, the strict grounded comparison bound with failure at a source tick k<N for N+1 covered observations, both A,B,A order fixtures, binary closed-walk parity for two and three edges, and the distinction between citing a test and reading a note. The 14 historical targets passed their finite cases on 2026-11-17 without reading the notes. Existing module registrations remain at DER-10575, DER-10576, DER-10579, DER-10589, DER-10591, DER-10592, DER-10594, DER-10595, DER-10596, and DER-10597. Report-only acceptance stays at DER-153.",
+  "statement_sha256": "97f0a3ffebc54235c3847b9049e8de51654218007cebd75651be6a124e1bfa92",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "report-memory-note-bindings-and-selected-horizon-checks",
+      "role": "primary",
+      "statement_sha256": "97f0a3ffebc54235c3847b9049e8de51654218007cebd75651be6a124e1bfa92",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "report-memory-note-bindings-and-selected-horizon-checks",
+      "role": "secondary",
+      "statement_sha256": "97f0a3ffebc54235c3847b9049e8de51654218007cebd75651be6a124e1bfa92",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "report-memory-note-bindings-and-selected-horizon-checks",
+      "role": "secondary",
+      "statement_sha256": "97f0a3ffebc54235c3847b9049e8de51654218007cebd75651be6a124e1bfa92",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The 26 retained notes carry exact destination links. Selected origin-order, grounded-horizon and closed-walk formulas have their own checks.",
+    "reviewed_statement_sha256": "97f0a3ffebc54235c3847b9049e8de51654218007cebd75651be6a124e1bfa92",
+    "slug": "report-memory-note-bindings-and-selected-horizon-checks",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "M19 report-memory notes: 26 copy bindings and a finite comparison horizon"
+}

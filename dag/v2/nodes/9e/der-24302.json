@@ -1,0 +1,84 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/GradeTwo/AgentTwo.lean",
+      "kind": "lean_decl",
+      "module": "GradeTwo.AgentTwo",
+      "receipt_path": "dag/derivations/integration/grade2_agent2/AgentTwo.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a33be1efe2cee07e6c53f78ec6ef7ca6417298d084d8813c51a4f7c366e4d937",
+      "theorems": [
+        "missing_source_obstruction_blocks_epk_spine_ready",
+        "missing_new_carrier_blocks_epk_spine_ready"
+      ]
+    },
+    {
+      "content_sha256": "25233ca43c350b1fe0b0c8b7c1407d71e78ca67ec46ca4779c96dc8d5cb9767a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent2/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e08e7c97d3e99e131cfd4efe7db4885682fabfa04125a4926e352b07c14aa9cb",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02541PrimitiveSpineSummaryGate.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-4302",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24302",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24302"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24302::extends_to::OWE-4302"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Missing source obstruction or missing new carrier refutes readiness through the very same lift predicate.",
+  "statement_sha256": "2e4e1e0a7ff8a262f287f416f7921c10b08e85c53fc953fd915766917c4dee34",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "source-obstruction-and-carrier-change-required-for-spine-readiness",
+      "role": "primary",
+      "statement_sha256": "2e4e1e0a7ff8a262f287f416f7921c10b08e85c53fc953fd915766917c4dee34",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "source-obstruction-and-carrier-change-required-for-spine-readiness",
+      "role": "secondary",
+      "statement_sha256": "2e4e1e0a7ff8a262f287f416f7921c10b08e85c53fc953fd915766917c4dee34",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Missing either field contradicts the lift predicate used by readiness.",
+    "reviewed_statement_sha256": "2e4e1e0a7ff8a262f287f416f7921c10b08e85c53fc953fd915766917c4dee34",
+    "slug": "source-obstruction-and-carrier-change-required-for-spine-readiness",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Lift candidate lacking a source obstruction, or lacking a new carrier, blocks EPK spine readiness …"
+}

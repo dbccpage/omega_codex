@@ -1,0 +1,144 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/DaggerObserverPairing.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.DaggerObserverPairing",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_dagger_observer_pairing_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+      "theorems": [
+        "signedHom_ext_units",
+        "signedDagger_unit",
+        "signedDagger_add",
+        "signedDagger_neg",
+        "signedDagger_involutive",
+        "signedDagger_tensor",
+        "int_square_nonnegative",
+        "dot_self_nonnegative",
+        "dot_self_eq_zero_iff",
+        "observerPairing_symmetric",
+        "observerPairing_self_nonnegative",
+        "observerPairing_self_zero_iff_kernel",
+        "observed_sub_eq_zero_iff",
+        "same_observation_iff_null_difference",
+        "no_rank_one_integer_complex_structure",
+        "positive_pairing_not_unique"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_admission_replay"
+    },
+    {
+      "bound_sha256": "6103907743991083ecb9edcd31383ea7e1bb8e3fc978d86e3e3e807f03d877bd",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/test_wdp_layer6_suites.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_wdp_layer6_suites"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "17ef66363d8cb7d80cae3ff175a84f466ce46c8da0f868bc759d8686eaf70219",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_61_wdp_dagger_observer_pairing_and_adjoint_involution.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "WDP-DAGGER-OBSERVER-PAIRING-AND-ADJOINT-INVOLUTION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S5_additive_cost_target",
+    "M2_indexed_context_family"
+  ],
+  "id": "DER-61",
+  "incoming_edge_ids": [
+    "EDGE::DER-43::derives::DER-61",
+    "EDGE::DER-60::derives::DER-61",
+    "EDGE::OWE-01::supplies_terms::DER-61",
+    "EDGE::OWE-03::supplies_terms::DER-61",
+    "EDGE::OWE-04::supplies_terms::DER-61"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-61::derives::DER-62",
+    "EDGE::DER-61::derives::DER-82",
+    "EDGE::DER-61::derives::DER-85",
+    "EDGE::DER-61::extends_to::DER-213",
+    "EDGE::DER-61::extends_to::DER-262",
+    "EDGE::DER-61::extends_to::IMG-02",
+    "EDGE::DER-61::extends_to::IMG-03",
+    "EDGE::DER-61::extends_to::IMG-04",
+    "EDGE::DER-61::motivates_bridge::OWE-4730"
+  ],
+  "research_map_refs": [
+    "N20",
+    "N29",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.DaggerObserverPairing (16 theorems, zero sorry, zero Classical.choice): formalizes dagger involution on finite relations and observer pairings over the additive tensor completion, showing contra-involutive composition (R ; S)^dagger = S^dagger ; R^dagger and self-adjoint diagonal positivity.",
+  "statement_sha256": "e528eead5d168a3fe59786fd87067df8ecf110fd1e7c06d61b8c48d7ad9fb1d2",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "dagger-composition-and-observer-pairing",
+      "role": "primary",
+      "statement_sha256": "e528eead5d168a3fe59786fd87067df8ecf110fd1e7c06d61b8c48d7ad9fb1d2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "dagger-composition-and-observer-pairing",
+      "role": "secondary",
+      "statement_sha256": "e528eead5d168a3fe59786fd87067df8ecf110fd1e7c06d61b8c48d7ad9fb1d2",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The relation dagger reverses composition. The observer pairing on the additive completion also gives the stated diagonal positivity property.",
+    "reviewed_statement_sha256": "e528eead5d168a3fe59786fd87067df8ecf110fd1e7c06d61b8c48d7ad9fb1d2",
+    "slug": "dagger-composition-and-observer-pairing",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Dagger Relational Observer Pairing, Contra-Involutive Composition, and Conjugate Bilinear Symmetry"
+}

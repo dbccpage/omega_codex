@@ -1,0 +1,69 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "22ccd948d23dbe59afa05259b8e71863326764ff6a8f69408618ff0151bb5461",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_03_tfqm_wdp_g7.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4687",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4687",
+  "incoming_edge_ids": [
+    "EDGE::DER-24687::extends_to::OWE-4687",
+    "EDGE::DER-65::motivates_bridge::OWE-4687",
+    "EDGE::OWE-3000::supplies_terms::OWE-4687"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24687. Recovered claim (low value): L=4 M=1 checkerboard: cluster-flip signs (+,-,-,+) give a signed measure; both clusters merons so reduced weight 0 Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_03_tfqm_wdp_g7.md (sha256 22ccd948d23d), row wdp_o10_signed_measure_positivity.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "4a03565c6b6ae475d1e10c790b05fa1bf360b2af237cc90abc4c28b23adc8a94",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "82",
+      "key": "statistical-mechanics",
+      "label": "Statistical mechanics, structure of matter",
+      "review_slug": "four-site-meron-sign-cancellation",
+      "role": "primary",
+      "statement_sha256": "4a03565c6b6ae475d1e10c790b05fa1bf360b2af237cc90abc4c28b23adc8a94",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "four-site-meron-sign-cancellation",
+      "role": "secondary",
+      "statement_sha256": "4a03565c6b6ae475d1e10c790b05fa1bf360b2af237cc90abc4c28b23adc8a94",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "matching_source": "DER-24687",
+    "rationale": "Inherited subject classification from discharged source DER-24687.",
+    "reviewed_statement_sha256": "4a03565c6b6ae475d1e10c790b05fa1bf360b2af237cc90abc4c28b23adc8a94",
+    "slug": "four-site-meron-sign-cancellation",
+    "status": "CURRENT",
+    "topic_review": "identical-claim-text"
+  },
+  "title": "L=4 M=1 checkerboard: cluster-flip signs (+,-,-,+) give a signed measure; both clusters merons so reduced …"
+}

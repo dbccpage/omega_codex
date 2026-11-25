@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12310::derives::DER-12410",
+  "edge_terms_docs": [],
+  "from_id": "DER-12310",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "BornPresentationBridge instantiates the isotropic c = 2 readout and tests phase erasure and Mermin-Peres contextuality.",
+  "note_sha256": "03a7a466949b08ef90b2fdeee8da51e6e5921173cd764d40450aeb79b6f90920",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-12410"
+}

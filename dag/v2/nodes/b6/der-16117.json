@@ -1,0 +1,116 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/BinaryWindowCost.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.BinaryWindowCost",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/der_16117.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a4493c0e6a8e9a5f6da6a67d886bfdc3ef0852080a7952e507010fc256dda79f",
+      "theorems": [
+        "minimum_two_fields",
+        "invariant_alternating_face_zero"
+      ]
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "content_sha256": "10223a47dd9d94afdb241eaabb004ebddaa3b0b16aa8a1b7f58564e061fb9bef",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/binary_window_cost.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9b521239d2f61130a8b47da39fcdf61eff3e36ce177ecd4bbea419a538ce1e84",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_16117_binary_window_cost.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "667b0ddb9a03b412b514d569cd7e30dd5e1b735ecaa1f79ddec5634a59754850",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/atlas_summaries/der_16117_binary_window_cost.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "BINARY-WINDOW-COST",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16117",
+  "incoming_edge_ids": [
+    "EDGE::DER-29::derives::DER-16117",
+    "EDGE::DER-56::derives::DER-16117",
+    "EDGE::OWE-01::supplies_terms::DER-16117"
+  ],
+  "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16117::extends_to::OWE-06"
+  ],
+  "research_map_refs": [
+    "N10",
+    "N12"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Exactly the positive widths of at least two binary fields admit a surjective three-way reading. The two-field construction uses the carried pair quotient. Any integer alternating triangle coefficient invariant under reflection vanishes. The Rust census lists every reading at widths 0 and 1, checks the pair-quotient padding for widths 2 through 16, and checks that identity on integers from -256 through 256. OWE-06 stays priced: pair-formation and the oriented face sign remain owed terms.",
+  "statement_sha256": "42d2e60d35523d4aeb947242b603ff1a9b0507a93d2b969730c3f4c3faf56364",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "two-binary-fields-for-three-readings-and-orientation-sensitive-face-sign",
+      "role": "primary",
+      "statement_sha256": "42d2e60d35523d4aeb947242b603ff1a9b0507a93d2b969730c3f4c3faf56364",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "two-binary-fields-for-three-readings-and-orientation-sensitive-face-sign",
+      "role": "secondary",
+      "statement_sha256": "42d2e60d35523d4aeb947242b603ff1a9b0507a93d2b969730c3f4c3faf56364",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "two-binary-fields-for-three-readings-and-orientation-sensitive-face-sign",
+      "role": "secondary",
+      "statement_sha256": "42d2e60d35523d4aeb947242b603ff1a9b0507a93d2b969730c3f4c3faf56364",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Two fields attain a three-way reading, and one cannot. Reflection invariance makes an alternating integer face value vanish.",
+    "reviewed_statement_sha256": "42d2e60d35523d4aeb947242b603ff1a9b0507a93d2b969730c3f4c3faf56364",
+    "slug": "two-binary-fields-for-three-readings-and-orientation-sensitive-face-sign",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Two binary fields are the exact price of three readings"
+}

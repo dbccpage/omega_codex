@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-9161",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Uses the constructive host, supplied binary variables, uniform singles and reconstruction interface.",
+  "note_sha256": "0a362582b9d11bdef09bf514f33bfe6db4d3dd7414e76f0bb38d86bae2bdc324",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-9161"
+}

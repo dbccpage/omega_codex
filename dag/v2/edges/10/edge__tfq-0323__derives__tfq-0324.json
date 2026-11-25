@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0323::derives::TFQ-0324",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0323",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Finite obstruction progression derives TFQ-0324 from TFQ-0323.",
+  "note_sha256": "0adaad5404fdaf45c3cee510dcf3fd436c0bb28297ff436e2ee874f53a5bce36",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "TFQ-0324"
+}

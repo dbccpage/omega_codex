@@ -1,0 +1,152 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/FaithfulRepresentation.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.FaithfulRepresentation",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_faithful_representation_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a977fc152a6f39580f59249096d4e3e011189829453f142d6f8da2dfeb5b0fdf",
+      "theorems": [
+        "transported_sound",
+        "every_history_sound",
+        "solution_iff_certificate",
+        "reflected_exhaustion",
+        "soundness_does_not_give_coverage",
+        "scan_sound",
+        "scan_none_iff",
+        "finite_exhaustion",
+        "enumeration_prefix_contains",
+        "fair_certificate_eventually_tested",
+        "fair_finite_prefix_discovery",
+        "faithful_fair_search_complete",
+        "interleave_retains",
+        "interleave_length_bound",
+        "reentry_invariants",
+        "reentry_budget_bound",
+        "changed_anchor_refused",
+        "reentry_cannot_reset",
+        "whole_space_repair_does_not_solve",
+        "realized_repair_is_sound"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_admission_replay"
+    },
+    {
+      "bound_sha256": "1d756e26afef1fefb17c0d3d0c4c524ad6b4c254e3b2fef20a1809c3c2ade8f4",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_wdp_earlier_layers_suites"
+    },
+    {
+      "content_sha256": "9e491ea570e5944187af98c82282f61236777373ff2af50ce5adefa714b6711d",
+      "kind": "local_disk",
+      "path": "code/rust/src/presentation/observers/faithful.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "8051d3cf0662e163e8b5f965303f577206ad745ac3274cff3aa4d7c8b76b21d9",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_41_wdp_faithful_representation_profile_injectivity.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "WDP-FAITHFUL-REPRESENTATION-PROFILE-INJECTIVITY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S4_retention_state_bit",
+    "M1_carrier_multiplicity",
+    "M3_step_history_dynamics"
+  ],
+  "id": "DER-41",
+  "incoming_edge_ids": [
+    "EDGE::DER-05::derives::DER-41",
+    "EDGE::DER-34::derives::DER-41",
+    "EDGE::DER-39::derives::DER-41",
+    "EDGE::OWE-01::supplies_terms::DER-41",
+    "EDGE::OWE-03::supplies_terms::DER-41",
+    "EDGE::OWE-04::supplies_terms::DER-41"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [
+    "EDGE::DER-41::derives::DER-16220",
+    "EDGE::DER-41::derives::DER-43",
+    "EDGE::DER-41::derives::DER-66",
+    "EDGE::DER-41::extends_to::DER-157",
+    "EDGE::DER-41::motivates_bridge::OWE-4029"
+  ],
+  "research_map_refs": [
+    "N14",
+    "N15",
+    "N21"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/FaithfulRepresentation.lean, soundness transports along every history of witness-system transports (transported_sound, every_history_sound); with soundness and forward coverage a solution exists iff the final system accepts a certificate, and target emptiness reflects back only with coverage (solution_iff_certificate, reflected_exhaustion), while soundness alone can discard the sole solution (soundness_does_not_give_coverage); finite scans are sound and exhaustive (scan_sound, scan_none_iff, finite_exhaustion); fair enumerations test every certificate in a finite prefix and give coverage-relative search completeness (enumeration_prefix_contains, fair_certificate_eventually_tested, fair_finite_prefix_discovery, faithful_fair_search_complete), and interleaving retains proposals within a length bound (interleave_retains, interleave_length_bound); guarded reentry keeps anchor and ceiling, spends one unit per step within the ceiling, refuses changed anchors and cannot reset (reentry_invariants, reentry_budget_bound, changed_anchor_refused, reentry_cannot_reset); a whole-space formal repair need not solve, while a realized zero candidate is sound (whole_space_repair_does_not_solve, realized_repair_is_sound).",
+  "statement_sha256": "eb13ceb915523cb50f66bc3353e9b6c91a51243ab7e658381588854fd55ca9cd",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "faithful-certificate-transport-and-search",
+      "role": "primary",
+      "statement_sha256": "eb13ceb915523cb50f66bc3353e9b6c91a51243ab7e658381588854fd55ca9cd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "faithful-certificate-transport-and-search",
+      "role": "secondary",
+      "statement_sha256": "eb13ceb915523cb50f66bc3353e9b6c91a51243ab7e658381588854fd55ca9cd",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The certificate-transport lemmas distinguish soundness from coverage. The registration also proves finite scan exhaustion and conditional fair search with bounds for guarded reentry.",
+    "reviewed_statement_sha256": "eb13ceb915523cb50f66bc3353e9b6c91a51243ab7e658381588854fd55ca9cd",
+    "slug": "faithful-certificate-transport-and-search",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Witnessed-Difference Faithful Representation: Transported Soundness, Coverage-Relative Search Completeness, and Guarded Reentry Budget"
+}

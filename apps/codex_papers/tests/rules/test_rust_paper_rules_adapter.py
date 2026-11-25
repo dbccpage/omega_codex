@@ -5,17 +5,20 @@ AuthorityEffect: None.
 
 from __future__ import annotations
 
+import os
 import pytest
 
-from omega_engine_operations.domain.rop.result import Err, Ok, Refusal
-from omega_engine_research_papers.domain.rules import ports
-from omega_engine_research_papers.domain.rules.base_rule import PaperContext
-from omega_engine_research_papers.domain.rules.packaging_rules import ManifestBijectionRule
-from omega_engine_research_papers.infrastructure.rules.rust_paper_rules import (
+import apps.codex_papers.infrastructure.rules  # noqa: F401
+from apps.codex_papers.domain.rop.result import Err, Ok, Refusal
+from apps.codex_papers.domain.rules import ports
+from apps.codex_papers.domain.rules.base_rule import PaperContext
+from apps.codex_papers.domain.rules.packaging_rules import ManifestBijectionRule
+from apps.codex_papers.infrastructure.rules.rust_paper_rules import (
     RustPaperRules,
     package_wire,
     python_syntax_facts,
 )
+from apps.codex_papers.infrastructure.rules.symbol_game_host import HOST_VARIABLE
 
 
 class _Host:
@@ -70,7 +73,39 @@ def test_syntax_facts_follow_ast() -> None:
     assert python_syntax_facts("def (:\n") == {"syntax_error": True}
 
 
+@pytest.mark.skipif(
+    not os.environ.get(HOST_VARIABLE),
+    reason="Prebuilt Anomalon engine (OMEGA_SYMBOL_GAME_HOST) is required",
+)
 def test_large_package_travels_through_the_bound_file() -> None:
     big = PaperContext.from_dict({"README.md": "word " * 40_000})
     result = ManifestBijectionRule().evaluate(big)
     assert not result.passed
+
+
+def test_large_package_uses_file_action_with_mock_host() -> None:
+    class _RecordingHost:
+        def __init__(self) -> None:
+            self.calls: list[tuple[str, str, int]] = []
+
+        def invoke_runtime_with_file(self, action: str, payload: object, *, file_action: str) -> object:
+            self.calls.append((action, file_action, len(str(payload))))
+            return Ok(
+                {
+                    "success": True,
+                    "result": {
+                        "results": [
+                            {"rule_id": "R_MANIFEST_BIJECTION", "passed": False, "evidence": "missing manifest"}
+                        ]
+                    },
+                }
+            )
+
+    host = _RecordingHost()
+    big = PaperContext.from_dict({"README.md": "word " * 40_000})
+    records = RustPaperRules(host).evaluate(big, ["R_MANIFEST_BIJECTION"])
+    assert len(host.calls) == 1
+    assert host.calls[0][0] == "paper_rules_evaluate"
+    assert host.calls[0][1] == "paper_rules_evaluate_file"
+    assert host.calls[0][2] > 65_536
+    assert records[0]["passed"] is False

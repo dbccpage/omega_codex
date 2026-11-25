@@ -1,0 +1,85 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "bb9089dba9154eb350382071f69eb83f9b5d225b8d8abf9bc13c31b9efb9f46c",
+      "crate": "lggr_derivations",
+      "file": "code/rust/tests/lggr/archive_review.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:archive_review"
+    },
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18a465a26b76a23297154074c61933f517327985ef973415b375d99383cf898",
+      "kind": "local_disk",
+      "path": "atlas/archive/100_lggr/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "LGGR-C37-INTEGER-TWO-POINT-OPTIMUM-IS-THE-CEILING",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16037",
+  "incoming_edge_ids": [
+    "EDGE::DER-16021::derives::DER-16037",
+    "EDGE::OWE-01::supplies_terms::DER-16037"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-C37"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Over integer predictors, min_z max(|a - z|, |b - z|) = ceil((b - a)/2). When a + b is odd (e.g. a = 0, b = 1, optimum 1) the value (b - a)/2 is reached only by a rational predictor.",
+  "statement_sha256": "29fc0a52f5cf09c85085b08c38fa541286d53ddf07962e81c9f3bf8b1343ae90",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "integer-two-point-minimax-ceiling",
+      "role": "primary",
+      "statement_sha256": "29fc0a52f5cf09c85085b08c38fa541286d53ddf07962e81c9f3bf8b1343ae90",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "integer-two-point-minimax-ceiling",
+      "role": "secondary",
+      "statement_sha256": "29fc0a52f5cf09c85085b08c38fa541286d53ddf07962e81c9f3bf8b1343ae90",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "integer-two-point-minimax-ceiling",
+      "role": "secondary",
+      "statement_sha256": "29fc0a52f5cf09c85085b08c38fa541286d53ddf07962e81c9f3bf8b1343ae90",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "For ordered integer endpoints a floor or ceiling of their midpoint attains the ceiling of half their width. Odd width separates the integer optimum from the rational one.",
+    "reviewed_statement_sha256": "29fc0a52f5cf09c85085b08c38fa541286d53ddf07962e81c9f3bf8b1343ae90",
+    "slug": "integer-two-point-minimax-ceiling",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR Integer two-point optimum is the ceiling"
+}

@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e0caa0cc792e0f919d5b322dc8cac2ef4223a3d9265675080ebb5d4689b45766",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_25/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3085",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3085",
+  "incoming_edge_ids": [
+    "EDGE::DER-155::motivates_bridge::OWE-3085",
+    "EDGE::DER-16366::extends_to::OWE-3085",
+    "EDGE::OWE-3000::supplies_terms::OWE-3085"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Rust result registered at DER-16366. Native Lean discharge remains open. Recovered claim (medium value): For n = 3, 4, 5 and each of the 2^n parity targets t on the n-cycle of binary measurements (each context uniform on its parity-t_i pairs), let h = xor of the t_i. Then |G| = 2 if h = 0 and 0 if h = 1. The arc cover has exactly 2 matching families, both gluing if h = 0 and neither gluing if h = 1. NCF = 1 if h = 0 and 0 if h = 1. That makes 56 cases. Listed in the legacy claim map tfqm_pfprust_2026-11-11/contextuality-0.map.json as contextuality-0/parity-cycle-ncf; main carries only a special case or weaker form (DER-155). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "3c5cb52262101386b859269c340eb33ac85074fbe3a4ad4ed72a6b79f43bec03",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "native-binary-parity-cycle-gluing-and-packing-census",
+      "role": "primary",
+      "statement_sha256": "3c5cb52262101386b859269c340eb33ac85074fbe3a4ad4ed72a6b79f43bec03",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "native-binary-parity-cycle-gluing-and-packing-census",
+      "role": "secondary",
+      "statement_sha256": "3c5cb52262101386b859269c340eb33ac85074fbe3a4ad4ed72a6b79f43bec03",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "native-binary-parity-cycle-gluing-and-packing-census",
+      "role": "secondary",
+      "statement_sha256": "3c5cb52262101386b859269c340eb33ac85074fbe3a4ad4ed72a6b79f43bec03",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The target includes matching arc families, global assignments and their packing values on the stated three cycle sizes.",
+    "reviewed_statement_sha256": "3c5cb52262101386b859269c340eb33ac85074fbe3a4ad4ed72a6b79f43bec03",
+    "slug": "native-binary-parity-cycle-gluing-and-packing-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For n = 3, 4, 5 and each of the 2^n parity targets t on the n-cycle of binary measurements (each context …"
+}

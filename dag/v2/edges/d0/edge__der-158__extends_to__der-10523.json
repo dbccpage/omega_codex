@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-158::extends_to::DER-10523",
+  "edge_terms_docs": [],
+  "from_id": "DER-158",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Records the eight-graph counts beside the kernel join at DER-158.",
+  "note_sha256": "220d65c04c1af5fc61f11fd7c69fc39c99eec727e7879f2bcdfffa02dc8fbc77",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10523"
+}

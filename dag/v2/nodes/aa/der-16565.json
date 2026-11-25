@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/RecoveredStructures.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.RecoveredStructures",
+      "receipt_path": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "94a369abf190d75c036e24aac1cfe4930188581f4713757806fe33bc6f74fd30",
+      "theorems": [
+        "mul_inv_cancel",
+        "inv_zero"
+      ]
+    },
+    {
+      "content_sha256": "c7e4ff5af8466d7fad099542fa937f4e50c86c0be593fffbe7ee4e0d5a2b9f0b",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78f6d543b46d54e88b3c49fd6d16de1dd5ea7ca65e4971e436e0c8cf04b5c03f",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/Parallel5043054354/Statements.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f2a045283f58a01b2ff134fc7f87e53be04e04feac09a991942448fe7a76427c",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ExactRat/Laws.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "RECOVERED-4350",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16565",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16565"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16565::derives::DER-16573",
+    "EDGE::DER-16565::derives::DER-16575",
+    "EDGE::DER-16565::extends_to::OWE-4350"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For x ≠ 0 in QN, x·x⁻¹=1. The total inverse sends zero to zero.",
+  "statement_sha256": "98fcd2a5a941b601cfbda12e75e897285d614ac6e2d92b3f61f82990c4f10bf5",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "12J15",
+      "key": "ordered-fields",
+      "label": "Ordered fields",
+      "review_slug": "rational-inverse-zero-and-nonzero",
+      "role": "primary",
+      "statement_sha256": "98fcd2a5a941b601cfbda12e75e897285d614ac6e2d92b3f61f82990c4f10bf5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The quotient's total inverse obeys the inverse law off zero and sends zero to zero.",
+    "reviewed_statement_sha256": "98fcd2a5a941b601cfbda12e75e897285d614ac6e2d92b3f61f82990c4f10bf5",
+    "slug": "rational-inverse-zero-and-nonzero",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Rational multiplicative inverse at zero and away from zero"
+}

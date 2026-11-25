@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16791::extends_to::OWE-4084",
+  "edge_terms_docs": [],
+  "from_id": "DER-16791",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Resolved by DER-16791 (no_downstream_refinement). Discharges the target on the terms of the corresponding Lean declaration.",
+  "note_sha256": "ef2f0b8ba11473a3bfde3e25efb8196705add5280820e6c72d06fdd58b42671e",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-4084"
+}

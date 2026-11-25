@@ -1,0 +1,69 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "f521ee9eff1441cec67bcd538a177efc212d3ced7de515f4bdd12f4a3dbaedc5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_05_anom_wdp.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4813",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4813",
+  "incoming_edge_ids": [
+    "EDGE::DER-24813::extends_to::OWE-4813",
+    "EDGE::OWE-3000::supplies_terms::OWE-4813",
+    "EDGE::TFQ-0615::motivates_bridge::OWE-4813"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24813. Recovered claim (low value): Interfering quadratic readout N(z1+z2) for amplitude pairs (Rust) versus non-interfering sum |z_i|^2 (Python) - Rust is fuller statement Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_05_anom_wdp.md (sha256 f521ee9eff14), row amplitude_bridge.rs. The reader could not decide whether a node carries it (TFQ-0615 statement does not fix which readout). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "7a4624bb4ef762724e4184f3067ac6dc768970c1777e5c8e9aea0ef24601cd01",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "quadratic-interference-of-amplitude-pairs",
+      "role": "primary",
+      "statement_sha256": "7a4624bb4ef762724e4184f3067ac6dc768970c1777e5c8e9aea0ef24601cd01",
+      "system": "PhySH"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "quadratic-interference-of-amplitude-pairs",
+      "role": "secondary",
+      "statement_sha256": "7a4624bb4ef762724e4184f3067ac6dc768970c1777e5c8e9aea0ef24601cd01",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "matching_source": "DER-24813",
+    "rationale": "Inherited subject classification from discharged source DER-24813.",
+    "reviewed_statement_sha256": "7a4624bb4ef762724e4184f3067ac6dc768970c1777e5c8e9aea0ef24601cd01",
+    "slug": "quadratic-interference-of-amplitude-pairs",
+    "status": "CURRENT",
+    "topic_review": "identical-claim-text"
+  },
+  "title": "Interfering quadratic readout N(z1+z2) for amplitude pairs (Rust) versus non-interfering sum |z_i|^2 …"
+}

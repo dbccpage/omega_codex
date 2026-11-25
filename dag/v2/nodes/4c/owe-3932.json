@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3932",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3932",
+  "incoming_edge_ids": [
+    "EDGE::DER-55::motivates_bridge::OWE-3932",
+    "EDGE::OWE-3000::supplies_terms::OWE-3932"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): On the coordinate 4-simplex (vertices 0, e1..e4 in Z^4): every one of the 10 triangle bivectors B = u ^ w has Pfaffian 0 (simple). The sum of any two face bivectors of one boundary tetrahedron is simple (they share an edge). Exactly 15 of the 45 hinge pairs have a non-simple sum (Pfaffian != 0), for example [0,1,2] + [0,3,4] with Pfaffian 1. Each tetrahedron closes (alternating sum of its four face bivectors = 0), and the chain boundary d3 d4 = 0. The fields coordinate hinge area 1/2, outer area^2 3/4, Regge action 1/4 turn and Cayley SO4 trace 16/5 are literals. Listed in the legacy claim map tfqm_pfprust_2026-11-11/wdp_functional-1.map.json as wdp_functional-1/pentachoron-bivector-simplicity; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "45ec77aeb56ce6d7d4b84aa6bdd3461ace7fbfa7149381361b674b3ad706c34c",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "coordinate-four-simplex-bivector-simplicity-and-closure",
+      "role": "primary",
+      "statement_sha256": "45ec77aeb56ce6d7d4b84aa6bdd3461ace7fbfa7149381361b674b3ad706c34c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "coordinate-four-simplex-bivector-simplicity-and-closure",
+      "role": "secondary",
+      "statement_sha256": "45ec77aeb56ce6d7d4b84aa6bdd3461ace7fbfa7149381361b674b3ad706c34c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "6d5b9a32-cad0-4d9f-a837-b0f239f5cdc6",
+      "key": "quantum-gravity",
+      "label": "Quantum gravity",
+      "review_slug": "coordinate-four-simplex-bivector-simplicity-and-closure",
+      "role": "secondary",
+      "statement_sha256": "45ec77aeb56ce6d7d4b84aa6bdd3461ace7fbfa7149381361b674b3ad706c34c",
+      "system": "PhySH"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The ten simple bivectors and 45 pair sums have Pfaffian checks. Oriented face cancellation is separate. The area, action and trace fields are recorded literals.",
+    "reviewed_statement_sha256": "45ec77aeb56ce6d7d4b84aa6bdd3461ace7fbfa7149381361b674b3ad706c34c",
+    "slug": "coordinate-four-simplex-bivector-simplicity-and-closure",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "On the coordinate 4-simplex (vertices 0, e1..e4 in Z^4): every one of the 10 triangle bivectors B = u ^ w …"
+}

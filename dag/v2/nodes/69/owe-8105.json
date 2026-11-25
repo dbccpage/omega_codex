@@ -1,0 +1,67 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18a465a26b76a23297154074c61933f517327985ef973415b375d99383cf898",
+      "kind": "local_disk",
+      "path": "atlas/archive/100_lggr/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "empirical-workflow",
+  "code": "LGGR-E05-CONCURRENT-FIVE-AGENT-PILOT-NO-LGGR-ADVA",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8105",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::OWE-8105"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-E05"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Of three completed paired feasible-fault trials, conventional feedback recovered 3 and LGGR feedback 2; no invalid SQLite executions in any arm (a property of the shared gate).",
+  "statement_sha256": "50681ce9cc62a0513ade200e9b638a64de4f9796207bc7eaf29476aeb9510ae1",
+  "status_detail": "UNRECONSTRUCTED_EMPIRICAL_WORKFLOW",
+  "subjects": [
+    {
+      "code": "62",
+      "key": "statistics",
+      "label": "Statistics",
+      "review_slug": "concurrent-five-agent-feedback-recovery-pilot",
+      "role": "primary",
+      "statement_sha256": "50681ce9cc62a0513ade200e9b638a64de4f9796207bc7eaf29476aeb9510ae1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "concurrent-five-agent-feedback-recovery-pilot",
+      "role": "secondary",
+      "statement_sha256": "50681ce9cc62a0513ade200e9b638a64de4f9796207bc7eaf29476aeb9510ae1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The completed paired feasible-fault trials show three recoveries under conventional feedback and two under the LGGR arm. Both use the same SQLite gate.",
+    "reviewed_statement_sha256": "50681ce9cc62a0513ade200e9b638a64de4f9796207bc7eaf29476aeb9510ae1",
+    "slug": "concurrent-five-agent-feedback-recovery-pilot",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR Concurrent five-agent pilot: no LGGR advantage"
+}

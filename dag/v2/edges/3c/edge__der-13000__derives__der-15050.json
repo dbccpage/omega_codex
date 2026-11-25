@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-13000::derives::DER-15050",
+  "edge_terms_docs": [],
+  "from_id": "DER-13000",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Connects the claim-terms and receipt contract of DER-13000 to the constructive engine obstruction gate adapter.",
+  "note_sha256": "44edd6f03e2bd69c8cf9452962fa0697eb64d68d639d67bae362eefc9e4543ea",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-15050"
+}

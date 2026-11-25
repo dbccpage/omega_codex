@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4127",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4127",
+  "incoming_edge_ids": [
+    "EDGE::DER-153::motivates_bridge::OWE-4127",
+    "EDGE::DER-16728::extends_to::OWE-4127",
+    "EDGE::OWE-3000::supplies_terms::OWE-4127"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16728. Recovered claim (low value): optional_stopping_early_gain_skew_vs_tail_drawdown_cap: Optional-stopping early-gain halting vs. tail-drawdown conservation audit: 1. general fair-martingale optional-stopping conservation and asymmetric tail-loss law: - For any root x0 and branch states satisfying xu + xd = 2 * x0 and xdu + xdd = Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L3200. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.optional_stopping_early_gain_skew_vs_tail_drawdown_cap) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "42f56ae3d5ef4f1ba3c7d08ee50671da1450ea5272a9d0565a5f15da372ce60a",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "two-stage-martingale-balance-and-tail-loss",
+      "role": "primary",
+      "statement_sha256": "42f56ae3d5ef4f1ba3c7d08ee50671da1450ea5272a9d0565a5f15da372ce60a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "two-stage-martingale-balance-and-tail-loss",
+      "role": "secondary",
+      "statement_sha256": "42f56ae3d5ef4f1ba3c7d08ee50671da1450ea5272a9d0565a5f15da372ce60a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16728",
+      "edge_note_sha256": "2e583c255a11f4dfc3e3af24457f76970b06bd6277171e73f6db4fab2df927f2",
+      "statement_sha256": "bd73770616f3a2b851aff3771a3e529e6f06bad7baaa9f33d7c2481b27721390"
+    },
+    "rationale": "The given binary-tree average identities preserve the unit-scaled total. The supplied skew example isolates the tail-loss increment.",
+    "reviewed_statement_sha256": "42f56ae3d5ef4f1ba3c7d08ee50671da1450ea5272a9d0565a5f15da372ce60a",
+    "slug": "two-stage-martingale-balance-and-tail-loss",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "optional_stopping_early_gain_skew_vs_tail_drawdown_cap: Optional-stopping early-gain halting vs"
+}

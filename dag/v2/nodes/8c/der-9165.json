@@ -1,0 +1,100 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/BellFragmentGluing.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.BellFragmentGluing",
+      "receipt_path": "dag/derivations/03_finite_obstruction/bell_fragment_gluing/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "04c3daa41a0309be8d35ca27b68cd15dbe54cd02b1f8e46f5ee2762b0ac4def4",
+      "theorems": [
+        "glued_report",
+        "glued_boundary",
+        "glued_nonneg_iff",
+        "boundary_bounds",
+        "boundary_preserving_joint",
+        "fragments_iff_boundary_preserving_joint",
+        "frag_first_reports",
+        "frag_second_reports",
+        "glued_marginals"
+      ]
+    },
+    {
+      "bound_sha256": "f28e0ce46b6b9aa8178bc1f7a47b4aff8ba9b3672a29a353ddd92f186ddcc655",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_bell_fragment_gluing.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_bell_fragment_gluing"
+    },
+    {
+      "content_sha256": "b1809162da26963b85b2eddbd169b4888ad8209c5e725b53dda0841ce7c4a74f",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/bell_fragment_gluing/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "BELL-FRAGMENT-GLUING",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9165",
+  "incoming_edge_ids": [
+    "EDGE::DER-9159::derives::DER-9165",
+    "EDGE::DER-9160::derives::DER-9165",
+    "EDGE::DER-9161::derives::DER-9165",
+    "EDGE::OWE-01::supplies_terms::DER-9165"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust target computes the gluing P0*P1/M cell by cell as an exact fraction with the zero-marginal branch on all 524 (d,p,t) with d at most 8, compares it with the closed-form joint on the 164 feasible cases, checks the total, singles, four correlations and shared moment on every case, checks both facets on all 16 assignments, and glues arbitrary nonnegative fragment witnesses with free triple moments by cross-multiplication."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9165::derives::DER-11100"
+  ],
+  "research_map_refs": [
+    "N08",
+    "RT-03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For the supplied DER-9161 fragments and any shared B0/B1 numerator t, the conditional-independence gluing P0*P1/M, with zero where M vanishes, is the four-bit joint d+p*chsh+t*b0*b1 at scale 16d. It has the isotropic report and shared moment 16t, and is nonnegative exactly when 2p-d <= t <= d-2p. Two pointwise facets give the converse, so both fragments accept t exactly when a nonnegative joint keeps t. Rust checks 524 parameter triples and arbitrary fragment witnesses.",
+  "statement_sha256": "11ca34bed688d4aa0d47871326612de2bf048b56d4621ea39582e984243911fc",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "conditional-independence-bell-gluing-at-a-fixed-shared-moment",
+      "role": "primary",
+      "statement_sha256": "11ca34bed688d4aa0d47871326612de2bf048b56d4621ea39582e984243911fc",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "conditional-independence-bell-gluing-at-a-fixed-shared-moment",
+      "role": "secondary",
+      "statement_sha256": "11ca34bed688d4aa0d47871326612de2bf048b56d4621ea39582e984243911fc",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied fragments glue constructively through the common marginal. Positivity of the resulting joint and of any joint with that moment obeys the stated two inequalities.",
+    "reviewed_statement_sha256": "11ca34bed688d4aa0d47871326612de2bf048b56d4621ea39582e984243911fc",
+    "slug": "conditional-independence-bell-gluing-at-a-fixed-shared-moment",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Boundary-preserving gluing of the Bell fragments"
+}

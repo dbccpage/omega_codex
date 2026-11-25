@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-403",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "DER-403 uses OWE-01; see der_403_horn_above_point_converse_every_carrier.md section 1.3.",
+  "note_sha256": "2063199da1a53ebe95e8e0ed1fedc7f6d2b3c9460add8f12921c95756628ae93",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-403"
+}

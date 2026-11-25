@@ -1,0 +1,142 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/Composition.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.Composition",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_composition_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "fd0824efec2b782de1216a39332265bf2fc6b70facdb6936b440adf10ed330ca",
+      "theorems": [
+        "injective_of_locallyRecoverable",
+        "locallyRecoverable_of_injective",
+        "locallyRecoverable_iff_injective",
+        "dumpRight_not_recoverable",
+        "JointDist.ext",
+        "noSignalling_right",
+        "noSignalling_left",
+        "marginal_independent_of_choice",
+        "presentation_commutes_with_marginal",
+        "ofJoint_apply",
+        "jointOf_ofJoint",
+        "bil_eq_ofJoint",
+        "isEffect_single",
+        "composite_state_iff_joint_distribution",
+        "joint_unique",
+        "no_signalling_does_not_force_the_local_composite"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "bound_sha256": "a24e76e3be92222ada0a7fcf42608a52fd39aa9cd61f4ae74abf0167b781e380",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/port/standalone_calculi.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:port_standalone_calculi"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "7690e727842c884c8aa68967d6e25a3a267ac6284b50d99ba9c84eb116288479",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0688_composition_local_recoverability_and_witness_non_transitivity.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "93fec7f3d2b1f4c0df66799c9fa791d0de094d97bc1fa27bdde09457ba7d3bf2",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_standalone_calculi/witnessed_reasoning.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "WDP-CH04-COMPOSITION-LOCAL-RECOVERABILITY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0688",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0688",
+    "EDGE::TFQ-0687::derives::TFQ-0688"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0689"
+    ],
+    "claim_type": "DERIVED",
+    "parents": [
+      "TFQ-0687"
+    ],
+    "primary_rust_module": "code/rust/src/wdp_standalone_calculi/witnessed_reasoning.rs",
+    "stage": "06_wdp",
+    "uuid": "ea6c4c1d-44b7-5940-82b9-74b39529a563"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0688::derives::TFQ-0689"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Equivalence of local recoverability and injectivity on finite presentations, alongside explicit countermodels for composition preservation. Constructively formalized in Lean 4.33.0 module WitnessedDifference.Composition across 16 checked declaration(s).",
+  "statement_sha256": "a428c12085449ab1fff27491e00a0a94d32bdf7305d229b02c0df5f13aed8358",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "local-recoverability-iff-injective-and-finite-composition-controls",
+      "role": "primary",
+      "statement_sha256": "a428c12085449ab1fff27491e00a0a94d32bdf7305d229b02c0df5f13aed8358",
+      "system": "MSC2020"
+    },
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "local-recoverability-iff-injective-and-finite-composition-controls",
+      "role": "secondary",
+      "statement_sha256": "a428c12085449ab1fff27491e00a0a94d32bdf7305d229b02c0df5f13aed8358",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Local recovery and injectivity are equivalent on the declared presentations. The discard and marginal fixtures locate failures and compatible compositions.",
+    "reviewed_statement_sha256": "a428c12085449ab1fff27491e00a0a94d32bdf7305d229b02c0df5f13aed8358",
+    "slug": "local-recoverability-iff-injective-and-finite-composition-controls",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Composition Local Recoverability And Witness Non Transitivity"
+}

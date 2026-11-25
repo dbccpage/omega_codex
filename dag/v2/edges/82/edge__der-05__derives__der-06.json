@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-05::derives::DER-06",
+  "edge_terms_docs": [],
+  "from_id": "DER-05",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "MinimalSeparation imports ZeroEquivalence and bridges collapsed4 to Kernel/ResidualQuotient.",
+  "note_sha256": "d6c1a4eb7ada09419026ce6edaba55cf110ab8bb413f8587c27b1783438f06e8",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-06"
+}

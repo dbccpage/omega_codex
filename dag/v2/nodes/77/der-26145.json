@@ -1,0 +1,95 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/Remaining/ArchiveFacts.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.Remaining.ArchiveFacts",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_final/ArchiveFacts.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "54a2ba5c5beb09b727140c79077ad7331183cf7fc69044dbc97a32e55d112eba",
+      "theorems": [
+        "clause_alignment"
+      ]
+    },
+    {
+      "content_sha256": "d70f7cba5055ccc8bf46ace2f0d385dab94c7f6adcca3498c52fa4f2d63c6b93",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b695953653bc0a78a29aef901143abc270503e1b0d94771f4fd339c6d7cade66",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_final/pfp-sources.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5f159d4d2c84ce3f132df09851e361d19dcd9eb2737b7757b17cbfed902e665c",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g02/src/bin/check_grade_one_source_census.rs",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "59ae8cb86cfafc926f3e5badf74e232e6b03adc1896d76ec8faab3f6b4175db2",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-10/units/PFP-34.map.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "impossibility",
+  "code": "INTAKE-RESULT-6145",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-26145",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-26145"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-26145::extends_to::OWE-6145"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For any finite fixture list and any point outside it, the always-true predicate and the predicate excluding that point agree on every fixture. Passing those fixtures cannot establish that the clause split or input class matches the intended row.",
+  "statement_sha256": "cd1885c4f05d18d01f12cedc60a41c385a035619ca363cd86cad8ab249a56d57",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "finite-fixture-agreement-does-not-determine-predicate",
+      "role": "primary",
+      "statement_sha256": "cd1885c4f05d18d01f12cedc60a41c385a035619ca363cd86cad8ab249a56d57",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "finite-fixture-agreement-does-not-determine-predicate",
+      "role": "secondary",
+      "statement_sha256": "cd1885c4f05d18d01f12cedc60a41c385a035619ca363cd86cad8ab249a56d57",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "For a point outside the fixture list, the always-true predicate and the predicate excluding that point agree on all fixtures and differ at that point.",
+    "reviewed_statement_sha256": "cd1885c4f05d18d01f12cedc60a41c385a035619ca363cd86cad8ab249a56d57",
+    "slug": "finite-fixture-agreement-does-not-determine-predicate",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Not established: that each checker's clause split and declared input_class are the right reading of its row"
+}

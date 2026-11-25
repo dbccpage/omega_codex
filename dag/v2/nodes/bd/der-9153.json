@@ -1,0 +1,115 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ReturnPairingBridge.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ReturnPairingBridge",
+      "receipt_path": "dag/derivations/06_wdp/return_pairing_bridge/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d013a1c3ab2280b7dc32a124f734ebb088a4efc4044477c188a110982bba15b2",
+      "theorems": [
+        "stagedCharge_is_scaled_claim_charge",
+        "stagedCharge_eq_iff_active_agreement",
+        "stagedCharge_zero_iff_active_zero",
+        "shared_staging_polarizations",
+        "returnRow_advances_by_turn",
+        "attained_partner_order_carries_repair_pairing",
+        "common_anchor_shift_preserves_pairing",
+        "shifting_both_return_seeds_preserves_pairing",
+        "independent_anchor_shift_can_change_pairing",
+        "finite_entries_admit_common_denominator",
+        "rational_norm_descent_iff_row_sparse",
+        "common_quarter_turn_preserves_product"
+      ]
+    },
+    {
+      "bound_sha256": "df69c680fa84cc028220c6477ab69c9e5f88d3c106609596a7682f39eabf048f",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_return_pairing_bridge.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_return_pairing_bridge"
+    },
+    {
+      "content_sha256": "4f29828e9899095a3bfd93353484907b34974a96cdf9204cdac4ecb5dcde9e62",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/return_pairing_bridge/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "ORDERED-RETURN-RATIONAL-DESCENT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9153",
+  "incoming_edge_ids": [
+    "EDGE::DER-263::derives::DER-9153",
+    "EDGE::DER-9144::derives::DER-9153",
+    "EDGE::DER-9145::derives::DER-9153",
+    "EDGE::DER-9151::derives::DER-9153",
+    "EDGE::DER-9203::derives::DER-9153",
+    "EDGE::OWE-01::supplies_terms::DER-9153"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "rust_correspondence": "Compares attained sector costs, return anchor shifts and exact rational squared-coordinate descent against direct computations and separating controls."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9153::derives::DER-9154",
+    "EDGE::DER-9153::motivates_bridge::IMG-03",
+    "EDGE::DER-9153::motivates_bridge::OWE-4059"
+  ],
+  "research_map_refs": [
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On a supplied weighted cycle family, scaled charges determine the stage values exactly on sectors with nonzero base charge, and paired minima and resolved diagonal capacity induce the same polarization on common integer stages. The paired-partner return gives the ordered four-position comparison and Gaussian quarter turn. A common anchor shift preserves the pairing while an independent shift can change it. Gaussian-rational squared-coordinate descent is equivalent to row sparsity in the finite common-denominator model. The sectors, staged readout, and comparison inputs are supplied.",
+  "statement_sha256": "79c06743c4bbe35ff556a2fd259ca7e6b3a906dbbc26a918e3dd87f7fb79ffda",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "aligned-cycle-repair-polarization-and-gaussian-coordinate-descent",
+      "role": "primary",
+      "statement_sha256": "79c06743c4bbe35ff556a2fd259ca7e6b3a906dbbc26a918e3dd87f7fb79ffda",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "aligned-cycle-repair-polarization-and-gaussian-coordinate-descent",
+      "role": "secondary",
+      "statement_sha256": "79c06743c4bbe35ff556a2fd259ca7e6b3a906dbbc26a918e3dd87f7fb79ffda",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "aligned-cycle-repair-polarization-and-gaussian-coordinate-descent",
+      "role": "secondary",
+      "statement_sha256": "79c06743c4bbe35ff556a2fd259ca7e6b3a906dbbc26a918e3dd87f7fb79ffda",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied common staging compares the two minimum-based pairings. Common and independent anchor shifts have separate effects, and row sparsity characterizes the stated descent.",
+    "reviewed_statement_sha256": "79c06743c4bbe35ff556a2fd259ca7e6b3a906dbbc26a918e3dd87f7fb79ffda",
+    "slug": "aligned-cycle-repair-polarization-and-gaussian-coordinate-descent",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Ordered return, shared staging and exact norm descent"
+}

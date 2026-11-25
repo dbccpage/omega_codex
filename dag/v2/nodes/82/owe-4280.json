@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b55340336e0a7ccd862ab40772f1077ef20157626f8303baf5c6278ab22c1bab",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/recovered_sources/2026-11-06-tower-zeta/rh-local/03_mssn_and_arithmetic.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4280",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4280",
+  "incoming_edge_ids": [
+    "EDGE::DER-51::motivates_bridge::OWE-4280",
+    "EDGE::OWE-3000::supplies_terms::OWE-4280"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): For the full 2-shift (de Bruijn B(2,1), A = all-ones 2x2): eigenvalues 2,0, zeta 1/det(I-zA) = 1/(1-2z) = prod_p (1-z^|p|)^{-1}; primitive orbits of prime length n number (2^n-2)/n Read in dag/derivations/integration/recovered_sources/2026-11-06-tower-zeta/rh-local/03_mssn_and_arithmetic.md (sha256 b55340336e0a), Section 3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "f4310dcac8b8b25a6ff803dcdb6790786f91bd024cc2fca793e86a82ba461922",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "37",
+      "key": "dynamical-systems",
+      "label": "Dynamical systems and ergodic theory",
+      "review_slug": "full-binary-shift-zeta-and-prime-period-orbit-count",
+      "role": "primary",
+      "statement_sha256": "f4310dcac8b8b25a6ff803dcdb6790786f91bd024cc2fca793e86a82ba461922",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "full-binary-shift-zeta-and-prime-period-orbit-count",
+      "role": "secondary",
+      "statement_sha256": "f4310dcac8b8b25a6ff803dcdb6790786f91bd024cc2fca793e86a82ba461922",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "full-binary-shift-zeta-and-prime-period-orbit-count",
+      "role": "secondary",
+      "statement_sha256": "f4310dcac8b8b25a6ff803dcdb6790786f91bd024cc2fca793e86a82ba461922",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The all-ones transition matrix gives the dynamical zeta function as the reciprocal transfer determinant. At prime period, removing the two constant sequences and dividing by the period gives the primitive orbit count.",
+    "reviewed_statement_sha256": "f4310dcac8b8b25a6ff803dcdb6790786f91bd024cc2fca793e86a82ba461922",
+    "slug": "full-binary-shift-zeta-and-prime-period-orbit-count",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For the full 2-shift (de Bruijn B(2,1), A = all-ones 2x2): eigenvalues 2,0, zeta 1/det(I-zA) = 1/(1-2z) = …"
+}

@@ -1,0 +1,98 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Paper002Institutions.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Paper002Institutions",
+      "receipt_path": "dag/derivations/cw_migration/evidence/paper002_institutions_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "b3b9e47f8eba19505dd0f67c0142a4479bcfa272ec7ecfd36dd25fa2a065f21b",
+      "theorems": [
+        "consistent_tail",
+        "stored_answer_agrees",
+        "nat_beq_refl",
+        "lookup_head",
+        "collision_blocks",
+        "vote_count_inconsistent",
+        "same_sum_different_order",
+        "profile_splits",
+        "profile_not_constant"
+      ]
+    },
+    {
+      "bound_sha256": "6a3e3b56f862081c392da6b6b09fac3e9c1fbbf7fc53164cd8acb8814c68b310",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_paper002.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_paper002"
+    },
+    {
+      "content_sha256": "609e4d834bb100d72106af42ef9e6509c25f07bc86d0076a2bf0757712bea947",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10513_paper002_institutions.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "CW-M03-LIST-DECODER",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10514",
+  "incoming_edge_ids": [
+    "EDGE::DER-209::extends_to::DER-10514",
+    "EDGE::OWE-01::supplies_terms::DER-10514"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N22"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On a list of Nat pairs, consistency means a repeated first component carries the same second component. The tail of a consistent cons is consistent, a stored answer agrees with the head, and the head lookup returns that answer. Nat.beq is reflexive. A total decoder cannot send one compression to two answers. The rows [(2, 0), (2, 1)] are inconsistent. The bit triples (true, false, false) and (false, true, false) have the same sum and distinct packs. A two-question profile is stable on a compression exactly when each question is. The fixed-bit side bound and the 216-case count remain at DER-209. This node does not restate that bound.",
+  "statement_sha256": "6f9e97d4fb2a9dd45cb09542e0e0b49f30e6da6f6cda61fa51da1322b93cd3ab",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "consistent-keyed-compression-and-question-profile-factorization",
+      "role": "primary",
+      "statement_sha256": "6f9e97d4fb2a9dd45cb09542e0e0b49f30e6da6f6cda61fa51da1322b93cd3ab",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68P15",
+      "key": "databases",
+      "label": "Database theory",
+      "review_slug": "consistent-keyed-compression-and-question-profile-factorization",
+      "role": "secondary",
+      "statement_sha256": "6f9e97d4fb2a9dd45cb09542e0e0b49f30e6da6f6cda61fa51da1322b93cd3ab",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A functional key table supports its stored answer and conflicting rows obstruct a total decoder. Stability of the two-question profile is coordinatewise.",
+    "reviewed_statement_sha256": "6f9e97d4fb2a9dd45cb09542e0e0b49f30e6da6f6cda61fa51da1322b93cd3ab",
+    "slug": "consistent-keyed-compression-and-question-profile-factorization",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Nat-pair consistency, sum-versus-order collision, and profile split"
+}

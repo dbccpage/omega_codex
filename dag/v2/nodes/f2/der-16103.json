@@ -1,0 +1,85 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/CliqueSplit.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.CliqueSplit",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/der_16103.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "3b0839b47f9018e32652180fb999c9029a29ed1769fc2ed7333396e2c0d52ef7",
+      "theorems": [
+        "clique_bound",
+        "least_split_clique_bound",
+        "pentagon_clique_at_most_two",
+        "pentagon_clique_two",
+        "pentagon_least_three"
+      ]
+    },
+    {
+      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "CLIQUE-SPLIT",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "M3_step_history_dynamics"
+  ],
+  "id": "DER-16103",
+  "incoming_edge_ids": [
+    "EDGE::DER-147::derives::DER-16103",
+    "EDGE::OWE-01::supplies_terms::DER-16103",
+    "EDGE::OWE-04::supplies_terms::DER-16103"
+  ],
+  "layer": "1_MINIMAL_CHAIN_CORE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16103::extends_to::OWE-38"
+  ],
+  "research_map_refs": [
+    "N04",
+    "N08"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On the carrying-map state every list of distinct mutually joined terms needs at least its length in colours. Thus the bound holds for every least split. The pentagon has maximum clique size two and least split three.",
+  "statement_sha256": "cae1097530b19b0785880d6c58325de358a2e3a1ff4ba97e47c2d66c5a489135",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "clique-size-lower-bound-for-splits-with-a-strict-pentagon",
+      "role": "primary",
+      "statement_sha256": "cae1097530b19b0785880d6c58325de358a2e3a1ff4ba97e47c2d66c5a489135",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "clique-size-lower-bound-for-splits-with-a-strict-pentagon",
+      "role": "secondary",
+      "statement_sha256": "cae1097530b19b0785880d6c58325de358a2e3a1ff4ba97e47c2d66c5a489135",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Every split separates distinct clique vertices. The pentagon has clique size two and least palette three.",
+    "reviewed_statement_sha256": "cae1097530b19b0785880d6c58325de358a2e3a1ff4ba97e47c2d66c5a489135",
+    "slug": "clique-size-lower-bound-for-splits-with-a-strict-pentagon",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Clique lower bound and a strict five-cycle fixture"
+}

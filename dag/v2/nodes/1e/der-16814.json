@@ -1,0 +1,85 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOneFinite.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOneFinite",
+      "receipt_path": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneFinite.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "5681b9b96bc485807060c46057b05afcd7ef8809f827fab8a3e908f9ecd94bc6",
+      "theorems": [
+        "excluded_outcome_allows_goal"
+      ]
+    },
+    {
+      "bound_sha256": "504e9fa132c71f81c0f92e58efe13b7c1ab1d7f97d066ee3255d7122d7ca5022",
+      "crate": "checks_g05",
+      "file": "code/rust/src/checks/checks_g05/tests/test_grade_one_pairs.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_grade_one_pairs"
+    },
+    {
+      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "A1-OWE-3179-PAIRED",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16814",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16814"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16814::extends_to::OWE-3179"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In a one-model action relation, the false successor is excluded and the true successor reaches the goal.",
+  "statement_sha256": "1c3d38cc256cde1eb57406f6b1efa3b260a437ebb1eefe1109eec0b72979bae9",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "excluded-action-successor-with-reachable-goal",
+      "role": "primary",
+      "statement_sha256": "1c3d38cc256cde1eb57406f6b1efa3b260a437ebb1eefe1109eec0b72979bae9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "excluded-action-successor-with-reachable-goal",
+      "role": "secondary",
+      "statement_sha256": "1c3d38cc256cde1eb57406f6b1efa3b260a437ebb1eefe1109eec0b72979bae9",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A one-model action relation excludes the false successor and allows the true successor, which reaches the goal.",
+    "reviewed_statement_sha256": "1c3d38cc256cde1eb57406f6b1efa3b260a437ebb1eefe1109eec0b72979bae9",
+    "slug": "excluded-action-successor-with-reachable-goal",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "An excluded successor can coexist with a reachable goal"
+}

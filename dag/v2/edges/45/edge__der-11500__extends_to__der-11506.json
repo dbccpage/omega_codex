@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-11500::extends_to::DER-11506",
+  "edge_terms_docs": [],
+  "from_id": "DER-11500",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "DER-11506 lets the cost depend on the row and adds a site potential; constant coefficients return DER-11500.",
+  "note_sha256": "f2a9e3980c1d8cbcb55ce6ba22a57e179db63011e77724ad69d4f19ae50d31f0",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-11506"
+}

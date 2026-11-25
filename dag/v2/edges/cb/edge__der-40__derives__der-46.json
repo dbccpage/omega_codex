@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-40::derives::DER-46",
+  "edge_terms_docs": [],
+  "from_id": "DER-40",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "ContextReflection kernel refinement specializes to the primitive context floor.",
+  "note_sha256": "fbf43f3493af5bebea4426ef27d52df6699d3b34944c564bc90a6a65e0bf30ff",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-46"
+}

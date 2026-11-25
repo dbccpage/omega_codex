@@ -1,0 +1,87 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "bb9089dba9154eb350382071f69eb83f9b5d225b8d8abf9bc13c31b9efb9f46c",
+      "crate": "lggr_derivations",
+      "file": "code/rust/tests/lggr/archive_review.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:archive_review"
+    },
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18a465a26b76a23297154074c61933f517327985ef973415b375d99383cf898",
+      "kind": "local_disk",
+      "path": "atlas/archive/100_lggr/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "LGGR-C17-CYCLE-CLOSURE-NONZERO-CIRCULATION-IS-AN-",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16017",
+  "incoming_edge_ids": [
+    "EDGE::DER-16014::derives::DER-16017",
+    "EDGE::OWE-01::supplies_terms::DER-16017"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16017::derives::DER-16035"
+  ],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-C17"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "When a streamed edge closes a cycle with defect d = h_e - (x_v - x_u) != 0, the cochain is not exact; on the unfilled triangle (1, 1, 1) is closed but not exact (nonzero H^1). For one fundamental cycle the weighted-l1 repair distance is |d| times the minimum weight on the cycle.",
+  "statement_sha256": "4fe956f40a4e9d4430b3376bb77adf7e0700483dc13b0b92a2e7e8fa8463be8b",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "fundamental-cycle-circulation-and-l1-distance",
+      "role": "primary",
+      "statement_sha256": "4fe956f40a4e9d4430b3376bb77adf7e0700483dc13b0b92a2e7e8fa8463be8b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "fundamental-cycle-circulation-and-l1-distance",
+      "role": "secondary",
+      "statement_sha256": "4fe956f40a4e9d4430b3376bb77adf7e0700483dc13b0b92a2e7e8fa8463be8b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "fundamental-cycle-circulation-and-l1-distance",
+      "role": "secondary",
+      "statement_sha256": "4fe956f40a4e9d4430b3376bb77adf7e0700483dc13b0b92a2e7e8fa8463be8b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A nonzero circulation detects nonexactness. On one fundamental cycle the cost is the absolute defect times the minimum edge weight. The unfilled triangle is closed with nonzero first cohomology.",
+    "reviewed_statement_sha256": "4fe956f40a4e9d4430b3376bb77adf7e0700483dc13b0b92a2e7e8fa8463be8b",
+    "slug": "fundamental-cycle-circulation-and-l1-distance",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR Cycle closure: nonzero circulation is an obstruction, certified by a cycle-flow dual"
+}

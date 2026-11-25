@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-122::motivates_bridge::OWE-18",
+  "edge_terms_docs": [],
+  "from_id": "DER-122",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The module carries the necessity half and the complete-table case and lists the transcript-computed converse as open.",
+  "note_sha256": "fcec04bc78a6e751a754deef7dc2efa76cfe697b57182f95e931c7b413638097",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-18"
+}

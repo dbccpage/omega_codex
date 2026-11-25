@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3615",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3615",
+  "incoming_edge_ids": [
+    "EDGE::DER-258::motivates_bridge::OWE-3615",
+    "EDGE::OWE-3000::supplies_terms::OWE-3615"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Rank-one lift v -> vv^T/Tr is even, so trace distance Xi(v,-v)=0 although circulation flips sign; for unit real a,b, Xi=1/2||a-b||_2||a+b||_2=sqrt(1-<a,b>^2). Legacy source: operads/skills/techne-documentation-manager/references/rule_details/math/rl_cochain_defect_and_guarded_descent_invariants_01.md:Antipodal Fiber Blindness. Listed in the legacy claim map legacy_2026-11-10/PFP-09.map.json as PFP-09/antipodal-density-blindness; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "b4bbdaadf21ff5dde48d2fb3db519213890e4d5d494611baeeaabce7b4fc0162",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "47",
+      "key": "operator-theory",
+      "label": "Operator theory",
+      "review_slug": "antipodal-density-fibre-and-trace-distance-identity",
+      "role": "primary",
+      "statement_sha256": "b4bbdaadf21ff5dde48d2fb3db519213890e4d5d494611baeeaabce7b4fc0162",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "antipodal-density-fibre-and-trace-distance-identity",
+      "role": "secondary",
+      "statement_sha256": "b4bbdaadf21ff5dde48d2fb3db519213890e4d5d494611baeeaabce7b4fc0162",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The normalized rank-one lift identifies antipodes while signed circulation changes sign. The trace-distance formula uses real unit representatives.",
+    "reviewed_statement_sha256": "b4bbdaadf21ff5dde48d2fb3db519213890e4d5d494611baeeaabce7b4fc0162",
+    "slug": "antipodal-density-fibre-and-trace-distance-identity",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Rank-one lift v -> vv^T/Tr is even, so trace distance Xi(v,-v)=0 although circulation flips sign; for unit …"
+}

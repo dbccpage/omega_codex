@@ -1,0 +1,89 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/QuotientFactors.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.QuotientFactors",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/QuotientFactors.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f46ec274d5bef02db9f55cf55ca6f4e4dea9a667130071fe50eec12ac5643da7",
+      "theorems": [
+        "localGreenGlobalRed_pair_witness_and_obstruction"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6731cb65753be770c7a6d1eb93d2f2f09423cc123583828069970d375f1829ba",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/Anomalon/PrimitiveDifference.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b",
+      "kind": "local_disk",
+      "path": "lean4/LGGR/PrimitiveDifference.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "INTAKE-RESULT-4291",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24291",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24291"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24291::extends_to::OWE-4291"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Witness form: phi x = phi y, (phi,psi) x != (phi,psi) y, phi factors and pair does not.",
+  "statement_sha256": "21e383059f15c4800460f3bcfab3dad59c89ffb82011bf9a3cb4f1a3e3ae9842",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "joint-readout-breaks-fiber-constancy",
+      "role": "primary",
+      "statement_sha256": "21e383059f15c4800460f3bcfab3dad59c89ffb82011bf9a3cb4f1a3e3ae9842",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "joint-readout-breaks-fiber-constancy",
+      "role": "secondary",
+      "statement_sha256": "21e383059f15c4800460f3bcfab3dad59c89ffb82011bf9a3cb4f1a3e3ae9842",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Two points agree in the first readout and differ in the pair, separating the two possible quotient factorizations.",
+    "reviewed_statement_sha256": "21e383059f15c4800460f3bcfab3dad59c89ffb82011bf9a3cb4f1a3e3ae9842",
+    "slug": "joint-readout-breaks-fiber-constancy",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Witness form: phi x = phi y, (phi,psi) x != (phi,psi) y, phi factors and pair does not"
+}

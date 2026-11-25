@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-50::extends_to::DER-121",
+  "edge_terms_docs": [],
+  "from_id": "DER-50",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "sits beside the holonomy charge statements of Batch 9 without importing them; adds the tolerance-sum bound",
+  "note_sha256": "d14e84dc4d645562513ee55915718a56908acd781c9d1bde3c4e129f5c49220c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-121"
+}

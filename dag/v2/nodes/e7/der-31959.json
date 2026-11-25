@@ -1,0 +1,108 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/RegimeControls.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.RegimeControls",
+      "receipt_path": "dag/derivations/integration/agent2_grade_one_remaining/RegimeControls.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "7d7f9ad66316927f885e59e15dde1765ecdd1ef3ed64d5bc86e948ccc2b01b28",
+      "theorems": [
+        "linear_price",
+        "multi_hole_price",
+        "single_hole_price",
+        "malformed_derivable",
+        "genesis_inertia",
+        "requirements_irrelevant",
+        "leftover_exclusive",
+        "historical_certificate"
+      ]
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "GRADE1-AGENT2-3959",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-31959",
+  "incoming_edge_ids": [
+    "EDGE::DER-06::extends_to::DER-31959",
+    "EDGE::DER-07::extends_to::DER-31959",
+    "EDGE::DER-129::extends_to::DER-31959",
+    "EDGE::DER-136::extends_to::DER-31959",
+    "EDGE::DER-146::extends_to::DER-31959",
+    "EDGE::DER-20::extends_to::DER-31959",
+    "EDGE::OWE-01::supplies_terms::DER-31959"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [
+    "EDGE::DER-31959::extends_to::OWE-3959",
+    "EDGE::DER-31959::extends_to::OWE-3960",
+    "EDGE::DER-31959::extends_to::OWE-3961",
+    "EDGE::DER-31959::extends_to::OWE-3967",
+    "EDGE::DER-31959::extends_to::OWE-3968",
+    "EDGE::DER-31959::extends_to::OWE-3970",
+    "EDGE::DER-31959::extends_to::OWE-3972",
+    "EDGE::DER-31959::extends_to::OWE-4079",
+    "EDGE::DER-31959::extends_to::OWE-4081",
+    "EDGE::DER-31959::extends_to::OWE-4205"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Two-item response prices, genesis, size contradictions and cancellation. Checked declarations and their per-target source terms are listed in the linked results table.",
+  "statement_sha256": "aeed0338715eaeab964599badded676293df3e973d955c67ce0c6e34599de1f3",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "two-item-response-costs-and-finite-regime-controls",
+      "role": "primary",
+      "statement_sha256": "aeed0338715eaeab964599badded676293df3e973d955c67ce0c6e34599de1f3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "two-item-response-costs-and-finite-regime-controls",
+      "role": "secondary",
+      "statement_sha256": "aeed0338715eaeab964599badded676293df3e973d955c67ce0c6e34599de1f3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "two-item-response-costs-and-finite-regime-controls",
+      "role": "secondary",
+      "statement_sha256": "aeed0338715eaeab964599badded676293df3e973d955c67ce0c6e34599de1f3",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The three price corollaries use named two-item responses. The bundle also checks malformed arguments, empty genesis, unused requirement data, incompatible size outcomes and a fixed certificate.",
+    "reviewed_statement_sha256": "aeed0338715eaeab964599badded676293df3e973d955c67ce0c6e34599de1f3",
+    "slug": "two-item-response-costs-and-finite-regime-controls",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Two-item response prices, genesis, size contradictions and cancellation"
+}

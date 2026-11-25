@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-09::extends_to::DER-10504",
+  "edge_terms_docs": [],
+  "from_id": "DER-09",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Records the reversed-pair encoder beside the refusal hierarchy at DER-09.",
+  "note_sha256": "749e2d10e8efbb417230fc1203586a8ebae523853732556a4140f652a31c077e",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10504"
+}

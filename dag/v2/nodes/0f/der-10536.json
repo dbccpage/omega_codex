@@ -1,0 +1,101 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/AtlasSpineLinks.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.AtlasSpineLinks",
+      "receipt_path": "dag/derivations/cw_migration/evidence/atlas_spine_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a8f45a1b4de3ac5456a50d5c8e86277bebd30a3e151d3ebf54b14389b0ae9b31",
+      "theorems": [
+        "chsh_closed",
+        "score_344_above_two",
+        "score_14_above_two",
+        "fraction_344",
+        "repair_344",
+        "fraction_14",
+        "repair_14",
+        "nine_click",
+        "nine_restricted",
+        "nine_not_even_small",
+        "eighteen_rays",
+        "star_gap"
+      ]
+    },
+    {
+      "bound_sha256": "334d6952fac0e34db1f0739d40ef79ca5422481793a03d5f8b2485a7e6f87dc0",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_atlas_spine.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_atlas_spine"
+    },
+    {
+      "content_sha256": "059f348443b6811bd5714c81fb7f9ee2b0f506aacb060e96dbd561b6d21e75b3",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10535_atlas_spine.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "CW-M08-CHSH",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10536",
+  "incoming_edge_ids": [
+    "EDGE::DER-200::extends_to::DER-10536",
+    "EDGE::OWE-01::supplies_terms::DER-10536"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For every assignment of four Bool bits, with true read as +1 and false as -1, the CHSH combination a0*(b0+b1)+a1*(b0-b1) equals 2 or -2. The archived scores satisfy 344 > 2*125 and 14 > 2*5. The cleared-denominator arithmetic gives (4*125-344)/2 = 78 and 125-78 = 47, with repair numerator 2*47 = 94, and (4*5-14)/2 = 3 and 5-3 = 2, with repair numerator 2*2 = 4. The nine-context count satisfies 9 = 2*4+1, 9-2*4 = 1, 9-2*3 = 3, and 9 differs from 2*0 through 2*4 while 2*5 exceeds 9 and 9 % 2 = 1. Eighteen rays equal 2*9. The star edge-mismatch numeral 2 differs from 0. These are finite identities in CognitiveWarfare.AtlasSpineLinks. The general CHSH argument stays at DER-200.",
+  "statement_sha256": "263368ce023abdd6939ed8a09377f96ee4405b92309bb143eee4c301cc03f104",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "deterministic-chsh-sign-census-and-archived-bound-arithmetic",
+      "role": "primary",
+      "statement_sha256": "263368ce023abdd6939ed8a09377f96ee4405b92309bb143eee4c301cc03f104",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "deterministic-chsh-sign-census-and-archived-bound-arithmetic",
+      "role": "secondary",
+      "statement_sha256": "263368ce023abdd6939ed8a09377f96ee4405b92309bb143eee4c301cc03f104",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Every deterministic Boolean setting gives magnitude two. The accompanying controls check the stated score numerators and odd-context counts.",
+    "reviewed_statement_sha256": "263368ce023abdd6939ed8a09377f96ee4405b92309bb143eee4c301cc03f104",
+    "slug": "deterministic-chsh-sign-census-and-archived-bound-arithmetic",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "CHSH score and click numerals"
+}

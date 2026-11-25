@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-74::motivates_bridge::OWE-24",
+  "edge_terms_docs": [],
+  "from_id": "DER-74",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The engine class census carries the inclusion order with no initial member and leaves another reading of morphism open.",
+  "note_sha256": "36cf85bbec42e51b172e2b6e267de9a702dd83bb41f80ee9f7c4353064c6911d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-24"
+}

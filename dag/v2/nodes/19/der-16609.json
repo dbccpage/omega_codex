@@ -1,0 +1,86 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/SmallObstructions.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.SmallObstructions",
+      "receipt_path": "dag/derivations/integration/next_thousand/SmallObstructions.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "9008c152178190c1069f345e7c7acb9ad19506214eff506db285642ea4ee8ae6",
+      "theorems": [
+        "incompatible_minima",
+        "capacity_fails_parallelogram",
+        "capacity_is_no_pairing_diagonal"
+      ]
+    },
+    {
+      "content_sha256": "484d7f9417aaed029f380066d4686ec69af7ccb7ec93e90971227e90e943393a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "FINITE-RECOVERY-16609",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16609",
+  "incoming_edge_ids": [
+    "EDGE::DER-9137::derives::DER-16609",
+    "EDGE::OWE-01::supplies_terms::DER-16609"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16609::extends_to::OWE-4023"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The sum of the separate minima for (0,1) and (1,0) is zero, while the minimum of the sums is one. On the two coordinate unit vectors the two sides of the parallelogram identity for min(x²,y²) are two and zero. This excludes a quadratic form induced by a bilinear pairing.",
+  "statement_sha256": "17fa4c50a129ca02ad137d081ae10027aa15ce4fb52306f701b8c6a720c1b6d2",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "separate-minima-and-parallelogram-failure-for-a-minimum-of-squares",
+      "role": "primary",
+      "statement_sha256": "17fa4c50a129ca02ad137d081ae10027aa15ce4fb52306f701b8c6a720c1b6d2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "separate-minima-and-parallelogram-failure-for-a-minimum-of-squares",
+      "role": "secondary",
+      "statement_sha256": "17fa4c50a129ca02ad137d081ae10027aa15ce4fb52306f701b8c6a720c1b6d2",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A two-by-two cost fixture separates joint and independent minimum aggregation. The minimum of two coordinate squares fails the parallelogram identity on unit vectors.",
+    "reviewed_statement_sha256": "17fa4c50a129ca02ad137d081ae10027aa15ce4fb52306f701b8c6a720c1b6d2",
+    "slug": "separate-minima-and-parallelogram-failure-for-a-minimum-of-squares",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Incompatible minima violate the parallelogram law"
+}

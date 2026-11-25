@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-195::extends_to::DER-253",
+  "edge_terms_docs": [],
+  "from_id": "DER-195",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "flat Z/n class counts here are abelian H^1(X; Z/n) = Hom(H_1, Z/n) counts on cell complexes, not non-abelian holonomy; cited, not imported.",
+  "note_sha256": "c73110c0bd3021d4270f8ecf1239a387364817cb736a9374fe1c8bcf376cb44b",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-253"
+}

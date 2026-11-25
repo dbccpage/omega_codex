@@ -1,0 +1,84 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/CycleSumSlots.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.CycleSumSlots",
+      "receipt_path": "dag/derivations/integration/agent2_grade_two_first20/CycleSumSlots.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "25a632e01ee6356a0c51af99a3c33a91afead135c4ad831457b141d5d5cefe7c",
+      "theorems": [
+        "param_accepted",
+        "recover_slots",
+        "recover_error",
+        "zero_iff_canonical",
+        "residual",
+        "closed_iff_canonical",
+        "false_green_iff_nonzero_error",
+        "false_green_positive_repair_cost"
+      ]
+    },
+    {
+      "content_sha256": "c3bf8e4289dffb427fea0b4c12156730eea8701db7d782d2ad807085dcd310e3",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_two_first20/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "CYCLE-SUM-SLOTS",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-33661",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-33661"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-33661::extends_to::OWE-3661"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Fix the chosen minimum-weight edge and its integer cycle. The partial guard accepts exactly one false green for every nonzero integer reported-sum error. Its induced cycle sum is the negative error, so the weighted absolute repair cost is positive when the chosen edge weight is positive.",
+  "statement_sha256": "1861d9ce986b5847a40bacf2d6a80fe792e1bd8d068c0d354da9d325a4587032",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "partial-cycle-guard-errors-and-positive-repair-cost",
+      "role": "primary",
+      "statement_sha256": "1861d9ce986b5847a40bacf2d6a80fe792e1bd8d068c0d354da9d325a4587032",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "partial-cycle-guard-errors-and-positive-repair-cost",
+      "role": "secondary",
+      "statement_sha256": "1861d9ce986b5847a40bacf2d6a80fe792e1bd8d068c0d354da9d325a4587032",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Nonzero reported-sum errors parameterize the false greens for the fixed cycle and chosen minimum-weight edge. The induced sum is the negative error.",
+    "reviewed_statement_sha256": "1861d9ce986b5847a40bacf2d6a80fe792e1bd8d068c0d354da9d325a4587032",
+    "slug": "partial-cycle-guard-errors-and-positive-repair-cost",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Integer parameters for locally consistent cycle updates"
+}

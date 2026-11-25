@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-03::supplies_terms::DER-13",
+  "edge_terms_docs": [],
+  "from_id": "OWE-03",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Node DER-13 requires explicit admission(s) provided by OWE-03.",
+  "note_sha256": "b30a7dacd5f6a6cb01702dca3d84d9df822042a20a0a7acf5c5e8425958ce45a",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S5_additive_cost_target"
+  ],
+  "to_id": "DER-13"
+}

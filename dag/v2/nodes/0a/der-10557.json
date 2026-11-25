@@ -1,0 +1,93 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/GuardedQuery.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.GuardedQuery",
+      "receipt_path": "dag/derivations/cw_migration/evidence/guarded_query_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "4e60167b20b08206ebd3dba547f9531e3171a8bd2283fadf2cc173f79fb6fb9c",
+      "theorems": [
+        "obstruction_gap",
+        "permission_split",
+        "window_ticks",
+        "duration_sums"
+      ]
+    },
+    {
+      "bound_sha256": "069a16fde6b5c5ebbce07559c102b695f5e6be825834a9e404f2250a1d13a8d9",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_guarded_query.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_guarded_query"
+    },
+    {
+      "content_sha256": "f2a514bc76fff4c76263eeb9a230d181bcb23f9f499fac9035a66e4e445b78e4",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10556_guarded_query.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "CW-M14-WINDOW",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10557",
+  "incoming_edge_ids": [
+    "EDGE::DER-152::extends_to::DER-10557",
+    "EDGE::OWE-01::supplies_terms::DER-10557"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N14"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The values 5 and -1 differ by 6. That gap is above tolerance 5 and not above tolerance 6, and -1 is at most 5. The pair agrees on a shared false answer and differs when the second answer is true. With growth 2 and initial bound 1, margin 14 on horizon 100 has last tick 6, margin 13 has last tick 5, horizon 5 has last tick 5, and margin 1 has no tick. Zero growth on horizon 0 has last tick 0. The durations 2 and 1 sum to 3, and 2 and 4 sum to 6. Then 1 + 2 * 3 = 7 and 1 + 2 * 6 = 13, with 7 and 13 below 14, while 13 is not below 13. These are finite identities in CognitiveWarfare.GuardedQuery. The depth-2 query fixture stays at DER-152.",
+  "statement_sha256": "50f413d1a375cac10cca8ecba454d041d98927419403a1ba7e743a0c0cbf6a6e",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "affine-growth-deadline-and-gap-threshold-fixtures",
+      "role": "primary",
+      "statement_sha256": "50f413d1a375cac10cca8ecba454d041d98927419403a1ba7e743a0c0cbf6a6e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "affine-growth-deadline-and-gap-threshold-fixtures",
+      "role": "secondary",
+      "statement_sha256": "50f413d1a375cac10cca8ecba454d041d98927419403a1ba7e743a0c0cbf6a6e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite gap, growth and duration calculations pick the stated last feasible ticks under strict margins.",
+    "reviewed_statement_sha256": "50f413d1a375cac10cca8ecba454d041d98927419403a1ba7e743a0c0cbf6a6e",
+    "slug": "affine-growth-deadline-and-gap-threshold-fixtures",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Query gap and correction-window ticks"
+}

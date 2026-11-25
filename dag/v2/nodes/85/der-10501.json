@@ -1,0 +1,107 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Paper000Relational.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Paper000Relational",
+      "receipt_path": "dag/derivations/cw_migration/evidence/paper000_relational_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "401a1c37de8050f853314a048fbfe20722ecbd15ef72ea60135332523ebff8f2",
+      "theorems": [
+        "no_total_budget_drop",
+        "no_total_refinement_drop"
+      ]
+    },
+    {
+      "bound_sha256": "479502ef51b500e74ce6169707a73bd4bf3fb3a94c9417414d3e83d05d44e07c",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_paper000.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_paper000"
+    },
+    {
+      "bound_sha256": "504e9fa132c71f81c0f92e58efe13b7c1ab1d7f97d066ee3255d7122d7ca5022",
+      "crate": "checks_g05",
+      "file": "code/rust/src/checks/checks_g05/tests/test_grade_one_pairs.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_grade_one_pairs"
+    },
+    {
+      "content_sha256": "6bf1fb8e631d6bde0e7ab6e93f1e0b334e616c0e429c8d4e1c73ff0da0aed288",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10500_paper000_relational.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "impossibility",
+  "code": "CW-M01-TOTAL-DESCENT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10501",
+  "incoming_edge_ids": [
+    "EDGE::DER-154::extends_to::DER-10501",
+    "EDGE::OWE-01::supplies_terms::DER-10501"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [
+    "EDGE::DER-10501::extends_to::OWE-3625"
+  ],
+  "research_map_refs": [
+    "N22"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "There is no Nat-valued budget that drops at every index, and there is no Nat-valued refinement count that drops at every index. The hypothesis of a total descent is contradictory; the checked statement is that negation, not a bound on one recorded execution.",
+  "statement_sha256": "39b540b2414a40216ec3ced02abd64ac28b054fe79847bf793c7ed4236ee049c",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "natural-valued-budget-cannot-descend-at-every-tick",
+      "role": "primary",
+      "statement_sha256": "39b540b2414a40216ec3ced02abd64ac28b054fe79847bf793c7ed4236ee049c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "natural-valued-budget-cannot-descend-at-every-tick",
+      "role": "secondary",
+      "statement_sha256": "39b540b2414a40216ec3ced02abd64ac28b054fe79847bf793c7ed4236ee049c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Strict descent at every natural index would subtract at least one per tick from the initial value. The impossibility applies to the budget and refinement-count functions separately.",
+    "reviewed_statement_sha256": "39b540b2414a40216ec3ced02abd64ac28b054fe79847bf793c7ed4236ee049c",
+    "slug": "natural-valued-budget-cannot-descend-at-every-tick",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Total Nat descent at every index is a contradictory premise"
+}

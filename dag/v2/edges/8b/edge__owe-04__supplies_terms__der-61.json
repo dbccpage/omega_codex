@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-04::supplies_terms::DER-61",
+  "edge_terms_docs": [],
+  "from_id": "OWE-04",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "DER-61 requires host/mechanism admissions supplied by OWE-04.",
+  "note_sha256": "1546e3b04d12fa25c7fd359f14bc4831f0fd90ab0a3eb2b60ea745148dc7bc61",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "M2_indexed_context_family"
+  ],
+  "to_id": "DER-61"
+}

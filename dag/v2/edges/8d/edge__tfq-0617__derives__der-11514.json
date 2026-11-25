@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0617::derives::DER-11514",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0617",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "ClassicalBranchResidual imports FiniteHermitianization Q and GaussianRat.",
+  "note_sha256": "a67d1283ef62a8aa5b206610d848606ec27e0be394fed59f69e6a84dcd937d8e",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-11514"
+}

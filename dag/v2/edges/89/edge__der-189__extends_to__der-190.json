@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-189::extends_to::DER-190",
+  "edge_terms_docs": [],
+  "from_id": "DER-189",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "machine-level fixtures for the boundary statements; cited, not imported.",
+  "note_sha256": "d38651a775a9732c19c27952cec58bd4c7369e5d548b5ec5e8da3a8b4535ba06",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-190"
+}

@@ -1,0 +1,116 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/ElementaryGradeOne.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.ElementaryGradeOne",
+      "receipt_path": "dag/derivations/integration/agent2_grade_one_remaining/ElementaryGradeOne.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "eb021fbdc351e6331499afe9c1b5fedd05d683a122779c8c8ddd9d28a906e6e9",
+      "theorems": [
+        "sum_scaled",
+        "cluster_factor",
+        "meron_vanishes",
+        "no_merons",
+        "context_increment",
+        "separation_extends",
+        "three_separations",
+        "recollapse",
+        "telescopes",
+        "closed_path",
+        "empty_faces",
+        "price_witness",
+        "reversed_cost",
+        "terminal_and_drawdown"
+      ]
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "GRADE1-AGENT2-3772",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-31772",
+  "incoming_edge_ids": [
+    "EDGE::DER-114::extends_to::DER-31772",
+    "EDGE::DER-24::extends_to::DER-31772",
+    "EDGE::DER-33::extends_to::DER-31772",
+    "EDGE::DER-366::extends_to::DER-31772",
+    "EDGE::DER-65::extends_to::DER-31772",
+    "EDGE::DER-72::extends_to::DER-31772",
+    "EDGE::DER-9203::extends_to::DER-31772",
+    "EDGE::OWE-01::supplies_terms::DER-31772",
+    "EDGE::TFQ-0542::extends_to::DER-31772",
+    "EDGE::TFQ-0545::extends_to::DER-31772"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-31772::extends_to::OWE-3772",
+    "EDGE::DER-31772::extends_to::OWE-3822",
+    "EDGE::DER-31772::extends_to::OWE-3941",
+    "EDGE::DER-31772::extends_to::OWE-4054",
+    "EDGE::DER-31772::extends_to::OWE-4057",
+    "EDGE::DER-31772::extends_to::OWE-4060",
+    "EDGE::DER-31772::extends_to::OWE-4069",
+    "EDGE::DER-31772::extends_to::OWE-4070",
+    "EDGE::DER-31772::extends_to::OWE-4220"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Cluster cancellation, tuple counts, separation and closed walks. Checked declarations and their per-target source terms are listed in the linked results table.",
+  "statement_sha256": "8fbb8a6312c50aac341dfc593618e868acce18076a31fae3ed07e0f99f027732",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "subset-product-cancellation-tuple-counts-and-regime-fixtures",
+      "role": "primary",
+      "statement_sha256": "8fbb8a6312c50aac341dfc593618e868acce18076a31fae3ed07e0f99f027732",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "subset-product-cancellation-tuple-counts-and-regime-fixtures",
+      "role": "secondary",
+      "statement_sha256": "8fbb8a6312c50aac341dfc593618e868acce18076a31fae3ed07e0f99f027732",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "subset-product-cancellation-tuple-counts-and-regime-fixtures",
+      "role": "secondary",
+      "statement_sha256": "8fbb8a6312c50aac341dfc593618e868acce18076a31fae3ed07e0f99f027732",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The module combines finite subset and context counts, monotonicity and recollapse examples, path telescoping and price and drawdown calculations.",
+    "reviewed_statement_sha256": "8fbb8a6312c50aac341dfc593618e868acce18076a31fae3ed07e0f99f027732",
+    "slug": "subset-product-cancellation-tuple-counts-and-regime-fixtures",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Cluster cancellation, tuple counts, separation and closed walks"
+}

@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b94f95b02e218e1bd2a7d25a81b2b1189eb4cf16ab5043ff905170da9c6095a8",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_12.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4702",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4702",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4702",
+    "EDGE::OWE-60::motivates_bridge::OWE-4702"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Coined walk on Cayley graph of S_3 (Hadamard coin) and S_4 (Grover coin 2J/3-I): exact position probabilities sum to 1 for t=0..8 (shift is a bijection since generators are involutions); exact over Q(zeta_24)/Q. Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_12.md (sha256 b94f95b02e21), quantum_walk.rs row (test 414-431). Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "5a4f89e4256f614a9db7572aec5b70f7de2b53a65d510b3f4ad813615712339a",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "cayley-coined-walk-probability-normalization",
+      "role": "primary",
+      "statement_sha256": "5a4f89e4256f614a9db7572aec5b70f7de2b53a65d510b3f4ad813615712339a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "cayley-coined-walk-probability-normalization",
+      "role": "secondary",
+      "statement_sha256": "5a4f89e4256f614a9db7572aec5b70f7de2b53a65d510b3f4ad813615712339a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "cayley-coined-walk-probability-normalization",
+      "role": "secondary",
+      "statement_sha256": "5a4f89e4256f614a9db7572aec5b70f7de2b53a65d510b3f4ad813615712339a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite walks use adjacent-transposition shifts on S3 and S4 and check total probability at times zero through eight. The S4 fixture uses a rational rescaling.",
+    "reviewed_statement_sha256": "5a4f89e4256f614a9db7572aec5b70f7de2b53a65d510b3f4ad813615712339a",
+    "slug": "cayley-coined-walk-probability-normalization",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Coined walk on Cayley graph of S_3 (Hadamard coin) and S_4 (Grover coin 2J/3-I): exact position …"
+}

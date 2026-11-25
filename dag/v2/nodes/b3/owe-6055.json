@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6055",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6055",
+  "incoming_edge_ids": [
+    "EDGE::DER-106::motivates_bridge::OWE-6055",
+    "EDGE::OWE-3000::supplies_terms::OWE-6055"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): mu2, Bounds(2,2), supply on, depth 15: L tree 963 nodes/1022 edges/236 expanded ties, F 1847/1960/422; max offered-challenge class width 11; 'width <= 11 everywhere' is OPEN. Legacy source: papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/history_recovery/g07/README.md; g07/run_v1/result.json. Listed in the legacy claim map legacy_2026-11-10/PFP-20.map.json as PFP-20/g07-branch-fan-census; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "09dea787401723f1306d3dd2c23698f92917b8b6f771e50b8145813a14fc058c",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "g07-bounded-branch-fan-and-tie-width-census",
+      "role": "primary",
+      "statement_sha256": "09dea787401723f1306d3dd2c23698f92917b8b6f771e50b8145813a14fc058c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "g07-bounded-branch-fan-and-tie-width-census",
+      "role": "secondary",
+      "statement_sha256": "09dea787401723f1306d3dd2c23698f92917b8b6f771e50b8145813a14fc058c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "g07-bounded-branch-fan-and-tie-width-census",
+      "role": "secondary",
+      "statement_sha256": "09dea787401723f1306d3dd2c23698f92917b8b6f771e50b8145813a14fc058c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two tree censuses use the stated costs, bounds, supply and depth. The observed tie width eleven concerns those runs.",
+    "reviewed_statement_sha256": "09dea787401723f1306d3dd2c23698f92917b8b6f771e50b8145813a14fc058c",
+    "slug": "g07-bounded-branch-fan-and-tie-width-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "mu2, Bounds(2,2), supply on, depth 15: L tree 963 nodes/1022 edges/236 expanded ties, F 1847/1960/422; max …"
+}

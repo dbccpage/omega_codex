@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/CategoryWitnesses.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.CategoryWitnesses",
+      "receipt_path": "dag/derivations/integration/next_50_easy/evidence/source_layout/CategoryWitnesses.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "5aa4fe28c6876b72c44fd3b87d2f67c60a24f7021a5dd9579529552a597b6cdb",
+      "theorems": [
+        "nonidentity_functor_comparisons_are_not_strict"
+      ]
+    },
+    {
+      "content_sha256": "fa3683a9ab2dc09108495c27b95c2676787e9beabdac596f6f4b0ab95d3f7dd0",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_50_easy/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "QUEUE-PROOF-3370",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16453",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16453"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16453::extends_to::OWE-3370"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The identity-on-cells pseudofunctor with the specified comparison cells fails strictness.",
+  "statement_sha256": "1534b08073006ea537b1ff117cc05144062bbb039ff522d8e4bf030b1748cf45",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18N",
+      "key": "higher-categories",
+      "label": "Higher categories and homotopical algebra",
+      "review_slug": "identity-on-cells-pseudofunctor-nonstrictness",
+      "role": "primary",
+      "statement_sha256": "1534b08073006ea537b1ff117cc05144062bbb039ff522d8e4bf030b1748cf45",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "identity-on-cells-pseudofunctor-nonstrictness",
+      "role": "secondary",
+      "statement_sha256": "1534b08073006ea537b1ff117cc05144062bbb039ff522d8e4bf030b1748cf45",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The given nontrivial comparison cell defeats strictness while keeping the underlying map on cells.",
+    "reviewed_statement_sha256": "1534b08073006ea537b1ff117cc05144062bbb039ff522d8e4bf030b1748cf45",
+    "slug": "identity-on-cells-pseudofunctor-nonstrictness",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Nonstrict pseudofunctor with identity cell maps"
+}

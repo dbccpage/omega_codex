@@ -1,0 +1,109 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/Remaining/ProofBoundaries.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.Remaining.ProofBoundaries",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_final/ProofBoundaries.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d2d8230d7a23854f019c11355fabfdcc83060cb060ce8d92ee426e040aa36f79",
+      "theorems": [
+        "complement_involution_requires_dne"
+      ]
+    },
+    {
+      "bound_sha256": "f7d33c6f49b21c27fab5ca9ee3750f1052557a8a93fab88dac761ca413e2d7f5",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_grade_one_original_hosts.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_grade_one_original_hosts"
+    },
+    {
+      "content_sha256": "bea209b83407d2f5dddd100e5435fb7cb569acbf3d9724c769da422fe58cb7ed",
+      "kind": "local_disk",
+      "path": "lean4/Reasoning/GradeOne/OriginalTopology.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "262c8df51e172dbca3edb6b9a67e037d8949f9a30551769788ddc898a41c8fe8",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/OriginalTopology.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1075f465d704a209fbf04916feee6370bd4b65fa0b4ae0698a097bf59a83c6a6",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/Publication/AuthorReview20261023/N004/Lean4/Topology50.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d70f7cba5055ccc8bf46ace2f0d385dab94c7f6adcca3498c52fa4f2d63c6b93",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "INTAKE-RESULT-4595",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24595",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24595"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24595::extends_to::OWE-4595"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "All ten numbered source benchmarks replay. The complementary set-algebra checks establish double complement and both De Morgan laws on arbitrary predicates in the original classical host. On a singleton the asserted double-complement law for arbitrary predicates yields double-negation elimination for every proposition. The ten original benchmarks replay on the classical host.",
+  "statement_sha256": "037a17ac8ce50f3a4e96243ddb1a3cb1111c3c3f6a9b8c0b2aa072dab90e8372",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "set-complement-benchmarks-and-double-negation",
+      "role": "primary",
+      "statement_sha256": "037a17ac8ce50f3a4e96243ddb1a3cb1111c3c3f6a9b8c0b2aa072dab90e8372",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "set-complement-benchmarks-and-double-negation",
+      "role": "secondary",
+      "statement_sha256": "037a17ac8ce50f3a4e96243ddb1a3cb1111c3c3f6a9b8c0b2aa072dab90e8372",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The checked classical set identities include double-complement elimination. For all predicates of a singleton, that identity implies double-negation elimination for arbitrary propositions.",
+    "reviewed_statement_sha256": "037a17ac8ce50f3a4e96243ddb1a3cb1111c3c3f6a9b8c0b2aa072dab90e8372",
+    "slug": "set-complement-benchmarks-and-double-negation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "All ten numbered source benchmarks replay. The complementary set-algebra checks establish double complement and both De Morgan laws on arbitrary predicates in the original classical host"
+}

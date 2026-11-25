@@ -1,0 +1,107 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/ContextualInconsistency.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.ContextualInconsistency",
+      "receipt_path": "dag/derivations/12_reasoning/evidence/lean_receipts/reasoning_contextual_inconsistency_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f402cee9c0aa3aad988c9ce2feb040a7d3679401565bc94ab6249e9e36a5d918",
+      "theorems": [
+        "allAssign_length",
+        "mem_allAssign",
+        "global_implies_pairwise",
+        "wolandGlobalOk_iff_exists",
+        "frustrated_triangle_obstruction",
+        "frustrated_square_obstruction",
+        "two_stage_interface_glues"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "29bb227247f2cc949f9102613329a64c5a0b1124f03e2149c1b38538c4e3ded0",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_reasoning_m10_gates.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_reasoning_m10_gates"
+    },
+    {
+      "content_sha256": "38eba321e9192fe8757dd9a610399af1c201c7046ee3bbac3a888a0bfe75edf8",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/contextual_inconsistency.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "6274ba5a18bae755585d19311dba7d74d09f8921d6c4c9268a7167351dc793c9",
+      "kind": "local_disk",
+      "path": "dag/derivations/12_reasoning/der_13010_nonlying_engine_and_m8_m9.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "REASONING-CONTEXTUAL-INCONSISTENCY-AND-OBSTRUCTION-REFUSAL",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-13011",
+  "incoming_edge_ids": [
+    "EDGE::DER-13003::derives::DER-13011",
+    "EDGE::OWE-01::supplies_terms::DER-13011"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-13011::derives::DER-13013"
+  ],
+  "research_map_refs": [
+    "N17",
+    "N32"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/Reasoning/ContextualInconsistency.lean, formalizes finite multi-context claim books, shows global consistency implies pairwise and local consistency, and constructs the three-variable odd-XOR cycle book that is locally and pairwise satisfiable yet globally inconsistent across all eight assignments, requiring explicit obstruction refusal rather than silent overwrite.",
+  "statement_sha256": "3f4f87083ddab305ac8ddf8dfb979562398b8774884b17a28340f3b82aa28d26",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03C",
+      "key": "model-theory",
+      "label": "Model theory",
+      "review_slug": "pairwise-satisfiable-claim-books-with-no-global-assignment",
+      "role": "primary",
+      "statement_sha256": "3f4f87083ddab305ac8ddf8dfb979562398b8774884b17a28340f3b82aa28d26",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "pairwise-satisfiable-claim-books-with-no-global-assignment",
+      "role": "secondary",
+      "statement_sha256": "3f4f87083ddab305ac8ddf8dfb979562398b8774884b17a28340f3b82aa28d26",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Global consistency implies the weaker conditions. Odd Boolean parity constraints give a complete finite assignment countermodel to the reverse.",
+    "reviewed_statement_sha256": "3f4f87083ddab305ac8ddf8dfb979562398b8774884b17a28340f3b82aa28d26",
+    "slug": "pairwise-satisfiable-claim-books-with-no-global-assignment",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Milestone 10.4: Local and Pairwise Consistency vs Global Inconsistency in Multi-Context Claim Books"
+}

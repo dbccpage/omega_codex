@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3644",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3644",
+  "incoming_edge_ids": [
+    "EDGE::DER-16836::extends_to::OWE-3644",
+    "EDGE::DER-83::motivates_bridge::OWE-3644",
+    "EDGE::OWE-3000::supplies_terms::OWE-3644"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16836. Recovered claim (medium value): For finite F proper subset of F' with O' extending O and O'(F') = O(F), U = |F|/|O(F)| strictly increases; fails if a new profile is added (100/1 -> 101/2). Legacy source: papers/non_pfp/015_representation_abundance_is_not_physical_authority/representation_abundance_is_not_physical_authority.md:Theorem 2.2; lean4/Representation.lean:plenitude_inflation. Listed in the legacy claim map legacy_2026-11-10/PFP-15.map.json as PFP-15/plenitude-inflation; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "7a57e78f67185bb577a45bc2744f30931bcaef798da911de53d30c094c195172",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "profile-preserving-extension-increases-family-profile-ratio",
+      "role": "primary",
+      "statement_sha256": "7a57e78f67185bb577a45bc2744f30931bcaef798da911de53d30c094c195172",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "profile-preserving-extension-increases-family-profile-ratio",
+      "role": "secondary",
+      "statement_sha256": "7a57e78f67185bb577a45bc2744f30931bcaef798da911de53d30c094c195172",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "profile-preserving-extension-increases-family-profile-ratio",
+      "role": "secondary",
+      "statement_sha256": "7a57e78f67185bb577a45bc2744f30931bcaef798da911de53d30c094c195172",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16836",
+      "edge_note_sha256": "57df9856eb1314501f45be364a074ae815e4e35b6dfb0aabfc15b24e2bc0f83f",
+      "statement_sha256": "57df9856eb1314501f45be364a074ae815e4e35b6dfb0aabfc15b24e2bc0f83f"
+    },
+    "rationale": "For duplicate-free finite families with a positive fixed profile count, an extension adding candidates increases the ratio. Allowing a new profile can decrease it.",
+    "reviewed_statement_sha256": "7a57e78f67185bb577a45bc2744f30931bcaef798da911de53d30c094c195172",
+    "slug": "profile-preserving-extension-increases-family-profile-ratio",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For finite F proper subset of F' with O' extending O and O'(F') = O(F), U = |F|/|O(F)| strictly increases; …"
+}

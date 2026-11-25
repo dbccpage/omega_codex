@@ -1,0 +1,87 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "bb9089dba9154eb350382071f69eb83f9b5d225b8d8abf9bc13c31b9efb9f46c",
+      "crate": "lggr_derivations",
+      "file": "code/rust/tests/lggr/archive_review.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:archive_review"
+    },
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18a465a26b76a23297154074c61933f517327985ef973415b375d99383cf898",
+      "kind": "local_disk",
+      "path": "atlas/archive/100_lggr/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "LGGR-C15-TRIANGLE-L1-PRIMAL-DUAL-OPTIMALITY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16015",
+  "incoming_edge_ids": [
+    "EDGE::DER-16014::derives::DER-16015",
+    "EDGE::OWE-01::supplies_terms::DER-16015"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16015::derives::DER-16035"
+  ],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-C15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For D_0 the triangle coboundary and h = (1, 1, 1), z = (1, 1, -1) and x = (0, 1, 2) certify min_x ||h - D_0 x||_1 = 1.",
+  "statement_sha256": "9fb1fdb9a90b33d7372d5c0b378cba973e6f8044bf7d87e2a43416cc66743a1a",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "unit-weight-triangle-repair-optimum",
+      "role": "primary",
+      "statement_sha256": "9fb1fdb9a90b33d7372d5c0b378cba973e6f8044bf7d87e2a43416cc66743a1a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "unit-weight-triangle-repair-optimum",
+      "role": "secondary",
+      "statement_sha256": "9fb1fdb9a90b33d7372d5c0b378cba973e6f8044bf7d87e2a43416cc66743a1a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "unit-weight-triangle-repair-optimum",
+      "role": "secondary",
+      "statement_sha256": "9fb1fdb9a90b33d7372d5c0b378cba973e6f8044bf7d87e2a43416cc66743a1a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The specified potential and dual annihilator attain a common objective value of one on the registered triangle.",
+    "reviewed_statement_sha256": "9fb1fdb9a90b33d7372d5c0b378cba973e6f8044bf7d87e2a43416cc66743a1a",
+    "slug": "unit-weight-triangle-repair-optimum",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR Triangle l1 primal/dual optimality"
+}

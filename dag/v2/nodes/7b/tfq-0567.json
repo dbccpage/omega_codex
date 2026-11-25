@@ -1,0 +1,145 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/WdpBatch6.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.WdpBatch6",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch6_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "2de97f45612f3e678f11561c4ada7a7c11f3484b8f1aac83e0cab2a78b3543b1",
+      "theorems": [
+        "thickened_affine_cell_soundness",
+        "thickened_affine_boundary_abstains",
+        "thickened_affine_no_false_verdict",
+        "thickened_fiber_not_singleton",
+        "thickened_affine_dyadic_covering_bound",
+        "meron_plaquette_syndrome_adapter_sound",
+        "meron_single_bond_exact_recovery",
+        "meron_quotient_class_ne_physical_operator",
+        "toric_completion_criterion_iff",
+        "toric_star_syndrome_sum_zero",
+        "toric_restricted_tree_error_injective",
+        "toric_cycle_error_in_syndrome_kernel",
+        "toric_adaptive_transcript_indistinguishable",
+        "carrier_cut_challenge_floor_iff",
+        "inert_seed_cannot_generate_irreflexive_cut",
+        "seed_round1_cut_and_residual_collapse",
+        "guarded_3cube_boundary_d2_d1_zero",
+        "guarded_3cube_all_six_paths_equal",
+        "punctured_2face_holonomy_obstruction",
+        "asymmetricStepCost_ne",
+        "orientation_sensitive_pair_defect_nonreflection",
+        "receipt_verification_independent_of_jurisdiction"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5d392be29e915f07799d0aa450ee338fcf7eb567e2978cd4c67e124982ea0454",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0567_wdp_bridge_o02_observer_repair.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a715044055f6a15263f3f20f58a7e3ca8b786ff1f53ea8843a26505a1cf0089b",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp/witness.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "PGW-WDP-BRIDGE-O02-OBSERVER-REPAIR",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0567",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0567",
+    "EDGE::TFQ-0568::derives::TFQ-0567"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0570"
+    ],
+    "claim_type": "PROVED_LEAN",
+    "parents": [
+      "TFQ-0568"
+    ],
+    "primary_rust_module": "code/rust/src/wdp/witness.rs",
+    "stage": "06_wdp",
+    "uuid": "86399574-7c99-5918-8e92-01a5be5f2b7b"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0567::derives::TFQ-0570"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Asymmetric transition step costs preclude spontaneous reflection of observation defects without physical compensation. Asymmetric transition costs prevent defect reflection without physical compensation.",
+  "statement_sha256": "3b6f021f1bb91f3f0ba8fdb96fe83cbdf18a862ce609d3f58834c384fc0769e6",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "asymmetric-step-cost-and-symmetric-readout",
+      "role": "primary",
+      "statement_sha256": "3b6f021f1bb91f3f0ba8fdb96fe83cbdf18a862ce609d3f58834c384fc0769e6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "asymmetric-step-cost-and-symmetric-readout",
+      "role": "secondary",
+      "statement_sha256": "3b6f021f1bb91f3f0ba8fdb96fe83cbdf18a862ce609d3f58834c384fc0769e6",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "TFQ-0592",
+      "statement_sha256": "6ca8cee4cf417b97325e4349f81d3915883a8ad7936d3782625fe30e8502a444"
+    },
+    "rationale": "The registered two-state table has unequal forward and reverse costs, obstructing representation by any symmetric pair defect. Its terms concern a cost map on transitions.",
+    "reviewed_statement_sha256": "3b6f021f1bb91f3f0ba8fdb96fe83cbdf18a862ce609d3f58834c384fc0769e6",
+    "slug": "asymmetric-step-cost-and-symmetric-readout",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Bridge O02 Observer Repair"
+}

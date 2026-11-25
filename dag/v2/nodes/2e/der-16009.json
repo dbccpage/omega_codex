@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "bb9089dba9154eb350382071f69eb83f9b5d225b8d8abf9bc13c31b9efb9f46c",
+      "crate": "lggr_derivations",
+      "file": "code/rust/tests/lggr/archive_review.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:archive_review"
+    },
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18a465a26b76a23297154074c61933f517327985ef973415b375d99383cf898",
+      "kind": "local_disk",
+      "path": "atlas/archive/100_lggr/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "LGGR-C09-UNSIGNED-STEP-REPORTS-COLLIDE-SIGNED-REP",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16009",
+  "incoming_edge_ids": [
+    "EDGE::DER-16001::derives::DER-16009",
+    "EDGE::DER-16007::derives::DER-16009",
+    "EDGE::OWE-01::supplies_terms::DER-16009"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-C09"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "(0, 1, 0) and (0, 1, 2) have the same unsigned step report (1, 1) but different endpoint verdicts; the signed report separates them.",
+  "statement_sha256": "f9e6ecdb5edd6b28cf7a9eca17c2d651d10097ac26a2a4d943048a3dc720012d",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "unsigned-step-report-endpoint-collision",
+      "role": "primary",
+      "statement_sha256": "f9e6ecdb5edd6b28cf7a9eca17c2d651d10097ac26a2a4d943048a3dc720012d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "unsigned-step-report-endpoint-collision",
+      "role": "secondary",
+      "statement_sha256": "f9e6ecdb5edd6b28cf7a9eca17c2d651d10097ac26a2a4d943048a3dc720012d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two histories share the unsigned report and disagree on the endpoint verdict. Their second signed increments differ.",
+    "reviewed_statement_sha256": "f9e6ecdb5edd6b28cf7a9eca17c2d651d10097ac26a2a4d943048a3dc720012d",
+    "slug": "unsigned-step-report-endpoint-collision",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR Unsigned step reports collide; signed reports separate"
+}

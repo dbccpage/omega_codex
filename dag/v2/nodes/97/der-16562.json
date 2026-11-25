@@ -1,0 +1,92 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/RecoveredStructures.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.RecoveredStructures",
+      "receipt_path": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "94a369abf190d75c036e24aac1cfe4930188581f4713757806fe33bc6f74fd30",
+      "theorems": [
+        "trace_fuel_accounting",
+        "execution_bounded_by_fuel",
+        "valid_trace_step_index",
+        "no_step_from_zero_fuel"
+      ]
+    },
+    {
+      "content_sha256": "c7e4ff5af8466d7fad099542fa937f4e50c86c0be593fffbe7ee4e0d5a2b9f0b",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78f6d543b46d54e88b3c49fd6d16de1dd5ea7ca65e4971e436e0c8cf04b5c03f",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/Parallel5043054354/Statements.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "47f9674935d46d567d3ccc5b760f2f25fe775fe6a57f2ff64efae9de32d301d2",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Demo3ProtocolInvariants.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "RECOVERED-4347",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16562",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16562"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16562::extends_to::OWE-4347"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For every ValidTrace of length n, final fuel plus n equals initial fuel, n is bounded by initial fuel, and the step index advances by n. A trace starting with zero fuel has length zero.",
+  "statement_sha256": "cf0e8ef96cceef7a60488624957b8d441ef634b3f1ec8a3183ac5849a2ca73d4",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "trace-length-initial-fuel-budget",
+      "role": "primary",
+      "statement_sha256": "cf0e8ef96cceef7a60488624957b8d441ef634b3f1ec8a3183ac5849a2ca73d4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "trace-length-initial-fuel-budget",
+      "role": "secondary",
+      "statement_sha256": "cf0e8ef96cceef7a60488624957b8d441ef634b3f1ec8a3183ac5849a2ca73d4",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The exact trace count accounts for the total fuel consumed and bounds length by initial fuel.",
+    "reviewed_statement_sha256": "cf0e8ef96cceef7a60488624957b8d441ef634b3f1ec8a3183ac5849a2ca73d4",
+    "slug": "trace-length-initial-fuel-budget",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Exact fuel and step-index accounting along a valid trace"
+}

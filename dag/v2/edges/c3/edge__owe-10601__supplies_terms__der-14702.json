@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-10601::supplies_terms::DER-14702",
+  "edge_terms_docs": [],
+  "from_id": "OWE-10601",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Supplies declared_scalar_walk_terms (1-component nearest-neighbour Z/p walk architecture) separated from the 2-component Pythagorean spinor walk.",
+  "note_sha256": "49b050e03b2fa745ecf1814d18a830a4e1a771c03f084139fc065d3554a1daac",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "declared_scalar_walk_terms"
+  ],
+  "to_id": "DER-14702"
+}

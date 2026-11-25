@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-118",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Lean 4.33 core is the host logic; Prop-valued predicates, no decidability and a given report map q are free admissions listed separately.",
+  "note_sha256": "d50e03099e0defdac01020a8e1eaf3bdd6fcf629bd2e6c885b749c31060a709e",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-118"
+}

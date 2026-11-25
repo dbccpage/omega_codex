@@ -1,0 +1,119 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/InnerSeparability.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.InnerSeparability",
+      "receipt_path": "dag/derivations/08_l1_to_l2/evidence/lean_receipts/wdp_inner_separability_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "ff00d4e5af46263c26c86696ba7e538713d283bc15c014d781bb5b90d9fd31e0",
+      "theorems": [
+        "split_scale_two_square",
+        "split_mixing",
+        "split_square_keeps",
+        "m_law_iff",
+        "m_law_counterexample",
+        "mprime_law_iff",
+        "mprime_law_iff_quarter_turn",
+        "certificate",
+        "mod3_certificate_without_background",
+        "outer_mixing_not_enough"
+      ]
+    },
+    {
+      "bound_sha256": "7916d6b11ba2d2a5d0d8732b6c02c12999cc981201d10a39df974020b869f4f1",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_mixing_classification.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_mixing_classification"
+    },
+    {
+      "bound_sha256": "561a33cb7072522c8542daece591dffb44626e09f5cd154df9911429fa621dd9",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_inner_separability_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_inner_separability_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_inner_separability_mutations"
+    },
+    {
+      "content_sha256": "e7a16178cf42be8347d0802e40f9e586043292266e4ad6f924d5a83dcf572b9c",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/mixing_classification.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "4456ba1f772130743e48286d896ee6e79c13bb20f68da9d9779095c65ad6a7da",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_l1_to_l2/der_12304_inner_separability.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "INNER-SEPARABILITY-AND-MIXING-FORCE-THE-SQUARE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-12304",
+  "incoming_edge_ids": [
+    "EDGE::DER-12301::derives::DER-12304",
+    "EDGE::OWE-01::supplies_terms::DER-12304"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust module checks that w(m^2 + n^2) is split and doubles under M for w in 0..=3 on the box -4..=4; for every integer triple in -3..=3 cubed on the box -3..=3 that the M law holds iff C = A - D, the M' law iff A = C and D = 0 (the same set as quarter-turn invariance), and the two-equality certificate picks exactly A = C, D = 0; the five-row table of 3m^2 + 2mn + n^2 under M and M'; the mod-3 function; and that the block form I tensor Q* keeps the M law on every state with entries in -1..=1 at depths 1, 2, 3."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-12304::derives::DER-12305",
+    "EDGE::DER-12304::derives::DER-14600",
+    "EDGE::DER-12304::derives::DER-14601",
+    "EDGE::DER-12304::motivates_bridge::OWE-10301",
+    "EDGE::DER-12304::motivates_bridge::OWE-10304",
+    "EDGE::DER-12304::motivates_bridge::OWE-10305"
+  ],
+  "research_map_refs": [
+    "N29",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/InnerSeparability.lean (new core-only derivation, imports WitnessedDifference.MixingClassification, axioms within propext and Quot.sound; from an external model run (ChatGPT GPT-6 Astra Pro) whose Lean was axioms only; the Lean proofs are written here). For any integer-valued q on integer pairs, nonnegative, zero at zero, with inner separability q(m, n) = q(m, 0) + q(0, n) (Split, the term inner_separability_terms of OWE-10304) and the mixing law k q(m + n, m - n) = p q(m, n) with k > 0 (MixLaw): q(m, n) = w (m^2 + n^2) with w = q(1, 0) >= 0, and p = 2k or w = 0 (split_mixing, via split_scale_two_square and DER-12301 second_difference_affine); no quadratic shape is assumed. Conversely w (m^2 + n^2) is split and kept at scale 2 (split_square_keeps). Inside the quadratic family: the law for M(m, n) = (m + n, m - n) alone is C = A - D (m_law_iff), with the counterexample 3m^2 + 2mn + n^2 (m_law_counterexample); the law for M'(m, n) = (m - n, m + n) alone is A = C and D = 0 (mprime_law_iff), the same as quarter-turn invariance (mprime_law_iff_quarter_turn), so it is not a cheaper term than OWE-10301; the two equalities q(1,1) = 2q(1,0) and q(1,1) = q(1,0) + q(0,1) force A = C, D = 0 (certificate); a split nonnegative function by residues mod 3 passes both equalities and is no multiple of m^2 + n^2, so the finite certificate needs the quadratic background (q3, mod3_certificate_without_background). Not checked: the rational statement, the group generated by M and M' and its orbits, typed depth in Lean (Rust replays the block form I tensor Q* at depths 1 to 3). The inner mixing law is a separate application of the mixing term, to the two coordinates inside one sector; DER-12301's law mixes two sectors. Outer mixing with inner separability is not enough: m^2 + 2n^2 is split, nonnegative and kept by the two-sector mixing, is no multiple of m^2 + n^2, and satisfies the inner law at no scale (outer_mixing_not_enough). Reading w as a probability is a separate term (OWE-10305).",
+  "statement_sha256": "d4cc099c45863df73f2c26a96885df819c980ccdf781d2e5af6b19ade6b7181d",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "inner-separability-and-mixing-force-an-integer-norm-square",
+      "role": "primary",
+      "statement_sha256": "d4cc099c45863df73f2c26a96885df819c980ccdf781d2e5af6b19ade6b7181d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "inner-separability-and-mixing-force-an-integer-norm-square",
+      "role": "secondary",
+      "statement_sha256": "d4cc099c45863df73f2c26a96885df819c980ccdf781d2e5af6b19ade6b7181d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The inner split and positive-denominator mixing law force a common scalar times two squared coordinates. The result starts with an arbitrary nonnegative integer readout.",
+    "reviewed_statement_sha256": "d4cc099c45863df73f2c26a96885df819c980ccdf781d2e5af6b19ade6b7181d",
+    "slug": "inner-separability-and-mixing-force-an-integer-norm-square",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Inner separability and weight keeping under mixing force the square of the modulus, with no quadratic shape assumed"
+}

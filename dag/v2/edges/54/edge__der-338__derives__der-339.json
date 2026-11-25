@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-338::derives::DER-339",
+  "edge_terms_docs": [],
+  "from_id": "DER-338",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Use disjoint successful edit sets, feasibility, and the sufficiency of each of the three separating observations.",
+  "note_sha256": "ec975755f52599d65985576405585bf5f93d5b2369ca3e2d1cbbb723701e5736",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-339"
+}

@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3694",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3694",
+  "incoming_edge_ids": [
+    "EDGE::DER-16614::extends_to::OWE-3694",
+    "EDGE::DER-72::motivates_bridge::OWE-3694",
+    "EDGE::OWE-3000::supplies_terms::OWE-3694"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16614. Recovered claim (medium value): If d notin w.data, e in w.data, C.holds d e, satB w (d,e)=false then (d,e) in demands C (grow w d) and not in demands C w. Legacy source: research/standing_commitment/lean/StandingCommitment/Commitment.lean:growth_generates. Listed in the legacy claim map legacy_2026-11-09/L57-research-23.map.json as L57-research-23/sc-growth-generates; main carries only a special case or weaker form (DER-72). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "844709ffbb8e083897195a16766af481dbf6fce6a320368e2ad8754e903cc34d",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "fresh-ordered-pair-enters-the-demand-list",
+      "role": "primary",
+      "statement_sha256": "844709ffbb8e083897195a16766af481dbf6fce6a320368e2ad8754e903cc34d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "fresh-ordered-pair-enters-the-demand-list",
+      "role": "secondary",
+      "statement_sha256": "844709ffbb8e083897195a16766af481dbf6fce6a320368e2ad8754e903cc34d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16614",
+      "edge_note_sha256": "2e583c255a11f4dfc3e3af24457f76970b06bd6277171e73f6db4fab2df927f2",
+      "statement_sha256": "21e02b04e0957159068a7301de439380cb037a6918c5442e7071f932bed56650"
+    },
+    "rationale": "The pair with the fresh first datum, satisfied eligibility and an unmet view enters the list and was absent before.",
+    "reviewed_statement_sha256": "844709ffbb8e083897195a16766af481dbf6fce6a320368e2ad8754e903cc34d",
+    "slug": "fresh-ordered-pair-enters-the-demand-list",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "If d notin w.data, e in w.data, C.holds d e, satB w (d,e)=false then (d,e) in demands C (grow w d) and not …"
+}

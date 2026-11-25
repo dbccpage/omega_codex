@@ -1,0 +1,79 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "97a7667d85d4cde79ae8e31201ece26d70708ae40dd902da7e779cec7b71b40b",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cLpStrictUniqueness.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d70f7cba5055ccc8bf46ace2f0d385dab94c7f6adcca3498c52fa4f2d63c6b93",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4610",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4610",
+  "incoming_edge_ids": [
+    "EDGE::DER-24610::extends_to::OWE-4610",
+    "EDGE::DER-51::motivates_bridge::OWE-4610",
+    "EDGE::OWE-3000::supplies_terms::OWE-4610"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "price_evidence": {
+    "derivation": "DER-24610",
+    "lean_theorems": [
+      "zero_power"
+    ]
+  },
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "DER-24610. The zero triple at p=0 has power sum 3 because every coordinate contributes 0⁰=1. The source proof assumes p≥1. Recovered claim (low value): Sum of three p-th powers of absolute values is zero iff all are zero Read in lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cLpStrictUniqueness.lean (sha256 32fa7244ac18), lp_pow3_zero_iff. A check exists (l1_native_cohomology/l1c_lp_strict_uniqueness.lean:lp_pow3_zero_iff) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "24721e22c61f996dba02405376c45ce9f2b0006cb3e856175fd80e2ea318475d",
+  "status_detail": "PRICED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "positive-exponent-terms-for-zero-power-sum",
+      "role": "primary",
+      "statement_sha256": "24721e22c61f996dba02405376c45ce9f2b0006cb3e856175fd80e2ea318475d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "positive-exponent-terms-for-zero-power-sum",
+      "role": "secondary",
+      "statement_sha256": "24721e22c61f996dba02405376c45ce9f2b0006cb3e856175fd80e2ea318475d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "priced-obligation-counterexample",
+      "dag_id": "DER-24610",
+      "statement_sha256": "778d65c9d5b94dd5f426542f064e1b9b7a8c2683e84a2fc2774638c88051fb0d"
+    },
+    "rationale": "The registered source proof assumes a positive exponent. At exponent zero the all-zero triple yields the sum three.",
+    "reviewed_statement_sha256": "24721e22c61f996dba02405376c45ce9f2b0006cb3e856175fd80e2ea318475d",
+    "slug": "positive-exponent-terms-for-zero-power-sum",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Sum of three p-th powers of absolute values is zero iff all are zero"
+}

@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "9ae2e70ebc9c931e2edb5ea3292bfa8933661b50cd0905152e77af140efcf0e8",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-10/ledgers/LGGR_LEDGER.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4221",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4221",
+  "incoming_edge_ids": [
+    "EDGE::DER-114::motivates_bridge::OWE-4221",
+    "EDGE::OWE-3000::supplies_terms::OWE-4221"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): plenitude_inflation Read in dag/derivations/integration/legacy_2026-11-10/ledgers/LGGR_LEDGER.md (sha256 bb9e626065da), REFERENCE. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "b1b7f4cc00ad7639d484c1b1a77b562e9e9d0852362d0e0056bac5c40ac52252",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "representation-family-inflation-at-fixed-observed-profiles",
+      "role": "primary",
+      "statement_sha256": "b1b7f4cc00ad7639d484c1b1a77b562e9e9d0852362d0e0056bac5c40ac52252",
+      "system": "MSC2020"
+    },
+    {
+      "code": "epistemology",
+      "key": "epistemology",
+      "label": "Epistemology",
+      "review_slug": "representation-family-inflation-at-fixed-observed-profiles",
+      "role": "secondary",
+      "statement_sha256": "b1b7f4cc00ad7639d484c1b1a77b562e9e9d0852362d0e0056bac5c40ac52252",
+      "system": "PhilPapers"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The ledger separates the finite family and quotient counting claim from the Lean inequality between scaled multiplicities.",
+    "reviewed_statement_sha256": "b1b7f4cc00ad7639d484c1b1a77b562e9e9d0852362d0e0056bac5c40ac52252",
+    "slug": "representation-family-inflation-at-fixed-observed-profiles",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "plenitude_inflation"
+}

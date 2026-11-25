@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-14201::motivates_bridge::OWE-251",
+  "edge_terms_docs": [],
+  "from_id": "DER-14201",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Constructs computable Type-valued step recursion stepRec and functional addition addC on concrete NCode inside U Bool and refutes step recursion on the 2-state Z/2 cycle, while OWE-251's abstract (S, StepInjective, OriginFresh, Minimal) relation-to-function recursion obligation stays open.",
+  "note_sha256": "4685826fbc4f6cfe21b89800a9c82ef1909a0d4d7374a1bd7c3a2760b596050a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-251"
+}

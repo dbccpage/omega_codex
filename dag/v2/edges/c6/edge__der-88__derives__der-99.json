@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-88::derives::DER-99",
+  "edge_terms_docs": [],
+  "from_id": "DER-88",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "TwoRelationChangeCost imports the PairExcessCost carrier, Step, Reach, AddReach, size_step, size_le and additions, and states the exact-state minimum equal to size beside its result-level minimum phi.",
+  "note_sha256": "7e1e896de42ee070404e5485889565680bb700839e08e8d714275baddc5fc32b",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-99"
+}

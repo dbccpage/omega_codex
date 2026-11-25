@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-04::supplies_terms::DER-95",
+  "edge_terms_docs": [],
+  "from_id": "OWE-04",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "ObstructionReadings requires step history dynamics M3_step_history_dynamics: Reach17 and ReachAll index states by sequences of changes.",
+  "note_sha256": "3839578ace7970600e4f5d3c7da93804c56780524f044685bc0c5da08d32ff82",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "M3_step_history_dynamics"
+  ],
+  "to_id": "DER-95"
+}

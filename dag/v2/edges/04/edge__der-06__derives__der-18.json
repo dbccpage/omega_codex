@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-06::derives::DER-18",
+  "edge_terms_docs": [],
+  "from_id": "DER-06",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Regime4 cumulative measure monotonicity builds on applyDelta4.",
+  "note_sha256": "aa05ab51b18c28ee31b84c109504feb17b0ee4bd19540645def6017430725bf1",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-18"
+}

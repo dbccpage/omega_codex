@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-145::motivates_bridge::OWE-26",
+  "edge_terms_docs": [],
+  "from_id": "DER-145",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The reachability module carries one-way fixtures and the empty-source case but not reachability between two arbitrary states.",
+  "note_sha256": "0375ea286802ceb6db3404dd4f92a238ef8cbcae7c2a281202e389607f74d6a2",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-26"
+}

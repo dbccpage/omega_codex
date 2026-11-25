@@ -33,7 +33,6 @@ from ..use_cases.claim_hygiene_auditor import ClaimHygieneAuditor
 from ..use_cases.deposit_packaging import DepositPackagingService
 from ..use_cases.hand_waving_lint import HandWavingLint
 from ..use_cases.paper_generation_pipeline import PaperGenerationPipeline
-from ..use_cases.swarm_orchestrator import SwarmOrchestrator
 from ..use_cases.verification_52_gate import Verification52Gate, resolve_paper_paths
 from .report_presenter import ReportPresenter
 
@@ -233,6 +232,41 @@ def main() -> None:
     gate_runner_p.add_argument("--rule", type=str, default=None, help="Filter evaluation to a specific rule ID")
     gate_runner_p.add_argument("--verbose", "-v", action="store_true", help="Print detailed findings")
 
+    # 14. compile-from-dag (F5)
+    compile_dag_p = subparsers.add_parser(
+        "compile-from-dag",
+        help="Compile a verified DAG v2 subgraph into a 6-section manuscript and 52-gate deposit package.",
+    )
+    compile_dag_p.add_argument("--dag-ids", required=True, help="Comma-separated DAG node IDs to compile")
+    compile_dag_p.add_argument("--out", required=True, help="Output directory for compiled paper package")
+    compile_dag_p.add_argument("--allow-conditional", action="store_true", help="Allow CONDITIONAL claims on OWED nodes")
+    compile_dag_p.add_argument(
+        "--include-imagined",
+        action=argparse.BooleanOptionalAction,
+        default=True,
+        help="Include or exclude IMAGINED nodes",
+    )
+    compile_dag_p.add_argument("--no-imagined", action="store_false", dest="include_imagined", help="Exclude IMAGINED nodes")
+    compile_dag_p.add_argument("--paper-id", help="Optional paper ID override")
+    compile_dag_p.add_argument("--title", help="Optional monograph title override")
+    compile_dag_p.add_argument("--eadc", default="EA:005.coda.001", help="EADC address")
+    compile_dag_p.add_argument("--workspace-root", help="Optional OMEGA_CODEX_ROOT override")
+    compile_dag_p.add_argument("--json", action="store_true", help="Emit JSON output")
+
+    # 15. ingest-source (F6)
+    ingest_p = subparsers.add_parser(
+        "ingest-source",
+        help="Ingest an external paper, Lean module, or Rust check into CAS and stage a quarantined proposal.",
+    )
+    ingest_p.add_argument("--source", required=True, help="Path to source file to ingest")
+    ingest_p.add_argument("--attach-to", required=True, help="Existing DAG node ID to attach candidate edge from")
+    ingest_p.add_argument("--scheme", help="Source scheme (arxiv, zenodo, doi, url, local_file)")
+    ingest_p.add_argument("--identifier", help="External identifier (arXiv ID, DOI, etc.)")
+    ingest_p.add_argument("--uri", help="Canonical source URI")
+    ingest_p.add_argument("--snapshot-revision", help="Expected DAG snapshot revision")
+    ingest_p.add_argument("--workspace-root", help="Optional OMEGA_CODEX_ROOT override")
+    ingest_p.add_argument("--json", action="store_true", help="Emit JSON output")
+
     args = parser.parse_args()
 
     builder = DepositEnvelopeBuilder()
@@ -385,6 +419,8 @@ def main() -> None:
         from omega_engine_woland.use_cases.base_swarm.specializations import (
             OmegaEnginePaperReviewSwarm,
         )
+
+        from ..use_cases.swarm_orchestrator import SwarmOrchestrator
 
         orchestrator = SwarmOrchestrator(build_woland_swarm(OmegaEnginePaperReviewSwarm))
         if getattr(args, "review_obligations", False) or getattr(args, "paper_path", None):
@@ -608,6 +644,64 @@ def main() -> None:
             print("No active paper deposit directories found.")
             sys.exit(0)
         sys.exit(run_paper_gate(targets, rule_id_filter=args.rule, verbose=args.verbose))
+
+    elif args.subcommand == "compile-from-dag":
+        from ..domain.models.dag_compile import PaperCompileRequest
+        from ..infrastructure.persistence.dag_v2_fs_reader import DagV2FsReader
+        from ..use_cases.paper_from_dag_compiler import PaperFromDagCompiler
+
+        raw_ids = [item.strip() for item in args.dag_ids.split(",") if item.strip()]
+        reader = DagV2FsReader(workspace_root=args.workspace_root)
+        compiler = PaperFromDagCompiler(reader=reader, export_port=builder)
+        res = compiler.compile(
+            PaperCompileRequest(
+                dag_ids=tuple(raw_ids),
+                out_dir=args.out,
+                allow_conditional=bool(args.allow_conditional),
+                include_imagined=bool(args.include_imagined),
+                paper_id=args.paper_id,
+                title=args.title,
+                eadc=args.eadc,
+                workspace_root=args.workspace_root,
+            )
+        )
+        if res.is_err:
+            err = res.unwrap_err()
+            print(json.dumps({"error": err.code, "message": err.message, "details": err.details}, indent=2), file=sys.stderr)
+            sys.exit(1)
+        payload = res.unwrap().to_dict()
+        print(json.dumps(payload, indent=2, ensure_ascii=False))
+        sys.exit(0)
+
+    elif args.subcommand == "ingest-source":
+        from ..domain.models.external_ingest import IngestSourceRequest
+        from ..infrastructure.persistence.cas_ingest_store import CasIngestStore
+        from ..infrastructure.persistence.dag_v2_fs_reader import DagV2FsReader
+        from ..infrastructure.persistence.source_parsers import DeterministicSourceParser
+        from ..use_cases.external_ingestion_pipeline import ExternalIngestionPipeline
+
+        reader = DagV2FsReader(workspace_root=args.workspace_root)
+        cas_store = CasIngestStore(workspace_root=args.workspace_root)
+        parser_adapter = DeterministicSourceParser()
+        pipeline = ExternalIngestionPipeline(reader=reader, cas_store=cas_store, parser=parser_adapter)
+        res = pipeline.ingest(
+            IngestSourceRequest(
+                attach_to=args.attach_to,
+                source_path=args.source,
+                scheme=args.scheme,
+                identifier=args.identifier,
+                uri=args.uri,
+                snapshot_revision=args.snapshot_revision,
+                workspace_root=args.workspace_root,
+            )
+        )
+        if res.is_err:
+            err = res.unwrap_err()
+            print(json.dumps({"error": err.code, "message": err.message, "details": err.details}, indent=2), file=sys.stderr)
+            sys.exit(1)
+        payload = res.unwrap().to_dict()
+        print(json.dumps(payload, indent=2, ensure_ascii=False))
+        sys.exit(0)
 
 
 if __name__ == "__main__":

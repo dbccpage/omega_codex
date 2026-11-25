@@ -1,0 +1,149 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/InstrumentAdapter.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.InstrumentAdapter",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_instrument_adapter_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "154fb4a156e27a741551e6417dc8d96984b160c232dfd376fbbaa3e3e63361c4",
+      "theorems": [
+        "ext",
+        "algebraMap_inj",
+        "rat_sq_nonneg",
+        "V2.ext",
+        "Mat2G.ext",
+        "vnorm_nonneg",
+        "algebraMap_vnorm",
+        "gram",
+        "sum_vnorm",
+        "prob_nonneg",
+        "sum_map_sum",
+        "list_sum_map_div",
+        "sum_prob",
+        "prob_eq_effect",
+        "ludersK_complete",
+        "prepareK_complete",
+        "same_effects",
+        "post_vectors_differ",
+        "povm_does_not_determine_the_instrument"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "bound_sha256": "a24e76e3be92222ada0a7fcf42608a52fd39aa9cd61f4ae74abf0167b781e380",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/port/standalone_calculi.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:port_standalone_calculi"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e0f4b0954f21852d4f80a43d0eb1f877c6fcf77a3a9f5d9a7d30d3f571ea4680",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0694_instrument_adapter_quadratic_variation_and_calibration_bounds.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "93fec7f3d2b1f4c0df66799c9fa791d0de094d97bc1fa27bdde09457ba7d3bf2",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_standalone_calculi/witnessed_reasoning.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "WDP-CH13-INSTRUMENT-ADAPTER-CALIBRATION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0694",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0694",
+    "EDGE::TFQ-0693::derives::TFQ-0694"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0695"
+    ],
+    "claim_type": "DERIVED",
+    "parents": [
+      "TFQ-0693"
+    ],
+    "primary_rust_module": "code/rust/src/wdp_standalone_calculi/witnessed_reasoning.rs",
+    "stage": "06_wdp",
+    "uuid": "c365f07b-9586-5e57-b805-78c611b2534e"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0694::derives::TFQ-0695",
+    "EDGE::TFQ-0694::extends_to::DER-213",
+    "EDGE::TFQ-0694::extends_to::DER-258",
+    "EDGE::TFQ-0694::extends_to::DER-263",
+    "EDGE::TFQ-0694::motivates_bridge::OWE-3348"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Non-negative quadratic variation norms and subadditive error propagation across composed instrument adapters. Constructively formalized in Lean 4.33.0 module WitnessedDifference.InstrumentAdapter across 19 checked declaration(s).",
+  "statement_sha256": "4d21d3a28c0c4aa2f5fe76b444d766aada40ab9cd64f52ccf4b4025fee402665",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "81P15",
+      "key": "quantum-measurement",
+      "label": "Quantum measurement theory, state operations, state preparations",
+      "review_slug": "same-effects-can-hide-distinct-instrument-updates",
+      "role": "primary",
+      "statement_sha256": "4d21d3a28c0c4aa2f5fe76b444d766aada40ab9cd64f52ccf4b4025fee402665",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "same-effects-can-hide-distinct-instrument-updates",
+      "role": "secondary",
+      "statement_sha256": "4d21d3a28c0c4aa2f5fe76b444d766aada40ab9cd64f52ccf4b4025fee402665",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite Gaussian-rational laws normalize the probabilities. The two instruments have equal effects and distinct post-vectors on a supplied input.",
+    "reviewed_statement_sha256": "4d21d3a28c0c4aa2f5fe76b444d766aada40ab9cd64f52ccf4b4025fee402665",
+    "slug": "same-effects-can-hide-distinct-instrument-updates",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Instrument Adapter Quadratic Variation And Calibration Bounds"
+}

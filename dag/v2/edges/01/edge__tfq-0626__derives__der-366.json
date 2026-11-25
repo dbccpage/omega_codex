@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0626::derives::DER-366",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0626",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "The external-grant gate uses admittedStep and unpermitted_proposal_noop from ProposalAdmissionBridge.",
+  "note_sha256": "755e03a073b318419c7c21e65bd6d828ee033e0b6d15f3649769ba8f8caf72c7",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-366"
+}

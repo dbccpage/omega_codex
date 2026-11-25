@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "dfba4310789ce9cc7dcfbbf380872c29c5f33a08b965e0418eabac837b0e138c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_08_categories_hott_operads_chunk_g7_hott_2.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4735",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4735",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4735"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4735::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): A partial order on 1 to 3 points has a terminal object at a candidate iff that candidate is a greatest element (exhaustive); two-arrow group and empty category refused. Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_08_categories_hott_operads_chunk_g7_hott_2.md (sha256 dfba4310789c), T:unit_type.rs tests 312-399. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "8f8640970d8886b6a79ed6598a9ab010d8f4f46999729f4d4d5b0331ac930515",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "finite-poset-terminal-object-greatest-element",
+      "role": "primary",
+      "statement_sha256": "8f8640970d8886b6a79ed6598a9ab010d8f4f46999729f4d4d5b0331ac930515",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "finite-poset-terminal-object-greatest-element",
+      "role": "secondary",
+      "statement_sha256": "8f8640970d8886b6a79ed6598a9ab010d8f4f46999729f4d4d5b0331ac930515",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "finite-poset-terminal-object-greatest-element",
+      "role": "secondary",
+      "statement_sha256": "8f8640970d8886b6a79ed6598a9ab010d8f4f46999729f4d4d5b0331ac930515",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The tested partial orders have a unique arrow from each object to the candidate exactly when it is greatest. The group and empty-category controls exercise other cases.",
+    "reviewed_statement_sha256": "8f8640970d8886b6a79ed6598a9ab010d8f4f46999729f4d4d5b0331ac930515",
+    "slug": "finite-poset-terminal-object-greatest-element",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A partial order on 1 to 3 points has a terminal object at a candidate iff that candidate is a greatest …"
+}

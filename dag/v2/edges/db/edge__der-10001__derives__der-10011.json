@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-10001::derives::DER-10011",
+  "edge_terms_docs": [],
+  "from_id": "DER-10001",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "The balanced defect has zero circulation without being a coboundary of the zero potential.",
+  "note_sha256": "561aee37843928bdbb7fcb23a42006d5ecf450906ec11345f62f747ee996e961",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10011"
+}

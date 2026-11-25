@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-16003",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Node DER-16003 requires explicit admission(s) provided by OWE-01.",
+  "note_sha256": "b0f8e25d9eeb2982da035c72a94493be7598f49a6ffe44f9f0281ae74f6875dd",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-16003"
+}

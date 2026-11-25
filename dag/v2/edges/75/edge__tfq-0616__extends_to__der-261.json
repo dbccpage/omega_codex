@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0616::extends_to::DER-261",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0616",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "CARResponseWitness holds eigen-data of one submitted 8x8 CAR matrix; here the CAR, Clifford and parity relations themselves, for every number of modes; cited, not imported.",
+  "note_sha256": "25efc18c455c1fb8df6e2237205ba32178052183ff09ca292ea2ceda5e2e9d86",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-261"
+}

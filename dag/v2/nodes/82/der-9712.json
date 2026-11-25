@@ -1,0 +1,116 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/LggrRecovery/Batch01/CompletionFinite.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.LggrRecovery.Batch01.CompletionFinite",
+      "receipt_path": "dag/derivations/integration/lggr_recovery_batch_01/completion_finite/evidence/execution/lean_receipt.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "2fce251af74a31c72d2b3a4f086d6ceb2bcbd9bf1152c1770c8dc3922b6d45fe",
+      "theorems": [
+        "buildList_ne_nil",
+        "build_getLast",
+        "build_length",
+        "build_compat",
+        "finite_chain_thread",
+        "sub_three_mul",
+        "xAt_step",
+        "two_pow_dvd_neg_two_pow",
+        "finite_stage_closed_form",
+        "finite_stage_solution",
+        "nat_lt_two_pow",
+        "dvd_natAbs_lt_zero",
+        "no_integral_global_lift"
+      ]
+    },
+    {
+      "bound_sha256": "664c82dfcafc8a9b098d27d131477d8ae1c0bacc5ab057179e766110183a0f0a",
+      "crate": "checks_g05",
+      "file": "code/rust/src/checks/checks_g05/tests/test_lggr_batch01_lean.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_batch01_lean.json",
+      "role": "rust_check",
+      "target": "test:test_lggr_batch01_lean"
+    },
+    {
+      "content_sha256": "9a1e33f455d6e3b8f2d9b3acbf1f3d7fa18a67cfed3ef4dbe4edfc5e9f7236eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/lggr_recovery_batch_01/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "14106ca0e4aa8125dcc9f4b501cb3cd61d6d5c776d4ba6944c917ea7e0cf44f1",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/lggr_recovery_batch_01/completion_finite/review.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "LGGR-BATCH01-COMPLETION-FINITE",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9712",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9712"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "legacy_source_record": {
+    "rust_correspondence": "Reprints each theorem's axioms and compares them with the stored receipt."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9712::extends_to::OWE-3025"
+  ],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/LggrRecovery/Batch01/CompletionFinite.lean (LGGR-PIV-M2 to LGGR-PIV-M5 on finite data; no imports). One last-stage element pulls back along a finite list of maps to a nonempty compatible thread of length maps.length + 1 (buildList_ne_nil, build_getLast, build_length, build_compat, finite_chain_thread); the stage values satisfy 3 x_n + 1 = (-2)^n and the step congruence (sub_three_mul, xAt_step, two_pow_dvd_neg_two_pow, finite_stage_closed_form, finite_stage_solution); no integer satisfies the divisibility for every n >= 1 (nat_lt_two_pow, dvd_natAbs_lt_zero, no_integral_global_lift). No 2-adic limit object is constructed; LGGR-PIV-M1 and LGGR-PIV-M8 are not formalized.",
+  "statement_sha256": "92e2c77e93ffddcd2ac84b9aa76b4b6d14d8d17d83ba916f7e39362facaf60a0",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "finite-compatible-chains-and-no-integral-global-lift",
+      "role": "primary",
+      "statement_sha256": "92e2c77e93ffddcd2ac84b9aa76b4b6d14d8d17d83ba916f7e39362facaf60a0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "finite-compatible-chains-and-no-integral-global-lift",
+      "role": "secondary",
+      "statement_sha256": "92e2c77e93ffddcd2ac84b9aa76b4b6d14d8d17d83ba916f7e39362facaf60a0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "54E50",
+      "key": "metric-completion",
+      "label": "Complete metric spaces",
+      "review_slug": "finite-compatible-chains-and-no-integral-global-lift",
+      "role": "secondary",
+      "statement_sha256": "92e2c77e93ffddcd2ac84b9aa76b4b6d14d8d17d83ba916f7e39362facaf60a0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Every selected last element induces a compatible finite chain. The stated stage congruences have a closed solution formula and have no common integer solution.",
+    "reviewed_statement_sha256": "92e2c77e93ffddcd2ac84b9aa76b4b6d14d8d17d83ba916f7e39362facaf60a0",
+    "slug": "finite-compatible-chains-and-no-integral-global-lift",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR recovery batch 01: finite threads and the stage formula 3 x_n + 1 = (-2)^n without a 2-adic limit"
+}

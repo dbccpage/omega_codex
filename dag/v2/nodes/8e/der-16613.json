@@ -1,0 +1,92 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/ObservableCarrier.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.ObservableCarrier",
+      "receipt_path": "dag/derivations/integration/next_thousand/ObservableCarrier.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "431af98a80e0d64c8d245f9139155b9046bcace07ffb0c401381cd0038fdf2ba",
+      "theorems": [
+        "canonical_orbit_invariance",
+        "observable_orbit_invariance",
+        "carrier_parity_blind",
+        "witness_projected_out",
+        "rigid_witness_inverts",
+        "rigid_witness_sign_inverts",
+        "symm_witness_preserved",
+        "symm_witness_sign_product"
+      ]
+    },
+    {
+      "content_sha256": "484d7f9417aaed029f380066d4686ec69af7ccb7ec93e90971227e90e943393a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "FINITE-RECOVERY-16613",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16613",
+  "incoming_edge_ids": [
+    "EDGE::DER-29::derives::DER-16613",
+    "EDGE::OWE-01::supplies_terms::DER-16613"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16613::extends_to::OWE-3686",
+    "EDGE::DER-16613::extends_to::OWE-3687"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "An integer observation which factors through the canonical key is unchanged by renaming. If the same renaming negates it, it vanishes. Transposition flips the chosen witness sign for tokens 10 and 20 and preserves the identity witness on the equal-token fixture. Projection returns the original key.",
+  "statement_sha256": "ca0e1b8b76cd26febb830861dacaca1491d1ef0588e765eef1839925fe3b1413",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "renaming-invariant-observation-and-parity-blindness",
+      "role": "primary",
+      "statement_sha256": "ca0e1b8b76cd26febb830861dacaca1491d1ef0588e765eef1839925fe3b1413",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "renaming-invariant-observation-and-parity-blindness",
+      "role": "secondary",
+      "statement_sha256": "ca0e1b8b76cd26febb830861dacaca1491d1ef0588e765eef1839925fe3b1413",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A key-invariant integer observation vanishes when the same renaming negates it. The witness signs have separate rigid and equal-token fixtures.",
+    "reviewed_statement_sha256": "ca0e1b8b76cd26febb830861dacaca1491d1ef0588e765eef1839925fe3b1413",
+    "slug": "renaming-invariant-observation-and-parity-blindness",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Canonical observation and sign after renaming two tokens"
+}

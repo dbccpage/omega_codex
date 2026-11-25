@@ -1,0 +1,129 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Computation/CanonicalStartWord.lean",
+      "kind": "lean_decl",
+      "module": "Computation.CanonicalStartWord",
+      "receipt_path": "dag/derivations/08_spine/obligation_derivations/evidence/CanonicalStartWord.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "c2a4982e9790a2582dde2ee9ce778eb5dd327fa60190fe5f938d4430fa0f100c",
+      "theorems": [
+        "start_rep",
+        "write_pos",
+        "snocInduct",
+        "name_injective",
+        "render_zero",
+        "render_pos",
+        "updateR",
+        "invariant",
+        "remaining",
+        "stepsR",
+        "exhausted",
+        "renderR",
+        "start_name_computable",
+        "closure_under_start",
+        "interpreter_bundle"
+      ]
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "content_sha256": "c6ae5e43045a5695672634168aeb122096bef2744eeb14267d11079f331820db",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/canonical_start_word.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "c0910e51596cde3575fe31ae14fa518a858e6d713d1bbd7065e47f10950f408c",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "dfb796d6481e57b4e3c050c82bb05da38c43e8eeac1f3add3b18df4bb7f5c469",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_16228_canonical_start_word.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "19f92401b7e40f0cfd05f0bac97794ee323fdc07f41417d38ec816650e599820",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/atlas_summaries/der_16228_canonical_start_word.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "CANONICALSTARTWORD",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16228",
+  "incoming_edge_ids": [
+    "EDGE::DER-16227::derives::DER-16228",
+    "EDGE::DER-187::derives::DER-16228",
+    "EDGE::OWE-01::supplies_terms::DER-16228"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16228::extends_to::OWE-63"
+  ],
+  "research_map_refs": [
+    "N21",
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The finite positional word names are injective for injective bounded digit tags. An explicit Kleene program computes the marked bottom cell and reversed binary input at every argument. The four interpreter conditions for ordinary computable predicates follow from the remaining fixed machine simulation equality. The Rust census checks that for n from 0 through 32 the bit list is empty at 0 and otherwise the least bit, odd as true, followed by the bits of n/2, and reading those bits as binary recovers n, that the configuration word is lend, state, bottom, the reversed bit marks, and rend for the six marks with base 8 and its name equals base times render of the three-mark head plus the rend tag, that render of 0 is the head and render of a positive n is base times render of n/2 plus the digit tag of the low bit, and that after n updates the remaining component is 0 and finish equals that render, and that for base 2 and tags 0 and 1 all 127 words of length 0 through 6 have distinct names, while two different symbols that both have tag 0 are not an injective-tag row, base 1 is not a row, a word of length 7 is not a row, an argument above 32 is not a canonical row, and the census does not quantify over every numbering or every machine, does not simulate the interpreter, and does not decide self-halting.",
+  "statement_sha256": "f7233097691d39674d98931dcd62f4d7ede3fc096a310e5eecba745c17ba2796",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03D",
+      "key": "computability",
+      "label": "Computability and recursion theory",
+      "review_slug": "computable-canonical-start-word-for-declared-interpreter",
+      "role": "primary",
+      "statement_sha256": "f7233097691d39674d98931dcd62f4d7ede3fc096a310e5eecba745c17ba2796",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94B",
+      "key": "codes",
+      "label": "Theory of error-correcting codes and error-detecting codes",
+      "review_slug": "computable-canonical-start-word-for-declared-interpreter",
+      "role": "secondary",
+      "statement_sha256": "f7233097691d39674d98931dcd62f4d7ede3fc096a310e5eecba745c17ba2796",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q",
+      "key": "automata-and-languages",
+      "label": "Theory of computing",
+      "review_slug": "computable-canonical-start-word-for-declared-interpreter",
+      "role": "secondary",
+      "statement_sha256": "f7233097691d39674d98931dcd62f4d7ede3fc096a310e5eecba745c17ba2796",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The bounded digit tags give an injective positional name. The explicit program computes it at every input. The later interpreter conclusion takes the remaining machine simulation equality as a term.",
+    "reviewed_statement_sha256": "f7233097691d39674d98931dcd62f4d7ede3fc096a310e5eecba745c17ba2796",
+    "slug": "computable-canonical-start-word-for-declared-interpreter",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A computable canonical entry word for a fixed interpreter"
+}

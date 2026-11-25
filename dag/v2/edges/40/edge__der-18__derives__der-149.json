@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-18::derives::DER-149",
+  "edge_terms_docs": [],
+  "from_id": "DER-18",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports InternalMetatheory and uses strict_measure_no_return for the no-return statements.",
+  "note_sha256": "322279372c82db24d4a66dfd62627bc5ff7ba1595fd12164437c2f9be344e3be",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-149"
+}

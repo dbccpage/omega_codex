@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9356::motivates_bridge::OWE-5004",
+  "edge_terms_docs": [],
+  "from_id": "DER-9356",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The module H3SeedFifth bears on the fifth seed; its open remainder stays OWE-5004.",
+  "note_sha256": "99f495d9135c05a7b69db5540d018bf0f4451afd6ac7e26b749cc02840b0549b",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-5004"
+}

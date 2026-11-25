@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-51::extends_to::DER-205",
+  "edge_terms_docs": [],
+  "from_id": "DER-51",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "the decided k values equal the standard values of dim H^1(S; Z2) for the named surfaces (surface identity by construction of the data, H^1 not computed here); the general identity k = dim H^1(S; Z2) is not derived and stays a Python claim.",
+  "note_sha256": "5ca31dd941ed6f145105585d225684f4069ec33c8c2976d323a4742c948e90be",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-205"
+}

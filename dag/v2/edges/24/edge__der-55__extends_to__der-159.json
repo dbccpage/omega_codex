@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-55::extends_to::DER-159",
+  "edge_terms_docs": [],
+  "from_id": "DER-55",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "sits beside the hollow-tetrahedron primal-dual L1 minimum without importing it; adds a degree-1 closed, non-exact cochain on an annulus with a certified minimum repair cost",
+  "note_sha256": "fcf139a242825e888068f35f7407dd025d2b6484b67cfd09431b142f4e34dbea",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-159"
+}

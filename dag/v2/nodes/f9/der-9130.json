@@ -1,0 +1,147 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "4c7a26ade1b8e1db813fd82b88c01c42d2c52f331a8094c27139c7fdfc75958a",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_lggr_synthetic_figures.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_lggr_synthetic_figures"
+    },
+    {
+      "content_sha256": "5a06bef719d42609aa49d9f4641f753378268c55e728861f71578581984db55d",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g09/src/lggr_synthetic_figures.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "e96f5dcd96eea75ce56ebb0bb6860d0dfa705e9fdacb0bf9738b044187331777",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g09/src/lggr_synthetic_render.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "0961a52f162c7f192b21f657e776b7a6551881bac8abd35a0dbdb4282dacf7be",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g09/src/bin/reproduce_lggr_synthetic_figures.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "887190c6bb50f69fd4e90686ce7a5ccc6f5769592ab85c72b25a7066f8bd80db",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9130_lggr_i_p2_synthetic_figures.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d542ef2cbd3b2c926a90acc40423d55c13e0641a5bce5374fcde92374e231ed7",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/lggr_i_p2_synthetic_figures/producer_inventory.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1f73f465e3e58eade63602452d07279bdda0565f4813630d81724c672ee0122a",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/lggr_i_p2_synthetic_figures/cell_correspondence.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "170048455b6a2080c30df40ad508eee7114877fcfec2fe8753fbce1ccb16ceb6",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/lggr_i_p2_synthetic_figures/source_custody.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "0bfbfed6d5ae41ccdc6e81f0a9047ffe000f9e8b00a30b960a330e4c1b3ea9fa",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/lggr_i_p2_synthetic_figures/proof_reuse.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6bedafb8fc64fd62de0496c9b83bb497daff681b48e84d4b0db13b286ef49ac8",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N09Information/LggrIP2SyntheticFigures/P2Oracle.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "99093d35bebd0c4192d2383b93bab50bd2180603bc53a2690a0823e258f614cf",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/lggr_i_p2_synthetic_figures/remote_correspondence.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4599e1740a66deeb5a4264c3828672da1793df266636eaa5c4c3b89ea62b996e",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/lggr_i_p2_synthetic_figures/rust_reproduction/receipt.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "3384acfad95abefa20ecd212437951ea5901e81a92954fe00a92bffbefb793b9",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/lggr_i_p2_synthetic_figures/validation.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "LGGR-I-P2-SYNTHETIC-FIGURES",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9130",
+  "incoming_edge_ids": [
+    "EDGE::DER-162::derives::DER-9130",
+    "EDGE::DER-364::derives::DER-9130",
+    "EDGE::DER-9101::derives::DER-9130",
+    "EDGE::DER-9102::derives::DER-9130",
+    "EDGE::DER-9103::derives::DER-9130",
+    "EDGE::DER-9104::derives::DER-9130",
+    "EDGE::DER-9105::derives::DER-9130",
+    "EDGE::DER-9106::derives::DER-9130",
+    "EDGE::DER-9107::derives::DER-9130",
+    "EDGE::DER-9128::derives::DER-9130",
+    "EDGE::DER-9132::derives::DER-9130",
+    "EDGE::OWE-01::supplies_terms::DER-9130"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N18",
+    "N28",
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "FINITE_COMPUTATION on the exact LGGR I publication generator and eight shipped notebooks at LGGR commit 5a132051a6ca5f44eed0d3e72c964d524b04208f. The original capture executes all 37 code cells and renders nine figures. Independent Rust reproduces 185 named data/output views, including every figure model, both displayed data frames, the five-trace metrics, the two equal-dashboard counterexamples, boundary/action-weight calculations, guard matrix, cancellation and headless Boolean demonstrations. On the recorded Windows toolchain all 35948 compared numeric values have zero bit differences; the portable finite comparison budget is 32 epsilon times max(1, abs(reference)), with exact integer counts and text. Fifteen existing Lean proofs from ten modules are reused unchanged, their statements and axioms are printed, and fourteen exact count rows agree with Rust. No new Lean theorem is asserted for floating pow/exp or rendering. Eight Rust tests include one altered-output control per named view, sixteen altered/missing/duplicate Lean rows, capture-custody failures and data-sensitive rendering checks for all nine figures. Deterministic Rust SVG and numerical exports are source-hash-bound; original Matplotlib renders, publication PNG/PDF, notebooks and paper remain preserved. The published PNG replay is byte-identical; the replay PDF differs and remains a separate artifact. Publication panel D voting is the imposed synthetic curve 1-0.96^(0.6K), not a consequence of the F5 vote theorem. Grid maxima are not continuous optima, sample flags do not certify evaluator adequacy, and these are not deployment measurements. Full Volume I import and LGGR deletion eligibility remain false.",
+  "statement_sha256": "89fd41cb730347629513749f0cdd31dd95825a821d48138d780d0d8024845842",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "synthetic-notebook-data-and-figure-replay",
+      "role": "primary",
+      "statement_sha256": "89fd41cb730347629513749f0cdd31dd95825a821d48138d780d0d8024845842",
+      "system": "MSC2020"
+    },
+    {
+      "code": "65",
+      "key": "numerical-analysis",
+      "label": "Numerical analysis",
+      "review_slug": "synthetic-notebook-data-and-figure-replay",
+      "role": "secondary",
+      "statement_sha256": "89fd41cb730347629513749f0cdd31dd95825a821d48138d780d0d8024845842",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The Rust comparison uses 185 source-bound views and a recorded floating tolerance. The numerical replay, deterministic SVG exports, byte-identical PNG replay, differing PDF and 15 reused Lean declarations have distinct evidence.",
+    "reviewed_statement_sha256": "89fd41cb730347629513749f0cdd31dd95825a821d48138d780d0d8024845842",
+    "slug": "synthetic-notebook-data-and-figure-replay",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR I P2: synthetic figure and notebook reproduction with preserved originals"
+}

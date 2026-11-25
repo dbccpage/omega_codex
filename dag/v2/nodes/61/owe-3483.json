@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "812f05512628d99e4a4e32aa6fe1cab5efc6dda26b3bfb5da81ce9d78a5c3e19",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p06.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3483",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3483",
+  "incoming_edge_ids": [
+    "EDGE::DER-152::motivates_bridge::OWE-3483",
+    "EDGE::OWE-3000::supplies_terms::OWE-3483"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Shared-parameter segment report model z_i = a_i e + b_i: the finite witness list (segment ends, crossing points of predicted readings, cell midpoints) suffices, i.e. F_W = F_Omega and A_W = A_Omega (written proof in legacy monograph, not mechanized). Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p06.md (sha256 812f05512628), joint_support_recovery.rs Part 1 (header 20-21). Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "65df7f840d0f3a758ce4b08ecd03dc98d46db223c25c28dbabd7fa9dbb546a22",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "affine-segment-report-finite-witness-reduction",
+      "role": "primary",
+      "statement_sha256": "65df7f840d0f3a758ce4b08ecd03dc98d46db223c25c28dbabd7fa9dbb546a22",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "affine-segment-report-finite-witness-reduction",
+      "role": "secondary",
+      "statement_sha256": "65df7f840d0f3a758ce4b08ecd03dc98d46db223c25c28dbabd7fa9dbb546a22",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "affine-segment-report-finite-witness-reduction",
+      "role": "secondary",
+      "statement_sha256": "65df7f840d0f3a758ce4b08ecd03dc98d46db223c25c28dbabd7fa9dbb546a22",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Segment ends, intersections and interval midpoints reduce the declared shared-parameter report comparison to a finite witness list. The sufficiency argument is cited as written prose.",
+    "reviewed_statement_sha256": "65df7f840d0f3a758ce4b08ecd03dc98d46db223c25c28dbabd7fa9dbb546a22",
+    "slug": "affine-segment-report-finite-witness-reduction",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Shared-parameter segment report model z_i = a_i e + b_i: the finite witness list (segment ends, crossing …"
+}

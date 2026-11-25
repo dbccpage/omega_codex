@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-10535::motivates_bridge::DER-10574",
+  "edge_terms_docs": [],
+  "from_id": "DER-10535",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The copied programme notes stay owed beside the atlas spine numerals at DER-10535.",
+  "note_sha256": "94d7158b69c135990c6c576a484b545ba10f054062e3ee3c38ebfc0afcbd2528",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10574"
+}

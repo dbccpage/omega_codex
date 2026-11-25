@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6101",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6101",
+  "incoming_edge_ids": [
+    "EDGE::DER-135::motivates_bridge::OWE-6101",
+    "EDGE::OWE-3000::supplies_terms::OWE-6101"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): A demand is the full automorphism orbit of a protected pair, never a chosen least representative. Under a declared state renaming, orbit-valued demands transport exactly (orbit_transition_congruent). A second oracle construction is cross-checked. Legacy source: pfp/infrastructure/adapters/retained_profile_cec_bridge.py:demand_orbits,_oracle_demand_orbits,orbit_transition_congruent. Listed in the legacy claim map legacy_2026-11-10/PFP-39.map.json as PFP-39/cec-demand-orbit-transport; main carries only a special case or weaker form (DER-135). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "874172fea8d8dd7b364f077dfb4ca19f1896f8496df0d2f47711dc353c9a868a",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "protected-pair-automorphism-orbits-transport-under-renaming",
+      "role": "primary",
+      "statement_sha256": "874172fea8d8dd7b364f077dfb4ca19f1896f8496df0d2f47711dc353c9a868a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "protected-pair-automorphism-orbits-transport-under-renaming",
+      "role": "secondary",
+      "statement_sha256": "874172fea8d8dd7b364f077dfb4ca19f1896f8496df0d2f47711dc353c9a868a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The demand uses the full orbit under the declared automorphism action. Its image under a renaming is the transported orbit.",
+    "reviewed_statement_sha256": "874172fea8d8dd7b364f077dfb4ca19f1896f8496df0d2f47711dc353c9a868a",
+    "slug": "protected-pair-automorphism-orbits-transport-under-renaming",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A demand is the full automorphism orbit of a protected pair, never a chosen least representative"
+}

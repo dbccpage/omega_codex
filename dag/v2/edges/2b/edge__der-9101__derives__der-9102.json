@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9101::derives::DER-9102",
+  "edge_terms_docs": [],
+  "from_id": "DER-9101",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Reuse independent complete-corpus reindexing and dependent product-of-sums proofs.",
+  "note_sha256": "53807bacbcf73276d82143053f9dab0071d42be928efc404d6deede42d66acaa",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9102"
+}

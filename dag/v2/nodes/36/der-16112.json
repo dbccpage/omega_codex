@@ -1,0 +1,101 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ActionPhaseRefinement.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ActionPhaseRefinement",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/der_16112.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "5b66955b9b2518883e03ddd30d9acfdf9f2be37fd67ed0d50372ecdcedec2290",
+      "theorems": [
+        "error_eq_remainders",
+        "accumulated_rounding",
+        "refinement_preserves_phase",
+        "join_cost"
+      ]
+    },
+    {
+      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "ACTION-PHASE-REFINEMENT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "real_analysis_host_terms",
+    "path_amplitude_carrier",
+    "S5_additive_cost_target"
+  ],
+  "id": "DER-16112",
+  "incoming_edge_ids": [
+    "EDGE::DER-107::derives::DER-16112",
+    "EDGE::DER-343::derives::DER-16112",
+    "EDGE::DER-344::derives::DER-16112",
+    "EDGE::DER-347::derives::DER-16112",
+    "EDGE::DER-348::derives::DER-16112",
+    "EDGE::OWE-01::supplies_terms::DER-16112",
+    "EDGE::OWE-03::supplies_terms::DER-16112",
+    "EDGE::OWE-118::supplies_terms::DER-16112",
+    "EDGE::OWE-46::supplies_terms::DER-16112"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16112::extends_to::OWE-120"
+  ],
+  "research_map_refs": [
+    "N23",
+    "OQ-05"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Signed dyadic phase refinement, addition and accumulated per-step quantization error are checked in core Lean. On the stated real-analysis and complex-amplitude terms, a normalized finite refresh process converges weakly to a composable endpoint amplitude on real polygonal paths. The derivation gives a nonstationary cancellation bound and the variational equation for smooth stationary paths. OWE-46 separately tracks the conserved charge.",
+  "statement_sha256": "170568c499a77f2a38f0f570a20af1e0a83a985a37456df709cdfa712b01ae8b",
+  "status_detail": "DERIVED_CONDITIONALLY",
+  "subjects": [
+    {
+      "code": "49",
+      "key": "variational-calculus",
+      "label": "Calculus of variations and optimal control; optimization",
+      "review_slug": "polygonal-path-action-kernel",
+      "role": "primary",
+      "statement_sha256": "170568c499a77f2a38f0f570a20af1e0a83a985a37456df709cdfa712b01ae8b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "polygonal-path-action-kernel",
+      "role": "secondary",
+      "statement_sha256": "170568c499a77f2a38f0f570a20af1e0a83a985a37456df709cdfa712b01ae8b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26",
+      "key": "real-analysis",
+      "label": "Real functions",
+      "review_slug": "polygonal-path-action-kernel",
+      "role": "secondary",
+      "statement_sha256": "170568c499a77f2a38f0f570a20af1e0a83a985a37456df709cdfa712b01ae8b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The core result bounds signed dyadic phase errors. The kernel limit and variational equation use declared analysis and complex-amplitude terms.",
+    "reviewed_statement_sha256": "170568c499a77f2a38f0f570a20af1e0a83a985a37456df709cdfa712b01ae8b",
+    "slug": "polygonal-path-action-kernel",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Continuum action kernel for random polygonal paths"
+}

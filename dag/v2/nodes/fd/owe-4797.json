@@ -1,0 +1,60 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b9162bacac74ed88594dd25ee7c5e5908244190dc74272753aaa253017958f88",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_03_tfqm_wdp.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4797",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4797",
+  "incoming_edge_ids": [
+    "EDGE::DER-24797::extends_to::OWE-4797",
+    "EDGE::OWE-3000::supplies_terms::OWE-4797",
+    "EDGE::TFQ-0676::motivates_bridge::OWE-4797"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24797. Recovered claim (low value): lambda1(r)=-r^4/(4(r+2)(r^2+4r+8)) = -1/87426958080 at r=1/192; 1-(3/4)^4=175/256 Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_03_tfqm_wdp.md (sha256 b9162bacac74), wdp_appw/o12 rows. The reader could not decide whether a node carries it (TFQ-0676). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "f7310c091dd0c0d2687a725609623712bef20f7789c96366a560a2146f6f48eb",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "rational-coefficient-and-complement-check",
+      "role": "primary",
+      "statement_sha256": "f7310c091dd0c0d2687a725609623712bef20f7789c96366a560a2146f6f48eb",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "matching_source": "DER-24797",
+    "rationale": "Inherited subject classification from discharged source DER-24797.",
+    "reviewed_statement_sha256": "f7310c091dd0c0d2687a725609623712bef20f7789c96366a560a2146f6f48eb",
+    "slug": "rational-coefficient-and-complement-check",
+    "status": "CURRENT",
+    "topic_review": "identical-claim-text"
+  },
+  "title": "lambda1(r)=-r^4/(4(r+2)(r^2+4r+8)) = -1/87426958080 at r=1/192; 1-(3/4)^4=175/256"
+}

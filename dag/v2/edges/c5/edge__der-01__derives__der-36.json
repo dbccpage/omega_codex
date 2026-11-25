@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-01::derives::DER-36",
+  "edge_terms_docs": [],
+  "from_id": "DER-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Fixed-point-free involution obstruction no_invariant_unary_separator generalizes to fixed_point_free_output_symmetry_refutes_readout.",
+  "note_sha256": "f0dab3bbfce2fa32d8643fd961f034a55139ce930864eb82469297f25d0fa7ac",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-36"
+}

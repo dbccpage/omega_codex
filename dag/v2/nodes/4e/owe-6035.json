@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6035",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6035",
+  "incoming_edge_ids": [
+    "EDGE::DER-215::motivates_bridge::OWE-6035",
+    "EDGE::DER-36035::extends_to::OWE-6035",
+    "EDGE::OWE-3000::supplies_terms::OWE-6035"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-36035. Recovered claim (low value): Triangle heights (0,1/3,2/3), claims 1/3 each: source-minus-target differences sum to 0 and the residual to 1 (cycle-sum checks pass), yet coordinates differ from the target-minus-source prediction. Legacy source: papers/pfp/007_pfp_executable_lessons_and_evidence_boundaries/code/tests/test_007_evidence_boundaries.py:test_wrong_sign_passes_sum_checks_but_fails_coordinate_prediction. Listed in the legacy claim map legacy_2026-11-10/PFP-17.map.json as PFP-17/wrong-sign-mutant; the verifier could not decide whether main carries it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "e2f01c9bb845bdc7307a9042f3ed65e1c1fd26c9f9a437c4d329befdc490a800",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "triangle-cycle-sums-miss-reversed-difference-orientation",
+      "role": "primary",
+      "statement_sha256": "e2f01c9bb845bdc7307a9042f3ed65e1c1fd26c9f9a437c4d329befdc490a800",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "triangle-cycle-sums-miss-reversed-difference-orientation",
+      "role": "secondary",
+      "statement_sha256": "e2f01c9bb845bdc7307a9042f3ed65e1c1fd26c9f9a437c4d329befdc490a800",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-36035",
+      "edge_note_sha256": "d1e50d66609758a96489a27abca2012f4bb9e318ba83d3d2a44790acd8425b6e",
+      "statement_sha256": "0760a9d174108e28b6cd254914f3771f3caf9dc510eae80e2641a0fdc3e0e585"
+    },
+    "rationale": "Reversing every edge difference changes its coordinates. The stated prediction and residual cycle sums survive the reversal.",
+    "reviewed_statement_sha256": "e2f01c9bb845bdc7307a9042f3ed65e1c1fd26c9f9a437c4d329befdc490a800",
+    "slug": "triangle-cycle-sums-miss-reversed-difference-orientation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Triangle heights (0,1/3,2/3), claims 1/3 each: source-minus-target differences sum to 0 and the residual …"
+}

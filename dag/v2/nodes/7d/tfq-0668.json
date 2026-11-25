@@ -1,0 +1,149 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/RelationalRetention.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.RelationalRetention",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_relational_retention_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f3f1808a45867c233db42d0950a973506cfbbe335aa7e4ec99091072aa05e711",
+      "theorems": [
+        "identity_bisimulation",
+        "converse_bisimulation",
+        "composite_bisimulation",
+        "bisimilar_refl",
+        "bisimilar_symm",
+        "bisimilar_trans",
+        "greatest_bisimulation",
+        "quotient_successor_representative_independence",
+        "quotient_step_from_representative",
+        "comparison_unique",
+        "refinement_fixed_point_is_bisimulation",
+        "refinement_fixed_point_below_bisimilar",
+        "refinement_preserves_equivalence",
+        "approximation_equivalence",
+        "bisimilar_below_approximation",
+        "stabilized_approximation_iff_bisimilar",
+        "reachability_strict_iff_acyclic",
+        "cycle_refutes_any_strict_extension",
+        "swapping_symmetry_forbids_asymmetric_pair"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "content_sha256": "ec6b0abf7dd7c75f3223487c558ddccd52881d0e2a487b0443017677e7774fe8",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/relational_retention.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ef90a7e46536506999098fb39a99c6edaf848794b332a17783029b9c458f7571",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0668_wdp_sc21_relational_retention_strong_bisimulation.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PGW-WDP-SC21-RELATIONAL-RETENTION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0668",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0668",
+    "EDGE::TFQ-0667::derives::TFQ-0668"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0669"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0667"
+    ],
+    "stage": "06_wdp",
+    "uuid": "ed1b571e-40b7-547f-b649-414039caa180"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0668::derives::TFQ-0669"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp sc21 relational retention strong bisimulation formalizes exact relations verified by Lean theorems identity_bisimulation, composite_bisimulation over declared finite carriers.",
+  "statement_sha256": "688da5d28eb753e22b81cd2e03d590f27b54842bb08f6edd7c9e9aaaa55050ef",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "identity-and-composition-of-strong-bisimulations",
+      "role": "primary",
+      "statement_sha256": "688da5d28eb753e22b81cd2e03d590f27b54842bb08f6edd7c9e9aaaa55050ef",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "identity-and-composition-of-strong-bisimulations",
+      "role": "secondary",
+      "statement_sha256": "688da5d28eb753e22b81cd2e03d590f27b54842bb08f6edd7c9e9aaaa55050ef",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "DER-35",
+      "statement_sha256": "29bb2c420e600e78e441b32e371fb32183d341ff434754d53ea8b7eb095decc0"
+    },
+    "rationale": "Identity and composition preserve report-respecting strong bisimulation on the supplied labelled transition systems.",
+    "reviewed_statement_sha256": "688da5d28eb753e22b81cd2e03d590f27b54842bb08f6edd7c9e9aaaa55050ef",
+    "slug": "identity-and-composition-of-strong-bisimulations",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Sc21 Relational Retention Strong Bisimulation"
+}

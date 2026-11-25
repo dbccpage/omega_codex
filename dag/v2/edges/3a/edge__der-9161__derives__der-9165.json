@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9161::derives::DER-9165",
+  "edge_terms_docs": [],
+  "from_id": "DER-9161",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Closes the stated arbitrary-boundary gap: for each shared value t the two fragments glue to a nonnegative joint exactly on the common interval.",
+  "note_sha256": "a2e9a759dfa3776235d028ffed06c25fc0240537e161238d99e15173d9daee7c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9165"
+}

@@ -1,0 +1,76 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "bac110849f5e6aed8249046d52c8d1abc69944a31174121dcc4cbda4a4f4eb48",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10539_code_arena.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "CW-M09-PROSE",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8024",
+  "incoming_edge_ids": [
+    "EDGE::DER-209::motivates_bridge::OWE-8024",
+    "EDGE::OWE-01::supplies_terms::OWE-8024"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Seat names, transcript prose, rumor text, and the council JSON schema stories in the code arena are not finite Bool or Int identities in CognitiveWarfare.CodeArena. They stay owed. The routing numerals are DER-10541. The fixed-bit side bound stays at DER-209.",
+  "statement_sha256": "edfad7fa9582b2fac5efbcbc4b89f8d04da4cc8969b8379722d547c3c07c2264",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "epistemology",
+      "key": "epistemology",
+      "label": "Epistemology",
+      "review_slug": "code-arena-transcript-and-council-schema-interpretation",
+      "role": "primary",
+      "statement_sha256": "edfad7fa9582b2fac5efbcbc4b89f8d04da4cc8969b8379722d547c3c07c2264",
+      "system": "PhilPapers"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "code-arena-transcript-and-council-schema-interpretation",
+      "role": "secondary",
+      "statement_sha256": "edfad7fa9582b2fac5efbcbc4b89f8d04da4cc8969b8379722d547c3c07c2264",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "code-arena-transcript-and-council-schema-interpretation",
+      "role": "secondary",
+      "statement_sha256": "edfad7fa9582b2fac5efbcbc4b89f8d04da4cc8969b8379722d547c3c07c2264",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Seat, rumor and council vocabulary belong to the arena narrative. The checked routing numerals have finite scope.",
+    "reviewed_statement_sha256": "edfad7fa9582b2fac5efbcbc4b89f8d04da4cc8969b8379722d547c3c07c2264",
+    "slug": "code-arena-transcript-and-council-schema-interpretation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Seat names and rumor text stay unformalized"
+}

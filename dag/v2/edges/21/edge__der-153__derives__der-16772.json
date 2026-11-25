@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-153::derives::DER-16772",
+  "edge_terms_docs": [],
+  "from_id": "DER-153",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Carries the registered input to the finite theorem or counterexample.",
+  "note_sha256": "5fd594d999d9090c31fd9883e5999e6c2c65a8a46f3b7bd790b1ba77aa830bd4",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-16772"
+}

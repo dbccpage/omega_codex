@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-13004::derives::DER-15041",
+  "edge_terms_docs": [],
+  "from_id": "DER-13004",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Applies report-closure comparison across cut-open boundary families.",
+  "note_sha256": "d758c93e7b9969ef1c501cefdf31b90d0a1014a7a3679551c8de33a9a10f1b83",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-15041"
+}

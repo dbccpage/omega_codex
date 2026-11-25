@@ -1,0 +1,80 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "2e6dc999b38a71263c9c427f754611841e85d92d6b704964cccda9be6e546108",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/omega_products_2026-11-13/s4/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4254",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4254",
+  "incoming_edge_ids": [
+    "EDGE::DER-24254::extends_to::OWE-4254",
+    "EDGE::DER-342::motivates_bridge::OWE-4254",
+    "EDGE::OWE-3000::supplies_terms::OWE-4254"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24254. Recovered claim (low value): Three concrete wiring mutations have finite counterexamples and fail the generated Lean netlist equality Read in dag/derivations/integration/omega_products_2026-11-13/s4/RESULTS.md (sha256 2e6dc999b38a), What the S4 checks established. A check exists (code/rust/src/atpu/atpu_c5/tests/lean.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "6d8cace4eeadc671801dc5ff0bf1c7c4abbb43abfcf8a5c530bb15d4409980f5",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "three-netlist-mutation-counterexamples",
+      "role": "primary",
+      "statement_sha256": "6d8cace4eeadc671801dc5ff0bf1c7c4abbb43abfcf8a5c530bb15d4409980f5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q06",
+      "key": "circuit-complexity",
+      "label": "Networks and circuits as models of computation; circuit complexity",
+      "review_slug": "three-netlist-mutation-counterexamples",
+      "role": "secondary",
+      "statement_sha256": "6d8cace4eeadc671801dc5ff0bf1c7c4abbb43abfcf8a5c530bb15d4409980f5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-24254",
+      "edge_note_sha256": "d286a2cc53e726a57aced8168fcddf5566adefd0a547f77b6243d718877bfa9d",
+      "statement_sha256": "4450b35bc731dca186261cb9e22b75071bd1fa138e54635eef028ad03fb25563"
+    },
+    "rationale": "The two dropped-input mutations disagree with the direct circuit on one supplied pair. The reordered wiring fails on a different pair.",
+    "reviewed_statement_sha256": "6d8cace4eeadc671801dc5ff0bf1c7c4abbb43abfcf8a5c530bb15d4409980f5",
+    "slug": "three-netlist-mutation-counterexamples",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Three concrete wiring mutations have finite counterexamples and fail the generated Lean netlist equality"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-61::extends_to::DER-262",
+  "edge_terms_docs": [],
+  "from_id": "DER-61",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "no_rank_one_integer_complex_structure is the rank-one obstruction; here J^2 = -I in M2(Z), the split-complex and dual zero divisors and forced conjugation; cited, not imported.",
+  "note_sha256": "a3453d0fd2dfab74a025ee53a929adf246c192a26a8da9ee32db40585a7042f2",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-262"
+}

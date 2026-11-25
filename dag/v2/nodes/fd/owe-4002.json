@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "990b7a822be8d7503590434e2a5560d8a1da5eeb5d6119e1e548505327257396",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r2-b.answer.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4002",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4002",
+  "incoming_edge_ids": [
+    "EDGE::DER-9159::motivates_bridge::OWE-4002",
+    "EDGE::OWE-3000::supplies_terms::OWE-4002"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Diffusion decay ||u(t)-Pu(0)|| <= e^{-D lambda t}||u(0)-Pu(0)|| fails for t<0 (3-path counterexample at t=-log 2). Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r2-b.answer.md (sha256 1115f0d818ad), A2. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "818a2f09251e41406eae157f8562478026b6157abbb4e390ac603292c1730a39",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "35",
+      "key": "differential-equations",
+      "label": "Partial differential equations",
+      "review_slug": "backward-diffusion-gap-estimate-counterexample",
+      "role": "primary",
+      "statement_sha256": "818a2f09251e41406eae157f8562478026b6157abbb4e390ac603292c1730a39",
+      "system": "MSC2020"
+    },
+    {
+      "code": "47",
+      "key": "operator-theory",
+      "label": "Operator theory",
+      "review_slug": "backward-diffusion-gap-estimate-counterexample",
+      "role": "secondary",
+      "statement_sha256": "818a2f09251e41406eae157f8562478026b6157abbb4e390ac603292c1730a39",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "backward-diffusion-gap-estimate-counterexample",
+      "role": "secondary",
+      "statement_sha256": "818a2f09251e41406eae157f8562478026b6157abbb4e390ac603292c1730a39",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The upper decay estimate is forward in time. The top eigenmode of the three-vertex path grows eightfold at the stated negative time with unit diffusivity, versus the gap expression two.",
+    "reviewed_statement_sha256": "818a2f09251e41406eae157f8562478026b6157abbb4e390ac603292c1730a39",
+    "slug": "backward-diffusion-gap-estimate-counterexample",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Diffusion decay ||u(t)-Pu(0)|| <= e^{-D lambda t}||u(0)-Pu(0)|| fails for t<0 (3-path counterexample at …"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-13004::derives::DER-16571",
+  "edge_terms_docs": [],
+  "from_id": "DER-13004",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Uses the report equivalence and finite ambiguity flag.",
+  "note_sha256": "695dbb70a70fb8bd17b74b168d4c91b13f1aaa74f9d63ed56d4d268ee7b02be1",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-16571"
+}

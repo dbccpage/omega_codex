@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9143::derives::DER-14100",
+  "edge_terms_docs": [],
+  "from_id": "DER-9143",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Uses TwoPointCarrier and inscription underdetermination alongside Candidate 4 unary word rewrite censuses.",
+  "note_sha256": "506fbda6256e3e42eb1451d05596737f95b82be3851db1041f53c83a82e2ed31",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14100"
+}

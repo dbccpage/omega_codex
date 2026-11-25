@@ -9,7 +9,7 @@ import json
 from pathlib import Path
 from typing import Any, Iterator
 
-from apps.codex_search.atlas.domain.models import ExportSummary
+from apps.codex_search.atlas.domain.models import V2_EXPORT_KINDS, ExportSummary
 from apps.codex_search.atlas.domain.ports import ValidatedExportBundle
 from apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal, Result
 
@@ -79,6 +79,37 @@ class FileSystemExportBundleReader:
                     )
                 )
 
+        v2_paths = {
+            name: export_dir / f"{name}.jsonl"
+            for name in V2_EXPORT_KINDS
+            if (export_dir / f"{name}.jsonl").is_file()
+        }
+        for kind, digest_obj in summary.v2_sha256.items():
+            v2_file = export_dir / f"{kind}.jsonl"
+            if not v2_file.is_file():
+                return Err(
+                    Refusal(
+                        AtlasErrorCode.MISSING_EXPORT_FILE,
+                        f"Missing declared DAG v2 export file: {v2_file}",
+                    )
+                )
+            actual_sha = file_sha256(v2_file)
+            if actual_sha != digest_obj.value:
+                return Err(
+                    Refusal(
+                        AtlasErrorCode.EXPORT_DIGEST_MISMATCH,
+                        f"SHA-256 mismatch for {v2_file.name}: expected {digest_obj.value}, actual={actual_sha}",
+                    )
+                )
+        for kind in sorted(v2_paths):
+            if kind not in summary.v2_sha256:
+                return Err(
+                    Refusal(
+                        AtlasErrorCode.EXPORT_DIGEST_MISMATCH,
+                        f"Unattested DAG v2 export file {kind}.jsonl missing from export_summary.json v2_sha256",
+                    )
+                )
+
         return Ok(
             ValidatedExportBundle(
                 summary=summary,
@@ -87,6 +118,7 @@ class FileSystemExportBundleReader:
                 sections_path=sec_file,
                 chunks_path=chk_file,
                 manifest_path=man_file,
+                v2_paths=v2_paths,
             )
         )
 
@@ -117,10 +149,11 @@ class _ExportStreamsHandle:
         self._mf_f = self._man_jsonl_path.open("w", encoding="utf-8", newline="\n")
         self._tf_f = self._man_tsv_path.open("w", encoding="utf-8", newline="\n")
         self._tsv_writer = csv.writer(self._tf_f, delimiter="\t", lineterminator="\n")
+        self._v2_files: dict[str, Any] = {}
         return self
 
     def __exit__(self, exc_type: Any, exc: Any, tb: Any) -> None:
-        for stream in (self._sec_f, self._chk_f, self._crd_f, self._mf_f, self._tf_f):
+        for stream in (self._sec_f, self._chk_f, self._crd_f, self._mf_f, self._tf_f, *self._v2_files.values()):
             if stream is not None:
                 stream.close()
 
@@ -136,20 +169,32 @@ class _ExportStreamsHandle:
     def write_manifest_jsonl(self, line: str) -> None:
         self._mf_f.write(line)
 
+    def write_v2_record(self, kind: str, line: str) -> None:
+        if kind not in self._v2_files:
+            v2_path = self._out_dir / f"{kind}.jsonl"
+            self._v2_files[kind] = v2_path.open("w", encoding="utf-8", newline="\n")
+        self._v2_files[kind].write(line)
+
     def write_manifest_tsv_header(self, row: list[Any]) -> None:
         self._tsv_writer.writerow(row)
 
     def write_manifest_tsv_row(self, row: list[Any]) -> None:
         self._tsv_writer.writerow(row)
 
-    def finalize_digests(self) -> dict[str, str]:
-        for stream in (self._sec_f, self._chk_f, self._crd_f, self._mf_f, self._tf_f):
-            stream.flush()
+    def finalize_digests(self) -> dict[str, Any]:
+        for stream in (self._sec_f, self._chk_f, self._crd_f, self._mf_f, self._tf_f, *self._v2_files.values()):
+            if stream is not None:
+                stream.flush()
+        v2_digests = {
+            kind: file_sha256(self._out_dir / f"{kind}.jsonl")
+            for kind in sorted(self._v2_files)
+        }
         return {
             "sections": file_sha256(self._sections_path),
             "chunks": file_sha256(self._chunks_path),
             "cards": file_sha256(self._cards_path),
             "manifest": file_sha256(self._man_jsonl_path),
+            "v2_sha256": v2_digests,
         }
 
     def write_summary(self, summary: dict[str, Any]) -> None:

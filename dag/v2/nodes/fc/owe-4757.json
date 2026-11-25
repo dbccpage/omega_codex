@@ -1,0 +1,62 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "e02ba751c678e69a1b302b0e3b15a00307fb884fda93c57d99a5161d3ca9b683",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_10.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4757",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4757",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4757"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4757::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Compositum degree rules over Q(sqrt2), Q(sqrt5): [Q(sqrt2,sqrt5):Q]=4 Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_10.md (sha256 e02ba751c678), field row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "8564539fe2cd08ff1b201c70f945c5e25e39949464dda223974510f53c96e6a0",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "compositum-of-two-distinct-rational-quadratic-fields",
+      "role": "primary",
+      "statement_sha256": "8564539fe2cd08ff1b201c70f945c5e25e39949464dda223974510f53c96e6a0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "compositum-of-two-distinct-rational-quadratic-fields",
+      "role": "secondary",
+      "statement_sha256": "8564539fe2cd08ff1b201c70f945c5e25e39949464dda223974510f53c96e6a0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two named quadratic fields have trivial intersection over the rationals. Their compositum has rational degree four.",
+    "reviewed_statement_sha256": "8564539fe2cd08ff1b201c70f945c5e25e39949464dda223974510f53c96e6a0",
+    "slug": "compositum-of-two-distinct-rational-quadratic-fields",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Compositum degree rules over Q(sqrt2), Q(sqrt5): [Q(sqrt2,sqrt5):Q]=4"
+}

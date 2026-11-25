@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "dc75aae7ec4bcf02af35aa979c3f2dc977586576e96b54ed932d7fb9364238cb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/tfqm-proof-review-repair-lift.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "64e778a498f62ba50de80c040a918b34802747fa933d9c6b0c80a1293f9bb6b7",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_source_readouts/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4933",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4933",
+  "incoming_edge_ids": [
+    "EDGE::DER-17111::extends_to::OWE-4933",
+    "EDGE::DER-189::motivates_bridge::OWE-4933",
+    "EDGE::OWE-3000::supplies_terms::OWE-4933"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-17111. Recovered claim (low value): A checklist record with all flags true, one admissible repair, nine tied minima and ExhaustiveOnDeclaredDomain 1 satisfies allSixChecksClosed. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-repair-lift.md (sha256 dc75aae7ec4b), Finding 2. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "b99e0c9490bb1e62d775021d007e21e2d0f39f2c4a561a6fca9b2b158e73142c",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "closed-checklist-allows-nine-tied-minima-on-declared-domain",
+      "role": "primary",
+      "statement_sha256": "b99e0c9490bb1e62d775021d007e21e2d0f39f2c4a561a6fca9b2b158e73142c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "closed-checklist-allows-nine-tied-minima-on-declared-domain",
+      "role": "secondary",
+      "statement_sha256": "b99e0c9490bb1e62d775021d007e21e2d0f39f2c4a561a6fca9b2b158e73142c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "closed-checklist-allows-nine-tied-minima-on-declared-domain",
+      "role": "secondary",
+      "statement_sha256": "b99e0c9490bb1e62d775021d007e21e2d0f39f2c4a561a6fca9b2b158e73142c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The checked record combines one exhibited repair, nine tied minima and a one-element exhaustion declaration while satisfying all six conditions.",
+    "reviewed_statement_sha256": "b99e0c9490bb1e62d775021d007e21e2d0f39f2c4a561a6fca9b2b158e73142c",
+    "slug": "closed-checklist-allows-nine-tied-minima-on-declared-domain",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A checklist record with all flags true, one admissible repair, nine tied minima and …"
+}

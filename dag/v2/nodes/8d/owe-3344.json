@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "7e236c1733356c34f65aafd79a47bf78f4a2a4c9eb1b13fb67266063764f8d79",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/CoupledRelationalProjectors.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "fa3683a9ab2dc09108495c27b95c2676787e9beabdac596f6f4b0ab95d3f7dd0",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_50_easy/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3344",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3344",
+  "incoming_edge_ids": [
+    "EDGE::DER-16438::extends_to::OWE-3344",
+    "EDGE::DER-263::motivates_bridge::OWE-3344",
+    "EDGE::OWE-3000::supplies_terms::OWE-3344"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16438. Recovered claim (medium value): Stage 7: D3^3 binomial projectors ranks (1,6,12,8); on W0^(x)3 the S3 factor-permutation sectors have ranks (4,4,0) so Lambda^3(W0)=0; Levi-Civita line has rank 1, lies in Pi^(1,2), R^3-parity +1, T01^3-parity -1 Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/CoupledRelationalProjectors.lean (sha256 7e236c173335), lines 360-520. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "9ad764960fd86c7a5657ae76db5715d77c321c81653484d888b3d01d722c52e1",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "twenty-seven-point-tensor-sector-ranks",
+      "role": "primary",
+      "statement_sha256": "9ad764960fd86c7a5657ae76db5715d77c321c81653484d888b3d01d722c52e1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "twenty-seven-point-tensor-sector-ranks",
+      "role": "secondary",
+      "statement_sha256": "9ad764960fd86c7a5657ae76db5715d77c321c81653484d888b3d01d722c52e1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16438",
+      "edge_note_sha256": "0ce2c69ceb8df92f71496e1cfc3a8f514c1cf9449c8dcd0fe99659e55366c839",
+      "statement_sha256": "f6a830e441dfcc10bc635cd9bf5f718441b264c553cb3f396c7df81fdaf4ae90"
+    },
+    "rationale": "The original obligation and its recorded result both concern twenty seven point tensor sector ranks.",
+    "reviewed_statement_sha256": "9ad764960fd86c7a5657ae76db5715d77c321c81653484d888b3d01d722c52e1",
+    "slug": "twenty-seven-point-tensor-sector-ranks",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Stage 7: D3^3 binomial projectors ranks (1,6,12,8); on W0^(x)3 the S3 factor-permutation sectors have …"
+}

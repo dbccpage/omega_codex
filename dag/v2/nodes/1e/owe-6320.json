@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "fa3c224cde5e887974c8e33f49915e84a8697a6516678763791494abbef0842f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_4/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6320",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6320",
+  "incoming_edge_ids": [
+    "EDGE::DER-03::motivates_bridge::OWE-6320",
+    "EDGE::DER-17043::extends_to::OWE-6320",
+    "EDGE::OWE-3000::supplies_terms::OWE-6320"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-17043. Recovered claim (low value): In no_swap_fixed_offdiag_pair the hypothesis x != y is unused: (not x, not y) != (x, y) for every (x, y) : Bool x Bool, decided. Legacy source: textbook/audit/probes/B/p2.lean; textbook/audit/modules/Bridge.md:§11.1. Listed in the legacy claim map legacy_2026-11-09/L57-textbook-00.map.json as L57-textbook-00/swap-offdiag-hyp-unused; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ef10cd2a3eb1d5909c9afb9be73ccfb3b40de557f45d510e9fcf3ed77fb3a6af",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "simultaneous-negation-fixes-no-boolean-pair",
+      "role": "primary",
+      "statement_sha256": "ef10cd2a3eb1d5909c9afb9be73ccfb3b40de557f45d510e9fcf3ed77fb3a6af",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "simultaneous-negation-fixes-no-boolean-pair",
+      "role": "secondary",
+      "statement_sha256": "ef10cd2a3eb1d5909c9afb9be73ccfb3b40de557f45d510e9fcf3ed77fb3a6af",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Both diagonal and off-diagonal pairs are moved by the stated Boolean map.",
+    "reviewed_statement_sha256": "ef10cd2a3eb1d5909c9afb9be73ccfb3b40de557f45d510e9fcf3ed77fb3a6af",
+    "slug": "simultaneous-negation-fixes-no-boolean-pair",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "In no_swap_fixed_offdiag_pair the hypothesis x != y is unused: (not x, not y) != (x, y) for every (x, y) : …"
+}

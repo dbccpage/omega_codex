@@ -1,0 +1,95 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/H3DischargeTwentysecond.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.H3DischargeTwentysecond",
+      "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_twentysecond.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "932066e1f7e409943c7303ba54774f78cf0a3219ab643c62077a62b89f623387",
+      "theorems": [
+        "cost_formula",
+        "cost_formula_on_example",
+        "cost_at_least_terms",
+        "merge_adds_excesses",
+        "merge_adds_signed",
+        "undo_returns_parts",
+        "record_of_example",
+        "seventh_cost_not_nm_when_excess_nonzero"
+      ]
+    },
+    {
+      "bound_sha256": "4600764c089249057675ac1438339052c6799167f93d04a1225879fb087c73e2",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/tests/h3_discharge_twentysecond.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:h3_discharge_twentysecond"
+    },
+    {
+      "content_sha256": "eb863f8b0b61dead17b5278198d9d967852fbfd4dd830a98f29e29e337aa5130",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9323_twentysecond.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "H3-TWENTYSECOND-EXCESS-COST",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9323",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9323"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_twentysecond."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9323::motivates_bridge::OWE-5019"
+  ],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On a finite excess list chosen for the twenty-second gap, not the pin's merge, undo, or record, the cost is the term count plus the sum of absolute excesses. On the example slots (2, 0) and (0, 1) at n = 2 the cost is 5, and the seventh count of positive slots is 4. Task: compute that cost on a finite excess list. Comparison class: the example and the merge of two parts that returns under undo. Cost: n plus the sum of absolute excesses.",
+  "statement_sha256": "535beae2061d906b5acd6320dc922f0d9631b08db86adb570877d137f7de5edd",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "term-count-plus-absolute-excess-on-a-supplied-list",
+      "role": "primary",
+      "statement_sha256": "535beae2061d906b5acd6320dc922f0d9631b08db86adb570877d137f7de5edd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "term-count-plus-absolute-excess-on-a-supplied-list",
+      "role": "secondary",
+      "statement_sha256": "535beae2061d906b5acd6320dc922f0d9631b08db86adb570877d137f7de5edd",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "For the defined excess list cost is term count plus absolute excess. The two-slot fixture gives cost five and the separate seventh count four.",
+    "reviewed_statement_sha256": "535beae2061d906b5acd6320dc922f0d9631b08db86adb570877d137f7de5edd",
+    "slug": "term-count-plus-absolute-excess-on-a-supplied-list",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Cost is the term count plus absolute excess"
+}

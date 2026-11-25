@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e0caa0cc792e0f919d5b322dc8cac2ef4223a3d9265675080ebb5d4689b45766",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_25/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3087",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3087",
+  "incoming_edge_ids": [
+    "EDGE::DER-16368::extends_to::OWE-3087",
+    "EDGE::DER-348::motivates_bridge::OWE-3087",
+    "EDGE::OWE-3000::supplies_terms::OWE-3087"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16368. Recovered claim (medium value): The wide Axis 3 ('V(sigma H) = V(H) for any verdict that is a function of internal receipts and conserved charges') is false. Countermodel: states a and b; sigma swaps them; the only transition swaps them; the only conserved charge is constant 0; V(H) = 'first token is a'. Then V((a)) = true and V((b)) = false. Listed in the legacy claim map tfqm_pfprust_2026-11-11/contextuality-0.map.json as contextuality-0/axis3-wide-refuted; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "11cc2bfeb7f6954547751b53c8bcb58282393947aec442218b5d28e41f83a363",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "two-state-receipt-verdict-can-break-charge-invariance",
+      "role": "primary",
+      "statement_sha256": "11cc2bfeb7f6954547751b53c8bcb58282393947aec442218b5d28e41f83a363",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "two-state-receipt-verdict-can-break-charge-invariance",
+      "role": "secondary",
+      "statement_sha256": "11cc2bfeb7f6954547751b53c8bcb58282393947aec442218b5d28e41f83a363",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "two-state-receipt-verdict-can-break-charge-invariance",
+      "role": "secondary",
+      "statement_sha256": "11cc2bfeb7f6954547751b53c8bcb58282393947aec442218b5d28e41f83a363",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16368",
+      "edge_note_sha256": "8c82e34e4dcf1dc1a2b97607d0e748d438a82578bbd5a8ce70d1847dfc6adbe5",
+      "statement_sha256": "bfea7d4eb9b3ba8ec5b6c0d30d63fb170eae644c39bdb2a0568b038ae2ad5b29"
+    },
+    "rationale": "A conserved charge is constant under the given swap, while a first-token test distinguishes the relabelled histories.",
+    "reviewed_statement_sha256": "11cc2bfeb7f6954547751b53c8bcb58282393947aec442218b5d28e41f83a363",
+    "slug": "two-state-receipt-verdict-can-break-charge-invariance",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The wide Axis 3 ('V(sigma H) = V(H) for any verdict that is a function of internal receipts and conserved …"
+}

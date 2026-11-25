@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6278",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6278",
+  "incoming_edge_ids": [
+    "EDGE::DER-251::motivates_bridge::OWE-6278",
+    "EDGE::OWE-3000::supplies_terms::OWE-6278"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): A Renaming (two-sided inverse on carrier n) transports controlled settings so that stepDet, runDet, terminal, clock, fuel and tape all correspond; collapsing two data admits no renaming. Legacy source: research/represented_execution/lean/Rename.lean:rename_runDet, rename_tape, not_a_renaming. Listed in the legacy claim map legacy_2026-11-09/L57-research-17.map.json as L57-research-17/carrier-renaming-transport; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "6519a0bd6e13b060793bcd144eee614fc55177dd76a0abf7c6766ec149e1878b",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "two-sided-carrier-renaming-transports-deterministic-runs",
+      "role": "primary",
+      "statement_sha256": "6519a0bd6e13b060793bcd144eee614fc55177dd76a0abf7c6766ec149e1878b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "two-sided-carrier-renaming-transports-deterministic-runs",
+      "role": "secondary",
+      "statement_sha256": "6519a0bd6e13b060793bcd144eee614fc55177dd76a0abf7c6766ec149e1878b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A carrier bijection transports steps, terminal status and bookkeeping. Collapsing two distinct data fails the inverse term.",
+    "reviewed_statement_sha256": "6519a0bd6e13b060793bcd144eee614fc55177dd76a0abf7c6766ec149e1878b",
+    "slug": "two-sided-carrier-renaming-transports-deterministic-runs",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A Renaming (two-sided inverse on carrier n) transports controlled settings so that stepDet, runDet, …"
+}

@@ -1,0 +1,137 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "file": "lean4/WitnessedDifference/LggrICountGap.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.LggrICountGap",
+      "receipt_path": "dag/derivations/09_information/der_9106/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
+      "theorems": [
+        "source_local",
+        "source_global",
+        "source_delta",
+        "source_local_count",
+        "source_global_count",
+        "source_delta_sum",
+        "E2_count_gap_eq_delta_sum",
+        "empty_sample_counts",
+        "negative_count_gap_retained"
+      ]
+    },
+    {
+      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/information.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_information"
+    },
+    {
+      "bound_sha256": "6c0b9bb18d9f4910610c7513027734e6b1319ab415e54bcfc172198a2fdda6bf",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_lggr_count_gap.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_lggr_count_gap"
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "content_sha256": "4a283d0a6825cad36a96bd4d7e1d5e3c91f2e7e3b8a250d133ea3623f9179a28",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/lggr_count_gap.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "50dd353f7544699cf1f59913cff6d2a3d690a1e77e5771c42870a9bd06eadb52",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9106_lggr_i_e2_count_gap.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c861583f2f4b8cff7ee8ac58e3d1910f560d7e32a4896149d43cef3999cbf87a",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9106/evidence/source_custody.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "LGGR-I-E2-SIGNED-COUNT-GAP-CORRESPONDENCE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9106",
+  "incoming_edge_ids": [
+    "EDGE::DER-162::derives::DER-9106",
+    "EDGE::DER-9105::derives::DER-9106",
+    "EDGE::OWE-01::supplies_terms::DER-9106"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9106::derives::DER-9107",
+    "EDGE::DER-9106::derives::DER-9108",
+    "EDGE::DER-9106::derives::DER-9109",
+    "EDGE::DER-9106::derives::DER-9110",
+    "EDGE::DER-9106::derives::DER-9112",
+    "EDGE::DER-9106::derives::DER-9113",
+    "EDGE::DER-9106::derives::DER-9114",
+    "EDGE::DER-9106::derives::DER-9115",
+    "EDGE::DER-9106::derives::DER-9116",
+    "EDGE::DER-9106::derives::DER-9117",
+    "EDGE::DER-9106::derives::DER-9122",
+    "EDGE::DER-9106::derives::DER-9130",
+    "EDGE::DER-9106::derives::DER-9131"
+  ],
+  "research_map_refs": [
+    "N18",
+    "N28",
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For every finite list of supplied Boolean evaluator triples, including the empty list, the global-pass count minus the local-pass count in Int equals the sum of pointwise evaluator defects. Local pass means conjunction of the two local verdicts. The published predicates, counters and map-sum definition are retained exactly and identified with the current remote Omega definitions; the complete source E2 conclusion is obtained from DER-162 global_minus_local_eq_sumDelta through the existing E1 source-count adapter. Eight correspondence/boundary theorems have empty axiom sets; the E2 identity depends only on propext and Quot.sound. Independent Rust computes both pass counts and the pointwise sum separately, retaining negative values, duplicate occurrences and ordered defect vectors. Actual Lean compares source and Omega results with fresh Rust on all 37449 lists of length zero through five; seven corrupted comparison tables and eight false Lean variants are rejected. This is an integer bookkeeping identity on supplied verdicts, without division, weight assumptions, inferred global verdicts, empirical adequacy or complete publication migration.",
+  "statement_sha256": "e8b51afc37ba8367375810bf9cc975d0ca5e1c478b516ef58c28b569d9465259",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "global-minus-local-pass-count-equals-signed-defect-sum",
+      "role": "primary",
+      "statement_sha256": "e8b51afc37ba8367375810bf9cc975d0ca5e1c478b516ef58c28b569d9465259",
+      "system": "MSC2020"
+    },
+    {
+      "code": "62",
+      "key": "statistics",
+      "label": "Statistics",
+      "review_slug": "global-minus-local-pass-count-equals-signed-defect-sum",
+      "role": "secondary",
+      "statement_sha256": "e8b51afc37ba8367375810bf9cc975d0ca5e1c478b516ef58c28b569d9465259",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Integer subtraction agrees with the pointwise defect sum for every finite Boolean occurrence list, with empty lists and duplicates included.",
+    "reviewed_statement_sha256": "e8b51afc37ba8367375810bf9cc975d0ca5e1c478b516ef58c28b569d9465259",
+    "slug": "global-minus-local-pass-count-equals-signed-defect-sum",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR I E2: pass-count gap equals the signed defect sum"
+}

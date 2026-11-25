@@ -1,0 +1,107 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Source/WholeFiberAcceptance.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Source.WholeFiberAcceptance",
+      "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/whole_fiber_acceptance_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "924479e79c760ee4de90a6a7b184013278b6d864ffccb5c6b3ab1d17fa6a7609",
+      "theorems": [
+        "whole_fiber_sound",
+        "whole_fiber_maximal",
+        "empty_fiber_accepted"
+      ]
+    },
+    {
+      "bound_sha256": "cd33071c7da88fe5f66cc0698ebe68aebc714d3f0963e1ad16a21556330da65c",
+      "crate": "inquiry-boundary",
+      "file": "code/rust/src/cognitive_warfare/tests/whole_fiber.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:whole_fiber"
+    },
+    {
+      "content_sha256": "f3662509679b129836c0d95e23688617dafc5f6246a140b3e5b2f790482af431",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/whole_fiber.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "4bc1c48eadc594c54872519c4f9bec7425c8fe91442592ad8205561c4c9c21c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "CW-M28-WHOLE-FIBRE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10598",
+  "incoming_edge_ids": [
+    "EDGE::DER-153::extends_to::DER-10598",
+    "EDGE::OWE-01::supplies_terms::DER-10598"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In CognitiveWarfare.Source.WholeFiberAcceptance, 3 theorems check the following. Accepting a report when every state with that report is correct is sound, every sound report-only acceptor accepts only such reports, and a report that no state has is accepted. No theorem uses an axiom. The Rust port code/rust/src/cognitive_warfare/src/whole_fiber.rs is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/whole_fiber.rs (2 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.",
+  "statement_sha256": "02600bf14eda9555888af545243968ae7db23585e62be6e6b7676d60e1091cc5",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "greatest-sound-whole-fibre-acceptor-including-empty-fibres",
+      "role": "primary",
+      "statement_sha256": "02600bf14eda9555888af545243968ae7db23585e62be6e6b7676d60e1091cc5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "greatest-sound-whole-fibre-acceptor-including-empty-fibres",
+      "role": "secondary",
+      "statement_sha256": "02600bf14eda9555888af545243968ae7db23585e62be6e6b7676d60e1091cc5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "greatest-sound-whole-fibre-acceptor-including-empty-fibres",
+      "role": "secondary",
+      "statement_sha256": "02600bf14eda9555888af545243968ae7db23585e62be6e6b7676d60e1091cc5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Accepting reports whose every preimage is correct gives the largest sound report-only acceptor on the stated predicate. An unoccupied report passes the universal condition.",
+    "reviewed_statement_sha256": "02600bf14eda9555888af545243968ae7db23585e62be6e6b7676d60e1091cc5",
+    "slug": "greatest-sound-whole-fibre-acceptor-including-empty-fibres",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Whole-fibre acceptance is the greatest sound report-only acceptor"
+}

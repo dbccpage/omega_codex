@@ -1,0 +1,78 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "82bab9bca64cbc41f8d7edb8b95b5af6e8f95a7ea4ea0c0cc4f0998bebd850fa",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/computation_2026-11-11/REPORT.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "COMP-SHANNON-ENTROPY-REAL-HOST",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "real_analysis_host_terms"
+  ],
+  "id": "OWE-59",
+  "incoming_edge_ids": [
+    "EDGE::DER-16111::extends_to::OWE-59",
+    "EDGE::DER-184::motivates_bridge::OWE-59",
+    "EDGE::DER-185::motivates_bridge::OWE-59",
+    "EDGE::DER-501::motivates_bridge::OWE-59",
+    "EDGE::DER-502::motivates_bridge::OWE-59",
+    "EDGE::OWE-46::supplies_terms::OWE-59"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-59::motivates_bridge::OWE-3060",
+    "EDGE::OWE-59::motivates_bridge::OWE-3504",
+    "EDGE::OWE-59::motivates_bridge::OWE-3508",
+    "EDGE::OWE-59::motivates_bridge::OWE-3869",
+    "EDGE::OWE-59::motivates_bridge::OWE-3893",
+    "EDGE::OWE-59::motivates_bridge::OWE-4688"
+  ],
+  "research_map_refs": [
+    "N09"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16111 on the stated terms. Core Lean bounds the Kraft mass of every uniquely decodable n-symbol block code by nL+1 in unscaled units. On a declared real-analysis host the accompanying proof gives McMillan's inequality, entropy rates for finite memoryless real sources and the coding theorem with weak converse for finite discrete memoryless channels. Historical obligation: OWED: Shannon entropy H(p) = -sum p_i log2 p_i, the source coding theorem (expected code length at least H, achievable within one bit) and the noisy channel coding theorem. Carried today in core Lean: the counting (Hartley) form, an injective fixed-width binary code of N letters exists exactly at width w with N <= 2^w (Computation.BinaryCoding), Shannon expansion and NAND completeness (Computation.BooleFromDifference), and the circuit-counting obstruction (Computation.CircuitCounting). The probabilistic and asymptotic statements need real logarithms and limits, which core Lean does not supply; they belong with the finite-to-continuum bridge. Source: route of integration_computation/PLAN.md (Boole to Shannon); not in the legacy Lean. Discharge: a declared real-analysis host admission and Kraft's inequality first (Kraft is rational and could be carried in core). Update 2026-11-12: the single-shot source coding theorem for sources given by integer counts is now carried in core Lean without a real host, with logarithms cleared: Kraft's inequality and its converse (DER-501) and n^n <= 2^(sum n_i l_i) * prod n_i^n_i with attainment within one bit per symbol (DER-502). Still owed here: real-valued entropy, irrational probabilities, block coding and limit theorems, uniquely decodable non-prefix codes (McMillan), and the noisy channel coding theorem.",
+  "statement_sha256": "d5d18036b72b4180abc74ac0f985175da7bc4d6c7f5ddd85ebb89c5c4ab5311d",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "source-and-channel-coding-on-declared-real-terms",
+      "role": "primary",
+      "statement_sha256": "d5d18036b72b4180abc74ac0f985175da7bc4d6c7f5ddd85ebb89c5c4ab5311d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94B",
+      "key": "codes",
+      "label": "Theory of error-correcting codes and error-detecting codes",
+      "review_slug": "source-and-channel-coding-on-declared-real-terms",
+      "role": "secondary",
+      "statement_sha256": "d5d18036b72b4180abc74ac0f985175da7bc4d6c7f5ddd85ebb89c5c4ab5311d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The core result gives the block Kraft bound on integer terms. The accompanying source and channel statements use the declared real-analysis host.",
+    "reviewed_statement_sha256": "d5d18036b72b4180abc74ac0f985175da7bc4d6c7f5ddd85ebb89c5c4ab5311d",
+    "slug": "source-and-channel-coding-on-declared-real-terms",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Shannon entropy and the coding theorems need a real-number host"
+}

@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/NormalForms/BQNF.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4547",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4547",
+  "incoming_edge_ids": [
+    "EDGE::DER-10011::extends_to::OWE-4547",
+    "EDGE::DER-9108::motivates_bridge::OWE-4547",
+    "EDGE::OWE-3000::supplies_terms::OWE-4547"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-10011. Recovered claim (low value): A balanced edge defect has zero circulation yet is not cancelled by the zero potential (exact zero circulation is not the zero potential). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/NormalForms/BQNF.lean (sha256 655384d08220), exact_zero_circulation_is_not_the_zero_potential, zero_potential_does_not_cancel_balanced_defect. A check exists (normal_forms/BQNF.lean:zero_potential_does_not_cancel_balanced_defect) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "0abe2738168ba52deaa2ece9231150cb1152582860c5ee34238bc64c97bdb44a",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "zero-circulation-does-not-make-zero-potential-a-repair",
+      "role": "primary",
+      "statement_sha256": "0abe2738168ba52deaa2ece9231150cb1152582860c5ee34238bc64c97bdb44a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "zero-circulation-does-not-make-zero-potential-a-repair",
+      "role": "secondary",
+      "statement_sha256": "0abe2738168ba52deaa2ece9231150cb1152582860c5ee34238bc64c97bdb44a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-10011",
+      "edge_note_sha256": "f9e2443504570d63c1cf02dae60fd354ec07808d88304e8da4604a8ea8c5d111",
+      "statement_sha256": "f510f8e430040f4877c5b068dbb6c33ed180ed34cc92bbdac66c63725e836b6b"
+    },
+    "rationale": "The supplied balanced defect has zero circulation and a residual still visible against the zero potential.",
+    "reviewed_statement_sha256": "0abe2738168ba52deaa2ece9231150cb1152582860c5ee34238bc64c97bdb44a",
+    "slug": "zero-circulation-does-not-make-zero-potential-a-repair",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A balanced edge defect has zero circulation yet is not cancelled by the zero potential (exact zero …"
+}

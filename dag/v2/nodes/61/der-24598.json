@@ -1,0 +1,87 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/ConstructiveTopology.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.ConstructiveTopology",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_fixtures/ConstructiveTopology.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "6e4a8a6b8be4d1a5c4f6be0f5da07f9412345afc032ed3e7b7cffe177e66db97",
+      "theorems": [
+        "continuous_constant",
+        "benchmark_24_39",
+        "relative_open_preimage",
+        "product_rectangle_preimage",
+        "compact_singleton"
+      ]
+    },
+    {
+      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1075f465d704a209fbf04916feee6370bd4b65fa0b4ae0698a097bf59a83c6a6",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/Publication/AuthorReview20261023/N004/Lean4/Topology50.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "INTAKE-RESULT-4598",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24598",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24598"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24598::extends_to::OWE-4598"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "All sixteen numbered source benchmarks replay. On the recovered topology, additional declarations establish openness of continuous inverse images of relative opens and product rectangles, and compactness of a singleton.",
+  "statement_sha256": "1bc1ca2d01c9346395911b1bf5f63e44ff05f75566f92bd5e2d17750a2acf4a6",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "54",
+      "key": "topology",
+      "label": "General topology",
+      "review_slug": "topology-benchmarks-relative-open-preimages-and-singleton-compactness",
+      "role": "primary",
+      "statement_sha256": "1bc1ca2d01c9346395911b1bf5f63e44ff05f75566f92bd5e2d17750a2acf4a6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "topology-benchmarks-relative-open-preimages-and-singleton-compactness",
+      "role": "secondary",
+      "statement_sha256": "1bc1ca2d01c9346395911b1bf5f63e44ff05f75566f92bd5e2d17750a2acf4a6",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The sixteen numbered statements and three additional declarations cover continuous inverse images, basic product rectangles and compactness of a singleton.",
+    "reviewed_statement_sha256": "1bc1ca2d01c9346395911b1bf5f63e44ff05f75566f92bd5e2d17750a2acf4a6",
+    "slug": "topology-benchmarks-relative-open-preimages-and-singleton-compactness",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "All sixteen numbered source benchmarks replay. On the recovered topology, additional declarations establish openness of continuous inverse images of relative opens and product rectangles, and compactness of a singleton"
+}

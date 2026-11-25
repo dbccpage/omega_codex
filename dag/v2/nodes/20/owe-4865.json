@@ -1,0 +1,59 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "479569faba2580335184e95932d3b5595d4ba18cf0b79fa4f3c206eb325b0761",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/2026-11-06-tower-zeta-recovery.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "fa3c224cde5e887974c8e33f49915e84a8697a6516678763791494abbef0842f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_4/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4865",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4865",
+  "incoming_edge_ids": [
+    "EDGE::DER-17040::extends_to::OWE-4865",
+    "EDGE::DER-189::motivates_bridge::OWE-4865",
+    "EDGE::OWE-3000::supplies_terms::OWE-4865"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-17040. Recovered claim (low value): Early increments 1,1,1,2,1,2,1,2,1,2 give 2,3,4,5,7,8,10,11,13,14,16, against the printed 2,3,4,5,7,9,... Read in dag/derivations/integration/source_reviews/2026-11-06-tower-zeta-recovery.md (sha256 393bc566fab6), recovery note. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "2b3c3ba049042bca7f075bff476fc2dfed6aadad257396d6a4d7baff3e477fc8",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "early-tower-increment-schedule-disagrees-at-index-five",
+      "role": "primary",
+      "statement_sha256": "2b3c3ba049042bca7f075bff476fc2dfed6aadad257396d6a4d7baff3e477fc8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The recovered note compares two schedules. The registered declaration checks their discrepancy at index five.",
+    "reviewed_statement_sha256": "2b3c3ba049042bca7f075bff476fc2dfed6aadad257396d6a4d7baff3e477fc8",
+    "slug": "early-tower-increment-schedule-disagrees-at-index-five",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Early increments 1,1,1,2,1,2,1,2,1,2 give 2,3,4,5,7,8,10,11,13,14,16, against the printed 2,3,4,5,7,9,..."
+}

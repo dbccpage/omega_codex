@@ -1,0 +1,81 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "82bab9bca64cbc41f8d7edb8b95b5af6e8f95a7ea4ea0c0cc4f0998bebd850fa",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/computation_2026-11-11/REPORT.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c0910e51596cde3575fe31ae14fa518a858e6d713d1bbd7065e47f10950f408c",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "COMP-BQP-QUANTUM-CIRCUIT-BRANCH",
+  "defines_terms": [
+    "finite_quantum_gate_model"
+  ],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "finite_quantum_gate_model"
+  ],
+  "id": "OWE-60",
+  "incoming_edge_ids": [
+    "EDGE::DER-16211::extends_to::OWE-60",
+    "EDGE::DER-183::motivates_bridge::OWE-60"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-60::motivates_bridge::OWE-3505",
+    "EDGE::OWE-60::motivates_bridge::OWE-4702"
+  ],
+  "research_map_refs": [
+    "N23"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "OWED: qubit systems, an efficiently specified finite gate set, ancillas, computational-basis measurement with the Born rule, uniform polynomial-size circuit families, and BQP (accept with probability at least 2/3 on yes instances, at most 1/3 on no instances), with an error metric (operator norm) under which L gates each within epsilon/L give total error at most epsilon by telescoping. Carried today: the reversible embedding (x, y) to (x, y xor f x) is a self-inverse bijection (Computation.BooleFromDifference), so a classical reversible circuit is a permutation; a permutation matrix is unitary under the standard inner product, which is a further step not carried. Phases, superposition, tensor products and the probability rule are new premises (IMG-04), not forced by the classical route. Neither a finite gate simulation nor a factoring algorithm decides whether NP is in BQP or whether P = NP. Source: atlas from_first_mark_to_quantum_computing.md sections 5-6. Discharge: after IMG-04, a declared finite gate model with exact Q(i) matrices and a rational operator-norm bound for the telescoping lemma. Reconstruction: DER-16211 checks the following result. For actual rational-complex matrices, two-sided unitaries preserve the rational unit ball. Dual-pairing error bounds add under composition and telescope for every finite circuit. The companion Rust model checks exact finite gates, basis probabilities and Frobenius certificates.",
+  "statement_sha256": "1dfab987da9e55ef9622c8e9b6671b31705760f69023bb4b1111182005c725de",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81P65",
+      "key": "quantum-circuits",
+      "label": "Quantum gates",
+      "review_slug": "finite-rational-circuit-error-telescope-and-bqp-import-terms",
+      "role": "primary",
+      "statement_sha256": "1dfab987da9e55ef9622c8e9b6671b31705760f69023bb4b1111182005c725de",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q25",
+      "key": "computational-complexity",
+      "label": "Analysis of algorithms and problem complexity",
+      "review_slug": "finite-rational-circuit-error-telescope-and-bqp-import-terms",
+      "role": "secondary",
+      "statement_sha256": "1dfab987da9e55ef9622c8e9b6671b31705760f69023bb4b1111182005c725de",
+      "system": "MSC2020"
+    },
+    {
+      "code": "47",
+      "key": "operator-theory",
+      "label": "Operator theory",
+      "review_slug": "finite-rational-circuit-error-telescope-and-bqp-import-terms",
+      "role": "secondary",
+      "statement_sha256": "1dfab987da9e55ef9622c8e9b6671b31705760f69023bb4b1111182005c725de",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The registered result concerns the error telescope for rational-complex unitary circuits. Uniform circuit complexity and the probability interpretation carry the stated imported terms.",
+    "reviewed_statement_sha256": "1dfab987da9e55ef9622c8e9b6671b31705760f69023bb4b1111182005c725de",
+    "slug": "finite-rational-circuit-error-telescope-and-bqp-import-terms",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Uniform quantum circuits and BQP as a conditional branch"
+}

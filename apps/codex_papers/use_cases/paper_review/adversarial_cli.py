@@ -7,7 +7,7 @@ import json
 import sqlite3
 from pathlib import Path
 
-from omega_engine_research_papers.infrastructure.persistence.paper_review_sqlite import save_run
+from apps.codex_papers.infrastructure.persistence.paper_review_sqlite import save_run
 
 from .adversarial import load_bundle, replay
 

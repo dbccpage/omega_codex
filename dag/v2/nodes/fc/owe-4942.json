@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "28a3753f6dc61a1561e9f0b6ae46d1a19ef4079df56e986c82cedd546ccf811d",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/tfqm_pfprust_2026-11-11/ERRATA.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "64e778a498f62ba50de80c040a918b34802747fa933d9c6b0c80a1293f9bb6b7",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_source_readouts/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4942",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4942",
+  "incoming_edge_ids": [
+    "EDGE::DER-17115::extends_to::OWE-4942",
+    "EDGE::DER-250::motivates_bridge::OWE-4942",
+    "EDGE::OWE-3000::supplies_terms::OWE-4942"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-17115. Recovered claim (low value): Cochain: delta f(1,1) = f(0) in general (zero only for normalised f). Read in dag/derivations/integration/tfqm_pfprust_2026-11-11/ERRATA.md (sha256 28a3753f6dc6), Wrong values. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "9ffc92ee440e31793b561fbdb5f2e94131b5367871c42f5bf734facd3629aec7",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "binary-one-cochain-coboundary-at-one-one",
+      "role": "primary",
+      "statement_sha256": "9ffc92ee440e31793b561fbdb5f2e94131b5367871c42f5bf734facd3629aec7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "binary-one-cochain-coboundary-at-one-one",
+      "role": "secondary",
+      "statement_sha256": "9ffc92ee440e31793b561fbdb5f2e94131b5367871c42f5bf734facd3629aec7",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "With trivial action the indicated value equals the cochain at zero. It vanishes exactly under the declared normalization.",
+    "reviewed_statement_sha256": "9ffc92ee440e31793b561fbdb5f2e94131b5367871c42f5bf734facd3629aec7",
+    "slug": "binary-one-cochain-coboundary-at-one-one",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Cochain: delta f(1,1) = f(0) in general (zero only for normalised f)."
+}

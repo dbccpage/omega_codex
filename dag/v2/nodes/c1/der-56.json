@@ -1,0 +1,210 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/BridgeObligationReductions.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.BridgeObligationReductions",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_bridge_obligation_reductions_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "fa376e9a922ce5c7e75bc9423393b23d5b568ede4c1b5bdda6430a51ce38c2d3",
+      "theorems": [
+        "rank_le_two",
+        "rank_eq_two",
+        "endToEnd_five",
+        "control_only_not_discharged",
+        "endToEnd_iff_controls_and_no_control",
+        "not_endToEnd_of_not_discharged",
+        "bool_and_iff",
+        "pairDefect_preserves_and_reflects",
+        "pairDefect_forgets_orientation",
+        "internal_fixed_point_cannot_acquire_witness",
+        "two_state_autonomous_orbit_exhausted_by_step_two",
+        "untagged_length_allocation_acquires_witness_vs_dedup_obstruction",
+        "endogenous_fresh_witness_iff_escapes_prefix",
+        "self_triggering_guard_invocation_vs_passive_idle_obstruction",
+        "two_step_irreflexivity_uniquely_forces_sheet_flip",
+        "base_intertwining_lift_characterization_and_uniqueness",
+        "base_projection_indistinguishable_across_all_16_lifts",
+        "disjoint_three_slot_probes_plus_anchor_threshold",
+        "disjoint_probe_and_anchor_uniquely_forces_ten_vs_overlapping_sub10",
+        "two_orbit_cycle_calibration_uniquely_fixes_weights",
+        "two_orbit_positive_and_length_proportional_calibration_iff",
+        "collinear_cycle_incidences_underdetermine_orbit_weights",
+        "non_transitive_orbit_ratio_flips_l1_repair_minimizer",
+        "multi_locus_view_bounded_iff_all_singleton_loci",
+        "positive_cost_budget_compensation_iff",
+        "fixed_distance_exceeds_horizon_without_rewiring",
+        "shortcut_edge_repair_restores_radius_one_visibility",
+        "indexed_periodic_landmark_restores_fixed_radius_separation",
+        "uniform_unindexed_mutation_preserves_interior_collision",
+        "quotient_target_retention_within_bounded_memory",
+        "sliding_window_memory_retention_and_full_history_shortfall",
+        "bipartite_mark_admission_uniquely_forces_root_cut_vs_singleton_obstruction",
+        "indexed_unit_relation_and_profile_irrefl_obstruction",
+        "pair_quotient_fin3_uniqueness_vs_single_bool_surjection_obstruction",
+        "triangle_cochain_window_sign_characterization_vs_unsigned_obstruction",
+        "dyadic_projective_step_fiber_dichotomy_and_selection",
+        "projective_tower_truncation_cannot_separate_subgrid_shifts",
+        "simplicial_dimension_carrier_threshold_vs_two_point_obstruction"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_admission_replay"
+    },
+    {
+      "bound_sha256": "1d756e26afef1fefb17c0d3d0c4c524ad6b4c254e3b2fef20a1809c3c2ade8f4",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_wdp_earlier_layers_suites"
+    },
+    {
+      "bound_sha256": "233f3b3d3c5d932c3c06ec1c1b8a4ad6a3111c1dff063d01d3e714eb774426eb",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/tests/test_owe12_cost_replay.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_owe12_cost_replay"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "aeb92bf29b3a2e3fbec447923399c56e76850127d07f484599d807e42b61a83e",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_56_wdp_bridge_obligation_reductions_owe05_to_owe13.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "reduction",
+  "code": "WDP-BRIDGE-OBLIGATION-REDUCTIONS-OWE05-TO-OWE13",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S4_retention_state_bit",
+    "S5_additive_cost_target",
+    "M1_carrier_multiplicity",
+    "M3_step_history_dynamics"
+  ],
+  "id": "DER-56",
+  "incoming_edge_ids": [
+    "EDGE::DER-25::derives::DER-56",
+    "EDGE::DER-26::derives::DER-56",
+    "EDGE::DER-27::derives::DER-56",
+    "EDGE::DER-28::derives::DER-56",
+    "EDGE::DER-29::derives::DER-56",
+    "EDGE::DER-30::derives::DER-56",
+    "EDGE::OWE-01::supplies_terms::DER-56",
+    "EDGE::OWE-03::supplies_terms::DER-56",
+    "EDGE::OWE-04::supplies_terms::DER-56"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-56::derives::DER-16040",
+    "EDGE::DER-56::derives::DER-16117",
+    "EDGE::DER-56::derives::DER-16118",
+    "EDGE::DER-56::derives::DER-16119",
+    "EDGE::DER-56::derives::DER-58",
+    "EDGE::DER-56::derives::DER-67",
+    "EDGE::DER-56::motivates_bridge::OWE-05",
+    "EDGE::DER-56::motivates_bridge::OWE-06",
+    "EDGE::DER-56::motivates_bridge::OWE-07",
+    "EDGE::DER-56::motivates_bridge::OWE-08",
+    "EDGE::DER-56::motivates_bridge::OWE-09",
+    "EDGE::DER-56::motivates_bridge::OWE-10",
+    "EDGE::DER-56::motivates_bridge::OWE-12",
+    "EDGE::DER-56::motivates_bridge::OWE-13",
+    "EDGE::DER-56::motivates_bridge::OWE-6315",
+    "EDGE::DER-56::motivates_bridge::OWE-6327"
+  ],
+  "research_map_refs": [
+    "N00",
+    "N01",
+    "N02",
+    "N10",
+    "N12",
+    "N17",
+    "N19",
+    "N20",
+    "N21",
+    "N22",
+    "N23",
+    "N25",
+    "N26",
+    "N29",
+    "OQ-07",
+    "OQ-08",
+    "RT-11"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/BridgeObligationReductions.lean, ports the five-obligation status ledger (Status: Open, ControlOnly, Discharged; rank_le_two, rank_eq_two, endToEnd_five, control_only_not_discharged, endToEnd_iff_controls_and_no_control, not_endToEnd_of_not_discharged, bool_and_iff, pairDefect_preserves_and_reflects, pairDefect_forgets_orientation) and establishes formal minimal-premise reductions and obstruction boundaries for all eight Layer-6 open bridge obligations: (1) OWE-07 reductions and obstructions showing that autonomous internal iteration at a fixed point produces constant observations, that on a 2-state carrier Bool every autonomous deterministic orbit repeats by step 2, that on any non-empty homogeneous carrier List Nat (1 <= data.length) fresh-length slot allocation untaggedReflStep increments carrier cardinality and emits an irreflexive off-diagonal pair (data.length - 1, data.length) without any 2-constructor (tok vs. receipt) tag split whereas reusing the refused token index collapses to (t, t) under tag erasure and idempotent deduplication stays stuck at cardinality 1, that prefix-escaping witness acquisition acquiresFreshAt fails at step 2 under any period-2 involution whereas cyclic stepFin3 on Fin 3 autonomously acquires fresh witnesses at both steps 1 and 2 before closing at step 3, and that internal imbalance-guarded execution endogenousRun halts at equilibrium (guard s = false) and autonomously advances k steps to s + k under belowTargetGuard (s + k) whereas externalSchedRun stays stuck at s0 under an all-false external schedule (internal_fixed_point_cannot_acquire_witness, two_state_autonomous_orbit_exhausted_by_step_two, untagged_length_allocation_acquires_witness_vs_dedup_obstruction, endogenous_fresh_witness_iff_escapes_prefix, self_triggering_guard_invocation_vs_passive_idle_obstruction); (2) OWE-08 reductions and obstructions classifying all 16 base-intertwining lifts liftFromBits on Bool x Bool (showing 2-step irreflexivity holds iff fFT = !fFF and fTF = !fFF and fTT = fFF, anchor normalization fFF = false uniquely selects step4Sheet, and all 16 lifts produce identical visible base projections at every horizon n), and showing that k >= 3 disjoint probes of minimal 1-stick size s >= 3 plus a >= 1 anchor slot satisfies k*s + a <= 10 iff (k, s, a) = (3, 3, 1) whereas single-probe (n = 3) or stride-1 overlapping probes (n = 6) fit in n < 10 slots (two_step_irreflexivity_uniquely_forces_sheet_flip, base_intertwining_lift_characterization_and_uniqueness, base_projection_indistinguishable_across_all_16_lifts, disjoint_three_slot_probes_plus_anchor_threshold, disjoint_probe_and_anchor_uniquely_forces_ten_vs_overlapping_sub10); (3) OWE-09 reductions and obstructions showing that fundamental-cycle calibration on incidences (1, 1) and (2, 1) uniquely fixes (w1, w2) = (c2 - c1, 2*c1 - c2) with strict positivity 0 < w1, w2 iff c1 < c2 < 2*c1 and uniform weights w1 = w2 = w0 iff cycle costs are length-proportional (c1 = 2*w0, c2 = 3*w0), whereas collinear cycle incidences (1, 2) and (2, 4) leave a 1-parameter shift (w1 + 2*t, w2 - t) free and non-transitive swapEdge23 invariance allows flipping the minimum-cost L1 repair orbit between w1 < w2 and w2 < w1 (two_orbit_cycle_calibration_uniquely_fixes_weights, two_orbit_positive_and_length_proportional_calibration_iff, collinear_cycle_incidences_underdetermine_orbit_weights, non_transitive_orbit_ratio_flips_l1_repair_minimizer); (4) OWE-12 reduction decomposing multi-locus view boundedness into singleton loci and reconciling positive unit costs (cSup, cAdm, cRet, cEv) with event-only admissibility via budget compensation (multi_locus_view_bounded_iff_all_singleton_loci, positive_cost_budget_compensation_iff); (5) OWE-13 reductions and obstructions contrasting fixed-distance horizon collision at dist >= 2*d + 3 and uniform unindexed interior tagging collision at n >= 2*d + 3 against direct shortcut-edge rewiring (distance 1 <= 2*d + 2) and indexed periodic landmark beacons at spacing 0 < s <= 2*d + 2 (which bound nearest-landmark distance by d + 1 and separate all vertices via (i / s, i % s), whereas anonymous periodic beacons collide at i vs. i + s), paired with bounded-memory quotient target retention (qCard <= mCard < 2^k) and w-round sliding-window retention (h % 2^w) vs. positive unquotiented capacity shortfall 1 <= 2^k - mCard (fixed_distance_exceeds_horizon_without_rewiring, shortcut_edge_repair_restores_radius_one_visibility, indexed_periodic_landmark_restores_fixed_radius_separation, uniform_unindexed_mutation_preserves_interior_collision, quotient_target_retention_within_bounded_memory, sliding_window_memory_retention_and_full_history_shortfall); (6) OWE-05 and OWE-06 reductions and obstructions classifying all 16 binary relations on Bool (showing irreflexivity plus off-diagonal inhabitedness holds iff rFF = false, rTT = false, and rFT || rTF, with rTF = false uniquely selecting D2 and rFT = rTF uniquely selecting S2Bool, whereas on the 1-element carrier Unit no single or indexed multi-channel binary relation family R : I -> Unit -> Unit -> Bool is irreflexive and inhabited, every pure map Unit -> Bool collapses any irreflexive relation to false, and every observable difference channel obs i u1 != obs i u2 on Unit is false), showing that no map Bool -> Fin 3 is surjective whereas on Bool x Bool collapsing the diagonal to 0 and separating both off-diagonal pairs leaves only (0, 1, 2, 0) and (0, 2, 1, 0) while also collapsing off-diagonal pairs blocks surjectivity onto Fin 3, and showing that on the 3-vertex triangle window coboundary exactness d1(d0 v) = 0 holds iff s01 = s12 and s02 = -s01 (uniquely (1, 1, -1) under s01 = 1) whereas the unsigned face sum (1, 1, 1) evaluates to 2*(v2 - v0) and fails exactness at (0, 0, 1) (bipartite_mark_admission_uniquely_forces_root_cut_vs_singleton_obstruction, indexed_unit_relation_and_profile_irrefl_obstruction, pair_quotient_fin3_uniqueness_vs_single_bool_surjection_obstruction, triangle_cochain_window_sign_characterization_vs_unsigned_obstruction); and (7) OWE-10 reductions and obstructions showing that for any coarse modulus 0 < N, base residue a < N, and finer residue b < 2*N the projective fiber b % N = a splits into the two distinct lifts b = a or b = a + N with half-carrier branch selection (b < N vs. N <= b) uniquely fixing the lift while coarse projection modulo N collides a and a + N, that advancing from modulus N to 2*N separates a from a + N whereas any observable factoring through level-N truncation x % N assigns identical values to x and x + k*N for 0 < k, and that a non-degenerate k-simplex requires simplexMinVertices k = k + 1 vertices so V = 2 (Bool) admits no pairwise-distinct vertex triple and V = 3 (Fin 3) admits a vertex triple (0, 1, 2) but no pairwise-distinct 4-tuple (dyadic_projective_step_fiber_dichotomy_and_selection, projective_tower_truncation_cannot_separate_subgrid_shifts, simplicial_dimension_carrier_threshold_vs_two_point_obstruction).",
+  "statement_sha256": "ac91be0f401bc9e552371cfe3f9787ec62875c5b04c5eb3337b56df6f5fdb2df",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "bridge-obligation-reductions",
+      "role": "primary",
+      "statement_sha256": "ac91be0f401bc9e552371cfe3f9787ec62875c5b04c5eb3337b56df6f5fdb2df",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "bridge-obligation-reductions",
+      "role": "secondary",
+      "statement_sha256": "ac91be0f401bc9e552371cfe3f9787ec62875c5b04c5eb3337b56df6f5fdb2df",
+      "system": "MSC2020"
+    },
+    {
+      "code": "54",
+      "key": "topology",
+      "label": "General topology",
+      "review_slug": "bridge-obligation-reductions",
+      "role": "secondary",
+      "statement_sha256": "ac91be0f401bc9e552371cfe3f9787ec62875c5b04c5eb3337b56df6f5fdb2df",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The ledger and bounded reductions expose individual missing terms. A Lean module holding reductions has a different role from a proof discharging every obligation.",
+    "reviewed_statement_sha256": "ac91be0f401bc9e552371cfe3f9787ec62875c5b04c5eb3337b56df6f5fdb2df",
+    "slug": "bridge-obligation-reductions",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Constructive Five-Obligation Ledger Algebra and Minimal-Premise Reductions for OWE-05 through OWE-10, OWE-12, and OWE-13"
+}

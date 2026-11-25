@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16209::extends_to::OWE-61",
+  "edge_terms_docs": [],
+  "from_id": "DER-16209",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Rational rotations, depolarization and the Pauli square on the stated carrier.",
+  "note_sha256": "dfa33baf0ed8ae92524c7288d5accb7a991ae712a0d35fa34f7d0d7fb70c93c6",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-61"
+}

@@ -1,0 +1,105 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/CochainBoundary.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.CochainBoundary",
+      "receipt_path": "dag/derivations/cw_migration/evidence/cochain_boundary_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "031609f123ca25d01ae268b454a220f2c91345f09cdb7dcd6a33a5cce94840ee",
+      "theorems": [
+        "graph_cases",
+        "walk_shape",
+        "archive_residuals",
+        "star_boundary",
+        "star_clicks",
+        "loop_cancel",
+        "parallel_roots"
+      ]
+    },
+    {
+      "bound_sha256": "1d5ba08d4d580b67b0b2d0e10bdbf46d6997e6709b28a17412edaa43ff33ffde",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_cochain_boundary.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_cochain_boundary"
+    },
+    {
+      "content_sha256": "1ee838346e347878468f10892a49383adc72fed8f818fe1e6bc23502f68cab7f",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10553_cochain_boundary.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "CW-M13-BOUNDARY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10554",
+  "incoming_edge_ids": [
+    "EDGE::DER-200::extends_to::DER-10554",
+    "EDGE::OWE-01::supplies_terms::DER-10554"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "There are 33867 pairs of a simple graph on at most 5 vertices and a vertex target, since 1 + 2 + 8 + 64 + 1024 + 32768 = 33867 and 2^(10+5) = 32768. The archive graph has 18 edges and 512 vertex masks. Its breadth-first order from vertex 0 is 0, 2, 1, 3, 4, 7, 8, 5, 6, with parents (1, 0, edge 1), (2, 0, edge 0), (3, 0, edge 2), (4, 0, edge 3), (5, 1, edge 5), (6, 1, edge 6), (7, 2, edge 7), and (8, 2, edge 8). For every mask below 512, the nearest residual equals the symmetric difference of the target and the selected boundary, and that residual is empty when the mask parity is even and is otherwise the singleton vertex 0. The three-edge star realizes the all-true 4-vertex target. Each of the three center choices leaves 2 mismatched rays. A loop and a repeated edge both evaluate to the zero boundary on 3 vertices. The target with vertices 1 and 2 set has residuals 0 and 2. These are finite identities in CognitiveWarfare.CochainBoundary. Bell checks stay at DER-200.",
+  "statement_sha256": "d7876dedfbea793c281ff366e4e81268c3f605c38ce21e8031ee7f8bc22f992f",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "binary-graph-boundary-parity-and-archived-mask-census",
+      "role": "primary",
+      "statement_sha256": "d7876dedfbea793c281ff366e4e81268c3f605c38ce21e8031ee7f8bc22f992f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "binary-graph-boundary-parity-and-archived-mask-census",
+      "role": "secondary",
+      "statement_sha256": "d7876dedfbea793c281ff366e4e81268c3f605c38ce21e8031ee7f8bc22f992f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "binary-graph-boundary-parity-and-archived-mask-census",
+      "role": "secondary",
+      "statement_sha256": "d7876dedfbea793c281ff366e4e81268c3f605c38ce21e8031ee7f8bc22f992f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "On the archived graph the selected boundary leaves no residual for even masks and the stated singleton for odd masks. The finite enumeration supplies the recorded counts.",
+    "reviewed_statement_sha256": "d7876dedfbea793c281ff366e4e81268c3f605c38ce21e8031ee7f8bc22f992f",
+    "slug": "binary-graph-boundary-parity-and-archived-mask-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Archive boundary residuals and graph-case count"
+}

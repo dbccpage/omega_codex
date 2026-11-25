@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "3b0dc63b2db8b4508d1c16de51dcbbc45446cc39da17b0ebc2b98d760b74a94b",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_07.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4694",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4694",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4694"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4694::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): d=6: all 864 listed candidates (720 Tao-Hadamard permutations, 144 block-family points) fail to extend the Weyl triad Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_07.md (sha256 3b0dc63b2db8), row non_cyclic_falser.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "b7d8ddcae984fddc43b218862d81f3d821d1c3fcf2e3fd1311ee2e5ef62d6a1a",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81P55",
+      "key": "quantum-bases",
+      "label": "Special bases (entangled, mutual unbiased, etc.)",
+      "review_slug": "dimension-six-weyl-triad-candidate-exclusion-census",
+      "role": "primary",
+      "statement_sha256": "b7d8ddcae984fddc43b218862d81f3d821d1c3fcf2e3fd1311ee2e5ef62d6a1a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "dimension-six-weyl-triad-candidate-exclusion-census",
+      "role": "secondary",
+      "statement_sha256": "b7d8ddcae984fddc43b218862d81f3d821d1c3fcf2e3fd1311ee2e5ef62d6a1a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "dimension-six-weyl-triad-candidate-exclusion-census",
+      "role": "secondary",
+      "statement_sha256": "b7d8ddcae984fddc43b218862d81f3d821d1c3fcf2e3fd1311ee2e5ef62d6a1a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The result excludes the listed Tao permutations and block-family points. The 864-member candidate list defines the extent of the search.",
+    "reviewed_statement_sha256": "b7d8ddcae984fddc43b218862d81f3d821d1c3fcf2e3fd1311ee2e5ef62d6a1a",
+    "slug": "dimension-six-weyl-triad-candidate-exclusion-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "d=6: all 864 listed candidates (720 Tao-Hadamard permutations, 144 block-family points) fail to extend the …"
+}

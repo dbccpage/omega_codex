@@ -1,0 +1,85 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOneQuantum.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOneQuantum",
+      "receipt_path": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneQuantum.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "7b96c22f99384054d77b24dd63d25c30eb17204b5a19f643dadd6d6249c798a1",
+      "theorems": [
+        "hypercharge_cubic"
+      ]
+    },
+    {
+      "bound_sha256": "504e9fa132c71f81c0f92e58efe13b7c1ab1d7f97d066ee3255d7122d7ca5022",
+      "crate": "checks_g05",
+      "file": "code/rust/src/checks/checks_g05/tests/test_grade_one_pairs.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_grade_one_pairs"
+    },
+    {
+      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "A1-OWE-3588-PAIRED",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16830",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16830"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16830::extends_to::OWE-3588"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Summing the signed cubic quark and lepton charges on the supplied rational charge list gives (3−N_c)/4 for every rational N_c.",
+  "statement_sha256": "ab9ab4d1ddd32ea8525a19742cf1a12a334fb812a45d5d1886825f3d4ac339ce",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "81T13",
+      "key": "gauge-field-theory",
+      "label": "Yang-Mills and other gauge theories in quantum field theory",
+      "review_slug": "cubic-hypercharge-sum-on-supplied-charge-list",
+      "role": "primary",
+      "statement_sha256": "ab9ab4d1ddd32ea8525a19742cf1a12a334fb812a45d5d1886825f3d4ac339ce",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "cubic-hypercharge-sum-on-supplied-charge-list",
+      "role": "secondary",
+      "statement_sha256": "ab9ab4d1ddd32ea8525a19742cf1a12a334fb812a45d5d1886825f3d4ac339ce",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The signed cube sum on the declared rational quark and lepton charges is (3 minus the color parameter) divided by four.",
+    "reviewed_statement_sha256": "ab9ab4d1ddd32ea8525a19742cf1a12a334fb812a45d5d1886825f3d4ac339ce",
+    "slug": "cubic-hypercharge-sum-on-supplied-charge-list",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Cubic hypercharge coefficient"
+}

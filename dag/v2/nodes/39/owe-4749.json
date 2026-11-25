@@ -1,0 +1,62 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "1d72a022bd703da051144c4df4e440c087079385ab74c9b0fd53e033b9130ae2",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_07.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4749",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4749",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4749"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4749::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Zero pivot with nonzero Schur column always implies not PSD, so LDL^T without pivoting is a complete PSD decision (reviewer correction of the file's doc caveat). Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_07.md (sha256 1d72a022bd70), exact_field/ordered.rs row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "7aceb3651d3d0295921b504c8b8942dc830057bf549cbd3545644b94e8f8b7a4",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "zero-schur-pivot-nonzero-column-negative-direction",
+      "role": "primary",
+      "statement_sha256": "7aceb3651d3d0295921b504c8b8942dc830057bf549cbd3545644b94e8f8b7a4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "12J15",
+      "key": "ordered-fields",
+      "label": "Ordered fields",
+      "review_slug": "zero-schur-pivot-nonzero-column-negative-direction",
+      "role": "secondary",
+      "statement_sha256": "7aceb3651d3d0295921b504c8b8942dc830057bf549cbd3545644b94e8f8b7a4",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A nonzero off-diagonal entry next to a zero diagonal supplies a negative quadratic evaluation. Zero rows can be removed and positive pivots use Schur complements.",
+    "reviewed_statement_sha256": "7aceb3651d3d0295921b504c8b8942dc830057bf549cbd3545644b94e8f8b7a4",
+    "slug": "zero-schur-pivot-nonzero-column-negative-direction",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Zero pivot with nonzero Schur column always implies not PSD, so LDL^T without pivoting is a complete PSD …"
+}

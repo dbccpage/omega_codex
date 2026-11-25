@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "053533d8f4b19706fc5484fed69c0f3cf62f5222ac95cec75a46e1a066f85482",
+      "kind": "local_disk",
+      "path": "dag/derivations/29_computation/der_363/evidence/fixed_basis_fit_worked_example.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4075",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4075",
+  "incoming_edge_ids": [
+    "EDGE::DER-363::motivates_bridge::OWE-4075",
+    "EDGE::OWE-3000::supplies_terms::OWE-4075"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): For fixed U, least squares over symmetric PSD G is a convex (SDP) problem; boundary optima need not satisfy A g = c (B=n=1, T=-1: unconstrained min -1, constrained min at 0). Read in dag/derivations/29_computation/der_363/evidence/fixed_basis_fit_worked_example.md (sha256 053533d8f4b1), sec. 3 item 2. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "1882d8f2270ca3c66c9a2ce534cfb6491cc02cf7724201d6156caed23f3b072b",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "fixed-basis-psd-least-squares-boundary-optimum",
+      "role": "primary",
+      "statement_sha256": "1882d8f2270ca3c66c9a2ce534cfb6491cc02cf7724201d6156caed23f3b072b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "fixed-basis-psd-least-squares-boundary-optimum",
+      "role": "secondary",
+      "statement_sha256": "1882d8f2270ca3c66c9a2ce534cfb6491cc02cf7724201d6156caed23f3b072b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The fixed-basis relaxation is convex over the positive semidefinite cone. The one-dimensional negative target puts the optimum on the boundary and violates the unconstrained normal equation.",
+    "reviewed_statement_sha256": "1882d8f2270ca3c66c9a2ce534cfb6491cc02cf7724201d6156caed23f3b072b",
+    "slug": "fixed-basis-psd-least-squares-boundary-optimum",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For fixed U, least squares over symmetric PSD G is a convex (SDP) problem; boundary optima need not …"
+}

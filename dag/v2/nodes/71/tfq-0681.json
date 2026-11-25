@@ -1,0 +1,122 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/ProjectionObstruction/CAQD/ShortTimeRate.lean",
+      "kind": "lean_decl",
+      "module": "ProjectionObstruction.CAQD.ShortTimeRate",
+      "receipt_path": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_caqd_short_time_rate_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "782571fc58813d80e8a3e7d5d785baab2c21ae56f0e1aa690ce08431c9e304b9",
+      "theorems": [
+        "single_step_rate",
+        "sumEdgeRates_eq",
+        "leading_linear_rate_matches_defect_sum"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a38ddcd08ddb53740f99350ec724caf757449c4eb8cb797422ac7f610b4bb802",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/tfq_0681_caqd_single_step_and_leading_linear_short_time_rate.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "86f0385808ad59e0185e1ad78e44280cc9fce58027b5d748a24c0bbbb3760d89",
+      "kind": "local_disk",
+      "path": "code/rust/src/po/caqd.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PO-CAQD-SHORT-TIME-RATE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0681",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0681",
+    "EDGE::TFQ-0680::derives::TFQ-0681"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0682"
+    ],
+    "claim_type": "DERIVED",
+    "parents": [
+      "TFQ-0680"
+    ],
+    "primary_rust_module": "code/rust/src/po/caqd.rs",
+    "stage": "03_finite_obstruction",
+    "uuid": "94c7741f-f122-5c1a-93a9-ea985bf14953"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0681::derives::TFQ-0682",
+    "EDGE::TFQ-0681::motivates_bridge::OWE-4838"
+  ],
+  "research_map_refs": [
+    "N08",
+    "RT-03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Short-time linear rate alignment between single-step trajectory residuals and summed local edge defect rates. Constructively formalized in Lean 4.33.0 module ProjectionObstruction.CAQD.ShortTimeRate across 3 checked declaration(s).",
+  "statement_sha256": "5e1e37c9407a0afbc1143ba1f5142129e25f9051247416576e002e8448220f92",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "47",
+      "key": "operator-theory",
+      "label": "Operator theory",
+      "review_slug": "one-step-certificate-from-declared-initial-edge-rates",
+      "role": "primary",
+      "statement_sha256": "5e1e37c9407a0afbc1143ba1f5142129e25f9051247416576e002e8448220f92",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "one-step-certificate-from-declared-initial-edge-rates",
+      "role": "secondary",
+      "statement_sha256": "5e1e37c9407a0afbc1143ba1f5142129e25f9051247416576e002e8448220f92",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "At one step the certificate equals the observable norm times the supplied sum of initial edge rates. The declaration is a discrete identity.",
+    "reviewed_statement_sha256": "5e1e37c9407a0afbc1143ba1f5142129e25f9051247416576e002e8448220f92",
+    "slug": "one-step-certificate-from-declared-initial-edge-rates",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Caqd Single Step And Leading Linear Short Time Rate"
+}

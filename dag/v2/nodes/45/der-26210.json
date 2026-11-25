@@ -1,0 +1,84 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeThree/Identification.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeThree.Identification",
+      "receipt_path": "dag/derivations/integration/grade_three_identification/Identification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e441cc7f202f6527cf4fb9572993273c98bbbbc7b1cb5046835b7214a46f0550",
+      "theorems": [
+        "accepted_identifications"
+      ]
+    },
+    {
+      "content_sha256": "6c8583d363b173fd6e3d390d9623723dc7d9627fd81b0a1fbd8f1eb34b66a07f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_three_identification/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "2ccec99e85d7fe5e826bb7194d3b594179eac6d55e4992da67f0764b846f064a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_three_identification/replay.py",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "finite-census",
+  "code": "INTAKE-RESULT-6210",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-26210",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-26210"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-26210::derives::DER-36282",
+    "EDGE::DER-26210::extends_to::OWE-6210"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Among 288 accepted transitions, 218 contain a uniform rule, 164 consist of that rule alone, and none adds a form. All 19 plain-R pairs of labelled transition graphs agree after erasing the measure-specific edge cost.",
+  "statement_sha256": "b677b38836dcfbdc145bce066336eca173838849595081430dce47ab8864d24f",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "identification-response-census-on-pinned-reading-r-graphs",
+      "role": "primary",
+      "statement_sha256": "b677b38836dcfbdc145bce066336eca173838849595081430dce47ab8864d24f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "identification-response-census-on-pinned-reading-r-graphs",
+      "role": "secondary",
+      "statement_sha256": "b677b38836dcfbdc145bce066336eca173838849595081430dce47ab8864d24f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "On the supplied runs 218 of 288 accepted minima use a uniform rule and 164 use only that rule. The recorded graphs agree after the stated cost erasure.",
+    "reviewed_statement_sha256": "b677b38836dcfbdc145bce066336eca173838849595081430dce47ab8864d24f",
+    "slug": "identification-response-census-on-pinned-reading-r-graphs",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Identification response census"
+}

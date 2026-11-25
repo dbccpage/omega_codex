@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3731",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3731",
+  "incoming_edge_ids": [
+    "EDGE::DER-194::motivates_bridge::OWE-3731",
+    "EDGE::DER-31730::extends_to::OWE-3731",
+    "EDGE::OWE-3000::supplies_terms::OWE-3731"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-31730 (bounded_budget). Recovered claim (medium value): bounded commitment over 8 rounds: arrivals 0,1,2,3,0,0,0,0; budget 1 backlog 0,0,1,3,2,1,0,0 clears, budget 0 leaves 6: least clearing budget 1 < peak arrival 3. Legacy source: textbook/growth_lab/06_test_the_budget_rule.md; recorded_lab.json. Listed in the legacy claim map legacy_2026-11-09/L57-textbook-01.map.json as L57-textbook-01/budget-rule-refuted; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "7e979359514e69433d0df4bde790399d4e8c9bb7801bc13a3340877745d807cd",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90B35",
+      "key": "scheduling",
+      "label": "Deterministic scheduling theory in operations research",
+      "review_slug": "bounded-arrival-sequence-clears-below-peak-arrival-budget",
+      "role": "primary",
+      "statement_sha256": "7e979359514e69433d0df4bde790399d4e8c9bb7801bc13a3340877745d807cd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "bounded-arrival-sequence-clears-below-peak-arrival-budget",
+      "role": "secondary",
+      "statement_sha256": "7e979359514e69433d0df4bde790399d4e8c9bb7801bc13a3340877745d807cd",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The specified eight-round arrivals clear at budget one and leave six at budget zero. Peak arrival is three in the same sequence.",
+    "reviewed_statement_sha256": "7e979359514e69433d0df4bde790399d4e8c9bb7801bc13a3340877745d807cd",
+    "slug": "bounded-arrival-sequence-clears-below-peak-arrival-budget",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "bounded commitment over 8 rounds: arrivals 0,1,2,3,0,0,0,0; budget 1 backlog 0,0,1,3,2,1,0,0 clears, …"
+}

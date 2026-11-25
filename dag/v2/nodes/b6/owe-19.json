@@ -1,0 +1,94 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b985e3e4ab9a12c79a7a0a15909dda77f3d2bd0a3664a397c6f7492b3fa6dd96",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "63408b0222c5dfc2683733c4732c85694f7c515bf5ba1ee323605805ac20f3f7",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/owe_19_probe_acquisition_at_most_n_classes_count.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "3ecc2066f48f3958b31e4b10c267209f2083ae75b4ce6fb393702f93438c19f2",
+      "kind": "local_disk",
+      "path": "dag/derivations/witnessed_difference/der_14850_learning_swarm_stage9.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "PROBE-ACQUISITION-AT-MOST-N-CLASSES-COUNT",
+  "defines_terms": [
+    "at_most_n_probe_count_terms"
+  ],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "at_most_n_probe_count_terms"
+  ],
+  "id": "OWE-19",
+  "incoming_edge_ids": [
+    "EDGE::DER-101::motivates_bridge::OWE-19",
+    "EDGE::DER-122::motivates_bridge::OWE-19",
+    "EDGE::DER-14850::extends_to::OWE-19"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-19::motivates_bridge::OWE-4186"
+  ],
+  "research_map_refs": [
+    "N15",
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged constructively by DER-14850 (WitnessedDifference.AtMostNProbeCount, retiring at_most_n_probe_count_terms on R4 as DISCHARGED_BY DER-14850): defines cappedProbeProto paired with promise-aware cappedEval := closureEval (promiseCompleteTr N n T), establishing atMostNBound_eq_promisedCount, at_most_n_upper_bound, and exactly_n_upper_bound for all 1 <= N <= n together with the Chartrand-Geller matching adaptive lower bounds at_most_n_lower_bound and exactly_n_lower_bound_lt for 1 <= N < n (at_most_n_cost_exact, exactly_n_cost_exact), separating promise-blind closureEval at N = 2, n = 3 (closureEval_insufficient_at_n3_N2), and checking all 503 canonical partitions across 18 cells N = 1..4, n = N..6 (capped_proto_18_cell_census). Source: 19L57G1@217130a research/actor_institution/CLAIMS.md rows AI-19c and AI-19o.",
+  "statement_sha256": "74859f4c8881dbb2ecdd664f446044ef0f6fdeedfe648a6952ef404f8d999b36",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "promise-aware-minimax-probe-count-for-at-most-and-exactly-n-classes",
+      "role": "primary",
+      "statement_sha256": "74859f4c8881dbb2ecdd664f446044ef0f6fdeedfe648a6952ef404f8d999b36",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "promise-aware-minimax-probe-count-for-at-most-and-exactly-n-classes",
+      "role": "secondary",
+      "statement_sha256": "74859f4c8881dbb2ecdd664f446044ef0f6fdeedfe648a6952ef404f8d999b36",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "promise-aware-minimax-probe-count-for-at-most-and-exactly-n-classes",
+      "role": "secondary",
+      "statement_sha256": "74859f4c8881dbb2ecdd664f446044ef0f6fdeedfe648a6952ef404f8d999b36",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-14850",
+      "edge_note_sha256": "4f7848e9568ad1c1b6d3d5fa71b8a3c73131f45bc2ae030971d73149ef486594",
+      "statement_sha256": "e063234248e2bc90162496169164d283e02a2d5fbaaa7cf8be10967d97bfc82d"
+    },
+    "rationale": "The protocol and lower bounds use the stated partition families and their separate equality cases.",
+    "reviewed_statement_sha256": "74859f4c8881dbb2ecdd664f446044ef0f6fdeedfe648a6952ef404f8d999b36",
+    "slug": "promise-aware-minimax-probe-count-for-at-most-and-exactly-n-classes",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Probe acquisition count under an at-most-N-classes promise: N(N-1)/2 + (n-N)(N-1) for every n and N"
+}

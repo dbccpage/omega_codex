@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9101::derives::DER-9130",
+  "edge_terms_docs": [],
+  "from_id": "DER-9101",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Finite compatible-pair composition under its explicit gluing premises; numerical exponential realization remains separate.",
+  "note_sha256": "03c128cc156e1e23cffa878a5cab38482c687023e43a10a767ba82149e68c26c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9130"
+}

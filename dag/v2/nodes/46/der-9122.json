@@ -1,0 +1,146 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "file": "lean4/WitnessedDifference/LggrIGlobalFailure.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.LggrIGlobalFailure",
+      "receipt_path": "dag/derivations/09_information/der_9122/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "9768ce8628eec9b30471632226bc1d82868d7986e1d9a2529b2418bf6270faed",
+      "theorems": [
+        "sample_count_eq_global_pass_add_global_failure",
+        "global_failure_indicator_eq_ngd_add_lrgr",
+        "global_failure_count_eq_ngd_add_lrgr",
+        "E18_global_failure_decomposition",
+        "source_lrgr",
+        "source_failure",
+        "source_lrgr_count",
+        "source_failure_count",
+        "source_partition_from_omega",
+        "failure_iff_ngd_or_lrgr",
+        "failure_classes_disjoint",
+        "source_strict_gap",
+        "source_guarded_strict_gap",
+        "empty_counts"
+      ]
+    },
+    {
+      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/information.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_information"
+    },
+    {
+      "bound_sha256": "51dedad4b4d20ce6eef663bc4a4c8913acaadcb955fa6f636f7e4eab833b8d3b",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_lggr_global_failure.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_global_failure.json",
+      "role": "rust_check",
+      "target": "test:test_lggr_global_failure"
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "content_sha256": "e622ce8a3da08e93bddccaccc18053e6a36127d816fc07d1f6ae36e061c2c822",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/lggr_global_failure.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "376cda2a646f4922410734b7b754b830dbeb4f45263e71e161b5be5d58a9bc74",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9122_lggr_i_e18_global_failure.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c86e3b86ef30f6d555d58d8d1917df3fb11d2a2c69e179a09f73c98cc2c7cbed",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9122/evidence/source_custody.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1ee3113558271948ebaead2f70a4a2b637f1f751d02f5085a35dcafeab4d93f6",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9122/evidence/legacy_checker_reference.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "LGGR-I-E18-GLOBAL-FAILURE-PARTITION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9122",
+  "incoming_edge_ids": [
+    "EDGE::DER-162::derives::DER-9122",
+    "EDGE::DER-9106::derives::DER-9122",
+    "EDGE::DER-9110::derives::DER-9122",
+    "EDGE::OWE-01::supplies_terms::DER-9122"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9122::derives::DER-16422",
+    "EDGE::DER-9122::derives::DER-9131",
+    "EDGE::DER-9122::extends_to::DER-31662",
+    "EDGE::DER-9122::motivates_bridge::OWE-3266",
+    "EDGE::DER-9122::motivates_bridge::OWE-4083"
+  ],
+  "research_map_refs": [
+    "N18",
+    "N28",
+    "N29",
+    "N30",
+    "N31",
+    "N32",
+    "N33"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "E18: every list of supplied Boolean verdict triples has global-failure count equal to NGD count plus LRGR count. The three supporting source proof texts and published root are retained unchanged; the exact predicates and counters are identified with current Omega, and failures_eq_ngd_add_lrgr is reused through the existing E1/E2 count adapters. Pointwise classes are disjoint and cover exactly global failures. The strict inequality NGD < failures is equivalent to an LRGR occurrence; the legacy helper deliberately requires both NGD and LRGR occurrences. Fourteen active declarations: eight axiom-free and six using propext plus Quot.sound. Rust and actual Lean check all 37,449 Boolean lists of lengths 0..5 using the retained E6/E2 occurrence tables. Rust separately preserves the exact historical four-trace fixture and empty-input/both-witness refusals, checks duplicate occurrences and rejects inconsistent or overflowing supplied counts. The count theorem includes empty lists; the legacy report API does not. No evaluator adequacy, external truth classifier, physical result or complete publication migration is inferred. LGGR deletion remains disabled.",
+  "statement_sha256": "6bdea64569cc2171bffaf82ef338143ac99419654f97511a8d1c0ca0d927bcc0",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "global-failures-split-into-negative-defects-and-agreed-failures",
+      "role": "primary",
+      "statement_sha256": "6bdea64569cc2171bffaf82ef338143ac99419654f97511a8d1c0ca0d927bcc0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "62",
+      "key": "statistics",
+      "label": "Statistics",
+      "review_slug": "global-failures-split-into-negative-defects-and-agreed-failures",
+      "role": "secondary",
+      "statement_sha256": "6bdea64569cc2171bffaf82ef338143ac99419654f97511a8d1c0ca0d927bcc0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "For every list the two disjoint failure classes exhaust the global failures. The strict count gap detects an agreed-failure occurrence and the historical helper requires both classes.",
+    "reviewed_statement_sha256": "6bdea64569cc2171bffaf82ef338143ac99419654f97511a8d1c0ca0d927bcc0",
+    "slug": "global-failures-split-into-negative-defects-and-agreed-failures",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR I E18: global-failure partition and exact source count transport"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::OWE-3491::motivates_bridge::IMG-01",
+  "edge_terms_docs": [],
+  "from_id": "OWE-3491",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Recovered claim that bears on IMG-01.",
+  "note_sha256": "e423e06a4e3affa944cecbff9970033f7242c227adb5ca12f852d13c5e8f0d42",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-01"
+}

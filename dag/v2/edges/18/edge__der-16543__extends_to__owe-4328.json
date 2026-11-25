@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16543::extends_to::OWE-4328",
+  "edge_terms_docs": [],
+  "from_id": "DER-16543",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Discharges the recovered obligation on the terms of the linked Lean declarations.",
+  "note_sha256": "1e38364a0da05175fcd67d01289414b1f4aa224b0312b72db8fc914ee2680ca8",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-4328"
+}

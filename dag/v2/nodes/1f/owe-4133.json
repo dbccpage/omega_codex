@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4133",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4133",
+  "incoming_edge_ids": [
+    "EDGE::DER-153::motivates_bridge::OWE-4133",
+    "EDGE::DER-16734::extends_to::OWE-4133",
+    "EDGE::OWE-3000::supplies_terms::OWE-4133"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16734. Recovered claim (low value): shared_chord_bicyclic_diamond_hodge_and_mayer_vietoris_audit: Shared-chord bicyclic diamond Hodge decomposition and Mayer-Vietoris coupling audit: 1. Shared-chord perturbation coupling and outer-diamond boundary invariance: - On K = T_filled ∪_{e01} T_unfilled with shared chord e0 = (v0, v1), pertur Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L3511. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.shared_chord_bicyclic_diamond_hodge_and_mayer_vietoris_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "0a40d976f77bc3d1790da001026e4a44ff92c6c8090dd206faf27741ecbc8137",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "shared-chord-shift-preserves-outer-difference",
+      "role": "primary",
+      "statement_sha256": "0a40d976f77bc3d1790da001026e4a44ff92c6c8090dd206faf27741ecbc8137",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "shared-chord-shift-preserves-outer-difference",
+      "role": "secondary",
+      "statement_sha256": "0a40d976f77bc3d1790da001026e4a44ff92c6c8090dd206faf27741ecbc8137",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16734",
+      "edge_note_sha256": "2e583c255a11f4dfc3e3af24457f76970b06bd6277171e73f6db4fab2df927f2",
+      "statement_sha256": "40e6d7f0681fb8ae64633b0648e1cab8dc84e1b3280e274e17b385d8fd8ac4b2"
+    },
+    "rationale": "The same chord increment changes each face sum equally, so their difference is invariant. The energy and obstruction values are evaluated on the named data.",
+    "reviewed_statement_sha256": "0a40d976f77bc3d1790da001026e4a44ff92c6c8090dd206faf27741ecbc8137",
+    "slug": "shared-chord-shift-preserves-outer-difference",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "shared_chord_bicyclic_diamond_hodge_and_mayer_vietoris_audit: Shared-chord bicyclic diamond Hodge …"
+}

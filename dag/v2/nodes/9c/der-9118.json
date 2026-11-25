@@ -1,0 +1,144 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/LggrIOneBitReconstruction.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.LggrIOneBitReconstruction",
+      "receipt_path": "dag/derivations/09_information/der_9118/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "1e9fa107085b60af4540ceea42462bec5207eeb97a4c78665f848e9110046049",
+      "theorems": [
+        "defect_packet_with_local_eq_iff_diagnostic_dashboard_zero",
+        "defect_packet_with_global_eq_iff_diagnostic_dashboard_zero",
+        "defect_packet_plus_local_determines_global",
+        "defect_packet_plus_global_determines_local",
+        "defect_packet_with_local_factors_through_diagnostic_dashboard",
+        "defect_packet_with_global_factors_through_diagnostic_dashboard",
+        "E14_defect_packet_plus_local_determines_global",
+        "source_local_pair",
+        "source_global_pair",
+        "omega_packet_plus_local_determines_global",
+        "omega_packet_plus_global_determines_local",
+        "omega_local_pair_iff_diagnostic",
+        "omega_global_pair_iff_diagnostic",
+        "source_local_factor_mk",
+        "source_global_factor_mk",
+        "omega_local_factor_mk",
+        "omega_global_factor_mk",
+        "local_factor_correspondence",
+        "global_factor_correspondence",
+        "source_local_factor_unique",
+        "source_global_factor_unique",
+        "source_local_factor_via_omega",
+        "source_global_factor_via_omega"
+      ]
+    },
+    {
+      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/information.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_information"
+    },
+    {
+      "bound_sha256": "b052a9937d67b91da49fa0153c8c73575a77cbfe8122fc2daaf6b7c432803e49",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_one_bit_reconstruction.json",
+      "role": "rust_check",
+      "target": "test:test_lggr_one_bit_reconstruction"
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "content_sha256": "40b6eda87035e07d836c2826ef32dbc59bdf6a3e781dfb4907455d4ac19bef74",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/lggr_one_bit_reconstruction.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "2484e2f3cb34888a0171c313065e70e8d47058f5a8327f1e009871b7fb9b7131",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9118_lggr_i_e14_one_bit_reconstruction.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "248450b1660f0f37ac5e1300d54ecb40f791fab178ad75bbebffdd9af7877735",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9118/evidence/source_custody.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "LGGR-I-E14-ONE-BIT-RECONSTRUCTION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9118",
+  "incoming_edge_ids": [
+    "EDGE::DER-05::derives::DER-9118",
+    "EDGE::DER-162::derives::DER-9118",
+    "EDGE::DER-9105::derives::DER-9118",
+    "EDGE::DER-9116::derives::DER-9118",
+    "EDGE::DER-9117::derives::DER-9118",
+    "EDGE::OWE-01::supplies_terms::DER-9118"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9118::derives::DER-9119",
+    "EDGE::DER-9118::motivates_bridge::OWE-4950"
+  ],
+  "research_map_refs": [
+    "N18",
+    "N28",
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "E14 one-bit reconstruction for the complete five-field defect packet. Both packet-plus-local and packet-plus-global equality are equivalent to diagnostic equality; either supplied absolute verdict determines the other, and both packet/bit pairs factor through the diagnostic quotient. All six source leaf statements, both pair definitions and the published root are retained. Four leaf proof terms and the root are reused unchanged after LF normalization; two finite equivalence statements have constructive replacements, with original terms and prerequisite proofs preserved and replayed separately. Full-packet bridges invoke current Omega delta reconstruction and kind/bit equivalences; actual source/Omega quotient factors, computation, correspondence, source uniqueness and transported factor existence connect the entire source result. Twenty-three active declarations are checked: eight axiom-free and fifteen using only propext and/or Quot.sound. Rust reuses the finite factor engine and independently reconstructs both verdicts, rejecting malformed packets and incompatible packet/bit combinations. The executable comparison covers all eight traces, all 64 ordered pairs and all 8192 signed-i8 packet/bit inputs in both directions. Four admissible inputs per direction correspond to the four absolute dashboards. This is a supplied finite Boolean-verdict theorem, not evaluator adequacy, physical reconstruction or complete publication migration. Published papers are unchanged and LGGR deletion remains disabled.",
+  "statement_sha256": "18856236dd3b09873ddcf7657693fe0bbbb2417f0acc7691dd713f90734a1760",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "five-field-packet-and-one-verdict-recover-the-diagnostic-class",
+      "role": "primary",
+      "statement_sha256": "18856236dd3b09873ddcf7657693fe0bbbb2417f0acc7691dd713f90734a1760",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "five-field-packet-and-one-verdict-recover-the-diagnostic-class",
+      "role": "secondary",
+      "statement_sha256": "18856236dd3b09873ddcf7657693fe0bbbb2417f0acc7691dd713f90734a1760",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "With either absolute verdict the full defect packet gives diagnostic equality and determines the other verdict.",
+    "reviewed_statement_sha256": "18856236dd3b09873ddcf7657693fe0bbbb2417f0acc7691dd713f90734a1760",
+    "slug": "five-field-packet-and-one-verdict-recover-the-diagnostic-class",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR I E14: full packet plus either verdict reconstructs the dashboard"
+}

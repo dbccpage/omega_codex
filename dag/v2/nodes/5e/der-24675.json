@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/Incidence.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.Incidence",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/Incidence.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d51c36dab8978b5fb7db6d4d070cf4e2da74f23541bc9dfbf1cc700f3091a297",
+      "theorems": [
+        "incidenceEntry_target_laws"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "2eee3c93124b0eaef2f66258e940d5d4db23135c7ac52e8e2dbe0bdca4ddb21a",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/Publication/AuthorReview20261023/N004/Lean4/TotalUnimodularity.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-4675",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24675",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24675"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24675::extends_to::OWE-4675"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Incidence matrix entries lie in {-1,0,1}.",
+  "statement_sha256": "cecae8e5f5b9e7aa649e4023813d301c56bef9072f0081ec0c9a2306b55164e1",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "signed-incidence-matrix-entry-range",
+      "role": "primary",
+      "statement_sha256": "cecae8e5f5b9e7aa649e4023813d301c56bef9072f0081ec0c9a2306b55164e1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "signed-incidence-matrix-entry-range",
+      "role": "secondary",
+      "statement_sha256": "cecae8e5f5b9e7aa649e4023813d301c56bef9072f0081ec0c9a2306b55164e1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "An incidence column entry is zero or one of the two orientation signs.",
+    "reviewed_statement_sha256": "cecae8e5f5b9e7aa649e4023813d301c56bef9072f0081ec0c9a2306b55164e1",
+    "slug": "signed-incidence-matrix-entry-range",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Incidence matrix entries lie in {-1,0,1}"
+}

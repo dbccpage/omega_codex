@@ -1,0 +1,194 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/FeedbackRecordCost.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.FeedbackRecordCost",
+      "receipt_path": "dag/derivations/09_information/evidence/lean_receipts/wdp_feedback_record_cost_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a99333fcf46fac78b9a984fb11d7e06a29536c35f1c7f5fa37baf60b2d97af04",
+      "theorems": [
+        "reach16_trans",
+        "reach16_single",
+        "step16_proj",
+        "step16_wf",
+        "reach16_wf",
+        "reach16_proj",
+        "addStep_embed",
+        "addReach_embed",
+        "step_embed",
+        "rise16_step",
+        "fall16_step",
+        "step16_rise_or_fall",
+        "rise16_potential",
+        "fall16_potential",
+        "step16_potential_step",
+        "reach16_potential_le",
+        "reach16_potential_parity",
+        "empty16_potential",
+        "run_length_parity",
+        "fewest_changes16_lower",
+        "reach16_record",
+        "reach16_by_additions",
+        "fewest_changes16",
+        "result16_iff",
+        "reachD_reach",
+        "reach_reachD",
+        "reachD_potential",
+        "no_fall_on_shortest",
+        "shortest_run_has_no_fall",
+        "leftOne_wf",
+        "ara16_wf",
+        "leftOne_potential",
+        "ara16_potential",
+        "leftOne_admit",
+        "admission_not_cheaper",
+        "ara16_even_runs",
+        "potential_of_empty_record",
+        "size_is_cost_iff_empty_record",
+        "size_not_cost_off_empty_record",
+        "nonwf_record_not_reached",
+        "nonwf_assertion_not_reached",
+        "remove_admit_same",
+        "remove_admit_other_not_start",
+        "remove_admit_other_not_direct",
+        "remove_admit_other_not_direct_after",
+        "other_direct_needs_membership",
+        "map_partner_del",
+        "swap_step",
+        "swap_reach",
+        "swap_swap",
+        "ara16_swap_ne",
+        "potential_swap",
+        "mass_swap",
+        "exchange_symmetry",
+        "step16_mass_le",
+        "reach16_mass_le"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "9329fcf5c6b81570bc0ed2a54d7427501c533cf397fae40e2493e8396a60ff71",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_feedback_record_cost_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_feedback_record_cost_mutations"
+    },
+    {
+      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/information.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_information"
+    },
+    {
+      "content_sha256": "c3d5a12e5a07be8ab1c269945286437c8443daf93921b71f31a3d6427f41b128",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/record_and_fill_cost.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "2bd199e6f14356a8512809446d663bb8427d781786ae4201471dbf93540f7571",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_144_feedback_record_cost.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "H3V-FEEDBACK-RECORD-COST",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S5_additive_cost_target",
+    "M3_step_history_dynamics"
+  ],
+  "id": "DER-144",
+  "incoming_edge_ids": [
+    "EDGE::DER-70::extends_to::DER-144",
+    "EDGE::DER-99::derives::DER-144",
+    "EDGE::OWE-01::supplies_terms::DER-144",
+    "EDGE::OWE-03::supplies_terms::DER-144",
+    "EDGE::OWE-04::supplies_terms::DER-144"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-144::derives::DER-14202",
+    "EDGE::DER-144::derives::DER-145",
+    "EDGE::DER-144::derives::DER-16109",
+    "EDGE::DER-144::derives::DER-9350",
+    "EDGE::DER-144::motivates_bridge::DER-36257",
+    "EDGE::DER-144::motivates_bridge::OWE-26",
+    "EDGE::DER-144::motivates_bridge::OWE-35",
+    "EDGE::DER-144::motivates_bridge::OWE-6255",
+    "EDGE::DER-144::motivates_bridge::OWE-6256",
+    "EDGE::DER-144::motivates_bridge::OWE-6257",
+    "EDGE::DER-144::motivates_bridge::OWE-6258"
+  ],
+  "research_map_refs": [
+    "N27",
+    "N28"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/FeedbackRecordCost.lean (core-only reconstruction of H3V7N5QF@e38945d:lean4/Sixteenth/State.lean, Step.lean, Cost.lean, Reach.lean, Compare.lean; layer operational specification): the state RSt is the ninth state of PairExcessCost with a record list of leftover pairs, with five changes Step16 (term, direct assertion, removal that records its pair, admission of a recorded pair as an assertion, identification applied to assertions and record); every change of a well-formed state projects to a ninth change, an admission to a direct addition (step16_proj, reach16_proj). States: potential = size + 2 * record length moves by exactly one per change, so run length has the parity of the potential reached (step16_potential_step, run_length_parity); a well-formed state is reached from the empty state in exactly its potential and no run is shorter (fewest_changes16, with reach16_by_additions and fewest_changes16_lower); a run of that length counts no admission and no identification (no_fall_on_shortest, shortest_run_has_no_fall); ara16 is reached in 2 changes and no fewer, a 4-change route through leftOne ends in an admission, and every length-2 run counts no fall (admission_not_cheaper); on a well-formed state the ninth size is the fewest changes iff the record is empty, witness leftOne with size 1 and cost 3 (size_is_cost_iff_empty_record, size_not_cost_off_empty_record); remove then admit into the same relation returns the state up to list order, into the other relation it differs from the start and from direct addition (remove_admit_same, remove_admit_other_not_start, remove_admit_other_not_direct_after; remove_admit_other_not_direct compares with the start-state addition and needs membership, other_direct_needs_membership); exchange of the two relations is a symmetry of changes, runs, potential and mass (exchange_symmetry, swap_swap, ara16_swap_ne); no change lowers the mass (step16_mass_le). Negative fixtures: nonwf_record_not_reached and nonwf_assertion_not_reached (both clauses of well-formedness are needed), size_not_cost_off_empty_record, the two remove-admit inequalities. Minima: task reach the well-formed state itself from the empty state, comparison class every run of the five changes, cost the number of changes. Admissions without a catalog key, named in the module: record as a list of pairs (reading C-R1), admission as a fourth kind of assertion addition, sum reading of identification on the record, relations as Rel, list order as data. Differences from the source: list carrier instead of Finset multiplicity maps; potential statements need no well-formedness; remove_admit_same stated up to List.Perm; size-is-cost stated as an iff; admission_costs_three reworded (no statement says costs three). OPEN/OWED: the map to AdmissionCount totals, the source reachability results after the minimum (cycles, unbounded admit-remove, results_pair16, empty state never returned to), and the comparison fixtures twoBoth16 and clearing_is_a_kind16.",
+  "statement_sha256": "126fcc31ab2ad59119af56e08d467f8ba693b7c7b93c09d93a8345aea5e89da7",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "feedback-record-potential-gives-step-minimum",
+      "role": "primary",
+      "statement_sha256": "126fcc31ab2ad59119af56e08d467f8ba693b7c7b93c09d93a8345aea5e89da7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "feedback-record-potential-gives-step-minimum",
+      "role": "secondary",
+      "statement_sha256": "126fcc31ab2ad59119af56e08d467f8ba693b7c7b93c09d93a8345aea5e89da7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "feedback-record-potential-gives-step-minimum",
+      "role": "secondary",
+      "statement_sha256": "126fcc31ab2ad59119af56e08d467f8ba693b7c7b93c09d93a8345aea5e89da7",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "For the five-change system, size plus twice the leftover record length is the sharp minimum from empty to a well-formed state. The mass and parity laws concern this grammar.",
+    "reviewed_statement_sha256": "126fcc31ab2ad59119af56e08d467f8ba693b7c7b93c09d93a8345aea5e89da7",
+    "slug": "feedback-record-potential-gives-step-minimum",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Pair-Level Feedback Cost with a Record of Leftovers: Potential Parity, Exact Change Minimum, No Fall on Shortest Runs and Exchange Symmetry"
+}

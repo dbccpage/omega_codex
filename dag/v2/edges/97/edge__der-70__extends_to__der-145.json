@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-70::extends_to::DER-145",
+  "edge_terms_docs": [],
+  "from_id": "DER-70",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "the aggregate analogue of mass monotonicity; this module adds one-way reachability, cycles and results on the pair-level state with a record, without importing AdmissionCount.",
+  "note_sha256": "f4884a1c2c11f0f52984ebe154c9b9943c84f271efa7bf8dfa80b958a57a30fa",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-145"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-70::extends_to::DER-95",
+  "edge_terms_docs": [],
+  "from_id": "DER-70",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "AdmissionCount bounds a potential per step and sums it along a run. ObstructionReadings uses the same shape on a named one-relation state (Step17.costA_le, Reach17.costA_le) and shows that the resulting bound holds for unobstructed sequences and fails once obstructed changes are performed (cost_bound_fails_A). AdmissionCount is not imported.",
+  "note_sha256": "6089fcd7bccb479337c9bd91f6f543ee59916f0516c5825723c52aff311f8e7c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-95"
+}

@@ -1,0 +1,65 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "ecc27a1882ac4a7ae444548446ed6249471fe8c6e791aacf0483b46cc342d4ac",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N09Information/Der9104/Evidence/Source/LggrIEvaluatedPathKernels.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4ae941492256d3a389702d7e033987c7d1e4d2fdb5749a4d1e7ddfe47d717119",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_receipts/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4084",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4084",
+  "incoming_edge_ids": [
+    "EDGE::DER-16791::extends_to::OWE-4084",
+    "EDGE::DER-9121::motivates_bridge::OWE-4084",
+    "EDGE::OWE-3000::supplies_terms::OWE-4084"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16791. Recovered claim (low value): I6: post-composition cannot separate a carrier collision (chain (pi g) = chain (pi g') from pi g = pi g'). Read in lean4/DerivationSources/N09Information/Der9104/Evidence/Source/LggrIEvaluatedPathKernels.lean (sha256 dfd2fe96d17f), Section I. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "5981ee96a102ee5a3e7a03d974b9a92c461aa9e44defabba994d730cbe4bdffc",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "postcomposition-preserves-carrier-collisions",
+      "role": "primary",
+      "statement_sha256": "5981ee96a102ee5a3e7a03d974b9a92c461aa9e44defabba994d730cbe4bdffc",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16791",
+      "edge_note_sha256": "ef2f0b8ba11473a3bfde3e25efb8196705add5280820e6c72d06fdd58b42671e",
+      "statement_sha256": "69cfbd640642affc1d9385df520b5f059600ff2d706e48f2db258bb415ffd4e8"
+    },
+    "rationale": "Equality at the first readout is preserved by every function of that readout.",
+    "reviewed_statement_sha256": "5981ee96a102ee5a3e7a03d974b9a92c461aa9e44defabba994d730cbe4bdffc",
+    "slug": "postcomposition-preserves-carrier-collisions",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "I6: post-composition cannot separate a carrier collision (chain (pi g) = chain (pi g') from pi g = pi g')."
+}

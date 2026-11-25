@@ -1,0 +1,109 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwo/Colourings.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwo.Colourings",
+      "receipt_path": "dag/derivations/integration/grade2_agent4/Colourings.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d5bbeb5ba2074d2007a9729e847c353261903dfec772436f157d001f87fda3de",
+      "theorems": [
+        "cabello_census",
+        "peres_census",
+        "e8_completions",
+        "e8_incidence_totals"
+      ]
+    },
+    {
+      "bound_sha256": "3eb96b89d91e630d46f6a5d328560978bef4780fee52ff981e6d209d31a3b4e7",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:grade_two_fixtures"
+    },
+    {
+      "content_sha256": "38cb9edfc6b9f0daab15e96615388c5726e3b33de6be97593a93dea3ccb826ee",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent4/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "be86d405307bd7b4a16d32f4831331745999e38c42967890b33c4e58e00447b0",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_04.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1b40cc706ad6aa3c69187957d8a80ca0afe42dec379c0c4fd3614a5bdce8356b",
+      "kind": "local_disk",
+      "path": "code/rust/src/quantum_physics/examples/grade_two_readouts.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "finite-census",
+  "code": "INTAKE-RESULT-4691",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24691",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24691"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24691::extends_to::OWE-4691"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Cabello has 18 rays, 63 orthogonal pairs, nine frames and zero colourings; Peres has 33,72,16; each of 120 E8 rays occurs in 135 of 2025 frames.",
+  "statement_sha256": "4254399bdcd55de49e81e385e20d2fa493411c0ea81eda3d71e111c73f462b07",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "cabello-peres-and-e8-ray-census",
+      "role": "primary",
+      "statement_sha256": "4254399bdcd55de49e81e385e20d2fa493411c0ea81eda3d71e111c73f462b07",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P55",
+      "key": "quantum-bases",
+      "label": "Special bases (entangled, mutual unbiased, etc.)",
+      "review_slug": "cabello-peres-and-e8-ray-census",
+      "role": "secondary",
+      "statement_sha256": "4254399bdcd55de49e81e385e20d2fa493411c0ea81eda3d71e111c73f462b07",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "cabello-peres-and-e8-ray-census",
+      "role": "secondary",
+      "statement_sha256": "4254399bdcd55de49e81e385e20d2fa493411c0ea81eda3d71e111c73f462b07",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The recorded ray sets give exact orthogonality and frame counts. The Cabello census has no colouring, and the E8 counts are uniform across its listed rays.",
+    "reviewed_statement_sha256": "4254399bdcd55de49e81e385e20d2fa493411c0ea81eda3d71e111c73f462b07",
+    "slug": "cabello-peres-and-e8-ray-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Ray-set counts: Cabello 18 rays, 63 orthogonal pairs, 9 frames, 0 colourings; Peres 33 rays, 72 pairs, 16"
+}

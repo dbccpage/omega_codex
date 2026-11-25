@@ -1,0 +1,136 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/FormerTwonessBoundary.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.FormerTwonessBoundary",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_former_twoness_boundary_verification.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "ad929c8e9348accbab4f9e9c322960d4ce5c425851b71abc61111bda365982a0",
+      "theorems": [
+        "atMostOne_empty",
+        "atMostOne_pempty",
+        "atMostOne_unit",
+        "atMostOne_punit",
+        "atMostOne_ulift",
+        "atMostOne_prod",
+        "atMostOne_pprod",
+        "atMostOne_sigma",
+        "atMostOne_psigma",
+        "atMostOne_pi",
+        "atMostOne_subtype",
+        "atMostOne_quotient",
+        "atMostOne_singleFieldWrapper",
+        "oneClosed_atMostOne",
+        "formed_into_oneClosed",
+        "oneClosed_no_offDiagonal",
+        "oneClosed_no_bool_embeds",
+        "oneClosed_no_ends",
+        "twoness_entry_equivalences",
+        "subcarrierEnds_iff_offDiagonal",
+        "entry_carriers_outside_oneClosed",
+        "not_atMostOne_to_offDiagonal_iff_dne",
+        "constructive_twoness_entry",
+        "oneClosed_no_irrefl_witness",
+        "imageNotAtMostOne_of_two",
+        "imageNotAtMostOne_iff_not_atMostOne",
+        "imageNotAtMostOne_to_two_schema_iff_dne",
+        "two_iff_imageNotAtMostOne_schema_iff_dne",
+        "dropped_side_conditions_outside_oneClosed"
+      ]
+    },
+    {
+      "bound_sha256": "459b0ac6e3282d7115a529d107c11da65d955ee9b7df4bfddac8ca01168f1b34",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_left_tail_stage1.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_left_tail_stage1"
+    },
+    {
+      "bound_sha256": "cf718755a00103766c6b0d17947ffe5b2bf3ad643e45e71a49856baac4c0b266",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_left_tail_stage1_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_left_tail_stage1_mutations"
+    },
+    {
+      "content_sha256": "4b106bbfdf4aa8d508fc85eb4cdae9dde2f6e86d955c18e6205a638f64dc6926",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/left_tail_stage1.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "6e37e48402ac586f1283483817e140848595b8d4957153d439d321af5dd7b9d2",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_14100_left_tail_stage1.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "LEFT-TAIL-STAGE1-FORMER-TWONESS-BOUNDARY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-14101",
+  "incoming_edge_ids": [
+    "EDGE::DER-12100::extends_to::DER-14101",
+    "EDGE::DER-401::extends_to::DER-14101",
+    "EDGE::DER-800::derives::DER-14101",
+    "EDGE::OWE-01::supplies_terms::DER-14101"
+  ],
+  "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust module evaluates more than 1000 carrier-former ASTs to depth 3 across Empty, Unit, PliftProp, Prod, Sigma, Pi, Subtype, Quot, SingleFieldWrapper, PairWitness, Bool, SumUnit, and OptionUnit using checked integer cardinalities, confirming zero OneClosed ASTs exceed cardinality 1 while every cardinality >= 2 AST uses an explicit two-ness entry former."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-14101::derives::DER-14200",
+    "EDGE::DER-14101::extends_to::OWE-201",
+    "EDGE::DER-14101::motivates_bridge::OWE-206"
+  ],
+  "research_map_refs": [
+    "N03",
+    "N05"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/FormerTwonessBoundary.lean (formal distinction only; imports FormerClosure and UnnamedStructure; dependencies within Quot.sound): defines the parameter-free inductive family OneClosed : Type -> Prop closed under Empty, PEmpty, Unit, PUnit, ULift, PLift P (for any P : Prop), Prod, PProd, Sigma, PSigma, Pi (arbitrary domain, OneClosed fibres), Subtype, Quot, Quotient, single-constructor W trees with OneClosed shape sort, onto images, and SingleFieldWrapper retracts. Every OneClosed A satisfies AtMostOne A (oneClosed_atMostOne), embeds DER-12100's Formed X when OneClosed X holds (formed_into_oneClosed), and admits zero off-diagonal pairs, zero injective Bool -> A maps, and zero Ends A structures (oneClosed_no_offDiagonal, oneClosed_no_bool_embeds, oneClosed_no_ends). For every A : Type, OffDiagonalPair A (term S1_off_diagonal_pair_witness on OWE-02), BoolEmbeds A, SumUnitEmbeds A, and OptionUnitEmbeds A are mutually equivalent without choice (twoness_entry_equivalences), and under DecidableEq A also match SubcarrierEnds A (subcarrierEnds_iff_offDiagonal), placing Bool, Sum Unit Unit, Option Unit, and Prop outside OneClosed (entry_carriers_outside_oneClosed). Promoting not (AtMostOne A) to OffDiagonalPair A across all A : Type is equivalent to DNE (not_atMostOne_to_offDiagonal_iff_dne). Two, OffDiagonalPair, BoolEmbeds, SumUnitEmbeds, and an inhabited irreflexive relation agree for every A with no choice (constructive_twoness_entry), and OneClosed admits none of that relation (oneClosed_no_irrefl_witness). Two yields an image subtype outside AtMostOne with no choice (imageNotAtMostOne_of_two); that image reading matches failure of AtMostOne (imageNotAtMostOne_iff_not_atMostOne). The schema from ImageNotAtMostOne to OffDiagonalPair for every A, and the schema Two iff ImageNotAtMostOne for every A, each match DNE (imageNotAtMostOne_to_two_schema_iff_dne, two_iff_imageNotAtMostOne_schema_iff_dne). Dropping OneClosed on a Sigma index, a Pi fibre, or a W shape places those three carriers outside OneClosed (dropped_side_conditions_outside_oneClosed). An external metatheorem over arbitrary user-declared inductives outside OneClosed remains open in OWE-206.",
+  "statement_sha256": "b968809625d866c0cf22544b51d5b33fa6229132de0f5a7e300588cc587e4a6e",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03B38",
+      "key": "type-theory",
+      "label": "Type theory",
+      "review_slug": "oneclosed-carriers-and-constructive-two-point-entry-criteria",
+      "role": "primary",
+      "statement_sha256": "b968809625d866c0cf22544b51d5b33fa6229132de0f5a7e300588cc587e4a6e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03F",
+      "key": "proof-theory",
+      "label": "Proof theory and constructive mathematics",
+      "review_slug": "oneclosed-carriers-and-constructive-two-point-entry-criteria",
+      "role": "secondary",
+      "statement_sha256": "b968809625d866c0cf22544b51d5b33fa6229132de0f5a7e300588cc587e4a6e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Parameter-free OneClosed preserves at-most-one under its side conditions. Positive entry witnesses agree constructively and the negative image schema has the stated double-negation term.",
+    "reviewed_statement_sha256": "b968809625d866c0cf22544b51d5b33fa6229132de0f5a7e300588cc587e4a6e",
+    "slug": "oneclosed-carriers-and-constructive-two-point-entry-criteria",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Parameter-free OneClosed type-former closure preserves AtMostOne across single-mode Lean core formers while off-diagonal pair witness or Bool marks two-ness entry"
+}

@@ -9,7 +9,7 @@ from __future__ import annotations
 
 from typing import Any
 
-from omega_engine_research_papers.domain.models.paper_review import ReviewBundle, validate_bundle
+from apps.codex_papers.domain.models.paper_review import ReviewBundle, validate_bundle
 
 from .ports import PaperRulesUnavailableError, paper_rules_port
 

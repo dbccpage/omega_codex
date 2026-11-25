@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-02::supplies_terms::DER-01",
+  "edge_terms_docs": [],
+  "from_id": "OWE-02",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Node DER-01 requires explicit admission(s) provided by OWE-02.",
+  "note_sha256": "208992f30d88ebb666f7d17f17d4a2da8a188a3ba0edebe39bbf0249204521b3",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S1_off_diagonal_pair_witness"
+  ],
+  "to_id": "DER-01"
+}

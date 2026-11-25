@@ -1,0 +1,480 @@
+{
+  "buckets": {
+    "DERIVED": {
+      "count": 2095,
+      "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
+    },
+    "IMAGINED": {
+      "count": 10,
+      "definition": "Planned downstream extensions still to come: higher semi-simplicial WDP complexes, observer presheaf cohomology, L1-to-L2 complex phase amplitude bridge, finite quantum mechanics (Born/Gleason/CPTP/MUB), finite gauge sectors, simplicial Regge gravity, constructor theory, and self-hosting Cosmos metatheory."
+    },
+    "OWED": {
+      "count": 2691,
+      "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
+    }
+  },
+  "claim_hygiene_scope": {
+    "does_not_support": "Any claim that the 1348 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 4796-node derivation DAG is explicitly typed as DERIVED (2095), OWED (2691), or IMAGINED (10), all 23520 theorems across 967 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
+    "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 2095 derived results (checked by 23520 constructive Lean 4.33.0 theorems across 967 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16."
+  },
+  "counts": {
+    "edges": 11216,
+    "lean_modules": 967,
+    "lean_theorems": 23520,
+    "nodes": 4796,
+    "terms_catalog": 116,
+    "terms_docs": 0
+  },
+  "description": "Directed acyclic graph recording the initial mark '<>' with R1 led by the supplied U0 orbit and the oriented floor retained for comparison, classifying each node in the Omega Codex program into DERIVED (checked in Lean 4.33.0 or by Rust checks with source-bound receipts), OWED (explicit host admissions, supplied premises, unfreezing choices, and proof obligations), and IMAGINED (downstream WDP, L1/L2, finite quantum, gauge, gravity, and self-hosting metatheory targets still to come).",
+  "lean_inventory_ref": "indexes/lean_inventory.json",
+  "migrated_from_v1_sha256": "30a9157dbf30105146cbeda8294a6908206e2ba2194159ef8980bcd52dafae28",
+  "review_checkpoints": [
+    {
+      "artifacts": [
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md",
+          "sha256": "7de83c88eded1ebde91197a89b7d24d064dc6e5ddf4c1658483d8bece255a82f"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/spine_nodes.json",
+          "sha256": "d0296e266e05967dd114f6a3d338611767a04f84ef970dfc18c4a234961e51a4"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz",
+          "sha256": "63f13f08b148cac69c4bcad5d27f6f8d1e1833d42f7d5301d41c143432a23957",
+          "uncompressed_name": "dual_homes.json",
+          "uncompressed_sha256": "618e0249bec638088a4cd6df567d16372b3d880286865da79d4b1053d1e4c8a0"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/lggr_arm_freeze/development_snapshots.jsonl.gz",
+          "sha256": "491d7205c477d1055a86f0c1fe8e81659246d7a9af1ee4f87612b706e84607aa",
+          "uncompressed_sha256": "82705ac788ee7ea3496fd2f0b74523fd3f8ac511afe54f667dafe410028ddf47"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/lggr_arm_freeze/receipt.json",
+          "sha256": "c61cd02a3684e76217bced2c7e89f6dc9cad2d21b24cc3089b1f52273f3920ab"
+        },
+        {
+          "path": "tools/lggr_arm_freeze/src/main.rs",
+          "sha256": "add557c86643ce5b2bad63e57bd717af4a4302762ddf65aedad7fb19f737fd5c"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/woland_native_intake/receipt.json",
+          "sha256": "8b18bf3ab32bf2cf808641b966dcfbee78eee675190ffb14a817f3ae01063bcb"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/woland_retained_gate_batches/receipt.json",
+          "sha256": "2692e36d64bb5b0995faa01a2f153d87b0434afb20c4eaa046ef3cb15b3ff36d"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/woland_predicate_replay/receipt.json",
+          "sha256": "b58b6dda109eab4654d2d3085582b64a7ca0817b52d282449d8649a8b0a5f178"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/scholarly_metadata/receipt.json",
+          "sha256": "09a5e04f1af15af4a274e623889e15be28b0017d1aa03ecde65e221e8acfa825"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/woland_allocation_refinement/receipt.json",
+          "sha256": "6e1547432e33f45e4403a37f6ce7cce0b5e1c3f91fae3792440a487dd78df4c8"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/woland_signed_allocation/receipt.json",
+          "sha256": "54f33358b6835803a3bcf365352d2e31e22bc62799c48760ddd6725e35b17bfd"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/woland_allocation_host_verdict/receipt.json",
+          "sha256": "c89ac667cbf182063b0e93e521d7921823b87285ad4cdb328d13d58642460ee7"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/woland_endpoint_mean_bound/receipt.json",
+          "sha256": "a69ad2ec1b23757993e0ddd59f47330d46e4aed416d1f8784fcb70365d1f39d3"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/anomalon_review_component_census/receipt.json",
+          "sha256": "dea7d4e278548616c459d9694b44ab24cd889042a99e8bc06f4c93fb99717d5e"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/woland_cost_accounting/receipt.json",
+          "sha256": "4fa59d35df68a0dec176168fad9e8ebe13bfbbdf6953e937299068b62745fad7"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/report/architecture_foundations_review_2026-11-13.md",
+          "sha256": "3cc2e5ab4a50afe96e1183ec0f527e60a3955890a805915bd649102bdc41dbdb"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/declared_markdown_provenance/receipt.json",
+          "sha256": "61f701de910a162d809f5f94a2a92085a17ed77a0c1d1e8d3704845f947d9208"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/spine_edge_audit/receipt.json",
+          "sha256": "77df0e38869355619c30afc61f868ac1a78c466fafc852415235ce5ce93fb0fe"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/component_scope_census/receipt.json",
+          "sha256": "05e4e621a7bad45adcd93a1ba6e033c2f2064c808806143eadbcf0c9f371fd07"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/prior_review_claim_audit/receipt.json",
+          "sha256": "4ca93489ce658669bbeb6be3703337015a20746e7a836f1859b413c85bdfe138"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/endpoint_decisions/receipt.json",
+          "sha256": "127f0bdd942ef358e261677b042b7831b19603adba937a5014df78aa0739713a"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/pfp_outer_rust/receipt.json",
+          "sha256": "ba156c56fa9a674ecc163d12cfce3bcea432df02557e52262eb7494f98ded4a8"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/pfp_outer_rust/pfp_task_turn_outer_v1.json",
+          "sha256": "7b7d705974a6c97dcb2ff6d3afba15e8140f713d8089658c0fa3d0c1962d08b8"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/pfp_outer_rust/pfp_task_turn_active_v1.json",
+          "sha256": "ff530314aa38ab6b452d6e435e7433315418b36301af40d6d47c6696ce92c363"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/pfp_migration_map/receipt.json",
+          "sha256": "72aadc11c34d279032b964178b49d902ad51047977e6a7826da9df927f92de4f"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/woland_gate_rename/receipt.json",
+          "sha256": "554aede09f342493b179150c033b86a4625b73c500a16deec266df4b3a56d81f"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/renamed_rust_body_index/receipt.json",
+          "sha256": "ba7de3e21c75960c4b5f060353fa8faf545667ddc2da5f33c93cd327cb1485d9"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/pfp_native_body_drift/receipt.json",
+          "sha256": "5dc2db6abe4e846de4ac5fa84b4a2265727d186a92378f4a711ed2e7f4580c5c"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/governance_rust_body_drift/receipt.json",
+          "sha256": "0a225bb416bf7327f72e2733caa9a2ea300349050cb46a3a3b9f6e01135c0859"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/remaining_rust_body_drift/receipt.json",
+          "sha256": "12fb1288dede2b3cf1d64c2a948f25081d676ce695478ce940b9133a2e4d46a0"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/spine_axiom_completion/receipt.json",
+          "sha256": "2c99740b5dfcbe7bd770088d32494cedabe6a3fbb6b72813db958b29bed866d7"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/woland_v4_check_boundary/receipt.json",
+          "sha256": "2d12490d4f30266b352c74f02249c70bc5d08a2a369d67efde0d42797386230d"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/woland_v4_check_boundary/post_check_replay.json",
+          "sha256": "50d39c4148c5033c1390579f35d52e8226b1a154fe8290987956eb3c0be71ae4"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/pfp_evaluator_boundary/receipt.json",
+          "sha256": "27edab4e590a366595de66e2d5ee0be537636323fe359addaa8970ced6e19ccb"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/python_definition_matches/receipt.json",
+          "sha256": "db10356b8e1af6ca31d4afb5e3be20e816eba1ef1f56c2965869a1142c8ed341"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/python_definition_matches/candidates.json.gz",
+          "sha256": "65c94ef5e4f802ddf76278691ac8474e20ed7bd91bbf106459ba6616621a9329",
+          "uncompressed_name": "candidates.json",
+          "uncompressed_sha256": "25ff3e9406acc087a180fca2493379382102c2f6c42aeba70bc5ff7283246e9c"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/woland_rereview_view/receipt.json",
+          "sha256": "f6c20056d0aee5a8018fec86c556fdf74aa3aa706936c76defbff8073dca1ddc"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/lggr_h2_adaptive_policy/receipt.json",
+          "sha256": "27806f91bf9e943c9a7747a6c79c48d24968d489ea80044294dd060f29aef4d0"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/paper_run_authorization/receipt.json",
+          "sha256": "7e175ae666c6de948ae55187b2a9b54f190ac2d8100a4049bcc1deabb9b1b8da"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/python_rename_context/receipt.json",
+          "sha256": "ddd673cfb0697c62ea62118d826618da11a18e702b61c6c4c84d1d74ab46ca10"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/python_tower_paths/receipt.json",
+          "sha256": "00cbddb3f1b2b193d5b663b0adc8caf8b535e38ef6f333ae812b0a81f691941e"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/python_tower_paths/prior_path_links.json.gz",
+          "sha256": "c856b49638bab0d520e6f41dcfd8382e440e7fc08a768772f3aa526518e6b1af",
+          "uncompressed_sha256": "ebaed9da0c8fff1022c1e94d89b5827aa63f6fbc4962592a0fb7bc6bbddd7c04"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/python_tower_paths/tower_file_pairs.json.gz",
+          "sha256": "8ef3faf4851db0105c883096a2af91cddc81e3a38e4a7f536318fbef1d8b93c8",
+          "uncompressed_sha256": "239d2bd1af6a96398b5ae67b35ffb21382534bde03a6699752b188f28f49b98d"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/paper_release_tool_custody/receipt.json",
+          "sha256": "47524cbfb122fe4a51a00390258b370820d93e6e37f4a25491d4fbab51255c9c"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/paper_release_tool_custody/file_pairs.json.gz",
+          "sha256": "f7bf672b1da08bc01831721051f0dd66b0658ded6a00723760329c7bcff44c93",
+          "uncompressed_sha256": "b31684fe94605750a5fad8eeefe49e4d3c741cddee92296308b1fccd3ca9b84a"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/tower_stage_custody/receipt.json",
+          "sha256": "9e77915e7613678e8c424700fc4cf2ceefa28447d6aef80576cfc8dc2d235acf"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/tower_stage_custody/pair_attachments.json.gz",
+          "sha256": "1d6977eb416ae27543fd0fc3c5ad0f93f358569697410355ffbdf88dc9302271",
+          "uncompressed_sha256": "9d40eb8b7f2226ce170cb2ec3cbdc3e244070395d1f584f3c465ca804646ecdb"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/tower_receiving_resolver/receipt.json",
+          "sha256": "685f9f5e1f964bb97c8e675f748e82be1b89a81417179b4478090a47cee683d7"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/python_lazy_export_custody/receipt.json",
+          "sha256": "b19d615042c34a41be399778c595fece5e8504acc70921b74f8fa021609d603e"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/python_lazy_export_custody/export_pairs.json.gz",
+          "sha256": "271837b32ce8fb37a4c5356d77c9f9f6950e1ce39e1f3a535f05c9563ab34289",
+          "uncompressed_sha256": "b82e2ae768aaefd75ce5359fc2e5dc766b6ee0fa57ea23744252f837ff2ee2f5"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/python_package_identity/receipt.json",
+          "sha256": "0be96ca82631ca04e7757a24e46f5a8dc01903861dcf3deb32753500cd2b48f4"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/python_package_identity/file_context_pairs.json.gz",
+          "sha256": "56d30eaccf7e98da57fd9c4b4b45b86d6b473f57cab574c2fc619d3aa0aa1aea",
+          "uncompressed_sha256": "987bafc5d5d32b0eeab912ecc19792341e7a32e8dacf3368c6d6c44f2252648e"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/python_definition_context/receipt.json",
+          "sha256": "75a8f83d5e69ab99a9a66a5785967746e7e157a7e9827482e050f6e60f4d285c"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/python_definition_context/context_comparisons.json.gz",
+          "sha256": "4f3b92e5707ca8209faa13e948ab5eb07489c5145770398302ca72d4fe493b12",
+          "uncompressed_sha256": "bd28b4199dc88331610d3aeadf1c1ac9897458dd77fe03163e3ac30afb3c7b58"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/json_schema_identity/receipt.json",
+          "sha256": "87e329329a2e9c60d6307668d6a67ec98c6e190caf1f8899b13acf5afdc233d2"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/json_schema_identity/schema_id_index.json.gz",
+          "sha256": "abbd6adf85a04ed46d7395a712abab0a1b7772c09aaa281476ab43d6c6b09ad2",
+          "uncompressed_sha256": "6b79ac7ddbbda9a2743b24e3463576e80ab04e7e932e934d8f476fc4a8e568ca"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/json_schema_identity/consumer_receipt.json",
+          "sha256": "78e882caa6f614889b537a2b2c9d117cda9526208e9b2b33706457d6717f83b6"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/json_schema_identity/anomalon_former_normal_form.json",
+          "sha256": "9a6015d89eb9c461de63e44c63058066e48bb5eb9f1de2f77d6f964e34aabf40"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/lean_binder_correspondence/receipt.json",
+          "sha256": "c5b8d7392ddf124474e7fcb236ccf845c7d93f8aee973ad3fad05ce0950b0d31"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/lean_binder_correspondence/index.json.gz",
+          "sha256": "16bccf89d34ae75568dfb0be712a8882f03f58bdf52aa4f0a77ec1077d53474a",
+          "uncompressed_sha256": "c3694ae4473591cff66b0804d2eff4a6bd2e8eba81729db46838852d5c9a2266"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/lean_binder_correspondence/genesis_context_receipt.json",
+          "sha256": "48b3dcab9bb10a6f2e68eb467789fad2cc4bba890f8fba24e9f305bd52d3da53"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/lean_binder_correspondence/core_propositions_receipt.json",
+          "sha256": "4051a78ea3aa609f6927e5a80a4dc1aeebcab9fecd0a857eaade865e9d7a9c35"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/lean_binder_correspondence/graph_cochain_receipt.json",
+          "sha256": "2f7eb7093b437e9c6910b2ab0c3665f92a048dbe44765b087687cfecac010619"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/lean_binder_correspondence/structural_candidates_receipt.json",
+          "sha256": "3cd3b79c7caa064606cb0d1f18d06a7fb8c09befd5e13a4bd7d4c5c064729c57"
+        }
+      ],
+      "atlas": "atlas/atlas.md#architecture-review-checkpoint",
+      "atlas_ledger": "atlas/atlas_claim_ledger.md#architecture-review-checkpoint",
+      "authority_effect": "None",
+      "coverage": {
+        "cross_language_candidate_blob_pairs": 3360,
+        "cross_repository_paper_metadata_title_groups": 20,
+        "inventory_records": 1736,
+        "lggr_reference_graded_development_cases": 280,
+        "lggr_scripted_delivery_slots": 840,
+        "markdown_candidate_path_pairs": 2751,
+        "markdown_path_pairs_with_drift_measure_or_prior_review": 2751,
+        "markdown_reviewed_path_pairs": 2751,
+        "markdown_unreviewed_path_pairs": 0,
+        "source_classified_blob_pairs": 3360,
+        "spine_edges": 47,
+        "spine_nodes": 33,
+        "unreviewed_blob_pairs": 0
+      },
+      "id": "ARCH-REVIEW-2026-11-13",
+      "open": "Semantic duplicate discovery remains open across the seven pinned repositories. The Markdown paragraph index has source dispositions for all 2,751 indexed pairs and leaves paraphrased claims outside its scope. Scripted LGGR delivery and host scoring passed for the public development fixtures. Woland v4 reached the native intake gate with a narrow one-shot fixture. Retained gate receipts and native summaries replayed for 123 historical batches. Fresh Rust replay reproduced all 2,050 historical result objects at the historical revision and measured 533 current-revision provenance differences. Full-host execution, production adapters, operating-system isolation and exact evaluation preflights remain open.",
+      "pinned_sources": {
+        "19L57G1": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+        "anomalon": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+        "local_green_global_red_lggr": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+        "omega_codex": "368ce91b501b69ef8a09bab567e964514fc33a51",
+        "proposal_fidelity_protocol_pfp": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "theory_of_finite_quantum_mechanics": "99eeda8e8f2bcacac60bac36c96c76513c066cae"
+      },
+      "status": "IN_PROGRESS"
+    },
+    {
+      "artifacts": [
+        {
+          "path": "dag/derivations/archive_review/lggr_volume_i_f1/assessment.md",
+          "sha256": "c87938caaaad010053dc6c982ea9f5b59bd2259d5fe26ac8ed4431f98c0eb514"
+        },
+        {
+          "path": "dag/derivations/archive_review/lggr_volume_i_f1/assessment.json",
+          "sha256": "116454679b2ed88a094283c5b361d13d7486046b9141096160675f30db7a942f"
+        }
+      ],
+      "atlas": "atlas/atlas.md#lggr-volume-i-f1-open-empirical-assessment",
+      "atlas_ledger": "atlas/atlas_claim_ledger.md#lggr-volume-i-f1-open-empirical-assessment",
+      "authority_effect": "None",
+      "id": "LGGR-I-F1-2026-11-14",
+      "open": "Prospective held-out experiment with justified evaluators and frozen features remains absent from the assessed evidence. No F1 derivation or predictive improvement is asserted; no LGGR deletion is enabled.",
+      "pinned_sources": {
+        "local_green_global_red_lggr": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+        "omega_codex": "0fe1da579f0bb67baf650fe6ee79447f995c61bc"
+      },
+      "source_claim": "LGGR-PI-F1",
+      "status": "EMPIRICAL_OPEN"
+    },
+    {
+      "artifacts": [
+        {
+          "path": "dag/derivations/archive_review/lggr_volume_i_p1/assessment.md",
+          "sha256": "48502a82c2277bd6fbf6d7a05774a8b6ae1585645f3b77157def1dc1a1806b0e"
+        },
+        {
+          "path": "dag/derivations/archive_review/lggr_volume_i_p1/assessment.json",
+          "sha256": "5c22e23302c93345a683f008f8c73cffcffe51bd4458afffbc43b567cc4429c1"
+        }
+      ],
+      "atlas": "atlas/atlas.md#lggr-volume-i-p1-instrumentation-assessment",
+      "atlas_ledger": "atlas/atlas_claim_ledger.md#lggr-volume-i-p1-instrumentation-assessment",
+      "authority_effect": "None",
+      "id": "LGGR-I-P1-2026-11-14",
+      "open": "Benchmark-specific evaluator split, reproducible Rust instrumentation and complete prospective held-out traces remain absent from the assessed evidence. No P1 derivation, experiment or LGGR deletion is asserted.",
+      "pinned_sources": {
+        "local_green_global_red_lggr": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+        "omega_codex": "fd8ce2aa37ef211c7d6059a1844ea56b4ba53521"
+      },
+      "source_claim": "LGGR-PI-P1",
+      "status": "EMPIRICAL_OPEN"
+    },
+    {
+      "archive_root": "atlas/archive/060_projection_obstruction/010_projection_obstruction",
+      "artifacts": [
+        {
+          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction.md",
+          "sha256": "b8db11154f00ff0a867a53f06cf05849f6c1933693af0c8854d3e555187bfa68"
+        },
+        {
+          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction.tex",
+          "sha256": "02d45fcd9a12b63cb99684e91a6d076d06b7c6c83cf5d99c1da0396644aefdca"
+        },
+        {
+          "bytes": 500919,
+          "note": "Rebuilt locally with Tectonic 0.17.0 (--only-cached, pinned SOURCE_DATE_EPOCH); log audit 0 missing chars, 0 overfull > 10pt.",
+          "pages": 84,
+          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction.pdf",
+          "sha256": "cd57dced0f070675cb3955a3d5f10dc73af97d0b3e4dd01747430eba8e489aac"
+        },
+        {
+          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/physical_review_a/manuscript.md",
+          "sha256": "f8393e546f5e6096620a96594bdf1039be26bf3be9a279dfffea8d48722fbe7d"
+        },
+        {
+          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/physical_review_a/manuscript.tex",
+          "sha256": "08904780aca198cf77bc4fd3f83400bbff74b40de58fe9be29a492856d9778c0"
+        },
+        {
+          "bytes": 69656,
+          "note": "Rebuilt locally with Tectonic 0.17.0 (--only-cached, pinned SOURCE_DATE_EPOCH); log audit 0 missing chars, 0 overfull > 10pt; embeds upstream 8a8c0e14e ReportLab cycle_comparison.pdf.",
+          "pages": 6,
+          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/physical_review_a/manuscript.pdf",
+          "sha256": "1b69c1b0e673810db495b043dc5a6c76bf0ec6e408d9aa9025958e2642d77682"
+        },
+        {
+          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/code/signed_cut_purity.py",
+          "sha256": "42dd892cbdbda3834e2ede86145baf486a56a0366044bca6614d2a88bd3b8b9e"
+        },
+        {
+          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/lean4/SignedCutCycle.lean",
+          "sha256": "4e59b808c083905d88bc78e722a78f5890264facbf35951deb7344a868c04a8a"
+        },
+        {
+          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/code/rust/entropy_taylor.rs",
+          "sha256": "e9c4749bf0a0a1b8a0982b64ef86b156a881797bac3fc23f1edb6a7dedb22be1"
+        },
+        {
+          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/code/rust/graph_state_timing.rs",
+          "sha256": "ff3c444be33d8443a61264530c7b57daa30d7ddb26fed3fdb39b4dfa806f9f0b"
+        },
+        {
+          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/code/republication/qpu_experiment.py",
+          "sha256": "98a6c2476d1b85d9e31e4337963c8dd34d5274020d85697ce84edd5605a4e7d3"
+        },
+        {
+          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/republication_evidence/qpu_protocol.md",
+          "sha256": "d1b6001ddcc544b5c66086f508440f425ece1394362f72c009135240ee91a9f9"
+        },
+        {
+          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/republication_evidence/qpu_plan.json",
+          "sha256": "939913cc6f1e397ef7eaebf730afa04329af153556734a755634caa8254272ea"
+        },
+        {
+          "bytes": 6519862,
+          "member_count": 246,
+          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/dist/projection_obstruction_v6.9.26.zip",
+          "sha256": "35de8b1b6fc1553c078f6911c8779be4f4b27e7c15867a36a3637b4d1788b7c9"
+        }
+      ],
+      "atlas": "atlas/atlas.md#projection-obstruction-v6-9-26-archive",
+      "atlas_ledger": "atlas/atlas_claim_ledger.md#po000-v6926-archive-sync",
+      "authority_effect": "None",
+      "code_version": "6.9.7",
+      "id": "PO000-V6.9.26-ARCHIVE-SYNC",
+      "open": "Fresh ReportLab regeneration of docs/physical_review_a/cycle_comparison.pdf (reportlab absent on host), offline coverage==7.17.3 re-run, live QPU collection for the 117-circuit protocol, and fresh Lean 4.35.0 kernel compilation of the 25 source-scanned historical archive modules remain separate from the Lean 4.33.0 constructive core DAG.",
+      "release_version": "6.9.26",
+      "source_basis": "theory_of_finite_quantum_mechanics/main@8a8c0e14e + unique projection_obstruction_taylor_review 117-circuit QPU design pilot",
+      "status": "RECONSTRUCTED_IN_ATLAS_ARCHIVE"
+    }
+  ],
+  "schema_version": "2.0.0",
+  "sharding_spec": {
+    "algorithm": "sha256_prefix",
+    "colon_replacement": "__",
+    "max_stem_chars": 80,
+    "prefix_hex_chars": 2
+  },
+  "snapshot_seq": 1,
+  "source_graphs_ref": "indexes/source_graphs_tfqm.json",
+  "subject_systems_ref": "dag/taxonomy/subject_systems.json",
+  "terms_catalog_ref": "indexes/terms_catalog.json",
+  "title": "Omega Codex Minimal Derivation Chain and Cosmos Roadmap DAG",
+  "vocabulary_extensions_dir": "dag/taxonomy/vocabulary_extensions"
+}

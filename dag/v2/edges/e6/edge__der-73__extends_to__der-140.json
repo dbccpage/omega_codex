@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-73::extends_to::DER-140",
+  "edge_terms_docs": [],
+  "from_id": "DER-73",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Sits beside WdpBatch11 counts on the same RungRegime carrier; adds the binary visibility criterion.",
+  "note_sha256": "95e12befe4b8e9d68e0307a749af01fbe2257cb84c2992960fc1802b34e9ade2",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-140"
+}

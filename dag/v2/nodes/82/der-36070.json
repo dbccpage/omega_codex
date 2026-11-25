@@ -1,0 +1,103 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/AgentFour/Constructive.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.AgentFour.Constructive",
+      "receipt_path": "dag/derivations/integration/agent4_final_grade_one/Constructive.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "ee7f408bfe99fef76466cef10d0d76522faf7955f0f874b02ea21e6374c38026",
+      "theorems": [
+        "tail_decreases",
+        "invert_tail"
+      ]
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ad8aefa663a44761068864baa7d465c4fd3af39679c2163957c4eaa03a91d2bc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f2e8e3f4479092b508d798f1743bb904f87c069a89722aeb2964bf37688d9be2",
+      "kind": "local_disk",
+      "path": "lean4/Reasoning/AgentFour/FiniteReaders.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9d6bef9bc388ea9f292191e8faed778784dfb5a166fea18a8bd06316b8d3b122",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/FiniteReaders.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "da6e8b70ef01232d4d0acc39fd8931d9fe08105b87dc2140e90745e68b47a394",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "A4-FINAL-6070",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-36070",
+  "incoming_edge_ids": [
+    "EDGE::DER-157::motivates_bridge::DER-36070",
+    "EDGE::OWE-01::supplies_terms::DER-36070"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-36070::extends_to::OWE-6070"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For n>0 independent Bernoulli trials the one-sided 95% upper endpoint after zero failures is 1−0.05^(1/n). Rational tail monotonicity is kernel-checked. Repeating a single fair bit gives a two-trial zero probability of 1/2 instead of 1/4.",
+  "statement_sha256": "ccd370b90ed1bd8140576bc881913c7dfe947b4a3c41fae17a28093fe906b422",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "62",
+      "key": "statistics",
+      "label": "Statistics",
+      "review_slug": "zero-failure-bernoulli-upper-endpoint-and-dependence-control",
+      "role": "primary",
+      "statement_sha256": "ccd370b90ed1bd8140576bc881913c7dfe947b4a3c41fae17a28093fe906b422",
+      "system": "MSC2020"
+    },
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "zero-failure-bernoulli-upper-endpoint-and-dependence-control",
+      "role": "secondary",
+      "statement_sha256": "ccd370b90ed1bd8140576bc881913c7dfe947b4a3c41fae17a28093fe906b422",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The upper endpoint comes from the zero-failure tail of independent trials. Lean proves rational tail monotonicity and inversion, and the repeated-bit example shows the effect of dependence.",
+    "reviewed_statement_sha256": "ccd370b90ed1bd8140576bc881913c7dfe947b4a3c41fae17a28093fe906b422",
+    "slug": "zero-failure-bernoulli-upper-endpoint-and-dependence-control",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "An independent zero-failure bound has a dependence condition"
+}

@@ -1,0 +1,132 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/DaggerObserverPairing.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.DaggerObserverPairing",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_dagger_observer_pairing_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+      "theorems": [
+        "signedHom_ext_units",
+        "signedDagger_unit",
+        "signedDagger_add",
+        "signedDagger_neg",
+        "signedDagger_involutive",
+        "signedDagger_tensor",
+        "int_square_nonnegative",
+        "dot_self_nonnegative",
+        "dot_self_eq_zero_iff",
+        "observerPairing_symmetric",
+        "observerPairing_self_nonnegative",
+        "observerPairing_self_zero_iff_kernel",
+        "observed_sub_eq_zero_iff",
+        "same_observation_iff_null_difference",
+        "no_rank_one_integer_complex_structure",
+        "positive_pairing_not_unique"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "47749e2faf36eba5b8477878aec01c1dc475acc4be62be17e238651d1bee2bec",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0649_wdp_sc02_dagger_observer_pairing_gram_radical.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PGW-WDP-SC02-DAGGER-PAIRING",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0649",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0649",
+    "EDGE::TFQ-0648::derives::TFQ-0649"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0650"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0648"
+    ],
+    "stage": "06_wdp",
+    "uuid": "aa48fae3-499d-5af2-a38b-369bac53dfce"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0649::derives::TFQ-0650"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp sc02 dagger observer pairing gram radical formalizes exact relations verified by Lean theorems signedDagger_unit, signedDagger_add over declared finite carriers.",
+  "statement_sha256": "d5cb9f358d390924748326b55aa87ea0cf3f5eede7e1c025b6f4f4e8b786a088",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "signed-dagger-additive-extension",
+      "role": "primary",
+      "statement_sha256": "d5cb9f358d390924748326b55aa87ea0cf3f5eede7e1c025b6f4f4e8b786a088",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "signed-dagger-additive-extension",
+      "role": "secondary",
+      "statement_sha256": "d5cb9f358d390924748326b55aa87ea0cf3f5eede7e1c025b6f4f4e8b786a088",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "DER-61",
+      "statement_sha256": "e528eead5d168a3fe59786fd87067df8ecf110fd1e7c06d61b8c48d7ad9fb1d2"
+    },
+    "rationale": "The two cited identities say how the generator involution acts on a signed generator and how its extension preserves addition.",
+    "reviewed_statement_sha256": "d5cb9f358d390924748326b55aa87ea0cf3f5eede7e1c025b6f4f4e8b786a088",
+    "slug": "signed-dagger-additive-extension",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Sc02 Dagger Observer Pairing Gram Radical"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-64::extends_to::DER-148",
+  "edge_terms_docs": [],
+  "from_id": "DER-64",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Sits beside MarkedGaugeTransport (whose SameFixed bridges Same3, reached through GaugeCostDistance) without importing it; adds filled marks, their additive cost and reachability.",
+  "note_sha256": "290130b6eee7ef95bae1ac24c47f04502e48a7c7102d356f4be5ec1d0d8fc07a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-148"
+}

@@ -1,0 +1,59 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "0dd369f983cbeca5b090a7c10e060814a4e30f8e83795d826c59fbe6c56fed83",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0545_wdp_closure_needs_degree.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4070",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4070",
+  "incoming_edge_ids": [
+    "EDGE::DER-31772::extends_to::OWE-4070",
+    "EDGE::OWE-3000::supplies_terms::OWE-4070",
+    "EDGE::TFQ-0545::motivates_bridge::OWE-4070"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-31772 (empty_faces). Recovered claim (low value): If C2 = {0} every 1-cochain is closed, so Gamma2 = ||d1 delta||_1 vanishes and obstruction detection needs degree-2 cells Read in dag/derivations/06_wdp/tfq_0545_wdp_closure_needs_degree.md (sha256 0dd369f983cb), 1.2, 1.5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "7927574f8b2d36a62b52cdb241aad0175a0e8f67c5b991ece108a3baca9fc99a",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "empty-degree-two-target-makes-the-face-test-zero",
+      "role": "primary",
+      "statement_sha256": "7927574f8b2d36a62b52cdb241aad0175a0e8f67c5b991ece108a3baca9fc99a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The face index is empty and the degree-two residual sum vanishes on every input.",
+    "reviewed_statement_sha256": "7927574f8b2d36a62b52cdb241aad0175a0e8f67c5b991ece108a3baca9fc99a",
+    "slug": "empty-degree-two-target-makes-the-face-test-zero",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "If C2 = {0} every 1-cochain is closed, so Gamma2 = ||d1 delta||_1 vanishes and obstruction detection needs …"
+}

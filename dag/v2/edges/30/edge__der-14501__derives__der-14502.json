@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-14501::derives::DER-14502",
+  "edge_terms_docs": [],
+  "from_id": "DER-14501",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports WitnessedDifference.CechContextCohomology to instantiate contextualityCompleteInstance on Z2CochainSystem.",
+  "note_sha256": "e94ecd6b177bf76c7cc1839f82f03678ec3f3a374e816c465ca36f0d3092eea1",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14502"
+}

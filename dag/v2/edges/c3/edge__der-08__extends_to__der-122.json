@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-08::extends_to::DER-122",
+  "edge_terms_docs": [],
+  "from_id": "DER-08",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "sits beside the quotient-refinement round bound; no import; adds an adaptive probe lower bound.",
+  "note_sha256": "28e55cdb0bfdae24795251296f25a43926e8f768d8212bd1ca6c13eeab4841de",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-122"
+}

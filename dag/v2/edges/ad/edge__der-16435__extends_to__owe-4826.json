@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16435::extends_to::OWE-4826",
+  "edge_terms_docs": [],
+  "from_id": "DER-16435",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Three-point commutator and its annihilating polynomials.",
+  "note_sha256": "d42c2b3bfb8a89eb02fa1580cf4c1b86833457ef022d36ab2d4216cbc9a50373",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-4826"
+}

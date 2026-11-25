@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "ae05e8f75429666549f15bc73c2cf915d433e2abc64d6106779560fa80db2a77",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/gravity/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "GRAVITY-MATTER-COUPLING",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-10705",
+  "incoming_edge_ids": [
+    "EDGE::DER-12700::motivates_bridge::OWE-10705",
+    "EDGE::DER-12710::extends_to::OWE-10705",
+    "EDGE::DER-16574::extends_to::OWE-10705",
+    "EDGE::OWE-01::supplies_terms::OWE-10705"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N28",
+    "N30"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-12710. OWED: DER-12700 varies a vacuum action; no node adds a matter term to it, so nothing yet plays the role of a source on the right side of a field equation. Owed: a declared finite matter term (for example a cost on cells or zones) added to the box Regge action, with the resulting one-equation-per-zone law stated and checked, and its terms listed.",
+  "statement_sha256": "6cc102b0abf3decfbd3d22a82ae9fe1b675da3acce063fa9ccc7f111dba8505e",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "49",
+      "key": "variational-calculus",
+      "label": "Calculus of variations and optimal control; optimization",
+      "review_slug": "sourced-zone-stationarity-in-the-fixed-angle-box-model",
+      "role": "primary",
+      "statement_sha256": "6cc102b0abf3decfbd3d22a82ae9fe1b675da3acce063fa9ccc7f111dba8505e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "6d5b9a32-cad0-4d9f-a837-b0f239f5cdc6",
+      "key": "quantum-gravity",
+      "label": "Quantum gravity",
+      "review_slug": "sourced-zone-stationarity-in-the-fixed-angle-box-model",
+      "role": "secondary",
+      "statement_sha256": "6cc102b0abf3decfbd3d22a82ae9fe1b675da3acce063fa9ccc7f111dba8505e",
+      "system": "PhySH"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-12710",
+      "edge_note_sha256": "a8999ea5211295d7586d85678373c5282554cf3da31e1efae3852982544ffadc",
+      "statement_sha256": "740214494986e3c6351ab5ec82e7787e74d88370ca34ba3e13ddc3941ce64548"
+    },
+    "rationale": "The declared source modifies the finite zone law to equal the supplied current. The stiffness distinction uses the same box terms.",
+    "reviewed_statement_sha256": "6cc102b0abf3decfbd3d22a82ae9fe1b675da3acce063fa9ccc7f111dba8505e",
+    "slug": "sourced-zone-stationarity-in-the-fixed-angle-box-model",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Coupling to matter: no stress-energy source enters any finite gravity node"
+}

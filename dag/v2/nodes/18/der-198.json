@@ -1,0 +1,135 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/WalkTransportCovariance.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.WalkTransportCovariance",
+      "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_walk_transport_covariance_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a2dc436f74c4fd8582a6df442e8e328910c3fe4114736dee0cb45eec4b34ff1c",
+      "theorems": [
+        "regauge_unregauge",
+        "Repres.fwd_step",
+        "Repres.bwd_step",
+        "transport_regauge",
+        "loopFixed_regauge_iff",
+        "composite_congr",
+        "composite_regauge_intertwine",
+        "composite_regauge",
+        "down_up",
+        "left_law_needed",
+        "right_law_needed",
+        "triGauge_inv",
+        "tri_composite",
+        "tri_moved",
+        "tri_recomposite",
+        "oneEnd_open_walk_agrees",
+        "tri_loop_composite",
+        "tri_loop_fixed_point_free",
+        "oneEnd_loop_involution",
+        "oneEnd_not_regauge",
+        "oneEnd_realized_without_inverse"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "641779cdfbc18fdc0ca26a4b31613642217d9fa2c8992fec5b3b707527716e68",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/tests/test_walk_transport_covariance_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_walk_transport_covariance_mutations"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6e5908373af87fa545b980bfce80ae3213b6cfb7a92347fd185c1ebd3dacbb02",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PFP-WALK-TRANSPORT-COVARIANCE-ONE-END-REFUSAL",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-198",
+  "incoming_edge_ids": [
+    "EDGE::DER-132::derives::DER-198",
+    "EDGE::DER-15::extends_to::DER-198",
+    "EDGE::DER-64::extends_to::DER-198",
+    "EDGE::OWE-01::supplies_terms::DER-198",
+    "EDGE::TFQ-0683::extends_to::DER-198"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-198::motivates_bridge::OWE-3648",
+    "EDGE::DER-198::motivates_bridge::OWE-3684",
+    "EDGE::DER-198::motivates_bridge::OWE-3685",
+    "EDGE::DER-198::motivates_bridge::OWE-6304"
+  ],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/WalkTransportCovariance.lean (core-only reconstruction of PFP@8050c66:pfp/infrastructure/tower_evidence/level_engine/v1/payload/walk_transport/lean/WalkTransport.lean, where covariance is a Bool decider re-decided by decide on one supplied triangle (pos_covariance), and of the walk_transport and walk_relabels RESTATEMENT.md and spec.py under tower_evidence/level_engine/v1/payload and tower_research/level_engine/payload; layer structural obstruction, no physical reading): on the imported walk and re-presentation interface of NaturalSectionHolonomy, for every heterogeneous family, every pointwise re-presentation P (an isomorphism g at each object, every transport replaced by g_src^-1 then t then g_tgt) and every walk with forward and backward steps, the re-presented transport of an admissible pair is g_first^-1 then the transport then g_last (transport_regauge); a pair is fixed by every closed walk at a exactly when its image under g a is fixed by every closed walk of the re-presented family (loopFixed_regauge_iff, via regauge_unregauge). For forward words of an arbitrary quiver with arbitrary label maps as transports (not required to be permutations) and a change given by maps gf, gb at every object: with the left-inverse law gb (gf x) = x only, the changed composite after gf at the first object equals gf at the last object after the composite (composite_regauge_intertwine); with both inverse laws, the changed composite is gb at the first object, then the composite, then gf at the last object (composite_regauge). Fixture on Fin 3 (the legacy positive triangle: links a: c0 to c1 [1,2,0], b: c1 to c2 [1,0,2], c: c2 to c0 [2,1,0], change swapping 0 and 1 at c0): the walk a, b composes to [0,2,1] (tri_composite), the moved links are [2,1,0], [1,0,2], [2,0,1] (tri_moved), the moved walk composes to [2,0,1], from composite_regauge (tri_recomposite). One-end change fixture (legacy own_neg: a moved, c left as it was): the open walk a, b still satisfies the covariance equation (oneEnd_open_walk_agrees), yet no change at every corner with maps meeting the left-inverse law gives the one-end transports (oneEnd_not_regauge), because the closed walk a, b, c would intertwine an involution (oneEnd_loop_involution) with a fixed-point-free 3-cycle (tri_loop_fixed_point_free); this is a fixture, not a general result on one-end changes. Negative fixtures: on Nat labels, gf = x - 1, gb = x + 1 meets only the right-inverse law and breaks both forms on a two-link word (left_law_needed); gf = x + 1, gb = x - 1 meets only the left-inverse law and breaks the conjugation form on the empty word (right_law_needed); with unrelated maps gf, gb the one-end transports are realized (oneEnd_realized_without_inverse), so the left-inverse law is needed in oneEnd_not_regauge. Differences from the source: the covariance is a law for every walk, quiver, label type and transport rather than a Bool decided on one table; the refused one-end case is the stronger statement that no change at all realizes it on the fixture; walks of the imported module may step backwards, the forward-word part is kept for transports with no inverse; the relational clauses, their near-miss fixtures and the walk_relabels replay of research/sign_slice and research/convention_price (occupancy-3 square, six labels) are not carried. Cited, not imported: SU2Curvature curvature_gauge_invariance (one plaquette, quaternion conjugation). Admissions: Lean core host; supplied invertible per-arrow maps and object isomorphisms (PresIso data, Repres) from the imported module; chosen carriers (objects, quiver, labels), supplied transports and change maps with the inverse laws as explicit hypotheses; carriers Corner, TriLink, Fin 3 and Nat; DecidableEq on Corner and Fin 3. No minimum is claimed. OPEN/OWED: the walk_relabels census member and its section-class predicate; one-end changes beyond the fixture; covariance of natural-section existence beyond what the imported re-presentation invariance already states.",
+  "statement_sha256": "d2f6f3d6020ec3aa16eef7965f8ff81c6138a1b792bf686dc66e3ba2c4d00a9f",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "walk-and-loop-transport-equivariance-under-pointwise-representation",
+      "role": "primary",
+      "statement_sha256": "d2f6f3d6020ec3aa16eef7965f8ff81c6138a1b792bf686dc66e3ba2c4d00a9f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "walk-and-loop-transport-equivariance-under-pointwise-representation",
+      "role": "secondary",
+      "statement_sha256": "d2f6f3d6020ec3aa16eef7965f8ff81c6138a1b792bf686dc66e3ba2c4d00a9f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "walk-and-loop-transport-equivariance-under-pointwise-representation",
+      "role": "secondary",
+      "statement_sha256": "d2f6f3d6020ec3aa16eef7965f8ff81c6138a1b792bf686dc66e3ba2c4d00a9f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Changing labels at every object conjugates the walk map at its endpoints and carries loop fixed points along the isomorphism. The controls separate the effect of a one-ended change.",
+    "reviewed_statement_sha256": "d2f6f3d6020ec3aa16eef7965f8ff81c6138a1b792bf686dc66e3ba2c4d00a9f",
+    "slug": "walk-and-loop-transport-equivariance-under-pointwise-representation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Walk Transport Covariance under a Change of Labels at Every Object, with a One-End Change Refused on a Three-Label Triangle"
+}

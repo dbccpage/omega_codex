@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "54f1f8b869c423b3113f8d3e4f5bfc4e07dd1ed50b942889c99bafc2b3129802",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_12_functional_gr_lggr_majorana.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4857",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4857",
+  "incoming_edge_ids": [
+    "EDGE::DER-156::motivates_bridge::OWE-4857",
+    "EDGE::OWE-3000::supplies_terms::OWE-4857"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Meron signed sum is 0 for every nonempty meron mask (n=1..6); z_zero = 2^n; 3^n components; n*4^(n-1) moves. Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_12_functional_gr_lggr_majorana.md (sha256 54f1f8b869c4), slice_12 meron_hamiltonian_bridge row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "4869af583991d51bd31447dc2b6765cb4a8034206cb4df47154f95543cb3d392",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "82",
+      "key": "statistical-mechanics",
+      "label": "Statistical mechanics, structure of matter",
+      "review_slug": "bounded-meron-orientation-and-component-census",
+      "role": "primary",
+      "statement_sha256": "4869af583991d51bd31447dc2b6765cb4a8034206cb4df47154f95543cb3d392",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "bounded-meron-orientation-and-component-census",
+      "role": "secondary",
+      "statement_sha256": "4869af583991d51bd31447dc2b6765cb4a8034206cb4df47154f95543cb3d392",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "bounded-meron-orientation-and-component-census",
+      "role": "secondary",
+      "statement_sha256": "4869af583991d51bd31447dc2b6765cb4a8034206cb4df47154f95543cb3d392",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The independent-loop fixture computes sign cancellation and the zero-meron sum by enumeration. The component and move counts are scoped to the declared independent carrier and tested sizes.",
+    "reviewed_statement_sha256": "4869af583991d51bd31447dc2b6765cb4a8034206cb4df47154f95543cb3d392",
+    "slug": "bounded-meron-orientation-and-component-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Meron signed sum is 0 for every nonempty meron mask (n=1..6); z_zero = 2^n; 3^n components; n*4^(n-1) moves."
+}

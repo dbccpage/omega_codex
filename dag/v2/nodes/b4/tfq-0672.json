@@ -1,0 +1,133 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/BalancePreservingEdits.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.BalancePreservingEdits",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_balance_preserving_edits_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "58422bbdf911c97cac614117d023cdf1f03148fbadf1faef7bc671debbd2c205",
+      "theorems": [
+        "gradient_balanced",
+        "cycle_add",
+        "update_outside_cycle",
+        "update_at_first_arc",
+        "zero_unit_update_nonzero",
+        "fill_balance_iff",
+        "preserved_cycle_when_entries_agree",
+        "directed_tetrahedron_identity",
+        "seven_faces_force_eighth",
+        "three_faces_do_not_force_fourth"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "046f461b41253cd7090f2550dfe0279e4ecfc0fe78501f0a2924355f343b21f9",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0672_wdp_sc25_balance_preserving_edits_gradient_cycle_laws.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c69d71ce633ad2c0b035de0a64997e9882abd0af9f38a546a922e90d29944738",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_standalone_calculi/calculi.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PGW-WDP-SC25-BALANCE-EDITS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0672",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0672",
+    "EDGE::TFQ-0671::derives::TFQ-0672"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0673"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0671"
+    ],
+    "primary_rust_module": "code/rust/src/wdp_standalone_calculi/calculi.rs",
+    "stage": "06_wdp",
+    "uuid": "48f85611-e001-5b94-a31e-985f39adbc5d"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0672::derives::TFQ-0673"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp sc25 balance preserving edits gradient cycle laws formalizes exact relations verified by Lean theorems gradient_balanced, cycle_add over declared finite carriers.",
+  "statement_sha256": "8fea1fe894f46926f8c6ee40fc554221247241e290fe7d1ee4d74b98327e9e9e",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "gradient-balance-and-cycle-additivity",
+      "role": "primary",
+      "statement_sha256": "8fea1fe894f46926f8c6ee40fc554221247241e290fe7d1ee4d74b98327e9e9e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "gradient-balance-and-cycle-additivity",
+      "role": "secondary",
+      "statement_sha256": "8fea1fe894f46926f8c6ee40fc554221247241e290fe7d1ee4d74b98327e9e9e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "DER-71",
+      "statement_sha256": "4235f498490bf3690ba9be2465737462718680efac7cea30846f042771537322"
+    },
+    "rationale": "The sum along a declared triangle vanishes on a gradient and adds pointwise on integer edge tables.",
+    "reviewed_statement_sha256": "8fea1fe894f46926f8c6ee40fc554221247241e290fe7d1ee4d74b98327e9e9e",
+    "slug": "gradient-balance-and-cycle-additivity",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Sc25 Balance Preserving Edits Gradient Cycle Laws"
+}

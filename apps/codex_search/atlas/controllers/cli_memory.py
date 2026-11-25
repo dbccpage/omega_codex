@@ -46,6 +46,16 @@ def build_memory_parser(default_db: Path | None = None) -> argparse.ArgumentPars
     p_dep.add_argument("--snapshot", default=None, help="Optional snapshot commit prefix")
     p_dep.add_argument("--term-cluster", action="store_true", help="Select up to ten claims with shared terms")
     p_dep.add_argument("--term", action="append", default=[], help="Require this root term in every selected claim")
+    p_dep.add_argument("--include-non-deductive", action="store_true", help="Include motivates_bridge links")
+
+    p_edge = sub.add_parser("get-edge", help="Lookup a DAG v2 EdgeTransitionV2 and its EdgeTermsDoc evidence")
+    p_edge.add_argument("edge_id", help="Edge ID (e.g. EDGE::DER-102::derives::DER-704)")
+    p_edge.add_argument("--snapshot", default=None, help="Optional snapshot commit prefix")
+
+    p_loc = sub.add_parser("verify-locators", help="Inspect federated ArtifactLocator health and GateReceipt for a target")
+    p_loc.add_argument("target_id", help="Node or edge doc ID")
+    p_loc.add_argument("--target-kind", default="node", choices=("node", "edge_terms_doc"))
+    p_loc.add_argument("--snapshot", default=None, help="Optional snapshot commit prefix")
 
     p_queue = sub.add_parser("work-queue", help="Route indexed evidence into four research queues")
     p_queue.add_argument("--queue", choices=("Q1", "Q2", "Q3", "Q4"))
@@ -81,6 +91,7 @@ def build_memory_parser(default_db: Path | None = None) -> argparse.ArgumentPars
     p_pkt.add_argument("--token-budget", type=int, default=3000, help="Local packet budget, up to 4000 estimated tokens (default: 3000)")
     p_pkt.add_argument("--snapshot", default=None, help="Optional snapshot commit prefix")
     p_pkt.add_argument("--include-historical", action="store_true", help="Include historical archive passages")
+    p_pkt.add_argument("--subject", default=None, help="Optional subject filter across registered subject_systems")
 
     p_oai = sub.add_parser("openai-inventory", help="Inventory configured OpenAI vector stores (guarded by --allow-openai)")
     p_oai.add_argument("--stores", nargs="*", default=DEFAULT_OPENAI_STORES)
@@ -139,8 +150,19 @@ def run_memory_cli(argv: Sequence[str] | None = None, repo_root: Path | None = N
             )
         else:
             res = unwrap_or_value_error(
-                container.get_dependencies().execute(args.result_id, depth=args.depth, snapshot=args.snapshot)
+                container.get_dependencies().execute(
+                    args.result_id,
+                    depth=args.depth,
+                    snapshot=args.snapshot,
+                    include_non_deductive=args.include_non_deductive,
+                )
             )
+    elif args.cmd == "get-edge":
+        res = unwrap_or_value_error(container.get_edge().execute(args.edge_id, snapshot=args.snapshot))
+    elif args.cmd == "verify-locators":
+        res = unwrap_or_value_error(
+            container.verify_locators().execute(args.target_id, target_kind=args.target_kind, snapshot=args.snapshot)
+        )
     elif args.cmd == "work-queue":
         res = unwrap_or_value_error(
             container.work_queue().execute(args.snapshot, args.queue, args.limit, subject=args.subject)
@@ -175,6 +197,7 @@ def run_memory_cli(argv: Sequence[str] | None = None, repo_root: Path | None = N
                 snapshot=args.snapshot,
                 include_historical=args.include_historical,
                 max_budget=4000,
+                subject=args.subject,
             )
         )
         res = pkt.to_dict()

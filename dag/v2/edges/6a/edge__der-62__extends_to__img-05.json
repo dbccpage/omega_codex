@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-62::extends_to::IMG-05",
+  "edge_terms_docs": [],
+  "from_id": "DER-62",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "DER-62 provides constructive finite model theorems supporting downstream stage IMG-05.",
+  "note_sha256": "23b0c77c9f5d0380a8ffaed0cacba8cd49f124ea48ad0db7fee89c25e147abee",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-05"
+}

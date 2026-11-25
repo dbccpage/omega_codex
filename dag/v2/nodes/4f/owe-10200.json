@@ -1,0 +1,75 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "ac6bc716d7c7aee93c66ae1948f734ad1ac84afae9168cb6e076f1b59a503dfc",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/maps_test/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5ec37fd0204774e7fd13368717f819ff915aa10550c709e20c6e35e9f5498126",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/milestones/top_ten_milestones.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "eb1b671560ebe9b0f377a858ad0da1d524043741f218e27c3b4018a5fb33030e",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/algebra.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "MAPS-TEST-OTHER-NUMBER-FAMILIES",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-10200",
+  "incoming_edge_ids": [
+    "EDGE::DER-12200::motivates_bridge::OWE-10200",
+    "EDGE::DER-12201::motivates_bridge::OWE-10200",
+    "EDGE::DER-16220::extends_to::OWE-10200",
+    "EDGE::OWE-01::supplies_terms::OWE-10200"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N14"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "DER-12200 runs the maps test on Z/n with reduction maps, and DER-12201 on phase histograms with the reports Z[x]/(Phi_p) and F_l, including PR #293's Z[zeta_5] against F_11 pair. Still owed, per Milestone 2 sub-derivations 1 and 2: typed inclusions and Galois maps for Z[zeta_N] (with ring structure, not only the normal form), Z[sqrt2], Q and the dyadic tower, with their divisibility and root-relation terms, which readouts descend along each, and DER-41, DER-118 and DER-600 in one statement. A characteristic-zero host is not interchangeable with a finite field. Reconstruction: The derivation records the mathematical argument, its domain, and the remaining formal requirements. Reconstruction: DER-16220 checks the following result. Integral polynomial charts are commutative rings. Divisibility and unit-exponent substitution give ring maps with root-lifting and modular-inverse terms. A primitive eighth root in a domain yields an exact square root of two. Rational scalar extension and dyadic inclusions are typed. On the common map the descent, certified-answer transport and equality of finite-word emissions specialize to the Galois automorphisms. The complex realization and root lifts are specified in the derivation.",
+  "statement_sha256": "d9c61bb2888145adae0f0a7b8370574a39e877b4c11b135dee4196dd71b52d9f",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "typed-cyclotomic-and-real-quadratic-inclusions-and-galois-readouts",
+      "role": "primary",
+      "statement_sha256": "d9c61bb2888145adae0f0a7b8370574a39e877b4c11b135dee4196dd71b52d9f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "typed-cyclotomic-and-real-quadratic-inclusions-and-galois-readouts",
+      "role": "secondary",
+      "statement_sha256": "d9c61bb2888145adae0f0a7b8370574a39e877b4c11b135dee4196dd71b52d9f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The scoped reconstruction equips the declared charts with ring maps and transports certified readouts on their common maps.",
+    "reviewed_statement_sha256": "d9c61bb2888145adae0f0a7b8370574a39e877b4c11b135dee4196dd71b52d9f",
+    "slug": "typed-cyclotomic-and-real-quadratic-inclusions-and-galois-readouts",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Maps test on the other number families: Z[zeta_N], Z[sqrt2], Q and the dyadic tower"
+}

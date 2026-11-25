@@ -1,0 +1,150 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/FaithfulRepresentation.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.FaithfulRepresentation",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_faithful_representation_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a977fc152a6f39580f59249096d4e3e011189829453f142d6f8da2dfeb5b0fdf",
+      "theorems": [
+        "transported_sound",
+        "every_history_sound",
+        "solution_iff_certificate",
+        "reflected_exhaustion",
+        "soundness_does_not_give_coverage",
+        "scan_sound",
+        "scan_none_iff",
+        "finite_exhaustion",
+        "enumeration_prefix_contains",
+        "fair_certificate_eventually_tested",
+        "fair_finite_prefix_discovery",
+        "faithful_fair_search_complete",
+        "interleave_retains",
+        "interleave_length_bound",
+        "reentry_invariants",
+        "reentry_budget_bound",
+        "changed_anchor_refused",
+        "reentry_cannot_reset",
+        "whole_space_repair_does_not_solve",
+        "realized_repair_is_sound"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "9e491ea570e5944187af98c82282f61236777373ff2af50ce5adefa714b6711d",
+      "kind": "local_disk",
+      "path": "code/rust/src/presentation/observers/faithful.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "33c137be89fa9a71cf9b52f694b2289dd2ddfa8c0dc7facb283a3aa48018bb25",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0597_wdp_ch20_relative_completeness_observer_indexing.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d2f7a00a8ffee3e93f89accef498a58c2f4f0eff4a0231562efd137472f42862",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp/chapters/ch20_relative_completeness.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PGW-WDP-RELATIVE-COMPLETENESS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0597",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0597",
+    "EDGE::TFQ-0596::derives::TFQ-0597"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0554"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0596"
+    ],
+    "primary_rust_module": "code/rust/src/wdp/chapters/ch20_relative_completeness.rs",
+    "stage": "06_wdp",
+    "uuid": "cfad87c4-0d8a-550f-82cd-e5badc10ba2a"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0597::derives::TFQ-0554",
+    "EDGE::TFQ-0597::motivates_bridge::OWE-4074"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Every history admitting a certificate transports soundly across faithful representations under observer indexing.",
+  "statement_sha256": "cf6a8d59760539c983aec3589502754a814c0e06a56ac50f11260db8578b08ca",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "soundness-along-certificate-transport-histories",
+      "role": "primary",
+      "statement_sha256": "cf6a8d59760539c983aec3589502754a814c0e06a56ac50f11260db8578b08ca",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "soundness-along-certificate-transport-histories",
+      "role": "secondary",
+      "statement_sha256": "cf6a8d59760539c983aec3589502754a814c0e06a56ac50f11260db8578b08ca",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "DER-41",
+      "statement_sha256": "eb13ceb915523cb50f66bc3353e9b6c91a51243ab7e658381588854fd55ca9cd"
+    },
+    "rationale": "A finite history of transports preserves witness-system soundness given initial soundness and the declared transport fields. This scope is the every_history_sound statement.",
+    "reviewed_statement_sha256": "cf6a8d59760539c983aec3589502754a814c0e06a56ac50f11260db8578b08ca",
+    "slug": "soundness-along-certificate-transport-histories",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Relative Completeness and Sound Transport Invariance"
+}

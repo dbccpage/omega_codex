@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/CategoricalConstructions.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.CategoricalConstructions",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/CategoricalConstructions.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "eaa633208fee319ae366b672daa89a69d0a5102ea65bffc91c03f7bfca2647b7",
+      "theorems": [
+        "identity_pseudofunctor"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ce048f51b0fde6fb1e5e578f8bf76a4219feb29d114a48ce8eed6605037f19ea",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/HigherFunctor.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "INTAKE-RESULT-4495",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24495",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24495"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24495::extends_to::OWE-4495"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The identity map on any bicategory is a pseudofunctor with identity compositors and unitors, satisfying associator and unitor coherence (Pseudofunctor.id).",
+  "statement_sha256": "95144a3ec551b5f65eb0a9d1df1c779fc718c017f23fb849cc4966e5db022954",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18N",
+      "key": "higher-categories",
+      "label": "Higher categories and homotopical algebra",
+      "review_slug": "identity-bicategory-pseudofunctor",
+      "role": "primary",
+      "statement_sha256": "95144a3ec551b5f65eb0a9d1df1c779fc718c017f23fb849cc4966e5db022954",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Identity compositors and unitors supply the identity pseudofunctor.",
+    "reviewed_statement_sha256": "95144a3ec551b5f65eb0a9d1df1c779fc718c017f23fb849cc4966e5db022954",
+    "slug": "identity-bicategory-pseudofunctor",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The identity map on any bicategory is a pseudofunctor with identity compositors and unitors, satisfying associator and unitor coherence"
+}

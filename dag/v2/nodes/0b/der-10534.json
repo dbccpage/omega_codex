@@ -1,0 +1,86 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/ResearchDossiers.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.ResearchDossiers",
+      "receipt_path": "dag/derivations/cw_migration/evidence/research_dossiers_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "c512783a7d8adf4f97cb53b7ab160604bb79adb5ef85b0800711a36f0570f62b",
+      "theorems": [
+        "extension_theorem_numerals",
+        "acceptance_inside_probe",
+        "misreport_slice",
+        "institution_counts_differ",
+        "review_witness_sum",
+        "wiki_snapshot_gap",
+        "bell_census_numerals",
+        "embedded_zip_gap",
+        "embedded_named_sum",
+        "gateway_differs_from_dag_numeral",
+        "curriculum_pages_nonzero",
+        "numerical_source_sum",
+        "numerical_suite_differs",
+        "page_and_formula_numerals",
+        "conditional_declaration_numerals",
+        "simplex_numeral_nonzero"
+      ]
+    },
+    {
+      "bound_sha256": "e4353e7490f11a01d6a7061516df6472cf8fb96ac3e204d0c4c7296c7893c9e2",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_research_dossiers.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_research_dossiers"
+    },
+    {
+      "content_sha256": "fa1b00953fa2e5818d6d4dbc110b54bed5f0a987936dfe8e1623f673f20a0258",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10531_research_dossiers.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "catalogue-record",
+  "code": "CW-M07-INDEX",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10534",
+  "incoming_edge_ids": [
+    "EDGE::DER-154::extends_to::DER-10534",
+    "EDGE::OWE-01::supplies_terms::DER-10534"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The numerals written in the archive index satisfy 22 + 14 + 9 = 45, 10 is at most 27 and distinct from 27, and 16 * 5 = 80 with 16 distinct from both 80 and 0. The numerals 8 and 17 differ. 8 + 13 = 21. The wiki numerals 41 and 0 differ. The Bell index numerals satisfy 55 at most 656, 60 at most 656, and 55 distinct from 60. The embedded-release numerals satisfy 73 + 2 = 75 and 101 + 153 = 254. The gateway numeral 24 differs from the 15-node numeral. Six curriculum pages differ from 0. The numerical-repair numerals satisfy 204 + 170 = 374, 712 differs from 57, 6 differs from 16, 16 differs from 50, 11 differs from 7, and 95 differs from 0. These are arithmetic identities of the stated numerals in CognitiveWarfare.ResearchDossiers. They are not a replay of the host logs. The host logs stay at OWE-8019. Relational checks stay at DER-154. Bell checks stay at DER-200. Institution checks stay at DER-209.",
+  "statement_sha256": "6d45ec9bf9436cf20e6b3b0ee8271ecfcadce0992936d2101745a01e09612c66",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [],
+  "taxonomy_review": {
+    "rationale": "The module checks arithmetic on numerals retained in the source dossiers and indices.",
+    "reviewed_statement_sha256": "6d45ec9bf9436cf20e6b3b0ee8271ecfcadce0992936d2101745a01e09612c66",
+    "slug": "archived-dossier-index-numeral-identities",
+    "status": "CURRENT",
+    "topic_review": "reviewed-catalogue-record"
+  },
+  "title": "Archive index numerals satisfy the stated arithmetic"
+}

@@ -1,0 +1,150 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/WdpBatch11.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.WdpBatch11",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch11_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "3cef30055b7f54f63336d389ceab4fa429a6504aa7cd5e4fb15883581745be7f",
+      "theorems": [
+        "stepRung_change_eq_elems_diff",
+        "admittingCount_le_everyCount",
+        "rung6_succession_element_count_and_countermodels",
+        "rung7_duration_under_changing_and_gap_countermodels",
+        "size_iso",
+        "no_return_class_and_recurrence_is_stutter",
+        "rung8_element_count_across_iso_and_clean_stutter",
+        "collapsedRung_equivalence",
+        "rung9_twoness_observational_classes_and_stage_bounds",
+        "exhausted_iff_not_distinguishes",
+        "uniform_rule_exhausts_form",
+        "rung10_exhaustion_and_responder_move_witness"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_admission_replay"
+    },
+    {
+      "bound_sha256": "6103907743991083ecb9edcd31383ea7e1bb8e3fc978d86e3e3e807f03d877bd",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/test_wdp_layer6_suites.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_wdp_layer6_suites"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "974c809a725d092baf0af3c6854c442f6ed2e0dd2b742c6212b16224b592ac14",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_73_wdp_batch_11_obstruction_and_window_synthesis.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "WDP-BATCH-11-OBSTRUCTION-AND-WINDOW-SYNTHESIS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S5_additive_cost_target",
+    "M1_carrier_multiplicity"
+  ],
+  "id": "DER-73",
+  "incoming_edge_ids": [
+    "EDGE::DER-52::derives::DER-73",
+    "EDGE::DER-54::derives::DER-73",
+    "EDGE::DER-72::derives::DER-73",
+    "EDGE::OWE-01::supplies_terms::DER-73",
+    "EDGE::OWE-03::supplies_terms::DER-73",
+    "EDGE::OWE-04::supplies_terms::DER-73"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-73::derives::DER-106",
+    "EDGE::DER-73::derives::DER-134",
+    "EDGE::DER-73::derives::DER-139",
+    "EDGE::DER-73::derives::DER-74",
+    "EDGE::DER-73::extends_to::DER-137",
+    "EDGE::DER-73::extends_to::DER-138",
+    "EDGE::DER-73::extends_to::DER-140",
+    "EDGE::DER-73::motivates_bridge::OWE-4034"
+  ],
+  "research_map_refs": [
+    "N26",
+    "N29",
+    "N30",
+    "OQ-02"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.WdpBatch11 (12 theorems, zero sorry, zero Classical.choice) covering rungs 6-10 over the WdpBatch10 rung regime: the change indicator of a valid step equals the element-count difference and the admitting count is at most the every count (stepRung_change_eq_elems_diff, admittingCount_le_everyCount, rung6_succession_element_count_and_countermodels); duration under the CHANGING reading with gap countermodels (rung7_duration_under_changing_and_gap_countermodels); size_iso derives equal rungElems from the hypothesis sameComponentCounts (equal data and equal form, instance, rule and requirement list lengths), which it assumes and does not construct from a regime isomorphism, and no_return_class_and_recurrence_is_stutter excludes return to a component-count class (rung8_element_count_across_iso_and_clean_stutter); observational collapse is an equivalence with explicit two-ness stage bounds (collapsedRung_equivalence, rung9_twoness_observational_classes_and_stage_bounds); a form is exhausted iff it distinguishes no admitted pair and a uniform rule exhausts its form (exhausted_iff_not_distinguishes, uniform_rule_exhausts_form, rung10_exhaustion_and_responder_move_witness).",
+  "statement_sha256": "cd755f6f6907e89a133d983a0944553009de1f4f12f61ceaa17f3e513b9e0d1a",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "rung-change-counts-and-observational-exhaustion",
+      "role": "primary",
+      "statement_sha256": "cd755f6f6907e89a133d983a0944553009de1f4f12f61ceaa17f3e513b9e0d1a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "rung-change-counts-and-observational-exhaustion",
+      "role": "secondary",
+      "statement_sha256": "cd755f6f6907e89a133d983a0944553009de1f4f12f61ceaa17f3e513b9e0d1a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "rung-change-counts-and-observational-exhaustion",
+      "role": "secondary",
+      "statement_sha256": "cd755f6f6907e89a133d983a0944553009de1f4f12f61ceaa17f3e513b9e0d1a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The rung model relates valid changes to element counts, proves closure and no-return criteria and records when a form is exhausted. Component-count equality is supplied to the size lemma.",
+    "reviewed_statement_sha256": "cd755f6f6907e89a133d983a0944553009de1f4f12f61ceaa17f3e513b9e0d1a",
+    "slug": "rung-change-counts-and-observational-exhaustion",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "WDP Batch 11 Synthesis: Succession Counts, Duration Readings, Element Count Across Component-Count Isomorphism, Two-Ness, and Exhaustion"
+}

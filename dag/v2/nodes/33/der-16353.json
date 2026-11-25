@@ -1,0 +1,91 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "bfe38af109a618b13277a13fc351483462886c4721fbb9247337c70970133ee6",
+      "crate": "tfqm_engine_integration_tests",
+      "file": "code/rust/tests/ready_followup.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:ready_followup"
+    },
+    {
+      "content_sha256": "9f16135ebf0859adb7541bf36ad389a5956ea478838e65bc63dee92d1bbc9f46",
+      "kind": "local_disk",
+      "path": "code/rust/src/majorana/src/harmonic.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "e0caa0cc792e0f919d5b322dc8cac2ef4223a3d9265675080ebb5d4689b45766",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_25/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "254ad85c8cecb72d015ee7a9bba3ea7abb991348b8670b8cc728986a9a2c1f54",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "READY-FOLLOWUP-3071",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16353",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16353"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16353::extends_to::OWE-3071"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Use rectangular square-cell grids and count the edges with coefficient one. Summing face equations between parallel periodic loops makes their GF(2) periods equal. A nonzero period forces at least one occupied edge on each disjoint parallel loop. A transverse seam crosses each loop once and is closed. The two torus directions give least nonzero weight min(rows, cols). The cylinder has only the horizontal period and rows + 1 disjoint rings, so its least weight is rows + 1. The exact coset search checks four tori and three cylinders.",
+  "statement_sha256": "50cfa1b63ed964ab9ec78cfc99bd5f3dfa05c8b0e3b4bef5812053bd775b204e",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "rectangular-torus-cylinder-minimum-nonzero-cocycle-weight",
+      "role": "primary",
+      "statement_sha256": "50cfa1b63ed964ab9ec78cfc99bd5f3dfa05c8b0e3b4bef5812053bd775b204e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94B",
+      "key": "codes",
+      "label": "Theory of error-correcting codes and error-detecting codes",
+      "review_slug": "rectangular-torus-cylinder-minimum-nonzero-cocycle-weight",
+      "role": "secondary",
+      "statement_sha256": "50cfa1b63ed964ab9ec78cfc99bd5f3dfa05c8b0e3b4bef5812053bd775b204e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "rectangular-torus-cylinder-minimum-nonzero-cocycle-weight",
+      "role": "secondary",
+      "statement_sha256": "50cfa1b63ed964ab9ec78cfc99bd5f3dfa05c8b0e3b4bef5812053bd775b204e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The cost counts nonzero edge coefficients among closed representatives of nonzero classes. Parallel loops give lower bounds and a seam attains each minimum. Seven grids have coset checks.",
+    "reviewed_statement_sha256": "50cfa1b63ed964ab9ec78cfc99bd5f3dfa05c8b0e3b4bef5812053bd775b204e",
+    "slug": "rectangular-torus-cylinder-minimum-nonzero-cocycle-weight",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Least nonzero cocycle weight"
+}

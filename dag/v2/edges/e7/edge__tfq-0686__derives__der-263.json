@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0686::derives::DER-263",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0686",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports ClassicalCorner and uses its GaussInt carrier (norm, mul, conj) for the Z[i] descent, phase averages and decoherence statements.",
+  "note_sha256": "ef968461bd6cd60be61eb8a0a2c81aca37b249b058474006256c1a46455d9f42",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-263"
+}

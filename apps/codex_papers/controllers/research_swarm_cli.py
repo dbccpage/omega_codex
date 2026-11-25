@@ -18,16 +18,12 @@ from datetime import datetime, timezone
 from fractions import Fraction
 from pathlib import Path
 
-from omega_engine_operations.domain.rop.result import Err, Refusal
-from omega_engine_woland.domain.swarm_models import ResearchTaskContractV1, str_to_fraction
-from omega_engine_woland.runtime import build_woland_swarm
-from omega_engine_woland.use_cases.base_swarm.specializations import RESEARCH_PROFILE_V01
-from omega_engine_woland.use_cases.base_swarm.woland_swarm import OmegaEngineWolandSwarm
+from apps.codex_papers.domain.rop.result import Err, Refusal
 
 
 def parse_args(argv: list[str]) -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        prog="python -m omega_engine_research_papers.controllers.research_swarm_cli",
+        prog="python -m apps.codex_papers.controllers.research_swarm_cli",
         description="Single Point of Entry (SPOE) for the Omega Engine Research Swarm.",
     )
     parser.add_argument(
@@ -76,6 +72,11 @@ def _default_carrier(n: int):
 def main(argv: list[str] | None = None) -> int:
     args = parse_args(sys.argv[1:] if argv is None else argv)
     try:
+        from omega_engine_woland.domain.swarm_models import ResearchTaskContractV1, str_to_fraction
+        from omega_engine_woland.runtime import build_woland_swarm
+        from omega_engine_woland.use_cases.base_swarm.specializations import RESEARCH_PROFILE_V01
+        from omega_engine_woland.use_cases.base_swarm.woland_swarm import OmegaEngineWolandSwarm
+
         swarm = build_woland_swarm(
             OmegaEngineWolandSwarm,
             specialization=RESEARCH_PROFILE_V01,
@@ -83,7 +84,7 @@ def main(argv: list[str] | None = None) -> int:
             provider=args.provider,
             model=args.model,
         )
-    except (OSError, RuntimeError, TypeError, ValueError) as exc:
+    except (ImportError, OSError, RuntimeError, TypeError, ValueError) as exc:
         code = getattr(exc, "code", "WOLAND_SWARM_UNAVAILABLE")
         return _refused(Refusal(str(code), str(exc), "research_swarm_cli"))
 

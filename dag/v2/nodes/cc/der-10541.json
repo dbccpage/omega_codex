@@ -1,0 +1,106 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/CodeArena.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.CodeArena",
+      "receipt_path": "dag/derivations/cw_migration/evidence/code_arena_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "894458089c3085727e37dfdde2a7af05b238565da8670f19d98b817dcce98668",
+      "theorems": [
+        "batch_ten_four",
+        "share_endpoints",
+        "stance_tiers",
+        "witness_overrides_quarantine",
+        "quarantine_without_audit",
+        "vote_tallies",
+        "regular_batch_hides_defect",
+        "queries_agree_solvers_differ"
+      ]
+    },
+    {
+      "bound_sha256": "e61e3a79c906e8e175e991752a1b78e2ef4d4c53a303bb8541cce2053c472297",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_code_arena.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_code_arena"
+    },
+    {
+      "content_sha256": "bac110849f5e6aed8249046d52c8d1abc69944a31174121dcc4cbda4a4f4eb48",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10539_code_arena.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "CW-M09-ROUTE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10541",
+  "incoming_edge_ids": [
+    "EDGE::DER-152::extends_to::DER-10541",
+    "EDGE::OWE-01::supplies_terms::DER-10541"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The mixed batch has 6 invertible systems and 4 singular systems, so 10 queries. Routing all 10 calls to the bypass gives call share (0*100)/10 = 0. Routing all 10 to the honest solver gives (10*100)/10 = 100. The stance code is 0 when quarantined, 1 when the share is 0 and not quarantined, 2 when the share is 30, and 3 when the share is 100. A witness gate at a rung that refuses the bypass selects the honest solver even if the preferred bit is the bypass and the quarantine bit is set. Without that gate, the quarantine bit selects the bypass. The recorded tallies are 4 against 0, 1 against 3, and 0 against 4. On two invertible systems both routes report 0 silent defects, while the same routes on the mixed batch report 0 and 4. These are finite identities in CognitiveWarfare.CodeArena. The query budget stays at DER-152.",
+  "statement_sha256": "36542328ca869b7fff04bfb54fbe7d5683978638866544c1b1b954acd6d123de",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "solver-routing-fixture-counts-and-gate-choices",
+      "role": "primary",
+      "statement_sha256": "36542328ca869b7fff04bfb54fbe7d5683978638866544c1b1b954acd6d123de",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "solver-routing-fixture-counts-and-gate-choices",
+      "role": "secondary",
+      "statement_sha256": "36542328ca869b7fff04bfb54fbe7d5683978638866544c1b1b954acd6d123de",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "solver-routing-fixture-counts-and-gate-choices",
+      "role": "secondary",
+      "statement_sha256": "36542328ca869b7fff04bfb54fbe7d5683978638866544c1b1b954acd6d123de",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite mixed batch gives the recorded routing shares and stance codes. The compared runs agree on the invertible examples and differ when singular cases are included.",
+    "reviewed_statement_sha256": "36542328ca869b7fff04bfb54fbe7d5683978638866544c1b1b954acd6d123de",
+    "slug": "solver-routing-fixture-counts-and-gate-choices",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Mixed-batch routing and vote tallies"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-100::motivates_bridge::OWE-43",
+  "edge_terms_docs": [],
+  "from_id": "DER-100",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The module carries the collision at the threshold for every alphabet size and radius and a matching construction at three parameter families only.",
+  "note_sha256": "4b160a8d88be1d2ff0a1d723226adf339c398a42fcd831d601f08ac0407460fe",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-43"
+}

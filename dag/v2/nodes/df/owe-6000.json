@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6000",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6000",
+  "incoming_edge_ids": [
+    "EDGE::DER-36000::extends_to::OWE-6000",
+    "EDGE::DER-92::motivates_bridge::OWE-6000",
+    "EDGE::OWE-3000::supplies_terms::OWE-6000"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-36000. Recovered claim (low value): Guard transfer break-even (WDP App. Q.4): T_bare=N v, T_guard=C0+N g+(N-h) v, saving=h v-N g-C0; strict benefit iff saving>0. Legacy source: ops/applications/wdp_products/p3_guard_transfer/contracts.py. Listed in the legacy claim map legacy_2026-11-10/PFP-11.map.json as PFP-11/guard-break-even; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "695565c57f8d6104ffd9419e6fb8ddf3ee82ce4bbdaef6e5bc060f1939ae2e76",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "guard-transfer-cost-and-strict-break-even",
+      "role": "primary",
+      "statement_sha256": "695565c57f8d6104ffd9419e6fb8ddf3ee82ce4bbdaef6e5bc060f1939ae2e76",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "guard-transfer-cost-and-strict-break-even",
+      "role": "secondary",
+      "statement_sha256": "695565c57f8d6104ffd9419e6fb8ddf3ee82ce4bbdaef6e5bc060f1939ae2e76",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-36000",
+      "edge_note_sha256": "ae9e5b9079c04485fbd48a971475e38426a80c86dc0b5335a3b00ac9ac9330d0",
+      "statement_sha256": "998257ec7c0dd7d587d5b1d32b69477c450c3a45b0a359d8c7f0794c8dfa983d"
+    },
+    "rationale": "Subtracting the stated guarded cost from the bare cost gives hv minus Ng minus C0. Strict saving is positivity of that expression.",
+    "reviewed_statement_sha256": "695565c57f8d6104ffd9419e6fb8ddf3ee82ce4bbdaef6e5bc060f1939ae2e76",
+    "slug": "guard-transfer-cost-and-strict-break-even",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Guard transfer break-even (WDP App"
+}

@@ -1,0 +1,99 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/LggrRecovery/Batch01/HostRule.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.LggrRecovery.Batch01.HostRule",
+      "receipt_path": "dag/derivations/integration/lggr_recovery_batch_01/host_rule/evidence/execution/lean_receipt.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f01892244cb92775bef27b44dd832f46d2f622f11f5650705b5921938c7b1fd3",
+      "theorems": [
+        "filter_false_of_nil",
+        "filter_nil_of_false",
+        "host_sound_in_model",
+        "host_false_accept_out_of_model",
+        "verdict_pairs_zero_iff_resolved"
+      ]
+    },
+    {
+      "bound_sha256": "664c82dfcafc8a9b098d27d131477d8ae1c0bacc5ab057179e766110183a0f0a",
+      "crate": "checks_g05",
+      "file": "code/rust/src/checks/checks_g05/tests/test_lggr_batch01_lean.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_batch01_lean.json",
+      "role": "rust_check",
+      "target": "test:test_lggr_batch01_lean"
+    },
+    {
+      "content_sha256": "9a1e33f455d6e3b8f2d9b3acbf1f3d7fa18a67cfed3ef4dbe4edfc5e9f7236eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/lggr_recovery_batch_01/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a3acafa23e084efe72b4c0f82fb20525c9d151ed921ee78b7e74ce33f34d3b43",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/lggr_recovery_batch_01/host_rule/review.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "LGGR-BATCH01-HOST-RULE",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9717",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9717"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "legacy_source_record": {
+    "rust_correspondence": "Reprints each theorem's axioms and compares them with the stored receipt."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9717::extends_to::OWE-3025"
+  ],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/LggrRecovery/Batch01/HostRule.lean (LGGR-C32 to LGGR-C34 on a finite hypothesis list; no imports). The host accepts when every survivor passes, rejects when every survivor fails and defers on a mix. When the true hypothesis is in the declared space and the observations are its own predictions, accept never lands on a failing system and reject never on a passing one (host_sound_in_model); for the witness space with predictions [[1],[0]], verdicts [true, false] and observation (0, 1) the host accepts a failing system (host_false_accept_out_of_model); for a nonempty survivor list the verdict pairs vanish exactly when the verdict is resolved (verdict_pairs_zero_iff_resolved); filter helpers filter_false_of_nil, filter_nil_of_false. An empty survivor list is a model mismatch, not a resolved verdict.",
+  "statement_sha256": "a57eed20a3dd7770abd77b0c54c55a255401f7db9e726976321d97bdb7c03b58",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03C",
+      "key": "model-theory",
+      "label": "Model theory",
+      "review_slug": "finite-survivor-verdict-soundness-on-the-declared-hypothesis-space",
+      "role": "primary",
+      "statement_sha256": "a57eed20a3dd7770abd77b0c54c55a255401f7db9e726976321d97bdb7c03b58",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "finite-survivor-verdict-soundness-on-the-declared-hypothesis-space",
+      "role": "secondary",
+      "statement_sha256": "a57eed20a3dd7770abd77b0c54c55a255401f7db9e726976321d97bdb7c03b58",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "If the actual hypothesis is in the model and supplies the observations, unanimous survivors give a sound verdict. The witness outside the space gives false acceptance.",
+    "reviewed_statement_sha256": "a57eed20a3dd7770abd77b0c54c55a255401f7db9e726976321d97bdb7c03b58",
+    "slug": "finite-survivor-verdict-soundness-on-the-declared-hypothesis-space",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR recovery batch 01: the survivor host rule, sound in model and false-accepting out of model"
+}

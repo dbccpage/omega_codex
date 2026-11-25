@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9203::motivates_bridge::IMG-03",
+  "edge_terms_docs": [],
+  "from_id": "DER-9203",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Supplies a real pairing for sector-resolved integer comparisons and excludes quadratic recovery from the scalar total alone in the two-cycle model.",
+  "note_sha256": "c17271510048094cac72014bd1e75952eef639af62722871ee295f532e2c62d5",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-03"
+}

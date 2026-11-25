@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-102",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "PointedInitiality requires the Lean core host S0_lean_core_host.",
+  "note_sha256": "c332c8aceb1e8815c61c338eb1a4684ad13b5fc47f7e77c5cffb77d2d0dbaf16",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-102"
+}

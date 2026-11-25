@@ -1,0 +1,76 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "609e4d834bb100d72106af42ef9e6509c25f07bc86d0076a2bf0757712bea947",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10513_paper002_institutions.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "CW-M03-NONFINITE",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8006",
+  "incoming_edge_ids": [
+    "EDGE::DER-209::motivates_bridge::OWE-8006",
+    "EDGE::OWE-01::supplies_terms::OWE-8006"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N22"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Variance identities, named capacity lists, belonging and mediation stories, a proposed council protocol, and imported background readings in the paper 002 archive are not finite theorems. They stay owed because they are statistical, empirical, or institutional hypotheses rather than statements about a finite carrier in CognitiveWarfare.Paper002Institutions. The checked Nat and Bool fixtures are DER-10513, DER-10514, DER-10515, and DER-10516.",
+  "statement_sha256": "060e44d4c5f81dbd1f98f2e9cb52cac047136bd9c5bddafbe243cb473bfd3107",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "epistemology",
+      "key": "epistemology",
+      "label": "Epistemology",
+      "review_slug": "institutional-variance-capacity-and-protocol-claims",
+      "role": "primary",
+      "statement_sha256": "060e44d4c5f81dbd1f98f2e9cb52cac047136bd9c5bddafbe243cb473bfd3107",
+      "system": "PhilPapers"
+    },
+    {
+      "code": "62",
+      "key": "statistics",
+      "label": "Statistics",
+      "review_slug": "institutional-variance-capacity-and-protocol-claims",
+      "role": "secondary",
+      "statement_sha256": "060e44d4c5f81dbd1f98f2e9cb52cac047136bd9c5bddafbe243cb473bfd3107",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "institutional-variance-capacity-and-protocol-claims",
+      "role": "secondary",
+      "statement_sha256": "060e44d4c5f81dbd1f98f2e9cb52cac047136bd9c5bddafbe243cb473bfd3107",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The source groups variance, capacity, mediation and proposed council claims. The migrated checks concern particular natural-number and Boolean fixtures.",
+    "reviewed_statement_sha256": "060e44d4c5f81dbd1f98f2e9cb52cac047136bd9c5bddafbe243cb473bfd3107",
+    "slug": "institutional-variance-capacity-and-protocol-claims",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Variance and institutional hypotheses stay unformalized"
+}

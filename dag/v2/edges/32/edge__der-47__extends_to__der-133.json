@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-47::extends_to::DER-133",
+  "edge_terms_docs": [],
+  "from_id": "DER-47",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "sits beside root-star gauge normalization on Int tables; here the gauge is a group-valued potential on the chord square; Int tables are not imported.",
+  "note_sha256": "1cde6f453e8997b44147e3dc15577473a78d006a96c01d5e60eec6eb21499324",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-133"
+}

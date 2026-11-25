@@ -242,16 +242,31 @@ class SubjectClassification:
         if self.descriptive_slug and self.descriptive_slug.lower() == needle:
             return True
         for subj in self.all_subjects():
+            sys_low = subj.system.lower()
             code_low = subj.code.lower()
+            sys_colon_code = f"{sys_low}:{code_low}"
             if (
                 subj.key.lower() == needle
+                or sys_low == needle
                 or code_low == needle
                 or subj.display.lower() == needle
+                or sys_colon_code == needle
                 or needle in subj.label.lower()
                 or (
                     subj.system == "MSC2020"
                     and len(needle) >= 2
                     and needle[0].isdigit()
+                    and code_low.startswith(needle)
+                )
+                or (
+                    subj.system == "ACM_CCS"
+                    and len(needle) >= 4
+                    and needle.isdigit()
+                    and code_low.startswith(needle)
+                )
+                or (
+                    subj.system == "MeSH"
+                    and len(needle) >= 3
                     and code_low.startswith(needle)
                 )
             ):
@@ -280,6 +295,33 @@ class ResultCard:
     @property
     def holds_on(self) -> tuple[str, ...]:
         return tuple(self.payload.get("holds_on") or ())
+
+    @property
+    def outgoing_edge_ids(self) -> tuple[str, ...]:
+        return tuple(self.payload.get("outgoing_edge_ids") or ())
+
+    @property
+    def incoming_edge_ids(self) -> tuple[str, ...]:
+        return tuple(self.payload.get("incoming_edge_ids") or ())
+
+    @property
+    def artifacts(self) -> tuple[dict[str, Any], ...]:
+        raw = self.payload.get("artifacts")
+        return tuple(raw) if isinstance(raw, list) else ()
+
+    @property
+    def gate_status(self) -> str:
+        return str(self.payload.get("gate_status", "LEGACY_UNATTESTED"))
+
+    @property
+    def statement_sha256(self) -> str | None:
+        val = self.payload.get("statement_sha256")
+        return str(val) if isinstance(val, str) and val else None
+
+    @property
+    def revision(self) -> int:
+        val = self.payload.get("revision", 1)
+        return int(val) if isinstance(val, int) else 1
 
     @property
     def evidence_state(self) -> EvidenceState | None:

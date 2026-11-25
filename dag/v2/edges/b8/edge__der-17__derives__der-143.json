@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-17::derives::DER-143",
+  "edge_terms_docs": [],
+  "from_id": "DER-17",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports InternalMetatheory: World, interpStep, quiescentB, supp, effectual_outside_dichotomy, evalOpt.",
+  "note_sha256": "477a7abf662277a1bbb3bb57848559fcabb035cfb968d87be45e167cadc303b5",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-143"
+}

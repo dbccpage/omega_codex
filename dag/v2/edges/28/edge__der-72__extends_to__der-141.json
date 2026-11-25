@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-72::extends_to::DER-141",
+  "edge_terms_docs": [],
+  "from_id": "DER-72",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "sits beside rung5_symmetry_step_law_and_both_ways_witness (admitInst S3 count) without importing a count; adds which automorphisms survive each adding kind.",
+  "note_sha256": "2bc7ffdc2b1416e8607535971ee77142b9005fa4315435c89dbf2dcf878cd31a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-141"
+}

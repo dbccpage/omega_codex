@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-07::derives::DER-104",
+  "edge_terms_docs": [],
+  "from_id": "DER-07",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Attached by the slice spec; shares the MinimalSeparation Regime4 setting.",
+  "note_sha256": "d6b8dcc9312d6cb7481fefecfa3cc7722cc48198ccdec088872384ec244032c6",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-104"
+}

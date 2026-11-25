@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12801::derives::DER-15009",
+  "edge_terms_docs": [],
+  "from_id": "DER-12801",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports BlackHoles.HappyMincut for the 380 HaPPY boundary interval mincuts.",
+  "note_sha256": "f680df4011446d990e956437b1c49222f04d3f6af27fbaede2bcfa6e697db556",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-15009"
+}

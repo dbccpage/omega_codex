@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/EntropyReduction.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.EntropyReduction",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/EntropyReduction.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e8503fa966f69e44bed42655525e8061cb044be64d84906879d07d13716052a2",
+      "theorems": [
+        "gamma_nonvanishing_of_mixed_laws"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "43bbd574a2d674e3f7938943da4fd1f0f04a87a003a2560776c4fafaf930b471",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/C750Purity.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-4404",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24404",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24404"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24404::extends_to::OWE-4404"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On the supplied mixed-system term with nonzero reduced coefficient, the formal log-prime form is nonvanishing. The source’s transcendence conclusion uses its stated bridge hypotheses.",
+  "statement_sha256": "004a76fe10ea4551338b6dbb9f6c0f1136d3872e38b59a4a55b49dc7d23f9962",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "mixed-term-log-prime-nonvanishing-under-bridge-terms",
+      "role": "primary",
+      "statement_sha256": "004a76fe10ea4551338b6dbb9f6c0f1136d3872e38b59a4a55b49dc7d23f9962",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "mixed-term-log-prime-nonvanishing-under-bridge-terms",
+      "role": "secondary",
+      "statement_sha256": "004a76fe10ea4551338b6dbb9f6c0f1136d3872e38b59a4a55b49dc7d23f9962",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The mixed-system witness supplies a nonzero coefficient for the formal log-prime form. The transcendence conclusion carries the separate source bridge hypotheses.",
+    "reviewed_statement_sha256": "004a76fe10ea4551338b6dbb9f6c0f1136d3872e38b59a4a55b49dc7d23f9962",
+    "slug": "mixed-term-log-prime-nonvanishing-under-bridge-terms",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A mixed-system witness (term with G != 0) gives a nonvanishing form (gamma_nonvanishing_of_mixed)"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-11040::extends_to::DER-12300",
+  "edge_terms_docs": [],
+  "from_id": "DER-11040",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "DER-11040 gives the weighted L1 gauges from disjoint additivity; DER-12300 shows that keeping weight under two-sector mixing selects instead the equal-weight square, and that L1 fails it.",
+  "note_sha256": "1704711fad6c35ae18dfe9d53f21d4e09453afb9bb35e22035cf0e45cb893e36",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-12300"
+}

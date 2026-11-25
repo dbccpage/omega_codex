@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-10575::derives::DER-10608",
+  "edge_terms_docs": [],
+  "from_id": "DER-10575",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Supplies the binary plan, evaluation, elapsed cost, permissions and permitted-plan agreement theorem used by the observer module.",
+  "note_sha256": "93c3a844a3bfd25441393c5a51b1437b0fbeca3534ac83f2cbd01cf354db0f5a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10608"
+}

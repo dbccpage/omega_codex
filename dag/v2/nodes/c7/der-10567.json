@@ -1,0 +1,103 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/SyntheticTrials.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.SyntheticTrials",
+      "receipt_path": "dag/derivations/cw_migration/evidence/synthetic_trials_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e0d8c5e6ea49463727be865df2c72b7a6d3034ec0c6ac1c56b1f8e2c83875eef",
+      "theorems": [
+        "partition_lengths",
+        "factor_band",
+        "relabel_band",
+        "join_example",
+        "rank_grid"
+      ]
+    },
+    {
+      "bound_sha256": "56f434898e8b1b23c49ab118a147df9bd32202dafc6120eee547a688a5b7b3b0",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_synthetic_trials.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_synthetic_trials"
+    },
+    {
+      "content_sha256": "3d486daf8e66fe052fbd9200d2ebdc5fcac1c309ef50f717949c405f099c8595",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10563_synthetic_trials.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "CW-M16-GROWTH",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10567",
+  "incoming_edge_ids": [
+    "EDGE::DER-154::extends_to::DER-10567",
+    "EDGE::OWE-01::supplies_terms::DER-10567"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Restricted growth words of lengths 2, 3, and 4 number 2, 5, and 15. For every pair of such words of one length, refinement agrees with the existence of a consistent label translation. The pairs number 4 + 25 + 225 = 254. Refinement is unchanged when both words are relabelled by any of the 2, 6, and 24 permutations of their positions. The words 0, 0, 1 and 0, 1, 1 fail refinement in that order and have no translation. In the ranking grid of budgets 0, 2, 4, 8, and 16 with three methods and three repetitions, which has 5 * 3 * 3 = 45 cells, each method takes 3 of the 9 rotation slots. These are finite identities in CognitiveWarfare.SyntheticTrials. The relational no-go stays at DER-154.",
+  "statement_sha256": "ecd576914d36f0b0c528354a7efd613d7a7839d842a2b49378da74ce5710865a",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "restricted-growth-partition-refinement-and-translation-census",
+      "role": "primary",
+      "statement_sha256": "ecd576914d36f0b0c528354a7efd613d7a7839d842a2b49378da74ce5710865a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "restricted-growth-partition-refinement-and-translation-census",
+      "role": "secondary",
+      "statement_sha256": "ecd576914d36f0b0c528354a7efd613d7a7839d842a2b49378da74ce5710865a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "restricted-growth-partition-refinement-and-translation-census",
+      "role": "secondary",
+      "statement_sha256": "ecd576914d36f0b0c528354a7efd613d7a7839d842a2b49378da74ce5710865a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The enumerated words encode partitions of the three stated lengths. Refinement equals consistent label translation and survives position relabelling.",
+    "reviewed_statement_sha256": "ecd576914d36f0b0c528354a7efd613d7a7839d842a2b49378da74ce5710865a",
+    "slug": "restricted-growth-partition-refinement-and-translation-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Growth-word census and the ranking grid"
+}

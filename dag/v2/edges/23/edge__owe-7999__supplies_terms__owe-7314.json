@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-7999::supplies_terms::OWE-7314",
+  "edge_terms_docs": [],
+  "from_id": "OWE-7999",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "OWE-7314 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.",
+  "note_sha256": "b0fe045713263f7ab0f7214cfde7d9857c4449d1bb0d8f6c74336966e368f3db",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "snf_retirement_intake_2026_11_17"
+  ],
+  "to_id": "OWE-7314"
+}

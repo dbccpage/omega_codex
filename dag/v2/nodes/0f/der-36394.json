@@ -1,0 +1,102 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/AgentFour/Constructive.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.AgentFour.Constructive",
+      "receipt_path": "dag/derivations/integration/agent4_final_grade_one/Constructive.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "ee7f408bfe99fef76466cef10d0d76522faf7955f0f874b02ea21e6374c38026",
+      "theorems": [
+        "null_prefactor"
+      ]
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ad8aefa663a44761068864baa7d465c4fd3af39679c2163957c4eaa03a91d2bc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f2e8e3f4479092b508d798f1743bb904f87c069a89722aeb2964bf37688d9be2",
+      "kind": "local_disk",
+      "path": "lean4/Reasoning/AgentFour/FiniteReaders.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9d6bef9bc388ea9f292191e8faed778784dfb5a166fea18a8bd06316b8d3b122",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/FiniteReaders.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "da6e8b70ef01232d4d0acc39fd8931d9fe08105b87dc2140e90745e68b47a394",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "A4-FINAL-6394",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-36394",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-36394",
+    "EDGE::TFQ-0608::motivates_bridge::DER-36394"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-36394::extends_to::OWE-6394"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "At t=1 and exactly matched unit speed the decay exponent is zero. Using exp(0)=1 the capped envelope is 1/4, distinct from zero and one.",
+  "statement_sha256": "2b41bd254a58e2c473af29cf621ab70e13ce83c186411f55db5f6e0dd82f695b",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "65",
+      "key": "numerical-analysis",
+      "label": "Numerical analysis",
+      "review_slug": "matched-speed-envelope-evaluation-at-one-tick",
+      "role": "primary",
+      "statement_sha256": "2b41bd254a58e2c473af29cf621ab70e13ce83c186411f55db5f6e0dd82f695b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "matched-speed-envelope-evaluation-at-one-tick",
+      "role": "secondary",
+      "statement_sha256": "2b41bd254a58e2c473af29cf621ab70e13ce83c186411f55db5f6e0dd82f695b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "At the stated inputs the decay exponent vanishes. The exponential is one and the capped envelope is one quarter.",
+    "reviewed_statement_sha256": "2b41bd254a58e2c473af29cf621ab70e13ce83c186411f55db5f6e0dd82f695b",
+    "slug": "matched-speed-envelope-evaluation-at-one-tick",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A matched-speed null envelope retains the prefactor"
+}

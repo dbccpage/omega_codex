@@ -1,0 +1,84 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/RecoveredPassages.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.RecoveredPassages",
+      "receipt_path": "dag/derivations/integration/ready_intake_50/evidence/source_layout/RecoveredPassages.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a121e07b91d419a478f4a373796c1ca17eec5c5d6e38b30f15fd4d9d2f395bc2",
+      "theorems": [
+        "graft_left_unit",
+        "graft_right_unit"
+      ]
+    },
+    {
+      "content_sha256": "88f052be9e540b5369a20ebc06b2e5d3200ca22fb77e265e1b2f988e3fbc0727",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_50/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "69eac2ae316cc6aefb8bef5707450c7a67804f2b4cdd8a7828224ae673c703f3",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "READY-INTAKE-3031",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16317",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16317"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16317::extends_to::OWE-3031"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The identity tree is a left and a right unit for explicit graft.",
+  "statement_sha256": "eca1715b3e191015dc74cded54293a8c3cd5b787bea4983e7782a3cf20561845",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18M60",
+      "key": "operads",
+      "label": "Operads (general)",
+      "review_slug": "explicit-graft-unit-laws",
+      "role": "primary",
+      "statement_sha256": "eca1715b3e191015dc74cded54293a8c3cd5b787bea4983e7782a3cf20561845",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "explicit-graft-unit-laws",
+      "role": "secondary",
+      "statement_sha256": "eca1715b3e191015dc74cded54293a8c3cd5b787bea4983e7782a3cf20561845",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The identity tree gives both units for the explicit graft operation.",
+    "reviewed_statement_sha256": "eca1715b3e191015dc74cded54293a8c3cd5b787bea4983e7782a3cf20561845",
+    "slug": "explicit-graft-unit-laws",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The identity tree is a left and a right unit for explicit graft"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-154::motivates_bridge::OWE-8001",
+  "edge_terms_docs": [],
+  "from_id": "DER-154",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Host trial logs sit beside the checked finite horizon at DER-154 and stay owed.",
+  "note_sha256": "d1bb9873816363a2f5ac1ae03e54f665ff9e483cf80b2076ded67361868f8838",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-8001"
+}

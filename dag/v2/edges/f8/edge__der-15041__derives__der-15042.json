@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-15041::derives::DER-15042",
+  "edge_terms_docs": [],
+  "from_id": "DER-15041",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Classifies mechanisms, orbits, and tie patterns across the 380 intervals and 410 minimizer pairs audited in DER-15041.",
+  "note_sha256": "d1f2a29946484bef5e6aa40d05e39a99ced05a6c05af3159cc10a2667228a826",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-15042"
+}

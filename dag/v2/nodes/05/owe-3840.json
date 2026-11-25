@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3840",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3840",
+  "incoming_edge_ids": [
+    "EDGE::DER-206::motivates_bridge::OWE-3840",
+    "EDGE::OWE-3000::supplies_terms::OWE-3840"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): With gauge factor g(a,b,c,d) = (a b)/(c d) over a field: g is nonzero for nonzero arguments, g(c,d,a,b) g(a,b,c,d) x = x, g is multiplicative, and the two-term/three-term pentagon is preserved by vertex gauge: g(u2,u3,u4,u10) g(u1,u10,u5,u6) = g(u1,u2,u7,u9) g(u9,u3,u8,u6) g(u7,u8,u4,u5) for nonzero u4..u10; the product of the two unit-channel F entries is gauge invariant. Listed in the legacy claim map tfqm_pfprust_2026-11-11/linalg_homology-1.map.json as linalg_homology-1/pentagon-gauge-transport; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "7fe8bf739c5787d35bb3a0f96f0d8243a8340bc8acfd762077e1c3cf41b6af97",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18M05",
+      "key": "monoidal-categories",
+      "label": "Monoidal categories, symmetric monoidal categories",
+      "review_slug": "pentagon-transport-under-vertex-gauge-scaling",
+      "role": "primary",
+      "statement_sha256": "7fe8bf739c5787d35bb3a0f96f0d8243a8340bc8acfd762077e1c3cf41b6af97",
+      "system": "MSC2020"
+    },
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "pentagon-transport-under-vertex-gauge-scaling",
+      "role": "secondary",
+      "statement_sha256": "7fe8bf739c5787d35bb3a0f96f0d8243a8340bc8acfd762077e1c3cf41b6af97",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The nonzero gauge factors telescope on the two sides of the pentagon. The two specified unit-channel entries have invariant product.",
+    "reviewed_statement_sha256": "7fe8bf739c5787d35bb3a0f96f0d8243a8340bc8acfd762077e1c3cf41b6af97",
+    "slug": "pentagon-transport-under-vertex-gauge-scaling",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "With gauge factor g(a,b,c,d) = (a b)/(c d) over a field: g is nonzero for nonzero arguments, g(c,d,a,b) …"
+}

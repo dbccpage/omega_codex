@@ -5,7 +5,7 @@ AuthorityEffect: None.
 
 from __future__ import annotations
 
-from omega_engine_research_papers.use_cases.workbench.catalog import (
+from apps.codex_papers.use_cases.workbench.catalog import (
     check_verifier_present,
     list_papers,
     paper_by_name,
@@ -13,7 +13,7 @@ from omega_engine_research_papers.use_cases.workbench.catalog import (
     source_by_identifier,
     source_descriptors,
 )
-from omega_engine_research_papers.use_cases.workbench.runner import (
+from apps.codex_papers.use_cases.workbench.runner import (
     available_operations,
     normalize_operation,
     read_replay,

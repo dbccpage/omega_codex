@@ -1,0 +1,167 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/LggrIEvaluatorResidual.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.LggrIEvaluatorResidual",
+      "receipt_path": "dag/derivations/09_information/der_9102/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "7a31e714b03803b9a88d433e7abdcc10340221c994a9cbf6a80752f43db33ca3",
+      "theorems": [
+        "list_sum_map_congr_mem",
+        "pointwise_eval_defect_identity",
+        "list_sum_map_add",
+        "defect_corrected_kernel_identity",
+        "evaluated_eq_bit_mul",
+        "local_add_defect",
+        "pointwise_residual",
+        "evaluated_int_product",
+        "sum_int_add",
+        "weighted_residual_identity",
+        "residual_int_eq_delta_mul",
+        "defect_eq_existing",
+        "D2_defect_corrected_independent_kernel",
+        "D2_weighted_residual_over_carrier",
+        "g3_fails",
+        "example_residual_identity",
+        "example_generic_residual_identity",
+        "example_totals",
+        "weighted_cancellation_retains_two_defects"
+      ]
+    },
+    {
+      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/information.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_information"
+    },
+    {
+      "bound_sha256": "6f6a765318c84674938d8a91ddd6ee41cb46eb34d2cda369db02b70ffae6029b",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_lggr_evaluator_residual.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_evaluator_residual.json",
+      "role": "rust_check",
+      "target": "test:test_lggr_evaluator_residual"
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "content_sha256": "4ef89c0e954bc0d21b7da2cfde350c2d4ce050cf434e6357d81032216b479e2f",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/lggr_evaluator_residual.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "07ed98a95183774e001c475d83c1a454d4f0d45a27ccb8926fb7a233d05b243d",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9102_lggr_i_d2_evaluator_residual.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "40d650ce62ea624cee9f98deed347025829da8ebd3137392c9385e9e12991f31",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9102/evidence/source_custody.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "LGGR-I-D2-WEIGHTED-EVALUATOR-RESIDUAL",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "path_amplitude_carrier"
+  ],
+  "id": "DER-9102",
+  "incoming_edge_ids": [
+    "EDGE::DER-162::derives::DER-9102",
+    "EDGE::DER-344::derives::DER-9102",
+    "EDGE::DER-9101::derives::DER-9102",
+    "EDGE::OWE-01::supplies_terms::DER-9102",
+    "EDGE::OWE-118::supplies_terms::DER-9102"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9102::derives::DER-9103",
+    "EDGE::DER-9102::derives::DER-9130",
+    "EDGE::DER-9102::derives::DER-9131",
+    "EDGE::DER-9102::motivates_bridge::DER-34986",
+    "EDGE::DER-9102::motivates_bridge::DER-34988",
+    "EDGE::DER-9102::motivates_bridge::DER-36004",
+    "EDGE::DER-9102::motivates_bridge::DER-36094",
+    "EDGE::DER-9102::motivates_bridge::OWE-4963",
+    "EDGE::DER-9102::motivates_bridge::OWE-4964",
+    "EDGE::DER-9102::motivates_bridge::OWE-4965",
+    "EDGE::DER-9102::motivates_bridge::OWE-4985",
+    "EDGE::DER-9102::motivates_bridge::OWE-4986",
+    "EDGE::DER-9102::motivates_bridge::OWE-4988",
+    "EDGE::DER-9102::motivates_bridge::OWE-4989",
+    "EDGE::DER-9102::motivates_bridge::OWE-4990",
+    "EDGE::DER-9102::motivates_bridge::OWE-4996",
+    "EDGE::DER-9102::motivates_bridge::OWE-4997",
+    "EDGE::DER-9102::motivates_bridge::OWE-4998",
+    "EDGE::DER-9102::motivates_bridge::OWE-6004",
+    "EDGE::DER-9102::motivates_bridge::OWE-6094"
+  ],
+  "research_map_refs": [
+    "N18",
+    "N28",
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Given the G1 boundary-slice equivalence, independent complete duplicate-free corpora and G2 multiplicative weights, the evaluated global path sum equals the boundary sum of local kernel products plus the signed weighted evaluator residual. G3 is not assumed. A carrier-general theorem uses an explicitly supplied additive inverse; an integer theorem identifies each residual with (global Boolean indicator minus the conjunction of local indicators) times the product weight. Published grouped-list definitions and four proof terms are retained unchanged under a nested namespace; C1 reindexing and existing Omega finite-sum lemmas provide the independent-corpus bridge. A concrete typed example applies both new theorems with local total 63, global total 53 and residual -10, and explicitly refutes G3. A weighted cancellation witness retains nonzero pointwise defects despite zero total residual. Rust validates G1/G2 before independently computing global sum, product of local sums and residual; all 16384 integer/rational local/global evaluator cases agree exactly with executable Lean. This is finite conditional bookkeeping over supplied data, not a prediction of global verdicts from local reports, a real-exponential realization, an empirical corpus adequacy result or complete publication migration.",
+  "statement_sha256": "8a7410c9af0d5694bed4838fec6989aecad6a76f102b61a8f2215229aabe81f4",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "finite-kernel-composition-with-evaluator-residual",
+      "role": "primary",
+      "statement_sha256": "8a7410c9af0d5694bed4838fec6989aecad6a76f102b61a8f2215229aabe81f4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "finite-kernel-composition-with-evaluator-residual",
+      "role": "secondary",
+      "statement_sha256": "8a7410c9af0d5694bed4838fec6989aecad6a76f102b61a8f2215229aabe81f4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "finite-kernel-composition-with-evaluator-residual",
+      "role": "secondary",
+      "statement_sha256": "8a7410c9af0d5694bed4838fec6989aecad6a76f102b61a8f2215229aabe81f4",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "With path and weight factorization, additive inverse gives an identity correcting the local product sum by the signed evaluator residual. The finite control distinguishes total cancellation from pointwise agreement.",
+    "reviewed_statement_sha256": "8a7410c9af0d5694bed4838fec6989aecad6a76f102b61a8f2215229aabe81f4",
+    "slug": "finite-kernel-composition-with-evaluator-residual",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR I D2: defect-corrected kernel identity on independent finite corpora"
+}

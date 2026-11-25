@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6293",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6293",
+  "incoming_edge_ids": [
+    "EDGE::DER-136::motivates_bridge::OWE-6293",
+    "EDGE::OWE-3000::supplies_terms::OWE-6293"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): growth_generates_same: if S labels (e, data) same and the grown regime separates them, (e,data) is a demand after admitDatum and was not before. Legacy source: research/second_nofirst/lean/SecondNoFirst/Propagate.lean:growth_generates_same. Listed in the legacy claim map legacy_2026-11-09/L57-research-20.map.json as L57-research-20/growth-generates-same; main carries only a special case or weaker form (DER-136:admitDatum_not_inert). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "9d4867467bd246e31432fb81cef2fa2e5b1ece6107f585863bfda17172bd5c51",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "growth-creates-same-label-demand-for-fresh-separated-pair",
+      "role": "primary",
+      "statement_sha256": "9d4867467bd246e31432fb81cef2fa2e5b1ece6107f585863bfda17172bd5c51",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "growth-creates-same-label-demand-for-fresh-separated-pair",
+      "role": "secondary",
+      "statement_sha256": "9d4867467bd246e31432fb81cef2fa2e5b1ece6107f585863bfda17172bd5c51",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The labelling and grown separation terms yield a new demand on the fresh pair. The pair was unavailable before growth.",
+    "reviewed_statement_sha256": "9d4867467bd246e31432fb81cef2fa2e5b1ece6107f585863bfda17172bd5c51",
+    "slug": "growth-creates-same-label-demand-for-fresh-separated-pair",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "growth_generates_same: if S labels (e, data) same and the grown regime separates them, (e,data) is a …"
+}

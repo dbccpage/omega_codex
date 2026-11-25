@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-05::derives::DER-13",
+  "edge_terms_docs": [],
+  "from_id": "DER-05",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "LocalGlobalObstruction imports ZeroEquivalence.",
+  "note_sha256": "82749a7cdc9655ce224940b2525bc5f9b30c1678bf4dd98be87d451fed5c6a71",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-13"
+}

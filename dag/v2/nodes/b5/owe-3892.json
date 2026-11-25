@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3892",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3892",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-3892"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-3892::motivates_bridge::IMG-03"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): h_N = sum over i < N of (1/(i+1)) e_i in c00(Q) is l2-Cauchy with explicit modulus k -> k+1, from the telescoping bound sum over n <= i < m of 1/(i+1)^2 <= 1/n - 1/m. It is not l1-Cauchy (l1dist(h_2n, h_n) >= 1/2) and has no finitely supported limit (sqdist(h_N, f) >= 1/(M+1)^2). The coordinate-sum functional is unbounded on it. Listed in the legacy claim map tfqm_pfprust_2026-11-11/qm_rust_dag-0.map.json as qm_rust_dag-0/harmonic-l2-not-l1-witness; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "27e74dc9799652f4843266269978f43ca63c4d2f24b73e1ee75b4cb16a07619c",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "54E50",
+      "key": "metric-completion",
+      "label": "Complete metric spaces",
+      "review_slug": "harmonic-finite-support-l2-cauchy-l1-failure",
+      "role": "primary",
+      "statement_sha256": "27e74dc9799652f4843266269978f43ca63c4d2f24b73e1ee75b4cb16a07619c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "46",
+      "key": "functional-analysis",
+      "label": "Functional analysis",
+      "review_slug": "harmonic-finite-support-l2-cauchy-l1-failure",
+      "role": "secondary",
+      "statement_sha256": "27e74dc9799652f4843266269978f43ca63c4d2f24b73e1ee75b4cb16a07619c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "harmonic-finite-support-l2-cauchy-l1-failure",
+      "role": "secondary",
+      "statement_sha256": "27e74dc9799652f4843266269978f43ca63c4d2f24b73e1ee75b4cb16a07619c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The tail estimates give a squared-l2 modulus and an l1 block lower bound. Every finitely supported vector misses a fixed later coordinate.",
+    "reviewed_statement_sha256": "27e74dc9799652f4843266269978f43ca63c4d2f24b73e1ee75b4cb16a07619c",
+    "slug": "harmonic-finite-support-l2-cauchy-l1-failure",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "h_N = sum over i < N of (1/(i+1)) e_i in c00(Q) is l2-Cauchy with explicit modulus k -> k+1, from the …"
+}

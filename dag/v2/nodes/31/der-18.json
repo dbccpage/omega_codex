@@ -1,0 +1,133 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/InternalMetatheory.lean",
+      "kind": "lean_decl",
+      "module": "InternalMetatheory",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/internal_metatheory_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "242b6eae8c67a959c3d849a7dba5d0b87079ddffb66b616d15bd92e45785e0da",
+      "theorems": [
+        "strict_measure_irrefl",
+        "strict_measure_asymm",
+        "strict_measure_plus_lt",
+        "strict_measure_no_return",
+        "regime4Measure_newDatum_lt",
+        "regime4Measure_newForm_lt"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "content_sha256": "ef3892e88f802948391df9d030c07a047a86a393149caa0b6fe5e1f80b953c05",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/regime4_no_return.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "71b6b8059a7daa5ffd00b08067d845ca67cf80cc44b902a072d4a7910c412a70",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "192c2d2cbac79aab2530b4ebe09090af8b923b0a65d5344d03cef677d3407907",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a2c23e0ba5b7120794186998293f4aedddade89ee11c3cc8086d72eec8379a65",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_18_wdp_ch06_monotonic_no_return.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "0313bc57a09edcd901c3370f1be6a2ed43de691aefd461f30151ffbd21b9f621",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py",
+      "role": "legacy_audit_script_archived"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "WDP-CH06-MONOTONIC-NO-RETURN",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "M3_step_history_dynamics"
+  ],
+  "id": "DER-18",
+  "incoming_edge_ids": [
+    "EDGE::DER-06::derives::DER-18",
+    "EDGE::OWE-01::supplies_terms::DER-18",
+    "EDGE::OWE-04::supplies_terms::DER-18"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-18::derives::DER-127",
+    "EDGE::DER-18::derives::DER-149",
+    "EDGE::DER-18::derives::DER-19",
+    "EDGE::DER-18::derives::DER-35",
+    "EDGE::DER-18::derives::DER-93",
+    "EDGE::DER-18::extends_to::DER-146",
+    "EDGE::DER-18::extends_to::DER-95",
+    "EDGE::DER-18::extends_to::IMG-09"
+  ],
+  "research_map_refs": [
+    "N12",
+    "N18"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Any append-only transition that strictly increases the cumulative regime measure mu(R) = |items| + |forms| + |insts| is irreflexive and asymmetric, preventing return to any prior regime state along non-empty positive-step chains.",
+  "statement_sha256": "9aa95d9eaf80d854e61f183c3fa35591dbb8abb186bab64bb26b9116521dd5f4",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "strict-measure-growth-blocks-state-return",
+      "role": "primary",
+      "statement_sha256": "9aa95d9eaf80d854e61f183c3fa35591dbb8abb186bab64bb26b9116521dd5f4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "strict-measure-growth-blocks-state-return",
+      "role": "secondary",
+      "statement_sha256": "9aa95d9eaf80d854e61f183c3fa35591dbb8abb186bab64bb26b9116521dd5f4",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Strict increase of the cumulative record measure excludes a return along any nonempty chain of the specified transitions.",
+    "reviewed_statement_sha256": "9aa95d9eaf80d854e61f183c3fa35591dbb8abb186bab64bb26b9116521dd5f4",
+    "slug": "strict-measure-growth-blocks-state-return",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Monotonic Cumulative Measure and Strict No-Return Law"
+}

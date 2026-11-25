@@ -14,10 +14,12 @@ from apps.codex_search.atlas.infrastructure import (
     PlaywrightBrowserExportAdapter,
     PsycopgPostgresMemorySync,
     PyYamlParserAdapter,
+    ShardedDagV2GraphAdapter,
     SqliteResearchMemoryStore,
     SubprocessGitRepository,
     SubprocessScriptRunnerAdapter,
     UrllibOpenAIVectorStoreAdapter,
+    VectorStoreSyncAdapter,
     ZipArchiveWriterAdapter,
 )
 from apps.codex_search.atlas.use_cases import (
@@ -33,6 +35,7 @@ from apps.codex_search.atlas.use_cases import (
     ExportSnapshotUseCase,
     FetchSourceUseCase,
     GetDependenciesUseCase,
+    GetEdgeUseCase,
     GetResultUseCase,
     GetTermClusterUseCase,
     OpenAIInventoryUseCase,
@@ -41,7 +44,9 @@ from apps.codex_search.atlas.use_cases import (
     RefreshWallAtlasUseCase,
     SearchMemoryUseCase,
     SyncPostgresUseCase,
+    SyncVectorStoreUseCase,
     VerifyDerivationSourcesUseCase,
+    VerifyLocatorsUseCase,
     WorkQueueUseCase,
 )
 
@@ -66,6 +71,11 @@ class AtlasContainer:
         self.yaml_parser = PyYamlParserAdapter()
         self.archiver = ZipArchiveWriterAdapter()
         self.openai = UrllibOpenAIVectorStoreAdapter()
+        self.graph_store = ShardedDagV2GraphAdapter(self.repo_root / "dag" / "v2")
+        self.vector_sync = VectorStoreSyncAdapter(
+            self.repo_root / "apps" / "codex_search" / "stores_config.json",
+            self.openai,
+        )
         self.browser = PlaywrightBrowserExportAdapter()
         self.pdf_renderer = InkscapePdfRendererAdapter()
         self.script_runner = SubprocessScriptRunnerAdapter(self.ops_dir, self.repo_root)
@@ -74,13 +84,22 @@ class AtlasContainer:
         return ExportSnapshotUseCase(self.git, self.bundle_writer)
 
     def build_memory_db(self) -> BuildMemoryDbUseCase:
-        return BuildMemoryDbUseCase(self.bundle_reader, self.store)
+        return BuildMemoryDbUseCase(self.bundle_reader, self.store, graph_store=self.graph_store)
 
     def get_result(self) -> GetResultUseCase:
         return GetResultUseCase(self.store)
 
     def get_dependencies(self) -> GetDependenciesUseCase:
         return GetDependenciesUseCase(self.store)
+
+    def get_edge(self) -> GetEdgeUseCase:
+        return GetEdgeUseCase(self.store)
+
+    def verify_locators(self) -> VerifyLocatorsUseCase:
+        return VerifyLocatorsUseCase(self.store)
+
+    def sync_vector_store(self) -> SyncVectorStoreUseCase:
+        return SyncVectorStoreUseCase(self.store, self.vector_sync)
 
     def get_term_cluster(self) -> GetTermClusterUseCase:
         return GetTermClusterUseCase(self.store)

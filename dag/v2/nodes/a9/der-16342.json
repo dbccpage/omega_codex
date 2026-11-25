@@ -1,0 +1,82 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "10c26acda4245b6eaa63279e7c272daf4b2d539e7dde5b7e6406ff27ae47195e",
+      "crate": "tfqm_engine_integration_tests",
+      "file": "code/rust/tests/ready_intake.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:ready_intake"
+    },
+    {
+      "content_sha256": "7052cb877e70b2cd9df706983c2a9e27d2d05eb4ffe762fd61106e8472a9be28",
+      "kind": "local_disk",
+      "path": "code/rust/src/quantum_physics/src/difference_transport_channel.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "88f052be9e540b5369a20ebc06b2e5d3200ca22fb77e265e1b2f988e3fbc0727",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_50/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "69eac2ae316cc6aefb8bef5707450c7a67804f2b4cdd8a7828224ae673c703f3",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "READY-INTAKE-3056",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16342",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16342"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16342::extends_to::OWE-3056"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The two-outcome measure-and-prepare construction sends a nonzero traceless Hermitian X to any traceless Hermitian Y of no larger trace norm. Absolute homogeneity and CPTP monotonicity give a scalar multiple of trace norm. The exact Rust control exercises the construction with rational sign certificates.",
+  "statement_sha256": "62cdccda302aa710f8015e84a805e30dc48a6051fde8c81b15d275d097b48c40",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "81P47",
+      "key": "quantum-channels",
+      "label": "Quantum channels, fidelity",
+      "review_slug": "trace-norm-order-by-measure-and-prepare",
+      "role": "primary",
+      "statement_sha256": "62cdccda302aa710f8015e84a805e30dc48a6051fde8c81b15d275d097b48c40",
+      "system": "MSC2020"
+    },
+    {
+      "code": "47",
+      "key": "operator-theory",
+      "label": "Operator theory",
+      "review_slug": "trace-norm-order-by-measure-and-prepare",
+      "role": "secondary",
+      "statement_sha256": "62cdccda302aa710f8015e84a805e30dc48a6051fde8c81b15d275d097b48c40",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two-outcome transport realizes the trace-norm order between traceless Hermitian differences with nonzero source. The registered rational test instantiates the construction and the written argument uses monotonicity and homogeneity.",
+    "reviewed_statement_sha256": "62cdccda302aa710f8015e84a805e30dc48a6051fde8c81b15d275d097b48c40",
+    "slug": "trace-norm-order-by-measure-and-prepare",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The two-outcome measure-and-prepare construction sends a nonzero traceless Hermitian X to any traceless Hermitian Y of no larger trace norm"
+}

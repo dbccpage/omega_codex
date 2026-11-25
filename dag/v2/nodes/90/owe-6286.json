@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6286",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6286",
+  "incoming_edge_ids": [
+    "EDGE::DER-74::motivates_bridge::OWE-6286",
+    "EDGE::OWE-3000::supplies_terms::OWE-6286"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Level-2 probe: 288 probes, 728 nodes, 608 edges; only E4 demands at plain roots; every demand answered at two items; 64 LIVE, 16 TWO-KINDED; minima classes 3,6[5],2,4,2,2; no member refused. Legacy source: research/second_engine/engine_probe.py; run_engine.py; receipts/engine.json. Listed in the legacy claim map legacy_2026-11-09/L57-research-19.map.json as L57-research-19/eng-probe; main carries only a special case or weaker form (DER-74 / DER-135). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "989c6c2419101aa399060aa3af6ad39268dfec27163c1ef466fc98619c88337d",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "level-two-engine-probe-and-minimum-response-census",
+      "role": "primary",
+      "statement_sha256": "989c6c2419101aa399060aa3af6ad39268dfec27163c1ef466fc98619c88337d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "level-two-engine-probe-and-minimum-response-census",
+      "role": "secondary",
+      "statement_sha256": "989c6c2419101aa399060aa3af6ad39268dfec27163c1ef466fc98619c88337d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "level-two-engine-probe-and-minimum-response-census",
+      "role": "secondary",
+      "statement_sha256": "989c6c2419101aa399060aa3af6ad39268dfec27163c1ef466fc98619c88337d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The report counts probes, nodes, edges and live cases in the declared level-two search. The demand minima concern the plain roots examined.",
+    "reviewed_statement_sha256": "989c6c2419101aa399060aa3af6ad39268dfec27163c1ef466fc98619c88337d",
+    "slug": "level-two-engine-probe-and-minimum-response-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Level-2 probe: 288 probes, 728 nodes, 608 edges; only E4 demands at plain roots; every demand answered at …"
+}

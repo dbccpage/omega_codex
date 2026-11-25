@@ -1,0 +1,72 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "eb4246f8693b9b4aa2a8559431e6641137437b4284dc3bde7a0cd41b988fa6ca",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "H3-SEVENTH-OPEN-REMAINDER",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-5006",
+  "incoming_edge_ids": [
+    "EDGE::DER-9309::motivates_bridge::OWE-5006",
+    "EDGE::DER-9336::motivates_bridge::OWE-5006",
+    "EDGE::DER-9349::motivates_bridge::OWE-5006",
+    "EDGE::OWE-01::supplies_terms::OWE-5006"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Historical helper declarations of the seventh seed are not restated one by one. The pin's Step7 also removes and identifies; DER-9309 covers walks that only add. The lower bound over the pin's class (fewest_changes7_lower, shortest_are_additions), the removal and identification steps, and renaming for every permutation stay open. This node records that open remainder.",
+  "statement_sha256": "d59d2c5b48e83600cdbae87109aa041c53d903b37f30ceccef46840f6b7431e1",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "pinned-seventh-minimum-and-renaming-beyond-append-only",
+      "role": "primary",
+      "statement_sha256": "d59d2c5b48e83600cdbae87109aa041c53d903b37f30ceccef46840f6b7431e1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "pinned-seventh-minimum-and-renaming-beyond-append-only",
+      "role": "secondary",
+      "statement_sha256": "d59d2c5b48e83600cdbae87109aa041c53d903b37f30ceccef46840f6b7431e1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "pinned-seventh-minimum-and-renaming-beyond-append-only",
+      "role": "secondary",
+      "statement_sha256": "d59d2c5b48e83600cdbae87109aa041c53d903b37f30ceccef46840f6b7431e1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The remaining pin terms include removal, identification, lower-bound and shortest-path comparison over the pinned step class, and every permutation.",
+    "reviewed_statement_sha256": "d59d2c5b48e83600cdbae87109aa041c53d903b37f30ceccef46840f6b7431e1",
+    "slug": "pinned-seventh-minimum-and-renaming-beyond-append-only",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Unrestated helpers of the seventh seed"
+}

@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "59d7c5d8ea936bf673a37c8877e9a22dd9a0032cbd2b3ec91587028c31894012",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_frozen_checks.py",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3955",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3955",
+  "incoming_edge_ids": [
+    "EDGE::DER-07::motivates_bridge::OWE-3955",
+    "EDGE::OWE-3000::supplies_terms::OWE-3955"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): R2L has 6 valid responses in 3 iso classes; R2F has 10 in 5 (|delta|<=2, arity<=2) Read in dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_frozen_checks.py (sha256 59d7c5d8ea93), enumeration. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "9fd9cff4b64370a7fb04d28379a96202e4dc16f90d647eb71df0f7e50811e0bb",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "bounded-r2l-r2f-response-and-isomorphism-counts",
+      "role": "primary",
+      "statement_sha256": "9fd9cff4b64370a7fb04d28379a96202e4dc16f90d647eb71df0f7e50811e0bb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "bounded-r2l-r2f-response-and-isomorphism-counts",
+      "role": "secondary",
+      "statement_sha256": "9fd9cff4b64370a7fb04d28379a96202e4dc16f90d647eb71df0f7e50811e0bb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "bounded-r2l-r2f-response-and-isomorphism-counts",
+      "role": "secondary",
+      "statement_sha256": "9fd9cff4b64370a7fb04d28379a96202e4dc16f90d647eb71df0f7e50811e0bb",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The legacy enumeration bounds response length and form arity at two. It records six and ten valid responses and three and five quotient classes respectively.",
+    "reviewed_statement_sha256": "9fd9cff4b64370a7fb04d28379a96202e4dc16f90d647eb71df0f7e50811e0bb",
+    "slug": "bounded-r2l-r2f-response-and-isomorphism-counts",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "R2L has 6 valid responses in 3 iso classes; R2F has 10 in 5 (|delta|<=2, arity<=2)"
+}

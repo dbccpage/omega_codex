@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3607",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3607",
+  "incoming_edge_ids": [
+    "EDGE::DER-16832::extends_to::OWE-3607",
+    "EDGE::DER-250::motivates_bridge::OWE-3607",
+    "EDGE::OWE-3000::supplies_terms::OWE-3607"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16832. Recovered claim (medium value): Two distinct boundary assignments bd2, bd2' on (0,1,2) both have vanishing composite on K4: the boundary is a declaration, not a consequence of the graph; filling is not forced. Legacy source: lean4/Derivation/HigherStructure.lean:boundary_not_forced,filling_not_forced,k4_skeleton_from_passage. Listed in the legacy claim map legacy_2026-11-09/L57-lean4-code.map.json as L57-lean4-code/higher-structure-boundary-not-forced; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "3b7d8d2385e722ab8fcc1ad285fc8cfcaed56f586970a5159f3e7c01df1e5309",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "two-cycle-boundaries-and-unfilled-tetrahedral-shell",
+      "role": "primary",
+      "statement_sha256": "3b7d8d2385e722ab8fcc1ad285fc8cfcaed56f586970a5159f3e7c01df1e5309",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "two-cycle-boundaries-and-unfilled-tetrahedral-shell",
+      "role": "secondary",
+      "statement_sha256": "3b7d8d2385e722ab8fcc1ad285fc8cfcaed56f586970a5159f3e7c01df1e5309",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16832",
+      "edge_note_sha256": "a7089844f0ad215867c4458fdc4c9088a44fc871c640494abcb0b32202f2b4fc",
+      "statement_sha256": "a7089844f0ad215867c4458fdc4c9088a44fc871c640494abcb0b32202f2b4fc"
+    },
+    "rationale": "The two oriented triangle chains differ and both have zero vertex boundary. The supplied tetrahedral shell has an empty list of three-cells.",
+    "reviewed_statement_sha256": "3b7d8d2385e722ab8fcc1ad285fc8cfcaed56f586970a5159f3e7c01df1e5309",
+    "slug": "two-cycle-boundaries-and-unfilled-tetrahedral-shell",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Two distinct boundary assignments bd2, bd2' on (0,1,2) both have vanishing composite on K4: the boundary …"
+}

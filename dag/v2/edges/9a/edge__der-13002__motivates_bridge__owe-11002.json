@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-13002::motivates_bridge::OWE-11002",
+  "edge_terms_docs": [],
+  "from_id": "DER-13002",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The descent check is derived; running it as a gate in the engine is owed.",
+  "note_sha256": "c2eb9f2da659ab5713134e64de2975fe54ce080ec7f9b174e492cab1f029e12e",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-11002"
+}

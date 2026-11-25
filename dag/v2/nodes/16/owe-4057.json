@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "daa3488adea8dc2bc07ba7a0a834032ed02a09a06c2df152c342c22e3ec39537",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/resolved_repair_capacity/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4057",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4057",
+  "incoming_edge_ids": [
+    "EDGE::DER-31772::extends_to::OWE-4057",
+    "EDGE::DER-9203::motivates_bridge::OWE-4057",
+    "EDGE::OWE-3000::supplies_terms::OWE-4057"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-31772 (price_witness). Recovered claim (low value): Squared-minimum weights differ from linear weights: minima (1,2) normalize to (1/5,4/5) vs (1/3,2/3) Read in dag/derivations/06_wdp/resolved_repair_capacity/README.md (sha256 daa3488adea8), para 4. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "a08da4a310321a8d75ffd7f18cd6aab5320fec904e6e49e4e75f6257530633f1",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "normalized-linear-and-squared-minimum-weights-differ",
+      "role": "primary",
+      "statement_sha256": "a08da4a310321a8d75ffd7f18cd6aab5320fec904e6e49e4e75f6257530633f1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "normalized-linear-and-squared-minimum-weights-differ",
+      "role": "secondary",
+      "statement_sha256": "a08da4a310321a8d75ffd7f18cd6aab5320fec904e6e49e4e75f6257530633f1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The example with minima one and two gives two distinct normalizations.",
+    "reviewed_statement_sha256": "a08da4a310321a8d75ffd7f18cd6aab5320fec904e6e49e4e75f6257530633f1",
+    "slug": "normalized-linear-and-squared-minimum-weights-differ",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Squared-minimum weights differ from linear weights: minima (1,2) normalize to (1/5,4/5) vs (1/3,2/3)"
+}

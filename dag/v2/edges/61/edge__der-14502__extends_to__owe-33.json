@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-14502::extends_to::OWE-33",
+  "edge_terms_docs": [],
+  "from_id": "DER-14502",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Establishes constructive equivalence of LoopFixed, LocalLoopPairs, fixed-point-free loop obstruction inhabitation, and HIsNatural across D, freeClosure D, and relatedClosure D E sound, retiring obstruction_witness_under_closure_terms as DISCHARGED_BY DER-14502.",
+  "note_sha256": "8f5c020dc60811e1c6e8f4cba41eabbf957da119eb89c5537a0f884639c8c430",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-33"
+}

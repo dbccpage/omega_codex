@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-13003::motivates_bridge::OWE-11003",
+  "edge_terms_docs": [],
+  "from_id": "DER-13003",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Tallies are compared; reading them as elapsed time is owed.",
+  "note_sha256": "6354ffc1395e381fc528f01a6f07be891e6785a410e6c5c7decc2af05cbd19db",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-11003"
+}

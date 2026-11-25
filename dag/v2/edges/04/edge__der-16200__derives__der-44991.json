@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16200::derives::DER-44991",
+  "edge_terms_docs": [],
+  "from_id": "DER-16200",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "compiles LocalTableau.Machine branch-witness counts via sparse occurrence chains.",
+  "note_sha256": "94076208378f5eca63bdc7b42d954495e04b3ef0ecdfdab198d6a4cfa03cbe3e",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-44991"
+}

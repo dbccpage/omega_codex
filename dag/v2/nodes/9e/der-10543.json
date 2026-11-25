@@ -1,0 +1,114 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/PerceptionDivergence.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.PerceptionDivergence",
+      "receipt_path": "dag/derivations/cw_migration/evidence/perception_divergence_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "08ba9aebce942e3c885e30dfcfabae7026ad0e7396f0b01c54b8ccc9ace90e36",
+      "theorems": [
+        "zero_forces_constant",
+        "challenger_gap",
+        "chain_residuals",
+        "no_drift_no_gap",
+        "gap_nonneg",
+        "local_green",
+        "global_red",
+        "top_always_zero",
+        "exp_spread",
+        "exp_attained",
+        "irreducible_two",
+        "collision_pair",
+        "unjustified_one",
+        "biased_channel",
+        "enum_bounds",
+        "cycle_returns"
+      ]
+    },
+    {
+      "bound_sha256": "302950dafb987a28ec23651a9de37f2bb2db53604474d7c89f651852f45d28bf",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_divergence.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_divergence"
+    },
+    {
+      "content_sha256": "867f9b052d75568fd355deb683af67ff4ee1527d17878ce1780a1eb7886ea346",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10542_perception_divergence.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "CW-M10-GAP",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10543",
+  "incoming_edge_ids": [
+    "EDGE::DER-153::extends_to::DER-10543",
+    "EDGE::OWE-01::supplies_terms::DER-10543"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A zero residual requires equal pooled exponents on equal reports. On signals 3, 3, 0 the threshold-1 residual is 0 and the threshold-4 residual is 3, with institutional exponent 5 and pooled exponent 2. With threshold 1 the residual is 0 on every triple of levels. For every threshold below 6 the residual is at least 0. The flight record ends at 4, and reclassifying twice at 4 agrees with once. No map from a level to an integer makes every reclassified residual zero. Every triple reports 0 after reclassification at 4. Belief exponents on the four levels differ by at most 3, the pair 0 and 3 differs by 3, and (3+1)/2 = 2. Signals (0,0,0) and (1,0,0) both report 0 with exponents 5 and 4. Declaring 3 against a record of 4 is the one mismatch among the six edge comparisons, while the empty record stays at 1. The coarsened channel sends 3 to 2 and leaves residual 1, and each of its two fibres has spread 1. Three actors at four levels are within 2^22 assignments, and twelve actors are not. The walk 4 to 5 to 6 returns when 6 points at 4. These are finite identities in CognitiveWarfare.PerceptionDivergence. Report-only acceptance stays at DER-153.",
+  "statement_sha256": "000495ec2e03cf7ea934c1e5f94a4ba57f57cadaa1aa8878345c71999f293b98",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "reclassified-report-collision-obstructs-pooled-exponent-recovery",
+      "role": "primary",
+      "statement_sha256": "000495ec2e03cf7ea934c1e5f94a4ba57f57cadaa1aa8878345c71999f293b98",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "reclassified-report-collision-obstructs-pooled-exponent-recovery",
+      "role": "secondary",
+      "statement_sha256": "000495ec2e03cf7ea934c1e5f94a4ba57f57cadaa1aa8878345c71999f293b98",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "reclassified-report-collision-obstructs-pooled-exponent-recovery",
+      "role": "secondary",
+      "statement_sha256": "000495ec2e03cf7ea934c1e5f94a4ba57f57cadaa1aa8878345c71999f293b98",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "At the final threshold the report is constant on the supplied triples, while pooled exponents vary. The recorded residual and reclassification controls establish the obstruction.",
+    "reviewed_statement_sha256": "000495ec2e03cf7ea934c1e5f94a4ba57f57cadaa1aa8878345c71999f293b98",
+    "slug": "reclassified-report-collision-obstructs-pooled-exponent-recovery",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Residuals, collisions, and local mismatch"
+}

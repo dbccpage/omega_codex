@@ -1,0 +1,88 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9ab54ec9a3d7ca68f7928b4939da036f6ab5ea4a6c213c0e855091e11180705d",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/1_admission_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "PG-R-GAP-DIAMOND-TO-ROOT",
+  "defines_terms": [
+    "pg_r_gap_diamond_to_root_terms"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "pg_r_gap_diamond_to_root_terms"
+  ],
+  "id": "OWE-05",
+  "incoming_edge_ids": [
+    "EDGE::DER-14100::motivates_bridge::OWE-05",
+    "EDGE::DER-56::motivates_bridge::OWE-05",
+    "EDGE::DER-58::motivates_bridge::OWE-05",
+    "EDGE::DER-9143::motivates_bridge::OWE-05",
+    "EDGE::DER-9148::motivates_bridge::OWE-05",
+    "EDGE::DER-9149::motivates_bridge::OWE-05",
+    "EDGE::DER-9150::motivates_bridge::OWE-05",
+    "EDGE::DER-9155::motivates_bridge::OWE-05",
+    "EDGE::DER-9167::motivates_bridge::OWE-05",
+    "EDGE::OWE-02::motivates_bridge::OWE-05"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N00",
+    "N01",
+    "N02"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "OWED: In lean4/WitnessedDifference/BridgeObligationReductions.lean (DER-56), across all 16 binary relations rel2FromBits on a 2-endpoint carrier Bool, irreflexivity and off-diagonal inhabitedness hold iff rFF = false, rTT = false, and (rFT = true or rTF = true) (leaving only D2, D2rev, and S2Bool), with directed unmarked-to-marked root orientation (rTF = false) uniquely selecting D2 and symmetric apartness (rFT = rTF) uniquely selecting S2Bool (bipartite_mark_admission_uniquely_forces_root_cut_vs_singleton_obstruction). Conversely, on the supplied singleton comparison carrier Unit, no single binary relation rUU or indexed multi-channel family R : I -> Unit -> Unit -> Bool is simultaneously irreflexive and inhabited, every pure map f : Unit -> Bool collapses any irreflexive relation on Bool to false, and every observable difference channel obs i u1 != obs i u2 on Unit is false (indexed_unit_relation_and_profile_irrefl_obstruction), keeping the bipartite endpoint split S1 an explicit owed admission. This directed root-cut comparison belongs to the oriented route. The U0 floor in DER-800 uses a supplied free orbit. Directed normalization still requires selection. The mark is received at the presentation boundary. Receipt supplies no exterior object or authority. DER-9143 checks conditional denotation when the occurrence is supplied. The semantic license to supply the occurrence remains open.",
+  "statement_sha256": "aebfafdbdd3661ec510e6c30ea307ab838e58ae57fc682809903937885eaa8ac",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "philosophy-of-language",
+      "key": "philosophy-of-language",
+      "label": "Philosophy of Language",
+      "review_slug": "received-mark-denotation",
+      "role": "primary",
+      "statement_sha256": "aebfafdbdd3661ec510e6c30ea307ab838e58ae57fc682809903937885eaa8ac",
+      "system": "PhilPapers"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "received-mark-denotation",
+      "role": "secondary",
+      "statement_sha256": "aebfafdbdd3661ec510e6c30ea307ab838e58ae57fc682809903937885eaa8ac",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "received-mark-denotation",
+      "role": "secondary",
+      "statement_sha256": "aebfafdbdd3661ec510e6c30ea307ab838e58ae57fc682809903937885eaa8ac",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The open gap concerns licensing what a received mark denotes between the parties. Fixed-carrier relation and incidence controls are mathematically distinct from the occurrence-binding and coverage terms.",
+    "reviewed_statement_sha256": "aebfafdbdd3661ec510e6c30ea307ab838e58ae57fc682809903937885eaa8ac",
+    "slug": "received-mark-denotation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Pre-Genesis Diamond-to-Root Bridge Obligation"
+}

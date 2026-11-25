@@ -4,7 +4,7 @@ Target resolution parses lakefile models and returns reports.
 Filesystem access stays behind LeanWorkspacePort.
 """
 
-from omega_engine_research_papers.use_cases.mechanization.target_resolution import (
+from apps.codex_papers.use_cases.mechanization.target_resolution import (
     BaselineManager,
     LakefileParser,
     LeanTargetResolutionGate,

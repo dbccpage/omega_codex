@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9148::derives::DER-9149",
+  "edge_terms_docs": [],
+  "from_id": "DER-9148",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Uses exact byte recognition and the typed boundary receipt.",
+  "note_sha256": "881087f3e5e9b914e4d178247defefc1d0d1c9ba443c42c430418c2b68ac1681",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9149"
+}

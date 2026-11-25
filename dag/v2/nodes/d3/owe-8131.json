@@ -1,0 +1,49 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f95204f90d8e73e20d0b6adcb36cb3dfd6b635f7139d9c42ebc445f971117297",
+      "kind": "local_disk",
+      "path": "atlas/archive/070_pea/180_the_anomalon_boundary/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "catalogue-record",
+  "code": "LGGR-PAPER-029",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8131",
+  "incoming_edge_ids": [
+    "EDGE::DER-16001::extends_to::OWE-8131",
+    "EDGE::OWE-01::supplies_terms::OWE-8131"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-P029"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Preserved byte-locked archive package for Paper 029 (180_the_anomalon_boundary), containing 37 files and 27 source claims retained as unverified historical source records.",
+  "statement_sha256": "a2d615f8a72e0d5f2da0fc2d325346400770f242589afc769beb22a5c8db1c5b",
+  "status_detail": "ARCHIVED_UNREPLAYED_PAPER",
+  "subjects": [],
+  "taxonomy_review": {
+    "rationale": "The node registers a byte-preserved paper package containing historical source claims. The subjects of particular claims belong to their own records.",
+    "reviewed_statement_sha256": "a2d615f8a72e0d5f2da0fc2d325346400770f242589afc769beb22a5c8db1c5b",
+    "slug": "the-anomalon-boundary",
+    "status": "CURRENT",
+    "topic_review": "reviewed-catalogue-record"
+  },
+  "title": "Archived Paper Package 029: 180_the_anomalon_boundary"
+}

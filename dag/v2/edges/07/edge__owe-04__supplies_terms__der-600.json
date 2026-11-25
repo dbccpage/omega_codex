@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-04::supplies_terms::DER-600",
+  "edge_terms_docs": [],
+  "from_id": "OWE-04",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Uses M3 step dynamics: a declared action of contexts on a carrier and its word closure.",
+  "note_sha256": "5b77f380717dd6dc8e3736a6e114b1e6321de05db47d416cf0bfd48d87f96a25",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "M3_step_history_dynamics"
+  ],
+  "to_id": "DER-600"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-39::derives::DER-40",
+  "edge_terms_docs": [],
+  "from_id": "DER-39",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "BehavioralEq word execution grounds context-word kernel refinement and constant-context countermodels.",
+  "note_sha256": "8a8991107e0001fc4d051a80981e0565192ec0128aa9a0ec32fc248ce9e987b3",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-40"
+}

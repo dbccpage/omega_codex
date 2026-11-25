@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6377",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6377",
+  "incoming_edge_ids": [
+    "EDGE::DER-210::motivates_bridge::OWE-6377",
+    "EDGE::DER-36377::extends_to::OWE-6377",
+    "EDGE::OWE-3000::supplies_terms::OWE-6377"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-36377. Recovered claim (low value): Spec requires the k-th-letter-from-end family up to k=10 (2^k states); hidden bank has only k=2 and k=3. Legacy source: workflows/tasks/certified_challenges/c056_dfa_minimization_equivalence/CHALLENGE.md:23; judge_packet/cases/c056_b14,b15. Listed in the legacy claim map legacy_2026-11-10/PFP-49.map.json as PFP-49/c056-bank-k-le-3; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "b82835f704472e5abdb64750d95ed0de72c6d6d7502c6f9ce78ba53accd91133",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "specified-suffix-language-depths-and-pinned-fixture-coverage",
+      "role": "primary",
+      "statement_sha256": "b82835f704472e5abdb64750d95ed0de72c6d6d7502c6f9ce78ba53accd91133",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "specified-suffix-language-depths-and-pinned-fixture-coverage",
+      "role": "secondary",
+      "statement_sha256": "b82835f704472e5abdb64750d95ed0de72c6d6d7502c6f9ce78ba53accd91133",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-36377",
+      "edge_note_sha256": "efb9108570bf03ca455ef823e33bd8a1502866446bf39a4fbabb056769b6e82a",
+      "statement_sha256": "273a6c080e5a1603069290f4bb7dc832358a261d44dc4e8837b518a181284a3e"
+    },
+    "rationale": "The requested family extends to depth ten. The evidence scan finds the explicit forms at depths two and three.",
+    "reviewed_statement_sha256": "b82835f704472e5abdb64750d95ed0de72c6d6d7502c6f9ce78ba53accd91133",
+    "slug": "specified-suffix-language-depths-and-pinned-fixture-coverage",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Spec requires the k-th-letter-from-end family up to k=10 (2^k states); hidden bank has only k=2 and k=3."
+}

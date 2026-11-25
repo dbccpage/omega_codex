@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-44982::derives::DER-44986",
+  "edge_terms_docs": [],
+  "from_id": "DER-44982",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports StrictlyLinear and compileLinear from DER-44982 to eliminate repeated-port machine clauses.",
+  "note_sha256": "278ee409db21fc732616449a5db795063bf7897db997ba420bb553d816658ba0",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-44986"
+}

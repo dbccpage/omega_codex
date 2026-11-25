@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-10525::motivates_bridge::DER-10584",
+  "edge_terms_docs": [],
+  "from_id": "DER-10525",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The copied replay fixtures stay owed beside the warrant numerals at DER-10525.",
+  "note_sha256": "6ae4a99bdc8ca23a4a40759a011bc9acc90c60f14b6305de71e8bdc2b560ad26",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10584"
+}

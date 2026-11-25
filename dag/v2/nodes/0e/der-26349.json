@@ -1,0 +1,111 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwo/ProjectorKernels.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwo.ProjectorKernels",
+      "receipt_path": "dag/derivations/integration/grade2_agent4/ProjectorKernels.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "73a298224571f1008dbfa62575841a2d1a51bc668cb4bb3df4c6ea6f1c55074f",
+      "theorems": [
+        "triplet_projectors",
+        "integer_left_inverses",
+        "pair_entry_bound"
+      ]
+    },
+    {
+      "bound_sha256": "3eb96b89d91e630d46f6a5d328560978bef4780fee52ff981e6d209d31a3b4e7",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:grade_two_fixtures"
+    },
+    {
+      "content_sha256": "38cb9edfc6b9f0daab15e96615388c5726e3b33de6be97593a93dea3ccb826ee",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent4/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1c8128eb3c89c26902a1e18fdc921d0ba5bed2c896cbd56fbf2b8994458ef967",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-10/units/PFP-46.map.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "655d2553a017b1ce943cf2f2e7d04d1eb7ccca2577b3d535a98bd3e84740d063",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent4/fixtures/poison_02_pairwise_satisfiable_frustrated.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "8711ecaa37407c4451076eff2f4c0f9d7939316791dd01fe8c9f91759bd10b81",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent4/fixtures/example_03_triplet_triangle_frustrated.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1b40cc706ad6aa3c69187957d8a80ca0afe42dec379c0c4fd3614a5bdce8356b",
+      "kind": "local_disk",
+      "path": "code/rust/src/quantum_physics/examples/grade_two_readouts.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "INTAKE-RESULT-6349",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-26349",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-26349"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-26349::extends_to::OWE-6349"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Each triplet projector has kernel dimension two. All three two-projector stacks have bounded integral 6L and the full triangle integral 9L, giving exact left inverses.",
+  "statement_sha256": "49565c0f556385f3af9cfaa5051d63afa92dd56ef1a3b14d816cc1a5a1a367ef",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "triplet-projector-stacks-have-exact-left-inverses",
+      "role": "primary",
+      "statement_sha256": "49565c0f556385f3af9cfaa5051d63afa92dd56ef1a3b14d816cc1a5a1a367ef",
+      "system": "MSC2020"
+    },
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "triplet-projector-stacks-have-exact-left-inverses",
+      "role": "secondary",
+      "statement_sha256": "49565c0f556385f3af9cfaa5051d63afa92dd56ef1a3b14d816cc1a5a1a367ef",
+      "system": "PhySH"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The individual kernels are two-dimensional. The bounded integer scalings certify exact left inverses for all three pairs and the larger stack.",
+    "reviewed_statement_sha256": "49565c0f556385f3af9cfaa5051d63afa92dd56ef1a3b14d816cc1a5a1a367ef",
+    "slug": "triplet-projector-stacks-have-exact-left-inverses",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Triplet projector on pairs of 3 qubits: each term alone has dim-2 kernel, but terms (01),(12) already give"
+}

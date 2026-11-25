@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-162::derives::DER-9130",
+  "edge_terms_docs": [],
+  "from_id": "DER-162",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Existing arbitrary-list Boolean count, defect partition, moments and dashboard countermodel proofs support the finite diagnostics.",
+  "note_sha256": "27b41a06a4f2e611d1cc185b5dfb3ab60cd807f750d8880e0c58169008e10bad",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9130"
+}

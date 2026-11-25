@@ -1,0 +1,110 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/RebuildOneWay.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.RebuildOneWay",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_rebuild_oneway_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "c88b7421c96b0d992c23e09cd2a0b3a44ef448efd2eccc3c7a9b59a45018a364",
+      "theorems": [
+        "o_iff_oneway",
+        "rebuild_o_iff"
+      ]
+    },
+    {
+      "bound_sha256": "523f38b0d119101ee80163b057e8d9b101cb600ca8ed446b73e6c5b14fc67893",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/src/checks/checks_g02/src/rebuild_oneway.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "file:rebuild_oneway"
+    },
+    {
+      "bound_sha256": "faa23b5ae57ea6c54071b6b4004961025d51817143246bc076f84bcdbce70ad4",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/test_rebuild_oneway.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_rebuild_oneway"
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "content_sha256": "21c75817033a1ab4af94c6161bf4165cf62ee0ac23eb95c27712066d74d59e21",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_706_rebuild_oneway.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "696bf7a3c52640a487516007519535bb2e9d3502a1a74894fa0bc9dc883dab5d",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "REBUILD-ONE-WAY-AGREES",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-706",
+  "incoming_edge_ids": [
+    "EDGE::DER-331::derives::DER-706",
+    "EDGE::DER-705::derives::DER-706",
+    "EDGE::OWE-01::supplies_terms::DER-706"
+  ],
+  "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+  "outgoing_edge_ids": [
+    "EDGE::DER-706::extends_to::OWE-3976"
+  ],
+  "research_map_refs": [
+    "N03",
+    "N04"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/RebuildOneWay.lean (the statement rebuild_o_iff of lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean, N8 of the referee answer dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md of 2026-11-11; formal distinctions only, none an operational specification or a performed witnessing). The reading O of DER-705 is the predicate OneWay of DER-331 (o_iff_oneway). Therefore O holds of the least relation on a supplied pair exactly when the endpoints differ (rebuild_o_iff), which is the theorem rebuild_oneway_iff of DER-331. Admissions: S0_lean_core_host, the least-relation rebuild of DER-331, and the reading O of DER-705. Not claimed: a tenth column of the matrix of DER-103; a decision of the four OPEN cells into Bl (OWE-44); any minimum (no comparison class and no cost measure is fixed). This node discharges OWE-3976.",
+  "statement_sha256": "db9e81d7d72245605504e80645ae67020e952c7f97137ae5a26d7c1aea7cdbcd",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "least-pair-relation-one-way-iff-endpoints-distinct",
+      "role": "primary",
+      "statement_sha256": "db9e81d7d72245605504e80645ae67020e952c7f97137ae5a26d7c1aea7cdbcd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "least-pair-relation-one-way-iff-endpoints-distinct",
+      "role": "secondary",
+      "statement_sha256": "db9e81d7d72245605504e80645ae67020e952c7f97137ae5a26d7c1aea7cdbcd",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The least relation on the supplied endpoints is one-way exactly when the points differ.",
+    "reviewed_statement_sha256": "db9e81d7d72245605504e80645ae67020e952c7f97137ae5a26d7c1aea7cdbcd",
+    "slug": "least-pair-relation-one-way-iff-endpoints-distinct",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The one-way rebuild is the pointing-floor rebuild"
+}

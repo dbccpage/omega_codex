@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-802::derives::DER-803",
+  "edge_terms_docs": [],
+  "from_id": "DER-802",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "The per-object result uses the equality-decision price of the selected orientation.",
+  "note_sha256": "da8845df69c8c0885085836385422c20cc5b2cccc6e8ed55e7f08c403a8f49ed",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-803"
+}

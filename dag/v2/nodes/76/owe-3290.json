@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "cca0f6377c0320ff2128e7d3869843b5c191ceafcbf246e3627871650655d344",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-09/WAVE3_REPORT.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "01b4578a8d17029fc68032d17d122e6041d852172a3d614d1c1991d81ccd8e84",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3290",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3290",
+  "incoming_edge_ids": [
+    "EDGE::DER-129::motivates_bridge::OWE-3290",
+    "EDGE::DER-16807::extends_to::OWE-3290",
+    "EDGE::OWE-3000::supplies_terms::OWE-3290"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16807. Recovered claim (medium value): Length-6 census: 15625 lists, 11301 certified, 4324 refused, 0 disagreements Read in dag/derivations/integration/legacy_2026-11-09/WAVE3_REPORT.md (sha256 cca0f6377c03), S39 / DER-129. A check exists (code/rust/src/checks/checks_g07/src/bin/check_certificate_refusal.rs (tests/test_check_certificate_refusal.rs)) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "2aba83c4ca3fbef840f06182d1a77e31f3bc9aa0b78b1a9fb3305d7834971045",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "length-six-cancellation-census",
+      "role": "primary",
+      "statement_sha256": "2aba83c4ca3fbef840f06182d1a77e31f3bc9aa0b78b1a9fb3305d7834971045",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "length-six-cancellation-census",
+      "role": "secondary",
+      "statement_sha256": "2aba83c4ca3fbef840f06182d1a77e31f3bc9aa0b78b1a9fb3305d7834971045",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The historical count concerns all length-six lists over the five-element alphabet. The paired proof record adds the balance criterion and independent exhaustive search.",
+    "reviewed_statement_sha256": "2aba83c4ca3fbef840f06182d1a77e31f3bc9aa0b78b1a9fb3305d7834971045",
+    "slug": "length-six-cancellation-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Length-6 census: 15625 lists, 11301 certified, 4324 refused, 0 disagreements"
+}

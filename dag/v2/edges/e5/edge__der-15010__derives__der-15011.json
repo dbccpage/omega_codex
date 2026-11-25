@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-15010::derives::DER-15011",
+  "edge_terms_docs": [],
+  "from_id": "DER-15010",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Uses squared-link Gram/Cayley-Menger determinant identities and QuadExt 3 partial inversion from DER-15010.",
+  "note_sha256": "c271af88e0d889a4eb14c9a67fb7eda9082b361d3913c07e8d29bf40d09afa9c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-15011"
+}

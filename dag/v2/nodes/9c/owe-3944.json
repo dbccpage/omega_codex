@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "192c2d2cbac79aab2530b4ebe09090af8b923b0a65d5344d03cef677d3407907",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3944",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3944",
+  "incoming_edge_ids": [
+    "EDGE::DER-14::motivates_bridge::OWE-3944",
+    "EDGE::OWE-3000::supplies_terms::OWE-3944"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Over Rat/Real, w=(1,2,2) and (2,1,2) still give unique minimum-weighted-L1 repairs (1,0,0)/(0,1,0) of cost 1, but the integer next-best gap >=2 fails (v=(1/2,1/2,0) costs 3/2) Read in dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md (sha256 51bed5c207b4), A.3 item 3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ea5032a1a04aadfdc15289d7d4bc9a7e16ea3ed954d31a75e908a2a81c4027bd",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "weighted-cycle-l1-unique-rational-minima-without-positive-gap",
+      "role": "primary",
+      "statement_sha256": "ea5032a1a04aadfdc15289d7d4bc9a7e16ea3ed954d31a75e908a2a81c4027bd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "weighted-cycle-l1-unique-rational-minima-without-positive-gap",
+      "role": "secondary",
+      "statement_sha256": "ea5032a1a04aadfdc15289d7d4bc9a7e16ea3ed954d31a75e908a2a81c4027bd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "weighted-cycle-l1-unique-rational-minima-without-positive-gap",
+      "role": "secondary",
+      "statement_sha256": "ea5032a1a04aadfdc15289d7d4bc9a7e16ea3ed954d31a75e908a2a81c4027bd",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "With cycle sum one, the single cheaper coordinate gives the unique minimizer for each stated weight vector. Perturbing toward another coordinate gives arbitrarily close higher rational costs.",
+    "reviewed_statement_sha256": "ea5032a1a04aadfdc15289d7d4bc9a7e16ea3ed954d31a75e908a2a81c4027bd",
+    "slug": "weighted-cycle-l1-unique-rational-minima-without-positive-gap",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Over Rat/Real, w=(1,2,2) and (2,1,2) still give unique minimum-weighted-L1 repairs (1,0,0)/(0,1,0) of cost …"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-69::extends_to::DER-119",
+  "edge_terms_docs": [],
+  "from_id": "DER-69",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "sits beside the calibrated-linkage result of FunctionalClassification without importing it; adds representative-set calibration with a minimum probe count",
+  "note_sha256": "feb6f1d44b658b3b42f7c6594b3463aa206667350aaad5ca7e68560d4c2cb491",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-119"
+}

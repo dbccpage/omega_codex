@@ -1,0 +1,69 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "502c29a079f2392e45a227407cf294c8e2eef41641ff174c77c8807c3181e35b",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/GateIdeal.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4559",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4559",
+  "incoming_edge_ids": [
+    "EDGE::DER-24559::extends_to::OWE-4559",
+    "EDGE::DER-9108::motivates_bridge::OWE-4559",
+    "EDGE::OWE-3000::supplies_terms::OWE-4559"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24559. Recovered claim (low value): Identities survive projection when not rejected (identity_survives); repair does not rewrite a rejection (repair_does_not_rewrite_rejection). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/GateIdeal.lean (sha256 502c29a079f2), identity_survives, repair_does_not_rewrite_rejection. A check exists (woland/GateIdeal.lean:identity_survives) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "cd842769e949a753021829bb3faa8632aa5c9b0192f9c3037683dc1a8248f43e",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "non-rejected-identity-projection",
+      "role": "primary",
+      "statement_sha256": "cd842769e949a753021829bb3faa8632aa5c9b0192f9c3037683dc1a8248f43e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "non-rejected-identity-projection",
+      "role": "secondary",
+      "statement_sha256": "cd842769e949a753021829bb3faa8632aa5c9b0192f9c3037683dc1a8248f43e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "matching_source": "DER-24559",
+    "rationale": "Inherited subject classification from discharged source DER-24559.",
+    "reviewed_statement_sha256": "cd842769e949a753021829bb3faa8632aa5c9b0192f9c3037683dc1a8248f43e",
+    "slug": "non-rejected-identity-projection",
+    "status": "CURRENT",
+    "topic_review": "identical-claim-text"
+  },
+  "title": "Identities survive projection when not rejected (identity_survives); repair does not rewrite a rejection …"
+}

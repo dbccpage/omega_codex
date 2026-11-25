@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-184::derives::DER-501",
+  "edge_terms_docs": [],
+  "from_id": "DER-184",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports Computation.BinaryCoding and uses toBits, ofBits, ofBits_toBits, ofBits_lt, toBits_length for the big-endian words of the canonical code.",
+  "note_sha256": "f57d9a2a1883f326189fbc97627efacb905b68e52de0c4ecb79f77d78b212dd6",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-501"
+}

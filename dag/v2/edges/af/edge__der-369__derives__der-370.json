@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-369::derives::DER-370",
+  "edge_terms_docs": [],
+  "from_id": "DER-369",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Expands the replay-pair selection premise used by the successor-recheck verdict model.",
+  "note_sha256": "5c344906db01f219a03ddf0d4e332cfc414156036f2299ae5211c9c49c85d65b",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-370"
+}

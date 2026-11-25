@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0651::extends_to::DER-216",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0651",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "CertifiedPreservers.cauchy_schwarz is the rational Hermitian-form Cauchy-Schwarz inequality; the integer edge-cochain Cauchy gap here is derived separately because the carriers differ. Cited, not imported.",
+  "note_sha256": "2fa26461764f59397eaf1909155cf92a429947aed144cae3686c2a700d3c2b07",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-216"
+}

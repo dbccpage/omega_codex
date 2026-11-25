@@ -1,0 +1,69 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "0470a8eb96d22f7db2b07167dc46227c40dab7508ed8626f37f95218617d9218",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/HingeDeficits.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4520",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4520",
+  "incoming_edge_ids": [
+    "EDGE::DER-24520::extends_to::OWE-4520",
+    "EDGE::DER-53::motivates_bridge::OWE-4520",
+    "EDGE::OWE-3000::supplies_terms::OWE-4520"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24520. Recovered claim (low value): Regular tetrahedron boundary: each vertex deficit 1-3*(1/6)=1/2 turn, total 2 turns (= chi(S^2)); a degenerate (flat) side is rejected. Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/HingeDeficits.lean (sha256 0470a8eb96d2), pos_deficits, pos_total. The reader could not decide whether a node carries it (DER-53). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "54227bede76adcad333f1fd7a7203e23f5f100d2a0c8b98dd31c4347bb3cc086",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "53",
+      "key": "differential-geometry",
+      "label": "Differential geometry",
+      "review_slug": "tetrahedral-angle-deficit-and-euler-count",
+      "role": "primary",
+      "statement_sha256": "54227bede76adcad333f1fd7a7203e23f5f100d2a0c8b98dd31c4347bb3cc086",
+      "system": "MSC2020"
+    },
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "tetrahedral-angle-deficit-and-euler-count",
+      "role": "secondary",
+      "statement_sha256": "54227bede76adcad333f1fd7a7203e23f5f100d2a0c8b98dd31c4347bb3cc086",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "matching_source": "DER-24520",
+    "rationale": "Inherited subject classification from discharged source DER-24520.",
+    "reviewed_statement_sha256": "54227bede76adcad333f1fd7a7203e23f5f100d2a0c8b98dd31c4347bb3cc086",
+    "slug": "tetrahedral-angle-deficit-and-euler-count",
+    "status": "CURRENT",
+    "topic_review": "identical-claim-text"
+  },
+  "title": "Regular tetrahedron boundary: each vertex deficit 1-3*(1/6)=1/2 turn, total 2 turns (= chi(S^2)); a …"
+}

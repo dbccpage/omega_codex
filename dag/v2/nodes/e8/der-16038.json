@@ -1,0 +1,79 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "bb9089dba9154eb350382071f69eb83f9b5d225b8d8abf9bc13c31b9efb9f46c",
+      "crate": "lggr_derivations",
+      "file": "code/rust/tests/lggr/archive_review.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:archive_review"
+    },
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18a465a26b76a23297154074c61933f517327985ef973415b375d99383cf898",
+      "kind": "local_disk",
+      "path": "atlas/archive/100_lggr/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "LGGR-CONSTRUCTIVE-LEAN-INVENTORY-AND-KERNELS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16038",
+  "incoming_edge_ids": [
+    "EDGE::DER-16001::derives::DER-16038",
+    "EDGE::OWE-01::supplies_terms::DER-16038"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16038::derives::DER-44983",
+    "EDGE::DER-16038::extends_to::OWE-8113"
+  ],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-L"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Constructive Lean 4 declarations across LggrVII, LggrVIII, WorldLGGRWitness, and PrimitiveDifference compile without sorry in lean4/LGGR under propext and Quot.sound alone, with finite execution kernels verified by 94 tests in code/rust/lggr.",
+  "statement_sha256": "0e0b3f56bc4632563742b7a24f9c7dc43a9f8b299df8a64c4cd6acfe6d80679b",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "constructive-lean-inventory-and-retained-rust-kernel-checks",
+      "role": "primary",
+      "statement_sha256": "0e0b3f56bc4632563742b7a24f9c7dc43a9f8b299df8a64c4cd6acfe6d80679b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "constructive-lean-inventory-and-retained-rust-kernel-checks",
+      "role": "secondary",
+      "statement_sha256": "0e0b3f56bc4632563742b7a24f9c7dc43a9f8b299df8a64c4cd6acfe6d80679b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The registration reports the constructive Lean inventory and retained Rust checks. The source signatures and the separate choice-bearing declaration record identify distinct proof scopes.",
+    "reviewed_statement_sha256": "0e0b3f56bc4632563742b7a24f9c7dc43a9f8b299df8a64c4cd6acfe6d80679b",
+    "slug": "constructive-lean-inventory-and-retained-rust-kernel-checks",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR Constructive Lean Inventory and Retained Execution Kernels"
+}

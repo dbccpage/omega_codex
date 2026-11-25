@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16210::derives::DER-44977",
+  "edge_terms_docs": [],
+  "from_id": "DER-16210",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports SATGraphGadgets to compile signed NAE-3-SAT to pure monotone AllMixed via negGadget.",
+  "note_sha256": "7ba86548eb40c0c9e55a688acb731cc77348401d8fdf2cbcaeb9d4eeb5d263c8",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-44977"
+}

@@ -1,0 +1,160 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "file": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.LggrIMetricDefinitions",
+      "receipt_path": "dag/derivations/09_information/der_9105/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
+      "theorems": [
+        "qAbs_zero_iff",
+        "q_cast_sub",
+        "source_ngd",
+        "source_pgd",
+        "source_zdr",
+        "source_class_count",
+        "E1_ngd_pgd_zdr_partition",
+        "empty_sample_refused",
+        "nonempty_sample_accepted",
+        "E1_rate_definitions",
+        "conditional_ngd_none_iff",
+        "conditional_ngd_formula",
+        "absolute_defect_rate_from_omega",
+        "sub_div",
+        "normalized_count_balance",
+        "pass_rate_gap_formula",
+        "rke_zero_iff",
+        "nrke_zero_denominator",
+        "nrke_formula",
+        "nrke_defined_iff",
+        "default_epsilon_positive",
+        "mismatched_modes_refused",
+        "checked_kernel_formula",
+        "rate_gap_is_not_kernel_error",
+        "zero_kernels_default_normalization",
+        "zero_direct_positive_composed",
+        "zero_epsilon_zero_direct_refused"
+      ]
+    },
+    {
+      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/information.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_information"
+    },
+    {
+      "bound_sha256": "42a42e06ed1d048d2d84b6eab9bd8f8756bdb9d58421f37fc7c5d0267c529f91",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_lggr_metric_definitions.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_lggr_metric_definitions"
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "content_sha256": "f410285e15a00c8302fbecec2cddcf0f7c8a0b628418777dfd9c3c56efd57263",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/lggr_metric_definitions.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "b1f88387374e5c67f65072cef33c01e3da4eb7268e095b0d1f8cf17105965a7f",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9105_lggr_i_e1_metric_definitions.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "cb1ecb71454165e139910f5bfe9904a219debc2303f55c8d1377ff5556e69822",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9105/evidence/source_custody.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "LGGR-I-E1-EXACT-METRIC-DEFINITIONS-AND-DENOMINATORS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9105",
+  "incoming_edge_ids": [
+    "EDGE::DER-162::derives::DER-9105",
+    "EDGE::DER-365::derives::DER-9105",
+    "EDGE::OWE-01::supplies_terms::DER-9105",
+    "EDGE::TFQ-0617::derives::DER-9105"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9105::derives::DER-9106",
+    "EDGE::DER-9105::derives::DER-9107",
+    "EDGE::DER-9105::derives::DER-9108",
+    "EDGE::DER-9105::derives::DER-9109",
+    "EDGE::DER-9105::derives::DER-9110",
+    "EDGE::DER-9105::derives::DER-9111",
+    "EDGE::DER-9105::derives::DER-9112",
+    "EDGE::DER-9105::derives::DER-9113",
+    "EDGE::DER-9105::derives::DER-9114",
+    "EDGE::DER-9105::derives::DER-9115",
+    "EDGE::DER-9105::derives::DER-9116",
+    "EDGE::DER-9105::derives::DER-9117",
+    "EDGE::DER-9105::derives::DER-9118",
+    "EDGE::DER-9105::derives::DER-9119",
+    "EDGE::DER-9105::derives::DER-9120",
+    "EDGE::DER-9105::derives::DER-9130",
+    "EDGE::DER-9105::derives::DER-9131"
+  ],
+  "research_map_refs": [
+    "N18",
+    "N28",
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For a supplied nonempty finite list of Boolean evaluator triples, LPR, GPR, mean defect, unconditional NGD, PGD, ZDR and EGD are their named integer counts divided by sample size. Conditional NGD is absent when local-pass count is zero and otherwise divides NGD count by local-pass count. The exact source class-partition statement is transported from DER-162 using unchanged source predicates and counters; the existing EGD decomposition and global-minus-local identity identify the corresponding normalized metrics. RKE is the absolute discrepancy of supplied direct and composed kernel masses; nRKE divides it by direct mass plus epsilon, with an explicit absent result at a zero denominator. The exact decimal default epsilon is 1/1000000000000. A checked paper interface additionally requires matching supplied mode tags and nonnegative masses and epsilon. The deprecated source MetricReport.rke alias is only the absolute pass-rate gap: two unit-weight NGD traces have rate gap one and kernel RKE two. All 27 Lean theorems use the existing constructive rational quotient from TFQ-0617 and have dependencies within propext and Quot.sound. Independent exact Rust output is checked by actual Lean on 4681 samples, 245 signed scalar cases and 2205 mode/domain decisions; seven corrupted comparison challenges and nine false Lean variants are rejected. These are finite definitions and checks on supplied data, not exponential-weight realization, binary64 emulation, validation of mode-label authenticity, empirical adequacy or complete publication migration.",
+  "statement_sha256": "be4debbe1d882e4ae2e8709e5840687805f1a6e7cf4844930bda98b55c06eda3",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "62",
+      "key": "statistics",
+      "label": "Statistics",
+      "review_slug": "finite-defect-rate-denominators-and-kernel-discrepancy-metrics",
+      "role": "primary",
+      "statement_sha256": "be4debbe1d882e4ae2e8709e5840687805f1a6e7cf4844930bda98b55c06eda3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "finite-defect-rate-denominators-and-kernel-discrepancy-metrics",
+      "role": "secondary",
+      "statement_sha256": "be4debbe1d882e4ae2e8709e5840687805f1a6e7cf4844930bda98b55c06eda3",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The rates divide by sample size or local exposure as specified. Kernel discrepancy has its own supplied masses, normalizer and mode terms.",
+    "reviewed_statement_sha256": "be4debbe1d882e4ae2e8709e5840687805f1a6e7cf4844930bda98b55c06eda3",
+    "slug": "finite-defect-rate-denominators-and-kernel-discrepancy-metrics",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR I E1: exact sample rates and kernel-error normalization"
+}

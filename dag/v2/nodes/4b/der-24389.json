@@ -1,0 +1,89 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/ShadowReadouts.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.ShadowReadouts",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/ShadowReadouts.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "aafbb3f13e8e1b0f14d27f529b7fc8f194010150d1a3b063c06ed8f6522f366e",
+      "theorems": [
+        "nonseparating_bridge_cannot_decode_target_laws"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ac6584549fd5c018f7c78f4511c43994e18bfe37febe3d7510e1efa6d026c079",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ShadowBoundary.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "17be95e6f2363d9884700ac3bca75c2daa922da445053b6982396efb7f2af213",
+      "kind": "local_disk",
+      "path": "lean4/Tfqm/Imported/LegacyTopLevel/ShadowBoundary.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "INTAKE-RESULT-4389",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24389",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24389"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24389::extends_to::OWE-4389"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Instances: packet shape forgets semantic truth; local-pass Unit shadow forgets global green; finite zeta shadow forgets the RH source name and the delta-2/delta-3 outcome; RH source name forgets delta outcome; any bridge decoding delta must separate the RH delta worlds.",
+  "statement_sha256": "b761ad8f6995c95cb8e372df98f30f2396deefd982b6e849f41b29fcda3f88bc",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "constant-report-collisions-for-distinct-targets",
+      "role": "primary",
+      "statement_sha256": "b761ad8f6995c95cb8e372df98f30f2396deefd982b6e849f41b29fcda3f88bc",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "constant-report-collisions-for-distinct-targets",
+      "role": "secondary",
+      "statement_sha256": "b761ad8f6995c95cb8e372df98f30f2396deefd982b6e849f41b29fcda3f88bc",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The bundle applies the same fiber obstruction to packet shape, global verdict, source identity and increment outcome.",
+    "reviewed_statement_sha256": "b761ad8f6995c95cb8e372df98f30f2396deefd982b6e849f41b29fcda3f88bc",
+    "slug": "constant-report-collisions-for-distinct-targets",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Instances: packet shape forgets semantic truth; local-pass Unit shadow forgets global green; finite zeta shadow forgets the RH source name and the delta-2/delta-3 outcome; RH source name forgets delta outcome; any bridge decoding delta must separate the RH delta worlds"
+}

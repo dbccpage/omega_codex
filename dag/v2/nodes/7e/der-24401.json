@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/TowerReadouts.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.TowerReadouts",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/TowerReadouts.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "8ec504251fff0841e3938820f8afbdac4ac0c4d62a455b44d62fbf5cdeb90212",
+      "theorems": [
+        "zero_budget_blocks_every_licensed_lift_laws"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "214e39ea3b9dfc3c7523ba40043e1f4dffd55d798ff493ff065dd9f8d2c2b1d2",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/TriggerNotLicense.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "INTAKE-RESULT-4401",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24401",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24401"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24401::extends_to::OWE-4401"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "From any source with liftBudget 0 no LicensedLift exists; a concrete populated trigger at such a source has no licensed target (zero_budget_blocks_every_licensed_lift, exists_populated_zero_budget_trigger_without_license).",
+  "statement_sha256": "572b1c04ae099b9912d78048df06ffaeebf1e4dcedb61ec83f285df0336a1836",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "zero-lift-budget-blocks-populated-trigger",
+      "role": "primary",
+      "statement_sha256": "572b1c04ae099b9912d78048df06ffaeebf1e4dcedb61ec83f285df0336a1836",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "zero-lift-budget-blocks-populated-trigger",
+      "role": "secondary",
+      "statement_sha256": "572b1c04ae099b9912d78048df06ffaeebf1e4dcedb61ec83f285df0336a1836",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A declared strict budget decrease cannot start at zero, even at a state satisfying the trigger.",
+    "reviewed_statement_sha256": "572b1c04ae099b9912d78048df06ffaeebf1e4dcedb61ec83f285df0336a1836",
+    "slug": "zero-lift-budget-blocks-populated-trigger",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "From any source with liftBudget 0 no LicensedLift exists; a concrete populated trigger at such a source has no licensed target"
+}

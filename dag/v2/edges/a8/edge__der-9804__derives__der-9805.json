@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9804::derives::DER-9805",
+  "edge_terms_docs": [],
+  "from_id": "DER-9804",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "BookedPhase.CCZCompiler imports BookedPhase.AffineBook.",
+  "note_sha256": "5eeecf0864836f3eae4278977e9056c9365c7d283f7fdc21c67a64165cb9eb49",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9805"
+}

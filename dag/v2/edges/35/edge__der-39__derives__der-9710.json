@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-39::derives::DER-9710",
+  "edge_terms_docs": [],
+  "from_id": "DER-39",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "The behavioral quotient on finite words is imported for the perturbation statements.",
+  "note_sha256": "270e60df019ff5fb58d32f8d59eafec35744da5b21fea2ed7ae4132a4858ee49",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9710"
+}

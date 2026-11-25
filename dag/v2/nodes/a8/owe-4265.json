@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "dbc5bdbcbb2e86ab191d8e0ffe9de8f3c42e52cd6c5915f60373849d6523f3a4",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/recovered_sources/2026-11-06-original-mss-tower/36_mss8_and_beyond.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4265",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4265",
+  "incoming_edge_ids": [
+    "EDGE::DER-51::motivates_bridge::OWE-4265",
+    "EDGE::OWE-3000::supplies_terms::OWE-4265"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Finite Successor Alternation Theorem: MSS-(3+k) is a finite successor extension with k-alternation semantic shape; bounded engine realizes a terminating analogue; under polynomial bounds lies in the k-th PH level (stated without proof) Read in dag/derivations/integration/recovered_sources/2026-11-06-original-mss-tower/36_mss8_and_beyond.md (sha256 dbc5bdbcbb2e), Section 6.1. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "37f999207c31c478837e2bc3d28185e0820fbb9bd38599a5cdf0f015d7d3e988",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q25",
+      "key": "computational-complexity",
+      "label": "Analysis of algorithms and problem complexity",
+      "review_slug": "finite-successor-alternation-and-polynomial-hierarchy-terms",
+      "role": "primary",
+      "statement_sha256": "37f999207c31c478837e2bc3d28185e0820fbb9bd38599a5cdf0f015d7d3e988",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q",
+      "key": "automata-and-languages",
+      "label": "Theory of computing",
+      "review_slug": "finite-successor-alternation-and-polynomial-hierarchy-terms",
+      "role": "secondary",
+      "statement_sha256": "37f999207c31c478837e2bc3d28185e0820fbb9bd38599a5cdf0f015d7d3e988",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "finite-successor-alternation-and-polynomial-hierarchy-terms",
+      "role": "secondary",
+      "statement_sha256": "37f999207c31c478837e2bc3d28185e0820fbb9bd38599a5cdf0f015d7d3e988",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The historical statement proposes a bounded successor model and a polynomial-hierarchy level under further resource terms. A terminating bounded engine leaves the polynomial comparison to prove.",
+    "reviewed_statement_sha256": "37f999207c31c478837e2bc3d28185e0820fbb9bd38599a5cdf0f015d7d3e988",
+    "slug": "finite-successor-alternation-and-polynomial-hierarchy-terms",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Finite Successor Alternation Theorem: MSS-(3+k) is a finite successor extension with k-alternation …"
+}

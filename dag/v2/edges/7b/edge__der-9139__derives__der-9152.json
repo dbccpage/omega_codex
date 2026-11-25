@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9139::derives::DER-9152",
+  "edge_terms_docs": [],
+  "from_id": "DER-9139",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Uses signed price-weighted circulation and its absolute cost.",
+  "note_sha256": "7f298b72fcc17ae15e426bae0b6b1399e843482c1648968ae486c0668f6f9cdb",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9152"
+}

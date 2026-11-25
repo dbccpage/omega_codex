@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0645::extends_to::DER-163",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0645",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "sits beside RefinementFactorization without importing it; stage_factors_iff and moving_witness_below add the iff with a constructed decoder over a complete list, and the 2-adic thread gives a compatible family with no global solution",
+  "note_sha256": "10c9058dda879135a5df4ee3746342a4fcd175b912644f3bbaa54252d477ef2e",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-163"
+}

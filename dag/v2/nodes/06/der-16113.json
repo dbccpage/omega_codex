@@ -1,0 +1,111 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/CyclicFisher.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.CyclicFisher",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/der_16113.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "70c356375e53b9e6552d966ba0e4d0e7245a5fa5024767fe06f514bc5336ea39",
+      "theorems": [
+        "chain_snoc",
+        "ring_rotate",
+        "ring_step",
+        "slope_iff",
+        "positive_site_slope",
+        "zero_site_ambiguous",
+        "row_moments",
+        "two_list_moments",
+        "particle_variance",
+        "two_neighbour_column",
+        "gap_walk_sum",
+        "two_neighbour_ring",
+        "column_permutation",
+        "outside_horizon_correction",
+        "annulus_restriction_exact_iff",
+        "one_visible_one_outside"
+      ]
+    },
+    {
+      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "7f561fb04a69eb97542900f5288fe71b92407da59d1093af93d671af76fa2020",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/notes/wdp_discrete_fisher.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "CYCLIC-FISHER",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "real_analysis_host_terms"
+  ],
+  "id": "DER-16113",
+  "incoming_edge_ids": [
+    "EDGE::DER-336::derives::DER-16113",
+    "EDGE::OWE-01::supplies_terms::DER-16113",
+    "EDGE::OWE-46::supplies_terms::DER-16113"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16113::extends_to::OWE-116"
+  ],
+  "research_map_refs": [
+    "N30",
+    "N31"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Lean checks cyclic Fisher variation and the exact mixed-pair term lost when both particle indices are restricted to the horizon. The restriction is exact iff there are no exterior indices or the visible sum of squares is zero. The literal continuum integral (27) with (29) has a different scaling from (30), even at constant density, and a density-dependent leading term in dimension one. A smooth periodic quantile sample gives an explicit Fisher term and order-N^(-2) correction on its stated sampling law.",
+  "statement_sha256": "42345298b61831726507ef75e52a7f6215e4642fd467b6ab78df05cbda0952cb",
+  "status_detail": "DERIVED_CONDITIONALLY",
+  "subjects": [
+    {
+      "code": "65",
+      "key": "numerical-analysis",
+      "label": "Numerical analysis",
+      "review_slug": "fisher-variation-and-stencil-error",
+      "role": "primary",
+      "statement_sha256": "42345298b61831726507ef75e52a7f6215e4642fd467b6ab78df05cbda0952cb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "62",
+      "key": "statistics",
+      "label": "Statistics",
+      "review_slug": "fisher-variation-and-stencil-error",
+      "role": "secondary",
+      "statement_sha256": "42345298b61831726507ef75e52a7f6215e4642fd467b6ab78df05cbda0952cb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26",
+      "key": "real-analysis",
+      "label": "Real functions",
+      "review_slug": "fisher-variation-and-stencil-error",
+      "role": "secondary",
+      "statement_sha256": "42345298b61831726507ef75e52a7f6215e4642fd467b6ab78df05cbda0952cb",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The node contains an exact cyclic variation and a finite horizon restriction equality together with a continuum comparison on a stated sampling law.",
+    "reviewed_statement_sha256": "42345298b61831726507ef75e52a7f6215e4642fd467b6ab78df05cbda0952cb",
+    "slug": "fisher-variation-and-stencil-error",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Closed-ring Fisher variation, density slope and continuum stencil bounds"
+}

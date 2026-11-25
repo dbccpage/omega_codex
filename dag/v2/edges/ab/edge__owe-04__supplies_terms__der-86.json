@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-04::supplies_terms::DER-86",
+  "edge_terms_docs": [],
+  "from_id": "OWE-04",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "OccurrenceLadder requires step history dynamics M3_step_history_dynamics.",
+  "note_sha256": "07df3d738ae206ec8a0e4d1840808b08fffe35b354250834c96a455d790f80f6",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "M3_step_history_dynamics"
+  ],
+  "to_id": "DER-86"
+}

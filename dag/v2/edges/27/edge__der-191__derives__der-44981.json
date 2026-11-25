@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-191::derives::DER-44981",
+  "edge_terms_docs": [],
+  "from_id": "DER-191",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports PolyTimeClasses structures and pairs fnModel_PEqualsNP with diag_not_PEqualsNP to establish independence.",
+  "note_sha256": "dbd096fba1e78b71d418f7e4bf401687324ade6d733402c24b566491ec57c482",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-44981"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-11501::derives::DER-11515",
+  "edge_terms_docs": [],
+  "from_id": "DER-11501",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "PhaseKernels.FiniteFieldGaussNorm imports PhaseKernels.GaussNorm and extends gauss_norm to arbitrary finite abelian groups and odd finite fields.",
+  "note_sha256": "da53f7866768393330e1d07e25593853aec90151175305c04f5cb7eddd05a581",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-11515"
+}

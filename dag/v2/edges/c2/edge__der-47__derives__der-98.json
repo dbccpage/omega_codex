@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-47::derives::DER-98",
+  "edge_terms_docs": [],
+  "from_id": "DER-47",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Same table-level reading of normalization at a root as the cone sums; DER-47 is not imported and its theorems are not used in the proofs.",
+  "note_sha256": "81698a5e12f8cef9575b264d5f83aa9de2566a7cd64139e0b29c530245145aa8",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-98"
+}

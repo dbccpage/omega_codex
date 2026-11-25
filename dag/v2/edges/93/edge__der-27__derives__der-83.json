@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-27::derives::DER-83",
+  "edge_terms_docs": [],
+  "from_id": "DER-27",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Orbit-constant weights in list form (weight_equal_along_relabeling).",
+  "note_sha256": "cdf8a3aee00b0b3d81baa1e9cfef9a26ba086d11781dd79028f3c49046bfdfbf",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-83"
+}

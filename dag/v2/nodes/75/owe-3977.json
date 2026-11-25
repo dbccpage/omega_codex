@@ -1,0 +1,84 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "bea39aec39d1bfd9b509ce7895b314ac43419ec5c8837488f10ef0178ad90c23",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/involution_primitive/evidence/WirPrimitiveChecks.axioms.txt",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "741935f9c0823edb1d8cf57a82bee0113f15ab7063eef21ba19cb76bb2680293",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_704_unordered_pointing.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a1ae86c5a531687b99e4507ad1cd4409c7b7accae7daa611826fab315b5fea14",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_705_one_way_reading.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3977",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3977",
+  "incoming_edge_ids": [
+    "EDGE::DER-331::motivates_bridge::OWE-3977",
+    "EDGE::DER-704::extends_to::OWE-3977",
+    "EDGE::DER-705::extends_to::OWE-3977",
+    "EDGE::OWE-3000::supplies_terms::OWE-3977"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by citation. The fixture lemmas oLoop_o, d2Bare_o, d2Merged_o and s2_back are theorems of DER-705 in lean4/WitnessedDifference/OneWayReading.lean. Equality of unordered morphisms, uhom_ext, is a theorem of DER-704 in lean4/WitnessedDifference/UnorderedPointing.lean. No further module is required. Source: dag/derivations/01_pregenesis/involution_primitive/evidence/WirPrimitiveChecks.axioms.txt (sha256 bea39aec39d1), list.",
+  "statement_sha256": "e82afc46aa8379233dcd8208949359d6c44bbc8a3d84fa065eaf59236d98f8e0",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "unordered-pointing-extensionality-and-one-way-reading-fixtures",
+      "role": "primary",
+      "statement_sha256": "e82afc46aa8379233dcd8208949359d6c44bbc8a3d84fa065eaf59236d98f8e0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "unordered-pointing-extensionality-and-one-way-reading-fixtures",
+      "role": "secondary",
+      "statement_sha256": "e82afc46aa8379233dcd8208949359d6c44bbc8a3d84fa065eaf59236d98f8e0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "unordered-pointing-extensionality-and-one-way-reading-fixtures",
+      "role": "secondary",
+      "statement_sha256": "e82afc46aa8379233dcd8208949359d6c44bbc8a3d84fa065eaf59236d98f8e0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The fulfilled record cites the four one-way-reading declarations from DER-705 and unordered morphism extensionality from DER-704.",
+    "reviewed_statement_sha256": "e82afc46aa8379233dcd8208949359d6c44bbc8a3d84fa065eaf59236d98f8e0",
+    "slug": "unordered-pointing-extensionality-and-one-way-reading-fixtures",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "oLoop_o, d2Bare_o, d2Merged_o, s2_back, uhom_ext: O-reading fixtures and hom extensionality."
+}

@@ -1,0 +1,108 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Research/UnnamedStructure/C4/QuantumFork.lean",
+      "kind": "lean_decl",
+      "module": "Research.UnnamedStructure.C4.QuantumFork",
+      "receipt_path": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_QuantumFork.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "ee348e6ea38074ef35db73c62f5852935aa4d6d0e146e8626066e0b90fdb4527",
+      "theorems": [
+        "no_internal_half_exchange",
+        "four_point_half_exchange",
+        "half_exchange_needs_four",
+        "antisymmetric_square",
+        "scalar_half_exchange_requires_root",
+        "scalar_half_exchange_of_root",
+        "field_half_exchange_iff",
+        "gaussian_half_exchange",
+        "diagonal_retract",
+        "sign_average_gives_retraction",
+        "phase_lost",
+        "no_full_recovery_from_retraction"
+      ]
+    },
+    {
+      "content_sha256": "d6adafe447fa539553703350d80e9cf054e253f8bce9445dab4f201efc0b7456",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "2170672d61fc518b53d63f89845d391a504a3b012b3b9a0941eeaff22ab2e966",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/unnamed_structure/record/C4/REPORT.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "U0-QUANTUM-FORK",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "U0_free_single_orbit"
+  ],
+  "id": "DER-807",
+  "incoming_edge_ids": [
+    "EDGE::DER-800::derives::DER-807",
+    "EDGE::OWE-01::supplies_terms::DER-807",
+    "EDGE::OWE-203::supplies_terms::DER-807"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-807::derives::DER-808"
+  ],
+  "research_map_refs": [
+    "N05",
+    "N20",
+    "N23"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For the set-map square-root task, the carrier contains the two specified ends and the cost is its number of places. Four places are necessary. For two-by-two scalar matrices over a field in which 2 is invertible, a square root of the swap exists exactly when the field has a square root of minus one. The declared finite Hermitian model exhibits a distinction erased by diagonal readout. A physical regime selector remains open.",
+  "statement_sha256": "4ec7d9687bd84893ff2d0b63c1971355e70ef4cbdcc818247ae7b2b8f38c3995",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "half-exchange-cardinality-and-scalar-square-root",
+      "role": "primary",
+      "statement_sha256": "4ec7d9687bd84893ff2d0b63c1971355e70ef4cbdcc818247ae7b2b8f38c3995",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "half-exchange-cardinality-and-scalar-square-root",
+      "role": "secondary",
+      "statement_sha256": "4ec7d9687bd84893ff2d0b63c1971355e70ef4cbdcc818247ae7b2b8f38c3995",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "half-exchange-cardinality-and-scalar-square-root",
+      "role": "secondary",
+      "statement_sha256": "4ec7d9687bd84893ff2d0b63c1971355e70ef4cbdcc818247ae7b2b8f38c3995",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A set-map square root of the prescribed exchange needs four places. The two-by-two field comparison instead reduces to a scalar square root of minus one under the stated field terms.",
+    "reviewed_statement_sha256": "4ec7d9687bd84893ff2d0b63c1971355e70ef4cbdcc818247ae7b2b8f38c3995",
+    "slug": "half-exchange-cardinality-and-scalar-square-root",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Half-Exchange and Coherence in Declared Carrier Models"
+}

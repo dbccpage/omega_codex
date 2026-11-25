@@ -1,0 +1,23 @@
+# Editor verdict
+
+Spot-check compared digest blocks with the opened sources, including the twelve named files. Numbers, quantifiers, and refused claims were checked against those sources. A digest fails when a block changes one of them.
+
+## Reader A — PASS
+
+Second review: the `der_166` block now includes the 1,098-graph census, the split 249 / 177 / 672 / 0, and the exhaustive agreement on the 74 graphs with at most 4 sites. No new substance change in that block.
+
+## Reader B — PASS
+
+Checked blocks match the sources, including `obligation_derivations/computation.md` and `der_9118_lggr_i_e14_one_bit_reconstruction.md`.
+
+## Reader C — PASS
+
+Second review: the `der_44989` block now states `|V| = 37^6` for `baseB`, with degree `37^2` and `λ ≤ 6/25`. It no longer says 376 vertices. No new substance change in that block.
+
+## Reader D — PASS
+
+Checked blocks match the sources, including `tfq_1312_comp_c8_binary_coding.md` and `tfq_2607_comp_p_vs_np_open.md`.
+
+## Reader E — PASS
+
+Checked blocks match the sources, including `fugu.md`, `chatgpt_vs_jeremy_what_is_a_computation.md`, `gemini_carbon_high.md`, and `classical_computation_definitions.md`.

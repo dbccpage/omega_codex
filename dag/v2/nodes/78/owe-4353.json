@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "97c308cfdd71e145fe15617787cebbf5cac780048d9c5be64828c1f87b4ad373",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ExactRat/Linear.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c7e4ff5af8466d7fad099542fa937f4e50c86c0be593fffbe7ee4e0d5a2b9f0b",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4353",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4353",
+  "incoming_edge_ids": [
+    "EDGE::DER-16568::extends_to::OWE-4353",
+    "EDGE::DER-207::motivates_bridge::OWE-4353",
+    "EDGE::OWE-3000::supplies_terms::OWE-4353"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16568. Recovered claim (low value): det [[x]] = x and det [[a,b],[c,d]] = a*d - b*c for the Laplace-expansion det over QN (det_one_by_one, det_two_by_two) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ExactRat/Linear.lean (sha256 97c308cfdd71), lines 57-63. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ab8b9560c9486d365cfc71b1c67740e86978ccb8856d38abdea4a991716829b9",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "small-rational-laplace-determinants",
+      "role": "primary",
+      "statement_sha256": "ab8b9560c9486d365cfc71b1c67740e86978ccb8856d38abdea4a991716829b9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "12J15",
+      "key": "ordered-fields",
+      "label": "Ordered fields",
+      "review_slug": "small-rational-laplace-determinants",
+      "role": "secondary",
+      "statement_sha256": "ab8b9560c9486d365cfc71b1c67740e86978ccb8856d38abdea4a991716829b9",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16568",
+      "edge_note_sha256": "1e38364a0da05175fcd67d01289414b1f4aa224b0312b72db8fc914ee2680ca8",
+      "statement_sha256": "e048989b35a73780c432a2f018ad908413b40bf9a600216e1ad7b78c791bee00"
+    },
+    "rationale": "The original obligation and its recorded result both concern small rational laplace determinants.",
+    "reviewed_statement_sha256": "ab8b9560c9486d365cfc71b1c67740e86978ccb8856d38abdea4a991716829b9",
+    "slug": "small-rational-laplace-determinants",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "det [[x]] = x and det [[a,b],[c,d]] = a*d - b*c for the Laplace-expansion det over QN (det_one_by_one, …"
+}

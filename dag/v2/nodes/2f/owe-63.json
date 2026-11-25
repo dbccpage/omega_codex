@@ -1,0 +1,89 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "82bab9bca64cbc41f8d7edb8b95b5af6e8f95a7ea4ea0c0cc4f0998bebd850fa",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/computation_2026-11-11/REPORT.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c0910e51596cde3575fe31ae14fa518a858e6d713d1bbd7065e47f10950f408c",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d74b2d75d9fee1d8009d7b207b4772208781d70ca3255fc3ffcbf1b2253b14ea",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/external_hosts.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "COMP-COMPUTABLE-DECIDER-CLASS-BRIDGE",
+  "defines_terms": [
+    "computable_decider_class_bridge"
+  ],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "fixed_interpreter_in_rewriting_model",
+    "computable_decider_class_bridge"
+  ],
+  "id": "OWE-63",
+  "incoming_edge_ids": [
+    "EDGE::DER-16226::extends_to::OWE-63",
+    "EDGE::DER-16227::extends_to::OWE-63",
+    "EDGE::DER-16228::extends_to::OWE-63",
+    "EDGE::DER-188::motivates_bridge::OWE-63",
+    "EDGE::OWE-55::supplies_terms::OWE-63"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N16",
+    "N21"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Completed for the fixed interpreter of OWE-55 in the pinned Mathlib host. In core Lean, DER-188 establishes the normal-form reach obstruction relative to a decider class satisfying four interpreter premises. Its bool_fixed_interpreter_fixture illustrates why the choice of class matters. DER-16226 establishes the realization and closure properties of Kleene-computable predicates. DER-16227 supplies the arithmetic used by DER-16228 to compute the canonical start word and establish faithful finite-word numbering. The core bridge retains the fixed machine simulation as a premise. In the external host, KleeneEvaluation establishes agreement with Mathlib Code.eval, and FixedInterpreter supplies the concrete machine simulation. Its fixed_bundle instantiates all four premises for the computable class. Its no_mathlib_decider theorem rules out a total Boolean decider of normal-form reach on all finite words of this machine. The original obligation arose in the review of PR #41 (2026-11-11), ASK-02.",
+  "statement_sha256": "c17ddefd3fc996921469e4f80c55867b1cd0b22f5fd145e4b008eb3c170e2546",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03D",
+      "key": "computability",
+      "label": "Computability and recursion theory",
+      "review_slug": "computable-decider-class-for-normal-form-reach",
+      "role": "primary",
+      "statement_sha256": "c17ddefd3fc996921469e4f80c55867b1cd0b22f5fd145e4b008eb3c170e2546",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "computable-decider-class-for-normal-form-reach",
+      "role": "secondary",
+      "statement_sha256": "c17ddefd3fc996921469e4f80c55867b1cd0b22f5fd145e4b008eb3c170e2546",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "computable-decider-class-for-normal-form-reach",
+      "role": "secondary",
+      "statement_sha256": "c17ddefd3fc996921469e4f80c55867b1cd0b22f5fd145e4b008eb3c170e2546",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The core obstruction assumes a suitable interpreter and decider class. The pinned external host instantiates both for ordinary Kleene-computable Boolean predicates.",
+    "reviewed_statement_sha256": "c17ddefd3fc996921469e4f80c55867b1cd0b22f5fd145e4b008eb3c170e2546",
+    "slug": "computable-decider-class-for-normal-form-reach",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Halting obstruction for computable deciders: the allowed class is the class of computable predicates"
+}

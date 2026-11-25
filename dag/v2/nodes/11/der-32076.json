@@ -1,0 +1,81 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/RankAndSectorModels.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.RankAndSectorModels",
+      "receipt_path": "dag/derivations/integration/agent2_grade_one_remaining/RankAndSectorModels.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "065dd1720af54824a2af96cfc8e092fadb04556bd5bab73521cc7e50680258b0",
+      "theorems": [
+        "front_rank",
+        "shifted_rank",
+        "diagonal_nonconvex",
+        "rank_boundaries"
+      ]
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "GRADE1-AGENT2-4076",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-32076",
+  "incoming_edge_ids": [
+    "EDGE::DER-363::extends_to::DER-32076",
+    "EDGE::OWE-01::supplies_terms::DER-32076"
+  ],
+  "layer": "9_COMPUTATION_AND_COMPLEXITY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-32076::extends_to::OWE-4076"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Diagonal ranks of shifted projections and their midpoint. Checked declarations and their per-target source terms are listed in the linked results table.",
+  "statement_sha256": "b3e925544364f82bd5c4b6e204d17970bd196c31f120bd7675efc467e50b768a",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "rank-cap-nonconvexity-from-overlapping-diagonal-supports",
+      "role": "primary",
+      "statement_sha256": "b3e925544364f82bd5c4b6e204d17970bd196c31f120bd7675efc467e50b768a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "rank-cap-nonconvexity-from-overlapping-diagonal-supports",
+      "role": "secondary",
+      "statement_sha256": "b3e925544364f82bd5c4b6e204d17970bd196c31f120bd7675efc467e50b768a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two shifted supports have cardinality C and their union has C plus one. The rank model counts nonzero diagonal entries.",
+    "reviewed_statement_sha256": "b3e925544364f82bd5c4b6e204d17970bd196c31f120bd7675efc467e50b768a",
+    "slug": "rank-cap-nonconvexity-from-overlapping-diagonal-supports",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Diagonal ranks of shifted projections and their midpoint"
+}

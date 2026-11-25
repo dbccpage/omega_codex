@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-10::derives::DER-36",
+  "edge_terms_docs": [],
+  "from_id": "DER-10",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "16/1024 finite retention packet census pairs with Cartesian field independence and nontransitive tolerance countermodels.",
+  "note_sha256": "12c5ccf9c5cb819eb33b078af05a4134cced0a282f6c2ce354b3759569906604",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-36"
+}

@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "3c4000f393255337cb4680b700daa9f369c13204d4b44f50b79f67bbf6f4a5ab",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/tfqm-proof-review-fibers-l1.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4908",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4908",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4908",
+    "EDGE::TFQ-0593::motivates_bridge::OWE-4908"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Collapse barrier: equal profiles with unequal targets block factorization; the whole-codomain converse needs an inhabited target or empty profile codomain (empty-domain counterexample); finite tag-alphabet criterion. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-fibers-l1.md (sha256 3c4000f39325), row CollapseBarrier. The reader could not decide whether a node carries it (fiber-constant descent is TFQ-0593; the inhabitedness counterexample not located). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "fd22e6f0da78c8ae28e0be7c7503394b556641621aa3d548bbffb1549cf96251",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "profile-fibre-factorization-and-total-decoder-inhabitedness",
+      "role": "primary",
+      "statement_sha256": "fd22e6f0da78c8ae28e0be7c7503394b556641621aa3d548bbffb1549cf96251",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "profile-fibre-factorization-and-total-decoder-inhabitedness",
+      "role": "secondary",
+      "statement_sha256": "fd22e6f0da78c8ae28e0be7c7503394b556641621aa3d548bbffb1549cf96251",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "profile-fibre-factorization-and-total-decoder-inhabitedness",
+      "role": "secondary",
+      "statement_sha256": "fd22e6f0da78c8ae28e0be7c7503394b556641621aa3d548bbffb1549cf96251",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The collision obstructs any decoder. Constancy on realized fibres gives a decoder there, while extending across unused profile values requires an available target value.",
+    "reviewed_statement_sha256": "fd22e6f0da78c8ae28e0be7c7503394b556641621aa3d548bbffb1549cf96251",
+    "slug": "profile-fibre-factorization-and-total-decoder-inhabitedness",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Collapse barrier: equal profiles with unequal targets block factorization; the whole-codomain converse …"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-56::derives::DER-16040",
+  "edge_terms_docs": [],
+  "from_id": "DER-56",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports WitnessedDifference.BridgeObligationReductions in WitnessedDifference.TraceAndGluing.",
+  "note_sha256": "112b602db01530b013c0f1d04cc75b367f6ffb859912a1ac4c71c12fd0fc0925",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-16040"
+}

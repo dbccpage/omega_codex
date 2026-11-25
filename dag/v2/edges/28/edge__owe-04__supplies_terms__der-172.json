@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-04::supplies_terms::DER-172",
+  "edge_terms_docs": [],
+  "from_id": "OWE-04",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "The check is stated on the carrier of the Lean statements it instantiates, which name M3_step_history_dynamics.",
+  "note_sha256": "9ed336455f46be3f2164846b64d98c18a69defd7f29bb0f6e8bcbd01ae6eb4b3",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "M3_step_history_dynamics"
+  ],
+  "to_id": "DER-172"
+}

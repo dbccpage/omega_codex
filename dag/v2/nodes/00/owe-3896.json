@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3896",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3896",
+  "incoming_edge_ids": [
+    "EDGE::DER-94::motivates_bridge::OWE-3896",
+    "EDGE::OWE-3000::supplies_terms::OWE-3896"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): On Q(i)^3 the function exoticQi3=(1+s3)/3, built from a 3-adic residual s3 in {-1,0,1}, is a nonnegative frame function that is not quadratic; Q(i)^3 also has no 0/1-valued frame function and no exotic extension from the Q^3 parity model. Listed in the legacy claim map tfqm_pfprust_2026-11-11/qm_rust_dag-1.map.json as qm_rust_dag-1/gleason-qi3-3adic-exotic; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "35f33f47c5602d0cd0bb0a94c3ebc6442f8dec8861c3ee2a50e3882e473d0639",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "gaussian-rational-three-adic-exotic-frame-function",
+      "role": "primary",
+      "statement_sha256": "35f33f47c5602d0cd0bb0a94c3ebc6442f8dec8861c3ee2a50e3882e473d0639",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "gaussian-rational-three-adic-exotic-frame-function",
+      "role": "secondary",
+      "statement_sha256": "35f33f47c5602d0cd0bb0a94c3ebc6442f8dec8861c3ee2a50e3882e473d0639",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "gaussian-rational-three-adic-exotic-frame-function",
+      "role": "secondary",
+      "statement_sha256": "35f33f47c5602d0cd0bb0a94c3ebc6442f8dec8861c3ee2a50e3882e473d0639",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The 3-adic residual gives a nonquadratic nonnegative frame function. Binary feasibility and extension of the rational parity model are separate questions.",
+    "reviewed_statement_sha256": "35f33f47c5602d0cd0bb0a94c3ebc6442f8dec8861c3ee2a50e3882e473d0639",
+    "slug": "gaussian-rational-three-adic-exotic-frame-function",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "On Q(i)^3 the function exoticQi3=(1+s3)/3, built from a 3-adic residual s3 in {-1,0,1}, is a nonnegative …"
+}

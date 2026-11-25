@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "fa3c224cde5e887974c8e33f49915e84a8697a6516678763791494abbef0842f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_4/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6311",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6311",
+  "incoming_edge_ids": [
+    "EDGE::DER-16615::extends_to::OWE-6311",
+    "EDGE::DER-90::motivates_bridge::OWE-6311",
+    "EDGE::OWE-3000::supplies_terms::OWE-6311"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16615. Recovered claim (low value): constructive_lem_fails: join half (neg half) != one on the 3-chain; excluded middle fails as a value-level countermodel. Legacy source: research/x301_formal_semantics/lean/FormalSemantics.lean:constructive_lem_fails. Listed in the legacy claim map legacy_2026-11-09/L57-research-25.map.json as L57-research-25/lem-fails-at-half; main carries only a special case or weaker form (DER-90). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "db825a3dca837434c286540975b5fb3f84fbdecda7a7916ef5b20a3337568ad3",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "excluded-middle-fails-at-the-middle-truth-value",
+      "role": "primary",
+      "statement_sha256": "db825a3dca837434c286540975b5fb3f84fbdecda7a7916ef5b20a3337568ad3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "excluded-middle-fails-at-the-middle-truth-value",
+      "role": "secondary",
+      "statement_sha256": "db825a3dca837434c286540975b5fb3f84fbdecda7a7916ef5b20a3337568ad3",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The three-element Heyting chain supplies a middle value whose join with its negation is below top.",
+    "reviewed_statement_sha256": "db825a3dca837434c286540975b5fb3f84fbdecda7a7916ef5b20a3337568ad3",
+    "slug": "excluded-middle-fails-at-the-middle-truth-value",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "constructive_lem_fails: join half (neg half) != one on the 3-chain; excluded middle fails as a value-level …"
+}

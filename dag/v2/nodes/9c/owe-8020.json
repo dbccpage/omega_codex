@@ -1,0 +1,76 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "fa1b00953fa2e5818d6d4dbc110b54bed5f0a987936dfe8e1623f673f20a0258",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10531_research_dossiers.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "CW-M07-ESSAY",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8020",
+  "incoming_edge_ids": [
+    "EDGE::DER-152::motivates_bridge::OWE-8020",
+    "EDGE::OWE-01::supplies_terms::OWE-8020"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The container-review narrative, quantum-round essays, proposal notes, large-archive custody notes, and measured rates in the minimum-card note are not finite Bool or Int identities in CognitiveWarfare.ResearchDossiers. The card cost identities are DER-10533. The coboundary obstruction stays at DER-52. The query budget stays at DER-152. Repair prose stays at OWE-8015.",
+  "statement_sha256": "44127ffba1cd6b8c42e6a292e8bbc2b8dd7f970a71e75d000c78c2cc8c553604",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "epistemology",
+      "key": "epistemology",
+      "label": "Epistemology",
+      "review_slug": "research-dossier-narratives-and-measured-costs",
+      "role": "primary",
+      "statement_sha256": "44127ffba1cd6b8c42e6a292e8bbc2b8dd7f970a71e75d000c78c2cc8c553604",
+      "system": "PhilPapers"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "research-dossier-narratives-and-measured-costs",
+      "role": "secondary",
+      "statement_sha256": "44127ffba1cd6b8c42e6a292e8bbc2b8dd7f970a71e75d000c78c2cc8c553604",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "research-dossier-narratives-and-measured-costs",
+      "role": "secondary",
+      "statement_sha256": "44127ffba1cd6b8c42e6a292e8bbc2b8dd7f970a71e75d000c78c2cc8c553604",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Measured rates and review narratives extend beyond the finite card-cost identities. The coboundary obstruction and query budget have their own statements.",
+    "reviewed_statement_sha256": "44127ffba1cd6b8c42e6a292e8bbc2b8dd7f970a71e75d000c78c2cc8c553604",
+    "slug": "research-dossier-narratives-and-measured-costs",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Narratives and measured rates stay unformalized"
+}

@@ -1,0 +1,72 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "d7113334b89232ea01bb1705126eaf8b4bfe8629fdd6e4cf51368be79ae39560",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_l1_to_l2/der_12308_operational_inner_splitting.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b80b0b9ea48e89b60678128c2a9ae00d4088294e0d5555bf5793282c50e59921",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/readout.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "supplied-terms",
+  "code": "INNER-SLOT-INDEPENDENCE-TERMS",
+  "defines_terms": [
+    "inner_slot_independence_terms",
+    "inner_axis_exchange_terms"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "inner_slot_independence_terms"
+  ],
+  "id": "OWE-10310",
+  "incoming_edge_ids": [
+    "EDGE::DER-12308::motivates_bridge::OWE-10310"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-10310::supplies_terms::IMG-03"
+  ],
+  "research_map_refs": [
+    "N29",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "OWED term: DER-12308 checks in Lean that within outer-kept separable rational PSD readouts R(a, b) = q(a) + q(b), the unit inner-splitting equality q(1, 1) = q(1, 0) + q(0, 1) (B = 0) does not require assuming complex multiplication or quarter-turn J_op: it is supplied equivalently by (i) unit inner splitting itself, (ii) inner support-disjoint additivity (DER-11040 DisjointAdditive on Z^2 with degree-1 AxisHomogeneous dropped), (iii) independent single-slot sign reversal q(m, -n) = q(m, n), (iv) TwoMoves polar orthogonality q(1, 1) - q(1, -1) = 0, or (v) TwoMoves one-sided operational probe independence of (1, 0) from (0, 1). At the same time, DER-12308 shows that q_*(m, n) = 3 m^2 + 2 m n + n^2 satisfies outer Mix at scale 2 (OWE-10300), inner M-covariance, outer and inner CapacityConservation (OWE-15), and TwoMoves Reciprocity (OWE-14) while violating q(1, 1) = q(1, 0) + q(0, 1). Owed: derive one of the five equivalent operational inner-slot terms from an upstream multi-slot record construction, or record inner_slot_independence_terms (together with InnerSwap or inner mixing for A = C) among the terms IMG-03 holds on. Reconstruction: The explicit inner-coordinate route on IMG-03 uses independent sign reversal and inner axis exchange.",
+  "statement_sha256": "2e8cc5da6ef09b4081381e931074473929f8dc94a04d24ec465a99dc3bfa940a",
+  "status_detail": "SUPPLIED_HOST_TERMS",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "inner-slot-independence-and-cross-term-vanishing",
+      "role": "primary",
+      "statement_sha256": "2e8cc5da6ef09b4081381e931074473929f8dc94a04d24ec465a99dc3bfa940a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "inner-slot-independence-and-cross-term-vanishing",
+      "role": "secondary",
+      "statement_sha256": "2e8cc5da6ef09b4081381e931074473929f8dc94a04d24ec465a99dc3bfa940a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Equivalent inner-coordinate terms remove the mixed coefficient on the stated positive semidefinite readout class. The supplied countermodel keeps the outer laws and still has a mixed term.",
+    "reviewed_statement_sha256": "2e8cc5da6ef09b4081381e931074473929f8dc94a04d24ec465a99dc3bfa940a",
+    "slug": "inner-slot-independence-and-cross-term-vanishing",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Inner-slot independence on two-slot sector records: any of five equivalent non-complex operational terms supplies q(1, 1) = q(1, 0) + q(0, 1), while OWE-10300, OWE-14, and OWE-15 do not"
+}

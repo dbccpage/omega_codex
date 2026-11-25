@@ -1,0 +1,100 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/FinitePauliSpread.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.FinitePauliSpread",
+      "receipt_path": "dag/derivations/integration/grade_one_agent_1/FinitePauliSpread.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "b990669d0cc1c93370c3a0c82e92ceb5ce7396aaca344838042d56c60074dff3",
+      "theorems": [
+        "isotropic_line_partition"
+      ]
+    },
+    {
+      "bound_sha256": "504e9fa132c71f81c0f92e58efe13b7c1ab1d7f97d066ee3255d7122d7ca5022",
+      "crate": "checks_g05",
+      "file": "code/rust/src/checks/checks_g05/tests/test_grade_one_pairs.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_grade_one_pairs"
+    },
+    {
+      "content_sha256": "01b4578a8d17029fc68032d17d122e6041d852172a3d614d1c1991d81ccd8e84",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "finite-census",
+  "code": "PAULI-D4-ISOTROPIC-SPREAD",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16800",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16800"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16800::extends_to::OWE-3128"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In the binary symplectic space on four coordinates the five listed triples exhaust the fifteen nonzero labels without repetition. Each triple is pairwise isotropic and closed under adding distinct members.",
+  "statement_sha256": "ce0842786f52c3305f0a548b76cbda163d866c0564010680d837bef551cd5cf8",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "five-isotropic-lines-partition-the-nonzero-two-qubit-labels",
+      "role": "primary",
+      "statement_sha256": "ce0842786f52c3305f0a548b76cbda163d866c0564010680d837bef551cd5cf8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P55",
+      "key": "quantum-bases",
+      "label": "Special bases (entangled, mutual unbiased, etc.)",
+      "review_slug": "five-isotropic-lines-partition-the-nonzero-two-qubit-labels",
+      "role": "secondary",
+      "statement_sha256": "ce0842786f52c3305f0a548b76cbda163d866c0564010680d837bef551cd5cf8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "five-isotropic-lines-partition-the-nonzero-two-qubit-labels",
+      "role": "secondary",
+      "statement_sha256": "ce0842786f52c3305f0a548b76cbda163d866c0564010680d837bef551cd5cf8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Five explicitly listed triples partition the fifteen nonzero vectors of the declared binary symplectic space.",
+    "reviewed_statement_sha256": "ce0842786f52c3305f0a548b76cbda163d866c0564010680d837bef551cd5cf8",
+    "slug": "five-isotropic-lines-partition-the-nonzero-two-qubit-labels",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Five isotropic lines partition the nonzero two-qubit labels"
+}

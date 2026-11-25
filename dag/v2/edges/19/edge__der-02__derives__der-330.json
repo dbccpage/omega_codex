@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-02::derives::DER-330",
+  "edge_terms_docs": [],
+  "from_id": "DER-02",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports TorsorAndOperations and uses C2, c2Mul, c2Displacement and c2_faithful_injective: characters are maps on the DER-02 group and relative values are characters of the displacement",
+  "note_sha256": "06e12194e5911478c3b7a9249649c812abc99db9457ee73023cf30a372284377",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-330"
+}

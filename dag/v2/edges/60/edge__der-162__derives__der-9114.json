@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-162::derives::DER-9114",
+  "edge_terms_docs": [],
+  "from_id": "DER-162",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Existing plus/minus signed-moment identities reused through source adapters.",
+  "note_sha256": "5ef7f669ab3f27f666a3755307ae701e3ac380e97e16cdd7c9e5ef1c1ab31384",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9114"
+}

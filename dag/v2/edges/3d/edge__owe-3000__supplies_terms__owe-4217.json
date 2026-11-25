@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-3000::supplies_terms::OWE-4217",
+  "edge_terms_docs": [],
+  "from_id": "OWE-3000",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Registered by the claim intake of 2026-11-16.",
+  "note_sha256": "b0ffd116f4d69ffbdb83bc7550887c426f5f4701bd680791bfd47229ebc7333c",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "to_id": "OWE-4217"
+}

@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "4631e01fcebbbe4dc0b2cddce59ff9915eaf674d9da851ff0ca2db9b8c8e9b26",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/observer_readout/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4ae941492256d3a389702d7e033987c7d1e4d2fdb5749a4d1e7ddfe47d717119",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_receipts/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4055",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4055",
+  "incoming_edge_ids": [
+    "EDGE::DER-16790::extends_to::OWE-4055",
+    "EDGE::DER-366::motivates_bridge::OWE-4055",
+    "EDGE::OWE-3000::supplies_terms::OWE-4055"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16790. Recovered claim (low value): In a binary census memory fault and forecast fault cannot both occur (b, r both differ from binary w forces b = r); three values suffice for both Read in dag/derivations/06_wdp/observer_readout/README.md (sha256 91d75b11cc9d), Worked claims, Derived. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ba3f0dd73db9c1252bfb3b02c8fccf281fae7d877d02d581c471b7956b1ec738",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "binary-error-exclusion-and-ternary-witness",
+      "role": "primary",
+      "statement_sha256": "ba3f0dd73db9c1252bfb3b02c8fccf281fae7d877d02d581c471b7956b1ec738",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "binary-error-exclusion-and-ternary-witness",
+      "role": "secondary",
+      "statement_sha256": "ba3f0dd73db9c1252bfb3b02c8fccf281fae7d877d02d581c471b7956b1ec738",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16790",
+      "edge_note_sha256": "64e016e8a054267de9f5fe8eb071f82b32b55ef6c59a710d2ba2255bf40ad4a1",
+      "statement_sha256": "6b27090388a3cff33bb513b3f0e450e8f28a6fc273e8d37d6dffa10ed870928a"
+    },
+    "rationale": "For the specified memory and forecast error row, the binary case excludes a pair of simultaneous faults and the ternary case exhibits one.",
+    "reviewed_statement_sha256": "ba3f0dd73db9c1252bfb3b02c8fccf281fae7d877d02d581c471b7956b1ec738",
+    "slug": "binary-error-exclusion-and-ternary-witness",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "In a binary census memory fault and forecast fault cannot both occur (b, r both differ from binary w …"
+}

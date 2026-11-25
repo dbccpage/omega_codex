@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "3d62e786b0358d0617d2ef968d26df73e264250f81f5ee3ebc998944b8276c4e",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4037",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4037",
+  "incoming_edge_ids": [
+    "EDGE::DER-84::motivates_bridge::OWE-4037",
+    "EDGE::OWE-3000::supplies_terms::OWE-4037"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Upstream (R): Apollonius and Frechet identities are each equivalent to the parallelogram law and fail for l1 Read in dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md (sha256 8ace8550e724), §2 Apollonius row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ce5dcfc0ad40b782cdf7ac2c3e0a36e4bc0aacae630edd272e3c1ec615ba09b6",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "46",
+      "key": "functional-analysis",
+      "label": "Functional analysis",
+      "review_slug": "apollonius-frechet-parallelogram-equivalences",
+      "role": "primary",
+      "statement_sha256": "ce5dcfc0ad40b782cdf7ac2c3e0a36e4bc0aacae630edd272e3c1ec615ba09b6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "51",
+      "key": "geometry",
+      "label": "Geometry",
+      "review_slug": "apollonius-frechet-parallelogram-equivalences",
+      "role": "secondary",
+      "statement_sha256": "ce5dcfc0ad40b782cdf7ac2c3e0a36e4bc0aacae630edd272e3c1ec615ba09b6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "apollonius-frechet-parallelogram-equivalences",
+      "role": "secondary",
+      "statement_sha256": "ce5dcfc0ad40b782cdf7ac2c3e0a36e4bc0aacae630edd272e3c1ec615ba09b6",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two squared-norm identities each characterize the parallelogram law. The counting-plane examples distinguish the two identities from arbitrary norm laws.",
+    "reviewed_statement_sha256": "ce5dcfc0ad40b782cdf7ac2c3e0a36e4bc0aacae630edd272e3c1ec615ba09b6",
+    "slug": "apollonius-frechet-parallelogram-equivalences",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Upstream (R): Apollonius and Frechet identities are each equivalent to the parallelogram law and fail for l1"
+}

@@ -1,0 +1,98 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/SnfRetirement/ExternalBqnf.lean",
+      "kind": "lean_decl",
+      "module": "SnfRetirement.ExternalBqnf",
+      "receipt_path": "dag/derivations/10_snf_retirement/evidence/lean_receipts/external_bqnf_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "bba020e71072b71f3d7d80fe5766e9d9be57ab02f7d6ee8e900cea605c36fbca",
+      "theorems": [
+        "circulation_invariant_under_repairs"
+      ]
+    },
+    {
+      "bound_sha256": "dc60a717c1da3c7d8c5b6d93b1aaf45fa0c2e68cd6ea5d9ba48f2fa20e8ad349",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m9.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_snf_retirement_m9"
+    },
+    {
+      "content_sha256": "c2e992919fd5a208be8e2c35072c3906dce096afe82c375fc96f66f83ee037d0",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g03/src/bqnf_slice.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "c4a53f43add9ed1764b88842e55a6ac39e25314671ee2f23162d3d13b9ea3113",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/m9_bqnf_slice.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "28b36aab9faf7fb9d511057986bd09ff8a6c791adc6796761a7833334f7bf36f",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "SNF-M9-CIRCULATION-INVARIANT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10008",
+  "incoming_edge_ids": [
+    "EDGE::DER-10001::derives::DER-10008",
+    "EDGE::OWE-01::supplies_terms::DER-10008"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-10008::extends_to::OWE-3387"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On the oriented 3-cycle, the circulation of the repair residual of any cochain against any potential equals the circulation of the cochain. With DER-10002 (no potential repairs a cochain of nonzero circulation) this is the source pair circulation_invariant_under_repairs and non_exact_circulation_unrepairable. This is circulation_invariant_under_repairs in lean4/SnfRetirement/ExternalBqnf.lean. The source file lean4/SimplexNf/ExternalBqnf.lean at commit 73d3df71801edd9119c75c4ff7b744254c79ec04 has sha256 655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e. Together with DER-10002 it discharges OWE-3387.",
+  "statement_sha256": "529b4dcbfcf6ac50960a6a2c3d1e6f21f05d059c456ddf86139d3f31ac76f424",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "three-cycle-circulation-invariant-under-vertex-repair",
+      "role": "primary",
+      "statement_sha256": "529b4dcbfcf6ac50960a6a2c3d1e6f21f05d059c456ddf86139d3f31ac76f424",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "three-cycle-circulation-invariant-under-vertex-repair",
+      "role": "secondary",
+      "statement_sha256": "529b4dcbfcf6ac50960a6a2c3d1e6f21f05d059c456ddf86139d3f31ac76f424",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Subtracting any potential coboundary keeps the circulation fixed on the supplied oriented cycle.",
+    "reviewed_statement_sha256": "529b4dcbfcf6ac50960a6a2c3d1e6f21f05d059c456ddf86139d3f31ac76f424",
+    "slug": "three-cycle-circulation-invariant-under-vertex-repair",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Circulation is invariant under every potential repair"
+}

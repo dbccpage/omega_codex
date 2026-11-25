@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "eeff58f2f0990c3b921260528be003e4e5396142fe1b46d7f9eb84d819218c37",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_04_anom_quantum_physics.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4810",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4810",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4810"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4810::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Ising 4-strand braid image has projective order 24 and excludes T Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_04_anom_quantum_physics.md (sha256 eeff58f2f099), row topological_quantum_computing.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "cc9ee596624d5b15c503c1eac23b182a84a8268d0483a9e9d1c9f15ad01a5e87",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81P65",
+      "key": "quantum-circuits",
+      "label": "Quantum gates",
+      "review_slug": "ising-four-strand-projective-braid-image",
+      "role": "primary",
+      "statement_sha256": "cc9ee596624d5b15c503c1eac23b182a84a8268d0483a9e9d1c9f15ad01a5e87",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18M15",
+      "key": "ribbon-categories",
+      "label": "Braided monoidal categories and ribbon categories",
+      "review_slug": "ising-four-strand-projective-braid-image",
+      "role": "secondary",
+      "statement_sha256": "cc9ee596624d5b15c503c1eac23b182a84a8268d0483a9e9d1c9f15ad01a5e87",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "ising-four-strand-projective-braid-image",
+      "role": "secondary",
+      "statement_sha256": "cc9ee596624d5b15c503c1eac23b182a84a8268d0483a9e9d1c9f15ad01a5e87",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite projective braid image has the reported order 24 and the specified T gate is excluded in that comparison.",
+    "reviewed_statement_sha256": "cc9ee596624d5b15c503c1eac23b182a84a8268d0483a9e9d1c9f15ad01a5e87",
+    "slug": "ising-four-strand-projective-braid-image",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Ising 4-strand braid image has projective order 24 and excludes T"
+}

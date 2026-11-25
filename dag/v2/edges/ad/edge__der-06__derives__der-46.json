@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-06::derives::DER-46",
+  "edge_terms_docs": [],
+  "from_id": "DER-06",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "MinimalSeparation context-driven separation grounds the primitive context floor.",
+  "note_sha256": "1d48ba1fb1a36d3303dd692cb8de2718f58ccad90186c59b57e2be24f1e5677c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-46"
+}

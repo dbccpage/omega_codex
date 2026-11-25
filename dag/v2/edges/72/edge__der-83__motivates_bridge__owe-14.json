@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-83::motivates_bridge::OWE-14",
+  "edge_terms_docs": [],
+  "from_id": "DER-83",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Two-sector counting account refutes reciprocity, motivating OWE-14.",
+  "note_sha256": "90741adde901b14ae037788e61687997aa64b9075e2c3682b57efb05d5be7e1c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-14"
+}

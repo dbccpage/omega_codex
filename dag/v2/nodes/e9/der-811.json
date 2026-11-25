@@ -1,0 +1,102 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext"
+      ],
+      "file": "lean4/Research/UnnamedStructure/C5/Reflective.lean",
+      "kind": "lean_decl",
+      "module": "Research.UnnamedStructure.C5.Reflective",
+      "receipt_path": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C5_Reflective.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "cb632fd1a95b6266aeb19ee2ca4ee89d51f4e49c84ad95fe5a05d2c386de2043",
+      "theorems": [
+        "sum_models_pair",
+        "inductive_models_pair",
+        "prop_iso_iff_readout",
+        "prop_readout_of_unique_choice",
+        "checker_realizes_pair",
+        "checker_distinguishes_inputs"
+      ]
+    },
+    {
+      "content_sha256": "d6adafe447fa539553703350d80e9cf054e253f8bce9445dab4f201efc0b7456",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b513df0284719fbfac05a86e528d6866e776e6e145cf3721d3e89500cbd14bca",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/unnamed_structure/record/C5/REPORT.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "U0-REFLECTIVE",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "U0_free_single_orbit"
+  ],
+  "id": "DER-811",
+  "incoming_edge_ids": [
+    "EDGE::DER-401::derives::DER-811",
+    "EDGE::DER-702::derives::DER-811",
+    "EDGE::DER-800::derives::DER-811",
+    "EDGE::OWE-01::supplies_terms::DER-811",
+    "EDGE::OWE-203::supplies_terms::DER-811"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-811::derives::DER-812"
+  ],
+  "research_map_refs": [
+    "N06",
+    "N31"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The sum and option presentations use supplied constructor distinctions. The two-proposition presentation uses the supplied proposition subtype and its partner by negation. A separating Boolean readout exactly supplies the relevant equivariant isomorphism. The Reach checker realizes a verdict pair on its declared input words.",
+  "statement_sha256": "d98489096c8fb8da9ae0cc0c53a1772684a9950b1f61af893bc52012c4655011",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "03B38",
+      "key": "type-theory",
+      "label": "Type theory",
+      "review_slug": "constructor-and-verdict-presentations-of-free-orbit",
+      "role": "primary",
+      "statement_sha256": "d98489096c8fb8da9ae0cc0c53a1772684a9950b1f61af893bc52012c4655011",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "constructor-and-verdict-presentations-of-free-orbit",
+      "role": "secondary",
+      "statement_sha256": "d98489096c8fb8da9ae0cc0c53a1772684a9950b1f61af893bc52012c4655011",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03D",
+      "key": "computability",
+      "label": "Computability and recursion theory",
+      "review_slug": "constructor-and-verdict-presentations-of-free-orbit",
+      "role": "secondary",
+      "statement_sha256": "d98489096c8fb8da9ae0cc0c53a1772684a9950b1f61af893bc52012c4655011",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Sum, option and proposition presentations have the declared partner structure. A separating Boolean readout supplies the corresponding isomorphism, and the Reach fixture realizes both verdicts.",
+    "reviewed_statement_sha256": "d98489096c8fb8da9ae0cc0c53a1772684a9950b1f61af893bc52012c4655011",
+    "slug": "constructor-and-verdict-presentations-of-free-orbit",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Host Presentations of U0 and the Reach Verdict Pair"
+}

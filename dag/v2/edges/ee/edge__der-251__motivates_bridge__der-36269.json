@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-251::motivates_bridge::DER-36269",
+  "edge_terms_docs": [],
+  "from_id": "DER-251",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The recovered source for OWE-6269 cites DER-251.",
+  "note_sha256": "e2a56fc635f741d5271fb9b14aeae05d916319613c54e93477ec8213d635593d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-36269"
+}

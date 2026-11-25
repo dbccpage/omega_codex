@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-11506::motivates_bridge::OWE-9503",
+  "edge_terms_docs": [],
+  "from_id": "DER-11506",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The destination-indexed coefficient stays owed beside the row-indexed classification of DER-11506.",
+  "note_sha256": "6c839ae53e4996bc9bc9f80fe67bef3b8631a3ab144fe145d664e1effb9f537c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-9503"
+}

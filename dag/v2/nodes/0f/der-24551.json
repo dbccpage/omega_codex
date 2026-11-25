@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/TreeOperations.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.TreeOperations",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/TreeOperations.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f8e0405b6ecf5c596b897ffeb03877e7bd9a1dfce832e8269d3cf32eddc9471d",
+      "theorems": [
+        "comp_identity_laws"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c19b44ebc34e99eae57a5fdaa5172a29dff1cf9466928ed14ac89f8adadf3dfb",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcreteHintDPO.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "INTAKE-RESULT-4551",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24551",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24551"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24551::extends_to::OWE-4551"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Attributed graph morphisms form a category (comp_identity, identity_comp, comp_assoc) and injective morphisms are left-cancellable.",
+  "statement_sha256": "98d956e16783996142e1f34cd3e31d76d085a22b4a9642d4a0839801610d135f",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "attributed-graph-morphism-category",
+      "role": "primary",
+      "statement_sha256": "98d956e16783996142e1f34cd3e31d76d085a22b4a9642d4a0839801610d135f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "attributed-graph-morphism-category",
+      "role": "secondary",
+      "statement_sha256": "98d956e16783996142e1f34cd3e31d76d085a22b4a9642d4a0839801610d135f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Attributed graph morphisms have the stated identity and composition laws. Injectivity gives left cancellation.",
+    "reviewed_statement_sha256": "98d956e16783996142e1f34cd3e31d76d085a22b4a9642d4a0839801610d135f",
+    "slug": "attributed-graph-morphism-category",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Attributed graph morphisms form a category"
+}

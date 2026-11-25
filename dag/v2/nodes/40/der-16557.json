@@ -1,0 +1,89 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/RecoveredStructures.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.RecoveredStructures",
+      "receipt_path": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "94a369abf190d75c036e24aac1cfe4930188581f4713757806fe33bc6f74fd30",
+      "theorems": [
+        "path_concatenation_contravariant_nil"
+      ]
+    },
+    {
+      "content_sha256": "c7e4ff5af8466d7fad099542fa937f4e50c86c0be593fffbe7ee4e0d5a2b9f0b",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78f6d543b46d54e88b3c49fd6d16de1dd5ea7ca65e4971e436e0c8cf04b5c03f",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/Parallel5043054354/Statements.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f9cc8da1bf683a91dbf7c7b3db23f0bc08cd49b3d170c06a701ed4381d769400",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/AntimorphicInvolution.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "RECOVERED-4342",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16557",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16557"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16557::extends_to::OWE-4342"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Concatenating the reversal of the empty path at the destination with the reversed path yields the reversed path.",
+  "statement_sha256": "ea8fdc557313b7300f0f0cfd2b5d3bfd1d8b11f322f9624dc70e7adefa6ac08b",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "reversed-path-empty-unit",
+      "role": "primary",
+      "statement_sha256": "ea8fdc557313b7300f0f0cfd2b5d3bfd1d8b11f322f9624dc70e7adefa6ac08b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "reversed-path-empty-unit",
+      "role": "secondary",
+      "statement_sha256": "ea8fdc557313b7300f0f0cfd2b5d3bfd1d8b11f322f9624dc70e7adefa6ac08b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The empty path at the correct endpoint acts as a unit for the reversed path.",
+    "reviewed_statement_sha256": "ea8fdc557313b7300f0f0cfd2b5d3bfd1d8b11f322f9624dc70e7adefa6ac08b",
+    "slug": "reversed-path-empty-unit",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Empty path on the left of a reversed path"
+}

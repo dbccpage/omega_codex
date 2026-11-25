@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-10012",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "DER-10012 takes the Lean-core host admission from OWE-01. This admission does not place the node on rungs R1 through R7.",
+  "note_sha256": "16df43d45c3248d9f991d3e2fb1b81faa02c682e7b3e90d1eed28b5b60a09ff4",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-10012"
+}

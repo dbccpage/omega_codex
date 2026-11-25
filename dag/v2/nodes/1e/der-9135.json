@@ -1,0 +1,140 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/CommonActionBellman.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.CommonActionBellman",
+      "receipt_path": "dag/derivations/09_information/evidence/lean_receipts/common_action_bellman_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "3007b561e8d9d471204d267e14a70e70f8b83c2c2e725bb2eaf6af9e4e1fc92e",
+      "theorems": [
+        "worst_fits",
+        "read_value_fits",
+        "exact_rows_checked",
+        "any_plan_bounds_row",
+        "checked_row_constructs_plan",
+        "checked_row_iff_budget",
+        "checked_row_exact_minimum",
+        "checked_row_none_iff",
+        "bellman_certificate",
+        "ThreeWay.table_exact",
+        "ThreeWay.minimum_one"
+      ]
+    },
+    {
+      "bound_sha256": "d9435d771954c7540127791d27996517e71df0b55d10741f36ccdb8587dddee5",
+      "crate": "checks_g06",
+      "file": "code/rust/src/checks/checks_g06/src/bin/check_acquisition_minimax.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_acquisition_minimax"
+    },
+    {
+      "content_sha256": "fe94a8f7ed7269aea2ddeb3b0c0dce7472e0866a68a28c2d2a3b27ffe88cf006",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g06/src/acquisition_minimax.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "d181fbf6464550dd45fe7e0b1c42d9e4d993dd7479f98d83e3582d76a8106ea1",
+      "kind": "local_disk",
+      "path": "code/rust/src/tools/der117_bridge/main.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "ba9e4ba7315c9a39ae2a869c89d39775b6b3e844a8e74daecdb512c8826944e2",
+      "kind": "local_disk",
+      "path": "code/rust/src/tools/der117_bridge/build.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "65ba9339006c8e9c984647003d394d715a26592c8ceca758940e63b9f130d1b9",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9135_common_action_bellman.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9052c7ad93082f95d6777b405e0f3f1e5d8893f1e684a991362d51dfd2fdcba8",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9135/evidence/rust_replay.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "ACTION-SET-BELLMAN-CERTIFICATE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S5_additive_cost_target"
+  ],
+  "id": "DER-9135",
+  "incoming_edge_ids": [
+    "EDGE::DER-117::derives::DER-9135",
+    "EDGE::DER-340::extends_to::DER-9135",
+    "EDGE::OWE-01::supplies_terms::DER-9135",
+    "EDGE::OWE-03::supplies_terms::DER-9135"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "legacy_source_record": {
+    "rust_correspondence": "The registry check executes the existing Codex minimax solver. The recorded differential replay runs the separate pinned-source bridge at code/rust/src/tools/der117_bridge/Cargo.toml with OMEGA_ANOMALON_ACTION_OBSERVATION set, as documented in the derivation."
+  },
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N28",
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In a declared residual-family model, a plan may stop at a common admissible action. A priced read either has the same state as its only child or has at least two children of smaller natural rank. Under exact local Bellman row conditions, a row fits a budget exactly when a finite deterministic plan fits it. A finite value is the least feasible worst-case additive observation cost and a missing value denotes impossibility in the model. Lean checks these statements and the seven nonempty DER-117 three-way rows, with minimum cost 1 for choosing a common action. Rust runs the existing Codex solver and the unchanged source-pinned Anomalon module on identical action and observation tables. The solvers agree on value, selected observation and terminal action for 147,484 nonempty rows across 16,388 requests, and on the full-mask budget verdicts. The reference verifier rejects eight certificate corruptions. The seven three-way Lean row values and choices agree with both Rust solvers. The action tables, outcomes and prices are supplied. Dispatch authority, arbitrary-input Rust-to-Lean translation and empirical outcomes are outside the result.",
+  "statement_sha256": "eb53affc2a148ac917accbc59c03895a9297213270dd6cb5d0d10f81dd777d8b",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "bellman-row-certificate-for-minimum-worst-case-observation-cost",
+      "role": "primary",
+      "statement_sha256": "eb53affc2a148ac917accbc59c03895a9297213270dd6cb5d0d10f81dd777d8b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "bellman-row-certificate-for-minimum-worst-case-observation-cost",
+      "role": "secondary",
+      "statement_sha256": "eb53affc2a148ac917accbc59c03895a9297213270dd6cb5d0d10f81dd777d8b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "bellman-row-certificate-for-minimum-worst-case-observation-cost",
+      "role": "secondary",
+      "statement_sha256": "eb53affc2a148ac917accbc59c03895a9297213270dd6cb5d0d10f81dd777d8b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Exact Bellman rows in the declared rank model characterize finite deterministic plans by budget. A missing value excludes all such plans.",
+    "reviewed_statement_sha256": "eb53affc2a148ac917accbc59c03895a9297213270dd6cb5d0d10f81dd777d8b",
+    "slug": "bellman-row-certificate-for-minimum-worst-case-observation-cost",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Common-action Bellman certificate and Rust replay"
+}

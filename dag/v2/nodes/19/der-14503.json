@@ -1,0 +1,169 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/SimplicialCochainComplexSlice.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.SimplicialCochainComplexSlice",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_simplicial_cochain_complex_slice_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d173bf61eaaf38dbebb20bdbbb64ab6fd6f8000598cfe1eb49c8cf5c8df04a10",
+      "theorems": [
+        "deleteSlot_comm",
+        "altSign_succ",
+        "finSum_succ",
+        "finSum_2",
+        "finSum_3",
+        "finSum_4",
+        "finSum_5",
+        "finSum_zero",
+        "finSum_add",
+        "finSum_sub",
+        "finSum_mul_left",
+        "triangle_cancel",
+        "sign_pair_cancel",
+        "altSign_pm1",
+        "sCoboundary_comp_zero",
+        "sCoboundary_is_cocycle",
+        "deleteSlot_zero_prependVertex",
+        "deleteSlot_succ_prependVertex",
+        "sCoboundary_cone_homotopy",
+        "full_simplex_cocycle_exact_iff",
+        "degree5_cochain_slice_exact_iff",
+        "deleteSlot_sim1_0",
+        "deleteSlot_sim1_1",
+        "deleteSlot_sim2_0",
+        "deleteSlot_sim2_1",
+        "deleteSlot_sim2_2",
+        "deleteSlot_sim3_0",
+        "deleteSlot_sim3_1",
+        "deleteSlot_sim3_2",
+        "deleteSlot_sim3_3",
+        "deleteSlot_sim4_0",
+        "deleteSlot_sim4_1",
+        "deleteSlot_sim4_2",
+        "deleteSlot_sim4_3",
+        "deleteSlot_sim4_4",
+        "sCoboundary0_matches_graph_d0",
+        "sCoboundary_1_sim2",
+        "sCoboundary_2_sim3",
+        "sCoboundary1_matches_tet_d1",
+        "sCoboundary2_tet_eq_neg_bianchiCharge",
+        "hollow_tet_monopole_not_sCoboundary1",
+        "sCoboundary2_matches_pent_d2",
+        "sCoboundary3_matches_pent_d3",
+        "finXor_4",
+        "finXor_5",
+        "intMod2Odd_add",
+        "intMod2Odd_altSign_cond",
+        "intMod2Odd_finSum",
+        "intMod2Odd_sCoboundary",
+        "intMod2Odd_finSum_plain",
+        "intMod2Odd_altSign_mul",
+        "sCoboundaryMod2_comp_zero",
+        "sim3_at0",
+        "sim3_at1",
+        "sim3_at2",
+        "sim3_at3",
+        "barCoboundary2_matches_z2_cob",
+        "barCoboundary3_zero_iff_z2_coherent",
+        "xyz_bar3_cocycle_not_equivariant_coboundary"
+      ]
+    },
+    {
+      "bound_sha256": "b3abd74ae1f046c2c365bab9185c9183ff07aa572c46437be90c5523707009cc",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_cohomology_stage5.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_cohomology_stage5"
+    },
+    {
+      "bound_sha256": "d0b44d3508751bf87bd52f5a2aebb97d1378ed6eae23875352b02ef68737d4d2",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_cohomology_stage5_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_cohomology_stage5_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_cohomology_stage5_mutations"
+    },
+    {
+      "content_sha256": "0ec14e7aa9ab96a92f0a6ca251df5b3246d76614541dfa800d71aa5f1538ea2f",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/cohomology_stage5.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "a99fe0e8a4c701fc8831f28c6b7b1a378eaa5a4f46114f132465189d410a38b9",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_14500_cohomology_stage5.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "COHOMOLOGY-STAGE5-SIMPLICIAL-COCHAIN-SLICE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-14503",
+  "incoming_edge_ids": [
+    "EDGE::DER-14402::extends_to::DER-14503",
+    "EDGE::DER-14500::derives::DER-14503",
+    "EDGE::DER-14501::derives::DER-14503",
+    "EDGE::DER-206::derives::DER-14503",
+    "EDGE::DER-55::derives::DER-14503",
+    "EDGE::OWE-01::supplies_terms::DER-14503"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "legacy_source_record": {
+    "rust_correspondence": "The integer-only i128 Bareiss and Smith Normal Form solver verifies d_{k+1} o d_k = 0, cone homotopies, exact integer Betti numbers across hollow and solid simplices dDelta^2..=Delta^6 (up to 127 simplices), [2] torsion in H^2(RP^2; Z), and adapters to DER-13003, DER-55, and DER-206."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-14503::motivates_bridge::IMG-01"
+  ],
+  "research_map_refs": [
+    "N27",
+    "N28",
+    "N30",
+    "OQ-02"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/SimplicialCochainComplexSlice.lean (formal distinction and structural obstruction; imports WitnessedDifference.GraphTallyCohomology, WitnessedDifference.CechContextCohomology, WitnessedDifference.HigherSimplicialCohomology, and WitnessedDifference.Z2Associator; dependencies within propext and Quot.sound): delivers the first derived slice motivating IMG-01 by defining slot deletion deleteSlot i sigma with commuting face law deleteSlot_comm (j.val <= i.val), alternating integer cochains SCochain V k := (Fin (k + 1) -> V) -> Int, and coboundary sCoboundary k satisfying sCoboundary_comp_zero (sCoboundary (k + 1) (sCoboundary k c) sigma = 0 for all k : Nat and V : Type) alongside mod-2 sCoboundaryMod2_comp_zero. Constructs rooted cone antiderivative coneAntiderivative r satisfying sCoboundary_cone_homotopy, yielding full_simplex_cocycle_exact_iff for all k : Nat and degree5_cochain_slice_exact_iff on Fin 7. Establishes explicit chain adapters sCoboundary0_matches_graph_d0 to DER-13003 / DER-14500, sCoboundary1_matches_tet_d1, sCoboundary2_tet_eq_neg_bianchiCharge, and hollow_tet_monopole_not_sCoboundary1 to DER-55 hollow tetrahedron dDelta^3, sCoboundary2_matches_pent_d2 and sCoboundary3_matches_pent_d3 to DER-55 pentachoron Delta^4, and barCoboundary2_matches_z2_cob, barCoboundary3_zero_iff_z2_coherent, and xyz_bar3_cocycle_not_equivariant_coboundary to DER-206 Z2Associator.xyz. Integer-only i128 Bareiss and Smith Normal Form replay in code/rust/src/spine/information/cohomology_stage5.rs checks d_{k+1} o d_k = 0, cone homotopies, exact ranks, Betti vectors, and torsion across dDelta^2 ([1,1]), Delta^2 ([1,0,0]), dDelta^3 ([1,0,1]), Delta^3 ([1,0,0,0]), dDelta^4 ([1,0,0,1]), Delta^4 ([1,0,0,0,0]), dDelta^5 ([1,0,0,0,1]), Delta^5 ([1,0,0,0,0,0]), dDelta^6 ([1,0,0,0,0,1]), Delta^6 (127 simplices, [1,0,0,0,0,0,0]), and 6-vertex 10-triangle RP^2 ([1,0,0] with [2] torsion in H^2).",
+  "statement_sha256": "64e6cbab47de27ed641147a8d3f114de431d0b7f290f3873449ba185ad44c86e",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "degree-generic-simplicial-coboundary-and-cone-homotopy",
+      "role": "primary",
+      "statement_sha256": "64e6cbab47de27ed641147a8d3f114de431d0b7f290f3873449ba185ad44c86e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "degree-generic-simplicial-coboundary-and-cone-homotopy",
+      "role": "secondary",
+      "statement_sha256": "64e6cbab47de27ed641147a8d3f114de431d0b7f290f3873449ba185ad44c86e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The alternating cochains have square-zero coboundary. On the full simplex a supplied root gives a cone homotopy. The graph, hollow simplex and bar examples use the listed adapters.",
+    "reviewed_statement_sha256": "64e6cbab47de27ed641147a8d3f114de431d0b7f290f3873449ba185ad44c86e",
+    "slug": "degree-generic-simplicial-coboundary-and-cone-homotopy",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Degree-generic alternating simplicial cochain complex d_{k+1} o d_k = 0 for all k, cone-homotopy exactness, and adapters to DER-13003, DER-55, and DER-206"
+}

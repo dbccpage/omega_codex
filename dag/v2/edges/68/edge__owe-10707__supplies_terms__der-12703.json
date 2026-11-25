@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-10707::supplies_terms::DER-12703",
+  "edge_terms_docs": [],
+  "from_id": "OWE-10707",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "DER-12703 is booked against the ruler presentation terms.",
+  "note_sha256": "8c62de360fe47de31e8e0d300e7e8dc6d01e549a84126edc814df4717037a017",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "ruler_presentation_terms"
+  ],
+  "to_id": "DER-12703"
+}

@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-9127",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Supplied Lean host and decidably linearly ordered field; no real completeness.",
+  "note_sha256": "4a36eada852f2e1ecddf9d7b4246bee53e5d758c2a1dba3bf7d78e5b40e3ab9d",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-9127"
+}

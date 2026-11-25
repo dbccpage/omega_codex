@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0596::extends_to::DER-201",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0596",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "cited, not imported: the missing global section of the PR box is carried quantitatively as L1 defect 2 against every rational mixture (pr_box_not_local).",
+  "note_sha256": "00af57c6ba9c6e2edc2f50a2eae32b6f790bf83d7b873f190cd0bb0f3bcf0cbc",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-201"
+}

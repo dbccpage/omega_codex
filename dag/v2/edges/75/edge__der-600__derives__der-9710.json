@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-600::derives::DER-9710",
+  "edge_terms_docs": [],
+  "from_id": "DER-600",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Presentation, Compression and Same of OmegaCodex.Presentation are imported.",
+  "note_sha256": "58bc4a2f53eff9d112e23ef6dc603472b0bbcffbee944cd005a4a465b94ed305",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9710"
+}

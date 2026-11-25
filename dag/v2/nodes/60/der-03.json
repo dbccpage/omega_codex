@@ -1,0 +1,148 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext"
+      ],
+      "file": "lean4/TorsorAndOperations.lean",
+      "kind": "lean_decl",
+      "module": "TorsorAndOperations",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/torsor_and_operations_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
+      "theorems": [
+        "subsingleton_image_no_irrefl_witness",
+        "indexed_admission_requires_index_ne",
+        "list_expansion_requires_length_two",
+        "second_token_required",
+        "equivariant_witness_is_S2Bool",
+        "no_swap_fixed_offdiag_pair",
+        "equivariant_fixed_point_preserved",
+        "equivariant_family_invariant",
+        "swap3_deterministic_vs_multi_offer"
+      ]
+    },
+    {
+      "bound_sha256": "f14c4e2e3f7a5ae52a13b5002a8fb6e99e62f0326b3f36c08bfee5420f2a3cc2",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/floor.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_floor"
+    },
+    {
+      "content_sha256": "989153b6d0b7ec722cc305f0906b480f4b0f3f0d73d3eba086960dced0d4f5fb",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/floor.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "2de09c9daf6d3a9c9416d9201ffc00341f20caaacf738e674b983532f33a4234",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "192c2d2cbac79aab2530b4ebe09090af8b923b0a65d5344d03cef677d3407907",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "28b1640a2f3cb63d132e5a281ff0056cb022892b84046aaedbf37766c32307b2",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_03_oq_01_rt_03_n16_carrier_bounds_and_symmetry_floor.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ebb48ccf60d9cf36770d5db53699cabbe56232f361501c6d1cc429af1e5e40e5",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/9_oq01_to_oq04_checks.py",
+      "role": "legacy_audit_script_archived"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "OQ-01-RT-03-N16-CARRIER-BOUNDS-AND-SYMMETRY-FLOOR",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "M3_step_history_dynamics"
+  ],
+  "id": "DER-03",
+  "incoming_edge_ids": [
+    "EDGE::DER-02::derives::DER-03",
+    "EDGE::OWE-01::supplies_terms::DER-03",
+    "EDGE::OWE-04::supplies_terms::DER-03"
+  ],
+  "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+  "outgoing_edge_ids": [
+    "EDGE::DER-03::derives::DER-16605",
+    "EDGE::DER-03::derives::DER-21",
+    "EDGE::DER-03::derives::DER-26",
+    "EDGE::DER-03::derives::DER-29",
+    "EDGE::DER-03::extends_to::DER-31730",
+    "EDGE::DER-03::extends_to::DER-33698",
+    "EDGE::DER-03::motivates_bridge::DER-17043",
+    "EDGE::DER-03::motivates_bridge::OWE-08",
+    "EDGE::DER-03::motivates_bridge::OWE-3188",
+    "EDGE::DER-03::motivates_bridge::OWE-3698",
+    "EDGE::DER-03::motivates_bridge::OWE-3699",
+    "EDGE::DER-03::motivates_bridge::OWE-3700",
+    "EDGE::DER-03::motivates_bridge::OWE-3943",
+    "EDGE::DER-03::motivates_bridge::OWE-3958",
+    "EDGE::DER-03::motivates_bridge::OWE-6307",
+    "EDGE::DER-03::motivates_bridge::OWE-6308",
+    "EDGE::DER-03::motivates_bridge::OWE-6320"
+  ],
+  "research_map_refs": [
+    "N06",
+    "N07",
+    "N16",
+    "OQ-01",
+    "RT-03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "No subsingleton image admits an irreflexive witness; indexed pair admission requires distinct indices i != j; any list-expansion step [t] ++ next with [t].length = 1 requires next != [] to reach length >= 2 (OQ-01 / RT-03); under swap-equivariance on Bool, any non-empty irreflexive relation equals S2Bool, no single off-diagonal pair is swap-fixed, and on Fin 3 deterministic equivariant choice collapses to the fixed point 0 whereas invariant multi-element offers retain the 2-orbit {1, 2} (N16).",
+  "statement_sha256": "51d2d578b55e68223f69e09d793bd5b11667209eec5c5363185062a9db062dbc",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "two-distinct-endpoints-and-equivariant-selection",
+      "role": "primary",
+      "statement_sha256": "51d2d578b55e68223f69e09d793bd5b11667209eec5c5363185062a9db062dbc",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "two-distinct-endpoints-and-equivariant-selection",
+      "role": "secondary",
+      "statement_sha256": "51d2d578b55e68223f69e09d793bd5b11667209eec5c5363185062a9db062dbc",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "two-distinct-endpoints-and-equivariant-selection",
+      "role": "secondary",
+      "statement_sha256": "51d2d578b55e68223f69e09d793bd5b11667209eec5c5363185062a9db062dbc",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Irreflexive witnesses need two distinct values. The Boolean swap and three-point examples give separate limits on equivariant choice.",
+    "reviewed_statement_sha256": "51d2d578b55e68223f69e09d793bd5b11667209eec5c5363185062a9db062dbc",
+    "slug": "two-distinct-endpoints-and-equivariant-selection",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Root-to-Two-Point Carrier Bounds, List-Length Radix Bound, and Symmetry Floor (OQ-01 / RT-03 / N16)"
+}

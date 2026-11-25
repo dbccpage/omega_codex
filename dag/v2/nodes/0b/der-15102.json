@@ -1,0 +1,100 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/RaveraDfmTree.lean",
+      "kind": "lean_decl",
+      "module": "RaveraDfmTree",
+      "receipt_path": "dag/derivations/integration/tfqm/evidence/ravera_dfm_tree_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "565e3ceb372a5224b75dd608f93d1732381eda4509f5d2ef016c102bf497c4d2",
+      "theorems": [
+        "mat2_mul_assoc",
+        "mat2_mul_id",
+        "spanning_tree_nonabelian_mat2_factorization"
+      ]
+    },
+    {
+      "content_sha256": "f74b791e64fb93a1810ae81005d8e9dd26b34ba99bee2eb1c4a925b0b0c1bb14",
+      "kind": "local_disk",
+      "path": "code/rust/src/ravera_dfm/lib.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "de18561144fe02e4f26f78ce4331623b969f54ab2af93f124606653fe645019b",
+      "kind": "local_disk",
+      "path": "code/rust/src/ravera_dfm/main.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "d22b3ee79f76a2b0a7feea221bb4473744977f380bb840c071fbab26ef4fa73f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/tfqm/ravera_dfm_tree.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "TFQM-RAVERA-TRIANGLE-TREE-DRESSING",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-15102",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-15102",
+    "EDGE::TFQ-0617::derives::DER-15102"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N20",
+    "N23"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For rational 2-by-2 matrices on the triangle rooted at vertex 0 with tree links 01 and 12 and chord 02, fix the root gauge to the identity and supply right inverses for the two tree links and the two non-root gauge matrices. The prescribed ordered matrix dressing sends both gauged tree links to the identity and leaves the dressed chord equal to U02 * (U12_inv * U01_inv).",
+  "statement_sha256": "dca6f3303f6e7b7f3551dc52cc0090acc2455289c537f260bf6ff279256c16c7",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "rooted-triangle-matrix-tree-dressing-with-supplied-right-inverses",
+      "role": "primary",
+      "statement_sha256": "dca6f3303f6e7b7f3551dc52cc0090acc2455289c537f260bf6ff279256c16c7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "rooted-triangle-matrix-tree-dressing-with-supplied-right-inverses",
+      "role": "secondary",
+      "statement_sha256": "dca6f3303f6e7b7f3551dc52cc0090acc2455289c537f260bf6ff279256c16c7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "rooted-triangle-matrix-tree-dressing-with-supplied-right-inverses",
+      "role": "secondary",
+      "statement_sha256": "dca6f3303f6e7b7f3551dc52cc0090acc2455289c537f260bf6ff279256c16c7",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The ordered rational matrix products make both tree links identity. The residual chord is the stated ordered product with the tree inverses.",
+    "reviewed_statement_sha256": "dca6f3303f6e7b7f3551dc52cc0090acc2455289c537f260bf6ff279256c16c7",
+    "slug": "rooted-triangle-matrix-tree-dressing-with-supplied-right-inverses",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Rational matrix tree dressing on a rooted triangle"
+}

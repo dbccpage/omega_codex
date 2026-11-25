@@ -1,0 +1,116 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ActorReport.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ActorReport",
+      "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_actor_report_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "32651e8955ca2c2ea3a6bd9360910ecea2d7d4539e9aab35da5f32a78f5bedcf",
+      "theorems": [
+        "report_has_no_decoder",
+        "report_requires_ask",
+        "inspect_once_solves",
+        "inspect_once_cost",
+        "correct_plan_pays_for_inspection",
+        "inspect_once_is_optimal",
+        "dispatch_iff_granted",
+        "resolved_action_has_no_permission_decoder"
+      ]
+    },
+    {
+      "bound_sha256": "ca4297e034e49e69b0faa437e3443d064f611ecde4d3fa5c98de20bd35c5358c",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/src/bin/check_actor_report.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_actor_report"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d4b24e0ab04b4274ad081c0dc1df1c4e5f575067386784fcff60e97b9940aa4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/der_9134_actor_report_observation.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d1bf358462c3f85b201d0bb9057a0c48f9af71a1fbb0cd1151d1958bb73a64d4",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/der_9134/actor_report_run.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "ACTOR-REPORT-PRICED-INSPECTION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S5_additive_cost_target"
+  ],
+  "id": "DER-9134",
+  "incoming_edge_ids": [
+    "EDGE::DER-349::derives::DER-9134",
+    "EDGE::OWE-01::supplies_terms::DER-9134",
+    "EDGE::OWE-03::supplies_terms::DER-9134",
+    "EDGE::TFQ-0626::derives::DER-9134"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N14",
+    "RT-07",
+    "N28"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In the supplied two-situation routing model the public report is constant, the required recommendation is the situation bit, rereading yields one outcome for price 1, and inspection returns the situation bit for price 3 without changing it. Actions are free. No decoder on the report image recovers the action, and every responder satisfying DER-349's Correct contract asks. Among all finite deterministic plans formed from answers, rereading and inspection, each correct plan pays at least 3 on each situation and inspecting once attains worst-case cost 3. Holding the routing situation fixed while varying the supplied permission gives the same recommendation, so no decoder of the recommendation recovers permission. Modeled dispatch yields an action exactly on a supplied grant. Rust enumerates 5,552 plans through observation depth three, evaluates both situations per plan, finds 1,386 correct plans with one minimum-cost plan, and finds no correct plan among the eight without inspection. It executes all six situation and permission cases. The world table, observations, cost rules and permission are supplied inputs. The experiment does not authenticate permission, establish sensor reliability in a real system, or demonstrate blind discovery or cross-domain transfer.",
+  "statement_sha256": "430a9e58f54a28fc06ed06cafa70c85b840e561a62456dce5f7123144450c1d8",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "exact-inspection-cost-and-separate-dispatch-permission",
+      "role": "primary",
+      "statement_sha256": "430a9e58f54a28fc06ed06cafa70c85b840e561a62456dce5f7123144450c1d8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "exact-inspection-cost-and-separate-dispatch-permission",
+      "role": "secondary",
+      "statement_sha256": "430a9e58f54a28fc06ed06cafa70c85b840e561a62456dce5f7123144450c1d8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03C",
+      "key": "model-theory",
+      "label": "Model theory",
+      "review_slug": "exact-inspection-cost-and-separate-dispatch-permission",
+      "role": "secondary",
+      "statement_sha256": "430a9e58f54a28fc06ed06cafa70c85b840e561a62456dce5f7123144450c1d8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "With a constant report and situation-dependent action, every correct deterministic plan needs inspection at price three. Permission is separately supplied in the dispatch model.",
+    "reviewed_statement_sha256": "430a9e58f54a28fc06ed06cafa70c85b840e561a62456dce5f7123144450c1d8",
+    "slug": "exact-inspection-cost-and-separate-dispatch-permission",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Actor report, priced inspection, and permission"
+}

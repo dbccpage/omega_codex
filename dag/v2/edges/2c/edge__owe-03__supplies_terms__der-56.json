@@ -1,0 +1,16 @@
+{
+  "edge_id": "EDGE::OWE-03::supplies_terms::DER-56",
+  "edge_terms_docs": [],
+  "from_id": "OWE-03",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Node DER-56 requires explicit admission(s) provided by OWE-03.",
+  "note_sha256": "c5ef6e82794d9907e8349e036339bc10c0acc8e15a6f09938a41554c509c6177",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S4_retention_state_bit",
+    "S5_additive_cost_target"
+  ],
+  "to_id": "DER-56"
+}

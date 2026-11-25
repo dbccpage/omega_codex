@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "46e3d97c56082498702fa94ece74069bf0e71513eeddd42a0483f2d59b6c107b",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/lggr_collision_recovery/source/rust/streaming.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4183",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4183",
+  "incoming_edge_ids": [
+    "EDGE::DER-115::motivates_bridge::OWE-4183",
+    "EDGE::OWE-3000::supplies_terms::OWE-4183"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Single fundamental cycle: weighted-l1 repair distance = |defect| * (min weight on cycle), certified by cycle-flow dual z = sign(defect)*minw*orientation (dual_value checks |z|<=w, D^T z=0). Read in dag/derivations/09_information/lggr_collision_recovery/source/rust/streaming.rs (sha256 46e3d97c5608), CochainMonitor docs. The reader could not decide whether a node carries it (DER-115). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "71335bb0ee8bf71d54775e0ea542cac83db78a064f07157175e3d41fba3235d2",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "single-fundamental-cycle-weighted-l1-repair-distance",
+      "role": "primary",
+      "statement_sha256": "71335bb0ee8bf71d54775e0ea542cac83db78a064f07157175e3d41fba3235d2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "single-fundamental-cycle-weighted-l1-repair-distance",
+      "role": "secondary",
+      "statement_sha256": "71335bb0ee8bf71d54775e0ea542cac83db78a064f07157175e3d41fba3235d2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "single-fundamental-cycle-weighted-l1-repair-distance",
+      "role": "secondary",
+      "statement_sha256": "71335bb0ee8bf71d54775e0ea542cac83db78a064f07157175e3d41fba3235d2",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Placing the entire signed residual on a minimum-weight cycle edge attains the cycle-flow dual bound for the stated single-cycle repair task.",
+    "reviewed_statement_sha256": "71335bb0ee8bf71d54775e0ea542cac83db78a064f07157175e3d41fba3235d2",
+    "slug": "single-fundamental-cycle-weighted-l1-repair-distance",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Single fundamental cycle: weighted-l1 repair distance = |defect| * (min weight on cycle), certified by …"
+}

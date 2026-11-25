@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "eeff58f2f0990c3b921260528be003e4e5396142fe1b46d7f9eb84d819218c37",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_04_anom_quantum_physics.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4799",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4799",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4799"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4799::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Smallest conductor giving an irrational cyclotomic branch weight is 5 (first n with phi(n)>2); weight (5-sqrt5)/10 with minimal polynomial 5x^2-5x+1; rational weights need N = lcm of denominators Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_04_anom_quantum_physics.md (sha256 eeff58f2f099), row branch_finegraining.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "65968952615780ffdc9bbf7b5d6c32758607a1c1852870495c0cee6ae186d262",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "cyclotomic-branch-weight-and-rational-refinement-counts",
+      "role": "primary",
+      "statement_sha256": "65968952615780ffdc9bbf7b5d6c32758607a1c1852870495c0cee6ae186d262",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "cyclotomic-branch-weight-and-rational-refinement-counts",
+      "role": "secondary",
+      "statement_sha256": "65968952615780ffdc9bbf7b5d6c32758607a1c1852870495c0cee6ae186d262",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "cyclotomic-branch-weight-and-rational-refinement-counts",
+      "role": "secondary",
+      "statement_sha256": "65968952615780ffdc9bbf7b5d6c32758607a1c1852870495c0cee6ae186d262",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The source computes the least equal-weight refinement size from rational denominators and gives the conductor-five irrational branch witness with its polynomial.",
+    "reviewed_statement_sha256": "65968952615780ffdc9bbf7b5d6c32758607a1c1852870495c0cee6ae186d262",
+    "slug": "cyclotomic-branch-weight-and-rational-refinement-counts",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Smallest conductor giving an irrational cyclotomic branch weight is 5 (first n with phi(n)>2); weight …"
+}

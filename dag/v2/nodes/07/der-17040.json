@@ -1,0 +1,111 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/FiniteRecoveryChecks.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.FiniteRecoveryChecks",
+      "receipt_path": "dag/derivations/integration/grade_one_agent_4/FiniteRecoveryChecks.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "71c35fcc30474f701602376b436e73e4c110a3bbbd78fe0a28c81424e2b84786",
+      "theorems": [
+        "may_formula_at_five",
+        "identity_fixed_points_and_kernel",
+        "five_blocks_four_switches",
+        "three_mark_tag_minimum",
+        "early_schedule_disagrees"
+      ]
+    },
+    {
+      "content_sha256": "29e70bcfcfa106c352b287b833342dd042650e1ad539c8cd9fec618d35497eb4",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_4/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "fa3c224cde5e887974c8e33f49915e84a8697a6516678763791494abbef0842f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_4/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "FINITE-RECOVERY-17040",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-17040",
+  "incoming_edge_ids": [
+    "EDGE::DER-186::motivates_bridge::DER-17040",
+    "EDGE::DER-189::motivates_bridge::DER-17040",
+    "EDGE::OWE-01::supplies_terms::DER-17040"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-17040::extends_to::OWE-4861",
+    "EDGE::DER-17040::extends_to::OWE-4862",
+    "EDGE::DER-17040::extends_to::OWE-4863",
+    "EDGE::DER-17040::extends_to::OWE-4864",
+    "EDGE::DER-17040::extends_to::OWE-4865"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The May formula yields ten at index five while its table gives nine. The earlier increment schedule gives eight at that index. On the rational line the identity fixes every point and its kernel is zero. The specified five-quantifier prefix changes quantifier four times. Separating the three marks requires three distinct tag values, and two binary coordinates attain the minimum.",
+  "statement_sha256": "974e521ddf29c8cce542a9a318197074a3e959dc5bb9f5f258f1b7ab17695e68",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "tower-table-discrepancies-and-finite-recovery-controls",
+      "role": "primary",
+      "statement_sha256": "974e521ddf29c8cce542a9a318197074a3e959dc5bb9f5f258f1b7ab17695e68",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "tower-table-discrepancies-and-finite-recovery-controls",
+      "role": "secondary",
+      "statement_sha256": "974e521ddf29c8cce542a9a318197074a3e959dc5bb9f5f258f1b7ab17695e68",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "tower-table-discrepancies-and-finite-recovery-controls",
+      "role": "secondary",
+      "statement_sha256": "974e521ddf29c8cce542a9a318197074a3e959dc5bb9f5f258f1b7ab17695e68",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "tower-table-discrepancies-and-finite-recovery-controls",
+      "role": "secondary",
+      "statement_sha256": "974e521ddf29c8cce542a9a318197074a3e959dc5bb9f5f258f1b7ab17695e68",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "This bundle checks two table discrepancies at index five, the identity-map fixed-point and kernel contrast, a fixed quantifier prefix and a three-mark encoding bound.",
+    "reviewed_statement_sha256": "974e521ddf29c8cce542a9a318197074a3e959dc5bb9f5f258f1b7ab17695e68",
+    "slug": "tower-table-discrepancies-and-finite-recovery-controls",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Two tower tables, a quantifier prefix, and a three-mark encoding"
+}

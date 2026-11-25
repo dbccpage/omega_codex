@@ -1,0 +1,110 @@
+{
+  "artifacts": [
+    {
+      "file": "lean4/TaggedCarrier.lean",
+      "kind": "lean_decl",
+      "module": "TaggedCarrier",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/tagged_carrier_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "c1fcea4f49f833576d4c5c871f56c634d98699f565f40355bd7368ab857bc22e",
+      "theorems": [
+        "section_law",
+        "onePerBit_read",
+        "scopes_agree",
+        "carriers_distinct",
+        "iso_is_sb_ra",
+        "iso_preserves",
+        "unique_readout_map"
+      ]
+    },
+    {
+      "bound_sha256": "6bd3e6bd8ee3398cccf3a35e191705a401254fed8bdf894d89abeb5b16907887",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/src/checks/checks_g02/src/tagged_carrier.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "file:tagged_carrier"
+    },
+    {
+      "bound_sha256": "4b5837a46b12e5f7992d0792b4b96caf65b584db5b2d7ae49e191fffffae6f96",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/test_tagged_carrier.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_tagged_carrier"
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "content_sha256": "088f651901e4e9b296ef9ce8e2cc26c15571e27d24d790494ed000c8acb492b9",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_709_tagged_carrier.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "28ea5159b5c52ed5bff2777bb109e53b689dce79ff70151d68d539f141966d35",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "TAGGED-CARRIER",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-709",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-709"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-709::extends_to::OWE-3980"
+  ],
+  "research_map_refs": [
+    "N28",
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/TaggedCarrier.lean (section 1 of dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md; a finite distinction, not an operational specification). A carrier tagged by k : Bool is the pair (k, b). section_law says read k (sect k b) = b. onePerBit_read says each tag has one point for each bit. scopes_agree says the frame numeral is 7 on both tags. carriers_distinct says the two points with the same bit differ. iso is sect true composed with read false. iso_is_sb_ra records that composition. iso_preserves says the map keeps the bit. unique_readout_map says every other map that keeps the bit agrees with iso on every point. Admissions: S0_lean_core_host. Not claimed: any minimum (no comparison class and no cost measure is fixed). This node discharges OWE-3980.",
+  "statement_sha256": "03b68eda2864f823add6acf9fa2af9c119d4298b4305f90020959dfd3c1c3227",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "distinct-tagged-carriers-and-unique-readout-map",
+      "role": "primary",
+      "statement_sha256": "03b68eda2864f823add6acf9fa2af9c119d4298b4305f90020959dfd3c1c3227",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "distinct-tagged-carriers-and-unique-readout-map",
+      "role": "secondary",
+      "statement_sha256": "03b68eda2864f823add6acf9fa2af9c119d4298b4305f90020959dfd3c1c3227",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Two different tagged carriers share a frame and each contains one point per bit. A section followed after the first readout gives the unique readout-preserving map.",
+    "reviewed_statement_sha256": "03b68eda2864f823add6acf9fa2af9c119d4298b4305f90020959dfd3c1c3227",
+    "slug": "distinct-tagged-carriers-and-unique-readout-map",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Two tagged carriers share a frame and a readout map"
+}

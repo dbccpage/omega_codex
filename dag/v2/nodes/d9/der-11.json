@@ -1,0 +1,141 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/RetentionAndRefusal.lean",
+      "kind": "lean_decl",
+      "module": "RetentionAndRefusal",
+      "receipt_path": "dag/derivations/integration/evidence/lean_receipts/retention_and_refusal_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "2734680344a49f7066e784cc9380f43518edb8ec4173f3d898d20d3ed69675bc",
+      "theorems": [
+        "decode_implies_fiber_const",
+        "fiber_const_implies_decodeFin_exact",
+        "oq06_history_report_criterion_fin",
+        "rt10_decodeFin_order_and_default_invariant_on_image",
+        "rt10_decodeFin_off_image_eq_default",
+        "rt05_unaryCongruent_iff_fiberConstant_all",
+        "rt05_fiberConstant_fixed_D_not_unaryCongruent"
+      ]
+    },
+    {
+      "bound_sha256": "935c7110c2a3b6a6e794a7cba1012babee47a97b8db336558816a71395096e47",
+      "crate": "checks_g05",
+      "file": "code/rust/src/checks/checks_g05/tests/test_lggr_finite_decoder_recovery.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_lggr_finite_decoder_recovery"
+    },
+    {
+      "content_sha256": "2de09c9daf6d3a9c9416d9201ffc00341f20caaacf738e674b983532f33a4234",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "192c2d2cbac79aab2530b4ebe09090af8b923b0a65d5344d03cef677d3407907",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "67979fdbb0a524ff15a87433105e3ec86c956a835858ed02359c879cb53239b3",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_11_oq_06_rt_05_rt_10_choice_free_report_factorization.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "35d9867b8b9d01c48523b0caa2283957f821c3e9fb1c9f7ac738ab51bd3816d9",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/lggr_finite_decoder_recovery/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "841a3dad103bc586262846120423fb36cefea06e67f3322d0909cce003886b1d",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/lggr_finite_decoder_recovery/recovery.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "04342053b47efa5337495ad2961cc97d9611d3e06bbcfec17cb8ee85eea2cbfb",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N09Information/LggrFiniteDecoderRecovery/DecoderRecovery.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ca9d4ff9d672e6a414cf51d7cac47b3401353d320a1179f5e32320c5630868ee",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N09Information/LggrFiniteDecoderRecovery/Oracle.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6b34681e89924a11aaa68efd4da2bb0dc094c9c666aa738a3f72dcd9792dd421",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py",
+      "role": "legacy_audit_script_archived"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "OQ-06-RT-05-RT-10-CHOICE-FREE-REPORT-FACTORIZATION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-11",
+  "incoming_edge_ids": [
+    "EDGE::DER-05::derives::DER-11",
+    "EDGE::OWE-01::supplies_terms::DER-11"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [
+    "EDGE::DER-11::derives::DER-209",
+    "EDGE::DER-11::derives::DER-52",
+    "EDGE::DER-11::extends_to::DER-117",
+    "EDGE::DER-11::extends_to::DER-158"
+  ],
+  "research_map_refs": [
+    "N18",
+    "N30",
+    "OQ-06",
+    "RT-05",
+    "RT-10"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Over any finite history list H : List Hist with DecidableEq V, state factors through report on H iff state is constant on report-fibers, realized constructively by first-match lookup decodeFin without Classical.choice (OQ-06); on the report image of H, decodeFin is invariant under list reordering/duplication and fallback default changes, while off-image queries return defaultS (RT-10); global UnaryCongruent S phi is equivalent to fiber constancy across all finite lists D : List alpha, whereas fiber constancy on a single fixed list D = [false] is strictly weaker (RT-05).",
+  "statement_sha256": "f4681fd57585656712dba3c593d87055b139f44a9cb771ee549ec18bc21776e1",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "finite-report-fiber-decoding",
+      "role": "primary",
+      "statement_sha256": "f4681fd57585656712dba3c593d87055b139f44a9cb771ee549ec18bc21776e1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "finite-report-fiber-decoding",
+      "role": "secondary",
+      "statement_sha256": "f4681fd57585656712dba3c593d87055b139f44a9cb771ee549ec18bc21776e1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A finite history admits a state decoder exactly when the state is constant in each report fiber. First-match lookup and image invariance use the supplied equality test.",
+    "reviewed_statement_sha256": "f4681fd57585656712dba3c593d87055b139f44a9cb771ee549ec18bc21776e1",
+    "slug": "finite-report-fiber-decoding",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Choice-Free Finite Report Decoding, Image Invariance, and Global-vs-Finite Congruence (OQ-06 / RT-05 / RT-10)"
+}

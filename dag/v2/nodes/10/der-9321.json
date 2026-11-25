@@ -1,0 +1,98 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/H3DischargeTwentieth.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.H3DischargeTwentieth",
+      "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_twentieth.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "04001b55a09cf6318d3a356edf628efe9dda8575f9c8a10faacd51fc33f24140",
+      "theorems": [
+        "added_cleared",
+        "added_oneTerm",
+        "additions_diverge",
+        "order_invariance",
+        "added_count_both_orders"
+      ]
+    },
+    {
+      "bound_sha256": "2defd9f168a61500df710be9827d54a4b939b38fcd0e7ca2e47726b8a44dd1ec",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/tests/h3_discharge_twentieth.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:h3_discharge_twentieth"
+    },
+    {
+      "content_sha256": "f6165d546fc26d0a7390d3a3955fddfc1c77572862f6b33d1ef09cda98ec7f9d",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9321_twentieth.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "H3-TWENTIETH-ORDER-CENSUS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9321",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9321"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_twentieth."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9321::extends_to::OWE-5017"
+  ],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On the twentieth pin carrier, two orders of add-term 2, add-term 3, and add assertion 1 r 0 end at one state whose added count is 3, and a removal followed by an identification diverges from that added count. Task: compare the two orders and the removal-identification path. Comparison class: the six orders explored by the shipped breadth-first search, and the two-step removal path. Cost: the added count.",
+  "statement_sha256": "e2bad329f9f4fea8dbede43db3fe27d2e1dab0bc2e1e196f62c874222e20e02a",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "two-addition-orders-coincide-and-removal-diverges-from-round-count",
+      "role": "primary",
+      "statement_sha256": "e2bad329f9f4fea8dbede43db3fe27d2e1dab0bc2e1e196f62c874222e20e02a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "two-addition-orders-coincide-and-removal-diverges-from-round-count",
+      "role": "secondary",
+      "statement_sha256": "e2bad329f9f4fea8dbede43db3fe27d2e1dab0bc2e1e196f62c874222e20e02a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two selected orders end at the same state with added count three. The removal and identification path separates added count from length.",
+    "reviewed_statement_sha256": "e2bad329f9f4fea8dbede43db3fe27d2e1dab0bc2e1e196f62c874222e20e02a",
+    "slug": "two-addition-orders-coincide-and-removal-diverges-from-round-count",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Two orders meet, and additions diverge"
+}

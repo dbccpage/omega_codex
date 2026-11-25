@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9124::derives::DER-12306",
+  "edge_terms_docs": [],
+  "from_id": "DER-9124",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "DER-12306 imports WitnessedDifference.ConstructiveRationalHost.",
+  "note_sha256": "58b67f8008a04d01278c36ee109bfa50e0806e968534f3de72cfdefc2645019d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-12306"
+}

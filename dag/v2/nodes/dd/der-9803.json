@@ -1,0 +1,126 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/BookedPhase/Compare.lean",
+      "kind": "lean_decl",
+      "module": "BookedPhase.Compare",
+      "receipt_path": "dag/derivations/10_finite_qm_core/booked_phase_registered/compare/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e05cc219b7f9b8e63ebcf6cc09b0db3200cff3e3b808e06d0712f612d393349d",
+      "theorems": [
+        "monoAQ_even_short",
+        "monoAQ_short",
+        "booked_hits",
+        "filter_short_of_hit",
+        "hit_of_filter_short",
+        "ccz_class_iff",
+        "quartic_hit_not_enough",
+        "cs_needs_booking",
+        "zero_cubic_needs_no_hit",
+        "twoCCZ_amp",
+        "twoCCZ_booking",
+        "twoCCZ_four",
+        "twoCCZ_two_AQ",
+        "czGraph_isAQ",
+        "k4_k0",
+        "cczEq_support_blind"
+      ]
+    },
+    {
+      "bound_sha256": "c971f7223ec37681a667e52f7cc3218eeb0078ea3c9fd114676777332a1b6554",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_booked_phase.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_booked_phase"
+    },
+    {
+      "bound_sha256": "5bc667068126e4466b6d1f4b4354da2cdf089217d5c94cdd9720f6b4118a0b04",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_booked_phase_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_booked_phase_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_booked_phase_mutations"
+    },
+    {
+      "content_sha256": "e0f1849a685b0f460f5e8dadeb9e24c0c1ee37ded1b226a4c73a98ffa7d1cea3",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_finite_qm_core/booked_phase_registered/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ea41fa70c284094efe0488ee451664206b6b36ed23962d19272de3a1ab07f43a",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_finite_qm_core/booked_phase/llm.txt",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "BOOKED-PHASE-BOOKING-COMPARISON",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9803",
+  "incoming_edge_ids": [
+    "EDGE::DER-9801::derives::DER-9803",
+    "EDGE::OWE-01::supplies_terms::DER-9803"
+  ],
+  "layer": "9_COMPUTATION_AND_COMPLEXITY",
+  "legacy_source_record": {
+    "rust_correspondence": "Replays the minimum coordinate booking of two disjoint cubic terms and a shared-variable negative control."
+  },
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N23"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/BookedPhase/Compare.lean (Namespaced copy of lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Compare.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.AQEval (DER-9801).) On Clifford+CCZ phase presentations, coordinate booking of a prefix certifies AQ exactly when the prefix meets every cubic term (ccz_class_iff), a hitting set of the cubic monomials; fixtures show the stabilizer-type 2^k count is not tight, booking size and width are incomparable, and booking does not see support constraints. The hitting-set view of branching on non-Clifford variables is known. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.",
+  "statement_sha256": "fd6f3bb08aca1eba1e9e1dbb393c4d9a2a12abe12b66d1ed48808b9e4df7c3a3",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "81P65",
+      "key": "quantum-circuits",
+      "label": "Quantum gates",
+      "review_slug": "coordinate-conditioning-criterion-hits-every-cubic-term",
+      "role": "primary",
+      "statement_sha256": "fd6f3bb08aca1eba1e9e1dbb393c4d9a2a12abe12b66d1ed48808b9e4df7c3a3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "coordinate-conditioning-criterion-hits-every-cubic-term",
+      "role": "secondary",
+      "statement_sha256": "fd6f3bb08aca1eba1e9e1dbb393c4d9a2a12abe12b66d1ed48808b9e4df7c3a3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "coordinate-conditioning-criterion-hits-every-cubic-term",
+      "role": "secondary",
+      "statement_sha256": "fd6f3bb08aca1eba1e9e1dbb393c4d9a2a12abe12b66d1ed48808b9e4df7c3a3",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The declared syntactic certificate holds exactly when the booked coordinates hit each cubic monomial. The fixtures compare that cost with width and support-sensitive choices.",
+    "reviewed_statement_sha256": "fd6f3bb08aca1eba1e9e1dbb393c4d9a2a12abe12b66d1ed48808b9e4df7c3a3",
+    "slug": "coordinate-conditioning-criterion-hits-every-cubic-term",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Coordinate booking on Clifford+CCZ phases is a cubic hitting set, with comparison fixtures"
+}

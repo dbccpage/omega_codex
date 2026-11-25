@@ -1,0 +1,81 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "90d53b795bc89dedd5ecb4616663b75b4459a6ceeaa50dfc94b22b0939c2d627",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a36b963bb67660b15665c69ea3e685dfc17343975f14947f7f447999dcbbda94",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/shortlist_44/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3581",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3581",
+  "incoming_edge_ids": [
+    "EDGE::DER-16420::extends_to::OWE-3581",
+    "EDGE::DER-16617::extends_to::OWE-3581",
+    "EDGE::DER-250::motivates_bridge::OWE-3581",
+    "EDGE::OWE-3000::supplies_terms::OWE-3581"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16617. Recovered claim (medium value): StableContent: protected separation implies trace-stable separation (protSep_trace_stable), with two countermodels to the converse and quiescent_iff_protected_separated. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), StableContent row. A check exists (lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/StableContent.lean:protSep_trace_stable) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "8b993540a15bb9a720b329365253b45ee438399367ef7655a410255f6747d756",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "protected-trace-stability-and-two-failed-converse-fixtures",
+      "role": "primary",
+      "statement_sha256": "8b993540a15bb9a720b329365253b45ee438399367ef7655a410255f6747d756",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "protected-trace-stability-and-two-failed-converse-fixtures",
+      "role": "secondary",
+      "statement_sha256": "8b993540a15bb9a720b329365253b45ee438399367ef7655a410255f6747d756",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16617",
+      "edge_note_sha256": "2e583c255a11f4dfc3e3af24457f76970b06bd6277171e73f6db4fab2df927f2",
+      "statement_sha256": "67b341fa9675aa8b22e313793eb8daa9689c1761f8c6289de349e8a7aa223a1d"
+    },
+    "rationale": "The forward trace result is retained and the converse fails at the named live and halted states.",
+    "reviewed_statement_sha256": "8b993540a15bb9a720b329365253b45ee438399367ef7655a410255f6747d756",
+    "slug": "protected-trace-stability-and-two-failed-converse-fixtures",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "StableContent: protected separation implies trace-stable separation (protSep_trace_stable), with two …"
+}

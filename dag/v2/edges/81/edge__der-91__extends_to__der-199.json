@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-91::extends_to::DER-199",
+  "edge_terms_docs": [],
+  "from_id": "DER-91",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "GeneralBoundaryCancellation states d o d = 0 on list chains; here d1 d0 = 0 is a table hypothesis from which adjointness gives the pairwise orthogonality; cited, not imported.",
+  "note_sha256": "5a4855154197c19a0e25ad6606d743659a6564773ca5ebd0555633999e349967",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-199"
+}

@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6061",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6061",
+  "incoming_edge_ids": [
+    "EDGE::DER-20::motivates_bridge::OWE-6061",
+    "EDGE::OWE-3000::supplies_terms::OWE-6061"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): PASS_TO_MASTER labels are self-scores; formal panels used answer-bearing IDs; paired-bout 10/10 counted an always-true field; blind-cluster prompts held answers; no 28-probe study exists. Legacy source: papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/paper.md:Historical findings and corrected interpretations. Listed in the legacy claim map legacy_2026-11-10/PFP-22.map.json as PFP-22/corrected-historical-findings; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "762f2f2ac7554b3767d300745090c5c42bfd9b4193ec9e74fc01cb58a8675cc5",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "historical-pfp-run-labels-and-answer-cue-corrections",
+      "role": "primary",
+      "statement_sha256": "762f2f2ac7554b3767d300745090c5c42bfd9b4193ec9e74fc01cb58a8675cc5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "62",
+      "key": "statistics",
+      "label": "Statistics",
+      "review_slug": "historical-pfp-run-labels-and-answer-cue-corrections",
+      "role": "secondary",
+      "statement_sha256": "762f2f2ac7554b3767d300745090c5c42bfd9b4193ec9e74fc01cb58a8675cc5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The source accounts for self-scoring, answer-bearing prompts and a constant decision field. It withdraws the stated 28-probe study.",
+    "reviewed_statement_sha256": "762f2f2ac7554b3767d300745090c5c42bfd9b4193ec9e74fc01cb58a8675cc5",
+    "slug": "historical-pfp-run-labels-and-answer-cue-corrections",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "PASS_TO_MASTER labels are self-scores; formal panels used answer-bearing IDs; paired-bout 10/10 counted an …"
+}

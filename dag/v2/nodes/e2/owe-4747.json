@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "612e2ebcbdce97a1dfc19058e456306f2f5e3c299bf264a1689041d46e4aec32",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_06.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4747",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4747",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4747"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4747::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Fraction-free Bareiss integer determinant: det[[2,0,1],[1,0,4],[3,-1,1]] = 7, swap case -30, K4 Laplacian minor = 16 (matrix-tree count). Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_06.md (sha256 612e2ebcbdce), determinant.rs row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "4de950917bca27fcf2b2647c7dd1e14b10bf7d0375672859024005a1dd5cf7eb",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "bareiss-determinants-and-k4-laplacian-minor",
+      "role": "primary",
+      "statement_sha256": "4de950917bca27fcf2b2647c7dd1e14b10bf7d0375672859024005a1dd5cf7eb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "bareiss-determinants-and-k4-laplacian-minor",
+      "role": "secondary",
+      "statement_sha256": "4de950917bca27fcf2b2647c7dd1e14b10bf7d0375672859024005a1dd5cf7eb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "bareiss-determinants-and-k4-laplacian-minor",
+      "role": "secondary",
+      "statement_sha256": "4de950917bca27fcf2b2647c7dd1e14b10bf7d0375672859024005a1dd5cf7eb",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Fraction-free elimination is compared with the recorded integer determinants, including the row-swap and four-vertex Laplacian cases.",
+    "reviewed_statement_sha256": "4de950917bca27fcf2b2647c7dd1e14b10bf7d0375672859024005a1dd5cf7eb",
+    "slug": "bareiss-determinants-and-k4-laplacian-minor",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Fraction-free Bareiss integer determinant: det[[2,0,1],[1,0,4],[3,-1,1]] = 7, swap case -30, K4 Laplacian …"
+}

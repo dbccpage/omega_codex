@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-157::motivates_bridge::DER-34984",
+  "edge_terms_docs": [],
+  "from_id": "DER-157",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The recovered source for OWE-4984 cites DER-157.",
+  "note_sha256": "7925063875ea3102f93cc26c2a1cb983349dcf1a30ebe8f8a864bd028b78a584",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-34984"
+}

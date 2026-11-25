@@ -1,0 +1,63 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "eb4246f8693b9b4aa2a8559431e6641137437b4284dc3bde7a0cd41b988fa6ca",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "H3-BASE-OPEN-REMAINDER",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-5000",
+  "incoming_edge_ids": [
+    "EDGE::DER-9303::motivates_bridge::OWE-5000",
+    "EDGE::DER-9327::motivates_bridge::OWE-5000",
+    "EDGE::DER-9345::motivates_bridge::OWE-5000",
+    "EDGE::OWE-01::supplies_terms::OWE-5000"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Historical helper declarations of the base seed are not restated one by one. Basic.lean and Cost.lean stay open on DER-9303. This node records that open remainder.",
+  "statement_sha256": "795956e49d7057893c7ca88f55e7b7cc5385fe97b9e519fa73b99f22db7deb19",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "base-seed-basic-and-cost-helper-recovery",
+      "role": "primary",
+      "statement_sha256": "795956e49d7057893c7ca88f55e7b7cc5385fe97b9e519fa73b99f22db7deb19",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "base-seed-basic-and-cost-helper-recovery",
+      "role": "secondary",
+      "statement_sha256": "795956e49d7057893c7ca88f55e7b7cc5385fe97b9e519fa73b99f22db7deb19",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The open record names the remaining base Basic and Cost declarations beyond the registered answer table and append bounds.",
+    "reviewed_statement_sha256": "795956e49d7057893c7ca88f55e7b7cc5385fe97b9e519fa73b99f22db7deb19",
+    "slug": "base-seed-basic-and-cost-helper-recovery",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Unrestated helpers of the base seed"
+}

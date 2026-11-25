@@ -1,0 +1,91 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "bfe38af109a618b13277a13fc351483462886c4721fbb9247337c70970133ee6",
+      "crate": "tfqm_engine_integration_tests",
+      "file": "code/rust/tests/ready_followup.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:ready_followup"
+    },
+    {
+      "content_sha256": "f40ef198cc3dcd5812a01c63a84035ad9d446a8dbac4409dcaacf6ce54882b09",
+      "kind": "local_disk",
+      "path": "code/rust/src/finite_probability/entropy_exact.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "e0caa0cc792e0f919d5b322dc8cac2ef4223a3d9265675080ebb5d4689b45766",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_25/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "254ad85c8cecb72d015ee7a9bba3ea7abb991348b8670b8cc728986a9a2c1f54",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "READY-FOLLOWUP-3090",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16371",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16371"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16371::extends_to::OWE-3090"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For each positive probability x put z=(x−1)/(x+1). The first M≥1 terms of 2Σ z^(2j+1)/(2j+1) give s. All omitted terms are nonpositive and their absolute sum is bounded by T=2|z|^(2M+1)/((2M+1)(1−z²)). Hence −Σxs ≤ S ≤ −Σxs+ΣxT. A zero mass contributes zero. Exact power sums give purity Σx², equal to one exactly for a point mass of a normalized nonnegative spectrum.",
+  "statement_sha256": "a1938ed996a5fc338c0c1d511b0b46494d897df34aeb0e5ae4a44cb190d78fb0",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "rational-spectrum-entropy-atanh-enclosure-and-purity",
+      "role": "primary",
+      "statement_sha256": "a1938ed996a5fc338c0c1d511b0b46494d897df34aeb0e5ae4a44cb190d78fb0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26",
+      "key": "real-analysis",
+      "label": "Real functions",
+      "review_slug": "rational-spectrum-entropy-atanh-enclosure-and-purity",
+      "role": "secondary",
+      "statement_sha256": "a1938ed996a5fc338c0c1d511b0b46494d897df34aeb0e5ae4a44cb190d78fb0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "65",
+      "key": "numerical-analysis",
+      "label": "Numerical analysis",
+      "review_slug": "rational-spectrum-entropy-atanh-enclosure-and-purity",
+      "role": "secondary",
+      "statement_sha256": "a1938ed996a5fc338c0c1d511b0b46494d897df34aeb0e5ae4a44cb190d78fb0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A geometric tail bounds each logarithm truncation and the endpoints sum over positive masses. Exact power sums include a purity test on the normalized spectrum.",
+    "reviewed_statement_sha256": "a1938ed996a5fc338c0c1d511b0b46494d897df34aeb0e5ae4a44cb190d78fb0",
+    "slug": "rational-spectrum-entropy-atanh-enclosure-and-purity",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Rational bounds on spectral entropy"
+}

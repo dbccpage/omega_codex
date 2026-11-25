@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "5d38a734a1c0e373a357dbf4d58969ea8d5df5ac7a4c2c13b2711859a1a6919e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "38cb9edfc6b9f0daab15e96615388c5726e3b33de6be97593a93dea3ccb826ee",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent4/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4891",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4891",
+  "incoming_edge_ids": [
+    "EDGE::DER-24891::extends_to::OWE-4891",
+    "EDGE::OWE-07::motivates_bridge::OWE-4891",
+    "EDGE::OWE-3000::supplies_terms::OWE-4891"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Independent result at DER-24891. The supplied quotient has unique fresh representatives. The divisor recurrence identifies Möbius μ and the coprime residue count identifies Euler φ on positive integers, preserving the historical classical nonclaim. Recovered claim (low value): 19L57G1 legacy result not carried: fresh-rep balance (Moebius, phi), ruled classical. Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "79087d2f3a837e9e52a05a8e46460524b56ef3d680f0ddc40e6442f0425e1465",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "native-qone-fresh-representatives-moebius-euler-balance",
+      "role": "primary",
+      "statement_sha256": "79087d2f3a837e9e52a05a8e46460524b56ef3d680f0ddc40e6442f0425e1465",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "native-qone-fresh-representatives-moebius-euler-balance",
+      "role": "secondary",
+      "statement_sha256": "79087d2f3a837e9e52a05a8e46460524b56ef3d680f0ddc40e6442f0425e1465",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The recovered result retains the original classical terms for multiplicative arithmetic and the separate receiver dependency.",
+    "reviewed_statement_sha256": "79087d2f3a837e9e52a05a8e46460524b56ef3d680f0ddc40e6442f0425e1465",
+    "slug": "native-qone-fresh-representatives-moebius-euler-balance",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "19L57G1 legacy result not carried: fresh-rep balance (Moebius, phi), ruled classical."
+}

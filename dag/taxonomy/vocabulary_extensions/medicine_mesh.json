@@ -1,0 +1,26 @@
+[
+  {
+    "key": "clinical-epidemiology",
+    "system": "MeSH",
+    "code": "D004813",
+    "label": "Epidemiology and causal biostatistics",
+    "url": "https://meshb.nlm.nih.gov/record/ui?ui=D004813",
+    "title_pattern": "\\b(epidemiolog\\w*|clinical trial\\w*|cohort study|biostatistic\\w*)\\b"
+  },
+  {
+    "key": "diagnostic-biomarkers",
+    "system": "MeSH",
+    "code": "D015415",
+    "label": "Biomarkers and diagnostic sensitivity",
+    "url": "https://meshb.nlm.nih.gov/record/ui?ui=D015415",
+    "title_pattern": "\\b(biomarker\\w*|diagnostic assay|specificity and sensitivity)\\b"
+  },
+  {
+    "key": "pharmacokinetics-modeling",
+    "system": "MeSH",
+    "code": "D010599",
+    "label": "Pharmacokinetics and compartmental dosing",
+    "url": "https://meshb.nlm.nih.gov/record/ui?ui=D010599",
+    "title_pattern": "\\b(pharmacokinetic\\w*|dose[- ]response|compartmental model\\w*)\\b"
+  }
+]

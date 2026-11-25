@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16::derives::DER-19",
+  "edge_terms_docs": [],
+  "from_id": "DER-16",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Campaigns 1-3 audit synthesis consolidates all 9 Lean modules and check scripts.",
+  "note_sha256": "dc5c22a7f50a00079fbf34b7eb2b0b303a1ab22f983d920889c022dd1416c77e",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-19"
+}

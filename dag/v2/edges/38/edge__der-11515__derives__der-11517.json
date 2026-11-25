@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-11515::derives::DER-11517",
+  "edge_terms_docs": [],
+  "from_id": "DER-11515",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "PhaseKernels.TraceCharacterGauss extends FinField, StarAddChar, linear_char_sum_eq_zero, and quad_gauss_norm_sq to the trace character.",
+  "note_sha256": "047f86cb064ae5de8418c5c8be569731f7f7dc08eff840bfbc7a339ff0c250b6",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-11517"
+}

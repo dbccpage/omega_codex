@@ -1,0 +1,106 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ForestCutPotential.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ForestCutPotential",
+      "receipt_path": "dag/derivations/08_spine/obligation_derivations/evidence/ForestCutPotential.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "3eb82c2c3823c595d8eaab40a96d18bde80d8e17275e072883aaff0793632e16",
+      "theorems": [
+        "potential",
+        "integer_exact",
+        "rational_exact"
+      ]
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "content_sha256": "d6db8eb63dc849857075589ec3b357f3a707af14c65e1ad3b6f69da3a0b6a56f",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/forest_cut_potential.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "3e80ff7005d7bd6dc4ed83ebcbb39d74b739ccaa98d756d730f5fe55191b513e",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/repair.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "83b5684f2ecda1178f926108a91593924435890323fecfc319ebc073c337f42e",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_16204_forest_cut_potential.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "2149724b539fdd7a279dfdbbb6ac0f1f6810967ee007e58a50ed36f3e387d37a",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/atlas_summaries/der_16204_forest_cut_potential.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "FORESTCUTPOTENTIAL",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16204",
+  "incoming_edge_ids": [
+    "EDGE::DER-9124::derives::DER-16204",
+    "EDGE::OWE-01::supplies_terms::DER-16204"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16204::extends_to::OWE-3022"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "If each edge occurrence can be cut off from its other endpoint while preserving the sides of all remaining edges, every weighting is a potential difference over the integers and the rationals. The cited no-return-walk handoff also establishes both specializations directly. The Rust census checks edge lists of length 0 through 2 on vertices 0 through 2, with integer weights from -2 through 2 and reduced rational weights whose numerator is from -2 through 2 and whose denominator is 1 or 2: every such list that meets the cut condition has a potential, built by the same recurrence as the Lean proof, whose edge differences recover those weights; that census does not decide the claim for every forest or every weighting.",
+  "statement_sha256": "9f44ae777561db476937898e7a8dff990409eb37118afa20f2299980973975cd",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "integer-and-rational-forest-exactness-from-edge-occurrence-cuts",
+      "role": "primary",
+      "statement_sha256": "9f44ae777561db476937898e7a8dff990409eb37118afa20f2299980973975cd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "integer-and-rational-forest-exactness-from-edge-occurrence-cuts",
+      "role": "secondary",
+      "statement_sha256": "9f44ae777561db476937898e7a8dff990409eb37118afa20f2299980973975cd",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Isolating each occurrence across a cut while preserving the other edges yields a potential for every weighting. The no-return-walk theorem is linked separately.",
+    "reviewed_statement_sha256": "9f44ae777561db476937898e7a8dff990409eb37118afa20f2299980973975cd",
+    "slug": "integer-and-rational-forest-exactness-from-edge-occurrence-cuts",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Integer and rational potentials on a graph forest"
+}

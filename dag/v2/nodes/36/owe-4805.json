@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "eeff58f2f0990c3b921260528be003e4e5396142fe1b46d7f9eb84d819218c37",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_04_anom_quantum_physics.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4805",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4805",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4805"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4805::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): von Neumann entropy of a rational spectrum is an exact rational combination of ln(prime) Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_04_anom_quantum_physics.md (sha256 eeff58f2f099), row exact_entropy.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "e01cf91066bd79e283f97f76faeab84962d6059e5768d80af752ab4f8f1d25cc",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "rational-spectrum-von-neumann-entropy-log-form",
+      "role": "primary",
+      "statement_sha256": "e01cf91066bd79e283f97f76faeab84962d6059e5768d80af752ab4f8f1d25cc",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "rational-spectrum-von-neumann-entropy-log-form",
+      "role": "secondary",
+      "statement_sha256": "e01cf91066bd79e283f97f76faeab84962d6059e5768d80af752ab4f8f1d25cc",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P15",
+      "key": "quantum-measurement",
+      "label": "Quantum measurement theory, state operations, state preparations",
+      "review_slug": "rational-spectrum-von-neumann-entropy-log-form",
+      "role": "secondary",
+      "statement_sha256": "e01cf91066bd79e283f97f76faeab84962d6059e5768d80af752ab4f8f1d25cc",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Factoring the rational spectral weights gives exact coefficients of prime logarithms and the source checks against a second entropy form.",
+    "reviewed_statement_sha256": "e01cf91066bd79e283f97f76faeab84962d6059e5768d80af752ab4f8f1d25cc",
+    "slug": "rational-spectrum-von-neumann-entropy-log-form",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "von Neumann entropy of a rational spectrum is an exact rational combination of ln(prime)"
+}

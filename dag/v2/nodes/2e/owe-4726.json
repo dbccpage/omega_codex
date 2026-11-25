@@ -1,0 +1,62 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "835f6371a2d6c4eddd3bce1735096370cd7887ad4918992291717111dc064009",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_06_mub_part_7.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4726",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4726",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4726"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4726::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): The two Conjecture-2 identities also vanish on 2-circulant 6x6 matrices that are not Hadamard, so passing them is weak for that shape. Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_06_mub_part_7.md (sha256 835f6371a2d6), mub6_matolcsi_weiner_conj2.rs survey 554-626. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "9f95e5fd4b512a787319f8a1c8ecb4ae32e7aa7410d6a414d972aefdeca16267",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81P55",
+      "key": "quantum-bases",
+      "label": "Special bases (entangled, mutual unbiased, etc.)",
+      "review_slug": "matolcsi-weiner-vanishing-nonhadamard-controls",
+      "role": "primary",
+      "statement_sha256": "9f95e5fd4b512a787319f8a1c8ecb4ae32e7aa7410d6a414d972aefdeca16267",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "matolcsi-weiner-vanishing-nonhadamard-controls",
+      "role": "secondary",
+      "statement_sha256": "9f95e5fd4b512a787319f8a1c8ecb4ae32e7aa7410d6a414d972aefdeca16267",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two tested identities also hold for stated two-circulant examples outside the Hadamard class, so they fail to distinguish that class there.",
+    "reviewed_statement_sha256": "9f95e5fd4b512a787319f8a1c8ecb4ae32e7aa7410d6a414d972aefdeca16267",
+    "slug": "matolcsi-weiner-vanishing-nonhadamard-controls",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The two Conjecture-2 identities also vanish on 2-circulant 6x6 matrices that are not Hadamard, so passing …"
+}

@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6c8583d363b173fd6e3d390d9623723dc7d9627fd81b0a1fbd8f1eb34b66a07f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_three_identification/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6210",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6210",
+  "incoming_edge_ids": [
+    "EDGE::DER-146::motivates_bridge::OWE-6210",
+    "EDGE::DER-26210::extends_to::OWE-6210",
+    "EDGE::OWE-3000::supplies_terms::OWE-6210"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-26210 on the pinned finite runs. Recovered claim (low value): Of 288 accepted identification minima, 218 contain a uniform rule (164 rule alone); no accepted minimum admits a form; mu1 and mu2 trees coincide. Legacy source: research/identification_dual/CLAIM_LEDGER.md:ID-07. Listed in the legacy claim map legacy_2026-11-09/L57-research-09.map.json as L57-research-09/idd-rule-items-dominate; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "6468161e734e1c2f75539b8bf0bc5785ec0d2bec02b30532ad2df7cc4ef433ca",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "uniform-rule-and-fresh-form-counts-in-the-pinned-minima",
+      "role": "primary",
+      "statement_sha256": "6468161e734e1c2f75539b8bf0bc5785ec0d2bec02b30532ad2df7cc4ef433ca",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "uniform-rule-and-fresh-form-counts-in-the-pinned-minima",
+      "role": "secondary",
+      "statement_sha256": "6468161e734e1c2f75539b8bf0bc5785ec0d2bec02b30532ad2df7cc4ef433ca",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-26210",
+      "edge_note_sha256": "6a063a56d7a81d9e94292f0285374c49f0a4d2cbc4999ad3a668af781ccb7107",
+      "statement_sha256": "b677b38836dcfbdc145bce066336eca173838849595081430dce47ab8864d24f"
+    },
+    "rationale": "The count of uniform-rule cases, rule-alone cases and new forms uses the 288 accepted minima. The graph equality erases the cost label.",
+    "reviewed_statement_sha256": "6468161e734e1c2f75539b8bf0bc5785ec0d2bec02b30532ad2df7cc4ef433ca",
+    "slug": "uniform-rule-and-fresh-form-counts-in-the-pinned-minima",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Of 288 accepted identification minima, 218 contain a uniform rule (164 rule alone); no accepted minimum …"
+}

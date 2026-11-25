@@ -1,0 +1,54 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "catalogue-record",
+  "code": "INTAKE-6037",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6037",
+  "incoming_edge_ids": [
+    "EDGE::DER-20::motivates_bridge::OWE-6037",
+    "EDGE::DER-36037::extends_to::OWE-6037",
+    "EDGE::OWE-3000::supplies_terms::OWE-6037"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-36037. The primary source corrects this historical assertion. Recovered claim (low value): Recovered Genesis receipt REC_GENESIS_SUITE_1790611114 differs from REC_GENESIS_SUITE_1790618314 cited in the findings note; identity cannot be inferred from matching prose. Legacy source: papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/README.md; paper_change_log.md:0.2.1. Listed in the legacy claim map legacy_2026-11-10/PFP-22.map.json as PFP-22/receipt-id-mismatch; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "5fdc73428a1d66872c4462368ac1a23d2e7b336bedef07a57557f53af8f4c3f1",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-correction",
+      "dag_id": "DER-36037",
+      "statement_sha256": "7822c9bd95ac190a4c026c79be870c3bfb75aec993b39e441d8c2008f93eafdb"
+    },
+    "rationale": "The historical intake transposes the two receipt identifiers. The pinned source identifies the recovered receipt by suffix 8314 and the findings citation by suffix 1114.",
+    "reviewed_statement_sha256": "5fdc73428a1d66872c4462368ac1a23d2e7b336bedef07a57557f53af8f4c3f1",
+    "slug": "recovered-and-cited-genesis-receipt-identifiers",
+    "status": "CURRENT",
+    "topic_review": "reviewed-catalogue-record"
+  },
+  "title": "Recovered Genesis receipt REC_GENESIS_SUITE_1790611114 differs from REC_GENESIS_SUITE_1790618314 cited in …"
+}

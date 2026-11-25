@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-46::supplies_terms::OWE-204",
+  "edge_terms_docs": [],
+  "from_id": "OWE-46",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Reuse the explicit real-analysis host debt without treating it as a constructed host.",
+  "note_sha256": "852d3234ce999100e48eef2a057aca33986005870ffd22945d10e7fe33879773",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "real_analysis_host_terms"
+  ],
+  "to_id": "OWE-204"
+}

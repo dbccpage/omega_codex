@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12302::motivates_bridge::OWE-10302",
+  "edge_terms_docs": [],
+  "from_id": "DER-12302",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The obstruction is that mixing does not take disjoint partitions to disjoint partitions; which recodings do, and a pair-carrier refinement, are owed.",
+  "note_sha256": "94a672bcc05f9003b9d37b947c695ae9fed6780ad32dfdf42da350484d9a7475",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-10302"
+}

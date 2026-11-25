@@ -1,0 +1,80 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "IMAGINED",
+  "claim_role": "planned-target",
+  "code": "STAGE-11-SIMPLICIAL-REGGE-GRAVITY",
+  "defines_terms": [
+    "simplicial_metric_edge_terms"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "simplicial_metric_edge_terms"
+  ],
+  "id": "IMG-08",
+  "incoming_edge_ids": [
+    "EDGE::DER-11301::extends_to::IMG-08",
+    "EDGE::DER-12700::extends_to::IMG-08",
+    "EDGE::DER-12702::extends_to::IMG-08",
+    "EDGE::DER-12703::extends_to::IMG-08",
+    "EDGE::DER-14701::motivates_bridge::IMG-08",
+    "EDGE::DER-53::extends_to::IMG-08",
+    "EDGE::DER-65::extends_to::IMG-08",
+    "EDGE::DER-74::extends_to::IMG-08",
+    "EDGE::IMG-01::extends_to::IMG-08"
+  ],
+  "layer": "7_IMAGINED_COSMOS_EXTENSION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N28",
+    "N30"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Building on the tetrahedral Bianchi identity, OBL-R03 cochain-curvature vs. Regge-deficit split, and combinatorial discrete Gauss-Bonnet theorem 6*V - sumK = 6*(V - E + F) in DER-53 (lean4/WitnessedDifference/DiscreteGaussBonnet.lean), couple dynamical edge-length assignments on 3D/4D triangulations to form a discrete Regge-Barbero-Immirzi variational action.",
+  "statement_sha256": "ee95f3f91d0397fb69182ec5f94b615584a27ebfb7beb74e819045eec193c34b",
+  "status_detail": "PLANNED_STAGE",
+  "subjects": [
+    {
+      "code": "6287ac05-d956-4c3c-9882-8ea7a798f964",
+      "key": "general-relativity",
+      "label": "General relativity",
+      "review_slug": "simplicial-regge-variation",
+      "role": "primary",
+      "statement_sha256": "ee95f3f91d0397fb69182ec5f94b615584a27ebfb7beb74e819045eec193c34b",
+      "system": "PhySH"
+    },
+    {
+      "code": "52",
+      "key": "combinatorial-geometry",
+      "label": "Convex and discrete geometry",
+      "review_slug": "simplicial-regge-variation",
+      "role": "secondary",
+      "statement_sha256": "ee95f3f91d0397fb69182ec5f94b615584a27ebfb7beb74e819045eec193c34b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "53",
+      "key": "differential-geometry",
+      "label": "Differential geometry",
+      "review_slug": "simplicial-regge-variation",
+      "role": "secondary",
+      "statement_sha256": "ee95f3f91d0397fb69182ec5f94b615584a27ebfb7beb74e819045eec193c34b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "This is a planned variational theory on length-dependent simplicial data.",
+    "reviewed_statement_sha256": "ee95f3f91d0397fb69182ec5f94b615584a27ebfb7beb74e819045eec193c34b",
+    "slug": "simplicial-regge-variation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Simplicial 3D/4D Regge-Barbero-Immirzi Curvature and Discrete Einstein-Hilbert Action"
+}

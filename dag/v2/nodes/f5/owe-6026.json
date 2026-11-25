@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6026",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6026",
+  "incoming_edge_ids": [
+    "EDGE::DER-36026::extends_to::OWE-6026",
+    "EDGE::DER-51::motivates_bridge::OWE-6026",
+    "EDGE::OWE-3000::supplies_terms::OWE-6026"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-36026. Recovered claim (low value): Counterexample 4.2: one edge, B=(-1,1), full coverage, weight 1: w_t=(t)=B(0,t) has Phi=Gamma=0, so 0->w_t is admitted for all t though |w_t|=|t|; a quotient residual cannot bound raw coordinates. Legacy source: papers/non_pfp/008_observer_robust_control_of_obstruction_diagnostics/observer_control.md:Counterexample 4.2; code/tests/test_coordinate_scope.py:test_exact_one_edge_counterexample_to_raw_coordinate_bound. Listed in the legacy claim map legacy_2026-11-10/PFP-14.map.json as PFP-14/quotient-seminorm-no-raw-bound; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "db2aa5a15d363b6bacf83c3bf2c04850ab84b24eb1e615640a4fc877539dc829",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "zero-one-edge-residual-with-unbounded-raw-report",
+      "role": "primary",
+      "statement_sha256": "db2aa5a15d363b6bacf83c3bf2c04850ab84b24eb1e615640a4fc877539dc829",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "zero-one-edge-residual-with-unbounded-raw-report",
+      "role": "secondary",
+      "statement_sha256": "db2aa5a15d363b6bacf83c3bf2c04850ab84b24eb1e615640a4fc877539dc829",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-36026",
+      "edge_note_sha256": "c959d9dfe2be86b24969ddff8e8e4261252daeeb64faf83572872ef3f9dff82c",
+      "statement_sha256": "f1d335eff1b0208112bf76bd49c69327b0f47116b9265be9a61ad7c78d6f66b5"
+    },
+    "rationale": "Any rational one-edge report is fit exactly by its endpoint potential. Residual and empty-face curvature vanish without an upper bound on that report.",
+    "reviewed_statement_sha256": "db2aa5a15d363b6bacf83c3bf2c04850ab84b24eb1e615640a4fc877539dc829",
+    "slug": "zero-one-edge-residual-with-unbounded-raw-report",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Counterexample 4.2: one edge, B=(-1,1), full coverage, weight 1: w_t=(t)=B(0,t) has Phi=Gamma=0, so 0->w_t …"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-187::motivates_bridge::OWE-56",
+  "edge_terms_docs": [],
+  "from_id": "DER-187",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "the right-runner needs a fresh blank at every step.",
+  "note_sha256": "2ff56784ff2e1686c7ffd5dad12d84f31546b327a945d09a00c46c65b4dd5183",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-56"
+}

@@ -1,0 +1,115 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwo/Colourings.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwo.Colourings",
+      "receipt_path": "dag/derivations/integration/grade2_agent4/Colourings.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d5bbeb5ba2074d2007a9729e847c353261903dfec772436f157d001f87fda3de",
+      "theorems": [
+        "threshold"
+      ]
+    },
+    {
+      "bound_sha256": "3eb96b89d91e630d46f6a5d328560978bef4780fee52ff981e6d209d31a3b4e7",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:grade_two_fixtures"
+    },
+    {
+      "content_sha256": "38cb9edfc6b9f0daab15e96615388c5726e3b33de6be97593a93dea3ccb826ee",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent4/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "03fb8998367b5e9d96896f9007529edccb3a4f9ba6ecb558d70a1b718c334149",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-10/units/PFP-48.map.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e6f69ba6d23a27092e0b42614579f8ea7515c3469f83c328c15a4215de665f9c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent4/fixtures/c043_poison_04.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e8b36f240b9bda45de7558f0a4fafa3508fbb9911cca117d581d306eae45c26d",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent4/fixtures/w23.cnf",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "83aa8beecaf3a5d112da10c5db52c29b5ff657887271bfe222af90ca1c0ce9e5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent4/fixtures/w23.drat",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1b40cc706ad6aa3c69187957d8a80ca0afe42dec379c0c4fd3614a5bdce8356b",
+      "kind": "local_disk",
+      "path": "code/rust/src/quantum_physics/examples/grade_two_readouts.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "INTAKE-RESULT-6365",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-26365",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-26365"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-26365::extends_to::OWE-6365"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "W(2,3)=9 by six avoiding words of length eight and none of length nine, with the pinned binary CNF independently refuted by a checked DRAT trace.",
+  "statement_sha256": "beac1fe8ed2e9ca61753a79d360abe59fdfe1dea791dfbce1abbcba9479c168c",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "two-colour-three-term-progression-threshold",
+      "role": "primary",
+      "statement_sha256": "beac1fe8ed2e9ca61753a79d360abe59fdfe1dea791dfbce1abbcba9479c168c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "two-colour-three-term-progression-threshold",
+      "role": "secondary",
+      "statement_sha256": "beac1fe8ed2e9ca61753a79d360abe59fdfe1dea791dfbce1abbcba9479c168c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Six avoiding binary words exist at length eight and none at nine. The pinned unsatisfiable certification checks the nine-position bound.",
+    "reviewed_statement_sha256": "beac1fe8ed2e9ca61753a79d360abe59fdfe1dea791dfbce1abbcba9479c168c",
+    "slug": "two-colour-three-term-progression-threshold",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "W(2,3)=9: {1..8} has a 2-colouring with no mono 3-AP (e.g"
+}

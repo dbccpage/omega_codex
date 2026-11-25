@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-345::extends_to::DER-11504",
+  "edge_terms_docs": [],
+  "from_id": "DER-345",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "The z = i kernel of DER-345 at N = 4 fails the forced count of eight units per turn.",
+  "note_sha256": "7a5bc20e41dc38af85f037c42da7676f25e4acc780e3f59f70d28a5b270c48ef",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-11504"
+}

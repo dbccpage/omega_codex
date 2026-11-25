@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6268",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6268",
+  "incoming_edge_ids": [
+    "EDGE::DER-251::motivates_bridge::OWE-6268",
+    "EDGE::DER-36268::extends_to::OWE-6268",
+    "EDGE::OWE-3000::supplies_terms::OWE-6268"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-36268. Recovered claim (low value): recordReader and depthReader are functions of the state, and rstepDet/r2stepDet are stepDetOf at those readers by rfl (three_readers_one_runner). Legacy source: research/record_reading/lean/Depth.lean:three_readers_one_runner. Listed in the legacy claim map legacy_2026-11-09/L57-research-17.map.json as L57-research-17/three-readers-one-runner; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "d7c5d5c03b55337eb83a40c7870e2807f7e4af1be26515494e0796a62b9fbd12",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "three-state-readers-specialize-one-deterministic-runner",
+      "role": "primary",
+      "statement_sha256": "d7c5d5c03b55337eb83a40c7870e2807f7e4af1be26515494e0796a62b9fbd12",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "three-state-readers-specialize-one-deterministic-runner",
+      "role": "secondary",
+      "statement_sha256": "d7c5d5c03b55337eb83a40c7870e2807f7e4af1be26515494e0796a62b9fbd12",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-36268",
+      "edge_note_sha256": "fcded6e4a0408c426e864178c0bd16edd529ba18f6139e28a904cb8d1a13249f",
+      "statement_sha256": "b006a4b7dd56def22833a5f35a50ead319adf9553489005bf63c777f07347887"
+    },
+    "rationale": "The record and depth step definitions substitute their state readers into the generic runner used for the active reader.",
+    "reviewed_statement_sha256": "d7c5d5c03b55337eb83a40c7870e2807f7e4af1be26515494e0796a62b9fbd12",
+    "slug": "three-state-readers-specialize-one-deterministic-runner",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "recordReader and depthReader are functions of the state, and rstepDet/r2stepDet are stepDetOf at those …"
+}

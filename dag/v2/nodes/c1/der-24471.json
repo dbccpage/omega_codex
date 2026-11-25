@@ -1,0 +1,90 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwo/QuantumReadouts.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwo.QuantumReadouts",
+      "receipt_path": "dag/derivations/integration/grade2_agent4/QuantumReadouts.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a4b5e2cd6c174cf6066349fa7fdf1dc7d9ae972f2196ab52a919a08e28710e59",
+      "theorems": [
+        "dynamics",
+        "conjugation_trace"
+      ]
+    },
+    {
+      "content_sha256": "38cb9edfc6b9f0daab15e96615388c5726e3b33de6be97593a93dea3ccb826ee",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent4/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "00bdd9d49688fbf0c8028a3cea04aef1c7f19386e8b1f7b1ffaeada00d8741e9",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154",
+      "kind": "local_disk",
+      "path": "lean4/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-4471",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24471",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24471"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24471::extends_to::OWE-4471"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Integer 2×2 conjugation with VU=I preserves trace; associativity, Euler strictness and the cross term hold for arbitrary admissible entries.",
+  "statement_sha256": "a42309acf7ca274c90ac1a8cc3c8be3d519ecad4f1b1fa62ddf58d0919487ba3",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "two-by-two-trace-conjugation-associativity-and-euler-laws",
+      "role": "primary",
+      "statement_sha256": "a42309acf7ca274c90ac1a8cc3c8be3d519ecad4f1b1fa62ddf58d0919487ba3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "two-by-two-trace-conjugation-associativity-and-euler-laws",
+      "role": "secondary",
+      "statement_sha256": "a42309acf7ca274c90ac1a8cc3c8be3d519ecad4f1b1fa62ddf58d0919487ba3",
+      "system": "PhySH"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A one-sided inverse gives the integer trace identity. The bundle also proves the stated product, Euler and cross-term identities.",
+    "reviewed_statement_sha256": "a42309acf7ca274c90ac1a8cc3c8be3d519ecad4f1b1fa62ddf58d0919487ba3",
+    "slug": "two-by-two-trace-conjugation-associativity-and-euler-laws",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Dynamics bundle: 2x2 associativity, Euler 1 < 1+e^2, trace cyclicity Tr(U A U^-1)=Tr A (Heisenberg"
+}

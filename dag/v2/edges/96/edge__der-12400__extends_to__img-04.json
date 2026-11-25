@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12400::extends_to::IMG-04",
+  "edge_terms_docs": [],
+  "from_id": "DER-12400",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "A finite diagonal retraction on Z[i] matrices; it does not discharge frame_additivity_terms and is not a Born-rule result, so IMG-04 stays IMAGINED.",
+  "note_sha256": "de00b5f6f124c46dd4a59c0934b5969c1a427aa92de06082917b1eee344d4ff5",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-04"
+}

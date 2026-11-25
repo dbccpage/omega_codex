@@ -1,0 +1,169 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/F2/FundamentalCalculus.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.F2.FundamentalCalculus",
+      "receipt_path": "dag/derivations/09_information/f2_fundamental_calculus/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "cd0fb187e21cf5b29b72288da98f64c50816ea90c51a5d506fe1c8635a6afefb",
+      "theorems": [
+        "telescope",
+        "shared_right_sub",
+        "shared_left_sub",
+        "sub_mono",
+        "weighted_telescope",
+        "exchange_subs",
+        "increment_flat",
+        "linear_defect",
+        "remainder_cancels_defect",
+        "fine_mono",
+        "fine_mesh",
+        "partition_le",
+        "sum_append",
+        "fine_append",
+        "sum_increment",
+        "sum_sub",
+        "sum_width",
+        "finite_ftc",
+        "refinement_prepend",
+        "common_refinement",
+        "sum_bound",
+        "fine_two",
+        "linear_sum_bound",
+        "refinement_error",
+        "mag_triangle",
+        "partition_comparison",
+        "finite_error_bound",
+        "curvature_bound",
+        "finite_mesh_error",
+        "width_le_one",
+        "modulus_small_positive",
+        "comparison_small",
+        "seq_unique",
+        "seq_add",
+        "seq_closed_bound",
+        "sums_cauchy",
+        "sum_limit_sequence",
+        "sequence_sum_limit",
+        "accumulation_sequence",
+        "accumulation_limit",
+        "accumulation_independent",
+        "primitive_sum_limit",
+        "integrate_derivative",
+        "accumulation_additive",
+        "accumulation_reference_bound",
+        "quotient_error_bound",
+        "controlled_derivative",
+        "primitive_forward",
+        "primitive_difference",
+        "variation_interval",
+        "primitive_control",
+        "differentiate_accumulation",
+        "interior_extension_derivative",
+        "controlled_variation",
+        "ftc_local_linear",
+        "affine_remainder",
+        "affine_control",
+        "square_remainder",
+        "remainder_sub",
+        "peak_remainder",
+        "bowl_remainder",
+        "square_control",
+        "peak_control",
+        "bowl_control",
+        "positive_constant_not_small",
+        "jump_aligned_and_coarse",
+        "jump_opposite_slopes",
+        "jump_no_derivative",
+        "jump_no_vanishing_control",
+        "peak_and_bowl_at_midpoint"
+      ]
+    },
+    {
+      "bound_sha256": "154711fc0a6175ebcf97902050e09905065a066ba852f7c4bb3c3b33518f133a",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_f2_fundamental_calculus.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_f2_fundamental_calculus.json",
+      "role": "rust_check",
+      "target": "test:test_f2_fundamental_calculus"
+    },
+    {
+      "content_sha256": "7d8421258fe3dc7daf29284c00e3697b39bdf619bdbab502fed5001a0603729b",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/f2_fundamental_calculus/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "LGGR-F2-FUNDAMENTAL-CALCULUS",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9702",
+  "incoming_edge_ids": [
+    "EDGE::DER-9127::derives::DER-9702",
+    "EDGE::OWE-01::supplies_terms::DER-9702"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "rust_correspondence": "Replays the finite FTC identities and error bounds on exact rational partitions and checks the refusal fixtures."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9702::derives::DER-9703",
+    "EDGE::DER-9702::motivates_bridge::OWE-204"
+  ],
+  "research_map_refs": [
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/F2/FundamentalCalculus.lean (imports the interval domain of DER-9127; over the supplied decidably linearly ordered field interface). Finite identities without completeness: sums over partitions telescope and are additive under concatenation and refinement (telescope, weighted_telescope, sum_append, sum_increment, sum_sub, sum_width, finite_ftc, refinement_prepend, common_refinement, fine_mono, fine_mesh, fine_append, fine_two, partition_le), and a linear control bounds the gap between a Riemann-type sum and the increment by the mesh (linear_sum_bound, refinement_error, partition_comparison, finite_error_bound, curvature_bound, finite_mesh_error, sum_bound, mag_triangle). With completion and a fine schedule supplied as explicit data, sequence limits are unique and additive (seq_unique, seq_add, seq_closed_bound, sums_cauchy, sum_limit_sequence, sequence_sum_limit), accumulation is independent of the schedule, additive and bounded by its reference (accumulation_sequence, accumulation_limit, accumulation_independent, accumulation_additive, accumulation_reference_bound), and both FTC directions hold: the accumulated derivative is the increment (primitive_sum_limit, integrate_derivative) and the derivative of an accumulation is the integrand at interior points (differentiate_accumulation, interior_extension_derivative, controlled_derivative, quotient_error_bound, primitive_forward, primitive_difference, primitive_control, variation_interval, controlled_variation, ftc_local_linear). Controls and refusals: affine, square, peak and bowl curves have explicit remainders and controls (affine_remainder, affine_control, square_remainder, remainder_sub, peak_remainder, bowl_remainder, square_control, peak_control, bowl_control, peak_and_bowl_at_midpoint); a positive constant is not small (positive_constant_not_small, modulus_small_positive, comparison_small, width_le_one); a jump agrees on coarse cells but has opposite one-sided slopes, no derivative and no vanishing control (jump_aligned_and_coarse, jump_opposite_slopes, jump_no_derivative, jump_no_vanishing_control). Helpers: shared_right_sub, shared_left_sub, sub_mono, exchange_subs, increment_flat, linear_defect, remainder_cancels_defect. No real host is constructed and the real-valued F2 import is not completed (OWE-204).",
+  "statement_sha256": "bfd7fc2b997735ed708c8d1ce2e48c9bdbe2861845c018f3d60bfc7549c3a1b6",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "26",
+      "key": "real-analysis",
+      "label": "Real functions",
+      "review_slug": "local-linear-controls-and-conditional-fundamental-theorem-of-calculus",
+      "role": "primary",
+      "statement_sha256": "bfd7fc2b997735ed708c8d1ce2e48c9bdbe2861845c018f3d60bfc7549c3a1b6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "65",
+      "key": "numerical-analysis",
+      "label": "Numerical analysis",
+      "review_slug": "local-linear-controls-and-conditional-fundamental-theorem-of-calculus",
+      "role": "secondary",
+      "statement_sha256": "bfd7fc2b997735ed708c8d1ce2e48c9bdbe2861845c018f3d60bfc7549c3a1b6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "54E50",
+      "key": "metric-completion",
+      "label": "Complete metric spaces",
+      "review_slug": "local-linear-controls-and-conditional-fundamental-theorem-of-calculus",
+      "role": "secondary",
+      "statement_sha256": "bfd7fc2b997735ed708c8d1ce2e48c9bdbe2861845c018f3d60bfc7549c3a1b6",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Telescoping and mesh error bounds are finite. Both FTC directions and schedule independence use the declared completion, fine schedules and local control terms.",
+    "reviewed_statement_sha256": "bfd7fc2b997735ed708c8d1ce2e48c9bdbe2861845c018f3d60bfc7549c3a1b6",
+    "slug": "local-linear-controls-and-conditional-fundamental-theorem-of-calculus",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR F2: a conditional fundamental theorem of calculus from local linear models and controlled remainders"
+}

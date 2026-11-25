@@ -1,0 +1,86 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/FiniteRecoveryChecks.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.FiniteRecoveryChecks",
+      "receipt_path": "dag/derivations/integration/grade_one_agent_4/FiniteRecoveryChecks.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "71c35fcc30474f701602376b436e73e4c110a3bbbd78fe0a28c81424e2b84786",
+      "theorems": [
+        "positive_square_obstruction",
+        "directed_adjacency_readouts"
+      ]
+    },
+    {
+      "content_sha256": "29e70bcfcfa106c352b287b833342dd042650e1ad539c8cd9fec618d35497eb4",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_4/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "fa3c224cde5e887974c8e33f49915e84a8697a6516678763791494abbef0842f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_4/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "FINITE-RECOVERY-17041",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-17041",
+  "incoming_edge_ids": [
+    "EDGE::DER-189::motivates_bridge::DER-17041",
+    "EDGE::OWE-01::supplies_terms::DER-17041"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-17041::extends_to::OWE-4910",
+    "EDGE::DER-17041::extends_to::OWE-4911"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For every positive natural q and every natural p, p squared differs from twice q squared. Identity adjacency certifies every directed step, while the symmetrized readout assigns the same value to opposite one-arrow graphs at the selected pair.",
+  "statement_sha256": "113df8038278488f739a2f69eeec3f11998636f10c292c29e35cba3c008a091f",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "natural-square-obstruction-and-directed-adjacency-readouts",
+      "role": "primary",
+      "statement_sha256": "113df8038278488f739a2f69eeec3f11998636f10c292c29e35cba3c008a091f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "natural-square-obstruction-and-directed-adjacency-readouts",
+      "role": "secondary",
+      "statement_sha256": "113df8038278488f739a2f69eeec3f11998636f10c292c29e35cba3c008a091f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The square obstruction is general over natural p and positive natural q. The reverse-arrow fixture identifies the orientation lost by the symmetrized readout.",
+    "reviewed_statement_sha256": "113df8038278488f739a2f69eeec3f11998636f10c292c29e35cba3c008a091f",
+    "slug": "natural-square-obstruction-and-directed-adjacency-readouts",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Positive square obstruction and directed adjacency"
+}

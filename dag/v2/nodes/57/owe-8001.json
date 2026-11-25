@@ -1,0 +1,67 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "6bf1fb8e631d6bde0e7ab6e93f1e0b334e616c0e429c8d4e1c73ff0da0aed288",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10500_paper000_relational.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "CW-M01-HOST-TRIAL-LOGS",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8001",
+  "incoming_edge_ids": [
+    "EDGE::DER-154::motivates_bridge::OWE-8001",
+    "EDGE::OWE-01::supplies_terms::OWE-8001"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N22"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Live-memory trial files, native gateway logs, numerical completion logs, and pre-integration campaign rows are host observations or unchecked history. They are not finite theorems in CognitiveWarfare.Paper000Relational.",
+  "statement_sha256": "50b22d8e1e3837996cd27bd14c0bec5120e06ff8c00549ab12ea0e7d4e1ea548",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "relational-host-trials-and-campaign-history",
+      "role": "primary",
+      "statement_sha256": "50b22d8e1e3837996cd27bd14c0bec5120e06ff8c00549ab12ea0e7d4e1ea548",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "relational-host-trials-and-campaign-history",
+      "role": "secondary",
+      "statement_sha256": "50b22d8e1e3837996cd27bd14c0bec5120e06ff8c00549ab12ea0e7d4e1ea548",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The live trial, gateway and completion logs document runs and archive history alongside the relational fixtures.",
+    "reviewed_statement_sha256": "50b22d8e1e3837996cd27bd14c0bec5120e06ff8c00549ab12ea0e7d4e1ea548",
+    "slug": "relational-host-trials-and-campaign-history",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Live-memory trials and native logs are host observations"
+}

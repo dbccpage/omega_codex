@@ -1,0 +1,73 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "386ef87012f43edc2a809efce66c5abacf569c0a468658604445d5a0a6a7c6bd",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/rational_boost_group/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "0f08f5c475b2fb30d3710130b3380753cbbe6e149621573fc928367079fd61e4",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_14700_relativity_stage7.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "LORENTZIAN-INTERVAL-TERMS",
+  "defines_terms": [
+    "lorentzian_interval_terms"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-10600",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::OWE-10600"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-10600::supplies_terms::DER-12600",
+    "EDGE::OWE-10600::supplies_terms::DER-12601",
+    "EDGE::OWE-10600::supplies_terms::DER-12610",
+    "EDGE::OWE-10600::supplies_terms::DER-14700"
+  ],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "OWED: Priced as NEEDED by DER-14700 (WitnessedDifference.ConeIntervalCalibration): rational 1+1 linear maps keeping null rays factor as Lorentz boost, spatial flip, and conformal dilation (null_keeping_linear_iff), quadraticity plus unit-clock normalization selects squaredInterval t x = t^2 - x^2 (quad11_calibrated_eq_squaredInterval), while dilate 2 and quarticConeReadout (t, x) = t^4 - x^4 share the exact null locus and FutureCausal order yet refute interval determination from cone order alone (dilate_two_cone_countermodel, quarticConeReadout_not_boost_invariant), retiring lorentzian_interval_terms as NEEDED DER-14700. DER-9708 and DER-12600 hold on these terms: one spatial dimension, the interval t^2 - x^2 with c = 1, maps of the form (t, x) -> (a t - b x, a x - b t) over the rationals, and the normalization a^2 - b^2 = 1. None is derived from a step relation or a walk without supplying quadraticity and clock calibration. Owed: a declared finite carrier and update (Milestone 6 sub-derivations 2 and 4) whose kept readout is this interval, or a decisive negative that no such walk in a stated class keeps it; until then the group of DER-12600 is a group of maps that keep a supplied calibrated interval.",
+  "statement_sha256": "2490a1b21dc1b63835c6d9caba0d12d9926a0fb8c276a3a0cb1616b411ededf8",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "661293d0-1ffe-42d0-87fa-4c769446ecf8",
+      "key": "special-relativity",
+      "label": "Special relativity",
+      "review_slug": "rational-boost-interval-calibration",
+      "role": "primary",
+      "statement_sha256": "2490a1b21dc1b63835c6d9caba0d12d9926a0fb8c276a3a0cb1616b411ededf8",
+      "system": "PhySH"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "rational-boost-interval-calibration",
+      "role": "secondary",
+      "statement_sha256": "2490a1b21dc1b63835c6d9caba0d12d9926a0fb8c276a3a0cb1616b411ededf8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The fixed null cone allows rescalings and other interval readouts. The supplied quadratic form and unit calibration carry the boost result.",
+    "reviewed_statement_sha256": "2490a1b21dc1b63835c6d9caba0d12d9926a0fb8c276a3a0cb1616b411ededf8",
+    "slug": "rational-boost-interval-calibration",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Terms of the rational boost group: the interval t^2 - x^2 with c = 1, the linear boost form, and a^2 - b^2 = 1 are supplied"
+}

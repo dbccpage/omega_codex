@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-47",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Uses Lean 4 core Int, Quotient, and Quot.sound/propext for rooted spanning-tree gauge normalization.",
+  "note_sha256": "3f1d998b0410957dfb2a89f59b467c4ef22ca0b4ce873a9b77d6b2f5b42f142e",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-47"
+}

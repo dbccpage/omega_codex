@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "01d09d0f71d71182b1a9e93dc5d86978a5b26db9674f482369d7b28a49e455c0",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/lggr_forest_handoff/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a36b963bb67660b15665c69ea3e685dfc17343975f14947f7f447999dcbbda94",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/shortlist_44/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3257",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3257",
+  "incoming_edge_ids": [
+    "EDGE::DER-16380::extends_to::OWE-3257",
+    "EDGE::DER-214::motivates_bridge::OWE-3257",
+    "EDGE::OWE-3000::supplies_terms::OWE-3257"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16380. Recovered claim (medium value): An explicit unordered path satisfies the graph Acyclic predicate but fails the supplied-order Peel predicate (unordered_path_is_acyclic_not_peel) Read in dag/derivations/06_wdp/lggr_forest_handoff/README.md (sha256 01d09d0f71d7), Unfinished forest extension. A check exists (lean4/Handoffs/LggrForest/ForestAcyclicity.lean:unordered_path_is_acyclic_not_peel) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "4e0ff647fdfe10294392667ac7228483d69209e55561fa9fef7a635cd12d02f5",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05C05",
+      "key": "graph-trees",
+      "label": "Trees",
+      "review_slug": "acyclic-graph-fails-supplied-peel-order",
+      "role": "primary",
+      "statement_sha256": "4e0ff647fdfe10294392667ac7228483d69209e55561fa9fef7a635cd12d02f5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "acyclic-graph-fails-supplied-peel-order",
+      "role": "secondary",
+      "statement_sha256": "4e0ff647fdfe10294392667ac7228483d69209e55561fa9fef7a635cd12d02f5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16380",
+      "edge_note_sha256": "6c728d7701379c9f6831c9793297460ea45544bb87fe6418f2a223530ceb63ef",
+      "statement_sha256": "654883ea63df2eba0411957474240171d5de4798f61b4b8c29de90281e4901c6"
+    },
+    "rationale": "The original obligation and its recorded result both concern acyclic graph fails supplied peel order.",
+    "reviewed_statement_sha256": "4e0ff647fdfe10294392667ac7228483d69209e55561fa9fef7a635cd12d02f5",
+    "slug": "acyclic-graph-fails-supplied-peel-order",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "An explicit unordered path satisfies the graph Acyclic predicate but fails the supplied-order Peel …"
+}

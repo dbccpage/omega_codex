@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16::derives::DER-92",
+  "edge_terms_docs": [],
+  "from_id": "DER-16",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "The requirement channel is stated on the InternalMetatheory World and step whose replay support DER-16 carries.",
+  "note_sha256": "11566db499c7bc93280deffba2b902d4133d7c58b089fa6a875159f6581d58a5",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-92"
+}

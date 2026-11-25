@@ -1,0 +1,79 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/H3AccountTwentyfirst.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.H3AccountTwentyfirst",
+      "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_account_twentyfirst.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "5093ccf3fbe02d37600f1d07d3a2f1560af206580dd435b65f71ad22a2f22478",
+      "theorems": [
+        "identify_given_refused",
+        "refusal_continues_by_a_term",
+        "refusal_continues_by_removal"
+      ]
+    },
+    {
+      "content_sha256": "2d55d1eb103f4cb7e7673ff2e09903ed98925ccf9b0b13dcb7f5d167684d3aea",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9322_twentyfirst.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "H3-ACCOUNT-TWENTYFIRST-MODULE",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9343",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9343"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9343::motivates_bridge::OWE-5018"
+  ],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Task: perform the identification of a with b in what is given (arb). Comparison class: addition of a term, removal of arb, and identification, the last only when the result is legal. Cost measure: the number of performed changes. The identification is not performed, so it has no cost. Adding a term and removing arb are performed, so refusal does not stop the other changes. The refusing closure against the base exploration is not this theorem. Lean module WitnessedDifference.H3AccountTwentyfirst at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the twentyfirst seed (DER-9322; row full). It does not change any seed row.",
+  "statement_sha256": "f3a66d281078f24c4e97e9edffbfd88550c7a6fdba84354b077fbf02fe808b95",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "refused-identification-and-two-allowed-alternatives",
+      "role": "primary",
+      "statement_sha256": "f3a66d281078f24c4e97e9edffbfd88550c7a6fdba84354b077fbf02fe808b95",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "refused-identification-and-two-allowed-alternatives",
+      "role": "secondary",
+      "statement_sha256": "f3a66d281078f24c4e97e9edffbfd88550c7a6fdba84354b077fbf02fe808b95",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Identification of the given related pair fails its step condition. Adding a term and removing the given assertion satisfy theirs.",
+    "reviewed_statement_sha256": "f3a66d281078f24c4e97e9edffbfd88550c7a6fdba84354b077fbf02fe808b95",
+    "slug": "refused-identification-and-two-allowed-alternatives",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Twenty-first seed: an obstructed identification is refused"
+}

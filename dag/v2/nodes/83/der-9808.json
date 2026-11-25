@@ -1,0 +1,133 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/BookedPhase/LowerBound.lean",
+      "kind": "lean_decl",
+      "module": "BookedPhase.LowerBound",
+      "receipt_path": "dag/derivations/10_finite_qm_core/booked_phase_registered/lower_bound/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "ef8f329c0b8a428c8f130bb616b32ae9578a1142af90982cdf5f11bb9f744ce0",
+      "theorems": [
+        "dot_comm",
+        "fval_bxor",
+        "D3_add",
+        "D3_const",
+        "lin8",
+        "lin_small",
+        "quad_small",
+        "D3_lin_term",
+        "D3_quad_term",
+        "D3_linVal",
+        "D3_quadVal",
+        "aq_third_difference",
+        "fixes_wire",
+        "cubic_small",
+        "D3_cubic_term",
+        "D3_cubicVal",
+        "cq_third_difference",
+        "D3_mod",
+        "lower_bound",
+        "local_aq_bound"
+      ]
+    },
+    {
+      "bound_sha256": "c971f7223ec37681a667e52f7cc3218eeb0078ea3c9fd114676777332a1b6554",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_booked_phase.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_booked_phase"
+    },
+    {
+      "bound_sha256": "5bc667068126e4466b6d1f4b4354da2cdf089217d5c94cdd9720f6b4118a0b04",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_booked_phase_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_booked_phase_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_booked_phase_mutations"
+    },
+    {
+      "content_sha256": "e0f1849a685b0f460f5e8dadeb9e24c0c1ee37ded1b226a4c73a98ffa7d1cea3",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_finite_qm_core/booked_phase_registered/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ea41fa70c284094efe0488ee451664206b6b36ed23962d19272de3a1ab07f43a",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_finite_qm_core/booked_phase/llm.txt",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "BOOKED-PHASE-BOOKING-LOWER-BOUND",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9808",
+  "incoming_edge_ids": [
+    "EDGE::DER-9807::derives::DER-9808",
+    "EDGE::OWE-01::supplies_terms::DER-9808"
+  ],
+  "layer": "9_COMPUTATION_AND_COMPLEXITY",
+  "legacy_source_record": {
+    "rust_correspondence": "Statement mutation of lower_bound must fail to compile."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9808::derives::DER-9809",
+    "EDGE::DER-9808::extends_to::DER-11000"
+  ],
+  "research_map_refs": [
+    "N23"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/BookedPhase/LowerBound.lean (Namespaced copy of lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/LowerBound.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.Round6 (DER-9807).) If a Z4 phase agrees with a booked cubic presentation, its third finite difference along directions fixed by the booking is divisible by 4 (lower_bound), and agreement with one AQ phase on the eight coset points suffices (local_aq_bound). These are slice-rank style criteria and are known. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.",
+  "statement_sha256": "47fa52ab989cd01dd23509b2235969516562f39fe91257ee8d70f14a00854f36",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "third-difference-obstruction-on-fibres-of-conditioned-forms",
+      "role": "primary",
+      "statement_sha256": "47fa52ab989cd01dd23509b2235969516562f39fe91257ee8d70f14a00854f36",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P65",
+      "key": "quantum-circuits",
+      "label": "Quantum gates",
+      "review_slug": "third-difference-obstruction-on-fibres-of-conditioned-forms",
+      "role": "secondary",
+      "statement_sha256": "47fa52ab989cd01dd23509b2235969516562f39fe91257ee8d70f14a00854f36",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "third-difference-obstruction-on-fibres-of-conditioned-forms",
+      "role": "secondary",
+      "statement_sha256": "47fa52ab989cd01dd23509b2235969516562f39fe91257ee8d70f14a00854f36",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Directions fixed by the forms give a third difference divisible by four when the presentations agree. A local affine-quadratic agreement supplies the stated coset control.",
+    "reviewed_statement_sha256": "47fa52ab989cd01dd23509b2235969516562f39fe91257ee8d70f14a00854f36",
+    "slug": "third-difference-obstruction-on-fibres-of-conditioned-forms",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Third-difference lower bound for affine booking"
+}

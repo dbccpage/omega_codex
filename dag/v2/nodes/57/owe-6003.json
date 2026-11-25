@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6003",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6003",
+  "incoming_edge_ids": [
+    "EDGE::DER-36003::extends_to::OWE-6003",
+    "EDGE::DER-51::motivates_bridge::OWE-6003",
+    "EDGE::OWE-3000::supplies_terms::OWE-6003"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-36003. Recovered claim (low value): If a <= C*g^2 holds for all g>0 (C fixed), then a <= 0; so a premise demanding a fixed a_e>0 with a_e <= C g^2 for all g>0 is contradictory. Legacy source: ops/research_papers/domain/rules/lean_rules.py:LeanScaleBoundPremiseBindingRule. Listed in the legacy claim map legacy_2026-11-10/PFP-12.map.json as PFP-12/scale-bound-premise-vacuous; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "1784809b99de7053b56f032d3506160254231af89fc5799a6b44c29df2424410",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "12J15",
+      "key": "ordered-fields",
+      "label": "Ordered fields",
+      "review_slug": "uniform-quadratic-small-parameter-bound-forces-nonpositivity",
+      "role": "primary",
+      "statement_sha256": "1784809b99de7053b56f032d3506160254231af89fc5799a6b44c29df2424410",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "uniform-quadratic-small-parameter-bound-forces-nonpositivity",
+      "role": "secondary",
+      "statement_sha256": "1784809b99de7053b56f032d3506160254231af89fc5799a6b44c29df2424410",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-36003",
+      "edge_note_sha256": "9bdc7fb2c9fbe68be52add1e698d37f3eb00f26680bc837f3bd951742dcce533",
+      "statement_sha256": "1506f3758de7f1cd966b02bd7aaa950b24164565bd24d736428cf153e66f5e0a"
+    },
+    "rationale": "A positive a would make C positive at g equal to one. Taking g equal to a over twice C contradicts the universal rational bound.",
+    "reviewed_statement_sha256": "1784809b99de7053b56f032d3506160254231af89fc5799a6b44c29df2424410",
+    "slug": "uniform-quadratic-small-parameter-bound-forces-nonpositivity",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "If a <= C*g^2 holds for all g>0 (C fixed), then a <= 0; so a premise demanding a fixed a_e>0 with a_e <= C …"
+}

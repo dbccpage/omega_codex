@@ -1,0 +1,128 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Computation/KleeneDeciders.lean",
+      "kind": "lean_decl",
+      "module": "Computation.KleeneDeciders",
+      "receipt_path": "dag/derivations/08_spine/obligation_derivations/evidence/KleeneDeciders.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "39e0d6c7a698134b56aa419284421ba6219e7dc11341f3702e608d8f449a17f3",
+      "theorems": [
+        "shell",
+        "pair_injective",
+        "right_iff",
+        "searchRight_aux",
+        "gate_yes",
+        "gate_no",
+        "realises",
+        "flip_zero",
+        "flip_one",
+        "negation",
+        "precompose",
+        "search_sound",
+        "search_iff",
+        "self_halting_not_computable"
+      ]
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "content_sha256": "d5dee65df508faa8b469418816ba22bf0136af4b4e2d1d4d78e9361fa28271cb",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/kleene_deciders.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "c0910e51596cde3575fe31ae14fa518a858e6d713d1bbd7065e47f10950f408c",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "274fd3e274776cfbc0997bd413638dce53a52b1ad69cfe2b6dcc16f22c3eedbe",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_16226_kleene_deciders.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1b63238321e57ce163b7e47f76b0540ac6bc0fb3e9148907ccae21cd5565b420",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/atlas_summaries/der_16226_kleene_deciders.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "impossibility",
+  "code": "KLEENEDECIDERS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16226",
+  "incoming_edge_ids": [
+    "EDGE::DER-188::derives::DER-16226",
+    "EDGE::OWE-01::supplies_terms::DER-16226"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16226::derives::DER-16227",
+    "EDGE::DER-16226::extends_to::OWE-63"
+  ],
+  "research_map_refs": [
+    "N21",
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A finite evaluation derivation defines the ordinary partial-recursive instruction semantics. The true inputs of every total Boolean decider form the halting domain of a program, negation and computable precomposition preserve the class, and no member decides self-halting. The Rust census checks that for a and b from 0 through 8 the shell max*max <= pair < (max+1)*(max+1) holds and the 81 pair values are pairwise distinct, that the 56 codes formed by the 4 atoms, by pair and comp and prec of two atoms, and by search of one atom have pairwise distinct encode values, that a code of depth 2 is not a row, that for x from 0 through 8 zero returns 0 and succ returns x+1 with no other value at most 8 returned, that left returns a and right returns b on pair a b, that pair of zero and succ returns pair 0 (x+1) and comp of succ after succ returns x+2, that flip at 0 returns 1 and at 1 returns 0 and not the other value, that comp of flip after zero returns 1 on x from 0 through 8, that comp of flip after comp of succ after zero returns 0 on x from 0 through 4, that right of pair 0 n returns n for n from 0 through 8, and that search of right at pair 0 0 returns 0 while input 1 has no output k <= 8, which is one diverging row inside the bound and does not decide self-halting.",
+  "statement_sha256": "fbd18de20dc93d43148ca25e3b72d9d1deb9cb206a194ec7da66d9f6266380f3",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03D",
+      "key": "computability",
+      "label": "Computability and recursion theory",
+      "review_slug": "kleene-boolean-decider-closure-and-self-halting-obstruction",
+      "role": "primary",
+      "statement_sha256": "fbd18de20dc93d43148ca25e3b72d9d1deb9cb206a194ec7da66d9f6266380f3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q",
+      "key": "automata-and-languages",
+      "label": "Theory of computing",
+      "review_slug": "kleene-boolean-decider-closure-and-self-halting-obstruction",
+      "role": "secondary",
+      "statement_sha256": "fbd18de20dc93d43148ca25e3b72d9d1deb9cb206a194ec7da66d9f6266380f3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "kleene-boolean-decider-closure-and-self-halting-obstruction",
+      "role": "secondary",
+      "statement_sha256": "fbd18de20dc93d43148ca25e3b72d9d1deb9cb206a194ec7da66d9f6266380f3",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite evaluation relation represents the eight constructors. Total Boolean deciders are closed under negation and computable precomposition, and no such decider decides self-halting.",
+    "reviewed_statement_sha256": "fbd18de20dc93d43148ca25e3b72d9d1deb9cb206a194ec7da66d9f6266380f3",
+    "slug": "kleene-boolean-decider-closure-and-self-halting-obstruction",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Boolean deciders for the eight-constructor Kleene language"
+}

@@ -1,0 +1,95 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/FiniteImageAndRoots.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.FiniteImageAndRoots",
+      "receipt_path": "dag/derivations/integration/agent2_grade_one_remaining/FiniteImageAndRoots.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "482ed45050d17bed90ca4a2df580da0c278bc434ef1f2ac64478094a85d60156",
+      "theorems": [
+        "image_mem",
+        "image_bound",
+        "full_image",
+        "defect_zero",
+        "defect_iff_injective",
+        "dvd_of_square",
+        "sqrt_three"
+      ]
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "GRADE1-AGENT2-4067",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-32067",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-32067",
+    "EDGE::TFQ-0538::extends_to::DER-32067",
+    "EDGE::TFQ-0617::extends_to::DER-32067"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "outgoing_edge_ids": [
+    "EDGE::DER-32067::extends_to::OWE-4067",
+    "EDGE::DER-32067::extends_to::OWE-4193"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Finite image defect and the rational square root obstruction. Checked declarations and their per-target source terms are listed in the linked results table.",
+  "statement_sha256": "6830c71f12487b928ef362de0bbf55139d16d815de89bb6d9f5a691512d68e02",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "finite-image-defect-characterization-and-rational-root-obstruction",
+      "role": "primary",
+      "statement_sha256": "6830c71f12487b928ef362de0bbf55139d16d815de89bb6d9f5a691512d68e02",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "finite-image-defect-characterization-and-rational-root-obstruction",
+      "role": "secondary",
+      "statement_sha256": "6830c71f12487b928ef362de0bbf55139d16d815de89bb6d9f5a691512d68e02",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "finite-image-defect-characterization-and-rational-root-obstruction",
+      "role": "secondary",
+      "statement_sha256": "6830c71f12487b928ef362de0bbf55139d16d815de89bb6d9f5a691512d68e02",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite image bound characterizes zero defect by injectivity. A separate arithmetic argument excludes the stated rational square root.",
+    "reviewed_statement_sha256": "6830c71f12487b928ef362de0bbf55139d16d815de89bb6d9f5a691512d68e02",
+    "slug": "finite-image-defect-characterization-and-rational-root-obstruction",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Finite image defect and the rational square root obstruction"
+}

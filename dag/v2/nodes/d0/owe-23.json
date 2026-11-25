@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b985e3e4ab9a12c79a7a0a15909dda77f3d2bd0a3664a397c6f7492b3fa6dd96",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e266b8dd096f163962e27d50eecc905c4e034303e63c8bfee0ea245f76f40ed4",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/stake_menu_and_demand.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "STAKE-RULES-E2-E5-E6-E7-E9-READINGS-ISO-INVARIANCE",
+  "defines_terms": [
+    "stake_rule_readings_terms"
+  ],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "stake_rule_readings_terms"
+  ],
+  "id": "OWE-23",
+  "incoming_edge_ids": [
+    "EDGE::DER-135::motivates_bridge::OWE-23",
+    "EDGE::DER-16039::extends_to::OWE-23"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N12",
+    "N30",
+    "N32"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16039. The pinned E2, E5, E6, E7 and E9 verdict functions induce apart and same readings. Cardinalities of finite well-formed marked-context profiles, orbit membership and class count are preserved by regime isomorphisms, giving reading_carried for every rule on every in-range pair.",
+  "statement_sha256": "4308fb91e8cb158899aae78c32343d280bfd6110deae88a2df9fd3864bc960de",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "stake-readings-carried-by-regime-isomorphisms",
+      "role": "primary",
+      "statement_sha256": "4308fb91e8cb158899aae78c32343d280bfd6110deae88a2df9fd3864bc960de",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "stake-readings-carried-by-regime-isomorphisms",
+      "role": "secondary",
+      "statement_sha256": "4308fb91e8cb158899aae78c32343d280bfd6110deae88a2df9fd3864bc960de",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The declared profile cardinalities, orbit membership and class count suffice for the named reading comparisons.",
+    "reviewed_statement_sha256": "4308fb91e8cb158899aae78c32343d280bfd6110deae88a2df9fd3864bc960de",
+    "slug": "stake-readings-carried-by-regime-isomorphisms",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Readings of the stake rules E2, E5, E6, E7 and E9 and their invariance under regime isomorphism"
+}

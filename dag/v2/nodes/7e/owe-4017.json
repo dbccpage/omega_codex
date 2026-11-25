@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "462e418db9cc22291ee5e1ec1b9d83c414a9bae0691d7f7dbb97c40aba9dc181",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/evidence/action_projection_research/sources/tfqm_review_expanded.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4017",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4017",
+  "incoming_edge_ids": [
+    "EDGE::DER-9159::motivates_bridge::OWE-4017",
+    "EDGE::OWE-3000::supplies_terms::OWE-4017"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Residual is linear; 2+cos x and 2-cos x each fail but sum to an exact constant. Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/sources/tfqm_review_expanded.md (sha256 462e418db9cc), Section 4. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "53ce8f92df41c1468f6f1794b949c059b1959b285f2e63aac4b407cf4601daf5",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "645b6143-f550-4fbd-9800-3a1da372088f",
+      "key": "schrodinger-equation",
+      "label": "Schroedinger equation",
+      "review_slug": "schrodinger-residual-cancellation-of-inexact-branches",
+      "role": "primary",
+      "statement_sha256": "53ce8f92df41c1468f6f1794b949c059b1959b285f2e63aac4b407cf4601daf5",
+      "system": "PhySH"
+    },
+    {
+      "code": "35",
+      "key": "differential-equations",
+      "label": "Partial differential equations",
+      "review_slug": "schrodinger-residual-cancellation-of-inexact-branches",
+      "role": "secondary",
+      "statement_sha256": "53ce8f92df41c1468f6f1794b949c059b1959b285f2e63aac4b407cf4601daf5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "schrodinger-residual-cancellation-of-inexact-branches",
+      "role": "secondary",
+      "statement_sha256": "53ce8f92df41c1468f6f1794b949c059b1959b285f2e63aac4b407cf4601daf5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The free residual is linear. Two stationary phase-zero branches with opposite cosine terms have nonzero residual separately and cancel in their sum.",
+    "reviewed_statement_sha256": "53ce8f92df41c1468f6f1794b949c059b1959b285f2e63aac4b407cf4601daf5",
+    "slug": "schrodinger-residual-cancellation-of-inexact-branches",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Residual is linear; 2+cos x and 2-cos x each fail but sum to an exact constant."
+}

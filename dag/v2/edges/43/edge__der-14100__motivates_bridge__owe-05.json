@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-14100::motivates_bridge::OWE-05",
+  "edge_terms_docs": [],
+  "from_id": "DER-14100",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Candidate 4 confirms one-mark carriers and bounded unary rewrites do not split '<>' into two ends without borrowed two-ness.",
+  "note_sha256": "fd3af0630cd72fed5fb3431757116f0ec07b28c70ea33df8e1bd023b810407f0",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-05"
+}

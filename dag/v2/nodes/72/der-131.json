@@ -1,0 +1,118 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/FamilyEmbedding.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.FamilyEmbedding",
+      "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_family_embedding_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "b69c86ea544862f92fb3564d2618718fadafb41701a888ae01ff3f2e075c3e0b",
+      "theorems": [
+        "recast_rfl",
+        "mapPair_recast_val",
+        "embedIso_self",
+        "hnatural_of_natural",
+        "natural_of_hnatural",
+        "natural_section_iff_embed",
+        "one_object_section_iff",
+        "hom_cells",
+        "obstructed_no_section",
+        "obstructed_H_no_section",
+        "clean_natural",
+        "clean_has_section",
+        "clean_H_has_section"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cb458fc9802ec5ff16942d3c1478de14c0d6d3dea6dfb04f7437182a5bb3824a",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/tests/test_family_embedding_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_family_embedding_mutations"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "L57-FAMILY-EMBEDDING-SECTION-IFF",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-131",
+  "incoming_edge_ids": [
+    "EDGE::DER-130::derives::DER-131",
+    "EDGE::DER-15::extends_to::DER-131",
+    "EDGE::OWE-01::supplies_terms::DER-131"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-131::motivates_bridge::OWE-29"
+  ],
+  "research_map_refs": [
+    "N11",
+    "N17",
+    "N18"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/FamilyEmbedding.lean (core-only reconstruction of 19L57G1@217130a:research/family_embedding/lean/FamilyEmbedding.lean and research/family_embedding/STATUS.md, on the base of WitnessedDifference.FamilyClosureNaturality; layer formal distinction): the flat family F embeds into a heterogeneous family H F whose Hom a b is the subtype of arrows from a to b, the isomorphism being the declared one recast along the endpoint equalities (recast, recast_rfl, embedIso_self). States: transport of mapPair along the recast on pair values, free of casts (mapPair_recast_val); a natural section of F is natural for H F and conversely, the same section (hnatural_of_natural, natural_of_hnatural); hence a natural section of F exists iff one of H F exists (natural_section_iff_embed); at one object (family oneObj O K) a natural section of the embedding exists iff K fixes an admissible pair (one_object_section_iff). Negative fixtures: two objects, four arrows (loops negation, crossings identity), every Hom cell inhabited (hom_cells), no natural section on the flat family nor on its embedding (obstructed_no_section, obstructed_H_no_section); with identities everywhere the constant pair is natural on both (clean_natural, clean_has_section, clean_H_has_section). No minimum is claimed. Admissions without a catalog key, named in the module: one carrier shared by all objects, supplied per-arrow isomorphisms, Bool fixtures with the imported boolEqObs readout and negIso, declared families. Differences from the source: recast built by subst instead of the cast operator; transport law stated on pair values; one-object statement made against this module's one-object family as a fixed admissible pair, not composed with the sealed hAuto_iff_auto. OPEN/OWED: heterogeneous crossing carriers; the bridge to the fixed-pair criterion of DER-15 (a plain observer map on a bare carrier) is not carried.",
+  "statement_sha256": "bc174be9334296d7ba014a60edc71e62eb08080b6f30c4fa11de1ec590d11165",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "flat-to-heterogeneous-family-section-equivalence",
+      "role": "primary",
+      "statement_sha256": "bc174be9334296d7ba014a60edc71e62eb08080b6f30c4fa11de1ec590d11165",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B38",
+      "key": "type-theory",
+      "label": "Type theory",
+      "review_slug": "flat-to-heterogeneous-family-section-equivalence",
+      "role": "secondary",
+      "statement_sha256": "bc174be9334296d7ba014a60edc71e62eb08080b6f30c4fa11de1ec590d11165",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "flat-to-heterogeneous-family-section-equivalence",
+      "role": "secondary",
+      "statement_sha256": "bc174be9334296d7ba014a60edc71e62eb08080b6f30c4fa11de1ec590d11165",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The flat family embeds by retaining the arrow subtype between fixed endpoints. Transport across the recast preserves the natural-section comparison.",
+    "reviewed_statement_sha256": "bc174be9334296d7ba014a60edc71e62eb08080b6f30c4fa11de1ec590d11165",
+    "slug": "flat-to-heterogeneous-family-section-equivalence",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Flat Family Embeds Into Heterogeneous Family With Natural-Section Existence Preserved Both Ways"
+}

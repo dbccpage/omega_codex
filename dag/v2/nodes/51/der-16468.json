@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/ConcreteHintSteps.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.ConcreteHintSteps",
+      "receipt_path": "dag/derivations/integration/next_50_easy/evidence/source_layout/ConcreteHintSteps.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a85be3334e9055b4f62d5cf09b7aa70ffca74919b9481f74f0f9e1fe4984c938",
+      "theorems": [
+        "identity_complement_pushout"
+      ]
+    },
+    {
+      "content_sha256": "fa3683a9ab2dc09108495c27b95c2676787e9beabdac596f6f4b0ab95d3f7dd0",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_50_easy/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "QUEUE-PROOF-3390",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16468",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16468"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16468::extends_to::OWE-3390"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For every compatible cocone on the identity complement square in the concrete hint rewrite, there is a unique mediating map.",
+  "statement_sha256": "7c446c0c15d55393bf116f4b6ad9eeeb9d9b78689e7f46a52d710a8948fdcf33",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "unique-cocone-map-for-the-identity-complement",
+      "role": "primary",
+      "statement_sha256": "7c446c0c15d55393bf116f4b6ad9eeeb9d9b78689e7f46a52d710a8948fdcf33",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "unique-cocone-map-for-the-identity-complement",
+      "role": "secondary",
+      "statement_sha256": "7c446c0c15d55393bf116f4b6ad9eeeb9d9b78689e7f46a52d710a8948fdcf33",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The concrete identity complement square has the pushout universal property for compatible cocones.",
+    "reviewed_statement_sha256": "7c446c0c15d55393bf116f4b6ad9eeeb9d9b78689e7f46a52d710a8948fdcf33",
+    "slug": "unique-cocone-map-for-the-identity-complement",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The identity complement square is a pushout"
+}

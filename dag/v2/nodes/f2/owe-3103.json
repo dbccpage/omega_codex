@@ -1,0 +1,82 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d61feec24fe270823104ac513775141c2f4ccd4dcfd08a87e563d07b5261d6d5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1771deb910ab6bb5dc7884a6c88d209f34d811f88c6f383841c2970626a100fc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/results.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3103",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3103",
+  "incoming_edge_ids": [
+    "EDGE::DER-261::motivates_bridge::OWE-3103",
+    "EDGE::OWE-3000::supplies_terms::OWE-3103"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): For L = 3, t = Delta = 1, mu = 0, the BdG Majorana matrix A is skew (A^T = -A) and Pf(A)^2 = det(A) for open, periodic and antiperiodic boundaries; the open-chain Pfaffian is 0, the periodic Pfaffian is nonzero and equals minus the antiperiodic one; each boundary Hamiltonian is Hermitian and parity-conserving. Listed in the legacy claim map tfqm_pfprust_2026-11-11/fermion_lie-0.map.json as fermion_lie-0/kitaev-pfaffian-boundary-twist; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "e7757ef8c518ddcd00ed51f21c2439a436c1ddc14ff53ffc233e8a2a90d5d1cf",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "three-site-kitaev-boundary-pfaffian-twist",
+      "role": "primary",
+      "statement_sha256": "e7757ef8c518ddcd00ed51f21c2439a436c1ddc14ff53ffc233e8a2a90d5d1cf",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "three-site-kitaev-boundary-pfaffian-twist",
+      "role": "secondary",
+      "statement_sha256": "e7757ef8c518ddcd00ed51f21c2439a436c1ddc14ff53ffc233e8a2a90d5d1cf",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15A66",
+      "key": "clifford-algebra",
+      "label": "Clifford algebras, spinors",
+      "review_slug": "three-site-kitaev-boundary-pfaffian-twist",
+      "role": "secondary",
+      "statement_sha256": "e7757ef8c518ddcd00ed51f21c2439a436c1ddc14ff53ffc233e8a2a90d5d1cf",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The three boundary conventions change the Pfaffian sign and vanishing in the specified skew Majorana matrix.",
+    "reviewed_statement_sha256": "e7757ef8c518ddcd00ed51f21c2439a436c1ddc14ff53ffc233e8a2a90d5d1cf",
+    "slug": "three-site-kitaev-boundary-pfaffian-twist",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For L = 3, t = Delta = 1, mu = 0, the BdG Majorana matrix A is skew (A^T = -A) and Pf(A)^2 = det(A) for …"
+}

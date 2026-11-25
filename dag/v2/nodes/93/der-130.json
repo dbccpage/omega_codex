@@ -1,0 +1,134 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.FamilyClosureNaturality",
+      "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_family_closure_naturality_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
+      "theorems": [
+        "zeroRel_transport",
+        "mapPair_refl",
+        "mapPair_trans",
+        "mapPair_symm_left",
+        "mapPair_symm_right",
+        "sec_closure_eq",
+        "mapPair_nil",
+        "mapPair_comp",
+        "mapPair_one",
+        "mapPair_oneInv",
+        "mapPair_inv",
+        "mapPair_closureInv",
+        "mapPair_closureComp",
+        "comp_assoc",
+        "nil_comp",
+        "comp_nil",
+        "natural_symm",
+        "natural_on_path",
+        "natural_iff_natural_closure",
+        "has_natural_section_iff",
+        "natural_closure_closure",
+        "negIso_moves",
+        "negFam_no_natural",
+        "negFam_closure_no_natural",
+        "negFam_const_not_natural_backwards",
+        "idFam_has_natural",
+        "idFam_closure_has_natural",
+        "negFam_word_returns"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "4b9273731c24a6b98eb92a51c322b7732eb86a7a0721be51e1e2c5bf743a1ef7",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_family_closure_naturality_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_family_closure_naturality_mutations"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "L57-FAMILY-CLOSURE-NATURALITY-BASE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-130",
+  "incoming_edge_ids": [
+    "EDGE::DER-15::extends_to::DER-130",
+    "EDGE::OWE-01::supplies_terms::DER-130"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-130::derives::DER-131",
+    "EDGE::DER-130::derives::DER-132",
+    "EDGE::DER-130::derives::DER-14500",
+    "EDGE::DER-130::derives::DER-16706",
+    "EDGE::DER-130::derives::DER-360",
+    "EDGE::DER-130::extends_to::DER-700",
+    "EDGE::DER-130::motivates_bridge::OWE-30",
+    "EDGE::DER-130::motivates_bridge::OWE-31",
+    "EDGE::DER-130::motivates_bridge::OWE-32",
+    "EDGE::DER-130::motivates_bridge::OWE-33",
+    "EDGE::DER-130::motivates_bridge::OWE-4105",
+    "EDGE::DER-130::motivates_bridge::OWE-4925"
+  ],
+  "research_map_refs": [
+    "N11",
+    "N17",
+    "N18"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/FamilyClosureNaturality.lean (core-only reconstruction of 19L57G1@217130a:research/closed_family/lean/ClosedFamily/Closure.lean and research/closed_family/CLAIM_LEDGER.md CF-18, with the base definitions reconstructed from atlas/finite_obstruction_calculus/genesis/lean4/Derivation/PresentationNaturality.lean; layer formal distinction): the module declares a shared base (DiffObs, NonZeroPair, Bij, PresIso with refl/symm/trans, mapPair with mapPair_refl, mapPair_trans, mapPair_symm_left, mapPair_symm_right, the flat Family with Sec and IsNatural, and the heterogeneous HFamily with HSec and HIsNatural, the last three only declared). Over a flat Family it states: words of declared arrows and formal inverses with concatenation, reversal and interpretation by refl/symm/trans only; the bundle laws on mapPair (mapPair_nil, mapPair_comp, mapPair_inv, with mapPair_one, mapPair_oneInv, mapPair_closureInv, mapPair_closureComp); word laws (comp_assoc, comp_nil, and the helper nil_comp); natural along an arrow gives natural along it backwards (natural_symm) and along every word (natural_on_path); a section is natural for closure D iff natural for D (natural_iff_natural_closure); a natural section exists for D iff for closure D (has_natural_section_iff); closing twice adds nothing (natural_closure_closure). Negative fixtures: Bool with negation has no natural section before or after closing (negFam_no_natural, negFam_closure_no_natural, from negIso_moves); a constant section fails naturality forwards and backwards (negFam_const_not_natural_backwards), so natural_symm needs its hypothesis; the identity family has a natural section before and after closing (idFam_has_natural, idFam_closure_has_natural); a word on the negation family then its reversal returns the pair while one step moves it (negFam_word_returns). Sec (closure D) = Sec D holds by unfolding (sec_closure_eq, a helper, not a result). The laws are on mapPair only, not on equality of PresIso records. No minimum is claimed. Admissions without a catalog key, named in the module: chosen monomorphic carriers, supplied invertible per-arrow maps, declared family, fixture readout xor with zero predicate v = false. Differences from the source: base reconstructed rather than pinned verbatim; the legacy declarations closure_contains_inverse and closure_contains_composite are carried as arrows with their action on pairs. OPEN/OWED (CF-18): record-level PresIso laws, families with relations among arrows, closure of a heterogeneous family, invariance of fixed-point witness data under closing.",
+  "statement_sha256": "046ac7b9f4b26ef71803b6ec3228ad87b0ed607d2ec390c0a2016b961a24a54b",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "family-closure-preserves-natural-section-obligation",
+      "role": "primary",
+      "statement_sha256": "046ac7b9f4b26ef71803b6ec3228ad87b0ed607d2ec390c0a2016b961a24a54b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "family-closure-preserves-natural-section-obligation",
+      "role": "secondary",
+      "statement_sha256": "046ac7b9f4b26ef71803b6ec3228ad87b0ed607d2ec390c0a2016b961a24a54b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A section natural for the original arrows stays natural under their declared closure. The added compositions and inverses preserve the constraint.",
+    "reviewed_statement_sha256": "046ac7b9f4b26ef71803b6ec3228ad87b0ed607d2ec390c0a2016b961a24a54b",
+    "slug": "family-closure-preserves-natural-section-obligation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Family Closure Leaves the Natural-Section Obligation Unchanged, With the Presentation-Family Base"
+}

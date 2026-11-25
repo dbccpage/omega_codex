@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-10306::supplies_terms::DER-14601",
+  "edge_terms_docs": [],
+  "from_id": "OWE-10306",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Supplies coprime_counting_terms (CoprimeCount) fixing unit scale w = 1 and retired as NEEDED DER-14601.",
+  "note_sha256": "cbfb974fb706c2ddbd66ccbe319ebba874339f1e26a411011ef62c8ccdaeed34",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "coprime_counting_terms"
+  ],
+  "to_id": "DER-14601"
+}

@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "462e418db9cc22291ee5e1ec1b9d83c414a9bae0691d7f7dbb97c40aba9dc181",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/evidence/action_projection_research/sources/tfqm_review_expanded.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4016",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4016",
+  "incoming_edge_ids": [
+    "EDGE::DER-332::motivates_bridge::OWE-4016",
+    "EDGE::OWE-3000::supplies_terms::OWE-4016"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Exact census: 144 Leibnizian graphs on seven vertices up to isomorphism. Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/sources/tfqm_review_expanded.md (sha256 462e418db9cc), Section 10. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "64f89a6cd77f70be8e32a2fab5954d6946a4e43d7d78f77594cd58e37f27fd2d",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "seven-vertex-connected-leibnizian-graph-isomorphism-census",
+      "role": "primary",
+      "statement_sha256": "64f89a6cd77f70be8e32a2fab5954d6946a4e43d7d78f77594cd58e37f27fd2d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "seven-vertex-connected-leibnizian-graph-isomorphism-census",
+      "role": "secondary",
+      "statement_sha256": "64f89a6cd77f70be8e32a2fab5954d6946a4e43d7d78f77594cd58e37f27fd2d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "seven-vertex-connected-leibnizian-graph-isomorphism-census",
+      "role": "secondary",
+      "statement_sha256": "64f89a6cd77f70be8e32a2fab5954d6946a4e43d7d78f77594cd58e37f27fd2d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The reported count of 144 covers connected simple seven-vertex graphs under the declared Leibnizian test, counted up to isomorphism.",
+    "reviewed_statement_sha256": "64f89a6cd77f70be8e32a2fab5954d6946a4e43d7d78f77594cd58e37f27fd2d",
+    "slug": "seven-vertex-connected-leibnizian-graph-isomorphism-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Exact census: 144 Leibnizian graphs on seven vertices up to isomorphism."
+}

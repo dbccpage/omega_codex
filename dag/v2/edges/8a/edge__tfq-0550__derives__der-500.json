@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0550::derives::DER-500",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0550",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports WitnessedDifference.Succession; steps_append and steps_eq_duration tie the step count to FinitePath duration with unit weight.",
+  "note_sha256": "c66adf5ad22f61d46249f1c74e323a1939b7c92d1610e056f56cbb1d6f74e4bd",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-500"
+}

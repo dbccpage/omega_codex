@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-01::derives::DER-330",
+  "edge_terms_docs": [],
+  "from_id": "DER-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "uses counterpart of PrimitiveDifference in the relative labels; difference enters through c2Displacement; DER-01 counterpart_involution and counterpart_ne carry the source's exchange laws",
+  "note_sha256": "9bcc4c756964ac05968c0e4d8eec14724e6031e144871e7e020ab0eb28c04103",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-330"
+}

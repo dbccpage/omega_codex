@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0667::derives::DER-202",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0667",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports EmpiricalRepair and uses sum, sum_add, sum_mul, sum_congr, sum_le, sum_zero and transpose_pairing; the inequality form Ax <= b replaces its equality form Ax = b.",
+  "note_sha256": "2ef4e163d57ae3d823f0aecf37241ceaa3f8eb58225ead536c985d32f239baac",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-202"
+}

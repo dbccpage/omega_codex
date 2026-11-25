@@ -1,0 +1,136 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ScalarWalkNoMixing.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ScalarWalkNoMixing",
+      "receipt_path": "dag/derivations/09_information/scalar_walk_no_mixing/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "b258c9406c51220523462fc91ed32d1d552a8befe64b03321c26be1b7d17c264",
+      "theorems": [
+        "light_cone",
+        "walk_periodic",
+        "iter_periodic",
+        "delta_periodic",
+        "emod_ne_zero_of_pos",
+        "emod_ne_zero_of_neg",
+        "delta_zero",
+        "delta_pos",
+        "delta_neg",
+        "gmul_gzero",
+        "gmul_gone",
+        "gadd_gzero",
+        "gzero_gadd",
+        "walk_delta",
+        "unitary_coefficients",
+        "gnorm_conj",
+        "gmul_eq_zero",
+        "gconj_eq_zero",
+        "at_most_one_term",
+        "no_mixing",
+        "surviving_norm",
+        "pure_shift_iter"
+      ]
+    },
+    {
+      "bound_sha256": "115da011a2accbefe946c7ff21339a5982975585682b9da8b52b02a834bf9802",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/test_scalar_walk_no_mixing.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_scalar_walk_no_mixing"
+    },
+    {
+      "bound_sha256": "ffce07b363194fad4043114cccc16fd578d728eb598ecb0fec14685e91271823",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_scalar_walk_no_mixing_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_scalar_walk_no_mixing_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_scalar_walk_no_mixing_mutations"
+    },
+    {
+      "content_sha256": "aa23728d771fe108718b14c5dff811d3735e6eb6253dbb242ff33b7889e0ec95",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g02/src/scalar_walk_no_mixing.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "6788f237ba847fe05e9c452a95e427b2f037b7317e02cbbcf2dc705272fcf0d6",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/scalar_walk_no_mixing/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "impossibility",
+  "code": "SCALAR-WALK-NO-MIXING",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "declared_scalar_walk_terms"
+  ],
+  "id": "DER-12602",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-12602",
+    "EDGE::OWE-10601::supplies_terms::DER-12602",
+    "EDGE::TFQ-0617::derives::DER-12602"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "rust_correspondence": "Exact Gaussian-rational circulant census on Z/3, Z/4, Z/5, Z/7, single-term speed checks, a radius-n cone check and a two-component coined-walk control."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-12602::derives::DER-14702"
+  ],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/ScalarWalkNoMixing.lean (imports FiniteHermitianization, TFQ-0617; Gaussian rationals; Milestone 6 sub-derivation 4). On the declared architecture of OWE-10601, one amplitude per site of Z read through p-periodic data, (U f)(x) = a f(x-1) + b f(x) + c f(x+1), adjoint (U* g)(y) = conj(a) g(y+1) + conj(b) g(y) + conj(c) g(y-1): (1) for any taps, U^n f at x reads f only at x + j with |j| <= n (light_cone), and U keeps p-periodic data periodic, so the cone wraps round Z/p (walk_periodic, iter_periodic); (2) if U*U fixes the point mass at residue 0 and p >= 5, then conj(c) a = 0 and conj(b) a + conj(c) b = 0 (unitary_coefficients); (3) hence at most one of a, b, c is nonzero (at_most_one_term, no_mixing) and the survivor has squared norm 1 (surviving_norm): U is a phase times the shift, the stay map or the shift back; (4) for the shift U^n f (x) = a^n f(x - n) (pure_shift_iter), so every amplitude moves at one speed. A Rust mirror checks exactly: over 17 Gaussian-rational tap values (4913 triples) exactly 24 walks are unitary on Z/5 and on Z/7 and all are single-term; on Z/3 the real circulant (2/3, -1/3, 2/3) is orthogonal with three taps; on Z/4 the taps a = (1+i)/2, c = (1-i)/2 are unitary (and not on Z/5); single-term walks move a point mass at speed 1, 0 or -1; a two-component coined walk with coin [[3/5, 4/5], [-4/5, 3/5]] on Z/11 keeps mass and spreads inside radius n (positive control); a non-unitary walk on Z/31 stays inside radius n. So nontrivial mixing needs extra components or another declared architecture. Not claimed: any link from the cone |j| <= n to the Lorentzian interval (OWE-10600) or a scale; the two-component walk in Lean. Seven statement mutations fail to compile.",
+  "statement_sha256": "e1006d7792e070f3078dbceb552268e2555404d8f8b4e60c5a79bc013c667bb5",
+  "status_detail": "DERIVED_CONDITIONALLY",
+  "subjects": [
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "single-component-nearest-neighbour-unitarity-forces-a-pure-branch",
+      "role": "primary",
+      "statement_sha256": "e1006d7792e070f3078dbceb552268e2555404d8f8b4e60c5a79bc013c667bb5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "single-component-nearest-neighbour-unitarity-forces-a-pure-branch",
+      "role": "secondary",
+      "statement_sha256": "e1006d7792e070f3078dbceb552268e2555404d8f8b4e60c5a79bc013c667bb5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "single-component-nearest-neighbour-unitarity-forces-a-pure-branch",
+      "role": "secondary",
+      "statement_sha256": "e1006d7792e070f3078dbceb552268e2555404d8f8b4e60c5a79bc013c667bb5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "On the periodic scalar architecture with period at least five, the adjoint test at a point mass leaves at most one nonzero tap of unit norm.",
+    "reviewed_statement_sha256": "e1006d7792e070f3078dbceb552268e2555404d8f8b4e60c5a79bc013c667bb5",
+    "slug": "single-component-nearest-neighbour-unitarity-forces-a-pure-branch",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A one-component nearest-neighbour walk on Z/p, p >= 5, cannot mix: finite propagation for any taps, and unitarity leaves a phase times shift, stay or shift back"
+}

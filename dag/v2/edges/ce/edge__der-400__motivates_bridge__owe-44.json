@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-400::motivates_bridge::OWE-44",
+  "edge_terms_docs": [],
+  "from_id": "DER-400",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Reduction recorded 2026-11-12 (DER-400, WitnessedDifference.LocatedCellPrices): each of the four cells is equivalent to BoolComp, which is equivalent to EM together with UniqueChoiceBool (cell_a_bl_iff, cell_bs_bl_iff, cell_bc_bl_iff, cell_f_bl_iff, boolComp_iff, open_cells_priced). The cells are therefore priced, not derived free and not refuted; whether the principle is provable in the host is OWE-200. The status of this node is left OPEN_PROOF_OBLIGATION until the DAG has a status for a priced obligation.",
+  "note_sha256": "9bf8e2cbcc903e5a02b21f0a611efdd552da84d8cfc27a084cf200bc7f2c1e76",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-44"
+}

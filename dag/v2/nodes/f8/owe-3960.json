@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "faa407fdd61203394bb3dab4d9e33f18aa07d12cd415d9c76a995329f3629484",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N01Pregenesis/Der19/Evidence/MinimalChain/N9Oq01ToOq04.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3960",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3960",
+  "incoming_edge_ids": [
+    "EDGE::DER-07::motivates_bridge::OWE-3960",
+    "EDGE::DER-31959::extends_to::OWE-3960",
+    "EDGE::OWE-3000::supplies_terms::OWE-3960"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-31959 (multi_hole_price). Recovered claim (low value): mu2_unique_multiHole: corollary for phi(k)=(n+1)^k-n^k Read in lean4/DerivationSources/N01Pregenesis/Der19/Evidence/MinimalChain/N9Oq01ToOq04.lean (sha256 faa407fdd612), mu2_unique_multiHole. A check exists (9_oq01_to_oq04.lean:mu2_unique_multiHole) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "aa86e1afb5fb9b1f6db6398ce6d8cb2c11bdab6187e1110a16f53580b382e2d4",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "multiple-hole-price-cap-for-the-named-two-item-response",
+      "role": "primary",
+      "statement_sha256": "aa86e1afb5fb9b1f6db6398ce6d8cb2c11bdab6187e1110a16f53580b382e2d4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "multiple-hole-price-cap-for-the-named-two-item-response",
+      "role": "secondary",
+      "statement_sha256": "aa86e1afb5fb9b1f6db6398ce6d8cb2c11bdab6187e1110a16f53580b382e2d4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "multiple-hole-price-cap-for-the-named-two-item-response",
+      "role": "secondary",
+      "statement_sha256": "aa86e1afb5fb9b1f6db6398ce6d8cb2c11bdab6187e1110a16f53580b382e2d4",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "For positive n the multiple-hole weight is the difference of two powers. A valid two-item response under its cap yields the stated target up to isomorphism.",
+    "reviewed_statement_sha256": "aa86e1afb5fb9b1f6db6398ce6d8cb2c11bdab6187e1110a16f53580b382e2d4",
+    "slug": "multiple-hole-price-cap-for-the-named-two-item-response",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "mu2_unique_multiHole: corollary for phi(k)=(n+1)^k-n^k"
+}

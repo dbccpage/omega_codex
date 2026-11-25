@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "1d3ab0e868d9a14d42c3c2527b7645167f20949a5ae45cad5512a4d938ab07e6",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/recovered_sources/2026-11-06-tower-zeta/rh-local/mss_n_tower_and_arithmetic_shadows.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4284",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4284",
+  "incoming_edge_ids": [
+    "EDGE::DER-51::motivates_bridge::OWE-4284",
+    "EDGE::OWE-3000::supplies_terms::OWE-4284"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Same claims as 03_mssn_and_arithmetic.md (2-shift zeta and primitive orbit count, Delta<=2 'theorem', dagger/KMS 'theorems') Read in dag/derivations/integration/recovered_sources/2026-11-06-tower-zeta/rh-local/mss_n_tower_and_arithmetic_shadows.md (sha256 1d3ab0e868d9), whole file. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "c211467fc7679099acbf5daafba6f0f7d2cada42c7cf5f8918ae2b602c4ee6e3",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "37",
+      "key": "dynamical-systems",
+      "label": "Dynamical systems and ergodic theory",
+      "review_slug": "arithmetic-shadow-binary-shift-and-dagger-source-comparison",
+      "role": "primary",
+      "statement_sha256": "c211467fc7679099acbf5daafba6f0f7d2cada42c7cf5f8918ae2b602c4ee6e3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "arithmetic-shadow-binary-shift-and-dagger-source-comparison",
+      "role": "secondary",
+      "statement_sha256": "c211467fc7679099acbf5daafba6f0f7d2cada42c7cf5f8918ae2b602c4ee6e3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "arithmetic-shadow-binary-shift-and-dagger-source-comparison",
+      "role": "secondary",
+      "statement_sha256": "c211467fc7679099acbf5daafba6f0f7d2cada42c7cf5f8918ae2b602c4ee6e3",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "This copy combines the full-shift computation, index bound and dagger and KMS proposals. The exact shift count and the structural proposals have different terms.",
+    "reviewed_statement_sha256": "c211467fc7679099acbf5daafba6f0f7d2cada42c7cf5f8918ae2b602c4ee6e3",
+    "slug": "arithmetic-shadow-binary-shift-and-dagger-source-comparison",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Same claims as 03_mssn_and_arithmetic.md (2-shift zeta and primitive orbit count, Delta<=2 'theorem', …"
+}

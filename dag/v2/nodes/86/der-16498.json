@@ -1,0 +1,95 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/FiniteReadoutLaws.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.FiniteReadoutLaws",
+      "receipt_path": "dag/derivations/integration/parallel_50_after_3391/FiniteReadoutLaws.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f390af86e197b6a6b6607aed319d0dd961d6b2f151adca91e7a14c532fa5e5cb",
+      "theorems": [
+        "c3_degree_separation_instance"
+      ]
+    },
+    {
+      "bound_sha256": "504e9fa132c71f81c0f92e58efe13b7c1ab1d7f97d066ee3255d7122d7ca5022",
+      "crate": "checks_g05",
+      "file": "code/rust/src/checks/checks_g05/tests/test_grade_one_pairs.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_grade_one_pairs"
+    },
+    {
+      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "QUEUE-PROOF-3445",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16498",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16498"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "legacy_source_record": {
+    "rust_correspondence": "OWE-3641 exercises the (1,0,0) cycle, the zero potential, and both face readings on a finite grid. The Lean source proves the full integer statement and covers its other instance."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-16498::extends_to::OWE-3445",
+    "EDGE::DER-16498::extends_to::OWE-3641"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The graph-only cycle and the cycle with the declared two-cell have identical degree-one residual costs and minimum one. Their degree-two readings are absent and one, respectively.",
+  "statement_sha256": "d2b82c597d4156d125b2c13559123ab664d474c0b7af23b2ea7349cc40b1ddf8",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "equal-degree-one-costs-with-distinct-degree-two-readings",
+      "role": "primary",
+      "statement_sha256": "d2b82c597d4156d125b2c13559123ab664d474c0b7af23b2ea7349cc40b1ddf8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "equal-degree-one-costs-with-distinct-degree-two-readings",
+      "role": "secondary",
+      "statement_sha256": "d2b82c597d4156d125b2c13559123ab664d474c0b7af23b2ea7349cc40b1ddf8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The cycle and filled-cycle fixtures have the same degree-one costs and distinct optional degree-two readings.",
+    "reviewed_statement_sha256": "d2b82c597d4156d125b2c13559123ab664d474c0b7af23b2ea7349cc40b1ddf8",
+    "slug": "equal-degree-one-costs-with-distinct-degree-two-readings",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Degree separation in two three-cycle instances"
+}

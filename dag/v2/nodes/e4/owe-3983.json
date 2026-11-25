@@ -1,0 +1,65 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "28ea5159b5c52ed5bff2777bb109e53b689dce79ff70151d68d539f141966d35",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4ae941492256d3a389702d7e033987c7d1e4d2fdb5749a4d1e7ddfe47d717119",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_receipts/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3983",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3983",
+  "incoming_edge_ids": [
+    "EDGE::DER-16786::extends_to::OWE-3983",
+    "EDGE::DER-9150::motivates_bridge::OWE-3983",
+    "EDGE::OWE-3000::supplies_terms::OWE-3983"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16786. Recovered claim (low value): Section alone without singleton fibres does not give involutivity: table [f,t,t], section [0,1], p(p(2))!=2. Read in dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md (sha256 28ea5159b5c5), sec 2. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "c662fa1651de2a5465cbd8add14e0bec9846e9d1e2c40f57ad079304142cc903",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "three-point-section-mate-countermodel",
+      "role": "primary",
+      "statement_sha256": "c662fa1651de2a5465cbd8add14e0bec9846e9d1e2c40f57ad079304142cc903",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16786",
+      "edge_note_sha256": "afa479f1706f201403e25c0f835294afc0a9d082213b68227f6e5f60b82dc076",
+      "statement_sha256": "20cb0c80dc0522e5b08f623a1e0fb93983deef90dab15b2c5b7ae5f51688b848"
+    },
+    "rationale": "The requested three-point example fails the double-mate law at the extra true point.",
+    "reviewed_statement_sha256": "c662fa1651de2a5465cbd8add14e0bec9846e9d1e2c40f57ad079304142cc903",
+    "slug": "three-point-section-mate-countermodel",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Section alone without singleton fibres does not give involutivity: table [f,t,t], section [0,1], p(p(2))!=2."
+}

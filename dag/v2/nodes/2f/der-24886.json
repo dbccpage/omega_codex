@@ -1,0 +1,97 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwo/FiniteEvidence.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwo.FiniteEvidence",
+      "receipt_path": "dag/derivations/integration/grade_two_agent_5/FiniteEvidence.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "3228e505b0396afe578afbd53e425087c468434fbac282ed2c6c4314132d801a",
+      "theorems": [
+        "target7_four_witnesses"
+      ]
+    },
+    {
+      "bound_sha256": "183e029bbc1c1e7702a58a2b0080850de6c12ce7c7d30275a63f5cd110c5cc08",
+      "crate": "checks_g04",
+      "file": "code/rust/src/checks/checks_g04/tests/grade_two_agent_5.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:grade_two_agent_5"
+    },
+    {
+      "content_sha256": "3ab819a65e809fe4b2ce1d4d7851adfe37fc01a5f3b509c81900efbbca1db218",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_two_agent_5/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5d38a734a1c0e373a357dbf4d58969ea8d5df5ac7a4c2c13b2711859a1a6919e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "99efd95a50f917f3b76d00becfe9dd6baa1b13e0257390ea86071a1056213cc2",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_two_agent_5/finite_inputs.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "INTAKE-RESULT-4886",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24886",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24886"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24886::extends_to::OWE-4886"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For each of four named edge costs, a pure Target 7 square has left-path sum minus right-path sum equal to one. Each of the four cochains therefore has nonzero coboundary. The depth-three input has 262 vertices, 638 edges and 146 pure squares.",
+  "statement_sha256": "6823d84099357172084f068141b772e32e2cfbd98eb706d79b9b1f839751a555",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "four-edge-costs-have-nonzero-square-coboundaries",
+      "role": "primary",
+      "statement_sha256": "6823d84099357172084f068141b772e32e2cfbd98eb706d79b9b1f839751a555",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "four-edge-costs-have-nonzero-square-coboundaries",
+      "role": "secondary",
+      "statement_sha256": "6823d84099357172084f068141b772e32e2cfbd98eb706d79b9b1f839751a555",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Each named cost gives a unit difference of path sums on a pure square in the recorded depth-three input.",
+    "reviewed_statement_sha256": "6823d84099357172084f068141b772e32e2cfbd98eb706d79b9b1f839751a555",
+    "slug": "four-edge-costs-have-nonzero-square-coboundaries",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For each of four named edge costs, a pure Target 7 square has left-path sum minus right-path sum equal to one"
+}

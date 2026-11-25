@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e0caa0cc792e0f919d5b322dc8cac2ef4223a3d9265675080ebb5d4689b45766",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_25/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3078",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3078",
+  "incoming_edge_ids": [
+    "EDGE::DER-128::motivates_bridge::OWE-3078",
+    "EDGE::DER-16359::extends_to::OWE-3078",
+    "EDGE::OWE-3000::supplies_terms::OWE-3078"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16359. Recovered claim (high value): For two-locus product programs under any schedule, consecutive observed entries keep one coordinate fixed (obs_one_locus); the square does not lift: two orders, same datum, different tapes. Legacy source: research/coherent_process_limits/lean/TwoLoci.lean:obs_one_locus. Listed in the legacy claim map legacy_2026-11-09/L57-research-03.map.json as L57-research-03/two-locus-one-moves; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "f380351c41de30151f13e0e20dbf18d08386ad1e045585a05299b978c540a4c0",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "one-locus-updates-do-not-determine-intermediate-observations",
+      "role": "primary",
+      "statement_sha256": "f380351c41de30151f13e0e20dbf18d08386ad1e045585a05299b978c540a4c0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "one-locus-updates-do-not-determine-intermediate-observations",
+      "role": "secondary",
+      "statement_sha256": "f380351c41de30151f13e0e20dbf18d08386ad1e045585a05299b978c540a4c0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16359",
+      "edge_note_sha256": "78a535e9616e4ed7aa01a7383607a7f05aaea61ca80f951fed8f51cb5809444f",
+      "statement_sha256": "61d4d95ff5c849c3590a9540303a43b0c8becc86d2a941abe1c6143e94b0966b"
+    },
+    "rationale": "Each step preserves one coordinate. The two flip orders produce different tapes at the same endpoint.",
+    "reviewed_statement_sha256": "f380351c41de30151f13e0e20dbf18d08386ad1e045585a05299b978c540a4c0",
+    "slug": "one-locus-updates-do-not-determine-intermediate-observations",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For two-locus product programs under any schedule, consecutive observed entries keep one coordinate fixed …"
+}

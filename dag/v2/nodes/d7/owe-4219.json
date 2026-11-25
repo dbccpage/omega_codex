@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "9ae2e70ebc9c931e2edb5ea3292bfa8933661b50cd0905152e77af140efcf0e8",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-10/ledgers/LGGR_LEDGER.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4219",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4219",
+  "incoming_edge_ids": [
+    "EDGE::DER-114::motivates_bridge::OWE-4219",
+    "EDGE::DER-31662::extends_to::OWE-4219",
+    "EDGE::OWE-3000::supplies_terms::OWE-4219"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-31662 (terminal_mean). Recovered claim (low value): Optional stopping countermodel Read in dag/derivations/integration/legacy_2026-11-10/ledgers/LGGR_LEDGER.md (sha256 bb9e626065da), REFERENCE. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "c2c1757be50ef5dd53d4bf42a39f0c4843b1f975dfd34ba282106e1c3772559c",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "zero-terminal-mean-with-opposite-conditional-drifts",
+      "role": "primary",
+      "statement_sha256": "c2c1757be50ef5dd53d4bf42a39f0c4843b1f975dfd34ba282106e1c3772559c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "62",
+      "key": "statistics",
+      "label": "Statistics",
+      "review_slug": "zero-terminal-mean-with-opposite-conditional-drifts",
+      "role": "secondary",
+      "statement_sha256": "c2c1757be50ef5dd53d4bf42a39f0c4843b1f975dfd34ba282106e1c3772559c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The checked four leaves have total mean zero. Their two conditional drift sums are positive two and negative two, which defeats the martingale inference.",
+    "reviewed_statement_sha256": "c2c1757be50ef5dd53d4bf42a39f0c4843b1f975dfd34ba282106e1c3772559c",
+    "slug": "zero-terminal-mean-with-opposite-conditional-drifts",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Optional stopping countermodel"
+}

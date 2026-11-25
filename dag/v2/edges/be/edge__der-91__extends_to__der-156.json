@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-91::extends_to::DER-156",
+  "edge_terms_docs": [],
+  "from_id": "DER-91",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "DER-91 has single-pair cancellation inside a boundary computation (ite_pair_cancel, d2_zero_unrestricted); it has no involution-indexed sum. This module adds whole-sum cancellation by a sign-reversing involution, survivors and countermodels, without importing it.",
+  "note_sha256": "054790b8e2c9e2ae765d5c1c37235b53e76204c75aaf765f4b8a55bbdaa646e1",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-156"
+}

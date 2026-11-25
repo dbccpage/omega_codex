@@ -1,0 +1,188 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/PointingFloor.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.PointingFloor",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_pointing_floor_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d5951b61764ce8df872c37b3ed29f73bf692c1c8ecaf9079dd8cbedde1207b85",
+      "theorems": [
+        "edge_holds",
+        "edge_least",
+        "edge_irrefl_iff",
+        "edge_oneway_iff",
+        "irrefl_iff_no_loop_map",
+        "pointing_of_single_edge",
+        "rebuild_a_iff",
+        "rebuild_oneway_iff",
+        "oLoop_oneway",
+        "oLoop_not_a",
+        "oLoop_d",
+        "d2_no_back",
+        "d2Bare_oneway",
+        "d2Bare_d",
+        "k5_padoa",
+        "k5_padoa_off_diagonal",
+        "path_irrefl",
+        "path_no_edge_from_two",
+        "path_no_edge_into_zero",
+        "k2_padoa",
+        "quiver_token",
+        "quiver_irrefl_iff",
+        "own_ends_noloop",
+        "own_ends_bit_readout",
+        "own_ends_a_o",
+        "quiver_is_glued",
+        "irrefl_iff_glue_separates",
+        "not_ne_self",
+        "deck_invol",
+        "deck_fixed_point_free",
+        "half_symm",
+        "half_never_oneway",
+        "half_irrefl_iff",
+        "half_self_irrefl_iff",
+        "half_a",
+        "half_law_allows_reflexive",
+        "half_of_quiver",
+        "quiver_reverse_iff",
+        "half_reverse_iff",
+        "fwd_rev_quiver_differ",
+        "direction_not_recovered"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "e523551152be0f6f054acff3a685200c86ac508866da419d1addd93199e048d6",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/src/bin/check_pointing_floor.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_pointing_floor"
+    },
+    {
+      "bound_sha256": "853634d147d4cf57a3a3728719cfa4f464ed9c0ac1ff2951d1bc5fcc5a96f23b",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_check_pointing_floor.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_check_pointing_floor"
+    },
+    {
+      "bound_sha256": "5a1f15858a3f7a4dc1dc03430a3a558109a77b90e47ee4d8a93be078b8994002",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/tests/test_pointing_floor_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_pointing_floor_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_pointing_floor_mutations"
+    },
+    {
+      "bound_sha256": "f14c4e2e3f7a5ae52a13b5002a8fb6e99e62f0326b3f36c08bfee5420f2a3cc2",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/floor.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_floor"
+    },
+    {
+      "content_sha256": "989153b6d0b7ec722cc305f0906b480f4b0f3f0d73d3eba086960dced0d4f5fb",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/floor.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "29988daa119bfd463d2f2b846428c645956cbf69bea678b6a514fb4e021d8188",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/notes/wdp_pointing_floor.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "WIR-POINTING-FLOOR-ONE-TOKEN-READING-A",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-331",
+  "incoming_edge_ids": [
+    "EDGE::DER-102::derives::DER-331",
+    "EDGE::DER-103::derives::DER-331",
+    "EDGE::OWE-01::supplies_terms::DER-331"
+  ],
+  "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+  "outgoing_edge_ids": [
+    "EDGE::DER-331::derives::DER-333",
+    "EDGE::DER-331::derives::DER-400",
+    "EDGE::DER-331::derives::DER-401",
+    "EDGE::DER-331::derives::DER-402",
+    "EDGE::DER-331::derives::DER-706",
+    "EDGE::DER-331::motivates_bridge::OWE-202",
+    "EDGE::DER-331::motivates_bridge::OWE-3976",
+    "EDGE::DER-331::motivates_bridge::OWE-3977"
+  ],
+  "research_map_refs": [
+    "N03",
+    "N05"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/PointingFloor.lean (sections C, D and F and the statement k5_padoa of lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean, the check file of the referee answer of 2026-11-11, taken over with their proofs; formal distinctions only, none an operational specification or a performed witnessing; a token is a term of a supplied sort, and that something occurred is not stated). (1) For a carrier and an ordered pair (a, b), the relation edge a b that relates a to b and nothing else is contained in every relation relating a to b (edge_least, edge_holds); its irreflexivity, the absence of the edge back, and a != b are one proposition (edge_irrefl_iff, edge_oneway_iff); so reading A of DER-103 holds of the setting rebuilt from carrier and pair exactly when a != b, and likewise the one-way property (rebuild_a_iff, rebuild_oneway_iff). (2) The pointing is not fixed by carrier, relation and irreflexivity: the path 0 -> 1 -> 2 pointed at its first and at its second edge shares all three and has no morphism of DER-102 in either direction (k2_padoa). (3) Irreflexivity is not recovered from the asserted edge, endpoint inequality and one-way-ness together: two settings on Fin 2 with the same pointing have all three, one with a loop and one without, and their relations differ at one diagonal place only (k5_padoa, k5_padoa_off_diagonal). (4) For a quiver (a sort of occurrences with source and target maps) the relation 'some occurrence runs from x to y' is irreflexive exactly when no occurrence has equal source and target (quiver_irrefl_iff). With unshared ends, vertex sort Oc x Bool, given the S0 host with Bool, an occurrence sort and one token, no additional relation or pointing need be supplied for this constructed setting to have reading A and the one-way property (own_ends_a_o); the inequality used is false != true of the host (own_ends_noloop, own_ends_bit_readout). Every quiver relation is the image of the unshared-ends relation under the gluing of ends, and irreflexivity says the gluing never joins the two ends of one occurrence (quiver_is_glued, irrefl_iff_glue_separates). (5) For half-occurrences with a partner map, the involution law makes the relation symmetric and excludes a one-way pair (half_symm, half_never_oneway); with the halves as vertices irreflexivity is fixed-point-freeness (half_self_irrefl_iff), which gives reading A without the involution law (half_a) and which the involution law alone does not give (half_law_allows_reflexive). The swap of the two unshared ends is a fixed-point-free involution, and its half relation is the symmetric closure of the quiver relation (deck_invol, deck_fixed_point_free, half_of_quiver). The half relation does not determine the direction: a quiver and its reverse have the same half relation (quiver_reverse_iff, half_reverse_iff), and the one-occurrence quiver from false to true on Bool and its reverse have quiver relations that are not equivalent (fwd_rev_quiver_differ, direction_not_recovered). Admissions: S0_lean_core_host, including Bool with two distinct constructors; the carrier, the ordered pair and a != b of items 1 to 3 enter as parameters and hypotheses or as concrete Fin fixtures, and the sort Oc with one term in items 4 and 5 as parameters, with the unshared-ends representation Oc x Bool as a chosen definition; own_ends_a_o is a conditional sufficiency statement and not a construction of two-ness, of an occurrence or of the representation. Not claimed: any minimum (no comparison class or cost measure is fixed under which one token is least); a derivation of two-ness; the pointing of a single-edge relation as data (pointing_of_single_edge is the propositional half); a formulation of irreflexivity without a readout; the Bool-valued relation and its price (OWE-44); the one-way property as a tenth reading of DER-103.",
+  "statement_sha256": "5f8ef43e7ee0ed03fb116d95d7776e978765c7bc4411e071a665c6ee23e939f8",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "least-pointed-edge-relation-and-independent-pointing-terms",
+      "role": "primary",
+      "statement_sha256": "5f8ef43e7ee0ed03fb116d95d7776e978765c7bc4411e071a665c6ee23e939f8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "least-pointed-edge-relation-and-independent-pointing-terms",
+      "role": "secondary",
+      "statement_sha256": "5f8ef43e7ee0ed03fb116d95d7776e978765c7bc4411e071a665c6ee23e939f8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "least-pointed-edge-relation-and-independent-pointing-terms",
+      "role": "secondary",
+      "statement_sha256": "5f8ef43e7ee0ed03fb116d95d7776e978765c7bc4411e071a665c6ee23e939f8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The least relation on the ordered pair is irreflexive exactly at distinct endpoints. Finite pairs separate recovery of pointing and the other stated terms.",
+    "reviewed_statement_sha256": "5f8ef43e7ee0ed03fb116d95d7776e978765c7bc4411e071a665c6ee23e939f8",
+    "slug": "least-pointed-edge-relation-and-independent-pointing-terms",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The Pointing Floor: the Least Relation on a Supplied Pair, Two Independence Pairs, and Reading A from One Occurrence Token with Unshared Ends"
+}

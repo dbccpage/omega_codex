@@ -1,0 +1,175 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/TwonessSupply.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.TwonessSupply",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_twoness_supply_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "512c2c6d699e2440782dc56234a172a615f4ce3adb3a77ec6d8cae3416dbab57",
+      "theorems": [
+        "not_two_of_atMostOne",
+        "ne_iff_pred_separates",
+        "ne_iff_irrefl_related",
+        "ne_iff_readout",
+        "ne_iff_bool_embeds",
+        "floor_supply_iff_bool_embeds",
+        "two_iff_bool_embeds",
+        "ne_reflected",
+        "atMostOne_image",
+        "atMostOne_of_onto",
+        "two_of_onto",
+        "no_irrefl_related_of_atMostOne",
+        "loop_terminal",
+        "one_point_quotient",
+        "two_reflected_by_hom",
+        "forward_property_holds_of_loop",
+        "two_not_from_forward_property",
+        "interp_atMostOne",
+        "no_floor_on_code",
+        "atMostOne_subtype",
+        "atMostOne_quot",
+        "atMostOne_sigma",
+        "atMostOne_pi",
+        "sum_two",
+        "option_two",
+        "bool_two",
+        "prop_two",
+        "unit_ne_empty",
+        "propSetting_a",
+        "label_ends_irrefl_iff",
+        "label_ends_need_two",
+        "boolSeparation_wlem",
+        "boolSeparation_of_boolComp",
+        "bool_separates_of_decidableEq"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "22ac28c33f6a82499e23650f9a0ab971bfb7294154020c9ad0d54f50db3b8dfb",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_twoness_supply_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_twoness_supply_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_twoness_supply_mutations"
+    },
+    {
+      "bound_sha256": "7cfe1b08df25c35f2808cb2893b92bf56ef362c671ab0cc2b1ad404edf5a6dc7",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/supply.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_supply"
+    },
+    {
+      "content_sha256": "21eff05124ff03f1e9f14a9ca5986ac00bfec859e675d52339f73e58271f1ac8",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/supply.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "57942847ad2a16704808f7830b5840b4716681225c41a02c6a8219ed5cdaf9c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/codex_spine.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "cb84e9d75bd6b327b5fe8813b1fd4805b615c4937a90a39f6bb40eccbca87a03",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_401_twoness_supply_embedded_bool_three_classes.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "TWONESS-SUPPLY-EMBEDDED-BOOL-THREE-CLASSES",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S1_off_diagonal_pair_witness"
+  ],
+  "id": "DER-401",
+  "incoming_edge_ids": [
+    "EDGE::DER-102::derives::DER-401",
+    "EDGE::DER-103::derives::DER-401",
+    "EDGE::DER-331::derives::DER-401",
+    "EDGE::DER-333::derives::DER-401",
+    "EDGE::DER-400::derives::DER-401",
+    "EDGE::DER-45::derives::DER-401",
+    "EDGE::DER-90::derives::DER-401",
+    "EDGE::OWE-01::supplies_terms::DER-401",
+    "EDGE::OWE-02::supplies_terms::DER-401"
+  ],
+  "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+  "outgoing_edge_ids": [
+    "EDGE::DER-401::derives::DER-12100",
+    "EDGE::DER-401::derives::DER-12101",
+    "EDGE::DER-401::derives::DER-12102",
+    "EDGE::DER-401::derives::DER-16100",
+    "EDGE::DER-401::derives::DER-802",
+    "EDGE::DER-401::derives::DER-805",
+    "EDGE::DER-401::derives::DER-811",
+    "EDGE::DER-401::extends_to::DER-14101",
+    "EDGE::DER-401::extends_to::DER-14200",
+    "EDGE::DER-401::motivates_bridge::OWE-201"
+  ],
+  "research_map_refs": [
+    "N03",
+    "N05"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/TwonessSupply.lean (formal distinction only; every statement that something is not obtained is relative to a stated comparison class): for a pair a, b of one carrier, a != b is one proposition with: a predicate holds of a and not of b; an irreflexive relation relates a to b; a map into some type separates them; an injective map from Bool sends false to a and true to b (ne_iff_pred_separates, ne_iff_irrefl_related, ne_iff_readout, ne_iff_bool_embeds); a carrier has an irreflexive relation with a related pair exactly when Bool embeds in it (floor_supply_iff_bool_embeds). Class 1, maps: inequality is reflected by every map and a carrier with at most one point maps onto carriers with at most one point only (ne_reflected, atMostOne_image, atMostOne_of_onto, two_of_onto). Class 2, properties kept along the morphisms of DER-102: every pointed witnessed relation has exactly one morphism to the one-point reflexive object, onto (loop_terminal, one_point_quotient), so no such property holding of some object implies that the designated points differ (two_not_from_forward_property). Class 3, type formers: over a sort with at most one point, carriers coded by Unit, Empty, product and function space have at most one point (interp_atMostOne, no_floor_on_code), likewise subtypes, quotients, dependent pairs and dependent functions; the closure stops at sum, Prop and two-constructor inductives (sum_two, prop_two, bool_two, option_two). Reading A holds on Prop pointed at False, True with no inductive two-point type (propSetting_a): a supply swap. Unshared ends over a label sort are irreflexive exactly when the labels differ (label_ends_irrefl_iff). A Boolean map separating every distinct pair of every carrier gives WLEM and follows from BoolComp (boolSeparation_wlem, boolSeparation_of_boolComp). NO-GO in the three classes; two-ness is not derived from less; no statement about constructions outside the classes.",
+  "statement_sha256": "124d025879b3d5c28780f06ef40e6bb30925c7f63900dbe09783e85033d15c6f",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03B38",
+      "key": "type-theory",
+      "label": "Type theory",
+      "review_slug": "two-point-floor-equivalent-to-a-boolean-embedding",
+      "role": "primary",
+      "statement_sha256": "124d025879b3d5c28780f06ef40e6bb30925c7f63900dbe09783e85033d15c6f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "two-point-floor-equivalent-to-a-boolean-embedding",
+      "role": "secondary",
+      "statement_sha256": "124d025879b3d5c28780f06ef40e6bb30925c7f63900dbe09783e85033d15c6f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03F",
+      "key": "proof-theory",
+      "label": "Proof theory and constructive mathematics",
+      "review_slug": "two-point-floor-equivalent-to-a-boolean-embedding",
+      "role": "secondary",
+      "statement_sha256": "124d025879b3d5c28780f06ef40e6bb30925c7f63900dbe09783e85033d15c6f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied irreflexive witness is equivalent to a host Boolean embedding. The map, invariance and former comparisons have separately declared classes.",
+    "reviewed_statement_sha256": "124d025879b3d5c28780f06ef40e6bb30925c7f63900dbe09783e85033d15c6f",
+    "slug": "two-point-floor-equivalent-to-a-boolean-embedding",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Two-ness Supply: the Floor Supply Is an Embedded Host Bool, and Is Not Created by Maps, by Properties Kept along the Morphisms of DER-102, or by Unit, Empty, Product, Function, Subtype, Quotient and Dependent Formers"
+}

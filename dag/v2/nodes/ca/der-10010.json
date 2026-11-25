@@ -1,0 +1,102 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/SnfRetirement/ExternalBqnf.lean",
+      "kind": "lean_decl",
+      "module": "SnfRetirement.ExternalBqnf",
+      "receipt_path": "dag/derivations/10_snf_retirement/evidence/lean_receipts/external_bqnf_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "bba020e71072b71f3d7d80fe5766e9d9be57ab02f7d6ee8e900cea605c36fbca",
+      "theorems": [
+        "listSum_append",
+        "extended_representation_separates_fibers",
+        "extended_insert_sound",
+        "extended_update_sound",
+        "extended_delete_sound",
+        "empty_sum_count_delete_is_refused"
+      ]
+    },
+    {
+      "bound_sha256": "dc60a717c1da3c7d8c5b6d93b1aaf45fa0c2e68cd6ea5d9ba48f2fa20e8ad349",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m9.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_snf_retirement_m9"
+    },
+    {
+      "content_sha256": "c2e992919fd5a208be8e2c35072c3906dce096afe82c375fc96f66f83ee037d0",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g03/src/bqnf_slice.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "c4a53f43add9ed1764b88842e55a6ac39e25314671ee2f23162d3d13b9ea3113",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/m9_bqnf_slice.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "28b36aab9faf7fb9d511057986bd09ff8a6c791adc6796761a7833334f7bf36f",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "SNF-M9-SUM-COUNT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10010",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-10010"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-10010::extends_to::OWE-3388"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The (SUM, COUNT) report of a list of integers is its sum and its length. The reports of {1, 5} and {2, 3, 4} differ. For every history, inserting a value on the report equals the report of the extended history, replacing one value equals the report of the edited history, and deleting one value from a nonempty history equals the report of the remaining history. Deleting from the empty report is refused. These are listSum_append, extended_representation_separates_fibers, extended_insert_sound, extended_update_sound, extended_delete_sound and empty_sum_count_delete_is_refused in lean4/SnfRetirement/ExternalBqnf.lean, stated for all histories (the source states closed instances). The source file lean4/SimplexNf/ExternalBqnf.lean at commit 73d3df71801edd9119c75c4ff7b744254c79ec04 has sha256 655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e. Together they discharge OWE-3388.",
+  "statement_sha256": "20cb2464d5d5f98a8d98943939e6495e96fe25804f25045b48d41bd4cb55d54a",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68P15",
+      "key": "databases",
+      "label": "Database theory",
+      "review_slug": "sum-count-summary-supports-insert-update-delete",
+      "role": "primary",
+      "statement_sha256": "20cb2464d5d5f98a8d98943939e6495e96fe25804f25045b48d41bd4cb55d54a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "sum-count-summary-supports-insert-update-delete",
+      "role": "secondary",
+      "statement_sha256": "20cb2464d5d5f98a8d98943939e6495e96fe25804f25045b48d41bd4cb55d54a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Sum and count distinguish the two histories and commute with the specified list edits. An empty deletion is refused.",
+    "reviewed_statement_sha256": "20cb2464d5d5f98a8d98943939e6495e96fe25804f25045b48d41bd4cb55d54a",
+    "slug": "sum-count-summary-supports-insert-update-delete",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The (SUM, COUNT) report separates the histories and updates soundly"
+}

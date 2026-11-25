@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-800::derives::DER-9143",
+  "edge_terms_docs": [],
+  "from_id": "DER-800",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Uses the Ends structure, the pair-label quotient by exchange, and the unique-occurrence theorem.",
+  "note_sha256": "5c9ab136058561dca996533f5024e6897f27dbaee57e21528b791c6a1c518f45",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9143"
+}

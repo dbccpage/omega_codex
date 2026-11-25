@@ -1,0 +1,157 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/LorentzSprinklingObstruction.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.LorentzSprinklingObstruction",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "c1bb13e47f80a94d29681bc703c0d54fefb8ab093cf888c54d44343bbd1ef75a",
+      "theorems": [
+        "fact_pos",
+        "ext",
+        "inj",
+        "comp_assoc",
+        "comp_id",
+        "id_comp",
+        "comp_symm",
+        "symm_comp",
+        "swapFun_invol",
+        "swapFin_left",
+        "swapFin_right",
+        "swapFin_other",
+        "swapFin_self_comp",
+        "liftPerm_last",
+        "liftPerm_inj",
+        "consPerm_last",
+        "consPerm_inj",
+        "allPerms_length",
+        "mem_allPerms",
+        "nodup_flatMap_of_inj",
+        "nodup_allPerms",
+        "allPermPairs_length",
+        "mem_allPermPairs",
+        "nodup_allPermPairs",
+        "boost_preserves_rank_pairs",
+        "nullRescale_preserves_rank_pairs",
+        "permPairComparable_symm",
+        "mem_pairsLt_iff",
+        "nodup_pairsLt",
+        "finRange_filter_gt_length",
+        "two_mul_pairsLt_length",
+        "two_mul_permRelCount",
+        "permRelCount_relabel",
+        "relabel_bijection_preserves_relCount_and_dist",
+        "permPairComparable_swap_second",
+        "perm_pair_comparability_half",
+        "perm_disjoint_pair_quarter",
+        "perm_triple_overlap_five_eighteenths",
+        "random2d_expected_relCount_and_frac",
+        "mkOrderedPair_mem",
+        "count_overlap_for_fixed_pair",
+        "random2d_exact_variance"
+      ]
+    },
+    {
+      "bound_sha256": "b83a7cb76d237d227b97a860c1a10991c33513f39fa7d3eaa484eb680216a8e9",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_lorentz_sprinkling_obstruction.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_lorentz_sprinkling_obstruction"
+    },
+    {
+      "bound_sha256": "821e3a85c14682ac4766db1efcad4f740179677e25de77de0c1848c429204824",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_lorentz_sprinkling_obstruction_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_lorentz_sprinkling_obstruction_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_lorentz_sprinkling_obstruction_mutations"
+    },
+    {
+      "content_sha256": "5e845181084d74060242971a4240274aa92c375c1edb5527aa010f062e23044e",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/lorentz_sprinkling_obstruction.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "3c231b0786bec942e7ba46938b9c01cf90a0b947936b159b9fc43a7c78751a17",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_15033_random_2d_order.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "HYPOTHESIS-H-T2-RANDOM-2D-ORDER",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-15033",
+  "incoming_edge_ids": [
+    "EDGE::DER-12610::derives::DER-15033",
+    "EDGE::DER-12612::derives::DER-15033",
+    "EDGE::DER-15032::derives::DER-15033",
+    "EDGE::OWE-01::supplies_terms::DER-15033"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "rust_correspondence": "Exhaustively enumerates all (N!)^2 permutation pairs in S_N x S_N for N = 2, 3, 4, 5 (4, 36, 576, 14,400 pairs) confirming exact E[C_N] = N(N-1)/4, Var(C_N) = N(N-1)(2N+5)/72, relabelling bijection invariance, and rank-pair boost invariance, plus checks exact C(A,N)*C(B,N) no-tie grid-to-rank fibres on small (A, B, N) tables."
+  },
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N22",
+    "N24",
+    "N25",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/LorentzSprinklingObstruction.lean (Wave 1 Test 2, claim_version v1; imports WitnessedDifference.CausalOrder and WitnessedDifference.MyrheimMeyer; equal-weight permutation pairs (sigma, tau) in S_N x S_N weighted (N!)^(-2); dependencies within propext and Quot.sound): certifies four exact finite results on random 2D orders: (1) strictly increasing null rescaling u |-> k u, v |-> v / k (and positive-Doppler Lorentz boosts) preserve rank pairs (sigma, tau) identically (boost_preserves_rank_pairs, nullRescale_preserves_rank_pairs); (2) simultaneous point relabelling (sigma, tau) |-> (sigma o pi, tau o pi) is a bijection on S_N x S_N preserving comparability count C_N and its exact distribution (relabel_bijection_preserves_relCount_and_dist); (3) for every distinct unordered pair {i, j} (N >= 2), comparability holds on exact half of S_N x S_N, yielding E[C_N] = N(N - 1)/4 and E[R_N] = 1/2 with zero grid bias (perm_pair_comparability_half, random2d_expected_relCount_and_frac); and (4) exact variance Var(C_N) = N(N - 1)(2 N + 5)/72 and Var(R_N) = (2 N + 5)/(18 N(N - 1)), matching the M -> infty limit of DER-15032 (random2d_exact_variance). Explicitly separated from the continuous causal-diamond Poisson/uniform sprinkling reading, which requires a continuous zero-tie product measure and is recorded as a stated physical reading on its declared terms rather than a theorem of S0_lean_core_host. Independently confirmed by exhaustive Rust S_N x S_N enumeration for N = 2, 3, 4, 5 (4, 36, 576, 14,400 pairs).",
+  "statement_sha256": "9d90bce8e6d3d296235418847bc880ea941b1dc56f2b3fe0abb9e55ab1a07c43",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "random-two-dimensional-order",
+      "role": "primary",
+      "statement_sha256": "9d90bce8e6d3d296235418847bc880ea941b1dc56f2b3fe0abb9e55ab1a07c43",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "random-two-dimensional-order",
+      "role": "secondary",
+      "statement_sha256": "9d90bce8e6d3d296235418847bc880ea941b1dc56f2b3fe0abb9e55ab1a07c43",
+      "system": "MSC2020"
+    },
+    {
+      "code": "661293d0-1ffe-42d0-87fa-4c769446ecf8",
+      "key": "special-relativity",
+      "label": "Special relativity",
+      "review_slug": "random-two-dimensional-order",
+      "role": "secondary",
+      "statement_sha256": "9d90bce8e6d3d296235418847bc880ea941b1dc56f2b3fe0abb9e55ab1a07c43",
+      "system": "PhySH"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The probability statement is on independent uniform permutations and uses exact rank-pair statistics. A continuous sprinkling needs additional measure and zero-tie terms.",
+    "reviewed_statement_sha256": "9d90bce8e6d3d296235418847bc880ea941b1dc56f2b3fe0abb9e55ab1a07c43",
+    "slug": "random-two-dimensional-order",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Exact finite positive (random 2D order on uniform S_N x S_N): boost rank-pair invariance, relabelling invariance, mean N(N-1)/4, and exact variance N(N-1)(2N+5)/72"
+}

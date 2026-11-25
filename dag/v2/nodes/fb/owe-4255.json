@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "7e301af9cfbcd197dc5a4a09663688ddaee1539100ca3286345d9e89dc9f5f9b",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/omega_products_2026-11-13/s4/THEOREMS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4255",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4255",
+  "incoming_edge_ids": [
+    "EDGE::DER-24255::extends_to::OWE-4255",
+    "EDGE::DER-342::motivates_bridge::OWE-4255",
+    "EDGE::OWE-3000::supplies_terms::OWE-4255"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24255. Recovered claim (low value): netlist_matches: Lean function generated from the TSV netlist equals bits(network h u) for all h,u, by rfl Read in dag/derivations/integration/omega_products_2026-11-13/s4/THEOREMS.md (sha256 7e301af9cfbc), Generated TSV equality. A check exists (generated in code/rust/src/atpu/atpu_c5/tests/lean.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ab2b385b8a5ce8b85edb78af7d41449c13f76011776883a5cc5b68c16085ba84",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "generated-chord-square-netlist-matches-authored-bit-function",
+      "role": "primary",
+      "statement_sha256": "ab2b385b8a5ce8b85edb78af7d41449c13f76011776883a5cc5b68c16085ba84",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q06",
+      "key": "circuit-complexity",
+      "label": "Networks and circuits as models of computation; circuit complexity",
+      "review_slug": "generated-chord-square-netlist-matches-authored-bit-function",
+      "role": "secondary",
+      "statement_sha256": "ab2b385b8a5ce8b85edb78af7d41449c13f76011776883a5cc5b68c16085ba84",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-24255",
+      "edge_note_sha256": "e01168d71ae46424d7dc04160114ae5fabb790081ccbbf4888a46fc7b253e744",
+      "statement_sha256": "8a8f0636e8e6fc856168542cdd6a43513af8cc778e7bf640a9aac1dcef5bc005"
+    },
+    "rationale": "The netlist-generated function is definitionally the authored network output on every supplied edge word and vertex labelling.",
+    "reviewed_statement_sha256": "ab2b385b8a5ce8b85edb78af7d41449c13f76011776883a5cc5b68c16085ba84",
+    "slug": "generated-chord-square-netlist-matches-authored-bit-function",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "netlist_matches: Lean function generated from the TSV netlist equals bits(network h u) for all h,u, by rfl"
+}

@@ -1,0 +1,122 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CheapPhases/CliffordFromBookedPhases.lean",
+      "kind": "lean_decl",
+      "module": "CheapPhases.CliffordFromBookedPhases",
+      "receipt_path": "dag/derivations/10_finite_qm_core/cheap_phases/clifford_from_booked_phases/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "9975bd36e3817faed160523a66fe90325ca58bf0c3eb49dff63d02fa6fb3fce3",
+      "theorems": [
+        "pvp_eq_zeta8_hadamard",
+        "zeta8_hadamard_square",
+        "clifford_card",
+        "clifford_closed",
+        "clifford_words",
+        "clifford_unitary",
+        "clifford_not_proportional",
+        "pointing_rays_distinct",
+        "clifford_permutes_pointing_rays",
+        "clifford_faithful_on_rays",
+        "pointing_orbit_is_six",
+        "clifford_raw_card",
+        "drop_quarter_turn",
+        "drop_half_swap",
+        "only_V",
+        "only_P"
+      ]
+    },
+    {
+      "bound_sha256": "87cc2e324c63bcbb3c798b71f6c3602f066fd2d84c6391735d96bba288dabb16",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_cheap_phases.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_cheap_phases"
+    },
+    {
+      "bound_sha256": "1c367459f93b16b67ae5d85e666f27718a53f2132c366e35e844c18c966a9f28",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_cheap_phases_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_cheap_phases_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_cheap_phases_mutations"
+    },
+    {
+      "content_sha256": "9160087a8cf9417740412c2fb074174a580952698ca614d8daa9a121468ec5e4",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_finite_qm_core/cheap_phases/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "CHEAP-PHASES-CLIFFORD-FROM-BOOKED-PHASES",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9820",
+  "incoming_edge_ids": [
+    "EDGE::DER-262::derives::DER-9820",
+    "EDGE::OWE-01::supplies_terms::DER-9820"
+  ],
+  "layer": "9_COMPUTATION_AND_COMPLEXITY",
+  "legacy_source_record": {
+    "rust_correspondence": "Rebuilds the 24 classes, the 96 raw matrices and the drop-one counts from the scale-2 Gaussian generators."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9820::derives::DER-9821"
+  ],
+  "research_map_refs": [
+    "N23"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/CheapPhases/CliffordFromBookedPhases.lean (attack plan \"which booked phases keep a presentation cheap to simulate\"; core only, axioms within propext and Quot.sound). Over the Gaussian integers at scale 2, the half swap V of DER-262 and the quarter turn P = diag(1, i) satisfy P V P = zeta8 H with no square root of 2 (pvp_eq_zeta8_hadamard). The classes they generate from I up to the units number exactly 24 (clifford_card), closed under both generators with a recorded word for each, unitary, and pairwise not proportional over Q(i); 96 = 24 x 4 without the quotient. The 24 permute the six pointing rays (1,0), (0,1), (1,+-1), (1,+-i) faithfully, and the orbit of (1,0) is all six. Replacing P by the half turn Z, or V by the swap, leaves 8 classes. This is the textbook single-qubit Clifford group, recovered from two booked half steps; no novelty is claimed. A Rust check replays the definitions on exact integer values and statement mutations fail to compile.",
+  "statement_sha256": "4f91edd5426c8fb1e71cb1112a287168d8ee3f46228092c44393afdcdc85c2a8",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15A66",
+      "key": "clifford-algebra",
+      "label": "Clifford algebras, spinors",
+      "review_slug": "gaussian-half-swap-and-quarter-turn-generate-twenty-four-classes",
+      "role": "primary",
+      "statement_sha256": "4f91edd5426c8fb1e71cb1112a287168d8ee3f46228092c44393afdcdc85c2a8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "gaussian-half-swap-and-quarter-turn-generate-twenty-four-classes",
+      "role": "secondary",
+      "statement_sha256": "4f91edd5426c8fb1e71cb1112a287168d8ee3f46228092c44393afdcdc85c2a8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "gaussian-half-swap-and-quarter-turn-generate-twenty-four-classes",
+      "role": "secondary",
+      "statement_sha256": "4f91edd5426c8fb1e71cb1112a287168d8ee3f46228092c44393afdcdc85c2a8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The stated matrix identity realizes the scaled Hadamard. The finite class list is closed under the generators and has twenty-four representatives.",
+    "reviewed_statement_sha256": "4f91edd5426c8fb1e71cb1112a287168d8ee3f46228092c44393afdcdc85c2a8",
+    "slug": "gaussian-half-swap-and-quarter-turn-generate-twenty-four-classes",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The half swap and the quarter turn generate the single-qubit Clifford group (24 classes, 6 pointing rays)"
+}

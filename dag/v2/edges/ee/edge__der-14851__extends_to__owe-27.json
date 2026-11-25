@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-14851::extends_to::OWE-27",
+  "edge_terms_docs": [],
+  "from_id": "DER-14851",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Constructively discharges OWE-27 via mapToRep mutual injections establishing class_rep_list_length_eq for all TwoNessFloor.Reps lists, retiring class_count_representative_length_terms on R7.",
+  "note_sha256": "ce87c307a36bb8474086a6e9da9e71a07bff7226993a7da83fc3d98b6bf4ae86",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-27"
+}

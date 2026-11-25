@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-05::derives::DER-90",
+  "edge_terms_docs": [],
+  "from_id": "DER-05",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "ApartnessSchemaPrices prices the apartness laws of the complement of an observer zero-equivalence (DER-05 zeroRel_equivalence) when asked of every observer; minimal DiffObs reconstructed, no import.",
+  "note_sha256": "3265b0e183f0cbd3c998fadd792a56210ce37019e891ed518ef178974e35a8ed",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-90"
+}

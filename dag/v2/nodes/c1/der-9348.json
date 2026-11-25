@@ -1,0 +1,76 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/H3SeedSeventeenth.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.H3SeedSeventeenth",
+      "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_seed_seventeenth.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "eb38eb40b244a1616d0a967f21141ee29366310966fbfe3a8b7726cfa06e0b37",
+      "theorems": [
+        "seventeenth_attainment_refuted"
+      ]
+    },
+    {
+      "content_sha256": "01c679ad8ac2bd398c31dd713f4e4356f63814832273e9058fa8e1b8b41de917",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/ARCHIVE_GATE.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "H3-SEED-SEVENTEENTH-MODULE",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9348",
+  "incoming_edge_ids": [
+    "EDGE::DER-503::derives::DER-9348",
+    "EDGE::OWE-01::supplies_terms::DER-9348"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Task: for every loop-free well-formed target g with g.a = 0 and g.b in {0, 1}, reach g from givenA in n changes with n + 3 = costA g. Comparison class: those targets, under Reach17. Cost measure: the number of changes n. The claimed equality fails at clearedRev: costA is 4, so the only candidate length is 1, and no such run exists (owe41_counterexample). Layer: structural obstruction. Lean module WitnessedDifference.H3SeedSeventeenth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the seventeenth seed (DER-503; row full). It does not change any seed row.",
+  "statement_sha256": "5dbae21cc06882782148e65f12fa084116c9f686304e47e526823f12af77affd",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "cleared-reversed-listing-refutes-unrestricted-given-a-cost-attainment",
+      "role": "primary",
+      "statement_sha256": "5dbae21cc06882782148e65f12fa084116c9f686304e47e526823f12af77affd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "cleared-reversed-listing-refutes-unrestricted-given-a-cost-attainment",
+      "role": "secondary",
+      "statement_sha256": "5dbae21cc06882782148e65f12fa084116c9f686304e47e526823f12af77affd",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The well-formed loop-free target has cost four. Attainment would require one step and every such run fails.",
+    "reviewed_statement_sha256": "5dbae21cc06882782148e65f12fa084116c9f686304e47e526823f12af77affd",
+    "slug": "cleared-reversed-listing-refutes-unrestricted-given-a-cost-attainment",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Seventeenth seed: OWE-41 as worded stays refuted"
+}

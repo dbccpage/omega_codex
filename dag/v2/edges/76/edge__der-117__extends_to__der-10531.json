@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-117::extends_to::DER-10531",
+  "edge_terms_docs": [],
+  "from_id": "DER-117",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Records the reserve split beside the fibre criterion at DER-117.",
+  "note_sha256": "96c8d7d34a044e3348451e66eafb024dfcbf35dc9a8075b8efb6d9dd406f3bce",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10531"
+}

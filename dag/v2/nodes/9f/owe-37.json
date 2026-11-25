@@ -1,0 +1,82 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b985e3e4ab9a12c79a7a0a15909dda77f3d2bd0a3664a397c6f7492b3fa6dd96",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "SHIFT-SUM-TO-PHI1-CARRIER-TRANSLATION",
+  "defines_terms": [
+    "ordered_pair_edge_cochain_translation_terms"
+  ],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "ordered_pair_edge_cochain_translation_terms"
+  ],
+  "id": "OWE-37",
+  "incoming_edge_ids": [
+    "EDGE::DER-11300::extends_to::OWE-37",
+    "EDGE::DER-114::motivates_bridge::OWE-37",
+    "EDGE::DER-148::motivates_bridge::OWE-37",
+    "EDGE::DER-97::motivates_bridge::OWE-37"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N27",
+    "N28",
+    "OQ-02"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged for antisymmetric tables by DER-11300 (shiftSum_doubled, shiftSum_antisymmetric, cost3_antisymmetric_iff, shiftSum_ge_twoWay, swapState_least_gap, tri_cost). For every table, at each shift g the shift sum is the loop sum plus the unit-weight objective on the complete graph K_n at g for the cochain e(x,y) plus the same objective at g for -e(y,x); this is an identity at each g, not of least values: the table e(0,1) = e(1,0) = 1 has least shift sum 2 while the loop sum and both least objectives are 0. For antisymmetric tables, the class named below for the factor two, the shift sum at g is exactly twice the K_n objective at g, so the least shift sum is 2 * Phi_1 on K_n, with the same minimisers. The loop part is an exact constant no shift moves; the two-way part is a lower bound, not a closed form, for other tables. The relation between least values for tables that are not antisymmetric is open as OWE-9301. The translation differs from Phi_1 on the path 0 - 1 - 2 already on three terms. Original request: OWED: A translation of the n^2 ordered pairs of a state (loops included, integer table e not required to be antisymmetric, unit weight, shift g in Int^Nat) into rows of a linear system K = e with (M gamma)(x, y) = gamma y - gamma x, together with a statement of the relation between the least shift sum min over g of shiftSum G g and Phi_1 = min over T of the weighted L1 norm of H - d_0 T on a declared finite complex; the factor two on unordered pairs is to be stated when the table is antisymmetric and loop-free. Task: least L1 distance of the table from the image of the coboundary; comparison class: all integer shifts g; cost measure: the unit-weight sum of absolute values. DER-97 carries n plus the least shift sum as the exact change minimum (cost3_iff_min) and DER-148 builds on it for filled marks; DER-114 carries the unit-weight Phi1 for a k-cycle (cycle_unit_minimum) without the ordered-pair carrier, and TFQ-0003 carries Phi_1 on triangle and unfilled 4-cycle data. Source: WAVE2_REPORT.md section 8 and WAVE3_REPORT.md section 8 (GaugeCostDistance, FilledMarkCost); the caveat in the GaugeCostDistance module. Admission: a chosen presentation of ordered pairs as edges with orientation and weights, since loops and two-way sums are not moved by any shift. Discharge: a core-only Lean theorem equating the least shift sum with Phi_1 for the stated class of tables, or a carried statement of the matching of weights and orientations together with the exact residual that no shift moves (the loop and two-way invariants Same3.loop and Same3.twoWay of DER-97 already carry part of this residual).",
+  "statement_sha256": "f234bbd430b02f7f34561c03bfc61fe80db4985845e4b88921a6a66aa1b9427e",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "complete-graph-l1-equality-for-antisymmetric-ordered-tables",
+      "role": "primary",
+      "statement_sha256": "f234bbd430b02f7f34561c03bfc61fe80db4985845e4b88921a6a66aa1b9427e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "complete-graph-l1-equality-for-antisymmetric-ordered-tables",
+      "role": "secondary",
+      "statement_sha256": "f234bbd430b02f7f34561c03bfc61fe80db4985845e4b88921a6a66aa1b9427e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "complete-graph-l1-equality-for-antisymmetric-ordered-tables",
+      "role": "secondary",
+      "statement_sha256": "f234bbd430b02f7f34561c03bfc61fe80db4985845e4b88921a6a66aa1b9427e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-11300",
+      "edge_note_sha256": "0cdd2f2137997038e58c0ab89af8f731e06bd0c17ac9de627d42d2c1d15c7309",
+      "statement_sha256": "efe1ae03e8e677a9df2cef892db334718fafe5d2a61d1ef57b8e1d4f93c131b6"
+    },
+    "rationale": "The recorded discharge has the factor two and common minimizers on the complete graph under antisymmetry. For general tables the two objectives share a potential in the pointwise identity.",
+    "reviewed_statement_sha256": "f234bbd430b02f7f34561c03bfc61fe80db4985845e4b88921a6a66aa1b9427e",
+    "slug": "complete-graph-l1-equality-for-antisymmetric-ordered-tables",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Carrier Translation Between the Least Shift Sum Over Ordered Pairs and Phi_1 on Edge Cochains"
+}

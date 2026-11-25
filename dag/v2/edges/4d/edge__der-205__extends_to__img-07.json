@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-205::extends_to::IMG-07",
+  "edge_terms_docs": [],
+  "from_id": "DER-205",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "finite Z2 gauge sectors on small graphs and surfaces are a partial step toward the finite lattice gauge sectors of the imagined stage.",
+  "note_sha256": "b4ad38dcc4818b1f87517beb1e695b83236e722275a86eae168b23aaa203839f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-07"
+}

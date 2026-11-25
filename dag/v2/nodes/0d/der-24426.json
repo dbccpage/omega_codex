@@ -1,0 +1,98 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/FiniteQuantumModels.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.FiniteQuantumModels",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/FiniteQuantumModels.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e8d3bb2339e1c100ec758c9119b278c18ea8b0837843084d4dcc00e3e01a24a4",
+      "theorems": [
+        "ds_qm101_threshold_repair_image_monotonicity_and_nogo_suppression_corollary"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "00bdd9d49688fbf0c8028a3cea04aef1c7f19386e8b1f7b1ffaeada00d8741e9",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154",
+      "kind": "local_disk",
+      "path": "lean4/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-4426",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24426",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24426"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24426::extends_to::OWE-4426"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Threshold: repair-image inclusion B => B' lowers the uncorrectable indicator; geometric scaling r=1/2 decreasing vs r=3/2 increasing (ds_qm101_threshold_repair_image_monotonicity_and_nogo_suppression_corollary).",
+  "statement_sha256": "e793f069a00bbd1e1716caad96ac2989f40a9d44fa6d9d9c566d8e940f8d2365",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "repair-image-inclusion-threshold",
+      "role": "primary",
+      "statement_sha256": "e793f069a00bbd1e1716caad96ac2989f40a9d44fa6d9d9c566d8e940f8d2365",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "repair-image-inclusion-threshold",
+      "role": "secondary",
+      "statement_sha256": "e793f069a00bbd1e1716caad96ac2989f40a9d44fa6d9d9c566d8e940f8d2365",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "repair-image-inclusion-threshold",
+      "role": "secondary",
+      "statement_sha256": "e793f069a00bbd1e1716caad96ac2989f40a9d44fa6d9d9c566d8e940f8d2365",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Enlarging the repair image decreases the indicated failure, and the two stated geometric ratios illustrate opposite directions.",
+    "reviewed_statement_sha256": "e793f069a00bbd1e1716caad96ac2989f40a9d44fa6d9d9c566d8e940f8d2365",
+    "slug": "repair-image-inclusion-threshold",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Threshold: repair-image inclusion B => B' lowers the uncorrectable indicator; geometric scaling r=1/2 decreasing vs r=3/2 increasing"
+}

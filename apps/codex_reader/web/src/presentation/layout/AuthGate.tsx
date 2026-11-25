@@ -1,9 +1,12 @@
 import { useState } from "react";
+import { useLocation } from "react-router-dom";
 import { Lock } from "lucide-react";
+import { isPublicReadOnlyRoute } from "../../domain/v2Policies";
 import { useReader } from "../context/ReaderContext";
 
 export function AuthGate({ children }: { readonly children: React.ReactNode }) {
   const { useCases, session, setSession } = useReader();
+  const location = useLocation();
   const [email, setEmail] = useState(
     useCases.auth.mode === "local_preview" ? "reviewer@omega-codex.local" : ""
   );
@@ -13,7 +16,9 @@ export function AuthGate({ children }: { readonly children: React.ReactNode }) {
   const [loading, setLoading] = useState(false);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
 
-  if (session) return <>{children}</>;
+  const isPublicReadOnly = isPublicReadOnlyRoute(location.pathname, location.search);
+
+  if (session || isPublicReadOnly) return <>{children}</>;
 
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();

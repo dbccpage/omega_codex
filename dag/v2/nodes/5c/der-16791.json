@@ -1,0 +1,69 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/BinaryReceiptControls.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.BinaryReceiptControls",
+      "receipt_path": "dag/derivations/integration/grade_one_receipts/BinaryReceiptControls.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "7c7dfc49aef15e9f316efb74633daf2cf7b1d09fca6dc6dc04adac0ee1b9cd96",
+      "theorems": [
+        "no_downstream_refinement"
+      ]
+    },
+    {
+      "content_sha256": "4ae941492256d3a389702d7e033987c7d1e4d2fdb5749a4d1e7ddfe47d717119",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_receipts/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "GRADE-ONE-4084",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16791",
+  "incoming_edge_ids": [
+    "EDGE::DER-9121::extends_to::DER-16791",
+    "EDGE::OWE-01::supplies_terms::DER-16791"
+  ],
+  "layer": "2_SEAL_AND_ZERO_EQUIVALENCE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16791::extends_to::OWE-4084"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For any carrier map and subsequent function, inputs with equal carrier reports have equal outputs under their composition.",
+  "statement_sha256": "69cfbd640642affc1d9385df520b5f059600ff2d706e48f2db258bb415ffd4e8",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "postcomposition-preserves-carrier-collisions",
+      "role": "primary",
+      "statement_sha256": "69cfbd640642affc1d9385df520b5f059600ff2d706e48f2db258bb415ffd4e8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Equality at the first readout is preserved by every function of that readout.",
+    "reviewed_statement_sha256": "69cfbd640642affc1d9385df520b5f059600ff2d706e48f2db258bb415ffd4e8",
+    "slug": "postcomposition-preserves-carrier-collisions",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Post-composition preserves carrier collisions"
+}

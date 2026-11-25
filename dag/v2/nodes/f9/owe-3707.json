@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3707",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3707",
+  "incoming_edge_ids": [
+    "EDGE::DER-100::motivates_bridge::OWE-3707",
+    "EDGE::OWE-3000::supplies_terms::OWE-3707"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Genesis capacity size k^(2d+1)+2d+2 is exact at (k,d) in {(1,0),(2,0),(3,0),(2,1),(3,1),(2,2)}: forced interior collision at it, an interior-injective d-local view one below (de Bruijn lists, decide). Legacy source: research/two_theorems/lean/ResearchTwoTheorems/Capacity.lean:tight_1_0..tight_2_2, exact_threshold. Listed in the legacy claim map legacy_2026-11-09/L57-research-24.map.json as L57-research-24/capacity-exact-six; main carries only a special case or weaker form (DER-100). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "7f49ee455a2e9530484f371dd0261a0e9f4e45f828bfcb85f7bf0dac726a6daf",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "six-exact-finite-local-view-capacity-cases",
+      "role": "primary",
+      "statement_sha256": "7f49ee455a2e9530484f371dd0261a0e9f4e45f828bfcb85f7bf0dac726a6daf",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "six-exact-finite-local-view-capacity-cases",
+      "role": "secondary",
+      "statement_sha256": "7f49ee455a2e9530484f371dd0261a0e9f4e45f828bfcb85f7bf0dac726a6daf",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q",
+      "key": "automata-and-languages",
+      "label": "Theory of computing",
+      "review_slug": "six-exact-finite-local-view-capacity-cases",
+      "role": "secondary",
+      "statement_sha256": "7f49ee455a2e9530484f371dd0261a0e9f4e45f828bfcb85f7bf0dac726a6daf",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The claims compare forced collision at each listed size with an injective local-view example one below, using the stated alphabet and depth.",
+    "reviewed_statement_sha256": "7f49ee455a2e9530484f371dd0261a0e9f4e45f828bfcb85f7bf0dac726a6daf",
+    "slug": "six-exact-finite-local-view-capacity-cases",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Genesis capacity size k^(2d+1)+2d+2 is exact at (k,d) in {(1,0),(2,0),(3,0),(2,1),(3,1),(2,2)}: forced …"
+}

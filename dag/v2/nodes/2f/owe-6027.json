@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6027",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6027",
+  "incoming_edge_ids": [
+    "EDGE::DER-151::motivates_bridge::OWE-6027",
+    "EDGE::OWE-3000::supplies_terms::OWE-6027"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Full coverage does not forbid moving defect between observed coordinates (weights (2,1): (1,0)->(0,1) lowers norm 2->1); T steps with tolerance give Phi_T<=Phi_0+sum eps_t, no uniform bound. Legacy source: papers/non_pfp/008_observer_robust_control_of_obstruction_diagnostics/observer_control.md:sec 3, sec 5. Listed in the legacy claim map legacy_2026-11-10/PFP-14.map.json as PFP-14/covered-transfer-and-drift; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ccb1391af304c9523f29393fa5ffd88204e802bd6d26f47d69f520b5066a3237",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "covered-defect-transfer-and-accumulated-tolerance-bound",
+      "role": "primary",
+      "statement_sha256": "ccb1391af304c9523f29393fa5ffd88204e802bd6d26f47d69f520b5066a3237",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "covered-defect-transfer-and-accumulated-tolerance-bound",
+      "role": "secondary",
+      "statement_sha256": "ccb1391af304c9523f29393fa5ffd88204e802bd6d26f47d69f520b5066a3237",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "covered-defect-transfer-and-accumulated-tolerance-bound",
+      "role": "secondary",
+      "statement_sha256": "ccb1391af304c9523f29393fa5ffd88204e802bd6d26f47d69f520b5066a3237",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Full coverage leaves a transfer between coordinates with different weights possible. The bound sums the tolerated increases across the run.",
+    "reviewed_statement_sha256": "ccb1391af304c9523f29393fa5ffd88204e802bd6d26f47d69f520b5066a3237",
+    "slug": "covered-defect-transfer-and-accumulated-tolerance-bound",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Full coverage does not forbid moving defect between observed coordinates (weights (2,1): (1,0)->(0,1) …"
+}

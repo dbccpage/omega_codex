@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-15001",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Supplies Lean 4.33.0 core host types, rational/cyclotomic polynomial arithmetic, propext, and Quot.sound for dense modular action separation.",
+  "note_sha256": "0031d89cab2318f0f81a929ae423de18c0c8464dcfc3cb23a72990c8a99e7266",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-15001"
+}

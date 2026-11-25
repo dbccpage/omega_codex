@@ -1,0 +1,75 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "5d38a734a1c0e373a357dbf4d58969ea8d5df5ac7a4c2c13b2711859a1a6919e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "7a0d3ea9499ef3b6704e75334a3e2666a39686bd3daf513cc4e043ea59a13e9a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_two_agent_6/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b9cab1aab567b242e43a37fe8bc6f665cbf561d1fc76fc435450a3de31477225",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_two_native_follow_up/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4883",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4883",
+  "incoming_edge_ids": [
+    "EDGE::DER-26213::extends_to::OWE-4883",
+    "EDGE::DER-34883::extends_to::OWE-4883",
+    "EDGE::OWE-07::motivates_bridge::OWE-4883",
+    "EDGE::OWE-3000::supplies_terms::OWE-4883"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): 19L57G1 legacy result not carried: 38 trees terminal. Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "a8421ddaa8ee9e2a9cdb9bfc3114b493e48e4dbb2dccc1076cb212ff7ffb5784",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "sealed-reading-p-terminal-tree-census",
+      "role": "primary",
+      "statement_sha256": "a8421ddaa8ee9e2a9cdb9bfc3114b493e48e4dbb2dccc1076cb212ff7ffb5784",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "sealed-reading-p-terminal-tree-census",
+      "role": "secondary",
+      "statement_sha256": "a8421ddaa8ee9e2a9cdb9bfc3114b493e48e4dbb2dccc1076cb212ff7ffb5784",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The historical intake asks for a count of 38 terminal trees. The linked profile-separation implication is a distinct reduction.",
+    "reviewed_statement_sha256": "a8421ddaa8ee9e2a9cdb9bfc3114b493e48e4dbb2dccc1076cb212ff7ffb5784",
+    "slug": "sealed-reading-p-terminal-tree-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "19L57G1 legacy result not carried: 38 trees terminal."
+}

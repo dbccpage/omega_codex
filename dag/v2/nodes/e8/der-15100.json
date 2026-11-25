@@ -1,0 +1,136 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/VarietyGraph.lean",
+      "kind": "lean_decl",
+      "module": "VarietyGraph",
+      "receipt_path": "dag/derivations/integration/tfqm/evidence/variety_graph_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "1da0bdb05ee4944e017434cdc4045caf25d24efc4ba3c4abe6dd88af4fc70911",
+      "theorems": [
+        "within_iff_codex",
+        "indiff_iff_codex",
+        "within_zero",
+        "adj_irrefl",
+        "indiff_zero",
+        "k_ge_one",
+        "r_ge_one",
+        "isAut_symm",
+        "within_map",
+        "automorphism_indiff",
+        "within_mono",
+        "fin_sup",
+        "exists_all_within",
+        "aut_of_indiff_at_cover",
+        "aut_of_indiff_all",
+        "leibnizian_iff_trivial_automorphisms",
+        "within_one",
+        "path3_not_indiff_one",
+        "mem_allFns",
+        "mem_simpleAdjacencies",
+        "connected_cutOK",
+        "autCheck_sound",
+        "checkAll_sound",
+        "no_leibnizian_of_check",
+        "check_two",
+        "check_three",
+        "check_four",
+        "no_connected_leibnizian_2",
+        "no_connected_leibnizian_3",
+        "no_connected_leibnizian_4",
+        "within_iff",
+        "within_self",
+        "connected_of_reach",
+        "path3_connected",
+        "gk2_connected",
+        "path3_K01",
+        "mem_allFnsDep",
+        "indiffB_complete",
+        "not_indiff_of_B",
+        "gk2_indiff1_02",
+        "gk2_indiff1_45",
+        "gk2_r1",
+        "gk2_r2",
+        "gk2_not_indiff2_02",
+        "gk2_not_indiff1_13",
+        "gk2_K02",
+        "gk2_K13",
+        "gk2_leibnizian",
+        "gk2_not_vertex_transitive",
+        "kleast_exists",
+        "kleast_le",
+        "rleast_of_bound",
+        "gk2_R0",
+        "gk2_not_R0_one"
+      ]
+    },
+    {
+      "content_sha256": "4ab4c1754d072cb736cdcc87a18046e67dd22887a56527dcfa1cabef43a4c9d7",
+      "kind": "local_disk",
+      "path": "code/rust/src/variety_graph/lib.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "b2ccc9548da2e699bac30493e2ad295e20b72c1b928337249b9c8dbc3e8cb946",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/tfqm/variety_graph.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "TFQM-VARIETY-GRAPH-SMALL-GRAPHS",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-15100",
+  "incoming_edge_ids": [
+    "EDGE::DER-332::derives::DER-15100",
+    "EDGE::OWE-01::supplies_terms::DER-15100"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N30",
+    "N31"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On a symmetric, irreflexive Boolean adjacency table, TFQM and DER-332 marked-neighbourhood isomorphism are equivalent at every radius. For connected graphs, every distinct pair is separated at some radius if and only if all automorphisms are the identity. Every connected graph on 2, 3 or 4 vertices has a nonidentity automorphism. The connected six-vertex graph with edges 02, 03, 05, 12, 14 and 23 separates every distinct pair and has K_02 = 2, K_13 = 1 and R_0 = 2.",
+  "statement_sha256": "a7a1ea48c563e27913ceba6b6139d92ada2add64db26d2d649f4dd30c392e5a4",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "connected-graph-automorphisms-and-marked-neighbourhood-separation",
+      "role": "primary",
+      "statement_sha256": "a7a1ea48c563e27913ceba6b6139d92ada2add64db26d2d649f4dd30c392e5a4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "connected-graph-automorphisms-and-marked-neighbourhood-separation",
+      "role": "secondary",
+      "statement_sha256": "a7a1ea48c563e27913ceba6b6139d92ada2add64db26d2d649f4dd30c392e5a4",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "On the supplied graph type, pairwise marked-neighbourhood separation matches trivial automorphisms. The exact small graphs and six-vertex witness have separate terms.",
+    "reviewed_statement_sha256": "a7a1ea48c563e27913ceba6b6139d92ada2add64db26d2d649f4dd30c392e5a4",
+    "slug": "connected-graph-automorphisms-and-marked-neighbourhood-separation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Connected small graphs and marked-neighbourhood symmetry"
+}

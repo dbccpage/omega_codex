@@ -1,0 +1,133 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ExternalWitness.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ExternalWitness",
+      "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_external_witness_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "dbe37eedddfbe10564b4b31ef8172623a15860d525b945815643fc8493ecb781",
+      "theorems": [
+        "unc_glossary_iff",
+        "licence_ends_ne",
+        "licence_three_distinct",
+        "no_three_in_bool",
+        "no_licence_of_inj_bool",
+        "no_licence_on_bool",
+        "unc_empty_on_bool",
+        "selD_needs_irrefl",
+        "orientation_without_third",
+        "selD_without_licence",
+        "nons_definitions_differ",
+        "three_distinct_of",
+        "ends_ne_of_ld",
+        "needs_selD",
+        "needs_par_or_ld",
+        "two_points_excluded",
+        "exclusion_not_loss",
+        "triad_irrefl",
+        "triad_D_forced",
+        "triad_unc_iff",
+        "triad_site_iso_d2",
+        "triad_site_not_initial",
+        "hom2_ext",
+        "double_irrefl",
+        "no_initial_two_pointed",
+        "triad2_weakly_initial",
+        "hom3_ext",
+        "triad_initial",
+        "initial3_unique_endo",
+        "initial_carrier_tri",
+        "cotrans_without_licence",
+        "licence_without_cotrans"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "6bad82fee4841efc8d3242b07904c8a1092dabaa03e59dcaaddd22f03f7ddfe1",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_external_witness_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_external_witness_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_external_witness_mutations"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a0208ec0a2d10984c3c86a0e5daccbc536076ffb975aad92f1ff7aa50531954c",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/notes/wdp_external_witness.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "EXT-WITNESS-SELD-THREE-POINT-FLOOR-BRANCH",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-337",
+  "incoming_edge_ids": [
+    "EDGE::DER-102::derives::DER-337",
+    "EDGE::OWE-01::supplies_terms::DER-337"
+  ],
+  "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+  "outgoing_edge_ids": [
+    "EDGE::DER-337::motivates_bridge::OWE-117"
+  ],
+  "research_map_refs": [
+    "N03",
+    "N05"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/ExternalWitness.lean (new statements; source of the admission: Omnisyndetics, Volume I v2.1, T. G. Anderson, 2 March 2026, sections 0.3 and 1.9, read from a text extraction and recorded in dag/derivations/06_wdp/notes/wdp_external_witness.md; only import DER-102 PointedInitiality; formal distinctions only, none an operational specification or a performed witnessing). Off the spine: a side branch recording a road tried and shown unnecessary for the floor. The licensor of this node is the source's external witness component of a licence; it is neither the source's closure witness (Inv, not formalised) nor the Codex's use of witness for what might precede the ability to distinguish, about which nothing is stated. A licensed relation Lic X has a symmetric distinction D and a licence L c x y (c licenses x to y) with licence implies distinction, no licensor licensing both orientations (L-par), and SelD: L c x y implies D c x and D c y; irreflexivity C1 is kept apart. Licence existence is separate from SelD: the symmetric two-point relation S2 of DER-102 with the empty licence is an irreflexive licensed relation on Bool, so SelD holds on two places when no licence is asserted (selD_without_licence). The three-place result with every assumption named, over bare relations: from an asserted licence, SelD, C1 and L-par, the licensor and both ends are pairwise distinct (three_distinct_of; licence_three_distinct for Lic); licence-implies-distinction with C1 can replace L-par at the ends (ends_ne_of_ld; licence_ends_ne uses L-par alone); symmetry is not used. Each assumption is needed, by fixtures on Bool: no licence (selD_without_licence), no SelD (needs_selD), no C1 (selD_needs_irrefl), neither L-par nor licence-implies-distinction (needs_par_or_ld). Exclusion, not loss of initiality: an irreflexive licensed relation with an asserted licence has no injection of its carrier into Bool (two_points_excluded, from no_licence_of_inj_bool, no_three_in_bool, no_licence_on_bool, unc_empty_on_bool); d2 remains initial in the class of DER-102, a different class (exclusion_not_loss). The directed comparison: the edge D2 is irreflexive and one way on two places while no irreflexive licensed relation on Bool has a directed site (orientation_without_third; compare DER-333 third_not_forced); D2 is not itself a licensed relation, being neither symmetric nor licensed. Inside the licensed classes only: pointed at the two ends of a licence, no irreflexive object is initial among irreflexive ones (no_initial_two_pointed: two maps into the doubling P.X x Prop differ at the licensor; no choice; with hom2_ext, double_irrefl), though the triad is weakly initial (triad2_weakly_initial); pointed at the licensor too, the triad (three places, distinction off the diagonal, c licensing a to b only; triad_irrefl) has exactly one map into every irreflexive object (triad_initial, hom3_ext), each of its distinction edges is forced by its one licence (triad_D_forced), and every irreflexive initial object has a carrier in bijection with three places (initial_carrier_tri, initial3_unique_endo). The triad's directed site is the one-way edge a to b (triad_unc_iff), equal to D2 on the ends (triad_site_iso_d2), and not initial as a DER-102 pointed relation (triad_site_not_initial). Pinned source definitions: Unc uses NoRev of Vol I section 1.9; under L-par the Glossary's NoRev gives the same directed site (unc_glossary_iff); the two versions of Nons (Vol I: opposition; Glossary: opposition or no licence) differ on a pair with no licence (nons_definitions_differ) and Nons is used nowhere else. SelD and cotransitivity, the three-place law priced in DER-90, are independent (cotrans_without_licence, licence_without_cotrans). Carried: SelD is an admission (OWE-117); given an asserted licence, SelD, C1 and L-par it costs one more place than the two-point floor, and one more pointing where a unique map out is wanted. Statement mutations: the 19 mutants of code/rust/src/checks/checks_g09/tests/test_external_witness_mutations.rs each fail to compile. Not claimed: any minimum across a common class of objects, any statement of the source's closure layer, that a later step forces or excludes an external witness, or anything about witness before distinction.",
+  "statement_sha256": "d275c84c148fe3633577ee3a58b7439bf02586359862f5d30924350473893dff",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "external-licence-terms-and-two-point-selection-obstruction",
+      "role": "primary",
+      "statement_sha256": "d275c84c148fe3633577ee3a58b7439bf02586359862f5d30924350473893dff",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "external-licence-terms-and-two-point-selection-obstruction",
+      "role": "secondary",
+      "statement_sha256": "d275c84c148fe3633577ee3a58b7439bf02586359862f5d30924350473893dff",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied directed licence has separate selector and irreflexivity terms. The finite models test their consequences for the claimed floor.",
+    "reviewed_statement_sha256": "d275c84c148fe3633577ee3a58b7439bf02586359862f5d30924350473893dff",
+    "slug": "external-licence-terms-and-two-point-selection-obstruction",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The External Witness as a Side Branch: Given an Asserted Licence, SelD, Irreflexivity and the No-Both-Orientations Law Need Three Places; Two-Point Carriers Are Excluded from That Licensed Class While d2 Stays Initial in Its Own; Inside the Licensed Class the Triad Is Initial Once the Licensor Is Pointed"
+}

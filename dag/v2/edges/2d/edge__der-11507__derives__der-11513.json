@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-11507::derives::DER-11513",
+  "edge_terms_docs": [],
+  "from_id": "DER-11507",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "QiMatrixCayley imports CayleyStep and FiniteHermitianization.",
+  "note_sha256": "d1dadd2f7040e8c5c01871e55724f594363adf1e00e99fc3975df835d3c225d6",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-11513"
+}

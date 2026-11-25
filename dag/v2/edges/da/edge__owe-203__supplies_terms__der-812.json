@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-203::supplies_terms::DER-812",
+  "edge_terms_docs": [],
+  "from_id": "OWE-203",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "The single-orbit presentation is supplied as data where used.",
+  "note_sha256": "2ab375aceb99729adb6cb80f7bd22605552212b4fbfcd9e5ba32e0b9f126e851",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "U0_free_single_orbit"
+  ],
+  "to_id": "DER-812"
+}

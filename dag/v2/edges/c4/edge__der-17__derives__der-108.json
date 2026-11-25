@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-17::derives::DER-108",
+  "edge_terms_docs": [],
+  "from_id": "DER-17",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "The Bool instance restates the diagonal non-exhaustion shape of DER-17 in generic form; no Lean import links them.",
+  "note_sha256": "926b82adcf6c4e651648ea6739da47508228e72139ead516a859932999a2fef4",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-108"
+}

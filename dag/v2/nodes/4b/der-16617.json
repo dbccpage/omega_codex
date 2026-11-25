@@ -1,0 +1,90 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/DirectedStability.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.DirectedStability",
+      "receipt_path": "dag/derivations/integration/next_thousand/DirectedStability.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e748f19fb89efb5397736528a752e1c9e51a1e6b0e73421917b3291e417d49a1",
+      "theorems": [
+        "separation_symmetric",
+        "reversed_trace_stability",
+        "directed_converse_refuted",
+        "two_full_trace_countermodels"
+      ]
+    },
+    {
+      "content_sha256": "484d7f9417aaed029f380066d4686ec69af7ccb7ec93e90971227e90e943393a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "FINITE-RECOVERY-16617",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16617",
+  "incoming_edge_ids": [
+    "EDGE::DER-16420::derives::DER-16617",
+    "EDGE::DER-250::derives::DER-16617",
+    "EDGE::DER-86::derives::DER-16617",
+    "EDGE::OWE-01::supplies_terms::DER-16617"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16617::extends_to::OWE-3195",
+    "EDGE::DER-16617::extends_to::OWE-3581"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In the state with budget one, observation [[0]] and protected pair (1,0), the original replay theorem preserves separation in that direction under every event list. Symmetry preserves separation in the other direction. The pair (0,1) is unprotected. This refutes the original openExactStabilityCharacterization on a live state. The live state and the halted example supply two full-trace countermodels. On a declared observation, quiescence is equivalent to separation of protected witnessed pairs.",
+  "statement_sha256": "67b341fa9675aa8b22e313793eb8daa9689c1761f8c6289de349e8a7aa223a1d",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "directed-protection-and-symmetric-full-trace-separation",
+      "role": "primary",
+      "statement_sha256": "67b341fa9675aa8b22e313793eb8daa9689c1761f8c6289de349e8a7aa223a1d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "directed-protection-and-symmetric-full-trace-separation",
+      "role": "secondary",
+      "statement_sha256": "67b341fa9675aa8b22e313793eb8daa9689c1761f8c6289de349e8a7aa223a1d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Original event-list replay preserves protected separation. Reverse protection on a live state and separation on a halted state falsify its converse.",
+    "reviewed_statement_sha256": "67b341fa9675aa8b22e313793eb8daa9689c1761f8c6289de349e8a7aa223a1d",
+    "slug": "directed-protection-and-symmetric-full-trace-separation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A live directed protection counterexample in the original passage grammar"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0543::motivates_bridge::DER-17103",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0543",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The source of OWE-4912 cites TFQ-0543. The theorem checks the recovered statement on its stated terms.",
+  "note_sha256": "378afadc4c779f156c885767236553dfe81a156117126ed39a0780f7aaf4bde2",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-17103"
+}

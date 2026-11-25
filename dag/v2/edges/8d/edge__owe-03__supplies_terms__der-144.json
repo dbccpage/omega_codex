@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-03::supplies_terms::DER-144",
+  "edge_terms_docs": [],
+  "from_id": "OWE-03",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "The module states an exact minimum of a change count (potential) as an additive cost target.",
+  "note_sha256": "df019c30cf5a415a152b29ecf6aad291e43b6c70ed30a1324da6365d64fd8c6a",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S5_additive_cost_target"
+  ],
+  "to_id": "DER-144"
+}

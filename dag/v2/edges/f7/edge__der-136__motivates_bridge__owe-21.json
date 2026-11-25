@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-136::motivates_bridge::OWE-21",
+  "edge_terms_docs": [],
+  "from_id": "DER-136",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The demand-inertia module states demands over well-formed contexts as propositions and carries no decision function for them.",
+  "note_sha256": "c0920680ee04d713a270827b5968b0b095a3ed439ede3d2baf6d217be705174c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-21"
+}

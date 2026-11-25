@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6134",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6134",
+  "incoming_edge_ids": [
+    "EDGE::DER-263::motivates_bridge::OWE-6134",
+    "EDGE::OWE-3000::supplies_terms::OWE-6134"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): A declared k x k information table must equal sum_o (d_i w_o)(d_j w_o)/w_o at a rational point, be symmetric with all principal minors >= 0; a table with a negative direction is refused. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/weight_slopes/spec.py:minors. Listed in the legacy claim map legacy_2026-11-10/PFP-31.map.json as PFP-31/weight-slopes-fisher; not found on main. Also stated in: pfp/infrastructure/tower_research/level_engine/payload/weight_slopes/spec.py; pfp/infrastructure/tower_research/level_engine/payload/weight_slopes/RESTATEMENT.md. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "365fb738377cefdeda1a042685bd7709cfb065e724db18bd44cebe2a312f0b22",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "62",
+      "key": "statistics",
+      "label": "Statistics",
+      "review_slug": "rational-fisher-matrix-from-supplied-weight-derivatives",
+      "role": "primary",
+      "statement_sha256": "365fb738377cefdeda1a042685bd7709cfb065e724db18bd44cebe2a312f0b22",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "rational-fisher-matrix-from-supplied-weight-derivatives",
+      "role": "secondary",
+      "statement_sha256": "365fb738377cefdeda1a042685bd7709cfb065e724db18bd44cebe2a312f0b22",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "rational-fisher-matrix-from-supplied-weight-derivatives",
+      "role": "secondary",
+      "statement_sha256": "365fb738377cefdeda1a042685bd7709cfb065e724db18bd44cebe2a312f0b22",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The information matrix uses the stated weight derivatives and denominators. Symmetry and the principal-minor check constrain its positivity.",
+    "reviewed_statement_sha256": "365fb738377cefdeda1a042685bd7709cfb065e724db18bd44cebe2a312f0b22",
+    "slug": "rational-fisher-matrix-from-supplied-weight-derivatives",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A declared k x k information table must equal sum_o (d_i w_o)(d_j w_o)/w_o at a rational point, be …"
+}

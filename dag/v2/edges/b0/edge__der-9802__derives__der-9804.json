@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9802::derives::DER-9804",
+  "edge_terms_docs": [],
+  "from_id": "DER-9802",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "BookedPhase.AffineBook imports BookedPhase.Clifford.",
+  "note_sha256": "d15c8c1a4c402f439aca2d2d0bb657ad2f0dd6a270160c33a6a84aaf01b19e64",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9804"
+}

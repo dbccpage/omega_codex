@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9155::motivates_bridge::OWE-05",
+  "edge_terms_docs": [],
+  "from_id": "DER-9155",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The receipt and carrier binding remain supplied.",
+  "note_sha256": "47be00326456122480076fb2cdbe7abd5241363c17a420976af832a7efbd29c4",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-05"
+}

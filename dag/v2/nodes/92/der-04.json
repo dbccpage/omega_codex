@@ -1,0 +1,150 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext"
+      ],
+      "file": "lean4/MirrorNonIdentification.lean",
+      "kind": "lean_decl",
+      "module": "MirrorNonIdentification",
+      "receipt_path": "dag/derivations/01_pregenesis/lean_receipts/mirror_non_identification_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
+      "theorems": [
+        "one_referent_assignment",
+        "two_referent_assignment",
+        "identity_answer_correct",
+        "same_accessible_relation",
+        "accessible_swap_invariant",
+        "identical_observations",
+        "different_identity_answers",
+        "observation_only_outputs_agree",
+        "mirror_non_identification",
+        "presentation_difference_does_not_descend",
+        "decoding_requires_fiber_constancy",
+        "fiber_constant_iff_separates",
+        "decoder_correct_of_separates",
+        "decodes_iff_fiber_constant",
+        "enhancement_separates_iff",
+        "extra_observation_completion",
+        "constant_extra_fails",
+        "target_bit_extra_suffices",
+        "target_answer_has_no_preferred_presentation"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "fddeffe4973190944e871d6c6368e2cb6bfcf55206b98dd3f738780e14de8b72",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/distinction.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_distinction"
+    },
+    {
+      "content_sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/distinction.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "a62a15d3ed6fdf80c409ce76163e82858674ac490caba55f4493e4197d16213e",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_04/evidence/mirror_non_identification.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e9d65e0a6fee74360938857d3d6698e3d4c0aaf433ed116361d2ff364c39f6c2",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_priced_containers.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6dccbe9f44acbaca4defe687f77c52e9fbd63bfaa89fda8219f0563a81a15cd1",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_04_n11_mirror_non_identification.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "59d7c5d8ea936bf673a37c8877e9a22dd9a0032cbd2b3ec91587028c31894012",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_frozen_checks.py",
+      "role": "legacy_audit_script_archived"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_alignment": {
+    "note": "The statement says internal observation-only procedures give identical outputs on both slots. The recorded theorems compare two supplied models of one presentation pair, one referent or two (atlas, Gaps in the evidence). Not restated in this pass.",
+    "reviewed": "2026-11-17",
+    "status": "MISMATCH"
+  },
+  "claim_role": "impossibility",
+  "code": "N11-MIRROR-NON-IDENTIFICATION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S2_symmetric_closure"
+  ],
+  "id": "DER-04",
+  "incoming_edge_ids": [
+    "EDGE::DER-01::derives::DER-04",
+    "EDGE::OWE-01::supplies_terms::DER-04",
+    "EDGE::OWE-03::supplies_terms::DER-04"
+  ],
+  "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+  "outgoing_edge_ids": [
+    "EDGE::DER-04::derives::DER-22",
+    "EDGE::DER-04::derives::DER-25",
+    "EDGE::DER-04::derives::DER-44992",
+    "EDGE::DER-04::motivates_bridge::DER-9140",
+    "EDGE::DER-04::motivates_bridge::OWE-06"
+  ],
+  "research_map_refs": [
+    "N09",
+    "N10",
+    "N11",
+    "N12",
+    "N33"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Under swap-equivariant access on S2Bool, internal observation-only procedures give identical outputs on both slots, whereas external referent-indexed identity queries distinguish them; symmetry-preserving multi-element offers avoid single-choice collapse on Fin 3.",
+  "statement_sha256": "1b1065951736c3e47f19a69e5e96863a268533131fc4ae021367703053f67a3d",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "mirror-non-identification",
+      "role": "primary",
+      "statement_sha256": "1b1065951736c3e47f19a69e5e96863a268533131fc4ae021367703053f67a3d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "mirror-non-identification",
+      "role": "secondary",
+      "statement_sha256": "1b1065951736c3e47f19a69e5e96863a268533131fc4ae021367703053f67a3d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied swap action and equivariant observations identify no preferred slot. An indexed identity query adds access beyond the invariant observations.",
+    "reviewed_statement_sha256": "1b1065951736c3e47f19a69e5e96863a268533131fc4ae021367703053f67a3d",
+    "slug": "mirror-non-identification",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Mirror Non-Identification and Internal-vs-External Asymmetry"
+}

@@ -1,0 +1,189 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "57942847ad2a16704808f7830b5840b4716681225c41a02c6a8219ed5cdaf9c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/codex_spine.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d6adafe447fa539553703350d80e9cf054e253f8bce9445dab4f201efc0b7456",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "93e2eddd04ffec3d251c38c3e0f90f590ab82ac0779437b53427e27049dab8e8",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/owe_200/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78abb34a65312629977c642d6cd8200892793cf2ede792c9793ea862b63b0e5a",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/owe_200/fork_conversion_review.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9304b11bbc93f914f5185667419fe0fa6a53905cb5e715ef5219b6cf2379f652",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/owe_200/product_and_image_review.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "99971d5b8aed41f3914d466325efde8d9c586a508f87c87ebec3514a7369fcaf",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/owe_200/corrected_host/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9877c929f27533c72533f27fa99e0b3b5d34bc2676590f6d0e6089f094b6aa19",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/owe_200/record_projection/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "7aea088a22658add55024432bf220308a2c314b37ed81b25e933c7cb588463e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/owe_200/checked_environment/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f040ec3f1d34215ceb983d203f71f9eed54c60e6d539c136b0de7b9cd2440cf7",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/owe_200/indexed_w/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "3464336290b3322be757a9554f579a5a3f108ec5dfe6db21ebe0351862e5cd29",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/owe_200/tracked_quotient/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e2485a91f900efaa99dcfccd766834642dc1f2a3243ebd251b5fc29c6c20a83d",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/owe_200/core_soundness/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "593851a23916d2e268adf2e7d0f652cc3f41caef72eddb179824fabf1871d9ff",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/owe_200/fork_soundness/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "61b2c040ccfe386473f147e3d7b70a6a9f8e858e9595dc77a4f68589e0b38599",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/owe_200/fork_primitives/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "75d4db016addd9b695cd08c32533788ad4f82fe41037e6639a84f655b7e0aade",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/owe_200/fork_quotients/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "2e5c1d826ccd3c2ad0470b0b5099992605cc38d8970f877fc1e2e8ad21ed57de",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/owe_200/fork_lists/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "df3aea5612f461609b4019f030cda693a4b1f6c03ebe01d5384f9928150a98ce",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/owe_200/internal_selection/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c544f395d8b2a26ff6f15702dfdd16cfb782bde11d907397ea88277b0135c116",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/owe_200/internal_selection/NATIVE_REPLAY.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "2d730d4ba7429992ad0b4e61de3401655096ac09a7c1ae06864dce5a4c64b96e",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/owe_200/constructor_rules/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "09a19fea65113bd0138df379e2b4ac72635e0073acbb1429d182017f60095361",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/owe_200/nested_recursors/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "SPINE-R12-PRICING-PRINCIPLES-HOST-STATUS",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-200",
+  "incoming_edge_ids": [
+    "EDGE::DER-14102::motivates_bridge::OWE-200",
+    "EDGE::DER-16120::extends_to::OWE-200",
+    "EDGE::DER-400::motivates_bridge::OWE-200",
+    "EDGE::DER-402::motivates_bridge::OWE-200",
+    "EDGE::DER-800::motivates_bridge::OWE-200",
+    "EDGE::OWE-01::supplies_terms::OWE-200"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N03",
+    "N05"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The fork rule review checks constructor conversion, equality elimination and dependent products. The tracked diagonal graph obstructs the proposed regular-image interpretation. Full soundness for the intended host remains open. Partial result DER-16120. Finite-domain total relations admit sections without choice and finite Boolean comprehension is equivalent to EM. A propositional fork refutes EM and WLEM and has no persistent Boolean reading of its atom. With all classical predicates and computably tracked data functions, a diagonal total single-valued relation has no tracked Boolean section. The intended choice-free Lean 4 calculus still needs a sound interpretation in the relevant separating models. The official 4.33.0 kernel regression falls within the permitted axiom policy. A supplementary Lean 4.33.1 replay checked the concrete declarations. Historical obligation: OWED: DER-400 states that each of the four cells into the located reading Bl is equivalent to BoolComp, that BoolComp is equivalent to EM together with UniqueChoiceBool, and that the locatedness schema over observer apartnesses is equivalent to WLEM together with UniqueChoiceBool. DER-402 states that extracting the pointing of a single-edge relation as data is equivalent to UniqueChoice. These are prices: each cell or extraction is reduced to a named principle. Not carried: any statement that one of EM, WLEM, BoolComp, UniqueChoice or UniqueChoiceBool is unprovable, or independent, in Lean core without Classical.choice. That is a metatheoretic statement about the host and is not a Lean theorem in this repository. Discharge: a recorded model or a cited metatheorem for each principle, with the host it applies to. Until then \"priced\" means \"equivalent to the named principle\" and nothing more. DER-800 gives the implication from BinarySelection to UniqueChoice. Jech’s second Cohen model separates the two principles in the choice-free set interpretation of Carneiro’s formal Lean 3 theory. The exact Lean 4.33.0 checks give an axiom-free equivalence with the family-of-pairs section schema and a converse using Classical.choice. Transferring the semantic separation to sound Lean 4 rules and resolving the other host-strength questions remain open.",
+  "statement_sha256": "ce964134e62305dd18b08daadb204c8d37e46edacfd6f1adbd486a575e58be42",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03B38",
+      "key": "type-theory",
+      "label": "Type theory",
+      "review_slug": "choice-free-lean-host-strength-and-model-soundness",
+      "role": "primary",
+      "statement_sha256": "ce964134e62305dd18b08daadb204c8d37e46edacfd6f1adbd486a575e58be42",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03C",
+      "key": "model-theory",
+      "label": "Model theory",
+      "review_slug": "choice-free-lean-host-strength-and-model-soundness",
+      "role": "secondary",
+      "statement_sha256": "ce964134e62305dd18b08daadb204c8d37e46edacfd6f1adbd486a575e58be42",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03F",
+      "key": "proof-theory",
+      "label": "Proof theory and constructive mathematics",
+      "review_slug": "choice-free-lean-host-strength-and-model-soundness",
+      "role": "secondary",
+      "statement_sha256": "ce964134e62305dd18b08daadb204c8d37e46edacfd6f1adbd486a575e58be42",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The status of unrestricted logical principles depends on a sound interpretation of the intended Lean calculus. The finite results and separating candidate models leave that full interpretation open.",
+    "reviewed_statement_sha256": "ce964134e62305dd18b08daadb204c8d37e46edacfd6f1adbd486a575e58be42",
+    "slug": "choice-free-lean-host-strength-and-model-soundness",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Host status of the pricing principles: whether excluded middle, Boolean comprehension, unique choice and unique choice into Bool are provable, refutable or independent in Lean core without choice"
+}

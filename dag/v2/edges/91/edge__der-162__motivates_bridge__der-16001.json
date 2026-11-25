@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-162::motivates_bridge::DER-16001",
+  "edge_terms_docs": [],
+  "from_id": "DER-162",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "DER-16001 extends previous Boolean evaluator defect reconstruction in DER-162 to the unified sub-DAG.",
+  "note_sha256": "48713a6105afd4f8f3a542ecc2a72bfe9f95b6a5dfe8e79b02cc9ffbfe09ce7b",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-16001"
+}

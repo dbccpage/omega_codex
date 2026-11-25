@@ -1,0 +1,89 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/FiniteQuantumModels.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.FiniteQuantumModels",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/FiniteQuantumModels.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e8d3bb2339e1c100ec758c9119b278c18ea8b0837843084d4dcc00e3e01a24a4",
+      "theorems": [
+        "traceObligation_append_laws"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "00bdd9d49688fbf0c8028a3cea04aef1c7f19386e8b1f7b1ffaeada00d8741e9",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154",
+      "kind": "local_disk",
+      "path": "lean4/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "INTAKE-RESULT-4464",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24464",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24464"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24464::extends_to::OWE-4464"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "traceObligation is a monoid homomorphism on append and declare-then-assert costs at least 2 (traceObligation_append, declare_then_assert_cost_floor).",
+  "statement_sha256": "56deeb090535749004a6120c2b80db4f95cdca8fb3791756b2c30e3221ea6093",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "trace-append-and-declaration-cost",
+      "role": "primary",
+      "statement_sha256": "56deeb090535749004a6120c2b80db4f95cdca8fb3791756b2c30e3221ea6093",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q",
+      "key": "automata-and-languages",
+      "label": "Theory of computing",
+      "review_slug": "trace-append-and-declaration-cost",
+      "role": "secondary",
+      "statement_sha256": "56deeb090535749004a6120c2b80db4f95cdca8fb3791756b2c30e3221ea6093",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The trace map respects append. The cost bound uses the named declare-then-assert task.",
+    "reviewed_statement_sha256": "56deeb090535749004a6120c2b80db4f95cdca8fb3791756b2c30e3221ea6093",
+    "slug": "trace-append-and-declaration-cost",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "traceObligation is a monoid homomorphism on append and declare-then-assert costs at least 2"
+}

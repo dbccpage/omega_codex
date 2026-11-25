@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4145",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4145",
+  "incoming_edge_ids": [
+    "EDGE::DER-153::motivates_bridge::OWE-4145",
+    "EDGE::DER-16746::extends_to::OWE-4145",
+    "EDGE::OWE-3000::supplies_terms::OWE-4145"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16746. Recovered claim (low value): kinduction_codebase_bounded_unrolling_and_invariant_strengthening_audit: Bounded-depth k-induction unrolling vs. inductive invariant strengthening in a 3-module codebase (`pricing_ind`, `tax_ind`, `settlement_ind`): 1. Symbolic carrier-completion & bounded-depth k <= 3 escape law: - For any integer Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L4233. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.kinduction_codebase_bounded_unrolling_and_invariant_strengthening_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "1796d424865fdfd614efb7638eb71a376359cd013deff723da0503fdf465e497",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "bounded-residue-consistency-and-carrier-obstruction",
+      "role": "primary",
+      "statement_sha256": "1796d424865fdfd614efb7638eb71a376359cd013deff723da0503fdf465e497",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "bounded-residue-consistency-and-carrier-obstruction",
+      "role": "secondary",
+      "statement_sha256": "1796d424865fdfd614efb7638eb71a376359cd013deff723da0503fdf465e497",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16746",
+      "edge_note_sha256": "2e583c255a11f4dfc3e3af24457f76970b06bd6277171e73f6db4fab2df927f2",
+      "statement_sha256": "2cd27ce122c1fa3730c670f1b321672c55dfed6647a711681b0611b0911688f6"
+    },
+    "rationale": "The four-level congruence data stay consistent on the stated stages. The two integer equations distinguish an absent integer solution from one excluded by the reachable range.",
+    "reviewed_statement_sha256": "1796d424865fdfd614efb7638eb71a376359cd013deff723da0503fdf465e497",
+    "slug": "bounded-residue-consistency-and-carrier-obstruction",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "kinduction_codebase_bounded_unrolling_and_invariant_strengthening_audit: Bounded-depth k-induction …"
+}

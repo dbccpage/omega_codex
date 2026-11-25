@@ -1,0 +1,100 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/ResearchDossiers.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.ResearchDossiers",
+      "receipt_path": "dag/derivations/cw_migration/evidence/research_dossiers_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "c512783a7d8adf4f97cb53b7ab160604bb79adb5ef85b0800711a36f0570f62b",
+      "theorems": [
+        "reserve_totals_match",
+        "first_pair_nonneg",
+        "second_pair_not_nonneg",
+        "observe_twenty_selects_first",
+        "observe_neg_twenty_selects_second",
+        "total_only_agrees",
+        "lens_codes_are_distinct",
+        "five_labels_are_not_one",
+        "constant_lens_splits_query"
+      ]
+    },
+    {
+      "bound_sha256": "e4353e7490f11a01d6a7061516df6472cf8fb96ac3e204d0c4c7296c7893c9e2",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_research_dossiers.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_research_dossiers"
+    },
+    {
+      "content_sha256": "fa1b00953fa2e5818d6d4dbc110b54bed5f0a987936dfe8e1623f673f20a0258",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10531_research_dossiers.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "CW-M07-RESERVE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10531",
+  "incoming_edge_ids": [
+    "EDGE::DER-117::extends_to::DER-10531",
+    "EDGE::OWE-01::supplies_terms::DER-10531"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-10531::motivates_bridge::DER-10586"
+  ],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The pairs (80, 20) and (120, -20) both sum to 100. The first pair is componentwise nonnegative and the second is not, because -20 is negative. Keeping the second coordinate 20 retains only the first pair, and keeping -20 retains only the second. Any Bool function of the sum alone agrees on the two pairs. Five named lenses receive five distinct codes, and 5 is not 1. A constant observation on two Bool states agrees while the state bit differs. These are finite checks in CognitiveWarfare.ResearchDossiers. The fibre criterion stays at DER-117.",
+  "statement_sha256": "3f39ab94f1610f42dd8656c9123a1ec0670ab01a8ef38e09eb46e746c2c441ff",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "reserve-coordinate-restores-a-target-hidden-by-total",
+      "role": "primary",
+      "statement_sha256": "3f39ab94f1610f42dd8656c9123a1ec0670ab01a8ef38e09eb46e746c2c441ff",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "reserve-coordinate-restores-a-target-hidden-by-total",
+      "role": "secondary",
+      "statement_sha256": "3f39ab94f1610f42dd8656c9123a1ec0670ab01a8ef38e09eb46e746c2c441ff",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two equal-total records split the nonnegativity target. The retained second coordinate separates them on the stated record pair.",
+    "reviewed_statement_sha256": "3f39ab94f1610f42dd8656c9123a1ec0670ab01a8ef38e09eb46e746c2c441ff",
+    "slug": "reserve-coordinate-restores-a-target-hidden-by-total",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A reserve total does not decide nonnegativity"
+}

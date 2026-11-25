@@ -1,0 +1,129 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/LegacyObserverAdapters.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.LegacyObserverAdapters",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_legacy_observer_adapters_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d2c53b22e1f428264abbde0579005a08d52bc984944981fd3039510762d1d378",
+      "theorems": [
+        "repair_invariance_iff_annihilates",
+        "erased_packets_identical",
+        "actual_packets_distinct",
+        "no_recovery_after_update_erasure",
+        "reaccess_uses_declared_comparison"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "3b0424e9a409c885db10a3487c5a7a5710c47462704ca69dd40ca4cd5acad2f1",
+      "kind": "local_disk",
+      "path": "code/rust/src/presentation/observers/adapters.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f90e9934d1d2885bae1ccb7546fad1675287b236b00ecadea950fee5ef0bedad",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0636_wdp_gb11_legacy_observer_adapters_repair_annihilation.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "fc367e85e3489b557020a5fed1c1db7fc22840048755cacb29fcf73957100ae8",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_genesis_bridges/legacy_adapters.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "PGW-WDP-GB11-LEGACY-ADAPTERS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0636",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0636",
+    "EDGE::TFQ-0635::derives::TFQ-0636"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0637"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0635"
+    ],
+    "primary_rust_module": "code/rust/src/wdp_genesis_bridges/legacy_adapters.rs",
+    "stage": "06_wdp",
+    "uuid": "6aab49a3-6399-5d04-aad5-f3d105f3e431"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0636::derives::TFQ-0637"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp gb11 legacy observer adapters repair annihilation formalizes exact relations verified by Lean theorems repair_invariance_iff_annihilates, erased_packets_identical over declared finite carriers.",
+  "statement_sha256": "cee0acf26aa991cc0a5f8b0f190fd088c1d132eba7332efeeacb42515f04a90a",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "update-erasure-collision-and-repair-annihilation",
+      "role": "primary",
+      "statement_sha256": "cee0acf26aa991cc0a5f8b0f190fd088c1d132eba7332efeeacb42515f04a90a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "update-erasure-collision-and-repair-annihilation",
+      "role": "secondary",
+      "statement_sha256": "cee0acf26aa991cc0a5f8b0f190fd088c1d132eba7332efeeacb42515f04a90a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Repair invariance is equivalent to annihilation on the tested updates. Distinct packets with equal erased images obstruct recovery.",
+    "reviewed_statement_sha256": "cee0acf26aa991cc0a5f8b0f190fd088c1d132eba7332efeeacb42515f04a90a",
+    "slug": "update-erasure-collision-and-repair-annihilation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Gb11 Legacy Observer Adapters Repair Annihilation"
+}

@@ -1,0 +1,82 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "bfe38af109a618b13277a13fc351483462886c4721fbb9247337c70970133ee6",
+      "crate": "tfqm_engine_integration_tests",
+      "file": "code/rust/tests/ready_followup.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:ready_followup"
+    },
+    {
+      "content_sha256": "e0caa0cc792e0f919d5b322dc8cac2ef4223a3d9265675080ebb5d4689b45766",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_25/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "254ad85c8cecb72d015ee7a9bba3ea7abb991348b8670b8cc728986a9a2c1f54",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9351fd9973733f16a21e73442c881344dc399904ec8538704bdafcb410f1fac8",
+      "kind": "local_disk",
+      "path": "atlas/archive/070_witnessed_difference_programme/docs/01_substantiated/guarded_schedule_topology.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "READY-FOLLOWUP-3074",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16356",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16356"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16356::extends_to::OWE-3074"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The written all-n derivation and finite Rust control have different scopes. For n ≥ 2, cover the schedule complex and the allowed task-permutohedron faces by the subcomplexes indexed by admissible partial orders. Their intersections exist precisely for acyclic unions and the source contracts each such intersection. The finite nerve theorem therefore identifies their homotopy types. At capacity n − 1 only the one-block ordered partition is forbidden. The allowed faces form the boundary of an (n − 1)-dimensional convex polytope, hence K(n,n − 1) ≃ S^(n − 2). The Rust control checks all block-size compositions for n = 2 through 12. The all-n proof uses the cited cover lemmas.",
+  "statement_sha256": "f7ed69ae15d054b179ac239ac26553d6b151977bfa35a2f35cbdf57cc4115b16",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "guarded-schedule-capacity-n-minus-one-sphere",
+      "role": "primary",
+      "statement_sha256": "f7ed69ae15d054b179ac239ac26553d6b151977bfa35a2f35cbdf57cc4115b16",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90B35",
+      "key": "scheduling",
+      "label": "Deterministic scheduling theory in operations research",
+      "review_slug": "guarded-schedule-capacity-n-minus-one-sphere",
+      "role": "secondary",
+      "statement_sha256": "f7ed69ae15d054b179ac239ac26553d6b151977bfa35a2f35cbdf57cc4115b16",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The all-n argument uses the nerve and the boundary of the task permutohedron. The Rust control enumerates permitted block sizes for n from two through twelve.",
+    "reviewed_statement_sha256": "f7ed69ae15d054b179ac239ac26553d6b151977bfa35a2f35cbdf57cc4115b16",
+    "slug": "guarded-schedule-capacity-n-minus-one-sphere",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Guarded schedules at capacity n − 1"
+}

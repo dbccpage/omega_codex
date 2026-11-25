@@ -1,0 +1,99 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Papers004to008.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Papers004to008",
+      "receipt_path": "dag/derivations/cw_migration/evidence/papers004to008_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f030324f1bfce4da0ab9108677327fba280e330995b81535166cf2d8229f4588",
+      "theorems": [
+        "no_shared_reading",
+        "selection_supplies_reading",
+        "same_interp",
+        "accept_blocks_transport",
+        "no_comm_accept",
+        "off_image_accept",
+        "off_image_op",
+        "off_image_no_transport",
+        "image_gap",
+        "raw_not_contact"
+      ]
+    },
+    {
+      "bound_sha256": "7477d880f2ef55dc0683847ec6c6081a8b9562a6b692eb4e5e86de97888e5129",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_papers004.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_papers004"
+    },
+    {
+      "content_sha256": "ead8cd2eb43c4a7e667849cbaf2159599e0651d7ac37951c52d494c4a016c8ab",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10521_papers004to008.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "CW-M05-CARRIER",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10524",
+  "incoming_edge_ids": [
+    "EDGE::DER-158::extends_to::DER-10524",
+    "EDGE::OWE-01::supplies_terms::DER-10524"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "No function agrees with both the constant-false carrier and the constant-true carrier on Unit. A selector supplies a reading. The accepting carrier and the rejecting carrier share an interpretation, and no transport from the accepting carrier to the rejecting carrier preserves acceptance. A commuting record of that transport has the same obstruction. Image-level acceptance and image-level operation hold from a Bool carrier that accepts only true into an empty acceptor, and transport from that carrier still has no witness. A raw record with only the carrier field filled is not sent to contact by a terminalizer that asks for the other three fields as well. These are finite records in CognitiveWarfare.Papers004to008. The kernel join stays at DER-158.",
+  "statement_sha256": "1542d43e43b8c1344f4a004f72e3c86f126ab157806c78ff0c8f7dee9b02fc90",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "shared-interpretation-does-not-supply-acceptance-preserving-transport",
+      "role": "primary",
+      "statement_sha256": "1542d43e43b8c1344f4a004f72e3c86f126ab157806c78ff0c8f7dee9b02fc90",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "shared-interpretation-does-not-supply-acceptance-preserving-transport",
+      "role": "secondary",
+      "statement_sha256": "1542d43e43b8c1344f4a004f72e3c86f126ab157806c78ff0c8f7dee9b02fc90",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The accepting and rejecting fixtures agree on their interpretation while transport fails. The terminalizer separately checks the other fields in the raw contact record.",
+    "reviewed_statement_sha256": "1542d43e43b8c1344f4a004f72e3c86f126ab157806c78ff0c8f7dee9b02fc90",
+    "slug": "shared-interpretation-does-not-supply-acceptance-preserving-transport",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Carrier readings, acceptance transport, and a raw inscription"
+}

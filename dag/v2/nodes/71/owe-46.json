@@ -1,0 +1,82 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b985e3e4ab9a12c79a7a0a15909dda77f3d2bd0a3664a397c6f7492b3fa6dd96",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "SMOOTH-TIER-OF-DISCRETE-NOETHER-LADDER",
+  "defines_terms": [
+    "real_analysis_host_terms"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "real_analysis_host_terms"
+  ],
+  "id": "OWE-46",
+  "incoming_edge_ids": [
+    "EDGE::DER-107::motivates_bridge::OWE-46",
+    "EDGE::DER-348::motivates_bridge::OWE-46",
+    "EDGE::OWE-10706::motivates_bridge::OWE-46"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-46::supplies_terms::DER-16110",
+    "EDGE::OWE-46::supplies_terms::DER-16111",
+    "EDGE::OWE-46::supplies_terms::DER-16112",
+    "EDGE::OWE-46::supplies_terms::DER-16113",
+    "EDGE::OWE-46::supplies_terms::OWE-204",
+    "EDGE::OWE-46::supplies_terms::OWE-205",
+    "EDGE::OWE-46::supplies_terms::OWE-59"
+  ],
+  "research_map_refs": [
+    "N29",
+    "N31"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "OWED: Over a carrier of real configurations with a differentiable weight (action) and a one-parameter group of transformations, state and derive the smooth analogue of the carried integer identity: if the weight is invariant under the group and a path is stationary, the associated charge is constant along the path. Carried today in WitnessedDifference.DiscreteNoetherLadder (DER-107): the integer statements stationary_iff_variation, invariant_iff_dual and charge_const over dual numbers on Int, with the premises shown needed by aniso_not_invariant and charge_const_needs_stationarity. The carried module states no reading of the integers as physical quantities, and this item is a mathematical statement over a different carrier, not a physics claim; physics readings stay NONCLAIM. Source: 19L57G1@217130a research/conservation_ladder/CLAIMS.md (CL-14); WitnessedDifference.DiscreteNoetherLadder docstring; WAVE2_REPORT section 8 item 2. Admission: an analysis host (real numbers, derivatives, differentiable weights) that Omega's core-only Lean does not supply, entering as a declared host admission. Discharge: a Lean theorem of the stated shape over a declared real-analysis host with the premises (invariance, stationarity) each shown needed by a countermodel.",
+  "statement_sha256": "9dd2033354da82b7d71903eb67d41487d6a3a482867a1c653574ccb8aa3a7e1e",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "49",
+      "key": "variational-calculus",
+      "label": "Calculus of variations and optimal control; optimization",
+      "review_slug": "smooth-noether-charge",
+      "role": "primary",
+      "statement_sha256": "9dd2033354da82b7d71903eb67d41487d6a3a482867a1c653574ccb8aa3a7e1e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "53",
+      "key": "differential-geometry",
+      "label": "Differential geometry",
+      "review_slug": "smooth-noether-charge",
+      "role": "secondary",
+      "statement_sha256": "9dd2033354da82b7d71903eb67d41487d6a3a482867a1c653574ccb8aa3a7e1e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26",
+      "key": "real-analysis",
+      "label": "Real functions",
+      "review_slug": "smooth-noether-charge",
+      "role": "secondary",
+      "statement_sha256": "9dd2033354da82b7d71903eb67d41487d6a3a482867a1c653574ccb8aa3a7e1e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The desired result concerns a real configuration space with differentiable action, group invariance and stationary paths. The integer analogue supplies an earlier model.",
+    "reviewed_statement_sha256": "9dd2033354da82b7d71903eb67d41487d6a3a482867a1c653574ccb8aa3a7e1e",
+    "slug": "smooth-noether-charge",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Smooth tier of the Noether ladder: invariance and stationarity over real configurations"
+}

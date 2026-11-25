@@ -10,8 +10,8 @@ from pathlib import Path
 from types import ModuleType
 from typing import Optional
 
-from omega_engine_research_papers.domain.workbench.codec import require_count, require_flag
-from omega_engine_research_papers.domain.workbench.models import SourceDescriptor
+from apps.codex_papers.domain.workbench.codec import require_count, require_flag
+from apps.codex_papers.domain.workbench.models import SourceDescriptor
 
 
 @dataclass(frozen=True)

@@ -1,0 +1,120 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Computation/BinaryTMClock.lean",
+      "kind": "lean_decl",
+      "module": "Computation.BinaryTMClock",
+      "receipt_path": "dag/derivations/08_spine/obligation_derivations/evidence/BinaryTMClock.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "c997a64b5c2b92cd1339d9827ed1b180aa667a8558eb221c1ee852bb6f1e527c",
+      "theorems": [
+        "output_initial",
+        "count_cons",
+        "output_length",
+        "step_size",
+        "clock_sound",
+        "binary_size_law"
+      ]
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "content_sha256": "82bf5c60f91f645d9c4e05c70c09511c4194534255e67ecd5129dfd8645f85c9",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/binary_tm_clock.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "c0910e51596cde3575fe31ae14fa518a858e6d713d1bbd7065e47f10950f408c",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "bc311d73a3d4bdcf425ed50871aee8b2dbe63bb2f4885fd7249764814f2e8acf",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_16212_binary_tm_clock.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4ab84acb7105ed6b86598a5ccec6209b1aa0e2225d3f9c44eca486cbcc0cc926",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/atlas_summaries/der_16212_binary_tm_clock.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "BINARYTMCLOCK",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16212",
+  "incoming_edge_ids": [
+    "EDGE::DER-187::derives::DER-16212",
+    "EDGE::OWE-01::supplies_terms::DER-16212"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16212::derives::DER-16222",
+    "EDGE::DER-16212::extends_to::OWE-54"
+  ],
+  "research_map_refs": [
+    "N01",
+    "N24"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A successful evaluation on the blank/zero/one tape returns a halted configuration within budget, and the binary readout length grows by at most the actual transition count. The separate composition result is DER-16223. The Rust census, on one state, checks every program on the three cells none, some false, and some true, each cell either halting or writing false or writing true or moving left or right (125 programs), on each input word of length 0 through 2 (7 words) and each budget t from 0 through 3 (3500 rows): the initial output equals the word, and on each of the 1058 rows where the clock returns a configuration and a count k, k is at most t, that configuration has no step, and the output length is at most the input length plus k, while 2442 rows time out; that census does not claim every machine and does not close DER-16223.",
+  "statement_sha256": "3ca32df6d1e05093ca232d65c9d1a9c2a3c7329ea022b92c5e83c32a82547c0e",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q",
+      "key": "automata-and-languages",
+      "label": "Theory of computing",
+      "review_slug": "clocked-binary-tape-halting-and-output-size-bound",
+      "role": "primary",
+      "statement_sha256": "3ca32df6d1e05093ca232d65c9d1a9c2a3c7329ea022b92c5e83c32a82547c0e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "clocked-binary-tape-halting-and-output-size-bound",
+      "role": "secondary",
+      "statement_sha256": "3ca32df6d1e05093ca232d65c9d1a9c2a3c7329ea022b92c5e83c32a82547c0e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q25",
+      "key": "computational-complexity",
+      "label": "Analysis of algorithms and problem complexity",
+      "review_slug": "clocked-binary-tape-halting-and-output-size-bound",
+      "role": "secondary",
+      "statement_sha256": "3ca32df6d1e05093ca232d65c9d1a9c2a3c7329ea022b92c5e83c32a82547c0e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A completed clock run halts within budget. The output length increases by at most the counted transitions.",
+    "reviewed_statement_sha256": "3ca32df6d1e05093ca232d65c9d1a9c2a3c7329ea022b92c5e83c32a82547c0e",
+    "slug": "clocked-binary-tape-halting-and-output-size-bound",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Clocked finite-state TM0 on binary input and output"
+}

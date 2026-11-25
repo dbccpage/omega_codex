@@ -1,0 +1,69 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b2b589ff9edd54beafc140c27b4b4e76801c2096c4f6f8926fbd4a678f717acd",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_09_qm_homology_linalg.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4836",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4836",
+  "incoming_edge_ids": [
+    "EDGE::DER-24836::extends_to::OWE-4836",
+    "EDGE::DER-51::motivates_bridge::OWE-4836",
+    "EDGE::OWE-3000::supplies_terms::OWE-4836"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24836. Recovered claim (low value): A rank count rank d0 + rank d1 = dim C^1 does not replace d1 d0 = 0 (countermodel) Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_09_qm_homology_linalg.md (sha256 b2b589ff9edd), row homology/l5a_challenges.rs line 168. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "f64bbf62fca221ef583b116c86dc312fb30790ac0a1a33ae64b2dd651aed5ae3",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "rank-count-does-not-force-zero-composite",
+      "role": "primary",
+      "statement_sha256": "f64bbf62fca221ef583b116c86dc312fb30790ac0a1a33ae64b2dd651aed5ae3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "rank-count-does-not-force-zero-composite",
+      "role": "secondary",
+      "statement_sha256": "f64bbf62fca221ef583b116c86dc312fb30790ac0a1a33ae64b2dd651aed5ae3",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "matching_source": "DER-24836",
+    "rationale": "Inherited subject classification from discharged source DER-24836.",
+    "reviewed_statement_sha256": "f64bbf62fca221ef583b116c86dc312fb30790ac0a1a33ae64b2dd651aed5ae3",
+    "slug": "rank-count-does-not-force-zero-composite",
+    "status": "CURRENT",
+    "topic_review": "identical-claim-text"
+  },
+  "title": "A rank count rank d0 + rank d1 = dim C^1 does not replace d1 d0 = 0 (countermodel)"
+}

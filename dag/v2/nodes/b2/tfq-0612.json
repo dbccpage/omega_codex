@@ -1,0 +1,145 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/ProjectionObstruction/Factorization/ProjectionFactor.lean",
+      "kind": "lean_decl",
+      "module": "ProjectionObstruction.Factorization.ProjectionFactor",
+      "receipt_path": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_factorization_projection_factor_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "68ee97b010d12238235d2467ac5195a930dd8af65078ea9a10ddbc57ba486aa6",
+      "theorems": [
+        "retract_idempotent",
+        "retract_lands_on_slice",
+        "orbit_leaves",
+        "projected_identity",
+        "leftover_with_still_picture",
+        "residual_does_not_entail_authorization",
+        "collapse_disagrees_with_legal_engine",
+        "residual_not_coboundary_without_adapter"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "94c36f42838cdd9b33d510d90aa1624c7f238ee2edcec0fdd29438f257d815de",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/tfq_0612_po000_jordan_lie_algebra_and_trace_geometry.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "35205c60101df3062eb02b6a59d1adbe8429cf165558e4414d0e20eddcdfc7b4",
+      "kind": "local_disk",
+      "path": "code/rust/src/po/core_types.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_alignment": {
+    "note": "Earlier statement: A_1 (trace-one Hermitian operators) carries the Jordan product and Lie bracket. That is false as written (A = B = I/2 gives trace 1/2 and 0), and the recorded theorems concern a Boolean retraction model; restated to them and the derivation corrected.",
+    "reviewed": "2026-11-17",
+    "status": "MATCHED"
+  },
+  "claim_role": "countermodel",
+  "code": "PGW-PO-000-JORDAN-LIE-GEOMETRY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0612",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0612",
+    "EDGE::TFQ-0600::derives::TFQ-0612"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "children": [],
+    "claim_type": "PROVED_LEAN",
+    "parents": [
+      "TFQ-0600"
+    ],
+    "primary_rust_module": "code/rust/src/po/core_types.rs",
+    "stage": "03_finite_obstruction",
+    "uuid": "7bf275bd-6645-55e9-a6a6-86612b1d88d3"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0612::motivates_bridge::DER-34991",
+    "EDGE::TFQ-0612::motivates_bridge::OWE-4742",
+    "EDGE::TFQ-0612::motivates_bridge::OWE-4991"
+  ],
+  "research_map_refs": [
+    "N08",
+    "RT-03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In a two-Boolean-field state model, the retraction that clears the leftover bit is idempotent and lands on the slice, the ambient step leaves the slice while its retraction is the identity there (retract_idempotent, retract_lands_on_slice, orbit_leaves, projected_identity, leftover_with_still_picture); an engine can see a positive residual without authorizing, and reading the residual as authorization disagrees with that engine (residual_does_not_entail_authorization, collapse_disagrees_with_legal_engine); a residual is not a coboundary without an adapter (residual_not_coboundary_without_adapter). Not established here: any Hermitian operator, Jordan product, Lie bracket or trace geometry. In the written derivation those products act on the ambient Hermitian space, not on the trace-one slice A_1, which is not closed under them.",
+  "statement_sha256": "500a71f55d4c8e2826d5e00cfbc55939e894b4ee2c7875e26db2c365aee92b9b",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "boolean-projection-residual-and-authorization",
+      "role": "primary",
+      "statement_sha256": "500a71f55d4c8e2826d5e00cfbc55939e894b4ee2c7875e26db2c365aee92b9b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "boolean-projection-residual-and-authorization",
+      "role": "secondary",
+      "statement_sha256": "500a71f55d4c8e2826d5e00cfbc55939e894b4ee2c7875e26db2c365aee92b9b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "boolean-projection-residual-and-authorization",
+      "role": "secondary",
+      "statement_sha256": "500a71f55d4c8e2826d5e00cfbc55939e894b4ee2c7875e26db2c365aee92b9b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "TFQ-0600",
+      "statement_sha256": "c9d34c4727871b5c0b99ea4709205eb5160932f366ac51a45e90a004cdc2514e"
+    },
+    "rationale": "The registered Boolean example keeps projected state fixed under an update and separates positive residual from authorization. The discussion of Hermitian products belongs to the written ambient model.",
+    "reviewed_statement_sha256": "500a71f55d4c8e2826d5e00cfbc55939e894b4ee2c7875e26db2c365aee92b9b",
+    "slug": "boolean-projection-residual-and-authorization",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Po000 Jordan Lie Algebra And Trace Geometry"
+}

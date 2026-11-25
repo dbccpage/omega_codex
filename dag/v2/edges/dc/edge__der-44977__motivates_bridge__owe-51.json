@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-44977::motivates_bridge::OWE-51",
+  "edge_terms_docs": [],
+  "from_id": "DER-44977",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Isolates the 1-bit witness-erasure threshold between bipartite parity checking and clocked nondeterministic computation without settling OWE-51.",
+  "note_sha256": "5a3b0837cc7e6d36bb96d3106e2607d79b2250a246d47bf0a8aa6e3ae9081d7b",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-51"
+}

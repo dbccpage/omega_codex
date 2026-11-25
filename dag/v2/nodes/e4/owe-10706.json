@@ -1,0 +1,72 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "ae05e8f75429666549f15bc73c2cf915d433e2abc64d6106779560fa80db2a77",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/gravity/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a4e543ed8a93a4dfd59d6274dca1d5866824462349ca38f27989cca239844fb1",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/geometry.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "GRAVITY-CONTINUUM-LIMIT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-10706",
+  "incoming_edge_ids": [
+    "EDGE::DER-12700::motivates_bridge::OWE-10706",
+    "EDGE::DER-16207::extends_to::OWE-10706",
+    "EDGE::DER-16578::extends_to::OWE-10706",
+    "EDGE::OWE-01::supplies_terms::OWE-10706"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-10706::motivates_bridge::OWE-46"
+  ],
+  "research_map_refs": [
+    "N28",
+    "N30"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "OWED: every gravity node is finite and fixed in size. No refinement sequence, convergence statement or limit toward a smooth metric is stated. Owed: a declared refinement of a box complex with a stated quantity whose change under refinement is checked; the smooth tier itself needs the real-analysis host of OWE-46. Reconstruction: DER-16207 checks the following result. Each level-(n+1) cell has a unique parent and octant, and the summed geometric volume of the eight children equals the parent volume.",
+  "statement_sha256": "f826bd9fe23c4d4eb795d72040a833fe8c76ba30a278d8f4b91ec3fd1335c5d1",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "52",
+      "key": "combinatorial-geometry",
+      "label": "Convex and discrete geometry",
+      "review_slug": "finite-dyadic-box-refinement-preserves-volume",
+      "role": "primary",
+      "statement_sha256": "f826bd9fe23c4d4eb795d72040a833fe8c76ba30a278d8f4b91ec3fd1335c5d1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "finite-dyadic-box-refinement-preserves-volume",
+      "role": "secondary",
+      "statement_sha256": "f826bd9fe23c4d4eb795d72040a833fe8c76ba30a278d8f4b91ec3fd1335c5d1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The checked refinement supplies unique parent and octant data and exact child-volume addition.",
+    "reviewed_statement_sha256": "f826bd9fe23c4d4eb795d72040a833fe8c76ba30a278d8f4b91ec3fd1335c5d1",
+    "slug": "finite-dyadic-box-refinement-preserves-volume",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Any limit: refinement of box or simplicial complexes toward a smooth geometry"
+}

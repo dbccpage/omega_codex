@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-114::extends_to::DER-11030",
+  "edge_terms_docs": [],
+  "from_id": "DER-114",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "cycle_unit_minimum gives least cost |h| on one cycle; this node counts the linear pieces of a sum of such costs and of the least cost on four further graphs; cited, not imported.",
+  "note_sha256": "ba84c8646fe8a8cbc7d511efbd71c9c4655d907af015e2d79e6394c91e2a7d5b",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-11030"
+}

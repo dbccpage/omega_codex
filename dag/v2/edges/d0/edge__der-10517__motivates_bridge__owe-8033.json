@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-10517::motivates_bridge::OWE-8033",
+  "edge_terms_docs": [],
+  "from_id": "DER-10517",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The Bell replay port stays owed beside the paper 003 Bell numerals at DER-10517.",
+  "note_sha256": "fa115d1699c1dce0262384e7e62fc1098b677b75d2ce32fe2769b0bc53c638cd",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-8033"
+}

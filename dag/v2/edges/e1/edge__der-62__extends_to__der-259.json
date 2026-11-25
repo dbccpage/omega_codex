@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-62::extends_to::DER-259",
+  "edge_terms_docs": [],
+  "from_id": "DER-62",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "cited, not imported: the Gaussian-integer readout of GaussianIntQuantumReadout (Bell Schmidt determinant) is extended to the coefficient-determinant entanglement test, the Lagrange witness and the entangling-phase gate; GI here is a local copy, not a seam.",
+  "note_sha256": "d9196eae857fef5da195ccf80e392e546985330bfb4f06d200377a3693b17d1b",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-259"
+}

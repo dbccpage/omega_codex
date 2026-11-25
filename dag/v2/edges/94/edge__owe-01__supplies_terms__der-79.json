@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-79",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "CountingFailure Slice S4 requires the Lean 4.33.0 core host substrate (S0).",
+  "note_sha256": "a921f023d786cb8fd32d1e94fbbb88d445d8c5ac0e94c4f820f28f2406406611",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-79"
+}

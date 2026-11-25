@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9701::motivates_bridge::IMG-03",
+  "edge_terms_docs": [],
+  "from_id": "DER-9701",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The trace form and rank-one pairing are finite; the complex Hilbert amplitude comparison stays open.",
+  "note_sha256": "00f7c2315d31856b32b3b36b2c3dad234f055c704d7ff08b748e969cdf372609",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-03"
+}

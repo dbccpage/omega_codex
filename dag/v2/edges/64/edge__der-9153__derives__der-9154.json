@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9153::derives::DER-9154",
+  "edge_terms_docs": [],
+  "from_id": "DER-9153",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Transfers the closed-return rotation into the coordinate-pair algebra.",
+  "note_sha256": "2e243a09b61287e0829994c9b6eb0ea1883eabd0c52410d1ef7f2eb842cfcf4d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9154"
+}

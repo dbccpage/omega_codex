@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-154::extends_to::DER-10534",
+  "edge_terms_docs": [],
+  "from_id": "DER-154",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Records the index numerals beside the relational checks at DER-154.",
+  "note_sha256": "41728b3b01887ddf40df5d659319c9ef7f85bbff052c9989ea6246ef075f4cf5",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10534"
+}

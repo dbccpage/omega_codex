@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16441::motivates_bridge::OWE-3350",
+  "edge_terms_docs": [],
+  "from_id": "DER-16441",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Identifies the required unit decomposition and a counterexample without it.",
+  "note_sha256": "75a054c9cf1abedc255935fc26db5b785165f1fdb4269da7a631d35f574c5136",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-3350"
+}

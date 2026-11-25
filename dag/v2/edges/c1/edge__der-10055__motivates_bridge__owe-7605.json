@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-10055::motivates_bridge::OWE-7605",
+  "edge_terms_docs": [],
+  "from_id": "DER-10055",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The IR wiring port replays the parallel severity join cases against pinned Python outputs; this does not discharge the obligation.",
+  "note_sha256": "6bb1b4757d4492ce12d8429643714de1e996fada1c6c8fcfdfbe596067bd1ca5",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-7605"
+}

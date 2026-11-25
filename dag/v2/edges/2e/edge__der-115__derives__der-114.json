@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-115::derives::DER-114",
+  "edge_terms_docs": [],
+  "from_id": "DER-115",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "The existing rational-duality sumF and rational absolute-value carrier are reused by the rational cycle transport.",
+  "note_sha256": "a04d75f0080418477f5c2e091845ee5b9ebc79b874388793a41f6cf2ad259a26",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-114"
+}

@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/PacketQuotients.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.PacketQuotients",
+      "receipt_path": "dag/derivations/integration/next_50_easy/evidence/PacketQuotients.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "bd148156932d8ad4e0bf9aed9e7d4bad0144f81db393bf346258ac73eb176dde",
+      "theorems": [
+        "Eg_no_factor_through_packet_quotient_of_mixed"
+      ]
+    },
+    {
+      "content_sha256": "fa3683a9ab2dc09108495c27b95c2676787e9beabdac596f6f4b0ab95d3f7dd0",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_50_easy/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "impossibility",
+  "code": "QUEUE-PROOF-3269",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16425",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16425"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16425::extends_to::OWE-3269"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Two points on one packet fibre with different global evaluations rule out a quotient factor.",
+  "statement_sha256": "7ea36cd1d5ccd9593fd907810cd2e47dbc42a6f21f8e9aff9c005e7b721a0c8e",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "mixed-global-reading-blocks-the-packet-quotient-factor",
+      "role": "primary",
+      "statement_sha256": "7ea36cd1d5ccd9593fd907810cd2e47dbc42a6f21f8e9aff9c005e7b721a0c8e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "mixed-global-reading-blocks-the-packet-quotient-factor",
+      "role": "secondary",
+      "statement_sha256": "7ea36cd1d5ccd9593fd907810cd2e47dbc42a6f21f8e9aff9c005e7b721a0c8e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Two records share a joint carrier value and differ on the global evaluator. A factor would identify their unequal outputs.",
+    "reviewed_statement_sha256": "7ea36cd1d5ccd9593fd907810cd2e47dbc42a6f21f8e9aff9c005e7b721a0c8e",
+    "slug": "mixed-global-reading-blocks-the-packet-quotient-factor",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Mixed global readings obstruct packet quotient factorization"
+}

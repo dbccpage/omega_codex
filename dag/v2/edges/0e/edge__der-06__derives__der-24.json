@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-06::derives::DER-24",
+  "edge_terms_docs": [],
+  "from_id": "DER-06",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Exact well-formed context enumeration allWfCtxs4 and boolean equivalence collapsed4Bool bridge Regime4 strict refinement to class-count growth.",
+  "note_sha256": "4ced1b5be4fd3c315df1515af232f6ecaa0391154f196c9ca1268978e073079a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-24"
+}

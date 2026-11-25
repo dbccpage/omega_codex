@@ -1,0 +1,89 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/SmallMatrixFixtures.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.SmallMatrixFixtures",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_fixtures/SmallMatrixFixtures.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "8f979a9854c07a597cb01444f7bb0f6f4b0ab482dbdbcb7d8cd167c4a2a1e701",
+      "theorems": [
+        "signed_inverse"
+      ]
+    },
+    {
+      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "17817c9844c04fecc0a2dcb4cc606f9487fe746cfaa4efc5351ba9f68946050d",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_03_tfqm_wdp_g4.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9dc184c1f9adeee5f34a4a21123da826635e61e002f0a325d15e7ba4140dba78",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_engine/src/stochastic_package.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "INTAKE-RESULT-4685",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24685",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24685"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24685::extends_to::OWE-4685"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Signed 2x2 T=[[2,1],[-1,0]] has integer inverse [[0,-1],[1,2]], preserves basis mass but is not stochastic (legacy stochastic_package.rs).",
+  "statement_sha256": "8307278ffe27c85b318d799c3f5fa0c077daab66b2adfd2d7e60ba8eb3f0850d",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "signed-mass-preserving-matrix-fails-stochasticity",
+      "role": "primary",
+      "statement_sha256": "8307278ffe27c85b318d799c3f5fa0c077daab66b2adfd2d7e60ba8eb3f0850d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "signed-mass-preserving-matrix-fails-stochasticity",
+      "role": "secondary",
+      "statement_sha256": "8307278ffe27c85b318d799c3f5fa0c077daab66b2adfd2d7e60ba8eb3f0850d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two-by-two matrix has the stated integer inverse and preserves the given mass, while its negative entry violates stochasticity.",
+    "reviewed_statement_sha256": "8307278ffe27c85b318d799c3f5fa0c077daab66b2adfd2d7e60ba8eb3f0850d",
+    "slug": "signed-mass-preserving-matrix-fails-stochasticity",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Signed 2x2 T=[[2,1],[-1,0]] has integer inverse [[0,-1],[1,2]], preserves basis mass but is not stochastic"
+}

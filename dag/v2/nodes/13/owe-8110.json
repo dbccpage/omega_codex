@@ -1,0 +1,67 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18a465a26b76a23297154074c61933f517327985ef973415b375d99383cf898",
+      "kind": "local_disk",
+      "path": "atlas/archive/100_lggr/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "LGGR-O03-CONSTRUCTIVE-LEAN-CORE",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8110",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::OWE-8110"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-O03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "47 Lean theorems here depend on Classical.choice (see lean_inventory). Omega Codex admits only propext and Quot.sound; removing Classical.choice is open.",
+  "statement_sha256": "29bad9cd4434ef2d20f63b13a584e444db8064fd431e1fd957827d0ba8593800",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "constructive-reconstruction-of-choice-dependent-lggr-inventory",
+      "role": "primary",
+      "statement_sha256": "29bad9cd4434ef2d20f63b13a584e444db8064fd431e1fd957827d0ba8593800",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03F",
+      "key": "proof-theory",
+      "label": "Proof theory and constructive mathematics",
+      "review_slug": "constructive-reconstruction-of-choice-dependent-lggr-inventory",
+      "role": "secondary",
+      "statement_sha256": "29bad9cd4434ef2d20f63b13a584e444db8064fd431e1fd957827d0ba8593800",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The open task concerns rewriting the 47 recorded choice-dependent proof declarations within the specified host dependency policy.",
+    "reviewed_statement_sha256": "29bad9cd4434ef2d20f63b13a584e444db8064fd431e1fd957827d0ba8593800",
+    "slug": "constructive-reconstruction-of-choice-dependent-lggr-inventory",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR Constructive Lean core"
+}

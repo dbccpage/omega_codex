@@ -1,0 +1,69 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "e08e7c97d3e99e131cfd4efe7db4885682fabfa04125a4926e352b07c14aa9cb",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02541PrimitiveSpineSummaryGate.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "25233ca43c350b1fe0b0c8b7c1407d71e78ca67ec46ca4779c96dc8d5cb9767a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent2/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4299",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4299",
+  "incoming_edge_ids": [
+    "EDGE::DER-24299::extends_to::OWE-4299",
+    "EDGE::DER-9108::motivates_bridge::OWE-4299",
+    "EDGE::OWE-3000::supplies_terms::OWE-4299"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24299. A spine with a certificate yields exact repair and an admissible witnessed exact repair at that point. Historical obligation: Recovered claim (low value): Spine summary with certificate implies C.IsExactRepair q and AdmissibleWitnessedExactRepair (epk_spine_certificate_implies_exact, _admissible_witnessed_exact) Read in lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02541PrimitiveSpineSummaryGate.lean (sha256 e08e7c97d3e9), lines 115-135. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "f11d94512ee6133bd6242826e79ee6030ba335a911c8290e82933cb710552f51",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "spine-certificate-implies-admissible-exact-repair",
+      "role": "primary",
+      "statement_sha256": "f11d94512ee6133bd6242826e79ee6030ba335a911c8290e82933cb710552f51",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "spine-certificate-implies-admissible-exact-repair",
+      "role": "secondary",
+      "statement_sha256": "f11d94512ee6133bd6242826e79ee6030ba335a911c8290e82933cb710552f51",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "matching_source": "DER-24299",
+    "rationale": "Inherited subject classification from discharged source DER-24299.",
+    "reviewed_statement_sha256": "f11d94512ee6133bd6242826e79ee6030ba335a911c8290e82933cb710552f51",
+    "slug": "spine-certificate-implies-admissible-exact-repair",
+    "status": "CURRENT",
+    "topic_review": "identical-claim-text"
+  },
+  "title": "Spine summary with certificate implies C.IsExactRepair q and AdmissibleWitnessedExactRepair …"
+}

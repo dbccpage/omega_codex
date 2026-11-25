@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16566::derives::DER-16573",
+  "edge_terms_docs": [],
+  "from_id": "DER-16566",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Couples S3 regauged holonomy readout across timelike arm pairings.",
+  "note_sha256": "6ed56ce1e1136049f141c1c39e4a400bdd6e0d3391f33f9bcdd417a55bd2924a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-16573"
+}

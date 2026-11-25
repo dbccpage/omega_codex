@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-150::derives::DER-218",
+  "edge_terms_docs": [],
+  "from_id": "DER-150",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports CertificateCountermodels and uses triSys, triSys_gap_at_zero, triSys_dual_value, triSys_value_at_zero, diamondSystem, diamondY, diamondGammaStar, diamond_dual_is_cocycle, overlapSystem, overlapC2, overlap_c2_is_cocycle, intSys, integrality_primal_ge_one, integrality_primal_at_zero and integrality_no_certificate; the triangle, diamond and overlap optima carry over to rational gauges unchanged, the integrality minimum 1 drops to 0.",
+  "note_sha256": "ccbaeb8bf079854d1469e23624909438e94f1ec415976961c1e50d225be067f7",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-218"
+}

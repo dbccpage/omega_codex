@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0553::derives::DER-158",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0553",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports ObserverResolution and uses Observer, KernelLe and SameKernel; adds the join, common invariants and the least upper bound",
+  "note_sha256": "034ac3e9ed6adcb516911c2aa8ae0b2a6d11878e9132752afe24a2cde99a3998",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-158"
+}

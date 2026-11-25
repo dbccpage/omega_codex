@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12310::derives::DER-12312",
+  "edge_terms_docs": [],
+  "from_id": "DER-12310",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Classifies non-separable H_2 readouts by seed orbits outside Im(H_2) and tests axis-sum separability.",
+  "note_sha256": "1958f088697030651e869cb409eb3b053328f2176a47d53dbee4ae80fc72055a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-12312"
+}

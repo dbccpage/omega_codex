@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-73::derives::DER-106",
+  "edge_terms_docs": [],
+  "from_id": "DER-73",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports WdpBatch11: sameComponentCounts and size_iso (whose hypothesis components_iso supplies), no_return_class_and_recurrence_is_stutter, isCleanRegimeBool, holdsTwoBool, formExhaustedBool.",
+  "note_sha256": "efe7a0663f81cdc67f2b7698161d8775aabee3546fb8f9b3d1ecd06882412507",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-106"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-144::motivates_bridge::OWE-35",
+  "edge_terms_docs": [],
+  "from_id": "DER-144",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The record-state change minimum is carried without any map to the aggregate totals.",
+  "note_sha256": "16eda405c170233758b21c40d51b49324c79e709f5e5be70f00d7e6cdc5f174f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-35"
+}

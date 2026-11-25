@@ -1,0 +1,99 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b985e3e4ab9a12c79a7a0a15909dda77f3d2bd0a3664a397c6f7492b3fa6dd96",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "11f5136baf26a7692ade13328ea4e66d4952ae6fb93f840e81c87a7059427dfd",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_succession/owe_34_translation_event_list_selection_rule.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c91fb62613d210d88a3a9971c9f25982b1297f2fb9a134f5dbcc98f6cb3a5330",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_14200_code_universe_stage2.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "TRANSLATION-EVENT-LIST-SELECTION-RULE",
+  "defines_terms": [
+    "translation_event_list_selection_terms"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "translation_event_list_selection_terms"
+  ],
+  "id": "OWE-34",
+  "incoming_edge_ids": [
+    "EDGE::DER-127::motivates_bridge::OWE-34",
+    "EDGE::DER-14202::motivates_bridge::OWE-34"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "price_evidence": {
+    "derivation": "DER-14202",
+    "lean_theorems": [
+      "sim_endpoints_agree",
+      "owe34_fixed_enc_branchHost_nonunique",
+      "sim_tr_unique_of_runInjective"
+    ]
+  },
+  "research_map_refs": [
+    "N14",
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Event-list selection is needed on the unrestricted class. Endpoints agree for a fixed encoding, and run-injectivity suffices for uniqueness. Historical obligation: OWED: Priced as NEEDED by DER-14202 outside run-injective target step systems. DER-127 carries commuting translations (Sim: enc, tr, comm) as supplied data. DER-14202 establishes three levels in Lean 4.33.0 core: (1) any two commuting translations sharing an encoding enc agree on every endpoint state readout across all source histories (sim_endpoints_agree); (2) on the 5-state MonotoneHost branchHost, two commuting translations sharing enc diverge on tr, step count, intermediate core values, and off-image core values (owe34_fixed_enc_branchHost_nonunique, alongside owe34_regHost_fixed_enc_stutter and unfixed-enc owe34_unfixed_enc_occHost_diverges), retiring translation_event_list_selection_terms as NEEDED DER-14202; and (3) whenever the target step function is run-injective on the encoded image, fixed enc determines tr uniquely (sim_tr_unique_of_runInjective, occStep_sim_tr_unique). Source: 19L57G1@217130a:research/native_bridge/CLAIMS.md (event selection); WAVE3_REPORT.md section 8 (SimulationCycleCollapse).",
+  "statement_sha256": "b2ec7c24efd2a47c087d34762c7b2179f19ee65a3e8732e7193a7b620512dae2",
+  "status_detail": "PRICED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "commuting-translation-event-list-selection-terms",
+      "role": "primary",
+      "statement_sha256": "b2ec7c24efd2a47c087d34762c7b2179f19ee65a3e8732e7193a7b620512dae2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "commuting-translation-event-list-selection-terms",
+      "role": "secondary",
+      "statement_sha256": "b2ec7c24efd2a47c087d34762c7b2179f19ee65a3e8732e7193a7b620512dae2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "commuting-translation-event-list-selection-terms",
+      "role": "secondary",
+      "statement_sha256": "b2ec7c24efd2a47c087d34762c7b2179f19ee65a3e8732e7193a7b620512dae2",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Fixed encoding fixes endpoints. The five-state branch host separates event lists with those endpoints. Run-injectivity on the encoded image suffices for a unique list.",
+    "reviewed_statement_sha256": "b2ec7c24efd2a47c087d34762c7b2179f19ee65a3e8732e7193a7b620512dae2",
+    "slug": "commuting-translation-event-list-selection-terms",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Selection Rule or Canonicity for the Target Event Lists of a Commuting Translation Between Step Systems"
+}

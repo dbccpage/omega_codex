@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0639::derives::DER-214",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0639",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports GuardedChainTransport; builds the digon ChainWindow from LinearMap and uses Cochain.nonzero_pairing_not_exact.",
+  "note_sha256": "55b0eb0f586581374da3ee3234766665e8bd6a3f04dfe88f68828ff33d929c2a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-214"
+}

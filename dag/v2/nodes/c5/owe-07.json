@@ -1,0 +1,141 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "2de09c9daf6d3a9c9416d9201ffc00341f20caaacf738e674b983532f33a4234",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f73aafbb87993e3dd6feed130be16c27309d1e59d65a82e0f917b5fad1631a1a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/mark_i_mark_ii_witness/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "N21-N22-INTERNAL-WITNESSING-AND-PERSISTENCE",
+  "defines_terms": [
+    "operational_witness_acquisition_invocation_terms"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "operational_witness_acquisition_invocation_terms"
+  ],
+  "id": "OWE-07",
+  "incoming_edge_ids": [
+    "EDGE::DER-06::motivates_bridge::OWE-07",
+    "EDGE::DER-16118::extends_to::OWE-07",
+    "EDGE::DER-500::motivates_bridge::OWE-07",
+    "EDGE::DER-56::motivates_bridge::OWE-07",
+    "EDGE::DER-68::motivates_bridge::OWE-07"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-07::motivates_bridge::OWE-3551",
+    "EDGE::OWE-07::motivates_bridge::OWE-3552",
+    "EDGE::OWE-07::motivates_bridge::OWE-3554",
+    "EDGE::OWE-07::motivates_bridge::OWE-3556",
+    "EDGE::OWE-07::motivates_bridge::OWE-3559",
+    "EDGE::OWE-07::motivates_bridge::OWE-3561",
+    "EDGE::OWE-07::motivates_bridge::OWE-4866",
+    "EDGE::OWE-07::motivates_bridge::OWE-4867",
+    "EDGE::OWE-07::motivates_bridge::OWE-4868",
+    "EDGE::OWE-07::motivates_bridge::OWE-4869",
+    "EDGE::OWE-07::motivates_bridge::OWE-4870",
+    "EDGE::OWE-07::motivates_bridge::OWE-4871",
+    "EDGE::OWE-07::motivates_bridge::OWE-4872",
+    "EDGE::OWE-07::motivates_bridge::OWE-4873",
+    "EDGE::OWE-07::motivates_bridge::OWE-4874",
+    "EDGE::OWE-07::motivates_bridge::OWE-4875",
+    "EDGE::OWE-07::motivates_bridge::OWE-4876",
+    "EDGE::OWE-07::motivates_bridge::OWE-4877",
+    "EDGE::OWE-07::motivates_bridge::OWE-4878",
+    "EDGE::OWE-07::motivates_bridge::OWE-4879",
+    "EDGE::OWE-07::motivates_bridge::OWE-4880",
+    "EDGE::OWE-07::motivates_bridge::OWE-4881",
+    "EDGE::OWE-07::motivates_bridge::OWE-4882",
+    "EDGE::OWE-07::motivates_bridge::OWE-4883",
+    "EDGE::OWE-07::motivates_bridge::OWE-4884",
+    "EDGE::OWE-07::motivates_bridge::OWE-4885",
+    "EDGE::OWE-07::motivates_bridge::OWE-4886",
+    "EDGE::OWE-07::motivates_bridge::OWE-4887",
+    "EDGE::OWE-07::motivates_bridge::OWE-4888",
+    "EDGE::OWE-07::motivates_bridge::OWE-4890",
+    "EDGE::OWE-07::motivates_bridge::OWE-4891",
+    "EDGE::OWE-07::motivates_bridge::OWE-4892",
+    "EDGE::OWE-07::motivates_bridge::OWE-4893",
+    "EDGE::OWE-07::motivates_bridge::OWE-4894",
+    "EDGE::OWE-07::motivates_bridge::OWE-4895",
+    "EDGE::OWE-07::motivates_bridge::OWE-4896",
+    "EDGE::OWE-07::motivates_bridge::OWE-4897",
+    "EDGE::OWE-07::motivates_bridge::OWE-4898",
+    "EDGE::OWE-07::motivates_bridge::OWE-4899",
+    "EDGE::OWE-07::motivates_bridge::OWE-4900",
+    "EDGE::OWE-07::motivates_bridge::OWE-4901",
+    "EDGE::OWE-07::motivates_bridge::OWE-4902",
+    "EDGE::OWE-07::motivates_bridge::OWE-4903",
+    "EDGE::OWE-07::motivates_bridge::OWE-4904",
+    "EDGE::OWE-07::motivates_bridge::OWE-4905",
+    "EDGE::OWE-07::motivates_bridge::OWE-4906",
+    "EDGE::OWE-07::supplies_terms::DER-23"
+  ],
+  "price_evidence": {
+    "derivation": "DER-16118",
+    "lean_theorems": [
+      "fixed_of_third_site",
+      "no_new_observation",
+      "bool_escape_ends"
+    ]
+  },
+  "research_map_refs": [
+    "N21",
+    "N22"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A deterministic unary update on an equality-only carrier with at least three sites cannot move any site while commuting with all transpositions. A two-site orbit repeats by the second step. The supplied allocator, ordering or active dynamics remains a term. Historical obligation: OWED: In lean4/ProfilePreorderAndGenerator.lean (DER-23) and lean4/WitnessedDifference/BridgeObligationReductions.lean (DER-56), on any non-empty homogeneous carrier List Nat (1 <= data.length) fresh-length slot allocation untaggedReflStep increments carrier cardinality and emits an irreflexive off-diagonal pair (data.length - 1, data.length) without any 2-constructor (tok vs. receipt) tag split (untagged_length_allocation_acquires_witness_vs_dedup_obstruction), prefix-escaping witness acquisition acquiresFreshAt is realized autonomously at both steps 1 and 2 on Fin 3 via cyclic stepFin3 before closing its orbit at step 3 (endogenous_fresh_witness_iff_escapes_prefix), and internal imbalance-guarded execution endogenousRun halts at equilibrium (guard s = false) and autonomously advances k steps to s + k under belowTargetGuard (s + k) without an external schedule (self_triggering_guard_invocation_vs_passive_idle_obstruction). Conversely, autonomous iteration at a fixed point produces constant observations (internal_fixed_point_cannot_acquire_witness), any 2-state carrier Bool or period-2 involution repeats by step 2 (two_state_autonomous_orbit_exhausted_by_step_two), reusing the refused token index collapses to (t, t) under tag erasure while idempotent deduplication stays stuck at cardinality 1, and passive external scheduling under an all-false command tape stays stuck at s0, keeping fresh-slot allocation or >= 3-state carrier multiplicity and active internal imbalance-guard polling explicit owed admissions.",
+  "statement_sha256": "ff43d43c302d87ae3edc4c79347cfa6c01277a4b304e3b9c35b94f6471702410",
+  "status_detail": "PRICED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "internal-witness-acquisition",
+      "role": "primary",
+      "statement_sha256": "ff43d43c302d87ae3edc4c79347cfa6c01277a4b304e3b9c35b94f6471702410",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "internal-witness-acquisition",
+      "role": "secondary",
+      "statement_sha256": "ff43d43c302d87ae3edc4c79347cfa6c01277a4b304e3b9c35b94f6471702410",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Symmetric unary behavior and passive schedules constrain endogenous invocation. A witness-acquisition term still needs to be supplied.",
+    "reviewed_statement_sha256": "ff43d43c302d87ae3edc4c79347cfa6c01277a4b304e3b9c35b94f6471702410",
+    "slug": "internal-witness-acquisition",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Operational Internal Witness Acquisition and Endogenous Rule Invocation (N21)"
+}

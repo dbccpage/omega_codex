@@ -1,0 +1,153 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/OneWayReading.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.OneWayReading",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_one_way_reading_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a7e9b0116070b0275100709090f9ed8ec0d5fe71029eb1d7402cea760e5a42f6",
+      "theorems": [
+        "imp_o_w",
+        "imp_o_d",
+        "o_excludes_bs",
+        "oLoop_o",
+        "oLoop_not_a",
+        "d2_no_back",
+        "d2Bare_o",
+        "d2Merged_o",
+        "s2_back",
+        "nimp_o_a",
+        "nimp_o_bs",
+        "nimp_o_bc",
+        "nimp_o_bl",
+        "nimp_o_c",
+        "nimp_o_e",
+        "nimp_o_f",
+        "nimp_w_o",
+        "nimp_a_o",
+        "nimp_bs_o",
+        "nimp_bc_o",
+        "nimp_bl_o",
+        "nimp_c_o",
+        "nimp_d_o",
+        "nimp_e_o",
+        "nimp_f_o"
+      ]
+    },
+    {
+      "bound_sha256": "7c96869b0fe6f3d3cd422681d1a2659c767e3f355a15b021175d3856d4566265",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/src/checks/checks_g02/src/one_way_reading.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "file:one_way_reading"
+    },
+    {
+      "bound_sha256": "b34fcf118d9b1493c59c55e6aff669cbec04d2e9d9074b3e2b4c3a848c568fcb",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/test_one_way_reading.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_one_way_reading"
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "content_sha256": "a1ae86c5a531687b99e4507ad1cd4409c7b7accae7daa611826fab315b5fea14",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_705_one_way_reading.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "696bf7a3c52640a487516007519535bb2e9d3502a1a74894fa0bc9dc883dab5d",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "ONE-WAY-READING-AGAINST-NINE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-705",
+  "incoming_edge_ids": [
+    "EDGE::DER-103::derives::DER-705",
+    "EDGE::OWE-01::supplies_terms::DER-705"
+  ],
+  "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+  "outgoing_edge_ids": [
+    "EDGE::DER-705::derives::DER-706",
+    "EDGE::DER-705::extends_to::OWE-3197",
+    "EDGE::DER-705::extends_to::OWE-3198",
+    "EDGE::DER-705::extends_to::OWE-3199",
+    "EDGE::DER-705::extends_to::OWE-3201",
+    "EDGE::DER-705::extends_to::OWE-3202",
+    "EDGE::DER-705::extends_to::OWE-3203",
+    "EDGE::DER-705::extends_to::OWE-3204",
+    "EDGE::DER-705::extends_to::OWE-3205",
+    "EDGE::DER-705::extends_to::OWE-3206",
+    "EDGE::DER-705::extends_to::OWE-3207",
+    "EDGE::DER-705::extends_to::OWE-3208",
+    "EDGE::DER-705::extends_to::OWE-3209",
+    "EDGE::DER-705::extends_to::OWE-3210",
+    "EDGE::DER-705::extends_to::OWE-3211",
+    "EDGE::DER-705::extends_to::OWE-3212",
+    "EDGE::DER-705::extends_to::OWE-3213",
+    "EDGE::DER-705::extends_to::OWE-3214",
+    "EDGE::DER-705::extends_to::OWE-3215",
+    "EDGE::DER-705::extends_to::OWE-3216",
+    "EDGE::DER-705::extends_to::OWE-3261",
+    "EDGE::DER-705::extends_to::OWE-3977"
+  ],
+  "research_map_refs": [
+    "N03",
+    "N04"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/OneWayReading.lean (section B of lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean, the check file of the referee answer dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md of 2026-11-11, taken over with the same arguments; formal distinctions only, none an operational specification or a performed witnessing). O says the designated edge runs from a to b and not back. O implies W and D (imp_o_w, imp_o_d). O excludes Bs on every setting (o_excludes_bs). Sixteen countermodels separate O from A, Bs, Bc, Bl, C, E and F in both directions (nimp_o_a, nimp_o_bs, nimp_o_bc, nimp_o_bl, nimp_o_c, nimp_o_e, nimp_o_f, nimp_w_o, nimp_a_o, nimp_bs_o, nimp_bc_o, nimp_bl_o, nimp_c_o, nimp_d_o, nimp_e_o, nimp_f_o). Fixture lemmas record the carriers (oLoop_o, oLoop_not_a, d2_no_back, d2Bare_o, d2Merged_o, s2_back). Admissions: S0_lean_core_host, and the nine readings of DER-103. Not claimed: a tenth column of the matrix kind / cell_sound of DER-103; a decision of the four OPEN cells into Bl (OWE-44); the near-duplicate rebuild characterization OWE-3976; any minimum (no comparison class and no cost measure is fixed). This node discharges OWE-3197, OWE-3198, OWE-3199, OWE-3201 through OWE-3216, and OWE-3261.",
+  "statement_sha256": "9ce80341a5a446fb1428d38a969ce86719bed9b0cabe8d1d36da033069af9a60",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "one-way-edge-versus-nine-difference-readings",
+      "role": "primary",
+      "statement_sha256": "9ce80341a5a446fb1428d38a969ce86719bed9b0cabe8d1d36da033069af9a60",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "one-way-edge-versus-nine-difference-readings",
+      "role": "secondary",
+      "statement_sha256": "9ce80341a5a446fb1428d38a969ce86719bed9b0cabe8d1d36da033069af9a60",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The one-way reading implies an assertion and endpoint inequality, excludes symmetry and has the stated sixteen non-implication witnesses. The results compare predicates on the supplied settings.",
+    "reviewed_statement_sha256": "9ce80341a5a446fb1428d38a969ce86719bed9b0cabe8d1d36da033069af9a60",
+    "slug": "one-way-edge-versus-nine-difference-readings",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "One-way reading against the nine readings: two implications and sixteen countermodels"
+}

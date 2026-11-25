@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-11507::motivates_bridge::OWE-9504",
+  "edge_terms_docs": [],
+  "from_id": "DER-11507",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The inverse of I + i H over Q(i) and the matrix model stay owed beside the StarAlg results of DER-11507.",
+  "note_sha256": "9b22658af89fede3aaad11c3e543d42f0fd1314ee66e77dd5a17eb29ef427408",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-9504"
+}

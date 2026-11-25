@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "69c6ffc33f846370e978919c737e3d1a26e04ac11b83fca4a0fc8a9c8ad6db57",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_06_mub_part_2.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4719",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4719",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4719"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4719::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): For the same 14 vectors the exact linear system J x = -omega(v) has no solution (positive control J x0 accepted), so the second-order deformation step never applies. Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_06_mub_part_2.md (sha256 69c6ffc33f84), d6_exact_deformation_invariance_probe_b.rs row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "149d4e50229c0684e133e62dfe0704853bd2a612021969a42befca0fa87b3cee",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "fixed-mub-triple-linear-deformation-solvability-samples",
+      "role": "primary",
+      "statement_sha256": "149d4e50229c0684e133e62dfe0704853bd2a612021969a42befca0fa87b3cee",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P55",
+      "key": "quantum-bases",
+      "label": "Special bases (entangled, mutual unbiased, etc.)",
+      "review_slug": "fixed-mub-triple-linear-deformation-solvability-samples",
+      "role": "secondary",
+      "statement_sha256": "149d4e50229c0684e133e62dfe0704853bd2a612021969a42befca0fa87b3cee",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "fixed-mub-triple-linear-deformation-solvability-samples",
+      "role": "secondary",
+      "statement_sha256": "149d4e50229c0684e133e62dfe0704853bd2a612021969a42befca0fa87b3cee",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The stated exact linear system returns no solution for the fourteen samples. The in-image positive control is accepted and the conditional second-order step has no applicable sample.",
+    "reviewed_statement_sha256": "149d4e50229c0684e133e62dfe0704853bd2a612021969a42befca0fa87b3cee",
+    "slug": "fixed-mub-triple-linear-deformation-solvability-samples",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For the same 14 vectors the exact linear system J x = -omega(v) has no solution (positive control J x0 …"
+}

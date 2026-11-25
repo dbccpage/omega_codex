@@ -1,0 +1,82 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "c25abdfd3b4659982df6f6ca185fad9209ccbc3a867a58ccc9e1a40cc75d9d27",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/source/weighted_profile_defect/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4bc1c48eadc594c54872519c4f9bec7425c8fe91442592ad8205561c4c9c21c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "CW-RAT-LEAN-OWED",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8032",
+  "incoming_edge_ids": [
+    "EDGE::DER-10576::motivates_bridge::OWE-8032",
+    "EDGE::OWE-01::supplies_terms::OWE-8032"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "WeightedProfileDefect, RationalChshGluing, BinaryCycleFeasibility, OneClickGluing, and CochainExactness of the source repository use core Rat and grind, which bring in Classical.choice, so they are not in lean4/CognitiveWarfare/Source and none of their theorems is checked here. Porting them to the repository's Q rationals is owed. Bounded loss of the same milestones is DER-10576, the pairwise obstruction is DER-10577, and the context-graph boundary is DER-10578.",
+  "statement_sha256": "5a354bc4cdd86a4b45ac35ab605c594ce5cf05db05c84e4c35785d9d1e384571",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "rational-contextual-gluing-choice-free-port",
+      "role": "primary",
+      "statement_sha256": "5a354bc4cdd86a4b45ac35ab605c594ce5cf05db05c84e4c35785d9d1e384571",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "rational-contextual-gluing-choice-free-port",
+      "role": "secondary",
+      "statement_sha256": "5a354bc4cdd86a4b45ac35ab605c594ce5cf05db05c84e4c35785d9d1e384571",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "rational-contextual-gluing-choice-free-port",
+      "role": "secondary",
+      "statement_sha256": "5a354bc4cdd86a4b45ac35ab605c594ce5cf05db05c84e4c35785d9d1e384571",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The named source declarations use a rational representation and tactics with choice. The proposed port uses the repository rationals. The related finite checks cover narrower statements.",
+    "reviewed_statement_sha256": "5a354bc4cdd86a4b45ac35ab605c594ce5cf05db05c84e4c35785d9d1e384571",
+    "slug": "rational-contextual-gluing-choice-free-port",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Five core-Rat Lean files of the source are not carried"
+}

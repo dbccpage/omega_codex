@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-03::supplies_terms::DER-44",
+  "edge_terms_docs": [],
+  "from_id": "OWE-03",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Uses S4 state retention memory/profile fields for historyUpdate and historyProfile.",
+  "note_sha256": "aa349360424aefd7ce488fdd7e02abeda15fe2aba2ff1af354c8f4b75bb25f63",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S4_retention_state_bit"
+  ],
+  "to_id": "DER-44"
+}

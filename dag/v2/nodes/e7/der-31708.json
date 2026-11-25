@@ -1,0 +1,143 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/ObserverResolution.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.ObserverResolution",
+      "receipt_path": "dag/derivations/integration/agent2_grade_one_remaining/ObserverResolution.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "3a5e6ad232d74e098157632ac250dfaf0ce8d6b77f14ffe33e81261a80e53c35",
+      "theorems": [
+        "bool_eq_of_iff",
+        "sigEq_iff_sigList",
+        "pick_cons",
+        "pick_mem",
+        "pick_holds",
+        "pick_some_of_mem",
+        "pQ_spec",
+        "pQ_exact",
+        "memB_cons",
+        "memB_iff",
+        "dedupL_cons",
+        "encode_lt",
+        "encode_inj",
+        "viewQ_eq_iff",
+        "sepB_eq_false_iff",
+        "verdictB_eq_false_iff",
+        "verdictB_false_iff_sigEq",
+        "sigList_questions_length",
+        "sigList_questions_bounded",
+        "sigCode_lt",
+        "verdict_false_of_sigCode_eq",
+        "nodup_head",
+        "nodup_tail",
+        "length_filter_split",
+        "filter_eq_nil_of_none",
+        "filter_nodup",
+        "nodup_filter_eq_le_one",
+        "nodup_length_le",
+        "upto_length",
+        "upto_mem",
+        "map_nodup_of_inj",
+        "pigeonhole",
+        "resolution_ceiling",
+        "not_sharp_of_many_fibers",
+        "mem_bitView",
+        "bitObserver_kernel",
+        "bitObserver_sharp",
+        "posOf_cons",
+        "posOf_lt",
+        "posOf_inj",
+        "mem_dedupL",
+        "sigList_single",
+        "mem_classList_of_mem",
+        "fiberIdx_lt",
+        "fiberIdx_eq_iff",
+        "actor_consistent",
+        "markOne_eq",
+        "markOne_separates",
+        "markOne_consistent",
+        "observer_cannot_read_resolution",
+        "sharp_fixes_partition",
+        "sharpObserver_sharp",
+        "posOf_dedupL_congr",
+        "fiberIdx_congr",
+        "sharpObserver_congr"
+      ]
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "GRADE1-AGENT2-3708",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-31708",
+  "incoming_edge_ids": [
+    "EDGE::DER-101::extends_to::DER-31708",
+    "EDGE::OWE-01::supplies_terms::DER-31708"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [
+    "EDGE::DER-31708::extends_to::OWE-3708",
+    "EDGE::DER-31708::extends_to::OWE-3711",
+    "EDGE::DER-31708::extends_to::OWE-3712"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Sharp observers, finite signatures and actor partitions. Checked declarations and their per-target source terms are listed in the linked results table.",
+  "statement_sha256": "a07e6ccca653f36544d309c4c1ab26be843f9a8b6b1722526d6e28fe077c7791",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "finite-observer-signature-capacity-and-actor-partitions",
+      "role": "primary",
+      "statement_sha256": "a07e6ccca653f36544d309c4c1ab26be843f9a8b6b1722526d6e28fe077c7791",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "finite-observer-signature-capacity-and-actor-partitions",
+      "role": "secondary",
+      "statement_sha256": "a07e6ccca653f36544d309c4c1ab26be843f9a8b6b1722526d6e28fe077c7791",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "finite-observer-signature-capacity-and-actor-partitions",
+      "role": "secondary",
+      "statement_sha256": "a07e6ccca653f36544d309c4c1ab26be843f9a8b6b1722526d6e28fe077c7791",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Boolean signatures give a pair collision beyond their capacity. A merged pair admits two consistent actor resolutions. Sharp observation determines the supplied partition.",
+    "reviewed_statement_sha256": "a07e6ccca653f36544d309c4c1ab26be843f9a8b6b1722526d6e28fe077c7791",
+    "slug": "finite-observer-signature-capacity-and-actor-partitions",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Sharp observers, finite signatures and actor partitions"
+}

@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "a076e389830ec4442d9b9aae8965e7f33cba75cc0de66e08381cb53e27bd205a",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Ext.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c7e4ff5af8466d7fad099542fa937f4e50c86c0be593fffbe7ee4e0d5a2b9f0b",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4325",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4325",
+  "incoming_edge_ids": [
+    "EDGE::DER-105::motivates_bridge::OWE-4325",
+    "EDGE::DER-16540::extends_to::OWE-4325",
+    "EDGE::OWE-3000::supplies_terms::OWE-4325"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16540. Recovered claim (low value): collapsed_ext / separable_ext: collapse and separability are invariant under RegimeExt (equal data, forms; insts, rules, reqs equal as sets). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Ext.lean (sha256 a076e389830e), lines 62, 74. A check exists (lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Ext.lean:collapsed_ext) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "e69126391a537ae6d46bb6fabb7846ef3c996ae1d79cf44f91680145e2532dff",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "extensional-collapse-and-separability",
+      "role": "primary",
+      "statement_sha256": "e69126391a537ae6d46bb6fabb7846ef3c996ae1d79cf44f91680145e2532dff",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "extensional-collapse-and-separability",
+      "role": "secondary",
+      "statement_sha256": "e69126391a537ae6d46bb6fabb7846ef3c996ae1d79cf44f91680145e2532dff",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16540",
+      "edge_note_sha256": "1e38364a0da05175fcd67d01289414b1f4aa224b0312b72db8fc914ee2680ca8",
+      "statement_sha256": "d785e3a69eb42dad3812933c7c9faaf60aa8051c650c079d57ff6879db61072c"
+    },
+    "rationale": "The original obligation and its recorded result both concern extensional collapse and separability.",
+    "reviewed_statement_sha256": "e69126391a537ae6d46bb6fabb7846ef3c996ae1d79cf44f91680145e2532dff",
+    "slug": "extensional-collapse-and-separability",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "collapsed_ext / separable_ext: collapse and separability are invariant under RegimeExt (equal data, forms; …"
+}

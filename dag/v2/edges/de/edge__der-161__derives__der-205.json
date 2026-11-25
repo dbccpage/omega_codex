@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-161::derives::DER-205",
+  "edge_terms_docs": [],
+  "from_id": "DER-161",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports TseitinParity; the star rows are read off incAux, the star product relation comes from count_even, and the odd-charge empty sector from tseitin_odd_unsat; the residue here is the sector count and its decided 2^(E - V + 1) values.",
+  "note_sha256": "ae0afbffaab8a3fb8513697ad1c0e53b09db9558e80902caee30010d1adb44c1",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-205"
+}

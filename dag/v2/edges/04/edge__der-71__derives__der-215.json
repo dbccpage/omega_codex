@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-71::derives::DER-215",
+  "edge_terms_docs": [],
+  "from_id": "DER-71",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports BalancePreservingEdits: cycle, update, cycle_add and gradient_balanced give the holonomy and its invariance under coboundary edits.",
+  "note_sha256": "7f72cec9620ebde43a1fa52c8004ed5fa84e0d1e515de62b4022a720a6f24a49",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-215"
+}

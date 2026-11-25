@@ -1,0 +1,79 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b985e3e4ab9a12c79a7a0a15909dda77f3d2bd0a3664a397c6f7492b3fa6dd96",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a78f08bc5ae25c20f28a02955658a18b26eb75ac937b0108d14e31bf1074a459",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/owe_43_window_capacity_threshold_matching_construction.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "WINDOW-CAPACITY-THRESHOLD-MATCHING-CONSTRUCTION",
+  "defines_terms": [
+    "de_bruijn_window_sequence_terms"
+  ],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "de_bruijn_window_sequence_terms"
+  ],
+  "id": "OWE-43",
+  "incoming_edge_ids": [
+    "EDGE::DER-100::motivates_bridge::OWE-43",
+    "EDGE::DER-16115::extends_to::OWE-43"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-43::motivates_bridge::OWE-3560",
+    "EDGE::OWE-43::motivates_bridge::OWE-4187"
+  ],
+  "research_map_refs": [
+    "N21",
+    "N22"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16115 on the stated terms. An executable finite walk constructs a k-symbol word with all length-(2d+1) windows distinct, for every k positive and every natural radius d. At n=k^(2d+1)+2d+1 its induced colouring separates the deep indices. Together with the carried collision above that point this gives the exact threshold. Historical obligation: OWED: For every k >= 1 and d >= 0, a colouring with values below k on the carrier {0, ..., n} at n = k^(2d+1) + 2d + 1, one below the collision threshold, whose radius-d colour windows at the deep indices d < i, i + d < n are pairwise distinct; with it the threshold k^(2d+1) + 2d + 2 would be the exact chain length from which the task fails (task: separate every pair of distinct deep indices; comparison class: views that factor through the radius-d colour window of a colouring with values below k; cost measure: the alphabet size k at fixed radius d). Carried in DER-100: the collision at and above the threshold for every k and d (colour_window_collision, capacity_bound), and a matching construction only at radius 0 for every k >= 1 (radius_zero_minimum_alphabet) and for two colours at radii 1 and 2 (radius_one_separates_below_threshold, radiusTwo_classification). Source: 19L57G1@217130a research/two_theorems/CLAIMS.md rows TT-07, TT-07c and TT-07o; the general cell is marked open there and a finite check covers k <= 4, d <= 2. Admission: for every alphabet size k and window length 2d+1, a linear sequence of length k^(2d+1) + 2d over k symbols in which the k^(2d+1) windows of that length are pairwise distinct (the de Bruijn sequence theorem, an external classical result that is not carried in core Lean); until discharged, exactness of the threshold may be cited at the carried cases only. Discharge: a core-only Lean construction of such a colouring for every k and d with the distinct-window statement.",
+  "statement_sha256": "e7fa5b5072050ce24e0491e8c5e034c1b77e4582bc05638fedb32f3145219070",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "distinct-deep-windows-at-the-last-possible-colouring-size",
+      "role": "primary",
+      "statement_sha256": "e7fa5b5072050ce24e0491e8c5e034c1b77e4582bc05638fedb32f3145219070",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "distinct-deep-windows-at-the-last-possible-colouring-size",
+      "role": "secondary",
+      "statement_sha256": "e7fa5b5072050ce24e0491e8c5e034c1b77e4582bc05638fedb32f3145219070",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The construction uses a positive alphabet and arbitrary radius, attaining the last size before the carried collision bound.",
+    "reviewed_statement_sha256": "e7fa5b5072050ce24e0491e8c5e034c1b77e4582bc05638fedb32f3145219070",
+    "slug": "distinct-deep-windows-at-the-last-possible-colouring-size",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Matching construction one below the colour-window capacity threshold at every alphabet size and radius"
+}

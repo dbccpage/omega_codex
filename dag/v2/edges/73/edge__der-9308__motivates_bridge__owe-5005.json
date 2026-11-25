@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9308::motivates_bridge::OWE-5005",
+  "edge_terms_docs": [],
+  "from_id": "DER-9308",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The finite check DER-9308 leaves the recorded remainder OWE-5005.",
+  "note_sha256": "a98cac7cb3a11843cb1207f3cdbb0b709cd600e01016756948c728eeea9446b1",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-5005"
+}

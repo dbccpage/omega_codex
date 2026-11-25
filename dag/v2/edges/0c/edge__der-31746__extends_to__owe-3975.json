@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-31746::extends_to::OWE-3975",
+  "edge_terms_docs": [],
+  "from_id": "DER-31746",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Resolved by DER-31746 (trivial_hom).",
+  "note_sha256": "1b6e5329a7f5c02ff4293ffd9220c79eae60fc79c9d574daa48b38b0e34b6058",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-3975"
+}

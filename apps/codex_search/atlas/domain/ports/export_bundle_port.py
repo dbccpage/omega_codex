@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 from contextlib import AbstractContextManager
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from typing import Any, Callable, Iterable, Protocol
 
 from ..models import ExportSummary
@@ -20,6 +20,7 @@ class ValidatedExportBundle:
     sections_path: Any
     chunks_path: Any
     manifest_path: Any
+    v2_paths: dict[str, Any] = field(default_factory=dict)
 
 
 class ExportBundleReaderPort(Protocol):

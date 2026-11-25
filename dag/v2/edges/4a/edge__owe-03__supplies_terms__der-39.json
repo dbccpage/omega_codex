@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-03::supplies_terms::DER-39",
+  "edge_terms_docs": [],
+  "from_id": "OWE-03",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Uses S4 state retention readout for BehavioralEq and quotientObserve.",
+  "note_sha256": "820f86061948fea037b4ebda58fc6e737609968226b32550970236452e6dac04",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S4_retention_state_bit"
+  ],
+  "to_id": "DER-39"
+}

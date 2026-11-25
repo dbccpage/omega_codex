@@ -1,0 +1,106 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwo/SourceChecks.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwo.SourceChecks",
+      "receipt_path": "dag/derivations/integration/grade2_agent3/SourceChecks.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "92616ea76d19fe51f0541c52c22cb5efb0d01362426bf9f850afb8b61bb3407b",
+      "theorems": [
+        "fourteen_labelled_separations"
+      ]
+    },
+    {
+      "bound_sha256": "0400d81eb423f42c0f8a8e6c32a0ee2cdbbdc61ba99727abaff222fc536ab10e",
+      "crate": "checks_g05",
+      "file": "code/rust/src/checks/checks_g05/tests/test_grade2_agent3.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_grade2_agent3"
+    },
+    {
+      "content_sha256": "a16430f15dbab6b918ba0067f9a998950b27e580dc0c1855517b3a43928fa114",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent3/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1c8128eb3c89c26902a1e18fdc921d0ba5bed2c896cbd56fbf2b8994458ef967",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-10/units/PFP-46.map.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f5d7b50bd37b12abdc7a525dc0e9f796ead85d0dbe8fdfc716601c9ef2a6c893",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent3/challenge_replay.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "G2-A3-6343",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-33017",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-33017"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-33017::extends_to::OWE-6343"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The specification promises a Bouchet/Van den Nest F₂ system. The pinned implementation verifies local-complementation sequences, unequal labelled cut ranks and bounded exhaustive orbit witnesses. The default search budget is 25,000 states; budget exhaustion without separation can return UNKNOWN. All 14 negative cases have explicit unequal cut ranks. Both original checkers accepted them. The native proof recomputes all 28 cut-block image sizes. The finite coverage does not implement the promised general linear-system certificate.",
+  "statement_sha256": "09cd3e62eee0788dcd43f2e52412150e7ac5a84d2ecf9633c92bf833d1344614",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "cut-rank-separates-fourteen-labelled-local-complementation-fixtures",
+      "role": "primary",
+      "statement_sha256": "09cd3e62eee0788dcd43f2e52412150e7ac5a84d2ecf9633c92bf833d1344614",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "cut-rank-separates-fourteen-labelled-local-complementation-fixtures",
+      "role": "secondary",
+      "statement_sha256": "09cd3e62eee0788dcd43f2e52412150e7ac5a84d2ecf9633c92bf833d1344614",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "cut-rank-separates-fourteen-labelled-local-complementation-fixtures",
+      "role": "secondary",
+      "statement_sha256": "09cd3e62eee0788dcd43f2e52412150e7ac5a84d2ecf9633c92bf833d1344614",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Each negative fixture has unequal cut rank. The pinned implementation also accepts replay and bounded exhaustive orbit checks and may return UNKNOWN.",
+    "reviewed_statement_sha256": "09cd3e62eee0788dcd43f2e52412150e7ac5a84d2ecf9633c92bf833d1344614",
+    "slug": "cut-rank-separates-fourteen-labelled-local-complementation-fixtures",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "C024 certificates the judge can replay"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-13::derives::DER-14",
+  "edge_terms_docs": [],
+  "from_id": "DER-13",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Positive L1 repair weights and RT-11 non-transitive countermodel act on the 3-cycle vortex defect.",
+  "note_sha256": "f0d4755d2335abeb724ef4bdad0c32200b28a7db879b234edc583eafc8bc4a84",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14"
+}

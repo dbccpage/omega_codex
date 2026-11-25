@@ -1,0 +1,84 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/StreamingRecovery.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.StreamingRecovery",
+      "receipt_path": "dag/derivations/integration/next_thousand/StreamingRecovery.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "79c648d9b5ddc90acdd1d435ca5dd62b34c7bf9f9319ab2c9519095877ef39f3",
+      "theorems": [
+        "bounded_depth_k_induction_tower_and_carrier_completion"
+      ]
+    },
+    {
+      "content_sha256": "484d7f9417aaed029f380066d4686ec69af7ccb7ec93e90971227e90e943393a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "FINITE-RECOVERY-16714",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16714",
+  "incoming_edge_ids": [
+    "EDGE::DER-153::derives::DER-16714",
+    "EDGE::OWE-01::supplies_terms::DER-16714"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16714::extends_to::OWE-4113"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The registered theorem bounded_depth_k_induction_tower_and_carrier_completion has the complete type of LGGR.LggrVIII, declaration LggrVIII.bounded_depth_k_induction_tower_and_carrier_completion at lean4/LGGR/LggrVIII.lean line 2482. Quantifiers, fixed examples and numerical conventions are those in that declaration.",
+  "statement_sha256": "179f8ac90cb6fb6c7b2db92fdaefc7d8f11671f612ca601ebc6da821867854b9",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "finite-congruence-threads-and-integer-realization",
+      "role": "primary",
+      "statement_sha256": "179f8ac90cb6fb6c7b2db92fdaefc7d8f11671f612ca601ebc6da821867854b9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "finite-congruence-threads-and-integer-realization",
+      "role": "secondary",
+      "statement_sha256": "179f8ac90cb6fb6c7b2db92fdaefc7d8f11671f612ca601ebc6da821867854b9",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The four residue stages satisfy the displayed congruences. The integer equation has no solution in one case, and another has a solution excluded by the nonnegative-carrier term.",
+    "reviewed_statement_sha256": "179f8ac90cb6fb6c7b2db92fdaefc7d8f11671f612ca601ebc6da821867854b9",
+    "slug": "finite-congruence-threads-and-integer-realization",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Bounded depth k induction tower and carrier completion"
+}

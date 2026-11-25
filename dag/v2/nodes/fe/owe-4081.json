@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "d4bcaee18327ac00bcdc6ec2faac94b5ae516568baee4e1c7c63ab5dc3eb08d2",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_succession/owe_36_leftover_classification_totality.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4081",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4081",
+  "incoming_edge_ids": [
+    "EDGE::DER-146::motivates_bridge::OWE-4081",
+    "EDGE::DER-31959::extends_to::OWE-4081",
+    "EDGE::OWE-3000::supplies_terms::OWE-4081"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-31959 (leftover_exclusive). Recovered claim (low value): Outcomes nothingLeft and uncleared are mutually exclusive in general (H.size = G.size+1 contradicts H.size+1 = G.size); stated as immediate but no general Lean theorem. Read in dag/derivations/08_succession/owe_36_leftover_classification_totality.md (sha256 97529e9bd8f5), §3, §8. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "8c73daffbe446e734a32d590478fd3ce048dcb35951d28e284ad419fa1540a3c",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "mutual-exclusion-of-nothing-left-and-uncleared-outcomes",
+      "role": "primary",
+      "statement_sha256": "8c73daffbe446e734a32d590478fd3ce048dcb35951d28e284ad419fa1540a3c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "mutual-exclusion-of-nothing-left-and-uncleared-outcomes",
+      "role": "secondary",
+      "statement_sha256": "8c73daffbe446e734a32d590478fd3ce048dcb35951d28e284ad419fa1540a3c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two size judgments are mutually exclusive for arbitrary supplied states.",
+    "reviewed_statement_sha256": "8c73daffbe446e734a32d590478fd3ce048dcb35951d28e284ad419fa1540a3c",
+    "slug": "mutual-exclusion-of-nothing-left-and-uncleared-outcomes",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Outcomes nothingLeft and uncleared are mutually exclusive in general (H.size = G.size+1 contradicts …"
+}

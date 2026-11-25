@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-33682::extends_to::OWE-3682",
+  "edge_terms_docs": [],
+  "from_id": "DER-33682",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Task is to separate the two retained marks. The four declared candidates are base, extra mark, keep labels and withdrawal of mark permutations. Cost mu1 counts changed capabilities. Only withdrawal separates the marks, giving a unique minimum of one.",
+  "note_sha256": "3e99bf4cec6d787d23c5512e28670780b330f82df9a07f95dc5487303eafa8c4",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-3682"
+}

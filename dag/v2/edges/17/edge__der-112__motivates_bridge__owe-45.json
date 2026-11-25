@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-112::motivates_bridge::OWE-45",
+  "edge_terms_docs": [],
+  "from_id": "DER-112",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "HornSoundnessTransfer carries the converse only with an explicit DecidableEq instance and leaves the instance-free converse undecided.",
+  "note_sha256": "24d0f82cb48864ec834b2236f45de39b636dc3342063debb14f07c9ebdb7868e",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-45"
+}

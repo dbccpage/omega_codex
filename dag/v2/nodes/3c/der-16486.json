@@ -1,0 +1,78 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/TreeSubstitutionLaws.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.TreeSubstitutionLaws",
+      "receipt_path": "dag/derivations/integration/parallel_50_after_3391/TreeSubstitutionLaws.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "0e04cac43299997cfcde66eec2512891808bfee445d26b86ab0f56af185d4976",
+      "theorems": [
+        "unique_at_index",
+        "select_unique_complete"
+      ]
+    },
+    {
+      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "QUEUE-PROOF-3410",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16486",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16486"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16486::extends_to::OWE-3410"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Contexts with the same skeleton and numerical input index coincide. Tree selection recovers the unique context at a supplied in-range occurrence.",
+  "statement_sha256": "f444bc452121d79e4d86e1f5140a2f52206619804e9bc48914d8eab4f3263e4d",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "05C05",
+      "key": "graph-trees",
+      "label": "Trees",
+      "review_slug": "planar-context-skeleton-and-slot",
+      "role": "primary",
+      "statement_sha256": "f444bc452121d79e4d86e1f5140a2f52206619804e9bc48914d8eab4f3263e4d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18M60",
+      "key": "operads",
+      "label": "Operads (general)",
+      "review_slug": "planar-context-skeleton-and-slot",
+      "role": "secondary",
+      "statement_sha256": "f444bc452121d79e4d86e1f5140a2f52206619804e9bc48914d8eab4f3263e4d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The skeleton and numerical input slot determine the context.",
+    "reviewed_statement_sha256": "f444bc452121d79e4d86e1f5140a2f52206619804e9bc48914d8eab4f3263e4d",
+    "slug": "planar-context-skeleton-and-slot",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A planar context is determined by skeleton and slot"
+}

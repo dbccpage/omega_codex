@@ -1,0 +1,129 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/AnnulusRepairMinimum.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.AnnulusRepairMinimum",
+      "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_annulus_repair_minimum_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "db1c1e6419e4d07b19badb1f9706c66b2e2f77e60fb8e21058a0d4f5467c0ced",
+      "theorems": [
+        "allEdges_complete",
+        "tri_faces_consistent",
+        "d1_d0",
+        "delta_closed",
+        "circulation_delta",
+        "circulation_d0",
+        "delta_not_exact",
+        "dual_annihilates",
+        "dual_bounded",
+        "dual_pairing",
+        "residual_at_primal",
+        "residual_lower_bound",
+        "residual_minimum",
+        "residual_at_zero",
+        "residual_minimum_value",
+        "box_pairing_le_nine",
+        "repair_not_free",
+        "perturbed_dual_fails_annihilation",
+        "nonannihilating_dual_overshoots",
+        "scaled_dual_leaves_box"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "31ef75ac30557bc3a45a649516125c28b82faa3547f28ed712f154fe959eff84",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/tests/test_annulus_repair_minimum_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_annulus_repair_minimum_mutations"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "WDP-ANNULUS-REPAIR-MINIMUM",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-159",
+  "incoming_edge_ids": [
+    "EDGE::DER-50::extends_to::DER-159",
+    "EDGE::DER-51::derives::DER-159",
+    "EDGE::DER-55::extends_to::DER-159",
+    "EDGE::OWE-01::supplies_terms::DER-159"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-159::derives::DER-218"
+  ],
+  "research_map_refs": [
+    "N26",
+    "N27",
+    "N28",
+    "N29",
+    "N30",
+    "OQ-02"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Lean file lean4/WitnessedDifference/AnnulusRepairMinimum.lean, source CW@15df75f (test_review_regressions.py: test_closed_nonexact_annulus_has_certified_cost_nine), layer structural obstruction. On a declared 6-vertex, 12-edge, 6-triangle complex over Fin 6 with Int potentials, the declared cochain delta is closed on every triangle (delta_closed), d1 (d0 f) = 0 for all f (d1_d0), its circulation round the hole is 3 (circulation_delta) while every coboundary has circulation 0 (circulation_d0), so delta is not exact (delta_not_exact). A dual y annihilates every coboundary (dual_annihilates), satisfies |y e| <= 1 (dual_bounded) and pairs with delta to 9 (dual_pairing); the primal potential a = (0,-2,-1,0,-2,-1) has unit-weight L1 residual 9 (residual_at_primal). Instantiating Obstruction.dual_certificate_lower_bound and matching_certificate_is_optimal gives residual >= 9 for every Int potential (residual_lower_bound) and a minimiser at a (residual_minimum, residual_minimum_value). Task: repair delta to a coboundary; comparison class: all Int vertex potentials; cost measure: unit-weight L1 norm of the residual. The zero potential also attains 9 (residual_at_zero), so the minimum equals the unit-weight L1 norm of delta and the best repair here is no repair. Negative fixtures: a dual with one coefficient zeroed is not feasible (perturbed_dual_fails_annihilation; this does not show necessity); on the exact cochain d0 indicator5 a non-annihilating in-box dual pairs to 4 above minimum 0 (nonannihilating_dual_overshoots; every in-box vector pairs to at most 9 on delta, box_pairing_le_nine); twice the dual annihilates but leaves the box and pairs to 18 above the minimum (scaled_dual_leaves_box). Differences from source: Int potentials only (legacy is rational), closure stated as a decided face-by-face fact, dual and primal supplied rather than found by search. Admissions: S0_lean_core_host, declared complex and cochain, unit weights, Int potentials, supplied dual and primal. OPEN/OWED: the rational-potential minimum, the exact rational replay and the floating-point candidate search are not formalised.",
+  "statement_sha256": "24ea66f0224df39890b79e7354dc32d4bb7891637c672c295fcbff993e099cb5",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "closed-nonexact-annulus-with-integer-l1-repair-minimum-nine",
+      "role": "primary",
+      "statement_sha256": "24ea66f0224df39890b79e7354dc32d4bb7891637c672c295fcbff993e099cb5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "closed-nonexact-annulus-with-integer-l1-repair-minimum-nine",
+      "role": "secondary",
+      "statement_sha256": "24ea66f0224df39890b79e7354dc32d4bb7891637c672c295fcbff993e099cb5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "closed-nonexact-annulus-with-integer-l1-repair-minimum-nine",
+      "role": "secondary",
+      "statement_sha256": "24ea66f0224df39890b79e7354dc32d4bb7891637c672c295fcbff993e099cb5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The hole circulation excludes exactness, and a bounded dual and explicit integer potential certify the attained unit-weight cost nine.",
+    "reviewed_statement_sha256": "24ea66f0224df39890b79e7354dc32d4bb7891637c672c295fcbff993e099cb5",
+    "slug": "closed-nonexact-annulus-with-integer-l1-repair-minimum-nine",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Annulus: closed but not exact, minimum L1 repair 9"
+}

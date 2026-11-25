@@ -1,0 +1,113 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/AtlasSpineLinks.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.AtlasSpineLinks",
+      "receipt_path": "dag/derivations/cw_migration/evidence/atlas_spine_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a8f45a1b4de3ac5456a50d5c8e86277bebd30a3e151d3ebf54b14389b0ae9b31",
+      "theorems": [
+        "post_keeps_equal_report",
+        "same_report_blocks_two_answers",
+        "same_report_distinct_answers",
+        "post_still_agrees",
+        "disc_above_two",
+        "disc_not_above_four",
+        "mandate_blocks",
+        "both_flags",
+        "pairwise_overlaps",
+        "triple_empty",
+        "occupied_rejected",
+        "unoccupied_accepted"
+      ]
+    },
+    {
+      "bound_sha256": "334d6952fac0e34db1f0739d40ef79ca5422481793a03d5f8b2485a7e6f87dc0",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_atlas_spine.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_atlas_spine"
+    },
+    {
+      "content_sha256": "059f348443b6811bd5714c81fb7f9ee2b0f506aacb060e96dbd561b6d21e75b3",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10535_atlas_spine.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "CW-M08-FIBRE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10535",
+  "incoming_edge_ids": [
+    "EDGE::DER-117::extends_to::DER-10535",
+    "EDGE::OWE-01::supplies_terms::DER-10535"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-10535::motivates_bridge::DER-10568",
+    "EDGE::DER-10535::motivates_bridge::DER-10574"
+  ],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On Bool reports, a postprocessor of equal reports stays equal, and no Bool map sends one report to both true and false. The constant report true on both states differs from the identity answer. Discrepancy 3 is above tolerance 2 and is not above tolerance 4. Authorization is the conjunction of the evaluation flag and the mandate: true with false is refused, and true with true is accepted. The three sets {0,1}, {1,2}, and {0,2} meet in pairs and have empty total intersection at 0, 1, and 2. An occupied fibre whose report is true and whose correctness flag is false is refused, and an unoccupied report false is accepted. These are finite identities in CognitiveWarfare.AtlasSpineLinks. The fibre criterion stays at DER-117. Report-only acceptance stays at DER-153.",
+  "statement_sha256": "c932f479c5b2fc55e040a18a14b8503aec989e492bbd272bd8c3d1984c05399f",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "finite-report-obstructions-and-pairwise-overlap-controls",
+      "role": "primary",
+      "statement_sha256": "c932f479c5b2fc55e040a18a14b8503aec989e492bbd272bd8c3d1984c05399f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "finite-report-obstructions-and-pairwise-overlap-controls",
+      "role": "secondary",
+      "statement_sha256": "c932f479c5b2fc55e040a18a14b8503aec989e492bbd272bd8c3d1984c05399f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "finite-report-obstructions-and-pairwise-overlap-controls",
+      "role": "secondary",
+      "statement_sha256": "c932f479c5b2fc55e040a18a14b8503aec989e492bbd272bd8c3d1984c05399f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The controls check preservation of report collisions, an authorization conjunction and three sets with pairwise intersections and empty joint intersection.",
+    "reviewed_statement_sha256": "c932f479c5b2fc55e040a18a14b8503aec989e492bbd272bd8c3d1984c05399f",
+    "slug": "finite-report-obstructions-and-pairwise-overlap-controls",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Report fibre and authorization fixtures"
+}

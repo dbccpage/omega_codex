@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-10542::extends_to::DER-10580",
+  "edge_terms_docs": [],
+  "from_id": "DER-10542",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Records the source divergence module beside the drift numerals at DER-10542.",
+  "note_sha256": "b362149768a0c23974b6f8dcd33b1e81ac5e61797fe66f8ba76a31487d9846c2",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10580"
+}

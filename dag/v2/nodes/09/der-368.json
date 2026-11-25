@@ -1,0 +1,105 @@
+{
+  "artifacts": [
+    {
+      "file": "lean4/WitnessedDifference/WolandAcceptanceSuccessor.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.WolandAcceptanceSuccessor",
+      "receipt_path": "dag/derivations/06_wdp/woland_acceptance_successor/evidence/lean_receipts/woland_acceptance_successor_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f62c299310fe600f077f1b541e18841c865423e277a2a86fc84bbdc80785c34c",
+      "theorems": [
+        "pass_iff_current_and_final",
+        "successor_precedes_manifest",
+        "no_exact_acceptance_only_decoder",
+        "no_exact_manifest_only_decoder"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "d053a067373a228af0ee9989b51fcdfb0f408d50048c8735a58ddfbde7c118ef",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/tests/test_woland_acceptance_successor.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_woland_acceptance_successor"
+    },
+    {
+      "content_sha256": "cf7172aeae57cc278a45926e273d4d26cd482bbd1a3aaaca8cb8c1a3c2ea4f1e",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/woland_acceptance_successor/evidence/rust_verification.json",
+      "role": "rust_verification_receipt"
+    },
+    {
+      "content_sha256": "c278afc55107a1c55135d108da5ff260053bb6e687ca2dd883148fe5ab7de0c4",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/woland_acceptance_successor/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "cf7172aeae57cc278a45926e273d4d26cd482bbd1a3aaaca8cb8c1a3c2ea4f1e",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/woland_acceptance_successor/evidence/rust_verification.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "WOLAND-ACCEPTANCE-SUCCESSOR",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-368",
+  "incoming_edge_ids": [
+    "EDGE::DER-367::derives::DER-368",
+    "EDGE::OWE-01::supplies_terms::DER-368"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-368::derives::DER-369"
+  ],
+  "research_map_refs": [
+    "N14"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Fix a completed, correctly bound, exit-zero host recheck as the last recheck. An admitted successor keeps the checker and prior source paths, binds the parent state, and changes the command and source ID. Across the four combinations of current acceptance and final manifest, CHECK_PASSED holds exactly when the original acceptance remains current and the checked manifest remains final. The successor gives OPEN_RESIDUAL with CURRENT_ACCEPTANCE_UNCHECKED and mismatch COMMAND, even when the final manifest also differs. Either comparison alone loses a verdict distinction. All four Lean theorems have empty axiom dependencies. Rust checks all four combinations.",
+  "statement_sha256": "680e33802cd4323358b34773e8fa470c0e3fc711921cf1a4c7fb445612a75dc3",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "current-acceptance-and-final-manifest-both-required-for-a-passed-check",
+      "role": "primary",
+      "statement_sha256": "680e33802cd4323358b34773e8fa470c0e3fc711921cf1a4c7fb445612a75dc3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "current-acceptance-and-final-manifest-both-required-for-a-passed-check",
+      "role": "secondary",
+      "statement_sha256": "680e33802cd4323358b34773e8fa470c0e3fc711921cf1a4c7fb445612a75dc3",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "On the completed exit-zero fixture, varying either current acceptance or final manifest changes the outcome. Stale acceptance takes precedence in the two-way contrast.",
+    "reviewed_statement_sha256": "680e33802cd4323358b34773e8fa470c0e3fc711921cf1a4c7fb445612a75dc3",
+    "slug": "current-acceptance-and-final-manifest-both-required-for-a-passed-check",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Woland acceptance-successor verdict refinement"
+}

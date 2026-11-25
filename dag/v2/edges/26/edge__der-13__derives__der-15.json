@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-13::derives::DER-15",
+  "edge_terms_docs": [],
+  "from_id": "DER-13",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Natural section fixed-pair criterion and twisted C2 holonomy obstruction use local-to-global cochains.",
+  "note_sha256": "4de4d1040ddd5e095854fe53dfd1471f9b81d8c6521336d5d2931f157f2490ae",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-15"
+}

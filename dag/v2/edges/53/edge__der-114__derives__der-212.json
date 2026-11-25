@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-114::derives::DER-212",
+  "edge_terms_docs": [],
+  "from_id": "DER-114",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports CycleL1Minimum and uses cost, pot, hol, qabs and cycle_unit_minimum at k = 2 for diag_l1_ge through diag_l1_eq_cycle_cost.",
+  "note_sha256": "0b0c8a7641d1e56ae2c7a6f71ef90a8deb5222e5087cb7c46c06aa75a49c0991",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-212"
+}

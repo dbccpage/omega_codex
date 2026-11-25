@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9334::motivates_bridge::OWE-5008",
+  "edge_terms_docs": [],
+  "from_id": "DER-9334",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The module H3AccountNinth bears on the ninth seed; its open remainder stays OWE-5008.",
+  "note_sha256": "359b7c537f7a775762c8f0e1bd72790c3996e1914221e834ca573e4641b0ee35",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-5008"
+}

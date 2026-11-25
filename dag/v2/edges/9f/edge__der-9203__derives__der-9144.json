@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9203::derives::DER-9144",
+  "edge_terms_docs": [],
+  "from_id": "DER-9203",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Identifies the self-matched minimum with the sector-resolved readout and gives its real polarization.",
+  "note_sha256": "adcd36a0d9b0f374f93b1820c26f9f0f8d6a4b88e79024a19d2a158f1eeac79a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9144"
+}

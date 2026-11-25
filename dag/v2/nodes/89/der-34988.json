@@ -1,0 +1,102 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/AgentFour/Aliases.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.AgentFour.Aliases",
+      "receipt_path": "dag/derivations/integration/agent4_final_grade_one/Aliases.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "b5fb8eb5d395395a789018dd7b12516eabe9545c728e096ee22d0032ab654bc3",
+      "theorems": [
+        "structural_unit"
+      ]
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ad8aefa663a44761068864baa7d465c4fd3af39679c2163957c4eaa03a91d2bc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b7f62dbf5e70752e9484b767b9367988b22db46235e49366eaa8630939503b59",
+      "kind": "local_disk",
+      "path": "lean4/Reasoning/AgentFour/FactorsAndCosts.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "65bdd9d84e16f323e6918efbd9660f797259685641e22cac1b72ab405a0ddb38",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/FactorsAndCosts.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "da6e8b70ef01232d4d0acc39fd8931d9fe08105b87dc2140e90745e68b47a394",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "A4-FINAL-4988",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-34988",
+  "incoming_edge_ids": [
+    "EDGE::DER-9102::motivates_bridge::DER-34988",
+    "EDGE::OWE-01::supplies_terms::DER-34988"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-34988::extends_to::OWE-4988"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Postcomposition with the structural identity preserves every unary function. At input 3, successor after a doubling operation named id_Code returns 7 while successor after the identity returns 4.",
+  "statement_sha256": "e129ac3b07655da793b9e0f4e4df71e4a36d1bda615321b1de78e7aebe4d60eb",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "structural-composition-unit-and-misnamed-identity",
+      "role": "primary",
+      "statement_sha256": "e129ac3b07655da793b9e0f4e4df71e4a36d1bda615321b1de78e7aebe4d60eb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "structural-composition-unit-and-misnamed-identity",
+      "role": "secondary",
+      "statement_sha256": "e129ac3b07655da793b9e0f4e4df71e4a36d1bda615321b1de78e7aebe4d60eb",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The structural identity preserves composition. The named doubling function yields seven under successor at three, where the structural identity yields four.",
+    "reviewed_statement_sha256": "e129ac3b07655da793b9e0f4e4df71e4a36d1bda615321b1de78e7aebe4d60eb",
+    "slug": "structural-composition-unit-and-misnamed-identity",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A structural unit survives composition"
+}

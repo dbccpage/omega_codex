@@ -1,0 +1,89 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/BudgetGate.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.BudgetGate",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_fixtures/BudgetGate.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "748ea35850cc8d85ac20895775c60f973400c1fca7e25c7000b7a2bd1c8aa7b2",
+      "theorems": [
+        "operations_and_pair_budget"
+      ]
+    },
+    {
+      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "00bdd9d49688fbf0c8028a3cea04aef1c7f19386e8b1f7b1ffaeada00d8741e9",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154",
+      "kind": "local_disk",
+      "path": "lean4/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "INTAKE-RESULT-4436",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24436",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24436"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24436::extends_to::OWE-4436"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Six pre-genesis operations: only admit changes the admitted count; budget-gated admission of an irreflexive pair iff x != y and used < cap (pg_six_operations_and_primdiff_admission_gate; Section 15).",
+  "statement_sha256": "27bca6a396fdfdef979a76bbbdcea2b1d3df34ad5b75573c16aa659e1816ccf1",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "six-operation-counter-and-budgeted-distinction",
+      "role": "primary",
+      "statement_sha256": "27bca6a396fdfdef979a76bbbdcea2b1d3df34ad5b75573c16aa659e1816ccf1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "six-operation-counter-and-budgeted-distinction",
+      "role": "secondary",
+      "statement_sha256": "27bca6a396fdfdef979a76bbbdcea2b1d3df34ad5b75573c16aa659e1816ccf1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Only one of the six declared operations changes the tracked count. Its irreflexive pair rule requires room under the cap and unequal inputs.",
+    "reviewed_statement_sha256": "27bca6a396fdfdef979a76bbbdcea2b1d3df34ad5b75573c16aa659e1816ccf1",
+    "slug": "six-operation-counter-and-budgeted-distinction",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Six pre-genesis operations: only admit changes the admitted count; budget-gated admission of an irreflexive pair iff x != y and used < cap"
+}

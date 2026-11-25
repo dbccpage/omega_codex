@@ -1,0 +1,82 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "10c26acda4245b6eaa63279e7c272daf4b2d539e7dde5b7e6406ff27ae47195e",
+      "crate": "tfqm_engine_integration_tests",
+      "file": "code/rust/tests/ready_intake.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:ready_intake"
+    },
+    {
+      "content_sha256": "0b772c04cf99875cae878b4b1aab2be0daaf2a4e4fb797702cb3b2f144e5c71d",
+      "kind": "local_disk",
+      "path": "code/rust/src/quantum_physics/src/discrete_time_stone.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "88f052be9e540b5369a20ebc06b2e5d3200ca22fb77e265e1b2f988e3fbc0727",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_50/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "69eac2ae316cc6aefb8bef5707450c7a67804f2b4cdd8a7828224ae673c703f3",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "READY-INTAKE-3066",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16348",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16348"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16348::extends_to::OWE-3066"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A rational planar rotation (c,s) has a rational rotation half-step exactly when (1+c)/2 is a rational square. The rotation (3/5,4/5) fails. The rational commutant candidate calculation also excludes a general rational matrix root for that example.",
+  "statement_sha256": "920d01f6ca52ad79090c052f921182d02fdb7493d2a3c26103e0ce021d72220e",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "rational-planar-rotation-half-step-square-criterion",
+      "role": "primary",
+      "statement_sha256": "920d01f6ca52ad79090c052f921182d02fdb7493d2a3c26103e0ce021d72220e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "rational-planar-rotation-half-step-square-criterion",
+      "role": "secondary",
+      "statement_sha256": "920d01f6ca52ad79090c052f921182d02fdb7493d2a3c26103e0ce021d72220e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The rotation half-step criterion tests the rational square of half the sum of one and c. The commutant calculation excludes even a nonrotation rational matrix root in the specified 3/5 and 4/5 example.",
+    "reviewed_statement_sha256": "920d01f6ca52ad79090c052f921182d02fdb7493d2a3c26103e0ce021d72220e",
+    "slug": "rational-planar-rotation-half-step-square-criterion",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A rational planar rotation (c,s) has a rational rotation half-step exactly when (1+c)/2 is a rational square"
+}

@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3752",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3752",
+  "incoming_edge_ids": [
+    "EDGE::DER-263::motivates_bridge::OWE-3752",
+    "EDGE::OWE-3000::supplies_terms::OWE-3752"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): On exhaustive small grids: Shannon entropy is strictly Schur-concave (more than 100 strictly ordered pairs); entropy strictly increases along T-transform chains; Renyi H_0 >= H_1 >= ... >= H_4 >= H_inf with equality exactly on uniform-on-support; D(p||q) >= 2 TV^2 (Pinsker); D and I do not increase under stochastic maps (data processing); H(A,B) = H(A) + H(B|A) exactly; H(B|A) = 0 iff B is a function of A; total correlation = 0 iff the table factorises. Listed in the legacy claim map tfqm_pfprust_2026-11-11/contextuality-0.map.json as contextuality-0/entropy-laws-census; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "d7d835f935fa6b0611551414346bd5aaf31113641e11539a214c8fb43fe4fa70",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "small-grid-entropy-laws-and-equality-cases",
+      "role": "primary",
+      "statement_sha256": "d7d835f935fa6b0611551414346bd5aaf31113641e11539a214c8fb43fe4fa70",
+      "system": "MSC2020"
+    },
+    {
+      "code": "62",
+      "key": "statistics",
+      "label": "Statistics",
+      "review_slug": "small-grid-entropy-laws-and-equality-cases",
+      "role": "secondary",
+      "statement_sha256": "d7d835f935fa6b0611551414346bd5aaf31113641e11539a214c8fb43fe4fa70",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "small-grid-entropy-laws-and-equality-cases",
+      "role": "secondary",
+      "statement_sha256": "d7d835f935fa6b0611551414346bd5aaf31113641e11539a214c8fb43fe4fa70",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The source records finite comparisons of monotonicity, chain identities and equality conditions across the listed entropy measures.",
+    "reviewed_statement_sha256": "d7d835f935fa6b0611551414346bd5aaf31113641e11539a214c8fb43fe4fa70",
+    "slug": "small-grid-entropy-laws-and-equality-cases",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "On exhaustive small grids: Shannon entropy is strictly Schur-concave (more than 100 strictly ordered …"
+}

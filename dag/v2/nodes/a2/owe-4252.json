@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b20da94f41631e642752bfaab88ce5aaa3c79a274b191230e850680d54b1fe2a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/omega_products_2026-11-13/s3/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4252",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4252",
+  "incoming_edge_ids": [
+    "EDGE::DER-342::motivates_bridge::OWE-4252",
+    "EDGE::OWE-3000::supplies_terms::OWE-4252"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): 49 authored S3 Lean theorems: 12 axiom-free, 18 propext only, 19 propext+Quot.sound; mutation suite: 10 definition mutants fail at targeted theorem Read in dag/derivations/integration/omega_products_2026-11-13/s3/RESULTS.md (sha256 b20da94f4163), Theorem audit paragraph. A check exists (lean4/AutoP (AutoPFinite)) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "aa5b5282267baa1324d6249830015877d2becf168f33e5559a4be7e414a2f1b7",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "priced-policy-theorem-axiom-and-mutation-audit",
+      "role": "primary",
+      "statement_sha256": "aa5b5282267baa1324d6249830015877d2becf168f33e5559a4be7e414a2f1b7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "priced-policy-theorem-axiom-and-mutation-audit",
+      "role": "secondary",
+      "statement_sha256": "aa5b5282267baa1324d6249830015877d2becf168f33e5559a4be7e414a2f1b7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "priced-policy-theorem-axiom-and-mutation-audit",
+      "role": "secondary",
+      "statement_sha256": "aa5b5282267baa1324d6249830015877d2becf168f33e5559a4be7e414a2f1b7",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The report partitions 49 authored declarations by their axiom sets and records the targeted failure of ten definition mutants.",
+    "reviewed_statement_sha256": "aa5b5282267baa1324d6249830015877d2becf168f33e5559a4be7e414a2f1b7",
+    "slug": "priced-policy-theorem-axiom-and-mutation-audit",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "49 authored S3 Lean theorems: 12 axiom-free, 18 propext only, 19 propext+Quot.sound; mutation suite: 10 …"
+}

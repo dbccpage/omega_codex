@@ -1,0 +1,143 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/GenerativeHistoryCompression.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.GenerativeHistoryCompression",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_generative_history_compression_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "9804d239b85207f6273a7b3a4a80d9f4c673afc9ca720b9899ec8c3439f3e6d4",
+      "theorems": [
+        "Path.nil_comp",
+        "Path.comp_nil",
+        "Path.comp_assoc",
+        "replay_transitionEvents",
+        "transitionEvents_comp",
+        "Path.fold_comp",
+        "Path.fold_unique",
+        "contextEq_refl",
+        "contextEq_symm",
+        "contextEq_trans",
+        "contextEq_preserves_question",
+        "contextEq_prefix",
+        "contextEq_suffix",
+        "greatest_question_preserving_congruence",
+        "compressed_left_identity",
+        "compressed_right_identity",
+        "compressed_associative",
+        "contextEq_iff_equal_compressed_classes",
+        "compressedAsk_mk",
+        "Path.vertexBoundary_telescopes",
+        "parallel_comparison_boundary_zero"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "301b0d29ff42c4ec38251d2eb2a2772410b12005856ac5b4139a5fe10bbade09",
+      "kind": "local_disk",
+      "path": "code/rust/src/presentation/observers/histories.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9e610857b7b7c80eb77f04b5a78e1ce56787529a9949f28fbebe15b289906dfc",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0657_wdp_sc10_generative_history_compression_path_composition.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PGW-WDP-SC10-GENERATIVE-HISTORY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0657",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0657",
+    "EDGE::TFQ-0656::derives::TFQ-0657"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0658"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0656"
+    ],
+    "stage": "06_wdp",
+    "uuid": "4fafa60a-1c5d-5783-9709-938787751399"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0657::derives::TFQ-0658"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp sc10 generative history compression path composition formalizes exact relations verified by Lean theorems nil_comp, comp_assoc over declared finite carriers.",
+  "statement_sha256": "1f81126563413148b43df5206d9102d6100de1e848ad44d13ae59097bd2f1d30",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "path-left-identity-and-associativity",
+      "role": "primary",
+      "statement_sha256": "1f81126563413148b43df5206d9102d6100de1e848ad44d13ae59097bd2f1d30",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "path-left-identity-and-associativity",
+      "role": "secondary",
+      "statement_sha256": "1f81126563413148b43df5206d9102d6100de1e848ad44d13ae59097bd2f1d30",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "DER-31",
+      "statement_sha256": "2978fab69e7ffbf40f78d795e67c3bd365f77762e0b866770ea8f8cbb28b97b8"
+    },
+    "rationale": "An empty path is a left identity for composition and successive compositions are associative.",
+    "reviewed_statement_sha256": "1f81126563413148b43df5206d9102d6100de1e848ad44d13ae59097bd2f1d30",
+    "slug": "path-left-identity-and-associativity",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Sc10 Generative History Compression Path Composition"
+}

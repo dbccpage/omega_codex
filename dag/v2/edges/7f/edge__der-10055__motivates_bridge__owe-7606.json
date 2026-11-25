@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-10055::motivates_bridge::OWE-7606",
+  "edge_terms_docs": [],
+  "from_id": "DER-10055",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The IR wiring port replays the loss-chain accumulation across lossy hops against pinned Python outputs; this does not discharge the obligation.",
+  "note_sha256": "03dae02a8264fc757216e031f3ae7477018b8c22a6050f23a8662740f95e5ad9",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-7606"
+}

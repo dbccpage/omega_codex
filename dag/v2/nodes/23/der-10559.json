@@ -1,0 +1,96 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/ReportFibers.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.ReportFibers",
+      "receipt_path": "dag/derivations/cw_migration/evidence/report_fibers_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "71a44cb9b80aa2f82a0021b952442e18b28773da148454eeb8659ebc99daf369",
+      "theorems": [
+        "archive_keep",
+        "archive_conflict",
+        "recall_local",
+        "archive_band"
+      ]
+    },
+    {
+      "bound_sha256": "3ddc24b6a7362f90a3934cc077d8944fa27d98afb619c7b256e9c68192a32720",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_report_fibers.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_report_fibers"
+    },
+    {
+      "content_sha256": "6ed714520f71779c3e6b4270b3b78d02c0356ade53382ac5aa09e08025cfec44",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10559_report_fibers.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "CW-M15-ARCHIVE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10559",
+  "incoming_edge_ids": [
+    "EDGE::DER-153::extends_to::DER-10559",
+    "EDGE::OWE-01::supplies_terms::DER-10559"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [
+    "EDGE::DER-10559::extends_to::DER-10589",
+    "EDGE::DER-10559::motivates_bridge::DER-10570"
+  ],
+  "research_map_refs": [
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Equal labels with equal values keep the ordered concatenation of length 5 on labels 0, 1, and 2. Conflicting values 1 and 2 on label 0 are rejected in either side and across the join. Recall of label 0 at value 1 succeeds, and recall of 0 at 2, of 1 at 1, of a missing label, and of the empty archive fails. Across lengths 0, 1, and 2 and each code below 4 to that length, the conflict scan agrees with pairwise compatibility and recall agrees with the specification. The band size is 1 + 4 + 16 = 21. These are finite identities in CognitiveWarfare.ReportFibers. Report-only acceptance stays at DER-153.",
+  "statement_sha256": "46508688aab2b5a1d9d27fc98a5027cf2d4566a5166fa16385293a538105d42e",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68P15",
+      "key": "databases",
+      "label": "Database theory",
+      "review_slug": "finite-compatible-archive-append-and-recall-census",
+      "role": "primary",
+      "statement_sha256": "46508688aab2b5a1d9d27fc98a5027cf2d4566a5166fa16385293a538105d42e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "finite-compatible-archive-append-and-recall-census",
+      "role": "secondary",
+      "statement_sha256": "46508688aab2b5a1d9d27fc98a5027cf2d4566a5166fa16385293a538105d42e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The concatenation and conflict cases check functional labels. The finite band independently compares the conflict and recall functions with their specifications.",
+    "reviewed_statement_sha256": "46508688aab2b5a1d9d27fc98a5027cf2d4566a5166fa16385293a538105d42e",
+    "slug": "finite-compatible-archive-append-and-recall-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Checked-archive append and recall numerals"
+}

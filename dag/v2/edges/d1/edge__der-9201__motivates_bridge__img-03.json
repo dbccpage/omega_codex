@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9201::motivates_bridge::IMG-03",
+  "edge_terms_docs": [],
+  "from_id": "DER-9201",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The sector readouts and common phase do not determine the joint form. Relative phase invariance selects the diagonal within a supplied two-coordinate Hermitian class.",
+  "note_sha256": "9ea4fac16701795c4ac24c09935870475b6829867b61491aac188727b2d320b6",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-03"
+}

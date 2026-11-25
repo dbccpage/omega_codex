@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-101::motivates_bridge::OWE-19",
+  "edge_terms_docs": [],
+  "from_id": "DER-101",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The class count under a promise is read through the information of a family on the range carried in the family-knowledge module.",
+  "note_sha256": "07b57f10529dc3b1c59c553d37208321cfb47c29179704c88bbe1b54708200d1",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-19"
+}

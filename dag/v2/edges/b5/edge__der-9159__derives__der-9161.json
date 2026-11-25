@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9159::derives::DER-9161",
+  "edge_terms_docs": [],
+  "from_id": "DER-9159",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Identifies the common-boundary threshold with positive four-bit report feasibility.",
+  "note_sha256": "01f12a97a9abec8b302eeddbf483c9beeddcbec52eac46f30b987e29e2d2031f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9161"
+}

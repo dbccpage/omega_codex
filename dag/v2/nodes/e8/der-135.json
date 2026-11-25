@@ -1,0 +1,146 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/GenesisIsoTransport.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.GenesisIsoTransport",
+      "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_genesis_iso_transport_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "10c11d548c4fc2e38974ab45d509bb670caa092ceadf504d91ab05783a96ee99",
+      "theorems": [
+        "oneOrbit_iso",
+        "reqMember_iso",
+        "oneOrbit_symm",
+        "oneOrbit_trans",
+        "oneOrbit_refl",
+        "oneOrbit_refl_needs_sorted",
+        "carried_flip_iff",
+        "demand_carried",
+        "e1_carried",
+        "e3_carried",
+        "e4_carried",
+        "e8_carried",
+        "carried_e3_iff_e4",
+        "e1_never_demands",
+        "e1_flip_demands",
+        "e8_quiet_without_reqs",
+        "e3_e4_differ_on_collapsed_orbit",
+        "ruleReading_carried",
+        "ruleReading_observables",
+        "readings_use_observables",
+        "readings_cover_orbit_cells",
+        "demand_of_readDemand",
+        "reqMember_iso_needs_admitted",
+        "reqMember_iso_needs_admitted_first",
+        "oneOrbit_iso_needs_admitted_first",
+        "oneOrbit_iso_needs_admitted",
+        "genL_replays",
+        "genL_one_orbit",
+        "genL_collapsed",
+        "e4_demands_at_genL",
+        "e3_quiet_at_genL",
+        "e1_flip_demands_at_genL",
+        "minima_differ_at_genL",
+        "allApart_demand_at_genL"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "c1f3e6dbc1a09bd59c223e054976ec42d2331ec4245e5ac7fc6aabf4bf6dc8b3",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/tests/test_genesis_iso_transport_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_genesis_iso_transport_mutations"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "L57-GENESIS-ISO-TRANSPORT-ORBIT-READINGS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "M2_indexed_context_family"
+  ],
+  "id": "DER-135",
+  "incoming_edge_ids": [
+    "EDGE::DER-106::derives::DER-135",
+    "EDGE::DER-72::extends_to::DER-135",
+    "EDGE::DER-74::extends_to::DER-135",
+    "EDGE::OWE-01::supplies_terms::DER-135",
+    "EDGE::OWE-04::supplies_terms::DER-135"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-135::derives::DER-141",
+    "EDGE::DER-135::derives::DER-16039",
+    "EDGE::DER-135::motivates_bridge::OWE-23",
+    "EDGE::DER-135::motivates_bridge::OWE-25",
+    "EDGE::DER-135::motivates_bridge::OWE-6101"
+  ],
+  "research_map_refs": [
+    "N12",
+    "N30",
+    "N32"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/GenesisIsoTransport.lean (core-only reconstruction of 19L57G1@217130a:research/second_engine/lean/SecondEngine/Orbit.lean, Stake.lean, Genesis.lean; layer formal distinction): for every Iso r s and admitted data i, j, orbit membership (some automorphism of r sends i to j) and requirement membership of the sorted pair are carried forward and back (oneOrbit_iso, reqMember_iso); orbit membership is symmetric at an admitted datum, transitive, and reflexive when requirement pairs are ordered (oneOrbit_symm, oneOrbit_trans, oneOrbit_refl). A reading is a pair of predicates (apart, same) with the flip exchanging them; it is Carried when both are invariant under every Iso at admitted data; the readings E1, E3, E4, E8 are Carried (e1_carried, e3_carried, e4_carried, e8_carried), the demands of a carried reading are carried (demand_carried), a reading is carried iff its flip is (carried_flip_iff), so E3 is carried iff E4 is (carried_e3_iff_e4); E1 never demands and its flip demands exactly the collapsed or separable pairs (e1_never_demands, e1_flip_demands); E8 and its flip are quiet without requirements (e8_quiet_without_reqs). Tie to WdpBatch9: the observable each of the four rules reads in primaryObservable is the one its reading uses (ruleReading_observables records the table entries; readings_use_observables ties each reading to its observable; e3_e4_differ_on_collapsed_orbit is a positive statement), and the rules that read pair orbits are E3, E4, E6, of which E3 and E4 have a carried reading here and E6 has none (readings_cover_orbit_cells, ruleReading_carried); a demand of the reading of a declared stake at an ordered pair of admitted data is a demand of that stake (demand_of_readDemand). At the regime of two data and nothing else, reached by two admitDatum events, the swap is an automorphism and the pair (0, 1) is collapsed, so E4 has a demand there, E3 has none, the flip of E1 has one and E1 has none, and allApartStake has a demand (genL_replays, genL_one_orbit, genL_collapsed, e4_demands_at_genL, e3_quiet_at_genL, e1_flip_demands_at_genL, minima_differ_at_genL, allApart_demand_at_genL). Negative fixtures: the admitted-range hypotheses of both transports (oneOrbit_iso_needs_admitted, reqMember_iso_needs_admitted), ordered requirements for reflexivity (oneOrbit_refl_needs_sorted), with only the first datum outside the admitted range (oneOrbit_iso_needs_admitted_first, reqMember_iso_needs_admitted_first). Minima: none stated; the source remark about count-minimal engines is not a theorem here. Admissions without a catalog key, named in the module: chosen carrier RungRegime, supplied Iso inhabitants, Reading as a chosen pair of predicates, ruleReading as a chosen table, declared stake in ofStake. Differences from the source: isoTrans and isoSymm are cited from RungIso, source Demand is named ReadDemand, E3.flip = E4 is rfl and not carried, the demand bridge is one direction. This states invariance of the Lean-side readings under Iso; it does not replay the Python rectangle transport of WdpBatch9 and discharges only the Lean side of the OPEN cell for E3 and E4. OPEN/OWED: E6 stays OPEN with no reading and no result; the five other menu rules have no reading here; Python replay.",
+  "statement_sha256": "fd615aa20210f574ee5288a7f16166a0c33ed41596a6b6e70b9d5ef706239cc9",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "regime-isomorphism-carries-orbit-and-demand-readings",
+      "role": "primary",
+      "statement_sha256": "fd615aa20210f574ee5288a7f16166a0c33ed41596a6b6e70b9d5ef706239cc9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "regime-isomorphism-carries-orbit-and-demand-readings",
+      "role": "secondary",
+      "statement_sha256": "fd615aa20210f574ee5288a7f16166a0c33ed41596a6b6e70b9d5ef706239cc9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "regime-isomorphism-carries-orbit-and-demand-readings",
+      "role": "secondary",
+      "statement_sha256": "fd615aa20210f574ee5288a7f16166a0c33ed41596a6b6e70b9d5ef706239cc9",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The declared regime isomorphism preserves orbit and requirement membership and transports the corresponding pair predicates.",
+    "reviewed_statement_sha256": "fd615aa20210f574ee5288a7f16166a0c33ed41596a6b6e70b9d5ef706239cc9",
+    "slug": "regime-isomorphism-carries-orbit-and-demand-readings",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Orbit and Requirement Readings Carried Along the Regime Isomorphism: E1, E3, E4, E8 Invariance and the Genesis Pair of Reading L"
+}

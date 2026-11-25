@@ -1,0 +1,156 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/MinkowskiRepair.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.MinkowskiRepair",
+      "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_minkowski_repair_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "6f5a2f14ce7638ad8ac9abb9dd9290f816b83a5a96896337f773e546b3dc4277",
+      "theorems": [
+        "sq_nonneg",
+        "sq_eq_zero",
+        "diag_l1_eq_cycle_cost",
+        "diag_l1_ge",
+        "diag_l1_iff",
+        "diag_l2_cleared",
+        "diag_l2_ge",
+        "diag_l2_iff",
+        "diag_linf_ge",
+        "diag_linf_iff",
+        "diag_attained",
+        "diag_mid_attains_all",
+        "diag_zero_l1_iff",
+        "diag_zero_l2_iff",
+        "diag_zero_linf_iff",
+        "diag_vanish_iff",
+        "skew_l1_ge_weighted",
+        "skew_l1_ge",
+        "skew_l1_iff",
+        "skew_l2_cleared",
+        "skew_l2_ge",
+        "skew_l2_iff",
+        "skew_linf_ge",
+        "skew_linf_iff",
+        "skew_attained",
+        "skew_zero_l1_iff",
+        "skew_zero_l2_iff",
+        "skew_zero_linf_iff",
+        "skew_vanish_iff",
+        "skew_common_minimiser_iff",
+        "omega_not_exact",
+        "repair_mass_ge_two_scaled",
+        "repair_mass_set_scaled",
+        "repair_mass_ge_two",
+        "repair_mass_attained",
+        "r2_l2_iff",
+        "r2_linf_iff",
+        "skew_pair_values",
+        "skew_pair_no_common_minimiser",
+        "l1_set_wider_than_l2",
+        "diag_linf_needs_half"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "7d42236da73ae75e1d70803c7331a63c028e15efc888f3ee5c8d3c2757c1f58d",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/tests/test_minkowski_repair_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_minkowski_repair_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_minkowski_repair_mutations"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6e5908373af87fa545b980bfce80ae3213b6cfb7a92347fd185c1ebd3dacbb02",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "LGGR-MINKOWSKI-REPAIR-DIAGONAL-AND-SKEW-LINES",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S5_additive_cost_target"
+  ],
+  "id": "DER-212",
+  "incoming_edge_ids": [
+    "EDGE::DER-110::extends_to::DER-212",
+    "EDGE::DER-114::derives::DER-212",
+    "EDGE::DER-173::extends_to::DER-212",
+    "EDGE::DER-42::extends_to::DER-212",
+    "EDGE::OWE-01::supplies_terms::DER-212",
+    "EDGE::OWE-03::supplies_terms::DER-212"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-212::motivates_bridge::OWE-3640"
+  ],
+  "research_map_refs": [
+    "N18",
+    "N26"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/MinkowskiRepair.lean (core-only reconstruction of LGGR@0b026fac77076df047bcc77f2dfd6533d9e91f11:papers/050_lggr_v_local_green_global_red/lean4/minkowski_repair.lean, namespace MinkowskiRepair, and of the QuotientWitness block of papers/050_lggr_v_local_green_global_red/lean4/observer_visibility.lean (repair_mass_ge_two, repair_mass_attained, omega_not_exact); the legacy works over Rat with grind on Lean 4.35 and over the reals; layer structural obstruction with exact attainment, no physical reading): over Int with cleared denominators, so the statements cover rational data only and no real-valued infimum or square root is stated. A cochain is (a, b) : Int x Int; the diagonal repair line is (-alpha, -alpha), the skew line (-alpha, -2 alpha); the residual of repair alpha is the cochain minus the line point. For every minimum: task, repair (a, b) by subtracting one point of the line; comparison class, every repair parameter alpha (integer at a common denominator of the data); cost measure, l1 = |r1| + |r2|, the squared Euclidean norm l2sq = r1^2 + r2^2, or linf = max |r1| |r2| of the residual. Diagonal line: every repair leaves l1 at least |a - b| (diag_l1_ge, derived from CycleL1Minimum.cycle_unit_minimum at k = 2 through diag_l1_eq_cycle_cost), with equality exactly on -max a b <= alpha <= -min a b (diag_l1_iff); 2 l2sq = (2 alpha + a + b)^2 + (a - b)^2 (diag_l2_cleared), so (a - b)^2 <= 2 l2sq with equality exactly at 2 alpha = -(a + b) (diag_l2_ge, diag_l2_iff); |a - b| <= 2 linf with equality exactly at 2 alpha = -(a + b) (diag_linf_ge, diag_linf_iff); alpha = -a attains l1 and the midpoint is an integer repair on the doubled data (diag_attained); the midpoint attains all three (diag_mid_attains_all); the zero repair is optimal iff a b <= 0 for l1 and iff a + b = 0 for l2sq and linf (diag_zero_l1_iff, diag_zero_l2_iff, diag_zero_linf_iff); the minimum |a - b| is zero iff (a, b) is on the line (diag_vanish_iff). Skew line: |2a - b| <= 2 |r1| + |r2| on the residual r, the legacy-strength weighted bound (skew_l1_ge_weighted), hence |2a - b| <= 2 l1 (skew_l1_ge), with 2 l1 = |2a - b| exactly at 2 alpha = -b (skew_l1_iff); 5 l2sq = (5 alpha + a + 2b)^2 + (2a - b)^2, so (2a - b)^2 <= 5 l2sq, equality exactly at 5 alpha = -(a + 2b) (skew_l2_cleared, skew_l2_ge, skew_l2_iff); |2a - b| <= 3 linf, equality exactly at 3 alpha = -(a + b) (skew_linf_ge, skew_linf_iff); the minimisers are integer repairs on the data scaled by 2, 5, 3 (skew_attained); zero repair optimal iff b = 0, a + 2b = 0, a + b = 0 (skew_zero_l1_iff, skew_zero_l2_iff, skew_zero_linf_iff); the cleared minimum |2a - b| is zero iff (a, b) is on the line (skew_vanish_iff); one repair attains all three minima iff b = 2a (skew_common_minimiser_iff). The (1, -1) instance: (1, -1) is not on the diagonal line (omega_not_exact); for (d, -d) every repair leaves l1 at least 2 |d|, with equality exactly when |alpha| <= |d| (repair_mass_ge_two_scaled, repair_mass_set_scaled), so at d = 1 the repair mass is at least 2 and 2 is attained at alpha = 0 (repair_mass_ge_two, repair_mass_attained); the l2sq minimum 2 d^2 and the linf minimum |d| are attained only at alpha = 0 (r2_l2_iff, r2_linf_iff). Decided fixtures: on the skew line (1, -1) has minima 3/2, 9/5, 1 with minimisers 1/2, 1/5, 0 in cleared form (skew_pair_values) and no common minimiser (skew_pair_no_common_minimiser). Negative fixtures: alpha = 1 attains l1 on (1, -1) but not l2sq, so the midpoint hypothesis of diag_mid_attains_all cannot be weakened to l1 optimality (l1_set_wider_than_l2); on (1, 0) no integer repair attains 2 linf = 1, so the scaling in diag_attained is needed (diag_linf_needs_half). Differences from the source: Int with cleared denominators instead of Rat (core Rat order lemmas and grind on Rat depend on Classical.choice on Lean 4.33; the choice-free rational field FiniteHermitianization.Q on main is not used), so each rational minimiser becomes a linear equation and each infimum value a scaled equality; vanishing restated as membership of the line; the coinciding-minimiser formulas restated as one repair attaining all three minima; the real-valued repair-mass witness is restated on the Int pair (1, -1) and its scaled form (d, -d), which covers rational repairs only (no real alpha); the l1 lower bound on the diagonal is the imported cycle_unit_minimum, not rebuilt. Admissions: Lean core host, chosen Int-pair carrier with the two chosen lines, cleared denominators (stated in prose, not formalised), additive l1 cost target. No real infimum, no square root. OPEN/OWED: the same statements over the choice-free FiniteHermitianization.Q, or a bridge theorem reading them through Q.mk at a common denominator; the 35 Rat order and absolute-value helper lemmas of the source (their content is supplied by omega on Int); the real-valued norm chain linf <= l2 <= l1 <= sqrt(n) l2 with its permutation, sign-flip and triangle lemmas; repair spaces of dimension above one; lines other than the two chosen.",
+  "statement_sha256": "f2ca700b51dfac5aea6eddee432ca5b6cb9fccd67d86a9e15544140250a83624",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "exact-l1-squared-l2-and-linf-repair-on-rational-lines",
+      "role": "primary",
+      "statement_sha256": "f2ca700b51dfac5aea6eddee432ca5b6cb9fccd67d86a9e15544140250a83624",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "exact-l1-squared-l2-and-linf-repair-on-rational-lines",
+      "role": "secondary",
+      "statement_sha256": "f2ca700b51dfac5aea6eddee432ca5b6cb9fccd67d86a9e15544140250a83624",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "exact-l1-squared-l2-and-linf-repair-on-rational-lines",
+      "role": "secondary",
+      "statement_sha256": "f2ca700b51dfac5aea6eddee432ca5b6cb9fccd67d86a9e15544140250a83624",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The diagonal and skew repair families have explicit rational minimizers and attainment sets. Common denominators implement the exact comparison.",
+    "reviewed_statement_sha256": "f2ca700b51dfac5aea6eddee432ca5b6cb9fccd67d86a9e15544140250a83624",
+    "slug": "exact-l1-squared-l2-and-linf-repair-on-rational-lines",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Minkowski Repair on the Diagonal and Skew Lines: Exact l1, Squared l2 and linf Minima with Attainment Sets, and the (1, -1) Repair Mass 2 (Rational Data, Cleared Denominators)"
+}

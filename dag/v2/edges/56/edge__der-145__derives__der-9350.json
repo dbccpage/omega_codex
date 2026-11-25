@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-145::derives::DER-9350",
+  "edge_terms_docs": [],
+  "from_id": "DER-145",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "WitnessedDifference.H3SeedSixteenth imports WitnessedDifference.FeedbackRecordReach.",
+  "note_sha256": "8e64173d64a6ddee5e44af73e6a94ddca5fe22d24acc762bae285b0372639b17",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9350"
+}

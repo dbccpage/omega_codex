@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9115::derives::DER-9116",
+  "edge_terms_docs": [],
+  "from_id": "DER-9115",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Preserves the original source import context through local exposure decomposition.",
+  "note_sha256": "3bbdffbb549d4dc502c3bbe3213bb24e9c5b537970efa354abe6dc1dc7c9a7d6",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9116"
+}

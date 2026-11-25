@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-31::derives::DER-89",
+  "edge_terms_docs": [],
+  "from_id": "DER-31",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Question-preserving history quotients frame quotients by an equivalence closure; DER-89 supplies the normal-form representative under confluence.",
+  "note_sha256": "6f7a849275d7ba6eed897222d8d181a0bd5705826f17626cd5970fec01d6feb1",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-89"
+}

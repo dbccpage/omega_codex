@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-15001::motivates_bridge::OWE-120",
+  "edge_terms_docs": [],
+  "from_id": "DER-15001",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Separates normalized dense modular-action iteration from fixed-time Cayley evolution while keeping OWE-120 open.",
+  "note_sha256": "2b4ccc58c4a9d0221ff1e25ec8b1a1ed5f07b79b81770cfb18655d9c764e4ea1",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-120"
+}

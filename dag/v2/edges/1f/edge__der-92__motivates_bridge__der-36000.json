@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-92::motivates_bridge::DER-36000",
+  "edge_terms_docs": [],
+  "from_id": "DER-92",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The recovered source for OWE-6000 cites DER-92.",
+  "note_sha256": "1a27f7c2b97b45ff67bfbd3f061b5d88274c39895427bc9419d7e60ef2aa05d8",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-36000"
+}

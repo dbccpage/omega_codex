@@ -1,0 +1,88 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "bb9089dba9154eb350382071f69eb83f9b5d225b8d8abf9bc13c31b9efb9f46c",
+      "crate": "lggr_derivations",
+      "file": "code/rust/tests/lggr/archive_review.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:archive_review"
+    },
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18a465a26b76a23297154074c61933f517327985ef973415b375d99383cf898",
+      "kind": "local_disk",
+      "path": "atlas/archive/100_lggr/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "LGGR-C14-WEIGHTED-L1-WEAK-DUALITY-CERTIFICATE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16014",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16014"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16014::derives::DER-16015",
+    "EDGE::DER-16014::derives::DER-16017",
+    "EDGE::DER-16014::extends_to::OWE-8109"
+  ],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-C14"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "If D^T z = 0 and |z_e| <= w_e, then z.h <= sum_e w_e |h_e - (Dx)_e| for every x; equality certifies the optimum, and z.h > 0 certifies that h is not repairable.",
+  "statement_sha256": "2442a7e28f038494fd9b2bff5376b073c102258c187c7744634379f7ca90a82a",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "weighted-l1-dual-certificate-lower-bound",
+      "role": "primary",
+      "statement_sha256": "2442a7e28f038494fd9b2bff5376b073c102258c187c7744634379f7ca90a82a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "weighted-l1-dual-certificate-lower-bound",
+      "role": "secondary",
+      "statement_sha256": "2442a7e28f038494fd9b2bff5376b073c102258c187c7744634379f7ca90a82a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "weighted-l1-dual-certificate-lower-bound",
+      "role": "secondary",
+      "statement_sha256": "2442a7e28f038494fd9b2bff5376b073c102258c187c7744634379f7ca90a82a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The annihilator condition removes the potential term and the edge bounds give the weighted L1 inequality. Equality with a primal candidate certifies an optimum.",
+    "reviewed_statement_sha256": "2442a7e28f038494fd9b2bff5376b073c102258c187c7744634379f7ca90a82a",
+    "slug": "weighted-l1-dual-certificate-lower-bound",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR Weighted-l1 weak duality certificate"
+}

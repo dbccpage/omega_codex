@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-84::derives::DER-85",
+  "edge_terms_docs": [],
+  "from_id": "DER-84",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "OmegaCodex.Bridge imports OmegaCodex.Recovery.",
+  "note_sha256": "c63b6f85e6edbfafe0837ef5d4c2118c87868b630cae2051e0273b06b637fa9b",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-85"
+}

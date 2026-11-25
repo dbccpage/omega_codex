@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-153::extends_to::DER-208",
+  "edge_terms_docs": [],
+  "from_id": "DER-153",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "the two-point fiber minimax and its online monotonicity from the same legacy files are on main in FiberMinimaxAcceptor and are not restated here.",
+  "note_sha256": "2621f18426e96c9aea41946921457dae8f224cc3c3486431992c02e2394bbcbf",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-208"
+}

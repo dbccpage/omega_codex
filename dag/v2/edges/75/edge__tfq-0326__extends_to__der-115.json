@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0326::extends_to::DER-115",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0326",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "discharges the supplied weak_duality field of the certificate structure whose weak_duality_bound is h -> h",
+  "note_sha256": "85c815e5540ad17247364847a3b0f8d22d5d84c8ae66420acecbe741e33d2b8d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-115"
+}

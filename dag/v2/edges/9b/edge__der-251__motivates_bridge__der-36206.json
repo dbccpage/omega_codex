@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-251::motivates_bridge::DER-36206",
+  "edge_terms_docs": [],
+  "from_id": "DER-251",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The recovered source for OWE-6206 cites DER-251.",
+  "note_sha256": "d7f0a8df5cb166b074b066916bf2ecda869dcffc0c317a01d76ea00ec92ad5e7",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-36206"
+}

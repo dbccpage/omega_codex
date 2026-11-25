@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/EntropyReduction.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.EntropyReduction",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/EntropyReduction.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e8503fa966f69e44bed42655525e8061cb044be64d84906879d07d13716052a2",
+      "theorems": [
+        "reduction_theorem_vanishing_laws"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ce9554012ab905acc827cf58f7c4487724e54096bc6e1f2dfb7f953887e43f93",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/C750Reduction.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "INTAKE-RESULT-4405",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24405",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24405"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24405::extends_to::OWE-4405"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The source’s reduced log-prime form vanishes on all-zero reduced numerators. A supplied nonzero reduced coefficient gives the nonvanishing conclusion on the terms of the reduction theorem.",
+  "statement_sha256": "e427b824aa3129973099602863826bd36075eddaa5d12e062ee92f968bfbdcf2",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "reduced-log-prime-form-vanishing-and-nonvanishing",
+      "role": "primary",
+      "statement_sha256": "e427b824aa3129973099602863826bd36075eddaa5d12e062ee92f968bfbdcf2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "reduced-log-prime-form-vanishing-and-nonvanishing",
+      "role": "secondary",
+      "statement_sha256": "e427b824aa3129973099602863826bd36075eddaa5d12e062ee92f968bfbdcf2",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Vanishing of all reduced numerators gives the zero form. The nonvanishing conclusion uses a nonzero reduced coefficient and the reduction theorem terms.",
+    "reviewed_statement_sha256": "e427b824aa3129973099602863826bd36075eddaa5d12e062ee92f968bfbdcf2",
+    "slug": "reduced-log-prime-form-vanishing-and-nonvanishing",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The source’s reduced log-prime form vanishes on all-zero reduced numerators. A supplied nonzero reduced coefficient gives the nonvanishing conclusion on the terms of the reduction theorem"
+}

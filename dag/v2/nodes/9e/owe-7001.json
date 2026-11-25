@@ -1,0 +1,65 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "84f8be14b78a163e2bbf55229eb3f83a1c3493dd7cd959c0ff21900a4d9ae6ca",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m1.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_snf_retirement_m1"
+    },
+    {
+      "content_sha256": "ac4e547a45df70d848dcbce50504c36ee8b1325aa10b57af79351a7544b6cccb",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/m1_classical_contracts.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "28b36aab9faf7fb9d511057986bd09ff8a6c791adc6796761a7833334f7bf36f",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "SNF-M1-2NF",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "snf_retirement_intake_2026_11_17"
+  ],
+  "id": "OWE-7001",
+  "incoming_edge_ids": [
+    "EDGE::OWE-7999::supplies_terms::OWE-7001"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The contract nf.classical.2nf declares obligation 2nf.partial_dependency_elimination with declared status theorem_shaped. Membership is first normal form plus the absence of a non-prime attribute that depends on a proper subset of a candidate key. The Heath split on that dependency is lossless. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+  "statement_sha256": "7b2ff0e4a30718bc621ad5683bd5c3ff8ab92a5890d51477968d91c31c00daac",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68P15",
+      "key": "databases",
+      "label": "Database theory",
+      "review_slug": "second-normal-form-partial-dependency-and-lossless-split",
+      "role": "primary",
+      "statement_sha256": "7b2ff0e4a30718bc621ad5683bd5c3ff8ab92a5890d51477968d91c31c00daac",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The stated 2NF condition excludes partial dependence of a non-prime attribute, and the linked question asks for lossless decomposition on the violating dependency.",
+    "reviewed_statement_sha256": "7b2ff0e4a30718bc621ad5683bd5c3ff8ab92a5890d51477968d91c31c00daac",
+    "slug": "second-normal-form-partial-dependency-and-lossless-split",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Open 2NF obligation on partial dependency elimination"
+}

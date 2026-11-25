@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6315",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6315",
+  "incoming_edge_ids": [
+    "EDGE::DER-56::motivates_bridge::OWE-6315",
+    "EDGE::OWE-3000::supplies_terms::OWE-6315"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): 75 per-module audits (purpose, decls, admissions, axioms, vacuity check, interpretation findings) of lean4/Derivation at 33100245; 3 files flag PROOF DEFECT lines, 54 flag INTERPRETATION DEFECTs. Legacy source: textbook/audit/modules/*.md; textbook/audit/README.md. Listed in the legacy claim map legacy_2026-11-09/L57-textbook-00.map.json as L57-textbook-00/module-audit-coverage; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "4ef2a98a579c6950f2b6f9adc8164c83b0698737417dbbb5639909cb76fe5b4d",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "derivation-module-proof-and-interpretation-audit-census",
+      "role": "primary",
+      "statement_sha256": "4ef2a98a579c6950f2b6f9adc8164c83b0698737417dbbb5639909cb76fe5b4d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "derivation-module-proof-and-interpretation-audit-census",
+      "role": "secondary",
+      "statement_sha256": "4ef2a98a579c6950f2b6f9adc8164c83b0698737417dbbb5639909cb76fe5b4d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "derivation-module-proof-and-interpretation-audit-census",
+      "role": "secondary",
+      "statement_sha256": "4ef2a98a579c6950f2b6f9adc8164c83b0698737417dbbb5639909cb76fe5b4d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The 75-module inventory records declared dependencies and two kinds of scope finding. Its quoted counts refer to the pinned audit.",
+    "reviewed_statement_sha256": "4ef2a98a579c6950f2b6f9adc8164c83b0698737417dbbb5639909cb76fe5b4d",
+    "slug": "derivation-module-proof-and-interpretation-audit-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "75 per-module audits (purpose, decls, admissions, axioms, vacuity check, interpretation findings) of …"
+}

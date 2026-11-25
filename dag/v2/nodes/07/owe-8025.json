@@ -1,0 +1,67 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "867f9b052d75568fd355deb683af67ff4ee1527d17878ce1780a1eb7886ea346",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10542_perception_divergence.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "CW-M10-PROSE",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8025",
+  "incoming_edge_ids": [
+    "EDGE::DER-117::motivates_bridge::OWE-8025",
+    "EDGE::OWE-01::supplies_terms::OWE-8025"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Actor names, flight labels, and the assumption essay in the perception-divergence notes are not finite Bool or Int identities in CognitiveWarfare.PerceptionDivergence. They stay owed. The residual numerals are DER-10543. The fibre criterion stays at DER-117.",
+  "statement_sha256": "4c3ceb2866d29a916e8a9ee05201a34a564fea6ebf7f9f951b4d59d98320e670",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "epistemology",
+      "key": "epistemology",
+      "label": "Epistemology",
+      "review_slug": "perception-divergence-actor-and-label-interpretation",
+      "role": "primary",
+      "statement_sha256": "4c3ceb2866d29a916e8a9ee05201a34a564fea6ebf7f9f951b4d59d98320e670",
+      "system": "PhilPapers"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "perception-divergence-actor-and-label-interpretation",
+      "role": "secondary",
+      "statement_sha256": "4c3ceb2866d29a916e8a9ee05201a34a564fea6ebf7f9f951b4d59d98320e670",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Actor and flight labels carry the example interpretation. The registered residual and fibre facts govern the finite data.",
+    "reviewed_statement_sha256": "4c3ceb2866d29a916e8a9ee05201a34a564fea6ebf7f9f951b4d59d98320e670",
+    "slug": "perception-divergence-actor-and-label-interpretation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Actor names and flight labels stay unformalized"
+}

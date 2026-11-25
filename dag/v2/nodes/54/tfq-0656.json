@@ -1,0 +1,148 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/FiniteConstraintRepresentation.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.FiniteConstraintRepresentation",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_finite_constraint_representation_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "4eb1829ae5f0c0701c42fdf29e23525d5d9591b47df90d5f49ec889eb289a711",
+      "theorems": [
+        "restrict_compatible",
+        "restrict_local",
+        "glue_restrict",
+        "restrict_glue",
+        "glue_global",
+        "unique_gluing",
+        "concrete_system_sound",
+        "concrete_solution_iff_certificate",
+        "concrete_history_sound",
+        "concrete_history_solution_iff",
+        "indicator_difference_zero_iff",
+        "zero_defect_iff_compatible",
+        "augmentation_preserves_original_goal",
+        "arbitrary_network_faithful",
+        "cartesian_exact",
+        "cartesian_empty_domain",
+        "constructed_exhaustion",
+        "rename_predicate_iff",
+        "join_exact",
+        "projection_join_contains_original",
+        "lossless_split_iff_no_spurious",
+        "auxiliary_forward",
+        "auxiliary_backward",
+        "auxiliary_roundtrip",
+        "empty_domain_refutes",
+        "empty_relation_refutes"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "f62f8dac4a99268b47df300d47adf202d6affb590892157cc92f8f0a17dfde96",
+      "kind": "local_disk",
+      "path": "code/rust/src/presentation/completions/constraints.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "71ceb27638e48688dcf895e1c82e400d903e17321a530499cb69fc88c3a40626",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0656_wdp_sc09_finite_constraint_representation_gluing.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PGW-WDP-SC09-FINITE-CONSTRAINT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0656",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0656",
+    "EDGE::TFQ-0655::derives::TFQ-0656"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0657"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0655"
+    ],
+    "stage": "06_wdp",
+    "uuid": "489dd85f-1d71-5bc3-857a-17688b0ab85e"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0656::derives::TFQ-0657"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp sc09 finite constraint representation gluing formalizes exact relations verified by Lean theorems restrict_compatible, glue_restrict over declared finite carriers.",
+  "statement_sha256": "5aef6b391a7c4b3fc78a8c35b2189e84d60ff6383860b04a66614d9ef7db37f2",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "constraint-restriction-and-cover-gluing",
+      "role": "primary",
+      "statement_sha256": "5aef6b391a7c4b3fc78a8c35b2189e84d60ff6383860b04a66614d9ef7db37f2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "constraint-restriction-and-cover-gluing",
+      "role": "secondary",
+      "statement_sha256": "5aef6b391a7c4b3fc78a8c35b2189e84d60ff6383860b04a66614d9ef7db37f2",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "DER-66",
+      "statement_sha256": "218d1c64c0e3a54c7d9a5f5a9b1351e5682a66a024b6d6bb432d79ab39b1dda5"
+    },
+    "rationale": "Restrictions of one assignment agree on overlaps, and gluing those restrictions recovers the assignment when a cover is supplied.",
+    "reviewed_statement_sha256": "5aef6b391a7c4b3fc78a8c35b2189e84d60ff6383860b04a66614d9ef7db37f2",
+    "slug": "constraint-restriction-and-cover-gluing",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Sc09 Finite Constraint Representation Gluing"
+}

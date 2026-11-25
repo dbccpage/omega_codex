@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6281",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6281",
+  "incoming_edge_ids": [
+    "EDGE::DER-136::motivates_bridge::OWE-6281",
+    "EDGE::OWE-3000::supplies_terms::OWE-6281"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Open: transcription of Lean lists vs Python vocabulary unchecked; sharing-count vocabulary; multiset store (S9-3-15..17). Legacy source: research/s9_obligations/CLAIM_LEDGER.md:S9-3-15,S9-3-16,S9-3-17. Listed in the legacy claim map legacy_2026-11-09/L57-research-18.map.json as L57-research-18/witness-open-items; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "4c771970ce253432f839e2a113fa40d903a7a470fe999d37628bd61110e6ec6d",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "witness-vocabulary-transcription-and-multiset-store-questions",
+      "role": "primary",
+      "statement_sha256": "4c771970ce253432f839e2a113fa40d903a7a470fe999d37628bd61110e6ec6d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "witness-vocabulary-transcription-and-multiset-store-questions",
+      "role": "secondary",
+      "statement_sha256": "4c771970ce253432f839e2a113fa40d903a7a470fe999d37628bd61110e6ec6d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "witness-vocabulary-transcription-and-multiset-store-questions",
+      "role": "secondary",
+      "statement_sha256": "4c771970ce253432f839e2a113fa40d903a7a470fe999d37628bd61110e6ec6d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The comparison leaves translation of Lean lists into Python vocabulary unchecked. Sharing-count readings and multiset storage are separate open terms.",
+    "reviewed_statement_sha256": "4c771970ce253432f839e2a113fa40d903a7a470fe999d37628bd61110e6ec6d",
+    "slug": "witness-vocabulary-transcription-and-multiset-store-questions",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Open: transcription of Lean lists vs Python vocabulary unchecked; sharing-count vocabulary; multiset store …"
+}

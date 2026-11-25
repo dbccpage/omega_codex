@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "225e2d47d5a495fc8063668bba5b4e47e9453dad1367abe9bfd8e727d5da9523",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_43_wdp_observer_descent_kernel_factors.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4030",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4030",
+  "incoming_edge_ids": [
+    "EDGE::DER-43::motivates_bridge::OWE-4030",
+    "EDGE::OWE-3000::supplies_terms::OWE-4030"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Prose: readout/update map descends across a quotient iff kernel inclusion, uniqueness via Quotient.ind, cross-fiber obstruction witnesses. Read in dag/derivations/06_wdp/der_43_wdp_observer_descent_kernel_factors.md (sha256 80a8bc5c97b1), 1.2. The reader could not decide whether a node carries it (no reference). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "2ac85d0936c39effbf74748d1a9ae330c20a318831218164a6e28af54be09c85",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "observer-quotient-factorization-kernel-inclusion",
+      "role": "primary",
+      "statement_sha256": "2ac85d0936c39effbf74748d1a9ae330c20a318831218164a6e28af54be09c85",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "observer-quotient-factorization-kernel-inclusion",
+      "role": "secondary",
+      "statement_sha256": "2ac85d0936c39effbf74748d1a9ae330c20a318831218164a6e28af54be09c85",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "observer-quotient-factorization-kernel-inclusion",
+      "role": "secondary",
+      "statement_sha256": "2ac85d0936c39effbf74748d1a9ae330c20a318831218164a6e28af54be09c85",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Kernel inclusion is the historical factorization target for quotient maps. The registered ObserverDescent declarations concern gluing local reports and constrained existence.",
+    "reviewed_statement_sha256": "2ac85d0936c39effbf74748d1a9ae330c20a318831218164a6e28af54be09c85",
+    "slug": "observer-quotient-factorization-kernel-inclusion",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Prose: readout/update map descends across a quotient iff kernel inclusion, uniqueness via Quotient.ind, …"
+}

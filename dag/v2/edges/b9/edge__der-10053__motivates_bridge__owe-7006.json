@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-10053::motivates_bridge::OWE-7006",
+  "edge_terms_docs": [],
+  "from_id": "DER-10053",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The relational port replays the BCNF superkey checks against pinned Python outputs; this does not discharge the obligation.",
+  "note_sha256": "56bbf9b5394469eb9d6a03a08291a56ecde42dfc5bdf2928ea75454e7b411fa2",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-7006"
+}

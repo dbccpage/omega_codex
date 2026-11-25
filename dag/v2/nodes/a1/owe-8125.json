@@ -1,0 +1,49 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6ab31697b14bdf5b5c20d3ad12deabf4087b9e1f0ae942cc80bb433e33637b3e",
+      "kind": "local_disk",
+      "path": "atlas/archive/070_pea/120_operator_lifts_trace_metrics_and_representation_limits/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "catalogue-record",
+  "code": "LGGR-PAPER-013",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8125",
+  "incoming_edge_ids": [
+    "EDGE::DER-16001::extends_to::OWE-8125",
+    "EDGE::OWE-01::supplies_terms::OWE-8125"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-P013"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Preserved byte-locked archive package for Paper 013 (120_operator_lifts_trace_metrics_and_representation_limits), containing 45 files and 17 source claims retained as unverified historical source records.",
+  "statement_sha256": "e7890c3af10c1448746993f12802d93ab5414d3b7131193fbe505600ed337b68",
+  "status_detail": "ARCHIVED_UNREPLAYED_PAPER",
+  "subjects": [],
+  "taxonomy_review": {
+    "rationale": "The node registers a byte-preserved paper package containing historical source claims. The subjects of particular claims belong to their own records.",
+    "reviewed_statement_sha256": "e7890c3af10c1448746993f12802d93ab5414d3b7131193fbe505600ed337b68",
+    "slug": "operator-lifts-trace-metrics-and-representation-limits",
+    "status": "CURRENT",
+    "topic_review": "reviewed-catalogue-record"
+  },
+  "title": "Archived Paper Package 013: 120_operator_lifts_trace_metrics_and_representation_limits"
+}

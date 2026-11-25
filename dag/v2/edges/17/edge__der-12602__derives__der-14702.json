@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12602::derives::DER-14702",
+  "edge_terms_docs": [],
+  "from_id": "DER-12602",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports WitnessedDifference.ScalarWalkNoMixing for no_mixing on 1-component norm-preserving Z/p walks.",
+  "note_sha256": "6895c1498faacf033b63e215ee44d585fca47a5b6ca06857beb59dcedc08323f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14702"
+}

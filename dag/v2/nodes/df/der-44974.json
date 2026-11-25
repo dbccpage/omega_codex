@@ -1,0 +1,94 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.AgentFour.GenesisResults",
+      "receipt_path": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "34bd8b9b9769bb54725cc56424203f16a0483f996412117255d503317ca3843a",
+      "theorems": [
+        "worldAt_spec",
+        "worldAt_quiescent",
+        "worldAt_wf",
+        "interp_budget_bound",
+        "budget_saturation_noop",
+        "mark_saturation_all_descs"
+      ]
+    },
+    {
+      "content_sha256": "c37f2bd651d57c87ec0d2150c16a5302de371d26f1762790b510c67c18bcdfc1",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f19521f7f721abe395a13de2d0d2e0de0c1ea5684b742e209e60a7d0ee476712",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "50bb10f4167b9cbb6f779ad2d4684989ceaa38318ad6622653a745f0f601abd6",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Horizon.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "A4-GENESIS-4974",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-44974",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-44974"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-44974::extends_to::OWE-4974"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "At every natural stage the generated world meets its specification, is quiescent and is well formed. The budget trichotomy holds for every descriptor and event. All 64 descriptors leave the zero-budget audit world unchanged on the specified mark.",
+  "statement_sha256": "f3dcba568fdbf1d9ec8a7c5e9889f4997e7411f9b789c323fb615cdcbcc9cb89",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "world-replay-invariants-and-zero-budget-saturation",
+      "role": "primary",
+      "statement_sha256": "f3dcba568fdbf1d9ec8a7c5e9889f4997e7411f9b789c323fb615cdcbcc9cb89",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "world-replay-invariants-and-zero-budget-saturation",
+      "role": "secondary",
+      "statement_sha256": "f3dcba568fdbf1d9ec8a7c5e9889f4997e7411f9b789c323fb615cdcbcc9cb89",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Every generated world matches its specification and satisfies quiescence and well-formedness. On the specified zero-budget mark all 64 descriptors preserve the audit world.",
+    "reviewed_statement_sha256": "f3dcba568fdbf1d9ec8a7c5e9889f4997e7411f9b789c323fb615cdcbcc9cb89",
+    "slug": "world-replay-invariants-and-zero-budget-saturation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "World lawfulness and budget saturation"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-10055::motivates_bridge::OWE-7607",
+  "edge_terms_docs": [],
+  "from_id": "DER-10055",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The IR wiring port replays the fail-closed short-circuit of sequential passes against pinned Python outputs; this does not discharge the obligation.",
+  "note_sha256": "d1e52d12b68cbf1a9967abe1b6feff0db16d089e679dce3279ae58f36fc9f43c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-7607"
+}

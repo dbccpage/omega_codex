@@ -1,0 +1,140 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ConeIntervalCalibration.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ConeIntervalCalibration",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_cone_interval_calibration_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "9fe25aafac4a6b2f6ffa8bd756685d1c2f37bc7a689646839e8e3d99d4e08b04",
+      "theorems": [
+        "sq_eq_sq_iff",
+        "eq_of_two_mul_eq",
+        "lt_iff_sub_pos",
+        "neg_pos_of_not_nonneg",
+        "le_trans_q",
+        "lt_of_lt_of_le_q",
+        "nonneg_of_sum_nonneg_mul_nonneg",
+        "nullCone_one_one",
+        "nullCone_one_neg_one",
+        "not_nullCone_one_zero",
+        "null_image_four_branch_iff",
+        "null_ray_pair_linear_iff",
+        "interval_lin2_null_keeping",
+        "null_keeping_linear_iff",
+        "future_cone_keeping_of_lorentz_dilate",
+        "quad11_null_iff",
+        "quad11_unique_calibrated",
+        "quad11_calibrated_eq_squaredInterval",
+        "dilate_two_cone_countermodel",
+        "quarticConeReadout_factor",
+        "quarticConeReadout_null_iff",
+        "quarticConeReadout_same_future_cone",
+        "quarticConeReadout_not_boost_invariant",
+        "owe10600_interval_calibration_summary"
+      ]
+    },
+    {
+      "bound_sha256": "49105d8ca04998c32a81e83085c77d267c16ac329d45344c7895aec81f87a88b",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_relativity_stage7.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_relativity_stage7"
+    },
+    {
+      "bound_sha256": "1bbea5d6662163a5c845cc370f17b9d6f9e4f03139f30f21a6d2c7638945ed67",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_relativity_stage7_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_relativity_stage7_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_relativity_stage7_mutations"
+    },
+    {
+      "content_sha256": "487458feff1961081d8fed3dc97d5ca5ea321487052b4e30f163a3d8f12d1cc7",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/relativity_stage7.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "0f08f5c475b2fb30d3710130b3380753cbbe6e149621573fc928367079fd61e4",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_14700_relativity_stage7.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "RELATIVITY-STAGE7-CONE-INTERVAL-CALIBRATION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "lorentzian_interval_terms"
+  ],
+  "id": "DER-14700",
+  "incoming_edge_ids": [
+    "EDGE::DER-12600::derives::DER-14700",
+    "EDGE::DER-12601::derives::DER-14700",
+    "EDGE::OWE-01::supplies_terms::DER-14700",
+    "EDGE::OWE-10600::supplies_terms::DER-14700"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "rust_correspondence": "Exhaustively scans all 6,561 integer 2x2 matrices on {-4..4}^4 over 361 reduced rational displacements, all 729 binary quadratic forms quad11 on {-4..4}^3, and the dilate(2) and t^4 - x^4 cone-only countermodels."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-14700::motivates_bridge::IMG-02"
+  ],
+  "research_map_refs": [
+    "N32",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/ConeIntervalCalibration.lean (formal algebraic classification and countermodels over Q; imports WitnessedDifference.ConeDilation; dependencies within propext and Quot.sound): classifies rational 2x2 maps lin2 a b c d sending (1, 1) and (1, -1) into NullCone into two Lorentz-dilation branches and two rank-1 collapse branches (null_image_four_branch_iff), isolates (d = a /\\ c = b) \\/ (d = -a /\\ c = -b) under null-ray pair keeping (null_ray_pair_linear_iff) with uniform interval scaling a^2 - b^2 (interval_lin2_null_keeping), iff-wise NullCone keeping (null_keeping_linear_iff), and orthochronous FutureCausal keeping (future_cone_keeping_of_lorentz_dilate); recovers squaredInterval t x = t^2 - x^2 uniquely among binary quadratic forms quad11 A B C from null vanishing plus unit-clock normalization quad11 A B C 1 0 = 1 (quad11_null_iff, quad11_unique_calibrated, quad11_calibrated_eq_squaredInterval); and exhibits dilate 2 (dilate_two_cone_countermodel) and quarticConeReadout (t, x) = t^4 - x^4 (quarticConeReadout_factor, quarticConeReadout_null_iff, quarticConeReadout_same_future_cone, quarticConeReadout_not_boost_invariant, owe10600_interval_calibration_summary) sharing the exact null locus and FutureCausal order while refuting interval determination from cone order alone, retiring lorentzian_interval_terms on OWE-10600 as NEEDED DER-14700. Integer-only Rust replay in code/rust/src/spine/information/relativity_stage7.rs audits all 6,561 integer 2x2 matrices on {-4..4}^4 over 361 rational displacements (289 forward-null, 161 two-branch, 128 NullCone-iff, 32 CO+(1,1), 4 O(1,1), 2 O+(1,1)) and all 729 quadratic forms.",
+  "statement_sha256": "88c3d6b6852eefb7f6ee60e05b4a0226309fd45c93712a894da822a63d292fe9",
+  "status_detail": "DERIVED_CONDITIONALLY",
+  "subjects": [
+    {
+      "code": "661293d0-1ffe-42d0-87fa-4c769446ecf8",
+      "key": "special-relativity",
+      "label": "Special relativity",
+      "review_slug": "rational-null-ray-linear-maps-and-calibrated-quadratic-interval",
+      "role": "primary",
+      "statement_sha256": "88c3d6b6852eefb7f6ee60e05b4a0226309fd45c93712a894da822a63d292fe9",
+      "system": "PhySH"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "rational-null-ray-linear-maps-and-calibrated-quadratic-interval",
+      "role": "secondary",
+      "statement_sha256": "88c3d6b6852eefb7f6ee60e05b4a0226309fd45c93712a894da822a63d292fe9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "51",
+      "key": "geometry",
+      "label": "Geometry",
+      "review_slug": "rational-null-ray-linear-maps-and-calibrated-quadratic-interval",
+      "role": "secondary",
+      "statement_sha256": "88c3d6b6852eefb7f6ee60e05b4a0226309fd45c93712a894da822a63d292fe9",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The null images give four algebraic branches. Quadraticity and unit-clock calibration select the interval, with dilation and quartic cone controls.",
+    "reviewed_statement_sha256": "88c3d6b6852eefb7f6ee60e05b4a0226309fd45c93712a894da822a63d292fe9",
+    "slug": "rational-null-ray-linear-maps-and-calibrated-quadratic-interval",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Rational 1+1 cone-keeping linear maps, conditional quadratic interval calibration, and conformal and quartic cone-only countermodels separating OWE-10600"
+}

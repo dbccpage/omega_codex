@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-03::supplies_terms::DER-133",
+  "edge_terms_docs": [],
+  "from_id": "OWE-03",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "The support mass is an additive count of edges; the price statements are bounds and exact values of this count over the stated gauge repairs.",
+  "note_sha256": "2654338f26f76e4538ae66df265abf90c37f7d1ac24379cbab44ebb3f905694a",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S5_additive_cost_target"
+  ],
+  "to_id": "DER-133"
+}

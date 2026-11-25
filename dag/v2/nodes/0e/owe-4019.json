@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "462e418db9cc22291ee5e1ec1b9d83c414a9bae0691d7f7dbb97c40aba9dc181",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/evidence/action_projection_research/sources/tfqm_review_expanded.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4019",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4019",
+  "incoming_edge_ids": [
+    "EDGE::DER-9159::motivates_bridge::OWE-4019",
+    "EDGE::OWE-3000::supplies_terms::OWE-4019"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Oscillator ground state has H+Q=0 with neither H nor Delta a zero. Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/sources/tfqm_review_expanded.md (sha256 462e418db9cc), Section 6. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "0868994473df3015a1a46a02f5241c2cfa5fac45e68d7faa506d6ba9abb08d2e",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "645b6143-f550-4fbd-9800-3a1da372088f",
+      "key": "schrodinger-equation",
+      "label": "Schroedinger equation",
+      "review_slug": "oscillator-ground-state-classical-and-amplitude-residual-cancellation",
+      "role": "primary",
+      "statement_sha256": "0868994473df3015a1a46a02f5241c2cfa5fac45e68d7faa506d6ba9abb08d2e",
+      "system": "PhySH"
+    },
+    {
+      "code": "35",
+      "key": "differential-equations",
+      "label": "Partial differential equations",
+      "review_slug": "oscillator-ground-state-classical-and-amplitude-residual-cancellation",
+      "role": "secondary",
+      "statement_sha256": "0868994473df3015a1a46a02f5241c2cfa5fac45e68d7faa506d6ba9abb08d2e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The classical Hamilton–Jacobi residual and the amplitude potential are opposite nonzero functions on the ground-state example.",
+    "reviewed_statement_sha256": "0868994473df3015a1a46a02f5241c2cfa5fac45e68d7faa506d6ba9abb08d2e",
+    "slug": "oscillator-ground-state-classical-and-amplitude-residual-cancellation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Oscillator ground state has H+Q=0 with neither H nor Delta a zero."
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12300::extends_to::DER-12306",
+  "edge_terms_docs": [],
+  "from_id": "DER-12300",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "DER-12306 extends DER-12300 from integer power charts to general nonnegative rational readouts on Z[i]^2 under Mix, Swap, Par, and AddAxes.",
+  "note_sha256": "e96af41a7a8dfbebcb2c90fbce463d27e889dbba9f3388f377f9b7fc451bad52",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-12306"
+}

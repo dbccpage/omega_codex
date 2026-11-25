@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-46::supplies_terms::OWE-59",
+  "edge_terms_docs": [],
+  "from_id": "OWE-46",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "OWE-59 names real_analysis_host_terms, provided by OWE-46.",
+  "note_sha256": "c523c3d6ec5970608326ca75670ac0348da82158ece5fe87b9b68debdbdfba86",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "real_analysis_host_terms"
+  ],
+  "to_id": "OWE-59"
+}

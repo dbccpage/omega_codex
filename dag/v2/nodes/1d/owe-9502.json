@@ -1,0 +1,85 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "adee39ba0ce0303ef192197627b7484db10330fc7a157e0e4bc193acfae2f4cd",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_finite_qm_core/phase_kernels/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a4e543ed8a93a4dfd59d6274dca1d5866824462349ca38f27989cca239844fb1",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/geometry.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "PHASE-KERNELS-PLACE-COST-BEYOND-P5",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-9502",
+  "incoming_edge_ids": [
+    "EDGE::DER-11505::motivates_bridge::OWE-9502",
+    "EDGE::DER-11511::extends_to::OWE-9502",
+    "EDGE::DER-16217::extends_to::OWE-9502",
+    "EDGE::OWE-01::supplies_terms::OWE-9502"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "OWED (milestone 5.3): classify the place-dependent kernels K(x, y) = z^(W(x, y)) on Z/p that keep mass and self-compose (K K is a nonzero scalar times a phase kernel), beyond the complete p = 5 census of DER-11505, with the equivalence stated: diagonal gauge, global phase and simultaneous site relabelling, with onsite phases kept apart. State the larger class that contains the iterates: at p = 7, W = x y + 2 y^2 self-composes once while its factor K' squares to 7 J, outside the all-entry-phase class. The p = 5 census is checked in Rust only; a Lean statement of it is also owed. The swarm3 problem experiments/swarm3/problems/phase_kernels_place_cost.md poses the question. Reconstruction: See the derivation for the general argument, its host, and the scope of the checked declarations. Reconstruction: DER-16217 checks the following result. Kernel reduction counts the full 144 dephased mass tables and 625 profiles per table. Exactly 480 accepted profiles occur on 24 tables. The constructive prime-field orbit parameterization and its equivalence proof give unique representatives at every prime. The Rust implementation enumerates 6 and 12 inequivalent kernels at three and five sites.",
+  "statement_sha256": "5d0e8768b22f66f8c00d078a8388d50e6797f367ec3f898b9eeb140b4576bbff",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "place-quadratic-phase-orthogonality-and-composition-scope",
+      "role": "primary",
+      "statement_sha256": "5d0e8768b22f66f8c00d078a8388d50e6797f367ec3f898b9eeb140b4576bbff",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "place-quadratic-phase-orthogonality-and-composition-scope",
+      "role": "secondary",
+      "statement_sha256": "5d0e8768b22f66f8c00d078a8388d50e6797f367ec3f898b9eeb140b4576bbff",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "place-quadratic-phase-orthogonality-and-composition-scope",
+      "role": "secondary",
+      "statement_sha256": "5d0e8768b22f66f8c00d078a8388d50e6797f367ec3f898b9eeb140b4576bbff",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The degree-two family and exhaustive five-site census have their own scopes. The historical larger family also asks for closure under iteration.",
+    "reviewed_statement_sha256": "5d0e8768b22f66f8c00d078a8388d50e6797f367ec3f898b9eeb140b4576bbff",
+    "slug": "place-quadratic-phase-orthogonality-and-composition-scope",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Place-dependent kernels that keep mass and self-compose, beyond p = 5, with the equivalence fixed"
+}

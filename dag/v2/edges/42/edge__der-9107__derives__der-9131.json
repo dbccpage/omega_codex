@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9107::derives::DER-9131",
+  "edge_terms_docs": [],
+  "from_id": "DER-9107",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Local dashboard non-identification supplies the clean-versus-LGGR contrast.",
+  "note_sha256": "cd3cd1531fde7a9c751a79e6ea44a19fd68972a23bfa9a1aa2dac02b2e69d276",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9131"
+}

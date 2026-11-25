@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-47::derives::DER-97",
+  "edge_terms_docs": [],
+  "from_id": "DER-47",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "GaugeCostDistance uses finite_obstruction_certificate_complete and finite_zero_normal_iff_exact_gradient of RootGaugeNormalization to state the result asserting nothing as ObstructionFree of the excess table (same3_nothing_iff_obstructionFree).",
+  "note_sha256": "07f2db7c9a9e5c3dc6a2e96f709f3c37597848c6ce75b730868484ad7a07c7f6",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-97"
+}

@@ -1,0 +1,86 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "82bab9bca64cbc41f8d7edb8b95b5af6e8f95a7ea4ea0c0cc4f0998bebd850fa",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/computation_2026-11-11/REPORT.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "COMP-P-VERSUS-NP-OPEN",
+  "defines_terms": [
+    "p_versus_np_open_question"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "tm_cost_model_laws",
+    "standard_complexity_class_equivalence",
+    "p_versus_np_open_question"
+  ],
+  "id": "OWE-51",
+  "incoming_edge_ids": [
+    "EDGE::DER-12900::motivates_bridge::OWE-51",
+    "EDGE::DER-12901::motivates_bridge::OWE-51",
+    "EDGE::DER-12902::motivates_bridge::OWE-51",
+    "EDGE::DER-191::motivates_bridge::OWE-51",
+    "EDGE::DER-44977::motivates_bridge::OWE-51",
+    "EDGE::DER-44978::motivates_bridge::OWE-51",
+    "EDGE::DER-44979::motivates_bridge::OWE-51",
+    "EDGE::DER-44980::motivates_bridge::OWE-51",
+    "EDGE::DER-44981::motivates_bridge::OWE-51",
+    "EDGE::DER-44982::motivates_bridge::OWE-51",
+    "EDGE::DER-44983::motivates_bridge::OWE-51",
+    "EDGE::DER-44984::motivates_bridge::OWE-51",
+    "EDGE::DER-44985::motivates_bridge::OWE-51",
+    "EDGE::DER-44986::motivates_bridge::OWE-51",
+    "EDGE::DER-44987::motivates_bridge::OWE-51",
+    "EDGE::DER-44988::motivates_bridge::OWE-51",
+    "EDGE::DER-44989::motivates_bridge::OWE-51",
+    "EDGE::DER-44990::motivates_bridge::OWE-51",
+    "EDGE::DER-44991::motivates_bridge::OWE-51",
+    "EDGE::DER-44992::motivates_bridge::OWE-51",
+    "EDGE::OWE-54::supplies_terms::OWE-51",
+    "EDGE::OWE-62::supplies_terms::OWE-51"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N01",
+    "N21"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "OPEN: whether every language with a polynomial-time verifier and polynomially bounded certificates also has a polynomial-time decider (NP is contained in P), for the deterministic Turing machine cost model. This is the Clay Millennium problem as officially stated (claymath.org/millennium/p-vs-np); it is neither derived nor refuted here, and no node of this DAG depends on its answer. Carried today: the definitions and the inclusion P in NP relative to a declared cost model, the verifier and branching characterisations, and transport along polynomial faithful translations (Computation.PolyTimeClasses); the proposition PEqualsNP (NP contained in P within a declared model) is defined there with no theorem about its truth. The atlas readings (a certificate as an exogenous payment, replay as the polynomial check) describe the question and do not bear on its answer. A subexponential algorithm for an NP-complete problem would not by itself give a polynomial one; the reported 2026 refutation of the Exponential Time Hypothesis is unchecked and is not a premise. Source: experiments/computation/from_first_mark_to_quantum_computing.md section 4 and p_vs_np_and_eth_from_genesis.md sections 2.2, 5. Discharge: none expected; the node records the open question and its exact premises.",
+  "statement_sha256": "af1abdca86335856acfcb810aa309728dbe3e88553ed15031c8cee14903dfe76",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q25",
+      "key": "computational-complexity",
+      "label": "Analysis of algorithms and problem complexity",
+      "review_slug": "p-versus-np-for-the-deterministic-turing-model",
+      "role": "primary",
+      "statement_sha256": "af1abdca86335856acfcb810aa309728dbe3e88553ed15031c8cee14903dfe76",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03D",
+      "key": "computability",
+      "label": "Computability and recursion theory",
+      "review_slug": "p-versus-np-for-the-deterministic-turing-model",
+      "role": "secondary",
+      "statement_sha256": "af1abdca86335856acfcb810aa309728dbe3e88553ed15031c8cee14903dfe76",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The recorded open question is whether polynomial-time verification with polynomial-length certificates always yields a polynomial-time determiner for the same binary language.",
+    "reviewed_statement_sha256": "af1abdca86335856acfcb810aa309728dbe3e88553ed15031c8cee14903dfe76",
+    "slug": "p-versus-np-for-the-deterministic-turing-model",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "P versus NP relative to a Turing cost model: open"
+}

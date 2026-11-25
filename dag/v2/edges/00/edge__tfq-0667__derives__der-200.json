@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0667::derives::DER-200",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0667",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports EmpiricalRepair and uses its finite sum with sum_add, sum_mul, sum_congr, sum_le and sum_zero for the score, the L1 distance and the Lipschitz bound.",
+  "note_sha256": "126b356062f6fe3b2c06194ac0d22bb11a6b60cd70052e03a4e801442397f33a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-200"
+}

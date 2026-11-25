@@ -1,0 +1,146 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/WdpBatch5.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.WdpBatch5",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch5_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "2b0640b4e30fa7f6295f20915ec37e92e2e11ec6978f16286a7080f2ae380d91",
+      "theorems": [
+        "gaussian_int_one_plus_i_not_invertible",
+        "gaussian_rat_one_plus_i_inverse",
+        "skew_complex_structure_two_orientations",
+        "perm_intertwines_d0",
+        "perm_intertwines_d1",
+        "edge_sign_transport_preserves_d1_d0_zero",
+        "edge_sign_transport_preserves_l1_residual",
+        "antisym_excess_loop_zero",
+        "antisym_excess_skew",
+        "antisym_excess_raising_is_coboundary",
+        "symmetric_excess_invisible_to_antisym",
+        "partial_filled_kernel_strictly_larger",
+        "carrier_identification_breaks_same23_loop",
+        "boundary_leakage_ne_quotient_on_harmonic_cycle",
+        "l1_and_l2sq_disjoint_replica_additive",
+        "ratAbs_nonneg_mul",
+        "l1_degree_one_homogeneous",
+        "l2sq_fails_degree_one_homogeneity",
+        "unsquared_l2_fails_disjoint_additivity"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "2adda3b77e1146fffbff28fb58b8bfc9668fc482dab142ae08669ada59180d7a",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0558_wdp_handoff_to_l1.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "bac82e01e5697c0e23f168e1e3287e4540780be3e452609461998112b19a4e70",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp/discrete_gauge_and_topology.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "PGW-WDP-HANDOFF-TO-L1",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0558",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0558",
+    "EDGE::TFQ-0555::derives::TFQ-0558"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0357"
+    ],
+    "claim_type": "OPEN_OBLIGATION",
+    "parents": [
+      "TFQ-0555"
+    ],
+    "primary_rust_module": "code/rust/src/wdp/discrete_gauge_and_topology.rs",
+    "stage": "06_wdp",
+    "uuid": "315f5352-fe40-5e3f-89d1-0633412de97d"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0558::derives::TFQ-0357",
+    "EDGE::TFQ-0558::extends_to::DER-162",
+    "EDGE::TFQ-0558::extends_to::DER-214",
+    "EDGE::TFQ-0558::extends_to::DER-32062",
+    "EDGE::TFQ-0558::motivates_bridge::OWE-4062"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The Local-Green/Global-Red (LGGR) quotient adapter provides a certified handoff from WDP obstruction signatures to downstream L1 theory. LGGR accepts iff $\\Phi_1 = 0 \\wedge \\Gamma_2 = 0$; boundary leakage fails to detect non-trivial harmonic cycles.",
+  "statement_sha256": "1a8d80d991f2f9ce2f0e24556b9eca615a5b175c6ca181b4e72a2ae42153117c",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "quotient-acceptance-versus-boundary-leakage",
+      "role": "primary",
+      "statement_sha256": "1a8d80d991f2f9ce2f0e24556b9eca615a5b175c6ca181b4e72a2ae42153117c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "quotient-acceptance-versus-boundary-leakage",
+      "role": "secondary",
+      "statement_sha256": "1a8d80d991f2f9ce2f0e24556b9eca615a5b175c6ca181b4e72a2ae42153117c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "TFQ-0293",
+      "statement_sha256": "7f38993df7ca545edd844b95c3c24162c107c4d1e87d81165099b750e0ed71bc"
+    },
+    "rationale": "The registered decision rule compares the repair and closure pair to zero. A harmonic cycle separates the boundary-leakage readout from this quotient decision.",
+    "reviewed_statement_sha256": "1a8d80d991f2f9ce2f0e24556b9eca615a5b175c6ca181b4e72a2ae42153117c",
+    "slug": "quotient-acceptance-versus-boundary-leakage",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Handoff To L1"
+}

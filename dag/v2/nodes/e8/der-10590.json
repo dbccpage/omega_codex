@@ -1,0 +1,97 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Source/FinitePrefixBudget.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Source.FinitePrefixBudget",
+      "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/finite_prefix_budget_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "dae61f880e32cdc959df35d6b96f23ecf18365f53d825e127fdca97f46cdb37f",
+      "theorems": [
+        "spending_prefix_invariant",
+        "interleaved_lift_event_bound"
+      ]
+    },
+    {
+      "bound_sha256": "b1b582a087b8edc8501f26894560fcc1516fb26c743253ac42bcd80dfab8fe50",
+      "crate": "inquiry-boundary",
+      "file": "code/rust/src/cognitive_warfare/tests/prefix_budget.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:prefix_budget"
+    },
+    {
+      "content_sha256": "9db695976fe65d7e92473a7e96f2fbcf46a857bdc53624d17546d288e850b020",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/prefix_budget.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "4bc1c48eadc594c54872519c4f9bec7425c8fe91442592ad8205561c4c9c21c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "CW-M24-PREFIX-BUDGET",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10590",
+  "incoming_edge_ids": [
+    "EDGE::DER-10556::extends_to::DER-10590",
+    "EDGE::OWE-01::supplies_terms::DER-10590"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In CognitiveWarfare.Source.FinitePrefixBudget, 2 theorems check the following. If each charge fits the budget drop up to a horizon, the spent charge plus the remaining budget stays at most the initial budget at every tick up to the horizon. With a non-increasing budget that drops strictly at each lift, the lift count plus the final budget is at most the initial budget. Axioms used are within propext and Quot.sound. The Rust port code/rust/src/cognitive_warfare/src/prefix_budget.rs is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/prefix_budget.rs (2 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.",
+  "statement_sha256": "f32799397d87cf30ea8d386ea43e759854538d9e71bf329b2c086420dcd64f0b",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "finite-prefix-charge-and-strict-lift-budget-invariants",
+      "role": "primary",
+      "statement_sha256": "f32799397d87cf30ea8d386ea43e759854538d9e71bf329b2c086420dcd64f0b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "finite-prefix-charge-and-strict-lift-budget-invariants",
+      "role": "secondary",
+      "statement_sha256": "f32799397d87cf30ea8d386ea43e759854538d9e71bf329b2c086420dcd64f0b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Charges bounded by the drop sum to a prefix bound. Strict drops on declared lift ticks bound the number of lifts by the starting budget.",
+    "reviewed_statement_sha256": "f32799397d87cf30ea8d386ea43e759854538d9e71bf329b2c086420dcd64f0b",
+    "slug": "finite-prefix-charge-and-strict-lift-budget-invariants",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Finite prefix budget invariants"
+}

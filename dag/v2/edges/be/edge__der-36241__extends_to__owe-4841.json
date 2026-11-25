@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-36241::extends_to::OWE-4841",
+  "edge_terms_docs": [],
+  "from_id": "DER-36241",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Discharge on the checked terms. image_shift_costs, packet_minima, line_quotient_coordinates, plane_quotient_coordinates, line_readout_section, plane_readout_section.",
+  "note_sha256": "73174b058e5d7d952a0df68eb18bd6a2c37c2bcc2ee25363c136499550a8a962",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-4841"
+}

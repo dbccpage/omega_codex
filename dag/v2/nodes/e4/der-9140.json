@@ -1,0 +1,134 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/IncidenceIdentity.lean",
+      "kind": "lean_decl",
+      "module": "IncidenceIdentity",
+      "receipt_path": "dag/derivations/integration/evidence/lean_receipts/incidence_identity_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a5c728a468813862e12b37cafb5ee9a4c62c81f256dca0e8a6975e493305ecbd",
+      "theorems": [
+        "local_identity_iff",
+        "filling_gives_partial_matching",
+        "partial_matching_iff_realizable",
+        "same_local_identity_different_recurrence",
+        "respects_generated_identity",
+        "quotient_fill_eq_iff",
+        "quotient_fill_respects",
+        "quotient_fill_locally_distinct",
+        "completion_iff_no_local_collapse",
+        "quotient_factorization",
+        "forced_identity_iff",
+        "possible_identity_iff",
+        "three_links_force_collapse",
+        "three_links_have_no_completion",
+        "fill_after_omitting_locally_distinct",
+        "fill_after_omitting_respects_kept_edges",
+        "each_two_links_have_completion"
+      ]
+    },
+    {
+      "bound_sha256": "fddeffe4973190944e871d6c6368e2cb6bfcf55206b98dd3f738780e14de8b72",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/distinction.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_distinction"
+    },
+    {
+      "content_sha256": "cf4885f0ac0631c57e93cbc8b4ac86d7ebe08de7e36b7f5338b035edea4ccc01",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9140_incidence_identity.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "7ae14f9b4fe6020c3fe65661d803ac66c974ae9203f62552505056f864c110af",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/incidence_identity.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "INCIDENCE-IDENTITY-COMPLETION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9140",
+  "incoming_edge_ids": [
+    "EDGE::DER-04::motivates_bridge::DER-9140",
+    "EDGE::DER-800::motivates_bridge::DER-9140",
+    "EDGE::OWE-01::supplies_terms::DER-9140"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9140::derives::DER-346",
+    "EDGE::DER-9140::derives::DER-707",
+    "EDGE::DER-9140::derives::DER-9150",
+    "EDGE::DER-9140::derives::DER-9167",
+    "EDGE::DER-9140::extends_to::DER-16785",
+    "EDGE::DER-9140::extends_to::DER-16787",
+    "EDGE::DER-9140::extends_to::DER-31746",
+    "EDGE::DER-9140::motivates_bridge::OWE-3221",
+    "EDGE::DER-9140::motivates_bridge::OWE-3224",
+    "EDGE::DER-9140::motivates_bridge::OWE-3978",
+    "EDGE::DER-9140::motivates_bridge::OWE-3988",
+    "EDGE::DER-9140::motivates_bridge::OWE-3989",
+    "EDGE::DER-9140::motivates_bridge::OWE-3990",
+    "EDGE::DER-9140::motivates_bridge::OWE-3991",
+    "EDGE::DER-9140::motivates_bridge::OWE-4094",
+    "EDGE::DER-9140::motivates_bridge::OWE-4095"
+  ],
+  "research_map_refs": [
+    "N28",
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For supplied incidences with two poles and declared links, agreement on local equality leaves cross-incidence recurrence underdetermined. A locally distinct filling respecting the links exists exactly when the generated equivalence keeps each local pair distinct. Every respecting filling factors uniquely through the quotient, which records the forced equalities. Adding a proposed equality tests its possibility. The Rust finite cases exercise the shared and fresh fillings, link completion, and the three-link obstruction.",
+  "statement_sha256": "506edd5e687cecc56f1ebaa8156d2defcac714075cd2ec151bbda2d50a8a4f04",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "incidence-link-quotient-and-extension-criterion-for-distinct-local-poles",
+      "role": "primary",
+      "statement_sha256": "506edd5e687cecc56f1ebaa8156d2defcac714075cd2ec151bbda2d50a8a4f04",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "incidence-link-quotient-and-extension-criterion-for-distinct-local-poles",
+      "role": "secondary",
+      "statement_sha256": "506edd5e687cecc56f1ebaa8156d2defcac714075cd2ec151bbda2d50a8a4f04",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "incidence-link-quotient-and-extension-criterion-for-distinct-local-poles",
+      "role": "secondary",
+      "statement_sha256": "506edd5e687cecc56f1ebaa8156d2defcac714075cd2ec151bbda2d50a8a4f04",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A respecting locally distinct filling exists when the generated equivalence keeps each local pair distinct. Every such assignment factors uniquely through the quotient.",
+    "reviewed_statement_sha256": "506edd5e687cecc56f1ebaa8156d2defcac714075cd2ec151bbda2d50a8a4f04",
+    "slug": "incidence-link-quotient-and-extension-criterion-for-distinct-local-poles",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Local distinction and cross-incidence identity"
+}

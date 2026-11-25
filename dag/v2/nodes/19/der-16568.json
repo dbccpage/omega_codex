@@ -1,0 +1,91 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/RecoveredStructures.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.RecoveredStructures",
+      "receipt_path": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "94a369abf190d75c036e24aac1cfe4930188581f4713757806fe33bc6f74fd30",
+      "theorems": [
+        "det_one_by_one",
+        "det_two_by_two"
+      ]
+    },
+    {
+      "content_sha256": "c7e4ff5af8466d7fad099542fa937f4e50c86c0be593fffbe7ee4e0d5a2b9f0b",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78f6d543b46d54e88b3c49fd6d16de1dd5ea7ca65e4971e436e0c8cf04b5c03f",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/Parallel5043054354/Statements.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "97c308cfdd71e145fe15617787cebbf5cac780048d9c5be64828c1f87b4ad373",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ExactRat/Linear.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "RECOVERED-4353",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16568",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16568"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16568::derives::DER-16574",
+    "EDGE::DER-16568::extends_to::OWE-4353"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The recursive Laplace determinant over QN gives x on [[x]] and a·d−b·c on [[a,b],[c,d]].",
+  "statement_sha256": "e048989b35a73780c432a2f018ad908413b40bf9a600216e1ad7b78c791bee00",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "small-rational-laplace-determinants",
+      "role": "primary",
+      "statement_sha256": "e048989b35a73780c432a2f018ad908413b40bf9a600216e1ad7b78c791bee00",
+      "system": "MSC2020"
+    },
+    {
+      "code": "12J15",
+      "key": "ordered-fields",
+      "label": "Ordered fields",
+      "review_slug": "small-rational-laplace-determinants",
+      "role": "secondary",
+      "statement_sha256": "e048989b35a73780c432a2f018ad908413b40bf9a600216e1ad7b78c791bee00",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The recursive determinant computes the stated one-by-one and two-by-two forms.",
+    "reviewed_statement_sha256": "e048989b35a73780c432a2f018ad908413b40bf9a600216e1ad7b78c791bee00",
+    "slug": "small-rational-laplace-determinants",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Laplace determinants in dimensions one and two"
+}

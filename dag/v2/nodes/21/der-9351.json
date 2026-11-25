@@ -1,0 +1,103 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/H3SeedSixth.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.H3SeedSixth",
+      "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_seed_sixth.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "5378705b3a5cc0cbc1e67ee45768dae6be5d57ba99265807bf3ce04d0b3365b4",
+      "theorems": [
+        "Reach.zero_eq",
+        "count_cons_self",
+        "count_rep",
+        "count_nil",
+        "count_cons",
+        "length_rep",
+        "givenA_only",
+        "identify_perform_eq",
+        "cost5_given",
+        "cost6_given",
+        "cost5_loop1",
+        "cost6_loop1",
+        "try5_iff_step6",
+        "step5_to_step6",
+        "loops_allowed",
+        "xrx_is_a_result",
+        "apart_loop_costs_agree",
+        "merged_without_loop_costs_agree",
+        "cost_loopState",
+        "cost5_loopState",
+        "loop_cost_gap",
+        "given_step_cost6_le",
+        "reach_merged",
+        "merged_loop_minimum",
+        "fifth_potential_fails",
+        "fifth_potential_not_lower_bound"
+      ]
+    },
+    {
+      "content_sha256": "2042ad4340e546f385d66c73d492f8ca3f528440d4de9fde81a485b5e1396b93",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9308_sixth.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "H3-SEED-SIXTH-MODULE",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9351",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9351"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9351::derives::DER-9356",
+    "EDGE::DER-9351::motivates_bridge::OWE-5005"
+  ],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Terms are written 0 ... n - 1. A new term is the next index. Identification is the ordered map of the pin (u < v, the survivor written u). An assertion list records multiplicity by repetition; cost reads the length and the counts, not the list order. Rewriting-sameness is not quotiented here. Each derived claim carries one layer, named in its docstring. The count and length equations are calculation steps. Lean module WitnessedDifference.H3SeedSixth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the sixth seed (DER-9308; row partial). It does not change any seed row.",
+  "statement_sha256": "3b2d2c6e087138ed04d68f42500f43addc63046491803c88d1b74c43a94c35fb",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "sixth-loop-permission-and-fifth-cost-counterexample",
+      "role": "primary",
+      "statement_sha256": "3b2d2c6e087138ed04d68f42500f43addc63046491803c88d1b74c43a94c35fb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "sixth-loop-permission-and-fifth-cost-counterexample",
+      "role": "secondary",
+      "statement_sha256": "3b2d2c6e087138ed04d68f42500f43addc63046491803c88d1b74c43a94c35fb",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The ordered identification makes a loop in one sixth change. The fifth valuation differs on that same result, exposing the dependence on the cost rule.",
+    "reviewed_statement_sha256": "3b2d2c6e087138ed04d68f42500f43addc63046491803c88d1b74c43a94c35fb",
+    "slug": "sixth-loop-permission-and-fifth-cost-counterexample",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Sixth seed: nothing forbidden, loops allowed, fifth cost fails on a merged loop"
+}

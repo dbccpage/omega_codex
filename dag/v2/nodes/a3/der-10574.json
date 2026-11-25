@@ -1,0 +1,137 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Source/ProgrammeProtocols.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Source.ProgrammeProtocols",
+      "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/programme_protocols_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "51446772bf4a3834a8548df99c970e36024d228fef31fc84c8f7db1706469580",
+      "theorems": [
+        "inventory_complete",
+        "exact_partition",
+        "exact_archive_subset",
+        "self_match",
+        "listed_lengths_identify",
+        "byte_identity_within_catalogue",
+        "fixed_reading_of_equal_bytes",
+        "digest_not_prose_truth",
+        "digest_not_semantic_equivalence",
+        "changed_content_control",
+        "keyAt_slot",
+        "slot_keyAt",
+        "crosswalk_bijective",
+        "six_classes",
+        "classification_conservation",
+        "classified_counts",
+        "m23_writes_own_counts",
+        "preserves_DER_10535"
+      ]
+    },
+    {
+      "bound_sha256": "7f9a67352124f561cd07e0bf8b8cf20e1567c5ae392356e69f95c1b6e67934c3",
+      "crate": "inquiry-boundary",
+      "file": "code/rust/src/cognitive_warfare/tests/m23_programme_protocols.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:m23_programme_protocols"
+    },
+    {
+      "content_sha256": "cdb458fcc27e08ec19227ef582ccbdfee795f8ec5a16cf07673f4ee060327346",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/economics_benchmark/files.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "eecf69f4ff774967711c91f1f53be72ca01f7ff42ceb144d4c39525a38869049",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/longitudinal/archive.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "2ea4702dc14e3c0d4d8693e82811da505848ceae6526f3e117b2a42f3c86bc5a",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/ranking_campaign/archive.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "a3bcb5edc4cc2bb130b08cec4bd7d04568b7a80382dec917c767c00f4e541323",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10574_programme_protocols.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "24f20901452fadee64caf23e76cc12d648587cdf6af15dcb24babb9ed859c6e4",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/source/documentation/programme/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4bc1c48eadc594c54872519c4f9bec7425c8fe91442592ad8205561c4c9c21c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "CW-M23-PROGRAMME",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10574",
+  "incoming_edge_ids": [
+    "EDGE::DER-10535::motivates_bridge::DER-10574",
+    "EDGE::OWE-01::supplies_terms::DER-10574"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "code/rust/src/cognitive_warfare/tests/m23_programme_protocols.rs reads all twelve M23 Markdown documents under dag/derivations/cw_migration/source/documentation/ and checks their byte lengths, SHA-256 digests, first H1 headings, crosswalk and unit-taxonomy row keys, and literal path bindings in economics_benchmark/files.rs, longitudinal/archive.rs, and ranking_campaign/archive.rs (4 distinct native archive inputs vs 8 documents outside those archive lists), with corruption, truncation, heading, and missing-reference controls. CognitiveWarfare.Source.ProgrammeProtocols checks the 3+3+6 document partition, 4-input archive subset, byte-identity vs prose-truth separation, bijective 8-key crosswalk indexing, class-sum conservation under arbitrary supplied labelings, and non-interference with DER-10535 across 18 theorems. These checks establish raw-byte custody and manifest bindings; sentence-level experimental claims stay open, and atlas spine numerals remain at DER-10535.",
+  "statement_sha256": "c539e9aac4c61e34ae064e8d98d7082c991b3780bb36f9a154e1add0f6cd8399",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "programme-document-custody-and-archive-input-partition",
+      "role": "primary",
+      "statement_sha256": "c539e9aac4c61e34ae064e8d98d7082c991b3780bb36f9a154e1add0f6cd8399",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "programme-document-custody-and-archive-input-partition",
+      "role": "secondary",
+      "statement_sha256": "c539e9aac4c61e34ae064e8d98d7082c991b3780bb36f9a154e1add0f6cd8399",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The twelve documents have checked bytes, headings and keys, and four occur in the stated archive input sets.",
+    "reviewed_statement_sha256": "c539e9aac4c61e34ae064e8d98d7082c991b3780bb36f9a154e1add0f6cd8399",
+    "slug": "programme-document-custody-and-archive-input-partition",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "M23 programme and protocol custody: 12 documents, 4 archive input paths, and semantic boundary"
+}

@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-08::supplies_terms::DER-22",
+  "edge_terms_docs": [],
+  "from_id": "OWE-08",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Node DER-22 requires explicit admission(s) provided by OWE-08.",
+  "note_sha256": "d9aa718cc68499e5f2318678c8a657a48b03afd9cf7615fbc7270888c73584d6",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "ten_stick_carrier_and_period_four_necessity_terms"
+  ],
+  "to_id": "DER-22"
+}

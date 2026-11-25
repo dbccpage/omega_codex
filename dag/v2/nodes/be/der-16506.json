@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/BooleanDiagonal.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.BooleanDiagonal",
+      "receipt_path": "dag/derivations/integration/parallel_50_after_3391/BooleanDiagonal.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "7faee27cc897a64847d5573a95fd820eb87f1b7f0d2d5b1840ecab6371dbf1e9",
+      "theorems": [
+        "diagonal_disagrees"
+      ]
+    },
+    {
+      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "impossibility",
+  "code": "QUEUE-PROOF-3459",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16506",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16506"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16506::extends_to::OWE-3459"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For every binary natural-number evaluator with Boolean outputs, no row agrees at all inputs with the negated diagonal. Substitution of the row index yields the disagreement.",
+  "statement_sha256": "76eb91cb33f9a7c47205d3dc2057c4d5279bc9fd4c51b651afc314693f3e3631",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "03D",
+      "key": "computability",
+      "label": "Computability and recursion theory",
+      "review_slug": "boolean-diagonal-disagreement-for-indexed-evaluators",
+      "role": "primary",
+      "statement_sha256": "76eb91cb33f9a7c47205d3dc2057c4d5279bc9fd4c51b651afc314693f3e3631",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "boolean-diagonal-disagreement-for-indexed-evaluators",
+      "role": "secondary",
+      "statement_sha256": "76eb91cb33f9a7c47205d3dc2057c4d5279bc9fd4c51b651afc314693f3e3631",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "For any Nat-indexed Boolean evaluator the negated diagonal differs from every row at its row index.",
+    "reviewed_statement_sha256": "76eb91cb33f9a7c47205d3dc2057c4d5279bc9fd4c51b651afc314693f3e3631",
+    "slug": "boolean-diagonal-disagreement-for-indexed-evaluators",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Boolean diagonal disagreement for every indexed evaluator"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-15050::motivates_bridge::OWE-11000",
+  "edge_terms_docs": [],
+  "from_id": "DER-15050",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Binds the constructive obstruction gate adapter to anomalon PR #1715 (bf2add1107) and narrows OWE-11000 to merge and deployment onto anomalon main while keeping OWE-11000 open.",
+  "note_sha256": "5c5f46695c47703b2754c8e76e934ec919ea8aea1bf6689cf5b3dfb9a673d41a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-11000"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-24::derives::DER-33",
+  "edge_terms_docs": [],
+  "from_id": "DER-24",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Constructive boolean equivalence collapsed4Bool and Regime4 refinement transitions ground endpoint_question and history_keeps_separation.",
+  "note_sha256": "f98bf5b783932d26b4aa7fc7b27d109a7942cdcaef3bdea76009ce0c30bd3b98",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-33"
+}

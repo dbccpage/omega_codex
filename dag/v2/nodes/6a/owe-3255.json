@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "3e341a4426353bae3fe53246560951d92d860d3132523e50337bb4cf98aab4e3",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/effect_ack_crash/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3255",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3255",
+  "incoming_edge_ids": [
+    "EDGE::DER-383::motivates_bridge::OWE-3255",
+    "EDGE::OWE-3000::supplies_terms::OWE-3255"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Process replay of Anomalon record_log: the no-effect and effect-before-store cuts leave byte-identical journal segment and head pin, both recover as Orphan; keyed serve_once retry after a pre-ack crash returns Executed (2 effects), then Stored Read in dag/derivations/06_wdp/effect_ack_crash/README.md (sha256 0de1a37ed137), table. The reader could not decide whether a node carries it (DER-383 (replay is external-code evidence; Rust test checks_g08/test_effect_ack_crash checks the abstract decision only)). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "4d64d6192a12eb08839fd959c37f2b4b3e90a736be9f8bd448cec20086d21e9d",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "durable-ack-gap-process-crash-recovery-comparison",
+      "role": "primary",
+      "statement_sha256": "4d64d6192a12eb08839fd959c37f2b4b3e90a736be9f8bd448cec20086d21e9d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "durable-ack-gap-process-crash-recovery-comparison",
+      "role": "secondary",
+      "statement_sha256": "4d64d6192a12eb08839fd959c37f2b4b3e90a736be9f8bd448cec20086d21e9d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The recorded external replay compares two indistinguishable recovered cuts and then a duplicate keyed effect before durable completion. The native registration gives the abstract decision obstruction.",
+    "reviewed_statement_sha256": "4d64d6192a12eb08839fd959c37f2b4b3e90a736be9f8bd448cec20086d21e9d",
+    "slug": "durable-ack-gap-process-crash-recovery-comparison",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Process replay of Anomalon record_log: the no-effect and effect-before-store cuts leave byte-identical …"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0692::extends_to::DER-199",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0692",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "GenesisIncidence carries the triangle Betti numbers by explicit kernel and image certificates; here the same triangle (edge order 01, 02, 12) gets Laplacian 3 id and the scaled Hodge split, and the rank-certificate style is applied to a two-hole complex; cited, not imported.",
+  "note_sha256": "c67b112f9b7e557fd479fd54c6ea28566a65104fce0021810ad845efe9090607",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-199"
+}

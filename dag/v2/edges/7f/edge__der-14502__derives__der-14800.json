@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-14502::derives::DER-14800",
+  "edge_terms_docs": [],
+  "from_id": "DER-14502",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Aligns finite report-closure residue and rooted holonomy refusal receipts with Stage 5 LocalGlobalSystem.",
+  "note_sha256": "45b69cf4a8a844ffc0729e8d59321325b4b5344f891ec75649bd577ebae09867",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14800"
+}

@@ -1,0 +1,119 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/LocalGlobalObstruction.lean",
+      "kind": "lean_decl",
+      "module": "LocalGlobalObstruction",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/local_global_obstruction_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "cbfc21e395e4b77d3b03faa6b4c12363edc4ef09ca66301e450b0ad7bae5516d",
+      "theorems": [
+        "rotEdge_preserves_validRepair",
+        "oq07_weights_not_forced_without_symmetry",
+        "oq07_transitive_symmetry_forces_equal_weights",
+        "rt11_non_transitive_swap23_allows_unequal_weights"
+      ]
+    },
+    {
+      "content_sha256": "2de09c9daf6d3a9c9416d9201ffc00341f20caaacf738e674b983532f33a4234",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "192c2d2cbac79aab2530b4ebe09090af8b923b0a65d5344d03cef677d3407907",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "912e6d5c640fb414b4b4d3bbb3f380f05c8616b79f4d53b7308e96d7d284a601",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_14_oq_07_rt_11_l1_weight_symmetry.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6b34681e89924a11aaa68efd4da2bb0dc094c9c666aa738a3f72dcd9792dd421",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py",
+      "role": "legacy_audit_script_archived"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "OQ-07-RT-11-L1-WEIGHT-SYMMETRY",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S5_additive_cost_target"
+  ],
+  "id": "DER-14",
+  "incoming_edge_ids": [
+    "EDGE::DER-13::derives::DER-14",
+    "EDGE::OWE-01::supplies_terms::DER-14",
+    "EDGE::OWE-03::supplies_terms::DER-14"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-14::derives::DER-27",
+    "EDGE::DER-14::derives::DER-49",
+    "EDGE::DER-14::derives::DER-76",
+    "EDGE::DER-14::derives::DER-83",
+    "EDGE::DER-14::extends_to::DER-114",
+    "EDGE::DER-14::motivates_bridge::OWE-09",
+    "EDGE::DER-14::motivates_bridge::OWE-3944"
+  ],
+  "research_map_refs": [
+    "N29",
+    "N30",
+    "OQ-07",
+    "RT-11"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Positive edge weights w_i > 0 on the 3-cycle are forced equal (w1 = w2 = w3) under cyclic edge-transitive symmetry, whereas without symmetry or under a non-transitive involution swapping only edges 2 and 3, unequal positive weights (w1 = 1, w2 = w3 = 2) remain invariant and tilt minimum-cost repair toward edge 1.",
+  "statement_sha256": "c3edaa10a7f1d3b0501484e0e0df6e86c49127ac334b14e3815ebf3ad77060fa",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "edge-transitive-symmetry-and-equal-l1-weights",
+      "role": "primary",
+      "statement_sha256": "c3edaa10a7f1d3b0501484e0e0df6e86c49127ac334b14e3815ebf3ad77060fa",
+      "system": "MSC2020"
+    },
+    {
+      "code": "46",
+      "key": "functional-analysis",
+      "label": "Functional analysis",
+      "review_slug": "edge-transitive-symmetry-and-equal-l1-weights",
+      "role": "secondary",
+      "statement_sha256": "c3edaa10a7f1d3b0501484e0e0df6e86c49127ac334b14e3815ebf3ad77060fa",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "edge-transitive-symmetry-and-equal-l1-weights",
+      "role": "secondary",
+      "statement_sha256": "c3edaa10a7f1d3b0501484e0e0df6e86c49127ac334b14e3815ebf3ad77060fa",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A transitive three-edge action forces equal weights. An involution with two edge orbits allows different weights and a changed repair preference.",
+    "reviewed_statement_sha256": "c3edaa10a7f1d3b0501484e0e0df6e86c49127ac334b14e3815ebf3ad77060fa",
+    "slug": "edge-transitive-symmetry-and-equal-l1-weights",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Edge-Transitive vs Non-Transitive Positive L1 Weight Forcing (OQ-07 / RT-11)"
+}

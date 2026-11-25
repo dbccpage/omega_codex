@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "dc75aae7ec4bcf02af35aa979c3f2dc977586576e96b54ed932d7fb9364238cb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/tfqm-proof-review-repair-lift.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "64e778a498f62ba50de80c040a918b34802747fa933d9c6b0c80a1293f9bb6b7",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_source_readouts/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4932",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4932",
+  "incoming_edge_ids": [
+    "EDGE::DER-17110::extends_to::OWE-4932",
+    "EDGE::DER-189::motivates_bridge::OWE-4932",
+    "EDGE::OWE-3000::supplies_terms::OWE-4932"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-17110. Recovered claim (low value): Counterexample by definitions: a TerminalPacket with boundary repaired and flag true satisfies PacketRepaired while an always-False admissibility system has no RepairCertificate (classifier status openObstruction). Read in dag/derivations/integration/source_reviews/tfqm-proof-review-repair-lift.md (sha256 dc75aae7ec4b), Finding 1. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "19e3ea11fab561804d2d5ee2b30654745c98e9ef89552d4dd9af07dedff48d3a",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "repaired-packet-flags-without-admissible-repair-certificate",
+      "role": "primary",
+      "statement_sha256": "19e3ea11fab561804d2d5ee2b30654745c98e9ef89552d4dd9af07dedff48d3a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "repaired-packet-flags-without-admissible-repair-certificate",
+      "role": "secondary",
+      "statement_sha256": "19e3ea11fab561804d2d5ee2b30654745c98e9ef89552d4dd9af07dedff48d3a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The repaired packet predicate holds on the supplied flags. The always-false admissibility condition prevents a repair certificate.",
+    "reviewed_statement_sha256": "19e3ea11fab561804d2d5ee2b30654745c98e9ef89552d4dd9af07dedff48d3a",
+    "slug": "repaired-packet-flags-without-admissible-repair-certificate",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Counterexample by definitions: a TerminalPacket with boundary repaired and flag true satisfies …"
+}

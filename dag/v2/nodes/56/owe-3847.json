@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1483da478b487b43a40ba346be3116982653bce7e162cc7c85d7069630c9105b",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_finite_qm_core/phase_kernels/trace_character_gauss/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3847",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3847",
+  "incoming_edge_ids": [
+    "EDGE::DER-11517::extends_to::OWE-3847",
+    "EDGE::DER-62::motivates_bridge::OWE-3847",
+    "EDGE::OWE-3000::supplies_terms::OWE-3847"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged natively in core Lean 4.33.0 by DER-11517 (odd prime-power trace character psi(x) = zeta_p^{Tr(x)}, uniform p^(k-1) trace fibers, linear dichotomy, quadratic Gauss norm q, and prime Gauss norm/sign laws: PhaseKernels.TraceCharacterGauss and test_trace_character_gauss.rs). Recovered claim (low value): Let F = GF(q), q = p^k with p an odd prime, and psi(x) = zeta_p^{Tr(x)}. Then (i) the sum of psi(bx) over x in F is q if b = 0 and 0 otherwise; (ii) for every a != 0 and every b, |sum_x psi(a x^2 + b x)|^2 = q; (iii) for prime p, g_p = sum_x zeta_p^{x^2} satisfies g_p^2 = (-1)^{(p-1)/2} p, so |g_p|^2 = p. The absolute trace GF(p^k) -> GF(p) has uniform fibres of size p^{k-1}. Listed in the legacy claim map tfqm_pfprust_2026-11-11/mub_numbertheory-0.map.json as mub_numbertheory-0/gauss-sum-norm-odd-q; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "97da7e9bafe3b5b3d459f1016a6811131a99db0253e53c4d95bc7f360e08ce30",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "absolute-trace-fibre-size-and-trace-character-gauss-identities",
+      "role": "primary",
+      "statement_sha256": "97da7e9bafe3b5b3d459f1016a6811131a99db0253e53c4d95bc7f360e08ce30",
+      "system": "MSC2020"
+    },
+    {
+      "code": "43",
+      "key": "harmonic-analysis",
+      "label": "Abstract harmonic analysis",
+      "review_slug": "absolute-trace-fibre-size-and-trace-character-gauss-identities",
+      "role": "secondary",
+      "statement_sha256": "97da7e9bafe3b5b3d459f1016a6811131a99db0253e53c4d95bc7f360e08ce30",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The uniform trace fibres and character construction give the exact linear, quadratic norm and prime sign statements on the specified finite fields.",
+    "reviewed_statement_sha256": "97da7e9bafe3b5b3d459f1016a6811131a99db0253e53c4d95bc7f360e08ce30",
+    "slug": "absolute-trace-fibre-size-and-trace-character-gauss-identities",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Let F = GF(q), q = p^k with p an odd prime, and psi(x) = zeta_p^{Tr(x)}"
+}

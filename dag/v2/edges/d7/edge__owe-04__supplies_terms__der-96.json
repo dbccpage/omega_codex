@@ -1,0 +1,16 @@
+{
+  "edge_id": "EDGE::OWE-04::supplies_terms::DER-96",
+  "edge_terms_docs": [],
+  "from_id": "OWE-04",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "ObstructionProtocolWitnesses requires step history dynamics M3_step_history_dynamics (ReachRM, ReachG, ReachGEdit) and inherits carrier multiplicity M1_carrier_multiplicity with the atom-list carrier of PairExcessCost.",
+  "note_sha256": "edefb3cf1682f98aa8c7bb684c8914a37e232ae6786a79bc8f492c9cf0a3b28c",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "M1_carrier_multiplicity",
+    "M3_step_history_dynamics"
+  ],
+  "to_id": "DER-96"
+}

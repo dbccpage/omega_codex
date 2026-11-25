@@ -1,0 +1,148 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/ProjectionObstruction/Curvature/SU2Curvature.lean",
+      "kind": "lean_decl",
+      "module": "ProjectionObstruction.Curvature.SU2Curvature",
+      "receipt_path": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_curvature_su2_curvature_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "9a948858bed33d8d1607e40cd69c2fafa295531fa2565dbe17f23881ccd863cb",
+      "theorems": [
+        "mul_one",
+        "one_mul",
+        "re_mul_comm",
+        "tr_mul_comm",
+        "conj_conj",
+        "conj_one",
+        "qi_is_unit",
+        "qj_is_unit",
+        "qk_is_unit",
+        "qi_mul_qj",
+        "qj_mul_qi",
+        "non_abelian_witness",
+        "flatness_of_one",
+        "flat_unit_q0",
+        "commutator_is_neg_one",
+        "non_abelian_curvature_defect",
+        "gauge_conjugation_re",
+        "curvature_gauge_invariance",
+        "total_curvature_additive"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b584f08a0f602237c65d10d65b176cc804599480ff9dce36c0dc75390cd405f9",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/tfq_0683_discrete_su2_quaternion_holonomy_and_plaquette_curvature.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "7e0f1869d536afdd2588f906256093b1104a1e09b1cc7bc5c0ef600ad71156c2",
+      "kind": "local_disk",
+      "path": "code/rust/src/po/relational_spacetime.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PO-CURVATURE-SU2-CURVATURE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0683",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0683",
+    "EDGE::TFQ-0682::derives::TFQ-0683"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0684"
+    ],
+    "claim_type": "DERIVED",
+    "parents": [
+      "TFQ-0682"
+    ],
+    "primary_rust_module": "code/rust/src/po/relational_spacetime.rs",
+    "stage": "03_finite_obstruction",
+    "uuid": "c3210fdc-f699-5071-930f-4e2e5fc61288"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0683::derives::DER-197",
+    "EDGE::TFQ-0683::derives::TFQ-0684",
+    "EDGE::TFQ-0683::extends_to::DER-198"
+  ],
+  "research_map_refs": [
+    "N08",
+    "RT-03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete quaternion group algebra and gauge-invariant trace of oriented plaquette holonomy loops. Constructively formalized in Lean 4.33.0 module ProjectionObstruction.Curvature.SU2Curvature across 19 checked declaration(s).",
+  "statement_sha256": "08257fdbb2311a2953b4ead4ef0178d9e96d6727b641702b1602a208d84da697",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "quaternion-plaquette-trace-invariance-and-nonabelian-control",
+      "role": "primary",
+      "statement_sha256": "08257fdbb2311a2953b4ead4ef0178d9e96d6727b641702b1602a208d84da697",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "quaternion-plaquette-trace-invariance-and-nonabelian-control",
+      "role": "secondary",
+      "statement_sha256": "08257fdbb2311a2953b4ead4ef0178d9e96d6727b641702b1602a208d84da697",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "quaternion-plaquette-trace-invariance-and-nonabelian-control",
+      "role": "secondary",
+      "statement_sha256": "08257fdbb2311a2953b4ead4ef0178d9e96d6727b641702b1602a208d84da697",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The coordinate laws give the named noncommuting quaternion elements and preserve the real trace of oriented plaquette holonomy under the stated gauge action.",
+    "reviewed_statement_sha256": "08257fdbb2311a2953b4ead4ef0178d9e96d6727b641702b1602a208d84da697",
+    "slug": "quaternion-plaquette-trace-invariance-and-nonabelian-control",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Discrete Su2 Quaternion Holonomy And Plaquette Curvature"
+}

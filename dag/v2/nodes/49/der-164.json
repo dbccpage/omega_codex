@@ -1,0 +1,151 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/CfNegativeMassFixtures.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.CfNegativeMassFixtures",
+      "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_cf_negative_mass_fixtures_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "5732e958b856c492c4c1f001ba6e51b05a2732a24f078a108f3400650261d753",
+      "theorems": [
+        "sumL_le",
+        "sumL_eq",
+        "sumL_mul",
+        "sumL_swap",
+        "packing_weak_duality",
+        "mul_le_neg_part",
+        "nmin_weak_duality",
+        "packing_optimum_of_certificate",
+        "nmin_optimum_of_certificate",
+        "packing_optimum_unique",
+        "nmin_optimum_unique",
+        "pstar_is_behaviour",
+        "q58_is_behaviour",
+        "pstar_packing_feasible",
+        "q58_packing_feasible",
+        "pstar_packing_optimum",
+        "q58_packing_optimum",
+        "pstar_signed_extension",
+        "q58_signed_extension",
+        "pstar_nmin_optimum",
+        "q58_nmin_optimum",
+        "pstar_cf_value",
+        "q58_cf_value",
+        "pstar_nmin_value",
+        "q58_nmin_value",
+        "pstar_cf_gt_twice_nmin",
+        "q58_cf_eq_twice_nmin",
+        "ranking_reversal",
+        "entry_flip_breaks_normalisation",
+        "entry_swap_breaks_no_signalling",
+        "forged_packing_dual_fails_cover",
+        "forged_extension_fails_marginals",
+        "forged_nmin_dual_fails_range"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "ef00c3f6e16edb601b2e7ac7e5af194d9849eaa5fbb2f187edda72b11da62e65",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_cf_negative_mass_fixtures_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_cf_negative_mass_fixtures_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_cf_negative_mass_fixtures_mutations"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "CW-LGGR-CF-NEGATIVE-MASS-MERMIN-PSTAR-Q58-FIXTURES",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-164",
+  "incoming_edge_ids": [
+    "EDGE::DER-116::extends_to::DER-164",
+    "EDGE::DER-94::extends_to::DER-164",
+    "EDGE::OWE-01::supplies_terms::DER-164",
+    "EDGE::TFQ-0690::extends_to::DER-164"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-164::derives::DER-16710",
+    "EDGE::DER-164::derives::DER-201",
+    "EDGE::DER-164::derives::DER-9159",
+    "EDGE::DER-164::derives::DER-9713",
+    "EDGE::DER-164::extends_to::DER-10517",
+    "EDGE::DER-164::extends_to::DER-200",
+    "EDGE::DER-164::extends_to::DER-218",
+    "EDGE::DER-164::extends_to::DER-263",
+    "EDGE::DER-164::extends_to::DER-31746",
+    "EDGE::DER-164::motivates_bridge::OWE-3291",
+    "EDGE::DER-164::motivates_bridge::OWE-3630",
+    "EDGE::DER-164::motivates_bridge::OWE-3745",
+    "EDGE::DER-164::motivates_bridge::OWE-3746",
+    "EDGE::DER-164::motivates_bridge::OWE-4109"
+  ],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/CfNegativeMassFixtures.lean (core-only reconstruction of CW@15df75f:papers/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/Comparison.lean cf_gt_twice_negative_mass, ranking_reversal and LGGR@0b026fa:papers/070_lggr_vii_projection_residuals_and_witness_composition/lean4/LggrVII.lean ghz_rnd2_cf_gt_two_neg_mass_and_order_reversal; layer formal distinction on two declared finite tables, no statement about quantum realisability or any experiment): two three-party no-signalling tables with 8 contexts and 8 outcomes each, the legacy p* and the Mermin point Q_{5/8}, are carried as Int literals at the common scale 768 and decided to be nonnegative, normalised and no-signalling (pstar_is_behaviour, q58_is_behaviour). General weak-duality lemmas over arbitrary index lists (packing_weak_duality, nmin_weak_duality, with sumL_swap and mul_le_neg_part) turn a feasible point and a dual certificate into an optimum over all rational points, Int vectors at every positive scale (packing_optimum_of_certificate, nmin_optimum_of_certificate; values unique by packing_optimum_unique, nmin_optimum_unique). The four optima are derived, not hard-coded: packing 45/64 for p* and 3/4 for Q_{5/8} (pstar_packing_optimum, q58_packing_optimum), minimal negative mass 25/256 and 1/8 (pstar_nmin_optimum, q58_nmin_optimum), hence contextual fractions 19/64 and 1/4 (pstar_cf_value, q58_cf_value). Comparison: CF(p*) > 2 N_min(p*) (pstar_cf_gt_twice_nmin), CF = 2 N_min for Q_{5/8} (q58_cf_eq_twice_nmin), and the ranking reversal CF(p*) > CF(Q_{5/8}) with N_min(p*) < N_min(Q_{5/8}) (ranking_reversal). Optimisation statements: task packing / minimal negative mass on the 64 assignments; comparison class all rational feasible points, not all real ones; cost total weight and total negative part in units of the scale. Negative fixtures: a changed entry breaks normalisation (entry_flip_breaks_normalisation), a normalisation-preserving swap breaks no-signalling (entry_swap_breaks_no_signalling), one forged instance each of a packing dual (one entry zeroed), a signed extension (one entry zeroed) and a negative-mass dual (one entry moved by one unit) fails its check (forged_packing_dual_fails_cover, forged_extension_fails_marginals, forged_nmin_dual_fails_range). Differences from the source: rational optimum instead of Real with Mathlib; values derived from certificates instead of hard-coded; scale 768 not 256; the legacy CF <= 7 N_min remark is not carried. Admissions: Lean core host, Int scaling by 768, Nat-indexed assignments and cells, certificate vectors supplied as literals from the Python replay and checked by decision (decide +kernel), no-signalling only. OPEN/OWED: quantum realisability of either table, real-valued extensions, the five-setting and chained families, the L1 and line-family statements.",
+  "statement_sha256": "a28f5cd403121cb0d3d98545f80b00c20ac2dc5eff2de3edade628a2f7a16961",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "rational-contextual-fraction-and-negative-mass-ranking-reversal",
+      "role": "primary",
+      "statement_sha256": "a28f5cd403121cb0d3d98545f80b00c20ac2dc5eff2de3edade628a2f7a16961",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "rational-contextual-fraction-and-negative-mass-ranking-reversal",
+      "role": "secondary",
+      "statement_sha256": "a28f5cd403121cb0d3d98545f80b00c20ac2dc5eff2de3edade628a2f7a16961",
+      "system": "MSC2020"
+    },
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "rational-contextual-fraction-and-negative-mass-ranking-reversal",
+      "role": "secondary",
+      "statement_sha256": "a28f5cd403121cb0d3d98545f80b00c20ac2dc5eff2de3edade628a2f7a16961",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied primal and dual certificates determine the two optima over rational feasible points for the named tables. Their contextual fraction and minimum negative mass rank oppositely.",
+    "reviewed_statement_sha256": "a28f5cd403121cb0d3d98545f80b00c20ac2dc5eff2de3edade628a2f7a16961",
+    "slug": "rational-contextual-fraction-and-negative-mass-ranking-reversal",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Contextual Fraction Against Minimal Negative Mass on the Mermin p* and Q_{5/8} Tables, Decided on an Int Scale"
+}

@@ -1,0 +1,93 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/GradeTwo/CallerBoundChild.lean",
+      "kind": "lean_decl",
+      "module": "GradeTwo.CallerBoundChild",
+      "receipt_path": "dag/derivations/integration/grade2_agent2/bound_child/receipt.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "216101c13b5ae3c7e348ecb380703d9b29adf2ebe6296adcebf4bc027fab0c95",
+      "theorems": [
+        "accepts_iff",
+        "foreign_refused",
+        "mem_receipt_ids_iff",
+        "proposal_iff_bound"
+      ]
+    },
+    {
+      "content_sha256": "49a841b27e3ec9f50fd7639cb404fa09d9d6f70855184e6fc9c5117ee27fa168",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent2/bound_child/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "2eebe521e77c95cd62fc060a22ef36f6332708d4626364a4585fac6e50c691b9",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent2/bound_child/controller.py",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "3c8ba1102bd2fcb8b9c3190843e8273cf45be2313070b187a9822c33e352136a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent2/bound_child/replay.py",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "CALLER-BOUND-CEC-CHILD",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-36099",
+  "incoming_edge_ids": [
+    "EDGE::DER-26099::derives::DER-36099",
+    "EDGE::OWE-01::supplies_terms::DER-36099"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-36099::extends_to::OWE-6099"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Each emitted child receipt comes from an accepted independently replayed packet whose complete parent bridge problem equals the caller. With valid agreeing inputs and an active orbit, a proposal requires no surviving repair, a complete same-level search, and at least one such child. A foreign child is ineligible even when its receipt replays for its own parent.",
+  "statement_sha256": "bec63c4783c46f53de71ce464dfffcd0cd3c8511240d8ecf0148026de51dc5be",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "child-replay-receipt-bound-to-complete-caller-problem",
+      "role": "primary",
+      "statement_sha256": "bec63c4783c46f53de71ce464dfffcd0cd3c8511240d8ecf0148026de51dc5be",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "child-replay-receipt-bound-to-complete-caller-problem",
+      "role": "secondary",
+      "statement_sha256": "bec63c4783c46f53de71ce464dfffcd0cd3c8511240d8ecf0148026de51dc5be",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "An emitted child uses a replayed packet whose complete parent equals the caller. A valid replay under a different parent is ineligible.",
+    "reviewed_statement_sha256": "bec63c4783c46f53de71ce464dfffcd0cd3c8511240d8ecf0148026de51dc5be",
+    "slug": "child-replay-receipt-bound-to-complete-caller-problem",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A child receipt belongs to the caller of the bridge controller"
+}

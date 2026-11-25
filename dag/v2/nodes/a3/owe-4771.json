@@ -1,0 +1,62 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "57ee5fc68794ed14f243efb6607090f5c3bfb8cc8681eb0ff1729ddc9ad241e4",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_15.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4771",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4771",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4771"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4771::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): S3 element orders (6,3,2) Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_15.md (sha256 57ee5fc68794), group row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "7357a2344d48364cbeddf32204859d1caa7f35175be06e92822f764bc5e20ef2",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "s3-group-size-and-element-order-counts",
+      "role": "primary",
+      "statement_sha256": "7357a2344d48364cbeddf32204859d1caa7f35175be06e92822f764bc5e20ef2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "s3-group-size-and-element-order-counts",
+      "role": "secondary",
+      "statement_sha256": "7357a2344d48364cbeddf32204859d1caa7f35175be06e92822f764bc5e20ef2",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The witnessed permutation group has six elements, comprising the identity, three transpositions of order two and two cycles of order three.",
+    "reviewed_statement_sha256": "7357a2344d48364cbeddf32204859d1caa7f35175be06e92822f764bc5e20ef2",
+    "slug": "s3-group-size-and-element-order-counts",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "S3 element orders (6,3,2)"
+}

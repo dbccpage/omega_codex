@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-36210::extends_to::OWE-4710",
+  "edge_terms_docs": [],
+  "from_id": "DER-36210",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Independent reduction. membership_constant_between_endpoints, nonempty_signature_alphabet_bound, fixed_pair_separation.",
+  "note_sha256": "539f0ac3d341ebf767edf10a05d7c36c6b174ad76755457216787d554829aad0",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-4710"
+}

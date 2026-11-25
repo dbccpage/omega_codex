@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9112::derives::DER-9113",
+  "edge_terms_docs": [],
+  "from_id": "DER-9112",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Retains source leaf import context and supplies independent Boolean class-count Rust implementation.",
+  "note_sha256": "d97b8c63f3077cfffc380384e8817ff8feda0d26a1aa34b26bcb826f2a69f120",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9113"
+}

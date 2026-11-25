@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16039::extends_to::OWE-39",
+  "edge_terms_docs": [],
+  "from_id": "DER-16039",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "A stake constant on increasing pairs transports HasDemand in both directions under every regime isomorphism. Apart on increasing pairs and Free otherwise is a concrete nonuniform stake satisfying that transport.",
+  "note_sha256": "dc3145d3c2e22e74243da99480fa6ec6ebb739e65cf87d8e0d9e238d456f29db",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-39"
+}

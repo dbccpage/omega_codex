@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0683::derives::DER-197",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0683",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports SU2Curvature and uses Quat, Quat.mul, Quat.conj, Quat.one, Quat.neg, qi, qj, qk: the Q8 table on Fin 8 is checked against the Hamilton product (q8_hamilton, q8_inv_conj); extends its quaternion-only trace readout of plaquette holonomy to holonomy in any group record compared with the identity itself.",
+  "note_sha256": "f05a022eda4986f79a87b6c796bdbecf01dccbd3f332ea2b3238c10bc2ed9137",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-197"
+}

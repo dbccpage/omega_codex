@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9102::derives::DER-9103",
+  "edge_terms_docs": [],
+  "from_id": "DER-9102",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Signed Boolean residual identities, source helper proofs and explicit carrier cancellation.",
+  "note_sha256": "8c24ba73246eb564514cb2cf3aa8c1c4409303cc819ccdb3fe107a9ffde7446c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9103"
+}

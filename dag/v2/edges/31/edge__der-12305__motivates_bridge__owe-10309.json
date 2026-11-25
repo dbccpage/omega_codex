@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12305::motivates_bridge::OWE-10309",
+  "edge_terms_docs": [],
+  "from_id": "DER-12305",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The unit is fixed only relative to a chosen count; physical identification is owed.",
+  "note_sha256": "0cc2a6a34e6013cc2d5eee22b09374e970e28f58f14179c7268bb629d7e1eb6c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-10309"
+}

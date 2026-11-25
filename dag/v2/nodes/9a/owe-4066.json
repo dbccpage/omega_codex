@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "cd15ab5ccd231d50e6d8c5b7b0a8dd92cf08d2cba028d21e9d8191e8f8ec15a6",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0537_wdp_pointed_apartness.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4066",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4066",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4066",
+    "EDGE::TFQ-0537::motivates_bridge::OWE-4066"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Rust exhaustive census of all 4,674 pointed relations on Fin 1, Fin 2, Fin 3 matches closed forms, with zero related equal endpoints under irreflexivity Read in dag/derivations/06_wdp/tfq_0537_wdp_pointed_apartness.md (sha256 f0459bc93de4), Rust paragraph. A check exists (code/rust/tests/port/wdp/chapters.rs:ch01_census_matches_enumeration) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "36340e25d40b15a15f431004dc9248352af7f1738f8c8f7d59f19447d72e00bb",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "pointed-binary-relation-census-through-three-elements",
+      "role": "primary",
+      "statement_sha256": "36340e25d40b15a15f431004dc9248352af7f1738f8c8f7d59f19447d72e00bb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "pointed-binary-relation-census-through-three-elements",
+      "role": "secondary",
+      "statement_sha256": "36340e25d40b15a15f431004dc9248352af7f1738f8c8f7d59f19447d72e00bb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "pointed-binary-relation-census-through-three-elements",
+      "role": "secondary",
+      "statement_sha256": "36340e25d40b15a15f431004dc9248352af7f1738f8c8f7d59f19447d72e00bb",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The census counts each finite relation and ordered pair of named endpoints through size three. Its irreflexivity control has no related equal endpoints.",
+    "reviewed_statement_sha256": "36340e25d40b15a15f431004dc9248352af7f1738f8c8f7d59f19447d72e00bb",
+    "slug": "pointed-binary-relation-census-through-three-elements",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Rust exhaustive census of all 4,674 pointed relations on Fin 1, Fin 2, Fin 3 matches closed forms, with …"
+}

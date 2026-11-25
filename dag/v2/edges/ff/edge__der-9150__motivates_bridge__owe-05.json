@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9150::motivates_bridge::OWE-05",
+  "edge_terms_docs": [],
+  "from_id": "DER-9150",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Exposes the supplied data needed to operate on certified ends and to relate ends across sites.",
+  "note_sha256": "e3243a0fd57c7adb7810de0dcd5510602aa042362bff995df38ffcb9e59c7101",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-05"
+}

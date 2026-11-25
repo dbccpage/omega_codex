@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-202",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Lean 4.33 core only, no Mathlib or Std; Int carrier at common denominator scale and supplied certificates are recorded as free admissions.",
+  "note_sha256": "071e8ef1ff09c012cc7f749127d2a6ab3ff8c9b9c09007e6fa158adf86b3e938",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-202"
+}

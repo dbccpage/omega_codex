@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-95::extends_to::IMG-09",
+  "edge_terms_docs": [],
+  "from_id": "DER-95",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "ObstructionReadings specifies obstructed and unobstructed changes of a finite state and compares refusing with performing. The finite constructor tasks of IMG-09, with admissible and obstructed transformations, would read such a specification. No physical or thermodynamic reading is made in the module.",
+  "note_sha256": "fdaa8bd8a37765bf8c84e0a55f344acfd9b0b778482e120f90bbf286411ed257",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-09"
+}

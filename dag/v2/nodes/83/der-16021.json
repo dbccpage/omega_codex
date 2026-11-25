@@ -1,0 +1,89 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "bb9089dba9154eb350382071f69eb83f9b5d225b8d8abf9bc13c31b9efb9f46c",
+      "crate": "lggr_derivations",
+      "file": "code/rust/tests/lggr/archive_review.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:archive_review"
+    },
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18a465a26b76a23297154074c61933f517327985ef973415b375d99383cf898",
+      "kind": "local_disk",
+      "path": "atlas/archive/100_lggr/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "LGGR-C21-TWO-POINT-FIBER-MINIMAX-LOWER-BOUND-INTE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16021",
+  "incoming_edge_ids": [
+    "EDGE::DER-16004::derives::DER-16021",
+    "EDGE::OWE-01::supplies_terms::DER-16021"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16021::derives::DER-16022",
+    "EDGE::DER-16021::derives::DER-16023",
+    "EDGE::DER-16021::derives::DER-16037"
+  ],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-C21"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On a fiber with integer target values a <= b, every integer prediction z has 2 max(|a - z|, |b - z|) >= b - a, with equality at m when a + b = 2m for an integer m.",
+  "statement_sha256": "af23a74d4bfb54817e07f09027113bbb2d5bfcb5106d641a53348692bbf12d27",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "two-target-integer-prediction-lower-bound",
+      "role": "primary",
+      "statement_sha256": "af23a74d4bfb54817e07f09027113bbb2d5bfcb5106d641a53348692bbf12d27",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "two-target-integer-prediction-lower-bound",
+      "role": "secondary",
+      "statement_sha256": "af23a74d4bfb54817e07f09027113bbb2d5bfcb5106d641a53348692bbf12d27",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "two-target-integer-prediction-lower-bound",
+      "role": "secondary",
+      "statement_sha256": "af23a74d4bfb54817e07f09027113bbb2d5bfcb5106d641a53348692bbf12d27",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The worst of two integer errors is at least half the target width. The midpoint attains that bound when it is integral.",
+    "reviewed_statement_sha256": "af23a74d4bfb54817e07f09027113bbb2d5bfcb5106d641a53348692bbf12d27",
+    "slug": "two-target-integer-prediction-lower-bound",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR Two-point fiber minimax lower bound (integer predictors)"
+}

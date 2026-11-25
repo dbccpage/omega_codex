@@ -1,0 +1,73 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "4035f7b3894f55d7b58ed05390b72557b3eee1ddf8a2a4959aa94bb3d383602c",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/ConcreteIncidence.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "88f052be9e540b5369a20ebc06b2e5d3200ca22fb77e265e1b2f988e3fbc0727",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_50/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3049",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3049",
+  "incoming_edge_ids": [
+    "EDGE::DER-120::motivates_bridge::OWE-3049",
+    "EDGE::DER-16335::extends_to::OWE-3049",
+    "EDGE::OWE-3000::supplies_terms::OWE-3049"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Original-host proof registered at DER-16335. Native Lean discharge remains open. Recovered claim (high value): Strict-chain incidence cochains of any poset: b^2 = 0 Read in lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/ConcreteIncidence.lean (sha256 4035f7b3894f), poset_b_nilpotent. A check exists (papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/ConcreteIncidence.lean:poset_b_nilpotent) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "f0c996bcdf94e8de52f8c37299bdc3723bd98ca32aee3cc9dacbab6d91f65109",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "native-strict-poset-chain-differential-square-zero",
+      "role": "primary",
+      "statement_sha256": "f0c996bcdf94e8de52f8c37299bdc3723bd98ca32aee3cc9dacbab6d91f65109",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "native-strict-poset-chain-differential-square-zero",
+      "role": "secondary",
+      "statement_sha256": "f0c996bcdf94e8de52f8c37299bdc3723bd98ca32aee3cc9dacbab6d91f65109",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "original-host-replay",
+      "dag_id": "DER-16335",
+      "statement_sha256": "01053887b7aaf848bd7c513c463f8d8ebb1894463462b5e0a2b918eacc4bd30e"
+    },
+    "rationale": "The target asks for square zero on the restricted carrier of intrinsic strict chains.",
+    "reviewed_statement_sha256": "f0c996bcdf94e8de52f8c37299bdc3723bd98ca32aee3cc9dacbab6d91f65109",
+    "slug": "native-strict-poset-chain-differential-square-zero",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Strict-chain incidence cochains of any poset: b^2 = 0"
+}

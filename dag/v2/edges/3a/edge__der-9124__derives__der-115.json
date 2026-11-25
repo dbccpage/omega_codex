@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9124::derives::DER-115",
+  "edge_terms_docs": [],
+  "from_id": "DER-9124",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Specializes the generic finite matrix bound to the existing constructed rational quotient Q with its checked field and decidable order instances. The original DER-115 Int/Nat proof remains unchanged.",
+  "note_sha256": "b9d7a542aa477c6d07ba4744bd26c89bba19ffd8ac199c3f3de8fb9e68a10472",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-115"
+}

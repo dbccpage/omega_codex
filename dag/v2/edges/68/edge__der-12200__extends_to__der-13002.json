@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12200::extends_to::DER-13002",
+  "edge_terms_docs": [],
+  "from_id": "DER-12200",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "On a finite carrier the factor is built by search, so no section is supplied as a term; adds the memory an actor must keep beside the report.",
+  "note_sha256": "46a046939bb977b609cc3b47c2bd9eabbae667e34dbf87661a4cdc7e95b7162b",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-13002"
+}

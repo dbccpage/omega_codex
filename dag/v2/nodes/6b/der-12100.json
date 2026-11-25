@@ -1,0 +1,126 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/FormerClosure.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.FormerClosure",
+      "receipt_path": "dag/derivations/08_spine/milestones/m1_left_side/former_closure/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "92af9c32f8fa064842d465e9b367c28527e58ef808b12c8be3b2bac0cfe1f3f3",
+      "theorems": [
+        "atMostOne_plift",
+        "atMostOne_w",
+        "formed_atMostOne",
+        "formed_no_floor",
+        "formed_not_two",
+        "code_formed",
+        "interp_atMostOne_again",
+        "bool_not_formed",
+        "prop_not_formed",
+        "sum_not_formed",
+        "option_not_formed",
+        "proof_formed",
+        "prop_roles_apart",
+        "sigma_index_needed",
+        "pi_fibres_needed",
+        "w_shape_reflected",
+        "wtype_shape_needed",
+        "fixtures_formed_when_conditions_hold",
+        "composite_atMostOne",
+        "atom_needs_hypothesis"
+      ]
+    },
+    {
+      "bound_sha256": "f5975d8c33906f44c2670791e168cc47ef56d79b4b96c77ec61f7be2ad8e7b67",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_former_closure.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_former_closure"
+    },
+    {
+      "bound_sha256": "170bec84840a008f945080777c85b72151893a3cea33f223d703c1fe8a0163cd",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_former_closure_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_former_closure_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_former_closure_mutations"
+    },
+    {
+      "content_sha256": "4561eee15753d2cc61bdfc4c0007a38380fb1d4bfe5f8971922811c6207bdc13",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/milestones/m1_left_side/former_closure/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5ec37fd0204774e7fd13368717f819ff915aa10550c709e20c6e35e9f5498126",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/milestones/top_ten_milestones.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "FORMER-CLOSURE-ENLARGED-GRAMMAR",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-12100",
+  "incoming_edge_ids": [
+    "EDGE::DER-401::derives::DER-12100",
+    "EDGE::OWE-01::supplies_terms::DER-12100"
+  ],
+  "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust target builds every former on explicit finite carriers (pairs, function graphs, filtered subtypes, union-find quotient classes, dependent pairs and functions, W trees by least fixed point, onto images), enumerates all grammar terms of depth at most 2 over supplied sorts of size 0 and 1 with every listed parameter choice and checks each has at most one element; it checks that the boundaries and the three dropped-condition fixtures have two elements and that the same shapes with the conditions kept have one."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-12100::extends_to::DER-14101",
+    "EDGE::DER-12100::extends_to::DER-14200",
+    "EDGE::DER-12100::motivates_bridge::OWE-201"
+  ],
+  "research_map_refs": [
+    "N03",
+    "N05"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/FormerClosure.lean (formal distinction only; the statement is relative to one declared comparison class): the inductive predicate Formed X on carriers has the formers atom, unit, empty, proof P (PLift P), prod, arrow with arbitrary domain, subtype and quot of a formed carrier, sigma with a formed index and formed fibres, pi with arbitrary domain and formed fibres, wtype (well-founded trees W A B with a formed shape sort and arbitrary arities) and onto (target of an onto map from a formed carrier). Over a supplied sort with at most one point every formed carrier has at most one point (formed_atMostOne, by one induction; atMostOne_w for the W case), so no irreflexive relation on it relates anything (formed_no_floor). DER-401's Code is part of the grammar (code_formed) and its interp_atMostOne is recovered (interp_atMostOne_again). As consequences of closure, Bool, Prop, Unit+Unit and Option Unit are not formed (bool_not_formed, prop_not_formed, sum_not_formed, option_not_formed); the proofs of every proposition are formed while Prop is not (prop_roles_apart). Dropping a side condition gives two points: Sigma over Bool with Unit fibres, Unit -> Bool, W Bool (fun _ => Empty) (sigma_index_needed, pi_fibres_needed, wtype_shape_needed); over Bool the atom already has two (atom_needs_hypothesis). A composite carrier (Sigma over a quotient of X -> X, fibres proofs times a W type over a subtype) is covered in one statement (composite_atMostOne). Not claimed: OWE-201 (host-wide statement), minimality of the side conditions beyond the three fixtures, or any parametricity argument; sum, Prop as a carrier and inductives with two or more constructors remain boundaries.",
+  "statement_sha256": "8c19c27eac7abce8c7e3c9990861d5bda12edaa4f5a4f289241de6d75499d584",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03B38",
+      "key": "type-theory",
+      "label": "Type theory",
+      "review_slug": "at-most-one-closure-under-the-declared-former-grammar",
+      "role": "primary",
+      "statement_sha256": "8c19c27eac7abce8c7e3c9990861d5bda12edaa4f5a4f289241de6d75499d584",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03F",
+      "key": "proof-theory",
+      "label": "Proof theory and constructive mathematics",
+      "review_slug": "at-most-one-closure-under-the-declared-former-grammar",
+      "role": "secondary",
+      "statement_sha256": "8c19c27eac7abce8c7e3c9990861d5bda12edaa4f5a4f289241de6d75499d584",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Structural induction proves the closure from an at-most-one atom, including the stated W-type and onto-image cases. The result concerns the declared grammar.",
+    "reviewed_statement_sha256": "8c19c27eac7abce8c7e3c9990861d5bda12edaa4f5a4f289241de6d75499d584",
+    "slug": "at-most-one-closure-under-the-declared-former-grammar",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Former closure: one grammar of carriers (Unit, Empty, proofs of one proposition, product, arrow, subtype, quotient, Sigma with formed index, Pi with formed fibres, single-constructor W types, onto images) built from a sort with at most one point has at most one point"
+}

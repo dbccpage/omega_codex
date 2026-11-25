@@ -1,0 +1,79 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "bb9089dba9154eb350382071f69eb83f9b5d225b8d8abf9bc13c31b9efb9f46c",
+      "crate": "lggr_derivations",
+      "file": "code/rust/tests/lggr/archive_review.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:archive_review"
+    },
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18a465a26b76a23297154074c61933f517327985ef973415b375d99383cf898",
+      "kind": "local_disk",
+      "path": "atlas/archive/100_lggr/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "LGGR-C04-VERDICT-CEILING-ON-A-COLLIDING-PAIR",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16004",
+  "incoming_edge_ids": [
+    "EDGE::DER-16001::derives::DER-16004",
+    "EDGE::OWE-01::supplies_terms::DER-16004"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16004::derives::DER-16021",
+    "EDGE::DER-16004::derives::DER-16030"
+  ],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-C04"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Any report-only evaluator E : A -> B disagrees with q on at least one member of a colliding pair.",
+  "statement_sha256": "e9e1f0ad8d8a947422e35ba34d7f4e095bab536e56e8420e072b0eea12aa53b0",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "one-verdict-error-on-a-colliding-pair",
+      "role": "primary",
+      "statement_sha256": "e9e1f0ad8d8a947422e35ba34d7f4e095bab536e56e8420e072b0eea12aa53b0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "one-verdict-error-on-a-colliding-pair",
+      "role": "secondary",
+      "statement_sha256": "e9e1f0ad8d8a947422e35ba34d7f4e095bab536e56e8420e072b0eea12aa53b0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "An evaluator that consumes only the report must give one value to both states. At least one of the two required readouts is missed.",
+    "reviewed_statement_sha256": "e9e1f0ad8d8a947422e35ba34d7f4e095bab536e56e8420e072b0eea12aa53b0",
+    "slug": "one-verdict-error-on-a-colliding-pair",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR Verdict ceiling on a colliding pair"
+}

@@ -1,0 +1,82 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/H3AccountFourth.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.H3AccountFourth",
+      "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_account_fourth.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "3609fc578986d970c069cd37a75b82e0720bacbf377039f6e99ffc60b0466d9d",
+      "theorems": [
+        "ordered_index",
+        "closed_form_sum",
+        "bra_once_positive",
+        "free_touches_zero",
+        "sumSucc_double",
+        "fourth_results_through_100"
+      ]
+    },
+    {
+      "content_sha256": "e11903a4489d35589a63bf09ee24d3e10e0f413b01320fa725b4dd4e6decf1a6",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9306_fourth.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "H3-ACCOUNT-FOURTH-MODULE",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9332",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9332"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9332::motivates_bridge::OWE-5003"
+  ],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Task: count the ordered two-term writings of round r, and the free writings after bra-once. Comparison class: indices i <= r, sent to (1 + i, r - i), and their canonical unordered pairs. Cost measure: the number of writings. Ordered count is r + 1. The two free counts sum to r + 2. Bra-once pairs both sit at least at 1. The sum of ordered counts through round 100 is 5151. Lean module WitnessedDifference.H3AccountFourth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the fourth seed (DER-9306; row partial). It does not change any seed row.",
+  "statement_sha256": "35b8d50dd469e1c631b790c8723268639cbbba1c569a31ad47f99102cd99ba24",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "two-term-round-counts-and-positive-bra-once-pairs",
+      "role": "primary",
+      "statement_sha256": "35b8d50dd469e1c631b790c8723268639cbbba1c569a31ad47f99102cd99ba24",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "two-term-round-counts-and-positive-bra-once-pairs",
+      "role": "secondary",
+      "statement_sha256": "35b8d50dd469e1c631b790c8723268639cbbba1c569a31ad47f99102cd99ba24",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The ordered index list has length r plus one. The two free counts sum to r plus two and the shifted pairs have positive coordinates.",
+    "reviewed_statement_sha256": "35b8d50dd469e1c631b790c8723268639cbbba1c569a31ad47f99102cd99ba24",
+    "slug": "two-term-round-counts-and-positive-bra-once-pairs",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Fourth seed: two-term closed form and the bra-once image"
+}

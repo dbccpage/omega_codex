@@ -1,0 +1,82 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d61feec24fe270823104ac513775141c2f4ccd4dcfd08a87e563d07b5261d6d5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1771deb910ab6bb5dc7884a6c88d209f34d811f88c6f383841c2970626a100fc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/results.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3104",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3104",
+  "incoming_edge_ids": [
+    "EDGE::DER-205::motivates_bridge::OWE-3104",
+    "EDGE::OWE-3000::supplies_terms::OWE-3104"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): The retracted tetron carrier with T = 1..4 tetrons (6 modes and 4 bonds per tetron, 2 bonds between neighbours, one face per neighbour pair) has 6T - 2 edges, d1 d0 = 0 over F2, cycle rank T - 1, and dim H^1 = 0, so it carries no logical class. Listed in the legacy claim map tfqm_pfprust_2026-11-11/fermion_lie-0.map.json as fermion_lie-0/tetron-legacy-carrier-trivial-h1; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ec8054ffebb1b5ca7fc904996aed996458c80ea684579987d4242f3eb9df41aa",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "legacy-tetron-complex-trivial-first-cohomology",
+      "role": "primary",
+      "statement_sha256": "ec8054ffebb1b5ca7fc904996aed996458c80ea684579987d4242f3eb9df41aa",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "legacy-tetron-complex-trivial-first-cohomology",
+      "role": "secondary",
+      "statement_sha256": "ec8054ffebb1b5ca7fc904996aed996458c80ea684579987d4242f3eb9df41aa",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94B",
+      "key": "codes",
+      "label": "Theory of error-correcting codes and error-detecting codes",
+      "review_slug": "legacy-tetron-complex-trivial-first-cohomology",
+      "role": "secondary",
+      "statement_sha256": "ec8054ffebb1b5ca7fc904996aed996458c80ea684579987d4242f3eb9df41aa",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The cell counts, coboundary relation and vanishing cohomology describe the four sizes of the retracted carrier.",
+    "reviewed_statement_sha256": "ec8054ffebb1b5ca7fc904996aed996458c80ea684579987d4242f3eb9df41aa",
+    "slug": "legacy-tetron-complex-trivial-first-cohomology",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The retracted tetron carrier with T = 1..4 tetrons (6 modes and 4 bonds per tetron, 2 bonds between …"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12900::extends_to::DER-12902",
+  "edge_terms_docs": [],
+  "from_id": "DER-12900",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "The counted checker checkC is reused, and the cubic budget 5(N+1)^3 is the budget already checked there.",
+  "note_sha256": "5605d0249f83060f9932f557528968d9fb8570fb3b338e0533fb93af548f4d99",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-12902"
+}

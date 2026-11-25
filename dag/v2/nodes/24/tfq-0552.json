@@ -1,0 +1,144 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/Probability.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.Probability",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_probability_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "9627c54ef7e34c9fafc110ef2a3609dcb35ea9c6e02c46c31fe2b1d3729c161d",
+      "theorems": [
+        "normalizedMultiplicity_nonnegative",
+        "sum_normalizedMultiplicity"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/information.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_information"
+    },
+    {
+      "content_sha256": "493b6b411c1216479da1e264c1678d7ca070560011b6ffc53bfe116298aaae5a",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/local_observation.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "8d4114c6bdea37125fb23dba4c6c59c9e74ff74cb5295329c02093f4957fc7a2",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0552_wdp_finite_valuations.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a4003bb474067c18370e4afe5bf6aed4e0a62aa06be6225cbb77764fcc3c3c89",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp/chapters/ch08_multiplicity_weight.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "projection-of-terms",
+  "code": "PGW-WDP-FINITE-VALUATIONS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0552",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0552",
+    "EDGE::TFQ-0551::derives::TFQ-0552"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0553"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0551"
+    ],
+    "primary_rust_module": "code/rust/src/wdp/chapters/ch08_multiplicity_weight.rs",
+    "stage": "06_wdp",
+    "uuid": "47087444-272c-50a6-b069-9cca348019d7"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0552::derives::TFQ-0553",
+    "EDGE::TFQ-0552::motivates_bridge::DER-9142"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The Lean module uses Int quotients. Under the supplied Core.Fintype class it establishes nonnegativity of each quotient. Its sum-to-one declaration additionally requires a nonzero total and projects the class field sum_div, which has no instance on carriers with two or more elements. At counts 1 and 1 the integer quotients sum to 0. The Rust bridge returns reduced rational pairs and checks numerator conservation at a common denominator. DER-9142 establishes exact rational list normalization separately.",
+  "statement_sha256": "a53d2e21ef1b7bf9c5000da38965281faff1052fe8b36963707c760504928df6",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "legacy-integer-multiplicity-normalization-uses-supplied-sum-division",
+      "role": "primary",
+      "statement_sha256": "a53d2e21ef1b7bf9c5000da38965281faff1052fe8b36963707c760504928df6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "legacy-integer-multiplicity-normalization-uses-supplied-sum-division",
+      "role": "secondary",
+      "statement_sha256": "a53d2e21ef1b7bf9c5000da38965281faff1052fe8b36963707c760504928df6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "legacy-integer-multiplicity-normalization-uses-supplied-sum-division",
+      "role": "secondary",
+      "statement_sha256": "a53d2e21ef1b7bf9c5000da38965281faff1052fe8b36963707c760504928df6",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Nonnegativity uses integer division. The sum-to-one argument assumes the class field distributing that division, which fails at counts one and one on a two-element carrier.",
+    "reviewed_statement_sha256": "a53d2e21ef1b7bf9c5000da38965281faff1052fe8b36963707c760504928df6",
+    "slug": "legacy-integer-multiplicity-normalization-uses-supplied-sum-division",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Legacy integer multiplicity quotients under the supplied finite-carrier class"
+}

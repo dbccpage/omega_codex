@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6230",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6230",
+  "incoming_edge_ids": [
+    "EDGE::DER-125::motivates_bridge::OWE-6230",
+    "EDGE::OWE-3000::supplies_terms::OWE-6230"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): On the 4-edge square over Nat x Bool states, rule_span = (0,0,0,1) has circulation -1 and is not delta0 of any P (native_rule_span_not_exact); the square boundary is a cycle. Legacy source: research/m109_obstruction_homology/lean/ObstructionHomology.lean:native_rule_span_circulation,native_rule_span_not_exact,native_boundary_is_cycle. Listed in the legacy claim map legacy_2026-11-09/L57-research-12.map.json as L57-research-12/m109-rule-span-square; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "0431ef245989244f6ebb4ad9659812b091c12a155c38e9d17b69130d77613194",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "rule-span-square-circulation-obstructs-potential",
+      "role": "primary",
+      "statement_sha256": "0431ef245989244f6ebb4ad9659812b091c12a155c38e9d17b69130d77613194",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "rule-span-square-circulation-obstructs-potential",
+      "role": "secondary",
+      "statement_sha256": "0431ef245989244f6ebb4ad9659812b091c12a155c38e9d17b69130d77613194",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "rule-span-square-circulation-obstructs-potential",
+      "role": "secondary",
+      "statement_sha256": "0431ef245989244f6ebb4ad9659812b091c12a155c38e9d17b69130d77613194",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The four oriented edge weights give a nonzero circulation on a square boundary, preventing exactness on the stated carrier.",
+    "reviewed_statement_sha256": "0431ef245989244f6ebb4ad9659812b091c12a155c38e9d17b69130d77613194",
+    "slug": "rule-span-square-circulation-obstructs-potential",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "On the 4-edge square over Nat x Bool states, rule_span = (0,0,0,1) has circulation -1 and is not delta0 of …"
+}

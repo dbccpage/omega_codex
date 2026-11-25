@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3975",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3975",
+  "incoming_edge_ids": [
+    "EDGE::DER-02::motivates_bridge::OWE-3975",
+    "EDGE::DER-31746::extends_to::OWE-3975",
+    "EDGE::OWE-3000::supplies_terms::OWE-3975"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-31746 (trivial_hom). Recovered claim (low value): Functor from C2 to the trivial group collapses the distinction. Read in dag/derivations/01_pregenesis/foundation_notes/research_map.md (sha256 e605078eb974), torsor section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "0254d60175c49931bf5d3518aaf0841744c82fdd1551b3fdf7c7b4aac8f4e509",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "cyclic-two-trivial-group-homomorphism-collapses-elements",
+      "role": "primary",
+      "statement_sha256": "0254d60175c49931bf5d3518aaf0841744c82fdd1551b3fdf7c7b4aac8f4e509",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "cyclic-two-trivial-group-homomorphism-collapses-elements",
+      "role": "secondary",
+      "statement_sha256": "0254d60175c49931bf5d3518aaf0841744c82fdd1551b3fdf7c7b4aac8f4e509",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The unique homomorphism into the trivial group identifies the two distinct source elements on the registered group carrier.",
+    "reviewed_statement_sha256": "0254d60175c49931bf5d3518aaf0841744c82fdd1551b3fdf7c7b4aac8f4e509",
+    "slug": "cyclic-two-trivial-group-homomorphism-collapses-elements",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Functor from C2 to the trivial group collapses the distinction."
+}

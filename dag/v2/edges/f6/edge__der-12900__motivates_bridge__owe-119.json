@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12900::motivates_bridge::OWE-119",
+  "edge_terms_docs": [],
+  "from_id": "DER-12900",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "A counted search over one declared family (certificates of length n, offsets at most B); the comparison across presentations stays open.",
+  "note_sha256": "65d0d71eece5209dd6101e291f51e49e18938babf2e91c29948fdb6103f6f17c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-119"
+}

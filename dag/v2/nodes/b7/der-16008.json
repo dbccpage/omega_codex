@@ -1,0 +1,78 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "bb9089dba9154eb350382071f69eb83f9b5d225b8d8abf9bc13c31b9efb9f46c",
+      "crate": "lggr_derivations",
+      "file": "code/rust/tests/lggr/archive_review.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:archive_review"
+    },
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18a465a26b76a23297154074c61933f517327985ef973415b375d99383cf898",
+      "kind": "local_disk",
+      "path": "atlas/archive/100_lggr/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "LGGR-C08-EVERY-PREFIX-BOUNDEDNESS-IS-STRICTLY-STR",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16008",
+  "incoming_edge_ids": [
+    "EDGE::DER-16006::derives::DER-16008",
+    "EDGE::OWE-01::supplies_terms::DER-16008"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16008::derives::DER-16010"
+  ],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-C08"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Every-prefix boundedness implies endpoint boundedness; (0, 1, 2, 1) with B = 1 is endpoint-bounded but not prefix-bounded.",
+  "statement_sha256": "997fa3a717c2dba4269b339d11714d2d5eb8f6b2e7923fd0336b0b7035f7fc9c",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "endpoint-bound-allows-prefix-excursion",
+      "role": "primary",
+      "statement_sha256": "997fa3a717c2dba4269b339d11714d2d5eb8f6b2e7923fd0336b0b7035f7fc9c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "endpoint-bound-allows-prefix-excursion",
+      "role": "secondary",
+      "statement_sha256": "997fa3a717c2dba4269b339d11714d2d5eb8f6b2e7923fd0336b0b7035f7fc9c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The every-prefix test includes the final prefix. The history 0, 1, 2, 1 meets the unit endpoint bound after exceeding it at an earlier prefix.",
+    "reviewed_statement_sha256": "997fa3a717c2dba4269b339d11714d2d5eb8f6b2e7923fd0336b0b7035f7fc9c",
+    "slug": "endpoint-bound-allows-prefix-excursion",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR Every-prefix boundedness is strictly stronger than endpoint boundedness"
+}

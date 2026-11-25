@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-251",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Lean 4.33 core is the host logic (List, Option, Quotient, Quot.sound/propext).",
+  "note_sha256": "52dddf60950538629f109f5b39ce38bd991f42567eb02f987e23a6c894909877",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-251"
+}

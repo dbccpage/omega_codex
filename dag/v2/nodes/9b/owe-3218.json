@@ -1,0 +1,82 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "66f4c7706c62550471a3424582ce439ac4671671b33a238617a8cf6c73140969",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d61feec24fe270823104ac513775141c2f4ccd4dcfd08a87e563d07b5261d6d5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1771deb910ab6bb5dc7884a6c88d209f34d811f88c6f383841c2970626a100fc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/results.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3218",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3218",
+  "incoming_edge_ids": [
+    "EDGE::DER-9150::motivates_bridge::OWE-3218",
+    "EDGE::OWE-3000::supplies_terms::OWE-3218"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Link quotient: parallel vs crossed pairing is an independent choice; faithful orientations number 2^(|K|-c). Read in dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md (sha256 66f4c7706c62), sec 3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "e31c8174188c16df1ea50714cf399740fb903eb3c0507501a773c95eb04602c7",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "full-pairing-orientation-choices-and-forest-count",
+      "role": "primary",
+      "statement_sha256": "e31c8174188c16df1ea50714cf399740fb903eb3c0507501a773c95eb04602c7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "full-pairing-orientation-choices-and-forest-count",
+      "role": "secondary",
+      "statement_sha256": "e31c8174188c16df1ea50714cf399740fb903eb3c0507501a773c95eb04602c7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "full-pairing-orientation-choices-and-forest-count",
+      "role": "secondary",
+      "statement_sha256": "e31c8174188c16df1ea50714cf399740fb903eb3c0507501a773c95eb04602c7",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A local pole swap interchanges parallel and crossed links while preserving the local occurrences. For full pairings the cycle parity conditions leave one free bit per spanning forest edge.",
+    "reviewed_statement_sha256": "e31c8174188c16df1ea50714cf399740fb903eb3c0507501a773c95eb04602c7",
+    "slug": "full-pairing-orientation-choices-and-forest-count",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Link quotient: parallel vs crossed pairing is an independent choice; faithful orientations number 2^(|K|-c)."
+}

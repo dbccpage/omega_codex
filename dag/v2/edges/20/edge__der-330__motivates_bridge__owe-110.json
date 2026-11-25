@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-330::motivates_bridge::OWE-110",
+  "edge_terms_docs": [],
+  "from_id": "DER-330",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "the classification leaves open which character an observation realises; the equivalences of DER-330 read one supplied character.",
+  "note_sha256": "0b3b938f66d3ee319a4e7bfa5d2e95d4968229c21024a3109c6008fc7d93905a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-110"
+}

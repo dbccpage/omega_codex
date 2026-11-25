@@ -1,0 +1,154 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/Source25PairTransport.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.Source25PairTransport",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_source25_pair_transport_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "eb030bf1a1b4a1ae87e8ac52b1022a6aa725250fdedaf4fcf70e556b40117c90",
+      "theorems": [
+        "sum_congr",
+        "sum_zero",
+        "sum_add",
+        "sum_mul_right",
+        "sum_swap",
+        "incidence_entry",
+        "matrix_push_is_source_fiber_sum",
+        "matrix_operator_equals_fiber_operator",
+        "all_declared_steps_preserved_and_reflected",
+        "every_partial_run_and_paid_trace_preserved"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_admission_replay"
+    },
+    {
+      "bound_sha256": "1d756e26afef1fefb17c0d3d0c4c524ad6b4c254e3b2fef20a1809c3c2ade8f4",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_wdp_earlier_layers_suites"
+    },
+    {
+      "content_sha256": "ffbceda9a5de6af470672cd08a69999d19fd90261a36670257be658115b0a4ae",
+      "kind": "local_disk",
+      "path": "code/rust/src/presentation/observers/pair_transport.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "515b490fd7e800f285d392999974e9f56444d46bb325d45754a0122433dd4faf",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_37_wdp_source25_pair_transport_and_paid_trace_preservation.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "WDP-SOURCE25-PAIR-TRANSPORT-AND-PAID-TRACE-PRESERVATION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S5_additive_cost_target",
+    "M1_carrier_multiplicity",
+    "M3_step_history_dynamics"
+  ],
+  "id": "DER-37",
+  "incoming_edge_ids": [
+    "EDGE::DER-06::derives::DER-37",
+    "EDGE::DER-13::derives::DER-37",
+    "EDGE::DER-31::derives::DER-37",
+    "EDGE::DER-33::derives::DER-37",
+    "EDGE::OWE-01::supplies_terms::DER-37",
+    "EDGE::OWE-03::supplies_terms::DER-37",
+    "EDGE::OWE-04::supplies_terms::DER-37"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [
+    "EDGE::DER-37::derives::DER-38",
+    "EDGE::DER-37::derives::DER-64",
+    "EDGE::DER-37::extends_to::DER-148",
+    "EDGE::DER-37::extends_to::DER-88",
+    "EDGE::DER-37::motivates_bridge::OWE-3059",
+    "EDGE::DER-37::motivates_bridge::OWE-3749"
+  ],
+  "research_map_refs": [
+    "N16",
+    "N26",
+    "N27",
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/Source25PairTransport.lean, establishes finite-list summation laws (sum_congr, sum_zero, sum_add, sum_mul_right, sum_swap), pointwise and operator identity between matrix incidence pushforward P M P^T and endpoint fiber summation across arbitrary vertex maps q including non-injective identifications and empty fibers (incidence_entry, matrix_push_is_source_fiber_sum, matrix_operator_equals_fiber_operator), and exact preservation and reflection of all five declared edit steps (identify, remove, fill, addTerm, addAssertion), partial-run refusals, intermediate state sequences, and separate term/assertion addition prices (all_declared_steps_preserved_and_reflected, every_partial_run_and_paid_trace_preserved).",
+  "statement_sha256": "a8813884505b8da218abc1fb7eb58b0eaecdf0b6c77cfee5c60a6fb414e70188",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "pair-incidence-pushforward-and-paid-trace",
+      "role": "primary",
+      "statement_sha256": "a8813884505b8da218abc1fb7eb58b0eaecdf0b6c77cfee5c60a6fb414e70188",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "pair-incidence-pushforward-and-paid-trace",
+      "role": "secondary",
+      "statement_sha256": "a8813884505b8da218abc1fb7eb58b0eaecdf0b6c77cfee5c60a6fb414e70188",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "pair-incidence-pushforward-and-paid-trace",
+      "role": "secondary",
+      "statement_sha256": "a8813884505b8da218abc1fb7eb58b0eaecdf0b6c77cfee5c60a6fb414e70188",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The matrix incidence pushforward equals endpoint-fiber summation. The registration also preserves and reflects the declared partial execution, intermediate states and the two addition prices.",
+    "reviewed_statement_sha256": "a8813884505b8da218abc1fb7eb58b0eaecdf0b6c77cfee5c60a6fb414e70188",
+    "slug": "pair-incidence-pushforward-and-paid-trace",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Witnessed-Difference Seed-25 Pair Transport across Identification/Projection and Paid Partial-Run Trace Equivalence"
+}

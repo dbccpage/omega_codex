@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "688314264fb2881ab8f5f2db5b40722ed6abf84dd15e15cd9571492bab93d6b7",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/benchmarks/2026-11-14_hyp_b1_quotient/WAVE6.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4199",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4199",
+  "incoming_edge_ids": [
+    "EDGE::DER-349::motivates_bridge::OWE-4199",
+    "EDGE::OWE-3000::supplies_terms::OWE-4199"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Rust: lifecycle compaction at N_peak 16384 costs 4.35%; non-closed tail is refused Read in dag/derivations/integration/benchmarks/2026-11-14_hyp_b1_quotient/WAVE6.md (sha256 688314264fb2), wave 6. A check exists (code/rust/src/checks/checks_g07/src/bin/bench_behavioral_quotient.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "9435fbaf8f644994ff9fcd8dce967b081dde0012cd254026b15d13fef6c5dbcb",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "closed-tail-quotient-compaction-and-refusal-benchmark",
+      "role": "primary",
+      "statement_sha256": "9435fbaf8f644994ff9fcd8dce967b081dde0012cd254026b15d13fef6c5dbcb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q25",
+      "key": "computational-complexity",
+      "label": "Analysis of algorithms and problem complexity",
+      "review_slug": "closed-tail-quotient-compaction-and-refusal-benchmark",
+      "role": "secondary",
+      "statement_sha256": "9435fbaf8f644994ff9fcd8dce967b081dde0012cd254026b15d13fef6c5dbcb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "closed-tail-quotient-compaction-and-refusal-benchmark",
+      "role": "secondary",
+      "statement_sha256": "9435fbaf8f644994ff9fcd8dce967b081dde0012cd254026b15d13fef6c5dbcb",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The largest lifecycle run reports 435 basis points of full recomputation. A separate atomic refusal control has a transition from the kept prefix to the discarded tail.",
+    "reviewed_statement_sha256": "9435fbaf8f644994ff9fcd8dce967b081dde0012cd254026b15d13fef6c5dbcb",
+    "slug": "closed-tail-quotient-compaction-and-refusal-benchmark",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Rust: lifecycle compaction at N_peak 16384 costs 4.35%; non-closed tail is refused"
+}

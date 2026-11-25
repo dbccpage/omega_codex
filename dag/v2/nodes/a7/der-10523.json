@@ -1,0 +1,113 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Papers004to008.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Papers004to008",
+      "receipt_path": "dag/derivations/cw_migration/evidence/papers004to008_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f030324f1bfce4da0ab9108677327fba280e330995b81535166cf2d8229f4588",
+      "theorems": [
+        "eight_graphs",
+        "pop_image",
+        "count_refines_connected",
+        "connected_misses_count",
+        "count_misses_edge",
+        "edge_misses_count",
+        "count_refines_par",
+        "par_misses_count",
+        "iso_iff_count",
+        "common_constant",
+        "common_one_block",
+        "sym_attains",
+        "sym_between",
+        "signed_not_from_sym",
+        "sym_fixes_signed_parity"
+      ]
+    },
+    {
+      "bound_sha256": "7477d880f2ef55dc0683847ec6c6081a8b9562a6b692eb4e5e86de97888e5129",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_papers004.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_papers004"
+    },
+    {
+      "content_sha256": "ead8cd2eb43c4a7e667849cbaf2159599e0651d7ac37951c52d494c4a016c8ab",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10521_papers004to008.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "CW-M05-ARCH",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10523",
+  "incoming_edge_ids": [
+    "EDGE::DER-158::extends_to::DER-10523",
+    "EDGE::OWE-01::supplies_terms::DER-10523"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Eight graphs are the three Bool edge bits. Edge count takes each value 0, 1, 2, and 3. Connectedness, defined as count at least 2, takes two values. Count refines connectedness, and connectedness leaves two different counts in one class. The labelled edge 01 takes two values. Equal counts can split that edge, and equal values of that edge can split the count. Parity of the count takes two values. Count refines parity, and parity leaves two different counts in one class. Two graphs have equal count if and only if one is among the six bit permutations of the other. A readout constant on equal counts and on equal edge 01 is constant on all eight graphs. On distinct graphs the size of the pairwise difference is 1, 2, or 3, and each value occurs. That size leaves the signed count change free, and it fixes the parity of that change. These are Bool counts in CognitiveWarfare.Papers004to008. The kernel join on Fin 3 stays at DER-158.",
+  "statement_sha256": "9ab5e441048bda4c3330afe7525ed92ef36ff658c5cf11c7e5982cbdb2579f24",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "three-edge-graph-report-partitions-and-permutation-orbits",
+      "role": "primary",
+      "statement_sha256": "9ab5e441048bda4c3330afe7525ed92ef36ff658c5cf11c7e5982cbdb2579f24",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "three-edge-graph-report-partitions-and-permutation-orbits",
+      "role": "secondary",
+      "statement_sha256": "9ab5e441048bda4c3330afe7525ed92ef36ff658c5cf11c7e5982cbdb2579f24",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "three-edge-graph-report-partitions-and-permutation-orbits",
+      "role": "secondary",
+      "statement_sha256": "9ab5e441048bda4c3330afe7525ed92ef36ff658c5cf11c7e5982cbdb2579f24",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The eight labelled graphs have different count, edge, parity and connectivity partitions. Equal edge counts characterize the supplied permutation orbits.",
+    "reviewed_statement_sha256": "9ab5e441048bda4c3330afe7525ed92ef36ff658c5cf11c7e5982cbdb2579f24",
+    "slug": "three-edge-graph-report-partitions-and-permutation-orbits",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Eight edge-bit graphs and a one-block joint readout"
+}

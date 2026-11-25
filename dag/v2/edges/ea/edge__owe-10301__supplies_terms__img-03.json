@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-10301::supplies_terms::IMG-03",
+  "edge_terms_docs": [],
+  "from_id": "OWE-10301",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Supplies quarter_turn_invariance_terms for the declared isotropic, normalized interpretation.",
+  "note_sha256": "f158aaea327c93ec45fcc8c904b108a531ab2b885eef4cdb0755c14f20ef5d83",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "quarter_turn_invariance_terms"
+  ],
+  "to_id": "IMG-03"
+}

@@ -1,0 +1,169 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/EngineReasoningGates.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.EngineReasoningGates",
+      "receipt_path": "dag/derivations/witnessed_difference/evidence/wdp_engine_reasoning_gates_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "79b68d9c2deb0ecd078f948c54fd26f31336c33242e5bb35769bf3f8e5eedf6a",
+      "theorems": [
+        "mem_finList",
+        "mem_listPairs",
+        "mem_finPairs",
+        "firstWhere_some",
+        "firstWhere_none",
+        "mkRefusalReceipt_tagValid",
+        "verdict_refusalOpt_eq_some_iff",
+        "verdict_isRefused_eq_not_isAccepted",
+        "findFibreCollision_some",
+        "findFibreCollision_none",
+        "evalDescentGate_sound",
+        "evalDescentGate_complete",
+        "evalDescentGate_iff_descends",
+        "descentGate_reunion_fixtures",
+        "descentGate_binary_censuses",
+        "sameAllReportsBool_iff",
+        "findClosureResidue_some",
+        "findClosureResidue_none",
+        "evalClosureGate_sound",
+        "evalClosureGate_complete",
+        "evalClosureGate_iff_closes",
+        "closureGate_copy_protocol_and_r12_fixtures",
+        "closureGate_binary3_census",
+        "chordLoop_tally",
+        "findNonzeroChord_some",
+        "findNonzeroChord_none",
+        "evalHolonomyGate_sound",
+        "evalHolonomyGate_complete",
+        "evalHolonomyGate_iff_exact",
+        "evalHolonomyGate_iff_closedZero",
+        "holonomyGate_reunion_scream_fixtures",
+        "holonomyGate_weight_censuses",
+        "findUndeterminedInFiber_some",
+        "findUndeterminedInFiber_none",
+        "evalDeterminationGate_iff_determined",
+        "foldl_257_inj",
+        "computeClaimDigest_ne_of_statement_ne",
+        "evalDeterminationCustodyGate_sound",
+        "evalWolandCrossGate_refuses_shared_id",
+        "dd_all_eq_length_le_one",
+        "witnessCount_single_origin_le_one",
+        "evalDeterminationCustodyGate_refusal_tagValid",
+        "adversarial_same_obs_refused",
+        "adversarial_changed_claim_refused",
+        "adversarial_missing_receipt_refused",
+        "adversarial_transplanted_evidence_refused",
+        "adversarial_interrupted_custody_refused",
+        "adversarial_all_classes_refused",
+        "adversarial_suite_zero_false_passes"
+      ]
+    },
+    {
+      "bound_sha256": "da0158ef5775a15bf350aa8b4983a4a728a5a8be79b7e76ae940154c8fddad59",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_reasoning_gates_stage8.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_reasoning_gates_stage8"
+    },
+    {
+      "bound_sha256": "b043f46a008079ea69b95f24b626868c382a51f517f590cfdfcfcd903bcf5228",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_reasoning_gates_stage8_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_reasoning_gates_stage8_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_reasoning_gates_stage8_mutations"
+    },
+    {
+      "content_sha256": "d01d4299edc2462915b15311880f9cf3c8d61417c87251b29adc09794c4c3af4",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/reasoning_gates_stage8.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "0547e37b62178cebb488fa610d8a0bd3d41c2a2bcfff04af7ae8ed6325786e80",
+      "kind": "local_disk",
+      "path": "dag/derivations/witnessed_difference/der_14800_reasoning_gates_stage8.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "REASONING-STAGE8-ENGINE-GATES-AND-ADVERSARIAL-SOUNDNESS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-14800",
+  "incoming_edge_ids": [
+    "EDGE::DER-13000::derives::DER-14800",
+    "EDGE::DER-13001::derives::DER-14800",
+    "EDGE::DER-13002::derives::DER-14800",
+    "EDGE::DER-13003::derives::DER-14800",
+    "EDGE::DER-13004::derives::DER-14800",
+    "EDGE::DER-14500::derives::DER-14800",
+    "EDGE::DER-14502::derives::DER-14800",
+    "EDGE::DER-160::derives::DER-14800",
+    "EDGE::OWE-01::supplies_terms::DER-14800"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "legacy_source_record": {
+    "rust_correspondence": "Replays all four Stage 8 reasoning gates, exhaustive 64/256 descent, 512 closure, 125/25 holonomy, and 192 determination censuses, all five adversarial attack classes (0 false passes, 10/10 SHA-256 refusal receipts), Woland cross-check, and 25 arithmetic/domain overflow refusals."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-14800::derives::DER-14852"
+  ],
+  "research_map_refs": [
+    "N09",
+    "N28"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/EngineReasoningGates.lean (formal operational specification of decidable finite checks with bidirectional soundness and completeness bridges; imports Reasoning.ClaimTerms, Reasoning.ObservationIdentity, Reasoning.ReportDescent, Reasoning.WalkHolonomy, Reasoning.ReportClosure, and WitnessedDifference.RecordDetermination; dependencies within propext and Quot.sound): constructs typed GateVerdict Cert GateRefusalReceipt checks deciding ReportDescent.Descends over Fin n -> Fin m (evalDescentGate_sound, evalDescentGate_complete, evalDescentGate_iff_descends, descentGate_reunion_fixtures, descentGate_binary_censuses: 28/64 on Fin 3 -> Fin 2 and 60/256 on Fin 4 -> Fin 2), ReportClosure.Recoverable for finite report families (evalClosureGate_sound, evalClosureGate_complete, evalClosureGate_iff_closes, closureGate_copy_protocol_and_r12_fixtures, closureGate_binary3_census: 344/512 accepted), rooted WalkHolonomy.Exact and ClosedZero on comparison graphs (evalHolonomyGate_sound, evalHolonomyGate_complete, evalHolonomyGate_iff_exact, evalHolonomyGate_iff_closedZero, holonomyGate_reunion_scream_fixtures: scream tally 38 refused and balanced +40/-40 accepted, holonomyGate_weight_censuses: 19/125 triangles and 5/25 parallel loops), and pointwise RecordDetermination.Determined, with evalDeterminationGate_iff_determined (acceptance of evalDeterminationGate is exactly Determined on the Boolean reading of the record predicate, before claim-receipt and custody checks; documented as forall-along-the-record fiber determination relative to a supplied record map, not an agent mental state) paired with ClaimTerms receipt digest and context binding, ObservationIdentity origin-deduplicated witness counting (witnessCount_single_origin_le_one), unbroken relay custody, distinct-checker Woland cross-verification (evalWolandCrossGate_refuses_shared_id), and refusal soundness across all five adversarial attack classes (adversarial_same_obs_refused, adversarial_changed_claim_refused, adversarial_missing_receipt_refused, adversarial_transplanted_evidence_refused, adversarial_interrupted_custody_refused, adversarial_all_classes_refused, adversarial_suite_zero_false_passes). Integer-only Rust replay in code/rust/src/spine/information/reasoning_gates_stage8.rs (with cross-repo engine gate omega_solvers::cert_reasoning_gates in anomalon) checks all finite censuses, NIST SHA-256 vectors, 10/10 adversarial refusal receipts, and 25 overflow/domain boundary refusals.",
+  "statement_sha256": "e63bc01ef689a34277983f0b48a49d213060eb461d9571aff198e400856c2e81",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "finite-executable-gates-for-descent-closure-holonomy-and-determination",
+      "role": "primary",
+      "statement_sha256": "e63bc01ef689a34277983f0b48a49d213060eb461d9571aff198e400856c2e81",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "finite-executable-gates-for-descent-closure-holonomy-and-determination",
+      "role": "secondary",
+      "statement_sha256": "e63bc01ef689a34277983f0b48a49d213060eb461d9571aff198e400856c2e81",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "finite-executable-gates-for-descent-closure-holonomy-and-determination",
+      "role": "secondary",
+      "statement_sha256": "e63bc01ef689a34277983f0b48a49d213060eb461d9571aff198e400856c2e81",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Soundness and completeness connect each finite gate to its own predicate, with separate decided fixtures.",
+    "reviewed_statement_sha256": "e63bc01ef689a34277983f0b48a49d213060eb461d9571aff198e400856c2e81",
+    "slug": "finite-executable-gates-for-descent-closure-holonomy-and-determination",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Executable finite reasoning gates for descent, closure, walk holonomy, and record-fiber determination with five-vector adversarial refusal soundness"
+}

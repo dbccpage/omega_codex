@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/DiagonalObstructions.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.DiagonalObstructions",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/DiagonalObstructions.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "cd9f8d1e54aa952b6710806ddfe31d215db53551bd7e24810561c23bc60c6abb",
+      "theorems": [
+        "grounded_evaluation_disjoint_from_godel_break_laws"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6e50436e479a18c0741a65ea6fb8d008e5409efe0fb7712cdb3fba27bc13ad20",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/Tfqm/Legacy/Level20AutopoieticCohomology.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-4682",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24682",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24682"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24682::extends_to::OWE-4682"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Grounded evaluations are disjoint (fixture).",
+  "statement_sha256": "cfaa9aca08126234f4a51f8b699dc3d02fb236ae69503d8f1e8a1d2de194ecf9",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "grounded-evaluation-excludes-diagonal-break",
+      "role": "primary",
+      "statement_sha256": "cfaa9aca08126234f4a51f8b699dc3d02fb236ae69503d8f1e8a1d2de194ecf9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "grounded-evaluation-excludes-diagonal-break",
+      "role": "secondary",
+      "statement_sha256": "cfaa9aca08126234f4a51f8b699dc3d02fb236ae69503d8f1e8a1d2de194ecf9",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The registered package combines exclusion of the break from grounded evaluation with the Boolean diagonal obstruction.",
+    "reviewed_statement_sha256": "cfaa9aca08126234f4a51f8b699dc3d02fb236ae69503d8f1e8a1d2de194ecf9",
+    "slug": "grounded-evaluation-excludes-diagonal-break",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Grounded evaluations are disjoint (fixture)"
+}

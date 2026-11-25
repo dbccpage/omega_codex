@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "bd07004d3100e6dd65904088cc421c7e8d2e436ddbf80dc153633d605f9966d1",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/recovered_sources/2026-11-06-original-mss-tower/omega_uros_mssn_complete_math.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4268",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4268",
+  "incoming_edge_ids": [
+    "EDGE::DER-51::motivates_bridge::OWE-4268",
+    "EDGE::OWE-3000::supplies_terms::OWE-4268"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Survivor zeta prod_g (1-e^{-s a(g)})^{-1} converges absolutely for Re s > sigma_0 = limsup log A(T)/T Read in dag/derivations/integration/recovered_sources/2026-11-06-original-mss-tower/omega_uros_mssn_complete_math.md (sha256 bd07004d3100), Section 23. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "d3d84129e5a00f254448fb8873252c9a3db454be2348d6afd30abcad3fdcf042",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "survivor-euler-product-absolute-convergence-terms",
+      "role": "primary",
+      "statement_sha256": "d3d84129e5a00f254448fb8873252c9a3db454be2348d6afd30abcad3fdcf042",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26",
+      "key": "real-analysis",
+      "label": "Real functions",
+      "review_slug": "survivor-euler-product-absolute-convergence-terms",
+      "role": "secondary",
+      "statement_sha256": "d3d84129e5a00f254448fb8873252c9a3db454be2348d6afd30abcad3fdcf042",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08",
+      "key": "universal-algebra",
+      "label": "General algebraic systems",
+      "review_slug": "survivor-euler-product-absolute-convergence-terms",
+      "role": "secondary",
+      "statement_sha256": "d3d84129e5a00f254448fb8873252c9a3db454be2348d6afd30abcad3fdcf042",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The source proposes an abscissa from the exponential growth of the cost-counting function. The free-monoid and positive additive cost terms belong to the product interpretation.",
+    "reviewed_statement_sha256": "d3d84129e5a00f254448fb8873252c9a3db454be2348d6afd30abcad3fdcf042",
+    "slug": "survivor-euler-product-absolute-convergence-terms",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Survivor zeta prod_g (1-e^{-s a(g)})^{-1} converges absolutely for Re s > sigma_0 = limsup log A(T)/T"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-13001::derives::DER-14800",
+  "edge_terms_docs": [],
+  "from_id": "DER-13001",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports Reasoning.ObservationIdentity for canonical origin deduplication witnessCount and unbroken relay custody checks.",
+  "note_sha256": "c6a7b6d025c43ed6e8935baa59a8880504f13cb9c01110655b24788885b2d04d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14800"
+}

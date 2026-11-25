@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-344::motivates_bridge::OWE-120",
+  "edge_terms_docs": [],
+  "from_id": "DER-344",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "the path sum and its composition law are over finite lists; a limit with a normalisation is owed.",
+  "note_sha256": "eaf6cd3c07582be5e3e8881b3872abb38c5e0e29fb5569f5661a8fe80f4a997f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-120"
+}

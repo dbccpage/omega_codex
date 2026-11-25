@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6254",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6254",
+  "incoming_edge_ids": [
+    "EDGE::DER-111::motivates_bridge::OWE-6254",
+    "EDGE::OWE-3000::supplies_terms::OWE-6254"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Independent Python model: polarization on box [-3,3]^4, orbit count N/2+1 for N<=40, least order 2k-2 for 2<=k<=21; challenge decided without amplitudes. Legacy source: research/qm_bridge/model.py; research/qm_bridge/tests/test_model.py. Listed in the legacy claim map legacy_2026-11-09/L57-research-16.map.json as L57-research-16/qb-python-model; main carries only a special case or weaker form (DER-111 / code/rust phase_multiplicity.rs). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "9818b1d509af00ac6fa51916c54a8fa9981ae26e71e9aed1c116458aa1ad3c5c",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "bounded-polarization-orbit-and-least-order-checks",
+      "role": "primary",
+      "statement_sha256": "9818b1d509af00ac6fa51916c54a8fa9981ae26e71e9aed1c116458aa1ad3c5c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "bounded-polarization-orbit-and-least-order-checks",
+      "role": "secondary",
+      "statement_sha256": "9818b1d509af00ac6fa51916c54a8fa9981ae26e71e9aed1c116458aa1ad3c5c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "bounded-polarization-orbit-and-least-order-checks",
+      "role": "secondary",
+      "statement_sha256": "9818b1d509af00ac6fa51916c54a8fa9981ae26e71e9aed1c116458aa1ad3c5c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The independent finite model uses the stated integer box and two size ranges for the orbit and order comparisons. The challenge predicate uses the declared readouts.",
+    "reviewed_statement_sha256": "9818b1d509af00ac6fa51916c54a8fa9981ae26e71e9aed1c116458aa1ad3c5c",
+    "slug": "bounded-polarization-orbit-and-least-order-checks",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Independent Python model: polarization on box [-3,3]^4, orbit count N/2+1 for N<=40, least order 2k-2 for …"
+}

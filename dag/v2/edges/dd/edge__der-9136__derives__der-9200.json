@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9136::derives::DER-9200",
+  "edge_terms_docs": [],
+  "from_id": "DER-9136",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "The mass-preserving packing applies to the registered rational square-weight blocks.",
+  "note_sha256": "936ab939cd1f6c00265534cd5b630434f9989abaf35f1dd3d5a812fb258e96c5",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9200"
+}

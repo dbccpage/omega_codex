@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6012",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6012",
+  "incoming_edge_ids": [
+    "EDGE::DER-216::motivates_bridge::OWE-6012",
+    "EDGE::OWE-3000::supplies_terms::OWE-6012"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): The density lift rho forgets mass and global sign: rho(cv)=rho(v)=rho(-v); reconstruction without admitted mass fails; no continuous sign selection on the punctured line (classical). Legacy source: papers/120_operator_lifts_trace_metrics_and_representation_limits/operator_lifts_trace_metrics_and_representation_limits_monograph.md:§4; lean4/Lifts.lean:mass_neg,scale_increases_mass. Listed in the legacy claim map legacy_2026-11-10/LGGR-00.map.json as LGGR-00/lift-density-fiber; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "38c650b6fc0dc5853b622eff431d44b4d8110142cf93b09fcdeb9160e8ae43b2",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "54",
+      "key": "topology",
+      "label": "General topology",
+      "review_slug": "projective-density-lift-fibres-and-global-continuous-sign-obstruction",
+      "role": "primary",
+      "statement_sha256": "38c650b6fc0dc5853b622eff431d44b4d8110142cf93b09fcdeb9160e8ae43b2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "47",
+      "key": "operator-theory",
+      "label": "Operator theory",
+      "review_slug": "projective-density-lift-fibres-and-global-continuous-sign-obstruction",
+      "role": "secondary",
+      "statement_sha256": "38c650b6fc0dc5853b622eff431d44b4d8110142cf93b09fcdeb9160e8ae43b2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "projective-density-lift-fibres-and-global-continuous-sign-obstruction",
+      "role": "secondary",
+      "statement_sha256": "38c650b6fc0dc5853b622eff431d44b4d8110142cf93b09fcdeb9160e8ae43b2",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The punctured line describes each fibre. The monograph proves the global continuous sign obstruction over the projective quotient in dimension at least two, at fixed positive mass.",
+    "reviewed_statement_sha256": "38c650b6fc0dc5853b622eff431d44b4d8110142cf93b09fcdeb9160e8ae43b2",
+    "slug": "projective-density-lift-fibres-and-global-continuous-sign-obstruction",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The density lift rho forgets mass and global sign: rho(cv)=rho(v)=rho(-v); reconstruction without admitted …"
+}

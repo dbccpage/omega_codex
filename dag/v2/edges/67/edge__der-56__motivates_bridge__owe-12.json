@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-56::motivates_bridge::OWE-12",
+  "edge_terms_docs": [],
+  "from_id": "DER-56",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Multi-locus singleton decomposition and budget compensation isolate uncompensated multi-locus separation increase for OWE-12.",
+  "note_sha256": "aab1a0704dacd95359cffe4ec67c27f378e80942d54aca4c8e70efcc30f1e40d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-12"
+}

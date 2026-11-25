@@ -1,0 +1,94 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwo.RouteBridges",
+      "receipt_path": "dag/derivations/integration/grade2_agent3/RouteBridges.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d2632ddac3804ca5b9e8f2e1cfb7f0ee504a7f3982ea68c8f063e0563711b96f",
+      "theorems": [
+        "l1_observer_h1_h5_cochain_flatness_and_wdp_window_mass_realification",
+        "complex_commutant",
+        "scalar_commutant"
+      ]
+    },
+    {
+      "content_sha256": "a16430f15dbab6b918ba0067f9a998950b27e580dc0c1855517b3a43928fa114",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent3/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "00bdd9d49688fbf0c8028a3cea04aef1c7f19386e8b1f7b1ffaeada00d8741e9",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "G2-A3-4409",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-33003",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-33003"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-33003::extends_to::OWE-4409"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The source tests three of the H1–H5 laws: max loses disjoint additivity (1 versus 2), squaring loses degree-one homogeneity (4 versus 2), and weights (2,1) lose permutation symmetry. A unit d₁d₀ defect changes every integer residual by one. Weights 2,3,5 give union mass 10 after subtracting overlap 3. Multiplication with J on both sides of a general integer 2×2 matrix gives exactly a=d and b=−c. The same entry equations apply over the reals. The archive supplies no five-way independence theorem.",
+  "statement_sha256": "128288217da1e02a4c95a9d7193d0e8387a81bbbc83b314512eee6101669798a",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "three-cost-law-countermodels-and-complex-structure-commutant",
+      "role": "primary",
+      "statement_sha256": "128288217da1e02a4c95a9d7193d0e8387a81bbbc83b314512eee6101669798a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "three-cost-law-countermodels-and-complex-structure-commutant",
+      "role": "secondary",
+      "statement_sha256": "128288217da1e02a4c95a9d7193d0e8387a81bbbc83b314512eee6101669798a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "12J15",
+      "key": "ordered-fields",
+      "label": "Ordered fields",
+      "review_slug": "three-cost-law-countermodels-and-complex-structure-commutant",
+      "role": "secondary",
+      "statement_sha256": "128288217da1e02a4c95a9d7193d0e8387a81bbbc83b314512eee6101669798a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The maximum, square and anisotropic examples each defeat one named law. The bundle includes a nonflat residual, inclusion-exclusion and a two-by-two commutant calculation.",
+    "reviewed_statement_sha256": "128288217da1e02a4c95a9d7193d0e8387a81bbbc83b314512eee6101669798a",
+    "slug": "three-cost-law-countermodels-and-complex-structure-commutant",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Observer laws, flatness and the complex commutant"
+}

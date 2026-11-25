@@ -1,0 +1,87 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "97bc141fc485a6cc256b812c76d4f8a3ea7bbaf2c6b80db3bfd5439801eaf966",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_snf_retirement_m5"
+    },
+    {
+      "content_sha256": "a0f8fad7588bef86714236b084280e6fd9b47e7ee24ae329213478f06bcd4832",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "28b36aab9faf7fb9d511057986bd09ff8a6c791adc6796761a7833334f7bf36f",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "0f9bcc5054719a028f0a162c08007a24745da6c5e3f63e3866c8f939b967686a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "SNF-M5-WDNF-FLOOR",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "snf_retirement_intake_2026_11_17"
+  ],
+  "id": "OWE-7322",
+  "incoming_edge_ids": [
+    "EDGE::DER-37322::extends_to::OWE-7322",
+    "EDGE::OWE-7999::supplies_terms::OWE-7322"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The contract nf.wdp.wdnf declares this proof obligation, whitespace collapsed: id wdnf.support_size_floor, status upstream_theorem, ref 070_witnessed_difference_programme_wdp, section levels/level_00_admitted_cut.md. The declaration does not discharge the obligation. A support list containing both endpoints of a witnessed irreflexive relation has length at least two. Discharged by DER-37322.",
+  "statement_sha256": "1e1c0226dbab1213daa959f67e018881c556e9ae38a261c484616baf3d08f27e",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "irreflexive-witness-support-length-at-least-two",
+      "role": "primary",
+      "statement_sha256": "1e1c0226dbab1213daa959f67e018881c556e9ae38a261c484616baf3d08f27e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "irreflexive-witness-support-length-at-least-two",
+      "role": "secondary",
+      "statement_sha256": "1e1c0226dbab1213daa959f67e018881c556e9ae38a261c484616baf3d08f27e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-37322",
+      "edge_note_sha256": "4405121526e69bcf8fec29b0bdcacac4edaee0aec6550417343ec76d53a2a09b",
+      "statement_sha256": "c87ef569606bc0a97351d6226f52f33d26c00e87a551829d4d0daefb40c6a80b"
+    },
+    "rationale": "A support list containing both distinct endpoints of an asserted irreflexive witness has at least two entries.",
+    "reviewed_statement_sha256": "1e1c0226dbab1213daa959f67e018881c556e9ae38a261c484616baf3d08f27e",
+    "slug": "irreflexive-witness-support-length-at-least-two",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Open WDNF obligation on a support-size floor"
+}

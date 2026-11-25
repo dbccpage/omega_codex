@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-32::derives::DER-44",
+  "edge_terms_docs": [],
+  "from_id": "DER-32",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "GenesisConstruction history replay pairs with free historyUpdate extension uniqueness.",
+  "note_sha256": "cf247322f4f0934cb3ef70f3e17f6b51a55e27fe29fac564efad2ff993601cef",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-44"
+}

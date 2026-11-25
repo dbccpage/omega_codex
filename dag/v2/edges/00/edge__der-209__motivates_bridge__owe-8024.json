@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-209::motivates_bridge::OWE-8024",
+  "edge_terms_docs": [],
+  "from_id": "DER-209",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Seat names and rumor text stay owed beside the fixed-bit side bound at DER-209.",
+  "note_sha256": "e4fbc7db98e95ea16e4d6d6de45e3b1d139efb05b2ae5b5ecae3c363aed71994",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-8024"
+}

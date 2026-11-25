@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9103::derives::DER-9130",
+  "edge_terms_docs": [],
+  "from_id": "DER-9103",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Four-term evaluator/weight correction supports the reviewer notebook arithmetic.",
+  "note_sha256": "2b44fba6756c81a849cd98cbe21a8804044fbf8bfbb5f1880dee12a86bf8f0d7",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9130"
+}

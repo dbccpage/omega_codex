@@ -1,0 +1,78 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/AccountabilityEvaluations.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.AccountabilityEvaluations",
+      "receipt_path": "dag/derivations/integration/agent2_grade_one_remaining/AccountabilityEvaluations.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "02ac5b57c35c6fa243d426f08ce8f176d9f9f7c6b1202cbe7186c46e5b9b624a",
+      "theorems": [
+        "fixture_results"
+      ]
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "GRADE1-AGENT2-4201",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-32201",
+  "incoming_edge_ids": [
+    "EDGE::DER-349::extends_to::DER-32201",
+    "EDGE::OWE-01::supplies_terms::DER-32201"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-32201::extends_to::OWE-4201"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Accountability fixtures F01 through F15. Checked declarations and their per-target source terms are listed in the linked results table.",
+  "statement_sha256": "96d4142edbe85f8b058a6ab32a0c23460cb976896d1508edee715ee21aaf8d01",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "accountability-verdicts-on-fifteen-projected-fixtures",
+      "role": "primary",
+      "statement_sha256": "96d4142edbe85f8b058a6ab32a0c23460cb976896d1508edee715ee21aaf8d01",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03C",
+      "key": "model-theory",
+      "label": "Model theory",
+      "review_slug": "accountability-verdicts-on-fifteen-projected-fixtures",
+      "role": "secondary",
+      "statement_sha256": "96d4142edbe85f8b058a6ab32a0c23460cb976896d1508edee715ee21aaf8d01",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Lean recomputes evaluation from the projected F01 through F15 evidence and compatible worlds. The separate Rust suite checks terminalization and planted entries.",
+    "reviewed_statement_sha256": "96d4142edbe85f8b058a6ab32a0c23460cb976896d1508edee715ee21aaf8d01",
+    "slug": "accountability-verdicts-on-fifteen-projected-fixtures",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Accountability fixtures F01 through F15"
+}

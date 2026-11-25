@@ -1,0 +1,16 @@
+{
+  "edge_id": "EDGE::OWE-04::supplies_terms::DER-24",
+  "edge_terms_docs": [],
+  "from_id": "OWE-04",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Node DER-24 requires explicit admission(s) provided by OWE-04.",
+  "note_sha256": "800074dbb5b65e497c91818b803b31faca64c36dd2a6eae4dd233f61851e6608",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "M2_indexed_context_family",
+    "M3_step_history_dynamics"
+  ],
+  "to_id": "DER-24"
+}

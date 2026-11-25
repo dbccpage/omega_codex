@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-31::derives::DER-33",
+  "edge_terms_docs": [],
+  "from_id": "DER-31",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Path composition, ContextEq congruence, and eventCost folding instantiate Regime4 history compression in AdmissionReplay.",
+  "note_sha256": "67ae71743cde45381e3f120eca7e8e7fab8343e4fbc6c0f33820dc8be8cd79ad",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-33"
+}

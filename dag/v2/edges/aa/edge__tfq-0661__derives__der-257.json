@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0661::derives::DER-257",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0661",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports ComponentQuantum and uses M2.entry, chshBs, sosF0, sosF1, sq_nonneg and the int_ring tactic; zeta8_bridge shows 2B = 2 s2 chshBs, V1 = sosF0 + sosF1, V2 = sosF0 - sosF1, so sos_identity is the Z[zeta_8] Tsirelson certificate divided by sqrt 2.",
+  "note_sha256": "2577f2aa06fcd9088d4aac8e2fd311eaf9c1d161b54b62488a65cfaa556ef128",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-257"
+}

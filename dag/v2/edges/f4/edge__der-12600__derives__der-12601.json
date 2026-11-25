@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12600::derives::DER-12601",
+  "edge_terms_docs": [],
+  "from_id": "DER-12600",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "RationalBoostGroup (Normalized, boost) is imported for dilate_not_boost and dilate_comm_boost.",
+  "note_sha256": "fe4a86ffb68e66a590c9388afbe46fd8bcfd5fbead8d2738736d8f1f9634406f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-12601"
+}

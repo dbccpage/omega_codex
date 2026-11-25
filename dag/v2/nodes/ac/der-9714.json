@@ -1,0 +1,146 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/LggrRecovery/Batch01/FiniteStructures.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.LggrRecovery.Batch01.FiniteStructures",
+      "receipt_path": "dag/derivations/integration/lggr_recovery_batch_01/finite_structures/evidence/execution/lean_receipt.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a588104dfe49d05744cb3c1bdca09b7d434b09ff4202fd1224b289c0c34adfa5",
+      "theorems": [
+        "l1_dual_witness_subgradient_weight_sensitivity",
+        "cycle_bottleneck_weight_pivot_threshold",
+        "single_colliding_pair_error_lower_bound",
+        "disjoint_colliding_pairs_additive_error_lower_bound",
+        "realizable_defect_soundness_kernel_intersection",
+        "product_retraction_residual_vs_local_extension",
+        "two_player_shapley_efficiency_and_symmetry",
+        "quorum_threshold_vs_product_defect_separation",
+        "kraus_trace_preservation_and_blindspot_residual",
+        "simplicial_cup_product_and_leibniz_cocycle_identity",
+        "mayer_vietoris_local_exactness_gluing_obstruction",
+        "discrete_hodge_harmonic_orthogonality_and_decomposition",
+        "dfa_concatenation_state_mismatch_obstruction",
+        "catalyst_residual_accumulation_and_cycle_ceiling",
+        "hodge_laplacian_energy_sum_of_squares_kernel",
+        "discrete_regge_hinge_deficit_and_gauss_bonnet",
+        "fibered_pullback_compatibility_and_mediator_uniqueness",
+        "optional_stopping_expectation_conservation_vs_skew",
+        "skew_repair_norm_attainment_divergence_and_obstruction",
+        "side_information_channel_capacity_and_fiber_error_floor",
+        "product_of_experts_disjoint_support_collapse_vs_mixture",
+        "closed_loop_receipt_feedback_repair_convergence_vs_uninformed_retry",
+        "coupled_multi_monitor_joint_repair_whack_a_mole_vs_pareto_convergence",
+        "infeasible_coupled_multi_monitor_empty_intersection_oscillation_vs_escalation",
+        "linearized_pipeline_jacobian_soundness_vs_stealth_blindspot"
+      ]
+    },
+    {
+      "bound_sha256": "664c82dfcafc8a9b098d27d131477d8ae1c0bacc5ab057179e766110183a0f0a",
+      "crate": "checks_g05",
+      "file": "code/rust/src/checks/checks_g05/tests/test_lggr_batch01_lean.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_batch01_lean.json",
+      "role": "rust_check",
+      "target": "test:test_lggr_batch01_lean"
+    },
+    {
+      "content_sha256": "9a1e33f455d6e3b8f2d9b3acbf1f3d7fa18a67cfed3ef4dbe4edfc5e9f7236eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/lggr_recovery_batch_01/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b0afe2c2d43ede31359053fd27bee78bf51f6710f2e8a265044c1f4a6dfe95b0",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/lggr_recovery_batch_01/finite_structures/review.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "LGGR-BATCH01-FINITE-STRUCTURES",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9714",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9714"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "legacy_source_record": {
+    "rust_correspondence": "Reprints each theorem's axioms and compares them with the stored receipt."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9714::extends_to::OWE-4098"
+  ],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/LggrRecovery/Batch01/FiniteStructures.lean (no imports; each theorem keeps the source type, and a concrete arithmetic fixture does not discharge a stronger general theorem). Dual witnesses and repair: l1_dual_witness_subgradient_weight_sensitivity, cycle_bottleneck_weight_pivot_threshold, realizable_defect_soundness_kernel_intersection, product_retraction_residual_vs_local_extension, skew_repair_norm_attainment_divergence_and_obstruction. Collisions and channels: single_colliding_pair_error_lower_bound, disjoint_colliding_pairs_additive_error_lower_bound (two colliding pairs; the disjointness hypothesis is unused), side_information_channel_capacity_and_fiber_error_floor, product_of_experts_disjoint_support_collapse_vs_mixture (positive expert sums give a mixture sum at least 2, with the concrete (1,0) versus (0,1) collapse). Cochain and complex fixtures: simplicial_cup_product_and_leibniz_cocycle_identity, mayer_vietoris_local_exactness_gluing_obstruction, discrete_hodge_harmonic_orthogonality_and_decomposition (the vector h = (3,0,0), not the general decomposition), hodge_laplacian_energy_sum_of_squares_kernel, discrete_regge_hinge_deficit_and_gauss_bonnet, fibered_pullback_compatibility_and_mediator_uniqueness, dfa_concatenation_state_mismatch_obstruction. Aggregation, dynamics and monitoring: two_player_shapley_efficiency_and_symmetry, quorum_threshold_vs_product_defect_separation, kraus_trace_preservation_and_blindspot_residual, catalyst_residual_accumulation_and_cycle_ceiling, optional_stopping_expectation_conservation_vs_skew, closed_loop_receipt_feedback_repair_convergence_vs_uninformed_retry, coupled_multi_monitor_joint_repair_whack_a_mole_vs_pareto_convergence, infeasible_coupled_multi_monitor_empty_intersection_oscillation_vs_escalation, linearized_pipeline_jacobian_soundness_vs_stealth_blindspot. The historical names are kept where the statement is fixed arithmetic; DiscreteHodgeSplit and ProductOfExperts stay open.",
+  "statement_sha256": "83d932fa8ff9ec6e03915844076239809c4b14e6814be9988a035ed743f809ad",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "finite-source-fixtures-for-repair-gluing-and-observation",
+      "role": "primary",
+      "statement_sha256": "83d932fa8ff9ec6e03915844076239809c4b14e6814be9988a035ed743f809ad",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "finite-source-fixtures-for-repair-gluing-and-observation",
+      "role": "secondary",
+      "statement_sha256": "83d932fa8ff9ec6e03915844076239809c4b14e6814be9988a035ed743f809ad",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "finite-source-fixtures-for-repair-gluing-and-observation",
+      "role": "secondary",
+      "statement_sha256": "83d932fa8ff9ec6e03915844076239809c4b14e6814be9988a035ed743f809ad",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "finite-source-fixtures-for-repair-gluing-and-observation",
+      "role": "secondary",
+      "statement_sha256": "83d932fa8ff9ec6e03915844076239809c4b14e6814be9988a035ed743f809ad",
+      "system": "MSC2020"
+    },
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "finite-source-fixtures-for-repair-gluing-and-observation",
+      "role": "secondary",
+      "statement_sha256": "83d932fa8ff9ec6e03915844076239809c4b14e6814be9988a035ed743f809ad",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The 25 registered source types include exact identities and fixed arithmetic controls. Their cochain, error, combination and compatibility terms are recorded separately.",
+    "reviewed_statement_sha256": "83d932fa8ff9ec6e03915844076239809c4b14e6814be9988a035ed743f809ad",
+    "slug": "finite-source-fixtures-for-repair-gluing-and-observation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR recovery batch 01: twenty-five finite fixtures from LGGR VIII at their source types"
+}

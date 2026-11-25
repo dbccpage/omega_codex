@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6240",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6240",
+  "incoming_edge_ids": [
+    "EDGE::DER-103::motivates_bridge::OWE-6240",
+    "EDGE::OWE-3000::supplies_terms::OWE-6240"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): A swap exchanges two adjacent events only where both orders reach the same state at the actual prefix state; cells (equivalence closure) replay alike, are permutations, whisker and compose. Legacy source: research/native_structure/lean/ResearchNativeStructure/Cells.lean:swap_sound, cell_sound, cell_perm, cell_append_right, cell_append_left, cell_hcomp. Listed in the legacy claim map legacy_2026-11-09/L57-research-13.map.json as L57-research-13/ns-cells-sound; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "15fdb65377bd0acc11b49f2cdc1386806cb52a2e46e54e2e74302223443b6932",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18N",
+      "key": "higher-categories",
+      "label": "Higher categories and homotopical algebra",
+      "review_slug": "prefix-valid-adjacent-event-swap-cells-preserve-replay",
+      "role": "primary",
+      "statement_sha256": "15fdb65377bd0acc11b49f2cdc1386806cb52a2e46e54e2e74302223443b6932",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "prefix-valid-adjacent-event-swap-cells-preserve-replay",
+      "role": "secondary",
+      "statement_sha256": "15fdb65377bd0acc11b49f2cdc1386806cb52a2e46e54e2e74302223443b6932",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "prefix-valid-adjacent-event-swap-cells-preserve-replay",
+      "role": "secondary",
+      "statement_sha256": "15fdb65377bd0acc11b49f2cdc1386806cb52a2e46e54e2e74302223443b6932",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A basic swap has equal outcomes after the actual prefix. Equivalence closure preserves replay and supports whiskering and composition.",
+    "reviewed_statement_sha256": "15fdb65377bd0acc11b49f2cdc1386806cb52a2e46e54e2e74302223443b6932",
+    "slug": "prefix-valid-adjacent-event-swap-cells-preserve-replay",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A swap exchanges two adjacent events only where both orders reach the same state at the actual prefix …"
+}

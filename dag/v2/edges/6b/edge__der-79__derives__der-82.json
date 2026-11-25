@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-79::derives::DER-82",
+  "edge_terms_docs": [],
+  "from_id": "DER-79",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Witness capacity bound in DER-79 motivates capacity conservation and the polar Cauchy-Schwarz bound in DER-82.",
+  "note_sha256": "f99eabaf1143c80d575a41ac12e8330e222fcfee79f5ad8f4df3270f951ea692",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-82"
+}

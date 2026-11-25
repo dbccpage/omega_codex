@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3916",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3916",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-3916",
+    "EDGE::TFQ-0686::motivates_bridge::OWE-3916"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Every n x n column-stochastic T over Q is a mixture of deterministic maps f with weights prod_j T[f(j)][j] (product decomposition); T has a stochastic left inverse iff it is a permutation; classical instrument laws; the signed shear [[2,1],[-1,0]] preserves mass but is not stochastic. Listed in the legacy claim map tfqm_pfprust_2026-11-11/wdp_functional-0.map.json as wdp_functional-0/stochastic-mixture-general-n; main carries only a special case or weaker form (TFQ-0686; DER-263 (product weights funWeight_total)). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "c5537a1eb67885688e0dc626385940a1f3b9e2fd0b7c1802b67234f072ccfc5e",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "finite-stochastic-map-mixture-and-reversible-permutation-criterion",
+      "role": "primary",
+      "statement_sha256": "c5537a1eb67885688e0dc626385940a1f3b9e2fd0b7c1802b67234f072ccfc5e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "finite-stochastic-map-mixture-and-reversible-permutation-criterion",
+      "role": "secondary",
+      "statement_sha256": "c5537a1eb67885688e0dc626385940a1f3b9e2fd0b7c1802b67234f072ccfc5e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Products of column weights give a mixture of deterministic maps. A stochastic left inverse requires a permutation, with the signed shear testing loss of positivity.",
+    "reviewed_statement_sha256": "c5537a1eb67885688e0dc626385940a1f3b9e2fd0b7c1802b67234f072ccfc5e",
+    "slug": "finite-stochastic-map-mixture-and-reversible-permutation-criterion",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Every n x n column-stochastic T over Q is a mixture of deterministic maps f with weights prod_j T[f(j)][j] …"
+}

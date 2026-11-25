@@ -1,0 +1,92 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e9d65e0a6fee74360938857d3d6698e3d4c0aaf433ed116361d2ff364c39f6c2",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_priced_containers.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "59d7c5d8ea936bf673a37c8877e9a22dd9a0032cbd2b3ec91587028c31894012",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_frozen_checks.py",
+      "role": "legacy_audit_script_archived"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "PG-R-GAP-GENESIS-TO-WINDOW",
+  "defines_terms": [
+    "pg_r_gap_genesis_to_window_terms"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "pg_r_gap_genesis_to_window_terms"
+  ],
+  "id": "OWE-06",
+  "incoming_edge_ids": [
+    "EDGE::DER-04::motivates_bridge::OWE-06",
+    "EDGE::DER-16117::extends_to::OWE-06",
+    "EDGE::DER-29::motivates_bridge::OWE-06",
+    "EDGE::DER-56::motivates_bridge::OWE-06",
+    "EDGE::DER-58::motivates_bridge::OWE-06"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "price_evidence": {
+    "derivation": "DER-16117",
+    "lean_theorems": [
+      "minimum_two_fields",
+      "invariant_alternating_face_zero"
+    ]
+  },
+  "research_map_refs": [
+    "N10",
+    "N12"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Three possible readings cost at least two fixed-width Boolean fields, and two suffice. A nonzero alternating face sign requires orientation information. Historical obligation: OWED: In lean4/TorsorAndOperations.lean (DER-29) and lean4/WitnessedDifference/BridgeObligationReductions.lean (DER-56), the 4-element pair space Bool x Bool under the diagonal S2Bool action diagSwap and coordinate exchange transposePair admits two canonical surjective 3-class quotients pairToFin3 and pairToFin3Dual onto Fin 3 (pairToFin3_surjective, pairToFin3_kernel_iff, pairToFin3_intertwines_swap3_and_offer12, pairToFin3Dual_intertwines_swap3), collapsing the diagonal to 0 while separating both off-diagonal pairs from 0 and from each other leaves only (0, 1, 2, 0) and (0, 2, 1, 0) with vFT = 1 uniquely selecting pairToFin3 (pair_quotient_fin3_uniqueness_vs_single_bool_surjection_obstruction), and on the 3-vertex triangle window coboundary exactness d1(d0 v) = 0 holds iff s01 = s12 and s02 = -s01 (uniquely (1, 1, -1) under s01 = 1) (triangle_cochain_window_sign_characterization_vs_unsigned_obstruction). Conversely, no map Bool -> Fin 3 from a single 2-element carrier Bool is surjective, also collapsing the off-diagonal pairs (vFT = vTF) blocks surjectivity onto Fin 3, and the unsigned face sum (1, 1, 1) evaluates to 2*(v2 - v0) failing exactness at (0, 0, 1), keeping pair-formation or external 3-element carrier indexing (M1) and oriented face-boundary sign assignment explicit owed admissions.",
+  "statement_sha256": "e54787477dcc52ccbe3b3fe84f885415fef8f24e49403ebeb7f5864516e7fa0e",
+  "status_detail": "PRICED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "pair-formation-and-orientation-terms-for-three-readings",
+      "role": "primary",
+      "statement_sha256": "e54787477dcc52ccbe3b3fe84f885415fef8f24e49403ebeb7f5864516e7fa0e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "pair-formation-and-orientation-terms-for-three-readings",
+      "role": "secondary",
+      "statement_sha256": "e54787477dcc52ccbe3b3fe84f885415fef8f24e49403ebeb7f5864516e7fa0e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The field-width bound is recorded. The carried quotient uses pair formation and a nonzero alternating sign requires orientation.",
+    "reviewed_statement_sha256": "e54787477dcc52ccbe3b3fe84f885415fef8f24e49403ebeb7f5864516e7fa0e",
+    "slug": "pair-formation-and-orientation-terms-for-three-readings",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Genesis-to-Window Multiplicity and Finite Carrier Selection Bridge"
+}

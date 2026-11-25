@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-48::derives::DER-77",
+  "edge_terms_docs": [],
+  "from_id": "DER-48",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Bounded dual probe evaluation in DER-48 supplies the four-probe correlator structure in DER-77.",
+  "note_sha256": "7c41d06ff8bdd4e8fdcf147d633c4982dba5453329c7c9f865f085fcd1496e38",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-77"
+}

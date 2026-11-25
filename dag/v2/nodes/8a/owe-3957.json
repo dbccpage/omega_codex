@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "7da43657c2e0d2dab27b8d06d2e603583197016e80b5c6c3e29fd91113cdb945",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/7_adversary.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3957",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3957",
+  "incoming_edge_ids": [
+    "EDGE::DER-06::motivates_bridge::OWE-3957",
+    "EDGE::OWE-3000::supplies_terms::OWE-3957"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): F3: markK separates using only single-hole contexts Read in dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/7_adversary.md (sha256 7da43657c2e0), F3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "fb9330144890238bdde2e8d9c32c681ef8819ce1defdbe8115b316d9bd92a709",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "arbitrary-arity-mark-single-hole-separation",
+      "role": "primary",
+      "statement_sha256": "fb9330144890238bdde2e8d9c32c681ef8819ce1defdbe8115b316d9bd92a709",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "arbitrary-arity-mark-single-hole-separation",
+      "role": "secondary",
+      "statement_sha256": "fb9330144890238bdde2e8d9c32c681ef8819ce1defdbe8115b316d9bd92a709",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03D",
+      "key": "computability",
+      "label": "Computability and recursion theory",
+      "review_slug": "arbitrary-arity-mark-single-hole-separation",
+      "role": "secondary",
+      "statement_sha256": "fb9330144890238bdde2e8d9c32c681ef8819ce1defdbe8115b316d9bd92a709",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Freeze every other argument at the marked entry. The remaining hole tests the named all-one instance and differs when filled with the other endpoint.",
+    "reviewed_statement_sha256": "fb9330144890238bdde2e8d9c32c681ef8819ce1defdbe8115b316d9bd92a709",
+    "slug": "arbitrary-arity-mark-single-hole-separation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "F3: markK separates using only single-hole contexts"
+}

@@ -1,0 +1,85 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "c62d9ee75870dc3c92498a39a60f8898371f811504971cee4c074cbcb5290361",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b985e3e4ab9a12c79a7a0a15909dda77f3d2bd0a3664a397c6f7492b3fa6dd96",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5d2c18e85279b7401e199bef736c76c0ab035c67375bae9092b36ba30c99b26d",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_14300_witnessed_identity_stage3.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "FAMILY-EMBEDDING-HETEROGENEOUS-CROSSING-CARRIERS",
+  "defines_terms": [
+    "heterogeneous_crossing_carrier_terms"
+  ],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "heterogeneous_crossing_carrier_terms"
+  ],
+  "id": "OWE-29",
+  "incoming_edge_ids": [
+    "EDGE::DER-131::motivates_bridge::OWE-29",
+    "EDGE::DER-132::motivates_bridge::OWE-29",
+    "EDGE::DER-14301::extends_to::OWE-29",
+    "EDGE::DER-360::extends_to::OWE-29"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N11",
+    "N17",
+    "N18"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-360 and generalized in DER-14301 (retiring heterogeneous_crossing_carrier_terms as DISCHARGED_BY DER-14301). DER-360's heterogeneous_crossing_decided fixture supplies an inhabited arrow from the Boolean observer to an observer with carrier and readout Fin 2, and DER-14301 (WitnessedDifference.ReadoutPathDescent) establishes functorial heterogeneous transport of carrier readouts, difference-symbol readouts, and NonZeroPair readouts along arbitrary witnessed paths WPath A B across distinct carrier types, invariance across WPath2, quotient descent to PresClass, and equivalence between finite self-path invariance and ReportDescent.Descends (DER-13002) on an automorphism-orbit report. Source obligation: 19L57G1 at 217130a, research/family_embedding/STATUS.md and the legacy Wave 4 ledger.",
+  "statement_sha256": "789d3b16022b3696fe73e46c94e45ad515aa5bbed20fa6b3c587fafb6758838a",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "heterogeneous-presentation-crossing-and-path-transport",
+      "role": "primary",
+      "statement_sha256": "789d3b16022b3696fe73e46c94e45ad515aa5bbed20fa6b3c587fafb6758838a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "heterogeneous-presentation-crossing-and-path-transport",
+      "role": "secondary",
+      "statement_sha256": "789d3b16022b3696fe73e46c94e45ad515aa5bbed20fa6b3c587fafb6758838a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-360",
+      "edge_note_sha256": "f9e2443504570d63c1cf02dae60fd354ec07808d88304e8da4604a8ea8c5d111",
+      "statement_sha256": "50399e2cebdf1a42c6f248b8e8f149f59c52d823641c4d7918b480b192655fa5"
+    },
+    "rationale": "The Boolean-to-Fin-2 arrow is the concrete crossing. Functorial readout transport along arbitrary witnessed paths belongs to the linked generalization.",
+    "reviewed_statement_sha256": "789d3b16022b3696fe73e46c94e45ad515aa5bbed20fa6b3c587fafb6758838a",
+    "slug": "heterogeneous-presentation-crossing-and-path-transport",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Natural Sections Across Arrows Between Objects of Different Carrier Types (Heterogeneous Crossing)"
+}

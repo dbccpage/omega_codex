@@ -1,0 +1,89 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/FiniteReadouts.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.FiniteReadouts",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_fixtures/FiniteReadouts.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "da5383c48c8b8ab95f0c3c11dea5ccddc9ecda67a561cd87819395d488f7cc32",
+      "theorems": [
+        "centered_cumulants"
+      ]
+    },
+    {
+      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f682a691d018f74de41f5cf0c384da08077a239aa1ef840f6ce1ec079a4688f1",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_02_anom_tests_b.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "442f40108827a622911f6c5fc6f1b9a11c2cd3ee37337a41330f70584a3855bf",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appw_gaussian_limits.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "INTAKE-RESULT-4790",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24790",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24790"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24790::extends_to::OWE-4790"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Cumulants kappa2=1/4, kappa4=-1/32.",
+  "statement_sha256": "9bcfa4d1914b209eb9ede5462f99669b5b07377fe39597d1f7fc8bf93c1df1c2",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "second-and-fourth-cumulant-arithmetic",
+      "role": "primary",
+      "statement_sha256": "9bcfa4d1914b209eb9ede5462f99669b5b07377fe39597d1f7fc8bf93c1df1c2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "second-and-fourth-cumulant-arithmetic",
+      "role": "secondary",
+      "statement_sha256": "9bcfa4d1914b209eb9ede5462f99669b5b07377fe39597d1f7fc8bf93c1df1c2",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied centered cumulant computation evaluates orders two and four at the given values.",
+    "reviewed_statement_sha256": "9bcfa4d1914b209eb9ede5462f99669b5b07377fe39597d1f7fc8bf93c1df1c2",
+    "slug": "second-and-fourth-cumulant-arithmetic",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Cumulants kappa2=1/4, kappa4=-1/32"
+}

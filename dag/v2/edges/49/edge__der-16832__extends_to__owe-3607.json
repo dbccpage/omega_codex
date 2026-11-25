@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16832::extends_to::OWE-3607",
+  "edge_terms_docs": [],
+  "from_id": "DER-16832",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "The two oriented boundaries on (0,1,2) differ and have zero vertex boundary. The specified tetrahedral shell is present while the supplied list of three-cells is empty.",
+  "note_sha256": "a7089844f0ad215867c4458fdc4c9088a44fc871c640494abcb0b32202f2b4fc",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-3607"
+}

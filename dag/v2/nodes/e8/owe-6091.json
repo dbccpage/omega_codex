@@ -1,0 +1,73 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6091",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6091",
+  "incoming_edge_ids": [
+    "EDGE::DER-215::motivates_bridge::OWE-6091",
+    "EDGE::DER-36091::extends_to::OWE-6091",
+    "EDGE::OWE-3000::supplies_terms::OWE-6091"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-36091. The primary source corrects this historical assertion. Recovered claim (low value): DDA tracker enforces V(t+1) <= V(t) for V = Phi_1 + Gamma_2 on elimination steps E, M, Lambda; documented as 'strict monotonicity'. Legacy source: pfp/domain/ddc/dda.py:LyapunovTracker. Listed in the legacy claim map legacy_2026-11-10/PFP-28.map.json as PFP-28/dda-lyapunov-nonincrease; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "47185847b23e4e3b8a71e65cff48dff866056e65de6990c9086b3fd3686c9569",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "documented-energy-nonincrease-and-accepted-tracker-trace",
+      "role": "primary",
+      "statement_sha256": "47185847b23e4e3b8a71e65cff48dff866056e65de6990c9086b3fd3686c9569",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "documented-energy-nonincrease-and-accepted-tracker-trace",
+      "role": "secondary",
+      "statement_sha256": "47185847b23e4e3b8a71e65cff48dff866056e65de6990c9086b3fd3686c9569",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-correction",
+      "dag_id": "DER-36091",
+      "statement_sha256": "0a28224bbb8f9225ac221c2027f329465e51e5162549058d519d853038b03064"
+    },
+    "rationale": "The historical assertion claims a bound on the sum across E, M and Lambda. The accepted trace violates that bound while satisfying the implemented check.",
+    "reviewed_statement_sha256": "47185847b23e4e3b8a71e65cff48dff866056e65de6990c9086b3fd3686c9569",
+    "slug": "documented-energy-nonincrease-and-accepted-tracker-trace",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "DDA tracker enforces V(t+1) <= V(t) for V = Phi_1 + Gamma_2 on elimination steps E, M, Lambda; documented …"
+}

@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/TreeOperations.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.TreeOperations",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/TreeOperations.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f8e0405b6ecf5c596b897ffeb03877e7bd9a1dfce832e8269d3cf32eddc9471d",
+      "theorems": [
+        "typed_quotient_identity_survives_laws"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9c89c489c62a85c3a7cd70485d79ae952bf81237f5acccc5a823dce4a8176ce6",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SlotSelection.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-4569",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24569",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24569"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24569::extends_to::OWE-4569"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Identity typed trees are left and right units on trees, and the identity survives the quotient (TypedTree.left_identity_tree, typed_quotient_identity_survives).",
+  "statement_sha256": "fda6901932b1052a03d7055a7e858a7ef91207ebe7febaa41c67ed4a9c50c7f4",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18M60",
+      "key": "operads",
+      "label": "Operads (general)",
+      "review_slug": "typed-tree-quotient-identities",
+      "role": "primary",
+      "statement_sha256": "fda6901932b1052a03d7055a7e858a7ef91207ebe7febaa41c67ed4a9c50c7f4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "typed-tree-quotient-identities",
+      "role": "secondary",
+      "statement_sha256": "fda6901932b1052a03d7055a7e858a7ef91207ebe7febaa41c67ed4a9c50c7f4",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Left and right units on typed trees persist through the declared quotient.",
+    "reviewed_statement_sha256": "fda6901932b1052a03d7055a7e858a7ef91207ebe7febaa41c67ed4a9c50c7f4",
+    "slug": "typed-tree-quotient-identities",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Identity typed trees are left and right units on trees, and the identity survives the quotient"
+}

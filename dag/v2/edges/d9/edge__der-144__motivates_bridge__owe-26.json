@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-144::motivates_bridge::OWE-26",
+  "edge_terms_docs": [],
+  "from_id": "DER-144",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The cost module carries the mass monotonicity that gives necessity only.",
+  "note_sha256": "8b507805eb71a2ddd1250d88d546552d1647ee3b0a46848080cecac8bb70d6c8",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-26"
+}

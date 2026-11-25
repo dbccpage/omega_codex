@@ -1,0 +1,169 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ProposalAdmissionBridge",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_proposal_admission_bridge_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "9a2a7e4fd7483ce93d2d42fecae768a9c83cc38fc28e76be959fe66f7bf302f0",
+      "theorems": [
+        "factorization_iff_fiber_constancy",
+        "equal_report_opposite_decision_no_decoder",
+        "postprocessing_cannot_restore_decision",
+        "joint_report_preserves_permission",
+        "joint_report_preserves_evaluation",
+        "joint_report_equality_iff",
+        "evaluation_does_not_determine_authorization",
+        "replay_nil",
+        "replay_cons",
+        "replay_append",
+        "declared_run_replay_sound",
+        "replay_has_declared_run",
+        "declared_run_iff_replay",
+        "invalid_proposal_noop",
+        "unpermitted_proposal_noop",
+        "admitted_proposal_transition"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f0f46dc295bb6e2d5ba8a43ffbbc0d31f0b739843bf01fe3d99ab8dfe9e6d8ec",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0626_wdp_gb01_proposal_admission_fiber_constancy.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "af617d9f37403f01457513e8456a9d14de13052d7ec50322c0a5f6de39bad20e",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_genesis_bridges/proposal_admission.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "PGW-WDP-GB01-PROPOSAL-BRIDGE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0626",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0626",
+    "EDGE::TFQ-0625::derives::TFQ-0626"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0627"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0625"
+    ],
+    "primary_rust_module": "code/rust/src/wdp_genesis_bridges/proposal_admission.rs",
+    "stage": "06_wdp",
+    "uuid": "5c7523dc-dc6a-5ef4-a4f9-a1179a6b05eb"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0626::derives::DER-117",
+    "EDGE::TFQ-0626::derives::DER-173",
+    "EDGE::TFQ-0626::derives::DER-195",
+    "EDGE::TFQ-0626::derives::DER-349",
+    "EDGE::TFQ-0626::derives::DER-366",
+    "EDGE::TFQ-0626::derives::DER-9134",
+    "EDGE::TFQ-0626::derives::TFQ-0627",
+    "EDGE::TFQ-0626::extends_to::DER-118",
+    "EDGE::TFQ-0626::extends_to::DER-123",
+    "EDGE::TFQ-0626::extends_to::DER-153",
+    "EDGE::TFQ-0626::extends_to::DER-209",
+    "EDGE::TFQ-0626::motivates_bridge::OWE-3336",
+    "EDGE::TFQ-0626::motivates_bridge::OWE-3337",
+    "EDGE::TFQ-0626::motivates_bridge::OWE-3338",
+    "EDGE::TFQ-0626::motivates_bridge::OWE-3388",
+    "EDGE::TFQ-0626::motivates_bridge::OWE-3389",
+    "EDGE::TFQ-0626::motivates_bridge::OWE-4383",
+    "EDGE::TFQ-0626::motivates_bridge::OWE-4385",
+    "EDGE::TFQ-0626::motivates_bridge::OWE-4386",
+    "EDGE::TFQ-0626::motivates_bridge::OWE-4387",
+    "EDGE::TFQ-0626::motivates_bridge::OWE-4388",
+    "EDGE::TFQ-0626::motivates_bridge::OWE-4389",
+    "EDGE::TFQ-0626::motivates_bridge::OWE-4400",
+    "EDGE::TFQ-0626::motivates_bridge::OWE-4402",
+    "EDGE::TFQ-0626::motivates_bridge::OWE-4412",
+    "EDGE::TFQ-0626::motivates_bridge::OWE-4581",
+    "EDGE::TFQ-0626::motivates_bridge::OWE-4582"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp gb01 proposal admission fiber constancy formalizes exact relations verified by Lean theorems factorization_iff_fiber_constancy, equal_report_opposite_decision_no_decoder over declared finite carriers.",
+  "statement_sha256": "455e9b688492ca09b6ea32bbaf4e9033c09207ad6c088eb5f2e349b775ff3808",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "proposal-permission-decoder-iff-fibre-constant",
+      "role": "primary",
+      "statement_sha256": "455e9b688492ca09b6ea32bbaf4e9033c09207ad6c088eb5f2e349b775ff3808",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "proposal-permission-decoder-iff-fibre-constant",
+      "role": "secondary",
+      "statement_sha256": "455e9b688492ca09b6ea32bbaf4e9033c09207ad6c088eb5f2e349b775ff3808",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "proposal-permission-decoder-iff-fibre-constant",
+      "role": "secondary",
+      "statement_sha256": "455e9b688492ca09b6ea32bbaf4e9033c09207ad6c088eb5f2e349b775ff3808",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Opposite decisions on equal reports block every decoder. Joint reports preserve supplied permission and evaluation under the declared replay relations.",
+    "reviewed_statement_sha256": "455e9b688492ca09b6ea32bbaf4e9033c09207ad6c088eb5f2e349b775ff3808",
+    "slug": "proposal-permission-decoder-iff-fibre-constant",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Gb01 Proposal Admission Fiber Constancy"
+}

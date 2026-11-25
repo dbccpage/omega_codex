@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-13004::derives::DER-15050",
+  "edge_terms_docs": [],
+  "from_id": "DER-13004",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports Reasoning.ReportClosure for Recoverable equivalence and concrete r12 vs a3 witness.",
+  "note_sha256": "1e2f0ac5b2c9d090af4cc7e2b6bca509c4a6bd42fdeb323b333187fda5bbb5d8",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-15050"
+}

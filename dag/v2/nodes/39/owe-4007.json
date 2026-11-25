@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "990b7a822be8d7503590434e2a5560d8a1da5eeb5d6119e1e548505327257396",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r2-b.answer.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4007",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4007",
+  "incoming_edge_ids": [
+    "EDGE::DER-16608::extends_to::OWE-4007",
+    "EDGE::DER-9159::motivates_bridge::OWE-4007",
+    "EDGE::OWE-3000::supplies_terms::OWE-4007"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16608. Recovered claim (low value): Path of bags {01},{12},{02} with equality/inequality tables: neighbouring overlaps agree but no joint; running intersection is necessary. Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r2-b.answer.md (sha256 1115f0d818ad), A4. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "c5d61e82727e58dfd1101f39281f233c5493705b7c40137d4883bd2733d55360",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "overlap-consistent-bag-path-with-no-joint-assignment",
+      "role": "primary",
+      "statement_sha256": "c5d61e82727e58dfd1101f39281f233c5493705b7c40137d4883bd2733d55360",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "overlap-consistent-bag-path-with-no-joint-assignment",
+      "role": "secondary",
+      "statement_sha256": "c5d61e82727e58dfd1101f39281f233c5493705b7c40137d4883bd2733d55360",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "overlap-consistent-bag-path-with-no-joint-assignment",
+      "role": "secondary",
+      "statement_sha256": "c5d61e82727e58dfd1101f39281f233c5493705b7c40137d4883bd2733d55360",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16608",
+      "edge_note_sha256": "2e583c255a11f4dfc3e3af24457f76970b06bd6277171e73f6db4fab2df927f2",
+      "statement_sha256": "6b225e16b87ca900e6a18436808de0222e0be6747a3a786b60fb665e48a6b7b0"
+    },
+    "rationale": "The three equality and inequality tables agree on overlaps. Their joint support is empty, and the bags containing zero are disconnected along the chosen path.",
+    "reviewed_statement_sha256": "c5d61e82727e58dfd1101f39281f233c5493705b7c40137d4883bd2733d55360",
+    "slug": "overlap-consistent-bag-path-with-no-joint-assignment",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Path of bags {01},{12},{02} with equality/inequality tables: neighbouring overlaps agree but no joint; …"
+}

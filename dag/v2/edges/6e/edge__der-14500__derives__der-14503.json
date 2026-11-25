@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-14500::derives::DER-14503",
+  "edge_terms_docs": [],
+  "from_id": "DER-14500",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports WitnessedDifference.GraphTallyCohomology for the degree-0 to degree-1 graph coboundary adapter.",
+  "note_sha256": "2d43405bc823342acf69ac8831dd6f8206a274b648bd5a1c4865a63587a7d018",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14503"
+}

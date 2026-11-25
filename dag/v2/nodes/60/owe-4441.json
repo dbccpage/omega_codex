@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "00bdd9d49688fbf0c8028a3cea04aef1c7f19386e8b1f7b1ffaeada00d8741e9",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "38cb9edfc6b9f0daab15e96615388c5726e3b33de6be97593a93dea3ccb826ee",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent4/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4441",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4441",
+  "incoming_edge_ids": [
+    "EDGE::DER-24441::extends_to::OWE-4441",
+    "EDGE::DER-263::motivates_bridge::OWE-4441",
+    "EDGE::OWE-3000::supplies_terms::OWE-4441"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Independent result at DER-24441. All ten scoped block flags and the arithmetic 22<53 replay. The dated custody report gives 22/52 and the intake gives 22/53; the common file inventory remains unresolved. Recovered claim (low value): C500 ten blocks and 22<53 custody audit counts (fq_gap_c500_ten_blocks_and_custody_axiom_audit_certificate) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.1161. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "dd685ade6e2e208198fa9fff5cfed533963c4aa0c278375426132f9d2f73e55a",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "c500-block-checks-and-custody-denominator-reconciliation",
+      "role": "primary",
+      "statement_sha256": "dd685ade6e2e208198fa9fff5cfed533963c4aa0c278375426132f9d2f73e55a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "c500-block-checks-and-custody-denominator-reconciliation",
+      "role": "secondary",
+      "statement_sha256": "dd685ade6e2e208198fa9fff5cfed533963c4aa0c278375426132f9d2f73e55a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Replay gives the ten block flags and an arithmetic comparison. The file universe underlying 22 of 52 versus 22 of 53 remains open.",
+    "reviewed_statement_sha256": "dd685ade6e2e208198fa9fff5cfed533963c4aa0c278375426132f9d2f73e55a",
+    "slug": "c500-block-checks-and-custody-denominator-reconciliation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "C500 ten blocks and 22<53 custody audit counts (fq_gap_c500_ten_blocks_and_custody_axiom_audit_certificate)"
+}

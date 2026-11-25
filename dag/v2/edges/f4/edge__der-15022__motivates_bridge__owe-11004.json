@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-15022::motivates_bridge::OWE-11004",
+  "edge_terms_docs": [],
+  "from_id": "DER-15022",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Isolates finite operational continuation recovery and minimal supplementary channel cardinality while keeping all interpretive readings inside OWE-11004 strictly open.",
+  "note_sha256": "54091426632e0b235661dc7d09dd3a01c477ae6a0573009837aec9ea9ea5bbb3",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-11004"
+}

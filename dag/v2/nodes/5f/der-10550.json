@@ -1,0 +1,116 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/ProbabilisticGluing.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.ProbabilisticGluing",
+      "receipt_path": "dag/derivations/cw_migration/evidence/probabilistic_gluing_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e0637bdf517fa146cb4a5b136667e4437b63756bac17a8d9e1d898309cd14b7a",
+      "theorems": [
+        "price_unique_through_eight",
+        "gap_numerators_through_eight",
+        "distance_cross_through_eight",
+        "symmetric_chsh",
+        "asymmetric_chsh",
+        "tenth_scale",
+        "tenth_grid_count",
+        "deterministic_scores",
+        "uniform_four_hits",
+        "odd_mass_profiles",
+        "priced_cycle_distances",
+        "square_overlaps",
+        "biased_closing",
+        "biased_interval",
+        "biased_row_sums",
+        "composition_count",
+        "consistent_triple_count",
+        "constant_row_cells"
+      ]
+    },
+    {
+      "bound_sha256": "b28bc0fa377b21c96df502b73b703d602544a3a828aff7c03f6b4a841bdd734c",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_probabilistic_gluing.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_probabilistic_gluing"
+    },
+    {
+      "content_sha256": "d7f39ff40899f2b5b894dba270214d3fbfc6f069b339f2e42e8b4d007bed9a0a",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10549_probabilistic_gluing.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "CW-M12-CYCLE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10550",
+  "incoming_edge_ids": [
+    "EDGE::DER-200::extends_to::DER-10550",
+    "EDGE::OWE-01::supplies_terms::DER-10550"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For each cycle length n from 3 through 8, the price 2 + (i+2) mod n is smallest at i = n-2 and equals 2 there, and it is strictly larger at every other index. The gap numerator identity 2*n*n - n*(n-1) = n*(n+1) holds, and the distance cross-multiplication 2*2*(n+1)*(3*n) = 2*(n+1)*(3*2*n) holds with both 2*(n+1) and 3*n positive. The symmetric losses 3,3,3,3 on scale 20 leave numerator 8, and 8*5 = 20*2, while 2*8*5 = 4*20. The asymmetric losses 25,25,25,81 on scale 250 leave 94, and 94*125 = 250*47, while 2*47 = 94. For every natural k, 2*k*5 = k*10. The box of four coordinates from 0 through 10 with sum at most 10 has 1001 cells, and 14*13*12*11 = 24*1001. Exactly 8 of the 16 deterministic strategies score +2 and the rest score -2, including the positive indices 0, 1, 4, 6, 9, 11, 14, and 15. The four strategies 0, 3, 12, and 15 hit each context-outcome pair once. The interval profiles (20,20,20), (0,0,10), and (1,2,15) close at 20, 10, and 12. The priced distances meet 2*2*1 = 4, 2*0*1 = 0, and 2*4*3*5 = 8*3*5, with 12*5 = 20*3. On the 4-cycle, an adjacent pair overlaps in one vertex and the opposite pair overlaps in none, and a later edge misses the shared vertices. The biased closing value is 2. The closing-mass interval is (0,0), and 2*(1-0) = 2. The row sums 2+0+0+1 and 1+1+1+0 both equal 3, and the three pairwise column sums agree. There are 10 compositions of 2 into 4 parts, and 40 ordered triples whose adjacent row sides agree. The constant-row numerals are 2*1+0 = 2, 2+1 = 3, and 0+0 = 0. These are finite identities in CognitiveWarfare.ProbabilisticGluing. Bell checks stay at DER-200.",
+  "statement_sha256": "c091e030d087f80c0f7a240f3f469e150fad6f2c4704cada6160b13276850c99",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "small-cycle-price-minima-and-scaled-repair-census",
+      "role": "primary",
+      "statement_sha256": "c091e030d087f80c0f7a240f3f469e150fad6f2c4704cada6160b13276850c99",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "small-cycle-price-minima-and-scaled-repair-census",
+      "role": "secondary",
+      "statement_sha256": "c091e030d087f80c0f7a240f3f469e150fad6f2c4704cada6160b13276850c99",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "small-cycle-price-minima-and-scaled-repair-census",
+      "role": "secondary",
+      "statement_sha256": "c091e030d087f80c0f7a240f3f469e150fad6f2c4704cada6160b13276850c99",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The modular price has its stated unique minimum for sizes three through eight. Cleared denominators and finite counts check the archived examples.",
+    "reviewed_statement_sha256": "c091e030d087f80c0f7a240f3f469e150fad6f2c4704cada6160b13276850c99",
+    "slug": "small-cycle-price-minima-and-scaled-repair-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Losing-mass prices, tenth grid, and biased cycle numerals"
+}

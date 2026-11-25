@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-14200::derives::DER-14201",
+  "edge_terms_docs": [],
+  "from_id": "DER-14200",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports WitnessedDifference.CodeUniverse and builds SuccCode, NCode, SuccCodeU0, and OccHistCode inside U Bool and U F.",
+  "note_sha256": "5a87d3b1015a592d51f70862940400ad9326f795a7e057347ec1d979b6c8dcba",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14201"
+}

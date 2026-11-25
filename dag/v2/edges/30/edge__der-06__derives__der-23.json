@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-06::derives::DER-23",
+  "edge_terms_docs": [],
+  "from_id": "DER-06",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Minimal separation regime hierarchy frames the supplied-rule generator trace and radius-d profile collision bounds.",
+  "note_sha256": "9b721abb016bd10162eb933e2361cb3de9742a8c17db5a2f45ba89d8a59858f9",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-23"
+}

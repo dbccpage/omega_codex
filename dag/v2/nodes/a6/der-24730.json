@@ -1,0 +1,99 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/FiniteControls.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.FiniteControls",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_fixtures/FiniteControls.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "c4a764e7fa7d13210a8caa996f2f62ada146b6caa7f2bba3791771e995d26167",
+      "theorems": [
+        "rooted_coordinates",
+        "two_monoids"
+      ]
+    },
+    {
+      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9be5e330cac132df2ac5eb615fc7fad164a592aaded573ff5acb23fe2630aeef",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_08_categories_hott_operads_chunk_g3_top_a_2.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "28761a18ce97d0ff2ce96efbc9c5ad7f4599e8f98cb71372522ba7d5289ae434",
+      "kind": "local_disk",
+      "path": "code/rust/src/category_theory/src/finite_groupoid.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "INTAKE-RESULT-4730",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24730",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24730"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24730::extends_to::OWE-4730"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The two-element commutative idempotent monoid with identity dagger has a noninvertible element. C₃ has identities and inverses and is associative. For arrows chosen from a root, isotropy coordinates and reconstruction are mutual inverses.",
+  "statement_sha256": "6c244c8a5c0a213b488a318de60da7e4a52728950913cad8a6aa7ebf11683d95",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "dagger-monoid-counterexample-and-rooted-groupoid-coordinates",
+      "role": "primary",
+      "statement_sha256": "6c244c8a5c0a213b488a318de60da7e4a52728950913cad8a6aa7ebf11683d95",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "dagger-monoid-counterexample-and-rooted-groupoid-coordinates",
+      "role": "secondary",
+      "statement_sha256": "6c244c8a5c0a213b488a318de60da7e4a52728950913cad8a6aa7ebf11683d95",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08",
+      "key": "universal-algebra",
+      "label": "General algebraic systems",
+      "review_slug": "dagger-monoid-counterexample-and-rooted-groupoid-coordinates",
+      "role": "secondary",
+      "statement_sha256": "6c244c8a5c0a213b488a318de60da7e4a52728950913cad8a6aa7ebf11683d95",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The idempotent dagger monoid contains a noninvertible element. The cyclic example has inverses, and the chosen rooted arrows give mutually inverse coordinate maps.",
+    "reviewed_statement_sha256": "6c244c8a5c0a213b488a318de60da7e4a52728950913cad8a6aa7ebf11683d95",
+    "slug": "dagger-monoid-counterexample-and-rooted-groupoid-coordinates",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The two-element commutative idempotent monoid with identity dagger has a noninvertible element. C₃ has identities and inverses and is associative. For arrows chosen from a root, isotropy coordinates and reconstruction are mutual inverses"
+}

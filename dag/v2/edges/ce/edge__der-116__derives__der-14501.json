@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-116::derives::DER-14501",
+  "edge_terms_docs": [],
+  "from_id": "DER-116",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports WitnessedDifference.ContextParityCertificates for Mermin-Peres, GHZ, Specker, and generic AllEven parity obstructions.",
+  "note_sha256": "95f3f7545526c9ef9527ec5b1c21bd575a9e24a3fc7cae0f7e3113d1b8493aa7",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14501"
+}

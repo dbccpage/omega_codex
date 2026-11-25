@@ -1,0 +1,141 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/AdmissionCount.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.AdmissionCount",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_admission_count_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "b4f03a959dcaa54967b5c2836b6a312208005352a572ab8098ad8775524082bd",
+      "theorems": [
+        "every_step_potential_upper",
+        "every_step_mass_monotone",
+        "runs_compose",
+        "every_run_potential_upper",
+        "every_run_mass_monotone",
+        "from_empty_lower_bound",
+        "build_terms",
+        "build_r",
+        "build_s",
+        "remove_r_block",
+        "build_target",
+        "potential_is_exact_aggregate_minimum"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_admission_replay"
+    },
+    {
+      "bound_sha256": "6103907743991083ecb9edcd31383ea7e1bb8e3fc978d86e3e3e807f03d877bd",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/test_wdp_layer6_suites.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_wdp_layer6_suites"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a3741b17ecb2364cdb6f014769fb724d2e70c137cb5c868c33c4ef0791b10445",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_70_wdp_admission_count_and_substrate_budget_accounting.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "WDP-ADMISSION-COUNT-AND-SUBSTRATE-BUDGET-ACCOUNTING",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S5_additive_cost_target",
+    "M3_step_history_dynamics"
+  ],
+  "id": "DER-70",
+  "incoming_edge_ids": [
+    "EDGE::DER-33::derives::DER-70",
+    "EDGE::DER-45::derives::DER-70",
+    "EDGE::OWE-01::supplies_terms::DER-70",
+    "EDGE::OWE-03::supplies_terms::DER-70",
+    "EDGE::OWE-04::supplies_terms::DER-70"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-70::derives::DER-14202",
+    "EDGE::DER-70::extends_to::DER-144",
+    "EDGE::DER-70::extends_to::DER-145",
+    "EDGE::DER-70::extends_to::DER-88",
+    "EDGE::DER-70::extends_to::DER-95",
+    "EDGE::DER-70::extends_to::DER-99",
+    "EDGE::DER-70::extends_to::IMG-06",
+    "EDGE::DER-70::motivates_bridge::OWE-4032",
+    "EDGE::DER-70::motivates_bridge::OWE-4845",
+    "EDGE::DER-70::motivates_bridge::OWE-6181"
+  ],
+  "research_map_refs": [
+    "N27",
+    "N28",
+    "OQ-08"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.AdmissionCount (12 theorems, zero sorry, zero Classical.choice) on aggregate totals (n, r, s, l) with potential n + r + s + 2l and mass r + s + l: every one of the eight aggregate steps raises the potential by at most 1 (every_step_potential_upper) and never lowers the mass (every_step_mass_monotone); runs compose additively (runs_compose) and inherit both bounds (every_run_potential_upper, every_run_mass_monotone). Exact minimum (potential_is_exact_aggregate_minimum): task = reach a target totals record from empty; comparison class = all finite Run traces of the eight aggregate steps; cost = number of steps; the explicit trace build_target attains the potential and from_empty_lower_bound bounds every run below. No budget identity or budget conservation law is stated in this module.",
+  "statement_sha256": "cb55430b9bb8c9005371c0cc4d74d464ec703366f79c36246ff040a7b73991bb",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "minimum-aggregate-transition-count",
+      "role": "primary",
+      "statement_sha256": "cb55430b9bb8c9005371c0cc4d74d464ec703366f79c36246ff040a7b73991bb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "minimum-aggregate-transition-count",
+      "role": "secondary",
+      "statement_sha256": "cb55430b9bb8c9005371c0cc4d74d464ec703366f79c36246ff040a7b73991bb",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The shortest permitted run from the empty totals to a prescribed target uses exactly its potential in unit-cost steps. Step bounds and a run attaining the bound give the equality.",
+    "reviewed_statement_sha256": "cb55430b9bb8c9005371c0cc4d74d464ec703366f79c36246ff040a7b73991bb",
+    "slug": "minimum-aggregate-transition-count",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Exact Aggregate Admission Counting: Per-Step Potential Upper Bound, Mass Monotonicity, and Exact Change Minimum"
+}

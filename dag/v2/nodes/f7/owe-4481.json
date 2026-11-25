@@ -1,0 +1,69 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "093a78e4295db87030789e22bc4c890065cbbac6f16e8c9742b2f68f57262e3f",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/CoherenceTheorems.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4481",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4481",
+  "incoming_edge_ids": [
+    "EDGE::DER-24481::extends_to::OWE-4481",
+    "EDGE::DER-9108::motivates_bridge::OWE-4481",
+    "EDGE::OWE-3000::supplies_terms::OWE-4481"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24481. Recovered claim (low value): In a strict 2-category, the two pentagon / triangle equality paths between 1-cells agree, by proof irrelevance (strict_pentagon_equality_paths, strict_triangle_equality_paths) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/CoherenceTheorems.lean (sha256 093a78e4295d), lines 93-120. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "431d883052c160c16cc3cafe0840338bacbd5bbe484bd76192e7cd9531c1b264",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18N",
+      "key": "higher-categories",
+      "label": "Higher categories and homotopical algebra",
+      "review_slug": "strict-coherence-equality-paths",
+      "role": "primary",
+      "statement_sha256": "431d883052c160c16cc3cafe0840338bacbd5bbe484bd76192e7cd9531c1b264",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18M05",
+      "key": "monoidal-categories",
+      "label": "Monoidal categories, symmetric monoidal categories",
+      "review_slug": "strict-coherence-equality-paths",
+      "role": "secondary",
+      "statement_sha256": "431d883052c160c16cc3cafe0840338bacbd5bbe484bd76192e7cd9531c1b264",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "matching_source": "DER-24481",
+    "rationale": "Inherited subject classification from discharged source DER-24481.",
+    "reviewed_statement_sha256": "431d883052c160c16cc3cafe0840338bacbd5bbe484bd76192e7cd9531c1b264",
+    "slug": "strict-coherence-equality-paths",
+    "status": "CURRENT",
+    "topic_review": "identical-claim-text"
+  },
+  "title": "In a strict 2-category, the two pentagon / triangle equality paths between 1-cells agree, by proof …"
+}

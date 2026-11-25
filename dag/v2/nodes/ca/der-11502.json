@@ -1,0 +1,137 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/PhaseKernels/QuadraticCycle.lean",
+      "kind": "lean_decl",
+      "module": "PhaseKernels.QuadraticCycle",
+      "receipt_path": "dag/derivations/10_finite_qm_core/phase_kernels/quadratic_cycle/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "2b04dc15fb8b08f29f2815fdad0243079b41c81ca9614d61ff7faca980a97c4a",
+      "theorems": [
+        "coprime_of_not_dvd",
+        "euclid",
+        "odd_prime_not_dvd_four",
+        "realign_iff",
+        "mode_period",
+        "all_modes_period",
+        "least_period",
+        "eigen_is_wave",
+        "eigen_root",
+        "wave_is_eigen",
+        "p3_a1",
+        "p3_a2",
+        "p5_a1",
+        "p5_a2",
+        "p5_a3",
+        "p5_a4",
+        "p7_a1",
+        "p7_a3",
+        "p7_a6",
+        "p3_a3_never",
+        "p5_a5_never",
+        "p2_a1_never"
+      ]
+    },
+    {
+      "bound_sha256": "decdba65547c2bffcc92d3763fc29fa33b4a23667b731a1809a3f3611e8ccfd1",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_quadratic_cycle.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_quadratic_cycle"
+    },
+    {
+      "bound_sha256": "da58820a1913c443351fb163fe4e714e10cec3c45f5bbbd6e6eb73f89b8c51e0",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_quadratic_cycle_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_quadratic_cycle_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_quadratic_cycle_mutations"
+    },
+    {
+      "content_sha256": "07d26a7bdca3f24e6286b1050444e23dced5eaf6e53c25a00dc553905f3b6eea",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/phase_kernels/quadratic_cycle.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "aa18e3962d20f94ac8d2aa0c76259d7fbc49aeed09c6aa02c9b7e7e9e7fef68d",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/phase_kernels/ring.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "adee39ba0ce0303ef192197627b7484db10330fc7a157e0e4bc193acfae2f4cd",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_finite_qm_core/phase_kernels/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d2ab66dd2e9fd0cf5c38a84df16aaa9a2aefb8c2c3d1925f9c9b2ab72cded5e4",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_finite_qm_core/schrodinger_from_terms.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "PHASE-KERNELS-QUADRATIC-CYCLE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-11502",
+  "incoming_edge_ids": [
+    "EDGE::DER-11500::extends_to::DER-11502",
+    "EDGE::DER-347::extends_to::DER-11502",
+    "EDGE::OWE-01::supplies_terms::DER-11502"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust module composes circulant rows with entries in Z[z] as p by p count arrays, finds the least scalar power, and evaluates eigenvalues and eigenphases; the test compares them with p, with z^e G(a), and with the census of p-th roots of unity, and runs the controls."
+  },
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/PhaseKernels/QuadraticCycle.lean (moved from the phase-kernel swarm of PR #293; standalone, core only, axioms within propext and Quot.sound). For an odd prime p (IsPrime) and p not dividing a, with the eigenphase e of mode k given by p dividing 4 a e + t k^2: mode k is in step with mode 0 after t ticks exactly when p divides t k^2 (realign_iff); for p not dividing k, exactly when p divides t (mode_period); all modes at once exactly when p divides t (all_modes_period), so no 0 < t < p works (least_period), and a sets the phases, not the period. Shift eigenvectors are exactly the multiples f(0) lam^x of the waves lam^x with lam^p = 1, when f(0) cancels (eigen_is_wave, eigen_root, wave_is_eigen). Decided on the kernel itself: K^t is a scalar at t = p and at no 0 < t < p for p = 3, 5 (every a) and p = 7 (a = 1, 3, 6), and at no t up to 2p for a = p at p = 3, 5, nor up to 8 for a = 1 at p = 2 (p3_a1 to p2_a1_never). So p is the projective period: K^p = G(a)^p I, not I, and U = K / G(a) has period p. Rust: the least scalar power is p for p up to 13 and every a; no scalar power for a a multiple of p (to t = p + 1) or at p = 2; plane waves are eigenvectors with eigenvalue z^e G(a), 4 a e + k^2 = 0 mod p; every lam with coefficients in [-2, 2] and lam^p = 1 is a power of z (p = 3, 5, 7); G G* = p and K^p = G(a)^p I for p up to 11 (p = 3: K^3 = (-3 - 6 z) I); with a linear term b the mode -2b stays in step with mode 0. Known results; no novelty is claimed. Four statement mutations fail to compile.",
+  "statement_sha256": "f7517fc08393e91bc3cd5c8776200b6c1f00df1779eb0eaf16734d74788385d7",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "quadratic-cycle-mode-realignment-iff-modular-divisibility",
+      "role": "primary",
+      "statement_sha256": "f7517fc08393e91bc3cd5c8776200b6c1f00df1779eb0eaf16734d74788385d7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "quadratic-cycle-mode-realignment-iff-modular-divisibility",
+      "role": "secondary",
+      "statement_sha256": "f7517fc08393e91bc3cd5c8776200b6c1f00df1779eb0eaf16734d74788385d7",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Relative phase realignment is equivalent to divisibility of the stated product. A nonzero mode at the declared odd prime has the resulting tick period.",
+    "reviewed_statement_sha256": "f7517fc08393e91bc3cd5c8776200b6c1f00df1779eb0eaf16734d74788385d7",
+    "slug": "quadratic-cycle-mode-realignment-iff-modular-divisibility",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The quadratic step returns after exactly p steps, up to the Gauss scalar"
+}

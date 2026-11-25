@@ -1,0 +1,122 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/IdentificationUndo.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.IdentificationUndo",
+      "receipt_path": "dag/derivations/08_succession/evidence/lean_receipts/wdp_identification_undo_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "df2298803a0a0ddc6a127099d1d743981c5fc2d7e773660d7ef7aea6c3cb5d02",
+      "theorems": [
+        "undone_identify_iff_bare",
+        "undone_of_bare",
+        "bare_of_undone",
+        "exact_undo_gives_bare",
+        "addition_nothing_left",
+        "removal_clearable",
+        "identify_clearable_iff",
+        "identify_uncleared_iff",
+        "outcomes_exclusive_nl_cl",
+        "outcomes_exclusive_cl_un",
+        "twoEmpty_identify_restored"
+      ]
+    },
+    {
+      "bound_sha256": "a96b531bdb37ae46509564f1f63fd1cdabbfb25389d4a395e019866031fa6469",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/src/bin/check_identification_undo_census.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_identification_undo_census"
+    },
+    {
+      "bound_sha256": "b66ba7be1e0089ae88f8cfd2aff9b1b5c1e5c9013990fcb23f1db366229b860e",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_check_identification_undo_census.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_check_identification_undo_census"
+    },
+    {
+      "content_sha256": "b80c37ef1b30460f5d47cc70bf7c0dadb4f5001486329929bb4929ccf6914e5a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f50af234ec66b3e4197a1bab5b509986974ed357a79f213311a4edb98b09bf71",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_succession/der_172_identification_undo_census.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "finite-census",
+  "code": "FINITE-COMPUTATION-IDENTIFICATION-UNDO-CENSUS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "M3_step_history_dynamics"
+  ],
+  "id": "DER-172",
+  "incoming_edge_ids": [
+    "EDGE::DER-146::derives::DER-172",
+    "EDGE::OWE-01::supplies_terms::DER-172",
+    "EDGE::OWE-04::supplies_terms::DER-172"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-172::derives::DER-9346"
+  ],
+  "research_map_refs": [
+    "N27",
+    "N28"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "FINITE_COMPUTATION. Enumerated all states with at most 4 terms and at most 3 assertions over two relations (8051 states) and every ordered pair of distinct terms (86850 instances). For each instance an exhaustive search over every single change after the identification, with a search over bijective renamings, found 31898 undone and 54952 not undone; the bare criterion (u or v occurs in no assertion) gave 0 disagreements. Cost measure: 1459242 single changes examined by the search (changes, not renamings; 7792395 renamings tried in the run). Leftover outcomes of the identifications: 0 nothing left, 31898 clearable, 54952 uncleared; every instance fell in exactly one outcome (at this bound coverage follows from the size change of each move plus the undone test; same for all 351365 changes: 242771, 53642, 54952). Argument order (u,v) against (v,u) differed in 0 pairs (follows from the symmetric criterion). With the two relations exchanged, the outcome differed in 0 of 86850 instances (finite observation for identifications; the legacy open item O2 is not settled in general). Exact restorations: 9670 instances, all with a bare term. Control: the empty two-term state. Negative cases: the criterion both terms bare disagrees on (2 terms, 0 r 0), pair (0,1); a non-renaming restoration is refused. These counts instantiate undone_identify_iff_bare, undone_of_bare, bare_of_undone, exact_undo_gives_bare, addition_nothing_left, removal_clearable, identify_clearable_iff, identify_uncleared_iff, outcomes_exclusive_nl_cl, outcomes_exclusive_cl_un and twoEmpty_identify_restored of DER-146. A pass does not show larger states, restoration by two or more changes, or O2 in general. Source: H3V7N5QF@e38945d.",
+  "statement_sha256": "e62372b921e405f68db25c7cbfd64e9a8df974c2cdc16ce14c04378d6d4c34eb",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "finite-one-step-identification-undo-and-leftover-census",
+      "role": "primary",
+      "statement_sha256": "e62372b921e405f68db25c7cbfd64e9a8df974c2cdc16ce14c04378d6d4c34eb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "finite-one-step-identification-undo-and-leftover-census",
+      "role": "secondary",
+      "statement_sha256": "e62372b921e405f68db25c7cbfd64e9a8df974c2cdc16ce14c04378d6d4c34eb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "finite-one-step-identification-undo-and-leftover-census",
+      "role": "secondary",
+      "statement_sha256": "e62372b921e405f68db25c7cbfd64e9a8df974c2cdc16ce14c04378d6d4c34eb",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The bounded state and change census compares the bare criterion with every single-change undo up to renaming on the stated carrier.",
+    "reviewed_statement_sha256": "e62372b921e405f68db25c7cbfd64e9a8df974c2cdc16ce14c04378d6d4c34eb",
+    "slug": "finite-one-step-identification-undo-and-leftover-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Bounded census: identification undone by one change vs bare criterion, states n<=4, <=3 assertions"
+}

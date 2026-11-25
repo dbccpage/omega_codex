@@ -1,0 +1,89 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwo/IntervalBounds.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwo.IntervalBounds",
+      "receipt_path": "dag/derivations/integration/grade_two_native_follow_up/IntervalBounds.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "9574637f7ca9a7e59d3f700fe70aa66ba977fea99a58f53d7941f47e968074e4",
+      "theorems": [
+        "membership_constant_between_endpoints",
+        "nonempty_signature_alphabet_bound",
+        "fixed_pair_separation"
+      ]
+    },
+    {
+      "content_sha256": "b9cab1aab567b242e43a37fe8bc6f665cbf561d1fc76fc435450a3de31477225",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_two_native_follow_up/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "GRADE-TWO-NATIVE-FOLLOWUP-4710",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-36210",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-36210"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-36210::derives::DER-36310",
+    "EDGE::DER-36210::extends_to::OWE-4710"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Rational interval membership is constant between endpoints, the endpoint and gap count satisfies the alphabet bound, and overlapping closed intervals prevent fixed pair separation.",
+  "statement_sha256": "351d595247c29cf5eb41a3631a7c9d6a782514d0414497093d5d8f66da7f3bd2",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "interval-gap-signature-bound",
+      "role": "primary",
+      "statement_sha256": "351d595247c29cf5eb41a3631a7c9d6a782514d0414497093d5d8f66da7f3bd2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "interval-gap-signature-bound",
+      "role": "secondary",
+      "statement_sha256": "351d595247c29cf5eb41a3631a7c9d6a782514d0414497093d5d8f66da7f3bd2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "interval-gap-signature-bound",
+      "role": "secondary",
+      "statement_sha256": "351d595247c29cf5eb41a3631a7c9d6a782514d0414497093d5d8f66da7f3bd2",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Finite endpoints and the intervening gaps bound the alphabet. The named overlapping intervals obstruct a fixed separator.",
+    "reviewed_statement_sha256": "351d595247c29cf5eb41a3631a7c9d6a782514d0414497093d5d8f66da7f3bd2",
+    "slug": "interval-gap-signature-bound",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Interval membership in a gap and closed-pair separation"
+}

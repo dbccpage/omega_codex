@@ -1,0 +1,107 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Owe3095/IndexedIntervals.lean",
+      "kind": "lean_decl",
+      "module": "Owe3095.IndexedIntervals",
+      "receipt_path": "dag/derivations/08_succession/owe_3095/indexed_lean_receipt.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "7253c7525df7c79c827dc6cbd545824324e8ea46f2bf13327026f78ddff5b7f3",
+      "theorems": [
+        "Trace.segment",
+        "Trace.between",
+        "Trace.every_interval",
+        "duration_positive",
+        "Trace.retained_block",
+        "Partition.monotone",
+        "spanSum_append",
+        "sumBetween_add",
+        "Partition.sum_blocks",
+        "spanSum_mono",
+        "Trace.refinement_intervals"
+      ]
+    },
+    {
+      "bound_sha256": "51dd8d46e2b58bf9bb3fa6890070b6db23916ac940dc1813688d827ea7c12fb3",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/tests/finite_chain_clock.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:finite_chain_clock"
+    },
+    {
+      "content_sha256": "16a91babdf7d018154cf69c5d97d3b6c2ab4dcec81d4afc906f7c210a7cd8271",
+      "kind": "local_disk",
+      "path": "code/rust/src/core/measurement/src/finite_chain_clock.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "4f51a6a1e6fefdc02268b0c2137695ab8915a52f75345f0181447be5e2a896a2",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_succession/owe_3095/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f80e3201d4841f6239d7d1edd59bc796ac3d6d148440348dfa6d73c2826a7e7d",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_succession/owe_3095/review_receipt.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "CALIBRATED-CHAIN-INTERVALS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16813",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16813"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16813::extends_to::OWE-3095"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For any ordered pair of indices on one supplied finite trace, its signed calibrated reading discrepancy lies between the negative and positive sums of the intervening edge allowances. Strict endpoint partitions with summed durations give valid coarse traces. At every pair of retained indices, matching readings and block durations give identical signed discrepancies, and blockwise budget domination gives fine budget at most coarse budget. The registered Lean result uses explicit ordered arithmetic laws; the Rust check exercises the exact rational implementation. The native Lean Rat edition has a separate dependency census.",
+  "statement_sha256": "e35549a67e57d76e9a66784d05ffbb2321302251e09ae88002177a1251d7e955",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "calibrated-interval-discrepancy-bounds-and-retained-endpoint-refinement",
+      "role": "primary",
+      "statement_sha256": "e35549a67e57d76e9a66784d05ffbb2321302251e09ae88002177a1251d7e955",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "calibrated-interval-discrepancy-bounds-and-retained-endpoint-refinement",
+      "role": "secondary",
+      "statement_sha256": "e35549a67e57d76e9a66784d05ffbb2321302251e09ae88002177a1251d7e955",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Signed discrepancy telescopes and obeys the sum of edge allowances. Matched retained endpoints preserve it under the stated block-duration and budget terms.",
+    "reviewed_statement_sha256": "e35549a67e57d76e9a66784d05ffbb2321302251e09ae88002177a1251d7e955",
+    "slug": "calibrated-interval-discrepancy-bounds-and-retained-endpoint-refinement",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Calibrated clock bounds and signed discrepancy at retained endpoints"
+}

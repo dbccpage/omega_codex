@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwoAgentSix.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwoAgentSix",
+      "receipt_path": "dag/derivations/integration/grade_two_agent_6/GradeTwoAgentSix.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "86816c6cd27a13befc56d6b28a73e4164aa65cb8412351c4d618c24cbd162fa8",
+      "theorems": [
+        "separation_blocks_identification"
+      ]
+    },
+    {
+      "content_sha256": "7a0d3ea9499ef3b6704e75334a3e2666a39686bd3daf513cc4e043ea59a13e9a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_two_agent_6/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "GRADE-TWO-RESULT-4883",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-34883",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-34883"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-34883::extends_to::OWE-4883"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A standing inequality on two observed profiles conflicts with identifying those profiles. The terminal census on the sealed Reading P program is a separate historical result.",
+  "statement_sha256": "323ed1110e546be49cf5ec02f909c027e31cc4b88420422f685d58b76eaff713",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "profile-identification-contradicts-standing-inequality",
+      "role": "primary",
+      "statement_sha256": "323ed1110e546be49cf5ec02f909c027e31cc4b88420422f685d58b76eaff713",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "profile-identification-contradicts-standing-inequality",
+      "role": "secondary",
+      "statement_sha256": "323ed1110e546be49cf5ec02f909c027e31cc4b88420422f685d58b76eaff713",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The inequality between the specified profiles prevents their identification. The earlier terminal census is documented separately.",
+    "reviewed_statement_sha256": "323ed1110e546be49cf5ec02f909c027e31cc4b88420422f685d58b76eaff713",
+    "slug": "profile-identification-contradicts-standing-inequality",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Standing separation blocks profile identification"
+}

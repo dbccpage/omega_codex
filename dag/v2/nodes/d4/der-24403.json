@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/EntropyReduction.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.EntropyReduction",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/EntropyReduction.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e8503fa966f69e44bed42655525e8061cb044be64d84906879d07d13716052a2",
+      "theorems": [
+        "removable_singularity_zero"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ec4b5008fc003236e4e42f326f6b8b34556cadd4c9b79fc95664b630d8f417c6",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/C750Definitions.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "definition",
+  "code": "INTAKE-RESULT-4403",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24403",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24403"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24403::extends_to::OWE-4403"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "removable_singularity_term 0 = 0 (0 log 0 convention, definitional).",
+  "statement_sha256": "4f5010abed9fce0212d0c1017ad38908d8f519b749b28a8a109f81c839c7cbd8",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "62",
+      "key": "statistics",
+      "label": "Statistics",
+      "review_slug": "zero-log-zero-term-convention",
+      "role": "primary",
+      "statement_sha256": "4f5010abed9fce0212d0c1017ad38908d8f519b749b28a8a109f81c839c7cbd8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "zero-log-zero-term-convention",
+      "role": "secondary",
+      "statement_sha256": "4f5010abed9fce0212d0c1017ad38908d8f519b749b28a8a109f81c839c7cbd8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The extension at zero is given by the definition of the supplied term.",
+    "reviewed_statement_sha256": "4f5010abed9fce0212d0c1017ad38908d8f519b749b28a8a109f81c839c7cbd8",
+    "slug": "zero-log-zero-term-convention",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "removable_singularity_term 0 = 0 (0 log 0 convention, definitional)"
+}

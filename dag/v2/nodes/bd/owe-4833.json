@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "5d68b71e3f2d6072f3bac13de54e6b678a817005ddb8c380b5529c8c235474ff",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_08_categories_hott_operads.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4833",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4833",
+  "incoming_edge_ids": [
+    "EDGE::DER-69::motivates_bridge::OWE-4833",
+    "EDGE::OWE-3000::supplies_terms::OWE-4833"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Functional observer classification: stated iff-criterion for which of the 64 retention and 32 presentation flag combinations are realisable, with a model for each (round trip untested) Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_08_categories_hott_operads.md (sha256 5d68b71e3f2d), row T:category_theory/finite_functional_classification.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "a9719919aa7cb2059cc6f0112cb21f47aefbe46dc1c86aefa7bc3f88440708c7",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "finite-retention-and-functional-observer-signature-criteria",
+      "role": "primary",
+      "statement_sha256": "a9719919aa7cb2059cc6f0112cb21f47aefbe46dc1c86aefa7bc3f88440708c7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "finite-retention-and-functional-observer-signature-criteria",
+      "role": "secondary",
+      "statement_sha256": "a9719919aa7cb2059cc6f0112cb21f47aefbe46dc1c86aefa7bc3f88440708c7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03C",
+      "key": "model-theory",
+      "label": "Model theory",
+      "review_slug": "finite-retention-and-functional-observer-signature-criteria",
+      "role": "secondary",
+      "statement_sha256": "a9719919aa7cb2059cc6f0112cb21f47aefbe46dc1c86aefa7bc3f88440708c7",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The stated predicates and model constructions concern six retention flags and five presentation flags. The audit checks a few cases by hand and records the remaining round-trip question.",
+    "reviewed_statement_sha256": "a9719919aa7cb2059cc6f0112cb21f47aefbe46dc1c86aefa7bc3f88440708c7",
+    "slug": "finite-retention-and-functional-observer-signature-criteria",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Functional observer classification: stated iff-criterion for which of the 64 retention and 32 presentation …"
+}

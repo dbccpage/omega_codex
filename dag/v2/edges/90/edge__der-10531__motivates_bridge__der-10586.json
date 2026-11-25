@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-10531::motivates_bridge::DER-10586",
+  "edge_terms_docs": [],
+  "from_id": "DER-10531",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The copied census stays owed beside the archive index numerals at DER-10531.",
+  "note_sha256": "417d016f4d199f8b6e91bca42f6b7b34895f75cc9f2a87d5fed70bf28c326e12",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10586"
+}

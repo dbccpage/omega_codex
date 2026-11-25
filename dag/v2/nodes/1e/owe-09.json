@@ -1,0 +1,119 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/LocalGlobalObstruction.lean",
+      "kind": "lean_decl",
+      "module": "LocalGlobalObstruction",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/local_global_obstruction_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "cbfc21e395e4b77d3b03faa6b4c12363edc4ef09ca66301e450b0ad7bae5516d",
+      "theorems": [
+        "oq07_weights_not_forced_without_symmetry",
+        "rt11_non_transitive_swap23_allows_unequal_weights",
+        "swap23_invariant_iff_orbit_constant",
+        "swap23_invariant_cost_decomposition"
+      ]
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "192c2d2cbac79aab2530b4ebe09090af8b923b0a65d5344d03cef677d3407907",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b80b0b9ea48e89b60678128c2a9ae00d4088294e0d5555bf5793282c50e59921",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/readout.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6b34681e89924a11aaa68efd4da2bb0dc094c9c666aa738a3f72dcd9792dd421",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py",
+      "role": "legacy_audit_script_archived"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "L1-R-RESIDUAL-TO-WEIGHTS",
+  "defines_terms": [
+    "canonical_admissibility_pricing_functional_terms"
+  ],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "canonical_admissibility_pricing_functional_terms"
+  ],
+  "id": "OWE-09",
+  "incoming_edge_ids": [
+    "EDGE::DER-14::motivates_bridge::OWE-09",
+    "EDGE::DER-16215::extends_to::OWE-09",
+    "EDGE::DER-16225::extends_to::OWE-09",
+    "EDGE::DER-27::motivates_bridge::OWE-09",
+    "EDGE::DER-56::motivates_bridge::OWE-09",
+    "EDGE::DER-58::motivates_bridge::OWE-09",
+    "EDGE::DER-9152::motivates_bridge::OWE-09"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-09::motivates_bridge::IMG-03",
+    "EDGE::OWE-09::motivates_bridge::OWE-6028"
+  ],
+  "research_map_refs": [
+    "N24",
+    "N29",
+    "OQ-07",
+    "RT-11"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "OWED: In lean4/LocalGlobalObstruction.lean (DER-14 and DER-27) and lean4/WitnessedDifference/BridgeObligationReductions.lean (DER-56), orbit constancy and transitive uniformity of L1 cochain weights are established, calibrating two fundamental cycles with incidences (1, 1) and (2, 1) uniquely fixes (w1, w2) = (c2 - c1, 2*c1 - c2) (two_orbit_cycle_calibration_uniquely_fixes_weights), strict positivity 0 < w1, w2 holds iff c1 < c2 < 2*c1, and cycle-length-proportional calibration (c1 = 2*w0, c2 = 3*w0) forces uniform orbit weights w1 = w2 = w0 (two_orbit_positive_and_length_proportional_calibration_iff). Conversely, collinear cycle incidences (1, 2) and (2, 4) leave a 1-parameter shift (w1 + 2*t, w2 - t) underdetermined (collinear_cycle_incidences_underdetermine_orbit_weights) and non-transitive swapEdge23 invariance on the 3-edge triangle preserves arbitrary positive (w1, w2) while flipping the minimum-cost L1 repair orbit between w1 < w2 and w2 < w1 (non_transitive_orbit_ratio_flips_l1_repair_minimizer), keeping cross-orbit cycle-cost calibration OWED. Reconstruction: For strictly positive rational weights, independent cycle-price data pin the weights exactly when their incidence matrix has trivial kernel. DER-56 gives two-orbit examples on either side. The cycle prices require a reference. Reconstruction: DER-16215 checks the following result. An integer incidence panel identifies all positive integer weights exactly when it has no nonzero invisible direction. If a common price per occurrence supplies the target, every separating panel recovers that common weight. Independent prices remain supplied data. Reconstruction: DER-16225 checks the following result. Starting with an empty occurrence inventory, the minimum number of single-coordinate edits is the sum of the target counts. This independent clock prices the two separating cycles at two and three and fixes each positive orbit weight at one in these units. Reconstruction: The selected provisional calibration is the elementary-edit clock. Its attained shortest times select unit weights on the separating two-cycle panel.",
+  "statement_sha256": "fa4543acba8bfeaf038069be84993e875a1f07f7611610994c8ec40daba0f92b",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "cross-orbit-cochain-calibration",
+      "role": "primary",
+      "statement_sha256": "fa4543acba8bfeaf038069be84993e875a1f07f7611610994c8ec40daba0f92b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "cross-orbit-cochain-calibration",
+      "role": "secondary",
+      "statement_sha256": "fa4543acba8bfeaf038069be84993e875a1f07f7611610994c8ec40daba0f92b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "cross-orbit-cochain-calibration",
+      "role": "secondary",
+      "statement_sha256": "fa4543acba8bfeaf038069be84993e875a1f07f7611610994c8ec40daba0f92b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The statement records a provisional elementary-edit calibration and distinguishes orbit constancy from choosing ratios across orbits.",
+    "reviewed_statement_sha256": "fa4543acba8bfeaf038069be84993e875a1f07f7611610994c8ec40daba0f92b",
+    "slug": "cross-orbit-cochain-calibration",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Cross-Orbit Positive Cochain Weight Ratio Selection on Non-Transitive Quotients (OQ-07 / RT-11)"
+}

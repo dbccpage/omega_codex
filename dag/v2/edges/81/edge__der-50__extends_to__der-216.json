@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-50::extends_to::DER-216",
+  "edge_terms_docs": [],
+  "from_id": "DER-50",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "matching primal-dual witnesses certify exact minimum repair cost there; here the matching condition is read termwise as complementary slackness. Cited, not imported.",
+  "note_sha256": "fe9c7c84754eaefe0691a1960a1e662ae161cb543b0d6c44dbad98a6fbbfa3d2",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-216"
+}

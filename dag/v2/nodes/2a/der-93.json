@@ -1,0 +1,128 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/AdmissionAcyclicity.lean",
+      "kind": "lean_decl",
+      "module": "AdmissionAcyclicity",
+      "receipt_path": "dag/derivations/08_succession/evidence/lean_receipts/admission_acyclicity_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "1b869f09b5651c025446256776784f7d7c655fffe369a567cb033ea947e49f7c",
+      "theorems": [
+        "applyItem4_keep_or_grow",
+        "applyDelta4_keep_or_grow",
+        "applyDelta4_cycle_eq",
+        "applyDelta4_return_prefix_fixed",
+        "properStep4_measure_lt",
+        "properStep4_no_return",
+        "applyItem4_retains_instance",
+        "applyDelta4_retains_instance",
+        "no_admission_reversal4",
+        "no_encoded_two_cycle",
+        "newInst_present_identity",
+        "repeated_newInst_fixture"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "3ed43f434ec495790b68ad8bd48a0ed76d95b767bff3961d6130e20302a43b96",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/tests/test_admission_acyclicity_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_admission_acyclicity_mutations"
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "content_sha256": "ef3892e88f802948391df9d030c07a047a86a393149caa0b6fe5e1f80b953c05",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/regime4_no_return.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "843418ab96c37a92a4a7acbad21f3588864b0379fcf1573256c221c64c8ec70a",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_succession/der_93_regime4_admission_acyclicity.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "OMEGA-REGIME4-ADMISSION-ACYCLICITY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "M3_step_history_dynamics"
+  ],
+  "id": "DER-93",
+  "incoming_edge_ids": [
+    "EDGE::DER-06::derives::DER-93",
+    "EDGE::DER-18::derives::DER-93",
+    "EDGE::OWE-01::supplies_terms::DER-93",
+    "EDGE::OWE-04::supplies_terms::DER-93"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-93::extends_to::DER-33"
+  ],
+  "research_map_refs": [
+    "N18"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/AdmissionAcyclicity.lean, states that every accepted Omega Item4 (newDatum/newForm/newInst) and every accepted applyDelta4 trace either returns Regime4 unchanged or strictly raises regime4Measure (applyItem4_keep_or_grow, applyDelta4_keep_or_grow); accepted traces r -> s -> r force s = r and every prefix of a returning trace ends at r (applyDelta4_cycle_eq, applyDelta4_return_prefix_fixed); proper admission steps admit no PlusStep return via InternalMetatheory.strict_measure_no_return (properStep4_measure_lt, properStep4_no_return); accepted traces never remove an instance (applyItem4_retains_instance, applyDelta4_retains_instance), so no trace maps U0_4 to U1_4 (no_admission_reversal4); no left-invertible encode a -> Regime4 carries a two-cycle a -> b -> a between distinct points into accepted traces (no_encoded_two_cycle); negative fixture: re-admitting a present instance is the identity (newInst_present_identity, repeated_newInst_fixture). Three-move analogue of the legacy six-event sealed theorem, not a port: Omega Regime4 has no rule store and Item4 no supply event. Source: 19L57G1@217130a (research/g012_typed_translation/lean/NativeAdmission.lean, research/native_bridge/lean/ResearchNativeBridge/Admission.lean, research/local_reuse/lean/LocalReuse.lean).",
+  "statement_sha256": "6423a85232d49324b20696768849920f92df193d986725c30de638125a4c0b78",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "measure-growth-and-instance-retention",
+      "role": "primary",
+      "statement_sha256": "6423a85232d49324b20696768849920f92df193d986725c30de638125a4c0b78",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "measure-growth-and-instance-retention",
+      "role": "secondary",
+      "statement_sha256": "6423a85232d49324b20696768849920f92df193d986725c30de638125a4c0b78",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Accepted changes either preserve the record or raise its measure. A returning trace stays fixed at each prefix and accepted steps retain instances.",
+    "reviewed_statement_sha256": "6423a85232d49324b20696768849920f92df193d986725c30de638125a4c0b78",
+    "slug": "measure-growth-and-instance-retention",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Regime4 Admission Acyclicity, Instance Retention, and No Encoded Two-Cycle"
+}

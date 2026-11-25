@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-13004::derives::DER-15022",
+  "edge_terms_docs": [],
+  "from_id": "DER-13004",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports Reasoning.ReportClosure alongside Reasoning.ReportDescent in WitnessedDifference.ResidueRefinement.",
+  "note_sha256": "9290cf1f21510b59dca43ca7a407e7807281083bb2d811d1b78f6ba326cc2362",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-15022"
+}

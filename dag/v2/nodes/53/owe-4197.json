@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "40c94d3f2b17a4034d638a63d610d2fc38b4a1480d174da41d2944ca1b437392",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/benchmarks/2026-11-14_hyp_b1_quotient/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4197",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4197",
+  "incoming_edge_ids": [
+    "EDGE::DER-349::motivates_bridge::OWE-4197",
+    "EDGE::OWE-3000::supplies_terms::OWE-4197"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Rust: dynamic repair costs 2.06-3.68% of rebuild Read in dag/derivations/integration/benchmarks/2026-11-14_hyp_b1_quotient/README.md (sha256 40c94d3f2b17), results. A check exists (code/rust/src/checks/checks_g07/src/bin/bench_behavioral_quotient.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "e7cac2ec544718008bc86d0395f83f52901ca779c27d956d7c2a6a27644208c5",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q25",
+      "key": "computational-complexity",
+      "label": "Analysis of algorithms and problem complexity",
+      "review_slug": "dynamic-quotient-single-edit-operation-ratio",
+      "role": "primary",
+      "statement_sha256": "e7cac2ec544718008bc86d0395f83f52901ca779c27d956d7c2a6a27644208c5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "dynamic-quotient-single-edit-operation-ratio",
+      "role": "secondary",
+      "statement_sha256": "e7cac2ec544718008bc86d0395f83f52901ca779c27d956d7c2a6a27644208c5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The recorded 2.06 to 3.68 percent range compares counted operations with per-edit full rebuild on the benchmarked sizes and update mixture.",
+    "reviewed_statement_sha256": "e7cac2ec544718008bc86d0395f83f52901ca779c27d956d7c2a6a27644208c5",
+    "slug": "dynamic-quotient-single-edit-operation-ratio",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Rust: dynamic repair costs 2.06-3.68% of rebuild"
+}

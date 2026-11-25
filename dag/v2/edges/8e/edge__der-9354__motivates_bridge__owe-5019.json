@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9354::motivates_bridge::OWE-5019",
+  "edge_terms_docs": [],
+  "from_id": "DER-9354",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The module H3SeedTwentysecond bears on the twentysecond seed; its open remainder stays OWE-5019.",
+  "note_sha256": "f1c50f2bdf2dfe8cbaf1f311876be4c91f9aee1ee9c0b59103f1d79c84be82a4",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-5019"
+}

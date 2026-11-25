@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-500::motivates_bridge::OWE-251",
+  "edge_terms_docs": [],
+  "from_id": "DER-500",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "recursion and the sum are carried as relations (Corr, Plus); function forms need unique choice.",
+  "note_sha256": "b7d7319a2c263b6bfad2c1a33431e4d42b60bd6d16da342f35bfbcf6f30f078e",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-251"
+}

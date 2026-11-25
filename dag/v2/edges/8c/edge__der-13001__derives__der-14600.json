@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-13001::derives::DER-14600",
+  "edge_terms_docs": [],
+  "from_id": "DER-13001",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports Reasoning.ObservationIdentity for witnessCount duplicate-idempotence and Guards A and B against MixLaw.",
+  "note_sha256": "7f1f5816078a4c38ffdbe9db117566b9187817172d5aa9d43b65f8a2d167c048",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14600"
+}

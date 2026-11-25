@@ -1,0 +1,134 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/ProjectionObstruction/CAQD/Duhamel.lean",
+      "kind": "lean_decl",
+      "module": "ProjectionObstruction.CAQD.Duhamel",
+      "receipt_path": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_caqd_duhamel_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "8391db380b45133c4606e0f7fb6fa57779ab15761a451e5ec43095b6384282a3",
+      "theorems": [
+        "abs_stepPairing_le_sumAbs",
+        "single_step_holder_bound",
+        "sumAbsPairing_le_bound",
+        "duhamel_observable_bound"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "41853bac55ced43f5f0bf170de3674d15736ff48949e9748de805f140301f2bf",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/tfq_0610_po000_tdvp_duhamel_lieb_robinson_bound.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "35205c60101df3062eb02b6a59d1adbe8429cf165558e4414d0e20eddcdfc7b4",
+      "kind": "local_disk",
+      "path": "code/rust/src/po/core_types.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_alignment": {
+    "note": "Earlier statement: observable error under TDVP projection with a Pythagorean rate law. The recorded theorems bound an explicitly defined sum of pairings; restated to that bound.",
+    "reviewed": "2026-11-17",
+    "status": "MATCHED"
+  },
+  "claim_role": "bound",
+  "code": "PGW-PO-000-TDVP-DUHAMEL",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0610",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0610",
+    "EDGE::TFQ-0600::derives::TFQ-0610"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "children": [],
+    "claim_type": "PROVED_LEAN",
+    "parents": [
+      "TFQ-0600"
+    ],
+    "primary_rust_module": "code/rust/src/po/core_types.rs",
+    "stage": "03_finite_obstruction",
+    "uuid": "c91cd301-ea92-5dcd-8a34-fd305688c8df"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0610::motivates_bridge::OWE-3248"
+  ],
+  "research_map_refs": [
+    "N08",
+    "RT-03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For a DiscreteTrajectory over an abstract OperatorSpace whose pairing satisfies the Holder property and whose adjoint propagators are contractive, |stepPairing K| <= op_norm(O) * sum_k trace_norm(R_k) (duhamel_observable_bound, from abs_stepPairing_le_sumAbs, single_step_holder_bound and sumAbsPairing_le_bound), where stepPairing is the defined sum of Tr(T_adj(O) R_k). Not established here: the Pythagorean rate law nu_global^2 = sum nu_e^2, any decomposition across cuts, or the identification of stepPairing with a TDVP projection error.",
+  "statement_sha256": "83b278400810bf491958a0dc3ea838abf0e0b90463e7efe39a40a79d7b5fafac",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "47",
+      "key": "operator-theory",
+      "label": "Operator theory",
+      "review_slug": "contractive-adjoint-step-pairing-duhamel-bound",
+      "role": "primary",
+      "statement_sha256": "83b278400810bf491958a0dc3ea838abf0e0b90463e7efe39a40a79d7b5fafac",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "contractive-adjoint-step-pairing-duhamel-bound",
+      "role": "secondary",
+      "statement_sha256": "83b278400810bf491958a0dc3ea838abf0e0b90463e7efe39a40a79d7b5fafac",
+      "system": "MSC2020"
+    },
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "contractive-adjoint-step-pairing-duhamel-bound",
+      "role": "secondary",
+      "statement_sha256": "83b278400810bf491958a0dc3ea838abf0e0b90463e7efe39a40a79d7b5fafac",
+      "system": "PhySH"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The Holder pairing and adjoint contractivity bound the defined discrete step sum by observable norm times summed residual norm.",
+    "reviewed_statement_sha256": "83b278400810bf491958a0dc3ea838abf0e0b90463e7efe39a40a79d7b5fafac",
+    "slug": "contractive-adjoint-step-pairing-duhamel-bound",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Po000 Tdvp Duhamel Lieb Robinson Bound"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-31683::extends_to::OWE-3683",
+  "edge_terms_docs": [],
+  "from_id": "DER-31683",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Resolved by DER-31683 (base_exchange_is_an_automorphism, exchange_moves_zero_to_one, keep_labels_exchange_is_an_automorphism, extra_mark_exchange_is_an_automorphism, withdrawal_moves_no_index, exchange_is_not_the_identity).",
+  "note_sha256": "f947e00562a9c7b785a4c65ad762d84c2584d2525c4d634d2db427e97ae21b86",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-3683"
+}

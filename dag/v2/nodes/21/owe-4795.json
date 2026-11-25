@@ -1,0 +1,69 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "f682a691d018f74de41f5cf0c384da08077a239aa1ef840f6ce1ec079a4688f1",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_02_anom_tests_b.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4795",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4795",
+  "incoming_edge_ids": [
+    "EDGE::DER-165::motivates_bridge::OWE-4795",
+    "EDGE::DER-24795::extends_to::OWE-4795",
+    "EDGE::OWE-3000::supplies_terms::OWE-4795"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24795. Recovered claim (low value): Stabilizer XX,ZZ,YY: ground energy 1, degeneracy 3; YY=-XX*ZZ Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_02_anom_tests_b.md (sha256 f682a691d018), stabilizer row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "2b349ea2886a7cba964d5cb0b21819c172bd4b144374de297f551755ff6f4d56",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81P65",
+      "key": "quantum-circuits",
+      "label": "Quantum gates",
+      "review_slug": "two-qubit-stabilizer-energy-and-degeneracy",
+      "role": "primary",
+      "statement_sha256": "2b349ea2886a7cba964d5cb0b21819c172bd4b144374de297f551755ff6f4d56",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "two-qubit-stabilizer-energy-and-degeneracy",
+      "role": "secondary",
+      "statement_sha256": "2b349ea2886a7cba964d5cb0b21819c172bd4b144374de297f551755ff6f4d56",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "matching_source": "DER-24795",
+    "rationale": "Inherited subject classification from discharged source DER-24795.",
+    "reviewed_statement_sha256": "2b349ea2886a7cba964d5cb0b21819c172bd4b144374de297f551755ff6f4d56",
+    "slug": "two-qubit-stabilizer-energy-and-degeneracy",
+    "status": "CURRENT",
+    "topic_review": "identical-claim-text"
+  },
+  "title": "Stabilizer XX,ZZ,YY: ground energy 1, degeneracy 3; YY=-XX*ZZ"
+}

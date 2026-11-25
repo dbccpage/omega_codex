@@ -1,0 +1,122 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ObserverDescent.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ObserverDescent",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_observer_descent_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e87541ca9f994dad560b8d0fa28d5e987cd018fd37eb833b7f83d8def472ad70",
+      "theorems": [
+        "sheaf_iff_existence_and_separated",
+        "union_restricts",
+        "glued_report_unique",
+        "constrained_glue_iff_union_admissible",
+        "equality_constraint_countermodel_compatible",
+        "equality_constraint_countermodel_no_global"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "93673c4125e6817176d532f375fdd0bc3211f2bd0bbbf018899e76cf76b5a14f",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0678_wdp_sc31_observer_descent_sheaf_separated_gluing.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "PGW-WDP-SC31-OBSERVER-DESCENT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0678",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0678",
+    "EDGE::TFQ-0677::derives::TFQ-0678"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0686"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0677"
+    ],
+    "stage": "06_wdp",
+    "uuid": "496fb76b-299a-5376-99b0-5fd626d58402"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0678::derives::TFQ-0686"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp sc31 observer descent sheaf separated gluing formalizes exact relations verified by Lean theorems sheaf_iff_existence_and_separated, glued_report_unique over declared finite carriers.",
+  "statement_sha256": "719877726a40b79bfc3827f041b9d29db51513267714080055788d723c0ef707",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "sheaf-existence-separation-and-unique-gluing",
+      "role": "primary",
+      "statement_sha256": "719877726a40b79bfc3827f041b9d29db51513267714080055788d723c0ef707",
+      "system": "MSC2020"
+    },
+    {
+      "code": "54",
+      "key": "topology",
+      "label": "General topology",
+      "review_slug": "sheaf-existence-separation-and-unique-gluing",
+      "role": "secondary",
+      "statement_sha256": "719877726a40b79bfc3827f041b9d29db51513267714080055788d723c0ef707",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "DER-43",
+      "statement_sha256": "b42d6c9a9d699944147a06df618f2f52e11e07a35eecd4c0f2717a04ec275796"
+    },
+    "rationale": "The named laws split the cover condition into existence and separation and compare any two pointwise glues on a supplied cover.",
+    "reviewed_statement_sha256": "719877726a40b79bfc3827f041b9d29db51513267714080055788d723c0ef707",
+    "slug": "sheaf-existence-separation-and-unique-gluing",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Sc31 Observer Descent Sheaf Separated Gluing"
+}

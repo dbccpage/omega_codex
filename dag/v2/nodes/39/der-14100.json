@@ -1,0 +1,154 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/LeftTailMinimality.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.LeftTailMinimality",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_left_tail_minimality_verification.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "8ef34bd6772422dc0a014d53a1d49a2d86d7708b05172b9820173d9d56c3c5e0",
+      "theorems": [
+        "no_ends_of_three_distinct",
+        "unit_has_no_ends",
+        "tri_has_no_ends",
+        "boolProd_has_no_ends",
+        "ends_forces_two",
+        "typeApart_witness_forces_two",
+        "u0_gives_w0Prop_and_tight",
+        "w0Prop_tight_gives_ends",
+        "w0Prop_iff_ends_with_tight",
+        "cand1_tri_countermodel",
+        "cand1_four_point_countermodel",
+        "w0Type_induces_bool_readout",
+        "w0Type_on_u0_implies_uniqueChoiceBool",
+        "relPartner_forces_two",
+        "u0_gives_relPartner",
+        "relPartner_unique_two_point",
+        "relPartner_func_gives_ends",
+        "relPartner_unique_decidable_gives_ends",
+        "cand2_tri_star_countermodel",
+        "cand2_k22_countermodel",
+        "GlobalSection.ext",
+        "constBundle_sections_ends",
+        "cycle3_sections_ends_iff_even_holonomy",
+        "cand3_twisted_cycle3_no_sections",
+        "unit_mark_atMostOne",
+        "word1_borrows_two",
+        "word1_has_no_ends",
+        "twoWord_orbit_gives_ends",
+        "cand4_absorbing_not_free",
+        "cand4_growing_no_two_cover",
+        "cand4_full_swap_fixes_empty",
+        "partnerUnique_uniform_ends_implies_uniqueChoiceBool",
+        "localBill_gives_ends",
+        "interpretsU0_iff",
+        "u0_minimal_in_c_left_tail"
+      ]
+    },
+    {
+      "bound_sha256": "459b0ac6e3282d7115a529d107c11da65d955ee9b7df4bfddac8ca01168f1b34",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_left_tail_stage1.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_left_tail_stage1"
+    },
+    {
+      "bound_sha256": "cf718755a00103766c6b0d17947ffe5b2bf3ad643e45e71a49856baac4c0b266",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_left_tail_stage1_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_left_tail_stage1_mutations"
+    },
+    {
+      "content_sha256": "4b106bbfdf4aa8d508fc85eb4cdae9dde2f6e86d955c18e6205a638f64dc6926",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/left_tail_stage1.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "6e37e48402ac586f1283483817e140848595b8d4957153d439d321af5dd7b9d2",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_14100_left_tail_stage1.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "LEFT-TAIL-STAGE1-U0-MINIMALITY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-14100",
+  "incoming_edge_ids": [
+    "EDGE::DER-800::derives::DER-14100",
+    "EDGE::DER-801::derives::DER-14100",
+    "EDGE::DER-802::derives::DER-14100",
+    "EDGE::DER-803::derives::DER-14100",
+    "EDGE::DER-804::extends_to::DER-14100",
+    "EDGE::DER-805::extends_to::DER-14100",
+    "EDGE::DER-806::extends_to::DER-14100",
+    "EDGE::DER-9143::derives::DER-14100",
+    "EDGE::OWE-01::supplies_terms::DER-14100"
+  ],
+  "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+  "legacy_source_record": {
+    "rust_correspondence": "The integer-only Rust module replays Candidate 1 (apart, swap) pairs on n = 0..=4 ([1, 1, 8, 216, 16384], confirming Ends and W0Prop+Tight at n = 2 only and non-tight W0Type tables [0, 0, 1, 3, 7]), Candidate 2 binary relations on n = 0..=4 ([1, 2, 16, 512, 65536], confirming K_{2,2} at n = 4), Candidate 3 link-flip holonomy assignments on C_2, C_3, C_4, Candidate 4 unary word rewrite systems up to length 3 with bounded reach cap 6 (79 rule sets), and the C_left_tail (twonessRank, extraPriceCount) bill audit."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-14100::motivates_bridge::OWE-05"
+  ],
+  "research_map_refs": [
+    "N03",
+    "N05"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/LeftTailMinimality.lean (formal distinction and structural obstruction only; imports OrientationPrice, ApartnessFibres, and FirstThings; dependencies within propext and Quot.sound): extends DER-804's yardstick to an explicit 14-bill R1 comparison class C_left_tail (LeftTailCandidate in Lean, LeftTailBill in Rust) ordered by (twonessRank, extraPrice) with three-way constructive verdict (refutedCountermodel, requiresChoicePrice, constructivelyInterprets). Candidate 1: W0Prop X plus TypeTight matches Nonempty (Ends X) (u0_gives_w0Prop_and_tight, w0Prop_tight_gives_ends, w0Prop_iff_ends_with_tight), while finite models on Tri (size 3) and Bool x Bool (size 4) satisfy W0Prop and W0Type yet refute TypeTight and Nonempty (Ends X) (cand1_tri_countermodel, cand1_four_point_countermodel); W0Type X induces an unchosen Bool readout (w0Type_induces_bool_readout), so equipping every U0 with W0Type implies UniqueChoiceBool (w0Type_on_u0_implies_uniqueChoiceBool), and any witnessed TypeApart pair forces two distinct points in S0_lean_core_host (typeApart_witness_forces_two). Candidate 2: RelPartner X plus PartnerUnique and FunctionalPartner (or DecidableEq X with PartnerUnique) recovers Ends X (relPartner_func_gives_ends, relPartner_unique_decidable_gives_ends), uniform Type-valued reconstruction from RelPartner plus PartnerUnique extracts UniqueChoiceBool (partnerUnique_uniform_ends_implies_uniqueChoiceBool), and K_{1,2} on Tri and K_{2,2} on Bool x Bool satisfy RelPartner and refute PartnerUnique and Ends X (cand2_tri_star_countermodel, cand2_k22_countermodel). Candidate 3: GlobalSection over Cycle3 carries Ends iff cycle flip holonomy has even parity (cycle3_sections_ends_iff_even_holonomy), and the twisted bundle (false, false, true) has zero global sections (cand3_twisted_cycle3_no_sections). Candidate 4: Unit has at most one mark (unit_mark_atMostOne), List Unit embeds Bool via lengths 0 and 1 yet lacks Ends (word1_borrows_two, word1_has_no_ends), absorbing/growing/full-swap rules fail freeness or two-word orbit coverage (cand4_absorbing_not_free, cand4_growing_no_two_cover, cand4_full_swap_fixes_empty), and an invariant two-word pair recovers Ends (twoWord_orbit_gives_ends). Candidate 5: across all 13 definite-verdict bills (c != .cand2PartnerUnique), interpretsU0 c matches c.verdict = .constructivelyInterprets (interpretsU0_iff), and among constructively U0-interpreting bills u0Floor and u0FieldEliminated (DER-801) achieve minimal cost (1, 0) while zero twonessRank = 0 bills interpret U0 (u0_minimal_in_c_left_tail), establishing that U0_free_single_orbit on OWE-203 is needed inside C_left_tail while OWE-05 remains open.",
+  "statement_sha256": "1010803131cd017b9dba4a54cf7e3816873f6b8c080ac3e2e0de83954ff48dee",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03F",
+      "key": "proof-theory",
+      "label": "Proof theory and constructive mathematics",
+      "review_slug": "two-point-floor-minimum-in-the-fourteen-candidate-comparison",
+      "role": "primary",
+      "statement_sha256": "1010803131cd017b9dba4a54cf7e3816873f6b8c080ac3e2e0de83954ff48dee",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B38",
+      "key": "type-theory",
+      "label": "Type theory",
+      "review_slug": "two-point-floor-minimum-in-the-fourteen-candidate-comparison",
+      "role": "secondary",
+      "statement_sha256": "1010803131cd017b9dba4a54cf7e3816873f6b8c080ac3e2e0de83954ff48dee",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "two-point-floor-minimum-in-the-fourteen-candidate-comparison",
+      "role": "secondary",
+      "statement_sha256": "1010803131cd017b9dba4a54cf7e3816873f6b8c080ac3e2e0de83954ff48dee",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The named candidate comparison is ordered by twoness rank and extra price. The classified interpreters attain the lexicographic minimum with their recorded countermodels.",
+    "reviewed_statement_sha256": "1010803131cd017b9dba4a54cf7e3816873f6b8c080ac3e2e0de83954ff48dee",
+    "slug": "two-point-floor-minimum-in-the-fourteen-candidate-comparison",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Floor minimality of U0 inside the 14-bill R1 comparison class C_left_tail across Type-witnessed apartness, symmetric partner relations, cycle-descent bundles, and unary word rewrites"
+}

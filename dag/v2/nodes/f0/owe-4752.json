@@ -1,0 +1,62 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "1d72a022bd703da051144c4df4e440c087079385ab74c9b0fd53e033b9130ae2",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_07.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4752",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4752",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4752"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4752::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Pfaffian of an even alternating matrix (size <= 128) by 2x2 pivots and skew Schur complements, matching a01 a23 - a02 a13 + a03 a12 for 4x4. Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_07.md (sha256 1d72a022bd70), exact_pfaffian.rs row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "c903a2c389519703894e89c7d812e766adbf5126eb3f88fa07996506354f88b6",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "alternating-matrix-pfaffian-skew-schur-elimination",
+      "role": "primary",
+      "statement_sha256": "c903a2c389519703894e89c7d812e766adbf5126eb3f88fa07996506354f88b6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "alternating-matrix-pfaffian-skew-schur-elimination",
+      "role": "secondary",
+      "statement_sha256": "c903a2c389519703894e89c7d812e766adbf5126eb3f88fa07996506354f88b6",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The audit reads the bounded even-size algorithm and checks the sign and Schur update against the four-by-four formula.",
+    "reviewed_statement_sha256": "c903a2c389519703894e89c7d812e766adbf5126eb3f88fa07996506354f88b6",
+    "slug": "alternating-matrix-pfaffian-skew-schur-elimination",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Pfaffian of an even alternating matrix (size <= 128) by 2x2 pivots and skew Schur complements, matching …"
+}

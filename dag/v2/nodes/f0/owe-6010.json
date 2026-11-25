@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6010",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6010",
+  "incoming_edge_ids": [
+    "EDGE::DER-107::motivates_bridge::OWE-6010",
+    "EDGE::OWE-3000::supplies_terms::OWE-6010"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Quotient succession is well defined and equivariant; the step from a tied class to a single concrete successor (symmetry breaking) has an unproved correspondence. Legacy source: paper/representative_selection.md. Listed in the legacy claim map legacy_2026-11-09/L57-paper-misc.map.json as L57-paper-misc/representative-selection-open; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "2ccf1b8364794ea35ca14dd65f0582a7baea2140f3c2f6ada99b4239225e80ee",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "equivariant-quotient-succession-and-concrete-representative-choice",
+      "role": "primary",
+      "statement_sha256": "2ccf1b8364794ea35ca14dd65f0582a7baea2140f3c2f6ada99b4239225e80ee",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "equivariant-quotient-succession-and-concrete-representative-choice",
+      "role": "secondary",
+      "statement_sha256": "2ccf1b8364794ea35ca14dd65f0582a7baea2140f3c2f6ada99b4239225e80ee",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "equivariant-quotient-succession-and-concrete-representative-choice",
+      "role": "secondary",
+      "statement_sha256": "2ccf1b8364794ea35ca14dd65f0582a7baea2140f3c2f6ada99b4239225e80ee",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The quotient transition corresponds under relabeling. Choosing one concrete member from a tied orbit has an additional bridge.",
+    "reviewed_statement_sha256": "2ccf1b8364794ea35ca14dd65f0582a7baea2140f3c2f6ada99b4239225e80ee",
+    "slug": "equivariant-quotient-succession-and-concrete-representative-choice",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Quotient succession is well defined and equivariant; the step from a tied class to a single concrete …"
+}

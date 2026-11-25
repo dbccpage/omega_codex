@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "8710d95814efec77fa6a4ce30537c6ea489e323aa390c4924f741f04c50cc837",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SymmetricGateQuotient.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "88f052be9e540b5369a20ebc06b2e5d3200ca22fb77e265e1b2f988e3fbc0727",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_50/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3038",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3038",
+  "incoming_edge_ids": [
+    "EDGE::DER-16324::extends_to::OWE-3038",
+    "EDGE::DER-9108::motivates_bridge::OWE-3038",
+    "EDGE::OWE-3000::supplies_terms::OWE-3038"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16324. Recovered claim (high value): Actions respect the Rees relation and descend to a functorial action on the quotient (quotientAction_identity, quotientAction_comp, quotientAction_inverse). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SymmetricGateQuotient.lean (sha256 8710d95814ef), action_respects_rees, quotientAction_*. A check exists (woland/SymmetricGateQuotient.lean:quotientAction_comp) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "861278f3c5ff3c62138f5e56559cd4c7c3f0876b22b24567163a32104f587119",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18M60",
+      "key": "operads",
+      "label": "Operads (general)",
+      "review_slug": "permutation-action-on-rees-quotient",
+      "role": "primary",
+      "statement_sha256": "861278f3c5ff3c62138f5e56559cd4c7c3f0876b22b24567163a32104f587119",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "permutation-action-on-rees-quotient",
+      "role": "secondary",
+      "statement_sha256": "861278f3c5ff3c62138f5e56559cd4c7c3f0876b22b24567163a32104f587119",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The permutation action respects the Rees relation and satisfies identity, composition and inversion on the quotient.",
+    "reviewed_statement_sha256": "861278f3c5ff3c62138f5e56559cd4c7c3f0876b22b24567163a32104f587119",
+    "slug": "permutation-action-on-rees-quotient",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Actions respect the Rees relation and descend to a functorial action on the quotient …"
+}

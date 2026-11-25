@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16807::extends_to::OWE-3290",
+  "edge_terms_docs": [],
+  "from_id": "DER-16807",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Among all length-six lists over −2 through 2, the constructive criterion and exhaustive search agree on all 15,625 lists. They certify 11,301 and refuse 4,324.",
+  "note_sha256": "5ee47e05c202456a362edc7e6b7b0dbd186e0c01dd221bad0a64d54ef28e6582",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-3290"
+}

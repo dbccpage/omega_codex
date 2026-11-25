@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-159::derives::DER-218",
+  "edge_terms_docs": [],
+  "from_id": "DER-159",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports AnnulusRepairMinimum and uses Edge, allEdges, delta, d0, dual, primal, unitW, residual, indicator5, dual_annihilates, dual_bounded, dual_pairing and residual_at_primal; removes its admission 'Int potentials only' by stating the minimum 9 over Int numerators at every positive scale (rational potentials).",
+  "note_sha256": "02721dec54c01193c12a257602f64cd2975c2c645f3c582dcc4dcdcec8e146a4",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-218"
+}

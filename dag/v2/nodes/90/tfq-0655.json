@@ -1,0 +1,142 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/FaithfulRepresentation.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.FaithfulRepresentation",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_faithful_representation_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a977fc152a6f39580f59249096d4e3e011189829453f142d6f8da2dfeb5b0fdf",
+      "theorems": [
+        "transported_sound",
+        "every_history_sound",
+        "solution_iff_certificate",
+        "reflected_exhaustion",
+        "soundness_does_not_give_coverage",
+        "scan_sound",
+        "scan_none_iff",
+        "finite_exhaustion",
+        "enumeration_prefix_contains",
+        "fair_certificate_eventually_tested",
+        "fair_finite_prefix_discovery",
+        "faithful_fair_search_complete",
+        "interleave_retains",
+        "interleave_length_bound",
+        "reentry_invariants",
+        "reentry_budget_bound",
+        "changed_anchor_refused",
+        "reentry_cannot_reset",
+        "whole_space_repair_does_not_solve",
+        "realized_repair_is_sound"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "9e491ea570e5944187af98c82282f61236777373ff2af50ce5adefa714b6711d",
+      "kind": "local_disk",
+      "path": "code/rust/src/presentation/observers/faithful.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "682b65ae9dd6e17669dabdb90745f77fe7fa502ec0ce0d2dbda1c757668e3505",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0655_wdp_sc08_faithful_representation_sound_transport.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PGW-WDP-SC08-FAITHFUL-REP",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0655",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0655",
+    "EDGE::TFQ-0654::derives::TFQ-0655"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0656"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0654"
+    ],
+    "stage": "06_wdp",
+    "uuid": "0cf1b1e3-53b2-597f-8ea6-583cdc877a92"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0655::derives::TFQ-0656"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp sc08 faithful representation sound transport formalizes exact relations verified by Lean theorems transported_sound, solution_iff_certificate over declared finite carriers.",
+  "statement_sha256": "1e55c2af161710392fe54f4cd8479caf19282557d175bf149aab78b18b24d673",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "certificate-soundness-and-coverage-transport",
+      "role": "primary",
+      "statement_sha256": "1e55c2af161710392fe54f4cd8479caf19282557d175bf149aab78b18b24d673",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "certificate-soundness-and-coverage-transport",
+      "role": "secondary",
+      "statement_sha256": "1e55c2af161710392fe54f4cd8479caf19282557d175bf149aab78b18b24d673",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "DER-41",
+      "statement_sha256": "eb13ceb915523cb50f66bc3353e9b6c91a51243ab7e658381588854fd55ca9cd"
+    },
+    "rationale": "These laws preserve soundness under transport and recover equivalence between solution existence and certificate acceptance using forward coverage.",
+    "reviewed_statement_sha256": "1e55c2af161710392fe54f4cd8479caf19282557d175bf149aab78b18b24d673",
+    "slug": "certificate-soundness-and-coverage-transport",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Sc08 Faithful Representation Sound Transport"
+}

@@ -1,0 +1,135 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/PowerChartSelector.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.PowerChartSelector",
+      "receipt_path": "dag/derivations/08_l1_to_l2/evidence/lean_receipts/wdp_power_chart_selector_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "14707941eeec6113fb9334bb362cde9da0a5fb4d607411173d927235cbd39fd5",
+      "theorems": [
+        "mix_twice",
+        "mix_not_onto",
+        "absPow_zero_left",
+        "absPow_one",
+        "absPow_neg_one",
+        "absPow_two",
+        "absPow_sq",
+        "absPow_exp_zero",
+        "square_identity",
+        "equal_squares_keep",
+        "keeping_forces_scale_two",
+        "two_pow_eq_four",
+        "keeping_forces_exponent_two",
+        "selector",
+        "l1_does_not_keep",
+        "unequal_squares_do_not_keep",
+        "zero_exponent_keeps",
+        "zero_weights_keep",
+        "swap_keeps",
+        "swap_selects_no_exponent",
+        "no_unit_scale",
+        "keeps_iff_parallelogram",
+        "squareComparison_N",
+        "square_capacity_conservation",
+        "square_reciprocity",
+        "c4_parseval",
+        "c4_l1_not_scaled"
+      ]
+    },
+    {
+      "bound_sha256": "38fb9198c0e9aafc0f4408733272ca1a0be547b64bbb76cf0ef5efca4dae3474",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_power_chart_selector.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_power_chart_selector"
+    },
+    {
+      "bound_sha256": "05ce1bf2c536e581856637781f8d763cc1811776997d6b7ddf5af55c79fad605",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_power_chart_selector_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_power_chart_selector_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_power_chart_selector_mutations"
+    },
+    {
+      "content_sha256": "badc616f4dbb7a5f28dbe5b0d2f6ae798ffe0b82abbb5cfdfe777c0d92a31ed0",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/power_chart_selector.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "c3ebfc0cc16e03dcaf4e3e88ee622769d0e6fb0b27f5b97e5eafd9a973f896a1",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_l1_to_l2/der_12300_power_chart_selector.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "POWER-CHART-KEPT-BY-TWO-SECTOR-MIXING-IS-EQUAL-WEIGHT-SQUARE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-12300",
+  "incoming_edge_ids": [
+    "EDGE::DER-11040::extends_to::DER-12300",
+    "EDGE::DER-82::derives::DER-12300",
+    "EDGE::OWE-01::supplies_terms::DER-12300"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust module decides weight keeping on every state of a box. The test runs every weight pair in 1..=4 squared and exponent in 1..=5 over the scales -12..=12 on the box -3..=3 squared, and finds a keeping scale exactly for equal weights with exponent 2, at scale 2 only; it checks the edges of the class (exponent 0, zero weights, the swap) and the four-point Gaussian transform on all 6561 states with parts in -1..=1."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-12300::extends_to::DER-12301",
+    "EDGE::DER-12300::extends_to::DER-12306",
+    "EDGE::DER-12300::motivates_bridge::IMG-03",
+    "EDGE::DER-12300::motivates_bridge::OWE-10300"
+  ],
+  "research_map_refs": [
+    "N29",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/PowerChartSelector.lean (new core-only derivation; axioms within propext and Quot.sound; imports WitnessedDifference.TwoMoves; Milestone 3, sub-derivation 3.6 of dag/derivations/08_spine/milestones/top_ten_milestones.md, with the first piece of the IMG-03 slice approved by Jeremy on 2026-11-17; nothing is copied from a legacy repository; layer formal distinction on integer pairs and Gaussian-integer quadruples, no reading of any physical system). Comparison class: a state is a pair (a, b) of integers; the chart is G(a, b) = w0 |a|^p + w1 |b|^p with natural exponent p and integer weights; the mixing map is the exchange H(a, b) = (a + b, a - b), reversible over the rationals (mix_twice: H H = 2) and not onto the integers (mix_not_onto); weight keeping means G(H x) = c G(x) for every integer state x and one integer scale c (KeepsWeightAt, KeepsWeight). Selector: for p >= 1 and w0, w1 > 0, the chart keeps weight exactly when w0 = w1 and p = 2 (selector, with equal_squares_keep, square_identity, keeping_forces_scale_two, keeping_forces_exponent_two, two_pow_eq_four); the scale is then 2. Countermodels at the edges of the class: L1 does not keep weight (l1_does_not_keep); unequal weights on squares do not (unequal_squares_do_not_keep); exponent 0 gives the constant gauge, which keeps weight at scale 1 for every weight pair (zero_exponent_keeps); zero weights keep weight at every exponent (zero_weights_keep); the swap (a, b) to (b, a) keeps every equal-weight chart at every exponent, so a mixing class holding only permutations selects no exponent (swap_keeps, swap_selects_no_exponent); no unit scale keeps weight in the class (no_unit_scale). Comparison with OWE-14, OWE-15 and OWE-16: with equal weights and scale 2, weight keeping under H is the parallelogram law of the one-sector gauge x to w |x|^p (keeps_iff_parallelogram); the exponent-2 gauge on the integer line with cost |x| is a TwoMoves.Comparison (squareComparison, squareComparison_N) whose capacity conservation holds (square_capacity_conservation: the law of OWE-15 inside this class) and hence, through DER-82's law_implies_reciprocity, whose reciprocity holds (square_reciprocity: the law of OWE-14 inside this class). OWE-16 does not follow: H is not onto the integers and the scale is forced to 2, so a normalised exchange needs a scalar outside the integer carrier. Four-point check: on Gaussian integers the transform F_k = sum_j i^(jk) x_j multiplies the sum of squared moduli by 4 (c4_parseval), and the L1 of the real parts has no common scale (c4_l1_not_scaled: the unit goes to four units, the constant vector to one entry of 4). This node discharges none of OWE-14, OWE-15, OWE-16 or IMG-03 in their own scope: OWE-15 concerns the counting cost, which violates the law (DER-85). The selector rests on the term that a readout must keep weight under the mixing map for all states; that term is OWE-10300 and stays open. No minimum is claimed. Scope note (2026-11-18): this selector is for integer sectors inside the power-chart class. On Gaussian-integer sectors with arbitrary separable readouts, mixing keeps every PSD quadratic form A m^2 + D m n + C n^2, and the square of the modulus needs quarter-turn invariance as a further term (DER-12301, OWE-10301).",
+  "statement_sha256": "3f762aba23ae9bbed37af523921df1a70c684c82f519b2af7ae3168f07ef784b",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "equal-weight-square-power-chart-selected-by-sum-and-difference-mixing",
+      "role": "primary",
+      "statement_sha256": "3f762aba23ae9bbed37af523921df1a70c684c82f519b2af7ae3168f07ef784b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "equal-weight-square-power-chart-selected-by-sum-and-difference-mixing",
+      "role": "secondary",
+      "statement_sha256": "3f762aba23ae9bbed37af523921df1a70c684c82f519b2af7ae3168f07ef784b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "In the positive integer power-chart class, the stated mixer keeps weight exactly at exponent two and equal weights, with scale two.",
+    "reviewed_statement_sha256": "3f762aba23ae9bbed37af523921df1a70c684c82f519b2af7ae3168f07ef784b",
+    "slug": "equal-weight-square-power-chart-selected-by-sum-and-difference-mixing",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A two-sector power chart keeps weight under the exchange (a, b) to (a + b, a - b) exactly when its weights are equal and its exponent is 2"
+}

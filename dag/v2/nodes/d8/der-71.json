@@ -1,0 +1,149 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/BalancePreservingEdits.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.BalancePreservingEdits",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_balance_preserving_edits_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "58422bbdf911c97cac614117d023cdf1f03148fbadf1faef7bc671debbd2c205",
+      "theorems": [
+        "gradient_balanced",
+        "cycle_add",
+        "update_outside_cycle",
+        "update_at_first_arc",
+        "zero_unit_update_nonzero",
+        "fill_balance_iff",
+        "preserved_cycle_when_entries_agree",
+        "directed_tetrahedron_identity",
+        "seven_faces_force_eighth",
+        "three_faces_do_not_force_fourth"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_admission_replay"
+    },
+    {
+      "bound_sha256": "6103907743991083ecb9edcd31383ea7e1bb8e3fc978d86e3e3e807f03d877bd",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/test_wdp_layer6_suites.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_wdp_layer6_suites"
+    },
+    {
+      "bound_sha256": "2faeb4dfc7debcc3e259bf925b32492ffeed3fee21fed9480aa0d41050627ccb",
+      "crate": "checks_g06",
+      "file": "code/rust/src/checks/checks_g06/src/bin/check_pair_excess_counts.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_pair_excess_counts"
+    },
+    {
+      "bound_sha256": "1dc59d541f9fff753853456ac256218d683290ea89f352bae8c16843b8ab270a",
+      "crate": "checks_g06",
+      "file": "code/rust/src/checks/checks_g06/tests/test_pair_excess_counts.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_pair_excess_counts"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ad2c431547bf3f000df9eb9acadbf0583b7ed306aa86a2b73bd98a92ccf3751d",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_71_wdp_balance_preserving_edits_and_cycle_space_invariance.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "WDP-BALANCE-PRESERVING-EDITS-AND-CYCLE-SPACE-INVARIANCE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S5_additive_cost_target"
+  ],
+  "id": "DER-71",
+  "incoming_edge_ids": [
+    "EDGE::DER-38::derives::DER-71",
+    "EDGE::DER-47::derives::DER-71",
+    "EDGE::OWE-01::supplies_terms::DER-71",
+    "EDGE::OWE-03::supplies_terms::DER-71"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-71::derives::DER-215",
+    "EDGE::DER-71::derives::DER-98",
+    "EDGE::DER-71::extends_to::DER-129",
+    "EDGE::DER-71::extends_to::IMG-06",
+    "EDGE::DER-71::extends_to::IMG-07"
+  ],
+  "research_map_refs": [
+    "OQ-02",
+    "RT-04",
+    "N26",
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.BalancePreservingEdits (10 theorems, zero sorry, zero Classical.choice): shows that vertex-potential coboundary edits preserve closed-walk circulation sums and form an abelian group action on the space of edge cochains.",
+  "statement_sha256": "4235f498490bf3690ba9be2465737462718680efac7cea30846f042771537322",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "coboundary-edits-preserve-circulation",
+      "role": "primary",
+      "statement_sha256": "4235f498490bf3690ba9be2465737462718680efac7cea30846f042771537322",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "coboundary-edits-preserve-circulation",
+      "role": "secondary",
+      "statement_sha256": "4235f498490bf3690ba9be2465737462718680efac7cea30846f042771537322",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Vertex coboundaries preserve closed-walk circulation and give an additive group action on edge cochains.",
+    "reviewed_statement_sha256": "4235f498490bf3690ba9be2465737462718680efac7cea30846f042771537322",
+    "slug": "coboundary-edits-preserve-circulation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Balance-Preserving Cochain Edits, Coboundary Perturbation Invariance, and Zero-Sum Cycle Conservation"
+}

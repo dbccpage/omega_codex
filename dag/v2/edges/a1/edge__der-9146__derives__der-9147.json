@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9146::derives::DER-9147",
+  "edge_terms_docs": [],
+  "from_id": "DER-9146",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Identifies the recovered composition and inverse labels with the cyclic product of the binary lift.",
+  "note_sha256": "668fc3f75617eff16f62bf3fbf52ee64d3b30d6e1662d8b46b3efd953b49b3ff",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9147"
+}

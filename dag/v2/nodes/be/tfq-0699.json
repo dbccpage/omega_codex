@@ -1,0 +1,125 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/SemiringTransport.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.SemiringTransport",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_semiring_transport_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "6d1e4e240c20a295404805e9e1403ea9879ad24226d4ba697a2cc83d8513315b",
+      "theorems": [
+        "lsum_mul_right",
+        "holonomy_telescope",
+        "coboundary_trivial_holonomy",
+        "im_d0_subset_ker_d1",
+        "nat_lsum_example"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c1e48dd4b2786b666b46fd139037dcd27a27e3881a8dafdb5722c2ad35d49cef",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0699_semiring_transport_distributivity_and_telescoping_holonomy.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a5d7e8f5455024dfcd85951dfd79c1429259234b69c6c3a89b9fbacd9191cce2",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp/cochains.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "WDP-CORE-SEMIRING-TRANSPORT-HOLONOMY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0699",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0699",
+    "EDGE::TFQ-0698::derives::TFQ-0699"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0700"
+    ],
+    "claim_type": "DERIVED",
+    "parents": [
+      "TFQ-0698"
+    ],
+    "primary_rust_module": "code/rust/src/wdp/cochains.rs",
+    "stage": "06_wdp",
+    "uuid": "83dbf68f-4ae9-517b-b224-c11dcd3a787e"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0699::derives::TFQ-0700",
+    "EDGE::TFQ-0699::extends_to::DER-121",
+    "EDGE::TFQ-0699::extends_to::DER-125"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Right-distributivity of finite sums and telescoping triviality of coboundary holonomies on closed loops. Constructively formalized in Lean 4.33.0 module WitnessedDifference.SemiringTransport across 5 checked declaration(s).",
+  "statement_sha256": "360ffd6da6491c3503fc31647bd28a244d58f279a1805805a479a92093e747db",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "semiring-sum-distributivity-and-coboundary-holonomy-telescoping",
+      "role": "primary",
+      "statement_sha256": "360ffd6da6491c3503fc31647bd28a244d58f279a1805805a479a92093e747db",
+      "system": "MSC2020"
+    },
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "semiring-sum-distributivity-and-coboundary-holonomy-telescoping",
+      "role": "secondary",
+      "statement_sha256": "360ffd6da6491c3503fc31647bd28a244d58f279a1805805a479a92093e747db",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Finite right distributivity and telescoping give the declared zero holonomy for exact edge differences.",
+    "reviewed_statement_sha256": "360ffd6da6491c3503fc31647bd28a244d58f279a1805805a479a92093e747db",
+    "slug": "semiring-sum-distributivity-and-coboundary-holonomy-telescoping",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Semiring Transport Distributivity And Telescoping Holonomy"
+}

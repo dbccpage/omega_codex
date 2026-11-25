@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-340::motivates_bridge::DER-17042",
+  "edge_terms_docs": [],
+  "from_id": "DER-340",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The intake for OWE-4982 cites DER-340. The proof checks the stated source claim on the Lean core host.",
+  "note_sha256": "54efe0ff180824dd0552279597c7559e4dfb06a704d9ab1137dd288b982a5d7f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-17042"
+}

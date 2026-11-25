@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6316",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6316",
+  "incoming_edge_ids": [
+    "EDGE::DER-134::motivates_bridge::OWE-6316",
+    "EDGE::DER-36316::extends_to::OWE-6316",
+    "EDGE::OWE-3000::supplies_terms::OWE-6316"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-36316. Recovered claim (low value): On R2L/R2F no context is well-formed, so collapsed R2L d d' holds for all d d' (including indices >= data) by an empty quantifier, not by contexts failing to separate. Legacy source: textbook/audit/modules/Basic.md:§11; textbook/audit/modules/Inertia.md:§11. Listed in the legacy claim map legacy_2026-11-09/L57-textbook-00.map.json as L57-textbook-00/collapsed-vacuous-on-R2L; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "efe12c7905328072f1542ea968fce2365683555e8a1783e414cf919722ddbeae",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "collapse-relation-is-vacuous-with-no-well-formed-contexts",
+      "role": "primary",
+      "statement_sha256": "efe12c7905328072f1542ea968fce2365683555e8a1783e414cf919722ddbeae",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "collapse-relation-is-vacuous-with-no-well-formed-contexts",
+      "role": "secondary",
+      "statement_sha256": "efe12c7905328072f1542ea968fce2365683555e8a1783e414cf919722ddbeae",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-36316",
+      "edge_note_sha256": "6fca922da4081f5cca8f4ee5a1cfac9d3ca1d9a09aa3a4eda9c148e593624560",
+      "statement_sha256": "a07d9a7163310fb44b2979ef81b78ef65a1a17c8da7f29215bad94fa14f10b4e"
+    },
+    "rationale": "The original regimes have no well-formed context. The universal collapse condition therefore holds on all index pairs, including those outside the data.",
+    "reviewed_statement_sha256": "efe12c7905328072f1542ea968fce2365683555e8a1783e414cf919722ddbeae",
+    "slug": "collapse-relation-is-vacuous-with-no-well-formed-contexts",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "On R2L/R2F no context is well-formed, so collapsed R2L d d' holds for all d d' (including indices >= data) …"
+}

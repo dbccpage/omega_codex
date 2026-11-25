@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-805::extends_to::DER-806",
+  "edge_terms_docs": [],
+  "from_id": "DER-805",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "The countermodel shows why the bridge to host equality needs tightness.",
+  "note_sha256": "5ef05ed64b20dc7b883674da484127d2cbda057f2a20c8baa748ad4cce87bf16",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-806"
+}

@@ -1,0 +1,117 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Computation/WitnessedOccurrenceCost.lean",
+      "kind": "lean_decl",
+      "module": "Computation.WitnessedOccurrenceCost",
+      "receipt_path": "dag/derivations/29_computation/evidence/lean_receipts/computation_witnessed_occurrence_cost_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e5feda2fd49d7ada98cece79b0f7b1b60a4c530470a117076e8c104a307452ef",
+      "theorems": [
+        "accepted_pair_settles_first_end",
+        "eraseRelSecondEnd_in_NP",
+        "pequalsnp_iff_second_end_erasure",
+        "pequalsnp_iff_paired_second_end_erasure",
+        "fnModel_charge_eq_output_length",
+        "fnModel_inP_iff_decidablePred",
+        "fnModel_np_iff_decidablePred",
+        "fnModel_retains_distinct_occurrences_and_opposite_verdicts",
+        "oOutLenModel_charge_eq_output_length",
+        "querySameLen_single_query_on_supplied_second_end",
+        "searchLang_in_NP_outLen",
+        "no_oprog_decides_diag_outLen",
+        "searchLang_not_in_P_diag_outLen",
+        "diag_outLen_not_PEqualsNP",
+        "grammar_vs_output_length_charge_separation",
+        "section_exists_on_shared_first_end",
+        "no_section_on_two_fibre_respects_swap",
+        "no_section_respects_swap",
+        "no_section_fixed_by_swap",
+        "shared_first_end_two_targets",
+        "fano_two_witness_shared_first_end",
+        "fano_boundary_projection_equivariant_sections"
+      ]
+    },
+    {
+      "content_sha256": "cc973ea0d133a25eb2f14f31ae3c5dc3bf5706938edfefcadb6ca190b11db97b",
+      "kind": "local_disk",
+      "path": "dag/derivations/29_computation/der_44985_witnessed_occurrence_cost.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "370bcdfe4c5cf22ccfd2d33361b60c568c2cf15001f20353267f46e40b952e0b",
+      "kind": "local_disk",
+      "path": "experiments/computation/witnessed_difference_erasure/paper.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "COMP-WITNESSED-OCCURRENCE-COST-AND-ERASURE",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-44985",
+  "incoming_edge_ids": [
+    "EDGE::DER-191::derives::DER-44985",
+    "EDGE::DER-44977::derives::DER-44985",
+    "EDGE::DER-44981::derives::DER-44985",
+    "EDGE::OWE-01::supplies_terms::DER-44985"
+  ],
+  "layer": "9_COMPUTATION_AND_COMPLEXITY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-44985::motivates_bridge::OWE-51"
+  ],
+  "research_map_refs": [
+    "N01",
+    "N21"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/Computation/WitnessedOccurrenceCost.lean (core-only Lean 4.33.0, 22 public theorems, 11 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): (1) zero-axiom equivalence pequalsnp_iff_second_end_erasure between PEqualsNP and polynomial decidability under bounded second-end erasure; (2) grammar_vs_output_length_charge_separation holding run charge fixed at output length while fnModel satisfies PEqualsNP and oOutLenModel diagOracle refutes it; and (3) three-target symmetry separation (FibreDecision, IsSection, IsEquivariantSection) distinguishing forgotten-base Bool -> Unit (2 sections, 0 swap-equivariant) from the actual punctured-Fano boundary projection (10 colorings -> {000, 111}, 0 fixed colorings, 25 sections, 5 global-flip-equivariant sections, fano_boundary_projection_equivariant_sections). Scope: leaves OWE-51 OPEN.",
+  "statement_sha256": "26623efe0d51e889ad7e7b3ae45308cd321bc9f42d6603ffe0ade4d46f682835",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q25",
+      "key": "computational-complexity",
+      "label": "Analysis of algorithms and problem complexity",
+      "review_slug": "bounded-witness-projection-equivalence-and-program-grammar-charge-separation",
+      "role": "primary",
+      "statement_sha256": "26623efe0d51e889ad7e7b3ae45308cd321bc9f42d6603ffe0ade4d46f682835",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "bounded-witness-projection-equivalence-and-program-grammar-charge-separation",
+      "role": "secondary",
+      "statement_sha256": "26623efe0d51e889ad7e7b3ae45308cd321bc9f42d6603ffe0ade4d46f682835",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "bounded-witness-projection-equivalence-and-program-grammar-charge-separation",
+      "role": "secondary",
+      "statement_sha256": "26623efe0d51e889ad7e7b3ae45308cd321bc9f42d6603ffe0ade4d46f682835",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Polynomial second-end erasure is equivalent to class equality in the declared calculus. Holding run charge equal to output length separates the two grammars, and boundary projection distinguishes decision, ordinary sections, and equivariant sections.",
+    "reviewed_statement_sha256": "26623efe0d51e889ad7e7b3ae45308cd321bc9f42d6603ffe0ade4d46f682835",
+    "slug": "bounded-witness-projection-equivalence-and-program-grammar-charge-separation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Second-End Erasure Equivalence, Grammar vs Run-Charge Separation, and Shared-First-End Two-Target Symmetry"
+}

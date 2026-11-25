@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "fa3c224cde5e887974c8e33f49915e84a8697a6516678763791494abbef0842f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_4/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6337",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6337",
+  "incoming_edge_ids": [
+    "EDGE::DER-16414::extends_to::OWE-6337",
+    "EDGE::DER-86::motivates_bridge::OWE-6337",
+    "EDGE::OWE-3000::supplies_terms::OWE-6337"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16414. Recovered claim (low value): GraphGenesis: declared internal response fragment leaves graph stores fixed; only the supplied attachment block grows them (no endogenous occurrence creation). Legacy source: textbook/units/63_where_new_occurrences_come_from.md:GraphGenesis. Listed in the legacy claim map legacy_2026-11-09/L57-textbook-04.map.json as L57-textbook-04/graph-genesis; main carries only a special case or weaker form (TFQ-0451). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "6b3e5265df8efbebbeacbe48af9e6d2b52803ffe1d1fa6b29d3a1e98c71cb9fc",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "fixed-graph-internal-response-and-supplied-occurrence-growth",
+      "role": "primary",
+      "statement_sha256": "6b3e5265df8efbebbeacbe48af9e6d2b52803ffe1d1fa6b29d3a1e98c71cb9fc",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "fixed-graph-internal-response-and-supplied-occurrence-growth",
+      "role": "secondary",
+      "statement_sha256": "6b3e5265df8efbebbeacbe48af9e6d2b52803ffe1d1fa6b29d3a1e98c71cb9fc",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "fixed-graph-internal-response-and-supplied-occurrence-growth",
+      "role": "secondary",
+      "statement_sha256": "6b3e5265df8efbebbeacbe48af9e6d2b52803ffe1d1fa6b29d3a1e98c71cb9fc",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Internal response blocks preserve the declared graph stores. The supplied attachment block changes them when its terms hold.",
+    "reviewed_statement_sha256": "6b3e5265df8efbebbeacbe48af9e6d2b52803ffe1d1fa6b29d3a1e98c71cb9fc",
+    "slug": "fixed-graph-internal-response-and-supplied-occurrence-growth",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "GraphGenesis: declared internal response fragment leaves graph stores fixed; only the supplied attachment …"
+}

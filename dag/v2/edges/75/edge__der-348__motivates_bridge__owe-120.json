@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-348::motivates_bridge::OWE-120",
+  "edge_terms_docs": [],
+  "from_id": "DER-348",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "stationarity is for one relabelling and a finite difference; stationarity under every variation with a derivative is owed.",
+  "note_sha256": "aabd284c82eea0fedbeec278027269973254b37b29cdd336b78cc71e9c766614",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-120"
+}

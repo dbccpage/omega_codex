@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "6fececcc2912349e73d86ffac6e33ec3abce02c03e21606c48dbd3c2ea6110d3",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_06_mub_part_9.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4729",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4729",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4729"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4729::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): No pair among the first 64 valid 24th-root points of the two-circulant family (z1+z2=0), nor any against S6 under 21 row permutations, gives a Hadamard transition H1*H2 with all squared moduli 6 (prefix search). Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_06_mub_part_9.md (sha256 6fececcc2912), szollosi_triad_solver.rs row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "e2f78ae54a7a884d6dedac242536e9c4ce7c4e4529852b774543ba7eb3d90dc5",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81P55",
+      "key": "quantum-bases",
+      "label": "Special bases (entangled, mutual unbiased, etc.)",
+      "review_slug": "two-circulant-hadamard-transition-prefix-exclusion",
+      "role": "primary",
+      "statement_sha256": "e2f78ae54a7a884d6dedac242536e9c4ce7c4e4529852b774543ba7eb3d90dc5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "two-circulant-hadamard-transition-prefix-exclusion",
+      "role": "secondary",
+      "statement_sha256": "e2f78ae54a7a884d6dedac242536e9c4ce7c4e4529852b774543ba7eb3d90dc5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "two-circulant-hadamard-transition-prefix-exclusion",
+      "role": "secondary",
+      "statement_sha256": "e2f78ae54a7a884d6dedac242536e9c4ce7c4e4529852b774543ba7eb3d90dc5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The source tests a prefix of 64 valid family points and the stated Tao permutation comparisons. Full-field exact transition comparisons decide only those tested pairs.",
+    "reviewed_statement_sha256": "e2f78ae54a7a884d6dedac242536e9c4ce7c4e4529852b774543ba7eb3d90dc5",
+    "slug": "two-circulant-hadamard-transition-prefix-exclusion",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "No pair among the first 64 valid 24th-root points of the two-circulant family (z1+z2=0), nor any against …"
+}

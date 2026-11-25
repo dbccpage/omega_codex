@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-76::derives::DER-78",
+  "edge_terms_docs": [],
+  "from_id": "DER-76",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Two-sector counting cost in DER-76 witnesses one-way probe independence in DER-78.",
+  "note_sha256": "590440775b96f2274667368def815f2f4da7245d091b70d3949ee395c63bb9ae",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-78"
+}

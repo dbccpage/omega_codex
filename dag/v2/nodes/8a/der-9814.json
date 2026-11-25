@@ -1,0 +1,147 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/BookedPhase/ProjEquiv.lean",
+      "kind": "lean_decl",
+      "module": "BookedPhase.ProjEquiv",
+      "receipt_path": "dag/derivations/10_finite_qm_core/booked_phase_registered/proj_equiv/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "aff7bb558e897cb20af2f4ddfbbd30015832098a41d4775a1b75032fa736fb9d",
+      "theorems": [
+        "gn_eq",
+        "gn_nonneg",
+        "gn_zero",
+        "gn_mul",
+        "gn_pos",
+        "gmul_ne_zero",
+        "gmul_assoc",
+        "point_cs",
+        "isum_smul",
+        "isum_comb",
+        "isum_re_smul",
+        "isum_nonneg",
+        "isum_ge",
+        "gswap",
+        "gsum_snd",
+        "conj_self_im",
+        "isum_zero",
+        "cs_forward",
+        "cs_backward",
+        "gmul_real",
+        "cs_equality",
+        "nrm_pos_iff",
+        "gsum_flat",
+        "gsum_pairs",
+        "mem_pairs",
+        "ip_choi",
+        "nrm_choi",
+        "projEquiv_correct",
+        "s_vs_id",
+        "s4_id",
+        "hh_id",
+        "sh3_id",
+        "hsh_not_id",
+        "swap_not_id",
+        "cx_flip"
+      ]
+    },
+    {
+      "bound_sha256": "c971f7223ec37681a667e52f7cc3218eeb0078ea3c9fd114676777332a1b6554",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_booked_phase.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_booked_phase"
+    },
+    {
+      "bound_sha256": "5bc667068126e4466b6d1f4b4354da2cdf089217d5c94cdd9720f6b4118a0b04",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_booked_phase_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_booked_phase_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_booked_phase_mutations"
+    },
+    {
+      "content_sha256": "e0f1849a685b0f460f5e8dadeb9e24c0c1ee37ded1b226a4c73a98ffa7d1cea3",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_finite_qm_core/booked_phase_registered/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ea41fa70c284094efe0488ee451664206b6b36ed23962d19272de3a1ab07f43a",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_finite_qm_core/booked_phase/llm.txt",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "BOOKED-PHASE-CLIFFORD-MAP-EQUIVALENCE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9814",
+  "incoming_edge_ids": [
+    "EDGE::DER-9813::derives::DER-9814",
+    "EDGE::OWE-01::supplies_terms::DER-9814"
+  ],
+  "layer": "9_COMPUTATION_AND_COMPLEXITY",
+  "legacy_source_record": {
+    "rust_correspondence": "Replays map equivalence up to a scalar on Clifford fixtures and negative controls."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9814::derives::DER-9815"
+  ],
+  "research_map_refs": [
+    "N23"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/BookedPhase/ProjEquiv.lean (Namespaced copy of lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/ProjEquiv.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.Choi (DER-9813).) The equality case of Cauchy-Schwarz over Z[i] (cs_equality) gives a decision procedure projEquiv for whether two Clifford circuits agree as maps up to a nonzero scalar (projEquiv_correct). Equivalence up to phase via the Choi state is known. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.",
+  "statement_sha256": "e14c7b7d2f0a92389b2fb3a13435bfce91fa6b23f752a7c0d42a83280cf1b9c2",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "81P47",
+      "key": "quantum-channels",
+      "label": "Quantum channels, fidelity",
+      "review_slug": "clifford-map-proportionality-via-cauchy-schwarz-equality",
+      "role": "primary",
+      "statement_sha256": "e14c7b7d2f0a92389b2fb3a13435bfce91fa6b23f752a7c0d42a83280cf1b9c2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P65",
+      "key": "quantum-circuits",
+      "label": "Quantum gates",
+      "review_slug": "clifford-map-proportionality-via-cauchy-schwarz-equality",
+      "role": "secondary",
+      "statement_sha256": "e14c7b7d2f0a92389b2fb3a13435bfce91fa6b23f752a7c0d42a83280cf1b9c2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "clifford-map-proportionality-via-cauchy-schwarz-equality",
+      "role": "secondary",
+      "statement_sha256": "e14c7b7d2f0a92389b2fb3a13435bfce91fa6b23f752a7c0d42a83280cf1b9c2",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The equality case over Gaussian integers yields the declared nonzero-scalar comparison for maps on all inputs.",
+    "reviewed_statement_sha256": "e14c7b7d2f0a92389b2fb3a13435bfce91fa6b23f752a7c0d42a83280cf1b9c2",
+    "slug": "clifford-map-proportionality-via-cauchy-schwarz-equality",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Clifford map equivalence up to a nonzero scalar"
+}

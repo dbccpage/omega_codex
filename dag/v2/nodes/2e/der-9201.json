@@ -1,0 +1,94 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/RelativePhasePairing.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.RelativePhasePairing",
+      "receipt_path": "dag/derivations/06_wdp/relative_phase_pairing/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "fa1fa05cd5bf9dff23a727c60f311035d020e2333b5f9184563d5c0a6b6b3393",
+      "theorems": [
+        "WitnessedDifference.RelativePhasePairing.axis_readouts",
+        "WitnessedDifference.RelativePhasePairing.common_quarter_turn",
+        "WitnessedDifference.RelativePhasePairing.two_comparisons_determine_cross_term",
+        "WitnessedDifference.RelativePhasePairing.relative_quarter_turn_iff_diagonal",
+        "WitnessedDifference.RelativePhasePairing.neither_comparison_alone_suffices",
+        "WitnessedDifference.RelativePhasePairing.coupled_rival_is_sum_of_squares",
+        "WitnessedDifference.RelativePhasePairing.coupled_rival_disagrees_on_joint_state",
+        "WitnessedDifference.RelativePhasePairing.normalized_thirds_allow_distinct_couplings"
+      ]
+    },
+    {
+      "bound_sha256": "a5ce8b8f3076630a26ad137ffd7cad8fdacecb8cc5b56abe7f9eedb44ff1e337",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_relative_phase_pairing.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_relative_phase_pairing"
+    },
+    {
+      "content_sha256": "614fa98d669252f45d1a0ac224aac9545ebe826595dd45fa445fddce90514c11",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/relative_phase_pairing/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "RELATIVE-PHASE-PAIRING-BOUNDARY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9201",
+  "incoming_edge_ids": [
+    "EDGE::DER-9200::derives::DER-9201",
+    "EDGE::OWE-01::supplies_terms::DER-9201",
+    "EDGE::TFQ-0617::derives::DER-9201"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9201::motivates_bridge::IMG-03"
+  ],
+  "research_map_refs": [
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For supplied Hermitian two-coordinate forms over Gaussian rationals, the separate axis readouts and common quarter turn admit every off-diagonal coefficient c. The two antipodal joint comparisons with second coordinates ±1 and ±i detect the real and imaginary parts of c separately; both equalities hold exactly when c is zero. Invariance under turning just the second coordinate by i is equivalent to c = 0. A sum-of-squares rival with nonzero c agrees on the axes and disagrees on a joint state. On aligned DER-9200 blocks the diagonal and coupled joint readouts are 1 and 13/9, with the latter becoming 10/9 under a turn of the second block alone. The Hermitian class and phase operation are supplied.",
+  "statement_sha256": "641e418fd8a751d85b8a23cf1c9fcafb3b9517a7cf1cdfb43b02fe8471a84511",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "relative-quarter-turn-detects-coupling-in-hermitian-two-coordinate-forms",
+      "role": "primary",
+      "statement_sha256": "641e418fd8a751d85b8a23cf1c9fcafb3b9517a7cf1cdfb43b02fe8471a84511",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "relative-quarter-turn-detects-coupling-in-hermitian-two-coordinate-forms",
+      "role": "secondary",
+      "statement_sha256": "641e418fd8a751d85b8a23cf1c9fcafb3b9517a7cf1cdfb43b02fe8471a84511",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Axis values and a common turn leave the coupling free. The two antipodal joint comparisons determine its components and the single-coordinate turn tests its vanishing.",
+    "reviewed_statement_sha256": "641e418fd8a751d85b8a23cf1c9fcafb3b9517a7cf1cdfb43b02fe8471a84511",
+    "slug": "relative-quarter-turn-detects-coupling-in-hermitian-two-coordinate-forms",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Separate sector readouts and relative quarter turns in a two-coordinate pairing"
+}

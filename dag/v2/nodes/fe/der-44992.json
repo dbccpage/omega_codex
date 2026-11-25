@@ -1,0 +1,119 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Computation/BoundaryProjectionBridge.lean",
+      "kind": "lean_decl",
+      "module": "Computation.BoundaryProjectionBridge",
+      "receipt_path": "dag/derivations/29_computation/evidence/lean_receipts/computation_boundary_projection_bridge_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d76f951b7aa0c986686c29fd0b7c5ea5d20a65166687a0f3a2c86224b89accfd",
+      "theorems": [
+        "mem_pathListPushforward_iff",
+        "finSum_append",
+        "finSum_zero",
+        "finSum_congr",
+        "finSum_point_indicator",
+        "filter_cons_eq",
+        "nodup_filter_pred",
+        "pushforward_comp",
+        "pushforward_hom",
+        "support_pushforward_commutes",
+        "signed_and_phased_cancellation_break_support",
+        "schedule_vs_quotient_class_multiplicity",
+        "eq_of_decide_ne_false",
+        "diamond_schedule_vs_class_counts",
+        "fibre_descent_vs_fibre_aggregation",
+        "pathListPushforward_length_eq_nat",
+        "ordered_list_pushforward_noncomm_counterexample"
+      ]
+    },
+    {
+      "content_sha256": "f43c4f31ebdaff896959429e70a387433f217c1548648f8948ec450d34df690a",
+      "kind": "local_disk",
+      "path": "dag/derivations/29_computation/der_44992_boundary_projection_bridge.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "370bcdfe4c5cf22ccfd2d33361b60c568c2cf15001f20353267f46e40b952e0b",
+      "kind": "local_disk",
+      "path": "experiments/computation/witnessed_difference_erasure/paper.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c002a83bb1c669eeb9d250e5c310acf021fca5536d2918a32a09522abf17e74b",
+      "kind": "local_disk",
+      "path": "experiments/computation/from_u0_to_computation/paper.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "COMP-BOUNDARY-PROJECTION-BRIDGE",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-44992",
+  "incoming_edge_ids": [
+    "EDGE::DER-04::derives::DER-44992",
+    "EDGE::DER-44983::derives::DER-44992",
+    "EDGE::DER-44988::derives::DER-44992",
+    "EDGE::DER-9800::derives::DER-44992",
+    "EDGE::OWE-01::supplies_terms::DER-44992"
+  ],
+  "layer": "9_COMPUTATION_AND_COMPLEXITY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-44992::motivates_bridge::OWE-51"
+  ],
+  "research_map_refs": [
+    "N01",
+    "N21"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/Computation/BoundaryProjectionBridge.lean (core-only Lean 4.33.0, 13 public theorems, 2 with zero axioms, 17 receipt-checked theorems, mirrored in FromU0ToComputation.BoundaryProjectionBridge, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): (1) formalizes pushforward M carrier q w over CommAddMonoid targets Bool (boolOrMonoid), Nat (natAddMonoid), Int (intAddMonoid), and Z[i] (giAddMonoid), establishing pushforward_comp, pushforward_hom, and support_pushforward_commutes (sigmaNat), while separating order-preserving pathListPushforward (pathListPushforward_length_eq_nat) and exhibiting ordered_list_pushforward_noncomm_counterexample ([0, 1, 2] vs [0, 2, 1] under grouped concatenation, both length 3); (2) establishes signed_and_phased_cancellation_break_support over Int and Z[i], schedule_vs_quotient_class_multiplicity, and diamond_schedule_vs_class_counts (2 schedules vs 1 causal class); and (3) establishes fibre_descent_vs_fibre_aggregation separating fibre-constant descent (w = wBar o q) from fibre summation (q_* w). Scope: finite carriers with decidable boundary equality; OWE-51 stays OPEN.",
+  "statement_sha256": "101ff2be4e871ae6aa08ba9fe11ff31234c0bcbfe134db602c042d8723cb756b",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "08",
+      "key": "universal-algebra",
+      "label": "General algebraic systems",
+      "review_slug": "commutative-monoid-boundary-pushforwards-and-ordered-fibre-separation",
+      "role": "primary",
+      "statement_sha256": "101ff2be4e871ae6aa08ba9fe11ff31234c0bcbfe134db602c042d8723cb756b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "commutative-monoid-boundary-pushforwards-and-ordered-fibre-separation",
+      "role": "secondary",
+      "statement_sha256": "101ff2be4e871ae6aa08ba9fe11ff31234c0bcbfe134db602c042d8723cb756b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q25",
+      "key": "computational-complexity",
+      "label": "Analysis of algorithms and problem complexity",
+      "review_slug": "commutative-monoid-boundary-pushforwards-and-ordered-fibre-separation",
+      "role": "secondary",
+      "statement_sha256": "101ff2be4e871ae6aa08ba9fe11ff31234c0bcbfe134db602c042d8723cb756b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Finite pushforwards compose functorially over commutative additive monoids and commute with monoid homomorphisms along fixed fibres. Ordered list concatenation violates regrouped composition, signed and Gaussian sums cancel support, and schedule counts weight causal classes.",
+    "reviewed_statement_sha256": "101ff2be4e871ae6aa08ba9fe11ff31234c0bcbfe134db602c042d8723cb756b",
+    "slug": "commutative-monoid-boundary-pushforwards-and-ordered-fibre-separation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Unified Finite Boundary Projection Across Histories, Support, Counting, Signs, and Gaussian Integers"
+}

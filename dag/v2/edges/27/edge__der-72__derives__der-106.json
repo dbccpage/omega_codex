@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-72::derives::DER-106",
+  "edge_terms_docs": [],
+  "from_id": "DER-72",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports WdpBatch10: Stake, IsUniformStake, IsFirstDemandIndex, first_demand_unique, unarySeparatedBool, demandAtPairBool, hasDemandBool, firstDemandIndexOpt, the fixture stakes and isoHistoryA, isoHistoryB.",
+  "note_sha256": "1c69fb9877a05eaae3766ade5e268eed87477f05a3638a7994782697ce06ab8e",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-106"
+}

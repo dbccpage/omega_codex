@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "3d62e786b0358d0617d2ef968d26df73e264250f81f5ee3ebc998944b8276c4e",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4040",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4040",
+  "incoming_edge_ids": [
+    "EDGE::DER-85::motivates_bridge::OWE-4040",
+    "EDGE::OWE-3000::supplies_terms::OWE-4040"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Upstream (R): l2 has Schoenberg four-point negative type, l1 fails it; Cayley-Menger four-point determinant vanishes for l2 and fails for l1 Read in dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md (sha256 8ace8550e724), §2 schoenberg/cayley rows. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "1d2a3e0638809217fb1dcb4b185cfac59581ed03f3e9eaa54c44984484239892",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "51",
+      "key": "geometry",
+      "label": "Geometry",
+      "review_slug": "squared-four-point-negative-type-and-planar-cayley-menger",
+      "role": "primary",
+      "statement_sha256": "1d2a3e0638809217fb1dcb4b185cfac59581ed03f3e9eaa54c44984484239892",
+      "system": "MSC2020"
+    },
+    {
+      "code": "46",
+      "key": "functional-analysis",
+      "label": "Functional analysis",
+      "review_slug": "squared-four-point-negative-type-and-planar-cayley-menger",
+      "role": "secondary",
+      "statement_sha256": "1d2a3e0638809217fb1dcb4b185cfac59581ed03f3e9eaa54c44984484239892",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "squared-four-point-negative-type-and-planar-cayley-menger",
+      "role": "secondary",
+      "statement_sha256": "1d2a3e0638809217fb1dcb4b185cfac59581ed03f3e9eaa54c44984484239892",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The upstream form uses squared distances at zero-sum weights. The Euclidean-plane determinant vanishes, while the unit counting square gives form value eight and determinant minus 128.",
+    "reviewed_statement_sha256": "1d2a3e0638809217fb1dcb4b185cfac59581ed03f3e9eaa54c44984484239892",
+    "slug": "squared-four-point-negative-type-and-planar-cayley-menger",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Upstream (R): l2 has Schoenberg four-point negative type, l1 fails it; Cayley-Menger four-point …"
+}

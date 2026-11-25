@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0639::extends_to::DER-254",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0639",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "the pairing-separator argument of Cochain.nonzero_pairing_not_boundary, here over F2 with the converse (image_iff_no_separator); cited, not imported.",
+  "note_sha256": "980b42170fba88e738e6268fa6ae8982af264811224559d8d099377d133677bf",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-254"
+}

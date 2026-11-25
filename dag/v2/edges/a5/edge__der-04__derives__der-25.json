@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-04::derives::DER-25",
+  "edge_terms_docs": [],
+  "from_id": "DER-04",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Two-element counterpart involution and C2 torsor parity underpin the two-sheet fiber holonomy dichotomy and n = 1, 2, 3 reflection threshold theorems.",
+  "note_sha256": "2cda6413335c4481cd3318684c9290f52a5de23f9106520f1e3af6da2a7af822",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-25"
+}

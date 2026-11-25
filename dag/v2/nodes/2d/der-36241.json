@@ -1,0 +1,91 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwo/RationalRepair.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwo.RationalRepair",
+      "receipt_path": "dag/derivations/integration/grade_two_native_follow_up/RationalRepair.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "000829ac046ab691398177e7b7234a82e35b6df7b4a8f1c871138f10f01fa56b",
+      "theorems": [
+        "image_shift_costs",
+        "packet_minima",
+        "line_quotient_coordinates",
+        "plane_quotient_coordinates",
+        "line_readout_section",
+        "plane_readout_section"
+      ]
+    },
+    {
+      "content_sha256": "b9cab1aab567b242e43a37fe8bc6f665cbf561d1fc76fc435450a3de31477225",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_two_native_follow_up/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "GRADE-TWO-NATIVE-FOLLOWUP-4841",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-36241",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-36241"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-36241::extends_to::OWE-4841"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Adding a matrix-image vector preserves the exact cost set. The named line and plane have minimum 6 and the respective quotient coordinates identify precisely the image classes with sections onto two and one rational coordinates.",
+  "statement_sha256": "91f7b847f2552d286e2d3f21680faad3a4d2f4c40f2e2ea35d0a3d2e100698ff",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "image-shifts-preserve-quotient-cost-with-distinct-cokernel-dimensions",
+      "role": "primary",
+      "statement_sha256": "91f7b847f2552d286e2d3f21680faad3a4d2f4c40f2e2ea35d0a3d2e100698ff",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "image-shifts-preserve-quotient-cost-with-distinct-cokernel-dimensions",
+      "role": "secondary",
+      "statement_sha256": "91f7b847f2552d286e2d3f21680faad3a4d2f4c40f2e2ea35d0a3d2e100698ff",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "image-shifts-preserve-quotient-cost-with-distinct-cokernel-dimensions",
+      "role": "secondary",
+      "statement_sha256": "91f7b847f2552d286e2d3f21680faad3a4d2f4c40f2e2ea35d0a3d2e100698ff",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "An image shift preserves the entire cost set. The two named quotient coordinates give equal minimum costs with different cokernel dimensions.",
+    "reviewed_statement_sha256": "91f7b847f2552d286e2d3f21680faad3a4d2f4c40f2e2ea35d0a3d2e100698ff",
+    "slug": "image-shifts-preserve-quotient-cost-with-distinct-cokernel-dimensions",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Rational repair quotient under image shifts"
+}

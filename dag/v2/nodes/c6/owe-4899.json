@@ -1,0 +1,69 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "5d38a734a1c0e373a357dbf4d58969ea8d5df5ac7a4c2c13b2711859a1a6919e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "0f9bcc5054719a028f0a162c08007a24745da6c5e3f63e3866c8f939b967686a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4899",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4899",
+  "incoming_edge_ids": [
+    "EDGE::DER-34899::extends_to::OWE-4899",
+    "EDGE::OWE-07::motivates_bridge::OWE-4899",
+    "EDGE::OWE-3000::supplies_terms::OWE-4899"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-34899. The zero weight profile satisfies the source cross-product relation to every profile on every finite presentation and has total zero without a positivity term. The relation permits a duplicated entry and fails transitivity through a zero-total middle. Historical intake: Recovered claim (low value): 19L57G1 legacy result not carried: zero-scale hypothesis redundant. Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "8ec188f170db263140dbd0ede33f70cabd6afc3331a333c6880c2f4a97b3222e",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "zero-weight-profile-breaks-transitivity",
+      "role": "primary",
+      "statement_sha256": "8ec188f170db263140dbd0ede33f70cabd6afc3331a333c6880c2f4a97b3222e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "zero-weight-profile-breaks-transitivity",
+      "role": "secondary",
+      "statement_sha256": "8ec188f170db263140dbd0ede33f70cabd6afc3331a333c6880c2f4a97b3222e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "matching_source": "DER-34899",
+    "rationale": "Inherited subject classification from discharged source DER-34899.",
+    "reviewed_statement_sha256": "8ec188f170db263140dbd0ede33f70cabd6afc3331a333c6880c2f4a97b3222e",
+    "slug": "zero-weight-profile-breaks-transitivity",
+    "status": "CURRENT",
+    "topic_review": "identical-claim-text"
+  },
+  "title": "19L57G1 legacy result not carried: zero-scale hypothesis redundant."
+}

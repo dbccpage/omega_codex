@@ -1,0 +1,89 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "f521ee9eff1441cec67bcd538a177efc212d3ced7de515f4bdd12f4a3dbaedc5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_05_anom_wdp.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "7a0d3ea9499ef3b6704e75334a3e2666a39686bd3daf513cc4e043ea59a13e9a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_two_agent_6/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b9cab1aab567b242e43a37fe8bc6f665cbf561d1fc76fc435450a3de31477225",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_two_native_follow_up/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4816",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4816",
+  "incoming_edge_ids": [
+    "EDGE::DER-36216::extends_to::OWE-4816",
+    "EDGE::OWE-3000::supplies_terms::OWE-4816",
+    "EDGE::TFQ-0602::motivates_bridge::OWE-4816"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Single-cycle quotient min_w ||sum omega_e||_1 (tested value 4) and operator-norm column bound (value 2) Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_05_anom_wdp.md (sha256 f521ee9eff14), row gauge_classification.rs. The reader could not decide whether a node carries it (gauge nodes TFQ-0602..0605 cover l1 forcing, not these values). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "f808744ed367e2bd306887447b536a86b40720333973717895e269aeea47de0e",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "cycle-residual-minimum-and-weighted-matrix-column-bounds",
+      "role": "primary",
+      "statement_sha256": "f808744ed367e2bd306887447b536a86b40720333973717895e269aeea47de0e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "cycle-residual-minimum-and-weighted-matrix-column-bounds",
+      "role": "secondary",
+      "statement_sha256": "f808744ed367e2bd306887447b536a86b40720333973717895e269aeea47de0e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "cycle-residual-minimum-and-weighted-matrix-column-bounds",
+      "role": "secondary",
+      "statement_sha256": "f808744ed367e2bd306887447b536a86b40720333973717895e269aeea47de0e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-36216",
+      "edge_note_sha256": "2b94dbc2735723fccdce6e1b1b8018ad10edc659557a830ae7e222e1f8bce8da",
+      "statement_sha256": "b216ddacb2a59aa7d2a37dfd24caea4a71854408c17ba6c9a8c9bef03ae41dd6"
+    },
+    "rationale": "The least edge weight scales the absolute circulation minimum. The separate matrix norm statement reduces to column bounds and checks the two named values.",
+    "reviewed_statement_sha256": "f808744ed367e2bd306887447b536a86b40720333973717895e269aeea47de0e",
+    "slug": "cycle-residual-minimum-and-weighted-matrix-column-bounds",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Single-cycle quotient min_w ||sum omega_e||_1 (tested value 4) and operator-norm column bound (value 2)"
+}

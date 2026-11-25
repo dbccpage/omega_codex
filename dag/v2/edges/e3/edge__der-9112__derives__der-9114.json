@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9112::derives::DER-9114",
+  "edge_terms_docs": [],
+  "from_id": "DER-9112",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Constructive signed-balance proof and independent Boolean class counts.",
+  "note_sha256": "02902fbac6ba6b74562aaf38100cfaf23cbd87d93077a77d522deeac43b27b90",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9114"
+}

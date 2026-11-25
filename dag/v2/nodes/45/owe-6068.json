@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6068",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6068",
+  "incoming_edge_ids": [
+    "EDGE::DER-157::motivates_bridge::OWE-6068",
+    "EDGE::OWE-3000::supplies_terms::OWE-6068"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): At commit 30609de2c: immune demo derives Signal 2 from matches (Lemma A collapse), allostery gate is Lemma B sum threshold firing on one sensor, thymus screens a predicate it never executes. Legacy source: papers/pfp/publication/author_review_2026_10_23/003/claim_ledger.md:P3-23..P3-25; 003/paper.md:App A.5. Listed in the legacy claim map legacy_2026-11-10/PFP-23.map.json as PFP-23/repo-audit-against-lemmas; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "417977c5ac025a95a66567620fb0b116a762470f167cd35b4e69ff780b64852f",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "immune-analogy-filter-execution-and-predicate-coverage-audit",
+      "role": "primary",
+      "statement_sha256": "417977c5ac025a95a66567620fb0b116a762470f167cd35b4e69ff780b64852f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "immune-analogy-filter-execution-and-predicate-coverage-audit",
+      "role": "secondary",
+      "statement_sha256": "417977c5ac025a95a66567620fb0b116a762470f167cd35b4e69ff780b64852f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The inspected routes derive one signal from another and leave a stated check unexecuted. The audit concerns those software predicates.",
+    "reviewed_statement_sha256": "417977c5ac025a95a66567620fb0b116a762470f167cd35b4e69ff780b64852f",
+    "slug": "immune-analogy-filter-execution-and-predicate-coverage-audit",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "At commit 30609de2c: immune demo derives Signal 2 from matches (Lemma A collapse), allostery gate is Lemma …"
+}

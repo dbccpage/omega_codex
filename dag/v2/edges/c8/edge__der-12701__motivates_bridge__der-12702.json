@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12701::motivates_bridge::DER-12702",
+  "edge_terms_docs": [],
+  "from_id": "DER-12701",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The ladder of DER-12701 is the representation the 6j symbols of DER-12702 recouple; DER-12702 does not use DER-12701.",
+  "note_sha256": "1a44b7e2eb0931e818b4a8cc14ddd89a7ab499b937f70023fdb99ce01aedff29",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-12702"
+}

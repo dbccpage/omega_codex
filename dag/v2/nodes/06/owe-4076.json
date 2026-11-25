@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "053533d8f4b19706fc5484fed69c0f3cf62f5222ac95cec75a46e1a066f85482",
+      "kind": "local_disk",
+      "path": "dag/derivations/29_computation/der_363/evidence/fixed_basis_fit_worked_example.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4076",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4076",
+  "incoming_edge_ids": [
+    "EDGE::DER-32076::extends_to::OWE-4076",
+    "EDGE::DER-363::motivates_bridge::OWE-4076",
+    "EDGE::OWE-3000::supplies_terms::OWE-4076"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-32076 (diagonal_nonconvex, rank_boundaries). Recovered claim (low value): For 1<=C<B the set {G PSD, rank G<=C} is nonconvex: G1=sum_{i<=C} e_i e_i^T, G2=sum_{2..C+1} e_i e_i^T have rank C, midpoint rank C+1; C=0 gives {0}, C>=B redundant. Read in dag/derivations/29_computation/der_363/evidence/fixed_basis_fit_worked_example.md (sha256 053533d8f4b1), sec. 3 item 3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "6ab27994fca6eb7a2d27966be636cd3b7de04163e6469a4ac1af2799eb3c120c",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "midpoint-breaks-the-psd-rank-cap",
+      "role": "primary",
+      "statement_sha256": "6ab27994fca6eb7a2d27966be636cd3b7de04163e6469a4ac1af2799eb3c120c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "midpoint-breaks-the-psd-rank-cap",
+      "role": "secondary",
+      "statement_sha256": "6ab27994fca6eb7a2d27966be636cd3b7de04163e6469a4ac1af2799eb3c120c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Two diagonal projections have rank C and their midpoint has rank C plus one when C lies strictly between zero and the dimension.",
+    "reviewed_statement_sha256": "6ab27994fca6eb7a2d27966be636cd3b7de04163e6469a4ac1af2799eb3c120c",
+    "slug": "midpoint-breaks-the-psd-rank-cap",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For 1<=C<B the set {G PSD, rank G<=C} is nonconvex: G1=sum_{i<=C} e_i e_i^T, G2=sum_{2..C+1} e_i e_i^T …"
+}

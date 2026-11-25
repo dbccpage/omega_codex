@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-1027::extends_to::DER-262",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-1027",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "the scalar realification of WdpBatch8 is extended to the centralizer lemma and to block realification of 2x2 Gaussian matrices; cited, not imported.",
+  "note_sha256": "948f53d383d93352541264e08f4d02bc5c93df77c8da0e170b6b2a30ac93c49c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-262"
+}

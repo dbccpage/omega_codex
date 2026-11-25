@@ -1,0 +1,59 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "6abff226d3a09901bb196ac9edd55913ab5027c9714d806fd5a01599882ee22a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/2026-11-06-original-mss-tower-findings.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "fa3c224cde5e887974c8e33f49915e84a8697a6516678763791494abbef0842f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_4/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4862",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4862",
+  "incoming_edge_ids": [
+    "EDGE::DER-17040::extends_to::OWE-4862",
+    "EDGE::DER-189::motivates_bridge::OWE-4862",
+    "EDGE::OWE-3000::supplies_terms::OWE-4862"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-17040. Recovered claim (low value): Fixed points are not ker(T): for T=id every vector is fixed while ker T = 0. Read in dag/derivations/integration/source_reviews/2026-11-06-original-mss-tower-findings.md (sha256 6abff226d3a0), findings. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "734ddabe2a66d823cd4c6a776e4fd0c5643782d37d42c4bb840ab71b8e4e64d4",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "identity-fixed-points-and-kernel-contrast",
+      "role": "primary",
+      "statement_sha256": "734ddabe2a66d823cd4c6a776e4fd0c5643782d37d42c4bb840ab71b8e4e64d4",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The identity fixes every vector and has trivial kernel. The checked rational line illustrates the distinction.",
+    "reviewed_statement_sha256": "734ddabe2a66d823cd4c6a776e4fd0c5643782d37d42c4bb840ab71b8e4e64d4",
+    "slug": "identity-fixed-points-and-kernel-contrast",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Fixed points are not ker(T): for T=id every vector is fixed while ker T = 0."
+}

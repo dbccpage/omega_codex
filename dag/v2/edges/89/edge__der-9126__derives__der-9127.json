@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9126::derives::DER-9127",
+  "edge_terms_docs": [],
+  "from_id": "DER-9126",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports activation-score and local-calculus laws; transports them to interval subtype curves.",
+  "note_sha256": "0a13c4cfacf2b7cd2eaba2f7ad4b7692b2d8ea00727c4b2e9844608e40a1a253",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9127"
+}

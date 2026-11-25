@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-04::supplies_terms::DER-199",
+  "edge_terms_docs": [],
+  "from_id": "OWE-04",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "DER-199 names M1_carrier_multiplicity, provided by OWE-04.",
+  "note_sha256": "20ba78e1ea869757b56f2933d58df9490ba90bd2da7129cf8c3a4f3dbe313ded",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "M1_carrier_multiplicity"
+  ],
+  "to_id": "DER-199"
+}

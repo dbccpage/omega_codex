@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-09::derives::DER-35",
+  "edge_terms_docs": [],
+  "from_id": "DER-09",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Retention laws extend to non-deterministic/branching labelled transitions via forth-and-back representative independence.",
+  "note_sha256": "33985769aeeafd9755ab5b535d2bc47eab97dc535d1c1414c2ec9cef2e856448",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-35"
+}

@@ -1,0 +1,90 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/SourceReadouts.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.SourceReadouts",
+      "receipt_path": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "9c1e0798b29f7abbf706291a45ed76be4689b1a9864969d28d5411ae35cbc681",
+      "theorems": [
+        "graph_proposals"
+      ]
+    },
+    {
+      "content_sha256": "64e778a498f62ba50de80c040a918b34802747fa933d9c6b0c80a1293f9bb6b7",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_source_readouts/results.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c41873cc76594248415b4ded39a169b9882b303334cfbfcf992b2b5aff8158ea",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_source_readouts/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e2fd0328bc499897f8615e92e5e3c0acce581b04c62fb7386deae680d28a8552",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/GraphGenesis.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "SOURCE-READOUT-4973",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-17119",
+  "incoming_edge_ids": [
+    "EDGE::DER-250::motivates_bridge::DER-17119",
+    "EDGE::OWE-01::supplies_terms::DER-17119"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-17119::extends_to::OWE-4973"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Internal response blocks preserve the graph stores and all control fields other than observation and budget. A supplied attachment grows them under the source validity and liveness hypotheses. A proposal on a halted state has no effect, and the blind-pair example resolves obstruction internally without growing the stores.",
+  "statement_sha256": "e0200f95213fd2c59e8454ddc2badba1282e09596d1ea4a4664f53b16f9810f8",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "internal-response-versus-attached-graph-growth",
+      "role": "primary",
+      "statement_sha256": "e0200f95213fd2c59e8454ddc2badba1282e09596d1ea4a4664f53b16f9810f8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "internal-response-versus-attached-graph-growth",
+      "role": "secondary",
+      "statement_sha256": "e0200f95213fd2c59e8454ddc2badba1282e09596d1ea4a4664f53b16f9810f8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Internal response blocks preserve graph stores while the supplied attachment has a separate growth rule.",
+    "reviewed_statement_sha256": "e0200f95213fd2c59e8454ddc2badba1282e09596d1ea4a4664f53b16f9810f8",
+    "slug": "internal-response-versus-attached-graph-growth",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Graph growth, proposals and observation-only responses"
+}

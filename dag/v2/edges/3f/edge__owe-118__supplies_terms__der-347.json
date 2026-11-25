@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-118::supplies_terms::DER-347",
+  "edge_terms_docs": [],
+  "from_id": "OWE-118",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "the sums are taken in an AmpCarrier (path_amplitude_carrier).",
+  "note_sha256": "603bfa28a6c71babcdf7e1c76d930b87a6e1349cbc90957e32bf6377158fed44",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "path_amplitude_carrier"
+  ],
+  "to_id": "DER-347"
+}

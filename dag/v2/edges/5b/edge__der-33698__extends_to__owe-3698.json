@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-33698::extends_to::OWE-3698",
+  "edge_terms_docs": [],
+  "from_id": "DER-33698",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Resolved by DER-33698 through Action.pair_extension_iff and the comparison of all 30,625 source-target pairs.",
+  "note_sha256": "240b3e1c1c287e30085eef73fb968cbb40542977fbb8e87b5849a502898fd455",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-3698"
+}

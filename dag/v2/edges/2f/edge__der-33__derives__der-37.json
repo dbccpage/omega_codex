@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-33::derives::DER-37",
+  "edge_terms_docs": [],
+  "from_id": "DER-33",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Extends Item4 admission replay and occurrence pricing to seed-25 pair transport and 5-change partial runs.",
+  "note_sha256": "26dce46e48d0a17fda61b3e1222a0dd3efc7c481996efb82df3ba6703382c4e0",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-37"
+}

@@ -1,0 +1,97 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Paper002Institutions.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Paper002Institutions",
+      "receipt_path": "dag/derivations/cw_migration/evidence/paper002_institutions_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "b3b9e47f8eba19505dd0f67c0142a4479bcfa272ec7ecfd36dd25fa2a065f21b",
+      "theorems": [
+        "failed_pair_is_not_a_certificate",
+        "empty_search_is_not_certified",
+        "found_outside_a_failed_prefix",
+        "relative_non_identification",
+        "bool_values_separate",
+        "unverified_is_not_certified",
+        "verified_difference_is_certified",
+        "verified_equality_is_not_certified"
+      ]
+    },
+    {
+      "bound_sha256": "6a3e3b56f862081c392da6b6b09fac3e9c1fbbf7fc53164cd8acb8814c68b310",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_paper002.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_paper002"
+    },
+    {
+      "content_sha256": "609e4d834bb100d72106af42ef9e6509c25f07bc86d0076a2bf0757712bea947",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10513_paper002_institutions.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "CW-M03-INVARIANT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10513",
+  "incoming_edge_ids": [
+    "EDGE::DER-209::extends_to::DER-10513",
+    "EDGE::OWE-01::supplies_terms::DER-10513"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N22"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "If an admitted relation preserves a supplied invariant and the invariant values differ, the pair is not admitted. On Bool, equality of the bit refuses true against false. A Nat separation status returns no-admitted when the preservation flag is false, certified-distinct when the flag is true and the values differ, and no-admitted when the values agree. A scan of [false, false] returns no-admitted, the empty scan is not certified-distinct, and appending true changes the scan to found. A failed scan of a supplied list is not a certificate about an element outside that list. The statement is about supplied Bool and Nat data in CognitiveWarfare.Paper002Institutions.",
+  "statement_sha256": "7714e8ae46c58dc0b20215089583e164ed8f0299a04869cb425bc31571e994d1",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "preserved-invariant-separates-pair-and-bounds-scan-claim",
+      "role": "primary",
+      "statement_sha256": "7714e8ae46c58dc0b20215089583e164ed8f0299a04869cb425bc31571e994d1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "preserved-invariant-separates-pair-and-bounds-scan-claim",
+      "role": "secondary",
+      "statement_sha256": "7714e8ae46c58dc0b20215089583e164ed8f0299a04869cb425bc31571e994d1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Different invariant values exclude the pair from a preserving relation. The finite scan returns only the displayed results on its supplied candidates.",
+    "reviewed_statement_sha256": "7714e8ae46c58dc0b20215089583e164ed8f0299a04869cb425bc31571e994d1",
+    "slug": "preserved-invariant-separates-pair-and-bounds-scan-claim",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Relative separation and a failed scan is not a certificate"
+}

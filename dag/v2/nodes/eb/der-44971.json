@@ -1,0 +1,92 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.AgentFour.GenesisResults",
+      "receipt_path": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "34bd8b9b9769bb54725cc56424203f16a0483f996412117255d503317ca3843a",
+      "theorems": [
+        "const_not_strict",
+        "strict_not_unique",
+        "strict_agree_on_reachable",
+        "reachable_step_excludes_constants"
+      ]
+    },
+    {
+      "content_sha256": "c37f2bd651d57c87ec0d2150c16a5302de371d26f1762790b510c67c18bcdfc1",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f19521f7f721abe395a13de2d0d2e0de0c1ea5684b742e209e60a7d0ee476712",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "3bf9dd3a737242d49ab38eb45b71470f9c889000ddd44e116c2f1dffaea240f2",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ControllerCategory.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "A4-GENESIS-4971",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-44971",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-44971"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-44971::extends_to::OWE-4971"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Strict simulations exclude constants into halted states. Between the full and no-refusal controllers an admitted occurrence excludes every constant. Two distinct strict simulations exist between those controllers, and all strict simulations between them agree on every history from genesis.",
+  "statement_sha256": "fa37dfdd165f33b610d8d40d83240801b2b7be37b1cd81d379e34b15436f9c96",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "strict-simulations-agree-on-genesis-reachable-states",
+      "role": "primary",
+      "statement_sha256": "fa37dfdd165f33b610d8d40d83240801b2b7be37b1cd81d379e34b15436f9c96",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "strict-simulations-agree-on-genesis-reachable-states",
+      "role": "secondary",
+      "statement_sha256": "fa37dfdd165f33b610d8d40d83240801b2b7be37b1cd81d379e34b15436f9c96",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The controller terms exclude the specified constant maps. Two strict simulations differ on the full carrier and agree on every genesis-reachable history.",
+    "reviewed_statement_sha256": "fa37dfdd165f33b610d8d40d83240801b2b7be37b1cd81d379e34b15436f9c96",
+    "slug": "strict-simulations-agree-on-genesis-reachable-states",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Strict simulations on reachable states"
+}

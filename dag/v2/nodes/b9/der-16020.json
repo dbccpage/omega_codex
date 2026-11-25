@@ -1,0 +1,86 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "bb9089dba9154eb350382071f69eb83f9b5d225b8d8abf9bc13c31b9efb9f46c",
+      "crate": "lggr_derivations",
+      "file": "code/rust/tests/lggr/archive_review.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:archive_review"
+    },
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18a465a26b76a23297154074c61933f517327985ef973415b375d99383cf898",
+      "kind": "local_disk",
+      "path": "atlas/archive/100_lggr/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "LGGR-C20-A-LOSSY-PROJECTION-CANNOT-REFLECT-NONREP",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16020",
+  "incoming_edge_ids": [
+    "EDGE::DER-16016::derives::DER-16020",
+    "EDGE::DER-16019::derives::DER-16020",
+    "EDGE::OWE-01::supplies_terms::DER-16020"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-C20"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A non-injective projection admits no left inverse; dropping the chord sends the exact (1,1,2) and the frustrated (1,1,1) to the same repairable image (1,1).",
+  "statement_sha256": "21a3820e3be60aeddefb9f432ae23d8b9a6084113f1411b657caac86aff3eae5",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "chord-drop-loses-cochain-repairability",
+      "role": "primary",
+      "statement_sha256": "21a3820e3be60aeddefb9f432ae23d8b9a6084113f1411b657caac86aff3eae5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "chord-drop-loses-cochain-repairability",
+      "role": "secondary",
+      "statement_sha256": "21a3820e3be60aeddefb9f432ae23d8b9a6084113f1411b657caac86aff3eae5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "chord-drop-loses-cochain-repairability",
+      "role": "secondary",
+      "statement_sha256": "21a3820e3be60aeddefb9f432ae23d8b9a6084113f1411b657caac86aff3eae5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Dropping the chord identifies the exact and frustrated triangles in a repairable path. The collision also rules out a left inverse to the projection.",
+    "reviewed_statement_sha256": "21a3820e3be60aeddefb9f432ae23d8b9a6084113f1411b657caac86aff3eae5",
+    "slug": "chord-drop-loses-cochain-repairability",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR A lossy projection cannot reflect nonrepairability"
+}

@@ -1,0 +1,159 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/IdentificationUndo.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.IdentificationUndo",
+      "receipt_path": "dag/derivations/08_succession/evidence/lean_receipts/wdp_identification_undo_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "df2298803a0a0ddc6a127099d1d743981c5fc2d7e773660d7ef7aea6c3cb5d02",
+      "theorems": [
+        "swp_swp",
+        "swp_lt",
+        "Renaming.refl",
+        "ndist_perm",
+        "ndist_map_le",
+        "ndist_map_lt",
+        "ends_map",
+        "ends_perm",
+        "bare_iff_not_mem_ends",
+        "glue_same",
+        "backU_glue",
+        "backV_glue",
+        "iso_swp",
+        "iso_backU",
+        "map_glue_back",
+        "undone_of_bare_left",
+        "undone_of_bare_right",
+        "undone_of_bare",
+        "undoing_step_is_addTerm",
+        "bare_of_undone",
+        "undone_identify_iff_bare",
+        "exact_undo_gives_bare",
+        "addition_nothing_left",
+        "removal_clearable",
+        "outcomes_exclusive_nl_cl",
+        "outcomes_exclusive_cl_un",
+        "removal_only_clearable",
+        "removal_needs_wf",
+        "identify_clearable_iff",
+        "identify_uncleared_iff",
+        "identify_same_needs_distinct",
+        "twoEmpty_identify_restored",
+        "twoBetween_not_undone"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "e1e751ad34bcac75a3eb7f4bb162703ec4316450fae17d3621e1505492dbc523",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_identification_undo_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_identification_undo_mutations"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "02b8b40b91ef94f0e53075962d0f19a700bc3400a0270c73225658721200d06c",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_succession/der_146_identification_undo_bare_criterion.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "H3V-IDENTIFICATION-UNDO-BARE-CRITERION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "M3_step_history_dynamics"
+  ],
+  "id": "DER-146",
+  "incoming_edge_ids": [
+    "EDGE::DER-02::extends_to::DER-146",
+    "EDGE::DER-18::extends_to::DER-146",
+    "EDGE::DER-99::derives::DER-146",
+    "EDGE::OWE-01::supplies_terms::DER-146",
+    "EDGE::OWE-04::supplies_terms::DER-146"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-146::derives::DER-16102",
+    "EDGE::DER-146::derives::DER-172",
+    "EDGE::DER-146::extends_to::DER-31959",
+    "EDGE::DER-146::motivates_bridge::OWE-36",
+    "EDGE::DER-146::motivates_bridge::OWE-4079",
+    "EDGE::DER-146::motivates_bridge::OWE-4081",
+    "EDGE::DER-146::motivates_bridge::OWE-6209",
+    "EDGE::DER-146::motivates_bridge::OWE-6210",
+    "EDGE::DER-146::motivates_bridge::OWE-6211",
+    "EDGE::DER-146::motivates_bridge::OWE-6212",
+    "EDGE::DER-146::motivates_bridge::OWE-6213",
+    "EDGE::DER-146::motivates_bridge::OWE-6214",
+    "EDGE::DER-146::motivates_bridge::OWE-6215",
+    "EDGE::DER-146::motivates_bridge::OWE-6216"
+  ],
+  "research_map_refs": [
+    "N27",
+    "N28"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/IdentificationUndo.lean (core-only reconstruction of H3V7N5QF@e38945d:lean4/Tenth/{Step,State}.lean, paper/tenth D8, lean4/Twelfth/Step.lean; layer formal distinction, on the PairExcessCost carrier of atom lists): states that for terms u and v of a state, identifying them is undone by one later change, up to renaming of the terms and order of the assertions, exactly when u or v occurs in no assertion of either relation (undone_identify_iff_bare, with undone_of_bare, bare_of_undone, exact_undo_gives_bare for exact restoration), that under the chosen reading C-L1 an addition leaves nothing, a removal of an asserted atom of a well-formed state is cleared by re-adding it, and an identification is clearable exactly when a term is bare and uncleared otherwise (addition_nothing_left, removal_clearable, identify_clearable_iff, identify_uncleared_iff), with the empty two-term state restored exactly by adding a term and the two-term state with the single assertion 0 r 1 not undone, exactly or up to renaming (twoEmpty_identify_restored, twoBetween_not_undone). Negative fixtures: a removal from a state with an atom between absent terms is not cleared, and non-bare identification is not undone (removal_needs_wf, twoBetween_not_undone), and the criterion fails for u equal to v (identify_same_needs_distinct); two general exclusivity pairs are stated, nothing left against clearable and clearable against uncleared (outcomes_exclusive_nl_cl, outcomes_exclusive_cl_un); nothing left against uncleared is stated only after an addition and after a removal from a well-formed state (addition_nothing_left, removal_only_clearable), and the general argument for that pair is unformalised. Admissions without a catalog key, named in the module: reading C-L1 (cleared means one later change), renaming by a bijection of the terms with supplied inverse. Differences from the source: lists instead of multiplicity functions, the classification as a relation, the criterion without well-formedness, the reverse direction by a count of distinct terms instead of the bare-count invariant. Discharges the tenth seed obligation O1. OPEN/OWED: totality of the classification (needs excluded middle), legacy item O2, restoration by two or more changes; IMG-09 only in text.",
+  "statement_sha256": "e4f0cab9ca33064f14685ff5883778a5619c844b2f26ba61f3360947a867e6c1",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "one-change-undo-of-identification",
+      "role": "primary",
+      "statement_sha256": "e4f0cab9ca33064f14685ff5883778a5619c844b2f26ba61f3360947a867e6c1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "one-change-undo-of-identification",
+      "role": "secondary",
+      "statement_sha256": "e4f0cab9ca33064f14685ff5883778a5619c844b2f26ba61f3360947a867e6c1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "one-change-undo-of-identification",
+      "role": "secondary",
+      "statement_sha256": "e4f0cab9ca33064f14685ff5883778a5619c844b2f26ba61f3360947a867e6c1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A subsequent single change can undo identification up to renaming exactly when one merged term occurs in no assertion in either relation.",
+    "reviewed_statement_sha256": "e4f0cab9ca33064f14685ff5883778a5619c844b2f26ba61f3360947a867e6c1",
+    "slug": "one-change-undo-of-identification",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Identification Is Undone by One Change Up to Renaming Exactly When a Term Is Bare"
+}

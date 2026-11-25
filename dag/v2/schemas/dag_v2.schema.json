@@ -1,0 +1,568 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://omega-codex.local/schemas/dag_v2.schema.json",
+  "title": "Omega Codex Derivation DAG v2 Schema",
+  "description": "Federated, sharded, fail-closed Research DAG v2 schema covering DagNodeV2, EdgeTransitionV2, EdgeTermsDoc, ArtifactLocator (9 variants), SubjectRef, GateReceipt, ManifestV2, and ProposalV2.",
+  "oneOf": [
+    { "$ref": "#/$defs/DagNodeV2" },
+    { "$ref": "#/$defs/EdgeTransitionV2" },
+    { "$ref": "#/$defs/EdgeTermsDoc" },
+    { "$ref": "#/$defs/GateReceipt" },
+    { "$ref": "#/$defs/ManifestV2" },
+    { "$ref": "#/$defs/ProposalV2" }
+  ],
+  "$defs": {
+    "Hex64": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "Identifier": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+    },
+    "NodeId": {
+      "type": "string",
+      "minLength": 2,
+      "pattern": "^[A-Z][A-Z0-9_]*-[A-Za-z0-9_-]+$"
+    },
+    "SubjectRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["system", "code"],
+      "properties": {
+        "system": { "type": "string", "minLength": 1 },
+        "code": { "type": "string", "minLength": 1 },
+        "key": { "type": "string", "minLength": 1 },
+        "label": { "type": "string", "minLength": 1 },
+        "role": { "type": "string", "enum": ["primary", "secondary"] },
+        "statement_sha256": { "$ref": "#/$defs/Hex64" },
+        "review_slug": { "type": "string", "minLength": 1 }
+      }
+    },
+    "TaxonomyReview": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "reviewed_statement_sha256": { "$ref": "#/$defs/Hex64" },
+        "topic_review": { "type": "string" },
+        "slug": { "type": "string" },
+        "status": { "type": "string" },
+        "rationale": { "type": "string" },
+        "matching_source": { "type": "string" },
+        "comparison": { "type": "object" },
+        "reviewed_at_utc": { "type": "string" }
+      }
+    },
+    "ArtifactLocator": {
+      "oneOf": [
+        { "$ref": "#/$defs/LocalDiskLocator" },
+        { "$ref": "#/$defs/GitBlobLocator" },
+        { "$ref": "#/$defs/LeanDeclLocator" },
+        { "$ref": "#/$defs/RustCheckLocator" },
+        { "$ref": "#/$defs/VectorStoreLocator" },
+        { "$ref": "#/$defs/PostgresPgvectorLocator" },
+        { "$ref": "#/$defs/GraphDbLocator" },
+        { "$ref": "#/$defs/ObjectStorageLocator" },
+        { "$ref": "#/$defs/ExternalUriLocator" }
+      ]
+    },
+    "LocalDiskLocator": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "role", "path"],
+      "properties": {
+        "kind": { "const": "local_disk" },
+        "role": { "type": "string", "minLength": 1 },
+        "path": { "type": "string", "minLength": 1 },
+        "line_start": { "type": "integer", "minimum": 1 },
+        "line_end": { "type": "integer", "minimum": 1 },
+        "content_sha256": { "$ref": "#/$defs/Hex64" },
+        "symbol": { "type": "string" },
+        "note": { "type": "string" }
+      }
+    },
+    "GitBlobLocator": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "role", "repo", "commit_sha", "path"],
+      "properties": {
+        "kind": { "const": "git_blob" },
+        "role": { "type": "string", "minLength": 1 },
+        "repo": { "type": "string", "minLength": 1 },
+        "commit_sha": { "type": "string", "pattern": "^[0-9a-f]{40}$" },
+        "path": { "type": "string", "minLength": 1 },
+        "git_blob_sha": { "type": "string", "pattern": "^[0-9a-f]{40}$" },
+        "line_start": { "type": "integer", "minimum": 1 },
+        "line_end": { "type": "integer", "minimum": 1 },
+        "symbol": { "type": "string" }
+      }
+    },
+    "LeanDeclLocator": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "role", "module", "file", "theorems"],
+      "properties": {
+        "kind": { "const": "lean_decl" },
+        "role": { "type": "string", "minLength": 1 },
+        "module": { "type": "string", "minLength": 1 },
+        "file": { "type": "string", "minLength": 1 },
+        "theorems": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "receipt_path": { "type": "string", "minLength": 1 },
+        "allowed_axioms": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "source_sha256": { "$ref": "#/$defs/Hex64" }
+      }
+    },
+    "RustCheckLocator": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "role", "crate", "target"],
+      "properties": {
+        "kind": { "const": "rust_check" },
+        "role": { "type": "string", "minLength": 1 },
+        "crate": { "type": "string", "minLength": 1 },
+        "target": { "type": "string", "minLength": 1 },
+        "test_name": { "type": "string" },
+        "file": { "type": "string" },
+        "receipt_path": { "type": "string" },
+        "bound_sha256": { "$ref": "#/$defs/Hex64" }
+      }
+    },
+    "VectorStoreLocator": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "role", "provider", "store_id", "file_id"],
+      "properties": {
+        "kind": { "const": "vector_store" },
+        "role": { "type": "string", "minLength": 1 },
+        "provider": { "type": "string", "minLength": 1 },
+        "store_id": { "type": "string", "minLength": 1 },
+        "file_id": { "type": "string", "minLength": 1 },
+        "chunk_id": { "type": "string" },
+        "embedding_text_sha256": { "$ref": "#/$defs/Hex64" }
+      }
+    },
+    "PostgresPgvectorLocator": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "role", "dsn_alias", "schema", "table", "primary_key"],
+      "properties": {
+        "kind": { "const": "postgres_pgvector" },
+        "role": { "type": "string", "minLength": 1 },
+        "dsn_alias": { "type": "string", "minLength": 1 },
+        "schema": { "type": "string", "minLength": 1 },
+        "table": { "type": "string", "minLength": 1 },
+        "primary_key": { "type": "string", "minLength": 1 },
+        "snapshot_revision": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "GraphDbLocator": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "role", "engine", "node_uri"],
+      "properties": {
+        "kind": { "const": "graph_db" },
+        "role": { "type": "string", "minLength": 1 },
+        "engine": { "type": "string", "minLength": 1 },
+        "node_uri": { "type": "string", "minLength": 1 },
+        "query": { "type": "string" }
+      }
+    },
+    "ObjectStorageLocator": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "role", "provider", "bucket", "storage_key", "content_sha256"],
+      "properties": {
+        "kind": { "const": "object_storage" },
+        "role": { "type": "string", "minLength": 1 },
+        "provider": { "type": "string", "minLength": 1 },
+        "bucket": { "type": "string", "minLength": 1 },
+        "storage_key": { "type": "string", "minLength": 1 },
+        "content_sha256": { "$ref": "#/$defs/Hex64" },
+        "byte_size": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "ExternalUriLocator": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "role", "scheme", "uri", "identifier"],
+      "properties": {
+        "kind": { "const": "external_uri" },
+        "role": { "type": "string", "minLength": 1 },
+        "scheme": { "type": "string", "enum": ["zenodo", "arxiv", "doi", "url"] },
+        "uri": { "type": "string", "minLength": 1 },
+        "identifier": { "type": "string", "minLength": 1 },
+        "cached_cas_sha256": { "$ref": "#/$defs/Hex64" },
+        "triage_disposition": { "type": "string" }
+      }
+    },
+    "DagNodeV2": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "id",
+        "code",
+        "title",
+        "statement",
+        "statement_sha256",
+        "bucket",
+        "status_detail",
+        "layer",
+        "holds_on",
+        "defines_terms",
+        "subjects",
+        "outgoing_edge_ids",
+        "incoming_edge_ids",
+        "artifacts",
+        "revision",
+        "gate_status"
+      ],
+      "properties": {
+        "schema_version": { "const": "2.0.0" },
+        "id": { "$ref": "#/$defs/NodeId" },
+        "code": { "type": "string", "minLength": 1 },
+        "title": { "type": "string", "minLength": 1 },
+        "statement": { "type": "string", "minLength": 1 },
+        "statement_sha256": { "$ref": "#/$defs/Hex64" },
+        "bucket": { "type": "string", "enum": ["DERIVED", "OWED", "IMAGINED"] },
+        "status_detail": {
+          "type": "string",
+          "enum": [
+            "LEAN4_VERIFIED",
+            "LEAN4_AND_RUST_VERIFIED",
+            "RUST_VERIFIED",
+            "DERIVED_CONDITIONALLY",
+            "LEAN4_VERIFIED_WITH_RUST_ARTIFACT_CHECKS",
+            "OPEN_PROOF_OBLIGATION",
+            "PRICED_PROOF_OBLIGATION",
+            "DISCHARGED_PROOF_OBLIGATION",
+            "PLANNED_STAGE",
+            "SUPPLIED_HOST_TERMS",
+            "UNFREEZING_CHOICE",
+            "ARCHIVED_UNREPLAYED_PAPER",
+            "UNRECONSTRUCTED_EMPIRICAL_WORKFLOW",
+            "QUARANTINED_CANDIDATE"
+          ]
+        },
+        "layer": { "type": "string", "minLength": 1 },
+        "holds_on": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "defines_terms": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "subjects": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/SubjectRef" }
+        },
+        "outgoing_edge_ids": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "incoming_edge_ids": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "artifacts": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/ArtifactLocator" }
+        },
+        "revision": { "type": "integer", "minimum": 1 },
+        "gate_status": {
+          "type": "string",
+          "enum": [
+            "APPROVED",
+            "LEGACY_UNATTESTED",
+            "OWED",
+            "BLOCKED",
+            "QUARANTINED_UNVERIFIED",
+            "NEEDS_RE_REVIEW"
+          ]
+        },
+        "research_map_refs": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "claim_role": { "type": "string" },
+        "price_evidence": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["derivation", "lean_theorems"],
+          "properties": {
+            "derivation": { "type": "string", "minLength": 1 },
+            "lean_theorems": { "type": "array", "items": { "type": "string", "minLength": 1 } }
+          }
+        },
+        "claim_alignment": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["status"],
+          "properties": {
+            "status": { "type": "string", "enum": ["MATCHED", "MISMATCH", "STALE", "UNREVIEWED"] },
+            "reviewed": { "type": "string" },
+            "note": { "type": "string" }
+          }
+        },
+        "evidence_class": {
+          "type": "string",
+          "enum": ["FORMALLY_CORRESPONDENT", "LEAN_ANCHORED_COMPUTATIONAL_CHECK"]
+        },
+        "discrepancy_record": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["recorded", "previous_statement", "finding"],
+          "properties": {
+            "recorded": { "type": "string" },
+            "previous_statement": { "type": "string" },
+            "finding": { "type": "string" }
+          }
+        },
+        "related_results": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/NodeId" }
+        },
+        "legacy_source_record": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "taxonomy_review": { "$ref": "#/$defs/TaxonomyReview" },
+        "gate_receipt_sha256": { "$ref": "#/$defs/Hex64" }
+      }
+    },
+    "EdgeTermsDoc": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "doc_id",
+        "title",
+        "rule_ids",
+        "terms_applied",
+        "rationale",
+        "countermodels_and_excluded_scope",
+        "witness_locators",
+        "approval_status",
+        "doc_sha256"
+      ],
+      "properties": {
+        "doc_id": { "type": "string", "minLength": 1 },
+        "title": { "type": "string", "minLength": 1 },
+        "rule_ids": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "terms_applied": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "rationale": { "type": "string", "minLength": 1 },
+        "countermodels_and_excluded_scope": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "witness_locators": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/ArtifactLocator" }
+        },
+        "approval_status": {
+          "type": "string",
+          "enum": ["APPROVED", "PENDING", "REJECTED", "LEGACY_UNATTESTED"]
+        },
+        "doc_sha256": { "$ref": "#/$defs/Hex64" },
+        "reviewer_ref": { "type": "string", "minLength": 1 }
+      }
+    },
+    "EdgeTransitionV2": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "edge_id",
+        "from_id",
+        "to_id",
+        "kind",
+        "is_deductive",
+        "terms_applied",
+        "edge_terms_docs",
+        "gate_status",
+        "note"
+      ],
+      "properties": {
+        "schema_version": { "const": "2.0.0" },
+        "edge_id": { "type": "string", "pattern": "^EDGE::.+::(derives|supplies_terms|extends_to|discharges|motivates_bridge)::.+$" },
+        "from_id": { "$ref": "#/$defs/NodeId" },
+        "to_id": { "$ref": "#/$defs/NodeId" },
+        "kind": {
+          "type": "string",
+          "enum": ["derives", "supplies_terms", "extends_to", "discharges", "motivates_bridge"]
+        },
+        "is_deductive": { "type": "boolean" },
+        "premise_group_ids": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "terms_applied": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "edge_terms_docs": {
+          "type": "array",
+          "items": {
+            "oneOf": [
+              { "$ref": "#/$defs/EdgeTermsDoc" },
+              { "type": "string", "minLength": 1 }
+            ]
+          }
+        },
+        "gate_status": {
+          "type": "string",
+          "enum": ["APPROVED", "LEGACY_UNATTESTED", "BLOCKED", "QUARANTINED_UNVERIFIED"]
+        },
+        "gate_receipt_sha256": { "$ref": "#/$defs/Hex64" },
+        "note": { "type": "string", "minLength": 1 },
+        "note_sha256": { "$ref": "#/$defs/Hex64" }
+      }
+    },
+    "GateCheck": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "passed", "status", "failures", "warnings"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "enum": [
+            "SCHEMA_VALID",
+            "BIDIRECTIONAL_LINK_INTACT",
+            "ACYCLIC_DEDUCTIVE",
+            "TERMS_SUPPLIED",
+            "EDGE_DOCS_COMPLETE",
+            "LOCATOR_HASH_VALID",
+            "LEAN_AXIOM_AND_RECEIPT_VALID",
+            "RUST_RECEIPT_VALID",
+            "TAXONOMY_REVIEW_CURRENT"
+          ]
+        },
+        "passed": { "type": "boolean" },
+        "status": { "type": "string", "enum": ["PASS", "FAIL", "SKIP"] },
+        "failures": { "type": "array", "items": { "type": "string" } },
+        "warnings": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "GateReceipt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "target_id",
+        "target_kind",
+        "status",
+        "checks",
+        "receipt_sha256",
+        "evaluated_at_utc"
+      ],
+      "properties": {
+        "schema_version": { "const": "omega_codex.dag_v2_gate_receipt/1" },
+        "target_id": { "type": "string", "minLength": 1 },
+        "target_kind": { "type": "string", "enum": ["node", "edge", "subgraph", "proposal"] },
+        "status": { "type": "string", "enum": ["PASS", "BLOCKED", "QUARANTINED"] },
+        "mode": { "type": "string", "enum": ["strict", "migrated-baseline"] },
+        "checks": { "type": "array", "items": { "$ref": "#/$defs/GateCheck" } },
+        "summary": { "type": "object" },
+        "receipt_sha256": { "$ref": "#/$defs/Hex64" },
+        "evaluated_at_utc": { "type": "string", "minLength": 1 }
+      }
+    },
+    "ManifestV2": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "title",
+        "description",
+        "migrated_from_v1_sha256",
+        "snapshot_seq",
+        "sharding_spec",
+        "buckets",
+        "claim_hygiene_scope",
+        "review_checkpoints",
+        "subject_systems_ref",
+        "source_graphs_ref",
+        "counts"
+      ],
+      "properties": {
+        "schema_version": { "const": "2.0.0" },
+        "title": { "type": "string", "minLength": 1 },
+        "description": { "type": "string", "minLength": 1 },
+        "migrated_from_v1_sha256": { "$ref": "#/$defs/Hex64" },
+        "snapshot_seq": { "type": "integer", "minimum": 1 },
+        "sharding_spec": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["algorithm", "prefix_hex_chars", "max_stem_chars", "colon_replacement"],
+          "properties": {
+            "algorithm": { "const": "sha256_prefix" },
+            "prefix_hex_chars": { "const": 2 },
+            "max_stem_chars": { "const": 80 },
+            "colon_replacement": { "const": "__" }
+          }
+        },
+        "buckets": { "type": "object" },
+        "claim_hygiene_scope": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["supports", "does_not_support", "narrowest_defensible_claim", "next_test_needed"],
+          "properties": {
+            "supports": { "type": "string" },
+            "does_not_support": { "type": "string" },
+            "narrowest_defensible_claim": { "type": "string" },
+            "next_test_needed": { "type": "string" }
+          }
+        },
+        "review_checkpoints": { "type": "array" },
+        "subject_systems_ref": { "type": "string", "minLength": 1 },
+        "vocabulary_extensions_dir": { "type": "string" },
+        "source_graphs_ref": { "type": "string", "minLength": 1 },
+        "terms_catalog_ref": { "type": "string" },
+        "lean_inventory_ref": { "type": "string" },
+        "counts": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["nodes", "edges", "terms_docs", "terms_catalog", "lean_modules", "lean_theorems"],
+          "properties": {
+            "nodes": { "type": "integer", "minimum": 0 },
+            "edges": { "type": "integer", "minimum": 0 },
+            "terms_docs": { "type": "integer", "minimum": 0 },
+            "terms_catalog": { "type": "integer", "minimum": 0 },
+            "lean_modules": { "type": "integer", "minimum": 0 },
+            "lean_theorems": { "type": "integer", "minimum": 0 }
+          }
+        }
+      }
+    },
+    "ProposalV2": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schema_version", "proposal_id", "snapshot_revision", "target_kind", "gate_status", "nodes", "edges"],
+      "properties": {
+        "schema_version": { "const": "2.0.0" },
+        "proposal_id": { "type": "string", "minLength": 1 },
+        "snapshot_revision": { "type": "integer", "minimum": 1 },
+        "actor_ref": { "type": "string" },
+        "target_kind": { "type": "string", "enum": ["node", "edge", "subgraph"] },
+        "gate_status": { "type": "string", "enum": ["QUARANTINED_UNVERIFIED", "PENDING", "APPROVED", "REJECTED"] },
+        "nodes": { "type": "array", "items": { "$ref": "#/$defs/DagNodeV2" } },
+        "edges": { "type": "array", "items": { "$ref": "#/$defs/EdgeTransitionV2" } },
+        "terms_docs": { "type": "array", "items": { "$ref": "#/$defs/EdgeTermsDoc" } },
+        "created_at_utc": { "type": "string" }
+      }
+    }
+  }
+}

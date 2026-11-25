@@ -1,0 +1,76 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "01b4578a8d17029fc68032d17d122e6041d852172a3d614d1c1991d81ccd8e84",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3593",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3593",
+  "incoming_edge_ids": [
+    "EDGE::DER-114::extends_to::OWE-3593",
+    "EDGE::OWE-3000::supplies_terms::OWE-3593"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-114. Recovered claim (medium value): Claimed scope: Phi_1 = |circulation| holds for any single unit-weight cycle (any length); on multi-cycle or weighted graphs Phi_1 is an LP optimum, not a cycle sum. Legacy source: education/004_oepfp/curriculum/000_beginners/concepts/lesson_000_14_the_mismatched_loop_phi_1.md:56. Listed in the legacy claim map legacy_2026-11-10/PFP-00.map.json as PFP-00/unit-cycle-phi1-scope; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "8d29f0d0b331efaf7b3ee66c62dfee6e5d5eac31c6748e4d02e968de25e1d8ba",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "unit-cycle-minimum-residual-equals-absolute-circulation",
+      "role": "primary",
+      "statement_sha256": "8d29f0d0b331efaf7b3ee66c62dfee6e5d5eac31c6748e4d02e968de25e1d8ba",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "unit-cycle-minimum-residual-equals-absolute-circulation",
+      "role": "secondary",
+      "statement_sha256": "8d29f0d0b331efaf7b3ee66c62dfee6e5d5eac31c6748e4d02e968de25e1d8ba",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "unit-cycle-minimum-residual-equals-absolute-circulation",
+      "role": "secondary",
+      "statement_sha256": "8d29f0d0b331efaf7b3ee66c62dfee6e5d5eac31c6748e4d02e968de25e1d8ba",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "For one consistently oriented unit-weight cycle, the L1 residual minimum is the absolute circulation. DER-114 also records why shared cycles cannot be priced by adding isolated minima.",
+    "reviewed_statement_sha256": "8d29f0d0b331efaf7b3ee66c62dfee6e5d5eac31c6748e4d02e968de25e1d8ba",
+    "slug": "unit-cycle-minimum-residual-equals-absolute-circulation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Claimed scope: Phi_1 = |circulation| holds for any single unit-weight cycle (any length); on multi-cycle …"
+}

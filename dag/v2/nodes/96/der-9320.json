@@ -1,0 +1,95 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/H3DischargeNineteenth.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.H3DischargeNineteenth",
+      "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_nineteenth.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "3449e6b28209944316edc8acd973193366dc33653ad418c7b5cf2ba45e931bb6",
+      "theorems": [
+        "side_partial_eq",
+        "rewrite_keeps_three"
+      ]
+    },
+    {
+      "bound_sha256": "f263c38251b02b3ea286ac721bc200ed2db738eda634bef2c6bd0fa049e58cf4",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/tests/h3_discharge_nineteenth.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:h3_discharge_nineteenth"
+    },
+    {
+      "content_sha256": "89e906bf3bac52d38643b6bd513a75ba976e99f644d725bab571c5f9fd91ef86",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9320_nineteenth.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "H3-NINETEENTH-ONE-PAIR",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9320",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9320"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_nineteenth."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9320::extends_to::OWE-5016"
+  ],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On the nineteenth pin carrier, the side rewrite of pair (0, 2) keeps three terms, and the shipped one-pair census at bound 3 and 12 rounds is the live home of that census. Task: keep three terms under the one-pair rewrite. Comparison class: the anchored walks of that census. Cost: the term count, which stays 3. The length returned by that function is not a closed form outside this call.",
+  "statement_sha256": "d971270a379f73b3fc094f878fc3ecccaef7cf4bab711f2f711314c318ab3616",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "one-pair-rewrite-keeps-the-three-term-carrier",
+      "role": "primary",
+      "statement_sha256": "d971270a379f73b3fc094f878fc3ecccaef7cf4bab711f2f711314c318ab3616",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "one-pair-rewrite-keeps-the-three-term-carrier",
+      "role": "secondary",
+      "statement_sha256": "d971270a379f73b3fc094f878fc3ecccaef7cf4bab711f2f711314c318ab3616",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The selected rewrite sends pair zero two to pair one two. The term count is unchanged and the listed Rust census has its own finite bound.",
+    "reviewed_statement_sha256": "d971270a379f73b3fc094f878fc3ecccaef7cf4bab711f2f711314c318ab3616",
+    "slug": "one-pair-rewrite-keeps-the-three-term-carrier",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "One pair rewrite keeps three terms"
+}

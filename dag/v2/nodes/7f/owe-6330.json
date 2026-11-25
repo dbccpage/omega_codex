@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6330",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6330",
+  "incoming_edge_ids": [
+    "EDGE::DER-143::motivates_bridge::OWE-6330",
+    "EDGE::OWE-3000::supplies_terms::OWE-6330"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): X303: supplied canon_key is trusted without recomputation (wrong cache passes); a mutating callback changes contents before refusal, so state identity does not give content preservation. Legacy source: textbook/reasoning_lab/AGENCY_SOURCES.md; agency.py. Listed in the legacy claim map legacy_2026-11-09/L57-textbook-03.map.json as L57-textbook-03/x303-agency-audit; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "bd6628848d8b680220fd6ccbc28052fee8aa1dd4a8404ac2d151404030e4a8f1",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "cached-key-acceptance-and-callback-mutation-despite-refusal",
+      "role": "primary",
+      "statement_sha256": "bd6628848d8b680220fd6ccbc28052fee8aa1dd4a8404ac2d151404030e4a8f1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "cached-key-acceptance-and-callback-mutation-despite-refusal",
+      "role": "secondary",
+      "statement_sha256": "bd6628848d8b680220fd6ccbc28052fee8aa1dd4a8404ac2d151404030e4a8f1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "An incorrect supplied key passes in the audit. A second callback changes the contents before the refusal outcome.",
+    "reviewed_statement_sha256": "bd6628848d8b680220fd6ccbc28052fee8aa1dd4a8404ac2d151404030e4a8f1",
+    "slug": "cached-key-acceptance-and-callback-mutation-despite-refusal",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "X303: supplied canon_key is trusted without recomputation (wrong cache passes); a mutating callback …"
+}

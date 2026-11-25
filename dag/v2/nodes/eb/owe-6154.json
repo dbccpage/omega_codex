@@ -1,0 +1,60 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6154",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6154",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-6154"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): 52 rows reach E=LEAN via generated pos_* theorems (e.g. FlowCertificate.pos_zero_gap) that decide one positive fixture; K11 reads a pinned #print axioms report and does not rebuild. Legacy source: pfp/infrastructure/tower_research/reach/data/v1/receipts/*/*/*.json:lean. Listed in the legacy claim map legacy_2026-11-10/PFP-38.map.json as PFP-38/lean-grade-instance-level; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "207baafc8b53f791ea3a6dacb7c5812d062339f80fa1e31aaebdb3503959e80f",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "positive-fixture-lean-grade-and-pinned-axiom-report-scope",
+      "role": "primary",
+      "statement_sha256": "207baafc8b53f791ea3a6dacb7c5812d062339f80fa1e31aaebdb3503959e80f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "positive-fixture-lean-grade-and-pinned-axiom-report-scope",
+      "role": "secondary",
+      "statement_sha256": "207baafc8b53f791ea3a6dacb7c5812d062339f80fa1e31aaebdb3503959e80f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The generated declarations check individual positive inputs. The grade check reads the pinned dependency report and does not perform fresh elaboration.",
+    "reviewed_statement_sha256": "207baafc8b53f791ea3a6dacb7c5812d062339f80fa1e31aaebdb3503959e80f",
+    "slug": "positive-fixture-lean-grade-and-pinned-axiom-report-scope",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "52 rows reach E=LEAN via generated pos_* theorems (e.g"
+}

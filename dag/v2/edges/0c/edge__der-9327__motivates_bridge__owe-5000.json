@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9327::motivates_bridge::OWE-5000",
+  "edge_terms_docs": [],
+  "from_id": "DER-9327",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The module H3AccountBase bears on the base seed; its open remainder stays OWE-5000.",
+  "note_sha256": "0f0f4d0f4c4974fecac7eefb7b3aae12cba9e284f9aab4a2c2f11a5ac8f129b8",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-5000"
+}

@@ -1,0 +1,173 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.HigherSimplicialCohomology",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_higher_simplicial_cohomology_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "8698fd48fc8d9799408945b159afc58dcb62952cece12672e3d413a1196cb593",
+      "theorems": [
+        "tetrahedron_euler_characteristic",
+        "tet_chain2_ext",
+        "tet_chain1_zero_ext",
+        "tet_d2_comp_d3_nilpotent",
+        "tet_d2_boundary_cancellation",
+        "hollow_tet_exact_2cochain_iff_bianchi_zero",
+        "hollow_tet_monopole_nonexact_witness",
+        "hollow_tet_l1_weak_duality",
+        "hollow_tet_l1_strong_duality",
+        "octahedron_euler_characteristic",
+        "oct_d2_boundary_cancellation",
+        "pentachoron_euler_characteristic",
+        "pent_cochain3_ext",
+        "pentachoron_d3_comp_d2_zero",
+        "pentachoron_3cocycle_exact_iff",
+        "cayley_isometry_w0",
+        "cayley_isometry_w1",
+        "cayley_isometry_w2",
+        "cayley_isometry_w_neg1",
+        "cayley_isometry_w_neg2",
+        "cayley_orthogonality_general"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_admission_replay"
+    },
+    {
+      "bound_sha256": "6103907743991083ecb9edcd31383ea7e1bb8e3fc978d86e3e3e807f03d877bd",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/test_wdp_layer6_suites.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_wdp_layer6_suites"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "500523ab9ae9695020c0adb391bbe8953c6cb69f863a4f677a829d986337144c",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_55_wdp_higher_simplicial_cohomology_and_pentachoron_exactness.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "WDP-HIGHER-SIMPLICIAL-COHOMOLOGY-AND-PENTACHORON-EXACTNESS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S5_additive_cost_target",
+    "M1_carrier_multiplicity",
+    "M3_step_history_dynamics"
+  ],
+  "id": "DER-55",
+  "incoming_edge_ids": [
+    "EDGE::DER-13::derives::DER-55",
+    "EDGE::DER-30::derives::DER-55",
+    "EDGE::DER-51::derives::DER-55",
+    "EDGE::DER-53::derives::DER-55",
+    "EDGE::OWE-01::supplies_terms::DER-55",
+    "EDGE::OWE-03::supplies_terms::DER-55",
+    "EDGE::OWE-04::supplies_terms::DER-55"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-55::derives::DER-14503",
+    "EDGE::DER-55::derives::DER-217",
+    "EDGE::DER-55::derives::DER-62",
+    "EDGE::DER-55::derives::DER-74",
+    "EDGE::DER-55::derives::DER-81",
+    "EDGE::DER-55::extends_to::DER-159",
+    "EDGE::DER-55::extends_to::DER-206",
+    "EDGE::DER-55::extends_to::IMG-01",
+    "EDGE::DER-55::motivates_bridge::DER-17116",
+    "EDGE::DER-55::motivates_bridge::OWE-10",
+    "EDGE::DER-55::motivates_bridge::OWE-3273",
+    "EDGE::DER-55::motivates_bridge::OWE-3478",
+    "EDGE::DER-55::motivates_bridge::OWE-3762",
+    "EDGE::DER-55::motivates_bridge::OWE-3765",
+    "EDGE::DER-55::motivates_bridge::OWE-3875",
+    "EDGE::DER-55::motivates_bridge::OWE-3932",
+    "EDGE::DER-55::motivates_bridge::OWE-4435",
+    "EDGE::DER-55::motivates_bridge::OWE-4945"
+  ],
+  "research_map_refs": [
+    "N27",
+    "N28",
+    "N29",
+    "N30",
+    "N31",
+    "OQ-02"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/HigherSimplicialCohomology.lean, extends the constructive simplicial cochain calculus to degree-2 and degree-3 cochains on the hollow tetrahedron boundary dDelta^3 ~= S^2, octahedron, and 4-simplex pentachoron Delta^4: checks tetrahedron, octahedron, and pentachoron Euler characteristics and chain boundary nilpotence d2 o d3 = 0 (tetrahedron_euler_characteristic, tet_chain2_ext, tet_chain1_zero_ext, tet_d2_comp_d3_nilpotent, tet_d2_boundary_cancellation, octahedron_euler_characteristic, oct_d2_boundary_cancellation, pentachoron_euler_characteristic), establishes H^2(dDelta^3; Z) ~= Z exactness iff bianchiCharge F = 0 via rooted primitive primHollowTet2, non-exact unit monopole witness, and weak/strong primal-dual L1 minimum defect min_{omega in C^1} ||F - d1 omega||_1 = |bianchiCharge F| (hollow_tet_exact_2cochain_iff_bianchi_zero, hollow_tet_monopole_nonexact_witness, hollow_tet_l1_weak_duality, hollow_tet_l1_strong_duality), derives d3 o d2 = 0 and 3-cocycle exactness ker d3 = im d2 on the 4-simplex pentachoron Delta^4 via cone primitive primPentachoron3 (pent_cochain3_ext, pentachoron_d3_comp_d2_zero, pentachoron_3cocycle_exact_iff), and verifies discrete Cayley transform norm and column-orthogonality identities (cayley_isometry_w0, cayley_isometry_w1, cayley_isometry_w2, cayley_isometry_w_neg1, cayley_isometry_w_neg2, cayley_orthogonality_general).",
+  "statement_sha256": "c935f1777765840e898d85c2eb709b1d4869f115182e8e606086215342880fc8",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "higher-simplicial-cohomology",
+      "role": "primary",
+      "statement_sha256": "c935f1777765840e898d85c2eb709b1d4869f115182e8e606086215342880fc8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "higher-simplicial-cohomology",
+      "role": "secondary",
+      "statement_sha256": "c935f1777765840e898d85c2eb709b1d4869f115182e8e606086215342880fc8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "higher-simplicial-cohomology",
+      "role": "secondary",
+      "statement_sha256": "c935f1777765840e898d85c2eb709b1d4869f115182e8e606086215342880fc8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The hollow tetrahedron provides a degree-two obstruction. Rooted exactness on the filled simplex and orthogonality for a discrete Cayley transform are separate results.",
+    "reviewed_statement_sha256": "c935f1777765840e898d85c2eb709b1d4869f115182e8e606086215342880fc8",
+    "slug": "higher-simplicial-cohomology",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Hollow-Tetrahedron H^2(S^2; Z) Monopole Obstruction and Primal-Dual L1 Duality, 4-Simplex Pentachoron Exactness, and Discrete Cayley Orthogonality"
+}

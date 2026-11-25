@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6174",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6174",
+  "incoming_edge_ids": [
+    "EDGE::DER-132::motivates_bridge::OWE-6174",
+    "EDGE::DER-36174::extends_to::OWE-6174",
+    "EDGE::OWE-3000::supplies_terms::OWE-6174"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-36174. Recovered claim (low value): For any hop parities t : H -> Bool, slot assignment (false, t h) per hop makes every walk's relabelled holonomy parity false (slot_group_sections, cure_kills). Legacy source: research/convention_price/lean/ConventionPrice/Promotion.lean:slot_group_sections. Listed in the legacy claim map legacy_2026-11-09/L57-research-03.map.json as L57-research-03/slot-group-sections; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "f33b9ef142430d2433bf79d14286b3f351c415c13fe13b870becbc69fa5e7967",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "independent-slot-relabeling-cancels-walk-parity",
+      "role": "primary",
+      "statement_sha256": "f33b9ef142430d2433bf79d14286b3f351c415c13fe13b870becbc69fa5e7967",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "independent-slot-relabeling-cancels-walk-parity",
+      "role": "secondary",
+      "statement_sha256": "f33b9ef142430d2433bf79d14286b3f351c415c13fe13b870becbc69fa5e7967",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-36174",
+      "edge_note_sha256": "626a5b527f2ed9a6852c44f6bc3077cf6bb1c0b8a521da4ce75357d30cac7e90",
+      "statement_sha256": "6a498dccb206d8a74a17f28480a8cab700bb8019e9ee29216665da4a792854f4"
+    },
+    "rationale": "The per-hop slot assignment cancels each declared parity. The relabelled walk parity is then zero along all walks.",
+    "reviewed_statement_sha256": "f33b9ef142430d2433bf79d14286b3f351c415c13fe13b870becbc69fa5e7967",
+    "slug": "independent-slot-relabeling-cancels-walk-parity",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For any hop parities t : H -> Bool, slot assignment (false, t h) per hop makes every walk's relabelled …"
+}

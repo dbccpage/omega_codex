@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-03::supplies_terms::DER-9134",
+  "edge_terms_docs": [],
+  "from_id": "OWE-03",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "S5_additive_cost_target supplies additive read cost for the stated comparison.",
+  "note_sha256": "7276e41ef04aaac147f9aaede82d4b636fc4d2614f82c8d85669cc464188fe08",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S5_additive_cost_target"
+  ],
+  "to_id": "DER-9134"
+}

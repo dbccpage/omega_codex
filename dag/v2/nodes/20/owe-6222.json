@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6222",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6222",
+  "incoming_edge_ids": [
+    "EDGE::DER-136::motivates_bridge::OWE-6222",
+    "EDGE::OWE-3000::supplies_terms::OWE-6222"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): no_member_is_endogenous: no InClass stored instruction yields an output satisfying E1 and E2' and E3 (fresh, rule-produced, owed pair); same for I1Class pair-instances. Legacy source: research/instance_demand/lean/NoGo.lean:no_member_is_endogenous. Listed in the legacy claim map legacy_2026-11-09/L57-research-09.map.json as L57-research-09/ind-nogo-inclass; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "782134fd1b5a5f39dd881544f01ffea891bc056ba693c5665c7db01d39eeeeb1",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "endogenous-output-obstruction-on-two-declared-candidate-classes",
+      "role": "primary",
+      "statement_sha256": "782134fd1b5a5f39dd881544f01ffea891bc056ba693c5665c7db01d39eeeeb1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "endogenous-output-obstruction-on-two-declared-candidate-classes",
+      "role": "secondary",
+      "statement_sha256": "782134fd1b5a5f39dd881544f01ffea891bc056ba693c5665c7db01d39eeeeb1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Neither stored-instruction class gives an output meeting all the named clauses. The no-go is quantified over InClass and I1Class.",
+    "reviewed_statement_sha256": "782134fd1b5a5f39dd881544f01ffea891bc056ba693c5665c7db01d39eeeeb1",
+    "slug": "endogenous-output-obstruction-on-two-declared-candidate-classes",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "no_member_is_endogenous: no InClass stored instruction yields an output satisfying E1 and E2' and E3 …"
+}

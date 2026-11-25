@@ -1,0 +1,81 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/H3AccountBase.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.H3AccountBase",
+      "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_account_base.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "6ba0193d9247b7fbc3653d42aa74ec01b7fc83e2ce87fa998c6fd02b3a5dcab1",
+      "theorems": [
+        "answer_table_zero",
+        "answer_table_one",
+        "anchors_same_cost_different_orbit",
+        "loop_cost_equals_rounds",
+        "cost_separates_loop"
+      ]
+    },
+    {
+      "content_sha256": "d84c89783eccd5c1199948500a0443c1f4a6d0ca1017578962f2f680d943b4e4",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9303_base.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "finite-census",
+  "code": "H3-ACCOUNT-BASE-MODULE",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9327",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9327"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9327::motivates_bridge::OWE-5000"
+  ],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Task: separate the two given anchors from each other and from a single loop. Comparison class: the three orbits givenA, givenB, and looped on one term. Cost measure: explored rounds. The two anchors cost 0 and are not one orbit. The loop costs 1, equal to its round count. The full orbit census of the pin is not this three-orbit table. Lean module WitnessedDifference.H3AccountBase at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the base seed (DER-9303; row partial). It does not change any seed row.",
+  "statement_sha256": "d454c6c3d5bd022a2c5f6469b2002d6cb2a7c86365e6f5f961cd3e00695c00e1",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "three-base-orbit-answers-and-explored-round-cost",
+      "role": "primary",
+      "statement_sha256": "d454c6c3d5bd022a2c5f6469b2002d6cb2a7c86365e6f5f961cd3e00695c00e1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "three-base-orbit-answers-and-explored-round-cost",
+      "role": "secondary",
+      "statement_sha256": "d454c6c3d5bd022a2c5f6469b2002d6cb2a7c86365e6f5f961cd3e00695c00e1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two supplied anchors occupy distinct orbits at round zero and the listed loop costs one at round one.",
+    "reviewed_statement_sha256": "d454c6c3d5bd022a2c5f6469b2002d6cb2a7c86365e6f5f961cd3e00695c00e1",
+    "slug": "three-base-orbit-answers-and-explored-round-cost",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Base seed: two answers at cost zero, and one loop at cost one"
+}

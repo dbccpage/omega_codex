@@ -1,0 +1,92 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/H3SeedTenth.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.H3SeedTenth",
+      "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_seed_tenth.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "29bd6370a928d28cdbc79ec94a87937db75a1974528c404c4e4efc68cf40cf04",
+      "theorems": [
+        "Reach.zero_eq",
+        "tagged_one_nothing",
+        "tagged_clearable_route",
+        "tagged_extra",
+        "one_size",
+        "clearable_not_sooner",
+        "clearable_minimum"
+      ]
+    },
+    {
+      "content_sha256": "e253e1fd7d5d76345dd36c88efb6ec6e43cb62cabb7ed0b4240c85c5081b55d9",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9312_tenth.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "H3-SEED-TENTH-MODULE",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9352",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9352"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9352::motivates_bridge::OWE-5009"
+  ],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The pin route to the clearable tag is add a term, add a second term, then identify the two empty terms. An addition leaves nothing. Identifying two terms with nothing asserted leaves clearable. The nothing-left tag and the clearable tag of the same one-term state are different results. The comparison class is these tagged changes on at most two terms and at most one cross assertion. The 2-term 4-round census (42 against 36) is not this theorem. Lean module WitnessedDifference.H3SeedTenth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the tenth seed (DER-9312; row partial). It does not change any seed row.",
+  "statement_sha256": "6d149e04d13cdaa4264cd00f3ee5ba1acf1a78f42e16d1e27f31b57d587724f1",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "one-term-clearable-result-and-three-step-tagged-minimum",
+      "role": "primary",
+      "statement_sha256": "6d149e04d13cdaa4264cd00f3ee5ba1acf1a78f42e16d1e27f31b57d587724f1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "one-term-clearable-result-and-three-step-tagged-minimum",
+      "role": "secondary",
+      "statement_sha256": "6d149e04d13cdaa4264cd00f3ee5ba1acf1a78f42e16d1e27f31b57d587724f1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "one-term-clearable-result-and-three-step-tagged-minimum",
+      "role": "secondary",
+      "statement_sha256": "6d149e04d13cdaa4264cd00f3ee5ba1acf1a78f42e16d1e27f31b57d587724f1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Keeping the leftover tag in the target separates the two one-term results. The three-act route attains clearable and every shorter walk fails.",
+    "reviewed_statement_sha256": "6d149e04d13cdaa4264cd00f3ee5ba1acf1a78f42e16d1e27f31b57d587724f1",
+    "slug": "one-term-clearable-result-and-three-step-tagged-minimum",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Tenth seed: reading C-L2 on the one-term state"
+}

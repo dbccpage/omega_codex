@@ -1,0 +1,79 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "adf382262d1a0c70c71b30f8f01a0d4d8b6621ecd82639feb25e460e3f9add48",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "02c28ffc15f6669aa5572c883c6c52647309b1feadb1c3619b32ebd92331c7de",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/marked_graph_obligations.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "TAW-LEIBNIZIAN-GRAPH-BEHAVIOURAL-QUOTIENT",
+  "defines_terms": [
+    "marked_neighbourhood_graph_behavioural_quotient"
+  ],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "marked_neighbourhood_graph_behavioural_quotient"
+  ],
+  "id": "OWE-114",
+  "incoming_edge_ids": [
+    "EDGE::DER-16041::extends_to::OWE-114",
+    "EDGE::DER-332::motivates_bridge::OWE-114"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N30",
+    "N31"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16041. For the deterministic DER-39 action increasing the radius and reading cumulative ball size, discreteness of behavioral equivalence on the initial vertex states implies every distinct pair is told apart.",
+  "statement_sha256": "bdd202274b87e07c0a246a7c732a96ffc9296fc230e94009557e348d66acf232",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "discrete-ball-size-behavior-implies-marked-separation",
+      "role": "primary",
+      "statement_sha256": "bdd202274b87e07c0a246a7c732a96ffc9296fc230e94009557e348d66acf232",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "discrete-ball-size-behavior-implies-marked-separation",
+      "role": "secondary",
+      "statement_sha256": "bdd202274b87e07c0a246a7c732a96ffc9296fc230e94009557e348d66acf232",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "discrete-ball-size-behavior-implies-marked-separation",
+      "role": "secondary",
+      "statement_sha256": "bdd202274b87e07c0a246a7c732a96ffc9296fc230e94009557e348d66acf232",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Under the specified radius progression and cumulative-size report, discreteness of initial-state behavioral equivalence is sufficient for the marked-ball separation.",
+    "reviewed_statement_sha256": "bdd202274b87e07c0a246a7c732a96ffc9296fc230e94009557e348d66acf232",
+    "slug": "discrete-ball-size-behavior-implies-marked-separation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Marked-neighbourhood graph model: 'told apart' against the behavioural quotient of DER-39"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-10053::derives::DER-10055",
+  "edge_terms_docs": [],
+  "from_id": "DER-10053",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "The IR kernel states its functional dependencies with the relational types of the domain port DER-10053.",
+  "note_sha256": "7f931f15dcfbc3761974b252c184c921bc5cfbe8d2ab977ad733952ae3ea6455",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10055"
+}

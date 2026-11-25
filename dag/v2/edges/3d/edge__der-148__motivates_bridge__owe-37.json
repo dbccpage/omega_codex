@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-148::motivates_bridge::OWE-37",
+  "edge_terms_docs": [],
+  "from_id": "DER-148",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The filled-mark cost builds on the shift sum and states no relation to Phi_1.",
+  "note_sha256": "4e012b3012c8f56db2dec070c1ddad2aa327c3def5e89cdd6fbefef624214225",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-37"
+}

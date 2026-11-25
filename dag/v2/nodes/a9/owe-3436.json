@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "024abf5c436413b98bce75dd0cc59cd5f9ca8a0c37497030645afdf856a93da7",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/PrimitiveDifferenceLggr.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3436",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3436",
+  "incoming_edge_ids": [
+    "EDGE::DER-05::motivates_bridge::OWE-3436",
+    "EDGE::OWE-3000::supplies_terms::OWE-3436"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): A fixture where the payload readout is green and the curvature readout is red Read in lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/PrimitiveDifferenceLggr.lean (sha256 024abf5c4364), payload_green_curvature_red. A check exists (papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/PrimitiveDifferenceLggr.lean:payload_green_curvature_red) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "92fe9d6a5084a7a56235caf22ab807c77147d3d9d4f4c655cdceb4ed2a128daf",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "payload-curvature-disagreement-fixture",
+      "role": "primary",
+      "statement_sha256": "92fe9d6a5084a7a56235caf22ab807c77147d3d9d4f4c655cdceb4ed2a128daf",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "payload-curvature-disagreement-fixture",
+      "role": "secondary",
+      "statement_sha256": "92fe9d6a5084a7a56235caf22ab807c77147d3d9d4f4c655cdceb4ed2a128daf",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The concrete fixture passes the payload comparison and fails the curvature comparison.",
+    "reviewed_statement_sha256": "92fe9d6a5084a7a56235caf22ab807c77147d3d9d4f4c655cdceb4ed2a128daf",
+    "slug": "payload-curvature-disagreement-fixture",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A fixture where the payload readout is green and the curvature readout is red"
+}

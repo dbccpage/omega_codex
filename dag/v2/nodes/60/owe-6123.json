@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "25233ca43c350b1fe0b0c8b7c1407d71e78ca67ec46ca4779c96dc8d5cb9767a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent2/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6123",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6123",
+  "incoming_edge_ids": [
+    "EDGE::DER-26123::extends_to::OWE-6123",
+    "EDGE::OWE-3000::supplies_terms::OWE-6123"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-26123. Schedule replay excludes foreign reads and writes against an open last writer. The receipt order covers committed transactions, respects conflicts and binds both state digests. A strict receipt order excludes cycles. Historical obligation: Recovered claim (low value): Schedule replay: no touching a key whose last writer is open; committed conflict graph acyclic; receipts in a conflict-respecting order binding before/after state digests. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/serial_receipts/spec.py. Listed in the legacy claim map legacy_2026-11-10/PFP-31.map.json as PFP-31/serial-receipts; not found on main. Also stated in: pfp/infrastructure/tower_research/level_engine/payload/serial_receipts/spec.py; pfp/infrastructure/tower_research/level_engine/payload/serial_receipts/RESTATEMENT.md. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "6ebb65adba36206557ba4da4f06f8ee15b4de268c31955a3079844018c151646",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68P15",
+      "key": "databases",
+      "label": "Database theory",
+      "review_slug": "conflict-ordered-schedule-replay-and-state-digest-binding",
+      "role": "primary",
+      "statement_sha256": "6ebb65adba36206557ba4da4f06f8ee15b4de268c31955a3079844018c151646",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "conflict-ordered-schedule-replay-and-state-digest-binding",
+      "role": "secondary",
+      "statement_sha256": "6ebb65adba36206557ba4da4f06f8ee15b4de268c31955a3079844018c151646",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "matching_source": "DER-26123",
+    "rationale": "Inherited subject classification from discharged source DER-26123.",
+    "reviewed_statement_sha256": "6ebb65adba36206557ba4da4f06f8ee15b4de268c31955a3079844018c151646",
+    "slug": "conflict-ordered-schedule-replay-and-state-digest-binding",
+    "status": "CURRENT",
+    "topic_review": "identical-claim-text"
+  },
+  "title": "Schedule replay: no touching a key whose last writer is open; committed conflict graph acyclic; receipts …"
+}

@@ -1,6 +1,7 @@
 import { createReaderUseCases, type ReaderUseCases } from "../application/readerUseCases";
 import { BrowserThemeAdapter } from "../infrastructure/browser/themeAdapter";
 import { HttpSseChatAdapter } from "../infrastructure/chat/httpSseChatAdapter";
+import { HttpDagV2Adapter } from "../infrastructure/dagV2/httpDagV2Adapter";
 import {
   LocalPreviewAuthAdapter,
   LocalPreviewCatalogAdapter,
@@ -17,6 +18,7 @@ export function buildCompositionRoot(): ReaderUseCases {
   const chatApiUrl = (import.meta.env.VITE_CHAT_API_URL as string | undefined)?.trim() ?? "";
   const preferences = new BrowserThemeAdapter();
   const chat = new HttpSseChatAdapter(chatApiUrl);
+  const dagV2 = new HttpDagV2Adapter(chatApiUrl);
 
   // Fail closed to Supabase whenever Supabase credentials are configured
   if (supabaseUrl && supabaseAnon) {
@@ -28,6 +30,7 @@ export function buildCompositionRoot(): ReaderUseCases {
       catalog,
       blobs: catalog,
       chat,
+      dagV2,
     });
   }
 
@@ -39,5 +42,6 @@ export function buildCompositionRoot(): ReaderUseCases {
     catalog: preview,
     blobs: preview,
     chat,
+    dagV2,
   });
 }

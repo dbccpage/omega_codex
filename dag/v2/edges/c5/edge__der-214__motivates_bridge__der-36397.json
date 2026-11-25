@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-214::motivates_bridge::DER-36397",
+  "edge_terms_docs": [],
+  "from_id": "DER-214",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The recovered source for OWE-6397 cites DER-214.",
+  "note_sha256": "f4e62c371a0dc6063a3957f75951cb46805b3f1871e4b2dd4d2edff2b07382f9",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-36397"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-90::derives::DER-401",
+  "edge_terms_docs": [],
+  "from_id": "DER-90",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "DER-401 uses DER-90; see der_401_twoness_supply_embedded_bool_three_classes.md section 1.3.",
+  "note_sha256": "00213dad0f4ec56e49e0625f29ccde3d5ce839e1ca73c5af3344d53c49797dcb",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-401"
+}

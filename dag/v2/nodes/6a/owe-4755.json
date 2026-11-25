@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "a5ddf0f51df7eeb7b9729f399596645cef723d15a3ee56fbc0c5f45435180c09",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_09.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4755",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4755",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4755"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4755::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): SO(4,Q) rational rotations and bivector simplicity test B∧B=0 Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_09.md (sha256 a5ddf0f51df7), so4 row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "615b4bf76580ed5ef7d3de905f5b203024dc2820e17bdd971e8d64ed7eec9ba0",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "rational-so4-action-and-simple-bivector-check",
+      "role": "primary",
+      "statement_sha256": "615b4bf76580ed5ef7d3de905f5b203024dc2820e17bdd971e8d64ed7eec9ba0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "rational-so4-action-and-simple-bivector-check",
+      "role": "secondary",
+      "statement_sha256": "615b4bf76580ed5ef7d3de905f5b203024dc2820e17bdd971e8d64ed7eec9ba0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "51",
+      "key": "geometry",
+      "label": "Geometry",
+      "review_slug": "rational-so4-action-and-simple-bivector-check",
+      "role": "secondary",
+      "statement_sha256": "615b4bf76580ed5ef7d3de905f5b203024dc2820e17bdd971e8d64ed7eec9ba0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite rational rotation check uses orthogonality and determinant one. The separate bivector test uses vanishing of its exterior square.",
+    "reviewed_statement_sha256": "615b4bf76580ed5ef7d3de905f5b203024dc2820e17bdd971e8d64ed7eec9ba0",
+    "slug": "rational-so4-action-and-simple-bivector-check",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "SO(4,Q) rational rotations and bivector simplicity test B∧B=0"
+}

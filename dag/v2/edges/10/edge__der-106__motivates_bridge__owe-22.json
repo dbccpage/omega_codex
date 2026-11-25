@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-106::motivates_bridge::OWE-22",
+  "edge_terms_docs": [],
+  "from_id": "DER-106",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The regime isomorphism module carries soundness of the unary Boolean check and a fixture where its converse fails at arity two.",
+  "note_sha256": "cb061be07087ba467be524b2a96d89aee23b7e7b8353ae37d6086f4d87746596",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-22"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-192::motivates_bridge::OWE-53",
+  "edge_terms_docs": [],
+  "from_id": "DER-192",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "the reductions are carried; NP-completeness of colouring and MAX-CUT is imported.",
+  "note_sha256": "ab4b4eab450da704b130406078432095211e02f3b8e490fe63a404e741936b98",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-53"
+}

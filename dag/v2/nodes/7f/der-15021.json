@@ -1,0 +1,143 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ResidueRefinement.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ResidueRefinement",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_residue_refinement_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "c76a269f227e7911849ec4319b4547e37b0e98187148a67b0cc277d40c0acb08",
+      "theorems": [
+        "qPow_succ",
+        "qPow_nonneg",
+        "qPow_mono",
+        "sampleDecode_sound",
+        "sampleDecode_visited_exact",
+        "unvisitedCount_mono",
+        "distinct_draws_cover_all_fibres",
+        "distinct_draws_sharp_of_min_fibre",
+        "distinct_draws_worst_case_sharp",
+        "list_filter_true",
+        "distinct_draws_single_fibre_sharp",
+        "nat_bernoulli_inv_bound",
+        "q_one_sub_pow_mul_le_one",
+        "q_one_sub_pow_le_inv",
+        "named_fibre_miss_bound",
+        "expected_missing_mass_bound",
+        "all_fibre_union_miss_bound",
+        "two_equiprobable_fibres_refutes_unscaled_all_fibre_bound",
+        "fact_pos",
+        "fallFact_eq_zero_of_lt",
+        "fallFact_succ_recurrence",
+        "choose_mul_fact_eq_fallFact",
+        "without_replacement_binomial_le_iid",
+        "record_append_residue_law",
+        "duplicate_channel_stall",
+        "drift_return_family_quadratic_residue",
+        "drift_return_refutes_every_polynomial_decay",
+        "fixed_capacity_modulo_collision"
+      ]
+    },
+    {
+      "bound_sha256": "b08382a4f49f70c7b49887845049940217cf34b59cd0f85e5d9613ee6a0ca87d",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_residue_refinement.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_residue_refinement"
+    },
+    {
+      "bound_sha256": "2418ee2c1472cf3f16a84a8f80625cd55465d3fa77902d3558e69b1d042bb4c8",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_residue_refinement_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_residue_refinement_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_residue_refinement_mutations"
+    },
+    {
+      "content_sha256": "974329760107512623a05de63745b6996cc474439a12bd3f7499b13b46f0c4b0",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/residue_refinement.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "67532ac0b65671e41c7505dbe0836e2ee2296f4cbc2f6a9c4f473d157a15ee7d",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_15021_sample_vs_drift.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "HYPOTHESIS-H-T1C-SAMPLE-VS-DRIFT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-15021",
+  "incoming_edge_ids": [
+    "EDGE::DER-13002::derives::DER-15021",
+    "EDGE::DER-13004::derives::DER-15021",
+    "EDGE::DER-15020::derives::DER-15021",
+    "EDGE::OWE-01::supplies_terms::DER-15021",
+    "EDGE::TFQ-0617::derives::DER-15021"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "legacy_source_record": {
+    "rust_correspondence": "Replays Option<i128> sample decoding, n - w_min + 1 sharpness, exact rational Bernoulli/coverage bounds across three separated miss measures, 818 without-replacement binomial grid points, duplicate-channel stalls, quadratic drift non-decay, and modulo collisions with zero floats."
+  },
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N16",
+    "N28",
+    "N32"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/ResidueRefinement.lean (Wave 2 Test 1c, claim_version v1; imports Reasoning.ReportClosure, Reasoning.ReportDescent, Reasoning.SummarySufficiency, and WitnessedDifference.FiniteHermitianization; dependencies within propext and Quot.sound): separates fixed-population sampling under a fibre-constant report (Regime B) from row-preserving record growth under fixed channels (Regime C). For Regime B, constructs Option Int sampleDecode with soundness, visited exactness, unvisitedCount monotonicity, and sharp n - w_min + 1 distinct-draw coverage (sampleDecode_sound, sampleDecode_visited_exact, unvisitedCount_mono, distinct_draws_cover_all_fibres, distinct_draws_worst_case_sharp); establishes the division-free Bernoulli core (v - u)^N (v + N u) <= v^(N + 1) (nat_bernoulli_inv_bound) and exact rational bound (1 - p)^N <= 1 / (1 + N p) (q_one_sub_pow_le_inv) across three explicitly separated miss measures -- named-fibre miss, expected missing mass, and c-scaled all-fibre union miss (named_fibre_miss_bound, expected_missing_mass_bound, all_fibre_union_miss_bound) -- with the c = 2 equiprobable countercheck refuting the unscaled 1 / (1 + N p_min) all-fibre claim (two_equiprobable_fibres_refutes_unscaled_all_fibre_bound), plus without-replacement binomial domination C(n - w, N) * n^N <= C(n, N) * (n - w)^N (without_replacement_binomial_le_iid). For Regime C, establishes the exact one-record residue accounting law R_{N+1} = R_N + 2 * conflictsWithLast (record_append_residue_law), duplicate-channel stall R_t = 2 (duplicate_channel_stall), quadratic drift return family R_N = N(N - 1) refuting every C / N^k (k >= 1) polynomial decay bound (drift_return_family_quadratic_residue, drift_return_refutes_every_polynomial_decay), and fixed-capacity b-bit modulo collision for n > 2^b (fixed_capacity_modulo_collision). Replayed in exact BigInt/BigRational Rust across 818 without-replacement grid points with killed Lean mutations M04..M05.",
+  "statement_sha256": "67ac356a66355237291d55169c7f905ea2679fb7a8f91827d3c295bd4b816b83",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "62",
+      "key": "statistics",
+      "label": "Statistics",
+      "review_slug": "fixed-population-sampling-bounds-and-growing-record-residue-controls",
+      "role": "primary",
+      "statement_sha256": "67ac356a66355237291d55169c7f905ea2679fb7a8f91827d3c295bd4b816b83",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "fixed-population-sampling-bounds-and-growing-record-residue-controls",
+      "role": "secondary",
+      "statement_sha256": "67ac356a66355237291d55169c7f905ea2679fb7a8f91827d3c295bd4b816b83",
+      "system": "MSC2020"
+    },
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "fixed-population-sampling-bounds-and-growing-record-residue-controls",
+      "role": "secondary",
+      "statement_sha256": "67ac356a66355237291d55169c7f905ea2679fb7a8f91827d3c295bd4b816b83",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite sampling laws distinguish named-fibre miss, expected missing mass and union miss. Growing rows with fixed channels have separate stalls and drift.",
+    "reviewed_statement_sha256": "67ac356a66355237291d55169c7f905ea2679fb7a8f91827d3c295bd4b816b83",
+    "slug": "fixed-population-sampling-bounds-and-growing-record-residue-controls",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Regime B fixed-population sample coverage bounds vs Regime C row-preserving record-growth drift stalls (H_refinement reasoning leg)"
+}

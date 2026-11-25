@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0617::derives::DER-9162",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0617",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Uses the checked constructive rational quotient and Gaussian-rational multiplication, conjugation and norm in FiniteHermitianization.",
+  "note_sha256": "a11d6795032ff3b189ea1b8f151309b4121cacacd01c7358c91ece2401ddbae2",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9162"
+}

@@ -5,7 +5,7 @@ AuthorityEffect: None.
 
 from __future__ import annotations
 
-from omega_engine_operations.domain.rop.result import Err, Ok, Refusal, Result
+from apps.codex_papers.domain.rop.result import Err, Ok, Refusal, Result
 
 _OPERATION_ALIASES = {
     "omega": "omega",

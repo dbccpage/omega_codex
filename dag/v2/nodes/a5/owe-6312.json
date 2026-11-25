@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6312",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6312",
+  "incoming_edge_ids": [
+    "EDGE::DER-117::motivates_bridge::OWE-6312",
+    "EDGE::OWE-3000::supplies_terms::OWE-6312"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): For 2 models, 9 action assignments and 16 two-test tables: minimax cost is 0 if actions intersect, else the cheapest separating test, else no solution. Legacy source: tests/test_finite.py:test_two_state_oracle_against_independent_closed_form. Listed in the legacy claim map legacy_2026-11-10/CW-05.map.json as CW-05/two-model-closed-form; main carries only a special case or weaker form (code/rust/src/checks/checks_g06/src/acquisition_minimax.rs). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "dbc4b45e05272db226eee924580ffaab6bdd459003fd66f344c0b8ee8ecd92a9",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "two-model-minimax-query-cost-closed-form-and-census",
+      "role": "primary",
+      "statement_sha256": "dbc4b45e05272db226eee924580ffaab6bdd459003fd66f344c0b8ee8ecd92a9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "two-model-minimax-query-cost-closed-form-and-census",
+      "role": "secondary",
+      "statement_sha256": "dbc4b45e05272db226eee924580ffaab6bdd459003fd66f344c0b8ee8ecd92a9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "two-model-minimax-query-cost-closed-form-and-census",
+      "role": "secondary",
+      "statement_sha256": "dbc4b45e05272db226eee924580ffaab6bdd459003fd66f344c0b8ee8ecd92a9",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A shared action gives zero cost. Otherwise a least-price separating test determines the value, with impossibility when none exists.",
+    "reviewed_statement_sha256": "dbc4b45e05272db226eee924580ffaab6bdd459003fd66f344c0b8ee8ecd92a9",
+    "slug": "two-model-minimax-query-cost-closed-form-and-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For 2 models, 9 action assignments and 16 two-test tables: minimax cost is 0 if actions intersect, else …"
+}

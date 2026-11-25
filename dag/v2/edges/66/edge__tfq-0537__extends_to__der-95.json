@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0537::extends_to::DER-95",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0537",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "PointedRelation is not imported. Its point of contact is that an asserted pair of a loop-free state has two different ends, used inline; loopy_disagree gives a state with a loop on which the two obstruction readings part.",
+  "note_sha256": "b55277733470c493c254d9ac46bc53c85c8c824e5f13f6a0de877bd7d0e178cd",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-95"
+}

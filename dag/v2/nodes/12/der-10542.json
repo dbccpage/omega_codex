@@ -1,0 +1,96 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/PerceptionDivergence.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.PerceptionDivergence",
+      "receipt_path": "dag/derivations/cw_migration/evidence/perception_divergence_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "08ba9aebce942e3c885e30dfcfabae7026ad0e7396f0b01c54b8ccc9ace90e36",
+      "theorems": [
+        "step_mono",
+        "theta_mono",
+        "drift",
+        "gap_by_prefix",
+        "identity_channel"
+      ]
+    },
+    {
+      "bound_sha256": "302950dafb987a28ec23651a9de37f2bb2db53604474d7c89f651852f45d28bf",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_divergence.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_divergence"
+    },
+    {
+      "content_sha256": "867f9b052d75568fd355deb683af67ff4ee1527d17878ce1780a1eb7886ea346",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10542_perception_divergence.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "CW-M10-DRIFT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10542",
+  "incoming_edge_ids": [
+    "EDGE::DER-117::extends_to::DER-10542",
+    "EDGE::OWE-01::supplies_terms::DER-10542"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-10542::extends_to::DER-10580"
+  ],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The flight record starts at threshold 1. After levels 1, then 1 and 2, then 1, 2, and 3, the threshold is 2, 3, and 4. Each step is at least the previous threshold. A history does not lower the threshold. The top residual on signals 3, 3, 0 is 0, 0, 0, then 3 at those four records. The identity channel on levels 0 through 3 is order-preserving and does not raise a level. These are finite identities in CognitiveWarfare.PerceptionDivergence. The fibre criterion stays at DER-117.",
+  "statement_sha256": "84d8714aa41af35d36ba755cb8a522aa03bd38165509ad3bdefc076bc21d1496",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "threshold-normalization-and-finite-residual-trace",
+      "role": "primary",
+      "statement_sha256": "84d8714aa41af35d36ba755cb8a522aa03bd38165509ad3bdefc076bc21d1496",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "threshold-normalization-and-finite-residual-trace",
+      "role": "secondary",
+      "statement_sha256": "84d8714aa41af35d36ba755cb8a522aa03bd38165509ad3bdefc076bc21d1496",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The threshold rises from one to four along the three recorded levels. The residual remains zero until the final threshold on the stated signals.",
+    "reviewed_statement_sha256": "84d8714aa41af35d36ba755cb8a522aa03bd38165509ad3bdefc076bc21d1496",
+    "slug": "threshold-normalization-and-finite-residual-trace",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Threshold drift and identity channel"
+}

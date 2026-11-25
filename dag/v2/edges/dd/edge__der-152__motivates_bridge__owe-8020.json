@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-152::motivates_bridge::OWE-8020",
+  "edge_terms_docs": [],
+  "from_id": "DER-152",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Narratives and measured rates stay owed beside the query budget at DER-152.",
+  "note_sha256": "9f1eb87cc028e61ddad6795a70fa79b66280d4a1a6ad64c5897f0fe73831ac1d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-8020"
+}

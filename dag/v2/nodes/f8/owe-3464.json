@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "f6ba84becfb2e681b1cb6b23becb28a10f12b88d322fec5d5ab6721aae1937b8",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_03_tfqm_wdp_g3.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3464",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3464",
+  "incoming_edge_ids": [
+    "EDGE::DER-11020::extends_to::OWE-3464",
+    "EDGE::DER-199::motivates_bridge::OWE-3464",
+    "EDGE::OWE-3000::supplies_terms::OWE-3464"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-11020. Recovered claim (medium value): Legacy phi1_d_sel.rs: on the 3-cycle with omega=(3,0,0) the harmonic (least-squares) residual (1,1,1) attains the L1 minimum 3; on a two-triangle graph with omega on the shared edge it does not Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_03_tfqm_wdp_g3.md (sha256 f6ba84becfb2), row phi1_d_sel.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "412d3be2ca1e42f1d2bef55a0627a514bf10549b638c1606d71f4c0614cc3fe4",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "cycle-and-two-triangle-comparison-of-balanced-and-least-absolute-repair",
+      "role": "primary",
+      "statement_sha256": "412d3be2ca1e42f1d2bef55a0627a514bf10549b638c1606d71f4c0614cc3fe4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "cycle-and-two-triangle-comparison-of-balanced-and-least-absolute-repair",
+      "role": "secondary",
+      "statement_sha256": "412d3be2ca1e42f1d2bef55a0627a514bf10549b638c1606d71f4c0614cc3fe4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "cycle-and-two-triangle-comparison-of-balanced-and-least-absolute-repair",
+      "role": "secondary",
+      "statement_sha256": "412d3be2ca1e42f1d2bef55a0627a514bf10549b638c1606d71f4c0614cc3fe4",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-11020",
+      "edge_note_sha256": "f9e2443504570d63c1cf02dae60fd354ec07808d88304e8da4604a8ea8c5d111",
+      "statement_sha256": "a7411843193ab73adefda31f0942622acb3a1fcd772055764b532a27cb6475e4"
+    },
+    "rationale": "The directed cycle attains the absolute minimum by its balanced residual. The two-triangle example gives a strict gap.",
+    "reviewed_statement_sha256": "412d3be2ca1e42f1d2bef55a0627a514bf10549b638c1606d71f4c0614cc3fe4",
+    "slug": "cycle-and-two-triangle-comparison-of-balanced-and-least-absolute-repair",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Legacy phi1_d_sel.rs: on the 3-cycle with omega=(3,0,0) the harmonic (least-squares) residual (1,1,1) …"
+}

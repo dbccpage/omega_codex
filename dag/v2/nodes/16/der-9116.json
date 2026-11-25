@@ -1,0 +1,147 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "file": "lean4/WitnessedDifference/LggrIDiagnosticQuotient.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.LggrIDiagnosticQuotient",
+      "receipt_path": "dag/derivations/09_information/der_9116/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "fd43bd92e3dc3d6bfa00ed394b93221f741bf5c9a4e1449dfa92c70972c57a94",
+      "theorems": [
+        "invariantFactor_exists_iff_invariantCongruent",
+        "diagnostic_dashboard_zero_iff_same_local_and_global",
+        "diagnostic_dashboard_refines_local_dashboard",
+        "diagnostic_dashboard_separates_all_green_and_lggr",
+        "defect_packet_invariant_on_diagnostic_dashboard",
+        "defect_packet_factors_through_diagnostic_dashboard_quotient",
+        "E12_diagnostic_dashboard_factors",
+        "source_packet",
+        "source_relation",
+        "omega_packet_congruent",
+        "quotient_to_mk",
+        "quotient_from_mk",
+        "quotient_left_inverse",
+        "quotient_right_inverse",
+        "source_factor_mk",
+        "omega_factor_mk",
+        "factor_correspondence",
+        "source_factor_unique",
+        "omega_factor_unique",
+        "omega_packet_descends",
+        "source_factor_via_omega"
+      ]
+    },
+    {
+      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/information.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_information"
+    },
+    {
+      "bound_sha256": "e1478052cc764d3e25ead5d665392fc9bf92165dc6ed5bf5bf67d03d4f8a2437",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_diagnostic_quotient.json",
+      "role": "rust_check",
+      "target": "test:test_lggr_diagnostic_quotient"
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "content_sha256": "6de14b3f4be8dd668c206ad27ea2a76f4e3e717481ed1105a392a13ffe5a3bbe",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/lggr_diagnostic_quotient.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "e3d675f70e3f2682304474045766def582a596067b8abaaa540ec6e38b40e605",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9116_lggr_i_e12_diagnostic_quotient.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b53cf8e0a535df523732f4151e8d1340a223b82c8971862f62ce89f716e79e99",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9116/evidence/source_custody.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "LGGR-I-E12-DIAGNOSTIC-QUOTIENT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9116",
+  "incoming_edge_ids": [
+    "EDGE::DER-05::derives::DER-9116",
+    "EDGE::DER-162::derives::DER-9116",
+    "EDGE::DER-9105::derives::DER-9116",
+    "EDGE::DER-9106::derives::DER-9116",
+    "EDGE::DER-9108::derives::DER-9116",
+    "EDGE::DER-9115::derives::DER-9116",
+    "EDGE::OWE-01::supplies_terms::DER-9116"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9116::derives::DER-9117",
+    "EDGE::DER-9116::derives::DER-9118",
+    "EDGE::DER-9116::derives::DER-9119",
+    "EDGE::DER-9116::derives::DER-9120",
+    "EDGE::DER-9116::motivates_bridge::OWE-3268",
+    "EDGE::DER-9116::motivates_bridge::OWE-3269"
+  ],
+  "research_map_refs": [
+    "N18",
+    "N28",
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Complete E12 diagnostic quotient sufficiency for the full five-field packet: signed delta, NGD, PGD, ZDR and EGD. All source definitions, the original existential proof and root delegation are retained unchanged after LF normalization. Four finite source proof terms are replaced constructively without changing their statements; the complete original leaf and its quotient prerequisites remain preserved and replayed historically. The active generic criterion reuses current Omega unary_descends_iff on the exact E4 source setoid. Explicit source/Omega packet and relation maps, inverse quotient maps, factor computations and uniqueness connect the full claim to current Omega delta_determined_by_diag_class and unaryFactor machinery. Twenty-one active declarations are checked: seven axiom-free and fourteen using only propext and Quot.sound. Independent Rust uses all five packet fields and the existing finite factor constructor, with deliberately reversed target enumeration. Actual Lean replay checks eight packets, all 64 ordered pairs and 256 Boolean readouts; exactly 16 descend through the diagnostic quotient. The four diagnostic classes can carry a three-valued packet; packet equality need not recover the dashboard. Factorability alone does not establish truth on the traces. No empirical evaluator adequacy, arbitrary evaluator input or complete publication-migration claim.",
+  "statement_sha256": "d6b5ca5391eb12d4414afdcaf5186c8988d945e5dbbfe027ecfd47bbaecb42b5",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "five-field-defect-packet-descends-through-the-diagnostic-quotient",
+      "role": "primary",
+      "statement_sha256": "d6b5ca5391eb12d4414afdcaf5186c8988d945e5dbbfe027ecfd47bbaecb42b5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "five-field-defect-packet-descends-through-the-diagnostic-quotient",
+      "role": "secondary",
+      "statement_sha256": "d6b5ca5391eb12d4414afdcaf5186c8988d945e5dbbfe027ecfd47bbaecb42b5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The exact diagnostic relation is sufficient to carry the full packet. Checked quotient maps transport the factor and its uniqueness between the declared presentations.",
+    "reviewed_statement_sha256": "d6b5ca5391eb12d4414afdcaf5186c8988d945e5dbbfe027ecfd47bbaecb42b5",
+    "slug": "five-field-defect-packet-descends-through-the-diagnostic-quotient",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR I E12: full defect packet through the diagnostic quotient"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-117::motivates_bridge::OWE-8031",
+  "edge_terms_docs": [],
+  "from_id": "DER-117",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The trial labels and host records stay owed beside the fibre criterion at DER-117.",
+  "note_sha256": "6d752dece1d57680019c7bc1bf9c3e9c9748ac312f51dd0e6928aedd59cdf893",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-8031"
+}

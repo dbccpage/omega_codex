@@ -1,0 +1,191 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/H3SeedNinthTenth.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.H3SeedNinthTenth",
+      "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_seed_ninth_tenth.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "139db93207c5a9d5439105fd988e5ff0013cf3a7e5cde210db2fe8a959247f5d",
+      "theorems": [
+        "choose_pascal",
+        "choose_zero",
+        "choose_gt",
+        "choose_self",
+        "countBlocks_congr",
+        "countBlocks_tupleZero",
+        "tupleCount_one",
+        "countBlocks_one",
+        "countBlocks_hockey",
+        "tupleCount_choose",
+        "one_term_orbit_count",
+        "mem_tupleBlocks",
+        "mem_allTuples",
+        "nodup_map_cons",
+        "nodup_tupleBlocks",
+        "allTuples_nodup",
+        "length_tupleBlocks",
+        "length_allTuples",
+        "swap8_eight",
+        "lexLe_refl",
+        "lexLe_antisymm",
+        "lexLe_total",
+        "bool_eq_false",
+        "lex_exclusive",
+        "bit_split",
+        "isRep_swap",
+        "isFix_iff",
+        "repCount_cons",
+        "fixCount_cons",
+        "length_filter_del",
+        "mem_del_of_mem_ne",
+        "nodup_del",
+        "not_mem_del",
+        "natStrong",
+        "rep_fix_double",
+        "dest4",
+        "dest8",
+        "consEq8",
+        "fixed_spec",
+        "pack_spec",
+        "pack4_inj",
+        "swap8_invol_len",
+        "length_swap8",
+        "listSum_swap8",
+        "mem_filter_iff",
+        "nodup_filter",
+        "count_of_nodup_mem",
+        "length_of_same_mem",
+        "nodup_map_pack",
+        "not_true_of_eq_false",
+        "filter_eq_nil",
+        "even_of_fixed",
+        "two_term_orbits_double",
+        "fixCount_formula",
+        "fix_as_choose",
+        "two_term_orbits_formula",
+        "two_term_orbits_past_bound",
+        "mod_two_sub_two",
+        "half_even_sub",
+        "two_term_pin_shift",
+        "round_at_most_two_pin",
+        "size_rename",
+        "wf_rename",
+        "rename_addTerm",
+        "rename_add",
+        "mapT_inj",
+        "del_map",
+        "rename_remove",
+        "rename_identify_fails",
+        "Atom.swapQ_swapQ",
+        "Atom.swapQ_inj",
+        "swapQ_addTerm",
+        "swapQ_add",
+        "swapQ_remove",
+        "mapT_swapQ",
+        "swapQ_identify",
+        "step_swapQ",
+        "reach_swapQ",
+        "wf_swapQ",
+        "exchange_symmetry",
+        "swapQ_addStep",
+        "leftover_swap_addition",
+        "leftover_swap_removal",
+        "clearable_ne_nothing",
+        "start_prefix",
+        "tagged_two_results",
+        "tagged_clearable_minimum"
+      ]
+    },
+    {
+      "bound_sha256": "f068e918b64c1e64dc6ec48534d156bdb0c2f598bf54166d5f2d11c53383f054",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/tests/h3_seed_ninth_tenth_close.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:h3_seed_ninth_tenth_close"
+    },
+    {
+      "content_sha256": "f46be4df081cdfdd269a890828590b09095f0c3c9de74554393ddf155029b7d0",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9311_ninth.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e253e1fd7d5d76345dd36c88efb6ec6e43cb62cabb7ed0b4240c85c5081b55d9",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9312_tenth.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "H3-SEED-NINTH-TENTH-MODULE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9346",
+  "incoming_edge_ids": [
+    "EDGE::DER-172::derives::DER-9346",
+    "EDGE::OWE-01::supplies_terms::DER-9346"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust tests read this module path and check the finite values it states."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9346::motivates_bridge::OWE-5008",
+    "EDGE::DER-9346::motivates_bridge::OWE-5009"
+  ],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Ninth task: count two-relation renaming orbits at every total, including 7 and 8, with no n <= 3, total <= 6, or r <= 8 cap. Ninth comparison class: lex-least representatives of eight multiplicities under the swap of the two terms, and one-term states, which have a trivial renaming group. Ninth cost measure: this count is not a minimum. It is (C(t + 7, 7) + (C(t / 2 + 3, 3) when t is even, else 0)) / 2. Integer division is not linear: (C(15, 7) + C(7, 3)) / 2 = 3235 and C(15, 7) / 2 = 3217. The count at total 7 is 1716 and at total 8 is 3235. The twenty-fourth L1 4-tuple reversal is a different count (18 at total 2); this count at total 2 is 20. Tenth task: reach the one-term state tagged clearable from empty tagged nothing-left. Tenth comparison class: sequences of PairExcessCost.Step whose outgoing tag is Leftover.holds of that step (reading C-L2). The incoming tag is not an input. Lean module WitnessedDifference.H3SeedNinthTenth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the ninth seed (DER-9311; row partial), the tenth seed (DER-9312; row partial). It does not change any seed row.",
+  "statement_sha256": "e62c9cca3bb2332be5d822a65ea71b0da5ea8a103a617e83a8bc8ccf38e0d408",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "two-relation-orbit-formula-and-clearable-tag-reach",
+      "role": "primary",
+      "statement_sha256": "e62c9cca3bb2332be5d822a65ea71b0da5ea8a103a617e83a8bc8ccf38e0d408",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "two-relation-orbit-formula-and-clearable-tag-reach",
+      "role": "secondary",
+      "statement_sha256": "e62c9cca3bb2332be5d822a65ea71b0da5ea8a103a617e83a8bc8ccf38e0d408",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "two-relation-orbit-formula-and-clearable-tag-reach",
+      "role": "secondary",
+      "statement_sha256": "e62c9cca3bb2332be5d822a65ea71b0da5ea8a103a617e83a8bc8ccf38e0d408",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The orbit formula counts eight multiplicity slots modulo the two-term transposition for every total. The outgoing tag on the tenth carrier has separate reach and cost terms.",
+    "reviewed_statement_sha256": "e62c9cca3bb2332be5d822a65ea71b0da5ea8a103a617e83a8bc8ccf38e0d408",
+    "slug": "two-relation-orbit-formula-and-clearable-tag-reach",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Ninth and tenth seeds: orbit counts past the census bound, and tagged cost C-L2"
+}

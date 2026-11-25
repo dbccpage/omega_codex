@@ -1,0 +1,75 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b985e3e4ab9a12c79a7a0a15909dda77f3d2bd0a3664a397c6f7492b3fa6dd96",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "EXCHANGE-MATRIX-LINEAR-FOREST-REPHASING-CRITERION",
+  "defines_terms": [
+    "exchange_linear_forest_terms"
+  ],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "exchange_linear_forest_terms"
+  ],
+  "id": "OWE-20",
+  "incoming_edge_ids": [
+    "EDGE::DER-155::motivates_bridge::OWE-20",
+    "EDGE::DER-16114::extends_to::OWE-20"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N27",
+    "N28",
+    "N29",
+    "N30",
+    "N31",
+    "OQ-02",
+    "RT-04"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16114 on the stated terms. For every finite simple site graph, the signed two-particle hopping matrix on sorted distinct sites can be made negative on every nonzero off-diagonal entry by diagonal signs exactly when its components have contiguous path coordinates, including isolated sites. The proof constructs these coordinates from a given gauge. Historical obligation: OWED: For every finite simple graph G on sites, let M(G) be the two-occupant exchange matrix on the sorted basis {p < q} (minus the sum over edges of the hopping terms, with the ordered-occupancy sign), and call it diagonally sign-rephasable when some diagonal +-1 change of basis makes every nonzero off-diagonal entry -1. The owed statement is that M(G) is diagonally sign-rephasable if and only if every connected component of G is a path or an isolated vertex. Carried: the Z/2 gauge criterion on edge lists, a gauge exists iff every closed walk is even, under the supplied RootPaths admission (DER-155: gauge_iff_even_closed, gauge_of_even_closed, odd_closed_walk_no_gauge); the exchange matrix itself and its configuration graph are not defined in the Lean modules found, and the criterion was checked only on the 1,098 finite rows of the legacy census (n <= 5), which is not a statement for any larger graph. Source: 19L57G1@217130a research/exchange_coefficients/EXCHANGE_SIGN_INDEX.md (linear_forest). Admission: supplied root walks per configuration component (RootPaths of SignedGraphBalance) if the gauge criterion is used, and the diagonal +-1 rephasing class only; no claim for other transformation classes. Discharge: a core-only Lean theorem of the iff above for all finite graphs, connecting closed configuration walks to exchange parity, or a carried countermodel graph.",
+  "statement_sha256": "700c13b4ca69218e8f3328101671850db5f64dae80d078fac5a240abcda5d70d",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "linear-forest-criterion-for-two-occupant-hopping-rephasing",
+      "role": "primary",
+      "statement_sha256": "700c13b4ca69218e8f3328101671850db5f64dae80d078fac5a240abcda5d70d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "linear-forest-criterion-for-two-occupant-hopping-rephasing",
+      "role": "secondary",
+      "statement_sha256": "700c13b4ca69218e8f3328101671850db5f64dae80d078fac5a240abcda5d70d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The discharge establishes the path-or-isolated-component criterion for the exact signed matrix of a finite simple site graph.",
+    "reviewed_statement_sha256": "700c13b4ca69218e8f3328101671850db5f64dae80d078fac5a240abcda5d70d",
+    "slug": "linear-forest-criterion-for-two-occupant-hopping-rephasing",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Two-occupant exchange matrix is diagonally sign-rephasable iff every component is a path or isolated vertex"
+}

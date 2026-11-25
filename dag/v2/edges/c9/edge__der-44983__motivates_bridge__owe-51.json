@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-44983::motivates_bridge::OWE-51",
+  "edge_terms_docs": [],
+  "from_id": "DER-44983",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Establishes dual-interface Fano covers, matchgate crossing cancellation, and exponential easy-chain affine-cover lower bounds without settling OWE-51.",
+  "note_sha256": "ec57d52541af4c49746ffd41235ae02d9799f2de4c7781feb177ddd655051d64",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-51"
+}

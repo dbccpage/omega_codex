@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-191::derives::DER-16222",
+  "edge_terms_docs": [],
+  "from_id": "DER-191",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports Computation.PolyTimeClasses for the checked construction.",
+  "note_sha256": "6e54cc9d3efa3c2866b5c0305bd6480cbbcadfcc00f9bc88354d2500c8cd31b8",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-16222"
+}

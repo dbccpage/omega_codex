@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "178b5beb4a95f6263446c79db28da95d56256927e5b6173aaa9c3582f25b9ce8",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0536_wdp_failed_sameness.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4065",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4065",
+  "incoming_edge_ids": [
+    "EDGE::DER-31746::extends_to::OWE-4065",
+    "EDGE::OWE-3000::supplies_terms::OWE-4065",
+    "EDGE::TFQ-0536::motivates_bridge::OWE-4065"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-31746 (failed_comparison). Recovered claim (low value): Rust control: constant-false comparison (non-reflexive) allows identical profiles for distinct inputs and failed self-comparison Read in dag/derivations/06_wdp/tfq_0536_wdp_failed_sameness.md (sha256 c008f5cbbe22), Rust paragraph. A check exists (code/rust/tests/port/wdp/modules.rs:failed_sameness_not_interchangeable) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "0f0c7d5f6323f7ef020709d3283e6dda3d48c5da70d43e1c15f88c059ff8e6f9",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "constant-false-comparison-identical-profiles-and-self-failure",
+      "role": "primary",
+      "statement_sha256": "0f0c7d5f6323f7ef020709d3283e6dda3d48c5da70d43e1c15f88c059ff8e6f9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "constant-false-comparison-identical-profiles-and-self-failure",
+      "role": "secondary",
+      "statement_sha256": "0f0c7d5f6323f7ef020709d3283e6dda3d48c5da70d43e1c15f88c059ff8e6f9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "constant-false-comparison-identical-profiles-and-self-failure",
+      "role": "secondary",
+      "statement_sha256": "0f0c7d5f6323f7ef020709d3283e6dda3d48c5da70d43e1c15f88c059ff8e6f9",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The constant-false finite relation gives equal profiles on distinct inputs and failure of self-comparison. Reflexivity is an independent term.",
+    "reviewed_statement_sha256": "0f0c7d5f6323f7ef020709d3283e6dda3d48c5da70d43e1c15f88c059ff8e6f9",
+    "slug": "constant-false-comparison-identical-profiles-and-self-failure",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Rust control: constant-false comparison (non-reflexive) allows identical profiles for distinct inputs and …"
+}

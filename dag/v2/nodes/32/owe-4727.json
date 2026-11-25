@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "6fececcc2912349e73d86ffac6e33ec3abce02c03e21606c48dbd3c2ea6110d3",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_06_mub_part_9.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4727",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4727",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4727"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4727::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): For Tao's 6x6 phase table, each of the 20 splits of rows into 3+3 gives a sum of six cube roots of unity of Eisenstein norm 9 (exact Q(omega)); Tao S6 rows are orthogonal (complex Hadamard). Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_06_mub_part_9.md (sha256 6fececcc2912), mub6_sporadic_chm_solver.rs / mub6_tao_obstruction_solver.rs rows. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "09f6f61f0cd74cca36fc779a5486d42b44094813742230cfd516b61759d096cb",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81P55",
+      "key": "quantum-bases",
+      "label": "Special bases (entangled, mutual unbiased, etc.)",
+      "review_slug": "tao-hadamard-eisenstein-three-row-split-census",
+      "role": "primary",
+      "statement_sha256": "09f6f61f0cd74cca36fc779a5486d42b44094813742230cfd516b61759d096cb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "tao-hadamard-eisenstein-three-row-split-census",
+      "role": "secondary",
+      "statement_sha256": "09f6f61f0cd74cca36fc779a5486d42b44094813742230cfd516b61759d096cb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "tao-hadamard-eisenstein-three-row-split-census",
+      "role": "secondary",
+      "statement_sha256": "09f6f61f0cd74cca36fc779a5486d42b44094813742230cfd516b61759d096cb",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Tao row orthogonality and the norms on all twenty three-plus-three splits are computed in the specified cyclotomic arithmetic.",
+    "reviewed_statement_sha256": "09f6f61f0cd74cca36fc779a5486d42b44094813742230cfd516b61759d096cb",
+    "slug": "tao-hadamard-eisenstein-three-row-split-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For Tao's 6x6 phase table, each of the 20 splits of rows into 3+3 gives a sum of six cube roots of unity …"
+}

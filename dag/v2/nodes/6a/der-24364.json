@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/CochainArithmetic.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.CochainArithmetic",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/CochainArithmetic.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "cf2bb4ee9ce93cc546add31db4d96e332305bf46f0380774b60bdbcf1800d3ac",
+      "theorems": [
+        "rat_scale_monotonic_laws"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "62414135a2239c7fa944d1998aee48626c7daa461c9b4a7e0eeda9a22f5b87a4",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Level18ZeroFloatLaw.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "INTAKE-RESULT-4364",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24364",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24364"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24364::extends_to::OWE-4364"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For scale > 0: v1 <= v2 iff v1*scale <= v2*scale, and v1*scale = v2*scale iff v1 = v2 (rat_scale_monotonic, rat_unscale_monotonic, exact_rat_div_sound).",
+  "statement_sha256": "ff4031d771622e061853a50f6645145a904988fb7d35646813fcbfeaefb78481",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "positive-rational-scaling-preserves-order",
+      "role": "primary",
+      "statement_sha256": "ff4031d771622e061853a50f6645145a904988fb7d35646813fcbfeaefb78481",
+      "system": "MSC2020"
+    },
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "positive-rational-scaling-preserves-order",
+      "role": "secondary",
+      "statement_sha256": "ff4031d771622e061853a50f6645145a904988fb7d35646813fcbfeaefb78481",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Multiplication by a positive rational preserves and reflects comparison and equality.",
+    "reviewed_statement_sha256": "ff4031d771622e061853a50f6645145a904988fb7d35646813fcbfeaefb78481",
+    "slug": "positive-rational-scaling-preserves-order",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For scale > 0: v1 <= v2 iff v1*scale <= v2*scale, and v1*scale = v2*scale iff v1 = v2"
+}

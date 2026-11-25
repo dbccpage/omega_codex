@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "64e778a498f62ba50de80c040a918b34802747fa933d9c6b0c80a1293f9bb6b7",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_source_readouts/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4962",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4962",
+  "incoming_edge_ids": [
+    "EDGE::DER-17118::extends_to::OWE-4962",
+    "EDGE::DER-215::motivates_bridge::OWE-4962",
+    "EDGE::OWE-3000::supplies_terms::OWE-4962"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-17118. Recovered claim (low value): Changing the direct observation 7 to 4 gives d1 c'=0, Phi1'=0: a different input, not a repair of the original task (which keeps Phi1=Gamma2=3). Legacy source: education/004_oepfp/rewriting/finite_qm_residual_repair.md:Four operations with different obligations. Listed in the legacy claim map legacy_2026-11-10/PFP-05.map.json as PFP-05/observation-change-is-new-task; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ee8bd667cf74e8dfcd8100130f9c5bf12aafd097e4fa2e76e8ce30014631697e",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "changed-observation-zero-defect-on-a-different-task",
+      "role": "primary",
+      "statement_sha256": "ee8bd667cf74e8dfcd8100130f9c5bf12aafd097e4fa2e76e8ce30014631697e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "changed-observation-zero-defect-on-a-different-task",
+      "role": "secondary",
+      "statement_sha256": "ee8bd667cf74e8dfcd8100130f9c5bf12aafd097e4fa2e76e8ce30014631697e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Changing the direct report alters the input cochain and its curvature. The original task retains its defect three.",
+    "reviewed_statement_sha256": "ee8bd667cf74e8dfcd8100130f9c5bf12aafd097e4fa2e76e8ce30014631697e",
+    "slug": "changed-observation-zero-defect-on-a-different-task",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Changing the direct observation 7 to 4 gives d1 c'=0, Phi1'=0: a different input, not a repair of the …"
+}

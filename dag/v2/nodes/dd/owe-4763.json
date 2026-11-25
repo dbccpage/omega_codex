@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "ca5bee82da918de2fc64b6d90c6f91beb5011bcac5027975ba093dc7f19f7dd8",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_13.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4763",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4763",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4763"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4763::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Rational polynomial factorisation by Berlekamp/Hensel lifting Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_13.md (sha256 ca5bee82da91), factor row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "253cded1b92fd0e4cdec405384e343ac06e932dc9bd4313eb0c2f7a6e31811a1",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "rational-polynomial-berlekamp-hensel-factorization",
+      "role": "primary",
+      "statement_sha256": "253cded1b92fd0e4cdec405384e343ac06e932dc9bd4313eb0c2f7a6e31811a1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "rational-polynomial-berlekamp-hensel-factorization",
+      "role": "secondary",
+      "statement_sha256": "253cded1b92fd0e4cdec405384e343ac06e932dc9bd4313eb0c2f7a6e31811a1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03D",
+      "key": "computability",
+      "label": "Computability and recursion theory",
+      "review_slug": "rational-polynomial-berlekamp-hensel-factorization",
+      "role": "secondary",
+      "statement_sha256": "253cded1b92fd0e4cdec405384e343ac06e932dc9bd4313eb0c2f7a6e31811a1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The source factors square-free components modulo a suitable prime, lifts and recombines them and verifies by exact trial division.",
+    "reviewed_statement_sha256": "253cded1b92fd0e4cdec405384e343ac06e932dc9bd4313eb0c2f7a6e31811a1",
+    "slug": "rational-polynomial-berlekamp-hensel-factorization",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Rational polynomial factorisation by Berlekamp/Hensel lifting"
+}

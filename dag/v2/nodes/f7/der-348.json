@@ -1,0 +1,141 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/RelabelNoether.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.RelabelNoether",
+      "receipt_path": "dag/derivations/08_succession/evidence/lean_receipts/wdp_relabel_noether_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "86da31e15762badb764446d620a5308a74c3ff97efff19fee8c22ae762c81bb0",
+      "theorems": [
+        "action_kept",
+        "keep_inverse",
+        "odd_variation",
+        "stationary_iff_charge_kept",
+        "charge_conserved",
+        "involution_charge_zero",
+        "shift_symmetry",
+        "quad_charge",
+        "quad_stationary_has_equal_steps",
+        "needs_symmetry"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "c016f42e9766f91cf9050ae82129e31caa906140f3226b1ff7bf3fa1924a37e8",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_relabel_noether_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_relabel_noether_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_relabel_noether_mutations"
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "content_sha256": "385f68ec62e58802b542db1b1c3f9a72539fd872dfff5b34daa7ed11900b1dd3",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/relabel_noether.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1756ac10be73689b401ad2ec911ff8cd5b6c6d8dcbbd32763a4f153e691e5357",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/notes/wdp_relabel_noether.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5e0c68028bfd9ef93bff04c2e528f09dc6cc88187bc5928703af84093b3203d7",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_succession/der_348_relabel_noether.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "ACT-RELABEL-NOETHER",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S5_additive_cost_target"
+  ],
+  "id": "DER-348",
+  "incoming_edge_ids": [
+    "EDGE::DER-343::derives::DER-348",
+    "EDGE::DER-344::derives::DER-348",
+    "EDGE::OWE-01::supplies_terms::DER-348",
+    "EDGE::OWE-03::supplies_terms::DER-348"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-348::derives::DER-16112",
+    "EDGE::DER-348::derives::DER-16610",
+    "EDGE::DER-348::motivates_bridge::OWE-120",
+    "EDGE::DER-348::motivates_bridge::OWE-3087",
+    "EDGE::DER-348::motivates_bridge::OWE-3827",
+    "EDGE::DER-348::motivates_bridge::OWE-4051",
+    "EDGE::DER-348::motivates_bridge::OWE-4052",
+    "EDGE::DER-348::motivates_bridge::OWE-46"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/RelabelNoether.lean (new statements for the sixth slice of the study 'where action first appears' of 2026-11-13; nothing copied from a legacy repository; only import WitnessedDifference.PathSum (DER-344), of which the full step relation Full is used, and through it FinitePath and duration of TFQ-0550 and Relabel, push and total_kept of DER-343; formal statements about integer costs on an arbitrary type of configurations; none is an operational specification or a performed witnessing, and none is a statement about a physical system, a derivative, a limit or an equation of motion). Supplied and not derived: a type V of configurations; a cost L : V -> V -> Int on steps (S5_additive_cost_target); two maps s, t : V -> V with Symmetry L s t, which says t (s x) = x, s (t x) = x and L (s x) (s y) = L x y for all x, y. No phase and no amplitude carrier is used. (1) Definitions. twoStepCost L x0 x x2 = L x0 x + L x x2. charge L s t u v = L u (s v) - L u (t v): the cost of the step with its far end moved forward by s, minus the cost with it moved back by t. StationaryAt L s t x0 x x2 says twoStepCost L x0 (s x) x2 = twoStepCost L x0 (t x) x2. This is the only variation considered: the middle configuration moved one place forward and one place back along the relabelling. (2) The action is kept. Under Symmetry L s t the duration of every FinitePath over the full step relation, with step cost L, equals the duration of its image under s (action_kept, by total_kept of DER-343), and t keeps every step cost as well (keep_inverse). (3) Noether at one configuration. Under Symmetry L s t, twoStepCost L x0 (s x) x2 - twoStepCost L x0 (t x) x2 = charge L s t x0 x - charge L s t x x2 (odd_variation). So StationaryAt L s t x0 x x2 holds exactly when charge L s t x0 x = charge L s t x x2 (stationary_iff_charge_kept). (4) Noether along a path. For p : Nat -> V and n, if StationaryAt holds at (p i, p (i + 1), p (i + 2)) for every i < n, then charge L s t (p i) (p (i + 1)) = charge L s t (p 0) (p 1) for every i <= n (charge_conserved). (5) A relabelling that is its own inverse carries no charge: charge L s s u v = 0, with no hypothesis on L (involution_charge_zero). (6) Fixture. On the integers, quad a x y = a (y - x)^2 is kept by the shift x + 1 with inverse x - 1 (shift_symmetry); the charge of the step u -> v is 4 a (v - u), stated as a sum of four equal terms (quad_charge); for a not zero, a path with stationary interior has equal steps (quad_stationary_has_equal_steps). (7) The symmetry is needed. For the cost x y on the integers, which the shift does not keep, the configuration 5 between 1 and -1 is stationary for the shift while the charges of the two steps differ (needs_symmetry). Minima: none stated. Admissions: S0_lean_core_host; S5_additive_cost_target (the cost is an input). The relabelling and its inverse are hypotheses of each statement, not an admission of the DAG. Witnessed in the Rust mirror only, not Lean statements: on 342 pairs of a cost table on three or four residues and a rotation that keeps it, the interior of a path of five configurations is stationary exactly when the charge is the same on every step (the converse direction of (4) on these instances). Compared and not imported: DER-107 (charge_const: a first-order statement on integer polynomial weights over pairs of integers, with a supplied generator and dual numbers; the statement here uses no derivative, any configuration type and a relabelling with an inverse); DER-345 (amp_relabel: a mapped list with its transported kernel keeps the amplitude). OPEN/OWED, not carried: the statement over real configurations with a one-parameter group and a derivative (OWE-46); a relabelling without an inverse; a variation of the middle configuration other than along the relabelling; a charge for a symmetry that keeps the cost only up to a difference of a function of the ends; any link from the charge to a phase or to the path sum of DER-344; every limit.",
+  "statement_sha256": "669c2586bde50498a285c0bb72a9f99b0be477bb73ff3af6591f528bf554bac9",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "49",
+      "key": "variational-calculus",
+      "label": "Calculus of variations and optimal control; optimization",
+      "review_slug": "discrete-relabeling-stationarity-iff-adjacent-charge-equality",
+      "role": "primary",
+      "statement_sha256": "669c2586bde50498a285c0bb72a9f99b0be477bb73ff3af6591f528bf554bac9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08",
+      "key": "universal-algebra",
+      "label": "General algebraic systems",
+      "review_slug": "discrete-relabeling-stationarity-iff-adjacent-charge-equality",
+      "role": "secondary",
+      "statement_sha256": "669c2586bde50498a285c0bb72a9f99b0be477bb73ff3af6591f528bf554bac9",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "For the supplied invertible cost-preserving relabeling, the odd middle-vertex variation is the difference of adjacent charges. Stationarity at each interior vertex propagates constancy.",
+    "reviewed_statement_sha256": "669c2586bde50498a285c0bb72a9f99b0be477bb73ff3af6591f528bf554bac9",
+    "slug": "discrete-relabeling-stationarity-iff-adjacent-charge-equality",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A Finite Noether Statement for One Relabelling: When a Relabelling with an Inverse Keeps Every Step Cost, a Middle Configuration Is Stationary for It Exactly When the Charge of the Step In Equals the Charge of the Step Out, so the Charge Is the Same on Every Step of a Path with Stationary Interior; for the Quadratic Cost and the Shift the Charge Is 4a Times the Step"
+}

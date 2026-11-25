@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "5271ecf3295dbf41a15ee8f8c5be9dc212ca8e333141f462e35bc099bd098beb",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/notes/wdp_morphism_classes.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4049",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4049",
+  "incoming_edge_ids": [
+    "EDGE::DER-335::motivates_bridge::OWE-4049",
+    "EDGE::OWE-3000::supplies_terms::OWE-4049"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Legacy 19L57G1 bounded morphism table over objects of carrier size at most 4 (entry morphism-table-bounded); not carried, finite check here stops at 3 Read in dag/derivations/06_wdp/notes/wdp_morphism_classes.md (sha256 c1e05b561405), Scope. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "6a8df0766269ac4ab346c9d985fedb664d100eb2da87b0c6cffb925291a1eacd",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "finite-morphism-table-carrier-bound-gap",
+      "role": "primary",
+      "statement_sha256": "6a8df0766269ac4ab346c9d985fedb664d100eb2da87b0c6cffb925291a1eacd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "finite-morphism-table-carrier-bound-gap",
+      "role": "secondary",
+      "statement_sha256": "6a8df0766269ac4ab346c9d985fedb664d100eb2da87b0c6cffb925291a1eacd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "finite-morphism-table-carrier-bound-gap",
+      "role": "secondary",
+      "statement_sha256": "6a8df0766269ac4ab346c9d985fedb664d100eb2da87b0c6cffb925291a1eacd",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The source note distinguishes the legacy table through carrier size four from the current check through size three.",
+    "reviewed_statement_sha256": "6a8df0766269ac4ab346c9d985fedb664d100eb2da87b0c6cffb925291a1eacd",
+    "slug": "finite-morphism-table-carrier-bound-gap",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Legacy 19L57G1 bounded morphism table over objects of carrier size at most 4 (entry …"
+}

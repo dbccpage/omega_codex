@@ -1,0 +1,95 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/Remaining/FiniteCertificates.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.Remaining.FiniteCertificates",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_final/FiniteCertificates.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "62be72bb71337c2cd0a74ee5293c6409e971221a1accf7e3710e529556d74344",
+      "theorems": [
+        "certifies_galois"
+      ]
+    },
+    {
+      "content_sha256": "d70f7cba5055ccc8bf46ace2f0d385dab94c7f6adcca3498c52fa4f2d63c6b93",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "463dfa2c40bfea14bac4ff8fcd92046181a52ea943df555ac74470faff0d6c23",
+      "kind": "local_disk",
+      "path": "code/rust/src/mub/examples/grade_one_remaining.rs",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5d68b71e3f2d6072f3bac13de54e6b678a817005ddb8c380b5529c8c235474ff",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_08_categories_hott_operads.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "af2a15ff478b8ef6397e339a9aafa42c6e63118400f459aa24ce9105e8c2eb09",
+      "kind": "local_disk",
+      "path": "code/rust/src/category_theory/src/adjunction/galois_connection.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "INTAKE-RESULT-4832",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24832",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24832"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24832::extends_to::OWE-4832"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The table check is equivalent to joint monotonicity and the adjunction biconditional for every pair in Fin n. Adjacent monotonicity implies all-pairs monotonicity by transitivity. Identity maps pass for chain sizes 1–8 and the zero upper map fails for 2–8.",
+  "statement_sha256": "d2358864b65ca5113414bbd63fc68b1199b28f5b0cdac5b8cbf02c14b270f627",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "finite-chain-galois-connection-table-check",
+      "role": "primary",
+      "statement_sha256": "d2358864b65ca5113414bbd63fc68b1199b28f5b0cdac5b8cbf02c14b270f627",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "finite-chain-galois-connection-table-check",
+      "role": "secondary",
+      "statement_sha256": "d2358864b65ca5113414bbd63fc68b1199b28f5b0cdac5b8cbf02c14b270f627",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Adjacent checks establish monotonicity on the finite chain. The table accepts exactly the monotone pairs satisfying the adjunction biconditional.",
+    "reviewed_statement_sha256": "d2358864b65ca5113414bbd63fc68b1199b28f5b0cdac5b8cbf02c14b270f627",
+    "slug": "finite-chain-galois-connection-table-check",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Galois connection check on chains of size <= 8: both maps monotone and f(x) <= y iff x <= g(y)"
+}

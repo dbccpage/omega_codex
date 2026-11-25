@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0667::derives::DER-201",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0667",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports EmpiricalRepair; the contextual L1 weak duality is EmpiricalRepair.weak_duality applied to the slack encoding marg - u + v = k e, sum p = k S.",
+  "note_sha256": "06a47e431ee035c08b2c375d1e5e53f97162bb0a0710a6966a7cf7d483ef1c52",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-201"
+}

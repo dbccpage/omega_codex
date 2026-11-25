@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/HigherCategories.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.HigherCategories",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/HigherCategories.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "03610f95c1947683ec574897c8e5acf845cbbe17a72f85a3a1d2564c1ebe58f1",
+      "theorems": [
+        "kan_complex_is_quasi_category"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e0e5861993eac3f429981f08634379c76dd31b7f380fa689b8b88627321c98c7",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/SimplicialSet.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-4509",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24509",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24509"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24509::extends_to::OWE-4509"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Every Kan complex is a quasi-category (kan_complex_is_quasi_category).",
+  "statement_sha256": "5681dd808272412da473818f842a57192579f46d58383a7b306e1367c3d3f398",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18N",
+      "key": "higher-categories",
+      "label": "Higher categories and homotopical algebra",
+      "review_slug": "kan-complex-quasi-category",
+      "role": "primary",
+      "statement_sha256": "5681dd808272412da473818f842a57192579f46d58383a7b306e1367c3d3f398",
+      "system": "MSC2020"
+    },
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "kan-complex-quasi-category",
+      "role": "secondary",
+      "statement_sha256": "5681dd808272412da473818f842a57192579f46d58383a7b306e1367c3d3f398",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The result maps the declared Kan fillers to the declared inner fillers.",
+    "reviewed_statement_sha256": "5681dd808272412da473818f842a57192579f46d58383a7b306e1367c3d3f398",
+    "slug": "kan-complex-quasi-category",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Every Kan complex is a quasi-category (kan_complex_is_quasi_category)"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-158::extends_to::DER-10524",
+  "edge_terms_docs": [],
+  "from_id": "DER-158",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Records the carrier fixtures beside the kernel join at DER-158.",
+  "note_sha256": "342b0119563d9be8cd51637d7915c357d1bf52105ccf7bc94ee7dddea7167366",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10524"
+}

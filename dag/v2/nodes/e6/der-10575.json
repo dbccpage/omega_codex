@@ -1,0 +1,130 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Source/AdaptiveQueries.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Source.AdaptiveQueries",
+      "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/adaptive_queries_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "5305b64509047321bb8830e3dc954e67c4dd3e5bda229b29cfe5f8691fd1b930",
+      "theorems": [
+        "feasible_iff_plan",
+        "example_depth_two",
+        "example_no_depth_one",
+        "example_fixed_panel_requires_every_query",
+        "example_full_panel_identifies",
+        "timed_feasible_split",
+        "branch_elapsed_le",
+        "constant_query_can_be_skipped",
+        "strict_margin_deadline",
+        "correction_margin_at_earlier_tick",
+        "certified_plan_preserves_margin",
+        "permitted_plan_equal_on_indistinguishable",
+        "query_pair_obstructs_all_budgets",
+        "query_fiber_midpoint",
+        "panel_plan_replays",
+        "panel_fiber_bounds_give_plan"
+      ]
+    },
+    {
+      "bound_sha256": "0f87167ac3d4e186371a3f9c4ed31ef391cac872ca3b13b91d22c0eca7581804",
+      "crate": "inquiry-boundary",
+      "file": "code/rust/src/cognitive_warfare/tests/adaptive_queries.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:adaptive_queries"
+    },
+    {
+      "bound_sha256": "30d4a785208d04138723c740b0af5ffc68a6856280a2cde336379d76903d93eb",
+      "crate": "inquiry-boundary",
+      "file": "code/rust/src/cognitive_warfare/tests/intervention_planning.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:intervention_planning"
+    },
+    {
+      "content_sha256": "4cb4fcd6d8dd454761e6b20b8485dcf44066400118314ae7b8a02792f7ce8555",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/adaptive_queries.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "4bc1c48eadc594c54872519c4f9bec7425c8fe91442592ad8205561c4c9c21c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "CW-M24-ADAPTIVE-QUERIES",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10575",
+  "incoming_edge_ids": [
+    "EDGE::DER-152::extends_to::DER-10575",
+    "EDGE::OWE-01::supplies_terms::DER-10575"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [
+    "EDGE::DER-10575::derives::DER-10608"
+  ],
+  "research_map_refs": [
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In CognitiveWarfare.Source.AdaptiveQueries, 16 theorems check the following. A state set is feasible at depth n exactly when some plan of depth at most n fits every state. On the four-world fixture the example plan has depth 2 and returns the world, no plan of depth at most 1 does, and a fixed panel that identifies the worlds selects every query. A timed budget is met exactly when a constant answer fits, or an allowed first query of duration within the budget leaves both answer branches feasible with the remaining budget. For positive growth and an initial value below the margin, initial + growth * tick < margin holds exactly when tick is at most (margin - initial - 1) / growth. A permitted plan gives equal answers on states that the allowed queries do not separate, so such a pair with a value gap above the tolerance blocks every budget. Axioms used are within propext and Quot.sound. The Rust port code/rust/src/cognitive_warfare/src/adaptive_queries.rs is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/adaptive_queries.rs (8 tests) and code/rust/src/cognitive_warfare/tests/intervention_planning.rs (19 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.",
+  "statement_sha256": "02d7c2b7bd3de5c8c40c1ebd35b58149e65a84530e8f532b5447c1a36d14d454",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "finite-adaptive-query-depth-and-time-budget-characterizations",
+      "role": "primary",
+      "statement_sha256": "02d7c2b7bd3de5c8c40c1ebd35b58149e65a84530e8f532b5447c1a36d14d454",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "finite-adaptive-query-depth-and-time-budget-characterizations",
+      "role": "secondary",
+      "statement_sha256": "02d7c2b7bd3de5c8c40c1ebd35b58149e65a84530e8f532b5447c1a36d14d454",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "finite-adaptive-query-depth-and-time-budget-characterizations",
+      "role": "secondary",
+      "statement_sha256": "02d7c2b7bd3de5c8c40c1ebd35b58149e65a84530e8f532b5447c1a36d14d454",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Feasibility corresponds to a bounded decision plan. The stated four-world task needs depth two, and the timed criterion budgets each response branch.",
+    "reviewed_statement_sha256": "02d7c2b7bd3de5c8c40c1ebd35b58149e65a84530e8f532b5447c1a36d14d454",
+    "slug": "finite-adaptive-query-depth-and-time-budget-characterizations",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Bounded binary query plans and the open-margin deadline"
+}

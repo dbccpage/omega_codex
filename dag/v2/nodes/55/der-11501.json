@@ -1,0 +1,132 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/PhaseKernels/GaussNorm.lean",
+      "kind": "lean_decl",
+      "module": "PhaseKernels.GaussNorm",
+      "receipt_path": "dag/derivations/10_finite_qm_core/phase_kernels/gauss_norm/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "00b266b92ac92857d18e351417c399645787f24d9d618dde040a7d132013577f",
+      "theorems": [
+        "sum_zero",
+        "sum_add",
+        "sum_comm",
+        "sum_first",
+        "cost_sub",
+        "gauss_norm"
+      ]
+    },
+    {
+      "bound_sha256": "7d0b47d9f2fb3f3cf02be3623c76daedd26b03bda0aa5d08fee60df2f9c49acf",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_gauss_norm.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_gauss_norm"
+    },
+    {
+      "bound_sha256": "0a33f8e91f2a6e1f7b0ae561778c61405515eb1788c186c52e0f905b20f2ae9d",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_gauss_norm_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_gauss_norm_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_gauss_norm_mutations"
+    },
+    {
+      "content_sha256": "9da04cca4c0aba16c3c8bb04500c4797b45e5b2e72d6824e9469f6d5aa7b4025",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/phase_kernels/gauss_norm.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "aa18e3962d20f94ac8d2aa0c76259d7fbc49aeed09c6aa02c9b7e7e9e7fef68d",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/phase_kernels/ring.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "adee39ba0ce0303ef192197627b7484db10330fc7a157e0e4bc193acfae2f4cd",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_finite_qm_core/phase_kernels/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d2ab66dd2e9fd0cf5c38a84df16aaa9a2aefb8c2c3d1925f9c9b2ab72cded5e4",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_finite_qm_core/schrodinger_from_terms.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PHASE-KERNELS-GAUSS-NORM",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-11501",
+  "incoming_edge_ids": [
+    "EDGE::DER-11500::derives::DER-11501",
+    "EDGE::OWE-01::supplies_terms::DER-11501"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust module forms G and G- as count vectors and their cyclic product; the test reduces the product minus p modulo the cyclotomic polynomial, for every odd prime to 31 and every coefficient pair, and runs one control per term plus the sign law."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-11501::derives::DER-11506",
+    "EDGE::DER-11501::derives::DER-11515"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/PhaseKernels/GaussNorm.lean (new; core only, axioms within propext and Quot.sound; imports PhaseKernels.QuadraticMassKeeping, DER-11500). On the terms of DER-11500, for c(d) = alpha d^2 + beta d + gamma with p not dividing alpha, G, the sum over x < p of z^(c(x)), and its partner G-, the sum over x < p of z^(-c(x)), satisfy G G- = p ones (gauss_norm). Route: expand the product into a double sum of z^(c(x) - c(y)), shift the inner sum by y (shift_invariant), exchange the sums (sum_comm), and apply row_orth to every nonzero shift and row_diag to shift 0 (sum_first). Read with conj z = z^(-1), so that G- = conj G, this is |G(alpha, beta)|^2 = p, the prime-field part of OWE-3123; that reading is a term. Fixture: the terms are met together by Z/7, z = 2, p = 3, where G G- = 3 by decide. Rust: G G- = p in Z[z] for every odd prime p up to 31, every alpha not 0 mod p and every beta, with Phi_p computed by exact division. Controls for each term: alpha = 0 gives p^2 or 0, p = 2 gives 0 (G = 1 + z = 0), and the composite modulus 9 with alpha = 3 gives G = 3 + 6 z^3 and the product 27. Checked in Rust only, for p up to 31 and not in Lean: the sign law g_p^2 = (-1)^((p-1)/2) p. The prime-power fields of OWE-3123 and the sign law for every p stay owed there. Known result (Gauss); no novelty is claimed. Four statement mutations fail to compile.",
+  "statement_sha256": "fbd7e5f878526e8417131c08094e3b516f941ad6d536592cc3e3d25048517c57",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "quadratic-gauss-sum-times-opposite-phase-sum-equals-prime",
+      "role": "primary",
+      "statement_sha256": "fbd7e5f878526e8417131c08094e3b516f941ad6d536592cc3e3d25048517c57",
+      "system": "MSC2020"
+    },
+    {
+      "code": "43",
+      "key": "harmonic-analysis",
+      "label": "Abstract harmonic analysis",
+      "review_slug": "quadratic-gauss-sum-times-opposite-phase-sum-equals-prime",
+      "role": "secondary",
+      "statement_sha256": "fbd7e5f878526e8417131c08094e3b516f941ad6d536592cc3e3d25048517c57",
+      "system": "MSC2020"
+    },
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "quadratic-gauss-sum-times-opposite-phase-sum-equals-prime",
+      "role": "secondary",
+      "statement_sha256": "fbd7e5f878526e8417131c08094e3b516f941ad6d536592cc3e3d25048517c57",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Expanding and shifting the finite double sum kills the nonzero differences by the root identity, leaving the stated prime multiple.",
+    "reviewed_statement_sha256": "fbd7e5f878526e8417131c08094e3b516f941ad6d536592cc3e3d25048517c57",
+    "slug": "quadratic-gauss-sum-times-opposite-phase-sum-equals-prime",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Gauss-sum norm: a quadratic Gauss sum times its partner sum is p at every odd prime"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-187::extends_to::DER-190",
+  "edge_terms_docs": [],
+  "from_id": "DER-187",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "a direct machine model next to the TM0 of the Turing node; cited, not imported.",
+  "note_sha256": "1e391c8db12a0fd53cefc055dd016994fdd0f7860a86ac87071e6f97a518f373",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-190"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-44978::derives::DER-44982",
+  "edge_terms_docs": [],
+  "from_id": "DER-44978",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "upgrades DER-44978 boundary classification to strict 3-uniform linearity and exact x1 parsimony.",
+  "note_sha256": "9f24fc33118dd501325fd3f79013a98dfcbeef4c6fc7a2e11518d79d53c65789",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-44982"
+}

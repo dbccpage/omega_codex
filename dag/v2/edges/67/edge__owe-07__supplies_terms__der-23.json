@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-07::supplies_terms::DER-23",
+  "edge_terms_docs": [],
+  "from_id": "OWE-07",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Node DER-23 requires explicit admission(s) provided by OWE-07.",
+  "note_sha256": "1fefe5cbfea3ee208bb6318f110276765f5c9b03160cb237ca56e624aaba6fd5",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "operational_witness_acquisition_invocation_terms"
+  ],
+  "to_id": "DER-23"
+}

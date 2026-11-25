@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "7325faa7e55d87fd5d3391fbab8af8aa3fdf2960436f909a4c07d728e8181a04",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/AllDegreeCurvature.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3423",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3423",
+  "incoming_edge_ids": [
+    "EDGE::DER-120::motivates_bridge::OWE-3423",
+    "EDGE::OWE-3000::supplies_terms::OWE-3423"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Curvature F_a = d a + a^2 of an odd connection in a parity DGA is even Read in lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/AllDegreeCurvature.lean (sha256 7325faa7e55d), curvature_even. A check exists (papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/AllDegreeCurvature.lean:curvature_even) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "d4b3caaf83df396554d5c4f99d0536a4e1a8254d5789b7f99bf0e1fe3a024c90",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "even-curvature-of-odd-connection",
+      "role": "primary",
+      "statement_sha256": "d4b3caaf83df396554d5c4f99d0536a4e1a8254d5789b7f99bf0e1fe3a024c90",
+      "system": "MSC2020"
+    },
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "even-curvature-of-odd-connection",
+      "role": "secondary",
+      "statement_sha256": "d4b3caaf83df396554d5c4f99d0536a4e1a8254d5789b7f99bf0e1fe3a024c90",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The odd connection gives even curvature in the declared grading.",
+    "reviewed_statement_sha256": "d4b3caaf83df396554d5c4f99d0536a4e1a8254d5789b7f99bf0e1fe3a024c90",
+    "slug": "even-curvature-of-odd-connection",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Curvature F_a = d a + a^2 of an odd connection in a parity DGA is even"
+}

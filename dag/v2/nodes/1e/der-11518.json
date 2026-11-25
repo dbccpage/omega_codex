@@ -1,0 +1,156 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/PhaseKernels/CyclotomicQuadraticSqrt.lean",
+      "kind": "lean_decl",
+      "module": "PhaseKernels.CyclotomicQuadraticSqrt",
+      "receipt_path": "dag/derivations/10_finite_qm_core/phase_kernels/cyclotomic_sqrt_conductor/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "81c431427fc2114d698ae99b1bb49d362556d463d31c9a3f22aad0bb2bc9d152",
+      "theorems": [
+        "neg_mul_S",
+        "neg_mul_neg_S",
+        "neg_add_S",
+        "intMul_zero",
+        "intMul_one",
+        "intMul_nat",
+        "intMul_neg",
+        "intMul_mul",
+        "intMul_neg_one",
+        "intMul_two",
+        "intMul_neg_two",
+        "isPrimeNat_ge_two",
+        "isPrimeNat_dvd_eq",
+        "euclid_nat_of_isPrime",
+        "euclid_int_of_isPrime",
+        "isOddPrime_ge_three",
+        "not_dvd_two_of_isOddPrime",
+        "exactOrder_subroot",
+        "fourth_root_sq_eq_neg_one",
+        "eighth_root_pow4_eq_neg_one",
+        "eighth_root_pow7_eq_neg_pow3",
+        "eighth_root_pow6_eq_neg_pow2",
+        "eighth_root_sqrt_two",
+        "eighth_root_sqrt_two_sub",
+        "eighth_root_sqrt_neg_two",
+        "eighth_root_sqrt_neg_two_sub",
+        "natProd_pos",
+        "dvd_natProd_of_mem",
+        "spec_val_natAbs",
+        "spec_absVal_pos",
+        "spec_absVal_dvd_conductor",
+        "signedPrimeInt_mod4",
+        "signedPrimeProd_mod4",
+        "signedPrimeProd_natAbs",
+        "oddGaussProd_sq",
+        "int_eq_or_neg_of_natAbs_eq",
+        "cyclotomic_sqrt_of_conductor_dvd",
+        "cyclotomic_sqrt_exists_of_conductor_dvd",
+        "cyclotomic_sqrt_scaled",
+        "fixture_sqrt_neg3_n3",
+        "fixture_sqrt_5_n5",
+        "s17_nzd",
+        "s17_exact8",
+        "fixture_sqrt_2_neg2_neg1_n8",
+        "zeta6_exactOrder_eisenstein",
+        "conductor_three_not_dvd_six",
+        "nat_sq_ne_three_mul_sq_aux",
+        "int_natAbs_sq_eq",
+        "int_sq_ne_three_mul_sq",
+        "sqrt3_not_in_q_omega",
+        "sqrt3_not_in_q_omega_rat",
+        "searchMissingPrime_spec",
+        "firstMissingQuadraticPrime_spec",
+        "first_missing_quadratic_prime_120_eq_7",
+        "first_missing_quadratic_prime_controls"
+      ]
+    },
+    {
+      "bound_sha256": "1c41a056a2927dadd65a2adf5640df75f12e647fa813261e546d47a10e3cb6d2",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_cyclotomic_sqrt_conductor.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_cyclotomic_sqrt_conductor"
+    },
+    {
+      "bound_sha256": "9b6971e49307380742269fc77d90d7a8763992acf87bebc99488963055ab0350",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_cyclotomic_sqrt_conductor_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_cyclotomic_sqrt_conductor_mutations"
+    },
+    {
+      "content_sha256": "0350b2ea043a6896c4b9738b0a75846ae66eb555a979aed7f1dc27bfb8d1fa15",
+      "kind": "local_disk",
+      "path": "code/rust/src/number_theory/src/cyclotomic_field.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "d98bb444a5829195c8fdeb36162203b03927b60f62cff21b9e673d004dc99b0d",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_finite_qm_core/phase_kernels/cyclotomic_sqrt_conductor/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "PHASE-KERNELS-CYCLOTOMIC-QUADRATIC-SQRT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-11518",
+  "incoming_edge_ids": [
+    "EDGE::DER-11510::derives::DER-11518",
+    "EDGE::DER-11516::derives::DER-11518",
+    "EDGE::OWE-01::supplies_terms::DER-11518"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-11518::extends_to::OWE-3850"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/PhaseKernels/CyclotomicQuadraticSqrt.lean (core Lean 4.33.0 only, restricted to propext and Quot.sound, zero Classical.choice; imports PhaseKernels.PrimeGaussSignLaw, DER-11516, and PhaseKernels.RootOrderAllModuli, DER-11510): establishes exactOrder_subroot, fourth- and eighth-root radicals (fourth_root_sq_eq_neg_one, eighth_root_sqrt_two, eighth_root_sqrt_neg_two), computable quadConductor, and constructive cyclotomic square-root existence whenever quadConductor d divides n (cyclotomic_sqrt_of_conductor_dvd, cyclotomic_sqrt_exists_of_conductor_dvd, cyclotomic_sqrt_scaled); includes d in {-3, 5, 2, -2, -1} fixtures, necessity countermodel sqrt3_not_in_q_omega and sqrt3_not_in_q_omega_rat in Q(zeta_6) = Q(omega), and first_missing_quadratic_prime_120_eq_7, paired with the 14 x 120 = 1680 sqrt_of_integer census in checks_g07, discharging OWE-3850.",
+  "statement_sha256": "b1ad54bfeec61ed1d21e2ca1cfbeb9f91c06043ba460eb39796c40bff189cb0f",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "cyclotomic-square-root-construction-from-conductor-divisibility",
+      "role": "primary",
+      "statement_sha256": "b1ad54bfeec61ed1d21e2ca1cfbeb9f91c06043ba460eb39796c40bff189cb0f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "cyclotomic-square-root-construction-from-conductor-divisibility",
+      "role": "secondary",
+      "statement_sha256": "b1ad54bfeec61ed1d21e2ca1cfbeb9f91c06043ba460eb39796c40bff189cb0f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The radical construction uses exact-order subroots and the given conductor divisor. The necessity control and bounded census have their own explicit ranges.",
+    "reviewed_statement_sha256": "b1ad54bfeec61ed1d21e2ca1cfbeb9f91c06043ba460eb39796c40bff189cb0f",
+    "slug": "cyclotomic-square-root-construction-from-conductor-divisibility",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Cyclotomic quadratic radicals, conductor divisibility criterion, and 1680-pair census"
+}

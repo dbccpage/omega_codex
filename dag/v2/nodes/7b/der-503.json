@@ -1,0 +1,104 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/Owe41Counterexample.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.Owe41Counterexample",
+      "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_owe41_counterexample_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e4aa1beed1fbad2a1e36cb0285a68cef635f384954b142d627e8f4bd7ca0638b",
+      "theorems": [
+        "clearedRev_wf",
+        "clearedRev_loopFree",
+        "clearedRev_hyps",
+        "clearedRev_cost",
+        "owe41_counterexample",
+        "owe41_as_worded_false"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "a038fb844df659e67a4b964fe7c77604ed560cbc5b0884fee54a0df057d72cdd",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_owe41_counterexample_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_owe41_counterexample_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_owe41_counterexample_mutations"
+    },
+    {
+      "content_sha256": "dde20148d97ed49e50f22359fc6db8dd89d068ed4d8e6d1fcd75cbd44d2d8bb7",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_succession/owe_41_obstruction_readings_cost_bound_attainment_every_target.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "SPINE-R3-OWE41-AS-WORDED-REFUTED",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-503",
+  "incoming_edge_ids": [
+    "EDGE::DER-95::derives::DER-503",
+    "EDGE::OWE-01::supplies_terms::DER-503"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [
+    "EDGE::DER-503::derives::DER-16104",
+    "EDGE::DER-503::derives::DER-9347",
+    "EDGE::DER-503::derives::DER-9348",
+    "EDGE::DER-503::motivates_bridge::OWE-41"
+  ],
+  "research_map_refs": [
+    "N04",
+    "N12"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/Owe41Counterexample.lean (review of PR #77, item 77-C, 2026-11-13; the counterexample text was compiled by the reviewer against c4247148381623c7006717dd558b4b81ae74f9e1 and is reconstructed unchanged apart from naming; layer structural obstruction): the fixture clearedRev of WitnessedDifference.ObstructionReadings (DER-95) is well formed (clearedRev_wf), loop-free (clearedRev_loopFree), has a = 0 and b = 0 or 1 (clearedRev_hyps) and costA clearedRev = 4 (clearedRev_cost); no n has Reach17 givenA clearedRev n with n + 3 = costA clearedRev (owe41_counterexample), since that would force n = 1 and fewest_depends_on_listing excludes a one-change run through Reach17.toReachAll; hence the givenA half of OWE-41 as stated on St listings is false (owe41_as_worded_false). Not claimed: anything about the givenB half with costB, and any replacement statement; a candidate replacement (a listing hypothesis, or a conclusion up to permutation of listings) is open under OWE-41.",
+  "statement_sha256": "b71fa7d50c2d76e93b7b10d49bb5e85b4b06c25112762f21ee18391961a22912",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "reversed-listing-counterexample-to-given-a-cost-attainment",
+      "role": "primary",
+      "statement_sha256": "b71fa7d50c2d76e93b7b10d49bb5e85b4b06c25112762f21ee18391961a22912",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "reversed-listing-counterexample-to-given-a-cost-attainment",
+      "role": "secondary",
+      "statement_sha256": "b71fa7d50c2d76e93b7b10d49bb5e85b4b06c25112762f21ee18391961a22912",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The four-cost fixture would require a one-step path. The comparison class of list-valued Reach17 paths excludes it.",
+    "reviewed_statement_sha256": "b71fa7d50c2d76e93b7b10d49bb5e85b4b06c25112762f21ee18391961a22912",
+    "slug": "reversed-listing-counterexample-to-given-a-cost-attainment",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "OWE-41 as Worded on Listings Is Refuted: the Fixture clearedRev Meets Every Hypothesis and Misses the Cost Bound"
+}

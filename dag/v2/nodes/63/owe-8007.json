@@ -1,0 +1,67 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "609e4d834bb100d72106af42ef9e6509c25f07bc86d0076a2bf0757712bea947",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10513_paper002_institutions.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "CW-M03-HOST-LOGS",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8007",
+  "incoming_edge_ids": [
+    "EDGE::DER-209::motivates_bridge::OWE-8007",
+    "EDGE::OWE-01::supplies_terms::OWE-8007"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N22"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Paper 002 citation files, deposit tooling, render receipts, census scripts, and package logs are host observations or unchecked history. They are not finite theorems in CognitiveWarfare.Paper002Institutions.",
+  "statement_sha256": "414551b71822bc76e236fe1dba51b8266dc50bbcc86e4b6a3db535008c76c8e8",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "institutional-citation-deposit-and-census-custody",
+      "role": "primary",
+      "statement_sha256": "414551b71822bc76e236fe1dba51b8266dc50bbcc86e4b6a3db535008c76c8e8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "62",
+      "key": "statistics",
+      "label": "Statistics",
+      "review_slug": "institutional-citation-deposit-and-census-custody",
+      "role": "secondary",
+      "statement_sha256": "414551b71822bc76e236fe1dba51b8266dc50bbcc86e4b6a3db535008c76c8e8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The citation, deposit, render and census records concern source and host custody alongside the institution fixtures.",
+    "reviewed_statement_sha256": "414551b71822bc76e236fe1dba51b8266dc50bbcc86e4b6a3db535008c76c8e8",
+    "slug": "institutional-citation-deposit-and-census-custody",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Paper 002 host logs are observations"
+}

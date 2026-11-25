@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "df8850e17bb4c36c6b9ac696afe108c2e0ea5eba5deeed91688ee4ccebb090fc",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-wave5-sol-design.answer.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4026",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4026",
+  "incoming_edge_ids": [
+    "EDGE::DER-9154::motivates_bridge::OWE-4026",
+    "EDGE::OWE-3000::supplies_terms::OWE-4026"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): [model] Conjugate duplication with half-weight readout Q_pair(E(z)) = Q(z) preserved by permutations commuting with the pairing involution. Read in dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-wave5-sol-design.answer.md (sha256 df8850e17bb4), sec 3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "b06e200e46c78f04ad7a2f4e1a326fc09910f5de1e1abfe7bd640f3dfbbf90bc",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "conjugate-pair-duplication-half-weight-isometry",
+      "role": "primary",
+      "statement_sha256": "b06e200e46c78f04ad7a2f4e1a326fc09910f5de1e1abfe7bd640f3dfbbf90bc",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "conjugate-pair-duplication-half-weight-isometry",
+      "role": "secondary",
+      "statement_sha256": "b06e200e46c78f04ad7a2f4e1a326fc09910f5de1e1abfe7bd640f3dfbbf90bc",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "conjugate-pair-duplication-half-weight-isometry",
+      "role": "secondary",
+      "statement_sha256": "b06e200e46c78f04ad7a2f4e1a326fc09910f5de1e1abfe7bd640f3dfbbf90bc",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The duplicate conjugate coordinates recover the original mass under half weighting. Permutations commuting with the pairing preserve conjugate-paired images, with block terms needed for individual sector masses.",
+    "reviewed_statement_sha256": "b06e200e46c78f04ad7a2f4e1a326fc09910f5de1e1abfe7bd640f3dfbbf90bc",
+    "slug": "conjugate-pair-duplication-half-weight-isometry",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "[model] Conjugate duplication with half-weight readout Q_pair(E(z)) = Q(z) preserved by permutations …"
+}

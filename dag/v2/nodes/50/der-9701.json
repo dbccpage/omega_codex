@@ -1,0 +1,182 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/BornNormalizationLaws.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.BornNormalizationLaws",
+      "receipt_path": "dag/derivations/10_finite_qm_core/born_normalization_laws/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "33d11e80ec4568641c0fedb446569014cb936087dbff7868e0e49bb927e5a43f",
+      "theorems": [
+        "total_nil",
+        "total_cons",
+        "normalized_unit_sum",
+        "normalize_idempotent",
+        "total_scale",
+        "normalize_scale_invariant",
+        "normalize_zero_iff",
+        "lt_iff_not_le",
+        "mul_le_mul_right_pos",
+        "normalize_le_iff",
+        "normalize_lt_iff",
+        "normalize_eq_iff",
+        "normalize_pos_iff",
+        "le_add_of_nonneg_left",
+        "total_nonneg",
+        "weight_le_total",
+        "normalize_unit_interval",
+        "iabs_nonneg",
+        "coordDefect_nonneg",
+        "coordDefect_eq_zero_iff",
+        "coordDefect_pos_iff",
+        "oppositeSigns_iff_mul_neg",
+        "coordDefect_eq_zero_iff_mul_nonneg",
+        "l1Defect_eq_sum",
+        "l1Defect_nonneg",
+        "l1Defect_eq_zero_iff",
+        "l1Defect_pos_iff",
+        "l1Defect_eq_zero_iff_mul_nonneg",
+        "power_sum_disjoint",
+        "pow_le_pow_left",
+        "pow_lt_pow_left",
+        "pow_add_strict",
+        "witness_root_strict_step",
+        "int_two_mul",
+        "int_eight_mul",
+        "int_thirtytwo_mul",
+        "mixPlus_eq",
+        "mixMinus_eq",
+        "mixTotal_eq",
+        "localMass_neg",
+        "mul_neg_right",
+        "localMass_pos",
+        "mix_sign_flip_swap",
+        "mix_imbalance",
+        "mix_imbalance_sign_flip",
+        "flipDistanceNum_eq",
+        "flip_distance_formula",
+        "flip_distance_pos_iff",
+        "branchDistanceNum_eq",
+        "branch_distance_formula",
+        "branch_distances_sum_to_one",
+        "hadamard_mixing_certificate",
+        "frob_is_trace",
+        "ext_of_parts",
+        "basis_decomposition",
+        "half_add_half",
+        "cancel_double",
+        "linear_functional_is_frob",
+        "frob_weight_unique",
+        "rankOne_det_zero",
+        "frob_rankOne_eq_inner_mod_sq",
+        "rankOne_basis",
+        "frob_rankOne_basis"
+      ]
+    },
+    {
+      "bound_sha256": "e41bcb95abfa857ad227474961fd4014505b08c448edf78edb9ee1c620899177",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_born_normalization_laws.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_born_normalization_laws"
+    },
+    {
+      "bound_sha256": "4d6d4d11593de7b468fc5b911af93c00cba5fd3c044e99ca4c77e34a46cad178",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_born_normalization_laws_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_born_normalization_laws_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_born_normalization_laws_mutations"
+    },
+    {
+      "content_sha256": "e3a558efba6281fd6b436b11d858a6c30c9f788064935d554150bf01c7fc89bc",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_finite_qm_core/born_normalization_laws/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "QM020-BORN-NORMALIZATION-LAWS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9701",
+  "incoming_edge_ids": [
+    "EDGE::DER-263::derives::DER-9701",
+    "EDGE::DER-9154::derives::DER-9701",
+    "EDGE::DER-9700::motivates_bridge::DER-9701",
+    "EDGE::OWE-01::supplies_terms::DER-9701"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "rust_correspondence": "Replays normalization, the l1 defect, the Hadamard witness and the trace form on exact rational and integer data."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9701::motivates_bridge::IMG-03"
+  ],
+  "research_map_refs": [
+    "N29",
+    "N30",
+    "N31"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/BornNormalizationLaws.lean (core-only reconstruction of TFQM QM-020 Theorems 1, 2a and 7 and the 2026-10-20 supplement; imports ConditionalCoordinateLift (DER-9154) for the unit-sum law and ShadowPhaseBlindDescent (DER-263) for finite sums; finite bookkeeping identities only). (1) Normalization over the constructive rationals: normalized weights sum to one (normalized_unit_sum), lie in the unit interval (normalize_unit_interval), are idempotent (normalize_idempotent), are invariant under a nonzero scale (total_scale, normalize_scale_invariant), vanish exactly where the weight vanishes (normalize_zero_iff), and preserve order, strict order, equality and positivity (normalize_le_iff, normalize_lt_iff, normalize_eq_iff, normalize_pos_iff); helpers total_nil, total_cons, total_nonneg, weight_le_total, lt_iff_not_le, mul_le_mul_right_pos, le_add_of_nonneg_left. (2) The l1 additivity defect over the integers: the coordinate defect is nonnegative and is zero exactly when the two entries do not have opposite signs (iabs_nonneg, coordDefect_nonneg, coordDefect_eq_zero_iff, coordDefect_pos_iff, oppositeSigns_iff_mul_neg, coordDefect_eq_zero_iff_mul_nonneg); the list defect is the sum of coordinate defects, is zero exactly when no pair has opposite signs and positive exactly when some pair does (l1Defect_eq_sum, l1Defect_nonneg, l1Defect_eq_zero_iff, l1Defect_pos_iff, l1Defect_eq_zero_iff_mul_nonneg). (3) Disjointly supported vectors have additive n-th power sums for n > 0 (power_sum_disjoint), and for p >= 2 and positive a, b the strict step (a + b)^p > a^p + b^p holds (pow_le_pow_left, pow_lt_pow_left, pow_add_strict, witness_root_strict_step). (4) Parametric Hadamard witness for x y nonzero: the mixed totals, imbalance, flip distance and branch distances have the stated closed forms with denominators cleared, the branch distances sum to one, and the certificate collects them (mixPlus_eq, mixMinus_eq, mixTotal_eq, localMass_neg, mul_neg_right, localMass_pos, mix_sign_flip_swap, mix_imbalance, mix_imbalance_sign_flip, flipDistanceNum_eq, flip_distance_formula, flip_distance_pos_iff, branchDistanceNum_eq, branch_distance_formula, branch_distances_sum_to_one, hadamard_mixing_certificate; arithmetic helpers int_two_mul, int_eight_mul, int_thirtytwo_mul). (5) On Hermitian two-by-two matrices over the Gaussian rationals the Frobenius pairing is the trace form (frob_is_trace), every matrix decomposes in the Pauli basis (ext_of_parts, basis_decomposition, half_add_half, cancel_double), every linear functional is a Frobenius pairing with a unique representative (linear_functional_is_frob, frob_weight_unique), rank-one matrices have zero determinant and their pairing is the squared modulus of the inner product (rankOne_det_zero, frob_rankOne_eq_inner_mod_sq, rankOne_basis, frob_rankOne_basis). Not stated: the Born rule, the Hilbert lift, unitary dynamics, real p > 1 norms (Theorem 2b) or a Gleason-type uniqueness. A Rust check replays the identities on exact values and twelve statement mutations fail to compile.",
+  "statement_sha256": "1cc8fd62f6fccbaebabb43382d95c67bb5d26a8eb404d0eefbc767a9aef2724f",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "finite-normalization-hadamard-and-hermitian-trace-identities",
+      "role": "primary",
+      "statement_sha256": "1cc8fd62f6fccbaebabb43382d95c67bb5d26a8eb404d0eefbc767a9aef2724f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "finite-normalization-hadamard-and-hermitian-trace-identities",
+      "role": "secondary",
+      "statement_sha256": "1cc8fd62f6fccbaebabb43382d95c67bb5d26a8eb404d0eefbc767a9aef2724f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "finite-normalization-hadamard-and-hermitian-trace-identities",
+      "role": "secondary",
+      "statement_sha256": "1cc8fd62f6fccbaebabb43382d95c67bb5d26a8eb404d0eefbc767a9aef2724f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "finite-normalization-hadamard-and-hermitian-trace-identities",
+      "role": "secondary",
+      "statement_sha256": "1cc8fd62f6fccbaebabb43382d95c67bb5d26a8eb404d0eefbc767a9aef2724f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The registration combines finite rational weight normalization, absolute-sum defects, Hadamard controls and two-by-two Hermitian trace pairing.",
+    "reviewed_statement_sha256": "1cc8fd62f6fccbaebabb43382d95c67bb5d26a8eb404d0eefbc767a9aef2724f",
+    "slug": "finite-normalization-hadamard-and-hermitian-trace-identities",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Born normalization laws, the finite l1 defect, Hadamard mixing and the trace form on two-by-two Hermitian matrices"
+}

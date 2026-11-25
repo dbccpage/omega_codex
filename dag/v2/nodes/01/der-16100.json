@@ -1,0 +1,85 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ConstructorFibreTwoness.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ConstructorFibreTwoness",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/der_16100.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "7fe498aa35956771c1972505d2389494075d9b25fa63cd8ce64125097fa950dc",
+      "theorems": [
+        "unequal_tags",
+        "two_cases",
+        "at_most_one_iff",
+        "matches_derived_floor",
+        "false_index_at_most_one",
+        "true_index_one_tag_two_values"
+      ]
+    },
+    {
+      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "CONSTRUCTOR-FIBRE-TWONESS",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16100",
+  "incoming_edge_ids": [
+    "EDGE::DER-14200::derives::DER-16100",
+    "EDGE::DER-401::derives::DER-16100",
+    "EDGE::OWE-01::supplies_terms::DER-16100"
+  ],
+  "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16100::extends_to::OWE-206"
+  ],
+  "research_map_refs": [
+    "N03",
+    "N05"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For each data-valued inductive family in any well-formed extension, its case eliminator defines a constructor tag. At a fixed index two distinct values are equivalent to two inhabited distinct tags or two distinct values in one tag fibre. The external proof schema and the constructive uniform theorem cover empty, indexed and dependent constructor arguments.",
+  "statement_sha256": "3b5e06e38421ae95a5dafc929c1da91a26bdda5c681bba1f3ec6a33871b4f24e",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "03B38",
+      "key": "type-theory",
+      "label": "Type theory",
+      "review_slug": "constructor-tag-and-fibre-characterization-of-two-distinct-values",
+      "role": "primary",
+      "statement_sha256": "3b5e06e38421ae95a5dafc929c1da91a26bdda5c681bba1f3ec6a33871b4f24e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "constructor-tag-and-fibre-characterization-of-two-distinct-values",
+      "role": "secondary",
+      "statement_sha256": "3b5e06e38421ae95a5dafc929c1da91a26bdda5c681bba1f3ec6a33871b4f24e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "An eliminator supplies tags at a fixed index. Distinction occurs between inhabited tags or inside one tag fibre. The extension argument uses the external schema.",
+    "reviewed_statement_sha256": "3b5e06e38421ae95a5dafc929c1da91a26bdda5c681bba1f3ec6a33871b4f24e",
+    "slug": "constructor-tag-and-fibre-characterization-of-two-distinct-values",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Constructor fibres and two-ness in extensions of the type environment"
+}

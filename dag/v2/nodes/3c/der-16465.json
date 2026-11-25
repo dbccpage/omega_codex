@@ -1,0 +1,79 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/ExactMeasurementTables.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.ExactMeasurementTables",
+      "receipt_path": "dag/derivations/integration/next_50_easy/evidence/source_layout/ExactMeasurementTables.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "6d3d8d0e798d2a73d0dfdef404fd2efc692f336ebf123ddf44fdb5e6d5687028",
+      "theorems": [
+        "side_reduction_pos_reduced_exact",
+        "side_reduction_pos_trace_one",
+        "side_reduction_pos_nonnegative"
+      ]
+    },
+    {
+      "content_sha256": "fa3683a9ab2dc09108495c27b95c2676787e9beabdac596f6f4b0ab95d3f7dd0",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_50_easy/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "QUEUE-PROOF-3384",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16465",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16465"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16465::extends_to::OWE-3384"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The reduced table equals I/2. Its trace is one and the stated nonnegativity check passes.",
+  "statement_sha256": "31e2cd0eb967a3bfa152fd065b2b1ddd1932c4642929f0829ed4e7a126202f43",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "5de0faa9-608e-450b-8d04-5aa4219dad8d",
+      "key": "quantum-entanglement",
+      "label": "Quantum entanglement",
+      "review_slug": "maximally-mixed-reduced-table",
+      "role": "primary",
+      "statement_sha256": "31e2cd0eb967a3bfa152fd065b2b1ddd1932c4642929f0829ed4e7a126202f43",
+      "system": "PhySH"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "maximally-mixed-reduced-table",
+      "role": "secondary",
+      "statement_sha256": "31e2cd0eb967a3bfa152fd065b2b1ddd1932c4642929f0829ed4e7a126202f43",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The stated reduced table equals the normalized identity and satisfies the declared checks.",
+    "reviewed_statement_sha256": "31e2cd0eb967a3bfa152fd065b2b1ddd1932c4642929f0829ed4e7a126202f43",
+    "slug": "maximally-mixed-reduced-table",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The one-side reduction of the entangled table"
+}

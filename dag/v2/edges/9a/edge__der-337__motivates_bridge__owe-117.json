@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-337::motivates_bridge::OWE-117",
+  "edge_terms_docs": [],
+  "from_id": "DER-337",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "SelD is priced on the branch; whether a later step forces it, the source's closure layer, source fidelity and a common-class comparison stay open.",
+  "note_sha256": "db8f55da6a915b6dc3c2818c93f247edc1bfe8b4c697818a51d2f14216ea85b7",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-117"
+}

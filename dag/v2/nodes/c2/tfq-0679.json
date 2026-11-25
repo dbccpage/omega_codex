@@ -1,0 +1,130 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/ProjectionObstruction/CAQD/ErrorBound.lean",
+      "kind": "lean_decl",
+      "module": "ProjectionObstruction.CAQD.ErrorBound",
+      "receipt_path": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_caqd_error_bound_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "08280df99a811fe8b7f81fee8a5cc77b427838c0be65e01fab304e4064f3f76b",
+      "theorems": [
+        "certified_tolerance_satisfaction",
+        "sumEdgeRates_le",
+        "refinement_monotonicity"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ad90c0a27f58378f7bbca1b01a858b4a4d0a9213db0965c1ed3b7832e7d90fe9",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/tfq_0679_caqd_certified_tolerance_and_refinement_monotonicity.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "86f0385808ad59e0185e1ad78e44280cc9fce58027b5d748a24c0bbbb3760d89",
+      "kind": "local_disk",
+      "path": "code/rust/src/po/caqd.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "PO-CAQD-ERROR-BOUND",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0679",
+  "incoming_edge_ids": [
+    "EDGE::DER-09::derives::TFQ-0679",
+    "EDGE::OWE-01::supplies_terms::TFQ-0679"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0680"
+    ],
+    "claim_type": "DERIVED",
+    "parents": [
+      "DER-09"
+    ],
+    "primary_rust_module": "code/rust/src/po/caqd.rs",
+    "stage": "03_finite_obstruction",
+    "uuid": "d078bc56-1dfd-54d8-afb3-77d11d247d27"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0679::derives::TFQ-0680"
+  ],
+  "research_map_refs": [
+    "N08",
+    "RT-03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Certified Adaptive Quantum Dynamics (CAQD) step error accumulation bounds and monotonic refinement certificates over finite discrete time grids. Constructively formalized in Lean 4.33.0 module ProjectionObstruction.CAQD.ErrorBound across 3 checked declaration(s).",
+  "statement_sha256": "827841556787b505ad32eadbb8cf2c0d2575b3877d87472522dbb8e166667938",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "47",
+      "key": "operator-theory",
+      "label": "Operator theory",
+      "review_slug": "step-pairing-tolerance-under-residual-domination",
+      "role": "primary",
+      "statement_sha256": "827841556787b505ad32eadbb8cf2c0d2575b3877d87472522dbb8e166667938",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "step-pairing-tolerance-under-residual-domination",
+      "role": "secondary",
+      "statement_sha256": "827841556787b505ad32eadbb8cf2c0d2575b3877d87472522dbb8e166667938",
+      "system": "MSC2020"
+    },
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "step-pairing-tolerance-under-residual-domination",
+      "role": "secondary",
+      "statement_sha256": "827841556787b505ad32eadbb8cf2c0d2575b3877d87472522dbb8e166667938",
+      "system": "PhySH"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The step sum satisfies the tolerance when every trajectory residual is dominated by the supplied lattice bound and the certificate itself is within tolerance.",
+    "reviewed_statement_sha256": "827841556787b505ad32eadbb8cf2c0d2575b3877d87472522dbb8e166667938",
+    "slug": "step-pairing-tolerance-under-residual-domination",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Caqd Certified Tolerance And Refinement Monotonicity"
+}

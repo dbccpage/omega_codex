@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-137::motivates_bridge::OWE-27",
+  "edge_terms_docs": [],
+  "from_id": "DER-137",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The module carries representative lists along Iso and records that equal length of two lists of one regime is not shown.",
+  "note_sha256": "89c8780a893da6e6574d00aeb4cfa49102aad2f2a7e3beb3122a8e049631ab35",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-27"
+}

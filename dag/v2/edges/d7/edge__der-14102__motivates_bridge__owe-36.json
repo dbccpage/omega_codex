@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-14102::motivates_bridge::OWE-36",
+  "edge_terms_docs": [],
+  "from_id": "DER-14102",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Prices unrestricted RelUndone totality across arbitrary transition systems at EM while OWE-36's concrete PairExcessCost four-change decision procedure remains open.",
+  "note_sha256": "bdfb7c06fb158e7f5186c88e83081743b621a8a2bd9769fbb5afbddc5c53f0f2",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-36"
+}

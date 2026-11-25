@@ -1,0 +1,133 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/LggrISignedBalance.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.LggrISignedBalance",
+      "receipt_path": "dag/derivations/09_information/der_9112/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a00cca79f6e51af3b9378a2f08e535e128abdfc4a25a0f1ae8bfeb4692eb117f",
+      "theorems": [
+        "source_signed_balance_from_omega",
+        "source_zero_balance_from_omega",
+        "deltaSum_cons",
+        "localPassCount_cons",
+        "globalPassCount_cons",
+        "pointwise_delta_eq_pgd_minus_ngd_indicator",
+        "pointwise_global_minus_local_indicator_eq_delta",
+        "delta_sum_eq_pgd_count_minus_ngd_count",
+        "global_minus_local_count_eq_delta_sum",
+        "global_minus_local_count_eq_pgd_minus_ngd",
+        "zero_signed_delta_iff_ngd_pgd_counts_balance",
+        "global_count_eq_local_count_iff_ngd_pgd_counts_balance",
+        "E8_signed_defect_balance"
+      ]
+    },
+    {
+      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/information.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_information"
+    },
+    {
+      "bound_sha256": "853387c0f5937c8a511c518ad3977042a454ae7caca40e5568b4fd96f9661647",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_lggr_signed_balance.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_signed_balance.json",
+      "role": "rust_check",
+      "target": "test:test_lggr_signed_balance"
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "content_sha256": "08b3a92d07e66f57d331c60a8b8a8b33b6893c0f0dd901a1f60b10440fa996bb",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/lggr_signed_balance.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "57b7cf21040d825d324b5b31265bfa9bcd5041fa99399c780d39facae93c4a2b",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9112_lggr_i_e8_signed_balance.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "30f53dfd958e2a2d8ecd6ef6f99f1fce4cb1a6a398066e676f758b365c55c40c",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9112/evidence/source_custody.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "LGGR-I-E8-SIGNED-DEFECT-BALANCE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9112",
+  "incoming_edge_ids": [
+    "EDGE::DER-162::derives::DER-9112",
+    "EDGE::DER-9105::derives::DER-9112",
+    "EDGE::DER-9106::derives::DER-9112",
+    "EDGE::DER-9111::derives::DER-9112",
+    "EDGE::OWE-01::supplies_terms::DER-9112"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9112::derives::DER-9113",
+    "EDGE::DER-9112::derives::DER-9114"
+  ],
+  "research_map_refs": [
+    "N18",
+    "N28",
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For every finite list of supplied Boolean evaluation triples, the exact source signed defect sum equals PGD count minus NGD count as an integer, including empty lists, repeated occurrences and cancellation. The complete source leaf has ten proofs: eight proof terms and the complete root delegation are retained after LF normalization. Two original inductions use Classical.choice; the full archived leaf and historical replay remain preserved while the two active proof terms reuse current Omega signed balance and the checked E2 pass-gap theorem without changing their statements. Existing Omega zero-balance iff is also transported. Thirteen active Lean declarations are checked: five axiom-free and eight using only propext and Quot.sound. The pass-count gap equals the signed sum; zero signed sum and equal pass counts are each equivalent to equal NGD and PGD counts, without requiring either count to be zero. Rust counts classes from Boolean verdict patterns independently of the summed pointwise integer defects. Fresh E2/E6 fixture generation is checked against this independent E8 kernel and actual Lean source/Omega replay for all 37449 ordered lists of lengths zero through five. Fourteen corrupted paired tables and thirteen false Lean variants are rejected. Signed subtraction retains negative defects; balanced count equations alone do not identify the actual traces. The bounded census is distinct from the arbitrary-list theorem. No empirical evaluator adequacy, nonbinary input or complete publication-migration claim is made.",
+  "statement_sha256": "97477cfdb02e4700952e37cf147329bbcfc05ff1fcc83c0b51d8830aa8d2049a",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "signed-defect-sum-equals-positive-minus-negative-occurrences",
+      "role": "primary",
+      "statement_sha256": "97477cfdb02e4700952e37cf147329bbcfc05ff1fcc83c0b51d8830aa8d2049a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "62",
+      "key": "statistics",
+      "label": "Statistics",
+      "review_slug": "signed-defect-sum-equals-positive-minus-negative-occurrences",
+      "role": "secondary",
+      "statement_sha256": "97477cfdb02e4700952e37cf147329bbcfc05ff1fcc83c0b51d8830aa8d2049a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "For every finite occurrence list signed balance is equivalent to equality of the two sign counts, with cancellation allowed.",
+    "reviewed_statement_sha256": "97477cfdb02e4700952e37cf147329bbcfc05ff1fcc83c0b51d8830aa8d2049a",
+    "slug": "signed-defect-sum-equals-positive-minus-negative-occurrences",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR I E8: exact arbitrary-list signed defect balance"
+}

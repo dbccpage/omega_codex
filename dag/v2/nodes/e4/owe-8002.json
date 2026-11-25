@@ -1,0 +1,76 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "6bf1fb8e631d6bde0e7ab6e93f1e0b334e616c0e429c8d4e1c73ff0da0aed288",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10500_paper000_relational.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "CW-M01-ASYNC-OWED",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8002",
+  "incoming_edge_ids": [
+    "EDGE::DER-154::motivates_bridge::OWE-8002",
+    "EDGE::OWE-01::supplies_terms::OWE-8002"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N22"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Synthetic async defect notes and vacuous async corollaries are not restated as a transport law. The choice-bearing archive variant is not ported; the report-grounded part remains at DER-154, and the remainder stays owed.",
+  "statement_sha256": "14b49d0957ab6a695060cc3b2bed1f7cd958b829dced684d99cc957158be34c0",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "asynchronous-defect-transport-terms",
+      "role": "primary",
+      "statement_sha256": "14b49d0957ab6a695060cc3b2bed1f7cd958b829dced684d99cc957158be34c0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "asynchronous-defect-transport-terms",
+      "role": "secondary",
+      "statement_sha256": "14b49d0957ab6a695060cc3b2bed1f7cd958b829dced684d99cc957158be34c0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "asynchronous-defect-transport-terms",
+      "role": "secondary",
+      "statement_sha256": "14b49d0957ab6a695060cc3b2bed1f7cd958b829dced684d99cc957158be34c0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The asynchronous choice-bearing variant remains owed. The report-grounded finite statement has its own registration.",
+    "reviewed_statement_sha256": "14b49d0957ab6a695060cc3b2bed1f7cd958b829dced684d99cc957158be34c0",
+    "slug": "asynchronous-defect-transport-terms",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Async and rewiring notes are not a transport law"
+}

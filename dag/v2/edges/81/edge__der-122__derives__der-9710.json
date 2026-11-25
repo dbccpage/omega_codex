@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-122::derives::DER-9710",
+  "edge_terms_docs": [],
+  "from_id": "DER-122",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Probe acquisition costs are imported for the promised probe bounds.",
+  "note_sha256": "6bef148b933d9dcb7326e7c000e02009ae5378b56cb9a6d7b503276c4d1b0f4f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9710"
+}

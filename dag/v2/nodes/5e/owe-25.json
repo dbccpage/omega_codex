@@ -1,0 +1,81 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b985e3e4ab9a12c79a7a0a15909dda77f3d2bd0a3664a397c6f7492b3fa6dd96",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e266b8dd096f163962e27d50eecc905c4e034303e63c8bfee0ea245f76f40ed4",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/stake_menu_and_demand.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "RULE-LABEL-MAP-CAPABILITY-FINER-COUNT",
+  "defines_terms": [
+    "rule_label_map_capability_terms"
+  ],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "rule_label_map_capability_terms"
+  ],
+  "id": "OWE-25",
+  "incoming_edge_ids": [
+    "EDGE::DER-135::motivates_bridge::OWE-25",
+    "EDGE::DER-16039::extends_to::OWE-25",
+    "EDGE::DER-74::motivates_bridge::OWE-25"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N12",
+    "N30",
+    "N32"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16039. Adding the verdict function to the observable list distinguishes E3/E4 and E2/E7. For declaring an engine among the 144 members of allEngines, the least refined capability count is seven, attained by minEngineE1.",
+  "statement_sha256": "1cfbb23e4719842905f6d7e835d2ce53327dbbe87a59a89d1f31d6732d26999f",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "minimum-refined-capability-count-on-the-144-engine-menu",
+      "role": "primary",
+      "statement_sha256": "1cfbb23e4719842905f6d7e835d2ce53327dbbe87a59a89d1f31d6732d26999f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "minimum-refined-capability-count-on-the-144-engine-menu",
+      "role": "secondary",
+      "statement_sha256": "1cfbb23e4719842905f6d7e835d2ce53327dbbe87a59a89d1f31d6732d26999f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "minimum-refined-capability-count-on-the-144-engine-menu",
+      "role": "secondary",
+      "statement_sha256": "1cfbb23e4719842905f6d7e835d2ce53327dbbe87a59a89d1f31d6732d26999f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The declared menu comparison attains seven and a verdict observation separates the named pairs.",
+    "reviewed_statement_sha256": "1cfbb23e4719842905f6d7e835d2ce53327dbbe87a59a89d1f31d6732d26999f",
+    "slug": "minimum-refined-capability-count-on-the-144-engine-menu",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Label-map capability separating stake rules that read one observable (finer capability count)"
+}

@@ -1,0 +1,82 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d61feec24fe270823104ac513775141c2f4ccd4dcfd08a87e563d07b5261d6d5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1771deb910ab6bb5dc7884a6c88d209f34d811f88c6f383841c2970626a100fc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/results.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3173",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3173",
+  "incoming_edge_ids": [
+    "EDGE::DER-202::motivates_bridge::OWE-3173",
+    "EDGE::OWE-3000::supplies_terms::OWE-3173"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Over any linearly ordered field K (in particular Q): Farkas' lemma (Ax<=b feasible, or u>=0 with u^T A=0 and u^T b<0), shown by induction on the number of variables via Fourier-Motzkin elimination; LP strong duality (primal max c^T y s.t. Gy<=g and dual min g^T u s.t. u>=0, G^T u=c both feasible imply equal-value feasible pair); specialised to weighted l1 cochain repair: for finite V,E, coboundary D:E x V->K, weights w>=0 and any h, there exist x and y with D^T y=0, |y_e|<=w_e and sum_e w_e|h_e-(Dx)_e| = sum_e y_e h_e. 3-cycle fixture: unit weights, h=(1,0,0): optimum 1, two optimal residuals (1,0,0),(0,0,1), l2 harmonic residual (1/3,1/3,1/3) differs. Listed in the legacy claim map tfqm_pfprust_2026-11-11/tfqm_other-0.map.json as tfqm_other-0/weighted-l1-strong-duality; main carries only a special case or weaker form (DER-202; DER-255 OPEN). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "c93c8d2d8b5b119244d4ebe01e2075be0876dd65fa8be3c28447365ee7961c54",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "ordered-field-farkas-and-weighted-l1-strong-duality",
+      "role": "primary",
+      "statement_sha256": "c93c8d2d8b5b119244d4ebe01e2075be0876dd65fa8be3c28447365ee7961c54",
+      "system": "MSC2020"
+    },
+    {
+      "code": "12J15",
+      "key": "ordered-fields",
+      "label": "Ordered fields",
+      "review_slug": "ordered-field-farkas-and-weighted-l1-strong-duality",
+      "role": "secondary",
+      "statement_sha256": "c93c8d2d8b5b119244d4ebe01e2075be0876dd65fa8be3c28447365ee7961c54",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "ordered-field-farkas-and-weighted-l1-strong-duality",
+      "role": "secondary",
+      "statement_sha256": "c93c8d2d8b5b119244d4ebe01e2075be0876dd65fa8be3c28447365ee7961c54",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The general existence claim uses Fourier-Motzkin elimination over a linearly ordered field. The three-cycle example supplies a specific attained minimum and compares it with the harmonic residual.",
+    "reviewed_statement_sha256": "c93c8d2d8b5b119244d4ebe01e2075be0876dd65fa8be3c28447365ee7961c54",
+    "slug": "ordered-field-farkas-and-weighted-l1-strong-duality",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Over any linearly ordered field K (in particular Q): Farkas' lemma (Ax<=b feasible, or u>=0 with u^T A=0 …"
+}

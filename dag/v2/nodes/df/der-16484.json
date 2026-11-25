@@ -1,0 +1,84 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/TreeSubstitutionLaws.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.TreeSubstitutionLaws",
+      "receipt_path": "dag/derivations/integration/parallel_50_after_3391/TreeSubstitutionLaws.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "0e04cac43299997cfcde66eec2512891808bfee445d26b86ab0f56af185d4976",
+      "theorems": [
+        "branch_terminating",
+        "branch_to_b",
+        "branch_to_c",
+        "branch_b_normal",
+        "branch_c_normal",
+        "branch_not_confluent",
+        "branch_not_locally_confluent",
+        "admittedStep_preserves_boundary"
+      ]
+    },
+    {
+      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "QUEUE-PROOF-3408",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16484",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16484"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16484::extends_to::OWE-3408"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The checked, boundary-preserving branch from a to b and c terminates. Both targets are normal, the peak admits no join, and both local confluence and confluence fail.",
+  "statement_sha256": "82e826b5bf4eb0df966dce24ffbb2693462246db42ecbe99d96a9b63dfb115a0",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "terminating-branch-two-normal-forms",
+      "role": "primary",
+      "statement_sha256": "82e826b5bf4eb0df966dce24ffbb2693462246db42ecbe99d96a9b63dfb115a0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C05",
+      "key": "graph-trees",
+      "label": "Trees",
+      "review_slug": "terminating-branch-two-normal-forms",
+      "role": "secondary",
+      "statement_sha256": "82e826b5bf4eb0df966dce24ffbb2693462246db42ecbe99d96a9b63dfb115a0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A protected finite branch terminates in two distinct normal forms with no join.",
+    "reviewed_statement_sha256": "82e826b5bf4eb0df966dce24ffbb2693462246db42ecbe99d96a9b63dfb115a0",
+    "slug": "terminating-branch-two-normal-forms",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A terminating protected branch with two normal forms"
+}

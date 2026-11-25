@@ -1,0 +1,105 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwo/StochasticRows.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwo.StochasticRows",
+      "receipt_path": "dag/derivations/integration/grade2_agent4/StochasticRows.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "8e22aa111f6725905252dbc4d760b2612fe865553bbf9918313cf9263e00c41c",
+      "theorems": [
+        "gram_recovery",
+        "linear_basis_reconstruction",
+        "normalized_positive_recovery"
+      ]
+    },
+    {
+      "bound_sha256": "3eb96b89d91e630d46f6a5d328560978bef4780fee52ff981e6d209d31a3b4e7",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:grade_two_fixtures"
+    },
+    {
+      "content_sha256": "38cb9edfc6b9f0daab15e96615388c5726e3b33de6be97593a93dea3ccb826ee",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent4/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "eeff58f2f0990c3b921260528be003e4e5396142fe1b46d7f9eb84d819218c37",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_04_anom_quantum_physics.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "04945ba72bf1e5b3db2769835ee13374da1a157dd8c86634671789cdf43a9fc2",
+      "kind": "local_disk",
+      "path": "code/rust/src/quantum_physics/src/busch_effects.rs",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "0d99f3ca60035417972dae8c5ba32fc110005401e576566e73bf62ff6b4903f6",
+      "kind": "local_disk",
+      "path": "code/rust/src/quantum_physics/src/campaigns/busch_effects.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "INTAKE-RESULT-4800",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24800",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24800"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24800::extends_to::OWE-4800"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Normalized positive additive effect valuations with their supplied linear extension determine the Hermitian state by trace-dual basis reconstruction; the exact recovery checks enforce trace one and positivity.",
+  "statement_sha256": "89af21a286a9a44b590ed29c5a6eeb69f7a9d0beade0c8996a2159e1b9f3facd",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "81P15",
+      "key": "quantum-measurement",
+      "label": "Quantum measurement theory, state operations, state preparations",
+      "review_slug": "trace-dual-state-reconstruction-from-additive-effect-valuations",
+      "role": "primary",
+      "statement_sha256": "89af21a286a9a44b590ed29c5a6eeb69f7a9d0beade0c8996a2159e1b9f3facd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "trace-dual-state-reconstruction-from-additive-effect-valuations",
+      "role": "secondary",
+      "statement_sha256": "89af21a286a9a44b590ed29c5a6eeb69f7a9d0beade0c8996a2159e1b9f3facd",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The normalized additive valuation with its supplied linear extension determines the state by the trace-dual basis. Positivity and trace one are checked on those terms.",
+    "reviewed_statement_sha256": "89af21a286a9a44b590ed29c5a6eeb69f7a9d0beade0c8996a2159e1b9f3facd",
+    "slug": "trace-dual-state-reconstruction-from-additive-effect-valuations",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Density matrix recovered from an additive frame function evaluated on a basis of effects (assumes"
+}

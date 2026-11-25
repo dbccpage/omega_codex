@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "41448f9e54d748c1e127b4c343df612fb7fc28fb4bf309988c775b2791ff825a",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/prompt_development_chat.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3968",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3968",
+  "incoming_edge_ids": [
+    "EDGE::DER-20::motivates_bridge::OWE-3968",
+    "EDGE::DER-31959::extends_to::OWE-3968",
+    "EDGE::OWE-3000::supplies_terms::OWE-3968"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-31959 (genesis_inertia). Recovered claim (low value): At genesis nothing is derivable. Read in dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/prompt_development_chat.md (sha256 41448f9e54d7), chat. The reader could not decide whether a node carries it (legacy Inertia.lean genesis_underivable). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "8a65b42bc60165bf05a989bf82d24b2583259d5f3551c0c778b3b8250edcba50",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "underivability-in-the-empty-genesis-regime",
+      "role": "primary",
+      "statement_sha256": "8a65b42bc60165bf05a989bf82d24b2583259d5f3551c0c778b3b8250edcba50",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "underivability-in-the-empty-genesis-regime",
+      "role": "secondary",
+      "statement_sha256": "8a65b42bc60165bf05a989bf82d24b2583259d5f3551c0c778b3b8250edcba50",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "With empty instances and rules the declared derivability relation fails for every instance.",
+    "reviewed_statement_sha256": "8a65b42bc60165bf05a989bf82d24b2583259d5f3551c0c778b3b8250edcba50",
+    "slug": "underivability-in-the-empty-genesis-regime",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "At genesis nothing is derivable."
+}

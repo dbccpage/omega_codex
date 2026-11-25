@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-188::derives::DER-14900",
+  "edge_terms_docs": [],
+  "from_id": "DER-188",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Extends the unanchored diagonal self-application obstruction pattern of DiagonalHalting into the Stage 10 self-update gate.",
+  "note_sha256": "d56a63805ca6dfbdd2c8a1dd803fba1caa827be295ecd839f085e192b6ec0d78",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14900"
+}

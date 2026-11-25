@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-44987::motivates_bridge::OWE-51",
+  "edge_terms_docs": [],
+  "from_id": "DER-44987",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Formalizes the Baker-Gill-Solovay relativized separation barrier on StandardTapeClasses without settling unrelativized OWE-51.",
+  "note_sha256": "c58855374aa4ed6fb776a425edee18a8974557562f64dfe757317fdfc149547d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-51"
+}

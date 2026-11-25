@@ -1,0 +1,78 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "ad72fa69cdde17e4a33a35231e3f9184397f4c0cff30e7dceaf5211c2deca5e3",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_13.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4708",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4708",
+  "incoming_edge_ids": [
+    "EDGE::DER-194::motivates_bridge::OWE-4708",
+    "EDGE::DER-24708::extends_to::OWE-4708",
+    "EDGE::OWE-3000::supplies_terms::OWE-4708"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24708. Recovered claim (low value): Threshold bound C(p/p_th)^ceil(d/2): least odd d with bound below tau is d=7 for C=1, ratio 1/10, tau=1/1000. Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_13.md (sha256 ad72fa69cdde), threshold_repair_certificate.rs row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "d5f06cd7de57e8f858f3706cf7d2e656e1d8bcd05f44cced650b0783d49602cd",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "odd-distance-threshold-fixture",
+      "role": "primary",
+      "statement_sha256": "d5f06cd7de57e8f858f3706cf7d2e656e1d8bcd05f44cced650b0783d49602cd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "odd-distance-threshold-fixture",
+      "role": "secondary",
+      "statement_sha256": "d5f06cd7de57e8f858f3706cf7d2e656e1d8bcd05f44cced650b0783d49602cd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94B",
+      "key": "codes",
+      "label": "Theory of error-correcting codes and error-detecting codes",
+      "review_slug": "odd-distance-threshold-fixture",
+      "role": "secondary",
+      "statement_sha256": "d5f06cd7de57e8f858f3706cf7d2e656e1d8bcd05f44cced650b0783d49602cd",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "matching_source": "DER-24708",
+    "rationale": "Inherited subject classification from discharged source DER-24708.",
+    "reviewed_statement_sha256": "d5f06cd7de57e8f858f3706cf7d2e656e1d8bcd05f44cced650b0783d49602cd",
+    "slug": "odd-distance-threshold-fixture",
+    "status": "CURRENT",
+    "topic_review": "identical-claim-text"
+  },
+  "title": "Threshold bound C(p/p_th)^ceil(d/2): least odd d with bound below tau is d=7 for C=1, ratio 1/10, tau=1/1000."
+}

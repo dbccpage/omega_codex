@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/FiniteCochainNorms.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.FiniteCochainNorms",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/FiniteCochainNorms.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "8aef594135a9cc0b30edb30a8f8eedcdbad485fef93d8c53028972162a96e694",
+      "theorems": [
+        "l1_norm3_eq_cast_laws"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "fe147ec793879e0bf097800d07a051cdf11e9e71fe416810963090fad387a978",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT02QuotientNorm.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-4616",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24616",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24616"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24616::extends_to::OWE-4616"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Triangle inequality helper for absolute values on Int.",
+  "statement_sha256": "5d42331b4e4f6a50e8a0ad600e822a912304fba61583ef20c129f2da4a3636a7",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "46",
+      "key": "functional-analysis",
+      "label": "Functional analysis",
+      "review_slug": "integer-l1-triangle-helpers",
+      "role": "primary",
+      "statement_sha256": "5d42331b4e4f6a50e8a0ad600e822a912304fba61583ef20c129f2da4a3636a7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "integer-l1-triangle-helpers",
+      "role": "secondary",
+      "statement_sha256": "5d42331b4e4f6a50e8a0ad600e822a912304fba61583ef20c129f2da4a3636a7",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two registered helpers relate integer magnitudes and prove the triangle bound.",
+    "reviewed_statement_sha256": "5d42331b4e4f6a50e8a0ad600e822a912304fba61583ef20c129f2da4a3636a7",
+    "slug": "integer-l1-triangle-helpers",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Triangle inequality helper for absolute values on Int"
+}

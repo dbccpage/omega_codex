@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0003::derives::DER-150",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0003",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "uses ZeroGap triangleSystem, triangleCoboundary, triangle_weak_duality and certificate_optimality",
+  "note_sha256": "29a2833ab3966dbf0bcca2267c7448606d1ddf3e3a12a2af8ec859d2821fb9ef",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-150"
+}

@@ -1,0 +1,160 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/FiniteToContinuum/DyadicTower.lean",
+      "kind": "lean_decl",
+      "module": "FiniteToContinuum.DyadicTower",
+      "receipt_path": "dag/derivations/08_spine/obligation_derivations/evidence/DyadicTower.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f7c31e9a0ca1d50d5fa97be65c5ffb55b056d0502ee73fd76f76d22397ec90b0",
+      "theorems": [
+        "same",
+        "add_a",
+        "add_b",
+        "mul_a",
+        "mul_b",
+        "neg_a",
+        "neg_b",
+        "scalar_a",
+        "scalar_b",
+        "shuffle",
+        "embed_inj",
+        "embed_zero",
+        "embed_one",
+        "embed_add",
+        "embed_neg",
+        "embed_mul",
+        "root_sq",
+        "conj_mul",
+        "norm_prod",
+        "norm_mul",
+        "norm_zero",
+        "norm_root",
+        "norm_detects",
+        "domain_step",
+        "anis_step",
+        "up_inj",
+        "up_zero",
+        "up_one",
+        "up_add",
+        "up_mul",
+        "up_neg",
+        "eq_all",
+        "persist",
+        "no_zero_divisors",
+        "entry_at",
+        "entry_after",
+        "inc_inj",
+        "inc_mul",
+        "inc_one",
+        "inc_up",
+        "compatible",
+        "twice",
+        "double_order",
+        "one_root",
+        "minus_root",
+        "primitive",
+        "exact_tower"
+      ]
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "content_sha256": "29448223c9f63db63d81c190799eee329bb58db3f96d6603b7579681ef737a60",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/dyadic_tower.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "eb1b671560ebe9b0f377a858ad0da1d524043741f218e27c3b4018a5fb33030e",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/algebra.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "12a3402a6a737b495714e97db05fb945bea58806be9d9d1fe1556a4d8e6ce9de",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_16216_dyadic_tower.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d05a211d04838e833dea85064e652bf6e4f6f4625e2eb80453988e0f72bc2e22",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/atlas_summaries/der_16216_dyadic_tower.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "DYADICTOWER",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16216",
+  "incoming_edge_ids": [
+    "EDGE::DER-176::derives::DER-16216",
+    "EDGE::OWE-01::supplies_terms::DER-16216"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16216::extends_to::OWE-49"
+  ],
+  "research_map_refs": [
+    "N23",
+    "OQ-05"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Starting in the five-element field, adjoining successive square roots of an anisotropic parameter doubles the order at each stage. The constructive direct limit of the injective extensions is one commutative scalar domain and satisfies the PrimitiveRoot and DyadicRoots interfaces of DER-176 at every level. The Rust census checks the five residues on all 25 products and all 25 anisotropy pairs, embed of those residues, all 25 stage-1 elements on all 625 products, all 625 norm pairs, all 625 anisotropy pairs, and all 15625 triples, the 625-element stage-2 carrier and its embed of those 25 elements without scanning stage-2 products, and zeta for n from 0 through 4 at orders 1, 2, 4, 8, and 16; carrier orders 5, 25, and 625 square and do not double, 4 is not 1, and the census does not claim the direct limit or PrimitiveRoot at every level.",
+  "statement_sha256": "8a00fd198db63cca3e33ff68248681f5770a6ea9f9b13a278c0cf0f19a1aa324",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "compatible-dyadic-root-domain",
+      "role": "primary",
+      "statement_sha256": "8a00fd198db63cca3e33ff68248681f5770a6ea9f9b13a278c0cf0f19a1aa324",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "compatible-dyadic-root-domain",
+      "role": "secondary",
+      "statement_sha256": "8a00fd198db63cca3e33ff68248681f5770a6ea9f9b13a278c0cf0f19a1aa324",
+      "system": "MSC2020"
+    },
+    {
+      "code": "43",
+      "key": "harmonic-analysis",
+      "label": "Abstract harmonic analysis",
+      "review_slug": "compatible-dyadic-root-domain",
+      "role": "secondary",
+      "statement_sha256": "8a00fd198db63cca3e33ff68248681f5770a6ea9f9b13a278c0cf0f19a1aa324",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "An injective extension tower yields one exact domain with compatible roots. The Rust census stops at the declared finite stages.",
+    "reviewed_statement_sha256": "8a00fd198db63cca3e33ff68248681f5770a6ea9f9b13a278c0cf0f19a1aa324",
+    "slug": "compatible-dyadic-root-domain",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "An exact domain with compatible primitive dyadic roots"
+}

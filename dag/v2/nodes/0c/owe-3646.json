@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3646",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3646",
+  "incoming_edge_ids": [
+    "EDGE::DER-114::motivates_bridge::OWE-3646",
+    "EDGE::OWE-3000::supplies_terms::OWE-3646"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): If every nonzero z in im B has sum_{S} w|z| < sum_{not S} w|z|, a residual supported on S is the unique weighted-l1 optimum in its coset; failure is not a nonuniqueness proof. Legacy source: papers/pfp/001_pfp_discrete_cochain_retraction_and_toy_involutions/paper.md:Sec 4. Listed in the legacy claim map legacy_2026-11-10/PFP-16.map.json as PFP-16/weighted-nsp-uniqueness; main carries only a special case or weaker form (DER-114). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ca774a710bc4b45a9a6401fb4c7356cbf3201798a440b71b5d64306b6d1159bf",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "weighted-image-nullspace-condition-for-unique-sparse-repair",
+      "role": "primary",
+      "statement_sha256": "ca774a710bc4b45a9a6401fb4c7356cbf3201798a440b71b5d64306b6d1159bf",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "weighted-image-nullspace-condition-for-unique-sparse-repair",
+      "role": "secondary",
+      "statement_sha256": "ca774a710bc4b45a9a6401fb4c7356cbf3201798a440b71b5d64306b6d1159bf",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "weighted-image-nullspace-condition-for-unique-sparse-repair",
+      "role": "secondary",
+      "statement_sha256": "ca774a710bc4b45a9a6401fb4c7356cbf3201798a440b71b5d64306b6d1159bf",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Strict dominance by mass off the specified support is a sufficient uniqueness condition in the coset. Its failure needs a separate comparison.",
+    "reviewed_statement_sha256": "ca774a710bc4b45a9a6401fb4c7356cbf3201798a440b71b5d64306b6d1159bf",
+    "slug": "weighted-image-nullspace-condition-for-unique-sparse-repair",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "If every nonzero z in im B has sum_{S} w|z| < sum_{not S} w|z|, a residual supported on S is the unique …"
+}

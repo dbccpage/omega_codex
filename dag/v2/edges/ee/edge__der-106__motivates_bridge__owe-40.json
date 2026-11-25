@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-106::motivates_bridge::OWE-40",
+  "edge_terms_docs": [],
+  "from_id": "DER-106",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "RungIso carries exhaustion and its transport along an Iso but leaves out how single events change exhaustion of a form.",
+  "note_sha256": "77dea277e910ce4f5b1955473ef8dc2d1177e88bf8bd4943be27026e3daca5e6",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-40"
+}

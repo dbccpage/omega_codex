@@ -7,7 +7,7 @@ from pathlib import Path
 
 import pytest
 
-from omega_engine_operations.domain.rop import Ok
+from apps.codex_papers.domain.rop import Ok
 from omega_engine_research_papers.domain.mechanization import (
     BaselineComparison,
     CollisionReport,

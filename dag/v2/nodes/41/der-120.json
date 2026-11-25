@@ -1,0 +1,161 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/ProjectionObstruction/Curvature/CurvatureCochain.lean",
+      "kind": "lean_decl",
+      "module": "ProjectionObstruction.Curvature.CurvatureCochain",
+      "receipt_path": "dag/derivations/integration/evidence/lean_receipts/po_curvature_curvature_cochain_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "32431dcdba7dcf883f2cb851d49ccbd7f11d7d6dc3ba411f38d9b4e4ad1fd419",
+      "theorems": [
+        "respectsSub_zero",
+        "respectsSub_sub_add",
+        "triple_d1_d0_eq_curvature",
+        "triple_d1_d0_vanishes_iff_flat",
+        "non_additive_rBA_not_respectsSub",
+        "non_additive_triple_countermodel",
+        "quad_delta2_curvature_eq_zero",
+        "quad_delta2_curvature_general",
+        "legacy_rBA_respectsSub",
+        "quad_general_nonzero_fixture",
+        "delta2_delta1_eq_commutator_of_additive",
+        "cancel_hypothesis_of_additive",
+        "delta2_delta1_eq_commutator_core_of_additive",
+        "delta2_delta1_flat",
+        "non_additive_rBA_countermodel",
+        "non_additive_tBA_countermodel",
+        "legacy_fixture_delta2_delta1_value",
+        "legacy_fixture_not_flat_not_zero"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cd5838d20e2dfc49dd32dee2c5516c0e2e054b3a97f9cf4706737bf46040e2b6",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/tests/test_po_curvature_cochain_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_po_curvature_cochain_mutations"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PO-CURVATURE-CURVATURE-COCHAIN",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-120",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-120",
+    "EDGE::TFQ-0601::extends_to::DER-120",
+    "EDGE::TFQ-0608::derives::DER-120",
+    "EDGE::TFQ-0682::derives::DER-120"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-120::motivates_bridge::OWE-3042",
+    "EDGE::DER-120::motivates_bridge::OWE-3043",
+    "EDGE::DER-120::motivates_bridge::OWE-3044",
+    "EDGE::DER-120::motivates_bridge::OWE-3045",
+    "EDGE::DER-120::motivates_bridge::OWE-3046",
+    "EDGE::DER-120::motivates_bridge::OWE-3047",
+    "EDGE::DER-120::motivates_bridge::OWE-3048",
+    "EDGE::DER-120::motivates_bridge::OWE-3049",
+    "EDGE::DER-120::motivates_bridge::OWE-3050",
+    "EDGE::DER-120::motivates_bridge::OWE-3051",
+    "EDGE::DER-120::motivates_bridge::OWE-3052",
+    "EDGE::DER-120::motivates_bridge::OWE-3053",
+    "EDGE::DER-120::motivates_bridge::OWE-3054",
+    "EDGE::DER-120::motivates_bridge::OWE-3422",
+    "EDGE::DER-120::motivates_bridge::OWE-3423",
+    "EDGE::DER-120::motivates_bridge::OWE-3424",
+    "EDGE::DER-120::motivates_bridge::OWE-3427",
+    "EDGE::DER-120::motivates_bridge::OWE-3428",
+    "EDGE::DER-120::motivates_bridge::OWE-3429",
+    "EDGE::DER-120::motivates_bridge::OWE-3430",
+    "EDGE::DER-120::motivates_bridge::OWE-3431",
+    "EDGE::DER-120::motivates_bridge::OWE-3432",
+    "EDGE::DER-120::motivates_bridge::OWE-3433",
+    "EDGE::DER-120::motivates_bridge::OWE-3437",
+    "EDGE::DER-120::motivates_bridge::OWE-3439",
+    "EDGE::DER-120::motivates_bridge::OWE-3531",
+    "EDGE::DER-120::motivates_bridge::OWE-3642",
+    "EDGE::DER-120::motivates_bridge::OWE-3643",
+    "EDGE::DER-120::motivates_bridge::OWE-4618",
+    "EDGE::DER-120::motivates_bridge::OWE-4619",
+    "EDGE::DER-120::motivates_bridge::OWE-4620",
+    "EDGE::DER-120::motivates_bridge::OWE-4621",
+    "EDGE::DER-120::motivates_bridge::OWE-4622",
+    "EDGE::DER-120::motivates_bridge::OWE-4623",
+    "EDGE::DER-120::motivates_bridge::OWE-4624",
+    "EDGE::DER-120::motivates_bridge::OWE-4625",
+    "EDGE::DER-120::motivates_bridge::OWE-4626",
+    "EDGE::DER-120::motivates_bridge::OWE-4627",
+    "EDGE::DER-120::motivates_bridge::OWE-4628"
+  ],
+  "research_map_refs": [
+    "N08",
+    "RT-03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/ProjectionObstruction/Curvature/CurvatureCochain.lean (core-only reconstruction of PFP@8050c66:papers/non_pfp/004_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/CurvatureCochain.lean and CurvedDerivation.lean; formal distinction, an algebraic identity on an Int-valued restriction system, no geometric or physical reading): for restriction maps with rBA (x - y) = rBA x - rBA y, d1 (d0 s) = K s on a triple (triple_d1_d0_eq_curvature) and d1 d0 vanishes everywhere iff K does (triple_d1_d0_vanishes_iff_flat); delta2 K = 0 on a QuadRestrictionOpCore Int (quad_delta2_curvature_eq_zero), derived from regge_bianchi_identity_unconditional, with the general lower point form curvatureCBA (rDC sd) - curvatureCBA sc (quad_delta2_curvature_general); delta2_delta1 t sd = commutatorKT t sd from additivity of rBA and tBA with no cancellation hypothesis (delta2_delta1_eq_commutator_of_additive), the h_cancel of the existing core theorem derived from it (cancel_hypothesis_of_additive) and the core theorem applied to it (delta2_delta1_eq_commutator_core_of_additive); delta2_delta1 t sd = 0 when the two commutator curvatures vanish (delta2_delta1_flat). Negative fixtures: non_additive_triple_countermodel, non_additive_rBA_countermodel, non_additive_tBA_countermodel, quad_general_nonzero_fixture, and the PO001-C12 scalar fixture with delta2_delta1 = 6 (legacy_fixture_delta2_delta1_value, legacy_fixture_not_flat_not_zero), so the image of delta1 is not contained in the kernel of delta2 without flatness. Differences from the source: fibre Int instead of an abelian group; the existing core theorem takes h_cancel equal to its unfolded goal and so assumes its conclusion, while the new theorem derives it; node TFQ-0608 conflates the Regge metric deficit with this additive cochain identity, which is the only content carried here. Admissions: Lean core host, fibre fixed to Int, additivity as a named hypothesis shown necessary by countermodels. OPEN/OWED: no degree-2 quotient, general abelian groups, larger posets.",
+  "statement_sha256": "496fb726d37d61fbcffa7609f8cf633f44eb00c66a874226b38f83c6f34b8440",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "restriction-defect-as-consecutive-boundary-composite",
+      "role": "primary",
+      "statement_sha256": "496fb726d37d61fbcffa7609f8cf633f44eb00c66a874226b38f83c6f34b8440",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "restriction-defect-as-consecutive-boundary-composite",
+      "role": "secondary",
+      "statement_sha256": "496fb726d37d61fbcffa7609f8cf633f44eb00c66a874226b38f83c6f34b8440",
+      "system": "MSC2020"
+    },
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "restriction-defect-as-consecutive-boundary-composite",
+      "role": "secondary",
+      "statement_sha256": "496fb726d37d61fbcffa7609f8cf633f44eb00c66a874226b38f83c6f34b8440",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The additive restriction equations identify the consecutive-map composite with the declared curvature map. Explicit identities record the corresponding commutator and quadruple cases.",
+    "reviewed_statement_sha256": "496fb726d37d61fbcffa7609f8cf633f44eb00c66a874226b38f83c6f34b8440",
+    "slug": "restriction-defect-as-consecutive-boundary-composite",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Coboundary Curvature d1 d0 = K And Delta2 Delta1 = Commutator From Additivity"
+}

@@ -1,0 +1,89 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d70f7cba5055ccc8bf46ace2f0d385dab94c7f6adcca3498c52fa4f2d63c6b93",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b695953653bc0a78a29aef901143abc270503e1b0d94771f4fd339c6d7cade66",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_final/pfp-sources.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5f159d4d2c84ce3f132df09851e361d19dcd9eb2737b7757b17cbfed902e665c",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g02/src/bin/check_grade_one_source_census.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6344",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6344",
+  "incoming_edge_ids": [
+    "EDGE::DER-26344::extends_to::OWE-6344",
+    "EDGE::OWE-3000::supplies_terms::OWE-6344"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "DER-26344. On the labelled C5 fixture the local-complement sequence [2,4,3,1,0] reaches the specified relabelling. The reachability and closure checks give exactly 132 orbit states. LC preserves cut rank because crossing rows or columns change only by elementary additions. Recovered claim (low value): The hidden \"isomorphism trap\" C5 vs relabel i->2i is LC-equivalent: sequence [2,4,3,1,0] replays exactly (orbit size 132 contains it); no cut-rank separation exists. Legacy source: workflows/tasks/certified_challenges/c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_poison_02_isomorphism_trap_c5.json; generate_cases.py:221. Listed in the legacy claim map legacy_2026-11-10/PFP-46.map.json as PFP-46/c024-c5-trap-actually-equivalent; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "6e9de9e4fd6522c6179c05c9dcd9c024a18c35c0c66bb9e6feb09ca7e67c9df5",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "five-cycle-local-complement-orbit-and-cut-rank-invariance",
+      "role": "primary",
+      "statement_sha256": "6e9de9e4fd6522c6179c05c9dcd9c024a18c35c0c66bb9e6feb09ca7e67c9df5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "five-cycle-local-complement-orbit-and-cut-rank-invariance",
+      "role": "secondary",
+      "statement_sha256": "6e9de9e4fd6522c6179c05c9dcd9c024a18c35c0c66bb9e6feb09ca7e67c9df5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "five-cycle-local-complement-orbit-and-cut-rank-invariance",
+      "role": "secondary",
+      "statement_sha256": "6e9de9e4fd6522c6179c05c9dcd9c024a18c35c0c66bb9e6feb09ca7e67c9df5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "matching_source": "DER-26344",
+    "rationale": "Inherited subject classification from discharged source DER-26344.",
+    "reviewed_statement_sha256": "6e9de9e4fd6522c6179c05c9dcd9c024a18c35c0c66bb9e6feb09ca7e67c9df5",
+    "slug": "five-cycle-local-complement-orbit-and-cut-rank-invariance",
+    "status": "CURRENT",
+    "topic_review": "identical-claim-text"
+  },
+  "title": "The hidden \"isomorphism trap\" C5 vs relabel i->2i is LC-equivalent: sequence [2,4,3,1,0] replays exactly …"
+}

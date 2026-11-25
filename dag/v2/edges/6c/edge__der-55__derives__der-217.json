@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-55::derives::DER-217",
+  "edge_terms_docs": [],
+  "from_id": "DER-55",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports HigherSimplicialCohomology and reuses PentCochain2, PentCochain3, pent_d2, pent_d3, primPentachoron3, pent_cochain3_ext, pentachoron_d3_comp_d2_zero, pentachoron_3cocycle_exact_iff for the boundary of Delta^4, and TetChain1, TetChain2, tet_coboundary_d1, bianchiCharge, primHollowTet2, iabs, l1Norm2, hollow_tet_exact_2cochain_iff_bianchi_zero, hollow_tet_l1_weak_duality, hollow_tet_l1_strong_duality for each shell of the two-cavity carrier; extends its degree-2 L1 duality on the hollow tetrahedron to degrees 3 and 4 and to a pair of shells.",
+  "note_sha256": "44aa886ac1a118e033c54202b8f52194624747a99e82f0a335adf753451587b2",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-217"
+}

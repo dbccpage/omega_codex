@@ -1,0 +1,154 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.InnerSeparabilityCountermodel",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_inner_separability_countermodel_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "b194926645afc22af79c645b70f48e6cf195160288b18669511d802ff11af587",
+      "theorems": [
+        "qCoupled_zero",
+        "rCoupled_zero",
+        "four_mul_qCoupled_sq_sum",
+        "sq_nonneg_local",
+        "qCoupled_nonneg",
+        "qCoupled_eq_zero_iff",
+        "qCoupled_inner_mix",
+        "rCoupled_outer_disjoint_add",
+        "rCoupled_outer_swap",
+        "qCoupled_outer_keeps",
+        "rCoupled_outer_mix",
+        "qCoupled_unit_atom",
+        "qCoupled_coprimeCount",
+        "not_split_qCoupled",
+        "qCoupled_not_isotropic_square",
+        "owe10304_coupled_countermodel",
+        "witnessCount_dup_idem",
+        "dd_append_superset",
+        "witnessCount_append_self",
+        "mixLaw_double_eq_four",
+        "countOnce_incompatible_with_mixLaw",
+        "carrier_doubling_two_step_obstruction",
+        "mem_filterMap_distinctOriginList",
+        "witnessCount_distinctOriginList",
+        "unconstrainedCountCoupled_eq_qCoupled",
+        "unconstrainedCountCoupled_keeps_mixLaw_not_split",
+        "originPairCount_one_step_vs_two_step",
+        "originPairCount_not_mixLaw",
+        "slotDisjointAdd_iff_zero_and_split",
+        "natAbs_double_int",
+        "le_natAbs_int",
+        "not_l1Pair_capacityConservation",
+        "l1Pair_probeIndep_forward",
+        "not_l1Pair_probeIndep_reverse",
+        "not_l1Pair_reciprocity"
+      ]
+    },
+    {
+      "bound_sha256": "05d05a166c41e809484b50b2b52c284e494dd0fff770570fa7612e01f96be8a3",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_quantum_stage6.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_quantum_stage6"
+    },
+    {
+      "bound_sha256": "e9b4cf2854d97ca22655f166197f12c2e9d51fdfd8e9496eb27d913c02b875e8",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_quantum_stage6_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_quantum_stage6_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_quantum_stage6_mutations"
+    },
+    {
+      "content_sha256": "749c1ede311af7ebabf5b99c9679540b66b56275aa21d6f560fb371c8c9611f5",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/quantum_stage6.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "628158985ed90f017f74a08782fc41c90649c5c24483a3fed0683ee9e6a9ebc0",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_14600_quantum_stage6.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "QUANTUM-STAGE6-INNER-SEPARABILITY-AND-R4-COUNTERMODELS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-14600",
+  "incoming_edge_ids": [
+    "EDGE::DER-12304::derives::DER-14600",
+    "EDGE::DER-12305::derives::DER-14600",
+    "EDGE::DER-13001::derives::DER-14600",
+    "EDGE::DER-82::derives::DER-14600",
+    "EDGE::OWE-01::supplies_terms::DER-14600"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "legacy_source_record": {
+    "rust_correspondence": "Exhaustively scans all 729 binary quadratic forms A m^2 + D m n + C n^2 on {-4..4}^3 (137 PSD, 120 PD, 61 MixLaw, 107 PSD+CoprimeCount, 11 PD+MixLaw+CoprimeCount, 1 unique PSD+Split+MixLaw+CoprimeCount survivor E), checks DER-13001 Guards A and B, and replays l1PairComparison across 625 vector pairs and 136 probe pairs."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-14600::derives::DER-14601",
+    "EDGE::DER-14600::motivates_bridge::OWE-10304"
+  ],
+  "research_map_refs": [
+    "N20",
+    "N29",
+    "RT-07",
+    "RT-11"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean (formal distinction and algebraic countermodel; imports WitnessedDifference.UnitCalibration, WitnessedDifference.TwoMoves, and Reasoning.ObservationIdentity; dependencies within propext and Quot.sound; incorporates Sol 6.2 and Astra 6.2 Guards A and B on DER-13001): constructs qCoupled (m, n) = m^2 - m n + 2 n^2 and rCoupled (a, b) = qCoupled a + qCoupled b satisfying four_mul_qCoupled_sq_sum, qCoupled_nonneg, strict positive definiteness qCoupled_eq_zero_iff, inner qCoupled_inner_mix (MixLaw qCoupled 2 1), outer disjoint additivity rCoupled_outer_disjoint_add, outer swap rCoupled_outer_swap, outer qCoupled_outer_keeps (Keeps qCoupled qCoupled 2 1), qCoupled_unit_atom, and qCoupled_coprimeCount, while refuting Split qCoupled (not_split_qCoupled: qCoupled (1, 1) = 2 != 3) and differing from w * E (qCoupled_not_isotropic_square, owe10304_coupled_countermodel), retiring inner_separability_terms on OWE-10304 as NEEDED DER-14600; equates inner SlotDisjointAdd q with q (0, 0) = 0 /\\ Split q (slotDisjointAdd_iff_zero_and_split); bridges DER-13001 witnessCount duplicate-idempotence against MixLaw _ 2 1 via countOnce_incompatible_with_mixLaw, carrier_doubling_two_step_obstruction, Guard A unconstrainedCountCoupled_keeps_mixLaw_not_split, and Guard B originPairCount_one_step_vs_two_step; and instantiates l1PairComparison : TwoMoves.Comparison on Int x Int refuting CapacityConservation at (1, 0), (0, 1) (not_l1Pair_capacityConservation: 8 != 4) and refuting Reciprocity on u = (1, 0), v = (1, -1) (l1Pair_probeIndep_forward, not_l1Pair_probeIndep_reverse, not_l1Pair_reciprocity), retiring capacity_conservation_terms on OWE-15 and reciprocity_terms on OWE-14 as NEEDED DER-14600. Integer-only Rust replay in code/rust/src/spine/information/quantum_stage6.rs exhaustively scans all 729 binary quadratic forms on {-4..4}^3 (137 PSD, 120 PD, 61 MixLaw, 578 gcd=1, 107 PSD+CoprimeCount, 11 PD+MixLaw+CoprimeCount = 1 split E + 10 coupled non-split, unique PSD+Split+MixLaw+CoprimeCount survivor E) and 625 vector pairs plus 136 probe pairs (0 forward vs 48 reverse failures) on l1PairComparison.",
+  "statement_sha256": "16019ac25f4ee295833c5d0f708081537f236536383a8c05de82be75641a5e10",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "positive-coupled-mixing-readout-refutes-inner-separability",
+      "role": "primary",
+      "statement_sha256": "16019ac25f4ee295833c5d0f708081537f236536383a8c05de82be75641a5e10",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "positive-coupled-mixing-readout-refutes-inner-separability",
+      "role": "secondary",
+      "statement_sha256": "16019ac25f4ee295833c5d0f708081537f236536383a8c05de82be75641a5e10",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "positive-coupled-mixing-readout-refutes-inner-separability",
+      "role": "secondary",
+      "statement_sha256": "16019ac25f4ee295833c5d0f708081537f236536383a8c05de82be75641a5e10",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The explicit anisotropic positive form preserves the stated weight, symmetry and calibration laws and fails the inner split. The observation-count controls have separate terms.",
+    "reviewed_statement_sha256": "16019ac25f4ee295833c5d0f708081537f236536383a8c05de82be75641a5e10",
+    "slug": "positive-coupled-mixing-readout-refutes-inner-separability",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Coupled positive-definite mixing readout separating OWE-10304, DER-13001 observation-count scope guards, and pairwise L1 TwoMoves countermodel separating OWE-15 and OWE-14"
+}

@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6296",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6296",
+  "incoming_edge_ids": [
+    "EDGE::DER-136::motivates_bridge::OWE-6296",
+    "EDGE::OWE-3000::supplies_terms::OWE-6296"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): At item bound three, 0 of 1,680 retained minimum response edges (V1, both readings, five stakes, two measures) carry a fresh datum item; 32 selected at three items. Legacy source: research/second_stream/CLAIM_LEDGER.md:ST-09,ST-10; receipts/stream.json:aggregate. Listed in the legacy claim map legacy_2026-11-09/L57-research-21.map.json as L57-research-21/stream-no-datum-on-selected-edges; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "63ddec781ff38e3ebcd2b77d8376a63de93c4efdf4288daa8296d43f1af134d3",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "three-item-search-no-fresh-datum-on-retained-minimum-edges",
+      "role": "primary",
+      "statement_sha256": "63ddec781ff38e3ebcd2b77d8376a63de93c4efdf4288daa8296d43f1af134d3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "three-item-search-no-fresh-datum-on-retained-minimum-edges",
+      "role": "secondary",
+      "statement_sha256": "63ddec781ff38e3ebcd2b77d8376a63de93c4efdf4288daa8296d43f1af134d3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "three-item-search-no-fresh-datum-on-retained-minimum-edges",
+      "role": "secondary",
+      "statement_sha256": "63ddec781ff38e3ebcd2b77d8376a63de93c4efdf4288daa8296d43f1af134d3",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The zero count ranges over the 1680 retained edges under the stated readings, stakes and measures. Thirty-two are selected at cost three.",
+    "reviewed_statement_sha256": "63ddec781ff38e3ebcd2b77d8376a63de93c4efdf4288daa8296d43f1af134d3",
+    "slug": "three-item-search-no-fresh-datum-on-retained-minimum-edges",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "At item bound three, 0 of 1,680 retained minimum response edges (V1, both readings, five stakes, two …"
+}

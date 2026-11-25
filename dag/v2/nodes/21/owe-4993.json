@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4993",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4993",
+  "incoming_edge_ids": [
+    "EDGE::DER-34993::extends_to::OWE-4993",
+    "EDGE::DER-54::motivates_bridge::OWE-4993",
+    "EDGE::OWE-3000::supplies_terms::OWE-4993"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-34993. Recovered claim (low value): Doc: survivors (Phi1>0, Gamma2=0) span a space of dim beta1(K). False: on the unfilled triangle (beta1=1) closed non-exact 1-cochains span all of C^1 (dim 3); only the quotient has dim beta1. Legacy source: operads/skills/techne-documentation-manager/references/rule_details/math/rl_cochain_defect_and_guarded_descent_invariants_01.md:Topological Invariant on Simplicial Survivors. Listed in the legacy claim map legacy_2026-11-10/PFP-09.map.json as PFP-09/survivor-span-equals-beta1-false; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "8ac58f14b9520034c92ac95fee82d654bd70952d62ce861686eac181cd6ad02e",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "survivor-span-and-cohomology-quotient-dimension",
+      "role": "primary",
+      "statement_sha256": "8ac58f14b9520034c92ac95fee82d654bd70952d62ce861686eac181cd6ad02e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "survivor-span-and-cohomology-quotient-dimension",
+      "role": "secondary",
+      "statement_sha256": "8ac58f14b9520034c92ac95fee82d654bd70952d62ce861686eac181cd6ad02e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-34993",
+      "edge_note_sha256": "a774d418b047bd8a5568c4b3d794eff89bc3431e11f5e7ee94ca5f5212ebb7d8",
+      "statement_sha256": "c403dbc5e0258da4844ca76f80577963c9ccedc4ddab56bbff70bc9f626d3102"
+    },
+    "rationale": "The historical assertion equates the dimension of the nonexact span with the quotient dimension. The triangle gives dimensions three and one, respectively.",
+    "reviewed_statement_sha256": "8ac58f14b9520034c92ac95fee82d654bd70952d62ce861686eac181cd6ad02e",
+    "slug": "survivor-span-and-cohomology-quotient-dimension",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Doc: survivors (Phi1>0, Gamma2=0) span a space of dim beta1(K)"
+}

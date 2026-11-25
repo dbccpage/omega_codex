@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "3d62e786b0358d0617d2ef968d26df73e264250f81f5ee3ebc998944b8276c4e",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3253",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3253",
+  "incoming_edge_ids": [
+    "EDGE::DER-81::motivates_bridge::OWE-3253",
+    "EDGE::OWE-3000::supplies_terms::OWE-3253"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Upstream (R): Holder self-duality holds iff p = 2 (holder_self_dual_iff_p_eq_two) Read in dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md (sha256 8ace8550e724), §2 holder row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "42543cab6d5ccacf378efdcfb542c2c33937c6094a0c19f4e674964fd5408b3a",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "46",
+      "key": "functional-analysis",
+      "label": "Functional analysis",
+      "review_slug": "holder-equal-conjugate-exponent-criterion",
+      "role": "primary",
+      "statement_sha256": "42543cab6d5ccacf378efdcfb542c2c33937c6094a0c19f4e674964fd5408b3a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "holder-equal-conjugate-exponent-criterion",
+      "role": "secondary",
+      "statement_sha256": "42543cab6d5ccacf378efdcfb542c2c33937c6094a0c19f4e674964fd5408b3a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The displayed upstream theorem solves the positive real exponent equation one over p plus one over p equals one. Its scope is conjugate exponent arithmetic.",
+    "reviewed_statement_sha256": "42543cab6d5ccacf378efdcfb542c2c33937c6094a0c19f4e674964fd5408b3a",
+    "slug": "holder-equal-conjugate-exponent-criterion",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Upstream (R): Holder self-duality holds iff p = 2 (holder_self_dual_iff_p_eq_two)"
+}

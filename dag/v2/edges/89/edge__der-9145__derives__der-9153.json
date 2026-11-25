@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9145::derives::DER-9153",
+  "edge_terms_docs": [],
+  "from_id": "DER-9145",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Uses the four-position identity and signed quarter turn.",
+  "note_sha256": "981d1da7513d01926a42b958870e61ab9018d7022241ac683bbc16d5db70532f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9153"
+}

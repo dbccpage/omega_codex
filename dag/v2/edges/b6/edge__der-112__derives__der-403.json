@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-112::derives::DER-403",
+  "edge_terms_docs": [],
+  "from_id": "DER-112",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "DER-403 uses DER-112; see der_403_horn_above_point_converse_every_carrier.md section 1.3.",
+  "note_sha256": "eb09d522a5e7287e818d9d6f59a30bdb3080b4259692aee2c87ce6ccc76c7897",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-403"
+}

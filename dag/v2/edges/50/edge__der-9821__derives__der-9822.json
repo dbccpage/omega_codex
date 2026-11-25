@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9821::derives::DER-9822",
+  "edge_terms_docs": [],
+  "from_id": "DER-9821",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "CheapPhases.WeightsFromTable imports CheapPhases.SymplecticPresentation.",
+  "note_sha256": "214048755c4ad1710c70eec25ecd809f1db08b89c9311d91abbca2520f7dbb82",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9822"
+}

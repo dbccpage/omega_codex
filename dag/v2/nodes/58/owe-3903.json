@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3903",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3903",
+  "incoming_edge_ids": [
+    "EDGE::DER-62::motivates_bridge::OWE-3903",
+    "EDGE::OWE-3000::supplies_terms::OWE-3903"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): For every field K and n>=1, a matrix commuting with a clock matrix with distinct eigenvalues and with the cyclic shift is scalar; hence the finite Weyl representation is irreducible. Listed in the legacy claim map tfqm_pfprust_2026-11-11/qm_rust_dag-1.map.json as qm_rust_dag-1/weyl-commutant-scalar; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "1298418b815c8887712bff0afeee3df5fb4a7633275e15c14ebaf995a28db2dd",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "weyl-clock-shift-scalar-commutant-and-irreducibility",
+      "role": "primary",
+      "statement_sha256": "1298418b815c8887712bff0afeee3df5fb4a7633275e15c14ebaf995a28db2dd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "weyl-clock-shift-scalar-commutant-and-irreducibility",
+      "role": "secondary",
+      "statement_sha256": "1298418b815c8887712bff0afeee3df5fb4a7633275e15c14ebaf995a28db2dd",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A split clock with distinct diagonal entries forces a commuting matrix to be diagonal. The cyclic shift makes those entries equal. Invariant subspaces for the split clock and shift also have a direct eigenspace argument.",
+    "reviewed_statement_sha256": "1298418b815c8887712bff0afeee3df5fb4a7633275e15c14ebaf995a28db2dd",
+    "slug": "weyl-clock-shift-scalar-commutant-and-irreducibility",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For every field K and n>=1, a matrix commuting with a clock matrix with distinct eigenvalues and with the …"
+}

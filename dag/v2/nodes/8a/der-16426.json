@@ -1,0 +1,82 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GuardedReadouts.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GuardedReadouts",
+      "receipt_path": "dag/derivations/integration/next_50_easy/evidence/source_layout/GuardedReadouts.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "1144a7dc886bdeb4dc8ef57ca66ca9ab62579940067bff764f9222545dc9cafa",
+      "theorems": [
+        "dedup_load_bearing",
+        "require_guard_load_bearing",
+        "accept_guard_load_bearing",
+        "budget_gate_load_bearing",
+        "license_gate_load_bearing",
+        "refusal_certificate_load_bearing"
+      ]
+    },
+    {
+      "content_sha256": "fa3683a9ab2dc09108495c27b95c2676787e9beabdac596f6f4b0ab95d3f7dd0",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_50_easy/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "QUEUE-PROOF-3324",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16426",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16426"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16426::extends_to::OWE-3324"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Switch off each of six guards in turn. Deduplication, requirement, acceptance, budget, license and refusal each have a probe that changes from true to false.",
+  "statement_sha256": "3c148c9f979e747c14fa84f13d4bfc4b6440cde9002ec494a4c0d9655c2bfd7c",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "six-individually-needed-response-guards",
+      "role": "primary",
+      "statement_sha256": "3c148c9f979e747c14fa84f13d4bfc4b6440cde9002ec494a4c0d9655c2bfd7c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "six-individually-needed-response-guards",
+      "role": "secondary",
+      "statement_sha256": "3c148c9f979e747c14fa84f13d4bfc4b6440cde9002ec494a4c0d9655c2bfd7c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite controls show a separate changing outcome when each declared guard is disabled.",
+    "reviewed_statement_sha256": "3c148c9f979e747c14fa84f13d4bfc4b6440cde9002ec494a4c0d9655c2bfd7c",
+    "slug": "six-individually-needed-response-guards",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Six individually necessary response guards"
+}

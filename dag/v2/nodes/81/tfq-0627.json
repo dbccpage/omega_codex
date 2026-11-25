@@ -1,0 +1,156 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/FoundationalBridges.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.FoundationalBridges",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_foundational_bridges_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "db73a2d6fb9df748ac73d6c21fe4c8aa85a92a35047f4b05ed3408ca8eed831c",
+      "theorems": [
+        "inscription_distinct_marks_apart",
+        "markA_neq_markB_bool",
+        "binary_triangle_coboundary_zero",
+        "product_state_space_bound",
+        "finite_history_prefix_step",
+        "multiplicity_disjoint_additive",
+        "multiplicity_bounded",
+        "evaluation_outside_profile_iff",
+        "mathematical_receipt_zero_authority",
+        "no_self_authorization",
+        "triangle_parity_equal_ab",
+        "triangle_parity_equal_bc",
+        "triangle_parity_equal_ac",
+        "triangle_parity_pairwise_distinct",
+        "l1_attainment_at_zero",
+        "zero_curvature_of_nilpotent",
+        "frustrated_spin_cycle_no_joint_assignment",
+        "deterministic_unique_successor"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "bound_sha256": "fddeffe4973190944e871d6c6368e2cb6bfcf55206b98dd3f738780e14de8b72",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/distinction.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_distinction"
+    },
+    {
+      "content_sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/distinction.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ce50825ef6e7ae62371fad61c394f3e35a42a883f52426d96eef6b7197cc1c41",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0627_wdp_gb02_foundational_bridges_inscription_apartness.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5a5400976e2ac6c95f90ee6a58d2308c6529e6fb7b88bd716e6e147352b16088",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_genesis_bridges/foundational_bridges.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PGW-WDP-GB02-FOUNDATIONAL-BRIDGE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0627",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0627",
+    "EDGE::TFQ-0626::derives::TFQ-0627"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0628"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0626"
+    ],
+    "primary_rust_module": "code/rust/src/wdp_genesis_bridges/foundational_bridges.rs",
+    "stage": "06_wdp",
+    "uuid": "b347f204-a320-5854-8e1c-78b47692ef9e"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0627::derives::TFQ-0628",
+    "EDGE::TFQ-0627::extends_to::DER-155"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp gb02 foundational bridges inscription apartness formalizes exact relations verified by Lean theorems inscription_distinct_marks_apart, binary_triangle_coboundary_zero over declared finite carriers.",
+  "statement_sha256": "405517e32eb1447a64bee352b764653ee7a4296368b839f57bd0fb194298d14c",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03B38",
+      "key": "type-theory",
+      "label": "Type theory",
+      "review_slug": "inscription-apartness-and-binary-coboundary",
+      "role": "primary",
+      "statement_sha256": "405517e32eb1447a64bee352b764653ee7a4296368b839f57bd0fb194298d14c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "inscription-apartness-and-binary-coboundary",
+      "role": "secondary",
+      "statement_sha256": "405517e32eb1447a64bee352b764653ee7a4296368b839f57bd0fb194298d14c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "DER-58",
+      "statement_sha256": "0b7e8afe15c8ebea033018ffcd0d95f156f074a0a663694eab97bdc244495244"
+    },
+    "rationale": "The two named statements distinguish two constructors of the inscription type and establish that the composite binary coboundary vanishes on triangles.",
+    "reviewed_statement_sha256": "405517e32eb1447a64bee352b764653ee7a4296368b839f57bd0fb194298d14c",
+    "slug": "inscription-apartness-and-binary-coboundary",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Gb02 Foundational Bridges Inscription Apartness"
+}

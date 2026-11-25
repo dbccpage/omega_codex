@@ -1,0 +1,104 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "6f3ecb4fc73f80b1c9b02c03c3a3106fcc40507f75b2ca9a6a163ffcb3d71fa4",
+      "crate": "checks_g06",
+      "file": "code/rust/src/checks/checks_g06/src/bin/profile_preorder_and_generator_models.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:profile_preorder_and_generator_models"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "857bac9b52cd655ff617823a7a6beb96a27bd3d22377b3741d80619fa523c218",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_fields.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "53c45dd3f24d8eedd2b8ecf0f2f5d19abb39b0cf4cc6c784d4a3074fbcd2f2d4",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/visible_trace_and_component_gluing.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ef6c8a3824af138928b01c419ec5e2cb6c0b1208c5b6c2b0fe0daa1e7dac4f11",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_deletions.py",
+      "role": "legacy_audit_script_archived"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "N19-N20-TEN-STICK-REFLECTION-AND-FOUR-STEP-LIFT",
+  "defines_terms": [
+    "ten_stick_carrier_and_period_four_necessity_terms"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "ten_stick_carrier_and_period_four_necessity_terms"
+  ],
+  "id": "OWE-08",
+  "incoming_edge_ids": [
+    "EDGE::DER-03::motivates_bridge::OWE-08",
+    "EDGE::DER-16040::motivates_bridge::OWE-08",
+    "EDGE::DER-25::motivates_bridge::OWE-08",
+    "EDGE::DER-56::motivates_bridge::OWE-08"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-08::motivates_bridge::OWE-10",
+    "EDGE::OWE-08::supplies_terms::DER-22"
+  ],
+  "research_map_refs": [
+    "N19",
+    "N20"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Open after DER-16040. The sheet and trivial lifts have identical visible traces for every initial state and horizon, so no trace predicate classifies hidden two-step irreflexivity. Three overlapping three-slot probes and a separate anchor fit in six slots. Independent Boolean writes to the nine probe positions and anchor are equivalent to slot injectivity and require at least ten slots. Endogenous terms forcing the hidden distinction and independent allocation remain open.",
+  "statement_sha256": "31e1958ee3c50d1a87298053f5e62bfcb6ecaa41e71f7c31a6ac4dce5adbf970",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "hidden-state-and-independent-probes",
+      "role": "primary",
+      "statement_sha256": "31e1958ee3c50d1a87298053f5e62bfcb6ecaa41e71f7c31a6ac4dce5adbf970",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "hidden-state-and-independent-probes",
+      "role": "secondary",
+      "statement_sha256": "31e1958ee3c50d1a87298053f5e62bfcb6ecaa41e71f7c31a6ac4dce5adbf970",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "hidden-state-and-independent-probes",
+      "role": "secondary",
+      "statement_sha256": "31e1958ee3c50d1a87298053f5e62bfcb6ecaa41e71f7c31a6ac4dce5adbf970",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The source keeps two gaps open. Visible behavior can hide the sheet lift and overlap can preserve local probes without giving independent coordinate writes.",
+    "reviewed_statement_sha256": "31e1958ee3c50d1a87298053f5e62bfcb6ecaa41e71f7c31a6ac4dce5adbf970",
+    "slug": "hidden-state-and-independent-probes",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Endogenous Sheet-Flip Holonomy Forcing and Ten-Stick Carrier Selection Beyond Minimal n = 3 (N19-N20)"
+}

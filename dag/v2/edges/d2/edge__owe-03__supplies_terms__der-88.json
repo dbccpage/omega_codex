@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-03::supplies_terms::DER-88",
+  "edge_terms_docs": [],
+  "from_id": "OWE-03",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "PairExcessCost requires additive cost target S5_additive_cost_target (cost = number of changes).",
+  "note_sha256": "0abda63241eaafec54397b0ca622b933b2c26b9ae60e6572dfe3b41a0fe35456",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S5_additive_cost_target"
+  ],
+  "to_id": "DER-88"
+}

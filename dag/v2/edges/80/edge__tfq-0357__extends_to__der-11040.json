@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0357::extends_to::DER-11040",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0357",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "TFQ-0357 checks that L1 has disjoint additivity and degree-1 homogeneity and that two other gauges lack one each; this node states what the two properties give, the weighted L1 gauges; cited, not imported, and TFQ-0357 is not edited.",
+  "note_sha256": "8ab06e7a1013b8c910719c51414ff9ef0b5311c56f2bb51fb187eb915ceaf737",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-11040"
+}

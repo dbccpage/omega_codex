@@ -1,0 +1,148 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/TorsionPairingCertificate.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.TorsionPairingCertificate",
+      "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_torsion_pairing_certificate_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "1fe03d4a0f37c8314ef2a2069b1fc35c613cba746deb95db246f1f0c37d5000d",
+      "theorems": [
+        "sumBelow_congr",
+        "sumBelow_add",
+        "sumBelow_mul_left",
+        "sumBelow_mul_right",
+        "sumBelow_comm",
+        "sumBelow_dvd",
+        "boundary_eq_coboundary_transpose",
+        "pairing_congr",
+        "pairing_coboundary_eq",
+        "pairing_coboundary_dvd",
+        "not_int_coboundary_of_mod_certificate",
+        "not_int_coboundary_of_exact_certificate",
+        "pairing_mod_invariant",
+        "not_int_boundary_of_mod_certificate",
+        "rp2_allOnes_boundary_even",
+        "rp2_repair_table_spec",
+        "rp2_double_indicator_spec",
+        "rp2_double_indicator_int_coboundary",
+        "pairing_allOnes",
+        "rp2_odd_total_not_int_coboundary",
+        "rp2_indicator_not_int_coboundary",
+        "sumBelow_mul_indicator_of_le",
+        "sumBelow_mul_indicator",
+        "coboundary_combination",
+        "rp2_int_coboundary_iff_even",
+        "rp2_two_mul_int_coboundary",
+        "certificate_needs_boundary_condition",
+        "certificate_needs_nonzero_pairing",
+        "rp2_out_of_range_indicator_int_coboundary"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "eff8d4246c5b72034cfff059fb7e835382d8a0d2a6a406ecca55a995cdbed124",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_torsion_pairing_certificate_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_torsion_pairing_certificate_mutations"
+    },
+    {
+      "bound_sha256": "50d5d2eb17f87911d5ac64d741d1deb8d65b3b109427f2854d9032e4e8c23657",
+      "crate": "checks_g05",
+      "file": "code/rust/src/checks/checks_g05/src/bin/check_cycle_balance_phi1.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_cycle_balance_phi1"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6e5908373af87fa545b980bfce80ae3213b6cfb7a92347fd185c1ebd3dacbb02",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "impossibility",
+  "code": "WDP-TORSION-PAIRING-CERTIFICATE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-204",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-204",
+    "EDGE::TFQ-0549::derives::DER-204",
+    "EDGE::TFQ-0639::extends_to::DER-204"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-204::derives::DER-205",
+    "EDGE::DER-204::motivates_bridge::OWE-3936",
+    "EDGE::DER-204::motivates_bridge::OWE-6149"
+  ],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/TorsionPairingCertificate.lean (core-only; the certificate shape is mode Z of PFP@8050c66900899771766f33e8f5fdd200b7dd9120:workflows/tasks/certified_challenges/c019_h2_obstruction_extension/CHALLENGE.md section 3, which the source specifies for its judge on hidden complexes (challenge status: planned; nothing has been checked on them yet) and which code/rust/src/checks/checks_g05/src/bin/check_cycle_balance_phi1.rs checks as a torsion witness in Rust; layer structural obstruction): on a finite integer incidence table D read on rows t < r and columns e < c, with coboundary (delta h)(t) = sum_e D t e * h e, boundary (partial u)(e) = sum_t u t * D t e and pairing <u, g> = sum_t u t * g t, the adjoint identity <u, delta h> = <partial u, h> holds (pairing_coboundary_eq); for every modulus m : Int, if partial u is 0 mod m on every column and <u, g> is nonzero mod m, then g is not delta h on the rows for any integer cochain h (not_int_coboundary_of_mod_certificate); m = 0 is the exact certificate (not_int_coboundary_of_exact_certificate), the transposed form of Cochain.nonzero_pairing_not_boundary; under the boundary condition the residue of the pairing mod m is unchanged by adding a coboundary (pairing_mod_invariant); and the transposed table gives the chain-side statement that z is not an integer boundary (not_int_boundary_of_mod_certificate). RP^2 instance on rp2Delta1Table of WdpBatch2 (imported): the sum of the ten triangles has even boundary on every edge (rp2_allOnes_boundary_even), so every integer 2-cochain with odd total is not an integer coboundary (rp2_odd_total_not_int_coboundary), in particular each single-triangle indicator (rp2_indicator_not_int_coboundary); with a supplied integer repair table (row j has coboundary e_j - e_0, rp2_repair_table_spec, decided) and column 0 of rp2DoubleRightInvTable (coboundary 2 e_0), an integer 2-cochain on the ten triangles is an integer coboundary of the table if and only if its total is even (rp2_int_coboundary_iff_even), so the cokernel of the integer table is Z/2, and twice every integer 2-cochain is a coboundary (rp2_two_mul_int_coboundary). Negative fixtures: the chain e_0 pairs oddly with the integer coboundary e_1 - e_0 and has odd boundary on edge 0 (certificate_needs_boundary_condition); the sum of the triangles pairs evenly with the integer coboundary 2 e_0 (certificate_needs_nonzero_pairing); the indicator of index 10 is a coboundary (rp2_out_of_range_indicator_int_coboundary). Differences from the source: the legacy asks m >= 2 per instance; here every modulus and every finite table is covered (m = 1 makes the pairing hypothesis unsatisfiable). Only soundness of a given certificate is carried: completeness (every integer non-coboundary has a mod-m certificate, by Smith normal form) and certificate search are not; that rp2Delta1Table triangulates RP^2 is by construction of the data, and the Z/2 statement is about the table, not derived for the space. The range bounds e < 15 and t < 10 in the decided RP^2 statements are there only for decide; those statements stay true beyond the range. Integer data only; nothing over the rationals or reals.",
+  "statement_sha256": "a0573cdb05a762f64cd07518d2cffd4073aa2a9fcff299b7b9ae0e13e222d3b2",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "modular-incidence-pairing-certificate-for-nonboundary",
+      "role": "primary",
+      "statement_sha256": "a0573cdb05a762f64cd07518d2cffd4073aa2a9fcff299b7b9ae0e13e222d3b2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "modular-incidence-pairing-certificate-for-nonboundary",
+      "role": "secondary",
+      "statement_sha256": "a0573cdb05a762f64cd07518d2cffd4073aa2a9fcff299b7b9ae0e13e222d3b2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "modular-incidence-pairing-certificate-for-nonboundary",
+      "role": "secondary",
+      "statement_sha256": "a0573cdb05a762f64cd07518d2cffd4073aa2a9fcff299b7b9ae0e13e222d3b2",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The boundary is the transpose for the finite integer pairing. A modular annihilator with nonzero target pairing obstructs exactness and gives the stated projective-plane instance.",
+    "reviewed_statement_sha256": "a0573cdb05a762f64cd07518d2cffd4073aa2a9fcff299b7b9ae0e13e222d3b2",
+    "slug": "modular-incidence-pairing-certificate-for-nonboundary",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Mod-m Torsion Pairing Certificates on Integer Incidence Tables, with the RP^2 Cokernel Z/2"
+}

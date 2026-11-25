@@ -1,0 +1,118 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/H3SeedTwentythird.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.H3SeedTwentythird",
+      "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_seed_twentythird.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "3916eab4269ec5a18002ccbc4590f6660bc82def960fad6a018af5727a385a0d",
+      "theorems": [
+        "phi1Ordered_eq_shiftSum",
+        "shiftSum_three_ge_residual",
+        "cost_eq_n_plus_ordered_phi1",
+        "ordered_phi1_ne_cycle_phi1",
+        "raised_gauge",
+        "ReadBack3.functional",
+        "ReadBack3.congr",
+        "readBack3_raisedPair",
+        "readBack3_none",
+        "readBack3_arb",
+        "readBack3_some_of_cost_le_three",
+        "cost3_arbTwice",
+        "seventh_pair_apart",
+        "seventh_pair_merge",
+        "twentysecond_pair_apart",
+        "ninth_pair_apart",
+        "first_pair_states",
+        "first_pair_apart",
+        "first_pair_merge",
+        "carried_additions_merge3",
+        "ofR_same_iff",
+        "ofR_sameW_iff"
+      ]
+    },
+    {
+      "bound_sha256": "a8d8f3a6d7470c152737e135bfb35bf4d0643a5e98c618dff04acd6b44ed46a6",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/tests/h3_seed_twentythird.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:h3_seed_twentythird"
+    },
+    {
+      "content_sha256": "5b8b0b18b5a054f3d4125c22e8b6fc19198dea4289ff43980cb007de9d5bf70c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9324_twentythird.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "H3-SEED-TWENTYTHIRD-MODULE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9355",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9355"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust tests read this module path and check the finite values it states."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9355::motivates_bridge::OWE-5020"
+  ],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Task: compare the ordered-window shift sum on the forward triangle with the cycle holonomy, and record the map-back costs of the two-term images. Comparison class: the triangle claims (1, -1, 0), the images arb-twice, bra, raised, and once, and the gauge g(0) = 0, g(1) = 1 on the raised pair. Cost measure: n + the least ordered shift sum. Equality with Phi_1 is not stated. Lean module WitnessedDifference.H3SeedTwentythird at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the twentythird seed (DER-9324; row partial). It does not change any seed row.",
+  "statement_sha256": "2a4191f4557054b887d86d5a56e3c521a975825a9ea8a42ed9045d7014d8df3b",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "ordered-window-shift-cost-exceeds-the-forward-cycle-residual",
+      "role": "primary",
+      "statement_sha256": "2a4191f4557054b887d86d5a56e3c521a975825a9ea8a42ed9045d7014d8df3b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "ordered-window-shift-cost-exceeds-the-forward-cycle-residual",
+      "role": "secondary",
+      "statement_sha256": "2a4191f4557054b887d86d5a56e3c521a975825a9ea8a42ed9045d7014d8df3b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "ordered-window-shift-cost-exceeds-the-forward-cycle-residual",
+      "role": "secondary",
+      "statement_sha256": "2a4191f4557054b887d86d5a56e3c521a975825a9ea8a42ed9045d7014d8df3b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The specified three-term table has least ordered shift two and forward cycle residual zero. The read-back checks cover the named pair images.",
+    "reviewed_statement_sha256": "2a4191f4557054b887d86d5a56e3c521a975825a9ea8a42ed9045d7014d8df3b",
+    "slug": "ordered-window-shift-cost-exceeds-the-forward-cycle-residual",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Twenty-third seed: ordered-window cost and the map-back readings"
+}

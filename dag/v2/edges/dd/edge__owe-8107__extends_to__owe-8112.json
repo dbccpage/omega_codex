@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::OWE-8107::extends_to::OWE-8112",
+  "edge_terms_docs": [],
+  "from_id": "OWE-8107",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "OWE-8107 extends to open obligation OWE-8112.",
+  "note_sha256": "d2bdb0fd84c974f164af0e94d738360c39bc4c5f7135ecf17aaf13df6c9981c1",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-8112"
+}

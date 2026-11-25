@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6397",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6397",
+  "incoming_edge_ids": [
+    "EDGE::DER-214::motivates_bridge::OWE-6397",
+    "EDGE::DER-36397::extends_to::OWE-6397",
+    "EDGE::OWE-3000::supplies_terms::OWE-6397"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-36397. Recovered claim (low value): A self-loop u->u is exact only with cochain 0 (p(u)-p(u)=0); reversing an edge forces the negated weight. Legacy source: workflows/wf21_structural_prompt_rewriting/pilots/acset_cochain_rewriting/tests/test_acset_cochain_rewriting.py:test_self_loop_requires_zero_weight. Listed in the legacy claim map legacy_2026-11-10/PFP-56.map.json as PFP-56/self-loop-zero; main carries only a special case or weaker form (DER-214). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "eafa5e263362b40433af9612f5e6cbff5041388cc90c297498a3626a79846c59",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "exact-edge-weights-vanish-on-loops-and-negate-under-reversal",
+      "role": "primary",
+      "statement_sha256": "eafa5e263362b40433af9612f5e6cbff5041388cc90c297498a3626a79846c59",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "exact-edge-weights-vanish-on-loops-and-negate-under-reversal",
+      "role": "secondary",
+      "statement_sha256": "eafa5e263362b40433af9612f5e6cbff5041388cc90c297498a3626a79846c59",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-36397",
+      "edge_note_sha256": "aa3605573aa6858426f7a22e8237bc4814f1bbad18ac04131707d7206adbb4aa",
+      "statement_sha256": "d9cbec7392bdd1296c6fb99deffa51421bb42390face8ebf757f9e4cab2aae08"
+    },
+    "rationale": "A potential difference vanishes when both endpoints coincide. Reversing the subtraction negates its value.",
+    "reviewed_statement_sha256": "eafa5e263362b40433af9612f5e6cbff5041388cc90c297498a3626a79846c59",
+    "slug": "exact-edge-weights-vanish-on-loops-and-negate-under-reversal",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A self-loop u->u is exact only with cochain 0 (p(u)-p(u)=0); reversing an edge forces the negated weight."
+}

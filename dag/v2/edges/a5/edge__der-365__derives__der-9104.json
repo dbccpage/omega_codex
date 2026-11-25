@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-365::derives::DER-9104",
+  "edge_terms_docs": [],
+  "from_id": "DER-365",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Byte-preserved source arithmetic definitions; correspondence to the Omega defect function.",
+  "note_sha256": "57a3564c622ab837f8263de90a00a1cc4517bbd97d19fb166f41c73821793b1f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9104"
+}

@@ -1,0 +1,126 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/ProfilePreorderAndGenerator.lean",
+      "kind": "lean_decl",
+      "module": "ProfilePreorderAndGenerator",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/profile_preorder_and_generator_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "391438ca5524909a7d8dd2e10f3fe16f4e439ea0b5999578d90787e5143192bd",
+      "theorems": [
+        "two_step_base_returns_of_intertwines",
+        "odd_steps_not_fixed_of_intertwines",
+        "two_step_fiber_holonomy_dichotomy",
+        "period_two_iff_trivial_sheet_holonomy",
+        "no_two_step_fixed_iff_sheet_flip_holonomy",
+        "period_four_iff_no_two_step_fixed_point",
+        "period_four_iff_sheet_flip_holonomy",
+        "step4Sheet_has_sheet_flip_holonomy_and_period_four",
+        "fin4_sheet_equivariant_bijection",
+        "n1_reflResidual_eq_hamming",
+        "n2_single_sticks_mirror_collapse_but_zero_residual",
+        "n3_minimal_single_stick_reflection_witness"
+      ]
+    },
+    {
+      "bound_sha256": "6f3ecb4fc73f80b1c9b02c03c3a3106fcc40507f75b2ca9a6a163ffcb3d71fa4",
+      "crate": "checks_g06",
+      "file": "code/rust/src/checks/checks_g06/src/bin/profile_preorder_and_generator_models.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:profile_preorder_and_generator_models"
+    },
+    {
+      "bound_sha256": "5f8dfb4247e6dc2bab46a8d7be12ec7e2b1882b136c076be7f01d042b7e1d679",
+      "crate": "checks_g06",
+      "file": "code/rust/src/checks/checks_g06/tests/test_profile_preorder_and_generator.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_profile_preorder_and_generator"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "85cbdb124c9bfe626b2407417bcce423050b0c5ba28c8c006343df954049efca",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_25_slice_x_holonomy_period_four_and_stick_threshold_characterizatio.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "SLICE-X-HOLONOMY-PERIOD-FOUR-AND-STICK-THRESHOLD-CHARACTERIZATION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "M2_indexed_context_family",
+    "M3_step_history_dynamics"
+  ],
+  "id": "DER-25",
+  "incoming_edge_ids": [
+    "EDGE::DER-04::derives::DER-25",
+    "EDGE::DER-21::derives::DER-25",
+    "EDGE::OWE-01::supplies_terms::DER-25",
+    "EDGE::OWE-04::supplies_terms::DER-25"
+  ],
+  "layer": "2_SEAL_AND_ZERO_EQUIVALENCE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-25::derives::DER-22",
+    "EDGE::DER-25::derives::DER-56",
+    "EDGE::DER-25::derives::DER-62",
+    "EDGE::DER-25::derives::DER-63",
+    "EDGE::DER-25::motivates_bridge::OWE-08"
+  ],
+  "research_map_refs": [
+    "N19",
+    "N20"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For any base-intertwining lift step : Bool x Bool -> Bool x Bool satisfying IntertwinesCounterpart step ((step s).1 = counterpart s.1), two steps restore the visible base coordinate (two_step_base_returns_of_intertwines), odd steps have no fixed points (odd_steps_not_fixed_of_intertwines), and the 2-step map at every state s either fixes s or flips the hidden sheet to (s.1, counterpart s.2) (two_step_fiber_holonomy_dichotomy). Consequently, step has period 2 everywhere iff its 2-step sheet holonomy is trivial everywhere (period_two_iff_trivial_sheet_holonomy), and step has exact period 4 everywhere iff it has no 2-step fixed points (period_four_iff_no_two_step_fixed_point) iff its 2-step fiber holonomy flips the hidden sheet everywhere (period_four_iff_sheet_flip_holonomy, no_two_step_fixed_iff_sheet_flip_holonomy). The canonical sheet-coupled lift step4Sheet satisfies sheet-flip holonomy and period 4 (step4Sheet_has_sheet_flip_holonomy_and_period_four) and is equivariantly isomorphic to (Fin 4, step4, proj2) via fin4ToSheet and sheetToFin4 (fin4_sheet_equivariant_bijection). For n-slot binary stick reflection (N19), n = 1 has reflResidual1 = hamming1 with no mirror collapse (n1_reflResidual_eq_hamming), n = 2 exhibits 1-stick mirror collapse (hamming2 = 2, reflResidual2 = 0) but zero reflection residual on all 1-stick pairs (n2_single_sticks_mirror_collapse_but_zero_residual), and n = 3 (Stick3) is the minimal carrier threshold where 1-stick configurations simultaneously exhibit mirror collapse (reflResidual3 stick3Left stick3Right = 0 at hamming3 = 2) and positive reflection residual (reflResidual3 stick3Left stick3Mid = 2 at hamming3 = 2, n3_minimal_single_stick_reflection_witness).",
+  "statement_sha256": "8987b14c27fe76d0bafeb25520912bc0bb3e629e343a10e837bda14b6d85e55a",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "two-sheet-holonomy-and-update-period",
+      "role": "primary",
+      "statement_sha256": "8987b14c27fe76d0bafeb25520912bc0bb3e629e343a10e837bda14b6d85e55a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "two-sheet-holonomy-and-update-period",
+      "role": "secondary",
+      "statement_sha256": "8987b14c27fe76d0bafeb25520912bc0bb3e629e343a10e837bda14b6d85e55a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Two steps restore the base bit. The sheet update determines whether the full state returns in two steps or has period four on the declared lift.",
+    "reviewed_statement_sha256": "8987b14c27fe76d0bafeb25520912bc0bb3e629e343a10e837bda14b6d85e55a",
+    "slug": "two-sheet-holonomy-and-update-period",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Exact Period-4 Two-Sheet Holonomy Characterization and Minimal n = 3 Reflection-Residual Carrier Threshold (N19-N20)"
+}

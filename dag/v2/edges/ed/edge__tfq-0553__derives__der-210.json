@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0553::derives::DER-210",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0553",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports ObserverResolution and uses the pigeonhole not_injective_fin_of_lt for the state count.",
+  "note_sha256": "c5f30094143a911ef25aa71436df45704c23d4a7eaa0a0258580980ca1002a19",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-210"
+}

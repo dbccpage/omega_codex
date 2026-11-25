@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-8040::supplies_terms::DER-10606",
+  "edge_terms_docs": [],
+  "from_id": "OWE-8040",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Supplies the fixed corpus, receipt registry and labels, shared probe schedule, and unit-cost model.",
+  "note_sha256": "b8c20edb693653ab556a6c0c600a33d4b0b85e09d8aa7c39c0e46ac7e102ea91",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "ast06_shared_probe_fixture_terms"
+  ],
+  "to_id": "DER-10606"
+}

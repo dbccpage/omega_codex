@@ -1,0 +1,49 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "8c3bd65b72052a1b6ff503f1be992c695cba5f3a9e924c30db05b67c136f264b",
+      "kind": "local_disk",
+      "path": "atlas/archive/070_pea/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "catalogue-record",
+  "code": "LGGR-PAPER-027",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8129",
+  "incoming_edge_ids": [
+    "EDGE::DER-16001::extends_to::OWE-8129",
+    "EDGE::OWE-01::supplies_terms::OWE-8129"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-P027"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Preserved byte-locked archive package for Paper 027 (160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems), containing 36 files and 43 source claims retained as unverified historical source records.",
+  "statement_sha256": "33bdc3b5a4f991766a3b4cba134980f91b116b251b95a4516438b9989c8c5823",
+  "status_detail": "ARCHIVED_UNREPLAYED_PAPER",
+  "subjects": [],
+  "taxonomy_review": {
+    "rationale": "The node registers a byte-preserved paper package containing historical source claims. The subjects of particular claims belong to their own records.",
+    "reviewed_statement_sha256": "33bdc3b5a4f991766a3b4cba134980f91b116b251b95a4516438b9989c8c5823",
+    "slug": "the-authority-firewall-a-machine-checked-separation-of-evidence-from-authority-in-finite-systems",
+    "status": "CURRENT",
+    "topic_review": "reviewed-catalogue-record"
+  },
+  "title": "Archived Paper Package 027: 160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems"
+}

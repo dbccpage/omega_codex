@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeThree/Identification.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeThree.Identification",
+      "receipt_path": "dag/derivations/integration/grade_three_identification/Identification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e441cc7f202f6527cf4fb9572993273c98bbbbc7b1cb5046835b7214a46f0550",
+      "theorems": [
+        "alternating_exhaustion"
+      ]
+    },
+    {
+      "content_sha256": "6c8583d363b173fd6e3d390d9623723dc7d9627fd81b0a1fbd8f1eb34b66a07f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_three_identification/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "2ccec99e85d7fe5e826bb7194d3b594179eac6d55e4992da67f0764b846f064a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_three_identification/replay.py",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "finite-census",
+  "code": "INTAKE-RESULT-6214",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-26214",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-26214"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-26214::extends_to::OWE-6214"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "All 38 alternating trees retain their data and weakly increase the number of ruled forms along every edge. In 18 trees some consecutive identification fixpoints have equal rule counts. The later endpoint of every flat cycle has more unruled forms saturated by instances.",
+  "statement_sha256": "86efc9cd934cbc6be6d04bd51a05434e2f431bb50bba781e384b5bf23ed068c0",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "ruled-form-counts-and-new-saturation-across-alternating-cycles",
+      "role": "primary",
+      "statement_sha256": "86efc9cd934cbc6be6d04bd51a05434e2f431bb50bba781e384b5bf23ed068c0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "ruled-form-counts-and-new-saturation-across-alternating-cycles",
+      "role": "secondary",
+      "statement_sha256": "86efc9cd934cbc6be6d04bd51a05434e2f431bb50bba781e384b5bf23ed068c0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The 38 run rows record no new data or falling ruled count. Eighteen report a flat cycle, with new instance saturation on each such cycle.",
+    "reviewed_statement_sha256": "86efc9cd934cbc6be6d04bd51a05434e2f431bb50bba781e384b5bf23ed068c0",
+    "slug": "ruled-form-counts-and-new-saturation-across-alternating-cycles",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Ruled forms across alternating cycles"
+}

@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "990b7a822be8d7503590434e2a5560d8a1da5eeb5d6119e1e548505327257396",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r2-b.answer.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4005",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4005",
+  "incoming_edge_ids": [
+    "EDGE::DER-9159::motivates_bridge::OWE-4005",
+    "EDGE::OWE-3000::supplies_terms::OWE-4005"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Conditional-product reconstruction is neither affine nor an orthogonal projection (Euclidean pairing of residual and tangent is 3/16). Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r2-b.answer.md (sha256 1115f0d818ad), A4. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "415e41c683beafe134d2e5491b9ddb28eea9ea01a48b779c285e607ef3ccc4e8",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "conditional-product-nonaffinity-and-nonorthogonality-controls",
+      "role": "primary",
+      "statement_sha256": "415e41c683beafe134d2e5491b9ddb28eea9ea01a48b779c285e607ef3ccc4e8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "conditional-product-nonaffinity-and-nonorthogonality-controls",
+      "role": "secondary",
+      "statement_sha256": "415e41c683beafe134d2e5491b9ddb28eea9ea01a48b779c285e607ef3ccc4e8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "51",
+      "key": "geometry",
+      "label": "Geometry",
+      "review_slug": "conditional-product-nonaffinity-and-nonorthogonality-controls",
+      "role": "secondary",
+      "statement_sha256": "415e41c683beafe134d2e5491b9ddb28eea9ea01a48b779c285e607ef3ccc4e8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The mixture of diagonal point masses witnesses nonaffinity. In the declared Euclidean metric a residual has inner product three sixteenths with a product-table tangent.",
+    "reviewed_statement_sha256": "415e41c683beafe134d2e5491b9ddb28eea9ea01a48b779c285e607ef3ccc4e8",
+    "slug": "conditional-product-nonaffinity-and-nonorthogonality-controls",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Conditional-product reconstruction is neither affine nor an orthogonal projection (Euclidean pairing of …"
+}

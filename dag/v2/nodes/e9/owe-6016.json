@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6016",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6016",
+  "incoming_edge_ids": [
+    "EDGE::DER-150::motivates_bridge::OWE-6016",
+    "EDGE::DER-36016::extends_to::OWE-6016",
+    "EDGE::OWE-3000::supplies_terms::OWE-6016"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-36016. Recovered claim (low value): AF-03 lemma no_formal_to_authority_when_no_terminalizer assumes TerminalizerEvidence → False, but the record is inhabited by ⟨\"\",\"\",false⟩, so the lemma is vacuous. Legacy source: papers/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/authority_firewall_claim_ledger.md:AF-03. Listed in the legacy claim map legacy_2026-11-10/LGGR-01.map.json as LGGR-01/af-terminalizer-vacuity; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "6c0ddbbaca03ca81943f319db9c744a394cf3db8bd4eb3119edbac11b012ede2",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03B38",
+      "key": "type-theory",
+      "label": "Type theory",
+      "review_slug": "inhabited-evidence-record-precludes-elimination-to-false",
+      "role": "primary",
+      "statement_sha256": "6c0ddbbaca03ca81943f319db9c744a394cf3db8bd4eb3119edbac11b012ede2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "inhabited-evidence-record-precludes-elimination-to-false",
+      "role": "secondary",
+      "statement_sha256": "6c0ddbbaca03ca81943f319db9c744a394cf3db8bd4eb3119edbac11b012ede2",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-36016",
+      "edge_note_sha256": "b8a4d4ac50360c21434d036ea855bb81a1f6c98af7ec4b46bec9ef40e6f51528",
+      "statement_sha256": "778fdb55d891ce8464e5ac40ab8ba64649eac16ed28dbd2ac03b223a923d3209"
+    },
+    "rationale": "The two strings and Boolean form an inhabited product. Evaluating a purported eliminator on the displayed inhabitant would yield False.",
+    "reviewed_statement_sha256": "6c0ddbbaca03ca81943f319db9c744a394cf3db8bd4eb3119edbac11b012ede2",
+    "slug": "inhabited-evidence-record-precludes-elimination-to-false",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "AF-03 lemma no_formal_to_authority_when_no_terminalizer assumes TerminalizerEvidence → False, but the …"
+}

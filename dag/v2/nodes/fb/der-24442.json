@@ -1,0 +1,89 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/FiniteQuantumModels.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.FiniteQuantumModels",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/FiniteQuantumModels.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e8d3bb2339e1c100ec758c9119b278c18ea8b0837843084d4dcc00e3e01a24a4",
+      "theorems": [
+        "pg_wdp_genesis_bridge_o03_o05_coherence_readout_and_standing_separation"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "00bdd9d49688fbf0c8028a3cea04aef1c7f19386e8b1f7b1ffaeada00d8741e9",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154",
+      "kind": "local_disk",
+      "path": "lean4/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "INTAKE-RESULT-4442",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24442",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24442"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24442::extends_to::OWE-4442"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "WDP bridge O03-O05: readoutScaled t 1 = 2 for all t but separates at p=2; authorizedStanding true false = false (pg_wdp_genesis_bridge_o03_o05_coherence_readout_and_standing_separation).",
+  "statement_sha256": "968e42b3f69bf8eec45dd18558e64f6b6cb532077a94dc9eb0b3a06a7bdaac4f",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "scaled-readout-and-standing-control",
+      "role": "primary",
+      "statement_sha256": "968e42b3f69bf8eec45dd18558e64f6b6cb532077a94dc9eb0b3a06a7bdaac4f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "46",
+      "key": "functional-analysis",
+      "label": "Functional analysis",
+      "review_slug": "scaled-readout-and-standing-control",
+      "role": "secondary",
+      "statement_sha256": "968e42b3f69bf8eec45dd18558e64f6b6cb532077a94dc9eb0b3a06a7bdaac4f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The named readings agree at one parameter and separate at another, with an independent Boolean standing control.",
+    "reviewed_statement_sha256": "968e42b3f69bf8eec45dd18558e64f6b6cb532077a94dc9eb0b3a06a7bdaac4f",
+    "slug": "scaled-readout-and-standing-control",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "WDP bridge O03-O05: readoutScaled t 1 = 2 for all t but separates at p=2; authorizedStanding true false = false"
+}

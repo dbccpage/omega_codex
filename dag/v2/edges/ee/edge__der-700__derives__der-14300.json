@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-700::derives::DER-14300",
+  "edge_terms_docs": [],
+  "from_id": "DER-700",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports WitnessedDifference.PresentationIdentity for Pres, PresIso.ext, xorObs, and offImageObs.",
+  "note_sha256": "27263c234b3818416fea3bfb5d6293e17cab8adf8ec96fd3580d464941f20014",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14300"
+}

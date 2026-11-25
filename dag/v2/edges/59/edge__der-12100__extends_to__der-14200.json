@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12100::extends_to::DER-14200",
+  "edge_terms_docs": [],
+  "from_id": "DER-12100",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Connects DER-12100's Formed grammar and W trees to U F via WTree equivalences and el_in_formed.",
+  "note_sha256": "fe52121ffd61ec4b0686fb7a2a4e3958eefee5d667f136a879a4613c20588ecc",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14200"
+}

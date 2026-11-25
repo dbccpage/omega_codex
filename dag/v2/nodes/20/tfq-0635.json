@@ -1,0 +1,147 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/OriginalGenesisObserver.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.OriginalGenesisObserver",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_original_genesis_observer_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "14c5fdc06377d5bcde041163fb2f623a1b08a5a8da6eeb05ae585af5923f0b76",
+      "theorems": [
+        "history_update_empty",
+        "history_update_append",
+        "history_update_snoc",
+        "history_extension_unique",
+        "original_adapter_recovers_exact_source_fields",
+        "original_adapter_preserves_all_histories",
+        "original_adapter_does_not_invent_missing_layers",
+        "reach_presentation_onto",
+        "unique_reachable_context_adapter_iff",
+        "grammar_terminal_replacement_preserves_O1_O2",
+        "full_six_classification_independence_fails",
+        "parity_observer_satisfies_O1",
+        "identity_context_parity_observer_not_O2",
+        "total_context_need_not_descend_to_reachable_memory",
+        "forgotten_history_context_satisfies_O2",
+        "constant_profile_refutes_O1",
+        "identity_updates_refute_O1",
+        "input_independent_updates_can_satisfy_O1"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "a7e3982944859c2f903f752c05054cb7b3c633d19d2ffc849e5d47d16dc958ef",
+      "kind": "local_disk",
+      "path": "code/rust/src/presentation/observers/genesis.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "925e75a0f58ef8e70fffa728e8146ad63eabb209d834b12a6cb6c2c7e991f239",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0635_wdp_gb10_original_genesis_observer_faithful_history_update.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "63fbe6dd10f94ee45fe76678ffc6155eb334a3470c1f4d8d561febab4e5d3d88",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_genesis_bridges/original_observer.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PGW-WDP-GB10-ORIGINAL-OBSERVER",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0635",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0635",
+    "EDGE::TFQ-0634::derives::TFQ-0635"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0636"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0634"
+    ],
+    "primary_rust_module": "code/rust/src/wdp_genesis_bridges/original_observer.rs",
+    "stage": "06_wdp",
+    "uuid": "af9ac3ef-840d-595d-b832-5d379aa873b9"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0635::derives::TFQ-0636"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp gb10 original genesis observer faithful history update formalizes exact relations verified by Lean theorems history_update_empty, history_update_append over declared finite carriers.",
+  "statement_sha256": "1be43f3c6dd5a72aef2b262fdaa21771f6207ddbac6fc22b32b4435cc8778f6b",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "empty-and-concatenated-history-updates",
+      "role": "primary",
+      "statement_sha256": "1be43f3c6dd5a72aef2b262fdaa21771f6207ddbac6fc22b32b4435cc8778f6b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08",
+      "key": "universal-algebra",
+      "label": "General algebraic systems",
+      "review_slug": "empty-and-concatenated-history-updates",
+      "role": "secondary",
+      "statement_sha256": "1be43f3c6dd5a72aef2b262fdaa21771f6207ddbac6fc22b32b4435cc8778f6b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "DER-44",
+      "statement_sha256": "bb480e5cbd7d50928b18fecfadb6bf4c6de87eb94427792cde1e1886ede86466"
+    },
+    "rationale": "The empty history acts as the identity and concatenation applies the two history updates in execution order.",
+    "reviewed_statement_sha256": "1be43f3c6dd5a72aef2b262fdaa21771f6207ddbac6fc22b32b4435cc8778f6b",
+    "slug": "empty-and-concatenated-history-updates",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Gb10 Original Genesis Observer Faithful History Update"
+}

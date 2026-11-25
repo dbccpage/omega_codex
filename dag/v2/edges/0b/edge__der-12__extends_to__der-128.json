@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12::extends_to::DER-128",
+  "edge_terms_docs": [],
+  "from_id": "DER-12",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Guarded commutation in a simplified model; sits beside it without importing it and adds footprint-derived commutation.",
+  "note_sha256": "0a3284ac9fcb1b39e0431044371b72e5a17cef3d55fe1178c665ad8eca11bf35",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-128"
+}

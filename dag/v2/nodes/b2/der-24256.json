@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/FiniteProductObligations.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.FiniteProductObligations",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one/FiniteProductObligations.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "9591dfb44a67cc05b432f088c54841aa76f2aba106455576591bded725898fd3",
+      "theorems": [
+        "faces_independent"
+      ]
+    },
+    {
+      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "7e301af9cfbcd197dc5a4a09663688ddaee1539100ca3286345d9e89dc9f5f9b",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/omega_products_2026-11-13/s4/THEOREMS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-4256",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24256",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24256"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24256::extends_to::OWE-4256"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For a fixed edge assignment, the left and right network outputs agree for every pair of vertex labellings.",
+  "statement_sha256": "dbf1a41f4c6d433a4f497eceda8ed7a1074b8161766946d04ec5af7a849eb844",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q06",
+      "key": "circuit-complexity",
+      "label": "Networks and circuits as models of computation; circuit complexity",
+      "review_slug": "chord-square-face-bits-ignore-vertex-labeling",
+      "role": "primary",
+      "statement_sha256": "dbf1a41f4c6d433a4f497eceda8ed7a1074b8161766946d04ec5af7a849eb844",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "chord-square-face-bits-ignore-vertex-labeling",
+      "role": "secondary",
+      "statement_sha256": "dbf1a41f4c6d433a4f497eceda8ed7a1074b8161766946d04ec5af7a849eb844",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Changing the labels with the edge assignment fixed preserves each of the two face outputs.",
+    "reviewed_statement_sha256": "dbf1a41f4c6d433a4f497eceda8ed7a1074b8161766946d04ec5af7a849eb844",
+    "slug": "chord-square-face-bits-ignore-vertex-labeling",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Independence of the two face outputs from vertex labels"
+}

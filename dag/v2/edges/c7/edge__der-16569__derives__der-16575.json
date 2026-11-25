@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16569::derives::DER-16575",
+  "edge_terms_docs": [],
+  "from_id": "DER-16569",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Mainlines Prop. 2 dark-copy collision and PubliclyGrounded null-lift invariance.",
+  "note_sha256": "c41ae55a1e0a5873c38d7b770fbf90d7a129c9f7e7dca476e07b454dc91881bb",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-16575"
+}

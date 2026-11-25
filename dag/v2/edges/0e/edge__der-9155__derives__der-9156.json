@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9155::derives::DER-9156",
+  "edge_terms_docs": [],
+  "from_id": "DER-9155",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Extends the finite interval overlap result to a family and supplies an explicit separated carrier.",
+  "note_sha256": "9c16e560701ea2b64d99091988cb680ec3c1ee00bb553250badb453592a43517",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9156"
+}

@@ -1,0 +1,166 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/GuardedScheduleTopology.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.GuardedScheduleTopology",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_guarded_schedule_topology_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "1c868acd20086e2a9825cde8ad0f7ce88613dc161197d79466385fdb5098f39d",
+      "theorems": [
+        "starts_nil",
+        "finishes_nil",
+        "starts_start",
+        "starts_finish",
+        "finishes_start",
+        "finishes_finish",
+        "starts_append",
+        "finishes_append",
+        "prefixSafe_nil",
+        "prefixSafe_start",
+        "prefixSafe_finish",
+        "replay_iff_prefixSafe",
+        "replay_exists_iff_prefixSafe",
+        "prefixSafe_of_total_starts_le",
+        "startsFirst_perm",
+        "all_refinements_safe_iff",
+        "all_refinements_replay_iff",
+        "block_capacity_iff",
+        "earlyFinish_starts_positive",
+        "earlyFinish_start",
+        "earlyFinish_finish",
+        "maximal_capacity_safe_iff",
+        "maximal_capacity_replay_iff",
+        "taggedStartsFirst_perm",
+        "starts_of_start_filter",
+        "finishes_of_start_filter",
+        "tagged_all_refinements_replay_iff",
+        "tagged_refinement_endpoint",
+        "rank_increases_on_path",
+        "strict_rank_excludes_cycle",
+        "endpoint_constraints_exclude_cycle",
+        "endpoint_inequality_on_path",
+        "active_tasks_are_incomparable",
+        "strict_rank_constructs_endpoints",
+        "injective_rank_intervals_disjoint",
+        "early_finish_does_not_suffice_at_lower_capacity",
+        "empty_replay_does_not_validate_source"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9cc694406a8e82d5f61fe8794981f89e75ff089ba56ed6c8f48b614c6c001a33",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0641_wdp_gb16_guarded_schedule_topology_prefix_safety.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "25f8898ce5a8fc2d9d3636c2dfd4f49ef29992fd8628efe7a4ee0c1cfdd27546",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_genesis_bridges/schedule_topology.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "PGW-WDP-GB16-SCHEDULE-TOPOLOGY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0641",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0641",
+    "EDGE::TFQ-0640::derives::TFQ-0641"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0642"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0640"
+    ],
+    "primary_rust_module": "code/rust/src/wdp_genesis_bridges/schedule_topology.rs",
+    "stage": "06_wdp",
+    "uuid": "29583c14-37be-5e35-8160-f64b3c38e0d2"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0641::derives::TFQ-0642",
+    "EDGE::TFQ-0641::extends_to::DER-208",
+    "EDGE::TFQ-0641::motivates_bridge::OWE-3074"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp gb16 guarded schedule topology prefix safety formalizes exact relations verified by Lean theorems prefixSafe_start, prefixSafe_finish over declared finite carriers.",
+  "statement_sha256": "68121f17febefa476a66d1c7f9ef704970a5884d79c7a27cc72d2f8eb36c08db",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "90B35",
+      "key": "scheduling",
+      "label": "Deterministic scheduling theory in operations research",
+      "review_slug": "schedule-replay-iff-start-finish-prefix-safety",
+      "role": "primary",
+      "statement_sha256": "68121f17febefa476a66d1c7f9ef704970a5884d79c7a27cc72d2f8eb36c08db",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "schedule-replay-iff-start-finish-prefix-safety",
+      "role": "secondary",
+      "statement_sha256": "68121f17febefa476a66d1c7f9ef704970a5884d79c7a27cc72d2f8eb36c08db",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "schedule-replay-iff-start-finish-prefix-safety",
+      "role": "secondary",
+      "statement_sha256": "68121f17febefa476a66d1c7f9ef704970a5884d79c7a27cc72d2f8eb36c08db",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The start and finish counts characterize replay on the stated finite schedules through all prefixes.",
+    "reviewed_statement_sha256": "68121f17febefa476a66d1c7f9ef704970a5884d79c7a27cc72d2f8eb36c08db",
+    "slug": "schedule-replay-iff-start-finish-prefix-safety",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Gb16 Guarded Schedule Topology Prefix Safety"
+}

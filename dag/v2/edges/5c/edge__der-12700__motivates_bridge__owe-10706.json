@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12700::motivates_bridge::OWE-10706",
+  "edge_terms_docs": [],
+  "from_id": "DER-12700",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The box Regge action is on a fixed finite complex; any refinement or limit is owed.",
+  "note_sha256": "2bed5ad1aaafc40d46a1fb1afe586472195206a17a37c9464e02ae157f318948",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-10706"
+}

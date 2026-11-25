@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-03::supplies_terms::DER-45",
+  "edge_terms_docs": [],
+  "from_id": "OWE-03",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Uses S3 composition closure to show re-indexing cannot fabricate an un-supplied witness.",
+  "note_sha256": "0730bc62f75ae8d4010c7d18321f4bff6b6c47ac2617fd7ef87ad65fea82207c",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S3_endomorphism_composition"
+  ],
+  "to_id": "DER-45"
+}

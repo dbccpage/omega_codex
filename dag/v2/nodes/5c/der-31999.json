@@ -1,0 +1,98 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/DiagonalResidualCounterexample.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.DiagonalResidualCounterexample",
+      "receipt_path": "dag/derivations/integration/agent2_grade_one_remaining/DiagonalResidualCounterexample.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "1bff6082a250902c5fbde1038c60e63c0965f7677570390929e5bbaa2af86982",
+      "theorems": [
+        "square_nonneg",
+        "diagonal_symmetric",
+        "diagonal_nonnegative",
+        "partial_contraction",
+        "bounded_on_square_summable",
+        "zero_kernel",
+        "basis_energy",
+        "unit_basis_energy",
+        "no_lower_bound",
+        "height_ge_one",
+        "positive_scale_lt",
+        "reciprocal_weights"
+      ]
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "GRADE1-AGENT2-3999",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-31999",
+  "incoming_edge_ids": [
+    "EDGE::DER-9160::extends_to::DER-31999",
+    "EDGE::OWE-01::supplies_terms::DER-31999"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-31999::extends_to::OWE-3999"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Reciprocal diagonal without a positive lower residual bound on square-summable sequences. Checked declarations and their per-target source terms are listed in the linked results table.",
+  "statement_sha256": "d41f9eb2e70cfc4f9a5a15a846b475cd2567a86b7eaa5475a128047be5c9e485",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "47",
+      "key": "operator-theory",
+      "label": "Operator theory",
+      "review_slug": "reciprocal-diagonal-without-a-positive-lower-bound",
+      "role": "primary",
+      "statement_sha256": "d41f9eb2e70cfc4f9a5a15a846b475cd2567a86b7eaa5475a128047be5c9e485",
+      "system": "MSC2020"
+    },
+    {
+      "code": "46",
+      "key": "functional-analysis",
+      "label": "Functional analysis",
+      "review_slug": "reciprocal-diagonal-without-a-positive-lower-bound",
+      "role": "secondary",
+      "statement_sha256": "d41f9eb2e70cfc4f9a5a15a846b475cd2567a86b7eaa5475a128047be5c9e485",
+      "system": "MSC2020"
+    },
+    {
+      "code": "12J15",
+      "key": "ordered-fields",
+      "label": "Ordered fields",
+      "review_slug": "reciprocal-diagonal-without-a-positive-lower-bound",
+      "role": "secondary",
+      "statement_sha256": "d41f9eb2e70cfc4f9a5a15a846b475cd2567a86b7eaa5475a128047be5c9e485",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Finite partial sums certify symmetry and contraction on sequences with bounded sums of squares. Positive weights give zero kernel. Arbitrarily small weights yield unit-basis counterexamples, with reciprocals under the Archimedean term.",
+    "reviewed_statement_sha256": "d41f9eb2e70cfc4f9a5a15a846b475cd2567a86b7eaa5475a128047be5c9e485",
+    "slug": "reciprocal-diagonal-without-a-positive-lower-bound",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Reciprocal diagonal without a positive lower residual bound on square-summable sequences"
+}

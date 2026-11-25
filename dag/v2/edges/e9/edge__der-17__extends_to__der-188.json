@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-17::extends_to::DER-188",
+  "edge_terms_docs": [],
+  "from_id": "DER-17",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "the interpreter diagonal non-exhaustion of InternalMetatheory has the same diagonal shape; cited, not imported.",
+  "note_sha256": "8abba2391dff0e05eb303486931fb2649c4186d176396e34daba43c0827ddfd4",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-188"
+}

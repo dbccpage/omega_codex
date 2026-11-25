@@ -1,0 +1,72 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b985e3e4ab9a12c79a7a0a15909dda77f3d2bd0a3664a397c6f7492b3fa6dd96",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c0910e51596cde3575fe31ae14fa518a858e6d713d1bbd7065e47f10950f408c",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "ENGINE-CLASS-SIMULATION-MORPHISM-INITIAL-MEMBER",
+  "defines_terms": [
+    "engine_simulation_morphism_terms"
+  ],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "engine_simulation_morphism_terms"
+  ],
+  "id": "OWE-24",
+  "incoming_edge_ids": [
+    "EDGE::DER-16201::extends_to::OWE-24",
+    "EDGE::DER-74::motivates_bridge::OWE-24"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N26",
+    "N29",
+    "N30",
+    "RT-04"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "OWED: For the class allEngines of 144 engine declarations (108 seed-literal), a definition of a behavioural simulation of one engine by another, required to be defined through the runs of the two engine declarations and not through inclusion of declared capabilities, and a decision whether some member is initial under it, meaning every member admits a simulation from it, uniquely or in the stated sense. Task: compare engines; comparison class: allEngines; the measure is the existence of an initial member under the chosen morphism, not a cost. Carried in DER-74: no declaration is included in its opposite-measure partner (engine_not_subset_opposite_measure, with the census c1_engine_class_144_and_no_initial), which the module reads as no initial member under inclusion in a class that holds both measures; the engine declaration has no run semantics in that module. The run semantics is part of what is owed, and its dependence on the responder of the legacy tree is to be stated with it. Source: 19L57G1@217130a research/second_engine/STATUS.md (G-5, and the morphism policy). Admission: a chosen simulation relation and a supplied run semantics for engines, which are not derived; until then no statement about initial members under simulation may be cited. Discharge: a core-only Lean definition of the simulation order on EngineDecl with run semantics, and a decided theorem that the class has or lacks an initial member under it. Reconstruction: DER-16201 checks the following result. At both plain genesis readings the E1/HALT declaration is initial in the run-prefix preorder on all 144 declarations for each supplied stake and responder host.",
+  "statement_sha256": "04287c30668aa52c65a3b5e121fbae1430f34abcf2aa2ad11109e6cb0b48b175",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "engine-run-prefix-initiality-on-two-plain-readings",
+      "role": "primary",
+      "statement_sha256": "04287c30668aa52c65a3b5e121fbae1430f34abcf2aa2ad11109e6cb0b48b175",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "engine-run-prefix-initiality-on-two-plain-readings",
+      "role": "secondary",
+      "statement_sha256": "04287c30668aa52c65a3b5e121fbae1430f34abcf2aa2ad11109e6cb0b48b175",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The stated morphism compares actual run prefixes. The E1 halt declaration is initial on the supplied stakes and responder hosts in the fixed 144-member class.",
+    "reviewed_statement_sha256": "04287c30668aa52c65a3b5e121fbae1430f34abcf2aa2ad11109e6cb0b48b175",
+    "slug": "engine-run-prefix-initiality-on-two-plain-readings",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Behavioural simulation between engine declarations and whether the 144-member class has an initial member"
+}

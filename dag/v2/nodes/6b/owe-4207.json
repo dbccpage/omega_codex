@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b80c37ef1b30460f5d47cc70bf7c0dadb4f5001486329929bb4929ccf6914e5a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4207",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4207",
+  "incoming_edge_ids": [
+    "EDGE::DER-165::motivates_bridge::OWE-4207",
+    "EDGE::OWE-3000::supplies_terms::OWE-4207"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Minimum hitting set retraction finite check Read in dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md (sha256 b80c37ef1b30), S54. A check exists (code/rust/src/checks/checks_g07/src/check_minimum_hitting_set_retraction.rs:main) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "db0c3e18acc0fa4f216c79a8dda94544d9ed87628abeb9e9384cec4b512edd98",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "finite-minimum-hitting-set-retraction-check",
+      "role": "primary",
+      "statement_sha256": "db0c3e18acc0fa4f216c79a8dda94544d9ed87628abeb9e9384cec4b512edd98",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "finite-minimum-hitting-set-retraction-check",
+      "role": "secondary",
+      "statement_sha256": "db0c3e18acc0fa4f216c79a8dda94544d9ed87628abeb9e9384cec4b512edd98",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "finite-minimum-hitting-set-retraction-check",
+      "role": "secondary",
+      "statement_sha256": "db0c3e18acc0fa4f216c79a8dda94544d9ed87628abeb9e9384cec4b512edd98",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The report identifies a finite minimal retraction search over conflict-hitting sets and its executable correspondence.",
+    "reviewed_statement_sha256": "db0c3e18acc0fa4f216c79a8dda94544d9ed87628abeb9e9384cec4b512edd98",
+    "slug": "finite-minimum-hitting-set-retraction-check",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Minimum hitting set retraction finite check"
+}

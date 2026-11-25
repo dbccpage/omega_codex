@@ -1,0 +1,87 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "9c27f683392bffc747475cbd5d9759017abc122bd10dab9daed9b304b9ddd665",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/notes/wdp_action_continuum_owed.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "ACT-CONTINUUM-OF-FINITE-ACTION-CHAIN",
+  "defines_terms": [
+    "action_continuum_bridge_terms"
+  ],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "action_continuum_bridge_terms"
+  ],
+  "id": "OWE-120",
+  "incoming_edge_ids": [
+    "EDGE::DER-15000::motivates_bridge::OWE-120",
+    "EDGE::DER-15001::motivates_bridge::OWE-120",
+    "EDGE::DER-15002::motivates_bridge::OWE-120",
+    "EDGE::DER-16112::extends_to::OWE-120",
+    "EDGE::DER-343::motivates_bridge::OWE-120",
+    "EDGE::DER-344::motivates_bridge::OWE-120",
+    "EDGE::DER-347::motivates_bridge::OWE-120",
+    "EDGE::DER-348::motivates_bridge::OWE-120"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-120::motivates_bridge::OWE-48"
+  ],
+  "research_map_refs": [
+    "N23",
+    "OQ-05"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16112 on the stated terms. Signed dyadic phase refinement, addition and accumulated per-step quantization error are checked in core Lean. On the stated real-analysis and complex-amplitude terms, a normalized finite refresh process converges weakly to a composable endpoint amplitude on real polygonal paths. The derivation gives a nonstationary cancellation bound and the variational equation for smooth stationary paths. OWE-46 separately tracks the conserved charge. Historical obligation: OWED: give a bridge from the finite action chain to a continuum amplitude over a declared space of real paths. (1) Extend the finite phase laws of DER-343 and DER-347 to a declared real action and a circle-valued phase. State compatibility of the finite phase carriers, the scaling of cost per turn, and how the circle is obtained. OWE-49 concerns the dyadic tower and OWE-48 supplies the separate circle and integration obligation. (2) Start from the finite path sum and composition of DER-344 under the supplied amplitude carrier OWE-118. Specify the discretizations, normalization, notion of convergence and hypotheses, and establish a well-defined limit and its relation to composition. (3) For costs beyond the quadratic special case of DER-345 and DER-347, state the regularity, phase and scaling hypotheses and establish a nonstationary cancellation bound. (4) Relate the finite differences for one relabelling in DER-348 and the integer polynomial variation in DER-107 to a derivative under a declared class of variations. Give the hypotheses under which its vanishing yields the proposed equation of motion. (5) The real one-parameter conserved charge remains OWE-46. Discharge requires explicit approximation statements and convergence proofs connecting the finite results to each continuum claim under a declared analysis host. No continuum, physical or probability claim is established here. Admission reserved for the bridge: action_continuum_bridge_terms.",
+  "statement_sha256": "10389d3c825a241e9264a3c27cc42ec58603b2bc1cf95961e1e1c52e29bd1ca2",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "26",
+      "key": "real-analysis",
+      "label": "Real functions",
+      "review_slug": "finite-action-continuum-bridge",
+      "role": "primary",
+      "statement_sha256": "10389d3c825a241e9264a3c27cc42ec58603b2bc1cf95961e1e1c52e29bd1ca2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "645b6143-f550-4fbd-9800-3a1da372088f",
+      "key": "schrodinger-equation",
+      "label": "Schroedinger equation",
+      "review_slug": "finite-action-continuum-bridge",
+      "role": "secondary",
+      "statement_sha256": "10389d3c825a241e9264a3c27cc42ec58603b2bc1cf95961e1e1c52e29bd1ca2",
+      "system": "PhySH"
+    },
+    {
+      "code": "65",
+      "key": "numerical-analysis",
+      "label": "Numerical analysis",
+      "review_slug": "finite-action-continuum-bridge",
+      "role": "secondary",
+      "statement_sha256": "10389d3c825a241e9264a3c27cc42ec58603b2bc1cf95961e1e1c52e29bd1ca2",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The status records a conditional discharge. The applicable real-analysis and convergence terms constrain the continuum reading.",
+    "reviewed_statement_sha256": "10389d3c825a241e9264a3c27cc42ec58603b2bc1cf95961e1e1c52e29bd1ca2",
+    "slug": "finite-action-continuum-bridge",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The Continuum of the Finite Action Chain: A Phase for a Real Action, the Path Sum as an Integral, Stationary Phase beyond the Quadratic Cost, and Stationarity under Every Variation"
+}

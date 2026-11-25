@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-333::derives::DER-802",
+  "edge_terms_docs": [],
+  "from_id": "DER-333",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "The rebuild restates the inequality and local bill results for the selected orientation.",
+  "note_sha256": "e266ad44edd95b28a9f25f47c88a3102b4a55d75b99230780d9775e11eb3aa5a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-802"
+}

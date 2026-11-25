@@ -1,0 +1,73 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d61feec24fe270823104ac513775141c2f4ccd4dcfd08a87e563d07b5261d6d5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1771deb910ab6bb5dc7884a6c88d209f34d811f88c6f383841c2970626a100fc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/results.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3102",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3102",
+  "incoming_edge_ids": [
+    "EDGE::DER-261::motivates_bridge::OWE-3102",
+    "EDGE::OWE-3000::supplies_terms::OWE-3102"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): At t = Delta = 1, mu = 0: for L = 2 the spectrum is {-1 (x2), 1 (x2)} and for L = 3 it is {-2 (x2), 0 (x4), 2 (x2)}, with a one-dimensional ground space in each parity sector. Off the sweet spot (L = 2, t = Delta = 1, mu = 1/2) gamma_1 no longer commutes with H, the odd-sector block of H + I is PSD of rank 1, and the even-sector block is not PSD, with determinant -1/4. Listed in the legacy claim map tfqm_pfprust_2026-11-11/fermion_lie-0.map.json as fermion_lie-0/kitaev-sweet-spot-spectrum-and-splitting; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "54b3ca7469cf7b2102345d89acfd103bd0ee214990b9b4f2e1c24e1536ed4ae4",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "kitaev-ground-parity-and-detuned-spectral-blocks",
+      "role": "primary",
+      "statement_sha256": "54b3ca7469cf7b2102345d89acfd103bd0ee214990b9b4f2e1c24e1536ed4ae4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "kitaev-ground-parity-and-detuned-spectral-blocks",
+      "role": "secondary",
+      "statement_sha256": "54b3ca7469cf7b2102345d89acfd103bd0ee214990b9b4f2e1c24e1536ed4ae4",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two- and three-mode spectral counts are at the sweet spot. The half-unit detuning supplies a separate parity-block positivity comparison.",
+    "reviewed_statement_sha256": "54b3ca7469cf7b2102345d89acfd103bd0ee214990b9b4f2e1c24e1536ed4ae4",
+    "slug": "kitaev-ground-parity-and-detuned-spectral-blocks",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "At t = Delta = 1, mu = 0: for L = 2 the spectrum is {-1 (x2), 1 (x2)} and for L = 3 it is {-2 (x2), 0 …"
+}

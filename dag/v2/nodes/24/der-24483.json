@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/HigherCategories.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.HigherCategories",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/HigherCategories.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "03610f95c1947683ec574897c8e5acf845cbbe17a72f85a3a1d2564c1ebe58f1",
+      "theorems": [
+        "d_sq_zero_laws"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "2db5ed1fcd3e5e8c314383e24d4261dedd8ac26c7e29fcc7180e8acdf7efbfe9",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/DGCategory.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "projection-of-terms",
+  "code": "INTAKE-RESULT-4483",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24483",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24483"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24483::extends_to::OWE-4483"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "d_sq_zero, leibniz_rule, h0_preserves_id, h0_preserves_comp: theorem only re-exports a structure field (assumed axiom), not a proof.",
+  "statement_sha256": "ec322a4c0a470e448771097fc3a9c1cab808bbcab1892996558a5b92f7541b22",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "dg-category-structure-fields",
+      "role": "primary",
+      "statement_sha256": "ec322a4c0a470e448771097fc3a9c1cab808bbcab1892996558a5b92f7541b22",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "dg-category-structure-fields",
+      "role": "secondary",
+      "statement_sha256": "ec322a4c0a470e448771097fc3a9c1cab808bbcab1892996558a5b92f7541b22",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The differential, Leibniz and H0 claims expose existing fields of the structure.",
+    "reviewed_statement_sha256": "ec322a4c0a470e448771097fc3a9c1cab808bbcab1892996558a5b92f7541b22",
+    "slug": "dg-category-structure-fields",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "d_sq_zero, leibniz_rule, h0_preserves_id, h0_preserves_comp: theorem only re-exports a structure field"
+}

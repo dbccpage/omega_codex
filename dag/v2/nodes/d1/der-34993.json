@@ -1,0 +1,103 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/AgentFour/Constructive.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.AgentFour.Constructive",
+      "receipt_path": "dag/derivations/integration/agent4_final_grade_one/Constructive.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "ee7f408bfe99fef76466cef10d0d76522faf7955f0f874b02ea21e6374c38026",
+      "theorems": [
+        "class_by_period",
+        "independent_survivors"
+      ]
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ad8aefa663a44761068864baa7d465c4fd3af39679c2163957c4eaa03a91d2bc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b7f62dbf5e70752e9484b767b9367988b22db46235e49366eaa8630939503b59",
+      "kind": "local_disk",
+      "path": "lean4/Reasoning/AgentFour/FactorsAndCosts.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "65bdd9d84e16f323e6918efbd9660f797259685641e22cac1b72ab405a0ddb38",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/FactorsAndCosts.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "da6e8b70ef01232d4d0acc39fd8931d9fe08105b87dc2140e90745e68b47a394",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "A4-FINAL-4993",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-34993",
+  "incoming_edge_ids": [
+    "EDGE::DER-54::motivates_bridge::DER-34993",
+    "EDGE::OWE-01::supplies_terms::DER-34993"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-34993::extends_to::OWE-4993"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The three coordinate cochains of the unfilled rational triangle have nonzero periods and span all three edge coordinates. Two cochains differ by an exact one exactly when their periods agree, and every rational period occurs.",
+  "statement_sha256": "c403dbc5e0258da4844ca76f80577963c9ccedc4ddab56bbff70bc9f626d3102",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "triangle-period-quotient-and-span-of-nonexact-cochains",
+      "role": "primary",
+      "statement_sha256": "c403dbc5e0258da4844ca76f80577963c9ccedc4ddab56bbff70bc9f626d3102",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "triangle-period-quotient-and-span-of-nonexact-cochains",
+      "role": "secondary",
+      "statement_sha256": "c403dbc5e0258da4844ca76f80577963c9ccedc4ddab56bbff70bc9f626d3102",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Three nonexact coordinate cochains span the edge space. The quotient by exact cochains is classified by the one rational period.",
+    "reviewed_statement_sha256": "c403dbc5e0258da4844ca76f80577963c9ccedc4ddab56bbff70bc9f626d3102",
+    "slug": "triangle-period-quotient-and-span-of-nonexact-cochains",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Circulation classifies the triangle quotient"
+}

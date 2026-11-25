@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0690::extends_to::DER-164",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0690",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "sits beside the marginal-compatibility statement without importing it; adds decided no-signalling for 8-context tables and the optima comparison",
+  "note_sha256": "7d9b3811d06a611eb57d874b864002c4264bc5acaaa599c30fadc9ad42cca504",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-164"
+}

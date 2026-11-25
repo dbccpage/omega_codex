@@ -1,0 +1,150 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/WdpBatch6.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.WdpBatch6",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch6_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "2de97f45612f3e678f11561c4ada7a7c11f3484b8f1aac83e0cab2a78b3543b1",
+      "theorems": [
+        "thickened_affine_cell_soundness",
+        "thickened_affine_boundary_abstains",
+        "thickened_affine_no_false_verdict",
+        "thickened_fiber_not_singleton",
+        "thickened_affine_dyadic_covering_bound",
+        "meron_plaquette_syndrome_adapter_sound",
+        "meron_single_bond_exact_recovery",
+        "meron_quotient_class_ne_physical_operator",
+        "toric_completion_criterion_iff",
+        "toric_star_syndrome_sum_zero",
+        "toric_restricted_tree_error_injective",
+        "toric_cycle_error_in_syndrome_kernel",
+        "toric_adaptive_transcript_indistinguishable",
+        "carrier_cut_challenge_floor_iff",
+        "inert_seed_cannot_generate_irreflexive_cut",
+        "seed_round1_cut_and_residual_collapse",
+        "guarded_3cube_boundary_d2_d1_zero",
+        "guarded_3cube_all_six_paths_equal",
+        "punctured_2face_holonomy_obstruction",
+        "asymmetricStepCost_ne",
+        "orientation_sensitive_pair_defect_nonreflection",
+        "receipt_verification_independent_of_jurisdiction"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "8cf3c9cd875cfaaaabfd0ee3ec052a5bc1af2721263ea4c82670e09d1ecffd1f",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0566_wdp_bridge_o01_carrier_cut_genesis.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a873603f0b0c3ee749ac94020c59476f3d2e6e0aca6e429a65c55d938a50e16d",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp/genesis_and_sn.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_alignment": {
+    "note": "Earlier statement: a cost floor of 2 for irreflexive cuts and external supply for inert seeds. No recorded theorem has a cost in it; restated to the carrier-cut and inert-seed theorems, with the cost floor named as not established.",
+    "reviewed": "2026-11-17",
+    "status": "MATCHED"
+  },
+  "claim_role": "characterization",
+  "code": "PGW-WDP-BRIDGE-O01-CARRIER-CUT-GENESIS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0566",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0566",
+    "EDGE::TFQ-0586::derives::TFQ-0566"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0568"
+    ],
+    "claim_type": "PROVED_LEAN",
+    "parents": [
+      "TFQ-0586"
+    ],
+    "primary_rust_module": "code/rust/src/wdp/genesis_and_sn.rs",
+    "stage": "06_wdp",
+    "uuid": "57ed3eef-8c04-5a49-a5ad-ce6be15537be"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0566::derives::TFQ-0568"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For a carrier V with observers obs : I -> V -> B, an irreflexive SeedCut whose related pairs are all separated by some observer exists iff some observer separates two points (carrier_cut_challenge_floor_iff), so an inert observer family admits no such cut (inert_seed_cannot_generate_irreflexive_cut); round 1 of the unary seed tells 0 from 1 and 1 from 2 while 0 and 2 keep one profile (seed_round1_cut_and_residual_collapse). The other theorems recorded with this node are separate WdpBatch6 results (thickened affine cells, meron and toric syndrome adapters, the guarded 3-cube, punctured 2-face holonomy, one asymmetric step cost, receipt verification). Not established here: any energetic or informational cost of a cut, or a cost floor of 2 for irreflexive cuts.",
+  "statement_sha256": "13058f276a79961061c81c35701b5bde501fe34ad21ca83c34f13b779c6cfb76",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "irreflexive-carrier-cut-and-observer-separation",
+      "role": "primary",
+      "statement_sha256": "13058f276a79961061c81c35701b5bde501fe34ad21ca83c34f13b779c6cfb76",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "irreflexive-carrier-cut-and-observer-separation",
+      "role": "secondary",
+      "statement_sha256": "13058f276a79961061c81c35701b5bde501fe34ad21ca83c34f13b779c6cfb76",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "TFQ-0592",
+      "statement_sha256": "6ca8cee4cf417b97325e4349f81d3915883a8ad7936d3782625fe30e8502a444"
+    },
+    "rationale": "An irreflexive witnessed cut exists exactly when some readout distinguishes a pair. The unary example retains a residual collision. No cost is measured in the criterion.",
+    "reviewed_statement_sha256": "13058f276a79961061c81c35701b5bde501fe34ad21ca83c34f13b779c6cfb76",
+    "slug": "irreflexive-carrier-cut-and-observer-separation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Bridge O01 Carrier Cut Genesis"
+}

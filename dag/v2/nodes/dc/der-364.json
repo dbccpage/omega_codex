@@ -1,0 +1,135 @@
+{
+  "artifacts": [
+    {
+      "file": "lean4/WitnessedDifference/LggrIFiveTrace.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.LggrIFiveTrace",
+      "receipt_path": "dag/derivations/09_information/der_364/evidence/lean_adapter.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "75f4bc5a84595f745b5933b40b6cfca13db9532afc1d749acdf299feadb96bf0",
+      "theorems": [
+        "fixture_length",
+        "local_count_source",
+        "global_count_source",
+        "delta_sum_source",
+        "ngd_count_source",
+        "B2_phone_identity",
+        "B2b_phone_local_passes",
+        "B2c_phone_global_passes",
+        "B2d_phone_delta_sum",
+        "B2e_phone_ngd_count",
+        "B2_local_pass_rate",
+        "B2_global_pass_rate",
+        "B2_mean_defect",
+        "B2_negative_defect_rate",
+        "B2_exact_rates"
+      ]
+    },
+    {
+      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/information.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_information"
+    },
+    {
+      "bound_sha256": "a4e45a1c923a5f680aa26ad17d19ba9187c6ab3b0ef9dd8c1b8fa18dc81d0361",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_lggr_five_trace.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_five_trace.json",
+      "role": "rust_check",
+      "target": "test:test_lggr_five_trace"
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "content_sha256": "cb745208c385be717a593254d217e37c18779fa6fb496f807cb96718693e397e",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/lggr_five_trace.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "4c7be18434fc04556f8b8ae9510f95546e37204c6b87d6d10ed39fa84fde9a1f",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_364_lggr_i_b2_five_trace.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5e9fcbd8680b2d0412b751054b8e13868679669c4bb9dfc2f1e6b6502003a84e",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_364/evidence/source_custody.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "3269ea48898256e82b5257a55ef57be47842eb60760d5a860e045b928203028b",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_364/evidence/b2_comparison.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "LGGR-I-B2-EXACT-FIVE-TRACE-IMPORT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-364",
+  "incoming_edge_ids": [
+    "EDGE::DER-162::derives::DER-364",
+    "EDGE::DER-365::derives::DER-364",
+    "EDGE::OWE-01::supplies_terms::DER-364"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-364::derives::DER-9130",
+    "EDGE::DER-364::derives::DER-9131"
+  ],
+  "research_map_refs": [
+    "N18",
+    "N28",
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For exactly the ordered Boolean triples (1,1,1), (1,1,0), (1,1,0), (1,0,0), (0,1,0), retaining both occurrences of (1,1,0), the length is 5, local passes are 3, global passes are 1, the signed defect sum is -2, and the negative-defect count is 2. With local verdict e1 && e2 and defect eg - e1*e2, global count minus local count equals the defect sum. Dividing the four counts by the nonzero length 5 gives the exact Rat values LPR=3/5, GPR=1/5, mean defect=-2/5 and NGD=2/5. The standalone source leaf from LGGR commit 5a132051a6ca5f44eed0d3e72c964d524b04208f is copied byte for byte and its five count proofs are applied through checked definitional adapters to the DER-162 counters. Independent Rust computes the four local/global contingency cells and exact rational values, preserves the duplicate, refuses an empty denominator and checks explicit sign/denominator/NGD counterexamples. Formal distinction on one supplied fixture; no population estimate, performed benchmark, weighted path-composition claim or full Volume I import. Admissions: S0_lean_core_host, supplied Bool/List/Int/Rat data and verdicts; rates are explicit reduced Rat records with the sample length as denominator and certified coprimality. All source and adapter declarations have empty axiom sets. All LGGR sources remain in place.",
+  "statement_sha256": "60c4d7fc124a0edd14ace0294e323865af4a204bd15b7cde6c9083f3d06797a2",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "62",
+      "key": "statistics",
+      "label": "Statistics",
+      "review_slug": "exact-rates-on-the-supplied-five-trace-sample",
+      "role": "primary",
+      "statement_sha256": "60c4d7fc124a0edd14ace0294e323865af4a204bd15b7cde6c9083f3d06797a2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "exact-rates-on-the-supplied-five-trace-sample",
+      "role": "secondary",
+      "statement_sha256": "60c4d7fc124a0edd14ace0294e323865af4a204bd15b7cde6c9083f3d06797a2",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The given occurrence list retains its duplicate and gives exact local and global rates three fifths and one fifth, mean defect minus two fifths and negative rate two fifths.",
+    "reviewed_statement_sha256": "60c4d7fc124a0edd14ace0294e323865af4a204bd15b7cde6c9083f3d06797a2",
+    "slug": "exact-rates-on-the-supplied-five-trace-sample",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR I B2: exact five-trace fixture with reused source proofs and rational rates"
+}

@@ -1,0 +1,100 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/McMillanBound.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.McMillanBound",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/der_16111.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "809ff389df0db0a52e70b99fb2f2f439c914130c6f2723df8782030ae75d8136",
+      "theorems": [
+        "layer_bound",
+        "cut_zero",
+        "cut_succ",
+        "cut_bound",
+        "mass_bound",
+        "blocks_length",
+        "mass_append",
+        "mass_prefix",
+        "mass_product",
+        "block_mass_power",
+        "mcmillan_power_bound"
+      ]
+    },
+    {
+      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "MC-MILLAN-BOUND",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "real_analysis_host_terms"
+  ],
+  "id": "DER-16111",
+  "incoming_edge_ids": [
+    "EDGE::DER-501::derives::DER-16111",
+    "EDGE::DER-502::derives::DER-16111",
+    "EDGE::OWE-01::supplies_terms::DER-16111",
+    "EDGE::OWE-46::supplies_terms::DER-16111"
+  ],
+  "layer": "9_COMPUTATION_AND_COMPLEXITY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16111::extends_to::OWE-59"
+  ],
+  "research_map_refs": [
+    "N09"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Core Lean bounds the Kraft mass of every uniquely decodable n-symbol block code by nL+1 in unscaled units. On a declared real-analysis host the accompanying proof gives McMillan's inequality, entropy rates for finite memoryless real sources and the coding theorem with weak converse for finite discrete memoryless channels.",
+  "statement_sha256": "e1b0ae137b237f876eff65b705d2e3f0f130e6ec6290c8b2c7c5e79c1d4b4b33",
+  "status_detail": "DERIVED_CONDITIONALLY",
+  "subjects": [
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "finite-block-and-asymptotic-coding",
+      "role": "primary",
+      "statement_sha256": "e1b0ae137b237f876eff65b705d2e3f0f130e6ec6290c8b2c7c5e79c1d4b4b33",
+      "system": "MSC2020"
+    },
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "finite-block-and-asymptotic-coding",
+      "role": "secondary",
+      "statement_sha256": "e1b0ae137b237f876eff65b705d2e3f0f130e6ec6290c8b2c7c5e79c1d4b4b33",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26",
+      "key": "real-analysis",
+      "label": "Real functions",
+      "review_slug": "finite-block-and-asymptotic-coding",
+      "role": "secondary",
+      "statement_sha256": "e1b0ae137b237f876eff65b705d2e3f0f130e6ec6290c8b2c7c5e79c1d4b4b33",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite Lean block inequality and the host-dependent asymptotic coding proof have different evidentiary scope.",
+    "reviewed_statement_sha256": "e1b0ae137b237f876eff65b705d2e3f0f130e6ec6290c8b2c7c5e79c1d4b4b33",
+    "slug": "finite-block-and-asymptotic-coding",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Uniquely decodable block counts and real source and channel coding"
+}

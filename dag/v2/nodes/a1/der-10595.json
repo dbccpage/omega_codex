@@ -1,0 +1,184 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Source/ReportFibers.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Source.ReportFibers",
+      "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/report_fibers_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "24908b3aa6ac85685b2c2b6d979a9443e265253b06d14e875cd22c6f6114dad8",
+      "theorems": [
+        "report_eq_after_word",
+        "fibers_preserved_from_all_words",
+        "sameAtDepth_iff_bounded_words",
+        "fixed_depth_iff_all_words",
+        "first_split_iff_shortest_word",
+        "shortest_word_has_no_pair_loop",
+        "guarded_step_accepts",
+        "guarded_step_retains",
+        "guarded_run_preserves",
+        "guarded_overwrite_refuses",
+        "guarded_overwrites_preserve",
+        "encoded_run_commutes",
+        "decoded_run_agrees",
+        "equal_memory_preserves_future",
+        "reversed_pair_commutes",
+        "reversed_pair_reads_after_word",
+        "first_bit_fails_after_swap",
+        "future_classes_require_memory",
+        "stable_partition_realizes_memory",
+        "dite_eq_left",
+        "exists_not_of_not_forall_mem",
+        "ite_eq_left",
+        "ite_eq_right",
+        "mem_remOne",
+        "nodup_len_le",
+        "remOne_length",
+        "runWord_append",
+        "split_has_short_word"
+      ]
+    },
+    {
+      "bound_sha256": "16a46cff826e296f9fbfef9037f1bcff370da046f5da2c39a08e05d2590e7dc3",
+      "crate": "inquiry-boundary",
+      "file": "code/rust/src/cognitive_warfare/tests/distinguishing_update_words.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:distinguishing_update_words"
+    },
+    {
+      "bound_sha256": "c1904d7c45818fc9f930768f0ad7538ab3b532955e91c6b876f1dec24162c08e",
+      "crate": "inquiry-boundary",
+      "file": "code/rust/src/cognitive_warfare/tests/future_equivalence_partition.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:future_equivalence_partition"
+    },
+    {
+      "bound_sha256": "39409c530c0c794450617ce0f4eeb821fc2a04fffe355e67ad0fd9a38d5908ba",
+      "crate": "inquiry-boundary",
+      "file": "code/rust/src/cognitive_warfare/tests/future_memory.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:future_memory"
+    },
+    {
+      "bound_sha256": "047da1586e5ab6a4d8b76516ef3d8ef5fc3019d27ae1a56a92844737ac3955a8",
+      "crate": "inquiry-boundary",
+      "file": "code/rust/src/cognitive_warfare/tests/guarded_updates.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:guarded_updates"
+    },
+    {
+      "bound_sha256": "bd72d36ce98b162f3b6ef786b2356a804a59277642c4203213083a3ba9e710f7",
+      "crate": "inquiry-boundary",
+      "file": "code/rust/src/cognitive_warfare/tests/memory_updates.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:memory_updates"
+    },
+    {
+      "bound_sha256": "6b1e54a2902b523e475f5e65e915714b52169957281adb84221bf970ccc9fce7",
+      "crate": "inquiry-boundary",
+      "file": "code/rust/src/cognitive_warfare/tests/report_fibers.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:report_fibers"
+    },
+    {
+      "content_sha256": "39445e30635dbbfbc1c179cdc13ca614f1f134d269c6e558c2e8b00af0f8b18c",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/report_fibers.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "61d0ab5eeb313434649d64a1fd0c530be7a185c660087fe65e357a13f666826a",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/memory_updates.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "4b6f873ca084891ead4a914061c99bede26fa7d8ac167afc2ee4fb1af6850555",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/guarded_updates.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "4bc1c48eadc594c54872519c4f9bec7425c8fe91442592ad8205561c4c9c21c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "CW-M28-REPORT-FIBRES",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10595",
+  "incoming_edge_ids": [
+    "EDGE::DER-10561::extends_to::DER-10595",
+    "EDGE::OWE-01::supplies_terms::DER-10595"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In CognitiveWarfare.Source.ReportFibers, 19 theorems check the following. If every update preserves report fibres, equal reports stay equal after any word, and the converse holds. Equality at depth n is equality after every word of length at most n, and a depth that does not grow at the next step gives equality after all words. Given a complete action list and decidable reports, two states first split at depth n exactly when some distinguishing word has length n and none is shorter, and a shortest distinguishing word has no loop shared by both runs. Guarded steps accept safe moves, keep the state otherwise, and keep safety along a run. A memory encoding that commutes with the updates and decodes the report predicts every future report, so equal memories give equal futures. The reversed pair commutes with the pair step, the first bit alone fails after a swap, a commuting memory with c values needs c at least the number of states that some future word separates pairwise, and an encoding with a section whose fibres carry equal reports and are kept by every update decodes the report through its representatives. Axioms used are within propext and Quot.sound. The Rust port code/rust/src/cognitive_warfare/src/report_fibers.rs, code/rust/src/cognitive_warfare/src/memory_updates.rs, and code/rust/src/cognitive_warfare/src/guarded_updates.rs is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/report_fibers.rs (2 tests), code/rust/src/cognitive_warfare/tests/distinguishing_update_words.rs (4 tests), code/rust/src/cognitive_warfare/tests/future_equivalence_partition.rs (4 tests), code/rust/src/cognitive_warfare/tests/future_memory.rs (3 tests), code/rust/src/cognitive_warfare/tests/memory_updates.rs (3 tests), and code/rust/src/cognitive_warfare/tests/guarded_updates.rs (3 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.",
+  "statement_sha256": "fe97b4c71095d59ebb13180be4aa37f420330d7de290833025989b8ee50e586d",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "word-report-fibres-and-shortest-distinguishing-depth",
+      "role": "primary",
+      "statement_sha256": "fe97b4c71095d59ebb13180be4aa37f420330d7de290833025989b8ee50e586d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "word-report-fibres-and-shortest-distinguishing-depth",
+      "role": "secondary",
+      "statement_sha256": "fe97b4c71095d59ebb13180be4aa37f420330d7de290833025989b8ee50e586d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "word-report-fibres-and-shortest-distinguishing-depth",
+      "role": "secondary",
+      "statement_sha256": "fe97b4c71095d59ebb13180be4aa37f420330d7de290833025989b8ee50e586d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Step preservation extends to all words. A non-growing depth is stable, and the shortest distinguishing word has the stated paired-loop obstruction.",
+    "reviewed_statement_sha256": "fe97b4c71095d59ebb13180be4aa37f420330d7de290833025989b8ee50e586d",
+    "slug": "word-report-fibres-and-shortest-distinguishing-depth",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Report fibres under update words and memory encodings"
+}

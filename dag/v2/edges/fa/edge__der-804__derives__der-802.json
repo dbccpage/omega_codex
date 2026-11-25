@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-804::derives::DER-802",
+  "edge_terms_docs": [],
+  "from_id": "DER-804",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "The oriented rebuild reuses the characterization of the C1 local bill.",
+  "note_sha256": "e86f8760d332e9fd03d365f38b0e029fb5a28b8e80e58c053c24cf256017822a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-802"
+}

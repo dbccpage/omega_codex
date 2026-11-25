@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/HigherCategories.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.HigherCategories",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/HigherCategories.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "03610f95c1947683ec574897c8e5acf845cbbe17a72f85a3a1d2564c1ebe58f1",
+      "theorems": [
+        "fillInnerHorn2_1_matches_d0_laws"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "3d3f19d8d9295fa59e89481ca295dfee5c084067083a6d9859717d4a35aec8b0",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/OperadicNerve.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "INTAKE-RESULT-4502",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24502",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24502"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24502::extends_to::OWE-4502"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Inner horn Lambda^1_2 in the operadic spine nerve is filled by the composite, matching faces d0 and d2, missing face from c0 to c2 (fillInnerHorn2_1_matches_d0, _d2, missingFace_d1_source_target).",
+  "statement_sha256": "9b6091c33da32af065a950ce2fcb66ad875949ba7018c199cd18a9c07a6e39dc",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18M60",
+      "key": "operads",
+      "label": "Operads (general)",
+      "review_slug": "operadic-spine-inner-two-horn",
+      "role": "primary",
+      "statement_sha256": "9b6091c33da32af065a950ce2fcb66ad875949ba7018c199cd18a9c07a6e39dc",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18N",
+      "key": "higher-categories",
+      "label": "Higher categories and homotopical algebra",
+      "review_slug": "operadic-spine-inner-two-horn",
+      "role": "secondary",
+      "statement_sha256": "9b6091c33da32af065a950ce2fcb66ad875949ba7018c199cd18a9c07a6e39dc",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Composition fills the named inner horn and the two specified faces match.",
+    "reviewed_statement_sha256": "9b6091c33da32af065a950ce2fcb66ad875949ba7018c199cd18a9c07a6e39dc",
+    "slug": "operadic-spine-inner-two-horn",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Inner horn Lambda^1_2 in the operadic spine nerve is filled by the composite, matching faces d0 and d2, missing face from c0 to c2"
+}

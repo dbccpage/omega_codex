@@ -1,0 +1,106 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/FiniteToContinuum/CochainSymmetry.lean",
+      "kind": "lean_decl",
+      "module": "FiniteToContinuum.CochainSymmetry",
+      "receipt_path": "dag/derivations/integration/evidence/lean_receipts/ftc_cochain_symmetry_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f093dee13f4a0393024d5d47a05e83a172043b396370137f302ed9116b1f85bf",
+      "theorems": [
+        "symmetry_fixes_zero2",
+        "symmetry_preserves_cocycles",
+        "symmetry_preserves_coboundaries",
+        "difference_symmetry_preserves_kernel",
+        "coboundary_is_cocycle",
+        "reflection_preserves_a_cocycle",
+        "noncommuting_map_breaks_cocycle"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "8becea44f9e5b48fc71a0cf591fe4a12aa04b26b0704d6352941059a2f9c87d1",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/tests/test_ftc_lean_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_ftc_lean_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_ftc_lean_mutations"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "dc9a7d1855a2548256b5fa3ed2da162f181d460a39b874d6142d5366d5ece56b",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_finite_to_continuum/ftc_finite_to_continuum.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "FTC-COCHAIN-SYMMETRY-PRESERVES-COCYCLES",
+  "defines_terms": [],
+  "evidence_class": "FORMALLY_CORRESPONDENT",
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-178",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-178"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N23",
+    "N26"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/FiniteToContinuum/CochainSymmetry.lean (core-only port of atlas/finite_to_continuum/lean4/finite_presentation.lean, whose rational cochain presentation uses Mathlib Q-linear equivalences; linearity and invertibility are used by none of the three legacy statements and are dropped). A Presentation has three cochain levels, a chosen element z0 of the bottom level, a chosen zero z2 of the top level, and maps d0, d1 with d1 (d0 x) = z2 for every x; a Symmetry is a triple of maps commuting with d0 and d1. A symmetry fixes z2, from the commutation laws alone (symmetry_fixes_zero2), maps cocycles to cocycles and coboundaries to coboundaries (symmetry_preserves_cocycles, symmetry_preserves_coboundaries), and every coboundary is a cocycle (coboundary_is_cocycle). For any map D on a type with a point z and a map P fixing z and commuting with D, P maps the kernel of D into itself (difference_symmetry_preserves_kernel, as in the legacy file). Fixtures on the triangle with Int cochains: the reflection fixing one vertex is a symmetry and, by symmetry_preserves_cocycles, keeps the cocycle (1, 2, 3) a cocycle (reflection_preserves_a_cocycle); a map that does not commute with d1 sends it to a non-cocycle (noncommuting_map_breaks_cocycle). Admissions: S0_lean_core_host. As in the source, these are model statements about a supplied presentation; OPEN, not carried: which presentations and symmetries a witnessed difference supplies.",
+  "statement_sha256": "48b85e8661629209ea8c17e97dc092456ac93f08d5dd4fe476bba6a3beaf09e4",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "cochain-symmetry",
+      "role": "primary",
+      "statement_sha256": "48b85e8661629209ea8c17e97dc092456ac93f08d5dd4fe476bba6a3beaf09e4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "cochain-symmetry",
+      "role": "secondary",
+      "statement_sha256": "48b85e8661629209ea8c17e97dc092456ac93f08d5dd4fe476bba6a3beaf09e4",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Commutation with the coboundaries preserves cocycles and coboundaries on a supplied presentation.",
+    "reviewed_statement_sha256": "48b85e8661629209ea8c17e97dc092456ac93f08d5dd4fe476bba6a3beaf09e4",
+    "slug": "cochain-symmetry",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Maps Commuting with Both Coboundaries Fix the Top Zero and Preserve Cocycles and Coboundaries"
+}

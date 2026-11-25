@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "4cdf831bcf8d7b1e8ef05a1b2ccc19586ae0b3080fd53c2c366d6f704160696b",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r3-b.answer.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4014",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4014",
+  "incoming_edge_ids": [
+    "EDGE::DER-9159::motivates_bridge::OWE-4014",
+    "EDGE::OWE-3000::supplies_terms::OWE-4014"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Signed Bell reconstruction is affinely isomorphic to diagonal trace-one matrices, preserving reports and the admissible cone. Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r3-b.answer.md (sha256 a733daeecc8f), B4 PSD. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "fa7a4469b8b0777f8a9392d647ce6d9a6b12b80e9db64ae317726fa7f354c67f",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "signed-bell-weights-as-diagonal-trace-one-matrices",
+      "role": "primary",
+      "statement_sha256": "fa7a4469b8b0777f8a9392d647ce6d9a6b12b80e9db64ae317726fa7f354c67f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "47",
+      "key": "operator-theory",
+      "label": "Operator theory",
+      "review_slug": "signed-bell-weights-as-diagonal-trace-one-matrices",
+      "role": "secondary",
+      "statement_sha256": "fa7a4469b8b0777f8a9392d647ce6d9a6b12b80e9db64ae317726fa7f354c67f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "signed-bell-weights-as-diagonal-trace-one-matrices",
+      "role": "secondary",
+      "statement_sha256": "fa7a4469b8b0777f8a9392d647ce6d9a6b12b80e9db64ae317726fa7f354c67f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The diagonal map matches normalization, the commuting report moments and positivity of the weights with positive semidefiniteness on this diagonal carrier.",
+    "reviewed_statement_sha256": "fa7a4469b8b0777f8a9392d647ce6d9a6b12b80e9db64ae317726fa7f354c67f",
+    "slug": "signed-bell-weights-as-diagonal-trace-one-matrices",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Signed Bell reconstruction is affinely isomorphic to diagonal trace-one matrices, preserving reports and …"
+}

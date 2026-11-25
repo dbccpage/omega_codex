@@ -1,0 +1,67 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "fa1b00953fa2e5818d6d4dbc110b54bed5f0a987936dfe8e1623f673f20a0258",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10531_research_dossiers.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "CW-M07-PROSE",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8018",
+  "incoming_edge_ids": [
+    "EDGE::DER-117::motivates_bridge::OWE-8018",
+    "EDGE::OWE-01::supplies_terms::OWE-8018"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Curriculum chapters on lenses, presentation control, case narratives, attention, and the retired-wiki reading notes are teaching prose. Withdrawn bandwidth numbers, biological readings, and intent narratives are not finite Bool or Int identities. They stay owed. The reserve split and the lens fixture are DER-10531. The diagnostic split is DER-10532. The fibre criterion stays at DER-117.",
+  "statement_sha256": "9a7038cf245348cd9bf8a5409b734ffb29269e303bd37e50c3e6271c7b63c03f",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "epistemology",
+      "key": "epistemology",
+      "label": "Epistemology",
+      "review_slug": "lens-attention-and-presentation-curriculum-claims",
+      "role": "primary",
+      "statement_sha256": "9a7038cf245348cd9bf8a5409b734ffb29269e303bd37e50c3e6271c7b63c03f",
+      "system": "PhilPapers"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "lens-attention-and-presentation-curriculum-claims",
+      "role": "secondary",
+      "statement_sha256": "9a7038cf245348cd9bf8a5409b734ffb29269e303bd37e50c3e6271c7b63c03f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The curriculum concerns attention and presentation. Its withdrawn measurements and narrative claims require terms beyond the reserve and lens fixtures.",
+    "reviewed_statement_sha256": "9a7038cf245348cd9bf8a5409b734ffb29269e303bd37e50c3e6271c7b63c03f",
+    "slug": "lens-attention-and-presentation-curriculum-claims",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Curriculum prose stays unformalized"
+}

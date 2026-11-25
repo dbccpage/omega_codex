@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6257",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6257",
+  "incoming_edge_ids": [
+    "EDGE::DER-144::motivates_bridge::OWE-6257",
+    "EDGE::DER-36257::extends_to::OWE-6257",
+    "EDGE::OWE-3000::supplies_terms::OWE-6257"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-36257. Recovered claim (low value): Any G : List Item -> beta equal on equal mu2 gives [inst] and [rule] the same value (mu1, mu2 agree, responses differ); a separating G does not factor through mu2. Legacy source: research/reach_measure/lean/ReachMeasure/Blindness.lean:base_free_is_blind,of_mu2_is_blind,separating_is_not_base_free,mu1_agree,mu2_agree,responses_differ. Listed in the legacy claim map legacy_2026-11-09/L57-research-16.map.json as L57-research-16/rm-blindness; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "78aa81fb29b2f4995d1e2ba61d9a4a139b67d026d6c164f2775f6126c77a28d5",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "equal-two-measure-reports-cannot-separate-distinct-responses",
+      "role": "primary",
+      "statement_sha256": "78aa81fb29b2f4995d1e2ba61d9a4a139b67d026d6c164f2775f6126c77a28d5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "equal-two-measure-reports-cannot-separate-distinct-responses",
+      "role": "secondary",
+      "statement_sha256": "78aa81fb29b2f4995d1e2ba61d9a4a139b67d026d6c164f2775f6126c77a28d5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-36257",
+      "edge_note_sha256": "b04979e462205edd1a872078578bd94b970b7ffcf0f3c2b510b15bcf715d2ff9",
+      "statement_sha256": "75cacb2057dd9b4c1f0d542034b71ddae7a250bb9a44c94785094c2022a7d0fc"
+    },
+    "rationale": "Two singleton records agree on both measures and give distinct responses. Every function of the second measure identifies the pair.",
+    "reviewed_statement_sha256": "78aa81fb29b2f4995d1e2ba61d9a4a139b67d026d6c164f2775f6126c77a28d5",
+    "slug": "equal-two-measure-reports-cannot-separate-distinct-responses",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Any G : List Item -> beta equal on equal mu2 gives [inst] and [rule] the same value (mu1, mu2 agree, …"
+}

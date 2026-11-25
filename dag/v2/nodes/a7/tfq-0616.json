@@ -1,0 +1,130 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/CARResponseWitness.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.CARResponseWitness",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_car_response_witness_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d4e17aaa669f78554438efcb98380a6deaee52d88469698a940326e175a5e231",
+      "theorems": [
+        "eigenvector_equations",
+        "full_orthogonal_basis",
+        "negative_energy",
+        "normalization_and_negative_value",
+        "actual_inertia_counts"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "3ae3dbe8bb85b4b06208d9228085137d63b2e769684b7f2c9fdcad0b4f39274c",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0616_wdp_qs02_car_response_witness_state_discrimination.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "75b48b3b5fdbed5f3d4ca2bc9fae6bce2cf5f7061371869078ad022bf6cc4007",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_quantum_supplements/small_checks.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "PGW-WDP-QS02-CAR-RESPONSE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0616",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0616",
+    "EDGE::TFQ-0615::derives::TFQ-0616"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0617"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0615"
+    ],
+    "primary_rust_module": "code/rust/src/wdp_quantum_supplements/small_checks.rs",
+    "stage": "06_wdp",
+    "uuid": "124622e4-1a03-5398-bc27-d6ae1d5ac1e3"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0616::derives::TFQ-0617",
+    "EDGE::TFQ-0616::extends_to::DER-261",
+    "EDGE::TFQ-0616::motivates_bridge::OWE-3055",
+    "EDGE::TFQ-0616::motivates_bridge::OWE-3498",
+    "EDGE::TFQ-0616::motivates_bridge::OWE-3919",
+    "EDGE::TFQ-0616::motivates_bridge::OWE-3933",
+    "EDGE::TFQ-0616::motivates_bridge::OWE-4758",
+    "EDGE::TFQ-0616::motivates_bridge::OWE-4789"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp qs02 car response witness state discrimination formalizes exact relations verified by Lean theorems eigenvector_equations, full_orthogonal_basis over declared finite carriers.",
+  "statement_sha256": "d3608522084318f088fac708932a1da5b2f7445926a89d49d7626edbc8a1b929",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "finite-car-response-eigenbasis-and-negative-value",
+      "role": "primary",
+      "statement_sha256": "d3608522084318f088fac708932a1da5b2f7445926a89d49d7626edbc8a1b929",
+      "system": "MSC2020"
+    },
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "finite-car-response-eigenbasis-and-negative-value",
+      "role": "secondary",
+      "statement_sha256": "d3608522084318f088fac708932a1da5b2f7445926a89d49d7626edbc8a1b929",
+      "system": "PhySH"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite response witness gives explicit eigenvector equations, an orthogonal basis and the recorded negative value and inertia.",
+    "reviewed_statement_sha256": "d3608522084318f088fac708932a1da5b2f7445926a89d49d7626edbc8a1b929",
+    "slug": "finite-car-response-eigenbasis-and-negative-value",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Qs02 Car Response Witness State Discrimination"
+}

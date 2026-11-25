@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3904",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3904",
+  "incoming_edge_ids": [
+    "EDGE::DER-259::motivates_bridge::OWE-3904",
+    "EDGE::OWE-3000::supplies_terms::OWE-3904"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Bell state and the classical mixture (|00><00|+|11><11|)/2 have the same computational-basis table; the uniform-table state (|00>+|01>+|10>-|11>)/2 is entangled; |++> is excluded by the 4-projector functional phi=-Re rho_{00,11}; the witness F=I/2-rho_B gives Tr(F rho_B)=-1/2 and Tr(F rho_C)=0. Listed in the legacy claim map tfqm_pfprust_2026-11-11/qm_rust_dag-1.map.json as qm_rust_dag-1/entanglement-collision-witness; main carries only a special case or weaker form (DER-259 (Bell witness)). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "5ae52ecce1b720bc5ed1d8a1a984309038b69afd39c5a4fb5d86e60c6cf689c0",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "5de0faa9-608e-450b-8d04-5aa4219dad8d",
+      "key": "quantum-entanglement",
+      "label": "Quantum entanglement",
+      "review_slug": "computational-table-entanglement-collision-and-witnesses",
+      "role": "primary",
+      "statement_sha256": "5ae52ecce1b720bc5ed1d8a1a984309038b69afd39c5a4fb5d86e60c6cf689c0",
+      "system": "PhySH"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "computational-table-entanglement-collision-and-witnesses",
+      "role": "secondary",
+      "statement_sha256": "5ae52ecce1b720bc5ed1d8a1a984309038b69afd39c5a4fb5d86e60c6cf689c0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "computational-table-entanglement-collision-and-witnesses",
+      "role": "secondary",
+      "statement_sha256": "5ae52ecce1b720bc5ed1d8a1a984309038b69afd39c5a4fb5d86e60c6cf689c0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The Bell state and mixture share one measurement table. The displayed operators and coherent signs supply separate entanglement and product-state comparisons.",
+    "reviewed_statement_sha256": "5ae52ecce1b720bc5ed1d8a1a984309038b69afd39c5a4fb5d86e60c6cf689c0",
+    "slug": "computational-table-entanglement-collision-and-witnesses",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Bell state and the classical mixture (|00><00|+|11><11|)/2 have the same computational-basis table; the …"
+}

@@ -1,0 +1,82 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b985e3e4ab9a12c79a7a0a15909dda77f3d2bd0a3664a397c6f7492b3fa6dd96",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c0ff1c001c8c03df9d12faa7f75ea336b626360571a8ea44cf405bcc117d2ea5",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/owe_18_probe_acquisition_transcript_evaluator_converse.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "0547e37b62178cebb488fa610d8a0bd3d41c2a2bcfff04af7ae8ed6325786e80",
+      "kind": "local_disk",
+      "path": "dag/derivations/witnessed_difference/der_14800_reasoning_gates_stage8.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "PROBE-ACQUISITION-TRANSCRIPT-EVALUATOR-CONVERSE",
+  "defines_terms": [
+    "transcript_evaluator_converse_terms"
+  ],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "transcript_evaluator_converse_terms"
+  ],
+  "id": "OWE-18",
+  "incoming_edge_ids": [
+    "EDGE::DER-122::motivates_bridge::OWE-18",
+    "EDGE::DER-14801::extends_to::OWE-18"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N15",
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged constructively by DER-14801 (WitnessedDifference.TranscriptEvaluatorConverse, retiring transcript_evaluator_converse_terms on R4 as DISCHARGED_BY DER-14801): defines the structural-recursion component representative cls : Tr -> Nat -> Nat and closureEval T x y := decide (cls T x = cls T y) directly from the transcript without choosing a consistent actor, establishes closureEval_eq_true_iff_eqvSame, consistent_factors_cls, consistent_cls_of_consistent, fixes_implies_closureEval_acquires, closureEval_acquires_iff_fixes, fixes_iff_exists_sharp_eval, and fixesBool_iff_fixes for all n : Nat and T : Tr, and separates closureEval from raw sameT on chainTranscript3 and (< n)-restricted closure on bridgeTranscript2 across exhaustive n = 3 (27 transcripts) and n = 4 (729 transcripts) censuses. Source: 19L57G1@217130a research/actor_institution/CLAIMS.md rows AI-18c and AI-18o.",
+  "statement_sha256": "0a080eebe4f339c3646ed7d608466a882bc8f83db93f322b6555950862c48b19",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "sharp-evaluator-computed-from-partition-fixing-probe-transcripts",
+      "role": "primary",
+      "statement_sha256": "0a080eebe4f339c3646ed7d608466a882bc8f83db93f322b6555950862c48b19",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "sharp-evaluator-computed-from-partition-fixing-probe-transcripts",
+      "role": "secondary",
+      "statement_sha256": "0a080eebe4f339c3646ed7d608466a882bc8f83db93f322b6555950862c48b19",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-14801",
+      "edge_note_sha256": "bf384aeb483f2a08e5c7a2b1ac924bb6e0b59e221aa246f7fe990e891a8a8720",
+      "statement_sha256": "8ec1d531f68f9b63e2383515865c99ca07699c6910886e719847b075a4f93f68"
+    },
+    "rationale": "The equivalence closure is constructed without choosing a consistent actor and acquires exactly the fixed partitions on the declared terms.",
+    "reviewed_statement_sha256": "0a080eebe4f339c3646ed7d608466a882bc8f83db93f322b6555950862c48b19",
+    "slug": "sharp-evaluator-computed-from-partition-fixing-probe-transcripts",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Evaluator computed from a partition-fixing probe transcript, sharp for every consistent actor"
+}

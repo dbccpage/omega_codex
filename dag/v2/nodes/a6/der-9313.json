@@ -1,0 +1,103 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/H3DischargeEleventh.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.H3DischargeEleventh",
+      "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_eleventh.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f1a63c06871ced4e04e82a09781689a1d153995f59497238c1f9236954dc4c40",
+      "theorems": [
+        "collision_r_not_s",
+        "swaps_keep_the_size",
+        "swap_rel_moves_the_assertion",
+        "swap_names_moves_the_assertion",
+        "canonical_left",
+        "canonical_right",
+        "writings_differ",
+        "quotient_two_writings",
+        "collision_is_coarser",
+        "canonical_apart_not_collision"
+      ]
+    },
+    {
+      "bound_sha256": "82ec4d78b9cd0dbd3dd890077073fbbcbc4b4420ae70a6b19ecb40f454233a8f",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/tests/h3_discharge_eleventh.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:h3_discharge_eleventh"
+    },
+    {
+      "content_sha256": "c92c22e9cecb56db3f0893dd5530a51ef23fc34187af26cb24455b0d482e4d4c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9313_eleventh.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "H3-ELEVENTH-COLLISION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9313",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9313"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_eleventh."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9313::extends_to::OWE-5010"
+  ],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On the eleventh pin carrier, the collision writing does not determine r and determines s, and the two writings of the pair canonicalize to one writing. Task: separate the r collision from s. Comparison class: the two writings of one pair and their canonical images. Cost: the size, which the relation swap and the name swap both preserve.",
+  "statement_sha256": "7de1cd94e514a679441aa02ca3d8ca88b94e6e49a2bacda12a97d8d97dec980d",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "relation-specific-collision-and-canonical-pair-writing",
+      "role": "primary",
+      "statement_sha256": "7de1cd94e514a679441aa02ca3d8ca88b94e6e49a2bacda12a97d8d97dec980d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "relation-specific-collision-and-canonical-pair-writing",
+      "role": "secondary",
+      "statement_sha256": "7de1cd94e514a679441aa02ca3d8ca88b94e6e49a2bacda12a97d8d97dec980d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The collision fails determination of r and preserves s. Two writings canonicalize together and both named swaps preserve size.",
+    "reviewed_statement_sha256": "7de1cd94e514a679441aa02ca3d8ca88b94e6e49a2bacda12a97d8d97dec980d",
+    "slug": "relation-specific-collision-and-canonical-pair-writing",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "An r collision is not s"
+}

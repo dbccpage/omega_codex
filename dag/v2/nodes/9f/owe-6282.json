@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6282",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6282",
+  "incoming_edge_ids": [
+    "EDGE::DER-136::motivates_bridge::OWE-6282",
+    "EDGE::OWE-3000::supplies_terms::OWE-6282"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): W3, W4 (Fin 3 tokens) are indistinguishable by all 28 V1+V2_ANON questions, count-equal, yet not isomorphic (shared-token counts 2 vs 1). Legacy source: research/s9_obligations/lean/S9Obligations/WitnessTypes.lean:S9_3_inv_V1_V2_ANON_indistinguishable,S9_3_inv_not_isomorphic,invSharedCounts. Listed in the legacy claim map legacy_2026-11-09/L57-research-18.map.json as L57-research-18/witness-invisible-pair; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "bbd6017559f6e12ecad7f43befa7a0fd7463b9f744d47ad18f005b245468155f",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "anonymous-witness-word-report-collision-between-nonisomorphic-assignments",
+      "role": "primary",
+      "statement_sha256": "bbd6017559f6e12ecad7f43befa7a0fd7463b9f744d47ad18f005b245468155f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "anonymous-witness-word-report-collision-between-nonisomorphic-assignments",
+      "role": "secondary",
+      "statement_sha256": "bbd6017559f6e12ecad7f43befa7a0fd7463b9f744d47ad18f005b245468155f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two assignments agree on the complete stated 28-question shelf. Their shared-token counts distinguish their witness structures.",
+    "reviewed_statement_sha256": "bbd6017559f6e12ecad7f43befa7a0fd7463b9f744d47ad18f005b245468155f",
+    "slug": "anonymous-witness-word-report-collision-between-nonisomorphic-assignments",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "W3, W4 (Fin 3 tokens) are indistinguishable by all 28 V1+V2_ANON questions, count-equal, yet not …"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9151::derives::DER-9153",
+  "edge_terms_docs": [],
+  "from_id": "DER-9151",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Uses the attained paired-partner orbit to supply an ordered four-return.",
+  "note_sha256": "f72faf3b58ab39dfc271e094013e54650d119be204bc767457b22628dc5b40d2",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9153"
+}

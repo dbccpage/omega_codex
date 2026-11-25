@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6166",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6166",
+  "incoming_edge_ids": [
+    "EDGE::DER-40::motivates_bridge::OWE-6166",
+    "EDGE::OWE-3000::supplies_terms::OWE-6166"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): For every history h of supplies/places, exchangeWholesRegime (replay h (crossRetained rd)) = replay h (crossRetained rd). Legacy source: research/boundary_seed/lean/BoundarySeed/Challenge4.lean:replay_placement_append,whole_exchange_survives_every_continuation. Listed in the legacy claim map legacy_2026-11-09/L57-research-02.map.json as L57-research-02/C4-survives-every-continuation; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ab5d6c1b2d379bd3de3755e2d20d6ba0bdeacc394e2756df7b060b38762cd2ed",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "whole-exchange-symmetry-persists-under-supply-and-place-histories",
+      "role": "primary",
+      "statement_sha256": "ab5d6c1b2d379bd3de3755e2d20d6ba0bdeacc394e2756df7b060b38762cd2ed",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "whole-exchange-symmetry-persists-under-supply-and-place-histories",
+      "role": "secondary",
+      "statement_sha256": "ab5d6c1b2d379bd3de3755e2d20d6ba0bdeacc394e2756df7b060b38762cd2ed",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "whole-exchange-symmetry-persists-under-supply-and-place-histories",
+      "role": "secondary",
+      "statement_sha256": "ab5d6c1b2d379bd3de3755e2d20d6ba0bdeacc394e2756df7b060b38762cd2ed",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The symmetry persists through all histories of the two named event types from the fixed cross-retained regime.",
+    "reviewed_statement_sha256": "ab5d6c1b2d379bd3de3755e2d20d6ba0bdeacc394e2756df7b060b38762cd2ed",
+    "slug": "whole-exchange-symmetry-persists-under-supply-and-place-histories",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For every history h of supplies/places, exchangeWholesRegime (replay h (crossRetained rd)) = replay h …"
+}

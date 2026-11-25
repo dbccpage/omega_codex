@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/FiniteFixturesA.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.FiniteFixturesA",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/FiniteFixturesA.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d27df32f7636d2acb173047c7033711a592b194ac1ad1cc5155c921647159428",
+      "theorems": [
+        "BudgetedReleasesVerdicts"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "23d43355abd2859ac95c4af647c4a8bddc8aafe4e513ef1642b9217e12f8c8fa",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/BudgetedReleases.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "INTAKE-RESULT-4515",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24515",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24515"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24515::extends_to::OWE-4515"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Releases cost within budget 1, the ledger total is exact and every joint class has size at least 2; near variants break one check.",
+  "statement_sha256": "2cba2e9166d395ae19e9106545f1b0631e4b209061d6e3c0a3a8d547663a9644",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "budgeted-release-and-minimum-class-size",
+      "role": "primary",
+      "statement_sha256": "2cba2e9166d395ae19e9106545f1b0631e4b209061d6e3c0a3a8d547663a9644",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "budgeted-release-and-minimum-class-size",
+      "role": "secondary",
+      "statement_sha256": "2cba2e9166d395ae19e9106545f1b0631e4b209061d6e3c0a3a8d547663a9644",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The fixture checks total release cost and a lower bound of two for every joint class under the declared releases.",
+    "reviewed_statement_sha256": "2cba2e9166d395ae19e9106545f1b0631e4b209061d6e3c0a3a8d547663a9644",
+    "slug": "budgeted-release-and-minimum-class-size",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Releases cost within budget 1, the ledger total is exact and every joint class has size at least 2; near variants break one check"
+}

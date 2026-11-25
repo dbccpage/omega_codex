@@ -1,0 +1,105 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Paper000Relational.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Paper000Relational",
+      "receipt_path": "dag/derivations/cw_migration/evidence/paper000_relational_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "401a1c37de8050f853314a048fbfe20722ecbd15ef72ea60135332523ebff8f2",
+      "theorems": [
+        "identity_future_classes_two",
+        "perm_future_classes_four",
+        "perm_word_separates_zero_one",
+        "identity_bits_one",
+        "perm_bits_two"
+      ]
+    },
+    {
+      "bound_sha256": "479502ef51b500e74ce6169707a73bd4bf3fb3a94c9417414d3e83d05d44e07c",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_paper000.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_paper000"
+    },
+    {
+      "content_sha256": "6bf1fb8e631d6bde0e7ab6e93f1e0b334e616c0e429c8d4e1c73ff0da0aed288",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10500_paper000_relational.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "CW-M01-ACTION-EXTENSION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10506",
+  "incoming_edge_ids": [
+    "EDGE::DER-152::extends_to::DER-10506",
+    "EDGE::OWE-01::supplies_terms::DER-10506"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [
+    "EDGE::DER-10506::extends_to::OWE-3618"
+  ],
+  "research_map_refs": [
+    "N22"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Readout (0, 0, 1, 1) with the action (0, 1, 2, 3) has two future classes and one fixed-length bit. The action (0, 2, 1, 3), read as a position list rather than cycle notation, has four future classes and two bits, and separates states 0 and 1 in one step.",
+  "statement_sha256": "7cb0c54a7300e960905dc21c89e6f7d5e29d6976d473f49897cbf67f66a3718d",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "four-state-action-choice-changes-future-class-count-and-bit-width",
+      "role": "primary",
+      "statement_sha256": "7cb0c54a7300e960905dc21c89e6f7d5e29d6976d473f49897cbf67f66a3718d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "four-state-action-choice-changes-future-class-count-and-bit-width",
+      "role": "secondary",
+      "statement_sha256": "7cb0c54a7300e960905dc21c89e6f7d5e29d6976d473f49897cbf67f66a3718d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "four-state-action-choice-changes-future-class-count-and-bit-width",
+      "role": "secondary",
+      "statement_sha256": "7cb0c54a7300e960905dc21c89e6f7d5e29d6976d473f49897cbf67f66a3718d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The identity-only fixture gives two classes. Adding the stated permutation gives four and distinguishes two previously tied states in one step.",
+    "reviewed_statement_sha256": "7cb0c54a7300e960905dc21c89e6f7d5e29d6976d473f49897cbf67f66a3718d",
+    "slug": "four-state-action-choice-changes-future-class-count-and-bit-width",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Two actions on a four-state readout"
+}

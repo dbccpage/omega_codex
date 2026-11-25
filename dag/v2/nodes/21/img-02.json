@@ -1,0 +1,78 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "IMAGINED",
+  "claim_role": "planned-target",
+  "code": "STAGE-05-OBSERVER-FUNCTOR-CAUSAL-DIAMONDS",
+  "defines_terms": [
+    "causal_poset_window_terms"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "causal_poset_window_terms"
+  ],
+  "id": "IMG-02",
+  "incoming_edge_ids": [
+    "EDGE::DER-12600::extends_to::IMG-02",
+    "EDGE::DER-12::extends_to::IMG-02",
+    "EDGE::DER-14700::motivates_bridge::IMG-02",
+    "EDGE::DER-57::extends_to::IMG-02",
+    "EDGE::DER-59::extends_to::IMG-02",
+    "EDGE::DER-61::extends_to::IMG-02",
+    "EDGE::OWE-4768::motivates_bridge::IMG-02"
+  ],
+  "layer": "7_IMAGINED_COSMOS_EXTENSION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N32",
+    "N33"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Construct the functor from finite posets of local observer windows (causal diamonds) to residual quotients and transport holonomies, deriving relational proper-time ticks from irreducible state-update counts.",
+  "statement_sha256": "9e3cab9996b68340f8c9082bdf06dc2504ff55bf22a014089867102c4e61fc5a",
+  "status_detail": "PLANNED_STAGE",
+  "subjects": [
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "causal-diamond-observer-functor",
+      "role": "primary",
+      "statement_sha256": "9e3cab9996b68340f8c9082bdf06dc2504ff55bf22a014089867102c4e61fc5a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "causal-diamond-observer-functor",
+      "role": "secondary",
+      "statement_sha256": "9e3cab9996b68340f8c9082bdf06dc2504ff55bf22a014089867102c4e61fc5a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "661293d0-1ffe-42d0-87fa-4c769446ecf8",
+      "key": "special-relativity",
+      "label": "Special relativity",
+      "review_slug": "causal-diamond-observer-functor",
+      "role": "secondary",
+      "statement_sha256": "9e3cab9996b68340f8c9082bdf06dc2504ff55bf22a014089867102c4e61fc5a",
+      "system": "PhySH"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The target functor assigns residual observables to finite observer windows. A clock interpretation requires additional terms.",
+    "reviewed_statement_sha256": "9e3cab9996b68340f8c9082bdf06dc2504ff55bf22a014089867102c4e61fc5a",
+    "slug": "causal-diamond-observer-functor",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Observer Functor, Causal Diamonds, and Local Clock Synchronization"
+}

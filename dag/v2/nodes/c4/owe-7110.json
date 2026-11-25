@@ -1,0 +1,87 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "dfbee33883b81f80257637c8cbe63de1308937bea6d5ad99beca003fc9e5fb98",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_snf_retirement_m3"
+    },
+    {
+      "content_sha256": "361d1b4828866c6bdd9c3d96fba652dc20071969a75c71787ac55e3a615be6fd",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "28b36aab9faf7fb9d511057986bd09ff8a6c791adc6796761a7833334f7bf36f",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "0f9bcc5054719a028f0a162c08007a24745da6c5e3f63e3866c8f939b967686a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "SNF-M3-PDNF-SUBSINGLETON",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "snf_retirement_intake_2026_11_17"
+  ],
+  "id": "OWE-7110",
+  "incoming_edge_ids": [
+    "EDGE::DER-103::extends_to::OWE-7110",
+    "EDGE::OWE-7999::supplies_terms::OWE-7110"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The contract nf.derivation.pdnf declares this proof obligation, whitespace collapsed: id pdnf.no_witness_on_subsingleton, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimDiff.lean. The declaration does not discharge the obligation. An irreflexive relation on a subsingleton has no witnessed pair. Discharged by DER-103.",
+  "statement_sha256": "30f06970d007429fe95231a7691431a0f0534b3b9674fcbad00a3bd0dd718ae1",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "irreflexive-relation-has-no-witness-on-subsingleton",
+      "role": "primary",
+      "statement_sha256": "30f06970d007429fe95231a7691431a0f0534b3b9674fcbad00a3bd0dd718ae1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B38",
+      "key": "type-theory",
+      "label": "Type theory",
+      "review_slug": "irreflexive-relation-has-no-witness-on-subsingleton",
+      "role": "secondary",
+      "statement_sha256": "30f06970d007429fe95231a7691431a0f0534b3b9674fcbad00a3bd0dd718ae1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-103",
+      "edge_note_sha256": "ba8a7f962d868389ef1bbb8113e2bb45399db6afffcbef8709f22f1ec1bbb53f",
+      "statement_sha256": "381af5e9fc712b16d783ca95190f82200e60e83168e1ad1829ec877019ff7f1a"
+    },
+    "rationale": "An asserted pair in an irreflexive relation needs distinct endpoints. The subsingleton law identifies them.",
+    "reviewed_statement_sha256": "30f06970d007429fe95231a7691431a0f0534b3b9674fcbad00a3bd0dd718ae1",
+    "slug": "irreflexive-relation-has-no-witness-on-subsingleton",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Open PDNF obligation on a subsingleton with no witness"
+}

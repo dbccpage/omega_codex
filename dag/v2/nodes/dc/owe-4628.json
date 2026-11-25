@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "95d8ea763628b04f6f225d5c10afe3092d7c13fdf7438b1c0cf96dd7fb51869a",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/TransportIdentities.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "3ab819a65e809fe4b2ce1d4d7851adfe37fc01a5f3b509c81900efbbca1db218",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_two_agent_5/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4628",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4628",
+  "incoming_edge_ids": [
+    "EDGE::DER-120::motivates_bridge::OWE-4628",
+    "EDGE::DER-24628::extends_to::OWE-4628",
+    "EDGE::OWE-3000::supplies_terms::OWE-4628"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24628. Recovered claim (low value): Horizontal mixed composition identity for transports Read in lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/TransportIdentities.lean (sha256 95d8ea763628), horizontal_mixed. A check exists (papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/TransportIdentities.lean:horizontal_mixed) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "9cfb97fe3a56a109b15d2ee97b7c7546e0b396b3e68038296853edd6e4478804",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "ordered-mixed-term-in-horizontal-transport-composition",
+      "role": "primary",
+      "statement_sha256": "9cfb97fe3a56a109b15d2ee97b7c7546e0b396b3e68038296853edd6e4478804",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "ordered-mixed-term-in-horizontal-transport-composition",
+      "role": "secondary",
+      "statement_sha256": "9cfb97fe3a56a109b15d2ee97b7c7546e0b396b3e68038296853edd6e4478804",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-24628",
+      "edge_note_sha256": "4f3c33d7681b458a49536f50ca07f6441888f27cf1c5c13d74ef86daf0299c5a",
+      "statement_sha256": "fdc29212a856651ff5101bee15a90d0bea008fa5fdf0553e044d7dc1e14ce835"
+    },
+    "rationale": "Distributivity gives ga plus bf plus ba after subtracting gf. The mixed term has the displayed multiplication order.",
+    "reviewed_statement_sha256": "9cfb97fe3a56a109b15d2ee97b7c7546e0b396b3e68038296853edd6e4478804",
+    "slug": "ordered-mixed-term-in-horizontal-transport-composition",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Horizontal mixed composition identity for transports"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-401::derives::DER-12102",
+  "edge_terms_docs": [],
+  "from_id": "DER-401",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Separates Fin 3 partner relations from free involutions and PLift inhabitants from Prop two-ness.",
+  "note_sha256": "320b4f6a5de07fafce404a124ea09aa0f61b8c6a7caa0979d3457c86e0f53947",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-12102"
+}

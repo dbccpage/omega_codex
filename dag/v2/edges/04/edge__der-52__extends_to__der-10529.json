@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-52::extends_to::DER-10529",
+  "edge_terms_docs": [],
+  "from_id": "DER-52",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Records the three-edge control beside the 3-window obstruction at DER-52.",
+  "note_sha256": "19a58f037262695e9a978845989dfd6a0b3a549293f33f26864b4d00b2c8a8b5",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10529"
+}

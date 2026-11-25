@@ -1,0 +1,108 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/PairedPartnerReturn.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.PairedPartnerReturn",
+      "receipt_path": "dag/derivations/06_wdp/paired_partner_return/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "c54284490ef6f8961de80726f28c77bd87dd282944a72d0ccf68b8ecbc9a0440",
+      "theorems": [
+        "combined_injective",
+        "combined_identity_iff",
+        "combined_inverse",
+        "combined_square_identity_iff",
+        "exact_four_embeds_eight",
+        "minimum_eight",
+        "two_even_arrivals_embed_eight",
+        "exact_four_intertwines_cyclic_product",
+        "double_arrival_can_survive_without_fourth_closure",
+        "dropping_freeness_allows_four_positions",
+        "eightIndex_injective",
+        "injective_of_involution",
+        "partner_outside_cycle",
+        "reverse_advance",
+        "reverse_step",
+        "swapped_right_inverse",
+        "twoRows_injective"
+      ]
+    },
+    {
+      "bound_sha256": "5bc016f72850bc3e10f0a95beeddea351207871d1241e78645b3afa6120ac387",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_paired_partner_return.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_paired_partner_return"
+    },
+    {
+      "content_sha256": "fad8cf90b2d500d5ba441158ee3741fb6f00d2618dfa5c87af33e2583c4e19b6",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/paired_partner_return/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "PAIRED-PARTNER-EXACT-FOUR",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9151",
+  "incoming_edge_ids": [
+    "EDGE::DER-9147::derives::DER-9151",
+    "EDGE::DER-9150::motivates_bridge::DER-9151",
+    "EDGE::OWE-01::supplies_terms::DER-9151",
+    "EDGE::TFQ-0553::derives::DER-9151"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "rust_correspondence": "Enumerates ordered perfect matchings through eight positions and checks condition equivalences, exact four-step orbit size and weak-premise controls."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9151::derives::DER-9153",
+    "EDGE::DER-9151::motivates_bridge::IMG-03"
+  ],
+  "research_map_refs": [
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For two supplied fixed-point-free involutions on one carrier, the composite is invertible, is the identity exactly when the partners agree, and squares to the identity exactly when they commute. An exact four-step orbit injects eight labels into the carrier. This gives a sharp bound among indexed finite carriers, attained on eight positions, and specializes the two-even-arrival criterion of DER-9147. Rust checks 11,261 ordered matching pairs through size eight, including 5,040 with exact four-step seeds.",
+  "statement_sha256": "9f9dfb82cf2f665f8f279a5ada65e08e65c67f9d5fa437b87e3e18e3a76df87b",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "four-step-partner-return-needs-eight-positions",
+      "role": "primary",
+      "statement_sha256": "9f9dfb82cf2f665f8f279a5ada65e08e65c67f9d5fa437b87e3e18e3a76df87b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "four-step-partner-return-needs-eight-positions",
+      "role": "secondary",
+      "statement_sha256": "9f9dfb82cf2f665f8f279a5ada65e08e65c67f9d5fa437b87e3e18e3a76df87b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "With two supplied free involutions the composite has the stated order tests. An exact four-step orbit forces eight labelled positions and the finite witness attains the bound.",
+    "reviewed_statement_sha256": "9f9dfb82cf2f665f8f279a5ada65e08e65c67f9d5fa437b87e3e18e3a76df87b",
+    "slug": "four-step-partner-return-needs-eight-positions",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Exact four-step return from two supplied partners"
+}

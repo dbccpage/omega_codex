@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-14503::motivates_bridge::IMG-01",
+  "edge_terms_docs": [],
+  "from_id": "DER-14503",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Delivers the degree-generic alternating simplicial cochain complex SCochain V k with sCoboundary_comp_zero (d_{k+1} o d_k = 0 for all k : Nat) and cone-homotopy exactness as the first derived slice toward IMG-01.",
+  "note_sha256": "52cd44d0926cacc3da1e42583069f367d64037fdc2eb8f974f2c50ddf881a1cc",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-01"
+}

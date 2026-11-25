@@ -1,0 +1,60 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "ed224bdad3024df6bb5fa13680475af21dcc48f34d1a9feb9002044758e96792",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/PromptCivilization/BoundedStabilization.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4549",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4549",
+  "incoming_edge_ids": [
+    "EDGE::DER-24549::extends_to::OWE-4549",
+    "EDGE::DER-9108::motivates_bridge::OWE-4549",
+    "EDGE::OWE-3000::supplies_terms::OWE-4549"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24549. Recovered claim (low value): A frozen state is absorbing under the budgeted transition (frozen_absorbing). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/PromptCivilization/BoundedStabilization.lean (sha256 ed224bdad302), frozen_absorbing. A check exists (prompt_civilization/BoundedStabilization.lean:frozen_absorbing) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "514234b8645bb342cfd69ecae1e5e7966d3a1259412c95584dfbf3f5426ab811",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "absorbing-frozen-state-under-budgeted-update",
+      "role": "primary",
+      "statement_sha256": "514234b8645bb342cfd69ecae1e5e7966d3a1259412c95584dfbf3f5426ab811",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "matching_source": "DER-24549",
+    "rationale": "Inherited subject classification from discharged source DER-24549.",
+    "reviewed_statement_sha256": "514234b8645bb342cfd69ecae1e5e7966d3a1259412c95584dfbf3f5426ab811",
+    "slug": "absorbing-frozen-state-under-budgeted-update",
+    "status": "CURRENT",
+    "topic_review": "identical-claim-text"
+  },
+  "title": "A frozen state is absorbing under the budgeted transition (frozen_absorbing)."
+}

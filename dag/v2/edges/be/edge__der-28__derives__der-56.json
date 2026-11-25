@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-28::derives::DER-56",
+  "edge_terms_docs": [],
+  "from_id": "DER-28",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Singleton-view HWorld guard equivalence extends to multi-locus singleton decomposition and positive cost budget compensation.",
+  "note_sha256": "5fe3c94f6100ae72e1a923c68f5250fd1a8e6ed1497a43d6bbd010ea656c6062",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-56"
+}

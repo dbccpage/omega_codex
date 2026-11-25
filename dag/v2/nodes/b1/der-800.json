@@ -1,0 +1,123 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean",
+      "kind": "lean_decl",
+      "module": "Research.UnnamedStructure.C2.UnnamedStructure",
+      "receipt_path": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C2_UnnamedStructure.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30",
+      "theorems": [
+        "Unnamed.occurrence_forgets_labels",
+        "Unnamed.occurrence_iff_ends",
+        "Unnamed.relation_iff_ends",
+        "Unnamed.unique_occurrence",
+        "Unnamed.raw_maps_not_unique",
+        "Unnamed.unique_map_class",
+        "Unnamed.no_invariant_selection",
+        "Unnamed.orient_initial",
+        "Unnamed.oriented_iso_oneOcc",
+        "Unnamed.extraction_iff_binary_selection",
+        "Unnamed.binary_selection_implies_unique_choice",
+        "Unnamed.partner_supported",
+        "Unnamed.rehouse_partner",
+        "Unnamed.iso_bool",
+        "Unnamed.selection_orients"
+      ]
+    },
+    {
+      "content_sha256": "d6adafe447fa539553703350d80e9cf054e253f8bce9445dab4f201efc0b7456",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c61ddfa47093d769f83337e1f4e056514525765babcdd836f3c28015348ab4fb",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/unnamed_structure/record/C2/REPORT.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "U0-UNNAMED-STRUCTURE",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "U0_free_single_orbit"
+  ],
+  "id": "DER-800",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-800",
+    "EDGE::OWE-203::supplies_terms::DER-800"
+  ],
+  "layer": "1_MINIMAL_CHAIN_CORE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-800::derives::DER-14100",
+    "EDGE::DER-800::derives::DER-14101",
+    "EDGE::DER-800::derives::DER-14102",
+    "EDGE::DER-800::derives::DER-801",
+    "EDGE::DER-800::derives::DER-802",
+    "EDGE::DER-800::derives::DER-804",
+    "EDGE::DER-800::derives::DER-805",
+    "EDGE::DER-800::derives::DER-807",
+    "EDGE::DER-800::derives::DER-811",
+    "EDGE::DER-800::derives::DER-9143",
+    "EDGE::DER-800::extends_to::DER-809",
+    "EDGE::DER-800::extends_to::OWE-202",
+    "EDGE::DER-800::motivates_bridge::DER-9140",
+    "EDGE::DER-800::motivates_bridge::OWE-200"
+  ],
+  "research_map_refs": [
+    "N03",
+    "N05",
+    "N06"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "U0 supplies a carrier and a free partner covering one orbit through a propositional witness. Pair labels modulo exchange give a unique occurrence. Raw equivariant maps have a swap ambiguity and admit no exchange-invariant selection. For each fixed carrier X, the existence in Prop of a function selecting an ordered edge for every supported symmetric single-pair relation on X is equivalent, as a schema over X, to BinarySelection for exactly-two-solution fibres over fixed input and output types. BinarySelection implies UniqueChoice. The reverse implication or a separation result remains with OWE-200.",
+  "statement_sha256": "6d85444f4f784362970dce23d7cd1e78899ba354226f56f94ec96ec46133a3e6",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "unordered-pointing-and-binary-selection",
+      "role": "primary",
+      "statement_sha256": "6d85444f4f784362970dce23d7cd1e78899ba354226f56f94ec96ec46133a3e6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "unordered-pointing-and-binary-selection",
+      "role": "secondary",
+      "statement_sha256": "6d85444f4f784362970dce23d7cd1e78899ba354226f56f94ec96ec46133a3e6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "unordered-pointing-and-binary-selection",
+      "role": "secondary",
+      "statement_sha256": "6d85444f4f784362970dce23d7cd1e78899ba354226f56f94ec96ec46133a3e6",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The free single orbit gives a unique edge modulo exchange and a swap ambiguity before quotienting. Uniform ordered extraction on the stated carriers has the BinarySelection requirement.",
+    "reviewed_statement_sha256": "6d85444f4f784362970dce23d7cd1e78899ba354226f56f94ec96ec46133a3e6",
+    "slug": "unordered-pointing-and-binary-selection",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A Free Single Orbit and the Price of Unordered Pointing"
+}

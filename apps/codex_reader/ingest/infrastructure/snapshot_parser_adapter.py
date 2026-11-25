@@ -27,6 +27,7 @@ from .dag_acl_parser import (
     parse_tfqm_tsv,
     rung_micro_tsv_catalog,
 )
+from .dag_v2_acl_parser import parse_dag_v2_bundle
 
 
 def _read_optional(
@@ -54,10 +55,6 @@ class GitAtlasSnapshotParser:
             return Err(tree_res.error)
         all_entries = tree_res.value
 
-        dag_res = git_source.read_file(revision, "dag/derivation_dag.json")
-        if dag_res.is_err():
-            return Err(dag_res.error)
-
         spine_bytes = _read_optional(
             git_source, revision, all_entries, "dag/codex_spine.json"
         )
@@ -69,10 +66,39 @@ class GitAtlasSnapshotParser:
         else:
             rungs, spine_assignments = (), {}
 
-        parsed_dag_res = parse_dag(dag_res.value, all_entries, spine_assignments)
-        if parsed_dag_res.is_err():
-            return Err(parsed_dag_res.error)
-        terms, claims, edges, evidence = parsed_dag_res.value
+        if "dag/v2/manifest.json" in all_entries:
+            v2_res = parse_dag_v2_bundle(revision, git_source, all_entries, spine_assignments)
+            if v2_res.is_err():
+                return Err(v2_res.error)
+            v2_data = v2_res.value
+            dag_schema_version = v2_data["dag_schema_version"]
+            snapshot_seq = v2_data["snapshot_seq"]
+            terms = v2_data["terms"]
+            claims = v2_data["claims"]
+            edges = v2_data["edges"]
+            evidence = v2_data["evidence"]
+            subject_systems = v2_data["subject_systems"]
+            claim_subjects = v2_data["claim_subjects"]
+            edges_v2 = v2_data["edges_v2"]
+            edge_terms_docs = v2_data["edge_terms_docs"]
+            artifact_locators = v2_data["artifact_locators"]
+            gate_receipts = v2_data["gate_receipts"]
+        else:
+            dag_res = git_source.read_file(revision, "dag/derivation_dag.json")
+            if dag_res.is_err():
+                return Err(dag_res.error)
+            parsed_dag_res = parse_dag(dag_res.value, all_entries, spine_assignments)
+            if parsed_dag_res.is_err():
+                return Err(parsed_dag_res.error)
+            dag_schema_version = "1.0.0"
+            snapshot_seq = 1
+            terms, claims, edges, evidence = parsed_dag_res.value
+            subject_systems = ()
+            claim_subjects = ()
+            edges_v2 = ()
+            edge_terms_docs = ()
+            artifact_locators = ()
+            gate_receipts = ()
 
         dag_entries = {
             path: entry
@@ -183,6 +209,7 @@ class GitAtlasSnapshotParser:
                 head_excerpt=head_excerpt,
                 head_excerpt_lines=head_lines,
                 sample_path=path,
+                is_truncated=oversized,
             )
 
         return Ok(
@@ -209,5 +236,13 @@ class GitAtlasSnapshotParser:
                 wall_assets=wall_assets,
                 tfqm_migration_markdown=tfqm_migration_md,
                 atlas_readme_markdown=atlas_readme_md,
+                dag_schema_version=dag_schema_version,
+                snapshot_seq=snapshot_seq,
+                subject_systems=subject_systems,
+                claim_subjects=claim_subjects,
+                edges_v2=edges_v2,
+                edge_terms_docs=edge_terms_docs,
+                artifact_locators=artifact_locators,
+                gate_receipts=gate_receipts,
             )
         )

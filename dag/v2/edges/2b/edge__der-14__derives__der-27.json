@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-14::derives::DER-27",
+  "edge_terms_docs": [],
+  "from_id": "DER-14",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Extends 3-edge cyclic vs. swapEdge23 weight analysis to exact orbit-constancy iff characterizations and general n-edge cochains.",
+  "note_sha256": "49cd403c3a1e879f95fdfb09754008c1043ec42f40783199baa6b2dbed1c7d5a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-27"
+}

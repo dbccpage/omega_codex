@@ -1,0 +1,80 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/ExactMeasurementTables.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.ExactMeasurementTables",
+      "receipt_path": "dag/derivations/integration/next_50_easy/evidence/source_layout/ExactMeasurementTables.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "6d3d8d0e798d2a73d0dfdef404fd2efc692f336ebf123ddf44fdb5e6d5687028",
+      "theorems": [
+        "forced_differences_pos_acyclic",
+        "forced_differences_pos_observed_exact",
+        "forced_differences_pos_forced_exact",
+        "forced_differences_near_cycle_acyclic"
+      ]
+    },
+    {
+      "content_sha256": "fa3683a9ab2dc09108495c27b95c2676787e9beabdac596f6f4b0ab95d3f7dd0",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_50_easy/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "QUEUE-PROOF-3380",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16462",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16462"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16462::extends_to::OWE-3380"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For X = U and Y = U, the observational difference is one and the intervention difference is zero. The cyclic control is rejected.",
+  "statement_sha256": "94781f5329861d49eec68a98c9aea11788e05fed34a0742a346cd526a480c560",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "62D20",
+      "key": "causal-inference",
+      "label": "Causal inference from observational studies",
+      "review_slug": "confounded-observation-versus-intervention",
+      "role": "primary",
+      "statement_sha256": "94781f5329861d49eec68a98c9aea11788e05fed34a0742a346cd526a480c560",
+      "system": "MSC2020"
+    },
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "confounded-observation-versus-intervention",
+      "role": "secondary",
+      "statement_sha256": "94781f5329861d49eec68a98c9aea11788e05fed34a0742a346cd526a480c560",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A shared cause separates the observational and interventional differences in the stated fixture.",
+    "reviewed_statement_sha256": "94781f5329861d49eec68a98c9aea11788e05fed34a0742a346cd526a480c560",
+    "slug": "confounded-observation-versus-intervention",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Observation and intervention differ in a common-cause model"
+}

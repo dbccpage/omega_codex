@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-122::motivates_bridge::OWE-19",
+  "edge_terms_docs": [],
+  "from_id": "DER-122",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The merged module carries the unpromised cost and the exactly-N refutation at n = N = 2, and leaves the promised count for general n and N open.",
+  "note_sha256": "b22c144f0a0707cff727c62873b56611e93ff60536fcb0b8735b64d56c7d373f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-19"
+}

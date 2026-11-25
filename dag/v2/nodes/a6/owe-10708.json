@@ -1,0 +1,76 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "6bc11df8a0d3a33b65c544a2ef7c92469968fe1f9f4e1e9d04f8f3b3a093e97f",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/gravity/der_12703_ruler_transport.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ae05e8f75429666549f15bc73c2cf915d433e2abc64d6106779560fa80db2a77",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/gravity/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "RULER-LOOP-READOUT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-10708",
+  "incoming_edge_ids": [
+    "EDGE::DER-11301::motivates_bridge::OWE-10708",
+    "EDGE::DER-12703::motivates_bridge::OWE-10708",
+    "EDGE::DER-12710::extends_to::OWE-10708",
+    "EDGE::OWE-01::supplies_terms::OWE-10708"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N28",
+    "N30"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-12710. OWED: the readout of DER-12703 is a single plaquette of one step cost. Owed: a loop readout over several steps, composing transports round a closed path, with its behaviour under the permitted changes of OWE-10707 checked; only then may a nontrivial class be compared with a holonomy such as the corner turn of DER-11301, and the comparison with curvature stays with IMG-08.",
+  "statement_sha256": "a3dcfcdbbc9e6fba72a97d1c38bda17f0bc34b5d4802eafbdf532c24f26b443d",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81T13",
+      "key": "gauge-field-theory",
+      "label": "Yang-Mills and other gauge theories in quantum field theory",
+      "review_slug": "closed-step-transport-conjugacy-and-onsite-invariance",
+      "role": "primary",
+      "statement_sha256": "a3dcfcdbbc9e6fba72a97d1c38bda17f0bc34b5d4802eafbdf532c24f26b443d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "closed-step-transport-conjugacy-and-onsite-invariance",
+      "role": "secondary",
+      "statement_sha256": "a3dcfcdbbc9e6fba72a97d1c38bda17f0bc34b5d4802eafbdf532c24f26b443d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-12710",
+      "edge_note_sha256": "7f0d0cc4c9d728c7114c61fc0894036c371074c972979250d283e51596711b47",
+      "statement_sha256": "740214494986e3c6351ab5ec82e7787e74d88370ca34ba3e13ddc3941ce64548"
+    },
+    "rationale": "The composed closed transport changes by conjugacy under the permitted presentation changes. The registered result also gives the onsite-potential invariance.",
+    "reviewed_statement_sha256": "a3dcfcdbbc9e6fba72a97d1c38bda17f0bc34b5d4802eafbdf532c24f26b443d",
+    "slug": "closed-step-transport-conjugacy-and-onsite-invariance",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Loop readout over several steps: transport composed round a closed path of steps"
+}

@@ -1,0 +1,72 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "eb4246f8693b9b4aa2a8559431e6641137437b4284dc3bde7a0cd41b988fa6ca",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "H3-SECOND-OPEN-REMAINDER",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-5001",
+  "incoming_edge_ids": [
+    "EDGE::DER-9304::motivates_bridge::OWE-5001",
+    "EDGE::DER-9335::motivates_bridge::OWE-5001",
+    "EDGE::DER-9345::motivates_bridge::OWE-5001",
+    "EDGE::OWE-01::supplies_terms::OWE-5001"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Historical helper declarations of the second seed are not restated one by one. The only-if direction of the carrying map is not a theorem of DER-9304. Second/Cost.lean and Second/Rename.lean stay open on DER-9304. This node records that open remainder.",
+  "statement_sha256": "26811a5aadd1298282a6a68564bfc2d12c6f1224474bcb10d120d394590f5cc1",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "second-seed-carrying-converse-and-renaming-helper-recovery",
+      "role": "primary",
+      "statement_sha256": "26811a5aadd1298282a6a68564bfc2d12c6f1224474bcb10d120d394590f5cc1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "second-seed-carrying-converse-and-renaming-helper-recovery",
+      "role": "secondary",
+      "statement_sha256": "26811a5aadd1298282a6a68564bfc2d12c6f1224474bcb10d120d394590f5cc1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "second-seed-carrying-converse-and-renaming-helper-recovery",
+      "role": "secondary",
+      "statement_sha256": "26811a5aadd1298282a6a68564bfc2d12c6f1224474bcb10d120d394590f5cc1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The recorded debt includes the only-if direction for the carrying map and the broader original cost and renaming helpers.",
+    "reviewed_statement_sha256": "26811a5aadd1298282a6a68564bfc2d12c6f1224474bcb10d120d394590f5cc1",
+    "slug": "second-seed-carrying-converse-and-renaming-helper-recovery",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Unrestated helpers of the second seed"
+}

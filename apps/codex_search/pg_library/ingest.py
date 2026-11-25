@@ -3,11 +3,14 @@
 from __future__ import annotations
 
 import hashlib
+import json
 import math
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
+import urllib.request
 from pathlib import Path
 from typing import Any
 
@@ -15,10 +18,12 @@ DEFAULT_SCHEMA_PATH = Path(__file__).resolve().parent / "postgres_literature_sch
 SUPPORTED_EXTS = frozenset({".md", ".txt", ".pdf"})
 DEFAULT_FASTEMBED_MODEL = "BAAI/bge-small-en-v1.5"
 DEFAULT_OPENAI_MODEL = "text-embedding-3-small"
-DEFAULT_NVIDIA_MODEL = "nvidia/llama-3.2-nv-embedqa-1b-v2"
+DEFAULT_NVIDIA_MODEL = "nvidia/nemotron-3.5-embed-1b"
 DEFAULT_NVIDIA_BASE_URL = "https://integrate.api.nvidia.com/v1"
 API_BATCH_MAX_EST_TOKENS = 150_000
-API_ITEM_MAX_EST_TOKENS = 7_500
+API_ITEM_MAX_EST_TOKENS = 8_000
+_EMBEDDING_CONFIG_LOCK_KEY = 618033988749
+_TIKTOKEN_ENCODERS: dict[str, Any] = {}
 _B64_IMAGE_RE = re.compile(r"data:image/[a-zA-Z0-9.+-]+;base64,[A-Za-z0-9+/=\r\n]+")
 _HEADING_RE = re.compile(r"^#\s+(.+)$", re.MULTILINE)
 
@@ -31,6 +36,17 @@ def _quote_userinfo(userinfo: str) -> str:
         pwd = urllib.parse.quote(urllib.parse.unquote(pwd), safe="")
     user = urllib.parse.quote(urllib.parse.unquote(user), safe="")
     return f"{user}:{pwd}"
+
+
+def _has_unescaped_credential_prefix(parsed: urllib.parse.SplitResult) -> bool:
+    netloc = parsed.netloc
+    if ":" in netloc and not netloc.endswith("]"):
+        _, port_candidate = netloc.rsplit(":", 1)
+        if not port_candidate.isdigit():
+            return True
+    # Only treat post-netloc '?'/'#' as password recovery if query/fragment carries an unescaped '@host' without 'key=val'.
+    has_unkeyed_query_at = "@" in parsed.query and "=" not in parsed.query.split("@", 1)[0]
+    return has_unkeyed_query_at or ("@" in parsed.fragment)
 
 
 def normalize_pg_uri(raw: str) -> str:
@@ -55,6 +71,10 @@ def normalize_pg_uri(raw: str) -> str:
         return urllib.parse.urlunsplit(
             (parsed.scheme, f"{_quote_userinfo(userinfo)}@{hostpart}", parsed.path, parsed.query, parsed.fragment)
         )
+
+    if "@" not in parsed.netloc and not _has_unescaped_credential_prefix(parsed):
+        # Credential-free valid URIs with '@' in path or query parameters must not be rewritten.
+        return text
 
     userinfo, hostpart = rest.rsplit("@", 1)
     return f"{scheme}://{_quote_userinfo(userinfo)}@{hostpart}"
@@ -152,24 +172,68 @@ def _infer_title(path: Path, ext: str, text: str) -> str:
     return path.stem[:240]
 
 
-def chunk_text_words(text: str, chunk_words: int = 320, overlap_words: int = 24) -> list[str]:
-    """Split text into deterministic overlapping word windows suitable for 384-d embeddings."""
+def _split_oversized_word(word: str, max_bytes: int) -> list[str]:
+    if len(word.encode("utf-8")) <= max_bytes:
+        return [word]
+    pieces: list[str] = []
+    cur_chars: list[str] = []
+    cur_bytes = 0
+    for ch in word:
+        ch_bytes = len(ch.encode("utf-8"))
+        if cur_chars and cur_bytes + ch_bytes > max_bytes:
+            pieces.append("".join(cur_chars))
+            cur_chars = []
+            cur_bytes = 0
+        cur_chars.append(ch)
+        cur_bytes += ch_bytes
+    if cur_chars:
+        pieces.append("".join(cur_chars))
+    return pieces
+
+
+def chunk_text_words(
+    text: str,
+    chunk_words: int = 320,
+    overlap_words: int = 24,
+    max_chunk_bytes: int = API_ITEM_MAX_EST_TOKENS,
+) -> list[str]:
+    """Split text into overlapping windows bounded by both word count and UTF-8 byte cap."""
     if chunk_words <= 0:
         raise ValueError("chunk_words must be positive")
     if overlap_words < 0 or overlap_words >= chunk_words:
         raise ValueError("overlap_words must satisfy 0 <= overlap_words < chunk_words")
-    words = text.split()
-    if not words:
+    if max_chunk_bytes <= 0:
+        raise ValueError("max_chunk_bytes must be positive")
+
+    raw_words = text.split()
+    if not raw_words:
         return []
-    step = chunk_words - overlap_words
+    words: list[str] = []
+    for tok in raw_words:
+        if len(tok.encode("utf-8")) > max_chunk_bytes:
+            words.extend(_split_oversized_word(tok, max_chunk_bytes))
+        else:
+            words.append(tok)
+
     out: list[str] = []
-    for start in range(0, len(words), step):
-        window = words[start : start + chunk_words]
-        if not window:
+    start = 0
+    n_words = len(words)
+    while start < n_words:
+        end = start
+        cur_bytes = 0
+        while end < n_words and (end - start) < chunk_words:
+            w_bytes = len(words[end].encode("utf-8"))
+            sep_bytes = 1 if end > start else 0
+            if end > start and cur_bytes + sep_bytes + w_bytes > max_chunk_bytes:
+                break
+            cur_bytes += sep_bytes + w_bytes
+            end += 1
+        out.append(" ".join(words[start:end]))
+        if end >= n_words:
             break
-        out.append(" ".join(window))
-        if start + chunk_words >= len(words):
-            break
+        win_len = end - start
+        kept_overlap = min(overlap_words, max(0, win_len - 1))
+        start += max(1, win_len - kept_overlap)
     return out
 
 
@@ -310,18 +374,17 @@ def ingest_directory(
 
     t0 = time.perf_counter()
     with _connect(uri, autocommit=True) as conn:
-        existing_indexed_shas = {
+        indexed_shas = {
             str(r[0])
             for r in conn.execute("SELECT doc_sha256 FROM omega_library.documents WHERE status = 'indexed'").fetchall()
         }
-        seen_in_run_shas: set[str] = set()
 
         scanned = 0
         skipped_existing = 0
         indexed_docs = 0
         quarantined_counts: dict[str, int] = {}
         chunks_inserted = 0
-        pending_docs: list[tuple[Any, ...]] = []
+        pending_docs_by_sha: dict[str, tuple[Any, ...]] = {}
         pending_chunks: list[tuple[Any, ...]] = []
 
         for path in sorted(root.rglob("*")):
@@ -336,17 +399,17 @@ def ingest_directory(
 
             raw = path.read_bytes()
             doc_sha = hashlib.sha256(raw).hexdigest()
-            if doc_sha in existing_indexed_shas or doc_sha in seen_in_run_shas:
+            if doc_sha in indexed_shas:
                 skipped_existing += 1
                 continue
-            seen_in_run_shas.add(doc_sha)
 
             rel_path = path.relative_to(root).as_posix()
             status, reason = classify_source_bytes(ext, raw)
             if status != "indexed":
                 quarantined_counts[status] = quarantined_counts.get(status, 0) + 1
-                pending_docs.append(
-                    (doc_sha, corpus, sec_name, str(root), rel_path, ext, path.stem[:240], len(raw), 0, 0, status, reason)
+                pending_docs_by_sha.setdefault(
+                    doc_sha,
+                    (doc_sha, corpus, sec_name, str(root), rel_path, ext, path.stem[:240], len(raw), 0, 0, status, reason),
                 )
             else:
                 try:
@@ -356,7 +419,8 @@ def ingest_directory(
                     quarantined_counts["quarantined_extraction_error"] = (
                         quarantined_counts.get("quarantined_extraction_error", 0) + 1
                     )
-                    pending_docs.append(
+                    pending_docs_by_sha.setdefault(
+                        doc_sha,
                         (
                             doc_sha,
                             corpus,
@@ -370,34 +434,35 @@ def ingest_directory(
                             0,
                             "quarantined_extraction_error",
                             err_reason,
-                        )
+                        ),
                     )
-                    text = ""
-                windows = chunk_text_words(text, chunk_words=chunk_words, overlap_words=overlap_words) if text else []
-                if text and not windows:
-                    quarantined_counts["quarantined_empty"] = quarantined_counts.get("quarantined_empty", 0) + 1
-                    pending_docs.append(
-                        (
+                else:
+                    windows = chunk_text_words(text, chunk_words=chunk_words, overlap_words=overlap_words)
+                    if not windows:
+                        quarantined_counts["quarantined_empty"] = quarantined_counts.get("quarantined_empty", 0) + 1
+                        pending_docs_by_sha.setdefault(
                             doc_sha,
-                            corpus,
-                            sec_name,
-                            str(root),
-                            rel_path,
-                            ext,
-                            path.stem[:240],
-                            len(raw),
-                            0,
-                            0,
-                            "quarantined_empty",
-                            "Extracted text contained 0 words",
+                            (
+                                doc_sha,
+                                corpus,
+                                sec_name,
+                                str(root),
+                                rel_path,
+                                ext,
+                                path.stem[:240],
+                                len(raw),
+                                0,
+                                0,
+                                "quarantined_empty",
+                                "Extracted text contained 0 words",
+                            ),
                         )
-                    )
-                elif windows:
-                    word_cnt = len(text.split())
-                    title = _infer_title(path, ext, text)
-                    indexed_docs += 1
-                    pending_docs.append(
-                        (
+                    else:
+                        indexed_shas.add(doc_sha)
+                        word_cnt = len(text.split())
+                        title = _infer_title(path, ext, text)
+                        indexed_docs += 1
+                        pending_docs_by_sha[doc_sha] = (
                             doc_sha,
                             corpus,
                             sec_name,
@@ -411,29 +476,28 @@ def ingest_directory(
                             "indexed",
                             None,
                         )
-                    )
-                    total_c = len(windows)
-                    for idx, chunk_str in enumerate(windows):
-                        chunk_id = f"{doc_sha[:16]}:c{idx:05d}"
-                        emb_sha = _sha256_text(chunk_str)
-                        pending_chunks.append(
-                            (
-                                chunk_id,
-                                doc_sha,
-                                corpus,
-                                sec_name,
-                                idx,
-                                total_c,
-                                len(chunk_str.split()),
-                                emb_sha,
-                                chunk_str,
+                        total_c = len(windows)
+                        for idx, chunk_str in enumerate(windows):
+                            chunk_id = f"{doc_sha[:16]}:c{idx:05d}"
+                            emb_sha = _sha256_text(chunk_str)
+                            pending_chunks.append(
+                                (
+                                    chunk_id,
+                                    doc_sha,
+                                    corpus,
+                                    sec_name,
+                                    idx,
+                                    total_c,
+                                    len(chunk_str.split()),
+                                    emb_sha,
+                                    chunk_str,
+                                )
                             )
-                        )
-                        chunks_inserted += 1
+                            chunks_inserted += 1
 
-            if len(pending_docs) >= commit_every_docs or len(pending_chunks) >= 2000:
-                _flush_ingest_batch(conn, pending_docs, pending_chunks)
-                pending_docs.clear()
+            if len(pending_docs_by_sha) >= commit_every_docs or len(pending_chunks) >= 2000:
+                _flush_ingest_batch(conn, list(pending_docs_by_sha.values()), pending_chunks)
+                pending_docs_by_sha.clear()
                 pending_chunks.clear()
                 if scanned % 500 == 0:
                     print(
@@ -442,7 +506,7 @@ def ingest_directory(
                         flush=True,
                     )
 
-        _flush_ingest_batch(conn, pending_docs, pending_chunks)
+        _flush_ingest_batch(conn, list(pending_docs_by_sha.values()), pending_chunks)
 
     return {
         "status": "OK",
@@ -480,17 +544,46 @@ def resolve_embedding_model_name(provider: str, model_name: str | None = None) -
     raise ValueError(f"Unsupported embedding provider: {provider}")
 
 
-def _iter_api_batches(texts: list[str], batch_size: int) -> list[list[str]]:
+def _estimate_api_tokens(text: str, *, provider: str, model_name: str) -> tuple[int, bool]:
+    """Return `(token_count, is_exact)` using tiktoken for OpenAI when available, else UTF-8 byte upper bound."""
+    if provider == "openai":
+        try:
+            import tiktoken
+
+            enc = _TIKTOKEN_ENCODERS.get(model_name)
+            if enc is None:
+                try:
+                    enc = tiktoken.encoding_for_model(model_name)
+                except KeyError:
+                    enc = tiktoken.get_encoding("cl100k_base")
+                _TIKTOKEN_ENCODERS[model_name] = enc
+            return max(1, len(enc.encode(text, disallowed_special=()))), True
+        except ImportError:
+            pass
+    return max(1, len(text.encode("utf-8"))), False
+
+
+def _count_api_tokens(text: str, *, provider: str, model_name: str) -> int:
+    return _estimate_api_tokens(text, provider=provider, model_name=model_name)[0]
+
+
+def _iter_api_batches(
+    texts: list[str],
+    batch_size: int,
+    *,
+    provider: str = "openai",
+    model_name: str = DEFAULT_OPENAI_MODEL,
+) -> list[list[str]]:
     if batch_size <= 0:
         raise ValueError("batch_size must be positive")
     batches: list[list[str]] = []
     current: list[str] = []
     current_tokens = 0
     for text in texts:
-        est_tokens = max(1, len(text) // 3)
-        if est_tokens > API_ITEM_MAX_EST_TOKENS:
+        est_tokens, is_exact = _estimate_api_tokens(text, provider=provider, model_name=model_name)
+        if (is_exact and est_tokens > API_ITEM_MAX_EST_TOKENS) or est_tokens > API_BATCH_MAX_EST_TOKENS:
             raise ValueError(
-                f"Input text exceeds per-item token cap ({est_tokens} est tokens > {API_ITEM_MAX_EST_TOKENS})"
+                f"Input text exceeds per-item token cap ({est_tokens} tokens > {API_ITEM_MAX_EST_TOKENS})"
             )
         if current and (len(current) >= batch_size or current_tokens + est_tokens > API_BATCH_MAX_EST_TOKENS):
             batches.append(current)
@@ -508,7 +601,7 @@ def get_embedding_config(uri: str) -> dict[str, Any] | None:
     with _connect(uri, autocommit=True) as conn:
         row = conn.execute(
             """
-            SELECT provider, model_name, dimensions, updated_at::text
+            SELECT provider, model_name, dimensions, generation, updated_at::text
               FROM omega_library.embedding_config
              WHERE singleton_id = 1
             """
@@ -519,8 +612,46 @@ def get_embedding_config(uri: str) -> dict[str, Any] | None:
         "provider": str(row[0]),
         "model_name": str(row[1]),
         "dimensions": int(row[2]),
-        "updated_at": str(row[3]),
+        "generation": int(row[3]),
+        "updated_at": str(row[4]),
     }
+
+
+def _post_embeddings_http(
+    base_url: str,
+    api_key: str,
+    payload: dict[str, Any],
+    *,
+    max_retries: int = 5,
+) -> list[dict[str, Any]]:
+    url = base_url.rstrip("/") + "/embeddings"
+    raw_body = json.dumps(payload).encode("utf-8")
+    for attempt in range(max_retries):
+        req = urllib.request.Request(
+            url,
+            data=raw_body,
+            headers={
+                "Authorization": f"Bearer {api_key}",
+                "Content-Type": "application/json",
+                "Accept": "application/json",
+            },
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=120.0) as resp:
+                parsed = json.loads(resp.read().decode("utf-8"))
+                return list(parsed.get("data") or ())
+        except urllib.error.HTTPError as exc:
+            err_body = exc.read().decode("utf-8", errors="replace")[:260]
+            if (exc.code == 429 or exc.code >= 500) and attempt + 1 < max_retries:
+                time.sleep(min(30.0, 0.5 * (2**attempt)))
+                continue
+            raise RuntimeError(f"Embedding HTTP {exc.code} at {url}: {err_body}") from exc
+        except (urllib.error.URLError, TimeoutError, OSError) as exc:
+            if attempt + 1 >= max_retries:
+                raise RuntimeError(f"Embedding transport error at {url}: {exc}") from exc
+            time.sleep(min(20.0, 0.5 * (2**attempt)))
+    raise RuntimeError(f"Exhausted retries at {url}")
 
 
 def embed_texts_with_provider(
@@ -558,33 +689,53 @@ def embed_texts_with_provider(
         return vecs, _cached_model
 
     if provider in {"openai", "nvidia"}:
-        from openai import OpenAI
-
         key = api_key.strip()
         if not key:
             raise ValueError(f"API key is required for provider={provider}")
         if input_type not in {"passage", "query"}:
             raise ValueError(f"input_type must be 'passage' or 'query', got {input_type!r}")
-        endpoint = base_url.strip() or (DEFAULT_NVIDIA_BASE_URL if provider == "nvidia" else "")
-        client_kwargs: dict[str, Any] = {"api_key": key, "max_retries": 5, "timeout": 120.0}
-        if endpoint:
-            client_kwargs["base_url"] = endpoint
-        client = OpenAI(**client_kwargs)
+        endpoint = base_url.strip() or (
+            DEFAULT_NVIDIA_BASE_URL if provider == "nvidia" else "https://api.openai.com/v1"
+        )
+
+        client: Any = None
+        try:
+            from openai import OpenAI
+
+            client_kwargs: dict[str, Any] = {"api_key": key, "max_retries": 5, "timeout": 120.0}
+            if endpoint != "https://api.openai.com/v1" or base_url.strip():
+                client_kwargs["base_url"] = endpoint
+            client = OpenAI(**client_kwargs)
+        except ImportError:
+            client = None
 
         out_vecs: list[list[float]] = []
-        for batch in _iter_api_batches(texts, batch_size=batch_size):
-            req_kwargs: dict[str, Any] = {"model": model_id, "input": batch, "dimensions": 384}
-            if provider == "nvidia":
-                req_kwargs["encoding_format"] = "float"
-                req_kwargs["extra_body"] = {"input_type": input_type, "truncate": "END"}
-            resp = client.embeddings.create(**req_kwargs)
-            ordered = sorted(resp.data, key=lambda item: int(item.index))
-            if len(ordered) != len(batch):
+        for batch in _iter_api_batches(texts, batch_size=batch_size, provider=provider, model_name=model_id):
+            if client is not None:
+                req_kwargs: dict[str, Any] = {"model": model_id, "input": batch, "dimensions": 384}
+                if provider == "nvidia":
+                    req_kwargs["encoding_format"] = "float"
+                    req_kwargs["extra_body"] = {"input_type": input_type, "truncate": "END"}
+                resp = client.embeddings.create(**req_kwargs)
+                items = list(resp.data)
+                ordered = sorted(items, key=lambda item: int(item.index))
+                raw_vecs = [list(item.embedding) for item in ordered]
+            else:
+                payload: dict[str, Any] = {"model": model_id, "input": batch, "dimensions": 384}
+                if provider == "nvidia":
+                    payload["encoding_format"] = "float"
+                    payload["input_type"] = input_type
+                    payload["truncate"] = "END"
+                items = _post_embeddings_http(endpoint, key, payload)
+                ordered = sorted(items, key=lambda item: int(item["index"]))
+                raw_vecs = [list(item["embedding"]) for item in ordered]
+
+            if len(raw_vecs) != len(batch):
                 raise ValueError(
-                    f"Embedding API ({provider}/{model_id}) returned {len(ordered)} vectors for {len(batch)} inputs"
+                    f"Embedding API ({provider}/{model_id}) returned {len(raw_vecs)} vectors for {len(batch)} inputs"
                 )
-            for item in ordered:
-                vec = [float(x) for x in item.embedding]
+            for raw_vec in raw_vecs:
+                vec = [float(x) for x in raw_vec]
                 if len(vec) != 384:
                     raise ValueError(f"Expected 384-d vector from {provider}/{model_id}, got {len(vec)}")
                 out_vecs.append(vec)
@@ -614,49 +765,69 @@ def backfill_embeddings(
     cached_model: Any = None
 
     with _connect(uri, autocommit=True) as conn:
-        cfg_row = conn.execute(
-            "SELECT provider, model_name FROM omega_library.embedding_config WHERE singleton_id = 1"
-        ).fetchone()
-        chunk_models = [
-            str(r[0])
-            for r in conn.execute(
-                """
-                SELECT DISTINCT COALESCE(NULLIF(BTRIM(embedding_model), ''), '<unspecified>')
-                  FROM omega_library.chunks
-                 WHERE embedding IS NOT NULL
-                 ORDER BY 1
-                """
-            ).fetchall()
-        ]
-        mismatched = [m for m in chunk_models if m != target_model]
-        cfg_mismatch = cfg_row is not None and str(cfg_row[1]) != target_model
-
-        if (cfg_mismatch or mismatched) and not reset_embeddings:
-            existing_desc = str(cfg_row[1]) if cfg_row is not None else ", ".join(mismatched)
-            raise ValueError(
-                f"Existing omega_library embeddings use model {existing_desc!r} (stored chunk models: {chunk_models!r}), "
-                f"cannot backfill with {target_model!r} without reset_embeddings=True (--reset-embeddings)"
-            )
-
         with conn.transaction():
             conn.execute("SET LOCAL statement_timeout = '0'")
+            conn.execute("SELECT pg_advisory_xact_lock(%s)", (_EMBEDDING_CONFIG_LOCK_KEY,))
+            cfg_row = conn.execute(
+                "SELECT provider, model_name, generation FROM omega_library.embedding_config WHERE singleton_id = 1 FOR UPDATE"
+            ).fetchone()
+            chunk_models = [
+                str(r[0])
+                for r in conn.execute(
+                    """
+                    SELECT DISTINCT COALESCE(NULLIF(BTRIM(embedding_model), ''), '<unspecified>')
+                      FROM omega_library.chunks
+                     WHERE embedding IS NOT NULL
+                     ORDER BY 1
+                    """
+                ).fetchall()
+            ]
+            mismatched = [m for m in chunk_models if m != target_model]
+            cfg_mismatch = cfg_row is not None and str(cfg_row[1]) != target_model
+
+            if (cfg_mismatch or mismatched) and not reset_embeddings:
+                existing_desc = str(cfg_row[1]) if cfg_row is not None else ", ".join(mismatched)
+                raise ValueError(
+                    f"Existing omega_library embeddings use model {existing_desc!r} (stored chunk models: {chunk_models!r}), "
+                    f"cannot backfill with {target_model!r} without reset_embeddings=True (--reset-embeddings)"
+                )
+
             if reset_embeddings:
                 conn.execute(
                     "UPDATE omega_library.chunks SET embedding = NULL, embedding_model = NULL WHERE embedding IS NOT NULL"
                 )
                 conn.execute("DROP INDEX IF EXISTS omega_library.idx_lib_chunks_bq_hnsw")
-            conn.execute(
-                """
-                INSERT INTO omega_library.embedding_config (singleton_id, provider, model_name, dimensions, updated_at)
-                VALUES (1, %s, %s, 384, NOW())
-                ON CONFLICT (singleton_id) DO UPDATE SET
-                    provider = EXCLUDED.provider,
-                    model_name = EXCLUDED.model_name,
-                    dimensions = EXCLUDED.dimensions,
-                    updated_at = NOW()
-                """,
-                (provider, target_model),
-            )
+                gen_row = conn.execute(
+                    """
+                    INSERT INTO omega_library.embedding_config (
+                        singleton_id, provider, model_name, dimensions, generation, updated_at
+                    ) VALUES (1, %s, %s, 384, 1, NOW())
+                    ON CONFLICT (singleton_id) DO UPDATE SET
+                        provider = EXCLUDED.provider,
+                        model_name = EXCLUDED.model_name,
+                        dimensions = EXCLUDED.dimensions,
+                        generation = omega_library.embedding_config.generation + 1,
+                        updated_at = NOW()
+                    RETURNING generation
+                    """,
+                    (provider, target_model),
+                ).fetchone()
+            else:
+                gen_row = conn.execute(
+                    """
+                    INSERT INTO omega_library.embedding_config (
+                        singleton_id, provider, model_name, dimensions, generation, updated_at
+                    ) VALUES (1, %s, %s, 384, 1, NOW())
+                    ON CONFLICT (singleton_id) DO UPDATE SET
+                        provider = EXCLUDED.provider,
+                        model_name = EXCLUDED.model_name,
+                        dimensions = EXCLUDED.dimensions,
+                        updated_at = NOW()
+                    RETURNING generation
+                    """,
+                    (provider, target_model),
+                ).fetchone()
+            expected_generation = int(gen_row[0])
 
         while True:
             remaining = None if max_chunks is None else max(0, max_chunks - embedded_unique)
@@ -678,6 +849,99 @@ def backfill_embeddings(
 
             hashes = [str(r[0]) for r in pending_rows]
             texts = [str(r[1]) for r in pending_rows]
+            if provider in {"openai", "nvidia"}:
+                oversized_hashes: list[str] = []
+                for h, txt in zip(hashes, texts):
+                    est_tok, _ = _estimate_api_tokens(txt, provider=provider, model_name=target_model)
+                    if est_tok > API_ITEM_MAX_EST_TOKENS:
+                        oversized_hashes.append(h)
+                if oversized_hashes:
+                    split_any = False
+                    split_cap = min(API_ITEM_MAX_EST_TOKENS, 4000)
+                    affected_docs: set[str] = set()
+                    with conn.transaction():
+                        conn.execute("SET LOCAL statement_timeout = '0'")
+                        conn.execute("SELECT pg_advisory_xact_lock(%s)", (_EMBEDDING_CONFIG_LOCK_KEY,))
+                        rows_to_split = conn.execute(
+                            """
+                            SELECT chunk_id, doc_sha256, corpus, section, chunk_ordinal, total_chunks, text
+                              FROM omega_library.chunks
+                             WHERE embedding IS NULL
+                               AND embedding_text_sha256 = ANY(%s)
+                            """,
+                            (oversized_hashes,),
+                        ).fetchall()
+                        for old_cid, doc_sha, c_corpus, c_section, c_ord, c_total, c_text in rows_to_split:
+                            sub_windows = chunk_text_words(
+                                str(c_text),
+                                chunk_words=320,
+                                overlap_words=24,
+                                max_chunk_bytes=split_cap,
+                            )
+                            if len(sub_windows) <= 1:
+                                continue
+                            conn.execute("DELETE FROM omega_library.chunks WHERE chunk_id = %s", (old_cid,))
+                            for sub_idx, sub_txt in enumerate(sub_windows):
+                                conn.execute(
+                                    """
+                                    INSERT INTO omega_library.chunks (
+                                        chunk_id, doc_sha256, corpus, section, chunk_ordinal, total_chunks,
+                                        word_count, embedding_text_sha256, text
+                                    ) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s)
+                                    ON CONFLICT (chunk_id) DO NOTHING
+                                    """,
+                                    (
+                                        f"{old_cid}:p{sub_idx:04d}",
+                                        doc_sha,
+                                        c_corpus,
+                                        c_section,
+                                        int(c_ord),
+                                        max(int(c_total), len(sub_windows)),
+                                        len(sub_txt.split()),
+                                        _sha256_text(sub_txt),
+                                        sub_txt,
+                                    ),
+                                )
+                            split_any = True
+                            affected_docs.add(str(doc_sha))
+                        for doc_sha in sorted(affected_docs):
+                            conn.execute(
+                                """
+                                WITH ranked AS (
+                                    SELECT
+                                        chunk_id,
+                                        ROW_NUMBER() OVER (ORDER BY chunk_ordinal ASC, chunk_id ASC) - 1 AS new_ord,
+                                        COUNT(*) OVER () AS new_total
+                                      FROM omega_library.chunks
+                                     WHERE doc_sha256 = %s
+                                )
+                                UPDATE omega_library.chunks c
+                                   SET chunk_ordinal = r.new_ord,
+                                       total_chunks = r.new_total
+                                  FROM ranked r
+                                 WHERE c.chunk_id = r.chunk_id
+                                """,
+                                (doc_sha,),
+                            )
+                            conn.execute(
+                                """
+                                UPDATE omega_library.documents
+                                   SET chunk_count = (
+                                       SELECT COUNT(*)
+                                         FROM omega_library.chunks
+                                        WHERE doc_sha256 = %s
+                                   )
+                                 WHERE doc_sha256 = %s
+                                """,
+                                (doc_sha, doc_sha),
+                            )
+                    if not rows_to_split or split_any:
+                        continue
+                    raise RuntimeError(
+                        f"Unable to split oversized unembedded chunk(s) below {split_cap} bytes: "
+                        f"{[str(r[0]) for r in rows_to_split]!r}"
+                    )
+
             vecs, cached_model = embed_texts_with_provider(
                 texts,
                 provider=provider,
@@ -688,9 +952,22 @@ def backfill_embeddings(
                 input_type="passage",
                 _cached_model=cached_model,
             )
-            update_params = [(_format_halfvec(v), target_model, h) for h, v in zip(hashes, vecs)]
+            update_params = [
+                (_format_halfvec(v), target_model, h, target_model, expected_generation)
+                for h, v in zip(hashes, vecs)
+            ]
             with conn.transaction():
                 conn.execute("SET LOCAL statement_timeout = '0'")
+                conn.execute("SELECT pg_advisory_xact_lock(%s)", (_EMBEDDING_CONFIG_LOCK_KEY,))
+                cur_cfg = conn.execute(
+                    "SELECT model_name, generation FROM omega_library.embedding_config WHERE singleton_id = 1 FOR UPDATE"
+                ).fetchone()
+                if cur_cfg is None or str(cur_cfg[0]) != target_model or int(cur_cfg[1]) != expected_generation:
+                    raise RuntimeError(
+                        f"omega_library.embedding_config changed during backfill "
+                        f"(expected model={target_model!r}, generation={expected_generation}; found={cur_cfg!r}); "
+                        f"aborting stale batch write"
+                    )
                 with conn.cursor() as cur:
                     cur.executemany(
                         """
@@ -699,6 +976,13 @@ def backfill_embeddings(
                                embedding_model = %s
                          WHERE embedding_text_sha256 = %s
                            AND embedding IS NULL
+                           AND EXISTS (
+                               SELECT 1
+                                 FROM omega_library.embedding_config cfg
+                                WHERE cfg.singleton_id = 1
+                                  AND cfg.model_name = %s
+                                  AND cfg.generation = %s
+                           )
                         """,
                         update_params,
                     )
@@ -721,6 +1005,7 @@ def backfill_embeddings(
         "status": "OK",
         "provider": provider,
         "model_name": target_model,
+        "generation": expected_generation,
         "reset_embeddings": reset_embeddings,
         "unique_hashes_embedded": embedded_unique,
         "chunk_rows_updated": rows_updated,
@@ -806,6 +1091,21 @@ def get_library_stats(uri: str) -> dict[str, Any]:
             """
         ).fetchall()
         db_bytes = int(conn.execute("SELECT pg_database_size(current_database())").fetchone()[0])
+        has_oai_table = bool(
+            conn.execute("SELECT to_regclass('omega_library.openai_file_imports') IS NOT NULL").fetchone()[0]
+        )
+        oai_rows = (
+            conn.execute(
+                """
+                SELECT vector_store_id, vector_store_name, import_status, COUNT(*), COALESCE(SUM(page_count), 0)
+                  FROM omega_library.openai_file_imports
+                 GROUP BY vector_store_id, vector_store_name, import_status
+                 ORDER BY vector_store_id, import_status
+                """
+            ).fetchall()
+            if has_oai_table
+            else []
+        )
 
     return {
         "documents": [
@@ -817,6 +1117,16 @@ def get_library_stats(uri: str) -> dict[str, Any]:
                 "chunks": int(r[4]),
             }
             for r in doc_breakdown
+        ],
+        "openai_imports": [
+            {
+                "vector_store_id": str(r[0]),
+                "vector_store_name": str(r[1]),
+                "import_status": str(r[2]),
+                "files": int(r[3]),
+                "pages": int(r[4]),
+            }
+            for r in oai_rows
         ],
         "chunks_total": int(chunk_totals[0]),
         "chunks_embedded": int(chunk_totals[1]),

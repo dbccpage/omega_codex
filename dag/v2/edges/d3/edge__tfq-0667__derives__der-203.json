@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0667::derives::DER-203",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0667",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports EmpiricalRepair and uses sum, sum_add, sum_congr, sum_le and sum_swap for the flow decomposition, the potential bound and the reindexing lemma.",
+  "note_sha256": "c5efe8c4c25ac8d0ccc06cd03c84e7b6b3e7d6327504afca5c4034b7d76c5f8d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-203"
+}

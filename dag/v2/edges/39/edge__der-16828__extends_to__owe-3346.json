@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16828::extends_to::OWE-3346",
+  "edge_terms_docs": [],
+  "from_id": "DER-16828",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Among exponents 1 through 6 only 2 satisfies 3^p+4^p=5^p. Multiplication by the two-dimensional clock and shift shows that every integer matrix commuting with both is scalar.",
+  "note_sha256": "1149b61e50c5bbf05638df41032d45959e0b5e81fd8af473665a65922219de3c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-3346"
+}

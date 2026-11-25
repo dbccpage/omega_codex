@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-167",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "The check is stated on the carrier of the Lean statements it instantiates, which name S0_lean_core_host.",
+  "note_sha256": "f71b018f0c4edc47e649ae0350ee75e7012263bc55ac169aceded0ab14a83eb2",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-167"
+}

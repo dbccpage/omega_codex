@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/FiniteGateObligations.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.FiniteGateObligations",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one/FiniteGateObligations.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "aad432ba91bd1372aec8536e68590ebb1b24561815cd4becc7dcb83a132e5a53",
+      "theorems": [
+        "empty_is_stalled"
+      ]
+    },
+    {
+      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ae143c0e9942f083c10cb45fb511fdd0f434bbae40574d6b0f53647b71979aec",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N018ConstraintLevelRegulationViaMultiChannelObstructionDiagnostics/Lean4/Regulate.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "INTAKE-RESULT-4652",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24652",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24652"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24652::extends_to::OWE-4652"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The empty tag list is classified as RefusedStalled.",
+  "statement_sha256": "4b7810b280523eb5da7258f07cea67d42eac89923023c89402d279a168a14fe0",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "empty-refusal-tag-list-is-stalled",
+      "role": "primary",
+      "statement_sha256": "4b7810b280523eb5da7258f07cea67d42eac89923023c89402d279a168a14fe0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "empty-refusal-tag-list-is-stalled",
+      "role": "secondary",
+      "statement_sha256": "4b7810b280523eb5da7258f07cea67d42eac89923023c89402d279a168a14fe0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The empty input is the stated closed stalled-case fixture.",
+    "reviewed_statement_sha256": "4b7810b280523eb5da7258f07cea67d42eac89923023c89402d279a168a14fe0",
+    "slug": "empty-refusal-tag-list-is-stalled",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Empty input is stalled"
+}

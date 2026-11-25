@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/HigherCategories.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.HigherCategories",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/HigherCategories.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "03610f95c1947683ec574897c8e5acf845cbbe17a72f85a3a1d2564c1ebe58f1",
+      "theorems": [
+        "quantum_dim_def_theorem"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "093a78e4295db87030789e22bc4c890065cbbac6f16e8c9742b2f68f57262e3f",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/CoherenceTheorems.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "definition",
+  "code": "INTAKE-RESULT-4478",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24478",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24478"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24478::extends_to::OWE-4478"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "quantum dimension equals quantum trace of identity, by rfl (quantum_dim_def_theorem).",
+  "statement_sha256": "3f58c99ccd6e576707b477e65d752bccc6a69a81aea9e3bd5aa768203a991ef6",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18M10",
+      "key": "compact-closed-categories",
+      "label": "Traced monoidal categories, compact closed categories, star-autonomous categories",
+      "review_slug": "quantum-dimension-as-trace",
+      "role": "primary",
+      "statement_sha256": "3f58c99ccd6e576707b477e65d752bccc6a69a81aea9e3bd5aa768203a991ef6",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Quantum dimension and the trace of the identity coincide by definition in the declared structure.",
+    "reviewed_statement_sha256": "3f58c99ccd6e576707b477e65d752bccc6a69a81aea9e3bd5aa768203a991ef6",
+    "slug": "quantum-dimension-as-trace",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "quantum dimension equals quantum trace of identity, by rfl (quantum_dim_def_theorem)"
+}

@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3786",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3786",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-3786",
+    "EDGE::TFQ-0609::motivates_bridge::OWE-3786"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): For T(q) = [[1,0],[a(1-q), q]] with q formal, T(q1) T(q2) = T(q1 q2), so the family is a semigroup in q. Its orbit leaves the slice x2 = a x1 while the projection onto the slice is the identity. Listed in the legacy claim map tfqm_pfprust_2026-11-11/finite_automata-0.map.json as finite_automata-0/projection-factor-semigroup; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "e201f6c5876cc76f30abc65ef2dad958580704b9a27ce491907552da71fde1d0",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "multiplicative-parameter-projection-semigroup",
+      "role": "primary",
+      "statement_sha256": "e201f6c5876cc76f30abc65ef2dad958580704b9a27ce491907552da71fde1d0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "multiplicative-parameter-projection-semigroup",
+      "role": "secondary",
+      "statement_sha256": "e201f6c5876cc76f30abc65ef2dad958580704b9a27ce491907552da71fde1d0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Matrix multiplication gives the parameter product law. The stated orbit comparison distinguishes the action on the larger carrier from its projected reading.",
+    "reviewed_statement_sha256": "e201f6c5876cc76f30abc65ef2dad958580704b9a27ce491907552da71fde1d0",
+    "slug": "multiplicative-parameter-projection-semigroup",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For T(q) = [[1,0],[a(1-q), q]] with q formal, T(q1) T(q2) = T(q1 q2), so the family is a semigroup in q"
+}

@@ -1,0 +1,116 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/DeBruijnWindows.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.DeBruijnWindows",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/der_16115.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "1326485ee3c7d94f1eb820a188f7f488ffcaf70e4eb5c3ed4f07a100c9dca079",
+      "theorems": [
+        "pick_none",
+        "pick_some",
+        "erase_reserved",
+        "follow_spec",
+        "flow",
+        "tour",
+        "mem_words",
+        "product_nodup",
+        "range_nodup",
+        "words_nodup",
+        "words_length",
+        "snoc_inj",
+        "snoc_mem_words",
+        "forms_snoc",
+        "perm_nodup_ext",
+        "by_last_perm",
+        "degree_groups",
+        "word_balance",
+        "shifts",
+        "word_tour",
+        "letters_of_walk",
+        "word_legal",
+        "word_size",
+        "reads_window",
+        "separates_below_threshold"
+      ]
+    },
+    {
+      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "DE-BRUIJN-WINDOWS",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "M2_indexed_context_family",
+    "M3_step_history_dynamics"
+  ],
+  "id": "DER-16115",
+  "incoming_edge_ids": [
+    "EDGE::DER-100::derives::DER-16115",
+    "EDGE::OWE-01::supplies_terms::DER-16115",
+    "EDGE::OWE-04::supplies_terms::DER-16115"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16115::extends_to::OWE-43",
+    "EDGE::DER-16115::extends_to::OWE-4905"
+  ],
+  "research_map_refs": [
+    "N21",
+    "N22"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "An executable finite walk constructs a k-symbol word with all length-(2d+1) windows distinct, for every k positive and every natural radius d. At n=k^(2d+1)+2d+1 its induced colouring separates the deep indices. Together with the carried collision above that point this gives the exact threshold.",
+  "statement_sha256": "03458e556b918a3879355029eea59ed4cfa6101dc115b4eed09ed0c18b528ca4",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "de-bruijn-window-colouring-at-the-exact-deep-index-threshold",
+      "role": "primary",
+      "statement_sha256": "03458e556b918a3879355029eea59ed4cfa6101dc115b4eed09ed0c18b528ca4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "de-bruijn-window-colouring-at-the-exact-deep-index-threshold",
+      "role": "secondary",
+      "statement_sha256": "03458e556b918a3879355029eea59ed4cfa6101dc115b4eed09ed0c18b528ca4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q",
+      "key": "automata-and-languages",
+      "label": "Theory of computing",
+      "review_slug": "de-bruijn-window-colouring-at-the-exact-deep-index-threshold",
+      "role": "secondary",
+      "statement_sha256": "03458e556b918a3879355029eea59ed4cfa6101dc115b4eed09ed0c18b528ca4",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The executable finite walk gives all distinct windows for positive alphabet size. The carried collision comparison fixes the next-size bound.",
+    "reviewed_statement_sha256": "03458e556b918a3879355029eea59ed4cfa6101dc115b4eed09ed0c18b528ca4",
+    "slug": "de-bruijn-window-colouring-at-the-exact-deep-index-threshold",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "De Bruijn colouring attains the local window bound at every radius"
+}

@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "9ab54ec9a3d7ca68f7928b4939da036f6ab5ea4a6c213c0e855091e11180705d",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/1_admission_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3946",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3946",
+  "incoming_edge_ids": [
+    "EDGE::DER-06::motivates_bridge::OWE-3946",
+    "EDGE::OWE-3000::supplies_terms::OWE-3946"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): H05: under parallel delta evaluation no 2-item separating response exists Read in dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/1_admission_ledger.md (sha256 9ab54ec9a3d7), H05. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "61656c90b5533d4b4ab1de4f72919c0e3558a60d4ef7521df43b65a008a2a0f8",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "parallel-two-item-response-missing-new-form-dependency",
+      "role": "primary",
+      "statement_sha256": "61656c90b5533d4b4ab1de4f72919c0e3558a60d4ef7521df43b65a008a2a0f8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "parallel-two-item-response-missing-new-form-dependency",
+      "role": "secondary",
+      "statement_sha256": "61656c90b5533d4b4ab1de4f72919c0e3558a60d4ef7521df43b65a008a2a0f8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03D",
+      "key": "computability",
+      "label": "Computability and recursion theory",
+      "review_slug": "parallel-two-item-response-missing-new-form-dependency",
+      "role": "secondary",
+      "statement_sha256": "61656c90b5533d4b4ab1de4f72919c0e3558a60d4ef7521df43b65a008a2a0f8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "On the specified empty-form challenge the needed instance refers to the form created within the same response. Parallel validation against the base loses that dependency.",
+    "reviewed_statement_sha256": "61656c90b5533d4b4ab1de4f72919c0e3558a60d4ef7521df43b65a008a2a0f8",
+    "slug": "parallel-two-item-response-missing-new-form-dependency",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "H05: under parallel delta evaluation no 2-item separating response exists"
+}

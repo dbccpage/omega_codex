@@ -1,0 +1,90 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/SourceReadouts.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.SourceReadouts",
+      "receipt_path": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "9c1e0798b29f7abbf706291a45ed76be4689b1a9864969d28d5411ae35cbc681",
+      "theorems": [
+        "triangle_minimum_and_shifts"
+      ]
+    },
+    {
+      "content_sha256": "64e778a498f62ba50de80c040a918b34802747fa933d9c6b0c80a1293f9bb6b7",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_source_readouts/results.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c41873cc76594248415b4ded39a169b9882b303334cfbfcf992b2b5aff8158ea",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_source_readouts/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "cd7f4e4e6124de5b4cbf24d392371e953ca23b74d7b28d877e14df0559d06a17",
+      "kind": "local_disk",
+      "path": "lean4/Tfqm/PregenesisWdpPhiWellDefinedL1Duality.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "SOURCE-READOUT-4912",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-17103",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-17103",
+    "EDGE::TFQ-0543::motivates_bridge::DER-17103"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-17103::extends_to::OWE-4912"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The source pairing bounds every integer potential's L1 residual below by two on (1,1,0). The potential (0,1,0) attains it. Shifting the cochain and potential together preserves the residual and the optimum.",
+  "statement_sha256": "bbb32160139cefc68db134ad031baf54add6787418737fe67da7cf3a6a168e2b",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "integer-triangle-l1-minimum",
+      "role": "primary",
+      "statement_sha256": "bbb32160139cefc68db134ad031baf54add6787418737fe67da7cf3a6a168e2b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "integer-triangle-l1-minimum",
+      "role": "secondary",
+      "statement_sha256": "bbb32160139cefc68db134ad031baf54add6787418737fe67da7cf3a6a168e2b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The declared pairing prices the integer triangle residual, and the named potential attains two.",
+    "reviewed_statement_sha256": "bbb32160139cefc68db134ad031baf54add6787418737fe67da7cf3a6a168e2b",
+    "slug": "integer-triangle-l1-minimum",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The integer triangle residual attains two"
+}

@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "3c4000f393255337cb4680b700daa9f369c13204d4b44f50b79f67bbf6f4a5ab",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/tfqm-proof-review-fibers-l1.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3564",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3564",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-3564",
+    "EDGE::TFQ-0543::motivates_bridge::OWE-3564"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): On an integer triangle with unit weights, |face evaluation| lower-bounds every L1 residual and is attained by sign-dependent vertex choices; nonzero repair-potential leakage can coexist with zero quotient residual. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-fibers-l1.md (sha256 3c4000f39325), row PregenesisWdpHandoffToL1. The reader could not decide whether a node carries it (TFQ-0543 partial at best; no Lean name found for the face-evaluation bound). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ef230d310594afe55c344f0666c6452ff642b55311286720c10ef978474c6eaa",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "integer-triangle-face-pairing-attains-unit-weight-l1-minimum",
+      "role": "primary",
+      "statement_sha256": "ef230d310594afe55c344f0666c6452ff642b55311286720c10ef978474c6eaa",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "integer-triangle-face-pairing-attains-unit-weight-l1-minimum",
+      "role": "secondary",
+      "statement_sha256": "ef230d310594afe55c344f0666c6452ff642b55311286720c10ef978474c6eaa",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "integer-triangle-face-pairing-attains-unit-weight-l1-minimum",
+      "role": "secondary",
+      "statement_sha256": "ef230d310594afe55c344f0666c6452ff642b55311286720c10ef978474c6eaa",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The orientation vector gives the absolute face value as a lower bound. The sign-dependent potentials attain it, with leakage a separate current reading.",
+    "reviewed_statement_sha256": "ef230d310594afe55c344f0666c6452ff642b55311286720c10ef978474c6eaa",
+    "slug": "integer-triangle-face-pairing-attains-unit-weight-l1-minimum",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "On an integer triangle with unit weights, |face evaluation| lower-bounds every L1 residual and is attained …"
+}

@@ -1,0 +1,128 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/SeparationNeedsMention.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.SeparationNeedsMention",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_separation_needs_mention_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "4b5259143565b5d64e8a1772aac0a13b2d9e724b22b0b5f6bdf58db5c513ab18",
+      "theorems": [
+        "mem_plug_of_hole",
+        "derivable_inst_unmentioned",
+        "separable_inst_unmentioned",
+        "collapsed_inst_unmentioned",
+        "slots_ok_of_plug_mem",
+        "collapsed_step_keep",
+        "separable_step_keep",
+        "replay_cons",
+        "separation_needs_mention",
+        "collapse_needs_mention_or_rule",
+        "moved_pairs_meet_mentions",
+        "one_inst_moves_two_pairs",
+        "response_collapses_a_pair",
+        "separation_instance",
+        "getD_lt",
+        "separation_needs_wf",
+        "collapse_needs_rule"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "8449163d70638fc7880f0a192af5b00e3b995b53d38040a141427ae5c657f2c4",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_separation_needs_mention_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_separation_needs_mention_mutations"
+    },
+    {
+      "bound_sha256": "fddeffe4973190944e871d6c6368e2cb6bfcf55206b98dd3f738780e14de8b72",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/distinction.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_distinction"
+    },
+    {
+      "content_sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/distinction.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "L57-SEPARATION-NEEDS-MENTIONING-INSTANCE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "M2_indexed_context_family",
+    "M3_step_history_dynamics"
+  ],
+  "id": "DER-138",
+  "incoming_edge_ids": [
+    "EDGE::DER-106::derives::DER-138",
+    "EDGE::DER-73::extends_to::DER-138",
+    "EDGE::OWE-01::supplies_terms::DER-138",
+    "EDGE::OWE-04::supplies_terms::DER-138"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N12",
+    "N30",
+    "N32"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/SeparationNeedsMention.lean (core-only reconstruction of 19L57G1@217130a:research/second_response/lean/SecondResponse/Move.lean; layer structural obstruction): on WdpBatch9.RungRegime with RungIso.wf, separable and collapsed, a pair of data moves between collapsed and separable only through events that mention it. States: adding an instance whose arguments miss the plugged datum leaves derivability unchanged, so an accepted instance admission mentioning neither datum of a pair leaves its separability and collapse unchanged, with no wf hypothesis (derivable_inst_unmentioned, separable_inst_unmentioned, collapsed_inst_unmentioned); on a wf regime every accepted event that is not an instance admission keeps a collapsed pair collapsed (collapsed_step_keep, with slots_ok_of_plug_mem), and with no wf hypothesis every accepted event that is neither an instance nor a rule admission keeps a separable pair separable (separable_step_keep); main result: from a wf base, every history accepted by replayRung that turns a collapsed pair d, d' into a separable one contains admitInst f args with d or d' among args (separation_needs_mention, using replay_cons and RungIso.wf_step); the reverse, with no hypothesis on the base, an accepted history turning a separable pair into a collapsed one contains such a mentioning instance or a rule admission (collapse_needs_mention_or_rule); for a wf base and a history without rule admission either move needs a mentioning instance (moved_pairs_meet_mentions). Countermodels: one admitInst on a wf regime with three data separates two collapsed pairs at once (one_inst_moves_two_pairs); another separates one collapsed pair and collapses a separable pair (response_collapses_a_pair). Fixture applying the main result: separation_instance. Negative fixtures: separation_needs_wf (a base that is not wf, a pair collapsed on it, the history [admitDatum] with no instance admission, pair separable afterwards, so wf cannot be dropped); collapse_needs_rule (one rule admission collapses a separable pair with no instance admission, so the rule clause cannot be dropped). This is a structural obstruction on histories; it does not price OWE-07 (operational witness acquisition) and constructs no history. Existing one-step analogue in the atlas: Derivation/Mention.lean collapsed_append_unmentioning. No minima. Admissions without a catalog key, named in the module: chosen carrier RungRegime, chosen readout derivableRung at plugged contexts, DecidableEq via insertNew, wf of the base as hypothesis, the history supplied. Differences from the source: step_wf is cited as RungIso.wf_step, not restated; collapsed_inst_unmentioned is derived from the separable version; separation_needs_inst is not carried; Omega's wf also asks ordered requirements and arity at least one, unused here. OPEN/OWED: how a mentioning instance is obtained (OWE-07) is not addressed.",
+  "statement_sha256": "efbf969f6ce0f35f60605f20d3fad7a852fd7c22459b877af563f27c2cadd050",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "unmentioned-pair-separation-invariance",
+      "role": "primary",
+      "statement_sha256": "efbf969f6ce0f35f60605f20d3fad7a852fd7c22459b877af563f27c2cadd050",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "unmentioned-pair-separation-invariance",
+      "role": "secondary",
+      "statement_sha256": "efbf969f6ce0f35f60605f20d3fad7a852fd7c22459b877af563f27c2cadd050",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Appending an instance whose arguments miss both data of a pair preserves the named separation and collapse predicates on that pair.",
+    "reviewed_statement_sha256": "efbf969f6ce0f35f60605f20d3fad7a852fd7c22459b877af563f27c2cadd050",
+    "slug": "unmentioned-pair-separation-invariance",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Separation Needs a Mentioning Instance: Collapsed Pairs Stay Collapsed Under Non-Instance Events on Well-Formed RungRegimes"
+}

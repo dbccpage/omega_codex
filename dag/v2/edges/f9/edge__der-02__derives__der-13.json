@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-02::derives::DER-13",
+  "edge_terms_docs": [],
+  "from_id": "DER-02",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "LocalGlobalObstruction imports TorsorAndOperations for C2 orientation signs.",
+  "note_sha256": "07a0364eb1956728c6efef766b06aa1154e577fce83763ecc0a6b38b5c24f15e",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-13"
+}

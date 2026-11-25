@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "3d62e786b0358d0617d2ef968d26df73e264250f81f5ee3ebc998944b8276c4e",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4036",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4036",
+  "incoming_edge_ids": [
+    "EDGE::DER-31997::extends_to::OWE-4036",
+    "EDGE::DER-84::motivates_bridge::OWE-4036",
+    "EDGE::OWE-3000::supplies_terms::OWE-4036"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-31997 (four_readout_bound). Recovered claim (low value): Upstream (R): S^2 <= 4 sum E^2 (chsh_sq_le_four_mul_sum_sq) Read in dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md (sha256 8ace8550e724), §2. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ee92b896bcc420b6b0eb6cccd0ab4e7e3184a53a6913895bf32cd9c567f8a2b3",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "squared-four-readout-sum-bounded-by-four-squares",
+      "role": "primary",
+      "statement_sha256": "ee92b896bcc420b6b0eb6cccd0ab4e7e3184a53a6913895bf32cd9c567f8a2b3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "squared-four-readout-sum-bounded-by-four-squares",
+      "role": "secondary",
+      "statement_sha256": "ee92b896bcc420b6b0eb6cccd0ab4e7e3184a53a6913895bf32cd9c567f8a2b3",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The ordered-field inequality bounds the specified signed sum using the four individual squared readings.",
+    "reviewed_statement_sha256": "ee92b896bcc420b6b0eb6cccd0ab4e7e3184a53a6913895bf32cd9c567f8a2b3",
+    "slug": "squared-four-readout-sum-bounded-by-four-squares",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Upstream (R): S^2 <= 4 sum E^2 (chsh_sq_le_four_mul_sum_sq)"
+}

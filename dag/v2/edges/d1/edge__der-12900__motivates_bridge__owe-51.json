@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12900::motivates_bridge::OWE-51",
+  "edge_terms_docs": [],
+  "from_id": "DER-12900",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Checking and one search algorithm are counted separately on one cost model; no lower bound for search is stated and the open question is not answered.",
+  "note_sha256": "1368a69e7830df52be1027547b8ef1d3266093277da1c5b0c30c324329750508",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-51"
+}

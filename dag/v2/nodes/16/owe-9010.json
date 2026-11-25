@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "e85c94cf1a604309182b2fdc67c471252093900f5a11f23a34f0a9e790f317fb",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_11010_sequential_retention.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "SEQUENTIAL-RETENTION-EVERY-LATER-REPORT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-9010",
+  "incoming_edge_ids": [
+    "EDGE::DER-11010::motivates_bridge::OWE-9010",
+    "EDGE::DER-16107::extends_to::OWE-9010",
+    "EDGE::OWE-01::supplies_terms::OWE-9010"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N22"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16107 on the stated terms. Across all jointly determining later reports a summary is adequate exactly when merging distinct records forces equality for every cross-fibre pair of queries. The optimal count is one per mixed fibre plus one per distinct pure query value. For a fixed report the minimum feasible palette is exactly its conflict-graph chromatic number. The Rust oracle enumerates all equality partitions on up to four states. Historical obligation: A count used by the Omega Engine synthesis of 2026-11-16 beside DER-11010 is written by hand and is not checked in Lean or Rust here. Let the family of later reports be every report that determines the query jointly with the record. Call a fibre of the record pure when the query is constant on it and mixed otherwise. Stated: a summary of the record is adequate for every report of the family exactly when it gives a separate value to each mixed fibre and separates two pure fibres whenever their query values differ, so the least number of summary values is m + v, with m the number of mixed fibres and v the number of distinct query values on pure fibres. The written argument builds, for two fibres holding different query values, a later report that identifies exactly one pair of states. A finite check on 200 generated carriers exists outside this repository. Owed: state it in Lean or Rust and register it, or record why it is not needed. Also owed beside it: a Lean statement that the least count for one later report is the chromatic number of the conflict graph of DER-11010, which there is carried only as fixture values.",
+  "statement_sha256": "abc05521f7cea98f1196bd4be9f0d3402e8e6f970b47e811c5f1fc253f8160c3",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "minimum-universal-retention-palette-from-mixed-fibres-and-pure-values",
+      "role": "primary",
+      "statement_sha256": "abc05521f7cea98f1196bd4be9f0d3402e8e6f970b47e811c5f1fc253f8160c3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "minimum-universal-retention-palette-from-mixed-fibres-and-pure-values",
+      "role": "secondary",
+      "statement_sha256": "abc05521f7cea98f1196bd4be9f0d3402e8e6f970b47e811c5f1fc253f8160c3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "minimum-universal-retention-palette-from-mixed-fibres-and-pure-values",
+      "role": "secondary",
+      "statement_sha256": "abc05521f7cea98f1196bd4be9f0d3402e8e6f970b47e811c5f1fc253f8160c3",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Across all jointly determining later reports the optimal count is one for each mixed record fibre and one for each distinct pure query value.",
+    "reviewed_statement_sha256": "abc05521f7cea98f1196bd4be9f0d3402e8e6f970b47e811c5f1fc253f8160c3",
+    "slug": "minimum-universal-retention-palette-from-mixed-fibres-and-pure-values",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Retention against every later report: mixed fibres plus pure query values, and the chromatic-number statement"
+}

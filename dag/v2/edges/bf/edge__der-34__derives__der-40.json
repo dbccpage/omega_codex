@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-34::derives::DER-40",
+  "edge_terms_docs": [],
+  "from_id": "DER-34",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Horizon refinement bounds connect to context-word kernel refinement and multi-step lower bounds.",
+  "note_sha256": "16c3bce75c27f9d3670dbb74d6896411bb468e8a678b97c5a71ce131b200d4d9",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-40"
+}

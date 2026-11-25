@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-11300::motivates_bridge::OWE-9301",
+  "edge_terms_docs": [],
+  "from_id": "DER-11300",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The least-value relation with Phi_1 for tables that are not antisymmetric stays owed beside the identity at each shift at DER-11300.",
+  "note_sha256": "c1142e6dab8080802c7c5081360fbc70b60c493c3bcad88d49ad24d7851465ac",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-9301"
+}

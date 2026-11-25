@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-15042",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Supplies Lean 4.33.0 core host types, F_2/Q arithmetic, propext, and Quot.sound for HaPPY deficit mechanisms, cohomology gate, D_5 orbits, and Regge scope.",
+  "note_sha256": "2781bc11e8da9bee001f3b25adc7ee0348d8e5f4316077fa97bbbb7402cfbad2",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-15042"
+}

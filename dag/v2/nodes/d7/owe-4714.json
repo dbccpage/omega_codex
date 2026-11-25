@@ -1,0 +1,78 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "cfcaff34722188e642be99f96ad957d12baf0af670585673244628e7eabb22e6",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p09.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4714",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4714",
+  "incoming_edge_ids": [
+    "EDGE::DER-24714::extends_to::OWE-4714",
+    "EDGE::DER-31::motivates_bridge::OWE-4714",
+    "EDGE::OWE-3000::supplies_terms::OWE-4714"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24714. Recovered claim (low value): Quadratic-encoding negative control (125 triples in [-2,2]^3, 225 tasks): edge-difference report alone cannot decide correctness ((0,0,0) and (1,1,1) share edges), nor closure alone; cochain route gives no checker-call advantage over direct reconstruction. Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p09.md (sha256 cfcaff347221), question_preserving_encoding.rs row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "0ea42000de5faa265e8b8652027f091ee212bb705b4cff1906f0146dab20803c",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "edge-difference-collisions-in-quadratic-fixture",
+      "role": "primary",
+      "statement_sha256": "0ea42000de5faa265e8b8652027f091ee212bb705b4cff1906f0146dab20803c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "edge-difference-collisions-in-quadratic-fixture",
+      "role": "secondary",
+      "statement_sha256": "0ea42000de5faa265e8b8652027f091ee212bb705b4cff1906f0146dab20803c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "edge-difference-collisions-in-quadratic-fixture",
+      "role": "secondary",
+      "statement_sha256": "0ea42000de5faa265e8b8652027f091ee212bb705b4cff1906f0146dab20803c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "matching_source": "DER-24714",
+    "rationale": "Inherited subject classification from discharged source DER-24714.",
+    "reviewed_statement_sha256": "0ea42000de5faa265e8b8652027f091ee212bb705b4cff1906f0146dab20803c",
+    "slug": "edge-difference-collisions-in-quadratic-fixture",
+    "status": "CURRENT",
+    "topic_review": "identical-claim-text"
+  },
+  "title": "Quadratic-encoding negative control (125 triples in [-2,2]^3, 225 tasks): edge-difference report alone …"
+}

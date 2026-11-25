@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12300::extends_to::DER-12301",
+  "edge_terms_docs": [],
+  "from_id": "DER-12300",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "DER-12300 selects the equal-weight square among power charts on integer sectors; DER-12301 drops the chart class on Gaussian-integer sectors and finds all PSD quadratic forms, so the square of the modulus needs a further term.",
+  "note_sha256": "56827d8ae6a15a3f7d9bbe9909f488f03b0ad1261181cc687256da463609d101",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-12301"
+}

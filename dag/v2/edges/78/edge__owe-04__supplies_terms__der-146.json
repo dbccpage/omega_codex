@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-04::supplies_terms::DER-146",
+  "edge_terms_docs": [],
+  "from_id": "OWE-04",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "The four changes of PairExcessCost.Step and one-change restoration are the step dynamics.",
+  "note_sha256": "fcabe191ebcda2dcbc2de31d796e19b2d55098371481136e2a65e37a8da9a69f",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "M3_step_history_dynamics"
+  ],
+  "to_id": "DER-146"
+}

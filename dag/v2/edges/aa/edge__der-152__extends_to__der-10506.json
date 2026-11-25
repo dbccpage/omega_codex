@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-152::extends_to::DER-10506",
+  "edge_terms_docs": [],
+  "from_id": "DER-152",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Extends the finite query bound at DER-152 with two explicit action class counts.",
+  "note_sha256": "68577d8056cf80c41c49f0b89a266665c1da340dcd5eba9860b73bee92bbb977",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10506"
+}

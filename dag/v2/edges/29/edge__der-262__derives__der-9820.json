@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-262::derives::DER-9820",
+  "edge_terms_docs": [],
+  "from_id": "DER-262",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "CheapPhases.CliffordFromBookedPhases imports WitnessedDifference.DropOneImports.",
+  "note_sha256": "e952e34da85b15e494a65bc7273f723f1875d07a83af74da1293a35b378f73ce",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9820"
+}

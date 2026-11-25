@@ -1,0 +1,118 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/RationalFormTransport.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.RationalFormTransport",
+      "receipt_path": "dag/derivations/03_finite_obstruction/rational_form_transport/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "caf1092ea3788505828a52bd8daa23f712b32bd95576bc2400ce0d7072b1d7c5",
+      "theorems": [
+        "mat_ext",
+        "sq_nonneg",
+        "sq_pos",
+        "pos_add_nonneg",
+        "le_of_lt",
+        "gap_pos",
+        "quad_split",
+        "form_positive_definite",
+        "transport_preserves_form",
+        "transport_square",
+        "transport_det",
+        "det_sq_gram",
+        "triangular_realizes",
+        "realization_iff_square",
+        "triangular_intertwines",
+        "orthogonal_shape_forces_square",
+        "no_rational_root_three_quarters",
+        "half_has_no_realization",
+        "half_transport_cube",
+        "transport_recurrence",
+        "three_fifths_square_case"
+      ]
+    },
+    {
+      "bound_sha256": "9be4f2040e7587c74d0291beb956afe8d37ec17f20af5464eecc4a2bb9904fef",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_rational_form_transport.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_rational_form_transport"
+    },
+    {
+      "content_sha256": "68f7c8d607b5a63de2bcd9fbae0c1f9bad7fac1a66178fa4f8701775cce72496",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/rational_form_transport/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "RATIONAL-FORM-TRANSPORT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9164",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9164",
+    "EDGE::TFQ-0617::derives::DER-9164",
+    "EDGE::TFQ-0661::derives::DER-9164"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust target uses independent reduced i128 rationals with checked multiplication. It checks T^T H T = H and T^2 = 2cT - I on 979 rationals, positivity on every nonzero integer vector of [-4,4]^2, realization and intertwining in the 25 square cases, an independent bounded search for the columns of S on eight values, and the order-six transport and rational readings at c=1/2."
+  },
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N08",
+    "RT-03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For a supplied rational c, the transport T=[[0,-1],[1,2c]] preserves the form H=[[1,c],[c,1]], which is positive definite when c^2 < 1. A rational S with S^T S=H exists exactly when 1-c^2 is a rational square, and then S carries T to the rational rotation (c,s). At c=1/2 no such S exists, though T is an integer matrix of order six. The form, transport and coordinate notion are supplied. Rust checks the identities on 979 rationals, the 25 square cases and an independent bounded search.",
+  "statement_sha256": "1e68a722e0889b93eb6fa4e70fe580b4cb86ec13826921665ff60e02174d0801",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "rational-form-preserving-transport-and-square-root-coordinate-criterion",
+      "role": "primary",
+      "statement_sha256": "1e68a722e0889b93eb6fa4e70fe580b4cb86ec13826921665ff60e02174d0801",
+      "system": "MSC2020"
+    },
+    {
+      "code": "12J15",
+      "key": "ordered-fields",
+      "label": "Ordered fields",
+      "review_slug": "rational-form-preserving-transport-and-square-root-coordinate-criterion",
+      "role": "secondary",
+      "statement_sha256": "1e68a722e0889b93eb6fa4e70fe580b4cb86ec13826921665ff60e02174d0801",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "rational-form-preserving-transport-and-square-root-coordinate-criterion",
+      "role": "secondary",
+      "statement_sha256": "1e68a722e0889b93eb6fa4e70fe580b4cb86ec13826921665ff60e02174d0801",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The stated matrix preserves the binary form. Euclidean coordinates over the rationals require the rational complement square, which fails at one half.",
+    "reviewed_statement_sha256": "1e68a722e0889b93eb6fa4e70fe580b4cb86ec13826921665ff60e02174d0801",
+    "slug": "rational-form-preserving-transport-and-square-root-coordinate-criterion",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Rational form transport and the coordinate square criterion"
+}

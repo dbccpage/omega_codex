@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::OWE-10302::motivates_bridge::OWE-10300",
+  "edge_terms_docs": [],
+  "from_id": "OWE-10302",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "A partition-preserving recoding class or a pair-carrier refinement is a candidate upstream source for the weight-keeping term.",
+  "note_sha256": "a2dcddba9caf3c3810a92ccfeb075d40f2cac7e89d76b200f48673bf69801220",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-10300"
+}

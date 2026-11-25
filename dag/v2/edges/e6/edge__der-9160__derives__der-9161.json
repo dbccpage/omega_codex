@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9160::derives::DER-9161",
+  "edge_terms_docs": [],
+  "from_id": "DER-9160",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Specializes the positive triangle criterion to the two Alice fragments.",
+  "note_sha256": "75e7db8f3640e13725cacb9f60115cd1f2f2b64be73d0aaf608f80aeb0f864dc",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9161"
+}

@@ -1,0 +1,166 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ProbeAcquisition.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ProbeAcquisition",
+      "receipt_path": "dag/derivations/09_information/evidence/lean_receipts/wdp_probe_acquisition_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "8a9e42f5d5cb02d0fe1534bc6136deb6aadedbd0ae340db5b5252177015fcba7",
+      "theorems": [
+        "isPair_iff",
+        "asked_iff",
+        "run_succ_none",
+        "run_succ_some",
+        "run_mono",
+        "run_length_le",
+        "run_consistent",
+        "run_congr",
+        "merge_agrees",
+        "merge_merges",
+        "mem_allPairs",
+        "nodup_range_n",
+        "allPairs_nodup",
+        "allPairs_length",
+        "all_or_witness",
+        "uncovered_pair",
+        "lower_bound",
+        "no_acquisition_below_bound",
+        "no_acquisition_in_fewer_steps",
+        "no_acquisition_below_half_square",
+        "transcripts_silent_below_bound",
+        "lower_bound_instance",
+        "run_scripted",
+        "run_complete",
+        "sameT_full",
+        "complete_table_acquires",
+        "acquisition_cost_exact",
+        "fixed_family_cheap",
+        "acquires_implies_fixes",
+        "empty_transcript_fixes_nothing",
+        "classes_two_iff",
+        "promised_count_refuted"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "e4b7d64e3716066ef2cc06a14f820bb61bc03d040a560cabf805d7770e31b9f5",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/tests/test_probe_acquisition_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_probe_acquisition_mutations"
+    },
+    {
+      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/information.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_information"
+    },
+    {
+      "content_sha256": "a48a4e3010c3a7751f8b9b09d99182a2855d81891641394aebd60c07385f189c",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/probe_acquisition.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "742b608423371b9ed0d27c2ccda5312f6b173919afe4f2af4828ad845d3231c2",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_122_probe_acquisition_cost_exact.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "L57-PROBE-ACQUISITION-COST-EXACT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S5_additive_cost_target"
+  ],
+  "id": "DER-122",
+  "incoming_edge_ids": [
+    "EDGE::DER-08::extends_to::DER-122",
+    "EDGE::DER-101::derives::DER-122",
+    "EDGE::OWE-01::supplies_terms::DER-122",
+    "EDGE::OWE-03::supplies_terms::DER-122"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [
+    "EDGE::DER-122::derives::DER-14801",
+    "EDGE::DER-122::derives::DER-14850",
+    "EDGE::DER-122::derives::DER-171",
+    "EDGE::DER-122::derives::DER-9710",
+    "EDGE::DER-122::motivates_bridge::OWE-18",
+    "EDGE::DER-122::motivates_bridge::OWE-19",
+    "EDGE::DER-122::motivates_bridge::OWE-3735",
+    "EDGE::DER-122::motivates_bridge::OWE-4320",
+    "EDGE::DER-122::motivates_bridge::OWE-4980"
+  ],
+  "research_map_refs": [
+    "N15",
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/ProbeAcquisition.lean (core-only reconstruction of 19L57G1@217130a:research/actor_institution/lean/ResearchActorInstitution/Acquisition.lean and textbook/institutions/units/12 to 15; layer operational specification): Part A, lower bound: transcripts of adaptive equality-probe protocols depend only on the answers on queried pairs (run_congr); a transcript shorter than the number of pairs leaves some pair x < y < n unprobed (uncovered_pair, with allPairs_length stating 2 * pairs = n(n-1) and the choice-free count of FamilyKnowledge.nodup_length_le); then the merge actor has the same transcript as the identity (lower_bound), so for every protocol and every rule some actor is not sharply acquired below the bound (no_acquisition_below_bound, no_acquisition_in_fewer_steps, no_acquisition_below_half_square) and two actors of different capability have identical transcripts (transcripts_silent_below_bound). Part B, sufficiency: the scripted complete table of all pairs, read by sameT, is sharp for every actor (complete_table_acquires). Combined: acquisition_cost_exact. Negative fixtures: fixed_family_cheap (one probe suffices for {id, merge 0 1} on two points), empty_transcript_fixes_nothing with acquires_implies_fixes (an evaluator sharp for all actors consistent with T forces T to fix the partition), lower_bound_instance, and promised_count_refuted (the promised exactly-N count is 1 at n = N = 2 while zero probes suffice; a countermodel). Minima: task, every actor on range n gets an evaluator sharp on 0..n-1; comparison class, adaptive equality-probe protocols with an external rule; cost measure, number of probes in the worst case. Admissions without a catalog key, named in the module: probe grammar, supplied protocol and rule, chosen carrier Nat -> Nat on 0..n-1, evaluator as a verdict function, DecidableEq on Nat, shared datum index. Differences from the source: verdict-function evaluator instead of the view list, sameT instead of the one-view-per-datum table, counts and carriers rebuilt locally, exact-N refutation decided at n = N = 2 only. OPEN/OWED: view-count bound (log_views), converse of acquires_implies_fixes, finite table encoding of signatures, refutation for n = N up to 6.",
+  "statement_sha256": "4f1fedaaba93d9ef9b4499e49305e20112f9271281e4a033a66856753b4afa0b",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q25",
+      "key": "computational-complexity",
+      "label": "Analysis of algorithms and problem complexity",
+      "review_slug": "all-pairs-equality-query-worst-case",
+      "role": "primary",
+      "statement_sha256": "4f1fedaaba93d9ef9b4499e49305e20112f9271281e4a033a66856753b4afa0b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "all-pairs-equality-query-worst-case",
+      "role": "secondary",
+      "statement_sha256": "4f1fedaaba93d9ef9b4499e49305e20112f9271281e4a033a66856753b4afa0b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "all-pairs-equality-query-worst-case",
+      "role": "secondary",
+      "statement_sha256": "4f1fedaaba93d9ef9b4499e49305e20112f9271281e4a033a66856753b4afa0b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "An unqueried pair lets two distinct actor partitions share an adaptive transcript. The complete equality table gives the matching worst-case upper bound.",
+    "reviewed_statement_sha256": "4f1fedaaba93d9ef9b4499e49305e20112f9271281e4a033a66856753b4afa0b",
+    "slug": "all-pairs-equality-query-worst-case",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Probe Acquisition: Exact n(n-1)/2 Worst-Case Cost, Lower Bound and Complete-Table Sufficiency"
+}

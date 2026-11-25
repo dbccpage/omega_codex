@@ -1,0 +1,82 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/PresentationObligations.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.PresentationObligations",
+      "receipt_path": "dag/derivations/integration/shortlist_44/evidence/source_layout/PresentationObligations.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "6b6c4713f09717f311678d30337c6a7fcad95bb6b024a55330cd012816f1ce14",
+      "theorems": [
+        "represented_progress",
+        "progress_needs_budget",
+        "progress_needs_license",
+        "quiescent_stable",
+        "schedWorld2_live"
+      ]
+    },
+    {
+      "content_sha256": "a36b963bb67660b15665c69ea3e685dfc17343975f14947f7f447999dcbbda94",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/shortlist_44/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "SHORTLIST-3578",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16418",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16418"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16418::extends_to::OWE-3578",
+    "EDGE::DER-16418::extends_to::OWE-3610"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A well-formed violated pair admits a repair or an accepted singleton augmentation that satisfies it. The pair (0,1) in schedWorld2 satisfies both premises. Zero budget blocks marking, absent license blocks adding a view, and a step other than a new requirement preserves quiescence.",
+  "statement_sha256": "49fcb31708f696d59192a76d0779c54433eafc26a7ff0aa75ecd3957d5958f84",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "represented-progress-under-live-premise",
+      "role": "primary",
+      "statement_sha256": "49fcb31708f696d59192a76d0779c54433eafc26a7ff0aa75ecd3957d5958f84",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "represented-progress-under-live-premise",
+      "role": "secondary",
+      "statement_sha256": "49fcb31708f696d59192a76d0779c54433eafc26a7ff0aa75ecd3957d5958f84",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The stated well-formed violation can be repaired or satisfied by an accepted singleton extension.",
+    "reviewed_statement_sha256": "49fcb31708f696d59192a76d0779c54433eafc26a7ff0aa75ecd3957d5958f84",
+    "slug": "represented-progress-under-live-premise",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Represented progress with a live premise"
+}

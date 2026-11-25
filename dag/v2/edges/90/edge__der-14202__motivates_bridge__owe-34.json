@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-14202::motivates_bridge::OWE-34",
+  "edge_terms_docs": [],
+  "from_id": "DER-14202",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Establishes fixed-enc endpoint agreement, 5-state MonotoneHost event-list non-uniqueness (showing selection data is needed in the unrestricted class; NEEDED DER-14202), and run-injectivity on the encoded image as one sufficient condition for uniqueness.",
+  "note_sha256": "d696c64d96dd8f955322b7668ef77d3ef75e7facddf0648b6d53ae21ac982a09",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-34"
+}

@@ -1,0 +1,160 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ObserverResolution.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ObserverResolution",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_observer_resolution_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "7a9ed62a1d797de50d326e7cd93c0b258869203057566df2f9d506bebdd86d97",
+      "theorems": [
+        "observer_kernel_preorder",
+        "observer_same_kernel_equivalence",
+        "identity_observer_finest",
+        "zero_observer_coarsest",
+        "finest_iff_injective",
+        "coarsest_iff_constant",
+        "grammar_cardinality_bound",
+        "grammar_no_injective_visible_count_if_over_capacity",
+        "finPredVal_inj",
+        "finPredAbove_inj",
+        "not_injective_fin_of_lt",
+        "fin_collision_of_lt",
+        "pigeonhole_resolution_limit",
+        "grammar_observer_not_finest",
+        "visible_classes_le_grammar",
+        "grammar_resolution_bound",
+        "declared_family_order"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/information.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_information"
+    },
+    {
+      "content_sha256": "493b6b411c1216479da1e264c1678d7ca070560011b6ffc53bfe116298aaae5a",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/local_observation.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d8eb67875aed09654d0dbbcbeae962d92966200a83b38622434691cb6595cd63",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0553_wdp_observer_quotient_passivity.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d905a80a143cc4ab85964260e14bd2f01e9c96a06c5e870a71ae6e7510951c12",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp/chapters/ch10_layered_observer.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "PGW-WDP-OBSERVER-QUOTIENT-PASSIVITY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0553",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0553",
+    "EDGE::TFQ-0552::derives::TFQ-0553"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0588"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0552"
+    ],
+    "primary_rust_module": "code/rust/src/wdp/chapters/ch10_layered_observer.rs",
+    "stage": "06_wdp",
+    "uuid": "536cfc9c-2b86-5241-a593-0c544f3e71b4"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0553::derives::DER-109",
+    "EDGE::TFQ-0553::derives::DER-126",
+    "EDGE::TFQ-0553::derives::DER-158",
+    "EDGE::TFQ-0553::derives::DER-210",
+    "EDGE::TFQ-0553::derives::DER-362",
+    "EDGE::TFQ-0553::derives::DER-9151",
+    "EDGE::TFQ-0553::derives::TFQ-0588",
+    "EDGE::TFQ-0553::extends_to::DER-203",
+    "EDGE::TFQ-0553::motivates_bridge::OWE-3314",
+    "EDGE::TFQ-0553::motivates_bridge::OWE-4261",
+    "EDGE::TFQ-0553::motivates_bridge::OWE-4262",
+    "EDGE::TFQ-0553::motivates_bridge::OWE-4263"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Observer resolution kernels form a preorder, where finest resolution is equivalent to an injective presentation.",
+  "statement_sha256": "2f4dbf2f7085f5088d87ea3d839756138e4fdbbfd4847a468373cfd6cc26d25d",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "observer-kernel-preorder-and-injective-finest-report",
+      "role": "primary",
+      "statement_sha256": "2f4dbf2f7085f5088d87ea3d839756138e4fdbbfd4847a468373cfd6cc26d25d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "observer-kernel-preorder-and-injective-finest-report",
+      "role": "secondary",
+      "statement_sha256": "2f4dbf2f7085f5088d87ea3d839756138e4fdbbfd4847a468373cfd6cc26d25d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Observer refinement orders kernels by inclusion. The finest resolution criterion asks for an injective report.",
+    "reviewed_statement_sha256": "2f4dbf2f7085f5088d87ea3d839756138e4fdbbfd4847a468373cfd6cc26d25d",
+    "slug": "observer-kernel-preorder-and-injective-finest-report",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Observer Quotient Preorder and Resolution Passivity"
+}

@@ -1,0 +1,76 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "4e5e21ae939251b35a3c9ee3865b04834ce043cf842b81a61ab74c803f44a8fe",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10517_paper003_bell.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "CW-M04-HOST-LOGS",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8010",
+  "incoming_edge_ids": [
+    "EDGE::DER-200::motivates_bridge::OWE-8010",
+    "EDGE::OWE-01::supplies_terms::OWE-8010"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Paper 003 extraction receipts, axiom census files, build logs, and package scripts are host observations or unchecked history. They are not finite theorems in CognitiveWarfare.Paper003Bell.",
+  "statement_sha256": "e11ba680960655ef13c51d874a1d9b9bdad7784bc300284163b9b368ab458847",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "bell-extraction-and-axiom-census-custody",
+      "role": "primary",
+      "statement_sha256": "e11ba680960655ef13c51d874a1d9b9bdad7784bc300284163b9b368ab458847",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "bell-extraction-and-axiom-census-custody",
+      "role": "secondary",
+      "statement_sha256": "e11ba680960655ef13c51d874a1d9b9bdad7784bc300284163b9b368ab458847",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "bell-extraction-and-axiom-census-custody",
+      "role": "secondary",
+      "statement_sha256": "e11ba680960655ef13c51d874a1d9b9bdad7784bc300284163b9b368ab458847",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Extraction receipts, axiom census files, build logs and packaging record the Bell source and replay environment.",
+    "reviewed_statement_sha256": "e11ba680960655ef13c51d874a1d9b9bdad7784bc300284163b9b368ab458847",
+    "slug": "bell-extraction-and-axiom-census-custody",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Paper 003 host logs are observations"
+}

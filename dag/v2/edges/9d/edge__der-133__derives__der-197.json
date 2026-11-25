@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-133::derives::DER-197",
+  "edge_terms_docs": [],
+  "from_id": "DER-133",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports ChordSquareRepairPrice and uses its group record Grp with inv_e, inv_inv, inv_op_rev, cancel_left, eq_of_op_inv_eq_e, eq_inv_of_op_eq_e_right.",
+  "note_sha256": "30fe61878abb8ce15954722d86081b945c8f19e05b28f3cd913f7619bec9fec0",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-197"
+}

@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/TreeOperations.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.TreeOperations",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/TreeOperations.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f8e0405b6ecf5c596b897ffeb03877e7bd9a1dfce832e8269d3cf32eddc9471d",
+      "theorems": [
+        "fill_rejected_iff"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "fcc2a3d5a2f56b04e07e69e5afa1c55a01446d316a2ebcc15ac142c480b4332d",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/PlanarTree.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "INTAKE-RESULT-4564",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24564",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24564"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24564::extends_to::OWE-4564"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A filled tree is rejected iff its context or the inserted tree is; inner and outer rejections survive filling (Context.fill_rejected_iff).",
+  "statement_sha256": "620bdc671500055b1e29476b5e750f27c5b157d793a53306c72e7e3f2f44988d",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "rejection-under-tree-filling",
+      "role": "primary",
+      "statement_sha256": "620bdc671500055b1e29476b5e750f27c5b157d793a53306c72e7e3f2f44988d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18M60",
+      "key": "operads",
+      "label": "Operads (general)",
+      "review_slug": "rejection-under-tree-filling",
+      "role": "secondary",
+      "statement_sha256": "620bdc671500055b1e29476b5e750f27c5b157d793a53306c72e7e3f2f44988d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Rejection of the filled tree decomposes into the two specified rejection cases.",
+    "reviewed_statement_sha256": "620bdc671500055b1e29476b5e750f27c5b157d793a53306c72e7e3f2f44988d",
+    "slug": "rejection-under-tree-filling",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A filled tree is rejected iff its context or the inserted tree is; inner and outer rejections survive filling"
+}

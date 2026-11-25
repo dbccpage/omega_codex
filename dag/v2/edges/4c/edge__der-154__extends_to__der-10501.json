@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-154::extends_to::DER-10501",
+  "edge_terms_docs": [],
+  "from_id": "DER-154",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Places the total Nat descent negation beside the charged horizon at DER-154.",
+  "note_sha256": "c4342906dd0fbf1b412f88f3e926c713db3a6952e156cd6e5c844cbbc1100789",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10501"
+}

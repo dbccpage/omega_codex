@@ -1,0 +1,100 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/SyntheticTrials.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.SyntheticTrials",
+      "receipt_path": "dag/derivations/cw_migration/evidence/synthetic_trials_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e0d8c5e6ea49463727be865df2c72b7a6d3034ec0c6ac1c56b1f8e2c83875eef",
+      "theorems": [
+        "fiber_band",
+        "fiber_examples"
+      ]
+    },
+    {
+      "bound_sha256": "56f434898e8b1b23c49ab118a147df9bd32202dafc6120eee547a688a5b7b3b0",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_synthetic_trials.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_synthetic_trials"
+    },
+    {
+      "content_sha256": "3d486daf8e66fe052fbd9200d2ebdc5fcac1c309ef50f717949c405f099c8595",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10563_synthetic_trials.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "CW-M16-FIBRE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10564",
+  "incoming_edge_ids": [
+    "EDGE::DER-117::extends_to::DER-10564",
+    "EDGE::OWE-01::supplies_terms::DER-10564"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For 0 through 3 states, each two-valued report labelling, and each table of allowed actions with two actions per state, every report fibre has a common allowed action exactly when some policy that reads only the report picks an allowed action in every state. The cases number 1 + 2 * 4 + 4 * 16 + 8 * 64 = 585. On two states with one report, the allowed table 9 has neither and the table 5 has both. With the reports split by labelling 2, the table 9 has both. These are finite identities in CognitiveWarfare.SyntheticTrials. The fibre criterion stays at DER-117.",
+  "statement_sha256": "9856ad7a02b31ca70bee15a05e75971e07e48532d55b942a128e7a8c48a22424",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "finite-policy-fibre-intersection-census",
+      "role": "primary",
+      "statement_sha256": "9856ad7a02b31ca70bee15a05e75971e07e48532d55b942a128e7a8c48a22424",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "finite-policy-fibre-intersection-census",
+      "role": "secondary",
+      "statement_sha256": "9856ad7a02b31ca70bee15a05e75971e07e48532d55b942a128e7a8c48a22424",
+      "system": "MSC2020"
+    },
+    {
+      "code": "91A",
+      "key": "game-theory",
+      "label": "Game theory",
+      "review_slug": "finite-policy-fibre-intersection-census",
+      "role": "secondary",
+      "statement_sha256": "9856ad7a02b31ca70bee15a05e75971e07e48532d55b942a128e7a8c48a22424",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Across the supplied report and action tables a report policy exists exactly when every fibre has a common allowed action. The census covers up to three states.",
+    "reviewed_statement_sha256": "9856ad7a02b31ca70bee15a05e75971e07e48532d55b942a128e7a8c48a22424",
+    "slug": "finite-policy-fibre-intersection-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Fibre action criterion on 585 small cases"
+}

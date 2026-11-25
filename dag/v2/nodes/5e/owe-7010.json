@@ -1,0 +1,75 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "84f8be14b78a163e2bbf55229eb3f83a1c3493dd7cd959c0ff21900a4d9ae6ca",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m1.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_snf_retirement_m1"
+    },
+    {
+      "content_sha256": "ac4e547a45df70d848dcbce50504c36ee8b1325aa10b57af79351a7544b6cccb",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/m1_classical_contracts.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "28b36aab9faf7fb9d511057986bd09ff8a6c791adc6796761a7833334f7bf36f",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "SNF-M1-NF2",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "snf_retirement_intake_2026_11_17"
+  ],
+  "id": "OWE-7010",
+  "incoming_edge_ids": [
+    "EDGE::DER-10053::motivates_bridge::OWE-7010",
+    "EDGE::OWE-7999::supplies_terms::OWE-7010"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The contract nf.classical.nf2 declares obligation nf2.nest_unnest_algebraic_isomorphism with declared status theorem_shaped. On partitioned normal form, nest and unnest are inverse. Outside that class, unnest need not be inverted by nest. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+  "statement_sha256": "5eb9f7b477e0d255824032cc12d0166622004de8f642dc3bc00a7936a13f2061",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68P15",
+      "key": "databases",
+      "label": "Database theory",
+      "review_slug": "nest-unnest-inverses-on-partitioned-relvars",
+      "role": "primary",
+      "statement_sha256": "5eb9f7b477e0d255824032cc12d0166622004de8f642dc3bc00a7936a13f2061",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "nest-unnest-inverses-on-partitioned-relvars",
+      "role": "secondary",
+      "statement_sha256": "5eb9f7b477e0d255824032cc12d0166622004de8f642dc3bc00a7936a13f2061",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The inverse claim concerns nest and unnest on the stated partitioned class, with the general arbitrary nested case left separate.",
+    "reviewed_statement_sha256": "5eb9f7b477e0d255824032cc12d0166622004de8f642dc3bc00a7936a13f2061",
+    "slug": "nest-unnest-inverses-on-partitioned-relvars",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Open NF2 obligation on nest and unnest inverses"
+}

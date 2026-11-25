@@ -1,0 +1,78 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b985e3e4ab9a12c79a7a0a15909dda77f3d2bd0a3664a397c6f7492b3fa6dd96",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "3ecc2066f48f3958b31e4b10c267209f2083ae75b4ce6fb393702f93438c19f2",
+      "kind": "local_disk",
+      "path": "dag/derivations/witnessed_difference/der_14850_learning_swarm_stage9.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "RUNG-REGIME-CLASS-COUNT-REPRESENTATIVE-LIST-LENGTH",
+  "defines_terms": [
+    "class_count_representative_length_terms"
+  ],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "class_count_representative_length_terms"
+  ],
+  "id": "OWE-27",
+  "incoming_edge_ids": [
+    "EDGE::DER-106::motivates_bridge::OWE-27",
+    "EDGE::DER-137::motivates_bridge::OWE-27",
+    "EDGE::DER-14851::extends_to::OWE-27"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N26",
+    "N29",
+    "N30"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged constructively by DER-14851 (WitnessedDifference.RungDemandAndClassCount, retiring class_count_representative_length_terms on R7 as DISCHARGED_BY DER-14851): establishes collapsed_equivalence and constructs explicit representative projection mapToRep with injectivity mapToRep_inj and mutual length inequalities reps_length_le yielding class_rep_list_length_eq (xs.length = ys.length for all TwoNessFloor.Reps r xs and Reps r ys), nodup_complete_reps_length_eq, reps_length_eq_classCount, classCount_iso, and holdsTwo_iff_two_le_classCount, verified on repPairRegime ([0, 1] vs [0, 2], classCount = 2) and across 256 mixed-arity regimes. Source: 19L57G1@217130a research/second_profile/CLAIM_LEDGER.md row PRF-9 and STATUS.md item T-1.",
+  "statement_sha256": "1d735fd5701958528d56791fdef0fd61f9efc3ae2b0f6213bb7a72067b49b0bb",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "rung-class-count-independent-of-representative-list",
+      "role": "primary",
+      "statement_sha256": "1d735fd5701958528d56791fdef0fd61f9efc3ae2b0f6213bb7a72067b49b0bb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "rung-class-count-independent-of-representative-list",
+      "role": "secondary",
+      "statement_sha256": "1d735fd5701958528d56791fdef0fd61f9efc3ae2b0f6213bb7a72067b49b0bb",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-14851",
+      "edge_note_sha256": "ce87c307a36bb8474086a6e9da9e71a07bff7226993a7da83fc3d98b6bf4ae86",
+      "statement_sha256": "5ad422aafd08d8b5ecdaa683036b44d462d624c73504abcb8c205dee9a0dc171"
+    },
+    "rationale": "Complete duplicate-free representative lists inject into each other, giving the count and its invariance under the stated isomorphisms.",
+    "reviewed_statement_sha256": "1d735fd5701958528d56791fdef0fd61f9efc3ae2b0f6213bb7a72067b49b0bb",
+    "slug": "rung-class-count-independent-of-representative-list",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Class count of a rung regime as a number: equal length of any two representative lists"
+}

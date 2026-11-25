@@ -1,0 +1,102 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/GradeTwo/TypedQuery.lean",
+      "kind": "lean_decl",
+      "module": "GradeTwo.TypedQuery",
+      "receipt_path": "dag/derivations/integration/grade2_agent2/typed_query/receipt.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "5136fe8ca87b1650e8472a2c8aef1c49fd6a80caf38cc5ba812f019ac49c9c6c",
+      "theorems": [
+        "column_typing_total_iff",
+        "bound_variable_has_one_type",
+        "bound_constant_has_member_type",
+        "missing_bound_column_refused"
+      ]
+    },
+    {
+      "content_sha256": "ed73578585bbc13ac6156a22c3858500a6d7d454a19092f90839903063e74820",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent2/typed_query/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "56d0384736739f9234e1370647ed0e153e90708ac865444b74475554507e8c41",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent2/typed_query/spec.py",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "acfcb5eb1e5dd26df094ee545001bf0af8b7cdd5bc5d54506324afed80d2533f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent2/typed_query/replay.py",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "TYPED-QUERY-COLUMN-TOTALITY",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-36131",
+  "incoming_edge_ids": [
+    "EDGE::DER-26131::derives::DER-36131",
+    "EDGE::OWE-01::supplies_terms::DER-36131"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-36131::extends_to::OWE-6131"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The corrected verifier checks that every column bound by a variable or constant has a type. With the original functionality and compatibility clauses, every bound variable has exactly one type across its occurrences, and every bound constant belongs to its unique column type. A missing type on a bound column fails translation. The original verifier still accepts the untyped join recorded in DER-26131.",
+  "statement_sha256": "92090a0d01e20db2e5a405ddadaa7af56de9019dcfabf007bced571647e71606",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68P15",
+      "key": "databases",
+      "label": "Database theory",
+      "review_slug": "bound-column-typing-totality-repairs-query-translation",
+      "role": "primary",
+      "statement_sha256": "92090a0d01e20db2e5a405ddadaa7af56de9019dcfabf007bced571647e71606",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "bound-column-typing-totality-repairs-query-translation",
+      "role": "secondary",
+      "statement_sha256": "92090a0d01e20db2e5a405ddadaa7af56de9019dcfabf007bced571647e71606",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "bound-column-typing-totality-repairs-query-translation",
+      "role": "secondary",
+      "statement_sha256": "92090a0d01e20db2e5a405ddadaa7af56de9019dcfabf007bced571647e71606",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Requiring types on bound columns gives exactly one type across each variable's occurrences and the declared membership test for constants.",
+    "reviewed_statement_sha256": "92090a0d01e20db2e5a405ddadaa7af56de9019dcfabf007bced571647e71606",
+    "slug": "bound-column-typing-totality-repairs-query-translation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A type for every column bound by the query"
+}

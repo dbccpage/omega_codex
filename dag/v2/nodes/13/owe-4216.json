@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "9ae2e70ebc9c931e2edb5ea3292bfa8933661b50cd0905152e77af140efcf0e8",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-10/ledgers/LGGR_LEDGER.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4216",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4216",
+  "incoming_edge_ids": [
+    "EDGE::DER-114::motivates_bridge::OWE-4216",
+    "EDGE::DER-31660::extends_to::OWE-4216",
+    "EDGE::OWE-3000::supplies_terms::OWE-4216"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-31660 (deletion_shaped_passes). Recovered claim (low value): passesGuards 3 0 0 rMax deletion profile Read in dag/derivations/integration/legacy_2026-11-10/ledgers/LGGR_LEDGER.md (sha256 bb9e626065da), REFERENCE. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "246139fd0daafdfe94e872bd137d25b7db3447acb96a5a4c99f0842ced04864c",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "guard-accepts-the-fixed-deletion-profile-with-positive-residual-cap",
+      "role": "primary",
+      "statement_sha256": "246139fd0daafdfe94e872bd137d25b7db3447acb96a5a4c99f0842ced04864c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "guard-accepts-the-fixed-deletion-profile-with-positive-residual-cap",
+      "role": "secondary",
+      "statement_sha256": "246139fd0daafdfe94e872bd137d25b7db3447acb96a5a4c99f0842ced04864c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "For positive prescribed cap the fixed three, zero, zero profile passes the declared guard.",
+    "reviewed_statement_sha256": "246139fd0daafdfe94e872bd137d25b7db3447acb96a5a4c99f0842ced04864c",
+    "slug": "guard-accepts-the-fixed-deletion-profile-with-positive-residual-cap",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "passesGuards 3 0 0 rMax deletion profile"
+}

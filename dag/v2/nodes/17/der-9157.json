@@ -1,0 +1,100 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/AttainedCarrierCoordinateLift.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.AttainedCarrierCoordinateLift",
+      "receipt_path": "dag/derivations/06_wdp/attained_carrier_coordinate_lift/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "4e2d8cabacdb90d5e851ef74b443b93aad2ed2181946ddd8422e0d5a898a8a09",
+      "theorems": [
+        "attaining_potential_readout",
+        "joint_attainment_readout"
+      ]
+    },
+    {
+      "bound_sha256": "739483807b7880c2a1b2e4d19f998d2c0e8b934c2adfdda2cd0fd7c4cdb07711",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_attained_carrier_coordinate_lift.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_attained_carrier_coordinate_lift"
+    },
+    {
+      "content_sha256": "289e31a7decc35c0cc53df5161d6bbb617e147f019f176577c32bdad423eeb02",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/attained_carrier_coordinate_lift/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "ATTAINED-CARRIER-COORDINATE-READOUT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9157",
+  "incoming_edge_ids": [
+    "EDGE::DER-9154::derives::DER-9157",
+    "EDGE::DER-9156::derives::DER-9157",
+    "EDGE::OWE-01::supplies_terms::DER-9157"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "rust_correspondence": "Searches direct vertex-label assignments and compares 2808 exact coordinate readouts on all bounded jointly attaining witnesses in three separated triangle families. Separately checks incompatible chart minima and inadmissible scalar inputs."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9157::motivates_bridge::IMG-03"
+  ],
+  "research_map_refs": [
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For a supplied finite split-cycle carrier sharing only the root and overlap, pairwise joint attainment supplies one rooted potential attaining every independent chart minimum. Over the declared rational field, if the sum of the minima is nonzero and square roots of the normalized minima and unit-mass pairs are supplied for every chart, the squared coordinate masses equal the actual attained repair costs divided by their total, and sum to one. The readout equality holds for every attaining potential. OWE-05 and IMG-03 remain open.",
+  "statement_sha256": "7ec6270c6986b11355d7957ebce2fc1cf3a9672a4554def45cc91c99fb42a5d2",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "normalized-coordinate-masses-from-jointly-attained-cycle-costs",
+      "role": "primary",
+      "statement_sha256": "7ec6270c6986b11355d7957ebce2fc1cf3a9672a4554def45cc91c99fb42a5d2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "normalized-coordinate-masses-from-jointly-attained-cycle-costs",
+      "role": "secondary",
+      "statement_sha256": "7ec6270c6986b11355d7957ebce2fc1cf3a9672a4554def45cc91c99fb42a5d2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "12J15",
+      "key": "ordered-fields",
+      "label": "Ordered fields",
+      "review_slug": "normalized-coordinate-masses-from-jointly-attained-cycle-costs",
+      "role": "secondary",
+      "statement_sha256": "7ec6270c6986b11355d7957ebce2fc1cf3a9672a4554def45cc91c99fb42a5d2",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Pairwise joint attainment on the specified split carrier gives a shared potential. The normalized masses use nonzero total and supplied roots and unit pairs.",
+    "reviewed_statement_sha256": "7ec6270c6986b11355d7957ebce2fc1cf3a9672a4554def45cc91c99fb42a5d2",
+    "slug": "normalized-coordinate-masses-from-jointly-attained-cycle-costs",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Coordinate masses from jointly attained carrier costs"
+}

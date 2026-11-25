@@ -1,0 +1,84 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "adee39ba0ce0303ef192197627b7484db10330fc7a157e0e4bc193acfae2f4cd",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_finite_qm_core/phase_kernels/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "PHASE-KERNELS-ROOT-ORDER-EVERY-M",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-9501",
+  "incoming_edge_ids": [
+    "EDGE::DER-11503::motivates_bridge::OWE-9501",
+    "EDGE::DER-11510::extends_to::OWE-9501",
+    "EDGE::OWE-01::supplies_terms::OWE-9501"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-11510. OWED: DER-11503 decides which root orders M admit shift-invariant mass-keeping kernels on Z/N only for bounded M (N = 2 to M = 16 in Lean and 24 in Rust; N = 3 to 12 and 30; N = 5 to 6 and 20; N = 7 to 14 in Rust only). Owed: for N = 2 and for every odd prime N, keepers exist exactly when D(N) divides M and every phase lies in the subgroup of order D(N), for every M; or a reduction from an arbitrary M to a bounded census. DER-11504 forces the reduced denominator of the quadratic coefficient for every M; this asks the same for every cost table, with the even-site rivals (N = 4, 6, 8) kept apart.",
+  "statement_sha256": "5573e6eac02636f4411a7f24f9660fff0002692a8127aa70f4bed68247895bc8",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "phase-root-order-classification-for-two-and-odd-prime-sites",
+      "role": "primary",
+      "statement_sha256": "5573e6eac02636f4411a7f24f9660fff0002692a8127aa70f4bed68247895bc8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "43",
+      "key": "harmonic-analysis",
+      "label": "Abstract harmonic analysis",
+      "review_slug": "phase-root-order-classification-for-two-and-odd-prime-sites",
+      "role": "secondary",
+      "statement_sha256": "5573e6eac02636f4411a7f24f9660fff0002692a8127aa70f4bed68247895bc8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "phase-root-order-classification-for-two-and-odd-prime-sites",
+      "role": "secondary",
+      "statement_sha256": "5573e6eac02636f4411a7f24f9660fff0002692a8127aa70f4bed68247895bc8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-11510",
+      "edge_note_sha256": "57946803ad8b925550c8930314536db54c669e91e2351b289be16e77bd5cbc38",
+      "statement_sha256": "5f76aa30dcd996a4c67851981f5e05b183386b6baae23298b2c6b7671c1f55b2"
+    },
+    "rationale": "The all-moduli result covers the two-site and odd-prime settings. The four-site construction is a contrasting even-size result.",
+    "reviewed_statement_sha256": "5573e6eac02636f4411a7f24f9660fff0002692a8127aa70f4bed68247895bc8",
+    "slug": "phase-root-order-classification-for-two-and-odd-prime-sites",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Root order forced for every modulus M, not only within the tested bounds"
+}

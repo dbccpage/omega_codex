@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-250::motivates_bridge::DER-86",
+  "edge_terms_docs": [],
+  "from_id": "DER-250",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "dag/derivations/01_pregenesis/foundation_notes/occurrence_ladder.md cites PrimitivePassage:retention_persists and refineOk as legacy sources of invariant_run/log_mem_persists and guarded_run_retains_observable; both now resolve to declarations in this module. Not imported by OccurrenceLadder.",
+  "note_sha256": "63ef6bb60e2b98f87b2c21aa224563950fd674b0726fecd54c6db838f1a5d073",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-86"
+}

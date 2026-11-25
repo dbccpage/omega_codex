@@ -1,0 +1,78 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/HigherStageCensus.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.HigherStageCensus",
+      "receipt_path": "dag/derivations/integration/agent2_grade_one_remaining/HigherStageCensus.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a6411a7bb50a8b769076bc7a7bc1375faf24f90f9260ff5067ed3a96d230b5e4",
+      "theorems": [
+        "altNum_not_invariant"
+      ]
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "GRADE1-AGENT2-3727",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-31727",
+  "incoming_edge_ids": [
+    "EDGE::DER-34::extends_to::DER-31727",
+    "EDGE::OWE-01::supplies_terms::DER-31727"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [
+    "EDGE::DER-31727::extends_to::OWE-3727"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Changing alternating statistic under complex growth. Checked declarations and their per-target source terms are listed in the linked results table.",
+  "statement_sha256": "63c2c41ca91f50372afb41cc111e9cd895fa15f626762898e298c71c3c1c3bef",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "alternating-statistic-changes-during-finite-complex-growth",
+      "role": "primary",
+      "statement_sha256": "63c2c41ca91f50372afb41cc111e9cd895fa15f626762898e298c71c3c1c3bef",
+      "system": "MSC2020"
+    },
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "alternating-statistic-changes-during-finite-complex-growth",
+      "role": "secondary",
+      "statement_sha256": "63c2c41ca91f50372afb41cc111e9cd895fa15f626762898e298c71c3c1c3bef",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Two stages of the specified event replay have different alternating counts. The added vertex yields a separate recorded value.",
+    "reviewed_statement_sha256": "63c2c41ca91f50372afb41cc111e9cd895fa15f626762898e298c71c3c1c3bef",
+    "slug": "alternating-statistic-changes-during-finite-complex-growth",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Changing alternating statistic under complex growth"
+}

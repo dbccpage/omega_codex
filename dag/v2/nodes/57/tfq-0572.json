@@ -1,0 +1,160 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/WdpBatch3.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.WdpBatch3",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch3_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "66a624574fcf88645e5c9820576f801c027c42ee3396aa93e72c22b718837d7e",
+      "theorems": [
+        "legalSwapPath_trans",
+        "legalSwapPath_left_legal",
+        "legalSwapPath_symm",
+        "star_contraction_to_center_aux",
+        "star_contraction_reaches_center",
+        "star_shaped_swap_complex_connected",
+        "swapTotal_append",
+        "swapMoves_preserve_total",
+        "star_shaped_loop_cochain_zero",
+        "punctured_square_loop_not_contractible",
+        "obs_decoder_unique_on_nonempty",
+        "eight_state_realizable_observation_gen_wdp_71",
+        "reuse_g10_f01",
+        "reuse_g21_f12",
+        "reuse_decode_encode2",
+        "reuse_encode_decode_image",
+        "reuse_soundness_iff",
+        "reuse_coverage_iff",
+        "reuse_scan_thresholds_and_task2_trap",
+        "clippedAt_eq_self_of_sum_le",
+        "minH_eq_of_lt",
+        "minH_ge_of_not_lt",
+        "signedCountSum_tail_eq",
+        "signedCountSum_head_eq",
+        "natSum_tail_le_two_h",
+        "natSum_tail_le_h",
+        "general_horizon_clipped_signed_counts_unique",
+        "general_horizon_sharp_collision",
+        "horizonLayerPath_length",
+        "general_horizon_composition_bound",
+        "deformed_probability_normalized",
+        "deformed_probability_nonnegative",
+        "born_rule_nonselection_gen_wdp_65"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5b54667c9d0540c8b19d497c8957d2ce0c1b06d36351ff4623d4cf966765ecfa",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0572_wdp_out_2_guarded_swap_coherence.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9b61256dd6c9a54505326cdabfa5726ac113749f3a082cb4ce6c86917ac69b5a",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp/swap_coherence.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PGW-WDP-OUT-2-GUARDED-SWAP-COHERENCE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0572",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0572",
+    "EDGE::TFQ-0571::derives::TFQ-0572"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0573"
+    ],
+    "claim_type": "PROVED_LEAN",
+    "parents": [
+      "TFQ-0571"
+    ],
+    "primary_rust_module": "code/rust/src/wdp/swap_coherence.rs",
+    "stage": "06_wdp",
+    "uuid": "404161a6-03a8-50bb-a482-e60548d572dc"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0572::derives::TFQ-0573"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Concurrent execution schedules in finite discrete state spaces contract to canonical forms when governed by star-shaped guard conditions. Star-shaped guarded swap complexes have trivial 1-holonomy; puncturing the center generates an obstruction.",
+  "statement_sha256": "be333f599e2e964c24bcc75ea9711b00de26843c3733c2f42645c0f9d650e084",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "guarded-swap-contraction-and-puncture",
+      "role": "primary",
+      "statement_sha256": "be333f599e2e964c24bcc75ea9711b00de26843c3733c2f42645c0f9d650e084",
+      "system": "MSC2020"
+    },
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "guarded-swap-contraction-and-puncture",
+      "role": "secondary",
+      "statement_sha256": "be333f599e2e964c24bcc75ea9711b00de26843c3733c2f42645c0f9d650e084",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "guarded-swap-contraction-and-puncture",
+      "role": "secondary",
+      "statement_sha256": "be333f599e2e964c24bcc75ea9711b00de26843c3733c2f42645c0f9d650e084",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The star-shaped swap terms give paths to the center. The cochain sum is invariant under the supplied moves, and a punctured square witnesses failure of contraction.",
+    "reviewed_statement_sha256": "be333f599e2e964c24bcc75ea9711b00de26843c3733c2f42645c0f9d650e084",
+    "slug": "guarded-swap-contraction-and-puncture",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Out 2 Guarded Swap Coherence"
+}

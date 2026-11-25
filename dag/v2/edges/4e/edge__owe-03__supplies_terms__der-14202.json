@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-03::supplies_terms::DER-14202",
+  "edge_terms_docs": [],
+  "from_id": "OWE-03",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Supplies S5_additive_cost_target for record and aggregate potential and mass preservation.",
+  "note_sha256": "eda7f86cf0ddf6056c10fed7b87322ba1ecbc267fd4e5679bc386645a9c6648f",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S5_additive_cost_target"
+  ],
+  "to_id": "DER-14202"
+}

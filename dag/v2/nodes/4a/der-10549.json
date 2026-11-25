@@ -1,0 +1,106 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/ProbabilisticGluing.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.ProbabilisticGluing",
+      "receipt_path": "dag/derivations/cw_migration/evidence/probabilistic_gluing_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e0637bdf517fa146cb4a5b136667e4437b63756bac17a8d9e1d898309cd14b7a",
+      "theorems": [
+        "triangle_parity",
+        "triangle_all_unequal",
+        "triangle_pairs",
+        "triangle_projections",
+        "triangle_mask_count"
+      ]
+    },
+    {
+      "bound_sha256": "b28bc0fa377b21c96df502b73b703d602544a3a828aff7c03f6b4a841bdd734c",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_probabilistic_gluing.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_probabilistic_gluing"
+    },
+    {
+      "content_sha256": "d7f39ff40899f2b5b894dba270214d3fbfc6f069b339f2e42e8b4d007bed9a0a",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10549_probabilistic_gluing.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "CW-M12-TRIANGLE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10549",
+  "incoming_edge_ids": [
+    "EDGE::DER-52::extends_to::DER-10549",
+    "EDGE::OWE-01::supplies_terms::DER-10549"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-10549::extends_to::DER-10587",
+    "EDGE::DER-10549::motivates_bridge::DER-10573"
+  ],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For each of the 8 edge-sign masks, a global 3-bit assignment exists exactly when the three signs have even parity, and the all-unequal mask 7 has neither. Every pair of edges and every singleton projection is realized by some assignment. Exactly 4 of the 8 masks are even, and the mask list has length 8. These are finite identities in CognitiveWarfare.ProbabilisticGluing. The three-window obstruction stays at DER-52.",
+  "statement_sha256": "a4245c60e312b4a6f7241e8bc67f1a921163149dd20eb1df84ca8e0cf654f350",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "three-edge-binary-gluing-iff-even-parity",
+      "role": "primary",
+      "statement_sha256": "a4245c60e312b4a6f7241e8bc67f1a921163149dd20eb1df84ca8e0cf654f350",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "three-edge-binary-gluing-iff-even-parity",
+      "role": "secondary",
+      "statement_sha256": "a4245c60e312b4a6f7241e8bc67f1a921163149dd20eb1df84ca8e0cf654f350",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "three-edge-binary-gluing-iff-even-parity",
+      "role": "secondary",
+      "statement_sha256": "a4245c60e312b4a6f7241e8bc67f1a921163149dd20eb1df84ca8e0cf654f350",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Four of the eight masks glue globally. The all-unequal mask fails, while every restriction to a pair of edges is realized.",
+    "reviewed_statement_sha256": "a4245c60e312b4a6f7241e8bc67f1a921163149dd20eb1df84ca8e0cf654f350",
+    "slug": "three-edge-binary-gluing-iff-even-parity",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Eight-mask triangle census"
+}

@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "90d53b795bc89dedd5ecb4616663b75b4459a6ceeaa50dfc94b22b0939c2d627",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3584",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3584",
+  "incoming_edge_ids": [
+    "EDGE::DER-189::motivates_bridge::OWE-3584",
+    "EDGE::OWE-3000::supplies_terms::OWE-3584"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): WeightProfile: SameProfile iff common positive ray (profile_iff_ray); two-coefficient descent iff subsingleton support; claimed read-out uniqueness schema refuted (claimedReadOutUniqueness_false). Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), WeightProfile row. A check exists (lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/WeightProfile.lean:profile_iff_ray, claimedReadOutUniqueness_false) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "cdedb115ce29a9e9a0d1e612cd10babff9e1486effb3045e774737d2c3892305",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "normalized-weight-profile-ray-fibres-and-coefficient-descent",
+      "role": "primary",
+      "statement_sha256": "cdedb115ce29a9e9a0d1e612cd10babff9e1486effb3045e774737d2c3892305",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "normalized-weight-profile-ray-fibres-and-coefficient-descent",
+      "role": "secondary",
+      "statement_sha256": "cdedb115ce29a9e9a0d1e612cd10babff9e1486effb3045e774737d2c3892305",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "normalized-weight-profile-ray-fibres-and-coefficient-descent",
+      "role": "secondary",
+      "statement_sha256": "cdedb115ce29a9e9a0d1e612cd10babff9e1486effb3045e774737d2c3892305",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Equal profiles are characterized on the positive ray terms. The two-coefficient readout needs subsingleton support on the stated comparison.",
+    "reviewed_statement_sha256": "cdedb115ce29a9e9a0d1e612cd10babff9e1486effb3045e774737d2c3892305",
+    "slug": "normalized-weight-profile-ray-fibres-and-coefficient-descent",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "WeightProfile: SameProfile iff common positive ray (profile_iff_ray); two-coefficient descent iff …"
+}

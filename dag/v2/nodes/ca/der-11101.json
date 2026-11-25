@@ -1,0 +1,146 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/TallyLadderFourRun.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.TallyLadderFourRun",
+      "receipt_path": "dag/derivations/03_finite_obstruction/tally_ladder/evidence/four_run_lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "4f4d7efdb8c2ac40fb9b469d2853252fa2a2aac3419986ef86fc748647b22c2e",
+      "theorems": [
+        "grid4_length",
+        "ev5_addC5",
+        "ev5_sumC5",
+        "mul_lin4",
+        "wt_seqs4_eq",
+        "tab4C_conv",
+        "tabN_four",
+        "four_run_form",
+        "four_run_pointwise",
+        "ev5_scaleC5",
+        "K4_pairing_coeffs",
+        "pairing_K4_tab4",
+        "four_run_cap_atoms",
+        "four_run_cap",
+        "four_run_cap_tabN",
+        "w4TwoThirds_nonneg",
+        "w4TwoThirds_tables",
+        "four_run_two_thirds_joint",
+        "four_run_two_thirds_glues_tabN",
+        "two_thirds_passes_four_run_cap",
+        "two_thirds_refused_at_two",
+        "two_thirds_refused_at_three",
+        "sixty_seven_hundredths_below_tsirelson_cap",
+        "sixty_seven_hundredths_refused_at_four",
+        "stepPlus_stepMinus_comm",
+        "ukern_succ_right",
+        "ukern0_nonneg",
+        "ukern_nonneg",
+        "ukern0_range",
+        "ukern_range",
+        "tkern_nonneg",
+        "tkern_zero",
+        "tkern_step",
+        "tkern_row_sum",
+        "tabN_attenuate_bob",
+        "attenuateJoint_nonneg",
+        "joint_wrong_parity_zero",
+        "attenuate_glues_tabN",
+        "attenuated_below_two_thirds_glues"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "2cd6ca79d6cd6f51ecbbb373f21c737cea046abfb82b18846d887bce1d8848a5",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_gaussian_born_and_ladder.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_gaussian_born_and_ladder"
+    },
+    {
+      "content_sha256": "92f895d6d079310a475e2b5bed0fcbed152087a0cae05f0f3c22f72ce226978c",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/tally_ladder_four_run.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "9ccd38b10b94f613869ff4c5fe96a7371afe3b32d234ba3f93ffc0499cb78bd0",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/tally_ladder/der_11101_four_run_gluing.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "TALLY-LADDER-FOUR-RUN-CAP-AND-SQRT2-INCOMMENSURABILITY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-11101",
+  "incoming_edge_ids": [
+    "EDGE::DER-11100::derives::DER-11101",
+    "EDGE::OWE-01::supplies_terms::DER-11101"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N15",
+    "N20"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/TallyLadderFourRun.lean, extends DER-11100 from N <= 3 (2, 1, 4/5) to N = 4, establishing exact rational cap c_4 = 2/3 and isolating the interior gluing joint (b + c)(d1 + d3); shows no rational ladder cap c = p/q satisfies c^2 = 1/2 (2 q^2 != p^2 for nonzero integers, answering the finite-ladder 1/sqrt(2) question in the negative over Q without Z[sqrt(2)] terms); and checks L1-keeping geometric attenuation under the two-channel retention step.",
+  "statement_sha256": "3d1b91c413be195d1f645e96d120cdb9ddeeb7a54d39548e1a0f617e3908f145",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "four-run-bell-tally-cap-two-thirds-with-attaining-joint",
+      "role": "primary",
+      "statement_sha256": "3d1b91c413be195d1f645e96d120cdb9ddeeb7a54d39548e1a0f617e3908f145",
+      "system": "MSC2020"
+    },
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "four-run-bell-tally-cap-two-thirds-with-attaining-joint",
+      "role": "secondary",
+      "statement_sha256": "3d1b91c413be195d1f645e96d120cdb9ddeeb7a54d39548e1a0f617e3908f145",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "four-run-bell-tally-cap-two-thirds-with-attaining-joint",
+      "role": "secondary",
+      "statement_sha256": "3d1b91c413be195d1f645e96d120cdb9ddeeb7a54d39548e1a0f617e3908f145",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The fourth-run certificate bounds visibility by two thirds and the explicit nonnegative joint attains it. The rational nonattainment and retention estimates have separate terms.",
+    "reviewed_statement_sha256": "3d1b91c413be195d1f645e96d120cdb9ddeeb7a54d39548e1a0f617e3908f145",
+    "slug": "four-run-bell-tally-cap-two-thirds-with-attaining-joint",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Four-Run Tally Ladder Contraction Cap c = 2/3, Gluing Joint Factorization, Rational Non-Attainment of 1/sqrt(2), and Retention Attenuation"
+}

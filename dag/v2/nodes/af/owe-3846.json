@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3846",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3846",
+  "incoming_edge_ids": [
+    "EDGE::DER-62::motivates_bridge::OWE-3846",
+    "EDGE::OWE-3000::supplies_terms::OWE-3846"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): For a prime p, let phase space be Z_p x Z_p with symplectic form w(u,v) = u.q*v.p - u.p*v.q mod p. The p+1 lines through the origin, {q=0} and {p = m q} for m in Z_p, are isotropic (w = 0 on each line). Each line minus the origin has p-1 points, and these p+1 punctured lines partition the p^2-1 nonzero points. Points on one line pairwise commute, i.e. w = 0. These are the p+1 commuting bundles behind the Wootters-Fields / Weyl-Heisenberg construction of p+1 MUBs in dimension p. Listed in the legacy claim map tfqm_pfprust_2026-11-11/mub_numbertheory-0.map.json as mub_numbertheory-0/weyl-isotropic-ray-partition; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ab7d04cc2007cb68546c0d9e8824991008c3600e30a55a4c0d5ad120c040e3c9",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "prime-weyl-phase-plane-isotropic-direction-partition",
+      "role": "primary",
+      "statement_sha256": "ab7d04cc2007cb68546c0d9e8824991008c3600e30a55a4c0d5ad120c040e3c9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P55",
+      "key": "quantum-bases",
+      "label": "Special bases (entangled, mutual unbiased, etc.)",
+      "review_slug": "prime-weyl-phase-plane-isotropic-direction-partition",
+      "role": "secondary",
+      "statement_sha256": "ab7d04cc2007cb68546c0d9e8824991008c3600e30a55a4c0d5ad120c040e3c9",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The symplectic form vanishes on each of the p plus one directions. Removing the origin partitions the nonzero labels into commuting Weyl bundles.",
+    "reviewed_statement_sha256": "ab7d04cc2007cb68546c0d9e8824991008c3600e30a55a4c0d5ad120c040e3c9",
+    "slug": "prime-weyl-phase-plane-isotropic-direction-partition",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For a prime p, let phase space be Z_p x Z_p with symplectic form w(u,v) = u.q*v.p - u.p*v.q mod p"
+}

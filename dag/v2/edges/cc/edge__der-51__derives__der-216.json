@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-51::derives::DER-216",
+  "edge_terms_docs": [],
+  "from_id": "DER-51",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports Obstruction and uses sumOver, sumOver_le, qabs and dual_certificate_lower_bound (weight q, zero coboundary) for slack_nonneg; adds the forced sign on the support and the mass lower bound that the weak duality bound there does not state.",
+  "note_sha256": "ed7601c10809d2c19ec3ce05afa24561f48731c03e769da26751882c28c13bd5",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-216"
+}

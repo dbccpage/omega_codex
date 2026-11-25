@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-10556::motivates_bridge::DER-10571",
+  "edge_terms_docs": [],
+  "from_id": "DER-10556",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The copied notes stay owed beside the prefix-budget numerals at DER-10556.",
+  "note_sha256": "ac80b406c4dad64c884b148ba1e4296d4c79684f4ef0b5dcff211ec706f29b1e",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10571"
+}

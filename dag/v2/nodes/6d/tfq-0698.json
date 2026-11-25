@@ -1,0 +1,122 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/Routing.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.Routing",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_routing_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "cd9087a9ef86a63ad055c7be4310ef2fbdba6f3470243cf6e16161f8bfc35e13",
+      "theorems": [
+        "outside_profile_ne_refuted",
+        "route_outside_profile",
+        "route_refuted",
+        "refuted_route_requires_profile"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5fa4babaef13d0c47845ce5fe1712ef7ee3f3a0b5338699a790bf6a69dcf528e",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0698_routing_profile_compatibility_and_refuted_route_separation.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "380b83b29f2d195dcbebcbc8f715642e3a5d6bae78d982495f7d9b31153ca9b9",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_standalone_calculi/prime_triad_router.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "WDP-CORE-ROUTING-PROFILE-REFUSAL",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0698",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0698",
+    "EDGE::TFQ-0697::derives::TFQ-0698"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0699"
+    ],
+    "claim_type": "DERIVED",
+    "parents": [
+      "TFQ-0697"
+    ],
+    "primary_rust_module": "code/rust/src/wdp_standalone_calculi/prime_triad_router.rs",
+    "stage": "06_wdp",
+    "uuid": "a8a5289d-123c-5d9c-8630-14949a4cba2d"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0698::derives::TFQ-0699"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Separation between unprofiled routes and refuted routes under declared routing profile predicates. Constructively formalized in Lean 4.33.0 module WitnessedDifference.Routing across 4 checked declaration(s).",
+  "statement_sha256": "6253720fa0214d7e9d3d60418b9a514bdf15e8f60fc1838eba6a05d713afe679",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "route-refutation-requires-profile-compatibility",
+      "role": "primary",
+      "statement_sha256": "6253720fa0214d7e9d3d60418b9a514bdf15e8f60fc1838eba6a05d713afe679",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "route-refutation-requires-profile-compatibility",
+      "role": "secondary",
+      "statement_sha256": "6253720fa0214d7e9d3d60418b9a514bdf15e8f60fc1838eba6a05d713afe679",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The profiles give distinct routes for being outside scope and being refuted. The formal refutation carries the compatibility term.",
+    "reviewed_statement_sha256": "6253720fa0214d7e9d3d60418b9a514bdf15e8f60fc1838eba6a05d713afe679",
+    "slug": "route-refutation-requires-profile-compatibility",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Routing Profile Compatibility And Refuted Route Separation"
+}

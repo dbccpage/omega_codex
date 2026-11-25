@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0546::extends_to::DER-199",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0546",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "the exact sequence H1 -> Q1 classifies closed classes; here the scaled Hodge split gives a balanced part h orthogonal to the exact and coexact parts, with a two-dimensional harmonic space on the two-hole complex by explicit certificate; cited, not imported.",
+  "note_sha256": "803ce688c2e2b2ab1bcc47e8ea5aa25f3c42c574c479eb22ab8b2e260ffc84ba",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-199"
+}

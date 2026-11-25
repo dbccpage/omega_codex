@@ -1,0 +1,119 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/DiagonalFlip.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.DiagonalFlip",
+      "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_diagonal_flip_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "2f99081bfdb1105120c9c9da517b8e7180c789711c7aa54036c83233296250d3",
+      "theorems": [
+        "diagFlip_ne_row",
+        "no_onto_family",
+        "not_fixed_point_free",
+        "bool_family_not_onto",
+        "self_hosting_shape",
+        "diagonal_non_exhaustion_instance",
+        "flipFin_ne",
+        "fin_family_not_onto",
+        "seq_uncountable",
+        "unit_family_onto",
+        "fin_one_family_onto",
+        "identity_flip_row_eq_diagonal"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "fa72607d1534c3848c97c7b5e712e74d3dfa3985d2ec0d4b5b2e197195c50e58",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/tests/test_diagonal_flip_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_diagonal_flip_mutations"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "impossibility",
+  "code": "L57-GENERIC-DIAGFLIP-FIXED-POINT-FREE-DIAGONAL",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-108",
+  "incoming_edge_ids": [
+    "EDGE::DER-17::derives::DER-108",
+    "EDGE::OWE-01::supplies_terms::DER-108"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-108::derives::DER-14900",
+    "EDGE::DER-108::derives::DER-188",
+    "EDGE::DER-108::extends_to::IMG-10",
+    "EDGE::DER-108::motivates_bridge::OWE-6177",
+    "EDGE::DER-108::motivates_bridge::OWE-6319"
+  ],
+  "research_map_refs": [
+    "N12",
+    "N24"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/DiagonalFlip.lean (core-only reconstruction of 19L57G1@217130a:research/diagonal_identity/lean/DiagonalIdentity/Combinator.lean and Covering.lean; structural obstruction): states that for diagFlip flip F i := flip (F i i) over any index and value types, a flip with no fixed point makes the diagonal differ from every row (diagFlip_ne_row), hence no family F : I -> I -> V is onto the functions I -> V (no_onto_family). Instances: Bool with not (not_fixed_point_free, bool_family_not_onto, and self_hosting_shape, the shape of GaussianIntQuantumReadout.self_hosting_diagonal_obstruction; diagonal_non_exhaustion_instance restates the exact proposition of OmegaCodex.InternalMetatheory.diagonal_non_exhaustion for Code : Type u and derives it from the generic lemma, which is universe-polymorphic; the two existing theorems are not rewritten to import this module) and Fin c for c >= 2 with the explicit flipFin (flipFin_ne, fin_family_not_onto, and the legacy witness form seq_uncountable). Negative fixtures: the one-point value type and Fin 1 admit onto constant families (unit_family_onto, fin_one_family_onto) and the identity flip on Bool leaves a row equal to its diagonal (identity_flip_row_eq_diagonal). Differences from the source: the rfl identities diagBool_is_diagFlip and diagSeq_is_diagFlip are definitional notes, not carried; the Thread c analogue needs the sealed Limits file and is not carried; the Omega Bool instances are not rewritten to import this module. OPEN/OWED: a single common lemma covering obstruction_under_irrefl and seq_uncountable, and a share-bridge instantiating diagFlip at PrimDiff binders.",
+  "statement_sha256": "5edbc67300c23fee093792ae2263c8e13df9b8670bf57a656c6a1caa1b2a7489",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "fixed-point-free-diagonal-excludes-surjectivity",
+      "role": "primary",
+      "statement_sha256": "5edbc67300c23fee093792ae2263c8e13df9b8670bf57a656c6a1caa1b2a7489",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "fixed-point-free-diagonal-excludes-surjectivity",
+      "role": "secondary",
+      "statement_sha256": "5edbc67300c23fee093792ae2263c8e13df9b8670bf57a656c6a1caa1b2a7489",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03D",
+      "key": "computability",
+      "label": "Computability and recursion theory",
+      "review_slug": "fixed-point-free-diagonal-excludes-surjectivity",
+      "role": "secondary",
+      "statement_sha256": "5edbc67300c23fee093792ae2263c8e13df9b8670bf57a656c6a1caa1b2a7489",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A fixed-point-free value map changes every row at its diagonal entry, so the indexed family cannot cover every function of that shape.",
+    "reviewed_statement_sha256": "5edbc67300c23fee093792ae2263c8e13df9b8670bf57a656c6a1caa1b2a7489",
+    "slug": "fixed-point-free-diagonal-excludes-surjectivity",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Generic Fixed-Point-Free Diagonal (diagFlip) with Bool and Fin c Non-Surjectivity"
+}

@@ -1,0 +1,107 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwo/QuantumReadouts.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwo.QuantumReadouts",
+      "receipt_path": "dag/derivations/integration/grade2_agent4/QuantumReadouts.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a4b5e2cd6c174cf6066349fa7fdf1dc7d9ae972f2196ab52a919a08e28710e59",
+      "theorems": [
+        "eight_kraus_censuses",
+        "split_weight_outer"
+      ]
+    },
+    {
+      "bound_sha256": "3eb96b89d91e630d46f6a5d328560978bef4780fee52ff981e6d209d31a3b4e7",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:grade_two_fixtures"
+    },
+    {
+      "content_sha256": "38cb9edfc6b9f0daab15e96615388c5726e3b33de6be97593a93dea3ccb826ee",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent4/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d420865fda68a669c0662db93e16e9df6084bb017b4697d7aa75940ee61156a5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_14.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "909afc1c70a3d16a1c3b530bbeee2cc7ef93107c9be8ed8a5a301c7a3f2b541b",
+      "kind": "local_disk",
+      "path": "code/rust/src/quantum_physics/src/campaigns/channel_census.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "INTAKE-RESULT-4767",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24767",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24767"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24767::extends_to::OWE-4767"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Four-square splitting preserves each Choi outer product. Exact ranks for the eight rational channel fixtures are 1,2,2,2,4,4,2,2.",
+  "statement_sha256": "27cec7846bb498a5d022cbc3453d6b99b0d0e5ab4806300ce7ce43121193ac18",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "81P47",
+      "key": "quantum-channels",
+      "label": "Quantum channels, fidelity",
+      "review_slug": "four-square-rational-kraus-splitting-and-choi-rank-fixtures",
+      "role": "primary",
+      "statement_sha256": "27cec7846bb498a5d022cbc3453d6b99b0d0e5ab4806300ce7ce43121193ac18",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "four-square-rational-kraus-splitting-and-choi-rank-fixtures",
+      "role": "secondary",
+      "statement_sha256": "27cec7846bb498a5d022cbc3453d6b99b0d0e5ab4806300ce7ce43121193ac18",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "four-square-rational-kraus-splitting-and-choi-rank-fixtures",
+      "role": "secondary",
+      "statement_sha256": "27cec7846bb498a5d022cbc3453d6b99b0d0e5ab4806300ce7ce43121193ac18",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The four-square split preserves the Choi outer products. The recorded exact ranks cover eight finite rational channel fixtures.",
+    "reviewed_statement_sha256": "27cec7846bb498a5d022cbc3453d6b99b0d0e5ab4806300ce7ce43121193ac18",
+    "slug": "four-square-rational-kraus-splitting-and-choi-rank-fixtures",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Rational Kraus dilation via four-squares, ranks 1,2,2,2,4,4,2,2 on fixtures"
+}

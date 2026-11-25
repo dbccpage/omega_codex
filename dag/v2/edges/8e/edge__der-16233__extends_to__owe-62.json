@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16233::extends_to::OWE-62",
+  "edge_terms_docs": [],
+  "from_id": "DER-16233",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "P and NP agree with uniform state-acceptance tape machines on the stated carrier.",
+  "note_sha256": "dc71a033e024ebd6b3ad7f3057ade0a21588c2ea0438c40a153b14b9f0e1739a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-62"
+}

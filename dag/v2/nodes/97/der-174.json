@@ -1,0 +1,135 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/FiniteToContinuum/FiniteCyclicDuality.lean",
+      "kind": "lean_decl",
+      "module": "FiniteToContinuum.FiniteCyclicDuality",
+      "receipt_path": "dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_finite_cyclic_duality_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "afd55be5b7fa846cd15327326f8c985352fb953b5de922ed4b6132ee400bca5f",
+      "theorems": [
+        "pair_lt",
+        "pair_symm",
+        "pair_add_left",
+        "pair_add_right",
+        "pair_mod_left",
+        "pair_mod_right",
+        "pair_one",
+        "pair_period",
+        "nondegenerate",
+        "Character.map_zero",
+        "Character.eq_pair",
+        "character_is_index",
+        "index_injective",
+        "index_additive",
+        "points_separated",
+        "pair2_axis1",
+        "pair2_axis2",
+        "nondegenerate2",
+        "points_separated2",
+        "split_axes",
+        "period_forces_multiple",
+        "character2_is_pairing",
+        "Character.period",
+        "pair2_symm",
+        "pair2_mod",
+        "character2_is_bounded_pairing",
+        "index2_injective"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "8becea44f9e5b48fc71a0cf591fe4a12aa04b26b0704d6352941059a2f9c87d1",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/tests/test_ftc_lean_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_ftc_lean_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_ftc_lean_mutations"
+    },
+    {
+      "content_sha256": "cf15dcf8edccb205d3279b0a10f0bcaffff234ad583c358bebb39997b1d28fb5",
+      "kind": "local_disk",
+      "path": "code/rust/src/presentation/completions/characters.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "dc9a7d1855a2548256b5fa3ed2da162f181d460a39b874d6142d5366d5ece56b",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_finite_to_continuum/ftc_finite_to_continuum.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "FTC-FINITE-CYCLIC-PONTRYAGIN-DUALITY",
+  "defines_terms": [],
+  "evidence_class": "FORMALLY_CORRESPONDENT",
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-174",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-174"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-174::derives::DER-330",
+    "EDGE::DER-174::extends_to::IMG-03"
+  ],
+  "research_map_refs": [
+    "N23",
+    "N30"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/FiniteToContinuum/FiniteCyclicDuality.lean (new statements for the finite stages 0 and 1 of atlas/finite_to_continuum/code/pontryagin_duality.py and of atlas/finite_to_continuum/code/coda_2d_pontryagin.py, whose classes DiscreteLatticeFourier and Discrete2DTorusFourier loop without evaluating a character). A character of Z/N takes values in the turns j/N of the circle, written as the residue j < N; the circle is not constructed. The pairing pair N k x = k x mod N is bounded, symmetric, additive in each argument, invariant under reducing either argument mod N, and nondegenerate (pair_lt, pair_symm, pair_add_left, pair_add_right, pair_mod_left, pair_mod_right, pair_one, pair_period, nondegenerate). A character is an additive map Nat -> Z/N (structure Character); it kills the period, so it factors through Z/N (Character.period), and it equals pair N (chi 1), so the index map Z/N -> Hom(Z/N, Z/N) is an additive bijection (Character.map_zero, Character.eq_pair, character_is_index, index_injective, index_additive); characters separate points, i.e. the bidual evaluation is injective, its surjectivity is not stated (points_separated). For Z/N1 x Z/N2 the circle-valued pairing k1 x1/N1 + k2 x2/N2 mod 1, written as a residue mod N1 N2, restricts to each axis, is symmetric in index and point, nondegenerate and separates points (pair2_axis1, pair2_axis2, pair2_symm, nondegenerate2, points_separated2); every additive map on Nat x Nat that kills both periods is the pairing with an index pair, which may be reduced below the periods, every index pair gives such a character, and index pairs below the periods give distinct characters, so these characters correspond one to one to index pairs below the periods (split_axes, period_forces_multiple, character2_is_pairing, pair2_mod, character2_is_bounded_pairing, ofIndex2, index2_injective). Admissions: S0_lean_core_host; chosen carrier: residues as Nat with explicit bounds. OPEN/OWED, not carried: the circle group itself and characters valued in it (OWED OWE-48); finite abelian groups other than one or two cyclic factors.",
+  "statement_sha256": "95089b6f9c80d03a93a7ddec837c39bb7297ba09b438fb1ac73e18eb44a3a339",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "43",
+      "key": "harmonic-analysis",
+      "label": "Abstract harmonic analysis",
+      "review_slug": "finite-cyclic-character-duality",
+      "role": "primary",
+      "statement_sha256": "95089b6f9c80d03a93a7ddec837c39bb7297ba09b438fb1ac73e18eb44a3a339",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "finite-cyclic-character-duality",
+      "role": "secondary",
+      "statement_sha256": "95089b6f9c80d03a93a7ddec837c39bb7297ba09b438fb1ac73e18eb44a3a339",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Finite characters are recovered from one or two cyclic coordinates. The circle group is a later object of study.",
+    "reviewed_statement_sha256": "95089b6f9c80d03a93a7ddec837c39bb7297ba09b438fb1ac73e18eb44a3a339",
+    "slug": "finite-cyclic-character-duality",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Finite Cyclic Duality: Additive Characters of Z/N and of Z/N1 x Z/N2 Correspond to Index Pairings, and Characters Separate Points"
+}

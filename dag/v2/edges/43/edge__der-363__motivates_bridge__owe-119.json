@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-363::motivates_bridge::OWE-119",
+  "edge_terms_docs": [],
+  "from_id": "DER-363",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The fixture is the exact part of the one worked case behind the open question; it does not answer it.",
+  "note_sha256": "eb6541d89d757203503407ec5ae4cfbeecbbb03e46bfe8c1cba91a3092d08d48",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-119"
+}

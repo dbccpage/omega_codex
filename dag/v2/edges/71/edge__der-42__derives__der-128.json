@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-42::derives::DER-128",
+  "edge_terms_docs": [],
+  "from_id": "DER-42",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports GuardedHistoryCoherence: run, commuting_swap_preserves_run.",
+  "note_sha256": "75be6e8587d368b809ad1461a940a9ffc44b5c929f15ba35ee239dcf466a38a6",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-128"
+}

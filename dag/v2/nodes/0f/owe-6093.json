@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6093",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6093",
+  "incoming_edge_ids": [
+    "EDGE::DER-214::motivates_bridge::OWE-6093",
+    "EDGE::OWE-3000::supplies_terms::OWE-6093"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Simplicial retraction loop measures 'descent' with the basis-dependent cycle holonomy sum (named phi), while its docstring claims to extinguish Phi_1. Legacy source: pfp/domain/solvers/cochain_gradient_hook.py:run_simplicial_retraction_loop. Listed in the legacy claim map legacy_2026-11-10/PFP-28.map.json as PFP-28/retraction-loop-proxy-descent; main carries only a special case or weaker form (DER-214). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "93de9c03a99ade261f7023de5d873d467f1e360809276bff85d27aaf8a5e5fa7",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "cycle-holonomy-proxy-and-l1-quotient-descent-distinction",
+      "role": "primary",
+      "statement_sha256": "93de9c03a99ade261f7023de5d873d467f1e360809276bff85d27aaf8a5e5fa7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "cycle-holonomy-proxy-and-l1-quotient-descent-distinction",
+      "role": "secondary",
+      "statement_sha256": "93de9c03a99ade261f7023de5d873d467f1e360809276bff85d27aaf8a5e5fa7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "cycle-holonomy-proxy-and-l1-quotient-descent-distinction",
+      "role": "secondary",
+      "statement_sha256": "93de9c03a99ade261f7023de5d873d467f1e360809276bff85d27aaf8a5e5fa7",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The historical loop measures a basis-dependent cycle statistic. The claimed quotient objective requires its own optimum calculation.",
+    "reviewed_statement_sha256": "93de9c03a99ade261f7023de5d873d467f1e360809276bff85d27aaf8a5e5fa7",
+    "slug": "cycle-holonomy-proxy-and-l1-quotient-descent-distinction",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Simplicial retraction loop measures 'descent' with the basis-dependent cycle holonomy sum (named phi), …"
+}

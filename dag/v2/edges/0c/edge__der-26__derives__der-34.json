@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-26::derives::DER-34",
+  "edge_terms_docs": [],
+  "from_id": "DER-26",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Finite pigeonhole and multi-round separation bounds pair with the sharp chain witness sharp_chain_general_witness at depth m - 2.",
+  "note_sha256": "ecc3130b9d96dadd6d8dbef9c2c89a2f044d9646b5925f768378e0e17bab20a5",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-34"
+}

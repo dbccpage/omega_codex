@@ -1,0 +1,88 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "835f6371a2d6c4eddd3bce1735096370cd7887ad4918992291717111dc064009",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_06_mub_part_7.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "7a0d3ea9499ef3b6704e75334a3e2666a39686bd3daf513cc4e043ea59a13e9a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_two_agent_6/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b9cab1aab567b242e43a37fe8bc6f665cbf561d1fc76fc435450a3de31477225",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_two_native_follow_up/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "aabf7ad0cf84bda0c7e138579da79b62a730ae7fc81ca57c0333cca4eda9ec36",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_two_nine_row_follow_up/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4725",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4725",
+  "incoming_edge_ids": [
+    "EDGE::DER-257::motivates_bridge::OWE-4725",
+    "EDGE::OWE-3000::supplies_terms::OWE-4725"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Two synthetic block matrices (30x30, 36x36) built from Gram blocks of a fixed triple plus prescribed Tao/Dita/chirped blocks have negative trace pairing with PSD W = v v* (and W + eps I), so they are not PSD (not a MUB nonexistence statement). Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_06_mub_part_7.md (sha256 835f6371a2d6), mub6_hyper_gramian.rs row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "1708f54f4ff4930ddc54cfec9577d0cf6cb5e97963d62f271073c94f5ccaaefc",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "prescribed-mub-block-gram-negative-pairings",
+      "role": "primary",
+      "statement_sha256": "1708f54f4ff4930ddc54cfec9577d0cf6cb5e97963d62f271073c94f5ccaaefc",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P55",
+      "key": "quantum-bases",
+      "label": "Special bases (entangled, mutual unbiased, etc.)",
+      "review_slug": "prescribed-mub-block-gram-negative-pairings",
+      "role": "secondary",
+      "statement_sha256": "1708f54f4ff4930ddc54cfec9577d0cf6cb5e97963d62f271073c94f5ccaaefc",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "prescribed-mub-block-gram-negative-pairings",
+      "role": "secondary",
+      "statement_sha256": "1708f54f4ff4930ddc54cfec9577d0cf6cb5e97963d62f271073c94f5ccaaefc",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two synthetic block arrays have negative pairing with the supplied positive semidefinite witnesses. The matrix prescriptions define the claim's domain.",
+    "reviewed_statement_sha256": "1708f54f4ff4930ddc54cfec9577d0cf6cb5e97963d62f271073c94f5ccaaefc",
+    "slug": "prescribed-mub-block-gram-negative-pairings",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Two synthetic block matrices (30x30, 36x36) built from Gram blocks of a fixed triple plus prescribed …"
+}

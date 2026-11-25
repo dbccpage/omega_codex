@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9807::derives::DER-9808",
+  "edge_terms_docs": [],
+  "from_id": "DER-9807",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "BookedPhase.LowerBound imports BookedPhase.Round6.",
+  "note_sha256": "c9a0ed957b0146d11f09582194313c8f98bccc1f1c7e6061cda46741c51afa6d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9808"
+}

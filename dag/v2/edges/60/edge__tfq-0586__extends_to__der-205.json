@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0586::extends_to::DER-205",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0586",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "toric_star_syndrome_sum_zero of WdpBatch6 is the star product relation on a 4-edge lattice; here on every well-formed edge list. Cited, not imported.",
+  "note_sha256": "8e27e105c3553824c5a8f41c67218f58822e7832e74790895a1ba8de1b941924",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-205"
+}

@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "3c4000f393255337cb4680b700daa9f369c13204d4b44f50b79f67bbf6f4a5ab",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/tfqm-proof-review-fibers-l1.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "64e778a498f62ba50de80c040a918b34802747fa933d9c6b0c80a1293f9bb6b7",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_source_readouts/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4913",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4913",
+  "incoming_edge_ids": [
+    "EDGE::DER-17104::extends_to::OWE-4913",
+    "EDGE::DER-263::motivates_bridge::OWE-4913",
+    "EDGE::OWE-3000::supplies_terms::OWE-4913"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-17104. Recovered claim (low value): Two Boolean-indexed Gaussian-integer vectors share phase-blind weights but no single Gaussian-integer multiplier relates them (finite fiber non-descent example). Read in dag/derivations/integration/source_reviews/tfqm-proof-review-fibers-l1.md (sha256 3c4000f39325), row QuotientFiber. The reader could not decide whether a node carries it (DER-263 covers phase-blind descent over Z[i]; this exact witness not located). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "1899c5fd8120319c13e055f136363b29d4a450b71405b3b34764c2846d2f6498",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "gaussian-integer-phase-blind-fibre-without-common-multiplier",
+      "role": "primary",
+      "statement_sha256": "1899c5fd8120319c13e055f136363b29d4a450b71405b3b34764c2846d2f6498",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "gaussian-integer-phase-blind-fibre-without-common-multiplier",
+      "role": "secondary",
+      "statement_sha256": "1899c5fd8120319c13e055f136363b29d4a450b71405b3b34764c2846d2f6498",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "gaussian-integer-phase-blind-fibre-without-common-multiplier",
+      "role": "secondary",
+      "statement_sha256": "1899c5fd8120319c13e055f136363b29d4a450b71405b3b34764c2846d2f6498",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two Boolean-indexed vectors have equal phase-blind weights. Their coordinates exclude a common Gaussian-integer multiplier.",
+    "reviewed_statement_sha256": "1899c5fd8120319c13e055f136363b29d4a450b71405b3b34764c2846d2f6498",
+    "slug": "gaussian-integer-phase-blind-fibre-without-common-multiplier",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Two Boolean-indexed Gaussian-integer vectors share phase-blind weights but no single Gaussian-integer …"
+}

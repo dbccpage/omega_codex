@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/AgentFour/Remainder.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.AgentFour.Remainder",
+      "receipt_path": "dag/derivations/integration/agent4_grade_one_remainder/Remainder.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "84243f2e1d93f63aaeba86f59ac64c09bfe89edb5bafc0cbb7c64548e54ee47d",
+      "theorems": [
+        "normal_count_lost"
+      ]
+    },
+    {
+      "content_sha256": "0f9bcc5054719a028f0a162c08007a24745da6c5e3f63e3866c8f939b967686a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "42090bd41137012364b21ba29fc3e40a547a0c2c07c2c2b2e11f5d501e838fba",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_grade_one_remainder/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "A4-REMAINDER-6385",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-36385",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-36385"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-36385::extends_to::OWE-6385"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Under the four contextual rules the only successors of abc are dc and ae. Both reduce to e, which has no successor. Counts of a at abc and e are 1 and 0, so counting a cannot factor through the shared normal form.",
+  "statement_sha256": "40e535525380f4dd1e2c805f14edb760be12034d8493c9a72e6de229a2b34878",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "shared-normal-form-erases-letter-count",
+      "role": "primary",
+      "statement_sha256": "40e535525380f4dd1e2c805f14edb760be12034d8493c9a72e6de229a2b34878",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "shared-normal-form-erases-letter-count",
+      "role": "secondary",
+      "statement_sha256": "40e535525380f4dd1e2c805f14edb760be12034d8493c9a72e6de229a2b34878",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied contextual rules give abc and e the same normal form. The number of a letters differs, so it cannot be recovered from that form.",
+    "reviewed_statement_sha256": "40e535525380f4dd1e2c805f14edb760be12034d8493c9a72e6de229a2b34878",
+    "slug": "shared-normal-form-erases-letter-count",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A normal form that erases the number of a letters"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::OWE-49::motivates_bridge::OWE-48",
+  "edge_terms_docs": [],
+  "from_id": "OWE-49",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "a primitive root tower is the algebraic side of the circle characters",
+  "note_sha256": "fabef1fa45184f33ab64371d4bff6d9ee2d2d365d8a5fe2731b4a8f148a5dd9c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-48"
+}

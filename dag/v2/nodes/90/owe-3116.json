@@ -1,0 +1,82 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d61feec24fe270823104ac513775141c2f4ccd4dcfd08a87e563d07b5261d6d5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1771deb910ab6bb5dc7884a6c88d209f34d811f88c6f383841c2970626a100fc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/results.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3116",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3116",
+  "incoming_edge_ids": [
+    "EDGE::DER-251::motivates_bridge::OWE-3116",
+    "EDGE::OWE-3000::supplies_terms::OWE-3116"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Let M be a finite memory machine with state map m : A* -> Q (reachable part) and let T be a finite word transducer (substitution, prefix and suffix constructors). The context w -> T(w) descends to a map on reachable memory states iff no two reachable vertices (q, t, q') of the finite product graph share q and t-run but differ in q'. Then the descended map is the state image map. Otherwise there are two words with the same memory state and different images. The same holds for report profiles (profile_noncongruence). A state action lifts to a word context iff it maps reachable states to reachable states. Listed in the legacy claim map tfqm_pfprust_2026-11-11/finite_automata-0.map.json as finite_automata-0/transducer-context-descent; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "45b473186e77653539bc202826db70dabd69be681dc9a8f50eb4b719f01ce065",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "finite-transducer-context-descent-via-reachable-memory-fibres",
+      "role": "primary",
+      "statement_sha256": "45b473186e77653539bc202826db70dabd69be681dc9a8f50eb4b719f01ce065",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q",
+      "key": "automata-and-languages",
+      "label": "Theory of computing",
+      "review_slug": "finite-transducer-context-descent-via-reachable-memory-fibres",
+      "role": "secondary",
+      "statement_sha256": "45b473186e77653539bc202826db70dabd69be681dc9a8f50eb4b719f01ce065",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "finite-transducer-context-descent-via-reachable-memory-fibres",
+      "role": "secondary",
+      "statement_sha256": "45b473186e77653539bc202826db70dabd69be681dc9a8f50eb4b719f01ce065",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The Rust search compares final transformed states for every reachable vertex sharing the original memory state. It applies the final emissions before comparison. The quoted control-state restriction is narrower than the implemented fibre criterion.",
+    "reviewed_statement_sha256": "45b473186e77653539bc202826db70dabd69be681dc9a8f50eb4b719f01ce065",
+    "slug": "finite-transducer-context-descent-via-reachable-memory-fibres",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Let M be a finite memory machine with state map m : A* -> Q (reachable part) and let T be a finite word …"
+}

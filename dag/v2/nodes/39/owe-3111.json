@@ -1,0 +1,89 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d61feec24fe270823104ac513775141c2f4ccd4dcfd08a87e563d07b5261d6d5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1771deb910ab6bb5dc7884a6c88d209f34d811f88c6f383841c2970626a100fc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/results.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "01b4578a8d17029fc68032d17d122e6041d852172a3d614d1c1991d81ccd8e84",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3111",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3111",
+  "incoming_edge_ids": [
+    "EDGE::DER-116::motivates_bridge::OWE-3111",
+    "EDGE::DER-12410::extends_to::OWE-3111",
+    "EDGE::OWE-3000::supplies_terms::OWE-3111"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-12410. Recovered claim (medium value): Nine two-qubit Pauli operators (with phases i^p) placed in the square have row products +I, +I, +I and column products +I, +I, -I, matching the target signs that no Boolean assignment realises. Listed in the legacy claim map tfqm_pfprust_2026-11-11/fermion_lie-0.map.json as fermion_lie-0/mermin-peres-pauli-realization; main carries only a special case or weaker form (DER-116). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "b977ae92f173478feb72dd8f14cdf6b10abecc808f15952fea02b62280d3d72d",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "mermin-peres-context-signs-from-pauli-square",
+      "role": "primary",
+      "statement_sha256": "b977ae92f173478feb72dd8f14cdf6b10abecc808f15952fea02b62280d3d72d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P65",
+      "key": "quantum-circuits",
+      "label": "Quantum gates",
+      "review_slug": "mermin-peres-context-signs-from-pauli-square",
+      "role": "secondary",
+      "statement_sha256": "b977ae92f173478feb72dd8f14cdf6b10abecc808f15952fea02b62280d3d72d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "mermin-peres-context-signs-from-pauli-square",
+      "role": "secondary",
+      "statement_sha256": "b977ae92f173478feb72dd8f14cdf6b10abecc808f15952fea02b62280d3d72d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The nine Pauli operators realize the inconsistent Boolean row and column signs. DER-12410 checks this square and the finite global assignments.",
+    "reviewed_statement_sha256": "b977ae92f173478feb72dd8f14cdf6b10abecc808f15952fea02b62280d3d72d",
+    "slug": "mermin-peres-context-signs-from-pauli-square",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Nine two-qubit Pauli operators (with phases i^p) placed in the square have row products +I, +I, +I and …"
+}

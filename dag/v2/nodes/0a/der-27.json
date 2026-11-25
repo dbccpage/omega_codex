@@ -1,0 +1,145 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/LocalGlobalObstruction.lean",
+      "kind": "lean_decl",
+      "module": "LocalGlobalObstruction",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/local_global_obstruction_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "cbfc21e395e4b77d3b03faa6b4c12363edc4ef09ca66301e450b0ad7bae5516d",
+      "theorems": [
+        "swap23_invariant_iff_orbit_constant",
+        "swap23_invariant_cost_decomposition",
+        "swap12_invariant_iff_orbit_constant",
+        "three_edge_symmetry_weight_hierarchy",
+        "weightedL1Gen_unitCochain_Zero_of_ge",
+        "weightedL1Gen_unitCochain",
+        "symmetry_forces_step_equal_weights_general",
+        "symmetry_forces_orbit_equal_weights_general",
+        "uniform_weights_factor_l1_general",
+        "transitive_action_forces_uniform_weights_general"
+      ]
+    },
+    {
+      "bound_sha256": "094948846a9808f299f32995f2b6f4e17246e355ac7bfa60206933479a3f64ed",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/tests/test_orbit_decomposed_l1_weights.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_orbit_decomposed_l1_weights"
+    },
+    {
+      "content_sha256": "2de09c9daf6d3a9c9416d9201ffc00341f20caaacf738e674b983532f33a4234",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "192c2d2cbac79aab2530b4ebe09090af8b923b0a65d5344d03cef677d3407907",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e7d2148daa0453eb21543d0fe56ea227187bd1aa295e9945af0322b6bc5e93b6",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_27_slice_xii_orbit_decomposed_cochain_weights_general.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6b34681e89924a11aaa68efd4da2bb0dc094c9c666aa738a3f72dcd9792dd421",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py",
+      "role": "legacy_audit_script_archived"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "SLICE-XII-ORBIT-DECOMPOSED-COCHAIN-WEIGHTS-GENERAL",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S5_additive_cost_target"
+  ],
+  "id": "DER-27",
+  "incoming_edge_ids": [
+    "EDGE::DER-13::derives::DER-27",
+    "EDGE::DER-14::derives::DER-27",
+    "EDGE::OWE-01::supplies_terms::DER-27",
+    "EDGE::OWE-03::supplies_terms::DER-27"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-27::derives::DER-48",
+    "EDGE::DER-27::derives::DER-56",
+    "EDGE::DER-27::derives::DER-58",
+    "EDGE::DER-27::derives::DER-76",
+    "EDGE::DER-27::derives::DER-83",
+    "EDGE::DER-27::motivates_bridge::OWE-09"
+  ],
+  "research_map_refs": [
+    "N29",
+    "N30",
+    "OQ-07",
+    "RT-11"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On 3-edge cochains with validRepair (v1 + v2 + v3 = 1), invariance of weightedL1 w under swapEdge23 holds iff w.2.1 = w.2.2 (swap23_invariant_iff_orbit_constant), decomposing the L1 cost into two independent orbit weights w.1 * |v1| + w.2.1 * (|v2| + |v3|) (swap23_invariant_cost_decomposition); invariance under swapEdge12 holds iff w.1 = w.2.1 (swap12_invariant_iff_orbit_constant); and the three-regime symmetry hierarchy (three_edge_symmetry_weight_hierarchy) shows that 1-generator involutions leave a 2-parameter orbit family while joint swapEdge12 and swapEdge23 invariance (generating S3) forces w.1 = w.2.1 = w.2.2. On general n-edge cochains, evaluating weightedL1Gen w on the Kronecker delta unitCochain e extracts w e for e < n (weightedL1Gen_unitCochain_Zero_of_ge, weightedL1Gen_unitCochain), so unit-cochain invariance under any edge map sigma : Nat -> Nat preserving {0, ..., n - 1} forces step constancy w (sigma e) = w e (symmetry_forces_step_equal_weights_general) and constancy across every sigma-orbit w (iterEdge sigma k e) = w e (symmetry_forces_orbit_equal_weights_general). Whenever w is uniform (w e = w0 for e < n), weightedL1Gen w v n factors as w0 * unweightedL1Gen v n (uniform_weights_factor_l1_general), and any action transitive from 0 forces w e = w 0 for all e < n together with global L1 factoring (transitive_action_forces_uniform_weights_general).",
+  "statement_sha256": "56a3325ca1ac19f15f7fc5b8cade6bb38921d62b79552cf902d58064e4d47ace",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "orbitwise-l1-weights-on-edge-cochains",
+      "role": "primary",
+      "statement_sha256": "56a3325ca1ac19f15f7fc5b8cade6bb38921d62b79552cf902d58064e4d47ace",
+      "system": "MSC2020"
+    },
+    {
+      "code": "46",
+      "key": "functional-analysis",
+      "label": "Functional analysis",
+      "review_slug": "orbitwise-l1-weights-on-edge-cochains",
+      "role": "secondary",
+      "statement_sha256": "56a3325ca1ac19f15f7fc5b8cade6bb38921d62b79552cf902d58064e4d47ace",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "orbitwise-l1-weights-on-edge-cochains",
+      "role": "secondary",
+      "statement_sha256": "56a3325ca1ac19f15f7fc5b8cade6bb38921d62b79552cf902d58064e4d47ace",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two individual swaps constrain one pair of weights each. Taken together they force uniform weights on the three edges, with additional stated orbit decompositions.",
+    "reviewed_statement_sha256": "56a3325ca1ac19f15f7fc5b8cade6bb38921d62b79552cf902d58064e4d47ace",
+    "slug": "orbitwise-l1-weights-on-edge-cochains",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Orbit-Decomposed Automorphism-Invariant L1 Cochain Weights on 3-Edge and General n-Edge Cochains (OQ-07 / RT-11)"
+}

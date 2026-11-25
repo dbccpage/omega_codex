@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-117::extends_to::DER-10539",
+  "edge_terms_docs": [],
+  "from_id": "DER-117",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Records the Cramer residual identities beside the fibre criterion at DER-117.",
+  "note_sha256": "7620d0016df4e3d23402a5e8908700a59564fecead4e5dfb338d4e744db3dc71",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10539"
+}

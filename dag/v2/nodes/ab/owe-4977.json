@@ -1,0 +1,65 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4977",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4977",
+  "incoming_edge_ids": [
+    "EDGE::DER-34977::extends_to::OWE-4977",
+    "EDGE::DER-38::motivates_bridge::OWE-4977",
+    "EDGE::OWE-3000::supplies_terms::OWE-4977"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-34977. Recovered claim (low value): A factor through coarsen o fine lifts to a factor through fine; hence no factor through fine implies none through any coarsening (also for fiber invariance and quotient descent). Legacy source: lean4/ShadowBoundary.lean:coarsened_factor_lifts_to_refinement,no_coarsened_factor_if_no_refinement_factor,coarsening_cannot_repair_shadow_collision. Listed in the legacy claim map legacy_2026-11-10/PFP-43.map.json as PFP-43/coarsening-antitone; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "17dad4eb74bdafdd9ef2b5c90b41df72fdea38f2f6a79efbd875eba4a7560350",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "failure-of-fine-fibre-invariance-persists-under-coarsening",
+      "role": "primary",
+      "statement_sha256": "17dad4eb74bdafdd9ef2b5c90b41df72fdea38f2f6a79efbd875eba4a7560350",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-34977",
+      "edge_note_sha256": "ab708a0189a6e0b9ad7d82b62cf1bf4e7a06af1b07a7e563e6d76eef47e6e4c4",
+      "statement_sha256": "78b655d398aa5a606a779c0c95cff5591f701123f1629661bdcc4ec2a0355a16"
+    },
+    "rationale": "The historical claim covers both quotient descent and invariance. A coarser factor or invariant would restrict to one for the original readout.",
+    "reviewed_statement_sha256": "17dad4eb74bdafdd9ef2b5c90b41df72fdea38f2f6a79efbd875eba4a7560350",
+    "slug": "failure-of-fine-fibre-invariance-persists-under-coarsening",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A factor through coarsen o fine lifts to a factor through fine; hence no factor through fine implies none …"
+}

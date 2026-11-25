@@ -1,0 +1,133 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ComplexGrowth.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ComplexGrowth",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_complex_growth_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "14bbbe2b01df9e12fa315a7a6cfa9cd52493c9640c2bbdcafebb04d53c7bf9d2",
+      "theorems": [
+        "sumOver_nil",
+        "sumOver_cons",
+        "sumOver_append",
+        "sumOver_nonneg",
+        "sumOver_le_of_sublist",
+        "qabs_nonneg",
+        "qabs_add_le",
+        "weight_mul_qabs_nonneg",
+        "restriction_mass_le",
+        "restriction_mass_le_sublist",
+        "phi_le_of_restriction",
+        "restriction_phi_le",
+        "subdivision_residual_eq",
+        "subdivision_phi_eq"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "49cfc6245a78710f6bb1a81e36d33b1b827097ffe558aa0286fae98d100169b4",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0671_wdp_sc24_complex_growth_subdivision_residual_invariance.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c69d71ce633ad2c0b035de0a64997e9882abd0af9f38a546a922e90d29944738",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_standalone_calculi/calculi.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PGW-WDP-SC24-COMPLEX-GROWTH",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0671",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0671",
+    "EDGE::TFQ-0670::derives::TFQ-0671"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0672"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0670"
+    ],
+    "primary_rust_module": "code/rust/src/wdp_standalone_calculi/calculi.rs",
+    "stage": "06_wdp",
+    "uuid": "babf6243-4731-537b-b461-b1c19f4e40d2"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0671::derives::TFQ-0672",
+    "EDGE::TFQ-0671::motivates_bridge::OWE-4850"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp sc24 complex growth subdivision residual invariance formalizes exact relations verified by Lean theorems sumOver_append, sumOver_nonneg over declared finite carriers.",
+  "statement_sha256": "9ef3f3c6ef659c9e8bdc263a3114719a727f6b9159b0a7b0b7d065a0c6fee292",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "cochain-restriction-cost-bound-and-subdivision-invariance",
+      "role": "primary",
+      "statement_sha256": "9ef3f3c6ef659c9e8bdc263a3114719a727f6b9159b0a7b0b7d065a0c6fee292",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "cochain-restriction-cost-bound-and-subdivision-invariance",
+      "role": "secondary",
+      "statement_sha256": "9ef3f3c6ef659c9e8bdc263a3114719a727f6b9159b0a7b0b7d065a0c6fee292",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite nonnegative sums decrease under restriction. The stated subdivision preserves the residual and its quotient mass.",
+    "reviewed_statement_sha256": "9ef3f3c6ef659c9e8bdc263a3114719a727f6b9159b0a7b0b7d065a0c6fee292",
+    "slug": "cochain-restriction-cost-bound-and-subdivision-invariance",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Sc24 Complex Growth Subdivision Residual Invariance"
+}

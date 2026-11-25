@@ -1,0 +1,78 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b985e3e4ab9a12c79a7a0a15909dda77f3d2bd0a3664a397c6f7492b3fa6dd96",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9f90245e32053dcad60e3e53702c254dc9e4f24a1b06f8ae82620e29b60b116d",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_succession/owe_38_split_number_clique_size_lower_bound.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "SPLIT-NUMBER-CLIQUE-SIZE-LOWER-BOUND",
+  "defines_terms": [
+    "split_colouring_domain_terms"
+  ],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "split_colouring_domain_terms"
+  ],
+  "id": "OWE-38",
+  "incoming_edge_ids": [
+    "EDGE::DER-147::motivates_bridge::OWE-38",
+    "EDGE::DER-16103::extends_to::OWE-38"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-38::motivates_bridge::OWE-4737"
+  ],
+  "research_map_refs": [
+    "N04",
+    "N08"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16103 on the stated terms. On the carrying-map state every list of distinct mutually joined terms needs at least its length in colours. Thus the bound holds for every least split. The pentagon has maximum clique size two and least split three. Historical obligation: OWED: For a state s and a list of m distinct terms such that every two of them are joined by an asserted pair of s (in either order), every k with Split s k satisfies m <= k, hence LeastSplit s k gives m <= k. Task: colour the terms of s so that no asserted pair lies inside one class; comparison class: colourings c from Nat to Fin k; cost measure: the number of classes k. DER-147 carries the monotonicity of the least split number along changes without removal (split_mono, least_split_mono), that no colouring into zero classes exists (split_zero_false), the fixtures where the number rises or falls (fixture_split_rises, fixture_removal_lowers_split) and the least split numbers of the path and of the triangle (least_split_path, least_split_tri); it states no lower bound in terms of cliques and no matching upper bound. Source: the OPEN line of the CarryingMapObstruction module; H3V7N5QF@e38945d paper/second/paper.md D13 states monotonicity only and no clique statement was found there, so this is not a legacy open cell; WAVE3_REPORT.md section 8 (CarryingMapObstruction). Admission: the colouring is of all of Nat and only endpoints of asserted pairs are tested, as in the module. Discharge: a core-only Lean theorem of the stated bound (for example by pigeonhole on a colouring restricted to the clique), with a fixture where the bound is strict; the triangle case, where it is attained, is already least_split_tri.",
+  "statement_sha256": "30a0fc9f62bd0a064a8c360ff36688213accc1754ce3c23438b8d283cac142c2",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "clique-colour-lower-bound-and-strict-five-cycle-control",
+      "role": "primary",
+      "statement_sha256": "30a0fc9f62bd0a064a8c360ff36688213accc1754ce3c23438b8d283cac142c2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "clique-colour-lower-bound-and-strict-five-cycle-control",
+      "role": "secondary",
+      "statement_sha256": "30a0fc9f62bd0a064a8c360ff36688213accc1754ce3c23438b8d283cac142c2",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A clique uses at least its size in colours, and the named pentagon gives the strict comparison.",
+    "reviewed_statement_sha256": "30a0fc9f62bd0a064a8c360ff36688213accc1754ce3c23438b8d283cac142c2",
+    "slug": "clique-colour-lower-bound-and-strict-five-cycle-control",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Clique-Size Lower Bound on the Split Number of a State of the Carrying-Map Change System"
+}

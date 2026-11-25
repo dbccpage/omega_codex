@@ -1,0 +1,138 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/CountingFailure.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.CountingFailure",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_counting_failure_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "2762d26882831501f3c1c3f4ab2cbdfb17a5f441a121be31a801172757ca5c92",
+      "theorems": [
+        "tbl_nonneg",
+        "tbl_normalised",
+        "marginal_first",
+        "marginal_second",
+        "readout_reaches_four",
+        "counting_defect_two_sector"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "3d8c72b140eb00210ba4690133a3c95194dce5178589518787fda78a13418739",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/src/bin/check_one_way_of_seeing.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_one_way_of_seeing"
+    },
+    {
+      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/information.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_information"
+    },
+    {
+      "content_sha256": "ef9aec8777668dd13add434edf4552acc3da0c3b0738d47cdc78cf386161bc67",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/counting_account.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "3d6752cfaa82b5e80f0c71833f85172c618d27fa2f0e3052b4a6fe94420387bb",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_77_wdp_counting_account_ceiling_four_and_defect.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "WDP-COUNTING-ACCOUNT-CEILING-FOUR-AND-DEFECT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S5_additive_cost_target"
+  ],
+  "id": "DER-77",
+  "incoming_edge_ids": [
+    "EDGE::DER-48::derives::DER-77",
+    "EDGE::DER-76::derives::DER-77",
+    "EDGE::OWE-01::supplies_terms::DER-77",
+    "EDGE::OWE-03::supplies_terms::DER-77"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-77::derives::DER-79"
+  ],
+  "research_map_refs": [
+    "N20",
+    "RT-11"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Constructive Lean 4.33.0 formalization in WitnessedDifference.CountingFailure (Slice S2, 6 theorems, zero placeholders, zero Classical.choice): exhibits an explicit two-setting integer table over declared denominator 4 with nonnegative entries, normalised totals, and even marginals that reaches four-probe total 16/4 = 4, alongside the +4 two-sector counting capacity defect (tbl_nonneg, tbl_normalised, marginal_first, marginal_second, readout_reaches_four, counting_defect_two_sector).",
+  "statement_sha256": "7a2f593eded9009eb23ef470cdad172cf4a0aa3c0ab4854ac92ef410ee460a76",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "normalized-two-setting-counting-table-reaches-four",
+      "role": "primary",
+      "statement_sha256": "7a2f593eded9009eb23ef470cdad172cf4a0aa3c0ab4854ac92ef410ee460a76",
+      "system": "PhySH"
+    },
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "normalized-two-setting-counting-table-reaches-four",
+      "role": "secondary",
+      "statement_sha256": "7a2f593eded9009eb23ef470cdad172cf4a0aa3c0ab4854ac92ef410ee460a76",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "normalized-two-setting-counting-table-reaches-four",
+      "role": "secondary",
+      "statement_sha256": "7a2f593eded9009eb23ef470cdad172cf4a0aa3c0ab4854ac92ef410ee460a76",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A finite normalized table with even marginals attains the algebraic four-probe value. The declared counting comparison yields a positive capacity defect.",
+    "reviewed_statement_sha256": "7a2f593eded9009eb23ef470cdad172cf4a0aa3c0ab4854ac92ef410ee460a76",
+    "slug": "normalized-two-setting-counting-table-reaches-four",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Two-Setting Counting Readout Reaches Algebraic Ceiling 4 with +4 Capacity Defect"
+}

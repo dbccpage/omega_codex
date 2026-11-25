@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6306",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6306",
+  "incoming_edge_ids": [
+    "EDGE::DER-36306::extends_to::OWE-6306",
+    "EDGE::DER-72::motivates_bridge::OWE-6306",
+    "EDGE::OWE-3000::supplies_terms::OWE-6306"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-36306. Recovered claim (low value): If demands C w = [] and the growth_generates hypotheses hold, demands C (grow w d) != []: a discharged state is not absorbing under growth. Legacy source: research/standing_commitment/lean/StandingCommitment/Commitment.lean:fixpoint_reopens. Listed in the legacy claim map legacy_2026-11-09/L57-research-23.map.json as L57-research-23/sc-fixpoint-reopens; main carries only a special case or weaker form (DER-72). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "90b906d35dd0241d4f44ff10983d4c7c80e25206687aac9dcdaabf97eb362bef",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "growth-can-reopen-an-empty-demand-list",
+      "role": "primary",
+      "statement_sha256": "90b906d35dd0241d4f44ff10983d4c7c80e25206687aac9dcdaabf97eb362bef",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "growth-can-reopen-an-empty-demand-list",
+      "role": "secondary",
+      "statement_sha256": "90b906d35dd0241d4f44ff10983d4c7c80e25206687aac9dcdaabf97eb362bef",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-36306",
+      "edge_note_sha256": "5c77a20b5e5fb54c42fca0c379513eca55bca32af65f356db337144e53708d0c",
+      "statement_sha256": "293a9a5d7c5bf612aee0dc415cf7d165e3c3d261cf9f02131c73c91ea7f5c95a"
+    },
+    "rationale": "On the original growth terms, adding the indicated datum makes the previously empty demand list nonempty.",
+    "reviewed_statement_sha256": "90b906d35dd0241d4f44ff10983d4c7c80e25206687aac9dcdaabf97eb362bef",
+    "slug": "growth-can-reopen-an-empty-demand-list",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "If demands C w = [] and the growth_generates hypotheses hold, demands C (grow w d) != []: a discharged …"
+}

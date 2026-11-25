@@ -1,0 +1,111 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/ProjectionObstruction/Factorization/AuthorizationBoundary.lean",
+      "kind": "lean_decl",
+      "module": "ProjectionObstruction.Factorization.AuthorizationBoundary",
+      "receipt_path": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_factorization_authorization_boundary_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a4acbe3b6174807b8ca5ac186852a0a62f1679b6a137359e7a956413ccf9c872",
+      "theorems": [
+        "no_report_decision",
+        "report_decision_if_fiber_constant",
+        "negative_fiber",
+        "negative_model",
+        "positive_fiber_constant",
+        "positive_model",
+        "extra_recovers_negative"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "69313a64051912a673d6acfbf14ff5ed2b613773147fb16eadaf9225ffb7bd6a",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/tfq_0325_primitive_difference_walk_distinct_from_paper_0.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4ee7e6c4c2ecc211423af53cccf0328554fbb566b1af0d53916b66d433afaa8f",
+      "kind": "local_disk",
+      "path": "code/rust/src/po/receipts.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "catalogue-record",
+  "code": "PGW-FO-PD-DISTINCT-FROM-P0",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0325",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0325",
+    "EDGE::TFQ-0324::derives::TFQ-0325"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0326"
+    ],
+    "claim_type": "OPEN_OBLIGATION",
+    "parents": [
+      "TFQ-0324"
+    ],
+    "primary_rust_module": "code/rust/src/po/receipts.rs",
+    "stage": "03_finite_obstruction",
+    "uuid": "254c02f6-a6c9-5ecc-acfb-53d7b4318187"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0325::derives::TFQ-0326"
+  ],
+  "research_map_refs": [
+    "N08",
+    "RT-03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The Primitive Difference walk tracks minimal carrier state transitions, whereas Paper PO-000 establishes the factorized state projection obstruction calculus.",
+  "statement_sha256": "94b2ffcca54482f9f24725e93d9d6b16451c2d2eeec8dc91822f80a349bce8d8",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "TFQ-0319",
+      "statement_sha256": "2525e092e2c3103b458dea0a8a6ab22d0c1bf0e09fa3ff99c67f9617e751c09c"
+    },
+    "rationale": "This is a scope comparison between a transition walk and PO-000. It indexes their difference in subject without asserting a shared mathematical result.",
+    "reviewed_statement_sha256": "94b2ffcca54482f9f24725e93d9d6b16451c2d2eeec8dc91822f80a349bce8d8",
+    "slug": "primitive-walk-and-projection-paper-scope",
+    "status": "CURRENT",
+    "topic_review": "reviewed-catalogue-record"
+  },
+  "title": "Primitive Difference Walk Distinct From Paper 0"
+}

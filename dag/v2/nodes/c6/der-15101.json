@@ -1,0 +1,112 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/ClassicalActionWave.lean",
+      "kind": "lean_decl",
+      "module": "ClassicalActionWave",
+      "receipt_path": "dag/derivations/integration/tfqm/evidence/classical_action_wave_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "832f3d7b514555ec0076293eb47ec5d1dff7979d4e983b628552e3f4e3f90925",
+      "theorems": [
+        "residual_add",
+        "residual_sum",
+        "branch_sum_solves",
+        "branch_sum_solves_iff"
+      ]
+    },
+    {
+      "content_sha256": "58a453412e10c5b87ae16939e465f47920dc848d03b113203e41ebdc75b88aae",
+      "kind": "local_disk",
+      "path": "code/rust/src/classical_action_wave/lib.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "4d21d1e02cbc3d7033c4930a96c9ce9e0292f33d8c2303217141ccf5df57f409",
+      "kind": "local_disk",
+      "path": "code/rust/src/classical_action_wave/cases.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "0ebf47b981869ec80369b5df11397ff134cab67b62bcd4aabfcb7513d03839ad",
+      "kind": "local_disk",
+      "path": "code/rust/src/classical_action_wave/wave.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "bc594104dda98de5161566dd2acbf34f97775e7ee333eed258c7817192efb071",
+      "kind": "local_disk",
+      "path": "code/rust/src/classical_action_wave/laurent.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "63f46d665b42a29f3c7f726093b44380da2599f415968c8856a17c146fd27974",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/tfqm/classical_action_wave.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "TFQM-CLASSICAL-ACTION-WAVE-BRANCH-SUM",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-15101",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-15101"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N20",
+    "N23"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On a supplied commutative ring with time and one spatial derivation and fixed coefficients I, h, mi and V, the doubled wave residual of a finite branch sum equals the sum of its individual residuals. The summed wave has zero residual exactly when the individual residuals sum to zero. In particular, a finite sum of zero-residual waves has zero residual.",
+  "statement_sha256": "56045494e9d22d403fdd60ca8d2d0014016b944837659c061679fe4edf8282ba",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "645b6143-f550-4fbd-9800-3a1da372088f",
+      "key": "schrodinger-equation",
+      "label": "Schroedinger equation",
+      "review_slug": "linearity-of-the-wave-residual-for-finite-branch-sums",
+      "role": "primary",
+      "statement_sha256": "56045494e9d22d403fdd60ca8d2d0014016b944837659c061679fe4edf8282ba",
+      "system": "PhySH"
+    },
+    {
+      "code": "35",
+      "key": "differential-equations",
+      "label": "Partial differential equations",
+      "review_slug": "linearity-of-the-wave-residual-for-finite-branch-sums",
+      "role": "secondary",
+      "statement_sha256": "56045494e9d22d403fdd60ca8d2d0014016b944837659c061679fe4edf8282ba",
+      "system": "MSC2020"
+    },
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "linearity-of-the-wave-residual-for-finite-branch-sums",
+      "role": "secondary",
+      "statement_sha256": "56045494e9d22d403fdd60ca8d2d0014016b944837659c061679fe4edf8282ba",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Over the supplied ring and derivations, the summed residual equals the sum of the branch residuals. A finite sum of individual solutions has zero residual.",
+    "reviewed_statement_sha256": "56045494e9d22d403fdd60ca8d2d0014016b944837659c061679fe4edf8282ba",
+    "slug": "linearity-of-the-wave-residual-for-finite-branch-sums",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Finite classical-action wave branch sums"
+}

@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6082",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6082",
+  "incoming_edge_ids": [
+    "EDGE::DER-214::motivates_bridge::OWE-6082",
+    "EDGE::OWE-3000::supplies_terms::OWE-6082"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): LggrGluingAdapter on 3,000 traces labelled 300 (H6, length-mismatched lists) NegativeGluingDefect_LocalGreenGlobalRed yet returned detector_adequacy_certified=true with no failures. Legacy source: pfp/documentation/detector_adequacy/results/stage_a_2026-10-15/README.md:LGGR adapter flag. Listed in the legacy claim map legacy_2026-11-10/PFP-27.map.json as PFP-27/da-lggr-adapter-flag-unsound; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "41a71086f2c73dc76c389b5446eb9f67fbc0aec9bf44216fd3315a4d42e85511",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "detector-adequacy-flag-survives-negative-gluing-verdicts",
+      "role": "primary",
+      "statement_sha256": "41a71086f2c73dc76c389b5446eb9f67fbc0aec9bf44216fd3315a4d42e85511",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "detector-adequacy-flag-survives-negative-gluing-verdicts",
+      "role": "secondary",
+      "statement_sha256": "41a71086f2c73dc76c389b5446eb9f67fbc0aec9bf44216fd3315a4d42e85511",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The adapter reports the negative defect on 300 cases and still sets its adequacy bit. The census is a counterexample to using that bit alone.",
+    "reviewed_statement_sha256": "41a71086f2c73dc76c389b5446eb9f67fbc0aec9bf44216fd3315a4d42e85511",
+    "slug": "detector-adequacy-flag-survives-negative-gluing-verdicts",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LggrGluingAdapter on 3,000 traces labelled 300 (H6, length-mismatched lists) …"
+}

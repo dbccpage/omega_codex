@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-52::extends_to::DER-10537",
+  "edge_terms_docs": [],
+  "from_id": "DER-52",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Records the ranking and cochain numerals beside the coboundary obstruction at DER-52.",
+  "note_sha256": "2d392847814b9b3f54f348e9e3149831e3bd35aa201ca0b149f086c355d70b5a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10537"
+}

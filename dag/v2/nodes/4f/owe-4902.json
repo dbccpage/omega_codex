@@ -1,0 +1,69 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "5d38a734a1c0e373a357dbf4d58969ea8d5df5ac7a4c2c13b2711859a1a6919e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "0f9bcc5054719a028f0a162c08007a24745da6c5e3f63e3866c8f939b967686a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4902",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4902",
+  "incoming_edge_ids": [
+    "EDGE::DER-34902::extends_to::OWE-4902",
+    "EDGE::OWE-07::motivates_bridge::OWE-4902",
+    "EDGE::OWE-3000::supplies_terms::OWE-4902"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-34902. For every natural n, the direct proof of (n == n) = true has empty axiom dependencies. The generic reflexivity proof of the identical proposition reports propext, Classical.choice and Quot.sound on Lean 4.33.0. Historical intake: Recovered claim (low value): 19L57G1 legacy result not carried: axiom report is not a lower bound (beq trap). Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "8069d33f964f06b5da671524fc9ca698986d6429244d7af3e60c2285b721e45b",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "distinct-axiom-reports-for-identical-boolean-equality",
+      "role": "primary",
+      "statement_sha256": "8069d33f964f06b5da671524fc9ca698986d6429244d7af3e60c2285b721e45b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03F",
+      "key": "proof-theory",
+      "label": "Proof theory and constructive mathematics",
+      "review_slug": "distinct-axiom-reports-for-identical-boolean-equality",
+      "role": "secondary",
+      "statement_sha256": "8069d33f964f06b5da671524fc9ca698986d6429244d7af3e60c2285b721e45b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "matching_source": "DER-34902",
+    "rationale": "Inherited subject classification from discharged source DER-34902.",
+    "reviewed_statement_sha256": "8069d33f964f06b5da671524fc9ca698986d6429244d7af3e60c2285b721e45b",
+    "slug": "distinct-axiom-reports-for-identical-boolean-equality",
+    "status": "CURRENT",
+    "topic_review": "identical-claim-text"
+  },
+  "title": "19L57G1 legacy result not carried: axiom report is not a lower bound (beq trap)."
+}

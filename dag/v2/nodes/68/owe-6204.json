@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6204",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6204",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-6204",
+    "EDGE::OWE-49::motivates_bridge::OWE-6204"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): freshPart n = (x^n - 1) divided by fresh parts of proper divisors via monic integer division (cyclotomic polynomial); defined in core Lean with List Int polynomials and fuel. Legacy source: research/fresh_characters/lean/FreshCharacters/FreshPart.lean:freshPart,layerDiff,pdivmod,freshPoly,reduceMod. Listed in the legacy claim map legacy_2026-11-09/L57-research-07.map.json as L57-research-07/fc-fresh-part-poly; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ec3a120b07d4cf80fe0c001f779e5aac1046098e9b4510cf1d2d4d6d21b9dd87",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "cyclotomic-fresh-part-by-monic-divisor-recursion",
+      "role": "primary",
+      "statement_sha256": "ec3a120b07d4cf80fe0c001f779e5aac1046098e9b4510cf1d2d4d6d21b9dd87",
+      "system": "MSC2020"
+    },
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "cyclotomic-fresh-part-by-monic-divisor-recursion",
+      "role": "secondary",
+      "statement_sha256": "ec3a120b07d4cf80fe0c001f779e5aac1046098e9b4510cf1d2d4d6d21b9dd87",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03D",
+      "key": "computability",
+      "label": "Computability and recursion theory",
+      "review_slug": "cyclotomic-fresh-part-by-monic-divisor-recursion",
+      "role": "secondary",
+      "statement_sha256": "ec3a120b07d4cf80fe0c001f779e5aac1046098e9b4510cf1d2d4d6d21b9dd87",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The construction uses integer polynomial lists and divides by the proper-divisor parts. Fuel bounds the recursive implementation.",
+    "reviewed_statement_sha256": "ec3a120b07d4cf80fe0c001f779e5aac1046098e9b4510cf1d2d4d6d21b9dd87",
+    "slug": "cyclotomic-fresh-part-by-monic-divisor-recursion",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "freshPart n = (x^n - 1) divided by fresh parts of proper divisors via monic integer division (cyclotomic …"
+}

@@ -1,0 +1,89 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "dfbee33883b81f80257637c8cbe63de1308937bea6d5ad99beca003fc9e5fb98",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_snf_retirement_m3"
+    },
+    {
+      "content_sha256": "361d1b4828866c6bdd9c3d96fba652dc20071969a75c71787ac55e3a615be6fd",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "28b36aab9faf7fb9d511057986bd09ff8a6c791adc6796761a7833334f7bf36f",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a4e543ed8a93a4dfd59d6274dca1d5866824462349ca38f27989cca239844fb1",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/geometry.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "SNF-M3-RPNF-REPLAY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "snf_retirement_intake_2026_11_17"
+  ],
+  "id": "OWE-7115",
+  "incoming_edge_ids": [
+    "EDGE::DER-10052::motivates_bridge::OWE-7115",
+    "EDGE::DER-16203::extends_to::OWE-7115",
+    "EDGE::DER-250::motivates_bridge::OWE-7115",
+    "EDGE::OWE-7999::supplies_terms::OWE-7115"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The contract nf.derivation.rpnf declares this proof obligation, whitespace collapsed: id rpnf.replay_is_deterministic, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. equal_history_replay gives identical replay for equal event lists from a common state. Discharged by DER-16203.",
+  "statement_sha256": "8b31af8ccda951dfa738c6865c03e20176235e39b4ea7c6a73dc151a1227cf61",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "equal-histories-give-equal-replay",
+      "role": "primary",
+      "statement_sha256": "8b31af8ccda951dfa738c6865c03e20176235e39b4ea7c6a73dc151a1227cf61",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "equal-histories-give-equal-replay",
+      "role": "secondary",
+      "statement_sha256": "8b31af8ccda951dfa738c6865c03e20176235e39b4ea7c6a73dc151a1227cf61",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16203",
+      "edge_note_sha256": "235596995aa443654139dfc9763c5f1b42f1bb2b073843234fc051784ba0f3b0",
+      "statement_sha256": "881b9f97998381e94ccb2a0e1922e708c36ad9e9c5b7261b47e89345d2f5a913"
+    },
+    "rationale": "The contract concerns equal event histories from a common state. Database dependencies and quadrature are separate results registered under DER-16203.",
+    "reviewed_statement_sha256": "8b31af8ccda951dfa738c6865c03e20176235e39b4ea7c6a73dc151a1227cf61",
+    "slug": "equal-histories-give-equal-replay",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Open RPNF obligation on deterministic replay"
+}

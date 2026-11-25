@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-50::extends_to::DER-114",
+  "edge_terms_docs": [],
+  "from_id": "DER-50",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "generalises the 4-cycle weighted_l1_unique_minimal_mass_concentration to every k and to signed residuals, without importing it",
+  "note_sha256": "b9d5b23d121949e72c5bb50fb19aa521f19d8adfd62c8ad763bdb87458f991bb",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-114"
+}

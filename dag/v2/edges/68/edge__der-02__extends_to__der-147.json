@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-02::extends_to::DER-147",
+  "edge_terms_docs": [],
+  "from_id": "DER-02",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Sits beside the closure and merger algebra without importing it; adds the change system without removal.",
+  "note_sha256": "7e99ef4be89004c7c7761350adf2d1e6ea422acffd0c9a654e28dca15d0abc00",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-147"
+}

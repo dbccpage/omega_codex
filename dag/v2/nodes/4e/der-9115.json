@@ -1,0 +1,130 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "file": "lean4/WitnessedDifference/LggrINgdExposure.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.LggrINgdExposure",
+      "receipt_path": "dag/derivations/09_information/der_9115/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "7fcc1552e4e8b855364e3e5c6493cdfb3adbd45f6fdfb9085443c797699a6c67",
+      "theorems": [
+        "pointwise_local_green_iff_lgg_or_ngd",
+        "local_pass_count_eq_lgg_count_plus_ngd_count",
+        "ngd_count_le_local_pass_count",
+        "local_pass_count_zero_implies_ngd_count_zero",
+        "ngd_count_positive_implies_local_pass_count_positive",
+        "E11_ngd_bounded_by_local_pass_count",
+        "source_bound_from_omega",
+        "source_lgg",
+        "source_lgg_count"
+      ]
+    },
+    {
+      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/information.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_information"
+    },
+    {
+      "bound_sha256": "b1dd41460b90b16899993b2b9210a5bfed4d2e098db7f51c6dd2806b32e3fdb3",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_lggr_ngd_exposure.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_ngd_exposure.json",
+      "role": "rust_check",
+      "target": "test:test_lggr_ngd_exposure"
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "content_sha256": "24e5dc992fc68014836278d72ed1fc60e2875e2652d968c9c99392fa4bd055b9",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/lggr_ngd_exposure.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "5f3e086289b846d9d377ca88e44bbeb0266353402b3c5674bf5e1bdffb719c3e",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9115_lggr_i_e11_ngd_exposure.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "09034c6d2217d43debe9cdc8f7ad2af1b55dcd7d8cbad2ca676f9e69a421e67c",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9115/evidence/source_custody.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "LGGR-I-E11-NGD-EXPOSURE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9115",
+  "incoming_edge_ids": [
+    "EDGE::DER-162::derives::DER-9115",
+    "EDGE::DER-9105::derives::DER-9115",
+    "EDGE::DER-9106::derives::DER-9115",
+    "EDGE::DER-9110::derives::DER-9115",
+    "EDGE::DER-9114::derives::DER-9115",
+    "EDGE::OWE-01::supplies_terms::DER-9115"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9115::derives::DER-9116",
+    "EDGE::DER-9115::derives::DER-9131"
+  ],
+  "research_map_refs": [
+    "N18",
+    "N28",
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Complete E11 local exposure decomposition and NGD bound for arbitrary finite occurrence lists. The source definitions, four matching leaf proof terms and full root delegation are retained unchanged after LF normalization. The one original count induction and entire leaf remain preserved and replayed historically; its unchanged active statement has an explicit constructive induction. The bound is also transported from the current Omega theorem through exact E1/E2 adapters, and exact LGG predicate/count maps are retained. Nine active declarations are checked: three axiom-free and six using only propext and Quot.sound. Rust directly counts local, locally-and-globally-green and NGD occurrences, checks the additive split and overflow, and retains an undefined conditional NGD rate when local-pass count is zero. Positive denominators use exact rational values, cross-checked with E1. Actual Lean source/Omega execution reuses the paired E6/E2 occurrence tables on all 37449 ordered lists through length five, including empty inputs, repeated occurrences and positive/zero exposure implications. Arithmetic admission alone does not identify actual traces. No empirical evaluator adequacy, nonbinary input or complete publication-migration claim.",
+  "statement_sha256": "1294f93895b0681b444affcbab3a8a96b9166aef28bb2ada1266d9d33cf244bf",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "local-pass-exposure-split-and-negative-defect-count-bound",
+      "role": "primary",
+      "statement_sha256": "1294f93895b0681b444affcbab3a8a96b9166aef28bb2ada1266d9d33cf244bf",
+      "system": "MSC2020"
+    },
+    {
+      "code": "62",
+      "key": "statistics",
+      "label": "Statistics",
+      "review_slug": "local-pass-exposure-split-and-negative-defect-count-bound",
+      "role": "secondary",
+      "statement_sha256": "1294f93895b0681b444affcbab3a8a96b9166aef28bb2ada1266d9d33cf244bf",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Local passes split into joint-green and negative-defect occurrences. The count bound is arbitrary-list and the conditional rate has a positive-exposure domain.",
+    "reviewed_statement_sha256": "1294f93895b0681b444affcbab3a8a96b9166aef28bb2ada1266d9d33cf244bf",
+    "slug": "local-pass-exposure-split-and-negative-defect-count-bound",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR I E11: NGD exposure decomposition and local-pass bound"
+}

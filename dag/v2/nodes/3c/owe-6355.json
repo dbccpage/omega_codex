@@ -1,0 +1,60 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6355",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6355",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-6355"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): All six packets: \"Exact checker (Rust)\" is Python importing reference_solver code; hidden sets are below spec after the 2026-09-29 hygiene cut (e.g. C024 28/30 base, 1 real trap of 6 -> 0). Legacy source: workflows/tasks/certified_challenges/c02[4-9]*/judge_packet/checkers/*.py; tests/test_*judge_set_hygiene.py. Listed in the legacy claim map legacy_2026-11-10/PFP-46.map.json as PFP-46/c024-c029-packet-hygiene; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "4d88837975a170a801db7118d823700f220a769bdc3e3ff578824ad22d119bd5",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "quantum-challenge-packet-checker-language-and-hidden-case-audit",
+      "role": "primary",
+      "statement_sha256": "4d88837975a170a801db7118d823700f220a769bdc3e3ff578824ad22d119bd5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "quantum-challenge-packet-checker-language-and-hidden-case-audit",
+      "role": "secondary",
+      "statement_sha256": "4d88837975a170a801db7118d823700f220a769bdc3e3ff578824ad22d119bd5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The audit compares shipped Python checks and case sets with the Rust and coverage claims across the six packets.",
+    "reviewed_statement_sha256": "4d88837975a170a801db7118d823700f220a769bdc3e3ff578824ad22d119bd5",
+    "slug": "quantum-challenge-packet-checker-language-and-hidden-case-audit",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "All six packets: \"Exact checker (Rust)\" is Python importing reference_solver code; hidden sets are below …"
+}

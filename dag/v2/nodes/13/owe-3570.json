@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "90d53b795bc89dedd5ecb4616663b75b4459a6ceeaa50dfc94b22b0939c2d627",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a36b963bb67660b15665c69ea3e685dfc17343975f14947f7f447999dcbbda94",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/shortlist_44/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3570",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3570",
+  "incoming_edge_ids": [
+    "EDGE::DER-16412::extends_to::OWE-3570",
+    "EDGE::DER-16::motivates_bridge::OWE-3570",
+    "EDGE::OWE-3000::supplies_terms::OWE-3570"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16412. Recovered claim (medium value): ControllerCategory: in the 1024-controller class (128 live) the simulation category has no initial object (no_initial_ctrl, sims_never_unique); genesis-preserving refinement not globally unique (strict_not_unique). Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), ControllerCategory row. A check exists (lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ControllerCategory.lean:no_initial_ctrl) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "96469ce96e8fc66762586118a06519481946e2648ba1251ea1ba45c14a810350",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "controller-simulation-initiality-obstruction",
+      "role": "primary",
+      "statement_sha256": "96469ce96e8fc66762586118a06519481946e2648ba1251ea1ba45c14a810350",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "controller-simulation-initiality-obstruction",
+      "role": "secondary",
+      "statement_sha256": "96469ce96e8fc66762586118a06519481946e2648ba1251ea1ba45c14a810350",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "controller-simulation-initiality-obstruction",
+      "role": "secondary",
+      "statement_sha256": "96469ce96e8fc66762586118a06519481946e2648ba1251ea1ba45c14a810350",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16412",
+      "edge_note_sha256": "6c728d7701379c9f6831c9793297460ea45544bb87fe6418f2a223530ceb63ef",
+      "statement_sha256": "32a2ae00bdabd4856e4076ea47fa9e52825960c1f4bcf3df529489f7efcc2e4d"
+    },
+    "rationale": "The original obligation and its recorded result both concern controller simulation initiality obstruction.",
+    "reviewed_statement_sha256": "96469ce96e8fc66762586118a06519481946e2648ba1251ea1ba45c14a810350",
+    "slug": "controller-simulation-initiality-obstruction",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "ControllerCategory: in the 1024-controller class (128 live) the simulation category has no initial object …"
+}

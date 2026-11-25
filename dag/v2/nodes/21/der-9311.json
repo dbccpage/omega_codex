@@ -1,0 +1,105 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/H3DischargeNinth.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.H3DischargeNinth",
+      "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_ninth.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "9d00848e7de447f5572bb4c730aa72a039cb9f46566f6d44fcbb3caf0c52ae08",
+      "theorems": [
+        "past_total_bound",
+        "fixed_term_at_eight",
+        "series_through_five_not_the_other",
+        "Reach.zero_eq",
+        "one_term_reached",
+        "one_term_not_zero",
+        "one_term_fewest_is_size",
+        "eighth_formula_fails_on_one_term",
+        "rename_preserves_size"
+      ]
+    },
+    {
+      "bound_sha256": "a25a39401b6f20121dc2a370992127ac1850811e9db42d3ef5bac5ced361b3c2",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/tests/h3_discharge_ninth.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:h3_discharge_ninth"
+    },
+    {
+      "content_sha256": "f46be4df081cdfdd269a890828590b09095f0c3c9de74554393ddf155029b7d0",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9311_ninth.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "H3-NINTH-TWO-TERM-COUNT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9311",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9311"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_ninth."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9311::motivates_bridge::OWE-5008"
+  ],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On the ninth pin carrier, the fewest changes from the empty state to the one-term state equal that state size, the two-term count at 7 is 1716 and at 8 is 3235, and the series of that count through total 5 is not the other recorded series. Task: count two-term writings past the bound used by the other series. Comparison class: the shipped relation-orbit count at bounds 2 and 8, and the closed two-term count. Cost: the size of the one-term state, which is the fewest changes. The count is not the twenty-fourth two-term orbits.",
+  "statement_sha256": "46d364bbb85852feb9a6baf20f7a7eec7f0c2c50e3e57ee2a7be04d9ee8e2c64",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "one-term-reach-minimum-and-two-term-renaming-counts",
+      "role": "primary",
+      "statement_sha256": "46d364bbb85852feb9a6baf20f7a7eec7f0c2c50e3e57ee2a7be04d9ee8e2c64",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "one-term-reach-minimum-and-two-term-renaming-counts",
+      "role": "secondary",
+      "statement_sha256": "46d364bbb85852feb9a6baf20f7a7eec7f0c2c50e3e57ee2a7be04d9ee8e2c64",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "one-term-reach-minimum-and-two-term-renaming-counts",
+      "role": "secondary",
+      "statement_sha256": "46d364bbb85852feb9a6baf20f7a7eec7f0c2c50e3e57ee2a7be04d9ee8e2c64",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A one-term minimum is established on the named state. The two-term count agrees at seven and eight and has its own through-five series.",
+    "reviewed_statement_sha256": "46d364bbb85852feb9a6baf20f7a7eec7f0c2c50e3e57ee2a7be04d9ee8e2c64",
+    "slug": "one-term-reach-minimum-and-two-term-renaming-counts",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Fewest changes on one term, and the two-term count"
+}

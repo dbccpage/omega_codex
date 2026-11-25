@@ -1,0 +1,97 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "37620971d9ac8734da38965c426373118726360c38b15cd2f6d290b0fdc5ecaa",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m6.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_snf_retirement_m6"
+    },
+    {
+      "content_sha256": "146388d5d0b731106b0198ad19d744be8ad02b7447be111e08c5ad2373e10a71",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/m6_package_tooling.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "28b36aab9faf7fb9d511057986bd09ff8a6c791adc6796761a7833334f7bf36f",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "0f9bcc5054719a028f0a162c08007a24745da6c5e3f63e3866c8f939b967686a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "SNF-M6-WIRE-JOIN",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "snf_retirement_intake_2026_11_17"
+  ],
+  "id": "OWE-7605",
+  "incoming_edge_ids": [
+    "EDGE::DER-10055::motivates_bridge::OWE-7605",
+    "EDGE::DER-37605::extends_to::OWE-7605",
+    "EDGE::OWE-7999::supplies_terms::OWE-7605"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The wiring module states commutativity of the terminal severity join and commutativity of counterexample and loss-chain merging in a parallel composition. The declaration does not discharge the obligation. Canonical severity join commutes for the seven registered terminals. Loss entries are sorted by the entire triple before chaining. The stable counterexample sort omits collapsed_image. Two actual rejected branches give images [0,1] and [1,0] on reversal, refuting commutativity of the ordered witnesses. Discharged by DER-37605.",
+  "statement_sha256": "0bc6e7783ab468b771e04a8b2754d6ef3b2ce2da15acd0f5e436778919f1c576",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "severity-join-and-order-sensitive-witness-merge",
+      "role": "primary",
+      "statement_sha256": "0bc6e7783ab468b771e04a8b2754d6ef3b2ce2da15acd0f5e436778919f1c576",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "severity-join-and-order-sensitive-witness-merge",
+      "role": "secondary",
+      "statement_sha256": "0bc6e7783ab468b771e04a8b2754d6ef3b2ce2da15acd0f5e436778919f1c576",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "severity-join-and-order-sensitive-witness-merge",
+      "role": "secondary",
+      "statement_sha256": "0bc6e7783ab468b771e04a8b2754d6ef3b2ce2da15acd0f5e436778919f1c576",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-37605",
+      "edge_note_sha256": "2a260fa4bd4d2600b8189fdedd81620aed3aa29262ab091103c17e47c21ddd01",
+      "statement_sha256": "0fb57c5e1d76a5e44b1b85bbe7af93418eb05c6762241b003ed8116182698d9f"
+    },
+    "rationale": "The severity ordering gives a commutative join for the registered terminals. Sorting loss triples canonicalizes their order, while the stated equal-key counterexample shows ordered witness merging can change under branch reversal.",
+    "reviewed_statement_sha256": "0bc6e7783ab468b771e04a8b2754d6ef3b2ce2da15acd0f5e436778919f1c576",
+    "slug": "severity-join-and-order-sensitive-witness-merge",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Open wiring obligation on severity-join commutativity"
+}

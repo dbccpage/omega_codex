@@ -1,0 +1,148 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/SemiringCoarseGraining.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.SemiringCoarseGraining",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_semiring_coarse_graining_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "bd9ecca2c59c61c1dafbefb0ae53df2498019f7cc5fb1d3e5243b3d85610f206",
+      "theorems": [
+        "powers_intertwine",
+        "length_one_necessary",
+        "all_lengths_iff_length_one"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "content_sha256": "086612704084b27f70ae4d2835ba7605ae87a00c0c10897f3eb5293e46a155f4",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/semiring_lumpability.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "093cd4ba47c4715143c3eba82bb3cf39b71ab45096832aad8355eb55fede215d",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0594_wdp_ch17_finite_weighted_histories_grothendieck.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "194d7993f724fafce7f64463c85f845ab570400d88fb03b299027a6ffd0cf3af",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp/chapters/ch17_weighted_histories.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "PGW-WDP-FINITE-WEIGHTED-HISTORIES",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0594",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0594",
+    "EDGE::TFQ-0593::derives::TFQ-0594"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0595"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0593"
+    ],
+    "primary_rust_module": "code/rust/src/wdp/chapters/ch17_weighted_histories.rs",
+    "stage": "06_wdp",
+    "uuid": "f934d2a5-7b1a-5e48-a0d6-b8cc63d257eb"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0594::derives::TFQ-0595",
+    "EDGE::TFQ-0594::extends_to::DER-31918",
+    "EDGE::TFQ-0594::motivates_bridge::OWE-4073",
+    "EDGE::TFQ-0594::motivates_bridge::OWE-4686",
+    "EDGE::TFQ-0594::motivates_bridge::OWE-4754"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Transition matrix powers intertwine with quotient projections for all step counts if and only if they intertwine at step one.",
+  "statement_sha256": "11f78ca48be50d07ef731af7b1642c8113dec225850b6a3a697a6a03078bcd07",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "one-step-intertwining-equivalent-to-all-semiring-powers",
+      "role": "primary",
+      "statement_sha256": "11f78ca48be50d07ef731af7b1642c8113dec225850b6a3a697a6a03078bcd07",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "one-step-intertwining-equivalent-to-all-semiring-powers",
+      "role": "secondary",
+      "statement_sha256": "11f78ca48be50d07ef731af7b1642c8113dec225850b6a3a697a6a03078bcd07",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "one-step-intertwining-equivalent-to-all-semiring-powers",
+      "role": "secondary",
+      "statement_sha256": "11f78ca48be50d07ef731af7b1642c8113dec225850b6a3a697a6a03078bcd07",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A one-step intertwining law iterates by matrix composition. Taking step one proves necessity.",
+    "reviewed_statement_sha256": "11f78ca48be50d07ef731af7b1642c8113dec225850b6a3a697a6a03078bcd07",
+    "slug": "one-step-intertwining-equivalent-to-all-semiring-powers",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Finite Weighted Histories and Semiring Lumpability"
+}

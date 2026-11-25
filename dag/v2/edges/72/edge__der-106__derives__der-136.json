@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-106::derives::DER-136",
+  "edge_terms_docs": [],
+  "from_id": "DER-106",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports RungIso: wf, wfCtx, separable, collapsed, Demand, stateAt, DemandAt, step_cases, wf_step, replay_append.",
+  "note_sha256": "736bf6188e422b3ad8e975bc85cf85eae3ed7ef9e49a7a4cbd1f60895925018e",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-136"
+}

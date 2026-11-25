@@ -1,0 +1,141 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/PolicyObserverAdapter.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.PolicyObserverAdapter",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_policy_observer_adapter_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "c512ed3aa334388ac43ab80d15c9901e6ee35f3dc1806c8d67d2bb66d2bf3d0b",
+      "theorems": [
+        "lowerBound_reindex_iff",
+        "infimum_reindex_iff",
+        "infimum_unique",
+        "gauge_evaluation_invariant",
+        "status_requires_declared_terminalizer",
+        "no_terminal_default",
+        "symmetrization_changes_declared_comparison",
+        "reflexivization_changes_declared_comparison"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "3b0424e9a409c885db10a3487c5a7a5710c47462704ca69dd40ca4cd5acad2f1",
+      "kind": "local_disk",
+      "path": "code/rust/src/presentation/observers/adapters.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e8a840cace97796df05be9bf0735f1b6931749c922aa486a94399948bfa0de00",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0637_wdp_gb12_policy_observer_adapter_infimum_reindexing.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "03fa4232c5a9a156b2ec82017198d92dc34b1c96d0b3a93a4bf47c6cf3971f62",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_genesis_bridges/policy_adapter.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PGW-WDP-GB12-POLICY-ADAPTER",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0637",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0637",
+    "EDGE::TFQ-0636::derives::TFQ-0637"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0638"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0636"
+    ],
+    "primary_rust_module": "code/rust/src/wdp_genesis_bridges/policy_adapter.rs",
+    "stage": "06_wdp",
+    "uuid": "49dcac28-52f2-53f7-9ebd-03a590d83f65"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0637::derives::TFQ-0638"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp gb12 policy observer adapter infimum reindexing formalizes exact relations verified by Lean theorems lowerBound_reindex_iff, infimum_reindex_iff over declared finite carriers.",
+  "statement_sha256": "64ee45d7e1e7f771fdd80c1550bfe0f94c178ed533268186e2a01bacd0fd26df",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "gauge-reindexing-preserves-infima-and-terminalizer-terms",
+      "role": "primary",
+      "statement_sha256": "64ee45d7e1e7f771fdd80c1550bfe0f94c178ed533268186e2a01bacd0fd26df",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "gauge-reindexing-preserves-infima-and-terminalizer-terms",
+      "role": "secondary",
+      "statement_sha256": "64ee45d7e1e7f771fdd80c1550bfe0f94c178ed533268186e2a01bacd0fd26df",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "gauge-reindexing-preserves-infima-and-terminalizer-terms",
+      "role": "secondary",
+      "statement_sha256": "64ee45d7e1e7f771fdd80c1550bfe0f94c178ed533268186e2a01bacd0fd26df",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The lower-bound and infimum laws transfer under the given reindexing. Terminal status uses the declared terminalizer.",
+    "reviewed_statement_sha256": "64ee45d7e1e7f771fdd80c1550bfe0f94c178ed533268186e2a01bacd0fd26df",
+    "slug": "gauge-reindexing-preserves-infima-and-terminalizer-terms",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Gb12 Policy Observer Adapter Infimum Reindexing"
+}

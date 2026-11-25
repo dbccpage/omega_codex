@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "093cd4ba47c4715143c3eba82bb3cf39b71ab45096832aad8355eb55fede215d",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0594_wdp_ch17_finite_weighted_histories_grothendieck.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4073",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4073",
+  "incoming_edge_ids": [
+    "EDGE::DER-31918::extends_to::OWE-4073",
+    "EDGE::OWE-3000::supplies_terms::OWE-4073",
+    "EDGE::TFQ-0594::motivates_bridge::OWE-4073"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-31918 (weighted_sum_zero). Recovered claim (low value): On Q>=0, a finite sum of weights is zero iff every term is zero (zero-sum-free semiring, no destructive interference) Read in dag/derivations/06_wdp/tfq_0594_wdp_ch17_finite_weighted_histories_grothendieck.md (sha256 093cd4ba47c4), 1.2, 1.5. The reader could not decide whether a node carries it (integer analogue lean4/WitnessedDifference/ShadowPhaseBlindDescent.lean:fsum_eq_zero_iff; rational check in code/rust/src/wdp/chapters/ch17_weighted_histories.rs; not in TFQ-0594 statement). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "8be048c854749de773f0d08884647a71d366cc85b31e612c61d2cdaf124d69c3",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "nonnegative-rational-weight-sum-zero-iff-terms-zero",
+      "role": "primary",
+      "statement_sha256": "8be048c854749de773f0d08884647a71d366cc85b31e612c61d2cdaf124d69c3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "nonnegative-rational-weight-sum-zero-iff-terms-zero",
+      "role": "secondary",
+      "statement_sha256": "8be048c854749de773f0d08884647a71d366cc85b31e612c61d2cdaf124d69c3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "nonnegative-rational-weight-sum-zero-iff-terms-zero",
+      "role": "secondary",
+      "statement_sha256": "8be048c854749de773f0d08884647a71d366cc85b31e612c61d2cdaf124d69c3",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The registered list theorem uses nonnegative terms and proves the finite zero-sum criterion.",
+    "reviewed_statement_sha256": "8be048c854749de773f0d08884647a71d366cc85b31e612c61d2cdaf124d69c3",
+    "slug": "nonnegative-rational-weight-sum-zero-iff-terms-zero",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "On Q>=0, a finite sum of weights is zero iff every term is zero (zero-sum-free semiring, no destructive …"
+}

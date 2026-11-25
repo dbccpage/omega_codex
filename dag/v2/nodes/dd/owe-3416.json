@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "9dcc2a4e73620c8946b309e3a862f33f13a7f1f32c640afe0fa7bca19db4cc93",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N028FiniteAuthorityAndNonTerminalComputation/Lean4/FiniteAuthority.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3416",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3416",
+  "incoming_edge_ids": [
+    "EDGE::DER-16492::extends_to::OWE-3416",
+    "EDGE::DER-349::motivates_bridge::OWE-3416",
+    "EDGE::OWE-3000::supplies_terms::OWE-3416"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16492. Recovered claim (medium value): If lggr holds (locally colour-consistent but jointly inconsistent), some related pair has equal colours and different verdicts (lggr_has_global_split). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N028FiniteAuthorityAndNonTerminalComputation/Lean4/FiniteAuthority.lean (sha256 9dcc2a4e7362), lggr_has_global_split. A check exists (pfp papers/170_finite_authority_and_non_terminal_computation/lean4/FiniteAuthority.lean:lggr_has_global_split) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "89f71ed14825b0c141dec5b04519930c040fff26595885c48bca259bf6848009",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "local-colour-agreement-with-distinct-global-verdicts",
+      "role": "primary",
+      "statement_sha256": "89f71ed14825b0c141dec5b04519930c040fff26595885c48bca259bf6848009",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "local-colour-agreement-with-distinct-global-verdicts",
+      "role": "secondary",
+      "statement_sha256": "89f71ed14825b0c141dec5b04519930c040fff26595885c48bca259bf6848009",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16492",
+      "edge_note_sha256": "0ce2c69ceb8df92f71496e1cfc3a8f514c1cf9449c8dcd0fe99659e55366c839",
+      "statement_sha256": "f6e1ac57a3ed43cb990df349c0a69f4d4fb1d14226974d7a03603d7557e95ab6"
+    },
+    "rationale": "The finite Boolean check yields in-range related indices that agree in local colour and differ in verdict.",
+    "reviewed_statement_sha256": "89f71ed14825b0c141dec5b04519930c040fff26595885c48bca259bf6848009",
+    "slug": "local-colour-agreement-with-distinct-global-verdicts",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "If lggr holds (locally colour-consistent but jointly inconsistent), some related pair has equal colours …"
+}

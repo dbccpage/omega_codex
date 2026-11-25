@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-97::extends_to::TFQ-0003",
+  "edge_terms_docs": [],
+  "from_id": "DER-97",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "No equality with Phi_1 is stated and no Lean import links the two modules. The shift sum is a unit-weight sum over all ordered pairs of present terms, loops included, of an integer table that need not be antisymmetric; Phi_1 in ZeroGap is an L1 minimum over potentials on edge cochains of a declared complex. The carrier translation is OWED.",
+  "note_sha256": "88c30cc80f77d52b0342b20482f90255e3ac1bc4d190daf8f49d5007ab681074",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "TFQ-0003"
+}

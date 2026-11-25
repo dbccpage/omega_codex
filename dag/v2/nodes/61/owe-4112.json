@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4112",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4112",
+  "incoming_edge_ids": [
+    "EDGE::DER-153::motivates_bridge::OWE-4112",
+    "EDGE::DER-16713::extends_to::OWE-4112",
+    "EDGE::OWE-3000::supplies_terms::OWE-4112"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16713. Recovered claim (low value): disagreement_preserving_side_channel_council_vs_collapsing_consensus: Multi-agent code-review council: collapsing consensus (S = 1) vs. binary tag (S = 2) vs. disagreement-preserving side-channel schema (S ≥ K = 4): 1. general root-cause pigeonhole law for K > 2: for any K ≥ 3 distinct latent root Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L2438. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.disagreement_preserving_side_channel_council_vs_collapsing_consensus) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "d953aa39725cdb0624c6c586399f87b4a0854dc0f461b1220cf4f5f5c17873d4",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "counting-limit-of-collapsed-review-labels",
+      "role": "primary",
+      "statement_sha256": "d953aa39725cdb0624c6c586399f87b4a0854dc0f461b1220cf4f5f5c17873d4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "counting-limit-of-collapsed-review-labels",
+      "role": "secondary",
+      "statement_sha256": "d953aa39725cdb0624c6c586399f87b4a0854dc0f461b1220cf4f5f5c17873d4",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16713",
+      "edge_note_sha256": "2e583c255a11f4dfc3e3af24457f76970b06bd6277171e73f6db4fab2df927f2",
+      "statement_sha256": "7c51af2087289bedb84ea18968413b0188db1e442660ae35bb3c8106ef5591d7"
+    },
+    "rationale": "A label capacity smaller than the supplied cause count leaves a deficit. The fixture compares capacities one, two and four, and reads the declared vote factors.",
+    "reviewed_statement_sha256": "d953aa39725cdb0624c6c586399f87b4a0854dc0f461b1220cf4f5f5c17873d4",
+    "slug": "counting-limit-of-collapsed-review-labels",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "disagreement_preserving_side_channel_council_vs_collapsing_consensus: Multi-agent code-review council: …"
+}

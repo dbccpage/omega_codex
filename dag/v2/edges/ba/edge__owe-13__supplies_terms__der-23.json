@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-13::supplies_terms::DER-23",
+  "edge_terms_docs": [],
+  "from_id": "OWE-13",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Node DER-23 requires explicit admission(s) provided by OWE-13.",
+  "note_sha256": "7d6c27e0a6fd0838b23b638533aa1a7a19fc7f293fe860a2354b0842c617c4b3",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "multi_round_law_and_repair_persistence_terms"
+  ],
+  "to_id": "DER-23"
+}

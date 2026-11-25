@@ -1,0 +1,103 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/WitnessRoleAdapter.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.WitnessRoleAdapter",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/WitnessRoleAdapter.verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "986f83414c433102f076703c565d6281625aed75bec70ed0d4a0098aa4a40a87",
+      "theorems": [
+        "same_role_passes_gate",
+        "cross_role_passes_gate_iff_declared",
+        "undeclared_cross_role_refuses"
+      ]
+    },
+    {
+      "bound_sha256": "e76a5cd2145855dbcdbd72026a64fd5cf68966e75b7d4f33c93ceea775143e09",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/port/wdp.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:port_wdp"
+    },
+    {
+      "content_sha256": "f47dd821093bcd989ae8583e2c24eb363524dc18bbeecd51e67bddc331e72305",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp/chapters/ch02_residuals_witness.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "80a723e814652e4e5c8d183b703ce143dc317c214b63c645c0b7c4fd2e91d7cc",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_341_witness_role_adapter_gate.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1596c27b09af32aec26710dacafcbe1dcb5081bc06d35d094b4c0b0353932e64",
+      "kind": "local_disk",
+      "path": "atlas/archive/070_witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "753d1c99c799f84f9a71912b98082d590c89c531f980c112b62ee2a86ab2726b",
+      "kind": "local_disk",
+      "path": "atlas/archive/070_witnessed_difference_programme/witnessed_difference_programme.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "WDP-SEVEN-TAG-ADAPTER-GATE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-341",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-341"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For the seven Rust witness tags Registration, Distinction, Residual, Observation, Evaluation, Reaccess, and Receipt, a same-tag request passes the adapter gate. For distinct source and target tags the gate passes exactly when the ordered adapter is declared, and otherwise returns ScopeViolation. Lean models declarations as ordered tag pairs. Rust compares exact adapter names and checks all 49 ordered tag pairs, testing missing, reversed, and exact declarations on each of the 42 cross-tag pairs. Passing concerns declaration membership; hypothesis validity and token construction are separate.",
+  "statement_sha256": "63c519f2b994437b56f6c465ecd6476ddcf95e01569516fcd427840ebb2098bc",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "ordered-adapter-declaration-check-for-seven-witness-tags",
+      "role": "primary",
+      "statement_sha256": "63c519f2b994437b56f6c465ecd6476ddcf95e01569516fcd427840ebb2098bc",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "ordered-adapter-declaration-check-for-seven-witness-tags",
+      "role": "secondary",
+      "statement_sha256": "63c519f2b994437b56f6c465ecd6476ddcf95e01569516fcd427840ebb2098bc",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Same tags pass and cross-tag passage requires the stated ordered declaration. The Rust fixture checks all ordered pairs and named controls.",
+    "reviewed_statement_sha256": "63c519f2b994437b56f6c465ecd6476ddcf95e01569516fcd427840ebb2098bc",
+    "slug": "ordered-adapter-declaration-check-for-seven-witness-tags",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Adapter Gate for the Seven Rust Witness Tags"
+}

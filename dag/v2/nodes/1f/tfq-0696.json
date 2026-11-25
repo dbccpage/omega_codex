@@ -1,0 +1,170 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/RejectionReuse.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.RejectionReuse",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_rejection_reuse_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "6652680e0dc51c74e83355e8c04a6e5553812251debc30554b35cae287e92a87",
+      "theorems": [
+        "g10_f01",
+        "g21_f12",
+        "f12_g21",
+        "decode_encode2",
+        "f01_g10_image",
+        "encode_decode_image",
+        "decoder_carrier1",
+        "decoder_carrier2",
+        "validity1",
+        "validity2",
+        "backward_forward",
+        "forward_backward",
+        "soundness_iff",
+        "coverage_iff",
+        "finite_soundness",
+        "finite_coverage",
+        "safe_union",
+        "guard_coverage_iff",
+        "rule_pullback0",
+        "rule_pullback2",
+        "bare_formula",
+        "guarded_formula",
+        "operating_threshold",
+        "setup_threshold",
+        "maximal_guard_formula",
+        "successful_trace_within_budget",
+        "nonreset_step",
+        "fuel_reset_excess",
+        "fixed_rule_blocks_task2",
+        "installation_unnecessary_witness"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "bound_sha256": "a24e76e3be92222ada0a7fcf42608a52fd39aa9cd61f4ae74abf0167b781e380",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/port/standalone_calculi.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:port_standalone_calculi"
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "content_sha256": "13d710a216aac6a1dbb9af254d2438242e284a8df056a5bb67e74871c2f542b1",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/rejection_reuse.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5bd8da8ff4e437612ecb5869d28a8dd5bf3542caa34c51587fe1f828d36194d3",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0696_rejection_reuse_retraction_chain_and_pullback_soundness.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "93fec7f3d2b1f4c0df66799c9fa791d0de094d97bc1fa27bdde09457ba7d3bf2",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_standalone_calculi/witnessed_reasoning.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "WDP-STANDALONE-REJECTION-REUSE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0696",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0696",
+    "EDGE::TFQ-0695::derives::TFQ-0696"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0697"
+    ],
+    "claim_type": "DERIVED",
+    "parents": [
+      "TFQ-0695"
+    ],
+    "primary_rust_module": "code/rust/src/wdp_standalone_calculi/witnessed_reasoning.rs",
+    "stage": "06_wdp",
+    "uuid": "290e213b-7859-5a96-b45f-69602803838d"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0696::derives::TFQ-0697"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Sound pullback reuse of rejection rules across sectioned coarse-to-fine carrier towers and non-retraction counterexamples. Constructively formalized in Lean 4.33.0 module WitnessedDifference.RejectionReuse across 30 checked declaration(s).",
+  "statement_sha256": "c163f050f4fb9b0af246361626363e1a80426ad606f4cfc246c83894a3005c39",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "sectioned-carrier-towers-and-rejection-pullback-soundness",
+      "role": "primary",
+      "statement_sha256": "c163f050f4fb9b0af246361626363e1a80426ad606f4cfc246c83894a3005c39",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "sectioned-carrier-towers-and-rejection-pullback-soundness",
+      "role": "secondary",
+      "statement_sha256": "c163f050f4fb9b0af246361626363e1a80426ad606f4cfc246c83894a3005c39",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The explicit sections and image decoders make pullback reuse sound on the stated valid inputs. The controls show the effect of losing the retraction.",
+    "reviewed_statement_sha256": "c163f050f4fb9b0af246361626363e1a80426ad606f4cfc246c83894a3005c39",
+    "slug": "sectioned-carrier-towers-and-rejection-pullback-soundness",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Rejection Reuse Retraction Chain And Pullback Soundness"
+}

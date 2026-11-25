@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-95::motivates_bridge::OWE-41",
+  "edge_terms_docs": [],
+  "from_id": "DER-95",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "ObstructionReadings carries the lower bound and attainment at two listed targets and leaves attainment at every loop-free well-formed target open.",
+  "note_sha256": "0fbf57c698d50798ab65cf2beea61ceb6aee0c8050c86b1be408fe4afa751d45",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-41"
+}

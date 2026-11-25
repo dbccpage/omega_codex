@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0659::derives::DER-255",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0659",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports ComponentRepair and uses qabs, IsMinValue and colNorm; the DP-3 countermodels (2 vs 1, 5 vs 3) are restated through the general vertex/Farkas theorems and the DP-4 4/3 floor is extended to every scale (four_thirds_floor).",
+  "note_sha256": "8bc4555243e605c555df477a9c3298d3c541d60a9098f99abb3d3760deb8d4b2",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-255"
+}

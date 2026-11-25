@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwo.RouteBridges",
+      "receipt_path": "dag/derivations/integration/grade2_agent3/RouteBridges.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d2632ddac3804ca5b9e8f2e1cfb7f0ee504a7f3982ea68c8f063e0563711b96f",
+      "theorems": [
+        "l1_qm020_thm5_thm7_and_qm121_ladder_rungs_2_to_6_separation"
+      ]
+    },
+    {
+      "content_sha256": "a16430f15dbab6b918ba0067f9a998950b27e580dc0c1855517b3a43928fa114",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent3/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "00bdd9d49688fbf0c8028a3cea04aef1c7f19386e8b1f7b1ffaeada00d8741e9",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "G2-A3-4413",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-33006",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-33006"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-33006::extends_to::OWE-4413"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For two integer amplitudes the four Gaussian phases cancel the cross term in the summed intensity, giving four times the diagonal intensity. Inputs (1,1) and (1,−1) agree on squared entries and yield unnormalized Hadamard intensities (4,0) and (0,4). The supplied rungs 2–6 are finite readout, composition, interference, cancellation and fourth-power witnesses. Averaging or observing only the input diagonal discards the sign needed by the mixer.",
+  "statement_sha256": "85402b118d0fcc8bf9546796217967da53b96ae0fa918bd64de08d3a9bdd7360",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "phase-average-discards-sign-needed-by-hadamard-readout",
+      "role": "primary",
+      "statement_sha256": "85402b118d0fcc8bf9546796217967da53b96ae0fa918bd64de08d3a9bdd7360",
+      "system": "PhySH"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "phase-average-discards-sign-needed-by-hadamard-readout",
+      "role": "secondary",
+      "statement_sha256": "85402b118d0fcc8bf9546796217967da53b96ae0fa918bd64de08d3a9bdd7360",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Four Gaussian phases average out the cross term. Equal input diagonal weights give distinct output intensities under the displayed mixer.",
+    "reviewed_statement_sha256": "85402b118d0fcc8bf9546796217967da53b96ae0fa918bd64de08d3a9bdd7360",
+    "slug": "phase-average-discards-sign-needed-by-hadamard-readout",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Four-phase diagonal average and the mixing countermodel"
+}

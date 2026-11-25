@@ -1,0 +1,88 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/OperationalCensus.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.OperationalCensus",
+      "receipt_path": "dag/derivations/integration/agent2_grade_one_remaining/OperationalCensus.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "4062f37cdc629b59dfd68fcbd2d1ea85ebda874f160909255d8a94f8a5d77821",
+      "theorems": [
+        "digital_acceptance"
+      ]
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "GRADE1-AGENT2-4242",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-32242",
+  "incoming_edge_ids": [
+    "EDGE::DER-342::extends_to::DER-32242",
+    "EDGE::OWE-01::supplies_terms::DER-32242"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-32242::extends_to::OWE-4242",
+    "EDGE::DER-32242::extends_to::OWE-4245"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "C5 gate network on all 512 digital inputs. Checked declarations and their per-target source terms are listed in the linked results table.",
+  "statement_sha256": "5d076efb1f224b654f153b652640214a69059994a47eda39fc625d81a5d6114f",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q06",
+      "key": "circuit-complexity",
+      "label": "Networks and circuits as models of computation; circuit complexity",
+      "review_slug": "exhaustive-c5-xor-netlist-and-direct-residual-comparison",
+      "role": "primary",
+      "statement_sha256": "5d076efb1f224b654f153b652640214a69059994a47eda39fc625d81a5d6114f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "exhaustive-c5-xor-netlist-and-direct-residual-comparison",
+      "role": "secondary",
+      "statement_sha256": "5d076efb1f224b654f153b652640214a69059994a47eda39fc625d81a5d6114f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "exhaustive-c5-xor-netlist-and-direct-residual-comparison",
+      "role": "secondary",
+      "statement_sha256": "5d076efb1f224b654f153b652640214a69059994a47eda39fc625d81a5d6114f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "All digital inputs match the endpoint residual formulas. The 512 rows contain sixteen all-zero residuals and 128 pairs with both face tests flat.",
+    "reviewed_statement_sha256": "5d076efb1f224b654f153b652640214a69059994a47eda39fc625d81a5d6114f",
+    "slug": "exhaustive-c5-xor-netlist-and-direct-residual-comparison",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "C5 gate network on all 512 digital inputs"
+}

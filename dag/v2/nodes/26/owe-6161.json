@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6161",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6161",
+  "incoming_edge_ids": [
+    "EDGE::DER-58::motivates_bridge::OWE-6161",
+    "EDGE::OWE-3000::supplies_terms::OWE-6161"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Refuse/opaque/discard/record policies cost 0/1/1/2; two one-capability policies tie at the caller's inscription but part elsewhere; collateral count selects discard. Legacy source: research/boundary_seed/claim_ledger.md:B5-POLICY-SPACE,B5-TWO-TIED-MINIMA,B5-MEASURES-PART. Listed in the legacy claim map legacy_2026-11-09/L57-research-02.map.json as L57-research-02/C5-policy-tie; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "68cd8e6c05cf35c577bf3efc1f1c192ef2d1e1d3c0f87464715add27ce7158a4",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "record-policy-capability-tie-and-collateral-selection",
+      "role": "primary",
+      "statement_sha256": "68cd8e6c05cf35c577bf3efc1f1c192ef2d1e1d3c0f87464715add27ce7158a4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "record-policy-capability-tie-and-collateral-selection",
+      "role": "secondary",
+      "statement_sha256": "68cd8e6c05cf35c577bf3efc1f1c192ef2d1e1d3c0f87464715add27ce7158a4",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Two policies tie on the caller's one-capability score and separate on the broader comparison. The collateral objective selects discarding on the stated cases.",
+    "reviewed_statement_sha256": "68cd8e6c05cf35c577bf3efc1f1c192ef2d1e1d3c0f87464715add27ce7158a4",
+    "slug": "record-policy-capability-tie-and-collateral-selection",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Refuse/opaque/discard/record policies cost 0/1/1/2; two one-capability policies tie at the caller's …"
+}

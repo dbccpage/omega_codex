@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3876",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3876",
+  "incoming_edge_ids": [
+    "EDGE::DER-113::motivates_bridge::OWE-3876",
+    "EDGE::OWE-3000::supplies_terms::OWE-3876"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): For finite n x n matrices and any lambda, the residual R = QP - PQ - lambda I has tr R = -lambda n, so ||R||_1 >= |lambda| n and the normalised operator and Frobenius norms are >= |lambda|. The CCR cannot even be approximated in finite dimension. Listed in the legacy claim map tfqm_pfprust_2026-11-11/qm_python-0.map.json as qm_python-0/ccr-defect-lower-bound; main carries only a special case or weaker form (DER-113:trace_scalar,no_ccr). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "9646a050b9040e910252f9fe1ab42bf7167cd0e898eb7f5af2f6eea92362a05f",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "finite-scalar-commutator-trace-norm-floor",
+      "role": "primary",
+      "statement_sha256": "9646a050b9040e910252f9fe1ab42bf7167cd0e898eb7f5af2f6eea92362a05f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "47",
+      "key": "operator-theory",
+      "label": "Operator theory",
+      "review_slug": "finite-scalar-commutator-trace-norm-floor",
+      "role": "secondary",
+      "statement_sha256": "9646a050b9040e910252f9fe1ab42bf7167cd0e898eb7f5af2f6eea92362a05f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "finite-scalar-commutator-trace-norm-floor",
+      "role": "secondary",
+      "statement_sha256": "9646a050b9040e910252f9fe1ab42bf7167cd0e898eb7f5af2f6eea92362a05f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The trace of the residual is minus the scalar times the dimension. The trace-norm and normalized-norm floors use the stated norm conventions.",
+    "reviewed_statement_sha256": "9646a050b9040e910252f9fe1ab42bf7167cd0e898eb7f5af2f6eea92362a05f",
+    "slug": "finite-scalar-commutator-trace-norm-floor",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For finite n x n matrices and any lambda, the residual R = QP - PQ - lambda I has tr R = -lambda n, so …"
+}

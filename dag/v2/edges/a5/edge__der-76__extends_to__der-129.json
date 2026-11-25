@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-76::extends_to::DER-129",
+  "edge_terms_docs": [],
+  "from_id": "DER-76",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "DER-76 is bare counting with disjoint additivity forcing an l1 cost on a window; this module is a per-magnitude count criterion for cancellation certificates, no import.",
+  "note_sha256": "994dad298f1aedbadf2986205addc441108438a5d09aaafea97adbd8fe7f6337",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-129"
+}

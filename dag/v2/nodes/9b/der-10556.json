@@ -1,0 +1,111 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/GuardedQuery.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.GuardedQuery",
+      "receipt_path": "dag/derivations/cw_migration/evidence/guarded_query_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "4e60167b20b08206ebd3dba547f9531e3171a8bd2283fadf2cc173f79fb6fb9c",
+      "theorems": [
+        "reject_band",
+        "empty_trace",
+        "lift_trace",
+        "violating_step",
+        "guarded_blocked",
+        "guarded_admitted",
+        "guarded_invalid",
+        "case_product"
+      ]
+    },
+    {
+      "bound_sha256": "069a16fde6b5c5ebbce07559c102b695f5e6be825834a9e404f2250a1d13a8d9",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_guarded_query.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_guarded_query"
+    },
+    {
+      "content_sha256": "f2a514bc76fff4c76263eeb9a230d181bcb23f9f499fac9035a66e4e445b78e4",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10556_guarded_query.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "CW-M14-PREFIX",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10556",
+  "incoming_edge_ids": [
+    "EDGE::DER-152::extends_to::DER-10556",
+    "EDGE::OWE-01::supplies_terms::DER-10556"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [
+    "EDGE::DER-10556::extends_to::DER-10588",
+    "EDGE::DER-10556::extends_to::DER-10590",
+    "EDGE::DER-10556::extends_to::DER-10594",
+    "EDGE::DER-10556::motivates_bridge::DER-10571"
+  ],
+  "research_map_refs": [
+    "N14"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For every budget, remaining, and charge below 8, the subtraction rejection test agrees with the sum test. The empty trace spends 0. The charges 0, 1, 0, and 1 on remainings 5, 4, 4, and 2, from budget 5, spend 2, and the accepted prefixes keep spent plus remaining at most 5. The step with remaining 4 and charge 2 from budget 5 is rejected by both tests. Overwriting from the pair (false, false) through the blocked pair stays at (false, false), and the word blocked, admitted, blocked ends at (true, false). An unsafe initial state 1 returns no state. The guarded case product 27 * 27 * 8 * 3 * 15 equals 262440. These are finite identities in CognitiveWarfare.GuardedQuery. The query budget stays at DER-152.",
+  "statement_sha256": "0d4627a1202eec2cccabab1185765ac7d4435d1f427ccb1a217be6b017f8543b",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "guarded-query-prefix-budget-and-safety-fixtures",
+      "role": "primary",
+      "statement_sha256": "0d4627a1202eec2cccabab1185765ac7d4435d1f427ccb1a217be6b017f8543b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "guarded-query-prefix-budget-and-safety-fixtures",
+      "role": "secondary",
+      "statement_sha256": "0d4627a1202eec2cccabab1185765ac7d4435d1f427ccb1a217be6b017f8543b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "guarded-query-prefix-budget-and-safety-fixtures",
+      "role": "secondary",
+      "statement_sha256": "0d4627a1202eec2cccabab1185765ac7d4435d1f427ccb1a217be6b017f8543b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The bounded rejection tests agree. The declared trace stays within budget, the guard refuses the stated unsafe move and an unsafe start returns no state.",
+    "reviewed_statement_sha256": "0d4627a1202eec2cccabab1185765ac7d4435d1f427ccb1a217be6b017f8543b",
+    "slug": "guarded-query-prefix-budget-and-safety-fixtures",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Prefix-budget agreement and the last admitted state"
+}

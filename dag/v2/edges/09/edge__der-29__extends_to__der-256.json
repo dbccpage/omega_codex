@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-29::extends_to::DER-256",
+  "edge_terms_docs": [],
+  "from_id": "DER-29",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "the two-position C2 torsor of the pair-quotient bridge is the one-component, trivial-isotropy case of the groupoid coordinates; cited, not imported.",
+  "note_sha256": "e2dc927010e72621e6e68f1e7f42a8e9702ee84a1f6c666bbbc31ca71e9fa598",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-256"
+}

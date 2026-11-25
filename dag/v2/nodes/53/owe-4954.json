@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4954",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4954",
+  "incoming_edge_ids": [
+    "EDGE::DER-253::motivates_bridge::OWE-4954",
+    "EDGE::OWE-3000::supplies_terms::OWE-4954"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Directed incidence matrices of the oriented 3-cycle and of K_{2,3} have every square minor in {-1,0,1}; each column sums to 0. Legacy source: education/004_oepfp/curriculum/700_math/notebooks/lesson_700_05_section_6_research_exercises.ipynb (also 700.10, 700.11). Listed in the legacy claim map legacy_2026-11-10/PFP-02.map.json as PFP-02/tum-finite-instances; main carries only a special case or weaker form (DER-253). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "8c908179d926aac281b8809606ad9c0a6db5800b67983b1a3ecd60c14263a6fc",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "two-directed-incidence-total-unimodularity-fixtures",
+      "role": "primary",
+      "statement_sha256": "8c908179d926aac281b8809606ad9c0a6db5800b67983b1a3ecd60c14263a6fc",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "two-directed-incidence-total-unimodularity-fixtures",
+      "role": "secondary",
+      "statement_sha256": "8c908179d926aac281b8809606ad9c0a6db5800b67983b1a3ecd60c14263a6fc",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "two-directed-incidence-total-unimodularity-fixtures",
+      "role": "secondary",
+      "statement_sha256": "8c908179d926aac281b8809606ad9c0a6db5800b67983b1a3ecd60c14263a6fc",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Every square minor is checked on the two named matrices. Zero column sums are a separate incidence identity.",
+    "reviewed_statement_sha256": "8c908179d926aac281b8809606ad9c0a6db5800b67983b1a3ecd60c14263a6fc",
+    "slug": "two-directed-incidence-total-unimodularity-fixtures",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Directed incidence matrices of the oriented 3-cycle and of K_{2,3} have every square minor in {-1,0,1}; …"
+}

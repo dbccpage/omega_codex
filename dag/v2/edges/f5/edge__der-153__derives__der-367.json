@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-153::derives::DER-367",
+  "edge_terms_docs": [],
+  "from_id": "DER-153",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "The Woland proof applies no_exact_evaluator_of_collision to two endings with one passing recheck report and different final-manifest verdicts.",
+  "note_sha256": "a5fe1faa919603795c3bffdb46bc3d0120240115f9a755531d75c4ada7744547",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-367"
+}

@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "3df6d1fcdc98ebe5d608b783323d2be9e6d7b2c21e567f9f7c06661edd8babdb",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m2.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_snf_retirement_m2"
+    },
+    {
+      "content_sha256": "e4fde79c25b5b73b8d5b877bf8ef217d0f622d9dcacad7246563fea74775e45c",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/m2_epistemic_contracts.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "28b36aab9faf7fb9d511057986bd09ff8a6c791adc6796761a7833334f7bf36f",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "SNF-M2-NARNF",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "snf_retirement_intake_2026_11_17"
+  ],
+  "id": "OWE-7050",
+  "incoming_edge_ids": [
+    "EDGE::OWE-7999::supplies_terms::OWE-7050"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The contract nf.epistemic.nar_nf declares this proof obligation, whitespace collapsed: id narnf.boxed_law_two, status upstream_theorem, ref 002_s_n, section sn.md. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+  "statement_sha256": "8a84e2ade77185c3cfb7173db010c9b1586b4573ab25aeff1fb94e356a57f680",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "philosophy-of-mathematics",
+      "key": "philosophy-of-mathematics",
+      "label": "Philosophy of Mathematics",
+      "review_slug": "continuous-readout-properties-and-discrete-symbol-terms",
+      "role": "primary",
+      "statement_sha256": "8a84e2ade77185c3cfb7173db010c9b1586b4573ab25aeff1fb94e356a57f680",
+      "system": "PhilPapers"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "continuous-readout-properties-and-discrete-symbol-terms",
+      "role": "secondary",
+      "statement_sha256": "8a84e2ade77185c3cfb7173db010c9b1586b4573ab25aeff1fb94e356a57f680",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The contract's second named law restricts how properties of a continuous or algebraic readout can justify extending the discrete symbol specification.",
+    "reviewed_statement_sha256": "8a84e2ade77185c3cfb7173db010c9b1586b4573ab25aeff1fb94e356a57f680",
+    "slug": "continuous-readout-properties-and-discrete-symbol-terms",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Open NAR-NF obligation on boxed law two"
+}

@@ -1,0 +1,121 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwo/ProjectorKernels.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwo.ProjectorKernels",
+      "receipt_path": "dag/derivations/integration/grade2_agent4/ProjectorKernels.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "73a298224571f1008dbfa62575841a2d1a51bc668cb4bb3df4c6ea6f1c55074f",
+      "theorems": [
+        "nontrivial_diagonal_trace",
+        "identity_diagonal_trace",
+        "independent_word_trace",
+        "generator_sector_dimension",
+        "minimizing_sector_multiplicity",
+        "involution_splits",
+        "commuting_split_preserves_eigenvalue",
+        "disjoint_signs",
+        "word_on_eigenvector",
+        "penalty_on_sector"
+      ]
+    },
+    {
+      "bound_sha256": "3eb96b89d91e630d46f6a5d328560978bef4780fee52ff981e6d209d31a3b4e7",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:grade_two_fixtures"
+    },
+    {
+      "content_sha256": "38cb9edfc6b9f0daab15e96615388c5726e3b33de6be97593a93dea3ccb826ee",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent4/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "461b745a90d7336b6668b5974d69f8dbf4060a36eee97c5522e82b70e0bfbbb9",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_07_symbol_game_woland.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "18779cb056be3cb3d144d03b9b64ff983d83d379213f026db8f46cd8e8f6e31a",
+      "kind": "local_disk",
+      "path": "code/rust/src/runtime/symbol_host_runtime/src/stabilizer/solver.rs",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e66167e190bebb208e962e52256238375562cee7f621c6c9475210f6b3170213",
+      "kind": "local_disk",
+      "path": "code/rust/src/quantum_physics/examples/grade_two_pauli.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "INTAKE-RESULT-4831",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24831",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24831"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24831::extends_to::OWE-4831"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For commuting Hermitian Pauli penalties each generator-sign sector has dimension 2^(n−k); minimization and multiplicity follow. The output carrier can refuse a mathematically valid exact energy.",
+  "statement_sha256": "766d3e37dc2d31fd88a11e284d0ee1f8f8d238547497440baed0b23e0ec5de49",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "commuting-pauli-sector-energy-and-degeneracy",
+      "role": "primary",
+      "statement_sha256": "766d3e37dc2d31fd88a11e284d0ee1f8f8d238547497440baed0b23e0ec5de49",
+      "system": "PhySH"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "commuting-pauli-sector-energy-and-degeneracy",
+      "role": "secondary",
+      "statement_sha256": "766d3e37dc2d31fd88a11e284d0ee1f8f8d238547497440baed0b23e0ec5de49",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "commuting-pauli-sector-energy-and-degeneracy",
+      "role": "secondary",
+      "statement_sha256": "766d3e37dc2d31fd88a11e284d0ee1f8f8d238547497440baed0b23e0ec5de49",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Each generator-sign sector has the stated dimension, so energies and degeneracies follow by sector minimization. Mathematical energy and output-carrier acceptance have distinct terms.",
+    "reviewed_statement_sha256": "766d3e37dc2d31fd88a11e284d0ee1f8f8d238547497440baed0b23e0ec5de49",
+    "slug": "commuting-pauli-sector-energy-and-degeneracy",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Exact ground-energy of commuting Pauli penalty Hamiltonians (<= 8 qubits, <= 24 terms): min over 2^k"
+}

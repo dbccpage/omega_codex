@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "fa3c224cde5e887974c8e33f49915e84a8697a6516678763791494abbef0842f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_4/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6015",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6015",
+  "incoming_edge_ids": [
+    "EDGE::DER-16501::extends_to::OWE-6015",
+    "EDGE::DER-217::motivates_bridge::OWE-6015",
+    "EDGE::OWE-3000::supplies_terms::OWE-6015"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16501. Recovered claim (low value): phiTri(1,0,0)=phiTri(-1,0,0)=1 but after translate they are 2 and 0, so equal current diagnostics are not continuation-stable. Legacy source: papers/150_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean:same_phi_split_by_translation,translation_splits_kernel. Listed in the legacy claim map legacy_2026-11-10/LGGR-00.map.json as LGGR-00/prop-translation-splits; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "9c00789ddb3501132188d96776a2ef509af96ea0639a13091acee7482582b3ef",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "equal-current-obstruction-split-by-translation",
+      "role": "primary",
+      "statement_sha256": "9c00789ddb3501132188d96776a2ef509af96ea0639a13091acee7482582b3ef",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "equal-current-obstruction-split-by-translation",
+      "role": "secondary",
+      "statement_sha256": "9c00789ddb3501132188d96776a2ef509af96ea0639a13091acee7482582b3ef",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Two triangle inputs have the same current obstruction. The common translation produces different later values, defeating descent of that update to the readout classes.",
+    "reviewed_statement_sha256": "9c00789ddb3501132188d96776a2ef509af96ea0639a13091acee7482582b3ef",
+    "slug": "equal-current-obstruction-split-by-translation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "phiTri(1,0,0)=phiTri(-1,0,0)=1 but after translate they are 2 and 0, so equal current diagnostics are not …"
+}

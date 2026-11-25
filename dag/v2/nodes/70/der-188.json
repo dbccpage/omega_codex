@@ -1,0 +1,160 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Computation/DiagonalHalting.lean",
+      "kind": "lean_decl",
+      "module": "Computation.DiagonalHalting",
+      "receipt_path": "dag/derivations/29_computation/evidence/lean_receipts/computation_diagonal_halting_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "fccd8a9dd784e48acf6d33174f28727935d9728c95c12d69a1bd84650fa660ab",
+      "theorems": [
+        "pair_halting_no_allowed_decider",
+        "pointwise_diagonal_of_realises",
+        "no_decider_of_pointwise_diagonal",
+        "self_halting_no_allowed_decider",
+        "unit_system_decided",
+        "unit_system_pair_decided",
+        "unit_system_not_realises",
+        "unit_full_not_realises",
+        "unit_full_countermodel",
+        "row_system_realises",
+        "row_system_not_neg_closed",
+        "row_system_decided",
+        "row_system_not_diag_closed",
+        "row_system_pair_decided",
+        "row_system_self_countermodel",
+        "row_system_pair_countermodel",
+        "bool_system_realises",
+        "bool_system_neg_closed",
+        "bool_system_no_const_decider",
+        "bool_system_decided_outside_class",
+        "total_decider_pullback",
+        "no_decider_transport",
+        "transport_needs_closure_fixture",
+        "transport_needs_iff_fixture",
+        "pair_halting_no_allowed_decider_of_self",
+        "nfReach_no_allowed_decider",
+        "nfReach_undecidable_of_fixed_interpreter",
+        "empty_rules_nfReach_decided",
+        "loop_nonempty_reducible",
+        "loop_reach_nonempty",
+        "loop_nfReach_iff",
+        "bool_fixed_interpreter_fixture",
+        "loop_rules_nfReach_decided_outside_class",
+        "o05_start_closure_needed",
+        "o05_sim_needed"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "561100ceedc42a9474ad3df5baa5e6606c7c8c22441e5994326ca8a1a2ab58d1",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_diagonal_halting_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_diagonal_halting_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_diagonal_halting_mutations"
+    },
+    {
+      "content_sha256": "445d4fbf6b8b12b4ffd8773005231912a94d1d7c7e4ea98fb66675598a3c9f9c",
+      "kind": "local_disk",
+      "path": "dag/derivations/29_computation/der_188_diagonal_halting.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "82bab9bca64cbc41f8d7edb8b95b5af6e8f95a7ea4ea0c0cc4f0998bebd850fa",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/computation_2026-11-11/REPORT.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d74b2d75d9fee1d8009d7b207b4772208781d70ca3255fc3ffcbf1b2253b14ea",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/external_hosts.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "impossibility",
+  "code": "COMP-DIAGONAL-HALTING-OBSTRUCTION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "fixed_interpreter_in_rewriting_model"
+  ],
+  "id": "DER-188",
+  "incoming_edge_ids": [
+    "EDGE::DER-108::derives::DER-188",
+    "EDGE::DER-17::extends_to::DER-188",
+    "EDGE::DER-182::derives::DER-188",
+    "EDGE::DER-187::extends_to::DER-188",
+    "EDGE::OWE-01::supplies_terms::DER-188",
+    "EDGE::OWE-55::supplies_terms::DER-188"
+  ],
+  "layer": "9_COMPUTATION_AND_COMPLEXITY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-188::derives::DER-14900",
+    "EDGE::DER-188::derives::DER-16226",
+    "EDGE::DER-188::motivates_bridge::OWE-3459",
+    "EDGE::DER-188::motivates_bridge::OWE-57",
+    "EDGE::DER-188::motivates_bridge::OWE-63"
+  ],
+  "research_map_refs": [
+    "N16",
+    "N21"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "DERIVED_CONDITIONALLY: In lean4/Computation/DiagonalHalting.lean (core-only reconstruction of TFQM@fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d:lean4/GenesisCompUniv.lean, lean4/AuthIncompleteness/GlobalLift.lean and lean4/AuthIncompleteness/MathlibBridge.lean, atlas computation_proofs.md sections 1.7, 1.8, 3.1; layer structural obstruction, conditional, no concrete machine model): for a declared program system (codes, inputs, a halting predicate halts : Code -> Input -> Prop, a coding quote of codes as inputs) and a declared class of allowed Bool deciders, the diagonal premise is Realises (every allowed predicate g on codes is a row c |-> halts e (quote c) of some code e, rows as in DER-108). Headlines: under Realises and closure of the class under the flipped diagonal diagFlip not of allowed pair deciders, no allowed pair decider is correct even only on quoted codes (QuotedDecides), and only this two-argument form is derived from the imported diagFlip_ne_row of DER-108 (pair_halting_no_allowed_decider); the self form uses its own two-line diagonal: under Realises and closure under negation no allowed decider decides self-halting halts e (quote e) (self_halting_no_allowed_decider). Each premise is needed: a one-code always-halting system with the full class meets both closures, fails Realises and has deciders of both forms (unit_full_countermodel, unit_full_not_realises, unit_system_decided, unit_system_pair_decided; unit_system_not_realises for a one-element class); a system halting exactly on input true with classes {id} and {fun _ c => c} meets Realises, fails negation closure and diagonal closure, and has allowed deciders of both forms (row_system_self_countermodel, row_system_pair_countermodel, built from row_system_realises, row_system_not_neg_closed, row_system_not_diag_closed, row_system_decided, row_system_pair_decided). Nonvacuity and class-relativity: a two-code system meets Realises and negation closure for the constant deciders, so no constant decider decides its self-halting, while fun e => !e outside the class does (bool_system_realises, bool_system_neg_closed, bool_system_no_const_decider, bool_system_decided_outside_class). The intermediate PointwiseDiagonal (every allowed d has a code e with self-halting iff d e = false) is pointwise the statement that d does not decide self-halting and is classically equivalent to the conclusion; it is a lemma (pointwise_diagonal_of_realises, no_decider_of_pointwise_diagonal), not an admission. Class-relative transport (AUTHF, restated): if h x <-> valid (m x) and allowed validity deciders precompose with m into the allowed source class, no allowed source decider gives no allowed validity decider (total_decider_pullback, no_decider_transport); closure is needed (transport_needs_closure_fixture) and the iff is needed (transport_needs_iff_fixture); transport along e |-> (e, quote e) gives two-argument halting (pair_halting_no_allowed_decider_of_self). Rewriting bridge: NFReach R w is some irreducible word (Computation.Rewriting Irreducible) Reach-able from w; nfReach_no_allowed_decider is the transport theorem applied with valid := NFReach R and m := s and uses nothing specific about Reach or Irreducible beyond the simulation iff hp x <-> NFReach R (s x) (the C05 simulation shape, a hypothesis); it holds verbatim for any predicate on words. Under the owed admission fixed_interpreter_in_rewriting_model (Realises, negation closure, the simulation iff SelfHalts e <-> NFReach R (s e), and closure of the word class under the start map; it states no undecidability) NFReach R has no allowed decider (nfReach_undecidable_of_fixed_interpreter). Fixtures: no rules makes NFReach decided by the constant true (empty_rules_nfReach_decided); a toy instance with one looping rule over Unit marks meets the owed admission for constant deciders while fun w => w.isEmpty decides NFReach (bool_fixed_interpreter_fixture, loop_nfReach_iff, loop_rules_nfReach_decided_outside_class). The start-map and simulation parts of the owed admission are each needed for its conclusion (o05_start_closure_needed: full word class, start-map closure fails, isEmpty decides; o05_sim_needed: no rules, the simulation iff fails, the constant true decides). The composition with C05 (its halts_iff supplies the simulation part for Rules M) is not stated in this module, which does not import C05, and is left to integration; NFReach, the bridge and the transport are universe-polymorphic in the mark and carrier types, ProgramSystem has Code and Input in Type. Differences from the source: the legacy fixes Mathlib's Computable class and Nat.Partrec.Code, fixes an input n and varies the code, and discharges the diagonal by the imported ComputablePred.halting_problem; here system and class are abstract, the self form uses self-application on quote e, and the diagonal content is the explicit premise Realises plus a closure; the legacy computable_closed_under_computable_reduction is not carried (closure is the hypothesis hclos); the legacy TM0 simulation iff is a hypothesis; the finite-marks statements, the TM2 output form and halting_transport_instance are not carried. Relation to DER-17: diagonal_non_exhaustion is the evaluator form of the same diagonal, cited and not imported. No minimum or lower bound is claimed. Admissions: Lean core host, Realises with negation or diagonal closure, closure of the word class under the start map. OPEN/OWED: fixed_interpreter_in_rewriting_model (O05), a program system over the rewriting model meeting these premises and the simulation iff, which TFQM obtains from Mathlib's Partrec and the TM2 to TM1 to TM0 compilers. The obstruction is relative to the declared class of allowed deciders: bool_fixed_interpreter_fixture meets the owed bundle with constant deciders while isEmpty decides the predicate outside that class. Reading it as non-computability of normal-form reach needs the computable-class bridge (OWE-63); it is not unconditional undecidability. The concrete fixed interpreter and its ordinary decider class now instantiate the checked schema on the Mathlib host of OWE-55 and OWE-63.",
+  "statement_sha256": "508a18e9de620737e21f90b861c708412592176d3bb16439fc52e18ac917231b",
+  "status_detail": "LEAN4_VERIFIED_WITH_RUST_ARTIFACT_CHECKS",
+  "subjects": [
+    {
+      "code": "03D",
+      "key": "computability",
+      "label": "Computability and recursion theory",
+      "review_slug": "class-relative-halting-diagonal-and-normal-form-reach",
+      "role": "primary",
+      "statement_sha256": "508a18e9de620737e21f90b861c708412592176d3bb16439fc52e18ac917231b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "class-relative-halting-diagonal-and-normal-form-reach",
+      "role": "secondary",
+      "statement_sha256": "508a18e9de620737e21f90b861c708412592176d3bb16439fc52e18ac917231b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "class-relative-halting-diagonal-and-normal-form-reach",
+      "role": "secondary",
+      "statement_sha256": "508a18e9de620737e21f90b861c708412592176d3bb16439fc52e18ac917231b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The declared realization and closure terms let a diagonal refute an allowed decider. Transfer to normal-form reach uses the supplied interpreter and is relative to the decider class.",
+    "reviewed_statement_sha256": "508a18e9de620737e21f90b861c708412592176d3bb16439fc52e18ac917231b",
+    "slug": "class-relative-halting-diagonal-and-normal-form-reach",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Diagonal Halting Obstruction for Declared Program Systems, Class-Relative Transport, and the Normal-Form Reach Bridge"
+}

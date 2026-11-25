@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-370::derives::DER-371",
+  "edge_terms_docs": [],
+  "from_id": "DER-370",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Use historical prefix replay and newest eligible pair selection.",
+  "note_sha256": "326b40d606b1b9ed58ab218d062f14a721459db6fef49bd9d06aa7999953dfb3",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-371"
+}

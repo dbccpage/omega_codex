@@ -1,0 +1,100 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Source/InstitutionsCore.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Source.InstitutionsCore",
+      "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/institutions_core_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "5246eef3b326606f220c9eb105496bb5650f68014db38ce33d11720f662b83cf",
+      "theorems": [
+        "relative_non_identification",
+        "recoverable_iff_fiber_constant",
+        "profile_fiber_constant_iff",
+        "profile_recoverable_iff",
+        "side_recovery_iff",
+        "distinct_answers_require_distinct_side_codes",
+        "joint_constraint_obstruction",
+        "joint_action_respects_each_constraint"
+      ]
+    },
+    {
+      "content_sha256": "4bc1c48eadc594c54872519c4f9bec7425c8fe91442592ad8205561c4c9c21c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "CW-M29-INSTITUTIONS-CORE",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10601",
+  "incoming_edge_ids": [
+    "EDGE::DER-209::extends_to::DER-10601",
+    "EDGE::OWE-01::supplies_terms::DER-10601"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [
+    "EDGE::DER-10601::extends_to::DER-10603"
+  ],
+  "research_map_refs": [
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In CognitiveWarfare.Source.InstitutionsCore, 8 theorems check the following. An admitted relation that preserves an invariant cannot relate states that the invariant separates. A question is recoverable from a summary exactly when it is constant on the summary fibres of the actual image, for one question and for a profile of questions. A side record recovers a question exactly when the question is constant on states with equal summary and equal side value, so distinct answers on one summary need distinct side codes. The equalities a = b and b = c with c different from a are contradictory, and a jointly acceptable action is acceptable to each party. This is the Paper 002 core with the image as a quotient, and InquiryBoundary imports it. Axioms used are within propext and Quot.sound.",
+  "statement_sha256": "7ead22ecdcbf3ce1724c0c4eabb898973ed11b3ff26becda6423d262dcbc13e0",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "summary-fibre-recoverability-and-side-record-separation",
+      "role": "primary",
+      "statement_sha256": "7ead22ecdcbf3ce1724c0c4eabb898973ed11b3ff26becda6423d262dcbc13e0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "summary-fibre-recoverability-and-side-record-separation",
+      "role": "secondary",
+      "statement_sha256": "7ead22ecdcbf3ce1724c0c4eabb898973ed11b3ff26becda6423d262dcbc13e0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "summary-fibre-recoverability-and-side-record-separation",
+      "role": "secondary",
+      "statement_sha256": "7ead22ecdcbf3ce1724c0c4eabb898973ed11b3ff26becda6423d262dcbc13e0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A query or profile is recoverable on the attained image exactly when constant on fibres. Adding a code must split pairs with different answers.",
+    "reviewed_statement_sha256": "7ead22ecdcbf3ce1724c0c4eabb898973ed11b3ff26becda6423d262dcbc13e0",
+    "slug": "summary-fibre-recoverability-and-side-record-separation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Institutions core: relative non-identification and image recovery"
+}

@@ -1,0 +1,130 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/ProjectionObstruction/Presheaf/StrictCompletion.lean",
+      "kind": "lean_decl",
+      "module": "ProjectionObstruction.Presheaf.StrictCompletion",
+      "receipt_path": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_presheaf_strict_completion_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "50b4215a20e7b70a11b4c121adbc35100361b32d7203f7a125a8a28d07a1d6f1",
+      "theorems": [
+        "strict_completion_from_covering_edges",
+        "strict_completion_unique_from_chain",
+        "diamond_path_independence",
+        "diamond_path_independence_of_common_completion",
+        "identity",
+        "chain_law",
+        "diamond",
+        "diamond_from_chain_law",
+        "bool_to_unit_restriction_non_injective"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68d614ff1eb38174d68f5315bee5e7827a9e65a374b68dd12237741d876cc18a",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/tfq_0601_po001_covering_edge_descent_to_functorial_presheaves.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b23c043c4a092b4d40c7fdfd777398911f6ce6270fd9e3de261425104e6b8603",
+      "kind": "local_disk",
+      "path": "code/rust/src/po/covering_edge.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "PGW-PO-001-COVERING-EDGE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0601",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0601",
+    "EDGE::TFQ-0326::derives::TFQ-0601"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0602",
+      "TFQ-0614"
+    ],
+    "claim_type": "PROVED_LEAN",
+    "parents": [
+      "TFQ-0326"
+    ],
+    "primary_rust_module": "code/rust/src/po/covering_edge.rs",
+    "stage": "03_finite_obstruction",
+    "uuid": "08f21d1a-4b97-5593-bfbb-47282fea10c2"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0601::derives::TFQ-0602",
+    "EDGE::TFQ-0601::derives::TFQ-0614",
+    "EDGE::TFQ-0601::extends_to::DER-120"
+  ],
+  "research_map_refs": [
+    "N08",
+    "RT-03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Every covering-edge assignment extends to a unique strict functorial completion on saturated chains. This node's module (ProjectionObstruction.Presheaf.StrictCompletion) declares no curvature cochain: the identity delta_2 K = 0 for the composition curvature K is carried, on Int-valued restriction systems whose lowest restriction r_{1,0} respects subtraction, by TFQ-0682 (ProjectionObstruction.Curvature.ReggeBianchi, regge_bianchi_identity_unconditional) and, in quad-restriction form under the same hypothesis on r_{B,A}, by DER-120 (quad_delta2_curvature_eq_zero).",
+  "statement_sha256": "ccde5575a75d445ee65d24b9f5498098414c6dfbb60118e718df43c1ec7f5317",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "strict-completion-of-three-object-restriction-chain",
+      "role": "primary",
+      "statement_sha256": "ccde5575a75d445ee65d24b9f5498098414c6dfbb60118e718df43c1ec7f5317",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "strict-completion-of-three-object-restriction-chain",
+      "role": "secondary",
+      "statement_sha256": "ccde5575a75d445ee65d24b9f5498098414c6dfbb60118e718df43c1ec7f5317",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two given maps determine their composite uniquely. A shared completion gives path agreement for the specified diamond.",
+    "reviewed_statement_sha256": "ccde5575a75d445ee65d24b9f5498098414c6dfbb60118e718df43c1ec7f5317",
+    "slug": "strict-completion-of-three-object-restriction-chain",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Po001 Covering Edge Descent To Functorial Presheaves"
+}

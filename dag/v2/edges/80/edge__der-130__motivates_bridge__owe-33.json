@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-130::motivates_bridge::OWE-33",
+  "edge_terms_docs": [],
+  "from_id": "DER-130",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Closing is carried as not manufacturing a section and the fate of the obstruction witness data is listed as open.",
+  "note_sha256": "80cb76b484992581f7d7f6a52e4dc9453e0fce7c18bd9aa9252f144d7f391ad5",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-33"
+}

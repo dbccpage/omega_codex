@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-74::derives::DER-75",
+  "edge_terms_docs": [],
+  "from_id": "DER-74",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "DER-74 provides upstream formal definitions or invariants extended in DER-75.",
+  "note_sha256": "4e1a2defee80831ccc4a661dab1f829362a26e2190f50f5f79ab8b2ca95e5ca3",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-75"
+}

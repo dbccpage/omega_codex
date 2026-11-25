@@ -1,0 +1,96 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Paper001Contextual.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Paper001Contextual",
+      "receipt_path": "dag/derivations/cw_migration/evidence/paper001_contextual_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "2365fc4bbca2bcd02dc24058966cddf12bf386b1c9798b7b00f9aa36856dd5b0",
+      "theorems": [
+        "envelope_step_bound",
+        "envelope_one_closed",
+        "envelope_waiting_window",
+        "window_four_inside",
+        "window_five_outside",
+        "capacity_gap",
+        "capacity_example"
+      ]
+    },
+    {
+      "bound_sha256": "02170f3d7b4d5085553b10460a6e120b3c9837776676b743fb102128d5f9a17f",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_paper001.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_paper001"
+    },
+    {
+      "content_sha256": "ec1d3e314c41eadb1658f7e774d611ea3fc562fcfc6d673e6202802579d9dbfb",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10509_paper001_contextual.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "CW-M02-NAT-ENVELOPE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10510",
+  "incoming_edge_ids": [
+    "EDGE::DER-152::extends_to::DER-10510",
+    "EDGE::OWE-01::supplies_terms::DER-10510"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N22"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The Nat envelope starts at a supplied initial value and steps by L times the previous value plus the residual. If the error starts at most at that initial value and each next error is at most L times the current error plus the residual, the error stays under the envelope. For L = 1 and a constant residual eta the envelope equals the initial value plus k times eta. Initial 2, residual 3, and step 4 equal 14, inside tolerance 14; step 5 equals 17 and sits outside 14. If c is at most nu, nu times t is at most the defect, the removed amount is at most c times t, and the defect is at most the remaining amount plus the removed amount, then (nu - c) times t is at most the remaining amount. The fixture (5 - 2) * 4 is 12. Real Lipschitz and integral envelopes stay at OWE-8003.",
+  "statement_sha256": "bb557f49161be1e6ae371731626105d9007d7a53e742e8aada2a9cbc66996461",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "discrete-error-envelope-and-residual-lower-bound",
+      "role": "primary",
+      "statement_sha256": "bb557f49161be1e6ae371731626105d9007d7a53e742e8aada2a9cbc66996461",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "discrete-error-envelope-and-residual-lower-bound",
+      "role": "secondary",
+      "statement_sha256": "bb557f49161be1e6ae371731626105d9007d7a53e742e8aada2a9cbc66996461",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The stated one-step comparison bounds error by the recursive envelope. The unit-factor case grows by a fixed residual, and the separate remainder inequality uses the supplied defect terms.",
+    "reviewed_statement_sha256": "bb557f49161be1e6ae371731626105d9007d7a53e742e8aada2a9cbc66996461",
+    "slug": "discrete-error-envelope-and-residual-lower-bound",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Nat error envelope, waiting window, and capacity gap"
+}

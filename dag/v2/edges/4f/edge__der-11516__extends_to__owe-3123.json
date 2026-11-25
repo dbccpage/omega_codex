@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-11516::extends_to::OWE-3123",
+  "edge_terms_docs": [],
+  "from_id": "DER-11516",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Supplies the prime-field sign law g_p^2 = (-1)^((p-1)/2) p and reality biconditional discharging OWE-3123.",
+  "note_sha256": "52fb7892d31f896bfb9a6e90a15e6489732e85f718b0dc1c0066cf3b504a6712",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-3123"
+}

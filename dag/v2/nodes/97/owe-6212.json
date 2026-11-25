@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6c8583d363b173fd6e3d390d9623723dc7d9627fd81b0a1fbd8f1eb34b66a07f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_three_identification/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6212",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6212",
+  "incoming_edge_ids": [
+    "EDGE::DER-146::motivates_bridge::OWE-6212",
+    "EDGE::DER-26212::extends_to::OWE-6212",
+    "EDGE::OWE-3000::supplies_terms::OWE-6212"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-26212 on the pinned finite runs. Recovered claim (low value): At every reading-R fixpoint, re-separating any collapsed-pair orbit costs exactly 2 items, always with a fresh form, never on a ruled form (544 orbits). Legacy source: research/identification_dual/CLAIM_LEDGER.md:ID-10. Listed in the legacy claim map legacy_2026-11-09/L57-research-09.map.json as L57-research-09/idd-reversal-costs-two; main carries only a special case or weaker form (DER-172 / IdentificationUndo.lean). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "230d80ce703791532fc74c0944a978b1fe800f1d83dc41feaa45167910eb4518",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "pinned-identification-reversal-cost-two-and-fresh-form",
+      "role": "primary",
+      "statement_sha256": "230d80ce703791532fc74c0944a978b1fe800f1d83dc41feaa45167910eb4518",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "pinned-identification-reversal-cost-two-and-fresh-form",
+      "role": "secondary",
+      "statement_sha256": "230d80ce703791532fc74c0944a978b1fe800f1d83dc41feaa45167910eb4518",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-26212",
+      "edge_note_sha256": "6a063a56d7a81d9e94292f0285374c49f0a4d2cbc4999ad3a668af781ccb7107",
+      "statement_sha256": "5af256bfa13c166063e8a80cc0b1305ea71cf92c598951c09f5d7fef4564b455"
+    },
+    "rationale": "Each recorded collapsed-pair orbit at the plain reading-R fixpoints has a least item cost of two and the recorded minima add a fresh form.",
+    "reviewed_statement_sha256": "230d80ce703791532fc74c0944a978b1fe800f1d83dc41feaa45167910eb4518",
+    "slug": "pinned-identification-reversal-cost-two-and-fresh-form",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "At every reading-R fixpoint, re-separating any collapsed-pair orbit costs exactly 2 items, always with a …"
+}

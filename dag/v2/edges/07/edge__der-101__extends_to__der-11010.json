@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-101::extends_to::DER-11010",
+  "edge_terms_docs": [],
+  "from_id": "DER-101",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Knows states determination by a joint signature; here one member of the pair is replaced by a summary of it and the adequate summaries are characterised; cited, not imported.",
+  "note_sha256": "cb766522e7c5b777d8ef9487d99d750e97e10d8ad0f40c9bdc8e2df7af620621",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-11010"
+}

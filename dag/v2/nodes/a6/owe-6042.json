@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6042",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6042",
+  "incoming_edge_ids": [
+    "EDGE::DER-155::motivates_bridge::OWE-6042",
+    "EDGE::DER-36042::extends_to::OWE-6042",
+    "EDGE::OWE-3000::supplies_terms::OWE-6042"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-36042. Recovered claim (low value): Original R2 carrier is the open chain 0-1,1-2,2-3; the later ring fixture adds 0-3, a different task (for fermions the closing bond carries a boundary sign), so it cannot discharge R2. Legacy source: papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/aggregate_recreated_run/original_recovery_v1/README.md. Listed in the legacy claim map legacy_2026-11-10/PFP-19.map.json as PFP-19/r2-open-chain-vs-ring; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "6544f5124646bd5a407bc8673a9507b522cb144d4c7699c141750c8f7ab90021",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "open-chain-and-ring-fermion-hop-terms",
+      "role": "primary",
+      "statement_sha256": "6544f5124646bd5a407bc8673a9507b522cb144d4c7699c141750c8f7ab90021",
+      "system": "PhySH"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "open-chain-and-ring-fermion-hop-terms",
+      "role": "secondary",
+      "statement_sha256": "6544f5124646bd5a407bc8673a9507b522cb144d4c7699c141750c8f7ab90021",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-36042",
+      "edge_note_sha256": "a8bab9ec89821aa9cdea1cd55fd420e9733a4b94a17ac41392072e4639b06ee2",
+      "statement_sha256": "7bf2539904a2e48f7b2d8386da0f4131e598ed6c4958ef4b0dbf6158100b17e7"
+    },
+    "rationale": "The historical obligation compares two carrier geometries. The ring introduces the closing hop and its intervening-site sign, changing the original task.",
+    "reviewed_statement_sha256": "6544f5124646bd5a407bc8673a9507b522cb144d4c7699c141750c8f7ab90021",
+    "slug": "open-chain-and-ring-fermion-hop-terms",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Original R2 carrier is the open chain 0-1,1-2,2-3; the later ring fixture adds 0-3, a different task (for …"
+}

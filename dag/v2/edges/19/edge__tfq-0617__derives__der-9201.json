@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0617::derives::DER-9201",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0617",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Uses the Gaussian-rational scalar and norm arithmetic from the finite Hermitian host.",
+  "note_sha256": "b042b08dcb822b93a3f6287a6891eedae00747c619220bddfd69d0b68dae1224",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9201"
+}

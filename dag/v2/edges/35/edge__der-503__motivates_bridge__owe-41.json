@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-503::motivates_bridge::OWE-41",
+  "edge_terms_docs": [],
+  "from_id": "DER-503",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "refutes the givenA half of OWE-41 as worded on listings; OWE-41 stays open for an explicitly stated replacement.",
+  "note_sha256": "91f5783eb60b34ed30e659087e538127a662201d6943b16e0d89a29092ef1d56",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-41"
+}

@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6234",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6234",
+  "incoming_edge_ids": [
+    "EDGE::DER-07::motivates_bridge::OWE-6234",
+    "EDGE::OWE-3000::supplies_terms::OWE-6234"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): At R2L no <=1-item response is valid; in ctxRegime=<3,[1],[(0,[0])]> at (1,2), [newInst 0 [2]] is a mu1 minimum and the seed mark [newForm 1,newInst 1 [1]] is valid, not minimal. Legacy source: research/magnification/lean/Magnification.lean:context_changes_minimum,ctx_min1,bare_mark_not_min_in_context. Listed in the legacy claim map legacy_2026-11-09/L57-research-12.map.json as L57-research-12/mg-context-changes-minimum; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "f52a3813403aecb4547a0e9632049a3ff1204a923a8a982638e218dc9d844051",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "supplied-context-changes-minimum-response-cost",
+      "role": "primary",
+      "statement_sha256": "f52a3813403aecb4547a0e9632049a3ff1204a923a8a982638e218dc9d844051",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "supplied-context-changes-minimum-response-cost",
+      "role": "secondary",
+      "statement_sha256": "f52a3813403aecb4547a0e9632049a3ff1204a923a8a982638e218dc9d844051",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Adding the stated existing context makes a one-item response valid and minimal. The two-item seed response remains valid.",
+    "reviewed_statement_sha256": "f52a3813403aecb4547a0e9632049a3ff1204a923a8a982638e218dc9d844051",
+    "slug": "supplied-context-changes-minimum-response-cost",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "At R2L no <=1-item response is valid; in ctxRegime=<3,[1],[(0,[0])]> at (1,2), [newInst 0 [2]] is a mu1 …"
+}

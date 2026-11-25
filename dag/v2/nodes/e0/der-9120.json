@@ -1,0 +1,154 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "file": "lean4/WitnessedDifference/LggrIBoolKeyMinimality.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.LggrIBoolKeyMinimality",
+      "receipt_path": "dag/derivations/09_information/der_9120/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d59ca17abbce5ab38a5b8c43c56d5d147875a1dc870e3db1085709436acf279e",
+      "theorems": [
+        "three_pairwise_distinct_diagnostic_classes",
+        "bool_dashboard_cannot_be_exact_diagnostic_dashboard",
+        "exact_diagnostic_dashboard_needs_non_bool_key",
+        "E16_bool_dashboard_cannot_be_exact",
+        "named_witness_correspondence",
+        "three_classes_via_omega",
+        "source_no_bool_key_via_omega",
+        "source_no_three_key_via_omega",
+        "source_key4_exact",
+        "key_representative_roundtrip",
+        "key_factor_mk",
+        "key_factor_right_inverse",
+        "key_factor_left_inverse",
+        "representatives_distinct",
+        "source_key_factor_unique",
+        "omega_key_factor_mk",
+        "key_factor_correspondence",
+        "quotient_no_bool_key",
+        "quotient_no_three_key"
+      ]
+    },
+    {
+      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/information.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_information"
+    },
+    {
+      "bound_sha256": "5c1e3fffb8ef8b62ef383cbf7fcfb062821b5ec662c4b6ed56f6ac83e9561ad2",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_lggr_bool_key.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_bool_key.json",
+      "role": "rust_check",
+      "target": "test:test_lggr_bool_key"
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "content_sha256": "6fd8736506cae6c605753106515f0b7f035c500d52e664cb6b85c0f25ec54816",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/lggr_bool_key.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "884afb7f2bd168948488d990fa57205c35d8af72a0127ff6959be41e41051cd4",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9120_lggr_i_e16_bool_key.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "bb25bae7a9b41730931e1f476d951bbf5e40abe822135901d0d6eebd676e6652",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9120/evidence/source_custody.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e31ff6a437b97ef927eeb4fcf1b7eccfd031db70386139b3b4927b295da7583e",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9120/evidence/claim_correction.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "LGGR-I-E16-BOOL-KEY-MINIMALITY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9120",
+  "incoming_edge_ids": [
+    "EDGE::DER-05::derives::DER-9120",
+    "EDGE::DER-162::derives::DER-9120",
+    "EDGE::DER-9105::derives::DER-9120",
+    "EDGE::DER-9108::derives::DER-9120",
+    "EDGE::DER-9116::derives::DER-9120",
+    "EDGE::DER-9117::derives::DER-9120",
+    "EDGE::DER-9119::derives::DER-9120",
+    "EDGE::OWE-01::supplies_terms::DER-9120"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N18",
+    "N28",
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "E16: no Boolean key exactly represents diagnostic equivalence on the eight supplied-verdict traces. All three source leaf statements and the published root are retained; one leaf proof term and the root are reused unchanged after LF normalization, and two leaf proofs are constructively adapted with originals replayed separately. Existing Omega no-Bool, no-Fin-3 and exact-Fin-4 results transfer across the source/target equivalence. Actual diagnostic quotient functions have checked inverse laws with Fin 4, unique on representatives and compatible with the Omega quotient. The published ledger says three-class diagnostic quotient; only the claim that three distinct classes suffice to rule out Bool is valid. The actual quotient has four classes, with fibers 3,3,1,1; this discrepancy is recorded without changing the publication. Nineteen active theorems: eight axiom-free, six using propext and five using propext plus Quot.sound. Rust enumerates all 72,353 two-, three- and four-valued trace keys. Actual Lean checks all 256 Boolean trace keys and 353 quotient readouts, with 33 corrupted tables rejected. The cost is the number of key values for exact diagnostic equality; no physical bit, evaluator adequacy or complete publication migration claim. LGGR deletion remains disabled.",
+  "statement_sha256": "91fc5604ef9907024a1272a9477b0286bc84365d070024f2b76ae2bb2777786c",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "exact-four-class-diagnostic-quotient-and-minimum-key-size",
+      "role": "primary",
+      "statement_sha256": "91fc5604ef9907024a1272a9477b0286bc84365d070024f2b76ae2bb2777786c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "exact-four-class-diagnostic-quotient-and-minimum-key-size",
+      "role": "secondary",
+      "statement_sha256": "91fc5604ef9907024a1272a9477b0286bc84365d070024f2b76ae2bb2777786c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "exact-four-class-diagnostic-quotient-and-minimum-key-size",
+      "role": "secondary",
+      "statement_sha256": "91fc5604ef9907024a1272a9477b0286bc84365d070024f2b76ae2bb2777786c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied Boolean traces yield four classes with fibres three, three, one and one. The quotient has inverse maps to Fin 4 and keys of size two or three fail.",
+    "reviewed_statement_sha256": "91fc5604ef9907024a1272a9477b0286bc84365d070024f2b76ae2bb2777786c",
+    "slug": "exact-four-class-diagnostic-quotient-and-minimum-key-size",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR I E16: no Boolean key and the exact four-class diagnostic quotient"
+}

@@ -17,14 +17,17 @@ from .filesystem_adapter import (
     ZipArchiveWriterAdapter,
 )
 from .git_adapter import SubprocessGitRepository
+from .graph_store_adapter import PostgresGraphStoreAdapter, ShardedDagV2GraphAdapter
 from .inkscape_adapter import InkscapePdfRendererAdapter
 from .openai_adapter import UrllibOpenAIVectorStoreAdapter
+from .postgres_memory_store import PostgresResearchMemoryStore
 from .postgres_memory_sync import PsycopgPostgresMemorySync
 from .sqlite_memory_store import (
     SqliteResearchMemoryStore,
     init_db,
     resolve_snapshot_on_conn,
 )
+from .vector_store_sync_adapter import VectorStoreSyncAdapter
 
 __all__ = [
     "FastEmbedProvider",
@@ -34,12 +37,16 @@ __all__ = [
     "LocalFileSystemAdapter",
     "OpenAIEmbeddingProvider",
     "PlaywrightBrowserExportAdapter",
+    "PostgresGraphStoreAdapter",
+    "PostgresResearchMemoryStore",
     "PsycopgPostgresMemorySync",
     "PyYamlParserAdapter",
+    "ShardedDagV2GraphAdapter",
     "SqliteResearchMemoryStore",
     "SubprocessGitRepository",
     "SubprocessScriptRunnerAdapter",
     "UrllibOpenAIVectorStoreAdapter",
+    "VectorStoreSyncAdapter",
     "ZipArchiveWriterAdapter",
     "file_sha256",
     "init_db",

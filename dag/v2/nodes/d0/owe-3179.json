@@ -1,0 +1,86 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d61feec24fe270823104ac513775141c2f4ccd4dcfd08a87e563d07b5261d6d5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1771deb910ab6bb5dc7884a6c88d209f34d811f88c6f383841c2970626a100fc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/results.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3179",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3179",
+  "incoming_edge_ids": [
+    "EDGE::DER-152::motivates_bridge::OWE-3179",
+    "EDGE::DER-16814::extends_to::OWE-3179",
+    "EDGE::OWE-3000::supplies_terms::OWE-3179"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16814. Recovered claim (medium value): LEVIN-002: all models excluding one transition from u does not imply u is goal-infeasible, since other outcomes of u may still reach G. Legacy source: LEVIN-002_wcgr_constraint_aware_tree_search_control_2026-10-30.md:4. Listed in the legacy claim map legacy_2026-11-10/CW-05.map.json as CW-05/transition-exclusion-not-action-pruning; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "f87a0ddd6619b87ead4b13f49b72dfef95e2450781f5495cf42bd165134f46b2",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "excluded-action-successor-with-reachable-goal",
+      "role": "primary",
+      "statement_sha256": "f87a0ddd6619b87ead4b13f49b72dfef95e2450781f5495cf42bd165134f46b2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "excluded-action-successor-with-reachable-goal",
+      "role": "secondary",
+      "statement_sha256": "f87a0ddd6619b87ead4b13f49b72dfef95e2450781f5495cf42bd165134f46b2",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16814",
+      "edge_note_sha256": "1c3d38cc256cde1eb57406f6b1efa3b260a437ebb1eefe1109eec0b72979bae9",
+      "statement_sha256": "1c3d38cc256cde1eb57406f6b1efa3b260a437ebb1eefe1109eec0b72979bae9"
+    },
+    "rationale": "A one-model action relation excludes the false successor and allows the true successor, which reaches the goal.",
+    "reviewed_statement_sha256": "f87a0ddd6619b87ead4b13f49b72dfef95e2450781f5495cf42bd165134f46b2",
+    "slug": "excluded-action-successor-with-reachable-goal",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LEVIN-002: all models excluding one transition from u does not imply u is goal-infeasible, since other …"
+}

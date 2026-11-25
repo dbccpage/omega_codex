@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "f21e5d7a965798b62dd8aaceb0d0c0f74446adbdad52a8a1a6a771414c0d7119",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_74_wdp_batch_12_higher_cohomology_and_curvature_synthesis.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4035",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4035",
+  "incoming_edge_ids": [
+    "EDGE::DER-74::motivates_bridge::OWE-4035",
+    "EDGE::OWE-3000::supplies_terms::OWE-4035"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Prose: simplicial Bianchi conservation identities, curvature-holonomy coupling, discrete Gauss-Bonnet invariant checks in WdpBatch12. Read in dag/derivations/06_wdp/der_74_wdp_batch_12_higher_cohomology_and_curvature_synthesis.md (sha256 375319badc72), 1.2. The reader could not decide whether a node carries it (no reference). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "3ac3073016bc63e8955435d29faaf56f1514b5a8f0a350e4fc0a6d97e4cdc474",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "discrete-bianchi-holonomy-and-gauss-bonnet-targets",
+      "role": "primary",
+      "statement_sha256": "3ac3073016bc63e8955435d29faaf56f1514b5a8f0a350e4fc0a6d97e4cdc474",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "discrete-bianchi-holonomy-and-gauss-bonnet-targets",
+      "role": "secondary",
+      "statement_sha256": "3ac3073016bc63e8955435d29faaf56f1514b5a8f0a350e4fc0a6d97e4cdc474",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81T13",
+      "key": "gauge-field-theory",
+      "label": "Yang-Mills and other gauge theories in quantum field theory",
+      "review_slug": "discrete-bianchi-holonomy-and-gauss-bonnet-targets",
+      "role": "secondary",
+      "statement_sha256": "3ac3073016bc63e8955435d29faaf56f1514b5a8f0a350e4fc0a6d97e4cdc474",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The historical prose names three curvature tasks. The current batch declarations cover scoped bridge certificates, operational readouts and an engine census.",
+    "reviewed_statement_sha256": "3ac3073016bc63e8955435d29faaf56f1514b5a8f0a350e4fc0a6d97e4cdc474",
+    "slug": "discrete-bianchi-holonomy-and-gauss-bonnet-targets",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Prose: simplicial Bianchi conservation identities, curvature-holonomy coupling, discrete Gauss-Bonnet …"
+}

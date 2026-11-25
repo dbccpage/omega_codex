@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "f9cc8da1bf683a91dbf7c7b3db23f0bc08cd49b3d170c06a701ed4381d769400",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/AntimorphicInvolution.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c7e4ff5af8466d7fad099542fa937f4e50c86c0be593fffbe7ee4e0d5a2b9f0b",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4342",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4342",
+  "incoming_edge_ids": [
+    "EDGE::DER-16557::extends_to::OWE-4342",
+    "EDGE::DER-9108::motivates_bridge::OWE-4342",
+    "EDGE::OWE-3000::supplies_terms::OWE-4342"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16557. Recovered claim (low value): Nil case: concatPath (reversePath nil) (reversePath p) = reversePath p (path_concatenation_contravariant_nil) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/AntimorphicInvolution.lean (sha256 f9cc8da1bf68), line 47. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "16123de4ac47c242b01698dfa32fcb53a5e88fa9eba90424132a32e712e6ba22",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "reversed-path-empty-unit",
+      "role": "primary",
+      "statement_sha256": "16123de4ac47c242b01698dfa32fcb53a5e88fa9eba90424132a32e712e6ba22",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "reversed-path-empty-unit",
+      "role": "secondary",
+      "statement_sha256": "16123de4ac47c242b01698dfa32fcb53a5e88fa9eba90424132a32e712e6ba22",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16557",
+      "edge_note_sha256": "1e38364a0da05175fcd67d01289414b1f4aa224b0312b72db8fc914ee2680ca8",
+      "statement_sha256": "ea8fdc557313b7300f0f0cfd2b5d3bfd1d8b11f322f9624dc70e7adefa6ac08b"
+    },
+    "rationale": "The original obligation and its recorded result both concern reversed path empty unit.",
+    "reviewed_statement_sha256": "16123de4ac47c242b01698dfa32fcb53a5e88fa9eba90424132a32e712e6ba22",
+    "slug": "reversed-path-empty-unit",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Nil case: concatPath (reversePath nil) (reversePath p) = reversePath p (path_concatenation_contravariant_nil)"
+}

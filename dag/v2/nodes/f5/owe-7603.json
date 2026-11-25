@@ -1,0 +1,87 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "37620971d9ac8734da38965c426373118726360c38b15cd2f6d290b0fdc5ecaa",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m6.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_snf_retirement_m6"
+    },
+    {
+      "content_sha256": "146388d5d0b731106b0198ad19d744be8ad02b7447be111e08c5ad2373e10a71",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/m6_package_tooling.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "28b36aab9faf7fb9d511057986bd09ff8a6c791adc6796761a7833334f7bf36f",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "0f9bcc5054719a028f0a162c08007a24745da6c5e3f63e3866c8f939b967686a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "SNF-M6-TOWER-LAW6",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "snf_retirement_intake_2026_11_17"
+  ],
+  "id": "OWE-7603",
+  "incoming_edge_ids": [
+    "EDGE::DER-37603::extends_to::OWE-7603",
+    "EDGE::OWE-7999::supplies_terms::OWE-7603"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The tower grammar module states parsing law 6: the parser uses maximal recognition of the reserved prefix op<. The declaration does not discharge the obligation. At packet start the reserved prefix op< consumes all three characters and dispatches to the application branch for every suffix. The archived parser checks that prefix before its single-angle branch. Discharged by DER-37603.",
+  "statement_sha256": "393214cadfd5cc94bbdc5b9f94ecea5ad4381307f3362ec0668ff04b2efe5a28",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q",
+      "key": "automata-and-languages",
+      "label": "Theory of computing",
+      "review_slug": "maximal-reserved-prefix-recognition",
+      "role": "primary",
+      "statement_sha256": "393214cadfd5cc94bbdc5b9f94ecea5ad4381307f3362ec0668ff04b2efe5a28",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "maximal-reserved-prefix-recognition",
+      "role": "secondary",
+      "statement_sha256": "393214cadfd5cc94bbdc5b9f94ecea5ad4381307f3362ec0668ff04b2efe5a28",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-37603",
+      "edge_note_sha256": "51dfab82415c4080cb27e41c3af47577da91fc64319fa6ed92b318f6f4a6fe6d",
+      "statement_sha256": "3295b58896c3ec81bbe21afd3d4d6eb1b47f8abd2cfddbdcc3ca01dbca71584a"
+    },
+    "rationale": "At packet start the declared parser recognizes all three characters of the reserved application prefix and dispatches to that branch for every suffix.",
+    "reviewed_statement_sha256": "393214cadfd5cc94bbdc5b9f94ecea5ad4381307f3362ec0668ff04b2efe5a28",
+    "slug": "maximal-reserved-prefix-recognition",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Open tower obligation on maximal prefix recognition"
+}

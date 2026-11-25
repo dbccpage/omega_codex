@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "3d62e786b0358d0617d2ef968d26df73e264250f81f5ee3ebc998944b8276c4e",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4039",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4039",
+  "incoming_edge_ids": [
+    "EDGE::DER-31753::extends_to::OWE-4039",
+    "EDGE::DER-85::motivates_bridge::OWE-4039",
+    "EDGE::OWE-3000::supplies_terms::OWE-4039"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-31753 (ptolemy_witnesses). Recovered claim (low value): Upstream (R): Ptolemy inequality fails for l1 and l-infinity Read in dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md (sha256 8ace8550e724), §2 Ptolemy row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "510ded3b17a7c0125bc91a9f29c4af7c301e5b686a5cdc9147f12eeafb3084e3",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "51",
+      "key": "geometry",
+      "label": "Geometry",
+      "review_slug": "ptolemy-failures-for-one-and-infinity-norms",
+      "role": "primary",
+      "statement_sha256": "510ded3b17a7c0125bc91a9f29c4af7c301e5b686a5cdc9147f12eeafb3084e3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "ptolemy-failures-for-one-and-infinity-norms",
+      "role": "secondary",
+      "statement_sha256": "510ded3b17a7c0125bc91a9f29c4af7c301e5b686a5cdc9147f12eeafb3084e3",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two explicit four-point comparisons give product four against opposing sum two.",
+    "reviewed_statement_sha256": "510ded3b17a7c0125bc91a9f29c4af7c301e5b686a5cdc9147f12eeafb3084e3",
+    "slug": "ptolemy-failures-for-one-and-infinity-norms",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Upstream (R): Ptolemy inequality fails for l1 and l-infinity"
+}

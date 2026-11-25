@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6102",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6102",
+  "incoming_edge_ids": [
+    "EDGE::DER-253::motivates_bridge::OWE-6102",
+    "EDGE::OWE-3000::supplies_terms::OWE-6102"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Unbalanced verdicts are labelled OPEN_OBSTRUCTION if any torsion coefficient fails, else STABILIZED_SURVIVOR for a free obstruction; both are certified non-exactness, neither is open. Legacy source: pfp/infrastructure/exact_math.py:evaluate_genesis_cycle_balance. Listed in the legacy claim map legacy_2026-11-10/PFP-40.map.json as PFP-40/status-labels-swapped-sense; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "de294818e542931e81b6e5b30e476c579e12f2988eef6f5eb1531b0cfe3c1a7a",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "free-and-torsion-nonexactness-verdict-label-mismatch",
+      "role": "primary",
+      "statement_sha256": "de294818e542931e81b6e5b30e476c579e12f2988eef6f5eb1531b0cfe3c1a7a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "free-and-torsion-nonexactness-verdict-label-mismatch",
+      "role": "secondary",
+      "statement_sha256": "de294818e542931e81b6e5b30e476c579e12f2988eef6f5eb1531b0cfe3c1a7a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The recorded labels distinguish free from torsion coefficient failures. Both verdicts certify nonexactness on the implemented conditions.",
+    "reviewed_statement_sha256": "de294818e542931e81b6e5b30e476c579e12f2988eef6f5eb1531b0cfe3c1a7a",
+    "slug": "free-and-torsion-nonexactness-verdict-label-mismatch",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Unbalanced verdicts are labelled OPEN_OBSTRUCTION if any torsion coefficient fails, else …"
+}

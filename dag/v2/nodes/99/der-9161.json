@@ -1,0 +1,119 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/BellFragmentBoundary.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.BellFragmentBoundary",
+      "receipt_path": "dag/derivations/03_finite_obstruction/bell_fragment_boundary/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "ece58c4dcf81d44656a291e7cea864adec62aae01d48a6041204378e812c84b0",
+      "theorems": [
+        "first_fragment_interval",
+        "second_fragment_interval",
+        "common_boundary_iff",
+        "common_boundary_iff_positive_joint",
+        "separate_feasibility_loses_compatibility"
+      ]
+    },
+    {
+      "bound_sha256": "2123242635864b075632b24ce02f11284e240008cbcce2e35048eef9bf7b3633",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_bell_fragment_boundary.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_bell_fragment_boundary"
+    },
+    {
+      "bound_sha256": "cc6c5792a0aee342e77ba7dcee50b8b59bfd56841d0cf4fc6852b82e0393b409",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/tests/test_bell_fragment_boundary_lp.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_bell_fragment_boundary_lp"
+    },
+    {
+      "content_sha256": "620bc3ac8edd827f392524d74c96d78a8717aa873ed344e2e5511fcef04b73d7",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g03/src/cf_negative_mass.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "6bd66f5ce3c158286cd121d2c12ae8ac6bcc56bde8ade6da9cbf6da5a96cb562",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/bell_fragment_boundary/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "BELL-FRAGMENT-BOUNDARY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9161",
+  "incoming_edge_ids": [
+    "EDGE::DER-9159::derives::DER-9161",
+    "EDGE::DER-9160::derives::DER-9161",
+    "EDGE::OWE-01::supplies_terms::DER-9161"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "rust_correspondence": "The first Rust target compares both interval formulas with direct complementary three-bit assignment enumeration on 502 cases and verifies all pair cells of accepted constructed joints. The second uses the independent exact signed-joint LP over all sixteen assignments on 27 isotropic tables, verifying primal and dual certificates and comparing zero negative mass with interval overlap."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9161::derives::DER-11100",
+    "EDGE::DER-9161::derives::DER-9165"
+  ],
+  "research_map_refs": [
+    "N08",
+    "RT-03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For supplied isotropic binary Bell reports of visibility p/d, with d positive and 0 <= p <= d, the two uniform-single triple reconstructions have shared-correlation intervals [2p-d,d] and [-d,d-2p] at numerator t. A common boundary exists exactly when 2p <= d, equivalently some nonnegative four-bit joint realizes the original reports. At p/d=3/5 each fragment is separately feasible with full-support pair tables, but the intervals are disjoint. Rust checks 502 fragment comparisons and 27 exact primal/dual LP baselines.",
+  "statement_sha256": "c0fdfbf2d2b0add85e8c399acfa6eb8773b2e936fdeeccc14d5afd464517bcf3",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "shared-correlation-intervals-for-two-isotropic-bell-fragments",
+      "role": "primary",
+      "statement_sha256": "c0fdfbf2d2b0add85e8c399acfa6eb8773b2e936fdeeccc14d5afd464517bcf3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "shared-correlation-intervals-for-two-isotropic-bell-fragments",
+      "role": "secondary",
+      "statement_sha256": "c0fdfbf2d2b0add85e8c399acfa6eb8773b2e936fdeeccc14d5afd464517bcf3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "shared-correlation-intervals-for-two-isotropic-bell-fragments",
+      "role": "secondary",
+      "statement_sha256": "c0fdfbf2d2b0add85e8c399acfa6eb8773b2e936fdeeccc14d5afd464517bcf3",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Each fragment gives a feasible interval for the same shared moment. The intervals overlap exactly at visibility at most one half.",
+    "reviewed_statement_sha256": "c0fdfbf2d2b0add85e8c399acfa6eb8773b2e936fdeeccc14d5afd464517bcf3",
+    "slug": "shared-correlation-intervals-for-two-isotropic-bell-fragments",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Shared-boundary feasibility for isotropic Bell fragments"
+}

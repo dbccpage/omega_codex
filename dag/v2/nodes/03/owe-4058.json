@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "a5351e650e2864def056891057eade392193f3699e4cdd6714b7d5be7b0ff77d",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/return_orbit/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4058",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4058",
+  "incoming_edge_ids": [
+    "EDGE::DER-31662::extends_to::OWE-4058",
+    "EDGE::DER-9147::motivates_bridge::OWE-4058",
+    "EDGE::OWE-3000::supplies_terms::OWE-4058"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-31662 (permutation_starts). Recovered claim (low value): Rust: 5,039 permutation and starting-state pairs on carriers 1..6 exhausted Read in dag/derivations/06_wdp/return_orbit/README.md (sha256 a5351e650e28), Checks. The reader could not decide whether a node carries it (DER-9147 (statement omits the sweep size)). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "15f1c25c44b4af6e1b63e3abd3e7d4db7f183dd004180b86f03d96f06a56a131",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "bounded-permutation-and-start-state-pair-count",
+      "role": "primary",
+      "statement_sha256": "15f1c25c44b4af6e1b63e3abd3e7d4db7f183dd004180b86f03d96f06a56a131",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "bounded-permutation-and-start-state-pair-count",
+      "role": "secondary",
+      "statement_sha256": "15f1c25c44b4af6e1b63e3abd3e7d4db7f183dd004180b86f03d96f06a56a131",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "bounded-permutation-and-start-state-pair-count",
+      "role": "secondary",
+      "statement_sha256": "15f1c25c44b4af6e1b63e3abd3e7d4db7f183dd004180b86f03d96f06a56a131",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The registered theorem sums the counts n times n factorial through six. That gives 5039 for the bounded carrier and start-state comparison.",
+    "reviewed_statement_sha256": "15f1c25c44b4af6e1b63e3abd3e7d4db7f183dd004180b86f03d96f06a56a131",
+    "slug": "bounded-permutation-and-start-state-pair-count",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Rust: 5,039 permutation and starting-state pairs on carriers 1..6 exhausted"
+}

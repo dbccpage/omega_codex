@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-11517::extends_to::OWE-3847",
+  "edge_terms_docs": [],
+  "from_id": "DER-11517",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Supplies the native core-Lean 4.33.0 and exact Rust discharge of OWE-3847 across uniform p^(k-1) trace fibers, trace character dichotomy, quadratic Gauss norm q, and prime Gauss norm/sign laws.",
+  "note_sha256": "50d4c9eb5f88a6e30c6bbd3bf337a011cbf9edcf49a57b70938a5adf227dfa74",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-3847"
+}

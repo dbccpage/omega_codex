@@ -1,0 +1,121 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOneCochains.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOneCochains",
+      "receipt_path": "dag/derivations/integration/grade_one_agent_1/paired/cochains/GradeOneCochains.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "4ae2e4d3b97641f5e878b9cfc7fdb753276f65554e54320fe42fa30df4518799",
+      "theorems": [
+        "common_denominator",
+        "scaled_pairing",
+        "certificate",
+        "k9_circulation",
+        "k9_capacity",
+        "k9_optimum"
+      ]
+    },
+    {
+      "bound_sha256": "35088cc1d8ad6eb9cc133a0e2f5b8f9191192cc055b8f2d5aa622deab86820a0",
+      "crate": "checks_g05",
+      "file": "code/rust/src/checks/checks_g05/src/bin/check_l1_cochain_classifier.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_l1_cochain_classifier"
+    },
+    {
+      "bound_sha256": "05bc32d89d8034719c0686e6a75e42b986ff3fb04f67c57058cf02d27353b0b3",
+      "crate": "checks_g05",
+      "file": "code/rust/src/checks/checks_g05/tests/test_l1_cochain_classifier.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_l1_cochain_classifier"
+    },
+    {
+      "bound_sha256": "504e9fa132c71f81c0f92e58efe13b7c1ab1d7f97d066ee3255d7122d7ca5022",
+      "crate": "checks_g05",
+      "file": "code/rust/src/checks/checks_g05/tests/test_grade_one_pairs.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_grade_one_pairs"
+    },
+    {
+      "content_sha256": "01b4578a8d17029fc68032d17d122e6041d852172a3d614d1c1991d81ccd8e84",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "K9-COCHAIN-OPTIMUM",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16810",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16810"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16810::extends_to::OWE-3293"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On the specified K9 graph, the weighted L1 residual over rational vertex potentials has attained minimum 61/12. Positive common denominators represent every finite rational potential, and the signed dual obeys conservation and edge capacities.",
+  "statement_sha256": "9cf47d6e2581b89a2512aa7980cd2f92c54ee2d0091e73d14be2c9cc8724e286",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "weighted-l1-cochain-optimum-on-k9",
+      "role": "primary",
+      "statement_sha256": "9cf47d6e2581b89a2512aa7980cd2f92c54ee2d0091e73d14be2c9cc8724e286",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "weighted-l1-cochain-optimum-on-k9",
+      "role": "secondary",
+      "statement_sha256": "9cf47d6e2581b89a2512aa7980cd2f92c54ee2d0091e73d14be2c9cc8724e286",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "weighted-l1-cochain-optimum-on-k9",
+      "role": "secondary",
+      "statement_sha256": "9cf47d6e2581b89a2512aa7980cd2f92c54ee2d0091e73d14be2c9cc8724e286",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "On the fixed complete graph with tied weights, rational potential and conserved bounded dual witnesses attain the common cost 61/12. Positive common denominators cover every rational potential.",
+    "reviewed_statement_sha256": "9cf47d6e2581b89a2512aa7980cd2f92c54ee2d0091e73d14be2c9cc8724e286",
+    "slug": "weighted-l1-cochain-optimum-on-k9",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Weighted L1 optimum on the tied-weight K9 fixture"
+}

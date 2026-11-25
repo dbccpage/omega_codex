@@ -1,0 +1,106 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/SmallGroupTables.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.SmallGroupTables",
+      "receipt_path": "dag/derivations/integration/agent2_grade_one_remaining/SmallGroupTables.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "9a6f291e1fe14ad6c670581f2eaed087ba9b392e48ea466b5ec22e8376d0c965",
+      "theorems": [
+        "six_classes",
+        "quaternion_counts",
+        "eight_sectors",
+        "deficit_bound",
+        "genus_label"
+      ]
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "GRADE1-AGENT2-3760",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-31760",
+  "incoming_edge_ids": [
+    "EDGE::DER-114::extends_to::DER-31760",
+    "EDGE::DER-197::extends_to::DER-31760",
+    "EDGE::DER-53::extends_to::DER-31760",
+    "EDGE::DER-62::extends_to::DER-31760",
+    "EDGE::OWE-01::supplies_terms::DER-31760"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-31760::extends_to::OWE-3760",
+    "EDGE::DER-31760::extends_to::OWE-3798",
+    "EDGE::DER-31760::extends_to::OWE-3800",
+    "EDGE::DER-31760::extends_to::OWE-4225"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Sixth roots, quaternion commutators, winding and the surface census. Checked declarations and their per-target source terms are listed in the linked results table.",
+  "statement_sha256": "f367f0e742cc4e298325ce254fc5a26e65f4c6019dca6ca262e067d9bf85b470",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "finite-group-commutator-tables-and-surface-counts",
+      "role": "primary",
+      "statement_sha256": "f367f0e742cc4e298325ce254fc5a26e65f4c6019dca6ca262e067d9bf85b470",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "finite-group-commutator-tables-and-surface-counts",
+      "role": "secondary",
+      "statement_sha256": "f367f0e742cc4e298325ce254fc5a26e65f4c6019dca6ca262e067d9bf85b470",
+      "system": "MSC2020"
+    },
+    {
+      "code": "53",
+      "key": "differential-geometry",
+      "label": "Differential geometry",
+      "review_slug": "finite-group-commutator-tables-and-surface-counts",
+      "role": "secondary",
+      "statement_sha256": "f367f0e742cc4e298325ce254fc5a26e65f4c6019dca6ca262e067d9bf85b470",
+      "system": "MSC2020"
+    },
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "finite-group-commutator-tables-and-surface-counts",
+      "role": "secondary",
+      "statement_sha256": "f367f0e742cc4e298325ce254fc5a26e65f4c6019dca6ca262e067d9bf85b470",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The bundle checks cyclic subgroup and quaternion counts, a full-turn holonomy control, and Euler-characteristic arithmetic for a supplied complex.",
+    "reviewed_statement_sha256": "f367f0e742cc4e298325ce254fc5a26e65f4c6019dca6ca262e067d9bf85b470",
+    "slug": "finite-group-commutator-tables-and-surface-counts",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Sixth roots, quaternion commutators, winding and the surface census"
+}

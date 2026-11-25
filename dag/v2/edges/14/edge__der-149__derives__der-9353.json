@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-149::derives::DER-9353",
+  "edge_terms_docs": [],
+  "from_id": "DER-149",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "WitnessedDifference.H3SeedThirdFourth imports WitnessedDifference.AdditiveReachContainment.",
+  "note_sha256": "00adbcf83c2389816f2bbfa4091d3a9916ab99375b0125a67f6fc0138b0a4bad",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9353"
+}

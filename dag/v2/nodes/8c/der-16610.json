@@ -1,0 +1,84 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/RegisterCorollaries.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.RegisterCorollaries",
+      "receipt_path": "dag/derivations/integration/next_thousand/RegisterCorollaries.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "ff966bbcfcd8647cc03194bbe39cc55b5cef85f5a02fd02a8d9f45b09425d5e5",
+      "theorems": [
+        "stationary_of_constant_charge"
+      ]
+    },
+    {
+      "content_sha256": "484d7f9417aaed029f380066d4686ec69af7ccb7ec93e90971227e90e943393a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "FINITE-RECOVERY-16610",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16610",
+  "incoming_edge_ids": [
+    "EDGE::DER-348::derives::DER-16610",
+    "EDGE::OWE-01::supplies_terms::DER-16610"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16610::extends_to::OWE-4052"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For a symmetry of an integer-valued discrete Lagrangian, constancy of the edge charges through edge n implies stationarity at every intervening vertex, by the one-step stationarity equivalence.",
+  "statement_sha256": "829d83e02aa8046453d5936a3a5eb833fa1e5912a0f07a0db81c291482eadf23",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "49",
+      "key": "variational-calculus",
+      "label": "Calculus of variations and optimal control; optimization",
+      "review_slug": "interior-stationarity-from-constant-discrete-edge-charge",
+      "role": "primary",
+      "statement_sha256": "829d83e02aa8046453d5936a3a5eb833fa1e5912a0f07a0db81c291482eadf23",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "interior-stationarity-from-constant-discrete-edge-charge",
+      "role": "secondary",
+      "statement_sha256": "829d83e02aa8046453d5936a3a5eb833fa1e5912a0f07a0db81c291482eadf23",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The one-step equivalence for the supplied discrete symmetry turns an equality of adjacent charges into stationarity at each interior vertex.",
+    "reviewed_statement_sha256": "829d83e02aa8046453d5936a3a5eb833fa1e5912a0f07a0db81c291482eadf23",
+    "slug": "interior-stationarity-from-constant-discrete-edge-charge",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Stationarity from conserved discrete charge"
+}

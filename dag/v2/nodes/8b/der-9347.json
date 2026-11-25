@@ -1,0 +1,170 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/H3SeedSeventeenFamily.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.H3SeedSeventeenFamily",
+      "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_seed_seventeen_family.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "c261791204dca03382d9fd3f7148b9cce59b246ecc220b72cab1019d7909f35a",
+      "theorems": [
+        "seventeenth_attainment_as_worded_refuted",
+        "given_ne_bra",
+        "swapped_ne_given",
+        "swapped_ne_bra",
+        "letter_supply_one",
+        "letter_supply_ratio",
+        "letter_supply_grows",
+        "no_finite_supply_bounds_stabilizer_one",
+        "sample_letters_25",
+        "named_round_at_least_base_count",
+        "named_round_eq_base_count_of_attaining",
+        "named_round_attained_at_two_targets",
+        "orbit_mul_stabilizer",
+        "given_orbit_mul_stab_fact_two",
+        "reachAlong_imp_reach17",
+        "mem_waves_iff_reachAlong",
+        "least_round_independent_of_listing",
+        "refusal_changes_nothing",
+        "baseStep_iff_refusing_of_loopFree",
+        "no_step_to_illegal",
+        "identify_given_illegal",
+        "identify_given_refused",
+        "refusal_continues_by_a_term",
+        "refusal_continues_by_removal",
+        "reachRefusing_iff_reach17",
+        "actS2_mul",
+        "decide_eq_false_of_not",
+        "div_eq_witness",
+        "falling_next_mul",
+        "falling_pos",
+        "falling_succ_le",
+        "fiber_length_eq_stab",
+        "left_inj",
+        "length_by_fibers",
+        "length_eq_of_mutual",
+        "length_erase1_of_mem",
+        "length_filter_split",
+        "lt_of_mul_lt_mul_right",
+        "map_id_list",
+        "map_id_pairs",
+        "mem_erase1_of_ne",
+        "mem_expand",
+        "mem_of_mem_erase1",
+        "mem_oneCopy",
+        "mul_ne_zero_pos",
+        "nodup_erase1",
+        "nodup_filter",
+        "nodup_map_injOn",
+        "not_mem_erase1_self",
+        "not_of_decide_false",
+        "oneCopy_nodup",
+        "pos_of_mul_pos_left",
+        "rename_comp",
+        "rename_id",
+        "rename_pointwise",
+        "rename_swap_invol",
+        "swap01_invol"
+      ]
+    },
+    {
+      "content_sha256": "01c679ad8ac2bd398c31dd713f4e4356f63814832273e9058fa8e1b8b41de917",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/ARCHIVE_GATE.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c37a00464dc01a5629de8992e65ca423678165ae22f1b27d3099286693c706b9",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9319_eighteenth.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "89e906bf3bac52d38643b6bd513a75ba976e99f644d725bab571c5f9fd91ef86",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9320_nineteenth.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f6165d546fc26d0a7390d3a3955fddfc1c77572862f6b33d1ef09cda98ec7f9d",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9321_twentieth.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "2d55d1eb103f4cb7e7673ff2e09903ed98925ccf9b0b13dcb7f5d167684d3aea",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9322_twentyfirst.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "H3-SEED-SEVENTEEN-FAMILY-MODULE",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9347",
+  "incoming_edge_ids": [
+    "EDGE::DER-503::derives::DER-9347",
+    "EDGE::OWE-01::supplies_terms::DER-9347"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9347::motivates_bridge::OWE-5015",
+    "EDGE::DER-9347::motivates_bridge::OWE-5016",
+    "EDGE::DER-9347::motivates_bridge::OWE-5017",
+    "EDGE::DER-9347::motivates_bridge::OWE-5018"
+  ],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Omega carrier: WitnessedDifference.ObstructionReadings (DER-95) and WitnessedDifference.Owe41Counterexample (DER-503). Lists, not the pin's index mask. Reach17 is the base exploration on this carrier. Each public theorem carries one layer, named in its docstring. Lean module WitnessedDifference.H3SeedSeventeenFamily at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the seventeenth seed (DER-503; row full), the eighteenth seed (DER-9319; row full), the nineteenth seed (DER-9320; row full), the twentieth seed (DER-9321; row full), the twentyfirst seed (DER-9322; row full). It does not change any seed row.",
+  "statement_sha256": "e214c4e7b7cf6846ad5f6f3ac440af729ec96afc11b9bdaf37b88ea4bc112b99",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "listing-refutation-letter-injections-and-refusal-on-five-seeds",
+      "role": "primary",
+      "statement_sha256": "e214c4e7b7cf6846ad5f6f3ac440af729ec96afc11b9bdaf37b88ea4bc112b99",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "listing-refutation-letter-injections-and-refusal-on-five-seeds",
+      "role": "secondary",
+      "statement_sha256": "e214c4e7b7cf6846ad5f6f3ac440af729ec96afc11b9bdaf37b88ea4bc112b99",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "listing-refutation-letter-injections-and-refusal-on-five-seeds",
+      "role": "secondary",
+      "statement_sha256": "e214c4e7b7cf6846ad5f6f3ac440af729ec96afc11b9bdaf37b88ea4bc112b99",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The module uses the declared list carrier for its attained or refused steps and the finite rename and letter-supply comparisons.",
+    "reviewed_statement_sha256": "e214c4e7b7cf6846ad5f6f3ac440af729ec96afc11b9bdaf37b88ea4bc112b99",
+    "slug": "listing-refutation-letter-injections-and-refusal-on-five-seeds",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Seventeenth through twenty-first: refutation, letter supply, named round, listing, refusal"
+}

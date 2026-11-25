@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "0060b2c9fe7f515925e9cf45f8954965d46a5eb56bd28864d474ee144ec77fdb",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/lggr_forest_handoff/forest_draft/draft_4.txt",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4044",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4044",
+  "incoming_edge_ids": [
+    "EDGE::DER-214::motivates_bridge::OWE-4044",
+    "EDGE::DER-31829::extends_to::OWE-4044",
+    "EDGE::OWE-3000::supplies_terms::OWE-4044"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-31829 (audited_acyclic_integer_exact, audited_acyclic_rational_exact, audited_parallel_edges_rejected, audited_triangle_rejected). Recovered claim (low value): Axiom audit: acyclic_integer_exact, acyclic_rational_exact etc. use only propext/Quot.sound; parallel_edges_rejected and triangle_rejected axiom-free Read in dag/derivations/06_wdp/lggr_forest_handoff/forest_draft/draft_4.txt (sha256 0060b2c9fe7f), whole file. A check exists (lean4/Handoffs/LggrForest/ForestAcyclicity.lean) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "7e0cfb3999affe564c8ef0d0266a1669186b63a239ae4023f38f561ce09a1800",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "axiom-dependencies-of-four-forest-exactness-checks",
+      "role": "primary",
+      "statement_sha256": "7e0cfb3999affe564c8ef0d0266a1669186b63a239ae4023f38f561ce09a1800",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "axiom-dependencies-of-four-forest-exactness-checks",
+      "role": "secondary",
+      "statement_sha256": "7e0cfb3999affe564c8ef0d0266a1669186b63a239ae4023f38f561ce09a1800",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The checked aliases carry the recorded proof dependencies for integer and rational forest exactness and two rejected cyclic shapes.",
+    "reviewed_statement_sha256": "7e0cfb3999affe564c8ef0d0266a1669186b63a239ae4023f38f561ce09a1800",
+    "slug": "axiom-dependencies-of-four-forest-exactness-checks",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Axiom audit: acyclic_integer_exact, acyclic_rational_exact etc"
+}

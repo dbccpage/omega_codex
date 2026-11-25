@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-153::extends_to::DER-10543",
+  "edge_terms_docs": [],
+  "from_id": "DER-153",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Records the residual and collision numerals beside report-only acceptance at DER-153.",
+  "note_sha256": "050abec516d42f03a791ff076c76bb4caa929ea50f5a0fc9bc9a30e32e680f83",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10543"
+}

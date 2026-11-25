@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16808::extends_to::OWE-3292",
+  "edge_terms_docs": [],
+  "from_id": "DER-16808",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "On the pair of disjoint PR boxes with eight contexts, contextual fraction is 1. The minimum unweighted L1 distance from the probability table to noncontextual marginals is 4, so half the distance is 2. The separate cochain repair LP optimizes over potentials.",
+  "note_sha256": "c8d728915bed71ffe7325891d1fcec515246e2355f8368b6754de8b1cb5924d3",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-3292"
+}

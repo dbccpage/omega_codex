@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-193::motivates_bridge::OWE-52",
+  "edge_terms_docs": [],
+  "from_id": "DER-193",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "the signed-sum CNF is read against NP-completeness only through the imported Cook-Levin theorem.",
+  "note_sha256": "93ea4086308e52eb7e12a04270bd9303b2f15d5ed519cec99fcc2ab1c71a6627",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-52"
+}

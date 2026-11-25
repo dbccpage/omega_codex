@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-03::motivates_bridge::OWE-08",
+  "edge_terms_docs": [],
+  "from_id": "DER-03",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Radix 2^t counting motivates the remaining OWE-08 bridge (endogenous sheet-flip holonomy forcing and n = 10 vs. minimal n = 3 stick carrier selection).",
+  "note_sha256": "aed68c8242de41617d8f2a1469246fd50104ef7b07913fb727d72220762a3e4f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-08"
+}

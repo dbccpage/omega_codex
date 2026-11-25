@@ -1,0 +1,108 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwo/StochasticRows.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwo.StochasticRows",
+      "receipt_path": "dag/derivations/integration/grade2_agent4/StochasticRows.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "8e22aa111f6725905252dbc4d760b2612fe865553bbf9918313cf9263e00c41c",
+      "theorems": [
+        "square_bound",
+        "member_le_sum",
+        "isometric_row",
+        "binary_squares",
+        "permutation_support",
+        "embedding_iff"
+      ]
+    },
+    {
+      "bound_sha256": "3eb96b89d91e630d46f6a5d328560978bef4780fee52ff981e6d209d31a3b4e7",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:grade_two_fixtures"
+    },
+    {
+      "content_sha256": "38cb9edfc6b9f0daab15e96615388c5726e3b33de6be97593a93dea3ccb826ee",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent4/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ad72fa69cdde17e4a33a35231e3f9184397f4c0cff30e7dceaf5211c2deca5e3",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_13.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6afb5e17384a3a38601946848c8318f120f3b1e0c5dcf7f1bc5ed11d05b1c919",
+      "kind": "local_disk",
+      "path": "code/rust/src/quantum_physics/src/stochastic_unitary_boundary.rs",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1b40cc706ad6aa3c69187957d8a80ca0afe42dec379c0c4fd3614a5bdce8356b",
+      "kind": "local_disk",
+      "path": "code/rust/src/quantum_physics/examples/grade_two_readouts.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "INTAKE-RESULT-4706",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24706",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24706"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24706::extends_to::OWE-4706"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Every nonnegative rational isometric stochastic square matrix has permutation support; a two-state step embeds precisely at positive determinant, including identity.",
+  "statement_sha256": "a6e46419bcb9f85828f06e47be8bf6c6dc0ded5d7aa1efe2f351f4eb2d2f5e43",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "stochastic-isometry-support-and-two-state-embedding-criterion",
+      "role": "primary",
+      "statement_sha256": "a6e46419bcb9f85828f06e47be8bf6c6dc0ded5d7aa1efe2f351f4eb2d2f5e43",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "stochastic-isometry-support-and-two-state-embedding-criterion",
+      "role": "secondary",
+      "statement_sha256": "a6e46419bcb9f85828f06e47be8bf6c6dc0ded5d7aa1efe2f351f4eb2d2f5e43",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The isometric stochastic square matrix has permutation support. The stated two-state embedding criterion is positive determinant and includes identity.",
+    "reviewed_statement_sha256": "a6e46419bcb9f85828f06e47be8bf6c6dc0ded5d7aa1efe2f351f4eb2d2f5e43",
+    "slug": "stochastic-isometry-support-and-two-state-embedding-criterion",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Row-stochastic rational matrix with T*T=I is a permutation (isometric_permutation); two-state stochastic"
+}

@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/FiniteFixturesA.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.FiniteFixturesA",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/FiniteFixturesA.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d27df32f7636d2acb173047c7033711a592b194ac1ad1cc5155c921647159428",
+      "theorems": [
+        "BoundAxiomsVerdicts"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a43d86627d2e138e32cb9058e19155b6a92f620448f56c8dbfa257bb4489b950",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/BoundAxioms.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "INTAKE-RESULT-4514",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24514",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24514"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24514::extends_to::OWE-4514"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A modus-ponens proof cites only rules and earlier lines and concludes the goal; a report line, a forward reference and a wrong citation are each rejected.",
+  "statement_sha256": "5a26944c99d9d6b4c7784a1d052db89c3bee08347a59e1d8ac0d3f0bd34a3e15",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "03F",
+      "key": "proof-theory",
+      "label": "Proof theory and constructive mathematics",
+      "review_slug": "modus-ponens-checker-and-citation-controls",
+      "role": "primary",
+      "statement_sha256": "5a26944c99d9d6b4c7784a1d052db89c3bee08347a59e1d8ac0d3f0bd34a3e15",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "modus-ponens-checker-and-citation-controls",
+      "role": "secondary",
+      "statement_sha256": "5a26944c99d9d6b4c7784a1d052db89c3bee08347a59e1d8ac0d3f0bd34a3e15",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Proof lines must use earlier licensed lines and a stated rule. The finite controls exercise wrong citations, later citations and report rows.",
+    "reviewed_statement_sha256": "5a26944c99d9d6b4c7784a1d052db89c3bee08347a59e1d8ac0d3f0bd34a3e15",
+    "slug": "modus-ponens-checker-and-citation-controls",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A modus-ponens proof cites only rules and earlier lines and concludes the goal; a report line, a forward reference and a wrong citation are each rejected"
+}

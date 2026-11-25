@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-44982::derives::DER-44990",
+  "edge_terms_docs": [],
+  "from_id": "DER-44982",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports ag23TenPatch port algebra for triangleParityConflict_unsat and graphAssembly models.",
+  "note_sha256": "61ab0a7e55cdf6b10500a798922d510a91242d9c45f0ed5a199aa745c97b229c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-44990"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-11301::motivates_bridge::DER-12700",
+  "edge_terms_docs": [],
+  "from_id": "DER-11301",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "DER-11301 reads a two-dimensional deficit as a frame turn; DER-12700 counts three-dimensional hinge deficits in the same quarter turns. It imports nothing from DER-11301.",
+  "note_sha256": "0471393ed9e9288d394a8330df905e01c44c1602640c2e684e4f6a383e85fe2c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-12700"
+}

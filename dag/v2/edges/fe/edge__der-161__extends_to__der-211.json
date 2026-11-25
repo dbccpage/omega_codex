@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-161::extends_to::DER-211",
+  "edge_terms_docs": [],
+  "from_id": "DER-161",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "a second PFP certified-challenge judge statement (here c057, there c042) reconstructed as a structural obstruction; cited, not imported.",
+  "note_sha256": "889ee01ce964627112dfc8a8af6d8b2bff8cee17b992eda55041414b2a5f30dc",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-211"
+}

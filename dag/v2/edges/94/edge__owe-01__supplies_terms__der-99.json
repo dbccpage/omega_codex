@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-99",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "TwoRelationChangeCost requires Lean core host S0_lean_core_host.",
+  "note_sha256": "5abd2b7fa5dc2dd7ff05f38a41e658ad51a5c4dfc93e7e9f4cee506e2dc74b25",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-99"
+}

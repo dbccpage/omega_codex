@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-22::motivates_bridge::OWE-4975",
+  "edge_terms_docs": [],
+  "from_id": "DER-22",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Recovered claim that belongs next to DER-22.",
+  "note_sha256": "766fb392a326a3ddc1745febd68e9db55042e9c446dd5e911e7302de51c976bb",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-4975"
+}

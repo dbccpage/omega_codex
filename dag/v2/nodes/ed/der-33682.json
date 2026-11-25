@@ -1,0 +1,79 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwo/Agent2FiniteModels.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwo.Agent2FiniteModels",
+      "receipt_path": "dag/derivations/integration/agent2_grade_two_native_follow_up/Agent2FiniteModels.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "b33a61272c6ccdf7923eb8dde3e4da61a9f9bbafc9ed2ded4096d49945b6ea5e",
+      "theorems": [
+        "only_withdrawal_separates",
+        "four_candidate_minimum"
+      ]
+    },
+    {
+      "content_sha256": "9ebf3d145d3928eeb998bae58c31720fd5ed033fa76227b2a9b09c83f8e64482",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "SIDE-FREE-FOUR-CANDIDATE-MIN",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-33682",
+  "incoming_edge_ids": [
+    "EDGE::DER-31683::motivates_bridge::DER-33682",
+    "EDGE::OWE-01::supplies_terms::DER-33682"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-33682::extends_to::OWE-3682"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Task is to separate the two retained marks. The four declared candidates are base, extra mark, keep labels and withdrawal of mark permutations. Cost mu1 counts changed capabilities. Only withdrawal separates the marks, giving a unique minimum of one.",
+  "statement_sha256": "3e99bf4cec6d787d23c5512e28670780b330f82df9a07f95dc5487303eafa8c4",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "withdrawal-is-cheapest-among-four-separation-candidates",
+      "role": "primary",
+      "statement_sha256": "3e99bf4cec6d787d23c5512e28670780b330f82df9a07f95dc5487303eafa8c4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "withdrawal-is-cheapest-among-four-separation-candidates",
+      "role": "secondary",
+      "statement_sha256": "3e99bf4cec6d787d23c5512e28670780b330f82df9a07f95dc5487303eafa8c4",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The task separates the two retained marks. In the four named candidates, capability cost assigns the only separator a cost of one.",
+    "reviewed_statement_sha256": "3e99bf4cec6d787d23c5512e28670780b330f82df9a07f95dc5487303eafa8c4",
+    "slug": "withdrawal-is-cheapest-among-four-separation-candidates",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Unique side-free minimum over four capability settings"
+}

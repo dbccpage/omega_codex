@@ -1,0 +1,102 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/FourReturnRepair.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.FourReturnRepair",
+      "receipt_path": "dag/derivations/06_wdp/four_return_repair/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "5f53bcbe775d00938d07e0dbb4e1e476547a9e380fc221109228de6551663763",
+      "theorems": [
+        "WitnessedDifference.FourReturnRepair.four_returns_cancel",
+        "WitnessedDifference.FourReturnRepair.relative_return_is_quarter_turn",
+        "WitnessedDifference.FourReturnRepair.half_turn_fixed_iff_odd_zero",
+        "WitnessedDifference.FourReturnRepair.four_return_parseval",
+        "WitnessedDifference.FourReturnRepair.odd_return_capacity_is_invariant",
+        "WitnessedDifference.FourReturnRepair.paired_cycle_minima_obey_four_return_parseval",
+        "WitnessedDifference.FourReturnRepair.odd_charge_turn_is_multiplication_by_i",
+        "WitnessedDifference.FourReturnRepair.odd_pairing_is_scaled_conjugate_dot",
+        "WitnessedDifference.FourReturnRepair.reversal_conjugates_charge_and_preserves_odd_capacity",
+        "WitnessedDifference.FourReturnRepair.reversing_the_return_order_conjugates_odd_pairing",
+        "WitnessedDifference.FourReturnRepair.four_return_can_retain_an_odd_component"
+      ]
+    },
+    {
+      "bound_sha256": "5d374d2c972c74c8903a303539d131f0b173466d42d25fc2b65fee0e7c6b99f6",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_four_return_repair.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_four_return_repair"
+    },
+    {
+      "content_sha256": "9f475e533e4cb5b9c6ffe836666bf82f7d6c51e503bd39710c11c7dffd53a5d1",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/four_return_repair/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "FOUR-RETURN-PARSEVAL-OF-REPAIR-MINIMA",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9145",
+  "incoming_edge_ids": [
+    "EDGE::DER-62::derives::DER-9145",
+    "EDGE::DER-84::derives::DER-9145",
+    "EDGE::DER-9144::derives::DER-9145",
+    "EDGE::OWE-01::supplies_terms::DER-9145"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9145::derives::DER-9146",
+    "EDGE::DER-9145::derives::DER-9153",
+    "EDGE::DER-9145::extends_to::DER-31730",
+    "EDGE::DER-9145::motivates_bridge::IMG-03",
+    "EDGE::DER-9145::motivates_bridge::OWE-4042"
+  ],
+  "research_map_refs": [
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On a supplied ordered four-position return over common finite integer sectors, the opposite-position differences transform by a quarter turn. They vanish exactly on rows fixed by the half turn. Four times the sum of the four original capacities equals the sum of total and alternating capacities plus twice the sum of the two difference capacities. This identity applies to the attained paired-cycle minima of DER-9144. Polarization of those minima on like and crossed differences computes four times the conjugate dot product of the Gaussian-integer charge vectors. Reversing the order preserves the difference capacity and conjugates its pairing. The return order and comparison of sectors across its positions are supplied; their derivation and the general Hilbert lift remain open.",
+  "statement_sha256": "fb0f85b8e03395ae2f828be98dc53d95d5db4ff8cfbc95b8a7e3adcee3e8e531",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "four-position-parseval-and-gaussian-polarization-of-attained-cycle-minima",
+      "role": "primary",
+      "statement_sha256": "fb0f85b8e03395ae2f828be98dc53d95d5db4ff8cfbc95b8a7e3adcee3e8e531",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "four-position-parseval-and-gaussian-polarization-of-attained-cycle-minima",
+      "role": "secondary",
+      "statement_sha256": "fb0f85b8e03395ae2f828be98dc53d95d5db4ff8cfbc95b8a7e3adcee3e8e531",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The ordered return gives a quarter turn on opposite-position differences. The stated Parseval and polarization laws use the common integer sectors.",
+    "reviewed_statement_sha256": "fb0f85b8e03395ae2f828be98dc53d95d5db4ff8cfbc95b8a7e3adcee3e8e531",
+    "slug": "four-position-parseval-and-gaussian-polarization-of-attained-cycle-minima",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Four-position Parseval identity and the Gaussian pairing from repair minima"
+}

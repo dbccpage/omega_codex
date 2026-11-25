@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16814::extends_to::OWE-3179",
+  "edge_terms_docs": [],
+  "from_id": "DER-16814",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "In a one-model action relation, the false successor is excluded and the true successor reaches the goal.",
+  "note_sha256": "1c3d38cc256cde1eb57406f6b1efa3b260a437ebb1eefe1109eec0b72979bae9",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-3179"
+}

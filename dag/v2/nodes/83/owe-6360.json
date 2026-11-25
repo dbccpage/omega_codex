@@ -1,0 +1,89 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d70f7cba5055ccc8bf46ace2f0d385dab94c7f6adcca3498c52fa4f2d63c6b93",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b695953653bc0a78a29aef901143abc270503e1b0d94771f4fd339c6d7cade66",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_final/pfp-sources.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5f159d4d2c84ce3f132df09851e361d19dcd9eb2737b7757b17cbfed902e665c",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g02/src/bin/check_grade_one_source_census.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6360",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6360",
+  "incoming_edge_ids": [
+    "EDGE::DER-26360::extends_to::OWE-6360",
+    "EDGE::OWE-3000::supplies_terms::OWE-6360"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "DER-26360. Eliminating the fourth charge factors the cubic as −3(a+b)(b+c)(c+a). An opposite pair cancels, forcing the remaining two charges to cancel. For three charges a zero is necessary, two are opposite, and a singleton must be zero. Recovered claim (low value): For n<=4 every solution of sum q = sum q^3 = 0 is vector-like: with d=-(a+b+c), a^3+b^3+c^3+d^3 = -3(a+b)(b+c)(c+a), so a pair cancels, then the rest. Legacy source: workflows/tasks/certified_challenges/c031_anomaly_free_u1_charges/CHALLENGE.md:3. Listed in the legacy claim map legacy_2026-11-10/PFP-47.map.json as PFP-47/u1-no-chiral-n-le-4; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "df8e581dbe6bb18205333bcb72619d597e60096911c8b3062a9358cea9fdc53e",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "zero-linear-and-cubic-charge-sums-force-opposite-pairs-through-four",
+      "role": "primary",
+      "statement_sha256": "df8e581dbe6bb18205333bcb72619d597e60096911c8b3062a9358cea9fdc53e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08",
+      "key": "universal-algebra",
+      "label": "General algebraic systems",
+      "review_slug": "zero-linear-and-cubic-charge-sums-force-opposite-pairs-through-four",
+      "role": "secondary",
+      "statement_sha256": "df8e581dbe6bb18205333bcb72619d597e60096911c8b3062a9358cea9fdc53e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81T13",
+      "key": "gauge-field-theory",
+      "label": "Yang-Mills and other gauge theories in quantum field theory",
+      "review_slug": "zero-linear-and-cubic-charge-sums-force-opposite-pairs-through-four",
+      "role": "secondary",
+      "statement_sha256": "df8e581dbe6bb18205333bcb72619d597e60096911c8b3062a9358cea9fdc53e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "matching_source": "DER-26360",
+    "rationale": "Inherited subject classification from discharged source DER-26360.",
+    "reviewed_statement_sha256": "df8e581dbe6bb18205333bcb72619d597e60096911c8b3062a9358cea9fdc53e",
+    "slug": "zero-linear-and-cubic-charge-sums-force-opposite-pairs-through-four",
+    "status": "CURRENT",
+    "topic_review": "identical-claim-text"
+  },
+  "title": "For n<=4 every solution of sum q = sum q^3 = 0 is vector-like: with d=-(a+b+c), a^3+b^3+c^3+d^3 = …"
+}

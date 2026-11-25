@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "02b8b40b91ef94f0e53075962d0f19a700bc3400a0270c73225658721200d06c",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_succession/der_146_identification_undo_bare_criterion.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4079",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4079",
+  "incoming_edge_ids": [
+    "EDGE::DER-146::motivates_bridge::OWE-4079",
+    "EDGE::DER-31959::extends_to::OWE-4079",
+    "EDGE::OWE-3000::supplies_terms::OWE-4079"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-31959 (leftover_exclusive). Recovered claim (low value): General exclusivity of the outcomes 'nothing left' and 'uncleared' for any change (size equations H.size=G.size+1 and H.size+1=G.size cannot both hold); stated in prose as unformalised Read in dag/derivations/08_succession/der_146_identification_undo_bare_criterion.md (sha256 de52699d25bf), §2 Classification, §7. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "3b5b64645f06fd866c2069c3719151fa822db5b9c629095872c86b75210c16b6",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "inconsistent-size-equations-for-two-leftover-outcomes",
+      "role": "primary",
+      "statement_sha256": "3b5b64645f06fd866c2069c3719151fa822db5b9c629095872c86b75210c16b6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "inconsistent-size-equations-for-two-leftover-outcomes",
+      "role": "secondary",
+      "statement_sha256": "3b5b64645f06fd866c2069c3719151fa822db5b9c629095872c86b75210c16b6",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The prescribed increases and decreases by one cannot hold for the same pair of states.",
+    "reviewed_statement_sha256": "3b5b64645f06fd866c2069c3719151fa822db5b9c629095872c86b75210c16b6",
+    "slug": "inconsistent-size-equations-for-two-leftover-outcomes",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "General exclusivity of the outcomes 'nothing left' and 'uncleared' for any change (size equations …"
+}

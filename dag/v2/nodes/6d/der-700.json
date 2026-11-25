@@ -1,0 +1,134 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/PresentationIdentity.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.PresentationIdentity",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_presentation_identity_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "44bec834caf190dcd8543958473bc79966192f68a05be6b87cf6196e99792af8",
+      "theorems": [
+        "Bij.bwd_eq_of_fwd_eq",
+        "Bij.ext",
+        "PresIso.ext",
+        "PresIso.trans_assoc",
+        "PresIso.refl_trans",
+        "PresIso.trans_refl",
+        "PresIso.trans_symm",
+        "PresIso.symm_trans",
+        "PresIso.symm_symm",
+        "swapHigh_swapHigh",
+        "offImage_pair_maps_equal",
+        "offImage_records_differ"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "36496d1ebd55c2ce6d4dbba2b1bc9fd4018904e9c5042b92ac09e9666ad6f1a3",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/src/bin/check_presentation_identity.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_presentation_identity"
+    },
+    {
+      "bound_sha256": "a787a3dad19f9def1a817e6eb06ec329130e5e0fc0b4325e31725fae5f1facec",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/tests/test_check_presentation_identity.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_check_presentation_identity"
+    },
+    {
+      "content_sha256": "486bca2d7cfb8106a7d46b501ae17c28ff290ac2e831b01e1bb3324e9d2da5eb",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/identity.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "434481f5394250523ba87dd009c3b712a80c63b5973b8ef940dc40877da4a8f8",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_700_presentation_isomorphism_record_laws.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "SPINE-R6-PRESENTATION-ISO-RECORD-LAWS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-700",
+  "incoming_edge_ids": [
+    "EDGE::DER-130::extends_to::DER-700",
+    "EDGE::OWE-01::supplies_terms::DER-700"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-700::derives::DER-14300",
+    "EDGE::DER-700::derives::DER-360",
+    "EDGE::DER-700::derives::DER-701",
+    "EDGE::DER-700::extends_to::OWE-30",
+    "EDGE::DER-700::motivates_bridge::OWE-3817"
+  ],
+  "research_map_refs": [
+    "N11",
+    "N17",
+    "N18"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/PresentationIdentity.lean (new statements for spine rung 6, Identity of presentations; objects DiffObs, Bij, PresIso from DER-130; layer formal distinction; nothing copied from a legacy repository): a bijection with explicit inverse is fixed by its forward map (Bij.bwd_eq_of_fwd_eq, Bij.ext); a presentation isomorphism is fixed by its carrier and readout forward maps (PresIso.ext); as equalities of records, trans is associative (PresIso.trans_assoc), refl is a unit on both sides (PresIso.refl_trans, PresIso.trans_refl), symm is an inverse on both sides (PresIso.trans_symm, PresIso.symm_trans) and an involution (PresIso.symm_symm). The pair map does not fix the record: on offImageObs (one carrier point, readouts Bool x Bool, delta constantly (false, false), zero meaning first component false) the automorphism offImageSwap, which swaps the two readouts off the image of delta, has the pair map of refl (offImage_pair_maps_equal) and is a different record (offImage_records_differ; helper swapHigh_swapHigh). This meets the discharge criterion written in OWE-30 (legacy 19L57G1@217130a CLAIM_LEDGER row CF-18, first part); OWE-30 itself is left as it was. Rust census code/rust/src/spine/identity.rs and the independent Rust census code/rust/src/checks/checks_g08 (check_presentation_identity) find the off-image automorphism and check that automorphisms close under composition and inverse at the stated bounds. The kernel's public isomorphism predicate refuses maps that are not permutations and malformed presentations.",
+  "statement_sha256": "c642609ded93879e7b9f79cceed57368d5e6ae2c8be6f4e83b848533f1171576",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "presentation-isomorphism-extensionality-and-composition",
+      "role": "primary",
+      "statement_sha256": "c642609ded93879e7b9f79cceed57368d5e6ae2c8be6f4e83b848533f1171576",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "presentation-isomorphism-extensionality-and-composition",
+      "role": "secondary",
+      "statement_sha256": "c642609ded93879e7b9f79cceed57368d5e6ae2c8be6f4e83b848533f1171576",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B38",
+      "key": "type-theory",
+      "label": "Type theory",
+      "review_slug": "presentation-isomorphism-extensionality-and-composition",
+      "role": "secondary",
+      "statement_sha256": "c642609ded93879e7b9f79cceed57368d5e6ae2c8be6f4e83b848533f1171576",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two forward maps determine the isomorphism record. The record has associativity, identity and inverse laws. The induced action on pairs can forget off-image readouts.",
+    "reviewed_statement_sha256": "c642609ded93879e7b9f79cceed57368d5e6ae2c8be6f4e83b848533f1171576",
+    "slug": "presentation-isomorphism-extensionality-and-composition",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Presentation Isomorphisms Are Fixed by Their Two Forward Maps; Associativity, Units and Inverses as Equalities of Records; the Pair Map Does Not Fix the Record"
+}

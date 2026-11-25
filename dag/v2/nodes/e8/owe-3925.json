@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3925",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3925",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-3925",
+    "EDGE::TFQ-0600::motivates_bridge::OWE-3925"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Graph retraction Pi(x,y,z) = (x, y, x^2) onto M = {z = x^2} with skew generator A = [[0,0,1],[0,0,0],[-1,0,0]]. The projected generator in the (x,y) chart is B(x,y) = (x^2, 0), and DB = [[2x,0],[0,0]] is not constant (0 at x = 0, 2 at x = 1; midpoint non-affinity defect (-1/4, 0)). The projected family S_t = Pi o exp(tA) is not a semigroup: S_pi(1,0,1) = (-1,0,1) but S_{pi/2} S_{pi/2}(1,0,1) = (1,0,1), defect (-2,0,0). Listed in the legacy claim map tfqm_pfprust_2026-11-11/wdp_functional-1.map.json as wdp_functional-1/po000-retraction-semigroup-defect; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "03d764fc76b30327a3df484e64b09f7e6a3f667c24970a2a139002c0337bcbc9",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "53",
+      "key": "differential-geometry",
+      "label": "Differential geometry",
+      "review_slug": "nonlinear-graph-retraction-semigroup-counterexample",
+      "role": "primary",
+      "statement_sha256": "03d764fc76b30327a3df484e64b09f7e6a3f667c24970a2a139002c0337bcbc9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "nonlinear-graph-retraction-semigroup-counterexample",
+      "role": "secondary",
+      "statement_sha256": "03d764fc76b30327a3df484e64b09f7e6a3f667c24970a2a139002c0337bcbc9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "35",
+      "key": "differential-equations",
+      "label": "Partial differential equations",
+      "review_slug": "nonlinear-graph-retraction-semigroup-counterexample",
+      "role": "secondary",
+      "statement_sha256": "03d764fc76b30327a3df484e64b09f7e6a3f667c24970a2a139002c0337bcbc9",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The graph chart produces a quadratic projected vector field. The full-time and two-half-step compositions give different graph points.",
+    "reviewed_statement_sha256": "03d764fc76b30327a3df484e64b09f7e6a3f667c24970a2a139002c0337bcbc9",
+    "slug": "nonlinear-graph-retraction-semigroup-counterexample",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Graph retraction Pi(x,y,z) = (x, y, x^2) onto M = {z = x^2} with skew generator A = [[0,0,1],[0,0,0],[-1,0,0]]"
+}

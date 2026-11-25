@@ -1,0 +1,133 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/SelfReferenceBridges.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.SelfReferenceBridges",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_self_reference_bridges_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f53be048e4d0f94425dbe47b8eb2461edd1e2ab84333c318054507edb99516d2",
+      "theorems": [
+        "linked_report_available",
+        "deterministic_link_fiber_constancy",
+        "partial_factor_iff",
+        "later_realization_iff",
+        "later_target_accessible_iff",
+        "stability_available_iff_total",
+        "stability_success_iff_total_preserved",
+        "comparison_success_iff",
+        "later_collision_obstruction",
+        "successful_linked_report_exists_iff"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4d9ead11153e05f279dd4ff4e98d3d200b29cb3d00a64e44d7d3537514b21137",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0647_wdp_gb22_self_reference_bridges_linked_report_availability.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "505dbac2abdd91b0373c8adc7021bdd3295142618eb0df9859e63d928c249fed",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_genesis_bridges/self_reference.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PGW-WDP-GB22-SELF-REFERENCE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0647",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0647",
+    "EDGE::TFQ-0646::derives::TFQ-0647"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0648"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0646"
+    ],
+    "primary_rust_module": "code/rust/src/wdp_genesis_bridges/self_reference.rs",
+    "stage": "06_wdp",
+    "uuid": "1ed0d2f6-502b-553c-ac3b-1e7ff47ff732"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0647::derives::TFQ-0648"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp gb22 self reference bridges linked report availability formalizes exact relations verified by Lean theorems linked_report_available, deterministic_link_fiber_constancy over declared finite carriers.",
+  "statement_sha256": "eb4bf8178839275081f94463ec397831ed167a713736f4099ccb9724a1c18126",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "linked-report-availability-and-fiber-constancy",
+      "role": "primary",
+      "statement_sha256": "eb4bf8178839275081f94463ec397831ed167a713736f4099ccb9724a1c18126",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "linked-report-availability-and-fiber-constancy",
+      "role": "secondary",
+      "statement_sha256": "eb4bf8178839275081f94463ec397831ed167a713736f4099ccb9724a1c18126",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "DER-68",
+      "statement_sha256": "3568f77188b56567265c416576d07def9925898b8a761736c7b159849b39aff8"
+    },
+    "rationale": "A supplied link guarantees an output at that state. When links exist at each state and report generation is deterministic, equal summaries force equal reports.",
+    "reviewed_statement_sha256": "eb4bf8178839275081f94463ec397831ed167a713736f4099ccb9724a1c18126",
+    "slug": "linked-report-availability-and-fiber-constancy",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Gb22 Self Reference Bridges Linked Report Availability"
+}

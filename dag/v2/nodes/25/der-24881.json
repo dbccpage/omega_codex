@@ -1,0 +1,97 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwo/FiniteEvidence.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwo.FiniteEvidence",
+      "receipt_path": "dag/derivations/integration/grade_two_agent_5/FiniteEvidence.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "3228e505b0396afe578afbd53e425087c468434fbac282ed2c6c4314132d801a",
+      "theorems": [
+        "both_cost_censuses"
+      ]
+    },
+    {
+      "bound_sha256": "183e029bbc1c1e7702a58a2b0080850de6c12ce7c7d30275a63f5cd110c5cc08",
+      "crate": "checks_g04",
+      "file": "code/rust/src/checks/checks_g04/tests/grade_two_agent_5.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:grade_two_agent_5"
+    },
+    {
+      "content_sha256": "3ab819a65e809fe4b2ce1d4d7851adfe37fc01a5f3b509c81900efbbca1db218",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_two_agent_5/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5d38a734a1c0e373a357dbf4d58969ea8d5df5ac7a4c2c13b2711859a1a6919e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "99efd95a50f917f3b76d00becfe9dd6baa1b13e0257390ea86071a1056213cc2",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_two_agent_5/finite_inputs.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "finite-census",
+  "code": "INTAKE-RESULT-4881",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24881",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24881"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24881::extends_to::OWE-4881"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For reading R on 19 sealed genesis states, each state has minimum RequireSame response size one among its separated-pair probes. For each of μ1 and μ2 the histogram of first cost coordinates is 43 ones and 8 twos.",
+  "statement_sha256": "a3ea5a1316b455ef2eeeaec98b07d3fb2e2527a1b9b02541380b9daf0b204e51",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "nineteen-state-separated-pair-response-floor-census",
+      "role": "primary",
+      "statement_sha256": "a3ea5a1316b455ef2eeeaec98b07d3fb2e2527a1b9b02541380b9daf0b204e51",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "nineteen-state-separated-pair-response-floor-census",
+      "role": "secondary",
+      "statement_sha256": "a3ea5a1316b455ef2eeeaec98b07d3fb2e2527a1b9b02541380b9daf0b204e51",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The declared probe sets have minimum RequireSame response size one at every named state. The first cost coordinates have the stated two-bin histogram.",
+    "reviewed_statement_sha256": "a3ea5a1316b455ef2eeeaec98b07d3fb2e2527a1b9b02541380b9daf0b204e51",
+    "slug": "nineteen-state-separated-pair-response-floor-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For reading R on 19 sealed genesis states, each state has minimum RequireSame response size one among its separated-pair probes"
+}

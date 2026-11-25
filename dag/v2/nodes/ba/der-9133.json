@@ -1,0 +1,97 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/F2/MinimumPolynomial.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.F2.MinimumPolynomial",
+      "receipt_path": "dag/derivations/09_information/f2_minimum_polynomial/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "74b349f5c5641f263c761a8d184492b447d61d067d3b1904368e644eff8f071e",
+      "theorems": [
+        "F2MinimumPolynomial.local_min_deriv_zero",
+        "F2MinimumPolynomial.interior_min_deriv_zero",
+        "F2MinimumPolynomial.polynomial_derivative",
+        "F2MinimumPolynomial.boundary_minimum_nonstationary"
+      ]
+    },
+    {
+      "bound_sha256": "07f921793fe8846156b09d0303c72063e8d8f9d3edafa728771a52d8eb930aeb",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_f2_minimum_polynomial.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_f2_minimum_polynomial"
+    },
+    {
+      "content_sha256": "571b135271aabb67604125e32464971b908a4d79ab504a39b9258e2b3e0f928f",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/ordered_field_calculus.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "85b0a4a02977ec0acaeaff4498502ddd7534f7f2d61a5db0bf8f59718815952a",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/f2_minimum_polynomial/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "LGGR-F2-MINIMUM-POLYNOMIAL",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9133",
+  "incoming_edge_ids": [
+    "EDGE::DER-9125::derives::DER-9133",
+    "EDGE::DER-9127::derives::DER-9133",
+    "EDGE::OWE-01::supplies_terms::DER-9133"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9133::derives::DER-9141",
+    "EDGE::DER-9133::derives::DER-9705"
+  ],
+  "research_map_refs": [
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For a supplied decidably linearly ordered field, a differentiable function has derivative zero at a local minimum. On the closed unit interval this holds for the subtype derivative at a strict interior minimum; the rational identity at zero has derivative one and is a relative minimum. Every finite coefficient list has the stated recursive Horner derivative. The four Lean statements use propext and Quot.sound. The independent Rust power sum and Lean Horner oracle agree on 2169 ordered exact rational observations, with thirteen corrupted tables rejected. Two altered theorem statements fail to compile. This recovers the unique content of PR #167 without a second scalar calculus. The real host and native-derivative bridge remain open.",
+  "statement_sha256": "3153546d49400fe39dbdbd5bcc7ddfa6e43f4525f20828b9284e325cbc21ba19",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "26",
+      "key": "real-analysis",
+      "label": "Real functions",
+      "review_slug": "interior-minimum-stationarity-and-horner-derivatives",
+      "role": "primary",
+      "statement_sha256": "3153546d49400fe39dbdbd5bcc7ddfa6e43f4525f20828b9284e325cbc21ba19",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "interior-minimum-stationarity-and-horner-derivatives",
+      "role": "secondary",
+      "statement_sha256": "3153546d49400fe39dbdbd5bcc7ddfa6e43f4525f20828b9284e325cbc21ba19",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The ordered-field derivative vanishes at a local interior minimum. The finite coefficient recursion gives the Horner derivative. The endpoint identity has nonzero slope.",
+    "reviewed_statement_sha256": "3153546d49400fe39dbdbd5bcc7ddfa6e43f4525f20828b9284e325cbc21ba19",
+    "slug": "interior-minimum-stationarity-and-horner-derivatives",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR F2: local minima and Horner derivatives"
+}

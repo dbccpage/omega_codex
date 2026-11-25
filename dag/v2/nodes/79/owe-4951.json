@@ -1,0 +1,59 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "fa3c224cde5e887974c8e33f49915e84a8697a6516678763791494abbef0842f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_4/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4951",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4951",
+  "incoming_edge_ids": [
+    "EDGE::DER-10::motivates_bridge::OWE-4951",
+    "EDGE::DER-17042::extends_to::OWE-4951",
+    "EDGE::OWE-3000::supplies_terms::OWE-4951"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-17042. Recovered claim (low value): Token frontier: weights (1,2,3,4), support S={0,2}: retained mass M=4/10=2/5, conditioned (1/4,3/4) summing to 1; singleton support conditions to 1. Legacy source: education/004_oepfp/curriculum/100_novices/system_integration/02_token_frontier.ipynb. Listed in the legacy claim map legacy_2026-11-10/PFP-00.map.json as PFP-00/retained-mass-conditioning; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "1e10d394c199963b230170d8b2359c7bb54a2d01b9714075b789b8933b024de8",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "exact-retained-mass-and-conditional-token-weights",
+      "role": "primary",
+      "statement_sha256": "1e10d394c199963b230170d8b2359c7bb54a2d01b9714075b789b8933b024de8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Conditioning the supplied weights on the named two-token support gives mass two fifths and weights one quarter and three quarters.",
+    "reviewed_statement_sha256": "1e10d394c199963b230170d8b2359c7bb54a2d01b9714075b789b8933b024de8",
+    "slug": "exact-retained-mass-and-conditional-token-weights",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Token frontier: weights (1,2,3,4), support S={0,2}: retained mass M=4/10=2/5, conditioned (1/4,3/4) …"
+}

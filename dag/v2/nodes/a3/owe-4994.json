@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4994",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4994",
+  "incoming_edge_ids": [
+    "EDGE::DER-20::motivates_bridge::OWE-4994",
+    "EDGE::DER-34994::extends_to::OWE-4994",
+    "EDGE::OWE-3000::supplies_terms::OWE-4994"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-34994. Recovered claim (low value): Internal hash-chain verify() cannot detect tail truncation (a prefix of a valid chain is valid); completeness needs an externally pinned tip. Legacy source: operads/skills/techne-documentation-manager/references/rule_details/math/rl_evaluator_fixture_and_axiom_solvency_invariants_01.md:Tail Truncation Invisibility. Listed in the legacy claim map legacy_2026-11-10/PFP-09.map.json as PFP-09/hash-chain-tail-truncation; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "66680ff30c0522816494675fe9f7565ea56245e8d8e292062625ddfacb5e20d3",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "internal-chain-checks-and-tail-completeness",
+      "role": "primary",
+      "statement_sha256": "66680ff30c0522816494675fe9f7565ea56245e8d8e292062625ddfacb5e20d3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "internal-chain-checks-and-tail-completeness",
+      "role": "secondary",
+      "statement_sha256": "66680ff30c0522816494675fe9f7565ea56245e8d8e292062625ddfacb5e20d3",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-34994",
+      "edge_note_sha256": "8d0793401ef99ca53cf313c385b4d114af9280a31e2c99b0e52a90821db0dbf2",
+      "statement_sha256": "0ebc4e1d4dfdd5d8d48273d56d6b89e7a8b5e9b228b5b8369f75e0cb2d0d7cbd"
+    },
+    "rationale": "Internal link checks accept every prefix. The recovered claim concerns evidence about completeness from a separate pinned value, and the registered statement uses length.",
+    "reviewed_statement_sha256": "66680ff30c0522816494675fe9f7565ea56245e8d8e292062625ddfacb5e20d3",
+    "slug": "internal-chain-checks-and-tail-completeness",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Internal hash-chain verify() cannot detect tail truncation (a prefix of a valid chain is valid); …"
+}

@@ -21,12 +21,15 @@ from .query_memory import (
     EmbeddingDeltaUseCase,
     FetchSourceUseCase,
     GetDependenciesUseCase,
+    GetEdgeUseCase,
     GetResultUseCase,
     GetTermClusterUseCase,
     SearchMemoryUseCase,
+    VerifyLocatorsUseCase,
     WorkQueueUseCase,
 )
 from .sync_postgres import SyncPostgresUseCase
+from .sync_vector_store import SyncVectorStoreUseCase
 
 __all__ = [
     "BuildDagFileIndexUseCase",
@@ -41,6 +44,7 @@ __all__ = [
     "ExportSnapshotUseCase",
     "FetchSourceUseCase",
     "GetDependenciesUseCase",
+    "GetEdgeUseCase",
     "GetResultUseCase",
     "GetTermClusterUseCase",
     "OpenAIInventoryUseCase",
@@ -49,6 +53,8 @@ __all__ = [
     "RefreshWallAtlasUseCase",
     "SearchMemoryUseCase",
     "SyncPostgresUseCase",
+    "SyncVectorStoreUseCase",
     "VerifyDerivationSourcesUseCase",
+    "VerifyLocatorsUseCase",
     "WorkQueueUseCase",
 ]

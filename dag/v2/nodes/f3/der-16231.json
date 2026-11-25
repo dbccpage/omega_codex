@@ -1,0 +1,89 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Computation/StackRoutines.lean",
+      "kind": "lean_decl",
+      "module": "Computation.StackRoutines",
+      "receipt_path": "dag/derivations/08_spine/obligation_derivations/evidence/StackRoutines.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "024da7993a402d974fa2bdc04288203b6149eebfe27c814acc7401050c665e41",
+      "theorems": [
+        "relabel",
+        "linked",
+        "transfer",
+        "stopped",
+        "skip_done",
+        "push_done",
+        "pop_bit",
+        "pop_empty",
+        "read",
+        "clear_done",
+        "drop_trace"
+      ]
+    },
+    {
+      "content_sha256": "c0910e51596cde3575fe31ae14fa518a858e6d713d1bbd7065e47f10950f408c",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "STACKROUTINES",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16231",
+  "incoming_edge_ids": [
+    "EDGE::DER-16230::derives::DER-16231",
+    "EDGE::OWE-01::supplies_terms::DER-16231"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16231::derives::DER-16232"
+  ],
+  "research_map_refs": [
+    "N01",
+    "N24"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "State relabelling and a finite graph of subroutine entries preserve stack traces. A transfer between routines costs one jump. Stack clearing and push and pop instructions have exact traces.",
+  "statement_sha256": "3aa245d4eafedb7d64fc7e29b86d116f99a3a8fa8e8fdc814c16e09fc0bdc69b",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q",
+      "key": "automata-and-languages",
+      "label": "Theory of computing",
+      "review_slug": "binary-stack-subroutine-linking-and-one-jump-transfer",
+      "role": "primary",
+      "statement_sha256": "3aa245d4eafedb7d64fc7e29b86d116f99a3a8fa8e8fdc814c16e09fc0bdc69b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "binary-stack-subroutine-linking-and-one-jump-transfer",
+      "role": "secondary",
+      "statement_sha256": "3aa245d4eafedb7d64fc7e29b86d116f99a3a8fa8e8fdc814c16e09fc0bdc69b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Finite state relabelling preserves stack traces. A transfer follows one jump, and the named stack routines have exact execution equations.",
+    "reviewed_statement_sha256": "3aa245d4eafedb7d64fc7e29b86d116f99a3a8fa8e8fdc814c16e09fc0bdc69b",
+    "slug": "binary-stack-subroutine-linking-and-one-jump-transfer",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Finite subroutine linking on binary stacks"
+}

@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "eeff58f2f0990c3b921260528be003e4e5396142fe1b46d7f9eb84d819218c37",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_04_anom_quantum_physics.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4801",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4801",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4801"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4801::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Weyl relation ZX = omega XZ in d=3 and commutant of (X,Z) has dimension 1 by exact rank Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_04_anom_quantum_physics.md (sha256 eeff58f2f099), row commutator.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "b852b77f9b6cf1b0fb2bcb52af35a1058cb0d27d77d2e45552e47a79b7232209",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "dimension-three-weyl-commutant",
+      "role": "primary",
+      "statement_sha256": "b852b77f9b6cf1b0fb2bcb52af35a1058cb0d27d77d2e45552e47a79b7232209",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "dimension-three-weyl-commutant",
+      "role": "secondary",
+      "statement_sha256": "b852b77f9b6cf1b0fb2bcb52af35a1058cb0d27d77d2e45552e47a79b7232209",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "dimension-three-weyl-commutant",
+      "role": "secondary",
+      "statement_sha256": "b852b77f9b6cf1b0fb2bcb52af35a1058cb0d27d77d2e45552e47a79b7232209",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The exact clock and shift relation and the one-dimensional commutant belong to the declared three-dimensional matrices.",
+    "reviewed_statement_sha256": "b852b77f9b6cf1b0fb2bcb52af35a1058cb0d27d77d2e45552e47a79b7232209",
+    "slug": "dimension-three-weyl-commutant",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Weyl relation ZX = omega XZ in d=3 and commutant of (X,Z) has dimension 1 by exact rank"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-31772::extends_to::OWE-4070",
+  "edge_terms_docs": [],
+  "from_id": "DER-31772",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Resolved by DER-31772 (empty_faces).",
+  "note_sha256": "5b885bcc7e2165d02bfaad7a0aaea2ba17cc2c3d354ce838f5245de7e8d746bc",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-4070"
+}

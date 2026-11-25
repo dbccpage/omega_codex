@@ -1,0 +1,133 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/CompletionRelativeObstruction.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.CompletionRelativeObstruction",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_completion_relative_obstruction_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d2c5087293025eb677055099af1f7089313644670890fab055615f0e3b40e80d",
+      "theorems": [
+        "x_eq_neg_sum",
+        "thread_identity",
+        "two_pow_dvd_neg_two_pow",
+        "stage_solvable",
+        "stage_compatible",
+        "no_integral_solution",
+        "local_solvable_global_unsolvable",
+        "shifted_equation_has_solution",
+        "findIn_some",
+        "findIn_none",
+        "firstCol_some",
+        "firstCol_none",
+        "decode_agrees",
+        "stage_factors_iff",
+        "moving_witness_below",
+        "moving_witness_all",
+        "fin_states_complete",
+        "collision_blocks_factor",
+        "small_descent_stage_zero",
+        "small_descent_stage_one",
+        "all_stages_collide_not_descent",
+        "incomplete_list_needs_complete"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "abc874e8ab3586c31761a4a1f722dc6ca80e1d8c91e47d8637ef79e2f0bab991",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_completion_relative_obstruction_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_completion_relative_obstruction_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_completion_relative_obstruction_mutations"
+    },
+    {
+      "content_sha256": "5b081e72a0bf8e99ae94406afd7fd0c4b027151f96852c74e4897dcb02ac2054",
+      "kind": "local_disk",
+      "path": "code/rust/src/presentation/completions/component.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "LGGR-COMPLETION-RELATIVE-2ADIC-OBSTRUCTION-MOVING-WITNESS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-163",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-163",
+    "EDGE::TFQ-0645::extends_to::DER-163"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-163::motivates_bridge::OWE-3639",
+    "EDGE::DER-163::motivates_bridge::OWE-4214"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/CompletionRelativeObstruction.lean (core-only reconstruction of LGGR@0b026fa:papers/040_lggr_iv_finite_presentations_completion_relative/lean4/core.lean finite_stage_identity, thread_compatibility, no_integral_global_solution, finite_stage_collision_iff, finite_notFinDesc_iff_collisions; layer structural obstruction): for the thread x n = -(sum_{k<n} (-2)^k) over Int, 3 * x n + 1 = (-2)^n (thread_identity, with x_eq_neg_sum tying the recursion to the sum); 2^n divides 3 * x n + 1 (stage_solvable) and 2^n divides x (n+1) - x n (stage_compatible); for every integer z some n has 2^n not dividing 3 z + 1 (no_integral_solution, since 3 z + 1 is nonzero and 2^n > n); the three together as the local-versus-global contrast (local_solvable_global_unsolvable). For a complete list xs of states, a default output y0 and a DecidableEq target, a defect D fails to factor through a stage map exactly when a pair of xs collides at that stage (stage_factors_iff, decoder built by search over xs); for stages i < m, D descends through no stage exactly when every stage has a collision (moving_witness_below), and the legacy form over every i : Nat (moving_witness_all). A collision blocks factorization on any carrier with no further hypothesis (collision_blocks_factor). Negative fixtures: the congruence 2^n | 3 z + 3 has the solution z = -1 (shifted_equation_has_solution); on the carrier Fin 4 with the complete list finStates (fin_states_complete, decided and used): one collision-free stage (small_descent_stage_zero), one colliding stage (small_descent_stage_one), all stages colliding so no finite descent (all_stages_collide_not_descent); and an incomplete list with no collision inside it but no factorization (incomplete_list_needs_complete). Differences from the source: a bounded-stage form is added; the thread-compatibility is stated as 2^n | x (n+1) - x n. Admissions: Lean core host, Int carrier, complete enumeration of states, default output y0, DecidableEq on the target, Nat-coded stages, stage bound by a given m. No minimum is claimed. OPEN/OWED: the 2-adic limit -1/3 and completion are not constructed; the general principle that local or completion solvability does not settle solvability on the original carrier is documentation, not carried.",
+  "statement_sha256": "bbf809a2ee8fbfcf30fd752bedfe4cd2972cfc9854a962202f3c3b811be0e04c",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "dyadic-local-solvability-without-integral-solution-and-moving-collisions",
+      "role": "primary",
+      "statement_sha256": "bbf809a2ee8fbfcf30fd752bedfe4cd2972cfc9854a962202f3c3b811be0e04c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "dyadic-local-solvability-without-integral-solution-and-moving-collisions",
+      "role": "secondary",
+      "statement_sha256": "bbf809a2ee8fbfcf30fd752bedfe4cd2972cfc9854a962202f3c3b811be0e04c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "54E50",
+      "key": "metric-completion",
+      "label": "Complete metric spaces",
+      "review_slug": "dyadic-local-solvability-without-integral-solution-and-moving-collisions",
+      "role": "secondary",
+      "statement_sha256": "bbf809a2ee8fbfcf30fd752bedfe4cd2972cfc9854a962202f3c3b811be0e04c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The explicit thread solves the congruences and is compatible, while every integer fails at some stage. The report construction gives finite stage decoders and global moving collisions on its own terms.",
+    "reviewed_statement_sha256": "bbf809a2ee8fbfcf30fd752bedfe4cd2972cfc9854a962202f3c3b811be0e04c",
+    "slug": "dyadic-local-solvability-without-integral-solution-and-moving-collisions",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Completion-Relative 2-Adic Obstruction and the Stagewise Moving-Witness Equivalence"
+}

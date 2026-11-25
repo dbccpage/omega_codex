@@ -1,0 +1,126 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ContextReflection.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ContextReflection",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_context_reflection_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "b4fda9b69dc45a199b851dae32f6edcfd53e41256834bd92ea28f956da1a039a",
+      "theorems": [
+        "hom_ext",
+        "identity_left",
+        "identity_right",
+        "composition_associative",
+        "reflection_congruent",
+        "closure_preserved",
+        "reflection_initial",
+        "reflection_identity",
+        "reflection_composition",
+        "unit_natural",
+        "reflecting_unit_requires_congruence",
+        "no_reflecting_completion",
+        "countermodel_noncongruent",
+        "countermodel_has_no_reflecting_initial_object"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "63ba0bd43a68fef00be7d3b0aaf5f457d0636cb2b3ce2e4405848ff1dae663b7",
+      "kind": "local_disk",
+      "path": "code/rust/src/presentation/observers/reflection.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "06b74b3fe75296753033ad21ec3e72893ef4e3e60505b9c71ba513a58a72244c",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0677_wdp_sc30_context_reflection_coarsening_completion.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PGW-WDP-SC30-CONTEXT-REFLECTION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0677",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0677",
+    "EDGE::TFQ-0676::derives::TFQ-0677"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0678"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0676"
+    ],
+    "stage": "06_wdp",
+    "uuid": "8101ad41-2c77-5743-be01-d5b631109218"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0677::derives::TFQ-0678"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp sc30 context reflection coarsening completion formalizes exact relations verified by Lean theorems identity_left, identity_right over declared finite carriers.",
+  "statement_sha256": "92ff08c749df2d2c5882bb4502e871451ca114fa2a1bbd7f4eb8677a18fa02ab",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "context-morphism-identity-laws",
+      "role": "primary",
+      "statement_sha256": "92ff08c749df2d2c5882bb4502e871451ca114fa2a1bbd7f4eb8677a18fa02ab",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "DER-40",
+      "statement_sha256": "74a53b32e2b93d3a19adcd158805fd1f5e5adb60b9712cec69cda148964c3ad0"
+    },
+    "rationale": "The named statements give the left and right identity laws for context-system morphisms.",
+    "reviewed_statement_sha256": "92ff08c749df2d2c5882bb4502e871451ca114fa2a1bbd7f4eb8677a18fa02ab",
+    "slug": "context-morphism-identity-laws",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Sc30 Context Reflection Coarsening Completion"
+}

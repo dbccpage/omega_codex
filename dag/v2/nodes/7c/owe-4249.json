@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b5511fceeb179ba1c3161a7c20babff031d42fb459592baed57f9ed9dfc2afa6",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/omega_products_2026-11-13/s3/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4249",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4249",
+  "incoming_edge_ids": [
+    "EDGE::DER-24249::extends_to::OWE-4249",
+    "EDGE::DER-342::motivates_bridge::OWE-4249",
+    "EDGE::OWE-3000::supplies_terms::OWE-4249"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24249. Recovered claim (low value): sequential_sum_value: successful left-to-right checked accumulation equals the mathematical sum, bounded below 2^64; empty count/sum zero, empty min None, returned min is a least distinct key Read in dag/derivations/integration/omega_products_2026-11-13/s3/README.md (sha256 b5511fceeb17), Actual proof boundary. A check exists (lean4/AutoP/AutoPFinite/Semantics.lean:sequential_sum_value) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "9f544ecd817785f7e2ddf2634f8ce111035eb7f7cff3f0e42652676389403388",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "checked-finite-sum-and-least-distinct-key",
+      "role": "primary",
+      "statement_sha256": "9f544ecd817785f7e2ddf2634f8ce111035eb7f7cff3f0e42652676389403388",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "checked-finite-sum-and-least-distinct-key",
+      "role": "secondary",
+      "statement_sha256": "9f544ecd817785f7e2ddf2634f8ce111035eb7f7cff3f0e42652676389403388",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "checked-finite-sum-and-least-distinct-key",
+      "role": "secondary",
+      "statement_sha256": "9f544ecd817785f7e2ddf2634f8ce111035eb7f7cff3f0e42652676389403388",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-24249",
+      "edge_note_sha256": "b6500035dafeb190454ced08a5f69f553d2065b893770ae818651a3dad4d8488",
+      "statement_sha256": "e613c04afb65774bdaa3648b78a24016444137f71f945c70bd078b6dc343a958"
+    },
+    "rationale": "Successful checked accumulation gives the mathematical sum below the machine bound. The aggregate rules also return the stated empty outcomes and a least key.",
+    "reviewed_statement_sha256": "9f544ecd817785f7e2ddf2634f8ce111035eb7f7cff3f0e42652676389403388",
+    "slug": "checked-finite-sum-and-least-distinct-key",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "sequential_sum_value: successful left-to-right checked accumulation equals the mathematical sum, bounded …"
+}

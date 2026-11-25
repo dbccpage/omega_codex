@@ -1,0 +1,107 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/GaussianWeightWidth.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.GaussianWeightWidth",
+      "receipt_path": "dag/derivations/06_wdp/gaussian_weight_width/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "75f97de7c1966d40d768a35178b115a5d5a63b5a6568b146251e49251eaebf4b",
+      "theorems": [
+        "WitnessedDifference.GaussianWeightWidth.one_coordinate_cannot_realize_thirds",
+        "WitnessedDifference.GaussianWeightWidth.pack_preserves_mass",
+        "WitnessedDifference.GaussianWeightWidth.pack_coordinate_count",
+        "WitnessedDifference.GaussianWeightWidth.square_weight_blocks_pack_exactly",
+        "WitnessedDifference.GaussianWeightWidth.thirds_require_two_coordinates",
+        "WitnessedDifference.GaussianWeightWidth.two_sector_width_four_is_least",
+        "WitnessedDifference.GaussianWeightWidth.ray_ratio_exists_without_a_unit_representative",
+        "WitnessedDifference.GaussianWeightWidth.quarter_turn_preserves_refined_mass",
+        "WitnessedDifference.GaussianWeightWidth.quarter_turn_twice_is_sign_flip"
+      ]
+    },
+    {
+      "bound_sha256": "c3ed8246079f4ad2a8b217d43aa5691bc9ddf5115d93c6f45daf57c0cd31ce95",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_gaussian_weight_width.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_gaussian_weight_width"
+    },
+    {
+      "content_sha256": "f30aa1ab23c3661919aac148cb97600c6a17fb985f049df852564023932d3f73",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/gaussian_weight_width/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "GAUSSIAN-RATIONAL-UNIT-WEIGHT-WIDTH",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9200",
+  "incoming_edge_ids": [
+    "EDGE::DER-9136::derives::DER-9200",
+    "EDGE::OWE-01::supplies_terms::DER-9200",
+    "EDGE::TFQ-0617::derives::DER-9200"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9200::derives::DER-9201",
+    "EDGE::DER-9200::motivates_bridge::DER-9154",
+    "EDGE::DER-9200::motivates_bridge::IMG-03",
+    "EDGE::DER-9200::motivates_bridge::OWE-4043"
+  ],
+  "research_map_refs": [
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Pairing adjacent real rational coordinates preserves square mass and uses the rounded-up half of the input length, including for DER-9136 blocks. At unit total mass the two specified sectors with masses 1/3 and 2/3 each require at least two Gaussian-rational coordinates, with an exact witness of total width four. The vector (1, 1+i) has squared mass ratio 1:2 and has no common Gaussian-rational rescaling to unit mass. Multiplication by the supplied i preserves sector mass, and two applications negate every coordinate. The sectors and carrier are inputs; the general geometry remains open.",
+  "statement_sha256": "75bb449c185d516a72d91f8dac4e9bf3ca79677e9846f66b45213aea89f73430",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "minimum-gaussian-rational-width-for-one-third-and-two-thirds",
+      "role": "primary",
+      "statement_sha256": "75bb449c185d516a72d91f8dac4e9bf3ca79677e9846f66b45213aea89f73430",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "minimum-gaussian-rational-width-for-one-third-and-two-thirds",
+      "role": "secondary",
+      "statement_sha256": "75bb449c185d516a72d91f8dac4e9bf3ca79677e9846f66b45213aea89f73430",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "minimum-gaussian-rational-width-for-one-third-and-two-thirds",
+      "role": "secondary",
+      "statement_sha256": "75bb449c185d516a72d91f8dac4e9bf3ca79677e9846f66b45213aea89f73430",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Adjacent pairing compresses the supplied real coordinates. The two normalized sector masses have sharp combined width four over Gaussian rationals.",
+    "reviewed_statement_sha256": "75bb449c185d516a72d91f8dac4e9bf3ca79677e9846f66b45213aea89f73430",
+    "slug": "minimum-gaussian-rational-width-for-one-third-and-two-thirds",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Exact Gaussian-rational width for two normalized weights"
+}

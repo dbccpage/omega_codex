@@ -1,0 +1,84 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/StreamingRecovery.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.StreamingRecovery",
+      "receipt_path": "dag/derivations/integration/next_thousand/StreamingRecovery.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "79c648d9b5ddc90acdd1d435ca5dd62b34c7bf9f9319ab2c9519095877ef39f3",
+      "theorems": [
+        "disagreement_preserving_side_channel_council_vs_collapsing_consensus"
+      ]
+    },
+    {
+      "content_sha256": "484d7f9417aaed029f380066d4686ec69af7ccb7ec93e90971227e90e943393a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "FINITE-RECOVERY-16713",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16713",
+  "incoming_edge_ids": [
+    "EDGE::DER-153::derives::DER-16713",
+    "EDGE::OWE-01::supplies_terms::DER-16713"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16713::extends_to::OWE-4112"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The registered theorem disagreement_preserving_side_channel_council_vs_collapsing_consensus has the complete type of LGGR.LggrVIII, declaration LggrVIII.disagreement_preserving_side_channel_council_vs_collapsing_consensus at lean4/LGGR/LggrVIII.lean line 2438. One conjunct is (∀ k s : Int, k ≥ 3 ∧ 1 ≤ s ∧ s < k → k - s ≥ 1 ∧ k - 1 ≥ 2). Quantifiers, fixed examples and numerical conventions are those in that declaration.",
+  "statement_sha256": "7c51af2087289bedb84ea18968413b0188db1e442660ae35bb3c8106ef5591d7",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "counting-limit-of-collapsed-review-labels",
+      "role": "primary",
+      "statement_sha256": "7c51af2087289bedb84ea18968413b0188db1e442660ae35bb3c8106ef5591d7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "counting-limit-of-collapsed-review-labels",
+      "role": "secondary",
+      "statement_sha256": "7c51af2087289bedb84ea18968413b0188db1e442660ae35bb3c8106ef5591d7",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A label capacity smaller than the supplied cause count leaves a deficit. The fixture compares capacities one, two and four, and reads the declared vote factors.",
+    "reviewed_statement_sha256": "7c51af2087289bedb84ea18968413b0188db1e442660ae35bb3c8106ef5591d7",
+    "slug": "counting-limit-of-collapsed-review-labels",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Disagreement preserving side channel council vs collapsing consensus"
+}

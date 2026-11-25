@@ -1,0 +1,76 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b985e3e4ab9a12c79a7a0a15909dda77f3d2bd0a3664a397c6f7492b3fa6dd96",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e53d7c940822c614e73c46a53a4028703242de4947f9475beedb15c80b05d642",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_succession/owe_42_two_relation_cost_additivity_with_given_names.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "TWO-RELATION-COST-ADDITIVITY-WITH-GIVEN-NAMES",
+  "defines_terms": [
+    "eighth_seed_named_forms_terms"
+  ],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "eighth_seed_named_forms_terms"
+  ],
+  "id": "OWE-42",
+  "incoming_edge_ids": [
+    "EDGE::DER-16108::extends_to::OWE-42",
+    "EDGE::DER-99::motivates_bridge::OWE-42"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N27",
+    "N28"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16108 on the stated terms. The two named terms follow the same identification as the assertion endpoints. The total potential is the DER-95 named cost of the r listing plus the number of s atoms. A run exists exactly when one exists on the r parts using r assertions only, for well-formed targets. The proof rebuilds the exact ordered lists with multiplicity. Historical obligation: OWED: On a two-relation state carrier with terms, two named terms a and b, and assertions of two relations r and s, with the legacy given-pair loss count, show (1) that costA g, defined as size plus two for each destroyed given, equals the cost of the r-part of g plus the number of s atoms of g, and (2) that a well-formed g is reachable from a well-formed s by finite sequences of changes iff the r-part of g is reachable from the r-part of s. Task: reach g from the given state; comparison class: finite sequences of the four changes on the two-relation carrier; cost measure: the number of changes. Carried today in WitnessedDifference.TwoRelationChangeCost (DER-99): additivity of the least change count on the nothing-given carrier (cost_adds_up), and in WitnessedDifference.ObstructionReadings (DER-95) the destroyed-given cost on one relation with two names (costA, costB, with the lower bounds cost_lower_bound_A, cost_lower_bound_B); DER-95 is a contextual source alongside the parent DER-99, with no edge, and the bridge joining the two halves is owed, not completed. Source: H3V7N5QF@e38945d lean4/Eighth/Cost.lean (costA8_eq) and lean4/Eighth/Reach.lean (reach8_iff_r); WAVE2_REPORT section 8 item 2. Admission: none is used by the carried results; the statements with names are an extension of the carrier by two names and a second relation, chosen where used. Discharge: core-only Lean theorems of the stated shapes on a carrier combining the two-relation state of TwoRelationChangeCost with the named terms of ObstructionReadings.",
+  "statement_sha256": "7dd8e891674ff3fc962b36f99a11c2a0840c67ca74a757482984531e9b4ed34d",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "two-name-transport-and-two-relation-cost-reach-projection",
+      "role": "primary",
+      "statement_sha256": "7dd8e891674ff3fc962b36f99a11c2a0840c67ca74a757482984531e9b4ed34d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "two-name-transport-and-two-relation-cost-reach-projection",
+      "role": "secondary",
+      "statement_sha256": "7dd8e891674ff3fc962b36f99a11c2a0840c67ca74a757482984531e9b4ed34d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The named terms and r-labels are carried through identification. The proof rebuilds the supplied exact ordered target after the projected run.",
+    "reviewed_statement_sha256": "7dd8e891674ff3fc962b36f99a11c2a0840c67ca74a757482984531e9b4ed34d",
+    "slug": "two-name-transport-and-two-relation-cost-reach-projection",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Additivity of change cost per relation on states with two given names, and reachability by the r part"
+}

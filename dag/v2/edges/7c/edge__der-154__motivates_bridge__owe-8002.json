@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-154::motivates_bridge::OWE-8002",
+  "edge_terms_docs": [],
+  "from_id": "DER-154",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Async notes stay owed beside the report-grounded fragment at DER-154.",
+  "note_sha256": "1d0fcaee88b4e3391118819d467682ad029148e72b9bd5f1933762d7e9ec218d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-8002"
+}
