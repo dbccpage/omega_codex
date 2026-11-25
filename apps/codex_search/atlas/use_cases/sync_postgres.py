@@ -221,16 +221,34 @@ class SyncPostgresUseCase:
             return Err(sync_res.unwrap_err())
 
         receipt = dict(sync_res.unwrap())
+        stored = receipt.get("stored_snapshot_state")
+        if isinstance(stored, dict):
+            stored_models = [str(m) for m in (stored.get("embedding_models") or ())]
+            effective_model = (
+                stored_models[0]
+                if len(stored_models) == 1
+                else (",".join(stored_models) if stored_models else "none")
+            )
+            effective_dim = int(stored.get("embedding_dimensions") or 0)
+            effective_claims = int(stored.get("claims_with_embeddings") or 0)
+        else:
+            effective_model = embedding_model
+            effective_dim = embedding_dim
+            effective_claims = len(embeddings_by_claim_id)
+
         receipt.update(
             {
                 "snapshot_revision": snap,
                 "include_chunks": include_chunks,
-                "embedding_model": embedding_model,
-                "embedding_dimensions": embedding_dim,
+                "requested_embedding_model": embedding_model,
+                "requested_embedding_dimensions": embedding_dim,
+                "embedding_model": effective_model,
+                "embedding_dimensions": effective_dim,
                 "unique_claim_text_hashes": len(text_by_hash),
+                "embeddings_supplied_claims": len(embeddings_by_claim_id),
                 "embeddings_reused_claims": reused_claims,
                 "embeddings_computed_unique": computed_unique,
-                "claims_with_embeddings": len(embeddings_by_claim_id),
+                "claims_with_embeddings": effective_claims,
             }
         )
         return Ok(receipt)

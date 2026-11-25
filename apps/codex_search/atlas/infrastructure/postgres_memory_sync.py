@@ -685,9 +685,16 @@ class PsycopgPostgresMemorySync:
                                 content_sha256 = EXCLUDED.content_sha256,
                                 embedding_model = CASE
                                     WHEN EXCLUDED.embedding IS NOT NULL THEN EXCLUDED.embedding_model
-                                    ELSE omega_memory.claim_versions.embedding_model
+                                    WHEN omega_memory.claim_versions.content_sha256 = EXCLUDED.content_sha256
+                                        THEN omega_memory.claim_versions.embedding_model
+                                    ELSE NULL
                                 END,
-                                embedding = COALESCE(EXCLUDED.embedding, omega_memory.claim_versions.embedding)
+                                embedding = CASE
+                                    WHEN EXCLUDED.embedding IS NOT NULL THEN EXCLUDED.embedding
+                                    WHEN omega_memory.claim_versions.content_sha256 = EXCLUDED.content_sha256
+                                        THEN omega_memory.claim_versions.embedding
+                                    ELSE NULL
+                                END
                             """,
                             claim_rows,
                             batch_size=250,
@@ -784,6 +791,29 @@ class PsycopgPostgresMemorySync:
                         """
                     ).fetchone()[0]
                 )
+                stored_chunks = int(
+                    conn.execute(
+                        "SELECT COUNT(*) FROM omega_memory.retrieval_chunks WHERE snapshot_revision = %s",
+                        (snap,),
+                    ).fetchone()[0]
+                )
+                emb_stats = conn.execute(
+                    """
+                    SELECT COUNT(*) FILTER (WHERE embedding IS NOT NULL),
+                           COALESCE(
+                               ARRAY_AGG(DISTINCT embedding_model)
+                               FILTER (WHERE embedding IS NOT NULL AND embedding_model IS NOT NULL),
+                               '{}'
+                           ),
+                           COALESCE(MAX(vector_dims(embedding)) FILTER (WHERE embedding IS NOT NULL), 0)
+                      FROM omega_memory.claim_versions
+                     WHERE claim_version = %s
+                    """,
+                    (snap,),
+                ).fetchone()
+                stored_emb_claims = int(emb_stats[0])
+                stored_emb_models = sorted(str(m) for m in (emb_stats[1] or ()))
+                stored_emb_dim = int(emb_stats[2])
 
             return Ok(
                 {
@@ -798,7 +828,14 @@ class PsycopgPostgresMemorySync:
                         "step_premises": len(premise_rows_by_pk),
                         "motivation_links": len(motivation_rows_by_pk),
                         "evidence_links": len(evidence_rows_by_pk),
-                        "retrieval_chunks": len(chunk_rows),
+                        "retrieval_chunks": stored_chunks,
+                        "retrieval_chunks_uploaded": len(chunk_rows),
+                    },
+                    "stored_snapshot_state": {
+                        "claims_with_embeddings": stored_emb_claims,
+                        "embedding_models": stored_emb_models,
+                        "embedding_dimensions": stored_emb_dim,
+                        "retrieval_chunks": stored_chunks,
                     },
                     "skipped_dangling_premises": skipped_dangling_premises,
                     "skipped_dangling_motivations": skipped_dangling_motivations,

@@ -10,7 +10,7 @@ import tempfile
 import unittest
 from pathlib import Path
 from typing import Any
-from unittest.mock import MagicMock
+from unittest.mock import MagicMock, patch
 
 from apps.codex_search.atlas.controllers import build_memory_parser
 from apps.codex_search.atlas.domain.rop import AtlasErrorCode, Ok
@@ -770,6 +770,67 @@ class PostgresMemorySyncTests(unittest.TestCase):
                         (rev2, rev2),
                     ).fetchall()
                     self.assertEqual(cone_rows, [("DER-39", "derives", 1), ("OWE-01", "supplies_terms", 2)])
+
+                # PR #576 Round-2 P2-2 regression: refresh with embedder=None & include_chunks=False
+                # reports retained DB embedding/chunk state distinctly from zero per-run inputs.
+                uc_no_emb = SyncPostgresUseCase(reader, pg_sync, embedder=None)
+                refresh_no_emb = uc_no_emb.execute(bundle1, apply_schema=False, include_chunks=False)
+                self.assertTrue(refresh_no_emb.is_ok, refresh_no_emb)
+                r_no_emb = refresh_no_emb.unwrap()
+                self.assertEqual(r_no_emb["requested_embedding_model"], "none")
+                self.assertEqual(r_no_emb["requested_embedding_dimensions"], 0)
+                self.assertEqual(r_no_emb["embeddings_supplied_claims"], 0)
+                self.assertEqual(r_no_emb["counts"]["retrieval_chunks_uploaded"], 0)
+                self.assertEqual(r_no_emb["embedding_model"], "test-deterministic-384")
+                self.assertEqual(r_no_emb["embedding_dimensions"], 384)
+                self.assertEqual(r_no_emb["claims_with_embeddings"], 3)
+                self.assertEqual(r_no_emb["counts"]["retrieval_chunks"], 1)
+                self.assertEqual(
+                    r_no_emb["stored_snapshot_state"],
+                    {
+                        "claims_with_embeddings": 3,
+                        "embedding_models": ["test-deterministic-384"],
+                        "embedding_dimensions": 384,
+                        "retrieval_chunks": 1,
+                    },
+                )
+
+                # PR #576 Round-2 P2-1 regression: changing canonical text hash with no replacement
+                # vector must clear stale embeddings/model instead of pairing old vectors with new hashes.
+                def _bumped_hash(card: dict[str, Any]) -> str:
+                    return compute_claim_content_sha256({**card, "statement": f"{card.get('statement', '')}\n[v2]"})
+
+                with patch(
+                    "apps.codex_search.atlas.use_cases.sync_postgres.compute_claim_content_sha256",
+                    side_effect=_bumped_hash,
+                ):
+                    cleared_res = uc_no_emb.execute(bundle1, apply_schema=False, include_chunks=False)
+                    self.assertTrue(cleared_res.is_ok, cleared_res)
+                    c_receipt = cleared_res.unwrap()
+                    self.assertEqual(c_receipt["claims_with_embeddings"], 0)
+                    self.assertEqual(c_receipt["embedding_model"], "none")
+                    self.assertEqual(c_receipt["embedding_dimensions"], 0)
+
+                    with psycopg.connect(uri, autocommit=True) as conn:
+                        non_null_after_change = conn.execute(
+                            """
+                            SELECT COUNT(*)
+                              FROM omega_memory.claim_versions
+                             WHERE claim_version = %s
+                               AND (embedding IS NOT NULL OR embedding_model IS NOT NULL)
+                            """,
+                            (rev1,),
+                        ).fetchone()[0]
+                        self.assertEqual(non_null_after_change, 0)
+
+                    embedder.calls.clear()
+                    miss_res = uc.execute(bundle1, apply_schema=False, include_chunks=False)
+                    self.assertTrue(miss_res.is_ok, miss_res)
+                    m_receipt = miss_res.unwrap()
+                    self.assertEqual(m_receipt["embeddings_reused_claims"], 0)
+                    self.assertEqual(m_receipt["embeddings_computed_unique"], 3)
+                    self.assertEqual(len(embedder.calls), 1)
+                    self.assertEqual(len(embedder.calls[0]), 3)
 
                 # Verify explicit allow_model_switch=True recomputes instead of reusing test-deterministic-384
                 switched_res = uc_alt.execute(bundle2, apply_schema=False, allow_model_switch=True)
