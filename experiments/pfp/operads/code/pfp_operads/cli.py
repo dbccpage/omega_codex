@@ -29,10 +29,13 @@ from .colours import (
 )
 from .inventory import load_inventory_file
 from .planar import (
+    MAX_OP_COST,
     OperadOp,
+    checked_total_cost,
     collect_ops,
     compose_at,
     corolla,
+    evaluate_tree,
     identity_op,
     normalise_tree,
     tree_canonical_json,
@@ -409,6 +412,46 @@ def generate_parity_vectors() -> dict[str, Any]:
     json_edge_del_obj = {"text": "\x7f"}
     json_edge_mixed_obj = {"text": "a\x00b\x1fc\x7fd\u00e9"}
 
+    op_max = OperadOp(
+        op_id="max_cost_step",
+        inputs=(Colour.STATE,),
+        output=Colour.CODE,
+        polarity=Polarity.PLUS,
+        residual_effect=ResidualEffect.NEUTRAL,
+        capability_slice=SwarmWing.TECHNE.value,
+        terms=Terms(holds_on=("bounded_cost",)),
+        cost=MAX_OP_COST,
+    )
+    op_one = OperadOp(
+        op_id="one_cost_step",
+        inputs=(Colour.CODE,),
+        output=Colour.PROOF,
+        polarity=Polarity.PLUS,
+        residual_effect=ResidualEffect.NEUTRAL,
+        capability_slice=SwarmWing.TECHNE.value,
+        terms=Terms(holds_on=("bounded_cost",)),
+        cost=1,
+    )
+    overflow_tree = _unwrap_ok(
+        compose_at(corolla(op_one), 0, corolla(op_max)),
+        "cost_overflow_tree",
+    )
+    overflow_cost_ref = _unwrap_refusal(checked_total_cost(overflow_tree), "checked_total_cost_overflow")
+    overflow_eval_ref = _unwrap_refusal(
+        evaluate_tree(overflow_tree, ["s"], {"max_cost_step": lambda a: a[0], "one_cost_step": lambda a: a[0]}),
+        "evaluate_tree_overflow",
+    )
+    overflow_res_ref = _unwrap_refusal(
+        OpResolver(PolarizedOperad(constructive_ops=(op_max, op_one))).resolve([Colour.STATE], Colour.PROOF),
+        "resolve_overflow",
+    )
+    if not (
+        overflow_cost_ref.code is RefusalCode.INVALID_RATIONAL
+        and overflow_eval_ref.code is RefusalCode.INVALID_RATIONAL
+        and overflow_res_ref.code is RefusalCode.INVALID_RATIONAL
+    ):
+        raise RuntimeError("Cost overflow parity boundary check did not refuse with INVALID_RATIONAL")
+
     return {
         "anti_ops": [
             {
@@ -432,6 +475,15 @@ def generate_parity_vectors() -> dict[str, Any]:
                 "canonical_json": canonical_json(json_edge_del_obj),
                 "sha256": sha256_canonical(json_edge_del_obj),
             },
+        },
+        "cost_overflow_boundary": {
+            "expected_refusal": RefusalCode.INVALID_RATIONAL.value,
+            "first_cost": MAX_OP_COST,
+            "goal": Colour.PROOF.value,
+            "inputs": [Colour.STATE.value],
+            "max_op_cost": MAX_OP_COST,
+            "ops": [op_max.to_dict(), op_one.to_dict()],
+            "second_cost": 1,
         },
         "composition": {
             "composed_tree_canonical": tree_canonical_json(composed_tree),

@@ -42,6 +42,54 @@
     "output": "Receipt",
     "total_cost": 2
   },
+  "cost_overflow_boundary": {
+    "expected_refusal": "INVALID_RATIONAL",
+    "first_cost": 9223372036854775807,
+    "goal": "Proof",
+    "inputs": [
+      "State"
+    ],
+    "max_op_cost": 9223372036854775807,
+    "ops": [
+      {
+        "capability_slice": "TECHNE",
+        "cost": 9223372036854775807,
+        "inputs": [
+          "State"
+        ],
+        "is_identity": false,
+        "op_id": "max_cost_step",
+        "output": "Code",
+        "polarity": "PLUS",
+        "residual_effect": "neutral",
+        "terms": {
+          "authority_effect": "None",
+          "holds_on": [
+            "bounded_cost"
+          ]
+        }
+      },
+      {
+        "capability_slice": "TECHNE",
+        "cost": 1,
+        "inputs": [
+          "Code"
+        ],
+        "is_identity": false,
+        "op_id": "one_cost_step",
+        "output": "Proof",
+        "polarity": "PLUS",
+        "residual_effect": "neutral",
+        "terms": {
+          "authority_effect": "None",
+          "holds_on": [
+            "bounded_cost"
+          ]
+        }
+      }
+    ],
+    "second_cost": 1
+  },
   "ops": [
     {
       "capability_slice": "TECHNE",

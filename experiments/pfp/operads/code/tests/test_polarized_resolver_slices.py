@@ -264,6 +264,38 @@ class TestPolarizedResolverAndSlices(unittest.TestCase):
         self.assertIsInstance(w_f, Refusal)
         self.assertIsInstance(w_gf, Ok)
 
+    def test_stale_tree_guard_binding_refused_zero_detector_calls(self) -> None:
+        reg_f = OperadOp(op_id="f", inputs=(Colour.CODE,), output=Colour.CODE)
+        guard = AntiOpGuard(
+            anti_op_id="guard",
+            target_op_id="f",
+            slot=0,
+            inspects=Colour.CODE,
+        )
+        operad = PolarizedOperad(constructive_ops=(reg_f,), anti_ops=(guard,))
+
+        stale_nullary = corolla(OperadOp(op_id="f", inputs=(), output=Colour.CODE))
+        stale_wrong_col = corolla(OperadOp(op_id="f", inputs=(Colour.STATE,), output=Colour.CODE))
+
+        for stale_tree in (stale_nullary, stale_wrong_col):
+            calls = [0]
+
+            def _det(_arg: object) -> bool:
+                calls[0] += 1
+                return False
+
+            r_whole = operad.screen_tree(stale_tree, {"guard": _det}, stale_tree)
+            self.assertIsInstance(r_whole, Refusal)
+            assert isinstance(r_whole, Refusal)
+            self.assertEqual(r_whole.code, RefusalCode.GUARD_SLOT_INVALID)
+            self.assertEqual(calls[0], 0)
+
+            r_ops = operad.screen_tree_ops(stale_tree, {"guard": _det})
+            self.assertIsInstance(r_ops, Refusal)
+            assert isinstance(r_ops, Refusal)
+            self.assertEqual(r_ops.code, RefusalCode.GUARD_SLOT_INVALID)
+            self.assertEqual(calls[0], 0)
+
 
 if __name__ == "__main__":
     unittest.main()

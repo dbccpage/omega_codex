@@ -4,7 +4,9 @@ use std::path::PathBuf;
 
 use pfp_operads::colours::{Colour, Polarity, RefusalCode, ResidualEffect, Terms};
 use pfp_operads::json::{parse_json, JsonValue};
-use pfp_operads::planar::{compose_at, OperadOp, PlanarTree};
+use pfp_operads::planar::{
+    compose_at, eval_tree, eval_tree_with_residual, OperadOp, PlanarTree,
+};
 use pfp_operads::polarized::{somatic_decay, AntiOp, AntiOpVerdict, GraftSite, PolarizedOperad};
 use pfp_operads::ratio::Ratio;
 use pfp_operads::receipt::{DeliberationReceipt, AUTHORITY_EFFECT_NONE};
@@ -567,5 +569,65 @@ fn parity_treg_transition_sequences_and_json_edge_cases_match_python() {
     assert_eq!(
         pfp_operads::receipt::sha256_hex(mixed_canon.as_bytes()),
         mixed_case.get("sha256").unwrap().as_str().unwrap()
+    );
+
+    // Cost overflow boundary parity case: MAX_OP_COST + 1 across two composed nodes.
+    let overflow = root.get("cost_overflow_boundary").unwrap();
+    let expected_code = overflow.get("expected_refusal").unwrap().as_str().unwrap();
+    let mut parsed_ops = Vec::new();
+    for op_val in overflow.get("ops").unwrap().as_array().unwrap() {
+        let op = OperadOp::with_cost(
+            op_val.get("op_id").unwrap().as_str().unwrap(),
+            parse_colour_array(op_val.get("inputs").unwrap()),
+            Colour::parse(op_val.get("output").unwrap().as_str().unwrap()).unwrap(),
+            Polarity::parse(op_val.get("polarity").unwrap().as_str().unwrap()).unwrap(),
+            ResidualEffect::parse(op_val.get("residual_effect").unwrap().as_str().unwrap())
+                .unwrap(),
+            SwarmWing::parse(op_val.get("capability_slice").unwrap().as_str().unwrap()).unwrap(),
+            Terms::holds_only(["bounded_cost"]),
+            op_val.get("cost").unwrap().as_i64().unwrap() as u64,
+        )
+        .unwrap();
+        parsed_ops.push(op);
+    }
+    let tree = compose_at(
+        &PlanarTree::corolla(parsed_ops[1].clone()).unwrap(),
+        0,
+        &PlanarTree::corolla(parsed_ops[0].clone()).unwrap(),
+    )
+    .unwrap();
+    assert_eq!(tree.total_cost().unwrap_err().code.as_str(), expected_code);
+    let mut callbacks = 0usize;
+    assert_eq!(
+        eval_tree(&tree, &["s".to_string()], &mut |_, _| {
+            callbacks += 1;
+            Ok("x".to_string())
+        })
+        .unwrap_err()
+        .code
+        .as_str(),
+        expected_code
+    );
+    assert_eq!(
+        eval_tree_with_residual(&tree, &["s".to_string()], &mut |_, _| {
+            callbacks += 1;
+            Ok(("x".to_string(), Ratio::ZERO))
+        })
+        .unwrap_err()
+        .code
+        .as_str(),
+        expected_code
+    );
+    assert_eq!(callbacks, 0);
+    let resolver = OpResolver::new(parsed_ops).unwrap();
+    let inputs = parse_colour_array(overflow.get("inputs").unwrap());
+    let goal = Colour::parse(overflow.get("goal").unwrap().as_str().unwrap()).unwrap();
+    assert_eq!(
+        resolver
+            .resolve(&inputs, goal, 4)
+            .unwrap_err()
+            .code
+            .as_str(),
+        expected_code
     );
 }

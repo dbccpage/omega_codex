@@ -489,6 +489,50 @@ class TestTregResidualReceiptsInventory(unittest.TestCase):
         self.assertNotEqual(outs["ref_a"]["inventory_digest"], outs["ref_b"]["inventory_digest"])
         self.assertNotEqual(outs["ref_a"]["digest_sha256"], outs["ref_b"]["digest_sha256"])
 
+    def test_trailing_newline_digest_refused_and_dedup_preserved(self) -> None:
+        valid_subj = "a" * 64
+        newline_subj = valid_subj + "\n"
+        valid_ev = "b" * 64
+        newline_ev = valid_ev + "\n"
+
+        for subj, ev in ((newline_subj, valid_ev), (valid_subj, newline_ev)):
+            res_create = CheckedFalsePositive.create("gate", subj, "independent_checker", ev)
+            self.assertIsInstance(res_create, Refusal)
+            assert isinstance(res_create, Refusal)
+            self.assertEqual(res_create.code, RefusalCode.INVALID_FALSE_POSITIVE)
+            with self.assertRaises(ValueError):
+                CheckedFalsePositive("gate", subj, "independent_checker", ev)
+
+        sup = TregSupervisor()
+        fp1 = CheckedFalsePositive.create("gate", valid_subj, "independent_checker", valid_ev)
+        assert isinstance(fp1, Ok)
+        self.assertIsInstance(
+            sup.record_step("gate", True, False, false_positive=fp1.value, learned_detector=True),
+            Ok,
+        )
+
+        # Bypassed CheckedFalsePositive carrying trailing newline must fail intake cleanly.
+        forged_nl = object.__new__(CheckedFalsePositive)
+        object.__setattr__(forged_nl, "target_operation", "gate")
+        object.__setattr__(forged_nl, "subject_sha256", newline_subj)
+        object.__setattr__(forged_nl, "checker_id", "independent_checker")
+        object.__setattr__(forged_nl, "evidence_sha256", valid_ev)
+        r_nl = sup.record_step("gate", True, False, false_positive=forged_nl, learned_detector=True)
+        self.assertIsInstance(r_nl, Refusal)
+        assert isinstance(r_nl, Refusal)
+        self.assertEqual(r_nl.code, RefusalCode.INVALID_FALSE_POSITIVE)
+
+        # Duplicate plain hash also does not inflate count; confirmed danger reaches N=2 only (<3).
+        r_dup = sup.record_step("gate", True, False, false_positive=fp1.value, learned_detector=True)
+        self.assertIsInstance(r_dup, Ok)
+        r_danger = sup.record_step("gate", True, True, learned_detector=True)
+        self.assertIsInstance(r_danger, Ok)
+        assert isinstance(r_danger, Ok)
+        self.assertEqual(r_danger.value.sample_count, 2)
+        self.assertEqual(r_danger.value.false_positive_count, 1)
+        self.assertEqual(r_danger.value.authority_level, AuthorityLevel.BLOCKING_GATE)
+        self.assertFalse(sup.is_downgraded("gate"))
+
 
 if __name__ == "__main__":
     unittest.main()

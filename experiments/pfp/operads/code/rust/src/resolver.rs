@@ -113,6 +113,7 @@ impl OpResolver {
         };
 
         if let Some(tree) = search_best(&permitted_ops, inputs, goal, max_ops) {
+            let _ = tree.total_cost()?;
             return Ok(tree);
         }
 

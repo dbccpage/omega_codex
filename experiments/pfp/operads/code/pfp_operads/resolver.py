@@ -22,6 +22,7 @@ from .planar import (
     Node,
     OperadOp,
     PlanarTree,
+    checked_total_cost,
     identity_op,
     tree_canonical_json,
     tree_digest,
@@ -160,6 +161,9 @@ class OpResolver:
         checked = validate_tree(tree)
         if checked.is_refusal:
             return checked
+        cost_check = checked_total_cost(tree)
+        if cost_check.is_refusal:
+            return cost_check
 
         cleared: tuple[str, ...] = ()
         if detectors is not None:
@@ -178,7 +182,7 @@ class OpResolver:
             ResolutionResult(
                 tree=tree,
                 non_identity_ops=tree.non_identity_op_count,
-                total_cost=tree.total_cost,
+                total_cost=cost_check.value,
                 tree_canonical=canonical,
                 tree_sha256=tree_digest(tree),
                 used_leaves=tree.leaf_colours,

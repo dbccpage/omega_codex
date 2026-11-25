@@ -16,10 +16,13 @@ from pfp_operads import (
     Leaf,
     Node,
     Ok,
+    OpResolver,
     OperadOp,
+    PolarizedOperad,
     Refusal,
     RefusalCode,
     ResidualEffect,
+    checked_total_cost,
     compose_at,
     corolla,
     evaluate_tree,
@@ -261,6 +264,37 @@ class TestPlanarOperadLaws(unittest.TestCase):
                 output=Colour.AUDIT,
                 cost=MAX_OP_COST + 1,
             )
+
+    def test_aggregate_cost_overflow_refused_before_execution_and_resolution(self) -> None:
+        op_f = OperadOp(op_id="f_max", inputs=(Colour.STATE,), output=Colour.CODE, cost=MAX_OP_COST)
+        op_g = OperadOp(op_id="g_one", inputs=(Colour.CODE,), output=Colour.PROOF, cost=1)
+        tree = _require_ok(compose_at(corolla(op_g), 0, corolla(op_f)))
+
+        cost_res = checked_total_cost(tree)
+        self.assertIsInstance(cost_res, Refusal)
+        assert isinstance(cost_res, Refusal)
+        self.assertEqual(cost_res.code, RefusalCode.INVALID_RATIONAL)
+        with self.assertRaises(OverflowError):
+            _ = tree.total_cost
+
+        calls = [0]
+
+        def _exec(args):
+            calls[0] += 1
+            return args[0]
+
+        eval_res = evaluate_tree(tree, ("s",), {"f_max": _exec, "g_one": _exec})
+        self.assertIsInstance(eval_res, Refusal)
+        assert isinstance(eval_res, Refusal)
+        self.assertEqual(eval_res.code, RefusalCode.INVALID_RATIONAL)
+        self.assertEqual(calls[0], 0)
+
+        resolved = OpResolver(PolarizedOperad(constructive_ops=(op_f, op_g))).resolve(
+            [Colour.STATE], Colour.PROOF
+        )
+        self.assertIsInstance(resolved, Refusal)
+        assert isinstance(resolved, Refusal)
+        self.assertEqual(resolved.code, RefusalCode.INVALID_RATIONAL)
 
 
 if __name__ == "__main__":

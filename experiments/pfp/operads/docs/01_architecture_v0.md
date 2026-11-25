@@ -39,7 +39,7 @@ Every operation in the v0.0 kernel is a typed, ordered-input, single-output morp
 | `polarity` | `Polarity` (`"PLUS"` \| `"MINUS"`) | `"PLUS"` = constructive (`O^+`, `CONSTRUCTIVE`); `"MINUS"` = interrogative (`O^-`, `INTERROGATIVE`). (`CORRECTIVE` and `GATE` are reserved v1.0RC extensions.) |
 | `residual_effect` | `ResidualEffect` | Closed 4-value enum: `"unknown"` \| `"contractive"` \| `"neutral"` \| `"dilative"`. Defaults to `"unknown"`; non-identity ops do not self-certify as `"contractive"`. |
 | `capability_slice` | `SwarmWing` | Owning swarm wing: `"TECHNE"` \| `"PANEPISTIMION"` \| `"OOUTWIRE"` \| `"THANATOS"`. |
-| `cost` | `Nat` (non-negative int) | Exact integer operation cost (`0` for identity ops; bounded to representable signed 64-bit domain `0..=2^63 - 1`, `MAX_OP_COST`), accumulated with checked arithmetic (`INVALID_RATIONAL` on exceedance or overflow). |
+| `cost` | `Nat` (non-negative int) | Exact integer operation cost (`0` for identity ops; bounded to representable signed 64-bit domain `0..=2^63 - 1`, `MAX_OP_COST`), accumulated with checked arithmetic (`checked_total_cost` / `total_cost()`) during tree evaluation preflight and resolution finalization (`INVALID_RATIONAL` on exceedance or overflow). |
 | `terms` | `Terms` (`{"authority_effect": "None", "holds_on": [...]}`) | Explicit `holds_on` terms required for this operation's output to count between parties, always carrying `authority_effect: "None"`. |
 | `is_identity` | `Bool` | **Explicit structural tag** (default `false`). Never inferred from an `id_*` string prefix. Valid only when `inputs == [c]`, `output == c`, `polarity == "PLUS"`, `residual_effect == "neutral"`, and `cost == 0`. |
 
@@ -143,7 +143,7 @@ An anti-op does **not** act as an algebraic inverse `f^{-1}`. It inspects a targ
   - `EDGE`: guards a composition seam `f o_i g` at `seam_index = i`.
   - `TREE`: guards a complete composed `PlanarTree` (boundary, slice, and cycle checks).
 - **Fail-closed screening rule:** When evaluating a constructive tree guarded by a set of active `O^-` detectors:
-  - Every named guard's target op existence and slot index are checked **at registration and preflight** (`GUARD_SLOT_INVALID` on unknown named target, out-of-bounds slot, or mismatched colour; explicit global guards in Rust keep `target_op_id = None, slot = None`).
+  - Every named guard's target op existence and slot/colour binding are checked **both at registration and at screening preflight against every matching node in the tree** (`GUARD_SLOT_INVALID` with zero detector calls on unknown named targets, out-of-bounds slots, or mismatched colours; explicit global guards in Rust keep `target_op_id = None, slot = None`).
   - An unavailable or crashing detector returns a typed refusal (`DETECTOR_UNAVAILABLE` / `DETECTOR_FAILED`) and **never** counts as cleared.
   - If **any** active `BLOCKING_GATE` anti-op fires, evaluation halts immediately with a typed refusal (`POLARITY_BLOCKED` or the detector's declared refusal code) and performs zero downstream constructive effects.
   - **Refusal monotonicity boundary:** Operation-local screening (`screen_tree_ops` in Python, `gate_tree_ops` in Rust, and `NodeAntiOp.checkOp` in Lean) inspects each individual `OperadOp` and preserves refusals monotonically under grafting. Whole-tree / arbitrary-`subject` screening (`screen_tree` / `gate_tree`) preserves refusal under grafting only when the detector/subject is invariant or monotone under grafting (a root-only tree predicate can clear `g(f(x))` even when `f(x)` fired).
@@ -277,7 +277,7 @@ Prevents autoimmune paralysis by monitoring over-aggressive learned `O^-` anti-o
   - False-positive reports carry `CheckedFalsePositive(target_operation, subject_sha256, checker_id, evidence_sha256)`:
     - Enforced **both** on construction (`CheckedFalsePositive.create` / `__post_init__` / `CheckedFalsePositive::new`) and at supervisor intake (`TregSupervisor.record_step` / `record_event`) before updating deduplication or counters.
     - Must satisfy `checker_id != target_operation` (`INVALID_FALSE_POSITIVE`).
-    - Both hashes must be 64-character lowercase hex strings (`INVALID_FALSE_POSITIVE`).
+    - Both hashes must be exact 64-character lowercase hex strings (`INVALID_FALSE_POSITIVE`; trailing newlines and whitespace are rejected).
     - Deduplicated per `(target_operation, subject_sha256)` so repeated reports on one subject cannot inflate toxicity.
   - Per-operation `learned_detector` status is pinned on the first non-protected observation for `target_operation`; conflicting transitions refuse with `INVALID_FALSE_POSITIVE` without mutating state.
   - Non-suppressed or uncorroborated steps do not dilute or inflate `total_suppressed`.

@@ -550,6 +550,7 @@ where
     F: FnMut(&OperadOp, &[V]) -> Result<V, OpError>,
 {
     validate_tree(tree)?;
+    let _ = tree.total_cost()?;
     let expected = tree.arity();
     if leaf_values.len() != expected {
         return Err(OpError::new(
@@ -611,6 +612,7 @@ where
     F: FnMut(&OperadOp, &[V]) -> Result<(V, Ratio), OpError>,
 {
     validate_tree(tree)?;
+    let _ = tree.total_cost()?;
     let expected = tree.arity();
     if leaf_values.len() != expected {
         return Err(OpError::new(

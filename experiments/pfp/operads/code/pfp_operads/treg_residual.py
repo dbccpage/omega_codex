@@ -10,7 +10,6 @@ from dataclasses import dataclass
 from enum import Enum
 from fractions import Fraction
 import hashlib
-import re
 from typing import Any
 
 from .colours import (
@@ -25,7 +24,11 @@ from .colours import (
     require_fraction,
 )
 
-_HEX64_RE = re.compile(r"^[0-9a-f]{64}$")
+_HEX_LOWER: frozenset[str] = frozenset("0123456789abcdef")
+
+
+def _is_valid_sha256_hex(value: object) -> bool:
+    return type(value) is str and len(value) == 64 and all(ch in _HEX_LOWER for ch in value)
 
 
 class ContractivityStatus(str, Enum):
@@ -160,12 +163,12 @@ class CheckedFalsePositive:
                 code=RefusalCode.INVALID_FALSE_POSITIVE,
                 message="INDEPENDENT_CHECKER_REQUIRED: checker_id cannot equal target_operation",
             )
-        if type(subject_sha256) is not str or not _HEX64_RE.match(subject_sha256):
+        if not _is_valid_sha256_hex(subject_sha256):
             return Refusal(
                 code=RefusalCode.INVALID_FALSE_POSITIVE,
                 message="CHECKED_EVIDENCE_REQUIRED: subject_sha256 must be 64 lowercase hex chars",
             )
-        if type(evidence_sha256) is not str or not _HEX64_RE.match(evidence_sha256):
+        if not _is_valid_sha256_hex(evidence_sha256):
             return Refusal(
                 code=RefusalCode.INVALID_FALSE_POSITIVE,
                 message="CHECKED_EVIDENCE_REQUIRED: evidence_sha256 must be 64 lowercase hex chars",
@@ -202,12 +205,12 @@ def validate_checked_false_positive(fp: object) -> Result[CheckedFalsePositive]:
             code=RefusalCode.INVALID_FALSE_POSITIVE,
             message="INDEPENDENT_CHECKER_REQUIRED: checker_id cannot equal target_operation",
         )
-    if type(fp.subject_sha256) is not str or not _HEX64_RE.match(fp.subject_sha256):
+    if not _is_valid_sha256_hex(fp.subject_sha256):
         return Refusal(
             code=RefusalCode.INVALID_FALSE_POSITIVE,
             message="CHECKED_EVIDENCE_REQUIRED: subject_sha256 must be 64 lowercase hex chars",
         )
-    if type(fp.evidence_sha256) is not str or not _HEX64_RE.match(fp.evidence_sha256):
+    if not _is_valid_sha256_hex(fp.evidence_sha256):
         return Refusal(
             code=RefusalCode.INVALID_FALSE_POSITIVE,
             message="CHECKED_EVIDENCE_REQUIRED: evidence_sha256 must be 64 lowercase hex chars",

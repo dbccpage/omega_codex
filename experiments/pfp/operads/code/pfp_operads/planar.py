@@ -202,7 +202,13 @@ class Node:
 
     @property
     def total_cost(self) -> int:
-        return self.op.cost + sum(child.total_cost for child in self.children)
+        total = self.op.cost + sum(child.total_cost for child in self.children)
+        if total > MAX_OP_COST:
+            raise OverflowError(
+                f"Tree total_cost {total} exceeds MAX_OP_COST ({MAX_OP_COST}); "
+                "use checked_total_cost()"
+            )
+        return total
 
     def to_dict(self) -> dict[str, Any]:
         return {
@@ -399,6 +405,31 @@ class EvaluationOutcome:
     authority_effect: str = AUTHORITY_EFFECT_NONE
 
 
+def checked_total_cost(tree: PlanarTree) -> Result[int]:
+    """Sum operation costs across a tree within 0..=MAX_OP_COST, failing closed on overflow."""
+    if isinstance(tree, Leaf):
+        return Ok(0)
+    if not isinstance(tree, Node):
+        return Refusal(RefusalCode.COLOUR_MISMATCH, "Tree must be Leaf or Node")
+    if type(tree.op.cost) is not int or tree.op.cost < 0 or tree.op.cost > MAX_OP_COST:
+        return Refusal(
+            RefusalCode.INVALID_RATIONAL,
+            f"Op {tree.op.op_id!r} cost exceeds representable domain 0..={MAX_OP_COST}",
+        )
+    acc = tree.op.cost
+    for child in tree.children:
+        child_res = checked_total_cost(child)
+        if child_res.is_refusal:
+            return child_res
+        acc += child_res.value
+        if acc > MAX_OP_COST:
+            return Refusal(
+                RefusalCode.INVALID_RATIONAL,
+                f"Tree total_cost exceeds representable domain 0..={MAX_OP_COST}",
+            )
+    return Ok(acc)
+
+
 def evaluate_tree(
     tree: PlanarTree,
     leaf_values: Sequence[Any],
@@ -414,6 +445,9 @@ def evaluate_tree(
     checked = validate_tree(tree)
     if checked.is_refusal:
         return checked
+    cost_check = checked_total_cost(tree)
+    if cost_check.is_refusal:
+        return cost_check
 
     expected_arity = tree.arity
     if len(leaf_values) != expected_arity:

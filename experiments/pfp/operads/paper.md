@@ -6,7 +6,7 @@
 **DAG Status:** No node promoted to `dag/derivation_dag.json`; isolated under `experiments/pfp/operads/`.  
 **Terms (`holds_on`):** Closed ten-colour universe `C_10`, strictly planar non-symmetric tree syntax, exact integer/rational arithmetic (zero floats), `AuthorityEffect: "None"`, pinned read-only source commits listed in §2, and checked offline replay in Lean 4.33.0, Python 3.12, and standalone Rust 1.99.0.
 
-> **Epistemic Posture:** Prose carries `AuthorityEffect: None`. Every formal result below holds strictly on its declared `terms` (`holds_on`) as checked by standalone Lean 4.33.0 (`52` audited public theorems), pure-stdlib Python `unittest` (`25/25` tests), and standalone `std`-only Rust `cargo test --offline` (`24/24` tests). Every substantive claim is indexed in [`paper_claim_ledger.md`](paper_claim_ledger.md) (`OP-01`–`OP-24`, with `OP-13` split into `OP-13a` and `OP-13b`).
+> **Epistemic Posture:** Prose carries `AuthorityEffect: None`. Every formal result below holds strictly on its declared `terms` (`holds_on`) as checked by standalone Lean 4.33.0 (`52` audited public theorems), pure-stdlib Python `unittest` (`28/28` tests), and standalone `std`-only Rust `cargo test --offline` (`25/25` tests). Every substantive claim is indexed in [`paper_claim_ledger.md`](paper_claim_ledger.md) (`OP-01`–`OP-24`, with `OP-13` split into `OP-13a` and `OP-13b`).
 
 ---
 
@@ -188,8 +188,8 @@ All three implementations were executed and verified offline without touching an
 | Implementation | Toolchain | Scope & Structure | Observed Check Result | Hygiene / Axiom Profile |
 |---|---|---|---|---|
 | **Lean 4** | `Lean 4.33.0` (`d8b18978322d`) | `lean4/PfpOperads.lean` (`import Init` only, `1,735` lines) | `lean experiments/pfp/operads/lean4/PfpOperads.lean`: exit `0`, **`52` public theorems** | `13` zero-axiom, `18` `[propext]`, `21` `[propext, Quot.sound]`; `0` `Classical.choice`, `0` `sorry`, `0` custom axioms, `0` `Float` |
-| **Python** | `Python 3.12.10` | `code/pfp_operads/` (`11` pure-stdlib modules + CLI) & `code/tests/` (`4` test modules) | `py -3.12 -m unittest discover -s experiments/pfp/operads/code/tests -v`: **`25/25` PASS** | AST-verified `0` floats, `0` legacy imports, `0` production `assert`s |
-| **Rust** | `rustc 1.99.0` / `cargo 1.99.0` | `code/rust/` (`Cargo.toml` standalone `[workspace]`, `11` `src/*.rs` modules, unit + `4` integration test suites) | `cargo test --offline`: **`24/24` PASS**; `cargo clippy --offline --all-targets -- -D warnings`: **PASS** | `0` external deps, `#![forbid(unsafe_code)]`, `0` occurrences of `f32`/`f64` in `src/` |
+| **Python** | `Python 3.12.10` | `code/pfp_operads/` (`11` pure-stdlib modules + CLI) & `code/tests/` (`4` test modules) | `py -3.12 -m unittest discover -s experiments/pfp/operads/code/tests -v`: **`28/28` PASS** | AST-verified `0` floats, `0` legacy imports, `0` production `assert`s |
+| **Rust** | `rustc 1.99.0` / `cargo 1.99.0` | `code/rust/` (`Cargo.toml` standalone `[workspace]`, `11` `src/*.rs` modules, unit + `4` integration test suites) | `cargo test --offline`: **`25/25` PASS**; `cargo clippy --offline --all-targets -- -D warnings`: **PASS** | `0` external deps, `#![forbid(unsafe_code)]`, `0` occurrences of `f32`/`f64` in `src/` |
 
 ### Byte-Identical Cross-Language Parity (`parity_vectors.json`)
 
@@ -248,7 +248,7 @@ Full day-by-day specifications, pillar boundary contracts, and falsifiers are tr
 
 | Day | Milestone | Core Deliverable & Sibling Pillar Interface | Exit Falsifier |
 |---|---|---|---|
-| **Day 1** | **`v0.0` Core Kernel (Complete)** | Closed `C_10`, Lean `52` theorems, Python `25/25`, Rust `24/24`, `parity_vectors.json`, docs/paper/ledger. | All 6 verifier gates pass offline with `0` floats, `0` `sorry`/custom axioms. |
+| **Day 1** | **`v0.0` Core Kernel (Complete)** | Closed `C_10`, Lean `52` theorems, Python `28/28`, Rust `25/25`, `parity_vectors.json`, docs/paper/ledger. | All 6 verifier gates pass offline with `0` floats, `0` `sorry`/custom axioms. |
 | **Day 2** | **Subcolours & 5-Axis Lifecycle** | `Base.sub` parser (`8` subcolours), 5 lifecycle facets, Lean subcolour-erasure preservation theorem. | Swapping two distinct subcolours of one base colour triggers `COLOUR_MISMATCH`. |
 | **Day 3** | **Polarized Triad & `eis/` Bridge** | `CORRECTIVE`/`GATE` extensions, V/E/T graft dual-control fixtures, `experiments/pfp/eis/` `ImmuneScreenPort`. | Missing immune host or empty evidence refuses with zero constructive calls. |
 | **Day 4** | **Type Registry Gate & `actors/`** | Single-source `operad_canon.json` drift checker across Lean/Python/Rust; populated 4-wing `actors/` manifests. | Undeclared enum variant or unlicensed op exits `1`. |
@@ -260,7 +260,7 @@ Full day-by-day specifications, pillar boundary contracts, and falsifiers are tr
 
 ## 9. Claim Discipline Summary
 
-1. **What this paper supports:** Exact revision-pinned reconciliation of `proposal_fidelity_protocol_pfp@7f3eb7d1`, `anomalon@98fca6ef`, and `008_oeop`, together with a verified `v0.0` coloured planar polarized operad kernel checked by `52` core-only Lean 4.33.0 theorems (`{}` / `[propext]` / `[propext, Quot.sound]`), `25/25` zero-float Python tests, `24/24` standalone Rust tests (`clippy` clean), and byte-identical `parity_vectors.json` digests.
+1. **What this paper supports:** Exact revision-pinned reconciliation of `proposal_fidelity_protocol_pfp@7f3eb7d1`, `anomalon@98fca6ef`, and `008_oeop`, together with a verified `v0.0` coloured planar polarized operad kernel checked by `52` core-only Lean 4.33.0 theorems (`{}` / `[propext]` / `[propext, Quot.sound]`), `28/28` zero-float Python tests, `25/25` standalone Rust tests (`clippy` clean), and byte-identical `parity_vectors.json` digests.
 2. **What it does not support:** Symmetric operad equivariance, behavioral equivalence of arbitrary external executors, general LLM safety claims, production authority, whole-tree detector monotonicity without a graft-monotone predicate, Lean formalization of `CheckedFalsePositive` intake/deduplication (`OP-13b`), completion of Days 2–7, or promotion into `dag/derivation_dag.json`.
 3. **Narrowest defensible claim:** Under the declared `terms` (`holds_on`), the unified `v0.0` kernel derives planar operad unit/associativity, op-local refusal monotonicity, slice closure, exact residual/Treg threshold arithmetic bounds, and `AuthorityEffect.none` in Lean 4.33.0 while matching Python and Rust byte-for-byte on `parity_vectors.json` (with intake/schema/runtime guards verified in Python and Rust).
 4. **Next test needed:** Execute the Day-2 subcolour refinement and 5-axis lifecycle facet implementation against the `v1.0RC` falsifiers.

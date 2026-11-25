@@ -1,6 +1,9 @@
 use pfp_operads::colours::{Colour, Polarity, RefusalCode, ResidualEffect, Terms};
 use pfp_operads::json::parse_json;
-use pfp_operads::planar::{compose_at, validate_tree, OperadOp, PlanarTree, MAX_OP_COST};
+use pfp_operads::planar::{
+    compose_at, eval_tree, eval_tree_with_residual, validate_tree, OperadOp, PlanarTree,
+    MAX_OP_COST,
+};
 use pfp_operads::polarized::{somatic_decay, AntiOp, AntiOpVerdict, GraftSite, PolarizedOperad};
 use pfp_operads::ratio::{Ratio, RatioError};
 use pfp_operads::receipt::{sha256_hex, DeliberationReceipt};
@@ -746,6 +749,134 @@ fn treg_inconsistent_learned_status_and_identity_and_cost_bounds() {
     .unwrap();
     assert_eq!(
         t_overflow.total_cost().unwrap_err().code,
+        RefusalCode::InvalidRational
+    );
+}
+
+#[test]
+fn trailing_newline_stale_guard_and_aggregate_cost_refused() {
+    // 1. Trailing newline rejected in CheckedFalsePositive.
+    let nl_subj = format!("{}\n", hex64('a'));
+    assert_eq!(
+        CheckedFalsePositive::new("gate", nl_subj, "chk", hex64('b'))
+            .unwrap_err()
+            .code,
+        RefusalCode::InvalidFalsePositive
+    );
+    let nl_ev = format!("{}\n", hex64('b'));
+    assert_eq!(
+        CheckedFalsePositive::new("gate", hex64('a'), "chk", nl_ev)
+            .unwrap_err()
+            .code,
+        RefusalCode::InvalidFalsePositive
+    );
+
+    // 2. Stale tree with mismatched arity on guarded op ID refuses before running detector.
+    let mut operad = PolarizedOperad::new();
+    let reg_f = mk_op("f", vec![Colour::Code], Colour::Code, SwarmWing::Techne);
+    operad.register_positive(reg_f).unwrap();
+    operad
+        .register_anti_op(
+            AntiOp::new(
+                "guard",
+                Some("f".to_string()),
+                Some(0),
+                GraftSite::Vertex,
+                Ratio::ONE,
+                Ratio::new(1, 2).unwrap(),
+                false,
+            )
+            .unwrap(),
+        )
+        .unwrap();
+    let stale_nullary = PlanarTree::corolla(mk_op("f", vec![], Colour::Code, SwarmWing::Techne)).unwrap();
+    let mut calls = 0usize;
+    assert_eq!(
+        operad
+            .gate_tree(&stale_nullary, &mut |_, _| {
+                calls += 1;
+                AntiOpVerdict::Cleared
+            })
+            .unwrap_err()
+            .code,
+        RefusalCode::GuardSlotInvalid
+    );
+    assert_eq!(calls, 0);
+    assert_eq!(
+        operad
+            .gate_tree_ops(&stale_nullary, &mut |_, _| {
+                calls += 1;
+                AntiOpVerdict::Cleared
+            })
+            .unwrap_err()
+            .code,
+        RefusalCode::GuardSlotInvalid
+    );
+    assert_eq!(calls, 0);
+
+    // 3. Aggregate cost > MAX_OP_COST fails preflight in eval_tree, eval_tree_with_residual, and OpResolver.
+    let f_max = OperadOp::with_cost(
+        "f_max",
+        vec![Colour::State],
+        Colour::Code,
+        Polarity::Plus,
+        ResidualEffect::Neutral,
+        SwarmWing::Techne,
+        Terms::default(),
+        MAX_OP_COST,
+    )
+    .unwrap();
+    let g_one = OperadOp::with_cost(
+        "g_one",
+        vec![Colour::Code],
+        Colour::Proof,
+        Polarity::Plus,
+        ResidualEffect::Neutral,
+        SwarmWing::Techne,
+        Terms::default(),
+        1,
+    )
+    .unwrap();
+    let overflow_tree = compose_at(
+        &PlanarTree::corolla(g_one.clone()).unwrap(),
+        0,
+        &PlanarTree::corolla(f_max.clone()).unwrap(),
+    )
+    .unwrap();
+    assert_eq!(
+        overflow_tree.total_cost().unwrap_err().code,
+        RefusalCode::InvalidRational
+    );
+
+    let mut eval_calls = 0usize;
+    assert_eq!(
+        eval_tree(&overflow_tree, &["s".to_string()], &mut |_, _| {
+            eval_calls += 1;
+            Ok("ok".to_string())
+        })
+        .unwrap_err()
+        .code,
+        RefusalCode::InvalidRational
+    );
+    assert_eq!(eval_calls, 0);
+
+    assert_eq!(
+        eval_tree_with_residual(&overflow_tree, &["s".to_string()], &mut |_, _| {
+            eval_calls += 1;
+            Ok(("ok".to_string(), Ratio::ZERO))
+        })
+        .unwrap_err()
+        .code,
+        RefusalCode::InvalidRational
+    );
+    assert_eq!(eval_calls, 0);
+
+    let resolver = OpResolver::new(vec![f_max, g_one]).unwrap();
+    assert_eq!(
+        resolver
+            .resolve(&[Colour::State], Colour::Proof, 4)
+            .unwrap_err()
+            .code,
         RefusalCode::InvalidRational
     );
 }

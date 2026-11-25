@@ -38,8 +38,8 @@ No legacy repository was modified or bulk-copied. All reconstructed vocabularies
 | [`docs/02_roadmap_v0_to_v1rc.md`](docs/02_roadmap_v0_to_v1rc.md) | Day-1 to Day-7 `v0.0` -> `v1.0RC` roadmap and boundary contracts with sibling pillars (`eis/`, `pciv/`, `actors/`, `institutions/`, `workflows/`). |
 | [`lean4/PfpOperads.lean`](lean4/PfpOperads.lean) & [`lean4/README.md`](lean4/README.md) | Self-contained core-only Lean 4.33.0 formal kernel (`52` audited public theorems; `13` zero-axiom, `18` `[propext]`, `21` `[propext, Quot.sound]`; `0` `Classical.choice`, `0` `sorry`, `0` custom axioms). |
 | [`code/pfp_operads/`](code/README.md) | Pure Python 3.12 stdlib, zero-float (`fractions.Fraction` + `int`) kernel (11 modules) and runnable CLI. |
-| [`code/tests/`](code/tests/parity_vectors.json) | Falsifying Python `unittest` suite (`25/25` passing, including zero-float/zero-legacy-import/zero-assert AST gate) and shared `parity_vectors.json`. |
-| [`code/rust/`](code/rust/Cargo.toml) | Isolated standalone `std`-only Rust crate `pfp_operads` (`#![forbid(unsafe_code)]`, zero external dependencies, internal FIPS 180-4 SHA-256, exact `Ratio { num: i64, den: u64 }`, `24/24` passing unit + integration tests, `clippy` clean). |
+| [`code/tests/`](code/tests/parity_vectors.json) | Falsifying Python `unittest` suite (`28/28` passing, including zero-float/zero-legacy-import/zero-assert AST gate) and shared `parity_vectors.json`. |
+| [`code/rust/`](code/rust/Cargo.toml) | Isolated standalone `std`-only Rust crate `pfp_operads` (`#![forbid(unsafe_code)]`, zero external dependencies, internal FIPS 180-4 SHA-256, exact `Ratio { num: i64, den: u64 }`, `25/25` passing unit + integration tests, `clippy` clean). |
 | [`../README.md`](../README.md) | Parent `experiments/pfp/` index and five `v0.0` sibling placeholders (`eis/`, `pciv/`, `actors/`, `institutions/`, `workflows/`). |
 
 ---
@@ -63,7 +63,7 @@ lean experiments/pfp/operads/lean4/PfpOperads.lean
 py -3.12 -m unittest discover -s experiments/pfp/operads/code/tests -v
 ```
 
-- **Observed baseline:** `Python 3.12.10`; `25/25` tests PASS (exit code `0`), including zero-float / zero-legacy-import / zero-production-assert AST scan over all `11` package modules and exact `parity_vectors.json` agreement.
+- **Observed baseline:** `Python 3.12.10`; `28/28` tests PASS (exit code `0`), including zero-float / zero-legacy-import / zero-production-assert AST scan over all `11` package modules and exact `parity_vectors.json` agreement.
 - **CLI replay:**
   ```powershell
   $env:PYTHONPATH = "experiments/pfp/operads/code"
@@ -82,7 +82,7 @@ cargo test --offline --manifest-path experiments/pfp/operads/code/rust/Cargo.tom
 cargo clippy --offline --manifest-path experiments/pfp/operads/code/rust/Cargo.toml --all-targets -- -D warnings
 ```
 
-- **Observed baseline:** `rustc 1.99.0` / `cargo 1.99.0`; `24/24` tests PASS (`src/treg.rs` unit: 1, `tests/operad_laws.rs`: 8, `tests/hostile_refusals.rs`: 7, `tests/parity_vectors.rs`: 5, `tests/sha256_and_receipts.rs`: 3; exit code `0`), `cargo clippy` exits `0` with zero warnings, `0` occurrences of `f32`/`f64` in `src/`, and byte-identical agreement with Python on `code/tests/parity_vectors.json`.
+- **Observed baseline:** `rustc 1.99.0` / `cargo 1.99.0`; `25/25` tests PASS (`src/treg.rs` unit: 1, `tests/operad_laws.rs`: 8, `tests/hostile_refusals.rs`: 8, `tests/parity_vectors.rs`: 5, `tests/sha256_and_receipts.rs`: 3; exit code `0`), `cargo clippy` exits `0` with zero warnings, `0` occurrences of `f32`/`f64` in `src/`, and byte-identical agreement with Python on `code/tests/parity_vectors.json`.
 
 ---
 
@@ -95,7 +95,7 @@ cargo clippy --offline --manifest-path experiments/pfp/operads/code/rust/Cargo.t
 
 ## 6. Claim Discipline Summary
 
-1. **What this experiment supports:** A single, zero-float, non-authoritative coloured planar polarized operad kernel over closed `C_10` with `52` core-only Lean 4.33.0 theorems and byte-identical Python (`25/25`) / Rust (`24/24`) parity on `parity_vectors.json`.
+1. **What this experiment supports:** A single, zero-float, non-authoritative coloured planar polarized operad kernel over closed `C_10` with `52` core-only Lean 4.33.0 theorems and byte-identical Python (`28/28`) / Rust (`25/25`) parity on `parity_vectors.json`.
 2. **What it does not support:** Symmetric operad equivariance, behavioral equivalence across arbitrary external host functions, empirical claims about real LLM safety, production execution authority, or DAG promotion.
 3. **Narrowest defensible claim:** On the declared `terms` (`holds_on`), the `v0.0` kernel unifies the closed `C_10` planar/polarized operad core across Lean 4.33.0, Python, and standalone Rust while resolving the targeted `008_oeop/atlas/12` structural, arithmetic, and receipt defects.
 4. **Next test needed:** Independent verifier replay of all six gates (layout, Lean 4.33.0, Python `unittest`, Rust `cargo test --offline`, cross-language `parity_vectors.json`, and paper/ledger/link audit) followed by Day-2 subcolour refinement and 5-axis lifecycle facets.

@@ -230,6 +230,40 @@ class PolarizedOperad:
             canonical_json(self.to_inventory_dict()).encode("utf-8")
         ).hexdigest()
 
+    def _validate_guards_against_tree_ops(
+        self, tree_ops: tuple[OperadOp, ...]
+    ) -> Result[None]:
+        for op in tree_ops:
+            for guard in self.guards_for_op(op.op_id):
+                if guard.slot >= len(op.inputs):
+                    return Refusal(
+                        code=RefusalCode.GUARD_SLOT_INVALID,
+                        message=(
+                            f"Anti-op {guard.anti_op_id!r} slot {guard.slot} out of range for "
+                            f"tree op {op.op_id!r} (arity {len(op.inputs)})"
+                        ),
+                        detail={
+                            "anti_op_id": guard.anti_op_id,
+                            "slot": guard.slot,
+                            "target_op_id": op.op_id,
+                        },
+                    )
+                if op.inputs[guard.slot] != guard.inspects:
+                    return Refusal(
+                        code=RefusalCode.GUARD_SLOT_INVALID,
+                        message=(
+                            f"Anti-op {guard.anti_op_id!r} inspects {guard.inspects.value}, "
+                            f"but tree op {op.op_id!r}[{guard.slot}] has colour "
+                            f"{op.inputs[guard.slot].value}"
+                        ),
+                        detail={
+                            "anti_op_id": guard.anti_op_id,
+                            "slot": guard.slot,
+                            "target_op_id": op.op_id,
+                        },
+                    )
+        return Ok(None)
+
     def screen_tree_ops(
         self,
         tree: PlanarTree,
@@ -254,6 +288,9 @@ class PolarizedOperad:
                     message=f"Tree contains MINUS polarity op {op.op_id!r}",
                     detail={"op_id": op.op_id},
                 )
+        guard_check = self._validate_guards_against_tree_ops(tree_ops)
+        if guard_check.is_refusal:
+            return guard_check
 
         cleared: list[str] = []
         seen_guard_ids: set[str] = set()
@@ -343,6 +380,9 @@ class PolarizedOperad:
                     message=f"Tree contains MINUS polarity op {op.op_id!r}",
                     detail={"op_id": op.op_id},
                 )
+        guard_check = self._validate_guards_against_tree_ops(tree_ops)
+        if guard_check.is_refusal:
+            return guard_check
         cleared: list[str] = []
         seen_guard_ids: set[str] = set()
 

@@ -372,19 +372,11 @@ impl PolarizedOperad {
             }
         }
 
-        let mut cleared = Vec::new();
+        // Preflight guard slots against every op present in the tree before running any detector.
         for anti in &self.negative_ops {
-            let mut matched_any = false;
-            for op in &tree_ops {
-                let matches_op = match &anti.target_op_id {
-                    None => true,
-                    Some(target_id) => &op.op_id == target_id,
-                };
-                if !matches_op {
-                    continue;
-                }
-                if let Some(slot) = anti.slot {
-                    if slot >= op.arity() {
+            if let (Some(target_id), Some(slot)) = (&anti.target_op_id, anti.slot) {
+                for op in &tree_ops {
+                    if &op.op_id == target_id && slot >= op.arity() {
                         return Err(OpError::new(
                             RefusalCode::GuardSlotInvalid,
                             format!(
@@ -396,6 +388,20 @@ impl PolarizedOperad {
                             ),
                         ));
                     }
+                }
+            }
+        }
+
+        let mut cleared = Vec::new();
+        for anti in &self.negative_ops {
+            let mut matched_any = false;
+            for op in &tree_ops {
+                let matches_op = match &anti.target_op_id {
+                    None => true,
+                    Some(target_id) => &op.op_id == target_id,
+                };
+                if !matches_op {
+                    continue;
                 }
                 matched_any = true;
                 match detector(anti, op) {
