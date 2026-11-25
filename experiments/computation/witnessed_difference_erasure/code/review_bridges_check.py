@@ -155,6 +155,41 @@ def check_section_2_counterexamples() -> dict[str, Any]:
     eqv_sec = sum(1 for s0 in f000 for s1 in f111 if tuple(1 - b for b in s0) == s1)
     require(len(fano_models) == 10 and len(fixed_full) == 0 and ord_sec == 25 and eqv_sec == 5, "2.5 fano")
 
+    # 2.6 Planar fan nested chords (1 + i, 2k + 1 - i) and k=1 fourPortResidual (ordinary=2 vs fermionic=0, pinned=0)
+    def planar_fan_chords(k: int) -> list[tuple[int, int]]:
+        return [(1 + i, 2 * k + 1 - i) for i in range(k)]
+
+    def chords_cross(c1: tuple[int, int], c2: tuple[int, int]) -> bool:
+        u1, v1 = c1
+        u2, v2 = c2
+        return (u1 < u2 < v1 < v2) or (u2 < u1 < v2 < v1)
+
+    for k in range(1, 6):
+        chords = planar_fan_chords(k)
+        require(len(chords) == k, f"planarFanChords length mismatch at k={k}")
+        require(all(0 < u < k + 1 < v <= 2 * k + 1 for u, v in chords), f"chord bounds at k={k}")
+        require(not any(chords_cross(c1, c2) for c1 in chords for c2 in chords), f"chord crossing at k={k}")
+    require(planar_fan_chords(1) == [(1, 3)], "planarFanChords(1) must be [(1, 3)] with pins at 0 and 2")
+
+    def four_port_residual(fn: Any) -> int:
+        return (
+            fn(0, 0, 0, 0) * fn(1, 1, 1, 1)
+            - fn(1, 1, 0, 0) * fn(0, 0, 1, 1)
+            + fn(1, 0, 1, 0) * fn(0, 1, 0, 1)
+            - fn(1, 0, 0, 1) * fn(0, 1, 1, 0)
+        )
+
+    res_ord_k1 = four_port_residual(lambda a, b, ap, bp: 1 if (a == ap and b == bp) else 0)
+    res_ferm_k1 = four_port_residual(
+        lambda a, b, ap, bp: (-1 if (a == 1 and b == 1) else 1) if (a == ap and b == bp) else 0
+    )
+    res_pin0_k1 = four_port_residual(lambda a, b, ap, bp: 1 if (a == 0 and ap == 0 and b == bp) else 0)
+    res_pin1_k1 = four_port_residual(lambda a, b, ap, bp: 1 if (a == 1 and ap == 1 and b == bp) else 0)
+    require(
+        (res_ord_k1, res_ferm_k1, res_pin0_k1, res_pin1_k1) == (2, 0, 0, 0),
+        f"k=1 fourPortResidual mismatch: {(res_ord_k1, res_ferm_k1, res_pin0_k1, res_pin1_k1)}",
+    )
+
     return {
         "s2_1_double_projection_overcount": {
             "single_projection_table": single_marginal,
@@ -202,6 +237,14 @@ def check_section_2_counterexamples() -> dict[str, Any]:
                 "ordinary_sections": ord_sec,
                 "global_flip_equivariant_sections": eqv_sec,
             },
+        },
+        "s2_6_planar_fan_chords_and_k1_residuals": {
+            "planar_fan_chords_k1": [list(c) for c in planar_fan_chords(1)],
+            "pin_positions_k1": [0, 2],
+            "k1_ordinary_fan_residual": res_ord_k1,
+            "k1_fermionic_fan_residual": res_ferm_k1,
+            "k1_pinned_false_residual": res_pin0_k1,
+            "k1_pinned_true_residual": res_pin1_k1,
         },
     }
 
@@ -257,8 +300,9 @@ def count_nested_closure_color_cmps(n: int, edges: list[tuple[int, int]]) -> tup
             while stack:
                 u, cu = stack.pop(0)
                 visits += 1
-                # Note: Lean's scanAdjNeighbors recurses left-to-right on adj[u] (head = last edge added)
-                for w in reversed(adj[u]):
+                # Lean's buildAdjLists recurses on the tail before prepending (u, v),
+                # so each bucket adj[u] preserves input-edge order.
+                for w in adj[u]:
                     visits += 1
                     if lookup(w) is None:
                         env.insert(0, (w, 1 - cu))
@@ -268,7 +312,8 @@ def count_nested_closure_color_cmps(n: int, edges: list[tuple[int, int]]) -> tup
         visits += 1
         c1 = lookup(u)
         c2 = lookup(v)
-        _ = (0 if c1 is None else c1) != (0 if c2 is None else c2)
+        if (0 if c1 is None else c1) == (0 if c2 is None else c2):
+            break
     visits += 1
     return visits, cmps
 
@@ -362,10 +407,12 @@ def check_shortcuts_and_partial_erasure() -> dict[str, Any]:
     require(c_pet == 1 and (1 << c_pet) == 2, "Petersen shortcut mismatch")
     require(c_two_tri == 2 and (1 << c_two_tri) == 4, "Two-triangles shortcut mismatch")
 
-    # Nested-closure lookup counterexample (Finding 1 [P1]):
+    # Nested-closure lookup counterexample (Finding 1 [P1] + two-edge bucket-order fixture [P3]):
+    vis_3_2, cmp_3_2 = count_nested_closure_color_cmps(3, [(0, 1), (1, 2)])
     vis_8_0, cmp_8_0 = count_nested_closure_color_cmps(8, [])
     vis_8_1, cmp_8_1 = count_nested_closure_color_cmps(8, [(6, 7)])
     vis_32_1, cmp_32_1 = count_nested_closure_color_cmps(32, [(30, 31)])
+    require(vis_3_2 == 17 and cmp_3_2 == 18, f"3v 2-edge order check mismatch: {vis_3_2}, {cmp_3_2}")
     require(vis_8_0 == 17 and cmp_8_0 == 28, f"8v edgeless mismatch: {vis_8_0}, {cmp_8_0}")
     require(vis_8_1 == 22 and cmp_8_1 == 34, f"8v 1e mismatch: {vis_8_1}, {cmp_8_1}")
     require(vis_32_1 == 70 and cmp_32_1 == 502, f"32v 1e mismatch: {vis_32_1}, {cmp_32_1}")
@@ -394,6 +441,7 @@ def check_shortcuts_and_partial_erasure() -> dict[str, Any]:
         "two_triangles_components": c_two_tri,
         "two_triangles_assembly_models": 1 << c_two_tri,
         "nested_closure_lookup_counterexample": {
+            "n3_path2_visits_vs_closure_cmps": [vis_3_2, cmp_3_2],
             "n8_m0_visits_vs_closure_cmps": [vis_8_0, cmp_8_0],
             "n8_m1_visits_vs_closure_cmps": [vis_8_1, cmp_8_1],
             "n32_m1_visits_vs_closure_cmps": [vis_32_1, cmp_32_1],
