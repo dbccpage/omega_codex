@@ -25,8 +25,8 @@ are deserved is for review, by reading the cited evidence.
 
 ## What is governed
 
-[`policy.json`](policy.json) lists the populations: every Python, C#, Rust and
-Lean 4 source in `pfp_lab/`, `governance/`, `csharp/` and the imported trees
+[`policy.json`](policy.json) lists the populations: every Python, Rust and
+Lean 4 source in `pfp_lab/`, `governance/` and the imported trees
 (`pfp/`, `eis/`, `operads/`, `pciv/`, `ops/`, `atlas/archive/`, `education/`, `workflows/`,
 `code/`), discovered with `git ls-files --cached --others --exclude-standard`.
 Runtime sources must reach L4D. Test sources are in the `test` support category

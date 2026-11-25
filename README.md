@@ -28,7 +28,7 @@ an experiment may spend, and which evidence the next attempt may reuse.
 | **Adversarial execution and global checking** | Coordinate role panels, provider turns, shared accounting and retained evidence; compare local checks with global requirements through Local Green, Global Red (LGGR) diagnostics. | [Execution sources](ops/adversary/) · [LGGR adapter](ops/adversary/infrastructure/lggr_adapter.py) |
 | **Representations and checked rewriting** | Work with prompt/operation trees, S(n), MSS-N and PFP packets; declare a protected query and decoder; check representation changes, witnesses, finite repairs and typed refusals. | [Packet grammar](pfp/domain/tower/grammar.py) |
 | **Proposal-channel experiments** | Study prompt geometry, bounded context profiles, token masking, attention interventions and activation steering, with host checking after the intervention. | [Local model adapters](pfp/infrastructure/adapters/decode_controls/) |
-| **Product tools and interfaces** | Inspect prompt/reply risks, seal and replay packets, inspect capability catalogues and export MCP tool definitions; run exact graph scenarios through a CLI, local web interface or Windows application. | [Native CLI](code/rust/pfp_cli/README.md) · [PFP Lab](pfp_lab/README.md) · [Windows app](csharp/README.md) |
+| **Product tools and interfaces** | Inspect prompt/reply risks, seal and replay packets, inspect capability catalogues and export MCP tool definitions; run exact graph scenarios through a CLI or local web interface. | [Native CLI](code/rust/pfp_cli/README.md) · [PFP Lab](pfp_lab/README.md) |
 
 These components have separate owners and explicit integration boundaries. Their
 guides identify standalone tools, reference implementations, optional native
@@ -162,7 +162,7 @@ checkers and evidence; the integer-sum examples establish that finite integratio
 | [`workflows/`](workflows/README.md) | **Every workflow, numbered WF1–WF49** (`wf01_…` to `wf49_…`), each with a README: how to run and replay it, its check, and links to its code. Also `tasks/` (the offline examples and 50 certified challenges the workflows run on), the dependency graph and the evidence library. Former `pilots/` experiments live inside their workflow folders. |
 | [`pfp/`](pfp/), [`operads/`](operads/), [`eis/`](eis/), [`pciv/`](pciv/) | The protocol, composition, immune and evolution systems described above. |
 | [`ops/`](ops/) | Execution, adversarial panels, provider/accounting adapters, governance and host infrastructure. |
-| [`code/rust/`](code/rust/), [`lean4/`](lean4/), [`csharp/`](csharp/) | Native kernels and tools, formal developments, and the Windows application. |
+| [`code/rust/`](code/rust/), [`lean4/`](lean4/) | Native kernels and tools, and formal developments. |
 | [`contracts/`](contracts/), [`governance/`](governance/README.md), [`SCORING.md`](SCORING.md) | Wire schemas, source-bound assessments and the repository acceptance policy. |
 | [`docs/`](docs/) | Plans, reviews and validation records. |
 
