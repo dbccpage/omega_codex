@@ -1,0 +1,138 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/TransferLaws.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.TransferLaws",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_transfer_laws_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d8a5144ce12476be52ebdb3a2a17a794444cb0c3149331ea0724c98e9303b0e7",
+      "theorems": [
+        "partial_report_extends",
+        "compatible_iff_lifted",
+        "answer_transfers_to_lift",
+        "outer_support_sound",
+        "verified_answer_correct",
+        "shared_report_forces_abstention"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "bound_sha256": "a24e76e3be92222ada0a7fcf42608a52fd39aa9cd61f4ae74abf0167b781e380",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/port/standalone_calculi.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:port_standalone_calculi"
+    },
+    {
+      "content_sha256": "47b8495522f84b18f01269b39dc70085fa35750100b3e3fa99cd3abfc8c982b3",
+      "kind": "local_disk",
+      "path": "code/rust/src/presentation/observers/kernels.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a4a43a62a802accbfc26b07195465382ff56032c9f5459338bb7f3dc87158d68",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0701_transfer_laws_observer_lift_compatibility_and_countermodels.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "93fec7f3d2b1f4c0df66799c9fa791d0de094d97bc1fa27bdde09457ba7d3bf2",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_standalone_calculi/witnessed_reasoning.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "WDP-STANDALONE-TRANSFER-LAWS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0701",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0701",
+    "EDGE::TFQ-0700::derives::TFQ-0701"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0702"
+    ],
+    "claim_type": "DERIVED",
+    "parents": [
+      "TFQ-0700"
+    ],
+    "primary_rust_module": "code/rust/src/wdp_standalone_calculi/witnessed_reasoning.rs",
+    "stage": "06_wdp",
+    "uuid": "b99b082c-3b3c-5098-a13a-3fe0d97c5abc"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0701::derives::TFQ-0702"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Necessary and sufficient fiber-compatibility conditions for transferring observer answers across quotient maps. Constructively formalized in Lean 4.33.0 module WitnessedDifference.TransferLaws across 6 checked declaration(s).",
+  "statement_sha256": "28fb6eeffcfc2a37b798271ee632a4015fc9592dee5644ad4430bc7d2218ff8a",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "observer-answer-transfer-iff-fibre-compatible",
+      "role": "primary",
+      "statement_sha256": "28fb6eeffcfc2a37b798271ee632a4015fc9592dee5644ad4430bc7d2218ff8a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "observer-answer-transfer-iff-fibre-compatible",
+      "role": "secondary",
+      "statement_sha256": "28fb6eeffcfc2a37b798271ee632a4015fc9592dee5644ad4430bc7d2218ff8a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The report-lift criterion asks for agreement on shared fibres. The controls distinguish sound transferred answers from cases requiring abstention.",
+    "reviewed_statement_sha256": "28fb6eeffcfc2a37b798271ee632a4015fc9592dee5644ad4430bc7d2218ff8a",
+    "slug": "observer-answer-transfer-iff-fibre-compatible",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Transfer Laws Observer Lift Compatibility And Countermodels"
+}

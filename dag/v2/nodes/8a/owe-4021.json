@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "e283963ac6d1992b347041eab13283b64f634a0fe5846dc55096ebf1b6fd43bd",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/clock_comparison/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4021",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4021",
+  "incoming_edge_ids": [
+    "EDGE::DER-31918::extends_to::OWE-4021",
+    "EDGE::DER-384::motivates_bridge::OWE-4021",
+    "EDGE::OWE-3000::supplies_terms::OWE-4021"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-31918 (clock_witness). Recovered claim (low value): Minkowski proper-time control (c=1): direct leg (0,0)->(10,0) elapses 10, via (5,3) legs of squared interval 16 elapse 4+4=8; rational boost ((5t-3x)/4,(5x-3t)/4) preserves t^2-x^2 and sends (0,4) to (-3,5). Read in dag/derivations/06_wdp/clock_comparison/README.md (sha256 cdec01b383bf), Where relativity enters. A check exists (code/rust/tests/port/wdp/clock_comparison.rs (squared_interval / boosted_dt asserts)) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "8c30c8d931300b6c0dce012d2018bc23e4bfc666617461cfe9b85c6bb315db41",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "661293d0-1ffe-42d0-87fa-4c769446ecf8",
+      "key": "special-relativity",
+      "label": "Special relativity",
+      "review_slug": "rational-boost-interval-and-two-leg-proper-times",
+      "role": "primary",
+      "statement_sha256": "8c30c8d931300b6c0dce012d2018bc23e4bfc666617461cfe9b85c6bb315db41",
+      "system": "PhySH"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "rational-boost-interval-and-two-leg-proper-times",
+      "role": "secondary",
+      "statement_sha256": "8c30c8d931300b6c0dce012d2018bc23e4bfc666617461cfe9b85c6bb315db41",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The registered result preserves the squared Minkowski interval over the rational host and checks the two-leg proper-time arithmetic and a designated boost image.",
+    "reviewed_statement_sha256": "8c30c8d931300b6c0dce012d2018bc23e4bfc666617461cfe9b85c6bb315db41",
+    "slug": "rational-boost-interval-and-two-leg-proper-times",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Minkowski proper-time control (c=1): direct leg (0,0)->(10,0) elapses 10, via (5,3) legs of squared …"
+}

@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "cc33a4c9451ddc0c7faec9c533034c4555b5cf65a4f4f4cb842557fcdbd13873",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/evidence/action_projection_research/astra_proposals.answer.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3993",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3993",
+  "incoming_edge_ids": [
+    "EDGE::DER-9159::motivates_bridge::OWE-3993",
+    "EDGE::OWE-3000::supplies_terms::OWE-3993"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Weighted graph Laplacian: <a,Aa> = 1/2 sum w_ij (a_i-a_j)^2; on a connected nonnegative-weight graph Aa=0 iff a constant. Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/astra_proposals.answer.md (sha256 cc33a4c9451d), Proposal 2, Thm 2B. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "6dcee831a203a1f0c2b253e31dfa56f8c7ecb3ff9073d135944dbbbccc650021",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "weighted-graph-laplacian-energy-and-constant-kernel",
+      "role": "primary",
+      "statement_sha256": "6dcee831a203a1f0c2b253e31dfa56f8c7ecb3ff9073d135944dbbbccc650021",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "weighted-graph-laplacian-energy-and-constant-kernel",
+      "role": "secondary",
+      "statement_sha256": "6dcee831a203a1f0c2b253e31dfa56f8c7ecb3ff9073d135944dbbbccc650021",
+      "system": "MSC2020"
+    },
+    {
+      "code": "47",
+      "key": "operator-theory",
+      "label": "Operator theory",
+      "review_slug": "weighted-graph-laplacian-energy-and-constant-kernel",
+      "role": "secondary",
+      "statement_sha256": "6dcee831a203a1f0c2b253e31dfa56f8c7ecb3ff9073d135944dbbbccc650021",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Symmetric nonnegative weights give the edge squared-difference energy. Connectivity through positive-weight edges makes the kernel precisely the constants.",
+    "reviewed_statement_sha256": "6dcee831a203a1f0c2b253e31dfa56f8c7ecb3ff9073d135944dbbbccc650021",
+    "slug": "weighted-graph-laplacian-energy-and-constant-kernel",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Weighted graph Laplacian: <a,Aa> = 1/2 sum w_ij (a_i-a_j)^2; on a connected nonnegative-weight graph Aa=0 …"
+}

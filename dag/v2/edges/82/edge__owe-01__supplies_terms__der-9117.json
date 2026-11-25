@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-9117",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Supplied Lean core host and Boolean verdict triples.",
+  "note_sha256": "ce6888e79d6cf6e4da3770f41da8437ce1ae45c1d9e68fb92c5339c6f1084bf7",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-9117"
+}

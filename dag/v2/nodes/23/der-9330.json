@@ -1,0 +1,84 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/H3AccountFifteenth.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.H3AccountFifteenth",
+      "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_account_fifteenth.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "5137d82111b4ebff6da5f2effd894d7b6c0b522e629545029b92f2290e0ea480",
+      "theorems": [
+        "four_kinds_land_unadmitted",
+        "record_is_not_a_kind",
+        "admission_names_no_relation",
+        "path_plain",
+        "path_admitted",
+        "plain_minimum",
+        "admitted_minimum",
+        "admitted_cost_is_not_the_size"
+      ]
+    },
+    {
+      "content_sha256": "2a7a41729e59219b1bb4fb879f6a3583362ffb9a5bcec5f83a18043ccd9d6624",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9317_fifteenth.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "H3-ACCOUNT-FIFTEENTH-MODULE",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9330",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9330"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9330::motivates_bridge::OWE-5014"
+  ],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Cost measure: the number of those acts. Recording admission is not one of them. Admission is one field of the result, so it does not name r or s. Lean module WitnessedDifference.H3AccountFifteenth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the fifteenth seed (DER-9317; row full). It does not change any seed row.",
+  "statement_sha256": "15f4609ccf617cf8cf9ea407014de623797afab5fadf9aa756e519bf5bf6ce0c",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "separate-record-act-for-an-accepted-one-term-tag",
+      "role": "primary",
+      "statement_sha256": "15f4609ccf617cf8cf9ea407014de623797afab5fadf9aa756e519bf5bf6ce0c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "separate-record-act-for-an-accepted-one-term-tag",
+      "role": "secondary",
+      "statement_sha256": "15f4609ccf617cf8cf9ea407014de623797afab5fadf9aa756e519bf5bf6ce0c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Each of the four changes lands in the unrecorded tag. The two-act path reaches the recorded one-term state.",
+    "reviewed_statement_sha256": "15f4609ccf617cf8cf9ea407014de623797afab5fadf9aa756e519bf5bf6ce0c",
+    "slug": "separate-record-act-for-an-accepted-one-term-tag",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Fifteenth seed: reaching leaves the result unadmitted"
+}

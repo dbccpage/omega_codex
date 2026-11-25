@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-164::derives::DER-9713",
+  "edge_terms_docs": [],
+  "from_id": "DER-164",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "pstar_cf_value, pstar_nmin_value, pstar_cf_gt_twice_nmin and ranking_reversal are cited.",
+  "note_sha256": "75547c66a94cd948ef98bca0aa3bb422a6ea9542a7d60f365c58cfa77c8ab60a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9713"
+}

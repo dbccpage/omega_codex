@@ -1,0 +1,161 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/ProfilePreorderAndGenerator.lean",
+      "kind": "lean_decl",
+      "module": "ProfilePreorderAndGenerator",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/profile_preorder_and_generator_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "391438ca5524909a7d8dd2e10f3fe16f4e439ea0b5999578d90787e5143192bd",
+      "theorems": [
+        "profileEquiv_refl",
+        "profileEquiv_symm",
+        "profileEquiv_trans",
+        "profileEquiv_equivalence",
+        "mutualComp_refl_of_preorder",
+        "mutualComp_symm",
+        "mutualComp_trans_of_preorder",
+        "mutualComp_equivalence_of_preorder",
+        "profileEquiv_iff_mutualComp_of_preorder",
+        "mutualComp_iff_rel_of_symmetric",
+        "profileEquiv_iff_rel_of_equivalence",
+        "boolLeq_preorder",
+        "directed_not_rel_ne_class_ineq_on_preorder",
+        "profileEquiv_strictly_generalizes_mutualComp_without_refl",
+        "collapseMap_mk",
+        "collapseMap_surjective",
+        "failed_identification_retains_two_classes",
+        "collapseMap_injective_iff_reverse_refinement",
+        "symmetry_failure_retains_multiplicity",
+        "coarse_zero_coexists_with_fine_nonzero"
+      ]
+    },
+    {
+      "bound_sha256": "6f3ecb4fc73f80b1c9b02c03c3a3106fcc40507f75b2ca9a6a163ffcb3d71fa4",
+      "crate": "checks_g06",
+      "file": "code/rust/src/checks/checks_g06/src/bin/profile_preorder_and_generator_models.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:profile_preorder_and_generator_models"
+    },
+    {
+      "bound_sha256": "5f8dfb4247e6dc2bab46a8d7be12ec7e2b1882b136c076be7f01d042b7e1d679",
+      "crate": "checks_g06",
+      "file": "code/rust/src/checks/checks_g06/tests/test_profile_preorder_and_generator.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_profile_preorder_and_generator"
+    },
+    {
+      "bound_sha256": "fddeffe4973190944e871d6c6368e2cb6bfcf55206b98dd3f738780e14de8b72",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/distinction.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_distinction"
+    },
+    {
+      "content_sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/distinction.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "8fe659271645524abad175112c9be1913502aada672af970c3e6805572ff3882",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_21_slice_ix_profile_preorder_equivalence_bridge.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "SLICE-IX-PROFILE-PREORDER-EQUIVALENCE-BRIDGE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "M2_indexed_context_family",
+    "M3_step_history_dynamics"
+  ],
+  "id": "DER-21",
+  "incoming_edge_ids": [
+    "EDGE::DER-03::derives::DER-21",
+    "EDGE::DER-09::derives::DER-21",
+    "EDGE::OWE-01::supplies_terms::DER-21",
+    "EDGE::OWE-04::supplies_terms::DER-21"
+  ],
+  "layer": "2_SEAL_AND_ZERO_EQUIVALENCE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-21::derives::DER-22",
+    "EDGE::DER-21::derives::DER-23",
+    "EDGE::DER-21::derives::DER-25",
+    "EDGE::DER-21::derives::DER-26",
+    "EDGE::DER-21::derives::DER-34",
+    "EDGE::DER-21::derives::DER-35",
+    "EDGE::DER-21::derives::DER-43",
+    "EDGE::DER-21::motivates_bridge::OWE-4927"
+  ],
+  "research_map_refs": [
+    "N14",
+    "N15",
+    "N19"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On any carrier alpha and binary relation E : alpha -> alpha -> Prop, complete incoming+outgoing profile equality ProfileEquiv E is an equivalence relation, and mutual comparability MutualComp E is an equivalence relation whenever IsPreorder E holds. For any preorder E, ProfileEquiv E x y <-> MutualComp E x y (profileEquiv_iff_mutualComp_of_preorder), and for any equivalence relation E, ProfileEquiv E x y <-> E x y (profileEquiv_iff_rel_of_equivalence), while D2 on Bool shows that ProfileEquiv strictly generalizes MutualComp without reflexivity (profileEquiv_strictly_generalizes_mutualComp_without_refl) and boolLeq shows that directed non-relation does not coincide with class inequality (directed_not_rel_ne_class_ineq_on_preorder). For any RelationRefinement fine coarse, collapseMap is surjective (collapseMap_surjective) and injective iff reverse refinement holds (collapseMap_injective_iff_reverse_refinement), retaining distinct fine classes and fine nonzero Kernel defects inside coarse zero classes (failed_identification_retains_two_classes, symmetry_failure_retains_multiplicity, coarse_zero_coexists_with_fine_nonzero).",
+  "statement_sha256": "afa664c798ef820bfb86cc4aaa5cd8cf3376dca71bc9a62df2c950921e46faff",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "profile-equivalence-and-mutual-preorder",
+      "role": "primary",
+      "statement_sha256": "afa664c798ef820bfb86cc4aaa5cd8cf3376dca71bc9a62df2c950921e46faff",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "profile-equivalence-and-mutual-preorder",
+      "role": "secondary",
+      "statement_sha256": "afa664c798ef820bfb86cc4aaa5cd8cf3376dca71bc9a62df2c950921e46faff",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "profile-equivalence-and-mutual-preorder",
+      "role": "secondary",
+      "statement_sha256": "afa664c798ef820bfb86cc4aaa5cd8cf3376dca71bc9a62df2c950921e46faff",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Incoming and outgoing profile equality is an equivalence. For a preorder it agrees with mutual comparability, and a Boolean witness distinguishes them when reflexivity is absent.",
+    "reviewed_statement_sha256": "afa664c798ef820bfb86cc4aaa5cd8cf3376dca71bc9a62df2c950921e46faff",
+    "slug": "profile-equivalence-and-mutual-preorder",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Profile-Equality vs. Mutual-Comparability Preorder and Quotient Retention Bridge (N19)"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-15050::derives::DER-15051",
+  "edge_terms_docs": [],
+  "from_id": "DER-15050",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Reuses the image-scoped Factor and lex-first MinResidue contracts to check independently supplied certificates with explicit resource bounds.",
+  "note_sha256": "3eb83e8ce19362c7d17f904eb9db7127a55db041d97df064f9f555a4a98cfa44",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-15051"
+}

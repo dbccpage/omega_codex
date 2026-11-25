@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "00bdd9d49688fbf0c8028a3cea04aef1c7f19386e8b1f7b1ffaeada00d8741e9",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3365",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3365",
+  "incoming_edge_ids": [
+    "EDGE::DER-263::motivates_bridge::OWE-3365",
+    "EDGE::OWE-3000::supplies_terms::OWE-3365"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Structure/QEC bounds: quantum Hamming 1+3*5 = 16 = 2^4 for [[5,1,3]]; idempotent survival (ds_qm080_090_093_094_101_102_206_207_structure_and_qec_bounds; repeated in Section 17 with [[4,1,3]] excluded since 13>8) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.900; Section 17. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "03d81d6c753485051455f54ff794f55d45db6beff84d5744e735fc7e71a31a75",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "94B",
+      "key": "codes",
+      "label": "Theory of error-correcting codes and error-detecting codes",
+      "review_slug": "small-code-hamming-arithmetic-and-idempotent-survival-examples",
+      "role": "primary",
+      "statement_sha256": "03d81d6c753485051455f54ff794f55d45db6beff84d5744e735fc7e71a31a75",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "small-code-hamming-arithmetic-and-idempotent-survival-examples",
+      "role": "secondary",
+      "statement_sha256": "03d81d6c753485051455f54ff794f55d45db6beff84d5744e735fc7e71a31a75",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "small-code-hamming-arithmetic-and-idempotent-survival-examples",
+      "role": "secondary",
+      "statement_sha256": "03d81d6c753485051455f54ff794f55d45db6beff84d5744e735fc7e71a31a75",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The bundle checks specified Hamming-bound arithmetic and a separate algebraic survival comparison. The code comparison names the five- and four-qubit parameters.",
+    "reviewed_statement_sha256": "03d81d6c753485051455f54ff794f55d45db6beff84d5744e735fc7e71a31a75",
+    "slug": "small-code-hamming-arithmetic-and-idempotent-survival-examples",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Structure/QEC bounds: quantum Hamming 1+3*5 = 16 = 2^4 for [[5,1,3]]; idempotent survival …"
+}

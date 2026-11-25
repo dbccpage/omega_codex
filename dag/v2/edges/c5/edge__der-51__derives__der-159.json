@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-51::derives::DER-159",
+  "edge_terms_docs": [],
+  "from_id": "DER-51",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports Obstruction; instantiates dual_certificate_lower_bound and matching_certificate_is_optimal on the annulus",
+  "note_sha256": "55dca5067963b2b180e322964d9c8ee2917c6bd5b617ded2fa85a599ef83e806",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-159"
+}

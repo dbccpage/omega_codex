@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-21::derives::DER-23",
+  "edge_terms_docs": [],
+  "from_id": "DER-21",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Profile equivalence specializes to bounded-radius observation profiles (profile1, profile2, profileD) along reflState chains.",
+  "note_sha256": "8239b021ad13e0c7741b91dcadcb009bf2d3b441da10a7a6456dd67c110c9639",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-23"
+}

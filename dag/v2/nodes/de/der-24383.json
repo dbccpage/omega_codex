@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/ObserverRuntime.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.ObserverRuntime",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/ObserverRuntime.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "bbe7cfc75e22e63c48ba29739dc871dbbde21f74861c8dc1bf3438f758e18e25",
+      "theorems": [
+        "packet_shape_forgets_semantic_truth"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4fededd39a87ef2d5a38db30305fcdb7f86e56c45269cbbeec0ed2f68eb3db88",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/SLevel.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "INTAKE-RESULT-4383",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24383",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24383"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24383::extends_to::OWE-4383"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A Unit-valued packet shape cannot decode semantic truth on {faithful, silentMutation} (packet_shape_forgets_semantic_truth); instance of the fibre criterion.",
+  "statement_sha256": "447b95f8644173fd78bf6feea48a1afff1bf3adc471b0fb3b94d14a7211b3120",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "packet-shape-forgets-semantic-truth-bit",
+      "role": "primary",
+      "statement_sha256": "447b95f8644173fd78bf6feea48a1afff1bf3adc471b0fb3b94d14a7211b3120",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "packet-shape-forgets-semantic-truth-bit",
+      "role": "secondary",
+      "statement_sha256": "447b95f8644173fd78bf6feea48a1afff1bf3adc471b0fb3b94d14a7211b3120",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A shared unit packet cannot distinguish the faithful and changed cases that require different Boolean answers.",
+    "reviewed_statement_sha256": "447b95f8644173fd78bf6feea48a1afff1bf3adc471b0fb3b94d14a7211b3120",
+    "slug": "packet-shape-forgets-semantic-truth-bit",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A Unit-valued packet shape cannot decode semantic truth on {faithful, silentMutation}"
+}

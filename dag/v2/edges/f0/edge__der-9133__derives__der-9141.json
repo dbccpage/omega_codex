@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9133::derives::DER-9141",
+  "edge_terms_docs": [],
+  "from_id": "DER-9133",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "The slope uses the polynomial derivative on the constructed rational field.",
+  "note_sha256": "98399b08fdde750ea682347deb36db039ea9dff09f45834b4f365de4867045f4",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9141"
+}

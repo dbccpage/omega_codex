@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-800::extends_to::DER-809",
+  "edge_terms_docs": [],
+  "from_id": "DER-800",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "The contextual branch places local differences on a supplied cover.",
+  "note_sha256": "930e2862895d029c6564c665a24b57c765810c2097e60ac4d730a8a4974e7e11",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-809"
+}

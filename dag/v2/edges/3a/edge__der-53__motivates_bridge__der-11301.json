@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-53::motivates_bridge::DER-11301",
+  "edge_terms_docs": [],
+  "from_id": "DER-53",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "DER-11301 answers the cochain-versus-deficit split of DER-53 with a deficit read as the turn of a frame map; it imports nothing from DER-53.",
+  "note_sha256": "4f66dd72c6fe6b7396d0a310c586126374b1572daa711306dd7105b3ea9ce520",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-11301"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-807::derives::DER-808",
+  "edge_terms_docs": [],
+  "from_id": "DER-807",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "The four-place extension attains the lower bound for the declared half-exchange task.",
+  "note_sha256": "6d76f901ec17b0434f8f4086e2000af0656f927a0c0bc1bc2c04c8aa265fe95c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-808"
+}

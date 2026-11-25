@@ -1,0 +1,95 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/BenchmarkWarrant.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.BenchmarkWarrant",
+      "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/benchmark_warrant_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "c29fbf44fe8e474944588d52177f73bcc3906466c0d70ce1d0f726015b012771",
+      "theorems": [
+        "benchmark_adequate_for_all_reports_iff",
+        "rsi_anchored_chain_preserves_adequacy",
+        "rsi_kernel_refining_step_preserves_adequacy"
+      ]
+    },
+    {
+      "content_sha256": "69c1d1f3249f7319961e115dd73632dfc1c0bb7c5719fce9fdb4c722cdcb959c",
+      "kind": "local_disk",
+      "path": "experiments/institutional_dark_age/derivations/cand-05_adequacy_rsi_multiturn_ci_and_preregistration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "de782602b4391ce1dbc465670ac8f120262b47c9fff9c7f3014c6f6bc11a3d29",
+      "kind": "local_disk",
+      "path": "experiments/institutional_dark_age/paper_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "CW-BENCHMARK-WARRANT",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10609",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-10609"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "related_results": [
+    "DER-14900"
+  ],
+  "research_map_refs": [
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For all reports r : α → Option α, benchmark warrant implies external warrant iff every external target-distinct pair is in benchmark scope with different benchmark answers. The proof requires decidable equality on the carrier and both target types, and decidable benchmark membership. There is no finite-carrier term. Reports warranting a pair-subsuming anchor inherit external warrant; a successor refining an anchor-warranted predecessor on the anchor does too. The declarations assume their preservation premises.",
+  "statement_sha256": "4d8d0e6d4e13e9a81d022e29b1231fecb5c190ba50071d6aa71879f9e84efc06",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "benchmark-warrant-transfers-iff-relevant-target-pairs-are-subsumed",
+      "role": "primary",
+      "statement_sha256": "4d8d0e6d4e13e9a81d022e29b1231fecb5c190ba50071d6aa71879f9e84efc06",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "benchmark-warrant-transfers-iff-relevant-target-pairs-are-subsumed",
+      "role": "secondary",
+      "statement_sha256": "4d8d0e6d4e13e9a81d022e29b1231fecb5c190ba50071d6aa71879f9e84efc06",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "benchmark-warrant-transfers-iff-relevant-target-pairs-are-subsumed",
+      "role": "secondary",
+      "statement_sha256": "4d8d0e6d4e13e9a81d022e29b1231fecb5c190ba50071d6aa71879f9e84efc06",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The equivalence quantifies over every Option-valued report. Decidable equality and benchmark membership are supplied, and the later transfer steps take explicit preservation terms.",
+    "reviewed_statement_sha256": "4d8d0e6d4e13e9a81d022e29b1231fecb5c190ba50071d6aa71879f9e84efc06",
+    "slug": "benchmark-warrant-transfers-iff-relevant-target-pairs-are-subsumed",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Benchmark adequacy and conditional preservation of warrant"
+}

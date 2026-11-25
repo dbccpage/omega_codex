@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-14700::motivates_bridge::IMG-02",
+  "edge_terms_docs": [],
+  "from_id": "DER-14700",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Classifies 1+1 cone-keeping linear maps as Lorentz boost, spatial flip, and conformal dilation and prices clock-calibrated quadratic intervals toward IMG-02.",
+  "note_sha256": "2fcdb5e78cb82298c3c95054f481c0ba489adf80020f758659c77f6459fee8ba",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-02"
+}

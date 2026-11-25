@@ -1,0 +1,127 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ConeDilation.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ConeDilation",
+      "receipt_path": "dag/derivations/09_information/cone_dilation/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "b8d8c5bd19d4d9e7d1904ec2801193c32660f7037b72dbcf4642c366bc116e87",
+      "theorems": [
+        "interval_dilate",
+        "nonneg_of_pos",
+        "mul_le_mul_left_of_nonneg",
+        "dilate_keeps_cone",
+        "dilate_reflects_cone",
+        "dilate_cone_iff",
+        "dilate_keeps_interval_iff",
+        "dilate_not_boost",
+        "dilate_comm_boost",
+        "cone_does_not_determine_interval",
+        "interval_not_function_of_cone",
+        "dilation_fixture"
+      ]
+    },
+    {
+      "bound_sha256": "bdbfcaf5291bf79f9552fcf6d11d6d1beee87523e2e28be83a62895bbc847a86",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/test_cone_dilation.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_cone_dilation"
+    },
+    {
+      "bound_sha256": "7d2eaeb697c1cba4b3196fcb88733b32a1ac62e657fd1855c3b319a092f2f4a9",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_cone_dilation_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_cone_dilation_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_cone_dilation_mutations"
+    },
+    {
+      "content_sha256": "318d8c058db9a5f4c72221b0cb901d56ba9d3aaaa190d93fe134879a78828ec7",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g02/src/cone_dilation.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "41e152e45e3c9c81b67e9332e8bc4e3b219c9299cea5ab13932de7839c524e86",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/cone_dilation/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "CONE-DILATION-SCALE-NOT-KEPT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "lorentzian_interval_terms"
+  ],
+  "id": "DER-12601",
+  "incoming_edge_ids": [
+    "EDGE::DER-12600::derives::DER-12601",
+    "EDGE::OWE-01::supplies_terms::DER-12601",
+    "EDGE::OWE-10600::supplies_terms::DER-12601"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "rust_correspondence": "Exact rational checks of cone keeping and L^2 scaling in one and two spatial dimensions, the OWE-6393 fixture, the descent counterexample and the Euclidean/Manhattan split."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-12601::derives::DER-14700",
+    "EDGE::DER-12601::extends_to::OWE-6393"
+  ],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/ConeDilation.lean (imports RationalBoostGroup, DER-12600; rationals; c = 1; one spatial dimension; Milestone 6 sub-derivation 6). On the terms of OWE-10600, with dilate L (t, x) = (L t, L x) and the future cone 0 <= t and x^2 <= t^2: (1) dilation multiplies the interval by L^2 (interval_dilate); (2) for L > 0 it keeps and reflects the future cone, so an event is in the cone iff its image is (dilate_keeps_cone, dilate_reflects_cone, dilate_cone_iff); (3) it keeps the interval of every displacement exactly when L^2 = 1 (dilate_keeps_interval_iff); (4) for L^2 != 1 it is no normalized boost, differing at (1, 0), and it commutes with every boost (dilate_not_boost, dilate_comm_boost); (5) (1, 0) and (2, 0) are both in the future cone with intervals 1 and 4, so the interval is not a function of cone membership (cone_does_not_determine_interval, interval_not_function_of_cone); (6) the fixture L = 2: 1 -> 4, -3 -> -12, and (1, 1) stays on the cone (dilation_fixture). Maps reading: the cone readout descends along dilations and boosts; the interval descends along boosts and not along dilations with L^2 != 1. A Rust mirror checks in one and two spatial dimensions, with exact rationals, the OWE-6393 fixture t = 1, x = (1, 1), L = 2 (l1 radius 2, Euclidean radius^2 2, interval -1 -> -4), cone keeping for the Euclidean and Manhattan cones and L^2 scaling on grids of 49 and 343 events and six scales, that L = -1 keeps the interval but swaps future and past, and that the two dilation-invariant cones differ at (1, (3/5, 3/5)), so dilation invariance fixes neither scale nor isotropy. Not claimed: two-dimensional statements in Lean; which scale a walk picks (6.4). Seven statement mutations fail to compile.",
+  "statement_sha256": "21e27a8b3d3df8dd255715734fafb3e81d0680ce84913b5c0aa0d5cab128e4b3",
+  "status_detail": "DERIVED_CONDITIONALLY",
+  "subjects": [
+    {
+      "code": "661293d0-1ffe-42d0-87fa-4c769446ecf8",
+      "key": "special-relativity",
+      "label": "Special relativity",
+      "review_slug": "positive-rational-dilation-preserves-the-cone-and-rescales-interval",
+      "role": "primary",
+      "statement_sha256": "21e27a8b3d3df8dd255715734fafb3e81d0680ce84913b5c0aa0d5cab128e4b3",
+      "system": "PhySH"
+    },
+    {
+      "code": "51",
+      "key": "geometry",
+      "label": "Geometry",
+      "review_slug": "positive-rational-dilation-preserves-the-cone-and-rescales-interval",
+      "role": "secondary",
+      "statement_sha256": "21e27a8b3d3df8dd255715734fafb3e81d0680ce84913b5c0aa0d5cab128e4b3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "positive-rational-dilation-preserves-the-cone-and-rescales-interval",
+      "role": "secondary",
+      "statement_sha256": "21e27a8b3d3df8dd255715734fafb3e81d0680ce84913b5c0aa0d5cab128e4b3",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A positive dilation preserves and reflects the declared rational future cone and scales the interval by the square of its factor.",
+    "reviewed_statement_sha256": "21e27a8b3d3df8dd255715734fafb3e81d0680ce84913b5c0aa0d5cab128e4b3",
+    "slug": "positive-rational-dilation-preserves-the-cone-and-rescales-interval",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Scale is not kept: positive dilation keeps the future cone exactly and multiplies the interval by L^2"
+}

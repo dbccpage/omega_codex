@@ -1,0 +1,140 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/RootGaugeNormalization.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.RootGaugeNormalization",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_root_gauge_normalization_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "25c407572245c872c0d04b12158f7a72d286878cb2452ac2f1e209b99abaaf3b",
+      "theorems": [
+        "potential_at_root",
+        "potential_after_shift",
+        "normal_after_shift",
+        "normal_column_at_nonroot",
+        "normal_preserves_loops",
+        "normal_preserves_two_way_sums",
+        "normal_preserves_round_sums",
+        "normal_is_idempotent",
+        "equal_normal_iff_gradient_difference",
+        "zero_normal_iff_exact_gradient",
+        "pullback_shift",
+        "renormalize_after_pullback",
+        "finite_obstruction_certificate_complete",
+        "finite_zero_normal_iff_exact_gradient",
+        "raising_changes_excess_by_gradient",
+        "raising_preserves_normal"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6c33242c222561de9730eed890cbd8814edf6033a14ed55908154a48200fbc14",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0632_wdp_gb07_root_gauge_normalization_gradient_shift.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4aeca89d6d69338e9c6f52f305e47fbecafb9598410bf9fb31883e5558fa5245",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_genesis_bridges/gauge_and_transport.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PGW-WDP-GB07-ROOT-GAUGE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0632",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0632",
+    "EDGE::TFQ-0631::derives::TFQ-0632"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0633"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0631"
+    ],
+    "primary_rust_module": "code/rust/src/wdp_genesis_bridges/gauge_and_transport.rs",
+    "stage": "06_wdp",
+    "uuid": "c13f2889-7712-5a8d-9548-e2afb46f90eb"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0632::derives::TFQ-0633",
+    "EDGE::TFQ-0632::extends_to::DER-214"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp gb07 root gauge normalization gradient shift formalizes exact relations verified by Lean theorems potential_at_root, normal_after_shift over declared finite carriers.",
+  "statement_sha256": "a3fb1413e90c60f2f6d32b47a9dd560465cee49f3bbd0b5ffcd09e24598acbcb",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "root-potential-and-gauge-shift-invariance",
+      "role": "primary",
+      "statement_sha256": "a3fb1413e90c60f2f6d32b47a9dd560465cee49f3bbd0b5ffcd09e24598acbcb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "root-potential-and-gauge-shift-invariance",
+      "role": "secondary",
+      "statement_sha256": "a3fb1413e90c60f2f6d32b47a9dd560465cee49f3bbd0b5ffcd09e24598acbcb",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "DER-47",
+      "statement_sha256": "ae3725bc0f8a50a0465e3e105ef08a47764d1eefa00513a3cba3814affc57e17"
+    },
+    "rationale": "The potential at the selected root is zero. Adding a vertex gradient leaves the normalized complete table fixed.",
+    "reviewed_statement_sha256": "a3fb1413e90c60f2f6d32b47a9dd560465cee49f3bbd0b5ffcd09e24598acbcb",
+    "slug": "root-potential-and-gauge-shift-invariance",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Gb07 Root Gauge Normalization Gradient Shift"
+}

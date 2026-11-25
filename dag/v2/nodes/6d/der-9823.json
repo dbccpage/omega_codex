@@ -1,0 +1,133 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CheapPhases/EighthTurnBoundary.lean",
+      "kind": "lean_decl",
+      "module": "CheapPhases.EighthTurnBoundary",
+      "receipt_path": "dag/derivations/10_finite_qm_core/cheap_phases/eighth_turn_boundary/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f0b226175bdef6b88bf690ff35f9f20561979d1e4aa9a14aa6bd89707205ccf3",
+      "theorems": [
+        "t_sq_eq_p",
+        "txt_not_pauli",
+        "pxp_is_y",
+        "hp_cube_scalar",
+        "mT_def",
+        "z8_ext",
+        "mul_def",
+        "add_def",
+        "m2c",
+        "m2d",
+        "two_z_eq",
+        "cS_succ",
+        "dS_succ",
+        "c_rec",
+        "t_mul_add",
+        "iterT_add",
+        "t_r_comm",
+        "iterT_r",
+        "ttr",
+        "cS_one",
+        "cS_two",
+        "c_eq_iter",
+        "par_add",
+        "par_r",
+        "g_odd",
+        "t_mul_inj",
+        "iterT_inj",
+        "ht_lower_left_ne",
+        "ht_never_scalar"
+      ]
+    },
+    {
+      "bound_sha256": "87cc2e324c63bcbb3c798b71f6c3602f066fd2d84c6391735d96bba288dabb16",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_cheap_phases.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_cheap_phases"
+    },
+    {
+      "bound_sha256": "1c367459f93b16b67ae5d85e666f27718a53f2132c366e35e844c18c966a9f28",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_cheap_phases_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_cheap_phases_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_cheap_phases_mutations"
+    },
+    {
+      "content_sha256": "9160087a8cf9417740412c2fb074174a580952698ca614d8daa9a121468ec5e4",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_finite_qm_core/cheap_phases/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "impossibility",
+  "code": "CHEAP-PHASES-EIGHTH-TURN-BOUNDARY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9823",
+  "incoming_edge_ids": [
+    "EDGE::DER-262::derives::DER-9823",
+    "EDGE::OWE-01::supplies_terms::DER-9823"
+  ],
+  "layer": "9_COMPUTATION_AND_COMPLEXITY",
+  "legacy_source_record": {
+    "rust_correspondence": "Checks the T X T^H ratio, the nonzero lower-left entries and their odd t-adic quotients for k <= 40, and the scalar cube of sqrt2 H P."
+  },
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N23"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/CheapPhases/EighthTurnBoundary.lean (attack plan \"which booked phases keep a presentation cheap to simulate\"; core only, axioms within propext and Quot.sound). Over Z[zeta8] (the Z8 carrier of DER-262) the eighth turn T = diag(1, zeta8) squares to the quarter turn P, T X T^H is not proportional to I, X, Y or Z (while P X P^H = Y), and with M = sqrt2 H T = [[1, z], [1, -z]] no power M^(n+1) has a zero lower-left entry, so no power of H T is scalar (ht_never_scalar), for every n. The proof writes the lower-left entry as t^n g_n with t = 1 - z and g_n odd under the ring map z -> 1, using 2z = t^2 r and the injectivity of multiplication by t; by contrast (sqrt2 H P)^3 is scalar. Known results (T is outside the Clifford group; H T has infinite order); no novelty is claimed. The complexity reading past the boundary is conditional and only cited. A Rust check replays the definitions on exact integer values and statement mutations fail to compile.",
+  "statement_sha256": "681f625fba3c98bd5a1d7a5756549e16e10a851059d71b67820992bc1ed25005",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15A66",
+      "key": "clifford-algebra",
+      "label": "Clifford algebras, spinors",
+      "review_slug": "eighth-turn-outside-pauli-normalizer-and-nonscalar-hadamard-turn-powers",
+      "role": "primary",
+      "statement_sha256": "681f625fba3c98bd5a1d7a5756549e16e10a851059d71b67820992bc1ed25005",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "eighth-turn-outside-pauli-normalizer-and-nonscalar-hadamard-turn-powers",
+      "role": "secondary",
+      "statement_sha256": "681f625fba3c98bd5a1d7a5756549e16e10a851059d71b67820992bc1ed25005",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "eighth-turn-outside-pauli-normalizer-and-nonscalar-hadamard-turn-powers",
+      "role": "secondary",
+      "statement_sha256": "681f625fba3c98bd5a1d7a5756549e16e10a851059d71b67820992bc1ed25005",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The eighth turn squares to the quarter turn, but sends X outside the stated proportional Pauli set. The named matrix power retains a nonzero off-diagonal entry.",
+    "reviewed_statement_sha256": "681f625fba3c98bd5a1d7a5756549e16e10a851059d71b67820992bc1ed25005",
+    "slug": "eighth-turn-outside-pauli-normalizer-and-nonscalar-hadamard-turn-powers",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The eighth turn T leaves the cheap set: T X T^H is no Pauli up to phase and H T has infinite order"
+}

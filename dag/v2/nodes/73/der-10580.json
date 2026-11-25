@@ -1,0 +1,114 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Source/Divergence.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Source.Divergence",
+      "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/divergence_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e2ecc72ebc945b9111c206d15749ccadbefaa30ad75aa9c08283a73e5086b8fc",
+      "theorems": [
+        "zero_residual_iff",
+        "collision_lower_bound",
+        "step_mono",
+        "theta_mono",
+        "drift",
+        "challenger_gap",
+        "gap_by_prefix",
+        "no_drift_no_gap",
+        "gap_nonneg",
+        "local_green",
+        "global_red",
+        "kstep_mono",
+        "kstep_le",
+        "room_stalls",
+        "room_tips",
+        "falsification_gap"
+      ]
+    },
+    {
+      "bound_sha256": "302950dafb987a28ec23651a9de37f2bb2db53604474d7c89f651852f45d28bf",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_divergence.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_divergence"
+    },
+    {
+      "content_sha256": "4bc1c48eadc594c54872519c4f9bec7425c8fe91442592ad8205561c4c9c21c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "CW-M29-DIVERGENCE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10580",
+  "incoming_edge_ids": [
+    "EDGE::DER-10542::extends_to::DER-10580",
+    "EDGE::OWE-01::supplies_terms::DER-10580"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In CognitiveWarfare.Source.Divergence, 16 theorems check the following. Given a preimage selector for reports, some aggregation of reports reproduces pooled belief on every state exactly when pooled belief is constant on report fibres, and two states with one report carry total residual at least their pooled gap. Normalization only raises the threshold: from 1 the flights 1, 2, 3 give thresholds 2, 3, and 4, the gap at the observed level 3 is 0 on each proper prefix and 3 after all flights, it is 0 at threshold 1, and it is never negative for thresholds below 6. Reclassification at 4 is idempotent and no aggregation of the top report reproduces pooled evidence. The room of thresholds 0, 0, 3, 3, 4 stalls at 2, one added actor of threshold 2 tips all 6, and the falsification gap is 3. The tables are stipulated assumptions, not measured quantities. Axioms used are within propext and Quot.sound. code/rust/tests/cw_divergence.rs replays the threshold drift, the gap, the reclassification, and the cascade numerals in Rust.",
+  "statement_sha256": "e914393a6f9773d3ac111d0cd78322b1d44d3350eb3cfda0f32d0fe7ddd9b7da",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "pooled-belief-factorization-and-split-fibre-residual-floor",
+      "role": "primary",
+      "statement_sha256": "e914393a6f9773d3ac111d0cd78322b1d44d3350eb3cfda0f32d0fe7ddd9b7da",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "pooled-belief-factorization-and-split-fibre-residual-floor",
+      "role": "secondary",
+      "statement_sha256": "e914393a6f9773d3ac111d0cd78322b1d44d3350eb3cfda0f32d0fe7ddd9b7da",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "pooled-belief-factorization-and-split-fibre-residual-floor",
+      "role": "secondary",
+      "statement_sha256": "e914393a6f9773d3ac111d0cd78322b1d44d3350eb3cfda0f32d0fe7ddd9b7da",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A preimage selector gives aggregation exactly for fibre-constant pooled values. A split fibre forces the stated total residual, with a finite threshold-drift witness.",
+    "reviewed_statement_sha256": "e914393a6f9773d3ac111d0cd78322b1d44d3350eb3cfda0f32d0fe7ddd9b7da",
+    "slug": "pooled-belief-factorization-and-split-fibre-residual-floor",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Institutional and pooled belief divergence, threshold drift, and the room cascade"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-116::derives::DER-205",
+  "edge_terms_docs": [],
+  "from_id": "DER-116",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imported through TseitinParity; flux_sector_empty_of_odd is total_even read with per-face parity targets and generalises parity_certificate_sound (all targets 1); rp2_single_flux_obstruction uses allEven_of_mem.",
+  "note_sha256": "dae21039832b9dbc9a733ef06096655f408d7a4b3be55e4e0fa38e14660053b9",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-205"
+}

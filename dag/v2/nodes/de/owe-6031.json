@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6031",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6031",
+  "incoming_edge_ids": [
+    "EDGE::DER-155::motivates_bridge::OWE-6031",
+    "EDGE::DER-36031::extends_to::OWE-6031",
+    "EDGE::OWE-3000::supplies_terms::OWE-6031"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-36031. Recovered claim (low value): An odd self-loop alone is an obstruction (alpha_v xor alpha_v=1 not possible); running example bits (1,1,0) gauge (0,1,0); all-positive triangle (1,1,1) obstructed. Legacy source: papers/pfp/002_pfp_signed_presentations_and_search_frontier/code/tests/test_manuscript_examples.py::test_all_positive_triangle_and_odd_self_loop_are_obstructions. Listed in the legacy claim map legacy_2026-11-10/PFP-16.map.json as PFP-16/odd-self-loop-smallest; main carries only a special case or weaker form (DER-155 SignedGraphBalance.lean). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "631b673d9a0469075de26e3be074c503c3caa41ab2212dbf78776446f9ac6d60",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "boolean-coboundary-loop-and-triangle-controls",
+      "role": "primary",
+      "statement_sha256": "631b673d9a0469075de26e3be074c503c3caa41ab2212dbf78776446f9ac6d60",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "boolean-coboundary-loop-and-triangle-controls",
+      "role": "secondary",
+      "statement_sha256": "631b673d9a0469075de26e3be074c503c3caa41ab2212dbf78776446f9ac6d60",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-36031",
+      "edge_note_sha256": "53df8d2c1f01980b0a59156175f2c1cb7cf69ee57b70b6b8bcffac0f888d4b15",
+      "statement_sha256": "b29654caf0585ef36238686b1cb11278915ef851049b99082ddca9684ef3c83b"
+    },
+    "rationale": "An odd self-loop cannot be a Boolean coboundary. The triangle of even parity is realized by the displayed labels, and the triangle of odd parity is obstructed.",
+    "reviewed_statement_sha256": "631b673d9a0469075de26e3be074c503c3caa41ab2212dbf78776446f9ac6d60",
+    "slug": "boolean-coboundary-loop-and-triangle-controls",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "An odd self-loop alone is an obstruction (alpha_v xor alpha_v=1 not possible); running example bits …"
+}

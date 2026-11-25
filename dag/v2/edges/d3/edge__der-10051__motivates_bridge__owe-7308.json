@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-10051::motivates_bridge::OWE-7308",
+  "edge_terms_docs": [],
+  "from_id": "DER-10051",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The schema totality port replays the null-totality fences of nf.operational.schema-totality against pinned Python outputs; this does not discharge the obligation.",
+  "note_sha256": "95a1090bf6b43cb059db39b0ff05a50ec978a282d76bdea4594736451b52b867",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-7308"
+}

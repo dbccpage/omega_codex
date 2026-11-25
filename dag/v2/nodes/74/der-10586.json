@@ -1,0 +1,97 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Source/ArchiveOwedCensus.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Source.ArchiveOwedCensus",
+      "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/archive_owed_census_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "0be04b806040cb3a90dfccc4e7efd255747839359ff0188b12b03e0d31e6952a",
+      "theorems": [
+        "five_file_partition",
+        "file_conservation",
+        "coverage_rows",
+        "distinct_le_input",
+        "digest_bound_at_pin",
+        "gaps_conservation",
+        "paper_conservation",
+        "historical_dag_fields",
+        "snapshot_scope"
+      ]
+    },
+    {
+      "bound_sha256": "86334514a6b29c437a2dcb896352d40534b976047ac8e9dbf2448f7e73209c35",
+      "crate": "inquiry-boundary",
+      "file": "code/rust/src/cognitive_warfare/tests/m35_archive_owed_census.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:m35_archive_owed_census"
+    },
+    {
+      "content_sha256": "5f13eddc32fca6a575da6cc9c95dd3e67e88509f9f7a5e4a0dd747a975cd0249",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10586_archive_owed_census.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f1838759e2cf5cb7501c46c451fcd53978ecf4b9a1069e74f162d9aec569ec2c",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/astra_DER-10586_audit.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f6583a1bbbee1055cd0c0cd79845c95abd9836355b9ea9742c8c8f716fcf904a",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/inventory/summary.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4bc1c48eadc594c54872519c4f9bec7425c8fe91442592ad8205561c4c9c21c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "catalogue-record",
+  "code": "CW-M35-ARCHIVE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10586",
+  "incoming_edge_ids": [
+    "EDGE::DER-10531::motivates_bridge::DER-10586",
+    "EDGE::OWE-01::supplies_terms::DER-10586"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For the observer-context run of 2026-11-15, CognitiveWarfare.Source.ArchiveOwedCensus specifies the 5-file census manifest and checks file-bucket conservation (841 + 121 + 5 + 208 = 1175), 1622 ledger rows with 447 member rows, the 999 <= 1175 distinct-digest bound, empty gap reconciliation, paper-by-paper open-obligation sums (745 + 247 + 665 + 806 = 2463), historical DAG fields (41002 nodes, papers_009_012_in_dag = false), and separation from live DAG counts across 9 theorems. code/rust/src/cognitive_warfare/tests/m35_archive_owed_census.rs verifies raw byte lengths and SHA-256 digests of the five JSON/JSONL snapshot files, recounts every bucket and subtotal, and tests corruption and subtotal-mutation controls. These checks reconcile the copied snapshot only, do not re-read another machine's archive or discharge listed obligations, and leave archive index numerals at DER-10531.",
+  "statement_sha256": "a55deba9403236db3eb0c6c24f7fd6b9b80e8f9b9ee65e05dd2f9a2781df3a66",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [],
+  "taxonomy_review": {
+    "rationale": "The five snapshot files give checked counts and subtotals. The catalogue identifies which totals belong to the archived ledger.",
+    "reviewed_statement_sha256": "a55deba9403236db3eb0c6c24f7fd6b9b80e8f9b9ee65e05dd2f9a2781df3a66",
+    "slug": "archived-obligation-census-and-historical-dag-totals",
+    "status": "CURRENT",
+    "topic_review": "reviewed-catalogue-record"
+  },
+  "title": "Archive reading and owed-node census: five pinned snapshot files"
+}

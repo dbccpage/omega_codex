@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3753",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3753",
+  "incoming_edge_ids": [
+    "EDGE::DER-261::motivates_bridge::OWE-3753",
+    "EDGE::DER-31753::extends_to::OWE-3753",
+    "EDGE::OWE-3000::supplies_terms::OWE-3753"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-31753 (kitaev_cases). Recovered claim (low value): bulk_kitaev_invariant(t, Delta, mu) returns the sign of (mu + 2t)(mu - 2t), and None when that product is 0 or when Delta = 0 and the product is <= 0. Listed in the legacy claim map tfqm_pfprust_2026-11-11/fermion_lie-0.map.json as fermion_lie-0/bulk-kitaev-invariant-closed-form; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "70fd3848da630dc4fea31edcf7b35fe1762045162801de75909d97f332e3c9dd",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "kitaev-pfaffian-sign-and-gap-zero-cases",
+      "role": "primary",
+      "statement_sha256": "70fd3848da630dc4fea31edcf7b35fe1762045162801de75909d97f332e3c9dd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "12J15",
+      "key": "ordered-fields",
+      "label": "Ordered fields",
+      "review_slug": "kitaev-pfaffian-sign-and-gap-zero-cases",
+      "role": "secondary",
+      "statement_sha256": "70fd3848da630dc4fea31edcf7b35fe1762045162801de75909d97f332e3c9dd",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The specified rational invariant returns the Pfaffian product sign subject to the exact zero-product and zero-gap exceptions.",
+    "reviewed_statement_sha256": "70fd3848da630dc4fea31edcf7b35fe1762045162801de75909d97f332e3c9dd",
+    "slug": "kitaev-pfaffian-sign-and-gap-zero-cases",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "bulk_kitaev_invariant(t, Delta, mu) returns the sign of (mu + 2t)(mu - 2t), and None when that product is …"
+}

@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "5d38a734a1c0e373a357dbf4d58969ea8d5df5ac7a4c2c13b2711859a1a6919e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4872",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4872",
+  "incoming_edge_ids": [
+    "EDGE::OWE-07::motivates_bridge::OWE-4872",
+    "EDGE::OWE-3000::supplies_terms::OWE-4872"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): 19L57G1 legacy result not carried: price-floors census. Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "7331412f7601fd9b4ffe2ee7fbfe282e51877463cba867999e0b5c9f03029a2d",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "bounded-slot-distance-to-remove-exchange-obstruction",
+      "role": "primary",
+      "statement_sha256": "7331412f7601fd9b4ffe2ee7fbfe282e51877463cba867999e0b5c9f03029a2d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "bounded-slot-distance-to-remove-exchange-obstruction",
+      "role": "secondary",
+      "statement_sha256": "7331412f7601fd9b4ffe2ee7fbfe282e51877463cba867999e0b5c9f03029a2d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "bounded-slot-distance-to-remove-exchange-obstruction",
+      "role": "secondary",
+      "statement_sha256": "7331412f7601fd9b4ffe2ee7fbfe282e51877463cba867999e0b5c9f03029a2d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The exhaustive comparison uses the specified two-label members and a 20-slot bound. The cost is distance from the pointwise assignment to a successful assignment.",
+    "reviewed_statement_sha256": "7331412f7601fd9b4ffe2ee7fbfe282e51877463cba867999e0b5c9f03029a2d",
+    "slug": "bounded-slot-distance-to-remove-exchange-obstruction",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "19L57G1 legacy result not carried: price-floors census."
+}

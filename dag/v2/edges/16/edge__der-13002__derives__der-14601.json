@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-13002::derives::DER-14601",
+  "edge_terms_docs": [],
+  "from_id": "DER-13002",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports Reasoning.ReportDescent to connect matrix dephasing factorization with ReportDescent.Descends.",
+  "note_sha256": "a04cd6b487bc4e285f0f154d50a14ed1cf702c3917f766f6a0bd488fcb9cc02b",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14601"
+}

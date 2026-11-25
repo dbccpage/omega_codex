@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::OWE-8000",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Lean core host admission for the unreconstructed fraction comparison.",
+  "note_sha256": "1bf146cf65b8593e30e0ef3615fb27137b6ae451bf8c3932d0149d239f0fbc89",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "OWE-8000"
+}

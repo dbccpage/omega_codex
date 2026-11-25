@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-02::derives::DER-45",
+  "edge_terms_docs": [],
+  "from_id": "DER-02",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "TorsorAndOperations offdiag_nonempty_iff pairs with the primitive terms floor.",
+  "note_sha256": "5888043714fdb85b77561cbec939cfbe665bd69100a996c7dea17c2b0d1584b0",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-45"
+}

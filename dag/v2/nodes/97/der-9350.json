@@ -1,0 +1,148 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/H3SeedSixteenth.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.H3SeedSixteenth",
+      "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_seed_sixteenth.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "676f0ecb99e22953c4be24e93ddb0e1e767276de26bdb19baa3491ea40abe98f",
+      "theorems": [
+        "countRel_cons",
+        "countRel_cons_r",
+        "countRel_cons_r_on_s",
+        "countRel_cons_s",
+        "countRel_cons_s_on_r",
+        "countRel_length",
+        "countRel_del_add",
+        "beq_false_of_ne",
+        "countRel_del_same",
+        "countRel_del_other",
+        "countRel_mapT",
+        "totals_empty",
+        "totals_potential",
+        "totals_mass",
+        "castStep",
+        "step16_totals_step",
+        "reach16_totals_run",
+        "totals_run_lower",
+        "sumIdx_zero",
+        "sumIdx_one",
+        "pushed_diag",
+        "carries_source_empty",
+        "carries_of_unit",
+        "not_carries_to_empty",
+        "not_carries_heavier",
+        "empty16_wf",
+        "oneTerm16_wf",
+        "asa16_wf",
+        "one_term_states_cover",
+        "reach_of_wf_from_empty",
+        "reach_self",
+        "not_reach_to_empty",
+        "reach_one_asa",
+        "reach_ara_asa",
+        "reach_asa_ara",
+        "not_reach_ara_one",
+        "not_reach_asa_one",
+        "iff_both",
+        "iff_neither",
+        "n_one_oneTerm",
+        "n_one_ara",
+        "n_one_asa",
+        "n_pos_oneTerm",
+        "n_pos_ara",
+        "n_pos_asa",
+        "pair_ee",
+        "pair_eo",
+        "pair_er",
+        "pair_ea",
+        "pair_oe",
+        "pair_oo",
+        "pair_or",
+        "pair_oa",
+        "pair_re",
+        "pair_ro",
+        "pair_rr",
+        "pair_ra",
+        "pair_ae",
+        "pair_ao",
+        "pair_ar",
+        "pair_aa",
+        "one_term_round_two_agrees"
+      ]
+    },
+    {
+      "content_sha256": "2ff79846bfc489dbc53b7ad9d507fa2544fc29525ecaa8dbe8795dc76a44cea9",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9318_sixteenth.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "H3-SEED-SIXTEENTH-MODULE",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9350",
+  "incoming_edge_ids": [
+    "EDGE::DER-144::derives::DER-9350",
+    "EDGE::DER-145::derives::DER-9350",
+    "EDGE::OWE-01::supplies_terms::DER-9350",
+    "EDGE::TFQ-0629::derives::DER-9350"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Layer of every theorem in this file: operational specification. None is a formal distinction, a structural obstruction, or a performed witnessing. The performed check of the full carrying-criterion search is the Rust census carrying_census, not a theorem here. OWE-26, as worded, is sufficiency of the carrying criterion for every well-formed FeedbackRecordCost.RSt pair. The agreement on the one-term fragment is not that statement. The finite check carrying_census(3, 5, 2), with results 167 and ordered pairs 27889, is that bound's computed check, not the general statement. No theorem here says the general sufficiency holds. OWE-35, as worded, is a map from every leftover-record state to aggregate totals, compatible with every change step and with the potential. That wording is broader than a 4-state map. The four one-term states are only the carrying fragment. Lean module WitnessedDifference.H3SeedSixteenth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the sixteenth seed (DER-9318; row partial). It does not change any seed row.",
+  "statement_sha256": "c3f326313f005da168e553385f90ecbdc361bc696a27aa33d3a1578b83be9210",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "feedback-record-aggregate-transport-and-one-term-carrying-fragment",
+      "role": "primary",
+      "statement_sha256": "c3f326313f005da168e553385f90ecbdc361bc696a27aa33d3a1578b83be9210",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "feedback-record-aggregate-transport-and-one-term-carrying-fragment",
+      "role": "secondary",
+      "statement_sha256": "c3f326313f005da168e553385f90ecbdc361bc696a27aa33d3a1578b83be9210",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "feedback-record-aggregate-transport-and-one-term-carrying-fragment",
+      "role": "secondary",
+      "statement_sha256": "c3f326313f005da168e553385f90ecbdc361bc696a27aa33d3a1578b83be9210",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The exposed totals carry the checked changes under the supplied representation. The bounded fragment supports the stated four configurations and the separate Rust census.",
+    "reviewed_statement_sha256": "c3f326313f005da168e553385f90ecbdc361bc696a27aa33d3a1578b83be9210",
+    "slug": "feedback-record-aggregate-transport-and-one-term-carrying-fragment",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Sixteenth seed: aggregate totals of a feedback record, and a one-term carrying fragment"
+}

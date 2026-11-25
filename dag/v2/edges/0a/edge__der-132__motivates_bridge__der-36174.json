@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-132::motivates_bridge::DER-36174",
+  "edge_terms_docs": [],
+  "from_id": "DER-132",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The recovered source for OWE-6174 cites DER-132.",
+  "note_sha256": "cb27e2f268e9b276e2cabf69e22e22ddb0363ed2afe16fe004515a65ef610729",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-36174"
+}

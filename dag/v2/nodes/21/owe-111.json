@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "adf382262d1a0c70c71b30f8f01a0d4d8b6621ecd82639feb25e460e3f9add48",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "02c28ffc15f6669aa5572c883c6c52647309b1feadb1c3619b32ebd92331c7de",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/marked_graph_obligations.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "TAW-LEIBNIZIAN-GRAPH-SOURCE-TEXT",
+  "defines_terms": [
+    "marked_neighbourhood_graph_source_text",
+    "marked_neighbourhood_graph_open_items"
+  ],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "marked_neighbourhood_graph_source_text"
+  ],
+  "id": "OWE-111",
+  "incoming_edge_ids": [
+    "EDGE::DER-16041::extends_to::OWE-111",
+    "EDGE::DER-332::motivates_bridge::OWE-111"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N30",
+    "N31"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16041. Barbour and Smolin v1, section 4, specifies the connections between vertices in the marked ball. The source note pairs all five definitions with text or equation (5), and identifies the graph extension of the ring terminology. On the triangle-tail example Lean computes both induced and traversed-edge readings, giving first distinctions at one and two.",
+  "statement_sha256": "e57daeea1e9369ede47e0e0f2793ea857ed79c98099db9195770384984f6255a",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "marked-ball-induced-and-traversed-edge-readings",
+      "role": "primary",
+      "statement_sha256": "e57daeea1e9369ede47e0e0f2793ea857ed79c98099db9195770384984f6255a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "marked-ball-induced-and-traversed-edge-readings",
+      "role": "secondary",
+      "statement_sha256": "e57daeea1e9369ede47e0e0f2793ea857ed79c98099db9195770384984f6255a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The source comparison distinguishes induced marked balls from a traversal-defined edge reading. The triangle with a tail gives different first separation radii.",
+    "reviewed_statement_sha256": "e57daeea1e9369ede47e0e0f2793ea857ed79c98099db9195770384984f6255a",
+    "slug": "marked-ball-induced-and-traversed-edge-readings",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Marked-neighbourhood graph model: the definitions of DER-332 against the text of arXiv:hep-th/9203041 v1"
+}

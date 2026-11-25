@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "e587d6c68a972ae59bb68f6fc7af50c32b3c5fd91baac44f5017bc9924f36346",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_18.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4778",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4778",
+  "incoming_edge_ids": [
+    "EDGE::OWE-10::motivates_bridge::OWE-4778",
+    "EDGE::OWE-3000::supplies_terms::OWE-4778"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Hilbert l2 instance checks (Cauchy-Schwarz, parallelogram) on fixtures Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_18.md (sha256 e587d6c68a97), hilbert row. The reader could not decide whether a node carries it (OWE-10). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "c58b322a2cd997279a085562e62dbcfa00487f0afc70c678ee1bf9a056768396",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "46",
+      "key": "functional-analysis",
+      "label": "Functional analysis",
+      "review_slug": "finitely-supported-l2-inner-product-checks",
+      "role": "primary",
+      "statement_sha256": "c58b322a2cd997279a085562e62dbcfa00487f0afc70c678ee1bf9a056768396",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "finitely-supported-l2-inner-product-checks",
+      "role": "secondary",
+      "statement_sha256": "c58b322a2cd997279a085562e62dbcfa00487f0afc70c678ee1bf9a056768396",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "finitely-supported-l2-inner-product-checks",
+      "role": "secondary",
+      "statement_sha256": "c58b322a2cd997279a085562e62dbcfa00487f0afc70c678ee1bf9a056768396",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finitely supported rational sequences supply the tested l2 inequalities and norm identities. The result concerns the finite inputs.",
+    "reviewed_statement_sha256": "c58b322a2cd997279a085562e62dbcfa00487f0afc70c678ee1bf9a056768396",
+    "slug": "finitely-supported-l2-inner-product-checks",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Hilbert l2 instance checks (Cauchy-Schwarz, parallelogram) on fixtures"
+}

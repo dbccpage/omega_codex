@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-17104::extends_to::OWE-4913",
+  "edge_terms_docs": [],
+  "from_id": "DER-17104",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Reasoning.SourceReadouts.phase_fibre_witness establishes the source result for OWE-4913.",
+  "note_sha256": "883bb3feffdb5a13d0ada6e5db33eb077509c224cf556c4112076fb6acbae6bb",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-4913"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-01::derives::DER-83",
+  "edge_terms_docs": [],
+  "from_id": "DER-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Two positions of the cut supply the two sectors Bool.",
+  "note_sha256": "88df6c614fb2189cfe50be15ea891bc06c094ab7721419b477c056f86277f1f7",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-83"
+}

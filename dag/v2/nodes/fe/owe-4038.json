@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "3d62e786b0358d0617d2ef968d26df73e264250f81f5ee3ebc998944b8276c4e",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4038",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4038",
+  "incoming_edge_ids": [
+    "EDGE::DER-84::motivates_bridge::OWE-4038",
+    "EDGE::OWE-3000::supplies_terms::OWE-4038"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Upstream (R): Birkhoff-James orthogonality iff inner = 0 under parallelogram; BJ symmetry fails for l1 (Move 1 in normed form) Read in dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md (sha256 8ace8550e724), §2 BirkhoffJames row. The reader could not decide whether a node carries it (DER-84:independent_iff_pol_zero). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "54c7e64eb360d205dd2d9459744930e4a8260546c999ad35a6cbf98329950a14",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "46",
+      "key": "functional-analysis",
+      "label": "Functional analysis",
+      "review_slug": "birkhoff-james-orthogonality-from-parallelogram-pairing",
+      "role": "primary",
+      "statement_sha256": "54c7e64eb360d205dd2d9459744930e4a8260546c999ad35a6cbf98329950a14",
+      "system": "MSC2020"
+    },
+    {
+      "code": "51",
+      "key": "geometry",
+      "label": "Geometry",
+      "review_slug": "birkhoff-james-orthogonality-from-parallelogram-pairing",
+      "role": "secondary",
+      "statement_sha256": "54c7e64eb360d205dd2d9459744930e4a8260546c999ad35a6cbf98329950a14",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "On the reconstructed pairing the optimization definition of orthogonality agrees with zero inner product. The counting example supplies failure of symmetry.",
+    "reviewed_statement_sha256": "54c7e64eb360d205dd2d9459744930e4a8260546c999ad35a6cbf98329950a14",
+    "slug": "birkhoff-james-orthogonality-from-parallelogram-pairing",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Upstream (R): Birkhoff-James orthogonality iff inner = 0 under parallelogram; BJ symmetry fails for l1 …"
+}

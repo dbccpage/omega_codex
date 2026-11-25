@@ -1,0 +1,99 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ListingAttainment.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ListingAttainment",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/der_16104.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "0252698cbee8a8013ba781cd70ecc190914beabb3a9badcd1a3e55f850a700d3",
+      "theorems": [
+        "append_run",
+        "extend_terms",
+        "extend_assertions",
+        "reach_seed",
+        "surviving_names_and_loss",
+        "listing_attainment",
+        "reversed_B_fails"
+      ]
+    },
+    {
+      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "LISTING-ATTAINMENT",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S5_additive_cost_target",
+    "M3_step_history_dynamics"
+  ],
+  "id": "DER-16104",
+  "incoming_edge_ids": [
+    "EDGE::DER-503::derives::DER-16104",
+    "EDGE::DER-95::derives::DER-16104",
+    "EDGE::OWE-01::supplies_terms::DER-16104",
+    "EDGE::OWE-03::supplies_terms::DER-16104",
+    "EDGE::OWE-04::supplies_terms::DER-16104"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16104::extends_to::OWE-41"
+  ],
+  "research_map_refs": [
+    "N04",
+    "N12"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For either given, every well-formed loop-free duplicate-free target with the specified names attains its cost on the exact listing if the surviving given terms and assertions are suffixes in their original order. Arbitrary new prefixes are allowed. Reversing the assertions in the second given also refutes unrestricted attainment.",
+  "statement_sha256": "36a791fd561d08000425b977634133c40e4f180ae07f89ad9d82110f09bf81c9",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "exact-listing-attainment-under-surviving-suffix-order",
+      "role": "primary",
+      "statement_sha256": "36a791fd561d08000425b977634133c40e4f180ae07f89ad9d82110f09bf81c9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "exact-listing-attainment-under-surviving-suffix-order",
+      "role": "secondary",
+      "statement_sha256": "36a791fd561d08000425b977634133c40e4f180ae07f89ad9d82110f09bf81c9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "exact-listing-attainment-under-surviving-suffix-order",
+      "role": "secondary",
+      "statement_sha256": "36a791fd561d08000425b977634133c40e4f180ae07f89ad9d82110f09bf81c9",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "For the stated loop-free duplicate-free targets, preserving the surviving given suffixes in order suffices for an exact listing at the cost bound. Reversal of the second given's assertions refutes unrestricted attainment.",
+    "reviewed_statement_sha256": "36a791fd561d08000425b977634133c40e4f180ae07f89ad9d82110f09bf81c9",
+    "slug": "exact-listing-attainment-under-surviving-suffix-order",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Exact unobstructed change cost on compatible listings"
+}

@@ -1,0 +1,80 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/PresentationObligations.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.PresentationObligations",
+      "receipt_path": "dag/derivations/integration/shortlist_44/evidence/source_layout/PresentationObligations.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "6b6c4713f09717f311678d30337c6a7fcad95bb6b024a55330cd012816f1ce14",
+      "theorems": [
+        "selector_iff_common_fixed_point",
+        "no_orbit_constant_equivariant_endomap",
+        "no_fixed_point_free_involution_on_Tri",
+        "identity_action_unit"
+      ]
+    },
+    {
+      "content_sha256": "a36b963bb67660b15665c69ea3e685dfc17343975f14947f7f447999dcbbda94",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/shortlist_44/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "impossibility",
+  "code": "SHORTLIST-3566",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16410",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16410"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16410::extends_to::OWE-3566"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For an inhabited Break, equivariance and orbit constancy force a fixed point of its fixed-point-free reflection. In the general action model a selector exists exactly when there is a common fixed point on the inhabited carrier. No fixed-point-free involution exists on Tri. The identity action on Unit admits the identity selector, which is orbit-constant and equivariant.",
+  "statement_sha256": "a23df73baa5bb9dceb38efcf941ebf282c1c299caa2b9b77c2cfd8a2049f61d5",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "equivariant-orbit-selector-fixed-point",
+      "role": "primary",
+      "statement_sha256": "a23df73baa5bb9dceb38efcf941ebf282c1c299caa2b9b77c2cfd8a2049f61d5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "equivariant-orbit-selector-fixed-point",
+      "role": "secondary",
+      "statement_sha256": "a23df73baa5bb9dceb38efcf941ebf282c1c299caa2b9b77c2cfd8a2049f61d5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Equivariance and orbit constancy force a fixed point in the stated fixed-point-free reflection.",
+    "reviewed_statement_sha256": "a23df73baa5bb9dceb38efcf941ebf282c1c299caa2b9b77c2cfd8a2049f61d5",
+    "slug": "equivariant-orbit-selector-fixed-point",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Orbit selectors and the fixed-point condition"
+}

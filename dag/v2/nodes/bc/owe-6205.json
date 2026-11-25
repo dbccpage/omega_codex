@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6205",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6205",
+  "incoming_edge_ids": [
+    "EDGE::DER-195::motivates_bridge::OWE-6205",
+    "EDGE::OWE-3000::supplies_terms::OWE-6205"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Under the fresh-part quotient, fresh totals are constants and the unit-step total equals balance, step-0 total equals freshCount, for n=1..20 (total_unit_step_is_balance_to_20 etc.). Legacy source: research/fresh_characters/lean/FreshCharacters/FreshPart.lean:total_is_constant_to_20,total_unit_step_is_balance_to_20,total_zero_step_is_freshCount_to_20. Listed in the legacy claim map legacy_2026-11-09/L57-research-07.map.json as L57-research-07/fc-total-identity-bounded; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "d5088c53acb703627345a7780558a2c24ca90ca57a2ad4be11461c024bf7b28e",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "bounded-fresh-quotient-totals-match-balance-and-count",
+      "role": "primary",
+      "statement_sha256": "d5088c53acb703627345a7780558a2c24ca90ca57a2ad4be11461c024bf7b28e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "43",
+      "key": "harmonic-analysis",
+      "label": "Abstract harmonic analysis",
+      "review_slug": "bounded-fresh-quotient-totals-match-balance-and-count",
+      "role": "secondary",
+      "statement_sha256": "d5088c53acb703627345a7780558a2c24ca90ca57a2ad4be11461c024bf7b28e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "bounded-fresh-quotient-totals-match-balance-and-count",
+      "role": "secondary",
+      "statement_sha256": "d5088c53acb703627345a7780558a2c24ca90ca57a2ad4be11461c024bf7b28e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The fresh-part quotient gives the stated constant totals for layers one through twenty, with separate zero-step and unit-step values.",
+    "reviewed_statement_sha256": "d5088c53acb703627345a7780558a2c24ca90ca57a2ad4be11461c024bf7b28e",
+    "slug": "bounded-fresh-quotient-totals-match-balance-and-count",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Under the fresh-part quotient, fresh totals are constants and the unit-step total equals balance, step-0 …"
+}

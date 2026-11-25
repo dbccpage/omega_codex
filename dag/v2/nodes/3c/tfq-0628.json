@@ -1,0 +1,141 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/Source25PairTransport.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.Source25PairTransport",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_source25_pair_transport_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "eb030bf1a1b4a1ae87e8ac52b1022a6aa725250fdedaf4fcf70e556b40117c90",
+      "theorems": [
+        "sum_congr",
+        "sum_zero",
+        "sum_add",
+        "sum_mul_right",
+        "sum_swap",
+        "incidence_entry",
+        "matrix_push_is_source_fiber_sum",
+        "matrix_operator_equals_fiber_operator",
+        "all_declared_steps_preserved_and_reflected",
+        "every_partial_run_and_paid_trace_preserved"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "ffbceda9a5de6af470672cd08a69999d19fd90261a36670257be658115b0a4ae",
+      "kind": "local_disk",
+      "path": "code/rust/src/presentation/observers/pair_transport.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "fa59c86e347d149a72c76831e1eff89d30123492bfc58ad68d22a1e3ba83a9bd",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0628_wdp_gb03_source25_pair_transport_and_partial_execution.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f5b5291adc27e64436f31db4cf9d5fdd1622b78b3eeb5d10269ff4921a00b388",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_genesis_bridges/source25_transport.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PGW-WDP-GB03-SOURCE25-TRANSPORT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0628",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0628",
+    "EDGE::TFQ-0627::derives::TFQ-0628"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0629"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0627"
+    ],
+    "primary_rust_module": "code/rust/src/wdp_genesis_bridges/source25_transport.rs",
+    "stage": "06_wdp",
+    "uuid": "5216f7ee-72b7-5a8b-a00b-db99a5efb672"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0628::derives::DER-34784",
+    "EDGE::TFQ-0628::derives::TFQ-0629",
+    "EDGE::TFQ-0628::motivates_bridge::OWE-4784"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp gb03 source25 pair transport and partial execution formalizes exact relations verified by Lean theorems sum_congr, sum_add over declared finite carriers.",
+  "statement_sha256": "b2eacfe31456c738432b10a9fc83400fcc9f7f151456f1bb3437a06c85136b60",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "finite-sum-congruence-and-additivity",
+      "role": "primary",
+      "statement_sha256": "b2eacfe31456c738432b10a9fc83400fcc9f7f151456f1bb3437a06c85136b60",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08",
+      "key": "universal-algebra",
+      "label": "General algebraic systems",
+      "review_slug": "finite-sum-congruence-and-additivity",
+      "role": "secondary",
+      "statement_sha256": "b2eacfe31456c738432b10a9fc83400fcc9f7f151456f1bb3437a06c85136b60",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "DER-37",
+      "statement_sha256": "a8813884505b8da218abc1fb7eb58b0eaecdf0b6c77cfee5c60a6fb414e70188"
+    },
+    "rationale": "The two cited declarations establish congruence and pointwise additivity for summation over a list of natural-number indices.",
+    "reviewed_statement_sha256": "b2eacfe31456c738432b10a9fc83400fcc9f7f151456f1bb3437a06c85136b60",
+    "slug": "finite-sum-congruence-and-additivity",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Gb03 Source25 Pair Transport And Partial Execution"
+}

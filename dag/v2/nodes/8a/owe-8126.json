@@ -1,0 +1,49 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "dbf8af3f0a656ed7555b59a3da47907800d07241da2d873be978e3f57322cebd",
+      "kind": "local_disk",
+      "path": "atlas/archive/070_pea/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "catalogue-record",
+  "code": "LGGR-PAPER-018",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8126",
+  "incoming_edge_ids": [
+    "EDGE::DER-16001::extends_to::OWE-8126",
+    "EDGE::OWE-01::supplies_terms::OWE-8126"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-P018"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Preserved byte-locked archive package for Paper 018 (130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics), containing 49 files and 11 source claims retained as unverified historical source records.",
+  "statement_sha256": "5963116e20aef5e4cd38031abca9bdbcb1c9dbda8c1824cc2c5a0fde7eec78f8",
+  "status_detail": "ARCHIVED_UNREPLAYED_PAPER",
+  "subjects": [],
+  "taxonomy_review": {
+    "rationale": "The node registers a byte-preserved paper package containing historical source claims. The subjects of particular claims belong to their own records.",
+    "reviewed_statement_sha256": "5963116e20aef5e4cd38031abca9bdbcb1c9dbda8c1824cc2c5a0fde7eec78f8",
+    "slug": "constraint-level-regulation-via-multi-channel-obstruction-diagnostics",
+    "status": "CURRENT",
+    "topic_review": "reviewed-catalogue-record"
+  },
+  "title": "Archived Paper Package 018: 130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics"
+}

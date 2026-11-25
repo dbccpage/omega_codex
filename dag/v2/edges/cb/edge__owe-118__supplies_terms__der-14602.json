@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-118::supplies_terms::DER-14602",
+  "edge_terms_docs": [],
+  "from_id": "OWE-118",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Supplies path_amplitude_carrier (PhaseCarrier and AmpCarrier laws) for walk-phase sums.",
+  "note_sha256": "2c0310982e5e3f8c978ba7570dc7471f3ec24b74d46183682071312c30c298bc",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "path_amplitude_carrier"
+  ],
+  "to_id": "DER-14602"
+}

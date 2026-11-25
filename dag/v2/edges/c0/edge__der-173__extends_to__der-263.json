@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-173::extends_to::DER-263",
+  "edge_terms_docs": [],
+  "from_id": "DER-173",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "RelativePhaseWitness shows weights do not fix the interference readout; here the maps whose squared report descends are characterised (row-sparse), over Int and Z[i]; its Gaussian helpers are reused by code/rust/src/checks/checks_g06/src/bin/check_shadow_descent.rs.",
+  "note_sha256": "037516d37d0c26eda0f1e9966d6fe248d7467a856fcfb1e29010480e14f50eab",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-263"
+}

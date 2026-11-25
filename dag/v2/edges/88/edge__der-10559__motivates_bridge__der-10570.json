@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-10559::motivates_bridge::DER-10570",
+  "edge_terms_docs": [],
+  "from_id": "DER-10559",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The copied notes stay owed beside the checked-archive numerals at DER-10559.",
+  "note_sha256": "a09a2a9035df9185e6dd1196ac31651f0ca4b7f7f8db2bb13ed6974b7b7ed530",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10570"
+}

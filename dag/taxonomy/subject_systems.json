@@ -1,0 +1,58 @@
+[
+  {
+    "system": "MSC2020",
+    "domain": "Mathematics",
+    "label": "Mathematics Subject Classification 2020",
+    "url": "https://msc2020.org/MSC_2020.pdf",
+    "code_pattern": "^[0-9]{2}(?:[A-Z](?:[0-9]{2})?)?$",
+    "cross_domain_default_edge": "derives"
+  },
+  {
+    "system": "PhySH",
+    "domain": "Physics",
+    "label": "APS Physics Subject Headings",
+    "url": "https://physh.org/about",
+    "code_pattern": "^[0-9a-f-]{36}$",
+    "cross_domain_default_edge": "motivates_bridge"
+  },
+  {
+    "system": "PhilPapers",
+    "domain": "Philosophy",
+    "label": "PhilPapers Categories",
+    "url": "https://philpapers.org/categories.pl",
+    "code_pattern": "^[a-z0-9-]+$",
+    "cross_domain_default_edge": "motivates_bridge"
+  },
+  {
+    "system": "IEEE",
+    "domain": "Engineering",
+    "label": "IEEE Taxonomy",
+    "url": "https://www.ieee.org/publications/services/thesaurus-access-page.html",
+    "code_pattern": "^[A-Za-z0-9._:/-]+$",
+    "cross_domain_default_edge": "motivates_bridge"
+  },
+  {
+    "system": "MeSH",
+    "domain": "Medicine",
+    "label": "Medical Subject Headings (NLM MeSH)",
+    "url": "https://meshb.nlm.nih.gov/",
+    "code_pattern": "^(?:[DCGM][0-9]{6,9}|[A-Z][0-9]{2}(?:\\.[0-9]{3})*)$",
+    "cross_domain_default_edge": "motivates_bridge"
+  },
+  {
+    "system": "ATLA",
+    "domain": "Theology",
+    "label": "ATLA Religion Subject Headings",
+    "url": "https://www.atla.com/",
+    "code_pattern": "^[A-Za-z0-9._:/-]+$",
+    "cross_domain_default_edge": "motivates_bridge"
+  },
+  {
+    "system": "ACM_CCS",
+    "domain": "ComputerScience",
+    "label": "ACM Computing Classification System (2012)",
+    "url": "https://dl.acm.org/ccs",
+    "code_pattern": "^[0-9]{8}$",
+    "cross_domain_default_edge": "derives"
+  }
+]

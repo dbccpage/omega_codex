@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "eeff58f2f0990c3b921260528be003e4e5396142fe1b46d7f9eb84d819218c37",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_04_anom_quantum_physics.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4803",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4803",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4803"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4803::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): PSD of a cyclotomic Hermitian matrix depends on the real embedding: two diagonal examples PSD under one embedding and not another Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_04_anom_quantum_physics.md (sha256 eeff58f2f099), row embedding_relativity.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "d3f3464a68d70e8347ebcb2bda7f8ebfae67ce68c4697f21feaaedbdeee39094",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "cyclotomic-psd-depends-on-real-embedding",
+      "role": "primary",
+      "statement_sha256": "d3f3464a68d70e8347ebcb2bda7f8ebfae67ce68c4697f21feaaedbdeee39094",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "cyclotomic-psd-depends-on-real-embedding",
+      "role": "secondary",
+      "statement_sha256": "d3f3464a68d70e8347ebcb2bda7f8ebfae67ce68c4697f21feaaedbdeee39094",
+      "system": "MSC2020"
+    },
+    {
+      "code": "47",
+      "key": "operator-theory",
+      "label": "Operator theory",
+      "review_slug": "cyclotomic-psd-depends-on-real-embedding",
+      "role": "secondary",
+      "statement_sha256": "d3f3464a68d70e8347ebcb2bda7f8ebfae67ce68c4697f21feaaedbdeee39094",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Principal-minor signs at two real embeddings give different positivity verdicts for the chosen Hermitian diagonal examples.",
+    "reviewed_statement_sha256": "d3f3464a68d70e8347ebcb2bda7f8ebfae67ce68c4697f21feaaedbdeee39094",
+    "slug": "cyclotomic-psd-depends-on-real-embedding",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "PSD of a cyclotomic Hermitian matrix depends on the real embedding: two diagonal examples PSD under one …"
+}

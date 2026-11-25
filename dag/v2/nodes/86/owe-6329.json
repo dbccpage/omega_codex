@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6329",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6329",
+  "incoming_edge_ids": [
+    "EDGE::DER-124::motivates_bridge::OWE-6329",
+    "EDGE::OWE-3000::supplies_terms::OWE-6329"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Prediction that all never-required pairs answer under the retaining setting failed in seven finite binary states, including g05. Legacy source: textbook/identification_lab/SOURCE_MAP.md. Listed in the legacy claim map legacy_2026-11-09/L57-textbook-02.map.json as L57-textbook-02/id-prediction-failed; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "e49c8609e43e596f7a965849aff88bbe0f2b89537695132d462eb379066c671c",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "finite-retaining-setting-never-required-pair-prediction-failures",
+      "role": "primary",
+      "statement_sha256": "e49c8609e43e596f7a965849aff88bbe0f2b89537695132d462eb379066c671c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "finite-retaining-setting-never-required-pair-prediction-failures",
+      "role": "secondary",
+      "statement_sha256": "e49c8609e43e596f7a965849aff88bbe0f2b89537695132d462eb379066c671c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "finite-retaining-setting-never-required-pair-prediction-failures",
+      "role": "secondary",
+      "statement_sha256": "e49c8609e43e596f7a965849aff88bbe0f2b89537695132d462eb379066c671c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Seven supplied binary states refute the prediction on never-required pairs under the stated retaining setting.",
+    "reviewed_statement_sha256": "e49c8609e43e596f7a965849aff88bbe0f2b89537695132d462eb379066c671c",
+    "slug": "finite-retaining-setting-never-required-pair-prediction-failures",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Prediction that all never-required pairs answer under the retaining setting failed in seven finite binary …"
+}

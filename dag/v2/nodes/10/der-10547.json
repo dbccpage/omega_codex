@@ -1,0 +1,110 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/DeficiencyLp.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.DeficiencyLp",
+      "receipt_path": "dag/derivations/cw_migration/evidence/deficiency_lp_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "26fba40b4d76345bfcf0a349762d4508914fa4296dc1488ec5dcabe8aa36d326",
+      "theorems": [
+        "weighted_expand_left",
+        "weighted_expand_right",
+        "weighted_lower",
+        "weighted_attain_left",
+        "weighted_attain_right",
+        "twice_min_le",
+        "twice_min_eq",
+        "twice_min_lt",
+        "prior_grid",
+        "uniform_half_for_seven",
+        "identity_pad",
+        "garbling_scores_zero"
+      ]
+    },
+    {
+      "bound_sha256": "a65041a4d779e3f0f9ebbf268b5418cb3ea190b5cd23690fdc1cbd5117c47dce",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_deficiency_lp.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_deficiency_lp"
+    },
+    {
+      "content_sha256": "242b678f66a2809ab46dda5442f1a756475dc702df6e7522f82311ed40e48e4e",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10545_deficiency_lp.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "CW-M11-PRIOR",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10547",
+  "incoming_edge_ids": [
+    "EDGE::DER-152::extends_to::DER-10547",
+    "EDGE::OWE-01::supplies_terms::DER-10547"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For natural numbers a, b, k, and D with k at most D, the mixture a*(D-k) + b*k is at least (min a b)*D. The bound is met by k = 0 when a is at most b, and by k = D when b is at most a. Twice the minimum of a and b is at most a+b, and the two sides agree when a = b and differ when a and b differ. The prior grid 6*6 - 1 equals 35. Seven equal unit weights sum to 7, and twice that sum is 14. Adding zero leaves a mass unchanged. The garbling scores 4-4 and 0-0 are both 0, and 4+0 = 4. These are finite identities in CognitiveWarfare.DeficiencyLp. The query budget stays at DER-152.",
+  "statement_sha256": "dfdf93c01213ca343057fb10dae21137bac9e9ecee04421dec14e68747e385d0",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "two-action-mixture-lower-bound-attained-at-endpoint",
+      "role": "primary",
+      "statement_sha256": "dfdf93c01213ca343057fb10dae21137bac9e9ecee04421dec14e68747e385d0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "two-action-mixture-lower-bound-attained-at-endpoint",
+      "role": "secondary",
+      "statement_sha256": "dfdf93c01213ca343057fb10dae21137bac9e9ecee04421dec14e68747e385d0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "two-action-mixture-lower-bound-attained-at-endpoint",
+      "role": "secondary",
+      "statement_sha256": "dfdf93c01213ca343057fb10dae21137bac9e9ecee04421dec14e68747e385d0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Every scaled mixture costs at least the smaller endpoint cost times scale. A pure endpoint attains it on either ordering of the costs.",
+    "reviewed_statement_sha256": "dfdf93c01213ca343057fb10dae21137bac9e9ecee04421dec14e68747e385d0",
+    "slug": "two-action-mixture-lower-bound-attained-at-endpoint",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Prior-weight bound and uniform half"
+}

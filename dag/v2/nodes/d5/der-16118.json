@@ -1,0 +1,117 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/AnonymousWitnessStep.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.AnonymousWitnessStep",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/der_16118.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "9408aa0f5161f0f0b52a5b2a453f0924343602455b7a4c374e82e333033006ee",
+      "theorems": [
+        "swap_twice",
+        "fixed_of_third_site",
+        "no_new_observation",
+        "bool_escape_ends"
+      ]
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "content_sha256": "1a33c1fdd4f0db0ece52581b0bf7f54a74a919d752f6de05060985746d0e8f0d",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/anonymous_witness_step.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "80093b938fcf419d83ab53d392d3c7f1eccecc5677fba2c735c68829b2bd92d1",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_16118_anonymous_witness_step.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "3a94318686fe44867bd4a3d67e07bda88374ceb19504f372e848b645a3364ae1",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/atlas_summaries/der_16118_anonymous_witness_step.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "impossibility",
+  "code": "ANONYMOUS-WITNESS-STEP",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16118",
+  "incoming_edge_ids": [
+    "EDGE::DER-56::derives::DER-16118",
+    "EDGE::OWE-01::supplies_terms::DER-16118"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16118::extends_to::OWE-07"
+  ],
+  "research_map_refs": [
+    "N21",
+    "N22"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On an equality carrier with a third site for each distinct pair, commuting with transpositions forces every deterministic unary update to be the identity. All later observations are constant. Every two-site orbit repeats by the second update. The Rust census checks swap-twice on every triple of sites for carriers of size 0 through 5, checks that every transposition-commuting step on the sizes in that range which have a third site is the identity, checks that every observation into {0, 1} stays at its initial value along runs of length 0 through 8 for those steps, and checks all four Bool endomaps for the second-iterate alternative. OWE-07 stays priced: a supplied allocator, order, or active update remains a term.",
+  "statement_sha256": "1280b56c24a94e47c1ca405ef1c1620aef3bb0f37c554907e1dc03a0fb3418d8",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "permutation-equivariant-unary-update-fixes-anonymous-sites",
+      "role": "primary",
+      "statement_sha256": "1280b56c24a94e47c1ca405ef1c1620aef3bb0f37c554907e1dc03a0fb3418d8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "permutation-equivariant-unary-update-fixes-anonymous-sites",
+      "role": "secondary",
+      "statement_sha256": "1280b56c24a94e47c1ca405ef1c1620aef3bb0f37c554907e1dc03a0fb3418d8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "permutation-equivariant-unary-update-fixes-anonymous-sites",
+      "role": "secondary",
+      "statement_sha256": "1280b56c24a94e47c1ca405ef1c1620aef3bb0f37c554907e1dc03a0fb3418d8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A third site for each distinct pair makes transposition equivariance force identity. The two-site recurrence has its own short-iterate comparison.",
+    "reviewed_statement_sha256": "1280b56c24a94e47c1ca405ef1c1620aef3bb0f37c554907e1dc03a0fb3418d8",
+    "slug": "permutation-equivariant-unary-update-fixes-anonymous-sites",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A deterministic update commuting with all site permutations fixes each anonymous site"
+}

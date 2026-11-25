@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/FiniteReadoutLaws.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.FiniteReadoutLaws",
+      "receipt_path": "dag/derivations/integration/parallel_50_after_3391/FiniteReadoutLaws.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f390af86e197b6a6b6607aed319d0dd961d6b2f151adca91e7a14c532fa5e5cb",
+      "theorems": [
+        "lggr_has_global_split"
+      ]
+    },
+    {
+      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "QUEUE-PROOF-3416",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16492",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16492"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16492::extends_to::OWE-3416"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On the finite prefix of n states, the LGGR Boolean check supplies related in-range indices with equal local colours and distinct verdicts.",
+  "statement_sha256": "f6e1ac57a3ed43cb990df349c0a69f4d4fb1d14226974d7a03603d7557e95ab6",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "local-colour-agreement-with-distinct-global-verdicts",
+      "role": "primary",
+      "statement_sha256": "f6e1ac57a3ed43cb990df349c0a69f4d4fb1d14226974d7a03603d7557e95ab6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "local-colour-agreement-with-distinct-global-verdicts",
+      "role": "secondary",
+      "statement_sha256": "f6e1ac57a3ed43cb990df349c0a69f4d4fb1d14226974d7a03603d7557e95ab6",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite Boolean check yields in-range related indices that agree in local colour and differ in verdict.",
+    "reviewed_statement_sha256": "f6e1ac57a3ed43cb990df349c0a69f4d4fb1d14226974d7a03603d7557e95ab6",
+    "slug": "local-colour-agreement-with-distinct-global-verdicts",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A finite local colour agreement with a global split"
+}

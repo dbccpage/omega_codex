@@ -1,0 +1,90 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.AgentFour.GenesisResults",
+      "receipt_path": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "34bd8b9b9769bb54725cc56424203f16a0483f996412117255d503317ca3843a",
+      "theorems": [
+        "card4_natural_section",
+        "no_natural_section_of_endo"
+      ]
+    },
+    {
+      "content_sha256": "c37f2bd651d57c87ec0d2150c16a5302de371d26f1762790b510c67c18bcdfc1",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f19521f7f721abe395a13de2d0d2e0de0c1ea5684b742e209e60a7d0ee476712",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f014274ca0af29e6dee6b0b2ad8d7ba749bc0ec04190f8353c58906eda50d8ea",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PresentationNaturality.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "A4-GENESIS-4925",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-44925",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-44925"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-44925::extends_to::OWE-4925"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The chosen section of the four-element observer is natural for the supplied automorphism family. An endomorphism fixing no nonzero pair at one object prevents a natural section of the entire heterogeneous family.",
+  "statement_sha256": "67563a7f6ac1664569feaae83946f4cc1c294a6313e1f8e0d1af5246ced97dc7",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "observer-natural-section-and-endomorphism-obstruction",
+      "role": "primary",
+      "statement_sha256": "67563a7f6ac1664569feaae83946f4cc1c294a6313e1f8e0d1af5246ced97dc7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "observer-natural-section-and-endomorphism-obstruction",
+      "role": "secondary",
+      "statement_sha256": "67563a7f6ac1664569feaae83946f4cc1c294a6313e1f8e0d1af5246ced97dc7",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The specified four-point observer has an equivariant section. An endomorphism without a fixed nonzero pair at one object obstructs naturality across the family.",
+    "reviewed_statement_sha256": "67563a7f6ac1664569feaae83946f4cc1c294a6313e1f8e0d1af5246ced97dc7",
+    "slug": "observer-natural-section-and-endomorphism-obstruction",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Natural sections on specified observer families"
+}

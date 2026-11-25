@@ -1,0 +1,49 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6a4fe214f1bede343814e1ec9bf7409017fc6950e8fc2c9e02755c09f0ed566e",
+      "kind": "local_disk",
+      "path": "atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "catalogue-record",
+  "code": "LGGR-PAPER-VIII",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8121",
+  "incoming_edge_ids": [
+    "EDGE::DER-16001::extends_to::OWE-8121",
+    "EDGE::OWE-01::supplies_terms::OWE-8121"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-PVIII"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Preserved byte-locked archive package for Paper VIII (080_lggr_viii_online_streaming_discovery_and_runtime_gluing), containing 20 files and 35 source claims retained as unverified historical source records.",
+  "statement_sha256": "183fbcb8b657573dcd589df0593a70c3f0b4e7dff4fe885f34a1f107b4f5695c",
+  "status_detail": "ARCHIVED_UNREPLAYED_PAPER",
+  "subjects": [],
+  "taxonomy_review": {
+    "rationale": "The node registers a byte-preserved paper package containing historical source claims. The subjects of particular claims belong to their own records.",
+    "reviewed_statement_sha256": "183fbcb8b657573dcd589df0593a70c3f0b4e7dff4fe885f34a1f107b4f5695c",
+    "slug": "lggr-viii-online-streaming-discovery-and-runtime-gluing",
+    "status": "CURRENT",
+    "topic_review": "reviewed-catalogue-record"
+  },
+  "title": "Archived Paper Package VIII: 080_lggr_viii_online_streaming_discovery_and_runtime_gluing"
+}

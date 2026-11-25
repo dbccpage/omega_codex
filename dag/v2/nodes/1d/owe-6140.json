@@ -1,0 +1,80 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d70f7cba5055ccc8bf46ace2f0d385dab94c7f6adcca3498c52fa4f2d63c6b93",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b695953653bc0a78a29aef901143abc270503e1b0d94771f4fd339c6d7cade66",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_final/pfp-sources.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5f159d4d2c84ce3f132df09851e361d19dcd9eb2737b7757b17cbfed902e665c",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g02/src/bin/check_grade_one_source_census.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6140",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6140",
+  "incoming_edge_ids": [
+    "EDGE::DER-26140::extends_to::OWE-6140",
+    "EDGE::OWE-3000::supplies_terms::OWE-6140"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "DER-26140. The 1,145 clauses comprise 651 derivability rows with changed fixtures, 491 decoded rows with none, and 3 apparatus clauses. Per-clause evidence has 167 LEAN and 404 COMPUTED entries. Recovered claim (low value): Over 1145 clauses: 651 'derivability' clauses change verdict on some fixture, 491 'decoded' clauses (the CAP-SUPPLIED values) change on none, and 3 are apparatus. Clause evidence is LEAN for 167 and COMPUTED for 404. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v2/bundles/*.evidence.json:clause_census,extra.clause_evidence. Listed in the legacy claim map legacy_2026-11-10/PFP-33.map.json as PFP-33/clause-census; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "53befae6e9a7e274c7b40b09a7e362cbef64b2b9f730246dbb370ab4a67e34c8",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "clause-fixture-variation-and-evidence-census",
+      "role": "primary",
+      "statement_sha256": "53befae6e9a7e274c7b40b09a7e362cbef64b2b9f730246dbb370ab4a67e34c8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "clause-fixture-variation-and-evidence-census",
+      "role": "secondary",
+      "statement_sha256": "53befae6e9a7e274c7b40b09a7e362cbef64b2b9f730246dbb370ab4a67e34c8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "matching_source": "DER-26140",
+    "rationale": "Inherited subject classification from discharged source DER-26140.",
+    "reviewed_statement_sha256": "53befae6e9a7e274c7b40b09a7e362cbef64b2b9f730246dbb370ab4a67e34c8",
+    "slug": "clause-fixture-variation-and-evidence-census",
+    "status": "CURRENT",
+    "topic_review": "identical-claim-text"
+  },
+  "title": "Over 1145 clauses: 651 'derivability' clauses change verdict on some fixture, 491 'decoded' clauses (the …"
+}

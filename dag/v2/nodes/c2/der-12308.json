@@ -1,0 +1,141 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/OperationalInnerSplitting.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.OperationalInnerSplitting",
+      "receipt_path": "dag/derivations/08_l1_to_l2/evidence/lean_receipts/wdp_operational_inner_splitting_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "658615b1489505302d33d01ad78f79266102034717d8304256d9f85d7ea5dfb4",
+      "theorems": [
+        "innerDisjoint_zero",
+        "innerDisjoint_implies_split",
+        "split_implies_innerDisjoint",
+        "inner_disjoint_additive_iff_split",
+        "der11040_full_incompatible_with_outer_mixing",
+        "par1_unit_split_polar_identity",
+        "qBilin_symm",
+        "qForm_lin_comb_poly",
+        "qForm_lin_comb",
+        "rat_archimedean_linear_escape",
+        "qForm_probeIndep_iff_bilin_zero",
+        "qForm_reciprocal",
+        "qBilin_units",
+        "unit_split_iff_B_zero",
+        "inner_disjoint_iff_B_zero",
+        "slot_sign_flip_iff_B_zero",
+        "polar_units_zero_iff_B_zero",
+        "five_way_operational_equivalence",
+        "qStar_par1",
+        "qStar_upstream_countermodel",
+        "inner_disjoint_and_inner_swap_selects_isotropic",
+        "inner_swap_alone_allows_nonsquare",
+        "qForm_mixPhasePos_iso",
+        "phase_mix_selects_isotropic",
+        "phase_mix_distinguishes_orientation"
+      ]
+    },
+    {
+      "bound_sha256": "4a331581a9ff4500d5a9ee6ceb1a6e837c5b362330e9d61ef9eebe4f8ce85a6a",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_operational_inner_splitting.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_operational_inner_splitting"
+    },
+    {
+      "bound_sha256": "a094392c0dc52eeb8b0bf48584dccba3168a78c8cf0b51c23ed88a191e3eabba",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_operational_inner_splitting_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_operational_inner_splitting_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_operational_inner_splitting_mutations"
+    },
+    {
+      "content_sha256": "9697dc177ad93a3f1365327479c20af474bf12f09617ef92837ada0cd7b6fc50",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/operational_inner_splitting.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "d7113334b89232ea01bb1705126eaf8b4bfe8629fdd6e4cf51368be79ae39560",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_l1_to_l2/der_12308_operational_inner_splitting.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "OPERATIONAL-INNER-SPLITTING-EQUIVALENCES-AND-UPSTREAM-INDEPENDENCE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-12308",
+  "incoming_edge_ids": [
+    "EDGE::DER-11040::extends_to::DER-12308",
+    "EDGE::DER-12307::derives::DER-12308",
+    "EDGE::DER-262::extends_to::DER-12308",
+    "EDGE::OWE-01::supplies_terms::DER-12308"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust module checks the five-way operational equivalence (49 of 255 half-integer PSD triples have B = 0, 7 are isotropic via InnerDisjointAdditive + InnerSwap), explicit Archimedean escape witnesses when B != 0, Reciprocal satisfaction across all 255 PSD triples on the box, the qStar upstream countermodel against OWE-10300/OWE-14/OWE-15, DER-11040 weighted-L1 scale conflict, and M_J vs M_{-J} vs real M sector norms."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-12308::motivates_bridge::OWE-10300",
+    "EDGE::DER-12308::motivates_bridge::OWE-10310"
+  ],
+  "research_map_refs": [
+    "N29",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/OperationalInnerSplitting.lean (new core-only derivation; axioms within propext and Quot.sound; imports WitnessedDifference.InnerBookkeeping; Milestone 3, sub-derivation 3.6 follow-up testing OWE-10300, DER-11040, OWE-14, OWE-15, DER-262, and IMG-03; formal distinction on two-slot integer records over constructive rationals, no reading of any physical system). Part 1 (DER-11040 disjoint additivity vs mixing): for any map q : Z^2 -> Rat without prior quadraticity, slot-disjoint additivity InnerDisjointAdditive q holds iff q(0, 0) = 0 and IntrinsicSplit q (inner_disjoint_additive_iff_split), whereas full DER-11040 (InnerDisjointAdditive together with degree-1 InnerAxisHomogeneous) combined with outer OWE-10300 mixing weight keeping at any positive rational scale c > 0 forces q = 0 (der11040_full_incompatible_with_outer_mixing). Part 2 (Five-way non-complex operational equivalence): under inner Par1 alone, 2 * (q(1, 1) - (q(1, 0) + q(0, 1))) = PolarPair q (1, 0) (0, 1) (par1_unit_split_polar_identity). Via constructive rational Archimedean escape (rat_archimedean_linear_escape), TwoMoves operational probe independence ProbeIndep (qForm A B C) u v on any rational PSD binary quadratic form holds iff the symmetric bilinear cross-term qBilin A B C u v vanishes (qForm_probeIndep_iff_bilin_zero). Consequently five operational record conditions without complex multiplication or J_op — unit inner splitting q(1, 1) = q(1, 0) + q(0, 1), full InnerDisjointAdditive, independent single-slot sign reversal SlotSignFlip, TwoMoves polar orthogonality PolarPair q (1, 0) (0, 1) = 0, and TwoMoves one-sided operational probe independence ProbeIndep q (1, 0) (0, 1) — are mutually equivalent to B = 0 on psd2 A B C (five_way_operational_equivalence). Part 3 (Upstream non-derivation): every rational PSD binary quadratic form satisfies TwoMoves presentation-observation reciprocity Reciprocal (OWE-14) by symmetry of qBilin (qForm_reciprocal); in particular RStar(a, b) = qStar(a) + qStar(b) with qStar(m, n) = 3 m^2 + 2 m n + n^2 satisfies OK, outer Mix at c = 2 (OWE-10300), outer Swap, outer and inner Par (OWE-15), outer AddAxes, inner M-covariance, and inner Reciprocal (OWE-14), while failing both directions of unit ProbeIndep and violating q(1, 1) = q(1, 0) + q(0, 1) (6 != 4) (qStar_upstream_countermodel). Thus none of OWE-10300, OWE-14, or OWE-15 supplies inner-slot independence (OWE-10310). Part 4 (Non-complex isotropy vs phase-coupled mixing): InnerDisjointAdditive plus InnerSwap (q(0, 1) = q(1, 0)) selects Isotropic A B C without complex multiplication or inner M-mixing (inner_disjoint_and_inner_swap_selects_isotropic), while InnerSwap alone leaves (m + n)^2 (inner_swap_alone_allows_nonsquare); phase-coupled two-sector mixing M_J(a, b) = (a + J b, a - J b) at scale 2 selects Isotropic A B C directly (phase_mix_selects_isotropic) and separates +J, -J, and real M at ((1, 0), (0, 1)) via output squared-modulus pairs (0, 4), (4, 0), and (2, 2) (phase_mix_distinguishes_orientation). Eight statement mutations fail to compile.",
+  "statement_sha256": "f059c6b2dd41fff4d076580b7e625ae165006a9388a4e148a54c08d96cc89011",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "operational-inner-splitting-equivalences-and-isotropy-terms",
+      "role": "primary",
+      "statement_sha256": "f059c6b2dd41fff4d076580b7e625ae165006a9388a4e148a54c08d96cc89011",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "operational-inner-splitting-equivalences-and-isotropy-terms",
+      "role": "secondary",
+      "statement_sha256": "f059c6b2dd41fff4d076580b7e625ae165006a9388a4e148a54c08d96cc89011",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "operational-inner-splitting-equivalences-and-isotropy-terms",
+      "role": "secondary",
+      "statement_sha256": "f059c6b2dd41fff4d076580b7e625ae165006a9388a4e148a54c08d96cc89011",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The declared record tests select independence under their terms. A coupled witness preserves the upstream laws and phase-coupled mixing uses a different operation.",
+    "reviewed_statement_sha256": "f059c6b2dd41fff4d076580b7e625ae165006a9388a4e148a54c08d96cc89011",
+    "slug": "operational-inner-splitting-equivalences-and-isotropy-terms",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Five non-complex operational record equivalences for inner splitting, upstream non-derivation from OWE-10300/OWE-14/OWE-15, and phase-coupled orientation separation"
+}

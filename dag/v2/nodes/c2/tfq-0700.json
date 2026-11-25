@@ -1,0 +1,176 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ToleranceAdapter.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ToleranceAdapter",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_tolerance_adapter_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "80ea476538ed9971c7ae67a3c3fbadcecbebf5fac35daee7a1084fd743036ed3",
+      "theorems": [
+        "absRat_nonneg",
+        "absRat_eq_zero_iff",
+        "absRat_add_le",
+        "absRat_neg_sub",
+        "pairDefect_nonneg",
+        "pairDefect_eq_zero_iff",
+        "isTolerant_zero_iff",
+        "IsTolerant_mono",
+        "marginal_sub",
+        "l1_marginal_le",
+        "tolerant_of_within",
+        "sum_fibreMass",
+        "repairWeight_nonneg",
+        "fibreMass_repair",
+        "l1_repair",
+        "marginal_transport",
+        "restrict_extend",
+        "sum_avgMarginal",
+        "exists_repair",
+        "two_context_tolerance_iff",
+        "adaptTol_eq_inr_iff",
+        "adaptTol_succeeds_iff",
+        "adaptTol_mono",
+        "adaptTol_zero_iff_adapt",
+        "tolerant_adapter_signature",
+        "Dist2.ext"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "bound_sha256": "a24e76e3be92222ada0a7fcf42608a52fd39aa9cd61f4ae74abf0167b781e380",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/port/standalone_calculi.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:port_standalone_calculi"
+    },
+    {
+      "bound_sha256": "fddeffe4973190944e871d6c6368e2cb6bfcf55206b98dd3f738780e14de8b72",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/distinction.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_distinction"
+    },
+    {
+      "content_sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/distinction.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "7a1d976743ebea8a580dcadfa2c047b7bf5398316b3d843122a49015e0c95c07",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0700_tolerance_adapter_pseudometric_laws_and_non_transitivity.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "93fec7f3d2b1f4c0df66799c9fa791d0de094d97bc1fa27bdde09457ba7d3bf2",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_standalone_calculi/witnessed_reasoning.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "WDP-CH13-TOLERANCE-ADAPTER-PSEUDOMETRIC",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0700",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0700",
+    "EDGE::TFQ-0699::derives::TFQ-0700"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0701"
+    ],
+    "claim_type": "DERIVED",
+    "parents": [
+      "TFQ-0699"
+    ],
+    "primary_rust_module": "code/rust/src/wdp_standalone_calculi/witnessed_reasoning.rs",
+    "stage": "06_wdp",
+    "uuid": "3c05ca77-2cab-522f-9fc2-5bb6c49d6ddd"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0700::derives::TFQ-0701",
+    "EDGE::TFQ-0700::extends_to::DER-200"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Reflexivity and symmetry of threshold tolerance relations, additive slack composition, and counterexamples to naive transitivity. Constructively formalized in Lean 4.33.0 module WitnessedDifference.ToleranceAdapter across 25 checked declaration(s).",
+  "statement_sha256": "dc460b9ee8811535f6369f48e369a2bc24581a3ec3191de020d0bc9ffa082925",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "additive-tolerance-composition-and-fixed-threshold-nontransitivity",
+      "role": "primary",
+      "statement_sha256": "dc460b9ee8811535f6369f48e369a2bc24581a3ec3191de020d0bc9ffa082925",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "additive-tolerance-composition-and-fixed-threshold-nontransitivity",
+      "role": "secondary",
+      "statement_sha256": "dc460b9ee8811535f6369f48e369a2bc24581a3ec3191de020d0bc9ffa082925",
+      "system": "MSC2020"
+    },
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "additive-tolerance-composition-and-fixed-threshold-nontransitivity",
+      "role": "secondary",
+      "statement_sha256": "dc460b9ee8811535f6369f48e369a2bc24581a3ec3191de020d0bc9ffa082925",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The rational defect yields the stated slack composition and marginal bounds. An explicit fixed-threshold example fails transitivity.",
+    "reviewed_statement_sha256": "dc460b9ee8811535f6369f48e369a2bc24581a3ec3191de020d0bc9ffa082925",
+    "slug": "additive-tolerance-composition-and-fixed-threshold-nontransitivity",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Tolerance Adapter Pseudometric Laws And Non Transitivity"
+}

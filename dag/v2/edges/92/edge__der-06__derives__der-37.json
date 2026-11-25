@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-06::derives::DER-37",
+  "edge_terms_docs": [],
+  "from_id": "DER-06",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Regime4 datum/form/instance admissions connect to seed-25 identify, remove, fill, addTerm, and addAssertion transitions.",
+  "note_sha256": "feb21f0e7764688a46e7e7cc831231839206a92549b4178ff480ad97108c2459",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-37"
+}

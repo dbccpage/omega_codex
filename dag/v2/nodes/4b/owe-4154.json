@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4154",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4154",
+  "incoming_edge_ids": [
+    "EDGE::DER-153::motivates_bridge::OWE-4154",
+    "EDGE::DER-16755::extends_to::OWE-4154",
+    "EDGE::OWE-3000::supplies_terms::OWE-4154"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16755. Recovered claim (low value): disagreement_council_codebase_collapsing_consensus_and_side_channel_audit: All-assignment pigeonhole side-channel capacity lower bound for `K = 3` distinct latent root causes: - under a single scalar consensus tag `s0 s1 s2 : Fin 1`, at least `K - 1 = 2` distinct root causes collide (`s0 = s1 ∧ s1 = Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L4739. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.disagreement_council_codebase_collapsing_consensus_and_side_channel_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "cba28036b6162346d8c99d00c8a0f0ae458405be65b299af591467df533797a4",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "three-label-pigeonhole-under-unit-and-boolean-reports",
+      "role": "primary",
+      "statement_sha256": "cba28036b6162346d8c99d00c8a0f0ae458405be65b299af591467df533797a4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "three-label-pigeonhole-under-unit-and-boolean-reports",
+      "role": "secondary",
+      "statement_sha256": "cba28036b6162346d8c99d00c8a0f0ae458405be65b299af591467df533797a4",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16755",
+      "edge_note_sha256": "2e583c255a11f4dfc3e3af24457f76970b06bd6277171e73f6db4fab2df927f2",
+      "statement_sha256": "eec27853ad2b3d22813c9b47d09ddc3cfed5639418e3c44f2085a5ff5a52cd99"
+    },
+    "rationale": "Three entries in a one-value report agree. Three Boolean report values contain an equal pair, giving the named collision controls.",
+    "reviewed_statement_sha256": "cba28036b6162346d8c99d00c8a0f0ae458405be65b299af591467df533797a4",
+    "slug": "three-label-pigeonhole-under-unit-and-boolean-reports",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "disagreement_council_codebase_collapsing_consensus_and_side_channel_audit: All-assignment pigeonhole …"
+}

@@ -1,0 +1,94 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/ReadyIntake.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.ReadyIntake",
+      "receipt_path": "dag/derivations/integration/ready_intake_50/evidence/ReadyIntake.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a464f4669241f1ac07bc8dc1c4e44ba710006d041a21a975cc980f22b3d9c2a0",
+      "theorems": [
+        "raw_parity_lower",
+        "presented_parity"
+      ]
+    },
+    {
+      "content_sha256": "88f052be9e540b5369a20ebc06b2e5d3200ca22fb77e265e1b2f988e3fbc0727",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_50/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "69eac2ae316cc6aefb8bef5707450c7a67804f2b4cdd8a7828224ae673c703f3",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "READY-INTAKE-119",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16300",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16300"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16300::extends_to::OWE-119"
+  ],
+  "research_map_refs": [
+    "N01",
+    "N21"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For exact deterministic parity on two bits, the raw pair needs two probes. Supplying the reversible presentation (x xor y, y) lowers the online optimum to one. Producing its parity coordinate from the raw input still needs two probes.",
+  "statement_sha256": "f867abfe0f9857658a0e5b8c3950e7c6eefae3d2c3b25a2d42553d2c355d4f91",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q25",
+      "key": "computational-complexity",
+      "label": "Analysis of algorithms and problem complexity",
+      "review_slug": "two-bit-parity-raw-and-recoded-probes",
+      "role": "primary",
+      "statement_sha256": "f867abfe0f9857658a0e5b8c3950e7c6eefae3d2c3b25a2d42553d2c355d4f91",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "two-bit-parity-raw-and-recoded-probes",
+      "role": "secondary",
+      "statement_sha256": "f867abfe0f9857658a0e5b8c3950e7c6eefae3d2c3b25a2d42553d2c355d4f91",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "two-bit-parity-raw-and-recoded-probes",
+      "role": "secondary",
+      "statement_sha256": "f867abfe0f9857658a0e5b8c3950e7c6eefae3d2c3b25a2d42553d2c355d4f91",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The exact deterministic task costs two probes on raw bits and one online on the supplied reversible coordinates.",
+    "reviewed_statement_sha256": "f867abfe0f9857658a0e5b8c3950e7c6eefae3d2c3b25a2d42553d2c355d4f91",
+    "slug": "two-bit-parity-raw-and-recoded-probes",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For exact deterministic parity on two bits, the raw pair needs two probes"
+}

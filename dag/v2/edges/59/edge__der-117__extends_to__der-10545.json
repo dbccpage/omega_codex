@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-117::extends_to::DER-10545",
+  "edge_terms_docs": [],
+  "from_id": "DER-117",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Records the half-L1 loss gap beside the fibre criterion at DER-117.",
+  "note_sha256": "b5917d08205c4ca6ddaf1d064161177db99cdaeb4adcdb98e0d965b0e5c6891f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10545"
+}

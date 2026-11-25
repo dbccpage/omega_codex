@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::OWE-10300::motivates_bridge::IMG-03",
+  "edge_terms_docs": [],
+  "from_id": "OWE-10300",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "IMG-03 waits on the term that a readout keeps weight under mixing (mixing_weight_keeping_terms), besides OWE-14, OWE-15 and OWE-16.",
+  "note_sha256": "07d3f7cf213af31739aab721e0ddf92dda0d7b642f800169a424c0b810b60983",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-03"
+}

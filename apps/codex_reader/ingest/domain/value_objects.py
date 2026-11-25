@@ -79,6 +79,14 @@ class PlaceGroup(str, Enum):
     UNPLACED = "UNPLACED"
 
 
+class LocatorHealthStatus(str, Enum):
+    PRESENT = "PRESENT"
+    MISSING = "MISSING"
+    HASH_MISMATCH = "HASH_MISMATCH"
+    TRUNCATED = "TRUNCATED"
+    UNVERIFIED_EXTERNAL = "UNVERIFIED_EXTERNAL"
+
+
 @dataclass(frozen=True)
 class StatusClassification:
     category: StatusCategory
@@ -170,7 +178,16 @@ def content_type_for_path(path: str) -> str:
 
 def build_bounded_excerpt(raw: bytes) -> tuple[str, int]:
     """Return a UTF-8 safe bounded head excerpt (<= 8 KB, <= 120 lines) for oversized files."""
-    snippet = raw[:HEAD_EXCERPT_MAX_BYTES].decode("utf-8", errors="replace")
+    prefix = raw[:HEAD_EXCERPT_MAX_BYTES]
+    while prefix:
+        try:
+            snippet = prefix.decode("utf-8")
+            break
+        except UnicodeDecodeError as exc:
+            prefix = prefix[: exc.start] if exc.end == len(prefix) else prefix[:-1]
+    else:
+        snippet = ""
     lines = snippet.splitlines()
     bounded = lines[:HEAD_EXCERPT_MAX_LINES]
-    return "\n".join(bounded), len(bounded)
+    excerpt = "\n".join(bounded)
+    return excerpt, len(bounded)

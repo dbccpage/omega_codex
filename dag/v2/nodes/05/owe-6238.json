@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6238",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6238",
+  "incoming_edge_ids": [
+    "EDGE::DER-126::motivates_bridge::OWE-6238",
+    "EDGE::DER-36238::extends_to::OWE-6238",
+    "EDGE::OWE-3000::supplies_terms::OWE-6238"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-36238. Recovered claim (low value): twist_tape(k) = [0..k-1,k,k+1,0..k-1,k+2,k+3] is functional at depth k+1 but not at depth k, for k=1..5. Legacy source: research/multi_depth/multi_depth.py:twist_tape; test_multi_depth.py. Listed in the legacy claim map legacy_2026-11-09/L57-research-12.map.json as L57-research-12/md-ladder-strict; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "79b645e612e7118c5c9ab5b3c70bc2f4a97cf7dd96a1f82d367f23eef69294ed",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "twist-tape-functional-window-depth-census",
+      "role": "primary",
+      "statement_sha256": "79b645e612e7118c5c9ab5b3c70bc2f4a97cf7dd96a1f82d367f23eef69294ed",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "twist-tape-functional-window-depth-census",
+      "role": "secondary",
+      "statement_sha256": "79b645e612e7118c5c9ab5b3c70bc2f4a97cf7dd96a1f82d367f23eef69294ed",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-36238",
+      "edge_note_sha256": "11fb1cf6bc2dfb616a27bb1df9672a67815db5aa4a3dd9968161ca99f69d4abf",
+      "statement_sha256": "0b45f6032dcbaf1f082d558637b33a1f36e8957668f1f2009cac1da14111cdc2"
+    },
+    "rationale": "For each k from one through five, successive windows disagree at depth k and are functional at depth k plus one.",
+    "reviewed_statement_sha256": "79b645e612e7118c5c9ab5b3c70bc2f4a97cf7dd96a1f82d367f23eef69294ed",
+    "slug": "twist-tape-functional-window-depth-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "twist_tape(k) = [0..k-1,k,k+1,0..k-1,k+2,k+3] is functional at depth k+1 but not at depth k, for k=1..5."
+}

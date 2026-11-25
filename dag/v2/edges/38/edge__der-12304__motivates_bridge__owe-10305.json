@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12304::motivates_bridge::OWE-10305",
+  "edge_terms_docs": [],
+  "from_id": "DER-12304",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The readout is fixed as w(m^2 + n^2); reading w as a probability is a further term.",
+  "note_sha256": "b076c93dd7777a95572ad1fa7dd25b072f8dcac9be8cf023f0923712ed0669f0",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-10305"
+}

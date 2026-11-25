@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/ObserverRuntime.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.ObserverRuntime",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/ObserverRuntime.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "bbe7cfc75e22e63c48ba29739dc871dbbde21f74861c8dc1bf3438f758e18e25",
+      "theorems": [
+        "diagnostic_rank_suggestion_non_authority_laws"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "cfd075ef41a78aab84b89605435b1adf3f251b53239dcdc64b07b279657b21d0",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/RuntimeLimits.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "projection-of-terms",
+  "code": "INTAKE-RESULT-4380",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24380",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24380"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24380::extends_to::OWE-4380"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Calibrated refusal (false refusals <= budget) excludes autoimmune excess; zero budget forces zero false refusals.",
+  "statement_sha256": "b12b521cc7ae94c1432d95fc69beb835c448b4e175b65be904ca066d36ca571e",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "false-refusal-count-within-budget",
+      "role": "primary",
+      "statement_sha256": "b12b521cc7ae94c1432d95fc69beb835c448b4e175b65be904ca066d36ca571e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "false-refusal-count-within-budget",
+      "role": "secondary",
+      "statement_sha256": "b12b521cc7ae94c1432d95fc69beb835c448b4e175b65be904ca066d36ca571e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The model bounds false refusals by its supplied calibration budget. A zero natural-number budget forces the count to vanish.",
+    "reviewed_statement_sha256": "b12b521cc7ae94c1432d95fc69beb835c448b4e175b65be904ca066d36ca571e",
+    "slug": "false-refusal-count-within-budget",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Calibrated refusal"
+}

@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3852",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3852",
+  "incoming_edge_ids": [
+    "EDGE::DER-219::motivates_bridge::OWE-3852",
+    "EDGE::OWE-3000::supplies_terms::OWE-3852"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): The loop family h_k = (add, remove)^k returns every state to itself (replay_loops), has price k (price_loops) and length 2k, and k -> h_k is injective. Endpoints do not recover price (endpoint_does_not_recover_price). Any report into Fin labels fails to be an exact price (no_finite_exact_price), and its error is unbounded (finite_price_error_unbounded). NHC3: on a groupoid, a nonnegative additive cost is identically zero (reversible_nonnegative_cost_zero). Listed in the legacy claim map tfqm_pfprust_2026-11-11/mub_numbertheory-1.map.json as mub_numbertheory-1/nhc1-price-loops; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "86c505242341ec547ac272013b3cf28e19d8005e6bdfa2d49bcc54a73af90127",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "reversible-history-loop-cost-and-report-obstructions",
+      "role": "primary",
+      "statement_sha256": "86c505242341ec547ac272013b3cf28e19d8005e6bdfa2d49bcc54a73af90127",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "reversible-history-loop-cost-and-report-obstructions",
+      "role": "secondary",
+      "statement_sha256": "86c505242341ec547ac272013b3cf28e19d8005e6bdfa2d49bcc54a73af90127",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "reversible-history-loop-cost-and-report-obstructions",
+      "role": "secondary",
+      "statement_sha256": "86c505242341ec547ac272013b3cf28e19d8005e6bdfa2d49bcc54a73af90127",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Addition-removal loops have the same endpoint but unbounded cost. The groupoid additive-cost conclusion has a separate inverse law.",
+    "reviewed_statement_sha256": "86c505242341ec547ac272013b3cf28e19d8005e6bdfa2d49bcc54a73af90127",
+    "slug": "reversible-history-loop-cost-and-report-obstructions",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The loop family h_k = (add, remove)^k returns every state to itself (replay_loops), has price k …"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-21::derives::DER-25",
+  "edge_terms_docs": [],
+  "from_id": "DER-21",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Profile quotient retention frames the minimal n = 3 1-stick reflection residuality threshold and two-sheet holonomy characterization.",
+  "note_sha256": "188c2e0d83436e60313062f65aa78647a2625a4d122a13426939d086cf81137a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-25"
+}

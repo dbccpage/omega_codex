@@ -1,0 +1,78 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "eeff58f2f0990c3b921260528be003e4e5396142fe1b46d7f9eb84d819218c37",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_04_anom_quantum_physics.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4809",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4809",
+  "incoming_edge_ids": [
+    "EDGE::DER-11507::extends_to::OWE-4809",
+    "EDGE::OWE-3000::supplies_terms::OWE-4809"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4809::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-11507. Recovered claim (low value): Matrix Cayley transform S=(I+iK)(I-iK)^-1 is unitary for Hermitian K over Q(i) and T=(S-I)/2i satisfies T - T* = 2i T*T Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_04_anom_quantum_physics.md (sha256 eeff58f2f099), row s_matrix.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "0a0446c5d1d52172ca390c6a5291f49cc55cabbe4da4a15c89a0d093f2e6bb88",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "cayley-unitarity-and-optical-identity-under-invertible-resolvent",
+      "role": "primary",
+      "statement_sha256": "0a0446c5d1d52172ca390c6a5291f49cc55cabbe4da4a15c89a0d093f2e6bb88",
+      "system": "MSC2020"
+    },
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "cayley-unitarity-and-optical-identity-under-invertible-resolvent",
+      "role": "secondary",
+      "statement_sha256": "0a0446c5d1d52172ca390c6a5291f49cc55cabbe4da4a15c89a0d093f2e6bb88",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P47",
+      "key": "quantum-channels",
+      "label": "Quantum channels, fidelity",
+      "review_slug": "cayley-unitarity-and-optical-identity-under-invertible-resolvent",
+      "role": "secondary",
+      "statement_sha256": "0a0446c5d1d52172ca390c6a5291f49cc55cabbe4da4a15c89a0d093f2e6bb88",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-11507",
+      "edge_note_sha256": "f9e2443504570d63c1cf02dae60fd354ec07808d88304e8da4604a8ea8c5d111",
+      "statement_sha256": "5f3730296ce4c92c511c3f7fed55f8c4365e27dedd30d1a1a99741755bd33957"
+    },
+    "rationale": "The checked star-algebra identities take the required inverse as a term. The matrix inverse construction is separately registered.",
+    "reviewed_statement_sha256": "0a0446c5d1d52172ca390c6a5291f49cc55cabbe4da4a15c89a0d093f2e6bb88",
+    "slug": "cayley-unitarity-and-optical-identity-under-invertible-resolvent",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Matrix Cayley transform S=(I+iK)(I-iK)^-1 is unitary for Hermitian K over Q(i) and T=(S-I)/2i satisfies T …"
+}

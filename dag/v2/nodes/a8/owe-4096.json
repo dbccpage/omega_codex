@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "2a9c66f2a063d7c4ff1446a2068571dca5b2ff8e8a6ff624c20e4bb9efe11efe",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/lggr_carrier_recovery/execution/pinned-proof.txt",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4096",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4096",
+  "incoming_edge_ids": [
+    "EDGE::DER-162::motivates_bridge::OWE-4096",
+    "EDGE::DER-32089::extends_to::OWE-4096",
+    "EDGE::OWE-3000::supplies_terms::OWE-4096"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-32089 (recover_I3). Recovered claim (low value): recover_I3: localProductComposed is InvariantCongruent for jointCarrierPD (no axioms) Read in dag/derivations/09_information/lggr_carrier_recovery/execution/pinned-proof.txt (sha256 2a9c66f2a063), lines 72-75. A check exists (lean4/DerivationSources/N09Information/LggrCarrierRecovery/CarrierRecovery.lean:LggrCarrierRecovery.recover_I3) but no node states this result. Also stated in: dag/derivations/09_information/lggr_carrier_recovery/execution/recovery.txt. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ac9cc05ca0f092d9850ef8d3665dc7417eb8efee3500aa65db936e8fa39ae9b2",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "invariance-of-local-product-on-joint-carrier-classes",
+      "role": "primary",
+      "statement_sha256": "ac9cc05ca0f092d9850ef8d3665dc7417eb8efee3500aa65db936e8fa39ae9b2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "invariance-of-local-product-on-joint-carrier-classes",
+      "role": "secondary",
+      "statement_sha256": "ac9cc05ca0f092d9850ef8d3665dc7417eb8efee3500aa65db936e8fa39ae9b2",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The local product evaluates the two readings of the joint carrier, proving congruence under equality of those readings.",
+    "reviewed_statement_sha256": "ac9cc05ca0f092d9850ef8d3665dc7417eb8efee3500aa65db936e8fa39ae9b2",
+    "slug": "invariance-of-local-product-on-joint-carrier-classes",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "recover_I3: localProductComposed is InvariantCongruent for jointCarrierPD (no axioms)"
+}

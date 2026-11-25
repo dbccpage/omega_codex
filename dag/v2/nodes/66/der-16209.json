@@ -1,0 +1,125 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/BlochDecay.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.BlochDecay",
+      "receipt_path": "dag/derivations/08_spine/obligation_derivations/evidence/BlochDecay.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "00835286d59723346801d6007c73560b634edf7eb82a8a79f9710bcb8520d143",
+      "theorems": [
+        "dot_add_l",
+        "dot_scale_l",
+        "dot_symm",
+        "dot_add_r",
+        "dot_scale_r",
+        "turn_length",
+        "step_dist",
+        "history_dist",
+        "pauli_square",
+        "power_nonneg",
+        "attenuation_bound",
+        "decay_le_inv"
+      ]
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "content_sha256": "b2ce937e860c62915a1076177cd2209b4f94fbcec2ca95bd081693a237947a6a",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/bloch_decay.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "a4e543ed8a93a4dfd59d6274dca1d5866824462349ca38f27989cca239844fb1",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/geometry.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "0ca31a666185dcda8ee3f9df48ffea44d81b950955d85cd728b360b8e4f2b144",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_16209_bloch_decay.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "2b795f95d790ab3c6184359016d09a689fad84802d728f54bea4149a5ade8172",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/atlas_summaries/der_16209_bloch_decay.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "BLOCHDECAY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16209",
+  "incoming_edge_ids": [
+    "EDGE::DER-9703::derives::DER-16209",
+    "EDGE::OWE-01::supplies_terms::DER-16209"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16209::extends_to::OWE-61"
+  ],
+  "research_map_refs": [
+    "N22",
+    "N23"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For rational orthogonal frames the squared Bloch distance scales by the square of the product of the per-step attenuation factors, and the traceless Bloch matrix squares to the squared vector length times the identity. Under 0 <= p <= p_i <= 1, attenuation is bounded by (1-p)^t and by the reciprocal of 1+t*p. The Rust census checks the identity and the three single-axis sign flips, entries in {-1, 0, 1}, every vector with coordinates in {-1, 0, 1}, factors in {0, 1/2, 1}, and histories of length 0 through 2 drawn from those frames and factors (108 turn rows, 8748 one-step rows, and 114453 history rows), the Pauli square on those 27 vectors, and for each p in {0, 1/2, 1} and each t from 0 through 8 the bound (1-p)^t <= 1/(1+t*p) together with the attenuation bound on the 251 histories whose factors lie between that p and 1; that census does not claim every rational frame or every attenuation.",
+  "statement_sha256": "86a1ae94b7c707d7dc260d951a605c7617fbcb4388ac52452274b11709fdecb7",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "81P47",
+      "key": "quantum-channels",
+      "label": "Quantum channels, fidelity",
+      "review_slug": "rational-bloch-history-attenuation-and-pauli-square",
+      "role": "primary",
+      "statement_sha256": "86a1ae94b7c707d7dc260d951a605c7617fbcb4388ac52452274b11709fdecb7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "rational-bloch-history-attenuation-and-pauli-square",
+      "role": "secondary",
+      "statement_sha256": "86a1ae94b7c707d7dc260d951a605c7617fbcb4388ac52452274b11709fdecb7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "rational-bloch-history-attenuation-and-pauli-square",
+      "role": "secondary",
+      "statement_sha256": "86a1ae94b7c707d7dc260d951a605c7617fbcb4388ac52452274b11709fdecb7",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Orthogonal frames preserve squared distance and the declared factors scale it by the squared product. The scalar and Pauli identities use the stated rational terms.",
+    "reviewed_statement_sha256": "86a1ae94b7c707d7dc260d951a605c7617fbcb4388ac52452274b11709fdecb7",
+    "slug": "rational-bloch-history-attenuation-and-pauli-square",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Rational rotations, depolarization and the Pauli square"
+}

@@ -1,0 +1,98 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "3d8c72b140eb00210ba4690133a3c95194dce5178589518787fda78a13418739",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/src/bin/check_one_way_of_seeing.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_one_way_of_seeing"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "628158985ed90f017f74a08782fc41c90649c5c24483a3fed0683ee9e6a9ebc0",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_14600_quantum_stage6.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "WDP-RECIPROCITY-ADMISSION-BRIDGE",
+  "defines_terms": [
+    "reciprocity_terms"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "reciprocity_terms"
+  ],
+  "id": "OWE-14",
+  "incoming_edge_ids": [
+    "EDGE::DER-83::motivates_bridge::OWE-14",
+    "EDGE::DER-84::motivates_bridge::OWE-14"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-14::extends_to::IMG-03",
+    "EDGE::OWE-14::motivates_bridge::OWE-3020",
+    "EDGE::OWE-14::motivates_bridge::OWE-3251",
+    "EDGE::OWE-14::motivates_bridge::OWE-3263",
+    "EDGE::OWE-14::supplies_terms::DER-82"
+  ],
+  "price_evidence": {
+    "derivation": "DER-14600",
+    "lean_theorems": [
+      "l1Pair_probeIndep_forward",
+      "not_l1Pair_probeIndep_reverse",
+      "not_l1Pair_reciprocity"
+    ]
+  },
+  "research_map_refs": [
+    "N20",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The bare comparison permits a forward probe relation whose reverse fails. Reciprocity is an additional term on this base. Historical obligation: OWED: Priced as NEEDED by DER-14600 on base TwoMoves.Comparison without CapacityConservation (once CapacityConservation is supplied, DER-80 through DER-85 derive Reciprocity). Under bare counting cost on two sectors (DER-76), probe independence is not symmetric (DER-78: independent_of_probe vs. independence_not_symmetric), and DER-14600 (WitnessedDifference.InnerSeparabilityCountermodel) instantiates l1PairComparison : TwoMoves.Comparison on Int x Int satisfying all 18 base Comparison fields while refuting Reciprocity on u = (1, 0), v = (1, -1) (l1Pair_probeIndep_forward, not_l1Pair_probeIndep_reverse, not_l1Pair_reciprocity; 0/136 forward failures vs 48/136 reverse failures on 1 <= q <= 8, |p| <= 8), retiring reciprocity_terms as NEEDED DER-14600. Supplying presentation-observation reciprocity (Reciprocity in WitnessedDifference.TwoMoves) prices the symmetry of mutual probe independence across presentation and observation roles.",
+  "statement_sha256": "3711fc446d4b373c0fde2de1cfad3ca1b83ec233d3c7d18d6a59356ba55cd5ec",
+  "status_detail": "PRICED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "probe-reciprocity",
+      "role": "primary",
+      "statement_sha256": "3711fc446d4b373c0fde2de1cfad3ca1b83ec233d3c7d18d6a59356ba55cd5ec",
+      "system": "MSC2020"
+    },
+    {
+      "code": "46",
+      "key": "functional-analysis",
+      "label": "Functional analysis",
+      "review_slug": "probe-reciprocity",
+      "role": "secondary",
+      "statement_sha256": "3711fc446d4b373c0fde2de1cfad3ca1b83ec233d3c7d18d6a59356ba55cd5ec",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The forward comparison can hold with the reverse false. The symmetric relation is an additional term on this base.",
+    "reviewed_statement_sha256": "3711fc446d4b373c0fde2de1cfad3ca1b83ec233d3c7d18d6a59356ba55cd5ec",
+    "slug": "probe-reciprocity",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Presentation-Observation Reciprocity Admission Bridge (Move 1)"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-14502::motivates_bridge::OWE-28",
+  "edge_terms_docs": [],
+  "from_id": "DER-14502",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Establishes unrestrictedGluing_on_signFamilies_iff_wlem and the 5-element Fork5 Heyting separation, retiring holonomy_root_choice_terms as PRICED (WLEM / DER-14502) while leaving sufficiency on arbitrary HFamily open.",
+  "note_sha256": "50cb29b20fdbdea2ef5ab76909eb650745f30b02a70dee961610807cea833a9e",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-28"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12610::derives::DER-15031",
+  "edge_terms_docs": [],
+  "from_id": "DER-12610",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports WitnessedDifference.CausalOrder for rational boosts, threeFifthsBoost, and null coordinates.",
+  "note_sha256": "b4a88b93593f5478e11f4b9d7046de7c809b9e87a4b984d1a5984fe927ee95a3",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-15031"
+}

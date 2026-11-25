@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-384",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Lean core supplies finite vertex types, typed paths and the host logic for the constructive rational quotient.",
+  "note_sha256": "05c9b4d217e2bdc5459f1b192247d6bc77aabe22c04a04de171498e4ca38ad94",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-384"
+}

@@ -1,0 +1,105 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/TriangleNegativeMass.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.TriangleNegativeMass",
+      "receipt_path": "dag/derivations/03_finite_obstruction/triangle_negative_mass/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "93108e493757f282c9a10f15c9cff8d6c19adf315407c107472c367d4633f7b7",
+      "theorems": [
+        "class_counts",
+        "class_lower_bound",
+        "canonical_full_reports",
+        "canonical_cost",
+        "lower_bound",
+        "triangle_negative_mass_minimum",
+        "bound_closed_form",
+        "bound_zero_iff",
+        "three_quarters_triangle"
+      ]
+    },
+    {
+      "bound_sha256": "f044194929f3294013a8e41998fa0470f63cbffc9cd70a24daf37bbabb921181",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_triangle_negative_mass.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_triangle_negative_mass"
+    },
+    {
+      "content_sha256": "4f47b1bf34ba7160ef02e57d0fedec2fbac3e26d666823e9441e85a94b59b0aa",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/triangle_negative_mass/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "TRIANGLE-NEGATIVE-MASS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9166",
+  "incoming_edge_ids": [
+    "EDGE::DER-9160::derives::DER-9166",
+    "EDGE::OWE-01::supplies_terms::DER-9166"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust target checks that the eight-cell constraint system has rank seven with kernel abc, then minimizes the convex piecewise-linear negative mass over that whole solution line at its integer breakpoints on all 4,355 instances with d at most 10. It compares the minimum with the formula and its zero set with the DER-9160 criterion, and checks the (3,3,3,4) entries, a second minimizer and a non-minimizing point."
+  },
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N08",
+    "RT-03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For three supplied binary edge tables with uniform singles and disagreement numerators p, q, r over d, the minimum negative mass of a normalized signed joint is max(0, p+q+r-2d, p-q-r, q-p-r, r-p-q)/(2d). The lower bound uses only the total and the three disagreement counts; splitting each antipodal class mass equally attains it. The report p=q=r=3, d=4 costs 1/8. Rust independently minimizes over the whole one-parameter solution line on 4,355 instances.",
+  "statement_sha256": "009422aa2d03ab814c930faaaf6223d06015cbbd44c2f85a52582e4e8bcb3f0c",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "exact-minimum-negative-mass-for-binary-triangle-extensions",
+      "role": "primary",
+      "statement_sha256": "009422aa2d03ab814c930faaaf6223d06015cbbd44c2f85a52582e4e8bcb3f0c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "exact-minimum-negative-mass-for-binary-triangle-extensions",
+      "role": "secondary",
+      "statement_sha256": "009422aa2d03ab814c930faaaf6223d06015cbbd44c2f85a52582e4e8bcb3f0c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "exact-minimum-negative-mass-for-binary-triangle-extensions",
+      "role": "secondary",
+      "statement_sha256": "009422aa2d03ab814c930faaaf6223d06015cbbd44c2f85a52582e4e8bcb3f0c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The largest triangle or total disagreement excess gives the signed lower bound at the declared scale. Equal splitting within each antipodal class attains it.",
+    "reviewed_statement_sha256": "009422aa2d03ab814c930faaaf6223d06015cbbd44c2f85a52582e4e8bcb3f0c",
+    "slug": "exact-minimum-negative-mass-for-binary-triangle-extensions",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Exact negative mass of a triangle"
+}

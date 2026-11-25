@@ -1,0 +1,108 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/H3DischargeSeventh.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.H3DischargeSeventh",
+      "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_seventh.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "453d7aa1a5feb63447b817f3893772db06cf2b02d850db4dbd1b040d6206ca8f",
+      "theorems": [
+        "empty_size",
+        "state_size",
+        "size_step",
+        "first_change_adds_term",
+        "size_reach",
+        "Reach.trans",
+        "add_eq_zero",
+        "reach_empty_iff",
+        "reach_add_terms_at",
+        "reach_add_asserts",
+        "pos_add_right",
+        "length_eq_gap",
+        "added_gap",
+        "reach_from_empty",
+        "fewest_changes7_has_term",
+        "fewest_from_empty",
+        "fewest_changes7",
+        "zero_terms_only_empty",
+        "no_asserts_from_empty",
+        "rename",
+        "compare_one_term"
+      ]
+    },
+    {
+      "bound_sha256": "6d8da85f08ff3504fbbebb996aa72acca98f55481d0daebc32f8d430f24e3206",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/tests/h3_discharge_seventh.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:h3_discharge_seventh"
+    },
+    {
+      "content_sha256": "855d6a48b17eb515f63220c17c7fc7a785648abff3bce644e813b3446e3847c4",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9309_seventh.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "H3-SEVENTH-FEWEST-CHANGES",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9309",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9309"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_seventh."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9309::motivates_bridge::OWE-5006"
+  ],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On the seventh pin carrier restricted to changes that add (the pin also removes and identifies), the fewest changes from the empty state to a state of n terms and m assertions, when m is 0 or n is positive, equal n plus m, and one rename leaves that size. Task: reach a counted state from the empty state, or add n terms and m assertions from a state that already has a term. Comparison class: adding a term, and adding an assertion only when a term is already present. Cost: the number of those changes. Historical helper declarations are not restated one by one.",
+  "statement_sha256": "f50e61797ff73bbe796735dc4817bf8bc23cd308c31bbd3b6b25cfaa9279b7e1",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "least-addition-only-length-for-a-counted-seventh-state",
+      "role": "primary",
+      "statement_sha256": "f50e61797ff73bbe796735dc4817bf8bc23cd308c31bbd3b6b25cfaa9279b7e1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "least-addition-only-length-for-a-counted-seventh-state",
+      "role": "secondary",
+      "statement_sha256": "f50e61797ff73bbe796735dc4817bf8bc23cd308c31bbd3b6b25cfaa9279b7e1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Append terms then assertions to obtain the target at n plus m. The lower bound and reach statements quantify over the addition-only carrier.",
+    "reviewed_statement_sha256": "f50e61797ff73bbe796735dc4817bf8bc23cd308c31bbd3b6b25cfaa9279b7e1",
+    "slug": "least-addition-only-length-for-a-counted-seventh-state",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Fewest changes equal the counted size"
+}

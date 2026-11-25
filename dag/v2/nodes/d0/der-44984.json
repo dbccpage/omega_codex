@@ -1,0 +1,146 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Computation/ReplacementCostAndReversalBarrier.lean",
+      "kind": "lean_decl",
+      "module": "Computation.ReplacementCostAndReversalBarrier",
+      "receipt_path": "dag/derivations/29_computation/evidence/lean_receipts/computation_replacement_cost_and_reversal_barrier_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "8e027e800dd43a4791501cf31d15a8d7ced0f9ba62ea3c22b1a638b1ed8f3d28",
+      "theorems": [
+        "singleEdge_support_vs_count",
+        "supportDeriv_sound",
+        "supportDeriv_refutation_sound",
+        "countDeriv_sound",
+        "countDeriv_refutation_sound",
+        "supportDeriv_local",
+        "singleEdge_two_system_fixture",
+        "supportDeriv_hyperforest_le3_trivial",
+        "fano_support_refutation",
+        "empty_context_counts",
+        "chain_route",
+        "hub_flip_cost",
+        "hub_sum",
+        "star_peak",
+        "totalDefect_append",
+        "chainAssembly_length",
+        "chainPoleVal_complement",
+        "cbp0",
+        "cbp1",
+        "cbp2",
+        "cbp3",
+        "cbp4",
+        "cbp5",
+        "cbp6",
+        "cbp7",
+        "cbp8",
+        "length_filter_cons",
+        "blockDefect_eq_bits",
+        "chainBlockPort_mod",
+        "blockBits_chainPoleVal",
+        "flipWalk_trans",
+        "flipOnePort_blockLocalState",
+        "blockLocalState_zero_eq",
+        "blockLocalState_full_eq",
+        "blockBits_blockLocalState_other",
+        "blockBits_blockLocalState_self",
+        "chainDefect_of_blockLocalState",
+        "chainStageState_defect_le_two",
+        "chainStageState_sweep",
+        "chain_reversal_peak_le_two",
+        "cross_edge_has_defect",
+        "list_filter_len_finRange",
+        "graphDefect_ge_cutSize",
+        "vertexCount_step_le_one",
+        "graph_discrete_ivt",
+        "graph_expander_reversal_barrier",
+        "petersen_3regular",
+        "petersenBisectionCheck_true",
+        "maskToFin10_fin10ToMask",
+        "petersen_bisection_ge_five",
+        "petersen_reversal_barrier"
+      ]
+    },
+    {
+      "content_sha256": "6fe53952037905f6d37a9f8085bee379d8cafb11dc59a5a8d0f35aa58c92105a",
+      "kind": "local_disk",
+      "path": "dag/derivations/29_computation/der_44984_replacement_cost_and_reversal_barrier.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "370bcdfe4c5cf22ccfd2d33361b60c568c2cf15001f20353267f46e40b952e0b",
+      "kind": "local_disk",
+      "path": "experiments/computation/witnessed_difference_erasure/paper.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "COMP-REPLACEMENT-COST-AND-REVERSAL-BARRIER",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-44984",
+  "incoming_edge_ids": [
+    "EDGE::DER-44979::derives::DER-44984",
+    "EDGE::OWE-01::supplies_terms::DER-44984"
+  ],
+  "layer": "9_COMPUTATION_AND_COMPLEXITY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-44984::derives::DER-44988",
+    "EDGE::DER-44984::derives::DER-44989",
+    "EDGE::DER-44984::motivates_bridge::OWE-51"
+  ],
+  "research_map_refs": [
+    "N01",
+    "N21"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/Computation/ReplacementCostAndReversalBarrier.lean (core-only Lean 4.33.0, 26 public theorems, 3 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): formalizes two explicit local-replacement systems SupportDeriv (Boolean support) and CountDeriv (natural-number weights, positive on satisfying assignments; repeated projection can overcount) with declared peakArity and totalEntries cost measures (supportDeriv_sound, supportDeriv_refutation_sound, countDeriv_sound, countDeriv_refutation_sound, supportDeriv_local), separates them on single-edge NAE(0,1,2) (flat true vs (1,2,2,1) at peakArity 3 and totalEntries 12, singleEdge_support_vs_count, singleEdge_two_system_fixture), lifts DER-44979 hyperforest transparency into SupportDeriv blindness on any 3 non-edge boundary ports (supportDeriv_hyperforest_le3_trivial), and refutes fanoComplete at peakArity 7 and totalEntries 599 (fano_support_refutation). Checks all 5 Review526 witnesses (empty_context_counts, chain_route, hub_flip_cost, hub_sum, star_peak), upgrades all-length t-copy chain gluing to an inductive theorem for every t : Nat with simultaneous defect <= 2 (chain_reversal_peak_le_two), and establishes the bounded-degree graph/expander single-port reversal defect barrier (cross_edge_has_defect, graphDefect_ge_cutSize, graph_discrete_ivt, graph_expander_reversal_barrier), instantiated on the 3-regular Petersen graph (10 vertices, 15 edges, 150 reports, max occurrence degree <= 9, exhaustive bisection >= 5 over all 1024 cuts, forcing >= 5 simultaneous defects vs the 15-block chain's <= 2, petersen_3regular, petersen_bisection_ge_five, petersen_reversal_barrier). Scope: charges local table-replacement and single-flip reconfiguration costs without settling OWE-51.",
+  "statement_sha256": "500033fd804bae71cbac9e8e160a4a56b167c54fac0bd7883cfcac455a80138e",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q25",
+      "key": "computational-complexity",
+      "label": "Analysis of algorithms and problem complexity",
+      "review_slug": "support-and-count-derivation-costs-and-single-flip-reversal-barrier",
+      "role": "primary",
+      "statement_sha256": "500033fd804bae71cbac9e8e160a4a56b167c54fac0bd7883cfcac455a80138e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "support-and-count-derivation-costs-and-single-flip-reversal-barrier",
+      "role": "secondary",
+      "statement_sha256": "500033fd804bae71cbac9e8e160a4a56b167c54fac0bd7883cfcac455a80138e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "support-and-count-derivation-costs-and-single-flip-reversal-barrier",
+      "role": "secondary",
+      "statement_sha256": "500033fd804bae71cbac9e8e160a4a56b167c54fac0bd7883cfcac455a80138e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Support and weighted replacement use their declared peak arity and entry costs. The bounded-degree reversal compares simultaneous defects for single-port flips in the fixed graph construction.",
+    "reviewed_statement_sha256": "500033fd804bae71cbac9e8e160a4a56b167c54fac0bd7883cfcac455a80138e",
+    "slug": "support-and-count-derivation-costs-and-single-flip-reversal-barrier",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Local-Replacement Cost Systems (SupportDeriv vs CountDeriv) and Bounded-Degree Graph Reversal Defect Barrier"
+}

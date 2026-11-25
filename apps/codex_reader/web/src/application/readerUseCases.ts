@@ -2,6 +2,7 @@ import type {
   AuthPort,
   CatalogQueryPort,
   ChatPort,
+  DagV2Port,
   PreferencesPort,
   SourceBlobPort,
 } from "../domain/ports";
@@ -36,6 +37,7 @@ export interface ReaderUseCases {
   readonly listWallAssets: CatalogQueryPort["listWallAssets"];
   readonly getStatusBreakdown: CatalogQueryPort["getStatusBreakdown"];
   readonly chat: ChatPort;
+  readonly dagV2: DagV2Port;
 }
 
 export function createReaderUseCases(deps: {
@@ -44,6 +46,7 @@ export function createReaderUseCases(deps: {
   catalog: CatalogQueryPort;
   blobs: SourceBlobPort;
   chat: ChatPort;
+  dagV2: DagV2Port;
 }): ReaderUseCases {
   return {
     auth: deps.auth,
@@ -70,5 +73,6 @@ export function createReaderUseCases(deps: {
     listWallAssets: () => deps.catalog.listWallAssets(),
     getStatusBreakdown: () => deps.catalog.getStatusBreakdown(),
     chat: deps.chat,
+    dagV2: deps.dagV2,
   };
 }

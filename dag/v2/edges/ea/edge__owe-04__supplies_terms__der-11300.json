@@ -1,0 +1,16 @@
+{
+  "edge_id": "EDGE::OWE-04::supplies_terms::DER-11300",
+  "edge_terms_docs": [],
+  "from_id": "OWE-04",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "The cost statement goes through Cost3 of DER-97, booked against carrier multiplicity and step histories.",
+  "note_sha256": "e3fe2d2e25966541626df273dc2e1df0c20414ea779f887ac3a9ceca1d9b82a1",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "M1_carrier_multiplicity",
+    "M3_step_history_dynamics"
+  ],
+  "to_id": "DER-11300"
+}

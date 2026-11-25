@@ -1,0 +1,60 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6368",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6368",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-6368"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): C047-C050 'exact' checkers import reference_solver code; specs promise Rust checkers on core_kernel, core_category_theory or rewriting crates; none ship here. Legacy source: workflows/tasks/certified_challenges/c047..c050/judge_packet/exact_checker.py imports; each CHALLENGE.md section 6. Listed in the legacy claim map legacy_2026-11-10/PFP-49.map.json as PFP-49/exact-checkers-share-reference; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "6a340ba20ebdb581797bfc2bc990f5382d1ee3471172107b7f474bdb89306735",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "certified-challenge-exact-checkers-reuse-reference-source",
+      "role": "primary",
+      "statement_sha256": "6a340ba20ebdb581797bfc2bc990f5382d1ee3471172107b7f474bdb89306735",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "certified-challenge-exact-checkers-reuse-reference-source",
+      "role": "secondary",
+      "statement_sha256": "6a340ba20ebdb581797bfc2bc990f5382d1ee3471172107b7f474bdb89306735",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The four packet checkers import the reference implementation. The source audit compares those imports with the advertised independent Rust checks.",
+    "reviewed_statement_sha256": "6a340ba20ebdb581797bfc2bc990f5382d1ee3471172107b7f474bdb89306735",
+    "slug": "certified-challenge-exact-checkers-reuse-reference-source",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "C047-C050 'exact' checkers import reference_solver code; specs promise Rust checkers on core_kernel, …"
+}

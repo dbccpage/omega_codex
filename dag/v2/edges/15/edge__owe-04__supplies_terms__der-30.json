@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-04::supplies_terms::DER-30",
+  "edge_terms_docs": [],
+  "from_id": "OWE-04",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Uses M1 carrier multiplicity (3-vertex triangle Delta^2 and 4-vertex tetrahedron Delta^3)",
+  "note_sha256": "643c30fd832628658f37388b0d5366fe502b992f352528e0acd0d4376c00bce8",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "M1_carrier_multiplicity"
+  ],
+  "to_id": "DER-30"
+}

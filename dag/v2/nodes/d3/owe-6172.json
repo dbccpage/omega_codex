@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6172",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6172",
+  "incoming_edge_ids": [
+    "EDGE::DER-250::motivates_bridge::OWE-6172",
+    "EDGE::DER-36172::extends_to::OWE-6172",
+    "EDGE::OWE-3000::supplies_terms::OWE-6172"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-36172. Recovered claim (low value): Any Q preserved by every passage event equals its genesis value on all reachable states (passage_charge_genesis/const); occDistinct is such a Q and fails at dupState, so dupState is unreachable. Legacy source: research/conservation_ladder/lean/ResearchConservationLadder/Reachable.lean:dupState_unreachable. Listed in the legacy claim map legacy_2026-11-09/L57-research-03.map.json as L57-research-03/reachable-invariant-nogo; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ec15bb7214215b88a08a1d3c30851a546a681299080e522087a78e4093594f3a",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "passage-invariant-persistence-and-duplicate-state-exclusion",
+      "role": "primary",
+      "statement_sha256": "ec15bb7214215b88a08a1d3c30851a546a681299080e522087a78e4093594f3a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "passage-invariant-persistence-and-duplicate-state-exclusion",
+      "role": "secondary",
+      "statement_sha256": "ec15bb7214215b88a08a1d3c30851a546a681299080e522087a78e4093594f3a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-36172",
+      "edge_note_sha256": "c548ea490857867c794c60475d050ad79712c78baf215da0a30debae19c79bb3",
+      "statement_sha256": "5491b8716c60d8d1126c85195d2a57b9067d5236360657acbe2ed87f264e5522"
+    },
+    "rationale": "A quantity preserved by every event equals its genesis value on reachable states. The duplicate fixture violates the occurrence-distinctness invariant.",
+    "reviewed_statement_sha256": "ec15bb7214215b88a08a1d3c30851a546a681299080e522087a78e4093594f3a",
+    "slug": "passage-invariant-persistence-and-duplicate-state-exclusion",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Any Q preserved by every passage event equals its genesis value on all reachable states …"
+}

@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6169",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6169",
+  "incoming_edge_ids": [
+    "EDGE::DER-126::motivates_bridge::OWE-6169",
+    "EDGE::OWE-3000::supplies_terms::OWE-6169"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Thread space carries product-of-discrete topology, totally disconnected, not an interval/circle: declared only, not shown. Legacy source: research/coherent_process_limits/CLAIMS.md:CL-CP-11. Listed in the legacy claim map legacy_2026-11-09/L57-research-03.map.json as L57-research-03/thread-topology-declared; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "e41da45441d4027e88e3a3fa7bb26650a8e76ccc7c39183e7dd3c220fe1dfd69",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "54",
+      "key": "topology",
+      "label": "General topology",
+      "review_slug": "declared-product-of-discrete-thread-topology",
+      "role": "primary",
+      "statement_sha256": "e41da45441d4027e88e3a3fa7bb26650a8e76ccc7c39183e7dd3c220fe1dfd69",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "declared-product-of-discrete-thread-topology",
+      "role": "secondary",
+      "statement_sha256": "e41da45441d4027e88e3a3fa7bb26650a8e76ccc7c39183e7dd3c220fe1dfd69",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "With discrete coordinates, a clopen coordinate cylinder separates any two distinct threads. The source declares this topology on its thread space. The term does not supply actual realization of compatible threads.",
+    "reviewed_statement_sha256": "e41da45441d4027e88e3a3fa7bb26650a8e76ccc7c39183e7dd3c220fe1dfd69",
+    "slug": "declared-product-of-discrete-thread-topology",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Thread space carries product-of-discrete topology, totally disconnected, not an interval/circle: declared …"
+}

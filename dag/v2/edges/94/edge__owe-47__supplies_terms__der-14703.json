@@ -1,0 +1,16 @@
+{
+  "edge_id": "EDGE::OWE-47::supplies_terms::DER-14703",
+  "edge_terms_docs": [],
+  "from_id": "OWE-47",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Supplies dyadic_integer_thread_selection_terms and integer_thread_discrete_topology_terms priced separately by thirdThread and mod3Generator.",
+  "note_sha256": "189d496c625585798d7fc3aa7968fc78151d4ed35d613cc437054f4c0bd76eef",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "dyadic_integer_thread_selection_terms",
+    "integer_thread_discrete_topology_terms"
+  ],
+  "to_id": "DER-14703"
+}

@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "cc33a4c9451ddc0c7faec9c533034c4555b5cf65a4f4f4cb842557fcdbd13873",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/evidence/action_projection_research/astra_proposals.answer.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3992",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3992",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-3992",
+    "EDGE::TFQ-0660::motivates_bridge::OWE-3992"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Three states are minimal for a closure failure with idempotent R; bijective F on {0,1,2} with p=(0,0,1) fails. Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/astra_proposals.answer.md (sha256 cc33a4c9451d), Proposal 1, section 3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "8fc75b9aa62c2daf1988bf2584fc5d2a4b5d036cbb65bca1fc73e13055f1fa53",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "minimum-three-state-bijective-report-closure-failure",
+      "role": "primary",
+      "statement_sha256": "8fc75b9aa62c2daf1988bf2584fc5d2a4b5d036cbb65bca1fc73e13055f1fa53",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "minimum-three-state-bijective-report-closure-failure",
+      "role": "secondary",
+      "statement_sha256": "8fc75b9aa62c2daf1988bf2584fc5d2a4b5d036cbb65bca1fc73e13055f1fa53",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "minimum-three-state-bijective-report-closure-failure",
+      "role": "secondary",
+      "statement_sha256": "8fc75b9aa62c2daf1988bf2584fc5d2a4b5d036cbb65bca1fc73e13055f1fa53",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "For an idempotent report reconstruction and a deterministic bijective update, a three-element carrier permits a split of one report fibre. At at most two states every report is constant or injective.",
+    "reviewed_statement_sha256": "8fc75b9aa62c2daf1988bf2584fc5d2a4b5d036cbb65bca1fc73e13055f1fa53",
+    "slug": "minimum-three-state-bijective-report-closure-failure",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Three states are minimal for a closure failure with idempotent R; bijective F on {0,1,2} with p=(0,0,1) fails."
+}

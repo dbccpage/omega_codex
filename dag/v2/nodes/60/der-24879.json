@@ -1,0 +1,86 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwo/SourceResults.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwo.SourceResults",
+      "receipt_path": "dag/derivations/integration/grade_two_agent_5/SourceResults.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d67e374f84104e7c31ed7ce76dcbdc8c434aefa1896da73e47fea7520a4ac843",
+      "theorems": [
+        "toZero",
+        "scale",
+        "interval_confluence",
+        "equivalence_at_scale"
+      ]
+    },
+    {
+      "content_sha256": "3ab819a65e809fe4b2ce1d4d7851adfe37fc01a5f3b509c81900efbbca1db218",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_two_agent_5/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5d38a734a1c0e373a357dbf4d58969ea8d5df5ac7a4c2c13b2711859a1a6919e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "INTAKE-RESULT-4879",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24879",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24879"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24879::extends_to::OWE-4879"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The supplied step (k,i+1)→(k,i) reaches (k,0). Every reduction preserves k. Two descendants join at zero, and rewrite equivalence holds exactly within one scale.",
+  "statement_sha256": "416d46e8b96016eefc1504611f8ed45b71ae8ea6bf6d1516e2eeb77a0ab15e7c",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "interval-contraction-normal-form-and-scale-equivalence",
+      "role": "primary",
+      "statement_sha256": "416d46e8b96016eefc1504611f8ed45b71ae8ea6bf6d1516e2eeb77a0ab15e7c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "interval-contraction-normal-form-and-scale-equivalence",
+      "role": "secondary",
+      "statement_sha256": "416d46e8b96016eefc1504611f8ed45b71ae8ea6bf6d1516e2eeb77a0ab15e7c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Every step keeps the scale while reducing the index. Descendants join at zero and equivalence holds exactly at equal scale.",
+    "reviewed_statement_sha256": "416d46e8b96016eefc1504611f8ed45b71ae8ea6bf6d1516e2eeb77a0ab15e7c",
+    "slug": "interval-contraction-normal-form-and-scale-equivalence",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The supplied step (k,i+1)→(k,i) reaches (k,0)"
+}

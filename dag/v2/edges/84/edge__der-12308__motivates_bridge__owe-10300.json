@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12308::motivates_bridge::OWE-10300",
+  "edge_terms_docs": [],
+  "from_id": "DER-12308",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "qStar satisfies OWE-10300 outer mixing weight keeping and inner M-covariance while failing q(1, 1) = q(1, 0) + q(0, 1); full DER-11040 conflicts with OWE-10300.",
+  "note_sha256": "13a0377f0053d756eefa4381fdbf84d9d5231e9233e4898dbe93f2b4841a4234",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-10300"
+}

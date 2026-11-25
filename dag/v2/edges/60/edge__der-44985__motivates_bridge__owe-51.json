@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-44985::motivates_bridge::OWE-51",
+  "edge_terms_docs": [],
+  "from_id": "DER-44985",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Characterizes PEqualsNP via second-end erasure (0 axioms), separates admitted grammar from output-length run charge, and splits Fano lift recognition from swap-equivariant selection without settling OWE-51.",
+  "note_sha256": "65cd18f82a1586135f733ec85d81eb93fb9afc6f8a465a3c71e5720f8f5c70ad",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-51"
+}

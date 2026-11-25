@@ -1,0 +1,76 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "4e5e21ae939251b35a3c9ee3865b04834ce043cf842b81a61ab74c803f44a8fe",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10517_paper003_bell.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "CW-M04-UNPORTED",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8011",
+  "incoming_edge_ids": [
+    "EDGE::DER-200::motivates_bridge::OWE-8011",
+    "EDGE::OWE-01::supplies_terms::OWE-8011"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Source modules that use a choice principle or an external analysis library are not ported. The finite Bool and Nat shadows checked here do not restate the CHSH repair floor at DER-200, the contextual-fraction certificates at DER-201, or the fibre minimum at DER-153.",
+  "statement_sha256": "e9ab8070bafa593f326f9cddde4147f0ed8c37913813e6c7fbbef999a7e748c8",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "bell-analysis-and-choice-module-port",
+      "role": "primary",
+      "statement_sha256": "e9ab8070bafa593f326f9cddde4147f0ed8c37913813e6c7fbbef999a7e748c8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "bell-analysis-and-choice-module-port",
+      "role": "secondary",
+      "statement_sha256": "e9ab8070bafa593f326f9cddde4147f0ed8c37913813e6c7fbbef999a7e748c8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "46",
+      "key": "functional-analysis",
+      "label": "Functional analysis",
+      "review_slug": "bell-analysis-and-choice-module-port",
+      "role": "secondary",
+      "statement_sha256": "e9ab8070bafa593f326f9cddde4147f0ed8c37913813e6c7fbbef999a7e748c8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The source modules requiring choice or analysis still need a port. Separate registrations cover the finite repair and fibre results.",
+    "reviewed_statement_sha256": "e9ab8070bafa593f326f9cddde4147f0ed8c37913813e6c7fbbef999a7e748c8",
+    "slug": "bell-analysis-and-choice-module-port",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Choice-bearing source proofs stay unported"
+}

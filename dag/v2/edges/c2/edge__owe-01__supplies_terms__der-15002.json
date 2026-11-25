@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-15002",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Supplies Lean 4.33.0 core host types, ordered-field arithmetic, propext, and Quot.sound for linear-action phase cancellation bounds.",
+  "note_sha256": "9148de8b8c1da9c37e33f128e7006c2d48621279282119b54046c3ef2b20477e",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-15002"
+}

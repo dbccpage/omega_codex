@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::OWE-10706::motivates_bridge::OWE-46",
+  "edge_terms_docs": [],
+  "from_id": "OWE-10706",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The smooth tier of any limit needs the real-analysis host of OWE-46.",
+  "note_sha256": "6f894378440af5287e57c1d3fc5fa0353dee91b22deb1a5a5797b50d6be6eb7d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-46"
+}

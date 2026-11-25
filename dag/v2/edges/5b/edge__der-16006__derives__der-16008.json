@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16006::derives::DER-16008",
+  "edge_terms_docs": [],
+  "from_id": "DER-16006",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "DER-16008 derives from DER-16006.",
+  "note_sha256": "31446101a5235e22d94a33963552e342d72fee2ed14b530d99e664b1935a563b",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-16008"
+}

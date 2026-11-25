@@ -1,0 +1,87 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "dfbee33883b81f80257637c8cbe63de1308937bea6d5ad99beca003fc9e5fb98",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_snf_retirement_m3"
+    },
+    {
+      "content_sha256": "361d1b4828866c6bdd9c3d96fba652dc20071969a75c71787ac55e3a615be6fd",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "28b36aab9faf7fb9d511057986bd09ff8a6c791adc6796761a7833334f7bf36f",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "28dbcca91c6b91d520bfaa720c9a7ac1eb2b1fde5fbcc892f58caf46ac899d30",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/passage_and_face_matches.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "SNF-M3-AONF-REFUSAL",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "snf_retirement_intake_2026_11_17"
+  ],
+  "id": "OWE-7103",
+  "incoming_edge_ids": [
+    "EDGE::DER-250::extends_to::OWE-7103",
+    "EDGE::OWE-7999::supplies_terms::OWE-7103"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.refusal_inert_terminal_absorbing, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. refusal_object_inert preserves the five object fields, refusal_not_terminal preserves the halt bit, and terminal_absorbing fixes every successor after halt. Discharged by DER-250.",
+  "statement_sha256": "c59c41226085a0389419fe3448f97657fd8f15e4d1afffdba6f7e61e5b45e774",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "refusal-inertness-and-terminal-absorption",
+      "role": "primary",
+      "statement_sha256": "c59c41226085a0389419fe3448f97657fd8f15e4d1afffdba6f7e61e5b45e774",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "refusal-inertness-and-terminal-absorption",
+      "role": "secondary",
+      "statement_sha256": "c59c41226085a0389419fe3448f97657fd8f15e4d1afffdba6f7e61e5b45e774",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-250",
+      "edge_note_sha256": "331012815497ef8d92b6d3e36c9314a3bad27eb3449677f52184ae1f5abe298b",
+      "statement_sha256": "104112c9cbfc258209d1537d84935dcc27899b91ccb545f9dd9d24ebd92ebe89"
+    },
+    "rationale": "Refusal preserves the object fields and halt bit. A terminal state is fixed by the next event.",
+    "reviewed_statement_sha256": "c59c41226085a0389419fe3448f97657fd8f15e4d1afffdba6f7e61e5b45e774",
+    "slug": "refusal-inertness-and-terminal-absorption",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Open AONF obligation on an inert refusal"
+}

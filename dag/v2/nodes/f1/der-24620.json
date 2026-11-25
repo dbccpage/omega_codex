@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwo/Transport.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwo.Transport",
+      "receipt_path": "dag/derivations/integration/grade_two_agent_5/Transport.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "328549b86da54e8adbe409b9f79b2865a15f27d4ed54644eaa8990fab9b42798",
+      "theorems": [
+        "related_zero"
+      ]
+    },
+    {
+      "content_sha256": "3ab819a65e809fe4b2ce1d4d7851adfe37fc01a5f3b509c81900efbbca1db218",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_two_agent_5/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a36be8a268d52ae6a285dc6bb261be7c72be0669c3d36926513eb1491ee8691d",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/CohomologyClass.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "projection-of-terms",
+  "code": "INTAKE-RESULT-4620",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24620",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24620"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24620::extends_to::OWE-4620"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Index the four faces in order DCB, DCA, DBA, CBA. Subtracting the zero tuple pointwise leaves the curvature tuple, so the same permitted 1-cochain witnesses both image conditions.",
+  "statement_sha256": "f4a1d2223ac77f967b75728bdba39f290aa9a934b450137afda9962517873b23",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "relation-to-zero-is-the-same-curvature-coboundary-test",
+      "role": "primary",
+      "statement_sha256": "f4a1d2223ac77f967b75728bdba39f290aa9a934b450137afda9962517873b23",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Subtracting the zero tuple leaves curvature itself on the four ordered faces. Both tests use the same permitted cochain.",
+    "reviewed_statement_sha256": "f4a1d2223ac77f967b75728bdba39f290aa9a934b450137afda9962517873b23",
+    "slug": "relation-to-zero-is-the-same-curvature-coboundary-test",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Index the four faces in order DCB, DCA, DBA, CBA"
+}

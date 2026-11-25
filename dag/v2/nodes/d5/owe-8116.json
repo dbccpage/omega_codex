@@ -1,0 +1,49 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "155085af828d7677955ff1dc71dee2eea0f71d50ed84f7ec81b057ed708661f2",
+      "kind": "local_disk",
+      "path": "atlas/archive/100_lggr/030_lggr_iii_epk_gtla_overlay/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "catalogue-record",
+  "code": "LGGR-PAPER-III",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8116",
+  "incoming_edge_ids": [
+    "EDGE::DER-16001::extends_to::OWE-8116",
+    "EDGE::OWE-01::supplies_terms::OWE-8116"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-PIII"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Preserved byte-locked archive package for Paper III (030_lggr_iii_epk_gtla_overlay), containing 53 files and 33 source claims retained as unverified historical source records.",
+  "statement_sha256": "3137eca3aef00f866a2b5a183990c5c77279ff2da55a989f2382cf56b0ab310e",
+  "status_detail": "ARCHIVED_UNREPLAYED_PAPER",
+  "subjects": [],
+  "taxonomy_review": {
+    "rationale": "The node registers a byte-preserved paper package containing historical source claims. The subjects of particular claims belong to their own records.",
+    "reviewed_statement_sha256": "3137eca3aef00f866a2b5a183990c5c77279ff2da55a989f2382cf56b0ab310e",
+    "slug": "lggr-iii-epk-gtla-overlay",
+    "status": "CURRENT",
+    "topic_review": "reviewed-catalogue-record"
+  },
+  "title": "Archived Paper Package III: 030_lggr_iii_epk_gtla_overlay"
+}

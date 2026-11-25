@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/CochainArithmetic.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.CochainArithmetic",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/CochainArithmetic.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "cf2bb4ee9ce93cc546add31db4d96e332305bf46f0380774b60bdbcf1800d3ac",
+      "theorems": [
+        "coboundary_nilpotent"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6fe043d3096d4b03b5bcb575feb37dd7cd4d4898f7799d7205bdef1fb7aafcb7",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Level17HodgeDecomposition.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "INTAKE-RESULT-4362",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24362",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24362"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24362::extends_to::OWE-4362"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "d1 o d0 = 0 for the toy complex d0(v1,v2)=(v2-v1, v1-v2, 0), d1 = e1+e2+e3 (coboundary_nilpotent).",
+  "statement_sha256": "509f841ab8f3e0f9368b7ccc80db675ec8bc8049375012f29677707f88abf079",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "coboundary-composition-on-two-vertex-example",
+      "role": "primary",
+      "statement_sha256": "509f841ab8f3e0f9368b7ccc80db675ec8bc8049375012f29677707f88abf079",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "coboundary-composition-on-two-vertex-example",
+      "role": "secondary",
+      "statement_sha256": "509f841ab8f3e0f9368b7ccc80db675ec8bc8049375012f29677707f88abf079",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "In the supplied complex the first map gives two opposite entries and a zero, whose sum under the second map vanishes.",
+    "reviewed_statement_sha256": "509f841ab8f3e0f9368b7ccc80db675ec8bc8049375012f29677707f88abf079",
+    "slug": "coboundary-composition-on-two-vertex-example",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "d1 o d0 = 0 for the toy complex d0(v1,v2)=(v2-v1, v1-v2, 0), d1 = e1+e2+e3 (coboundary_nilpotent)"
+}

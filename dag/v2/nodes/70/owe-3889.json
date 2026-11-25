@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3889",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3889",
+  "incoming_edge_ids": [
+    "EDGE::DER-94::motivates_bridge::OWE-3889",
+    "EDGE::OWE-3000::supplies_terms::OWE-3889"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): On the Peres 33 rays over Q(sqrt2) (72 orthogonal pairs, 16 triads), the triad incidence has rank 16, the affine space of frame functions has dimension 17 against 5 for trace-one symmetric forms (excess 12), and an explicit non-quadratic frame function f = 1/3 + z with values in [7/30, 13/30] exists. Listed in the legacy claim map tfqm_pfprust_2026-11-11/qm_rust_dag-0.map.json as qm_rust_dag-0/clifton-kent-peres33-nonquadratic; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "3a724374769b9d60aa2fb55c42d11c613a476d085442b097de5152acfd834b61",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "peres-33-frame-affine-dimension-gap-and-nonquadratic-example",
+      "role": "primary",
+      "statement_sha256": "3a724374769b9d60aa2fb55c42d11c613a476d085442b097de5152acfd834b61",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "peres-33-frame-affine-dimension-gap-and-nonquadratic-example",
+      "role": "secondary",
+      "statement_sha256": "3a724374769b9d60aa2fb55c42d11c613a476d085442b097de5152acfd834b61",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The triad rank and trace-one symmetric-form dimension give a dimension gap. The displayed frame values lie in the stated positive interval.",
+    "reviewed_statement_sha256": "3a724374769b9d60aa2fb55c42d11c613a476d085442b097de5152acfd834b61",
+    "slug": "peres-33-frame-affine-dimension-gap-and-nonquadratic-example",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "On the Peres 33 rays over Q(sqrt2) (72 orthogonal pairs, 16 triads), the triad incidence has rank 16, the …"
+}

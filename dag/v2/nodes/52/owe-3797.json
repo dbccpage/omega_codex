@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3797",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3797",
+  "incoming_edge_ids": [
+    "EDGE::DER-261::motivates_bridge::OWE-3797",
+    "EDGE::OWE-3000::supplies_terms::OWE-3797"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): On 4 Ising sigma anyons with total charge 1, the braid generators are exactly zeta16^-1 S, zeta16^-1 HSH and zeta16^-1 S. They generate a finite group of order 192 (24 projectively, the single-qubit Clifford group with 8 scalars). The group contains S, H and X and does not contain T. The Majorana Jordan-Wigner operators sigma_i = zeta16 (1 - gamma_i gamma_{i+1})/sqrt2, restricted to the even sector, reproduce the generators. Braid relations hold on mixed words with psi and the unit. Listed in the legacy claim map tfqm_pfprust_2026-11-11/gauge_field-0.map.json as gauge_field-0/ising-braid-image-clifford; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "7981ea5c04b4a5f4b6c82f311a8550eacc655c876da92f964184782df20f5a0f",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "four-ising-anyon-braid-clifford-image",
+      "role": "primary",
+      "statement_sha256": "7981ea5c04b4a5f4b6c82f311a8550eacc655c876da92f964184782df20f5a0f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18M15",
+      "key": "ribbon-categories",
+      "label": "Braided monoidal categories and ribbon categories",
+      "review_slug": "four-ising-anyon-braid-clifford-image",
+      "role": "secondary",
+      "statement_sha256": "7981ea5c04b4a5f4b6c82f311a8550eacc655c876da92f964184782df20f5a0f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P65",
+      "key": "quantum-circuits",
+      "label": "Quantum gates",
+      "review_slug": "four-ising-anyon-braid-clifford-image",
+      "role": "secondary",
+      "statement_sha256": "7981ea5c04b4a5f4b6c82f311a8550eacc655c876da92f964184782df20f5a0f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The phase-sensitive braid closure has 192 elements and a projective image of size 24. The even-sector Majorana operators reproduce the generators.",
+    "reviewed_statement_sha256": "7981ea5c04b4a5f4b6c82f311a8550eacc655c876da92f964184782df20f5a0f",
+    "slug": "four-ising-anyon-braid-clifford-image",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "On 4 Ising sigma anyons with total charge 1, the braid generators are exactly zeta16^-1 S, zeta16^-1 HSH …"
+}

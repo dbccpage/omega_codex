@@ -1,0 +1,96 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/H3DischargeSecond.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.H3DischargeSecond",
+      "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_second.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "1720453430b1a7cdbea235b3bd92be57d01292e07a1cf9c48e4688d81396e836",
+      "theorems": [
+        "one_rename_does_not_return",
+        "two_renames_return",
+        "carrying_converse",
+        "size_unchanged_under_swap",
+        "step_image_is_swapped_step",
+        "concrete_size_gap",
+        "fewest_changes_on_step",
+        "split_mono_on_step",
+        "rename_keeps_formula"
+      ]
+    },
+    {
+      "bound_sha256": "84bad194c1f2590ea6b3bd0a8ce6c5d2102fc5d42efbe11b18af377384311168",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/tests/h3_discharge_second.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:h3_discharge_second"
+    },
+    {
+      "content_sha256": "159e222df3a6ee46281a532e36ee9418edc559a812ce13f9caa7ff28faae2126",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9304_second.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "H3-SECOND-CARRYING-CONVERSE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9304",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9304"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_second."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9304::motivates_bridge::OWE-5001"
+  ],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On the second pin carrier, one rename does not return the start and two renames do, and the size is unchanged under the swap. On the concrete step, terms plus assertions minus the size of what is given equals 1, destroyed is 0, and the class count does not fall. The swap keeps that difference. Task: compare that one step with the size of what is given. Comparison class: the concrete state and its one added assertion. Cost: the size difference. Historical helper declarations are not restated one by one.",
+  "statement_sha256": "82b80beb48e89fabf38d7f65b4ba6cb9247b52c0f33943c815d5a6fe242bfd77",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "directed-edge-return-under-two-renames-and-one-step-size-check",
+      "role": "primary",
+      "statement_sha256": "82b80beb48e89fabf38d7f65b4ba6cb9247b52c0f33943c815d5a6fe242bfd77",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "directed-edge-return-under-two-renames-and-one-step-size-check",
+      "role": "secondary",
+      "statement_sha256": "82b80beb48e89fabf38d7f65b4ba6cb9247b52c0f33943c815d5a6fe242bfd77",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "One swap changes the directed edge and two return it. On the concrete step size increases by one and the renamed comparison preserves the difference.",
+    "reviewed_statement_sha256": "82b80beb48e89fabf38d7f65b4ba6cb9247b52c0f33943c815d5a6fe242bfd77",
+    "slug": "directed-edge-return-under-two-renames-and-one-step-size-check",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Carrying converse and one rename on the second carrier"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-263::motivates_bridge::DER-9700",
+  "edge_terms_docs": [],
+  "from_id": "DER-263",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Same QM-020 source: the classical shadow and l1 contraction are the finite side that the l2 completion would extend.",
+  "note_sha256": "c8698ff5350a2886ea898814feed604b6d7f1dc13f223f1167b19fcf2f7aaa29",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9700"
+}

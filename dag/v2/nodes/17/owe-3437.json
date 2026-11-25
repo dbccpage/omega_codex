@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "95d8ea763628b04f6f225d5c10afe3092d7c13fdf7438b1c0cf96dd7fb51869a",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/TransportIdentities.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3437",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3437",
+  "incoming_edge_ids": [
+    "EDGE::DER-120::motivates_bridge::OWE-3437",
+    "EDGE::OWE-3000::supplies_terms::OWE-3437"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Compositor 2-cell is associative Read in lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/TransportIdentities.lean (sha256 95d8ea763628), compositor_associativity. A check exists (papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/TransportIdentities.lean:compositor_associativity) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "3a0f7b095b1bb44ad2a383006261051d35f0a3f6d2ef19cba9f413c0a5fa0e97",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "noncommutative-pentagon-residual-identity",
+      "role": "primary",
+      "statement_sha256": "3a0f7b095b1bb44ad2a383006261051d35f0a3f6d2ef19cba9f413c0a5fa0e97",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18N",
+      "key": "higher-categories",
+      "label": "Higher categories and homotopical algebra",
+      "review_slug": "noncommutative-pentagon-residual-identity",
+      "role": "secondary",
+      "statement_sha256": "3a0f7b095b1bb44ad2a383006261051d35f0a3f6d2ef19cba9f413c0a5fa0e97",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The stated product differences sum to the same pentagon residual by distributivity and associativity in the declared ring.",
+    "reviewed_statement_sha256": "3a0f7b095b1bb44ad2a383006261051d35f0a3f6d2ef19cba9f413c0a5fa0e97",
+    "slug": "noncommutative-pentagon-residual-identity",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Compositor 2-cell is associative"
+}

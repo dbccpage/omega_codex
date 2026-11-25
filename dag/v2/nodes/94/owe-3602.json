@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3602",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3602",
+  "incoming_edge_ids": [
+    "EDGE::DER-114::motivates_bridge::OWE-3602",
+    "EDGE::OWE-3000::supplies_terms::OWE-3602"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Declaring face 01+12+23-03 gives d1=(1,1,1,-1), d1 d0=0, d1 c=-3, Gamma2=3; Phi1=Gamma2 on this fixture only, not a general identity; without the face Gamma2=0 but Phi1=3. Legacy source: education/004_oepfp/math/10_finite_qm_certificate_scope.md:Face signs and the limit of repair. Listed in the legacy claim map legacy_2026-11-10/PFP-05.map.json as PFP-05/c4-face-gamma2-equals-phi1-here; main carries only a special case or weaker form (DER-114). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "13b9b46a0ede136602c93e232f2f87cc8ce03423cf9add4f4c56cbd5d7d750af",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "four-cycle-face-curvature-and-repair-cost-comparison",
+      "role": "primary",
+      "statement_sha256": "13b9b46a0ede136602c93e232f2f87cc8ce03423cf9add4f4c56cbd5d7d750af",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "four-cycle-face-curvature-and-repair-cost-comparison",
+      "role": "secondary",
+      "statement_sha256": "13b9b46a0ede136602c93e232f2f87cc8ce03423cf9add4f4c56cbd5d7d750af",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "four-cycle-face-curvature-and-repair-cost-comparison",
+      "role": "secondary",
+      "statement_sha256": "13b9b46a0ede136602c93e232f2f87cc8ce03423cf9add4f4c56cbd5d7d750af",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Adding the designated oriented face makes the curvature readout three. Omitting that face leaves degree-one repair cost three and changes the degree-two result.",
+    "reviewed_statement_sha256": "13b9b46a0ede136602c93e232f2f87cc8ce03423cf9add4f4c56cbd5d7d750af",
+    "slug": "four-cycle-face-curvature-and-repair-cost-comparison",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Declaring face 01+12+23-03 gives d1=(1,1,1,-1), d1 d0=0, d1 c=-3, Gamma2=3; Phi1=Gamma2 on this fixture …"
+}

@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6110",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6110",
+  "incoming_edge_ids": [
+    "EDGE::DER-253::motivates_bridge::OWE-6110",
+    "EDGE::OWE-3000::supplies_terms::OWE-6110"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Pages of a filtered F2 complex: steps lower degree by r and dimension by 1, square to zero, and equal the column-reduction pairs of gap r; page r lists cells in no pair of smaller gap. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/filtered_pages/lean/FilteredPages.lean:pos_steps_recomputed,pos_pages_recomputed. Listed in the legacy claim map legacy_2026-11-10/PFP-30.map.json as PFP-30/filtered-pages-persistence; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "e86fe806a1cc56c6b11b5e9628df9ddb4ce86706f739434b9929bd0ba3aa4f6d",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "filtered-binary-complex-page-steps-and-reduction-pairs",
+      "role": "primary",
+      "statement_sha256": "e86fe806a1cc56c6b11b5e9628df9ddb4ce86706f739434b9929bd0ba3aa4f6d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "filtered-binary-complex-page-steps-and-reduction-pairs",
+      "role": "secondary",
+      "statement_sha256": "e86fe806a1cc56c6b11b5e9628df9ddb4ce86706f739434b9929bd0ba3aa4f6d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The source compares differentials at filtration gap r with persistence reduction pairs. It specifies the surviving cells at each stage.",
+    "reviewed_statement_sha256": "e86fe806a1cc56c6b11b5e9628df9ddb4ce86706f739434b9929bd0ba3aa4f6d",
+    "slug": "filtered-binary-complex-page-steps-and-reduction-pairs",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Pages of a filtered F2 complex: steps lower degree by r and dimension by 1, square to zero, and equal the …"
+}

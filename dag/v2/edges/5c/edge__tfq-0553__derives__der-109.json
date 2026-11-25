@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0553::derives::DER-109",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0553",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Observer resolution kernels; seat counts refine which pairs a family separates.",
+  "note_sha256": "7d0f9cf7247addc3f313f323c6a4e7093d2b48222cfd5c293c1da20c29011416",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-109"
+}

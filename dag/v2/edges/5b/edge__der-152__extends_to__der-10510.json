@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-152::extends_to::DER-10510",
+  "edge_terms_docs": [],
+  "from_id": "DER-152",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Extends the query bound at DER-152 with a Nat error envelope and a capacity gap.",
+  "note_sha256": "94ad5aa9dbac7b9fd8aa8eb7e6bcefe738ae94c39006bf8711a084297fcfde1f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10510"
+}

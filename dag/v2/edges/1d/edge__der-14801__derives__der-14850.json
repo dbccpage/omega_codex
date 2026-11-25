@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-14801::derives::DER-14850",
+  "edge_terms_docs": [],
+  "from_id": "DER-14801",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports WitnessedDifference.TranscriptEvaluatorConverse for cls, closureEval, and cls_merges_mem_true.",
+  "note_sha256": "3e1bd9e1e3770c46c4446353bf09a58571b9c85a751744e9a3f2ca891c5cf3f9",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14850"
+}

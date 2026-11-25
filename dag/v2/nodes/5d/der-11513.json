@@ -1,0 +1,166 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/PhaseKernels/QiMatrixCayley.lean",
+      "kind": "lean_decl",
+      "module": "PhaseKernels.QiMatrixCayley",
+      "receipt_path": "dag/derivations/10_finite_qm_core/phase_kernels/qi_matrix_cayley/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "0dd608cc620a4a0c57549ff267263cadf7aa91989c4800ca197f0040567b8604",
+      "theorems": [
+        "gadd_assoc",
+        "gadd_comm",
+        "gadd_zero",
+        "gzero_add",
+        "gadd_neg",
+        "gneg_add_cancel",
+        "gmul_comm",
+        "gmul_zero",
+        "gzero_mul",
+        "gmul_add",
+        "gadd_mul",
+        "gmul_neg",
+        "gneg_mul",
+        "gneg_neg",
+        "gneg_zero",
+        "gconj_add",
+        "gconj_zero",
+        "gconj_one",
+        "gconj_gi",
+        "gconj_mul_self",
+        "im_zero_of_eq_gconj",
+        "gmul_ginv_cancel",
+        "ginv_gmul_cancel",
+        "gone_ne_gzero",
+        "sumFin_add",
+        "sumFin_mul_left",
+        "sumFin_mul_right",
+        "sumFin_conj",
+        "sumFin_zero",
+        "sumFin_congr",
+        "sumFin_swap",
+        "sumFin_single",
+        "sumFin_single_symm",
+        "sumFin_two_spikes",
+        "matVec_mul",
+        "matVec_one",
+        "matVec_zero",
+        "mmul_assoc",
+        "mone_mul",
+        "mmul_one",
+        "rat_add_eq_zero_of_nonneg",
+        "hermInner_self_eq_zero",
+        "hermInner_selfAdjoint_im_zero",
+        "one_add_ih_injective",
+        "swapIdx_invol",
+        "swapMat_mul",
+        "swapMat_self_inv",
+        "scaleRowMat_mul",
+        "scaleRowMat_inv",
+        "colSpike_mul",
+        "colSpike_sq_zero",
+        "elimCol_inv",
+        "findPivot_spec",
+        "invert_of_injective",
+        "one_add_ih_invertible",
+        "qi_cayley_unitary_and_conserves"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "63693cc1067414a1a42625aa2def8140d9ac61af5610a6ad2751c94a3eb76fa9",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_phase_kernels_m5_extensions.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_phase_kernels_m5_extensions"
+    },
+    {
+      "content_sha256": "989bf1b9f6e3951fa4822c19f8183bdc3ded23c664b1de75b25c20582ce58e4c",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/phase_kernels/qi_matrix_cayley.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "bfe4560aea2eb163f0cd3cad92a0a115951f68ce2128d426dbdbbd536e31c42c",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_finite_qm_core/phase_kernels/der_11510_schrodinger_extensions.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "PHASE-KERNELS-QI-MATRIX-STARALG-AND-CAYLEY-INVERSE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-11513",
+  "incoming_edge_ids": [
+    "EDGE::DER-11507::derives::DER-11513",
+    "EDGE::OWE-01::supplies_terms::DER-11513"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "outgoing_edge_ids": [
+    "EDGE::DER-11513::derives::DER-16211",
+    "EDGE::DER-11513::extends_to::OWE-9504"
+  ],
+  "research_map_refs": [
+    "N20",
+    "N23"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/PhaseKernels/QiMatrixCayley.lean, discharges OWE-9504 in Lean 4.33 core: constructs n x n matrices over Q(i) with conjugate transpose meeting the StarAlg terms of DER-11507, establishes trivial kernel of I + i s H for every self-adjoint H and rational half-step s via v* v + i s v* H v = 0, builds a constructive Gauss-Jordan two-sided inverse over Q(i), and checks unitary Cayley evolution U = (I - i s H)(I + i s H)^(-1) against first-order Euler norm growth.",
+  "statement_sha256": "fc246faabc38259be78340ef9dd9e713c27b5e1f8b2555ba8877dd31f6700750",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "constructive-rational-complex-resolvent-inverse-and-unitary-cayley-step",
+      "role": "primary",
+      "statement_sha256": "fc246faabc38259be78340ef9dd9e713c27b5e1f8b2555ba8877dd31f6700750",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P47",
+      "key": "quantum-channels",
+      "label": "Quantum channels, fidelity",
+      "review_slug": "constructive-rational-complex-resolvent-inverse-and-unitary-cayley-step",
+      "role": "secondary",
+      "statement_sha256": "fc246faabc38259be78340ef9dd9e713c27b5e1f8b2555ba8877dd31f6700750",
+      "system": "MSC2020"
+    },
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "constructive-rational-complex-resolvent-inverse-and-unitary-cayley-step",
+      "role": "secondary",
+      "statement_sha256": "fc246faabc38259be78340ef9dd9e713c27b5e1f8b2555ba8877dd31f6700750",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Self-adjointness gives a trivial resolvent kernel. Gauss-Jordan yields the two-sided inverse and the Cayley transform satisfies the required unitary identities.",
+    "reviewed_statement_sha256": "fc246faabc38259be78340ef9dd9e713c27b5e1f8b2555ba8877dd31f6700750",
+    "slug": "constructive-rational-complex-resolvent-inverse-and-unitary-cayley-step",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Exact n x n Gaussian-Rational Matrix Star-Algebra, Self-Adjoint Resolvent Invertibility, and Unitary Cayley Step"
+}

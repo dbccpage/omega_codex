@@ -1,0 +1,84 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/FiniteGateObligations.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.FiniteGateObligations",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one/FiniteGateObligations.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "aad432ba91bd1372aec8536e68590ebb1b24561815cd4becc7dcb83a132e5a53",
+      "theorems": [
+        "mixed_stalls",
+        "invalid_and_tearing"
+      ]
+    },
+    {
+      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ae143c0e9942f083c10cb45fb511fdd0f434bbae40574d6b0f53647b71979aec",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N018ConstraintLevelRegulationViaMultiChannelObstructionDiagnostics/Lean4/Regulate.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "INTAKE-RESULT-4656",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24656",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24656"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24656::extends_to::OWE-4656"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The cited ordered pair of tearing and descent-violation tags yields RefusedStalled. The pair of invalid-input and tearing tags yields RefusedTearing.",
+  "statement_sha256": "de55f1d7815266ac134ebd0466927f6d87e1b7a99c6ea770e1d5c3a899ab848e",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "different-mixed-tag-lists-yield-different-refusals",
+      "role": "primary",
+      "statement_sha256": "de55f1d7815266ac134ebd0466927f6d87e1b7a99c6ea770e1d5c3a899ab848e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "different-mixed-tag-lists-yield-different-refusals",
+      "role": "secondary",
+      "statement_sha256": "de55f1d7815266ac134ebd0466927f6d87e1b7a99c6ea770e1d5c3a899ab848e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The first named mixed list stalls. The second mixed list receives the tearing outcome.",
+    "reviewed_statement_sha256": "de55f1d7815266ac134ebd0466927f6d87e1b7a99c6ea770e1d5c3a899ab848e",
+    "slug": "different-mixed-tag-lists-yield-different-refusals",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Two mixed tag lists have different classifications"
+}

@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-15011",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Supplies Lean 4.33.0 core host types, rational matrix algebra, propext, and Quot.sound for rational Schlafli and stellar Regge Hessian.",
+  "note_sha256": "1c829c597171fc25efbff33e5aa3a86838a2d351b76cfb6840e868c3da66761e",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-15011"
+}

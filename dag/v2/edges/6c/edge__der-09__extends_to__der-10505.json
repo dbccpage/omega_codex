@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-09::extends_to::DER-10505",
+  "edge_terms_docs": [],
+  "from_id": "DER-09",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Extends the refusal hierarchy at DER-09 with a gate that keeps a safe bit.",
+  "note_sha256": "4872065360f0152406c3dceea22576ef74a76e5ce7f90d675f6295137bfea7d2",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10505"
+}

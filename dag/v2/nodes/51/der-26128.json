@@ -1,0 +1,87 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/Remaining/FiniteCertificates.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.Remaining.FiniteCertificates",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_final/FiniteCertificates.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "62be72bb71337c2cd0a74ee5293c6409e971221a1accf7e3710e529556d74344",
+      "theorems": [
+        "profitable_deviation",
+        "prisoners_dilemma"
+      ]
+    },
+    {
+      "content_sha256": "d70f7cba5055ccc8bf46ace2f0d385dab94c7f6adcca3498c52fa4f2d63c6b93",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b695953653bc0a78a29aef901143abc270503e1b0d94771f4fd339c6d7cade66",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_final/pfp-sources.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5f159d4d2c84ce3f132df09851e361d19dcd9eb2737b7757b17cbfed902e665c",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g02/src/bin/check_grade_one_source_census.rs",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a483d9c2dd86c842a6aac0a8124cf92239638847e89022a40d21c0b8dd738831",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-10/units/PFP-31.map.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "INTAKE-RESULT-6128",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-26128",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-26128"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-26128::extends_to::OWE-6128"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A profitable unilateral change contradicts the requirement that every deviation have nonpositive gain. At (a,x) the first player can change to b for payoff 5 instead of 3.",
+  "statement_sha256": "a1b778fdb7d9c5c43d4d1bccaedc1a1cc59482a3351c00d0a4292a67430b81ed",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "91A",
+      "key": "game-theory",
+      "label": "Game theory",
+      "review_slug": "profitable-unilateral-deviation-defeats-stable-move",
+      "role": "primary",
+      "statement_sha256": "a1b778fdb7d9c5c43d4d1bccaedc1a1cc59482a3351c00d0a4292a67430b81ed",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "In the supplied game a unilateral change raises the first player's payoff from three to five, violating the nonpositive-gain condition.",
+    "reviewed_statement_sha256": "a1b778fdb7d9c5c43d4d1bccaedc1a1cc59482a3351c00d0a4292a67430b81ed",
+    "slug": "profitable-unilateral-deviation-defeats-stable-move",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A claimed stable joint move is refuted by one profitable unilateral change; in the prisoner's-dilemma …"
+}

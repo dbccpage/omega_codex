@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-152::extends_to::DER-10533",
+  "edge_terms_docs": [],
+  "from_id": "DER-152",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Records the card costs beside the query budget at DER-152.",
+  "note_sha256": "d071cc290f0a0241d68b05d1aa142d3bee1f7354e7a59e70652fd01056d523a4",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10533"
+}

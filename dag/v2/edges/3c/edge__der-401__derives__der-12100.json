@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-401::derives::DER-12100",
+  "edge_terms_docs": [],
+  "from_id": "DER-401",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Enlarges DER-401's third comparison class (Code and the one-step subtype, quotient, Sigma and Pi lemmas) to one composing grammar; reuses AtMostOne, Two, Code and the boundary fixtures.",
+  "note_sha256": "a3efc07d81ce72802a6b939d4f67a839cad178442bbe9f1e72e72ada0e7a5243",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-12100"
+}

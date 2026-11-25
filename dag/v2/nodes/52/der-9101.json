@@ -1,0 +1,178 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "file": "lean4/WitnessedDifference/LggrIKernelComposition.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.LggrIKernelComposition",
+      "receipt_path": "dag/derivations/09_information/der_9101/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "36b349d3284bce7bc593ce0b59781a540ff5bdd2cbbfcc4f7786e4eafdfc2bd9",
+      "theorems": [
+        "sigmaItems_nodup",
+        "sigmaItems_complete",
+        "nodup_same_members_perm",
+        "corpus_perm",
+        "sum_perm",
+        "independent_corpus_reindexing",
+        "evaluated_product",
+        "pair_sum_product",
+        "C1_evaluated_kernel_composition",
+        "example_g2",
+        "example_reindexing",
+        "example_composition",
+        "example_total"
+      ]
+    },
+    {
+      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/information.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_information"
+    },
+    {
+      "bound_sha256": "b1cf344f71cbd81fc204370ec7c275a289899e417da985d323fbd9ec5d156dba",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_lggr_kernel_composition.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_kernel_composition.json",
+      "role": "rust_check",
+      "target": "test:test_lggr_kernel_composition"
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "1f8d5f595b569a91673a7ecea129b3e85a45fe67a1d50206484fdc29336f2051",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_lggr_proposal_recovery.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_lggr_proposal_recovery"
+    },
+    {
+      "content_sha256": "7cbe0a9572d41eaec8ef6c6a9ca077afa0e0681d869cbc9dc898d39faf3796ca",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/lggr_kernel_composition.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "b1661dc93cd0e10c9ed388447d508e13bc7deefde83a39620a1497fb5b2dcd53",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9101_lggr_i_c1_kernel_composition.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "027e348a314fd7ba5a3611b0d43b0b37357f88324dceed21b794c6594ed3a9e6",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9101/evidence/source_custody.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e552b40939b16c34770e3cde83f50388991c19c5767bd1e93c5f1cb4ff2272d3",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/lggr_proposal_recovery/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "79ad4c30d0bc94d65d168f30163324bd5ea380a32ef92b9c39a79d99822b9a14",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/lggr_proposal_recovery/recovery.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f94e6d27a437d8875b9e03dde78d8533c8d20e2fa4230a95ed9ef20f0063cf04",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N09Information/LggrProposalRecovery/ProposalRecovery.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b98629dab87aefbd269d780831820b17e0224430b9977bbd6533339a8366efee",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N09Information/LggrProposalRecovery/Oracle.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "LGGR-I-C1-INDEPENDENT-CORPUS-COMPOSITION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "path_amplitude_carrier"
+  ],
+  "id": "DER-9101",
+  "incoming_edge_ids": [
+    "EDGE::DER-344::derives::DER-9101",
+    "EDGE::OWE-01::supplies_terms::DER-9101",
+    "EDGE::OWE-118::supplies_terms::DER-9101"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9101::derives::DER-9102",
+    "EDGE::DER-9101::derives::DER-9103",
+    "EDGE::DER-9101::derives::DER-9130",
+    "EDGE::DER-9101::derives::DER-9131",
+    "EDGE::DER-9101::motivates_bridge::OWE-3265",
+    "EDGE::DER-9101::motivates_bridge::OWE-3278",
+    "EDGE::DER-9101::motivates_bridge::OWE-3279"
+  ],
+  "research_map_refs": [
+    "N18",
+    "N28",
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For an admitted AmpCarrier, a supplied boundary-slice split/concatenation equivalence G1, and independently supplied complete duplicate-free lists of full paths, boundaries and each dependent segment type, the global evaluated path sum equals the sum over boundaries of right and left evaluated segment-sum products, assuming G2 weight multiplication and G3 Boolean evaluator conjunction separately. The independent global list is shown to be a permutation of the generated Cartesian path list; equality of sums follows using existing PathSum sum_map, sum_flatMap, sum_mul and mul_sum proofs. G1 definitions and its equivalence proof are reused from LGGR 5a132051a6ca, with namespace relocation and explicit equivalence notation. The theorem is algebraic over the supplied carrier, not only an integer fixture; its concrete non-vacuity instance has two boundaries with different segment types and six independently ordered global paths. Rust checks G1 set equality with multiplicity and IDs before G2/G3, computes direct and factored exact rational sums independently, and refuses invalid weights and arithmetic overflow. All 256 integer/rational evaluator cases are compared with executable Lean. Admissions: S0_lean_core_host, path_amplitude_carrier, declared finite path types and exhaustive corpora, decidable equality on full paths, supplied weights/evaluators and the G1/G2/G3 laws. Real-exponential realization, operational corpus completeness and whole Volume I migration are not asserted. No LGGR deletion is certified.",
+  "statement_sha256": "6849b560d123ecee7e8bd5c59c544ca80be33bf9510811d0bf4ea985128d762f",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "finite-evaluated-kernel-composition-under-factorization",
+      "role": "primary",
+      "statement_sha256": "6849b560d123ecee7e8bd5c59c544ca80be33bf9510811d0bf4ea985128d762f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "finite-evaluated-kernel-composition-under-factorization",
+      "role": "secondary",
+      "statement_sha256": "6849b560d123ecee7e8bd5c59c544ca80be33bf9510811d0bf4ea985128d762f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "finite-evaluated-kernel-composition-under-factorization",
+      "role": "secondary",
+      "statement_sha256": "6849b560d123ecee7e8bd5c59c544ca80be33bf9510811d0bf4ea985128d762f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied path split and independently complete finite corpora identify the global and split sums. Equality uses both multiplicative weights and conjunction of evaluator outcomes.",
+    "reviewed_statement_sha256": "6849b560d123ecee7e8bd5c59c544ca80be33bf9510811d0bf4ea985128d762f",
+    "slug": "finite-evaluated-kernel-composition-under-factorization",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR I C1: evaluated kernel composition on independent complete finite corpora"
+}

@@ -1,0 +1,78 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/ForestObstructions.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.ForestObstructions",
+      "receipt_path": "dag/derivations/integration/shortlist_44/evidence/source_layout/ForestObstructions.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "86477dbab82dc61e36d0c306e513878eff16e5bb2234ae038ab0391cb0df12bc",
+      "theorems": [
+        "roots_eq_iff_connected"
+      ]
+    },
+    {
+      "content_sha256": "a36b963bb67660b15665c69ea3e685dfc17343975f14947f7f447999dcbbda94",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/shortlist_44/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "SHORTLIST-3258",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16381",
+  "incoming_edge_ids": [
+    "EDGE::DER-192::derives::DER-16381",
+    "EDGE::OWE-01::supplies_terms::DER-16381"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16381::extends_to::OWE-3258"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On any finite list of undirected edges on natural-number vertices, the computed roots of a and b agree exactly when a and b are connected. This includes isolated vertices.",
+  "statement_sha256": "60d38a8cf3d6600ddf3b0d30bdda1d3052a7fc0953f194b32a9a911b7a7ffd81",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "component-root-connectivity-criterion",
+      "role": "primary",
+      "statement_sha256": "60d38a8cf3d6600ddf3b0d30bdda1d3052a7fc0953f194b32a9a911b7a7ffd81",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C05",
+      "key": "graph-trees",
+      "label": "Trees",
+      "review_slug": "component-root-connectivity-criterion",
+      "role": "secondary",
+      "statement_sha256": "60d38a8cf3d6600ddf3b0d30bdda1d3052a7fc0953f194b32a9a911b7a7ffd81",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The computed roots agree exactly for connected vertices, including the isolated-vertex cases.",
+    "reviewed_statement_sha256": "60d38a8cf3d6600ddf3b0d30bdda1d3052a7fc0953f194b32a9a911b7a7ffd81",
+    "slug": "component-root-connectivity-criterion",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Component roots characterize connectivity"
+}

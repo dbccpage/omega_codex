@@ -1,0 +1,109 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/RequirementChannel.lean",
+      "kind": "lean_decl",
+      "module": "RequirementChannel",
+      "receipt_path": "dag/derivations/integration/evidence/lean_receipts/requirement_channel_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "7777ac3476b2795886a75f060c5ac85895a295adef928a23deacfd626777bac7",
+      "theorems": [
+        "step_reqs_of_not_require",
+        "step_require_fails_keeps",
+        "step_require_appends_iff",
+        "step_reqs_mem",
+        "replay_reqs_mem_from",
+        "replay_reqs_iff_successful_require",
+        "replay_reqs_of_no_require",
+        "reqs_cannot_grow_without_require",
+        "failed_guard_leaves_reqs",
+        "occurrence_without_guard_not_required"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "e83b8dbe7742df86b7311a2e52261bacd0dfc880abd9fed1729888024b0b7bd3",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/tests/test_requirement_channel_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_requirement_channel_mutations"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "REQUIREMENT-CHANNEL-ON-INTERNAL-METATHEORY-WORLD",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S1_off_diagonal_pair_witness",
+    "M3_step_history_dynamics"
+  ],
+  "id": "DER-92",
+  "incoming_edge_ids": [
+    "EDGE::DER-16::derives::DER-92",
+    "EDGE::OWE-01::supplies_terms::DER-92",
+    "EDGE::OWE-02::supplies_terms::DER-92",
+    "EDGE::OWE-04::supplies_terms::DER-92"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-92::motivates_bridge::DER-36000",
+    "EDGE::DER-92::motivates_bridge::OWE-6000"
+  ],
+  "research_map_refs": [
+    "N03",
+    "N12"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/RequirementChannel.lean, re-models the sealed reqs-channel result of 19L57G1@217130a:research/endogenous_demand/lean/EndogenousDemand.lean on Omega's InternalMetatheory.World (adaptation: Omega's writer event is require with a total step, the source's is impose with a partial step). States that every non-require event leaves w.reqs unchanged (step_reqs_of_not_require), require i j appends (i, j) exactly when reqOkB holds and is a no-op otherwise (step_require_appends_iff, step_require_fails_keeps, step_reqs_mem), and for every history h, p is in (replay h genesis).reqs iff a successful require p occurs in h, i.e. an occurrence reached in a world where reqOkB holds (replay_reqs_iff_successful_require); corollaries: reqs cannot grow at a step that is not a successful require, and a require-free history leaves reqs unchanged (reqs_cannot_grow_without_require, replay_reqs_of_no_require). Fixtures carry that out-of-range, duplicate and diagonal requires leave reqs unchanged and that bare occurrence of require in a history is not enough (failed_guard_leaves_reqs, occurrence_without_guard_not_required). OPEN: the instance channel (requirements read from instance-encoded data that never enter World.reqs) is not covered and stays OPEN; no theorem here addresses it. Audit suite [5] in dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py hardcodes reqs_after = reqs_before as an assert rather than computing it; that check is not evidence for this node and is left unedited here.",
+  "statement_sha256": "94eb261ea2641aff8be82741c4129d8057933c166e8f5bd22558f5766864909d",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "single-guarded-writer-for-requirement-log",
+      "role": "primary",
+      "statement_sha256": "94eb261ea2641aff8be82741c4129d8057933c166e8f5bd22558f5766864909d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "single-guarded-writer-for-requirement-log",
+      "role": "secondary",
+      "statement_sha256": "94eb261ea2641aff8be82741c4129d8057933c166e8f5bd22558f5766864909d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Only a successful require event appends a requirement. Membership after replay is traced to a successful append in the history.",
+    "reviewed_statement_sha256": "94eb261ea2641aff8be82741c4129d8057933c166e8f5bd22558f5766864909d",
+    "slug": "single-guarded-writer-for-requirement-log",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Requirement Channel: require Is the Unique Guarded Writer of World.reqs"
+}

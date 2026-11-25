@@ -1,0 +1,112 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/H3DischargeTwentyfifth.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.H3DischargeTwentyfifth",
+      "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_twentyfifth.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "985255c789e28167f68d77af789b0d28e9a525b025ac05f0731666ab92400e19",
+      "theorems": [
+        "map_renames_entry",
+        "record_triple",
+        "rename_keeps_blind",
+        "nothing_filled",
+        "record_projection_is_six",
+        "raw_cost",
+        "witness_cost",
+        "pair_sums_invariant",
+        "cost_lower_bound",
+        "cost25_is_gauge_minimum",
+        "cost25_ne_record_projection",
+        "reach25_zero_zero",
+        "reach25_zero_one",
+        "reach25_three_four",
+        "not_reach25_three_zero",
+        "reach25_criterion"
+      ]
+    },
+    {
+      "bound_sha256": "51c7efdb3753cf72219c9aa3f989c6e8d62b077673fb3d401e53982933f99349",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/tests/h3_discharge_twentyfifth.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:h3_discharge_twentyfifth"
+    },
+    {
+      "content_sha256": "f69b4fd0190229a59a19b857b366937057c11efd02a276fa2722d348459d20ae",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9326_twentyfifth.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "H3-TWENTYFIFTH-MAP-RENAME",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9326",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9326"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_twentyfifth."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9326::motivates_bridge::OWE-5022"
+  ],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On the twenty-fifth pin carrier, a rename sends one table entry to the renamed entry, the record of a triple is that triple, and a rename keeps the blind bit. For n from 2 through 6 the shipped pair count is n times (n - 1) divided by 2 and the cone rank equals the pair count of n - 1. On this table nothing is filled, and the pinned cost, 3 plus the minimum over integer gauges of the shifted absolute sum of all nine entries, is 5: the gauge (0, 0, 1) attains 5, gauge zero gives 7, and two gauge-invariant pair sums give the lower bound 5. The value 6 is 3 plus the absolute record triple, a statistic of the record. A term count reaches another exactly when the other count is positive or both are zero. Task: the fewest changes to this table's result with nothing filled. Comparison class: every integer gauge on the three terms, and those six values of n. Cost: 3 plus the shifted absolute sum over all nine entries, and the cone rank on those n. The zero-loop rank stays DER-9302. Equality with Phi_1 is OWE-37, discharged by DER-11300 for antisymmetric tables only; this table is not antisymmetric, so only the identity at each gauge and the lower bound of DER-11300 apply.",
+  "statement_sha256": "d8b23e73ebd6e50daffa2b65dc85c88a52bc0cf8b3e7957f84ffb8a5fb7f2d2f",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "three-term-ordered-shift-minimum-five-and-record-statistic-six",
+      "role": "primary",
+      "statement_sha256": "d8b23e73ebd6e50daffa2b65dc85c88a52bc0cf8b3e7957f84ffb8a5fb7f2d2f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "three-term-ordered-shift-minimum-five-and-record-statistic-six",
+      "role": "secondary",
+      "statement_sha256": "d8b23e73ebd6e50daffa2b65dc85c88a52bc0cf8b3e7957f84ffb8a5fb7f2d2f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "three-term-ordered-shift-minimum-five-and-record-statistic-six",
+      "role": "secondary",
+      "statement_sha256": "d8b23e73ebd6e50daffa2b65dc85c88a52bc0cf8b3e7957f84ffb8a5fb7f2d2f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "For the supplied table the least term-plus-shift cost is five over integer gauges. The zero gauge gives seven and the record statistic gives six.",
+    "reviewed_statement_sha256": "d8b23e73ebd6e50daffa2b65dc85c88a52bc0cf8b3e7957f84ffb8a5fb7f2d2f",
+    "slug": "three-term-ordered-shift-minimum-five-and-record-statistic-six",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Map, record, and rename on the twenty-fifth carrier"
+}

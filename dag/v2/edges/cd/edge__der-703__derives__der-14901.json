@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-703::derives::DER-14901",
+  "edge_terms_docs": [],
+  "from_id": "DER-703",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Extends word-encoded reach certificate checking of ReachCertificate.checkWord into an internal finite Codex rewrite system checkerRules.",
+  "note_sha256": "5feb19cc1d33770ea76cb22f33bbf2b2016914c65fc3a94a7281fc4c44f01028",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14901"
+}

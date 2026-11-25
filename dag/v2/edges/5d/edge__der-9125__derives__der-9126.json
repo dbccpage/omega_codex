@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9125::derives::DER-9126",
+  "edge_terms_docs": [],
+  "from_id": "DER-9125",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports the checked algebra or local-calculus laws; limit and derivative laws follow from their definitions.",
+  "note_sha256": "0010e995cb08c988d8789646d3c93af016a2762e1e52d63fbc9c783d7e38d381",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9126"
+}

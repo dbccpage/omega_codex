@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3893",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3893",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-3893",
+    "EDGE::OWE-59::motivates_bridge::OWE-3893"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): For a rational spectrum, Renyi-2 and purity are carrier-internal (exact power traces tr rho^k). The von Neumann entropy is a linear form in logarithms of primes and is enclosed by certified rational log bounds. Its transcendence for mixed states is cited from Baker (a hypothesis in Lean). Listed in the legacy claim map tfqm_pfprust_2026-11-11/qm_rust_dag-0.map.json as qm_rust_dag-0/entropy-exact-traces-and-enclosures; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "8cba14b79a351d3fc7577e1afd014e360d943aec5e56547def3b95304a781940",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "rational-spectrum-power-traces-log-forms-and-enclosures",
+      "role": "primary",
+      "statement_sha256": "8cba14b79a351d3fc7577e1afd014e360d943aec5e56547def3b95304a781940",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "rational-spectrum-power-traces-log-forms-and-enclosures",
+      "role": "secondary",
+      "statement_sha256": "8cba14b79a351d3fc7577e1afd014e360d943aec5e56547def3b95304a781940",
+      "system": "MSC2020"
+    },
+    {
+      "code": "65",
+      "key": "numerical-analysis",
+      "label": "Numerical analysis",
+      "review_slug": "rational-spectrum-power-traces-log-forms-and-enclosures",
+      "role": "secondary",
+      "statement_sha256": "8cba14b79a351d3fc7577e1afd014e360d943aec5e56547def3b95304a781940",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The power traces lie in the rational carrier. The von Neumann entropy uses prime logarithms, with the transcendence assertion tied to the cited additional theorem.",
+    "reviewed_statement_sha256": "8cba14b79a351d3fc7577e1afd014e360d943aec5e56547def3b95304a781940",
+    "slug": "rational-spectrum-power-traces-log-forms-and-enclosures",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For a rational spectrum, Renyi-2 and purity are carrier-internal (exact power traces tr rho^k)"
+}

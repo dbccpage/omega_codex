@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-342::derives::DER-338",
+  "edge_terms_docs": [],
+  "from_id": "DER-342",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Reuse the binary face criterion, editable-edge repair semantics and attainment at the exact cost. The two completions differ only in the hidden chord label.",
+  "note_sha256": "ab65817fad94120922e7da39ecd9702c7c1c0075a2a86af43a8326c4d38dfe47",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-338"
+}

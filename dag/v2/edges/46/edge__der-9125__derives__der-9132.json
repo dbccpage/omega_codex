@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9125::derives::DER-9132",
+  "edge_terms_docs": [],
+  "from_id": "DER-9125",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Derivative uniqueness and necessary stationarity from the actual epsilon-delta calculus.",
+  "note_sha256": "d6f2d316162e1ca60f2c15d9787e7615bd612da80364aeae645cf6687186d30e",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9132"
+}

@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3860",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3860",
+  "incoming_edge_ids": [
+    "EDGE::DER-260::motivates_bridge::OWE-3860",
+    "EDGE::OWE-3000::supplies_terms::OWE-3860"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): For a stabilizer state, S(A) = rank(G_A) - |A| (bits). The GHZ4 entropy vector satisfies strong subadditivity, weak monotonicity, Araki-Lieb and subadditivity but violates monogamy of mutual information with I3 = +1 (MMI defect -1); the 6-qubit perfect tensor has S(A) = min(|A|, 6-|A|) and I3 = 0; Bell entropies are (0,1,1,0). Listed in the legacy claim map tfqm_pfprust_2026-11-11/pfp_quantum-1.map.json as pfp_quantum-1/stabilizer-entropy-vectors; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "a48bd44499a33144041e286af3b400dc30d4352fa9e611b7f9e38e0133f329bc",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "5de0faa9-608e-450b-8d04-5aa4219dad8d",
+      "key": "quantum-entanglement",
+      "label": "Quantum entanglement",
+      "review_slug": "stabilizer-entropy-vectors-via-projected-rank",
+      "role": "primary",
+      "statement_sha256": "a48bd44499a33144041e286af3b400dc30d4352fa9e611b7f9e38e0133f329bc",
+      "system": "PhySH"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "stabilizer-entropy-vectors-via-projected-rank",
+      "role": "secondary",
+      "statement_sha256": "a48bd44499a33144041e286af3b400dc30d4352fa9e611b7f9e38e0133f329bc",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94B",
+      "key": "codes",
+      "label": "Theory of error-correcting codes and error-detecting codes",
+      "review_slug": "stabilizer-entropy-vectors-via-projected-rank",
+      "role": "secondary",
+      "statement_sha256": "a48bd44499a33144041e286af3b400dc30d4352fa9e611b7f9e38e0133f329bc",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The stated rank is the restriction of the full stabilizer space to coordinates in A. The entropy-vector examples compare GHZ, a perfect tensor and a Bell pair.",
+    "reviewed_statement_sha256": "a48bd44499a33144041e286af3b400dc30d4352fa9e611b7f9e38e0133f329bc",
+    "slug": "stabilizer-entropy-vectors-via-projected-rank",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For a stabilizer state, S(A) = rank(G_A) - |A| (bits)"
+}

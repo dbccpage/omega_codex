@@ -1,60 +1,392 @@
 import { useEffect, useState } from "react";
-import { Link, useParams } from "react-router-dom";
-import { AlertTriangle, ArrowLeft, ArrowRight, FileCode2, ShieldAlert } from "lucide-react";
+import { Link, useNavigate, useParams } from "react-router-dom";
+import { AlertTriangle, ArrowLeft, ArrowRight, FileCode2, ShieldAlert, Sparkles } from "lucide-react";
 import type { ClaimCardDetail, EvidenceRecord } from "../../domain/models";
+import type { NodeDetailV2, PrerequisiteChainV2 } from "../../domain/v2Models";
 import { groupEvidenceRoles } from "../../domain/policies";
 import { useReader } from "../context/ReaderContext";
+import { EdgeTermsDrawer } from "../components/EdgeTermsDrawer";
+import { EditableSvgViewer } from "../components/EditableSvgViewer";
+import { LocatorHealthPanel } from "../components/LocatorHealthPanel";
+import { MathText } from "../components/MathText";
+import { PrerequisiteChainPanel } from "../components/PrerequisiteChainPanel";
 import { StatusBadge } from "../components/StatusBadge";
 
 export function ClaimPage() {
   const { id = "" } = useParams();
-  const { useCases, setActiveClaimId } = useReader();
-  const [detail, setDetail] = useState<ClaimCardDetail | null>(null);
+  const navigate = useNavigate();
+  const { useCases, setActiveClaimId, setChatOpen } = useReader();
+
+  const [v2Detail, setV2Detail] = useState<NodeDetailV2 | null>(null);
+  const [chain, setChain] = useState<PrerequisiteChainV2 | null>(null);
+  const [includeBridges, setIncludeBridges] = useState(false);
+  const [v1Detail, setV1Detail] = useState<ClaimCardDetail | null>(null);
+  const [selectedEdgeId, setSelectedEdgeId] = useState<string | null>(null);
   const [loading, setLoading] = useState(true);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
 
   useEffect(() => {
     setActiveClaimId(id);
-    let alive = true;
+    const controller = new AbortController();
     setLoading(true);
     setErrorMsg(null);
-    useCases.getClaimCard(id).then((res) => {
-      if (!alive) return;
-      setLoading(false);
-      if (!res.ok) {
-        setErrorMsg(res.error.message);
+    setV2Detail(null);
+    setV1Detail(null);
+    setChain(null);
+
+    useCases.dagV2.getNode(id, controller.signal).then((nodeRes) => {
+      if (controller.signal.aborted) return;
+      if (nodeRes.ok) {
+        setV2Detail(nodeRes.value);
+        setLoading(false);
         return;
       }
-      setDetail(res.value);
+      if (nodeRes.error.code === "NOT_FOUND") {
+        setErrorMsg(nodeRes.error.message || `Claim ${id} Not Found`);
+        setLoading(false);
+        return;
+      }
+      if (nodeRes.error.code === "ABORTED") return;
+
+      // Fallback to v1 catalog only when /api/v2 is unreachable (network error)
+      useCases.getClaimCard(id).then((v1Res) => {
+        if (controller.signal.aborted) return;
+        setLoading(false);
+        if (!v1Res.ok) {
+          setErrorMsg(v1Res.error.message);
+          return;
+        }
+        setV1Detail(v1Res.value);
+      });
     });
+
     return () => {
-      alive = false;
+      controller.abort();
     };
   }, [id, useCases, setActiveClaimId]);
+
+  useEffect(() => {
+    if (!id) return;
+    const controller = new AbortController();
+    useCases.dagV2.getPrerequisiteChain(id, includeBridges, controller.signal).then((chainRes) => {
+      if (controller.signal.aborted) return;
+      if (chainRes.ok) {
+        setChain(chainRes.value);
+      } else if (chainRes.error.code !== "ABORTED") {
+        setChain(null);
+      }
+    });
+    return () => {
+      controller.abort();
+    };
+  }, [id, includeBridges, useCases.dagV2]);
 
   if (loading) {
     return (
       <div className="space-y-4">
-        <div className="h-28 animate-pulse rounded-xl" style={{ backgroundColor: "var(--panel-subtle)" }} />
-        <div className="h-64 animate-pulse rounded-xl" style={{ backgroundColor: "var(--panel-subtle)" }} />
+        <div className="h-28 rounded-xl" style={{ backgroundColor: "var(--panel-subtle)" }} />
+        <div className="h-64 rounded-xl" style={{ backgroundColor: "var(--panel-subtle)" }} />
       </div>
     );
   }
 
-  if (errorMsg || !detail) {
+  if (errorMsg || (!v2Detail && !v1Detail)) {
     return (
       <div className="codex-card p-6">
         <h1 className="font-display text-2xl font-semibold">Claim Not Found</h1>
         <p className="mt-2 text-sm" style={{ color: "var(--status-open)" }}>
           {errorMsg ?? `Claim ${id} does not exist in this snapshot.`}
         </p>
-        <Link to="/search" className="codex-btn-ghost mt-4 inline-block text-xs no-underline">
-          Search snapshot
-        </Link>
+        <div className="mt-4 flex gap-2">
+          <Link to="/explore" className="codex-btn-ghost inline-block text-xs no-underline">
+            Explore DAG
+          </Link>
+          <Link to="/search" className="codex-btn-ghost inline-block text-xs no-underline">
+            Search snapshot
+          </Link>
+        </div>
       </div>
     );
   }
 
+  // DAG v2 live view
+  if (v2Detail) {
+    const node = v2Detail.node;
+    const allEdges = [...v2Detail.incoming_edges, ...v2Detail.outgoing_edges];
+
+    return (
+      <div className="space-y-6">
+        <div className="codex-card p-6">
+          <div className="flex flex-wrap items-start justify-between gap-4">
+            <div>
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="font-mono-code text-sm font-semibold" style={{ color: "var(--accent)" }}>
+                  {node.id}
+                </span>
+                <span className="font-mono-code text-xs" style={{ color: "var(--muted)" }}>
+                  {node.code}
+                </span>
+                <span
+                  className="rounded px-2 py-0.5 font-mono-code text-xs"
+                  style={{ backgroundColor: "var(--panel-subtle)", color: "var(--muted)" }}
+                >
+                  {node.bucket}
+                </span>
+                <span
+                  className="rounded px-2 py-0.5 font-mono-code text-xs font-semibold"
+                  style={{
+                    backgroundColor:
+                      node.gate_status === "APPROVED"
+                        ? "var(--status-derived-bg)"
+                        : "var(--status-owed-bg)",
+                    color:
+                      node.gate_status === "APPROVED"
+                        ? "var(--status-derived)"
+                        : "var(--status-owed)",
+                  }}
+                >
+                  {node.gate_status}
+                </span>
+                <span
+                  className="rounded px-2 py-0.5 font-mono-code text-xs"
+                  style={{ backgroundColor: "var(--panel-subtle)", color: "var(--muted)" }}
+                >
+                  {node.layer}
+                </span>
+              </div>
+              <h1 className="font-display mt-2 text-3xl font-semibold">{node.title}</h1>
+            </div>
+
+            <div className="flex flex-wrap items-center gap-2">
+              <button
+                type="button"
+                data-testid="ai-quick-launcher"
+                onClick={() => {
+                  setActiveClaimId(node.id);
+                  setChatOpen(true);
+                }}
+                className="codex-btn-primary flex items-center gap-1.5 text-sm"
+              >
+                <Sparkles className="h-4 w-4" />
+                Ask AI
+              </button>
+              <Link to="/explore" className="codex-btn-ghost text-sm no-underline">
+                Open in Explorer
+              </Link>
+            </div>
+          </div>
+
+          <div
+            className="mt-5 rounded-lg border p-4 text-sm leading-relaxed"
+            style={{ borderColor: "var(--border)", backgroundColor: "var(--panel-subtle)" }}
+          >
+            <MathText text={node.statement} fallbackFormula={`\\text{${node.id}}`} />
+          </div>
+
+          <div className="mt-5 grid grid-cols-1 gap-4 md:grid-cols-2">
+            <div>
+              <h2 className="text-xs font-semibold uppercase tracking-wider" style={{ color: "var(--muted)" }}>
+                Holds On (Terms)
+              </h2>
+              {node.holds_on.length === 0 ? (
+                <p className="mt-1 text-xs" style={{ color: "var(--muted)" }}>
+                  No explicit holds_on terms listed on this node.
+                </p>
+              ) : (
+                <div className="mt-2 flex flex-wrap gap-1.5">
+                  {node.holds_on.map((term) => (
+                    <span
+                      key={term}
+                      className="rounded-md border px-2 py-0.5 font-mono-code text-xs"
+                      style={{ borderColor: "var(--border)", backgroundColor: "var(--panel-subtle)" }}
+                    >
+                      {term}
+                    </span>
+                  ))}
+                </div>
+              )}
+            </div>
+
+            <div>
+              <h2 className="text-xs font-semibold uppercase tracking-wider" style={{ color: "var(--muted)" }}>
+                Defines Terms
+              </h2>
+              {node.defines_terms.length === 0 ? (
+                <p className="mt-1 text-xs" style={{ color: "var(--muted)" }}>
+                  None.
+                </p>
+              ) : (
+                <div className="mt-2 flex flex-wrap gap-1.5">
+                  {node.defines_terms.map((term) => (
+                    <span
+                      key={term}
+                      className="rounded-md px-2 py-0.5 font-mono-code text-xs"
+                      style={{ backgroundColor: "var(--accent-soft)", color: "var(--accent)" }}
+                    >
+                      {term}
+                    </span>
+                  ))}
+                </div>
+              )}
+            </div>
+          </div>
+        </div>
+
+        <PrerequisiteChainPanel
+          activeNodeId={node.id}
+          chain={chain}
+          includeNonDeductive={includeBridges}
+          onToggleNonDeductive={setIncludeBridges}
+          onSelectNode={(targetId) => navigate(`/claims/${encodeURIComponent(targetId)}`)}
+          onAskAi={() => {
+            setActiveClaimId(node.id);
+            setChatOpen(true);
+          }}
+        />
+
+        <EditableSvgViewer
+          node={node}
+          edges={allEdges}
+          onSelectEdge={(edgeId) => setSelectedEdgeId(edgeId)}
+        />
+
+        <div className="codex-card p-6">
+          <LocatorHealthPanel locators={node.artifacts} />
+        </div>
+
+        {/* One-hop incoming and outgoing edges */}
+        <div className="grid grid-cols-1 gap-5 lg:grid-cols-2">
+          <div className="codex-card p-5">
+            <h2 className="flex items-center gap-2 font-display text-lg font-semibold">
+              <ArrowLeft className="h-4 w-4" style={{ color: "var(--accent)" }} />
+              Incoming Edges ({v2Detail.incoming_edges.length})
+            </h2>
+            {v2Detail.incoming_edges.length === 0 ? (
+              <p className="mt-3 text-xs" style={{ color: "var(--muted)" }}>
+                No incoming edges.
+              </p>
+            ) : (
+              <ul className="mt-3 space-y-2 text-xs">
+                {v2Detail.incoming_edges.map((e) => (
+                  <li
+                    key={e.edge_id}
+                    className="rounded-lg border p-2.5"
+                    style={{ borderColor: "var(--border)" }}
+                  >
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <div className="flex flex-wrap items-center gap-2">
+                        <Link
+                          to={`/claims/${encodeURIComponent(e.from_id)}`}
+                          className="font-mono-code font-semibold hover:underline"
+                          style={{ color: "var(--accent)" }}
+                        >
+                          {e.from_id}
+                        </Link>
+                        <span
+                          className="rounded px-1.5 py-0.5 font-mono-code text-[11px]"
+                          style={{
+                            backgroundColor: e.is_deductive
+                              ? "var(--panel-subtle)"
+                              : "var(--status-owed-bg)",
+                            color: e.is_deductive ? "var(--ink)" : "var(--status-owed)",
+                          }}
+                        >
+                          {e.kind}
+                        </span>
+                      </div>
+                      <button
+                        type="button"
+                        data-edge-id={e.edge_id}
+                        onClick={() => setSelectedEdgeId(e.edge_id)}
+                        className="codex-btn-ghost px-2 py-0.5 text-[11px]"
+                      >
+                        Inspect Terms Docs
+                      </button>
+                    </div>
+                    {e.note && (
+                      <p className="mt-1" style={{ color: "var(--muted)" }}>
+                        {e.note}
+                      </p>
+                    )}
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
+
+          <div className="codex-card p-5">
+            <h2 className="flex items-center gap-2 font-display text-lg font-semibold">
+              <ArrowRight className="h-4 w-4" style={{ color: "var(--accent)" }} />
+              Outgoing Edges ({v2Detail.outgoing_edges.length})
+            </h2>
+            {v2Detail.outgoing_edges.length === 0 ? (
+              <p className="mt-3 text-xs" style={{ color: "var(--muted)" }}>
+                No outgoing edges.
+              </p>
+            ) : (
+              <ul className="mt-3 space-y-2 text-xs">
+                {v2Detail.outgoing_edges.map((e) => (
+                  <li
+                    key={e.edge_id}
+                    className="rounded-lg border p-2.5"
+                    style={{ borderColor: "var(--border)" }}
+                  >
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <div className="flex flex-wrap items-center gap-2">
+                        <Link
+                          to={`/claims/${encodeURIComponent(e.to_id)}`}
+                          className="font-mono-code font-semibold hover:underline"
+                          style={{ color: "var(--accent)" }}
+                        >
+                          {e.to_id}
+                        </Link>
+                        <span
+                          className="rounded px-1.5 py-0.5 font-mono-code text-[11px]"
+                          style={{
+                            backgroundColor: e.is_deductive
+                              ? "var(--panel-subtle)"
+                              : "var(--status-owed-bg)",
+                            color: e.is_deductive ? "var(--ink)" : "var(--status-owed)",
+                          }}
+                        >
+                          {e.kind}
+                        </span>
+                      </div>
+                      <button
+                        type="button"
+                        data-edge-id={e.edge_id}
+                        onClick={() => setSelectedEdgeId(e.edge_id)}
+                        className="codex-btn-ghost px-2 py-0.5 text-[11px]"
+                      >
+                        Inspect Terms Docs
+                      </button>
+                    </div>
+                    {e.note && (
+                      <p className="mt-1" style={{ color: "var(--muted)" }}>
+                        {e.note}
+                      </p>
+                    )}
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
+        </div>
+
+        <EdgeTermsDrawer
+          edgeId={selectedEdgeId}
+          onClose={() => setSelectedEdgeId(null)}
+          onNavigateNode={(targetId) => {
+            setSelectedEdgeId(null);
+            navigate(`/claims/${encodeURIComponent(targetId)}`);
+          }}
+        />
+      </div>
+    );
+  }
+
+  // Legacy v1 fallback view when /api/v2 is offline
+  const detail = v1Detail!;
   const { claim, evidence, incomingEdges, outgoingEdges, termSuppliers, claimMapLinks, atlasPassages } =
     detail;
 
@@ -101,10 +433,22 @@ export function ClaimPage() {
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              data-testid="ai-quick-launcher"
+              onClick={() => {
+                setActiveClaimId(claim.id);
+                setChatOpen(true);
+              }}
+              className="codex-btn-primary flex items-center gap-1.5 text-sm"
+            >
+              <Sparkles className="h-4 w-4" />
+              Ask AI
+            </button>
             {primarySourcePath && (
               <Link
                 to={`/source?path=${encodeURIComponent(primarySourcePath)}`}
-                className="codex-btn-primary flex items-center gap-1.5 text-sm no-underline"
+                className="codex-btn-ghost flex items-center gap-1.5 text-sm no-underline"
               >
                 <FileCode2 className="h-4 w-4" />
                 Open source
@@ -138,10 +482,9 @@ export function ClaimPage() {
           className="mt-5 rounded-lg border p-4 text-sm leading-relaxed"
           style={{ borderColor: "var(--border)", backgroundColor: "var(--panel-subtle)" }}
         >
-          {claim.statement}
+          <MathText text={claim.statement} fallbackFormula={`\\text{${claim.id}}`} />
         </div>
 
-        {/* Terms (holds_on and defines_terms) */}
         <div className="mt-5 grid grid-cols-1 gap-4 md:grid-cols-2">
           <div>
             <h2 className="text-xs font-semibold uppercase tracking-wider" style={{ color: "var(--muted)" }}>
@@ -375,7 +718,7 @@ export function ClaimPage() {
         </div>
       </div>
 
-      {/* Atlas Claim Map Crosswalk & Passages (absorbed from atlas/atlas_claim_map.yaml) */}
+      {/* Atlas Claim Map Crosswalk & Passages */}
       <div className="codex-card p-6">
         <h2 className="font-display text-xl font-semibold">
           Atlas Claim Map & Monograph Passages

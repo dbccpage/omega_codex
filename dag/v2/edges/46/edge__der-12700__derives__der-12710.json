@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12700::derives::DER-12710",
+  "edge_terms_docs": [],
+  "from_id": "DER-12700",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "FiniteGravityObstructions imports BoxReggeAction.",
+  "note_sha256": "e5c441303b2ed330a9c8ee5610f51ce53826055e84ba24730a8f9093b8d6ebfc",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-12710"
+}

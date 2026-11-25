@@ -1,0 +1,69 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "3f17b34b45a12f40e9c4a62f1c3a776a57c2f61f977f62686bc893ea1e3575d4",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/TablePolynomial.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4540",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4540",
+  "incoming_edge_ids": [
+    "EDGE::DER-206::motivates_bridge::OWE-4540",
+    "EDGE::DER-24540::extends_to::OWE-4540",
+    "EDGE::OWE-3000::supplies_terms::OWE-4540"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24540. Recovered claim (low value): The characteristic polynomial of [[1,1],[1,0]] is x^2-x-1 (Faddeev-LeVerrier), it changes sign on [1,2], and 809/500 is not a root. Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/TablePolynomial.lean (sha256 3f17b34b45a1), pos_polynomial, pos_fences_change_sign. A check exists (level_engine/TablePolynomial.lean:pos_polynomial) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "656ef57a5967a91fe4686179751f293c35f132f06c9f038f6e01a0da05d9cbb9",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "fibonacci-matrix-characteristic-polynomial",
+      "role": "primary",
+      "statement_sha256": "656ef57a5967a91fe4686179751f293c35f132f06c9f038f6e01a0da05d9cbb9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "65",
+      "key": "numerical-analysis",
+      "label": "Numerical analysis",
+      "review_slug": "fibonacci-matrix-characteristic-polynomial",
+      "role": "secondary",
+      "statement_sha256": "656ef57a5967a91fe4686179751f293c35f132f06c9f038f6e01a0da05d9cbb9",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "matching_source": "DER-24540",
+    "rationale": "Inherited subject classification from discharged source DER-24540.",
+    "reviewed_statement_sha256": "656ef57a5967a91fe4686179751f293c35f132f06c9f038f6e01a0da05d9cbb9",
+    "slug": "fibonacci-matrix-characteristic-polynomial",
+    "status": "CURRENT",
+    "topic_review": "identical-claim-text"
+  },
+  "title": "The characteristic polynomial of [[1,1],[1,0]] is x^2-x-1 (Faddeev-LeVerrier), it changes sign on [1,2], …"
+}

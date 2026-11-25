@@ -1,0 +1,99 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.AgentFour.GenesisResults",
+      "receipt_path": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "34bd8b9b9769bb54725cc56424203f16a0483f996412117255d503317ca3843a",
+      "theorems": [
+        "driver_reproduces_tower",
+        "allDescs_length",
+        "allDescs_complete",
+        "worldAt_spec",
+        "interp_budget_bound"
+      ]
+    },
+    {
+      "content_sha256": "c37f2bd651d57c87ec0d2150c16a5302de371d26f1762790b510c67c18bcdfc1",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f19521f7f721abe395a13de2d0d2e0de0c1ea5684b742e209e60a7d0ee476712",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "785fc9d39f17bfc2257bd0076e75b916fc66c17992cbcf9aec678bd13c1b0e2f",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Constitution.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "50bb10f4167b9cbb6f779ad2d4684989ceaa38318ad6622653a745f0f601abd6",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Horizon.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "A4-GENESIS-4917",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-44917",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-44917"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-44917::extends_to::OWE-4917"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The supplied tower policy reproduces the given event history at every stage, and its world equals the specified world. The list of 64 descriptors is exhaustive. At each event the budget stays fixed, decreases by saturating subtraction of one, or takes the explicit set-budget value.",
+  "statement_sha256": "37b49bf1116ca989fbe3a2e858cbf5eea8a6fd640666f43c0775a8ec175af9ba",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "history-driver-reproduction-and-budget-trichotomy",
+      "role": "primary",
+      "statement_sha256": "37b49bf1116ca989fbe3a2e858cbf5eea8a6fd640666f43c0775a8ec175af9ba",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "history-driver-reproduction-and-budget-trichotomy",
+      "role": "secondary",
+      "statement_sha256": "37b49bf1116ca989fbe3a2e858cbf5eea8a6fd640666f43c0775a8ec175af9ba",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The driver reproduces the supplied history and world at each stage. The 64 descriptors exhaust the supplied type, and each event has one of the stated budget updates.",
+    "reviewed_statement_sha256": "37b49bf1116ca989fbe3a2e858cbf5eea8a6fd640666f43c0775a8ec175af9ba",
+    "slug": "history-driver-reproduction-and-budget-trichotomy",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Tower reproduction and the descriptor budget"
+}

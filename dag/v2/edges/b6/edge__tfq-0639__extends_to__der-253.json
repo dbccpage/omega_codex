@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0639::extends_to::DER-253",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0639",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "GuardedChainTransport.Cochain.nonzero_pairing_not_boundary is the free (modulus 0) case of not_in_image_mod_of_witness; cited, not imported.",
+  "note_sha256": "010a9bad5321d4e8bcca7b646b08d110a52ad6c8b43fd684fe6bb81079519871",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-253"
+}

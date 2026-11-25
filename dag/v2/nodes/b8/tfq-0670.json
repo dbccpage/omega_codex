@@ -1,0 +1,130 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ComplexTensorBalancing.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ComplexTensorBalancing",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_complex_tensor_balancing_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f0094c7e1e3b1a5cc5515aca0f7451d23313d42f2c5adb6afd7dde71249cc6cb",
+      "theorems": [
+        "balance_section",
+        "twice_project_square",
+        "balance_kernel_iff",
+        "j_left_square",
+        "j_right_square",
+        "local_structures_commute",
+        "balance_intertwines_left",
+        "balance_intertwines_right",
+        "twice_project_formula",
+        "balance_annihilates_relation",
+        "kernel_is_relation_image",
+        "balance_left_action",
+        "balance_right_action",
+        "balance_associativity"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "53a5bff148512d16e454826da5d18627d6298be4d455d4c8b6a0d9798b58603a",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0670_wdp_sc23_complex_tensor_balancing_integer_coefficient_laws.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PGW-WDP-SC23-COMPLEX-BALANCING",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0670",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0670",
+    "EDGE::TFQ-0669::derives::TFQ-0670"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0671"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0669"
+    ],
+    "stage": "06_wdp",
+    "uuid": "3f03057e-bd13-5754-aeb9-42600618b27d"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0670::derives::TFQ-0671"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp sc23 complex tensor balancing integer coefficient laws formalizes exact relations verified by Lean theorems balance_section, twice_project_square over declared finite carriers.",
+  "statement_sha256": "f166441f80f453041353fc832f890a8401aa66264253a1b86d41478dcf02e84e",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "integer-balancing-section-and-scaled-idempotence",
+      "role": "primary",
+      "statement_sha256": "f166441f80f453041353fc832f890a8401aa66264253a1b86d41478dcf02e84e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "integer-balancing-section-and-scaled-idempotence",
+      "role": "secondary",
+      "statement_sha256": "f166441f80f453041353fc832f890a8401aa66264253a1b86d41478dcf02e84e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "DER-63",
+      "statement_sha256": "097d4a56ba1ac00efeaaf3abfc00dd54142d80d774531db122f6432af41fbf79"
+    },
+    "rationale": "The named integer-coordinate maps give a section up to doubling and a projection whose square doubles the first projection.",
+    "reviewed_statement_sha256": "f166441f80f453041353fc832f890a8401aa66264253a1b86d41478dcf02e84e",
+    "slug": "integer-balancing-section-and-scaled-idempotence",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Sc23 Complex Tensor Balancing Integer Coefficient Laws"
+}

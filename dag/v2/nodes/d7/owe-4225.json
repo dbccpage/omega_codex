@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "d5db5dfdb6b00a2279ab97d03e67a9bdf9e16dd4a476edbc05b202148513ce62",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-10/ledgers/PFP_LEDGER.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4225",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4225",
+  "incoming_edge_ids": [
+    "EDGE::DER-114::motivates_bridge::OWE-4225",
+    "EDGE::DER-31760::extends_to::OWE-4225",
+    "EDGE::OWE-3000::supplies_terms::OWE-4225"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-31760 (genus_label). Recovered claim (low value): Genus-2 mislabel (chi = -1) Read in dag/derivations/integration/legacy_2026-11-10/ledgers/PFP_LEDGER.md (sha256 9ec900b4a7ec), REFERENCE. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ced0743f1c74e1a984517916e2b3b0e77d6212beb2ad971b15fe6b609d43a14c",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "euler-characteristic-countercheck-for-the-genus-two-label",
+      "role": "primary",
+      "statement_sha256": "ced0743f1c74e1a984517916e2b3b0e77d6212beb2ad971b15fe6b609d43a14c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "euler-characteristic-countercheck-for-the-genus-two-label",
+      "role": "secondary",
+      "statement_sha256": "ced0743f1c74e1a984517916e2b3b0e77d6212beb2ad971b15fe6b609d43a14c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied complex has eighteen vertices, 59 edges and forty faces. Its characteristic minus one differs from the closed orientable genus-two value.",
+    "reviewed_statement_sha256": "ced0743f1c74e1a984517916e2b3b0e77d6212beb2ad971b15fe6b609d43a14c",
+    "slug": "euler-characteristic-countercheck-for-the-genus-two-label",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Genus-2 mislabel (chi = -1)"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-44992::motivates_bridge::OWE-51",
+  "edge_terms_docs": [],
+  "from_id": "DER-44992",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Unifies finite boundary projections across witness lists, support, counting, signs, and Z[i] without settling OWE-51.",
+  "note_sha256": "e0d7765ea5c433676ee562ea8be1ffda3ebf2e2c13722318200e0c45d6c05b2e",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-51"
+}

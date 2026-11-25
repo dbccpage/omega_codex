@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-155::derives::DER-44977",
+  "edge_terms_docs": [],
+  "from_id": "DER-155",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports SignedGraphBalance to connect retained 1-bit witness marks to negative edges and even closed walks.",
+  "note_sha256": "b0dd4f4e3439710b269c00ea3e1bea65df8c9c8d1417c0862b0d23efb1b525d0",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-44977"
+}

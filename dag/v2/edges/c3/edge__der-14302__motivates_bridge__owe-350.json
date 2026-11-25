@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-14302::motivates_bridge::OWE-350",
+  "edge_terms_docs": [],
+  "from_id": "DER-14302",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Establishes untruncated WPath univalence at zero extra host terms and HostEqUnivalentAt A A <-> IsSetPres A, retiring univalent_identity_host_terms as NEEDED DER-14302 specifically for host-Eq univalence.",
+  "note_sha256": "cabeeda32c763155957d163db0d9438c408454fb4a532530ad51c2db7f9329da",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-350"
+}

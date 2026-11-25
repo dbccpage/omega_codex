@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-44984::derives::DER-44988",
+  "edge_terms_docs": [],
+  "from_id": "DER-44984",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports CountDeriv, chainAssembly, and graphAssembly from DER-44984 to establish treewidth and factor-rank lower bounds.",
+  "note_sha256": "b671e62a8e62663c57a57ed433e7c5ac15e58aebc6e80c0bdf0a4e4190d6b6b6",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-44988"
+}

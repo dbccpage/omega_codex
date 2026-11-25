@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-50",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Uses Lean 4 core Int, Quotient, and Quot.sound/propext for Batch-9 primal-dual repair synthesis.",
+  "note_sha256": "f0a403aeab63159ffe311f3724a96166b903e08e766c6c7d2b832bf35718cb8d",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-50"
+}

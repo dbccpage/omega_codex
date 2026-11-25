@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6038",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6038",
+  "incoming_edge_ids": [
+    "EDGE::DER-106::motivates_bridge::OWE-6038",
+    "EDGE::OWE-3000::supplies_terms::OWE-6038"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Over 3617 baseline cases (L and F, relabel-invariant histograms, 236/422 expanded ties) the maximum tie width is 11; 'width <= 11' is kept OPEN. Legacy source: papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/genesis_g07_replay.py; genesis_g07_quiet.py; tests/test_paper011_genesis_g07.py. Listed in the legacy claim map legacy_2026-11-10/PFP-18.map.json as PFP-18/g07-tie-width-open; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "d7f0c73f2e933b5ca8d6b5c1e972a89354af0f41fd6f598f9b55ca8ca5992920",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "bounded-g07-tie-width-census-and-open-uniform-bound",
+      "role": "primary",
+      "statement_sha256": "d7f0c73f2e933b5ca8d6b5c1e972a89354af0f41fd6f598f9b55ca8ca5992920",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "bounded-g07-tie-width-census-and-open-uniform-bound",
+      "role": "secondary",
+      "statement_sha256": "d7f0c73f2e933b5ca8d6b5c1e972a89354af0f41fd6f598f9b55ca8ca5992920",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "bounded-g07-tie-width-census-and-open-uniform-bound",
+      "role": "secondary",
+      "statement_sha256": "d7f0c73f2e933b5ca8d6b5c1e972a89354af0f41fd6f598f9b55ca8ca5992920",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The observed maximum width eleven comes from the 3617 stated cases. The general width bound is still open.",
+    "reviewed_statement_sha256": "d7f0c73f2e933b5ca8d6b5c1e972a89354af0f41fd6f598f9b55ca8ca5992920",
+    "slug": "bounded-g07-tie-width-census-and-open-uniform-bound",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Over 3617 baseline cases (L and F, relabel-invariant histograms, 236/422 expanded ties) the maximum tie …"
+}

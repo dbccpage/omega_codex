@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0661::extends_to::DER-260",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0661",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "ComponentQuantum.pauli_relations (single-qubit Pauli relations) is the n = 1 case of single_qubit_table and mul_self; cited, not imported.",
+  "note_sha256": "ef3e1b8a7c38995bfe5352cdb604d0436b3e49a73525322d21282ce111a51fe6",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-260"
+}

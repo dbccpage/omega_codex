@@ -1,0 +1,95 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/Remaining/FiniteCertificates.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.Remaining.FiniteCertificates",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_final/FiniteCertificates.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "62be72bb71337c2cd0a74ee5293c6409e971221a1accf7e3710e529556d74344",
+      "theorems": [
+        "square_mod_eleven"
+      ]
+    },
+    {
+      "content_sha256": "d70f7cba5055ccc8bf46ace2f0d385dab94c7f6adcca3498c52fa4f2d63c6b93",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b695953653bc0a78a29aef901143abc270503e1b0d94771f4fd339c6d7cade66",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_final/pfp-sources.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5f159d4d2c84ce3f132df09851e361d19dcd9eb2737b7757b17cbfed902e665c",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g02/src/bin/check_grade_one_source_census.rs",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "03fb8998367b5e9d96896f9007529edccb3a4f9ba6ecb558d70a1b718c334149",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-10/units/PFP-48.map.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "INTAKE-RESULT-6364",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-26364",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-26364"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-26364::extends_to::OWE-6364"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The shipped c041_base_08 label is REFUTATION. In Fin 11 the witness 5 satisfies 5²=3. The constructive Lean proof uses only propext.",
+  "statement_sha256": "7895738bbe9245bc50d4bed68bedd3afe3dd3d3b47c7aac90d1a302646021056",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "quadratic-residue-witness-refutes-shipped-label",
+      "role": "primary",
+      "statement_sha256": "7895738bbe9245bc50d4bed68bedd3afe3dd3d3b47c7aac90d1a302646021056",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "quadratic-residue-witness-refutes-shipped-label",
+      "role": "secondary",
+      "statement_sha256": "7895738bbe9245bc50d4bed68bedd3afe3dd3d3b47c7aac90d1a302646021056",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The archived input labels three a nonsquare modulo eleven. Five is an explicit square root.",
+    "reviewed_statement_sha256": "7895738bbe9245bc50d4bed68bedd3afe3dd3d3b47c7aac90d1a302646021056",
+    "slug": "quadratic-residue-witness-refutes-shipped-label",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Case c041_base_08 '∃ x : Fin 11, x * x = 3' is labelled REFUTATION ('3 is not a square') but is TRUE: …"
+}

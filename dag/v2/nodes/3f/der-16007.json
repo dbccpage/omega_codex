@@ -1,0 +1,79 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "bb9089dba9154eb350382071f69eb83f9b5d225b8d8abf9bc13c31b9efb9f46c",
+      "crate": "lggr_derivations",
+      "file": "code/rust/tests/lggr/archive_review.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:archive_review"
+    },
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18a465a26b76a23297154074c61933f517327985ef973415b375d99383cf898",
+      "kind": "local_disk",
+      "path": "atlas/archive/100_lggr/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "LGGR-C07-LOCAL-STEP-BOUNDS-DO-NOT-IMPLY-THE-ENDPO",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16007",
+  "incoming_edge_ids": [
+    "EDGE::DER-16006::derives::DER-16007",
+    "EDGE::OWE-01::supplies_terms::DER-16007"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16007::derives::DER-16009",
+    "EDGE::DER-16007::derives::DER-16012"
+  ],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-C07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "With B = 1, the history (0, 1, 2) has every |dx_i| <= 1 but |x_2 - x_0| = 2 > 1.",
+  "statement_sha256": "94921718a71b4e4221e907235920651709fa373acda50928f8376d946dcb637c",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "bounded-local-steps-unbounded-endpoint-pair",
+      "role": "primary",
+      "statement_sha256": "94921718a71b4e4221e907235920651709fa373acda50928f8376d946dcb637c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "bounded-local-steps-unbounded-endpoint-pair",
+      "role": "secondary",
+      "statement_sha256": "94921718a71b4e4221e907235920651709fa373acda50928f8376d946dcb637c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The integer history 0, 1, 2 has steps within the unit budget and an endpoint difference of two.",
+    "reviewed_statement_sha256": "94921718a71b4e4221e907235920651709fa373acda50928f8376d946dcb637c",
+    "slug": "bounded-local-steps-unbounded-endpoint-pair",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR Local step bounds do not imply the endpoint bound"
+}

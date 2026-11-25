@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-01::extends_to::DER-193",
+  "edge_terms_docs": [],
+  "from_id": "DER-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "F2 sums are the difference of DER-01 iterated; cited, not imported.",
+  "note_sha256": "dae99b1ccea886dd06a26f838b7b6448e7db6de04cb55eb53bddcda01b13a108",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-193"
+}

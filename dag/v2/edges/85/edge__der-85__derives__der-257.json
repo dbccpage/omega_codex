@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-85::derives::DER-257",
+  "edge_terms_docs": [],
+  "from_id": "DER-85",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports OmegaCodex.Bridge and uses Rt2, rt2add, rt2mul, rt2zero, rt2one and sqrt2 to build the Z[sqrt 2] model rt2StarRing in which chsh_sqrt2_sos is applied (sqrt2_pauli_sos).",
+  "note_sha256": "1f55d80bfbed46287954a01ced71a2cc28021fd3b462a7bf9e0132c58cef41d8",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-257"
+}

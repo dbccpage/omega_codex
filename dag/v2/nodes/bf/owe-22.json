@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b985e3e4ab9a12c79a7a0a15909dda77f3d2bd0a3664a397c6f7492b3fa6dd96",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "0547e37b62178cebb488fa610d8a0bd3d41c2a2bcfff04af7ae8ed6325786e80",
+      "kind": "local_disk",
+      "path": "dag/derivations/witnessed_difference/der_14800_reasoning_gates_stage8.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "UNARY-BOOLEAN-SEPARATION-CONVERSE-ARITY-ONE",
+  "defines_terms": [
+    "unary_check_converse_terms"
+  ],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "unary_check_converse_terms"
+  ],
+  "id": "OWE-22",
+  "incoming_edge_ids": [
+    "EDGE::DER-106::motivates_bridge::OWE-22",
+    "EDGE::DER-14802::extends_to::OWE-22"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N12",
+    "N30",
+    "N32"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged constructively by DER-14802 (WitnessedDifference.UnaryCheckConverse, retiring unary_check_converse_terms on R7 as DISCHARGED_BY DER-14802): shows every well-formed context of an AllUnaryForms RungRegime has singleton hole slots [none] (wfCtx_allUnary_slots_eq_singleton_none), establishing unarySeparatedBool_iff_separable, unarySeparatedBool_false_iff_collapsed, not_unarySeparatedBool_iff_collapsed, honoursLabelBool_iff_honour, orderedHasDemandBool_iff_hasDemand, hasDemandBool_iff_hasDemand_of_symmetric, and firstDemandIndexOpt_eq_some_iff_isFirstDemandIndex along arity-one event histories, alongside arity-two, ill-formed, and asymmetric-stake sharpness controls and exhaustive data = 2 and data = 3 (272 unary regimes vs 512 binary tables) censuses. Source: 19L57G1@217130a research/second_iso/STATUS.md (Y-4).",
+  "statement_sha256": "b7b823e355afa25fda69c57198f8d498b1b33756759f4391713a1862816070e1",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "unary-separation-and-demand-check-converse-for-well-formed-rungs",
+      "role": "primary",
+      "statement_sha256": "b7b823e355afa25fda69c57198f8d498b1b33756759f4391713a1862816070e1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "unary-separation-and-demand-check-converse-for-well-formed-rungs",
+      "role": "secondary",
+      "statement_sha256": "b7b823e355afa25fda69c57198f8d498b1b33756759f4391713a1862816070e1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-14802",
+      "edge_note_sha256": "58b65b738323900a6b485729f6f404d9c72b6a3e474781c6cc7082057e05435c",
+      "statement_sha256": "3f86c1882eca85be078da666b899f155e931f2842b084648a65a3c874dcb0dc3"
+    },
+    "rationale": "The all-unary shape gives the decision equivalences under the stated stake conditions. Higher arity and ill-formed examples test those terms.",
+    "reviewed_statement_sha256": "b7b823e355afa25fda69c57198f8d498b1b33756759f4391713a1862816070e1",
+    "slug": "unary-separation-and-demand-check-converse-for-well-formed-rungs",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Converse of the unary Boolean separation check for rung regimes whose forms all have arity one"
+}

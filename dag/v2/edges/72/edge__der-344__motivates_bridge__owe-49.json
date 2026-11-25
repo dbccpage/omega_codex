@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-344::motivates_bridge::OWE-49",
+  "edge_terms_docs": [],
+  "from_id": "DER-344",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "the composition law is stated for every carrier, but only the sign is constructed; the quadratic law at odd n needs a carrier with a primitive root.",
+  "note_sha256": "f4681c06ecbe638933bf50b2994d958f67fbef9e49292c763e3b90f89e091b3e",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-49"
+}

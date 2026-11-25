@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-182::extends_to::DER-702",
+  "edge_terms_docs": [],
+  "from_id": "DER-182",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "parent: Step, Reach and inRules; the reach judgement gets a certificate syntax and a Boolean checker.",
+  "note_sha256": "839450799727bbe3ccffa2480b8f06c6e3249524c63d6196d07ae0f7be34f998",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-702"
+}

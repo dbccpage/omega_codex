@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/FiniteFixturesA.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.FiniteFixturesA",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/FiniteFixturesA.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d27df32f7636d2acb173047c7033711a592b194ac1ad1cc5155c921647159428",
+      "theorems": [
+        "LoopProductsVerdicts"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "3c00a74f52e4e1b0964f2c89fac002c866614d80b6d64d43b58618a643f8b8df",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/LoopProducts.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "INTAKE-RESULT-4523",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24523",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24523"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24523::extends_to::OWE-4523"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Quarter turns R12 and R02 in SO(4) give a commutator R_a R_b R_a^T R_b^T different from the identity (open loop); the Gram form of the unit 4-simplex is positive.",
+  "statement_sha256": "ca8050532577f7453284cf556aad2effe5a917090345131c5dde0f5a2d8e46f7",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "noncommuting-four-dimensional-rotations",
+      "role": "primary",
+      "statement_sha256": "ca8050532577f7453284cf556aad2effe5a917090345131c5dde0f5a2d8e46f7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "noncommuting-four-dimensional-rotations",
+      "role": "secondary",
+      "statement_sha256": "ca8050532577f7453284cf556aad2effe5a917090345131c5dde0f5a2d8e46f7",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied quarter-turns have nonidentity commutator. The simplex Gram positivity check is a second finding on the stated example.",
+    "reviewed_statement_sha256": "ca8050532577f7453284cf556aad2effe5a917090345131c5dde0f5a2d8e46f7",
+    "slug": "noncommuting-four-dimensional-rotations",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Quarter turns R12 and R02 in SO(4) give a commutator R_a R_b R_a^T R_b^T different from the identity"
+}

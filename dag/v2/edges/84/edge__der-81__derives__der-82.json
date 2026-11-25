@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-81::derives::DER-82",
+  "edge_terms_docs": [],
+  "from_id": "DER-81",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Reducible nonnegative bookkeeping in DER-81 motivates cross-sector polar pairing in DER-82.",
+  "note_sha256": "53aaf3bfe1a7ec93556eb1eb4ea6f20b34ef3c7bb9943488aab6f0ef6a247ccf",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-82"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-47::extends_to::DER-214",
+  "edge_terms_docs": [],
+  "from_id": "DER-47",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "root-star gauge on complete integer tables, including the loop condition that covers the legacy self-loop check; here arbitrary forests, multigraphs and chord holonomies. Cited, not imported.",
+  "note_sha256": "4ad02439cb5a5d1664b284fb9bbe4e2313fbd1d979a96362e5428f11110d3921",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-214"
+}

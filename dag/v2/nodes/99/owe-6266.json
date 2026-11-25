@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6266",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6266",
+  "incoming_edge_ids": [
+    "EDGE::DER-136::motivates_bridge::OWE-6266",
+    "EDGE::DER-36266::extends_to::OWE-6266",
+    "EDGE::OWE-3000::supplies_terms::OWE-6266"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-36266. Recovered claim (low value): ruledMark=<2,[1],[(0,[0])],[0],[(0,1)]> is wf and in bounds, carries a rule, and is reachable from neither root. Legacy source: research/reachable/lean/Reachable.lean:ruledMark_unreachable. Listed in the legacy claim map legacy_2026-11-09/L57-research-17.map.json as L57-research-17/ruledMark-unreachable; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "f4664ca54073b011b09290a05c821b3f5518166f22bd0a45dbdd44df77a2a14b",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "well-formed-rule-state-is-unreachable-from-both-roots",
+      "role": "primary",
+      "statement_sha256": "f4664ca54073b011b09290a05c821b3f5518166f22bd0a45dbdd44df77a2a14b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "well-formed-rule-state-is-unreachable-from-both-roots",
+      "role": "secondary",
+      "statement_sha256": "f4664ca54073b011b09290a05c821b3f5518166f22bd0a45dbdd44df77a2a14b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-36266",
+      "edge_note_sha256": "a6c11375a48be66d0d63769cb0db06fabf68036bee57c5a91ef4c720b4f69351",
+      "statement_sha256": "b3304f68c45097249d8b14deb8aaf3b5fdec8b8742e515a2b6676f92e6bd29c6"
+    },
+    "rationale": "The supplied state is well formed, satisfies the bounds and has a rule. Neither declared root reaches it.",
+    "reviewed_statement_sha256": "f4664ca54073b011b09290a05c821b3f5518166f22bd0a45dbdd44df77a2a14b",
+    "slug": "well-formed-rule-state-is-unreachable-from-both-roots",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "ruledMark=<2,[1],[(0,[0])],[0],[(0,1)]> is wf and in bounds, carries a rule, and is reachable from neither …"
+}

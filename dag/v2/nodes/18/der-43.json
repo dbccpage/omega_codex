@@ -1,0 +1,133 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ObserverDescent.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ObserverDescent",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_observer_descent_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e87541ca9f994dad560b8d0fa28d5e987cd018fd37eb833b7f83d8def472ad70",
+      "theorems": [
+        "sheaf_iff_existence_and_separated",
+        "union_restricts",
+        "glued_report_unique",
+        "constrained_glue_iff_union_admissible",
+        "equality_constraint_countermodel_compatible",
+        "equality_constraint_countermodel_no_global"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_admission_replay"
+    },
+    {
+      "bound_sha256": "1d756e26afef1fefb17c0d3d0c4c524ad6b4c254e3b2fef20a1809c3c2ade8f4",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_wdp_earlier_layers_suites"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "225e2d47d5a495fc8063668bba5b4e47e9453dad1367abe9bfd8e727d5da9523",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_43_wdp_observer_descent_kernel_factors.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "WDP-OBSERVER-DESCENT-KERNEL-FACTORS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S4_retention_state_bit"
+  ],
+  "id": "DER-43",
+  "incoming_edge_ids": [
+    "EDGE::DER-05::derives::DER-43",
+    "EDGE::DER-21::derives::DER-43",
+    "EDGE::DER-41::derives::DER-43",
+    "EDGE::OWE-01::supplies_terms::DER-43",
+    "EDGE::OWE-03::supplies_terms::DER-43"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [
+    "EDGE::DER-43::derives::DER-101",
+    "EDGE::DER-43::derives::DER-109",
+    "EDGE::DER-43::derives::DER-110",
+    "EDGE::DER-43::derives::DER-44",
+    "EDGE::DER-43::derives::DER-52",
+    "EDGE::DER-43::derives::DER-59",
+    "EDGE::DER-43::derives::DER-61",
+    "EDGE::DER-43::extends_to::DER-118",
+    "EDGE::DER-43::motivates_bridge::OWE-4030"
+  ],
+  "research_map_refs": [
+    "N09",
+    "N15",
+    "N21"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/ObserverDescent.lean, the cover sheaf condition is equivalent to existence plus separation of glued sections (sheaf_iff_existence_and_separated); with an explicit owner selector supplying the cover, compatible local sections have a pointwise union that restricts to each section and is the unique glued report (union_restricts, glued_report_unique); a constrained target family admits a glue exactly when that union is admissible (constrained_glue_iff_union_admissible); a Bool countermodel has compatible sections and no global glue satisfying the equality constraint, so compatibility does not force admissibility (equality_constraint_countermodel_compatible, equality_constraint_countermodel_no_global).",
+  "statement_sha256": "b42d6c9a9d699944147a06df618f2f52e11e07a35eecd4c0f2717a04ec275796",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "constrained-observer-gluing",
+      "role": "primary",
+      "statement_sha256": "b42d6c9a9d699944147a06df618f2f52e11e07a35eecd4c0f2717a04ec275796",
+      "system": "MSC2020"
+    },
+    {
+      "code": "54",
+      "key": "topology",
+      "label": "General topology",
+      "review_slug": "constrained-observer-gluing",
+      "role": "secondary",
+      "statement_sha256": "b42d6c9a9d699944147a06df618f2f52e11e07a35eecd4c0f2717a04ec275796",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The pointwise union glues compatible reports under a supplied owner selector. A constrained family has a global glue precisely when it contains that union, with a Boolean equality-constraint countermodel.",
+    "reviewed_statement_sha256": "b42d6c9a9d699944147a06df618f2f52e11e07a35eecd4c0f2717a04ec275796",
+    "slug": "constrained-observer-gluing",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Witnessed-Difference Constrained Pointwise Observer Descent: Sheaf Condition Split, Unique Union Glue, and Admissibility Countermodel"
+}

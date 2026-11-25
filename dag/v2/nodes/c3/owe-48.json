@@ -1,0 +1,76 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "f5d324ffbd44db599de5a7da67fb9e9182bf1d107e94b80e9129df9d2efdb5a7",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_finite_to_continuum/integration_2026-11-11/FTC_OWED.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "FTC-CIRCLE-DUAL-AND-HAAR-INTEGRAL",
+  "defines_terms": [
+    "circle_haar_integral_terms"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "circle_haar_integral_terms"
+  ],
+  "id": "OWE-48",
+  "incoming_edge_ids": [
+    "EDGE::DER-175::motivates_bridge::OWE-48",
+    "EDGE::DER-176::motivates_bridge::OWE-48",
+    "EDGE::OWE-120::motivates_bridge::OWE-48",
+    "EDGE::OWE-47::motivates_bridge::OWE-48",
+    "EDGE::OWE-49::motivates_bridge::OWE-48"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N23",
+    "N30"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "OWED: The circle group U(1), its characters e_k, the normalized Haar measure, and the integral of e_k equal to 1 for k = 0 and 0 otherwise, as the value that the normalized dyadic sums of DER-176 and the normalized finite sums of DER-175 take. Carried today only in the Mathlib-dependent legacy file atlas/archive/030_finite_to_continuum/lean4/circle_haar.lean (finiteCircleAverage_eq_haar, dyadic_character_haar_limit), which this repository's core-only Lean cannot import. Discharge: a statement over a declared analysis host with the circle and its measure supplied, plus the identification with the finite sums of DER-176. Admission: circle_haar_integral_terms.",
+  "statement_sha256": "a19a6250bd53a8bc3fa70ebd72481d42c8feff4966e584faf70085a315d698e4",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "43",
+      "key": "harmonic-analysis",
+      "label": "Abstract harmonic analysis",
+      "review_slug": "circle-haar-character-integral",
+      "role": "primary",
+      "statement_sha256": "a19a6250bd53a8bc3fa70ebd72481d42c8feff4966e584faf70085a315d698e4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "22D35",
+      "key": "pontryagin-duality",
+      "label": "Duality theorems",
+      "review_slug": "circle-haar-character-integral",
+      "role": "secondary",
+      "statement_sha256": "a19a6250bd53a8bc3fa70ebd72481d42c8feff4966e584faf70085a315d698e4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "54",
+      "key": "topology",
+      "label": "General topology",
+      "review_slug": "circle-haar-character-integral",
+      "role": "secondary",
+      "statement_sha256": "a19a6250bd53a8bc3fa70ebd72481d42c8feff4966e584faf70085a315d698e4",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The target identifies scalar character sums with integrals on the circle on a declared analysis host.",
+    "reviewed_statement_sha256": "a19a6250bd53a8bc3fa70ebd72481d42c8feff4966e584faf70085a315d698e4",
+    "slug": "circle-haar-character-integral",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Circle Dual U(1) and the Haar Integral of Characters, Integral of e_k Equal to [k = 0]"
+}

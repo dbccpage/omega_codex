@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6036",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6036",
+  "incoming_edge_ids": [
+    "EDGE::DER-197::motivates_bridge::OWE-6036",
+    "EDGE::OWE-3000::supplies_terms::OWE-6036"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): With 4x4 Int rotations rotYZ, rotXZ (orthogonal), the scalar deficit sum 1+1-1-1=0 but loop product rotYZ*rotXZ*rotYZ^T*rotXZ^T != I: scalar_sum_does_not_certify_closure. Legacy source: papers/pfp/008_pfp_mssn_tower_challenges_and_retraction_benchmarks/lean4/Level21DiscreteRegge.lean:scalar_sum_does_not_certify_closure (cited at INJECTIONS.md Round P2). Listed in the legacy claim map legacy_2026-11-10/PFP-34.map.json as PFP-34/level21-scalar-sum-not-closure; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ddb381a6dd5cd780916dda723130c1390ec0b45a80ca6ae1a88d6e7134f36301",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "zero-scalar-deficit-sum-nonidentity-rotation-commutator",
+      "role": "primary",
+      "statement_sha256": "ddb381a6dd5cd780916dda723130c1390ec0b45a80ca6ae1a88d6e7134f36301",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "zero-scalar-deficit-sum-nonidentity-rotation-commutator",
+      "role": "secondary",
+      "statement_sha256": "ddb381a6dd5cd780916dda723130c1390ec0b45a80ca6ae1a88d6e7134f36301",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied integer rotations give a zero signed scalar sum and a nonidentity ordered loop product.",
+    "reviewed_statement_sha256": "ddb381a6dd5cd780916dda723130c1390ec0b45a80ca6ae1a88d6e7134f36301",
+    "slug": "zero-scalar-deficit-sum-nonidentity-rotation-commutator",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "With 4x4 Int rotations rotYZ, rotXZ (orthogonal), the scalar deficit sum 1+1-1-1=0 but loop product …"
+}

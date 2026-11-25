@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-04::supplies_terms::DER-140",
+  "edge_terms_docs": [],
+  "from_id": "OWE-04",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Contexts are the well-formed context family of RungIso over a regime.",
+  "note_sha256": "f32c4f92a926d5ab5c9e450613f0b609b3ca6efa4d1f1751e59c8f199bc88c6c",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "M2_indexed_context_family"
+  ],
+  "to_id": "DER-140"
+}

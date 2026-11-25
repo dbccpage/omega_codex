@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16001::extends_to::OWE-8118",
+  "edge_terms_docs": [],
+  "from_id": "DER-16001",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "DER-16001 registers archive paper package obligation OWE-8118.",
+  "note_sha256": "f05a142a8c7849fa29f311d297b6485a2ff1c3fbacc2ac2a6e71f071f8d1e744",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-8118"
+}

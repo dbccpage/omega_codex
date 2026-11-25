@@ -1,0 +1,82 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d61feec24fe270823104ac513775141c2f4ccd4dcfd08a87e563d07b5261d6d5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1771deb910ab6bb5dc7884a6c88d209f34d811f88c6f383841c2970626a100fc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/results.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3152",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3152",
+  "incoming_edge_ids": [
+    "EDGE::DER-83::motivates_bridge::OWE-3152",
+    "EDGE::OWE-3000::supplies_terms::OWE-3152"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Let G be a rational n x n Gram matrix that is sector additive (G_ij + G_ji = 0 for i != j, i.e. disjoint-support vectors add in the readout) and invariant under a set of coordinate permutations whose generated group is transitive. Then the symmetric part of G is c I with c = G_00. The Q(i) version takes the defects re(H_ij+H_ji) and im(H_ji-H_ij). Drop-one countermodels: diag(1,2) is sector additive but not invariant; [[2,1],[1,2]] is invariant but not sector additive; [[1,i],[-i,1]] has an imaginary leak. Listed in the legacy claim map tfqm_pfprust_2026-11-11/qm_python-0.map.json as qm_python-0/sector-form-uniqueness; main carries only a special case or weaker form (DER-83/DER-76). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "06fbb571a1a44e0e8f3a50a59790a38ecd41fd3f7b274f7823626b6d4b09d51d",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "sector-additivity-and-transitive-symmetry-scalar-form",
+      "role": "primary",
+      "statement_sha256": "06fbb571a1a44e0e8f3a50a59790a38ecd41fd3f7b274f7823626b6d4b09d51d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "sector-additivity-and-transitive-symmetry-scalar-form",
+      "role": "secondary",
+      "statement_sha256": "06fbb571a1a44e0e8f3a50a59790a38ecd41fd3f7b274f7823626b6d4b09d51d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "sector-additivity-and-transitive-symmetry-scalar-form",
+      "role": "secondary",
+      "statement_sha256": "06fbb571a1a44e0e8f3a50a59790a38ecd41fd3f7b274f7823626b6d4b09d51d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two terms constrain off-diagonal and diagonal entries respectively. The listed rational and Gaussian examples price the missing terms.",
+    "reviewed_statement_sha256": "06fbb571a1a44e0e8f3a50a59790a38ecd41fd3f7b274f7823626b6d4b09d51d",
+    "slug": "sector-additivity-and-transitive-symmetry-scalar-form",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Let G be a rational n x n Gram matrix that is sector additive (G_ij + G_ji = 0 for i != j, i.e"
+}

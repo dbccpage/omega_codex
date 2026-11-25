@@ -1,0 +1,84 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/RecoveredPassages.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.RecoveredPassages",
+      "receipt_path": "dag/derivations/integration/ready_intake_50/evidence/source_layout/RecoveredPassages.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a121e07b91d419a478f4a373796c1ca17eec5c5d6e38b30f15fd4d9d2f395bc2",
+      "theorems": [
+        "transStep_rename_fwd",
+        "transStep_image_total"
+      ]
+    },
+    {
+      "content_sha256": "88f052be9e540b5369a20ebc06b2e5d3200ca22fb77e265e1b2f988e3fbc0727",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_50/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "69eac2ae316cc6aefb8bef5707450c7a67804f2b4cdd8a7828224ae673c703f3",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "representation",
+  "code": "READY-INTAKE-3026",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16312",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16312"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16312::extends_to::OWE-3026"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A datum renaming transports the whole impose-and-respond transition. Every transition of the renamed regime is in its image.",
+  "statement_sha256": "3ea258b45e5cc05e0bed41d7a1cbcb00def3ae36133cadfb71f5871a4011caea",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "datum-renaming-transition-transport",
+      "role": "primary",
+      "statement_sha256": "3ea258b45e5cc05e0bed41d7a1cbcb00def3ae36133cadfb71f5871a4011caea",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "datum-renaming-transition-transport",
+      "role": "secondary",
+      "statement_sha256": "3ea258b45e5cc05e0bed41d7a1cbcb00def3ae36133cadfb71f5871a4011caea",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The renamed impose-and-respond transition is transported and its image covers the renamed relation.",
+    "reviewed_statement_sha256": "3ea258b45e5cc05e0bed41d7a1cbcb00def3ae36133cadfb71f5871a4011caea",
+    "slug": "datum-renaming-transition-transport",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A datum renaming transports the whole impose-and-respond transition"
+}

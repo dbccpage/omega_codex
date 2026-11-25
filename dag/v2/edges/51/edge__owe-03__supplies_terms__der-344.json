@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-03::supplies_terms::DER-344",
+  "edge_terms_docs": [],
+  "from_id": "OWE-03",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "the per-step cost behind the one-step amplitude is an input (S5_additive_cost_target).",
+  "note_sha256": "5606ddf9d4c963c474caea5097dcab4625cdfcaee54bd8b0a474d6b434fa6841",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S5_additive_cost_target"
+  ],
+  "to_id": "DER-344"
+}

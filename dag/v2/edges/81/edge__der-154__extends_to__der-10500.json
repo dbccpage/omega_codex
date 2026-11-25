@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-154::extends_to::DER-10500",
+  "edge_terms_docs": [],
+  "from_id": "DER-154",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Extends the report-grounded finite horizon at DER-154 with an explicit prefix spending bound.",
+  "note_sha256": "be00cfb81eef45d43fb8a0f5738e2527174beef5bb4aae82629d8f8b850fbc15",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10500"
+}

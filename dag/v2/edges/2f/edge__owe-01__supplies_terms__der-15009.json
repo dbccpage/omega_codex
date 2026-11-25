@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-15009",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Supplies Lean 4.33.0 core host types, arithmetic, propext, and Quot.sound for Gate 0 finite correspondence checks.",
+  "note_sha256": "1b7fdbc39405a6fb938236f820cc5a1c52be6d17e83f8495ad86beb5db36a720",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-15009"
+}

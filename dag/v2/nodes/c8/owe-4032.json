@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "a3741b17ecb2364cdb6f014769fb724d2e70c137cb5c868c33c4ef0791b10445",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_70_wdp_admission_count_and_substrate_budget_accounting.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4032",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4032",
+  "incoming_edge_ids": [
+    "EDGE::DER-70::motivates_bridge::OWE-4032",
+    "EDGE::OWE-3000::supplies_terms::OWE-4032"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Prose: budget conservation initial_budget = remaining_budget + spent_admissions on accepted runs. Read in dag/derivations/06_wdp/der_70_wdp_admission_count_and_substrate_budget_accounting.md (sha256 ceff95fb5cd2), 1.2. The reader could not decide whether a node carries it (no reference). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "f6ab7d17ee61ce9e460e34ea19aa5105922018c7d32def98c3a62c081df475a8",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "accepted-run-budget-and-spend-conservation",
+      "role": "primary",
+      "statement_sha256": "f6ab7d17ee61ce9e460e34ea19aa5105922018c7d32def98c3a62c081df475a8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "accepted-run-budget-and-spend-conservation",
+      "role": "secondary",
+      "statement_sha256": "f6ab7d17ee61ce9e460e34ea19aa5105922018c7d32def98c3a62c081df475a8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "accepted-run-budget-and-spend-conservation",
+      "role": "secondary",
+      "statement_sha256": "f6ab7d17ee61ce9e460e34ea19aa5105922018c7d32def98c3a62c081df475a8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The historical accounting equation concerns initial budget, remaining budget and spend. The registered aggregate module proves potential and mass bounds and a scoped exact minimum.",
+    "reviewed_statement_sha256": "f6ab7d17ee61ce9e460e34ea19aa5105922018c7d32def98c3a62c081df475a8",
+    "slug": "accepted-run-budget-and-spend-conservation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Prose: budget conservation initial_budget = remaining_budget + spent_admissions on accepted runs."
+}

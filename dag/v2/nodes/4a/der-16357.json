@@ -1,0 +1,94 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "bfe38af109a618b13277a13fc351483462886c4721fbb9247337c70970133ee6",
+      "crate": "tfqm_engine_integration_tests",
+      "file": "code/rust/tests/ready_followup.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:ready_followup"
+    },
+    {
+      "content_sha256": "2aa45ca7dbcb1b1e6a1a2e26e7f8756c4e536a5a8fcc0bf0ae4c17223b651025",
+      "kind": "local_disk",
+      "path": "code/rust/src/omega_general_relativity/src/spin_foam.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "8864a3d92e7e5516d580df82a4057218a13130e4c1991111f1b4ce79016771dc",
+      "kind": "local_disk",
+      "path": "code/rust/src/fusion_categories/src/catalog.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "542fd6ec49bf8acf833172697a696b3a38e5e2b8b91c8457d0e12ad54c3ebe71",
+      "kind": "local_disk",
+      "path": "code/rust/src/fusion_categories/src/fusion_category.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "e0caa0cc792e0f919d5b322dc8cac2ef4223a3d9265675080ebb5d4689b45766",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_25/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "254ad85c8cecb72d015ee7a9bba3ea7abb991348b8670b8cc728986a9a2c1f54",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "READY-FOLLOWUP-3075",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16357",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16357"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16357::extends_to::OWE-3075"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Compare the catalog Ising associator and the level-two q-Racah associator over the same exact cyclotomic field and fusion rules. Both pass every pentagon. Six entries differ, and √2 times the vacuum-to-vacuum entry of F^{σσσ}_σ is +1 in the catalog and −1 for q-Racah. In the gauge transformation the σσ→1 factors cancel and the unit-channel factors equal one in a unit-fixing gauge. The two signs preclude such a gauge equivalence.",
+  "statement_sha256": "26cfc69b3dc8b1e967370dd9690a13ecfa4f1927df905103353e06ca3c22126a",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18M05",
+      "key": "monoidal-categories",
+      "label": "Monoidal categories, symmetric monoidal categories",
+      "review_slug": "ising-associators-distinguished-by-unit-fixed-gauge-sign",
+      "role": "primary",
+      "statement_sha256": "26cfc69b3dc8b1e967370dd9690a13ecfa4f1927df905103353e06ca3c22126a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "ising-associators-distinguished-by-unit-fixed-gauge-sign",
+      "role": "secondary",
+      "statement_sha256": "26cfc69b3dc8b1e967370dd9690a13ecfa4f1927df905103353e06ca3c22126a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Both exact associators satisfy the pentagon on one fusion table. The normalized vacuum-to-vacuum signs differ and are invariant under the declared unit-fixing gauge.",
+    "reviewed_statement_sha256": "26cfc69b3dc8b1e967370dd9690a13ecfa4f1927df905103353e06ca3c22126a",
+    "slug": "ising-associators-distinguished-by-unit-fixed-gauge-sign",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Two inequivalent Ising associators"
+}

@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "25233ca43c350b1fe0b0c8b7c1407d71e78ca67ec46ca4779c96dc8d5cb9767a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent2/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6125",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6125",
+  "incoming_edge_ids": [
+    "EDGE::DER-26125::extends_to::OWE-6125",
+    "EDGE::OWE-3000::supplies_terms::OWE-6125"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-26125. Chain verification uses the pinned root, issuer certify and leaf release rights, certificate signatures and the final digest/target signature. A missing final mark or different root refuses. Historical obligation: Recovered claim (low value): A body digest must match and its signing chain must start at the pinned root (never a supplied root), with vouch and act rights and verifying signatures; a bare checksum is refused. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/signed_chains/spec.py. Listed in the legacy claim map legacy_2026-11-10/PFP-31.map.json as PFP-31/signed-chains; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "abcbc96639bbd1db2eaf9dc7957499d03a7d11edcc0c3d17116e7c510ff0e116",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "94A60",
+      "key": "coding-and-cryptography",
+      "label": "Cryptography",
+      "review_slug": "pinned-root-and-release-signature-chain-verification",
+      "role": "primary",
+      "statement_sha256": "abcbc96639bbd1db2eaf9dc7957499d03a7d11edcc0c3d17116e7c510ff0e116",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "pinned-root-and-release-signature-chain-verification",
+      "role": "secondary",
+      "statement_sha256": "abcbc96639bbd1db2eaf9dc7957499d03a7d11edcc0c3d17116e7c510ff0e116",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "matching_source": "DER-26125",
+    "rationale": "Inherited subject classification from discharged source DER-26125.",
+    "reviewed_statement_sha256": "abcbc96639bbd1db2eaf9dc7957499d03a7d11edcc0c3d17116e7c510ff0e116",
+    "slug": "pinned-root-and-release-signature-chain-verification",
+    "status": "CURRENT",
+    "topic_review": "identical-claim-text"
+  },
+  "title": "A body digest must match and its signing chain must start at the pinned root (never a supplied root), with …"
+}

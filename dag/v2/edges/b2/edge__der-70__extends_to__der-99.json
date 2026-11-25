@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-70::extends_to::DER-99",
+  "edge_terms_docs": [],
+  "from_id": "DER-70",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "The aggregate potential minimum of AdmissionCount is refined to the exact change minimum equal to size on atom-list states with removal and identification as changes.",
+  "note_sha256": "0437b54fcd1e6a0330152d90db668afce71335199a88bf22c436a5c344e39abb",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-99"
+}

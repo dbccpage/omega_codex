@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9127::derives::DER-9702",
+  "edge_terms_docs": [],
+  "from_id": "DER-9127",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "The interval domain, curves on [0,1] and the punctured domain derivative are imported.",
+  "note_sha256": "20cc57662ed5ffe04cb311cf4d8db048d9f5eab7dbc139f1de1a8f7e4a5f2bf5",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9702"
+}

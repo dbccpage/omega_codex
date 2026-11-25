@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-06::derives::DER-104",
+  "edge_terms_docs": [],
+  "from_id": "DER-06",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Builds on Regime4, separable4 and derivableWithRules from MinimalSeparation.",
+  "note_sha256": "adcef804d999585aab317c1f43e295fa41df0f66cd5c7e2cd137d8c79cb9328a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-104"
+}

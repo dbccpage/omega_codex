@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-15051",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Supplies the Lean core host; theorem inputs explicitly supply finite carriers, equality decisions and resource capacity.",
+  "note_sha256": "94313994437facc2f1cede56b20b6718c6e5a425fa4fa56ad90e488ac855b928",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-15051"
+}

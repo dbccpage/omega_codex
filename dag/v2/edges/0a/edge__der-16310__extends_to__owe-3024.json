@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16310::extends_to::OWE-3024",
+  "edge_terms_docs": [],
+  "from_id": "DER-16310",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Original-host proof registered at DER-16310. Native Lean discharge remains open.",
+  "note_sha256": "3bb5f40c61de9c8af4fe3a084013ac4101b4b392c4dd7d8053607a4e555b3c58",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-3024"
+}

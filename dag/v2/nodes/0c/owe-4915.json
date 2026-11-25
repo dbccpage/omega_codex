@@ -1,0 +1,69 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "90d53b795bc89dedd5ecb4616663b75b4459a6ceeaa50dfc94b22b0939c2d627",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c37f2bd651d57c87ec0d2150c16a5302de371d26f1762790b510c67c18bcdfc1",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4915",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4915",
+  "incoming_edge_ids": [
+    "EDGE::DER-02::motivates_bridge::OWE-4915",
+    "EDGE::DER-44915::extends_to::OWE-4915",
+    "EDGE::OWE-3000::supplies_terms::OWE-4915"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-44915. Successful single-token histories starting with at most that token retain at most one token. Without any form-admitting event an initially empty form store stays empty, so no form witness arises on those terms. The two specified admission orders have distinct detailed replays and equal object-level erasures. Historical intake: Recovered claim (low value): Bridge: single-token histories never yield two admitted tokens; no admitForm means no forms and no witness; admission order visible to metatheory but erased at object level. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), Bridge row. A check exists (lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Bridge.lean:single_token_carrier_bound, order_erased_at_object_level) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "c2f33ad24a76727fbef54ee2c9831489c327a90f3c2d88af915a5ece09aff8da",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "single-token-history-bound-and-order-erasure",
+      "role": "primary",
+      "statement_sha256": "c2f33ad24a76727fbef54ee2c9831489c327a90f3c2d88af915a5ece09aff8da",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "single-token-history-bound-and-order-erasure",
+      "role": "secondary",
+      "statement_sha256": "c2f33ad24a76727fbef54ee2c9831489c327a90f3c2d88af915a5ece09aff8da",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "matching_source": "DER-44915",
+    "rationale": "Inherited subject classification from discharged source DER-44915.",
+    "reviewed_statement_sha256": "c2f33ad24a76727fbef54ee2c9831489c327a90f3c2d88af915a5ece09aff8da",
+    "slug": "single-token-history-bound-and-order-erasure",
+    "status": "CURRENT",
+    "topic_review": "identical-claim-text"
+  },
+  "title": "Bridge: single-token histories never yield two admitted tokens; no admitForm means no forms and no …"
+}

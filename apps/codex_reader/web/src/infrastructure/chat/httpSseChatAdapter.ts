@@ -48,21 +48,33 @@ export class HttpSseChatAdapter implements ChatPort {
     history: readonly { readonly role: "user" | "assistant"; readonly content: string }[];
     provider: string;
     activeClaimId?: string;
+    endpoint?: "/api/v2/chat" | "/api/chat";
     onChunk: (chunk: ChatStreamChunk) => void;
     signal?: AbortSignal;
   }): Promise<Result<void, AppError>> {
     try {
-      const res = await fetch(`${this.baseUrl}/api/chat`, {
+      const targetEndpoint = params.endpoint ?? "/api/v2/chat";
+      const payload = JSON.stringify({
+        query: params.query,
+        history: params.history,
+        provider: params.provider,
+        active_claim_id: params.activeClaimId ?? null,
+      });
+      let res = await fetch(`${this.baseUrl}${targetEndpoint}`, {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "text/event-stream" },
-        body: JSON.stringify({
-          query: params.query,
-          history: params.history,
-          provider: params.provider,
-          active_claim_id: params.activeClaimId ?? null,
-        }),
+        body: payload,
         signal: params.signal,
       });
+
+      if (res.status === 404 && targetEndpoint === "/api/v2/chat") {
+        res = await fetch(`${this.baseUrl}/api/chat`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "text/event-stream" },
+          body: payload,
+          signal: params.signal,
+        });
+      }
 
       if (!res.ok || !res.body) {
         return err({

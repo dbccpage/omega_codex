@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-03::supplies_terms::DER-343",
+  "edge_terms_docs": [],
+  "from_id": "OWE-03",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "the per-step cost and its additive target are inputs of every statement about action (S5_additive_cost_target).",
+  "note_sha256": "a6f708f5621134f01dea55f91531c16c5f464ba7d400159b1e66d8127ce91571",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S5_additive_cost_target"
+  ],
+  "to_id": "DER-343"
+}

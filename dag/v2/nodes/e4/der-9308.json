@@ -1,0 +1,99 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/H3DischargeSixth.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.H3DischargeSixth",
+      "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_sixth.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "934154b2f703036847a5181ad8099a3c2daebbbf87e098f43027aeb88ade0b28",
+      "theorems": [
+        "one_le_succ",
+        "Reach.zero_eq",
+        "reach_one",
+        "not_reach_zero",
+        "one_change_reaches_loopState",
+        "fifth_potential_differs_on_loop",
+        "swap_names_preserves_cost6",
+        "with_bra_costs_differ",
+        "without_bra_costs_agree",
+        "with_bra_cost_numbers",
+        "same_name_count",
+        "loops_differ"
+      ]
+    },
+    {
+      "bound_sha256": "5626e2a4637754e07d59a1d05c565dcc16aee2b53b21c1c37039987eda79d88a",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/tests/h3_discharge_sixth.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:h3_discharge_sixth"
+    },
+    {
+      "content_sha256": "2042ad4340e546f385d66c73d492f8ca3f528440d4de9fde81a485b5e1396b93",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9308_sixth.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "H3-SIXTH-ONE-CHANGE-LOOP",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9308",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9308"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_sixth."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9308::motivates_bridge::OWE-5005"
+  ],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On the sixth pin carrier, one change reaches loopState 1 from the given start, and the fifth potential on that loop is 6 while the sixth cost is 4, so the fifth potential is not the one-change bound. With both off-diagonal multiplicities equal to 1, the sum reading and the larger reading assign loop multiplicities 2 and 1, and the name count of both results is 1. Without the second multiplicity the two readings agree. Task: compare those two readings on this one state. Comparison class: that one identification, with and without the second multiplicity. Cost: one remaining term plus the loop multiplicity. A formula for every unchosen identification is not stated.",
+  "statement_sha256": "4f67fa419d95b79ca8b35b03e216e83f7a32d4f561c84cb810789f0a036a5035",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "one-change-merged-loop-and-two-distinct-cost-rules",
+      "role": "primary",
+      "statement_sha256": "4f67fa419d95b79ca8b35b03e216e83f7a32d4f561c84cb810789f0a036a5035",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "one-change-merged-loop-and-two-distinct-cost-rules",
+      "role": "secondary",
+      "statement_sha256": "4f67fa419d95b79ca8b35b03e216e83f7a32d4f561c84cb810789f0a036a5035",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The sixth rule permits identification into the named loop in one move. The fifth and sixth evaluations on that loop are six and four.",
+    "reviewed_statement_sha256": "4f67fa419d95b79ca8b35b03e216e83f7a32d4f561c84cb810789f0a036a5035",
+    "slug": "one-change-merged-loop-and-two-distinct-cost-rules",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "One change reaches the merged loop"
+}

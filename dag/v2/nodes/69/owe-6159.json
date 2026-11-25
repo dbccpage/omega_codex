@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6159",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6159",
+  "incoming_edge_ids": [
+    "EDGE::DER-74::motivates_bridge::OWE-6159",
+    "EDGE::OWE-3000::supplies_terms::OWE-6159"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Capability count and collateral count select the same three minima under U but differ under O (collateral min 0 at 5 points in 3 classes); measures are different functions on the space. Legacy source: research/boundary_seed/claim_ledger.md:B3-TWO-MEASURES; receipts/challenge3.json:measures. Listed in the legacy claim map legacy_2026-11-09/L57-research-02.map.json as L57-research-02/two-measures-differ; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "cc0d24bbf35063f131c0b3b5c5632a2597e89578f20433e58a618a17a84695d2",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "capability-and-collateral-minima-under-two-readings",
+      "role": "primary",
+      "statement_sha256": "cc0d24bbf35063f131c0b3b5c5632a2597e89578f20433e58a618a17a84695d2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "capability-and-collateral-minima-under-two-readings",
+      "role": "secondary",
+      "statement_sha256": "cc0d24bbf35063f131c0b3b5c5632a2597e89578f20433e58a618a17a84695d2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "capability-and-collateral-minima-under-two-readings",
+      "role": "secondary",
+      "statement_sha256": "cc0d24bbf35063f131c0b3b5c5632a2597e89578f20433e58a618a17a84695d2",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two objectives agree on the three classes under U and separate under O. The latter includes five collateral minima in three classes.",
+    "reviewed_statement_sha256": "cc0d24bbf35063f131c0b3b5c5632a2597e89578f20433e58a618a17a84695d2",
+    "slug": "capability-and-collateral-minima-under-two-readings",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Capability count and collateral count select the same three minima under U but differ under O (collateral …"
+}

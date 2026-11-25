@@ -1,0 +1,82 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d61feec24fe270823104ac513775141c2f4ccd4dcfd08a87e563d07b5261d6d5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1771deb910ab6bb5dc7884a6c88d209f34d811f88c6f383841c2970626a100fc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/results.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3131",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3131",
+  "incoming_edge_ids": [
+    "EDGE::DER-259::motivates_bridge::OWE-3131",
+    "EDGE::OWE-3000::supplies_terms::OWE-3131"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): decide_psd(A) for Hermitian A over Q(i) returns either a congruence S^*AS = diag(d) with all d >= 0 (PSD certificate) or a vector v with v^*Av < 0, value replayed. It handles zero pivots (diag(0,2,-1) trap). spectral_resolution gives Lagrange projectors for split spectra. Listed in the legacy claim map tfqm_pfprust_2026-11-11/pfp_quantum-0.map.json as pfp_quantum-0/exact-psd-decision; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "a631fed3e601172808a07dbd40f55f8d953876ddc57d7ca5dcf0ebb6d808c630",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "gaussian-rational-psd-congruence-or-negative-vector",
+      "role": "primary",
+      "statement_sha256": "a631fed3e601172808a07dbd40f55f8d953876ddc57d7ca5dcf0ebb6d808c630",
+      "system": "MSC2020"
+    },
+    {
+      "code": "65",
+      "key": "numerical-analysis",
+      "label": "Numerical analysis",
+      "review_slug": "gaussian-rational-psd-congruence-or-negative-vector",
+      "role": "secondary",
+      "statement_sha256": "a631fed3e601172808a07dbd40f55f8d953876ddc57d7ca5dcf0ebb6d808c630",
+      "system": "MSC2020"
+    },
+    {
+      "code": "47",
+      "key": "operator-theory",
+      "label": "Operator theory",
+      "review_slug": "gaussian-rational-psd-congruence-or-negative-vector",
+      "role": "secondary",
+      "statement_sha256": "a631fed3e601172808a07dbd40f55f8d953876ddc57d7ca5dcf0ebb6d808c630",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two decisions carry different certificates, including a zero pivot with negative direction. Lagrange projectors use the separate split-spectrum condition.",
+    "reviewed_statement_sha256": "a631fed3e601172808a07dbd40f55f8d953876ddc57d7ca5dcf0ebb6d808c630",
+    "slug": "gaussian-rational-psd-congruence-or-negative-vector",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "decide_psd(A) for Hermitian A over Q(i) returns either a congruence S^*AS = diag(d) with all d >= 0 (PSD …"
+}

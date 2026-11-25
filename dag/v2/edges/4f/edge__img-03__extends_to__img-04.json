@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::IMG-03::extends_to::IMG-04",
+  "edge_terms_docs": [],
+  "from_id": "IMG-03",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "L2 complex amplitudes support finite Born rule, Gleason frame functions, and CPTP channels.",
+  "note_sha256": "0f306893663b4fd69b8a7130fbbff85d0de695381c2144a31f124074c179daef",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-04"
+}

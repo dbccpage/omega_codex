@@ -1,0 +1,102 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/AgentFour/Constructive.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.AgentFour.Constructive",
+      "receipt_path": "dag/derivations/integration/agent4_final_grade_one/Constructive.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "ee7f408bfe99fef76466cef10d0d76522faf7955f0f874b02ea21e6374c38026",
+      "theorems": [
+        "weighted_min"
+      ]
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ad8aefa663a44761068864baa7d465c4fd3af39679c2163957c4eaa03a91d2bc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6647e85e7a57d76df2e6cc5a7bbb39feb3c179ec442a65d280e2c88cb5e74e54",
+      "kind": "local_disk",
+      "path": "lean4/Reasoning/AgentFour/ReportCalculus.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "7a0b5b3de7f5848ea8d31cd084c0cd5fd315c886639aa63cd1f7a42c3d16171d",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/ReportCalculus.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "da6e8b70ef01232d4d0acc39fd8931d9fe08105b87dc2140e90745e68b47a394",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "A4-FINAL-6072",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-36072",
+  "incoming_edge_ids": [
+    "EDGE::DER-114::motivates_bridge::DER-36072",
+    "EDGE::OWE-01::supplies_terms::DER-36072"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-36072::extends_to::OWE-6072"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "With claims (1,1,1) and weights (1,2,3), every rational fit costs at least 3. The potential (0,−2,−1) attains it and fits the different claims (−2,1,1) exactly.",
+  "statement_sha256": "11894e3ae5e6e78be26bb7f63c92e949ccba2ff0830a7987e9aef5795db9e328",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "weighted-triangle-fit-minimum-with-observed-reports-fixed",
+      "role": "primary",
+      "statement_sha256": "11894e3ae5e6e78be26bb7f63c92e949ccba2ff0830a7987e9aef5795db9e328",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "weighted-triangle-fit-minimum-with-observed-reports-fixed",
+      "role": "secondary",
+      "statement_sha256": "11894e3ae5e6e78be26bb7f63c92e949ccba2ff0830a7987e9aef5795db9e328",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The specified triangle reports and weights give minimum cost three, attained by the displayed potential. The same potential fits the altered reports at zero cost.",
+    "reviewed_statement_sha256": "11894e3ae5e6e78be26bb7f63c92e949ccba2ff0830a7987e9aef5795db9e328",
+    "slug": "weighted-triangle-fit-minimum-with-observed-reports-fixed",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The exact weighted triangle minimum is three"
+}

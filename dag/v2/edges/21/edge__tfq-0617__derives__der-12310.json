@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0617::derives::DER-12310",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0617",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "GaussianQuadraticSelector imports FiniteHermitianization rational arithmetic.",
+  "note_sha256": "31586de3f58f0825d0eec37b5afa605e5aec6dd73e2a5495ed705414dcd4435f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-12310"
+}

@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4984",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4984",
+  "incoming_edge_ids": [
+    "EDGE::DER-157::motivates_bridge::OWE-4984",
+    "EDGE::DER-34984::extends_to::OWE-4984",
+    "EDGE::OWE-3000::supplies_terms::OWE-4984"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-34984. Recovered claim (low value): A cochain efficiency gain must beat direct reconstruction, not just enumeration: counts 20375 / 125 / 125 show no advantage. Legacy source: operads/patterns/helpful/markdown/HP_MD_031_direct_baseline_before_cochain_gain.md. Listed in the legacy claim map legacy_2026-11-10/PFP-07.map.json as PFP-07/direct-baseline-efficiency; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "e9fe1df2b8915148c9958e7297ad2216eec0c6b52e8ce86c9c06456d89819521",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "reconstruction-counts-require-a-direct-baseline",
+      "role": "primary",
+      "statement_sha256": "e9fe1df2b8915148c9958e7297ad2216eec0c6b52e8ce86c9c06456d89819521",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "reconstruction-counts-require-a-direct-baseline",
+      "role": "secondary",
+      "statement_sha256": "e9fe1df2b8915148c9958e7297ad2216eec0c6b52e8ce86c9c06456d89819521",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-34984",
+      "edge_note_sha256": "e0f3b8a520cf89c8dc35dfa9fdec4be6e68f47590f9568d47c1ff1ad4627b5b9",
+      "statement_sha256": "555e5e5f4cebccc76badcc8d85ed51ed22bcc158885942ca343941ecf231d5ff"
+    },
+    "rationale": "The recovered performance comparison uses all three recorded baselines. Its zero saving against direct reconstruction is an operation count.",
+    "reviewed_statement_sha256": "e9fe1df2b8915148c9958e7297ad2216eec0c6b52e8ce86c9c06456d89819521",
+    "slug": "reconstruction-counts-require-a-direct-baseline",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A cochain efficiency gain must beat direct reconstruction, not just enumeration: counts 20375 / 125 / 125 …"
+}

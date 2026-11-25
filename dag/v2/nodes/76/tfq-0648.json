@@ -1,0 +1,175 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/AdditiveTensorCompletion.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.AdditiveTensorCompletion",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_additive_tensor_completion_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+      "theorems": [
+        "CommMonoid.interchange",
+        "evalList_append",
+        "alternativeEq_refl",
+        "alternativeEq_symm",
+        "alternativeEq_trans",
+        "alternativeEq_append",
+        "alternative_add_zero",
+        "alternative_zero_add",
+        "alternative_add_assoc",
+        "alternative_add_comm",
+        "alternativeLift_zero",
+        "alternativeLift_unit",
+        "alternativeLift_add",
+        "alternativeLift_unique",
+        "signedEq_refl",
+        "signedEq_symm",
+        "signedEq_trans",
+        "evalSigned_add_pair",
+        "evalSigned_neg_pair",
+        "signedEq_add",
+        "signedEq_neg",
+        "signed_zero_add",
+        "signed_add_zero",
+        "signed_add_assoc",
+        "signed_add_comm",
+        "signed_neg_zero",
+        "signed_neg_add",
+        "signed_neg_neg",
+        "signed_add_neg",
+        "alternativeToSigned_zero",
+        "alternativeToSigned_unit",
+        "alternativeToSigned_add",
+        "signed_is_difference",
+        "GroupHom.ext",
+        "signedLift_zero",
+        "signedLift_unit",
+        "signedLift_add",
+        "signedLift_neg",
+        "signedLift_positive_list",
+        "signedHom_eq_lift",
+        "grothendieck_extension",
+        "tensor_unit_unit",
+        "tensor_zero_left",
+        "tensor_add_left",
+        "tensor_neg_left",
+        "tensor_zero_right",
+        "tensor_add_right",
+        "tensor_neg_right",
+        "extendBinary_unit_unit",
+        "extendBinary_add_left",
+        "extendBinary_add_right",
+        "tensorFactor_right_generator",
+        "tensorFactor_factors",
+        "tensorFactor_unique"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "content_sha256": "7abc1b36d47c891c586d39ae608b6c8b215bd47956dab55ca3840816fda406e4",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/additive_tensor_completion.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "49e9b8ec013789ef87ff764f411243c9734a54ba3c0d3c3e45c50d419b41265d",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0648_wdp_sc01_additive_tensor_completion_grothendieck.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PGW-WDP-SC01-ADDITIVE-TENSOR",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0648",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0648",
+    "EDGE::TFQ-0647::derives::TFQ-0648"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0649"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0647"
+    ],
+    "stage": "06_wdp",
+    "uuid": "0a79891e-37e0-5fdd-b138-a38569a7917c"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0648::derives::TFQ-0649"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp sc01 additive tensor completion grothendieck formalizes exact relations verified by Lean theorems interchange, evalList_append over declared finite carriers.",
+  "statement_sha256": "d0e7398b10b2d92a764ee531774881b494ee461e890c7607c3aeadd41b5514e3",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08",
+      "key": "universal-algebra",
+      "label": "General algebraic systems",
+      "review_slug": "commutative-monoid-interchange-and-list-sum",
+      "role": "primary",
+      "statement_sha256": "d0e7398b10b2d92a764ee531774881b494ee461e890c7607c3aeadd41b5514e3",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "DER-60",
+      "statement_sha256": "eebce641af6c0a68b41338a8dfc07f220450eee6f58b08626e6201d19b54e769"
+    },
+    "rationale": "The named laws exchange the middle inputs of a four-term sum and turn list concatenation into addition in a commutative monoid.",
+    "reviewed_statement_sha256": "d0e7398b10b2d92a764ee531774881b494ee461e890c7607c3aeadd41b5514e3",
+    "slug": "commutative-monoid-interchange-and-list-sum",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Sc01 Additive Tensor Completion Grothendieck"
+}

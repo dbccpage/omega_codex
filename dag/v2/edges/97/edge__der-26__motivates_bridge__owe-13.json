@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-26::motivates_bridge::OWE-13",
+  "edge_terms_docs": [],
+  "from_id": "DER-26",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Exact radius-d threshold, adaptiveRadius separation on PState, and 2^k capacity scaling isolate the remaining OWE-13 obligation: endogenous rule/repair persistence without supplied PState structure.",
+  "note_sha256": "f14f24eb2407e68a940ef149fb8cd01f754a427e62b56a81b8408b0c979b8cd3",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-13"
+}

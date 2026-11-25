@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-44988::derives::DER-44989",
+  "edge_terms_docs": [],
+  "from_id": "DER-44988",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "instantiates contraction_lower_bound_of_balanced_boundary and graphAssembly_balanced_boundary_from_cut from DER-44988 on expanderG t.",
+  "note_sha256": "b12d4d653196c4f82108dff4d9687b33a432df6b30ea08b84290dd341713e27a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-44989"
+}

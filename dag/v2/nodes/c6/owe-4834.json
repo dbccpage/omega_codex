@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "5d68b71e3f2d6072f3bac13de54e6b678a817005ddb8c380b5529c8c235474ff",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_08_categories_hott_operads.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4834",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4834",
+  "incoming_edge_ids": [
+    "EDGE::DER-68::motivates_bridge::OWE-4834",
+    "EDGE::OWE-3000::supplies_terms::OWE-4834"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Self-reference signatures: exactly 19 of the flag combinations are realisable, each by a concrete 2-state model (stated, not tested) Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_08_categories_hott_operads.md (sha256 5d68b71e3f2d), row T:category_theory/finite_self_reference.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "34e26ff35437656b31b77542804e3e0d29ae24add462ef94d1b0bf2e85c4e0fc",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "finite-self-report-signature-realizability-count",
+      "role": "primary",
+      "statement_sha256": "34e26ff35437656b31b77542804e3e0d29ae24add462ef94d1b0bf2e85c4e0fc",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "finite-self-report-signature-realizability-count",
+      "role": "secondary",
+      "statement_sha256": "34e26ff35437656b31b77542804e3e0d29ae24add462ef94d1b0bf2e85c4e0fc",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03C",
+      "key": "model-theory",
+      "label": "Model theory",
+      "review_slug": "finite-self-report-signature-realizability-count",
+      "role": "secondary",
+      "statement_sha256": "34e26ff35437656b31b77542804e3e0d29ae24add462ef94d1b0bf2e85c4e0fc",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The count nineteen belongs to the stated six-flag condition and two-state constructions. The audit leaves the full realizability round trip open.",
+    "reviewed_statement_sha256": "34e26ff35437656b31b77542804e3e0d29ae24add462ef94d1b0bf2e85c4e0fc",
+    "slug": "finite-self-report-signature-realizability-count",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Self-reference signatures: exactly 19 of the flag combinations are realisable, each by a concrete 2-state …"
+}

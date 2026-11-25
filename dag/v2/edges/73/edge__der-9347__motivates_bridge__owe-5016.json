@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9347::motivates_bridge::OWE-5016",
+  "edge_terms_docs": [],
+  "from_id": "DER-9347",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The module H3SeedSeventeenFamily bears on the nineteenth seed; its open remainder stays OWE-5016.",
+  "note_sha256": "fad6540af9172c2572a9e81210de4acc229a986e93a89cdcdf192ecaad2e2b08",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-5016"
+}

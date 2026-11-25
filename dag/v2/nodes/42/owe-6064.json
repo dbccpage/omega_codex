@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6064",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6064",
+  "incoming_edge_ids": [
+    "EDGE::DER-20::motivates_bridge::OWE-6064",
+    "EDGE::OWE-3000::supplies_terms::OWE-6064"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): At the audited commit the obstruction receipt states annihilates_coboundary and norm_bounded as constants true, also for an unbalanced witness; evidence ref is a hash of the run key (F3). Legacy source: papers/pfp/publication/009/claim_ledger.source.md:G009-16,G009-17. Listed in the legacy claim map legacy_2026-11-10/PFP-25.map.json as PFP-25/p009-constant-receipt-fields; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "26a859a5f7de9b3f9860985479617390ca0d4b5290ab3927b5c82eb388c8521f",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "constant-dual-witness-receipt-flags-on-unbalanced-input",
+      "role": "primary",
+      "statement_sha256": "26a859a5f7de9b3f9860985479617390ca0d4b5290ab3927b5c82eb388c8521f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "constant-dual-witness-receipt-flags-on-unbalanced-input",
+      "role": "secondary",
+      "statement_sha256": "26a859a5f7de9b3f9860985479617390ca0d4b5290ab3927b5c82eb388c8521f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The receipt labels remain true for an unbalanced witness. The recorded evidence digest binds only the run key.",
+    "reviewed_statement_sha256": "26a859a5f7de9b3f9860985479617390ca0d4b5290ab3927b5c82eb388c8521f",
+    "slug": "constant-dual-witness-receipt-flags-on-unbalanced-input",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "At the audited commit the obstruction receipt states annihilates_coboundary and norm_bounded as constants …"
+}

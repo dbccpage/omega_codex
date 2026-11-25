@@ -1,0 +1,100 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Source/CapBoundedElimination.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Source.CapBoundedElimination",
+      "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/cap_bounded_elimination_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "439fae4f6ec31a7b60d93e960277a5e0d12c73c23dad29f5ce964c1b635f094a",
+      "theorems": [
+        "mem_orders_iff_perm",
+        "capSearch_some",
+        "capSearch_none_iff",
+        "insert_perm",
+        "insert_split"
+      ]
+    },
+    {
+      "bound_sha256": "7425034b8d008996a7d4146965f44b2b26cb413c73c140f4253a52eae0fee3f4",
+      "crate": "inquiry-boundary",
+      "file": "code/rust/src/cognitive_warfare/tests/probabilistic_gluing.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:probabilistic_gluing"
+    },
+    {
+      "content_sha256": "b1377c796e971af9102f9f48fabdbeab6bd64a3062ccc25facb9de98fd63571d",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/deficiency_lp/probabilistic_gluing/elimination.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "4bc1c48eadc594c54872519c4f9bec7425c8fe91442592ad8205561c4c9c21c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "CW-M24-CAP-ELIMINATION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10587",
+  "incoming_edge_ids": [
+    "EDGE::DER-10549::extends_to::DER-10587",
+    "EDGE::OWE-01::supplies_terms::DER-10587"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In CognitiveWarfare.Source.CapBoundedElimination, 3 theorems check the following. The candidate orders of a vertex list are exactly its permutations. A found order is a permutation that fits, and the cap search returns none exactly when no permutation fits. Axioms used are within propext and Quot.sound. The Rust port code/rust/src/cognitive_warfare/src/deficiency_lp/probabilistic_gluing/elimination.rs is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/probabilistic_gluing.rs (32 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.",
+  "statement_sha256": "1d5f33c923d2bd82386aa7d8172993ba35df500d5661491a878c7463f20c3d34",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "permutation-search-for-cap-feasible-vertex-elimination-order",
+      "role": "primary",
+      "statement_sha256": "1d5f33c923d2bd82386aa7d8172993ba35df500d5661491a878c7463f20c3d34",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "permutation-search-for-cap-feasible-vertex-elimination-order",
+      "role": "secondary",
+      "statement_sha256": "1d5f33c923d2bd82386aa7d8172993ba35df500d5661491a878c7463f20c3d34",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The candidate enumeration is precisely the vertex permutations. A found order fits the cap, and refusal excludes every candidate order.",
+    "reviewed_statement_sha256": "1d5f33c923d2bd82386aa7d8172993ba35df500d5661491a878c7463f20c3d34",
+    "slug": "permutation-search-for-cap-feasible-vertex-elimination-order",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Cap-bounded elimination search over permutations"
+}

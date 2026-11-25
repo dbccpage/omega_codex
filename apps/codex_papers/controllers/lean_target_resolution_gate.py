@@ -9,14 +9,14 @@ import sys
 from collections.abc import Mapping, Sequence
 from typing import TypeVar
 
-from omega_engine_operations.domain.rop import Refusal, Result
-from omega_engine_research_papers.domain.mechanization.target_resolution_models import (
+from apps.codex_papers.domain.rop import Refusal, Result
+from apps.codex_papers.domain.mechanization.target_resolution_models import (
     LakeLibSpec,
 )
-from omega_engine_research_papers.infrastructure.mechanization.filesystem_source import (
+from apps.codex_papers.infrastructure.mechanization.filesystem_source import (
     FilesystemMechanizationSource,
 )
-from omega_engine_research_papers.use_cases.mechanization.target_resolution import (
+from apps.codex_papers.use_cases.mechanization.target_resolution import (
     BaselineManager,
     LakefileParser,
     LeanTargetResolutionGate,

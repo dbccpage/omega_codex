@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "835f6371a2d6c4eddd3bce1735096370cd7887ad4918992291717111dc064009",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_06_mub_part_7.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3487",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3487",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-3487"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-3487::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Matolcsi-Weiner Conjecture-2 identities G_H(gamma)=0 for the 20 arrangements of (1,1,1,-1,-1,-1) and (3,3,3,-3,-3,-3): F6 has 0 failures, Tao S6 fails 20 of 20; all three transition matrices of the canonical product triple and 6 Dita seed triples (checked exactly MU) pass. Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_06_mub_part_7.md (sha256 835f6371a2d6), mub6_matolcsi_weiner_conj2.rs tests 414-475, 773-817. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "a582bf68a10407326abc137fffa7220ef504d821171c2ba0d974ce7bfef8f59b",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81P55",
+      "key": "quantum-bases",
+      "label": "Special bases (entangled, mutual unbiased, etc.)",
+      "review_slug": "matolcsi-weiner-checks-on-fixed-transition-matrices",
+      "role": "primary",
+      "statement_sha256": "a582bf68a10407326abc137fffa7220ef504d821171c2ba0d974ce7bfef8f59b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "matolcsi-weiner-checks-on-fixed-transition-matrices",
+      "role": "secondary",
+      "statement_sha256": "a582bf68a10407326abc137fffa7220ef504d821171c2ba0d974ce7bfef8f59b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "matolcsi-weiner-checks-on-fixed-transition-matrices",
+      "role": "secondary",
+      "statement_sha256": "a582bf68a10407326abc137fffa7220ef504d821171c2ba0d974ce7bfef8f59b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two exponent families pass on the Fourier matrix and checked transition matrices and fail on Tao. This is the declared finite input list.",
+    "reviewed_statement_sha256": "a582bf68a10407326abc137fffa7220ef504d821171c2ba0d974ce7bfef8f59b",
+    "slug": "matolcsi-weiner-checks-on-fixed-transition-matrices",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Matolcsi-Weiner Conjecture-2 identities G_H(gamma)=0 for the 20 arrangements of (1,1,1,-1,-1,-1) and …"
+}

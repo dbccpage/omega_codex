@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-152::extends_to::DER-10547",
+  "edge_terms_docs": [],
+  "from_id": "DER-152",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Records the prior-weight bound beside the query budget at DER-152.",
+  "note_sha256": "b6ad997bbd031fe18b3d6ebd4d2cbde9aaa6f49dbc9da56220da19921503b86f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10547"
+}

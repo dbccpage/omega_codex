@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-14::extends_to::DER-114",
+  "edge_terms_docs": [],
+  "from_id": "DER-14",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "the unit-triangle tie and the weights (1,2,2) fixtures sit beside the weight-symmetry node",
+  "note_sha256": "3ce7a1c02876ab700fccaba4c9fb4120aa257cc7d56be16a3fd4538f64595c06",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-114"
+}

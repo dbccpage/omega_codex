@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-157::motivates_bridge::DER-36070",
+  "edge_terms_docs": [],
+  "from_id": "DER-157",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The recovered source for OWE-6070 cites DER-157.",
+  "note_sha256": "770ced9cee87883a7f7339974efef6a9d8766c99a485e0b6f0a5058703f7b4ca",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-36070"
+}

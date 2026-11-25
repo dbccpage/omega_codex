@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-60::derives::DER-85",
+  "edge_terms_docs": [],
+  "from_id": "DER-60",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Signed completion operations through DER-61.",
+  "note_sha256": "db5fa77457bf4283f153d8c1274ecc817a9a7a5cf73caef23f43d831313bf580",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-85"
+}

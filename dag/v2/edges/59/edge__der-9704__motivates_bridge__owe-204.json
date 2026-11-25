@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9704::motivates_bridge::OWE-204",
+  "edge_terms_docs": [],
+  "from_id": "DER-9704",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Specifies the adapter a real host would have to meet; no such host is supplied.",
+  "note_sha256": "6e3df48b9d17fdf5e83a53f543ca844838d4ce05cf33c05878b06e705a71d9d3",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-204"
+}

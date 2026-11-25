@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-14201",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Supplies Lean 4.33.0 core inductive WTree elimination, equality, and Quot.sound.",
+  "note_sha256": "1b84400d46682fddc496742e12b8c4a00ad96152491b530f41798f34539e3dd3",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-14201"
+}

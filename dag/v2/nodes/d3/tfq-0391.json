@@ -1,0 +1,158 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/WdpBatch4.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.WdpBatch4",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch4_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "0ea0236176019259069f1031856180801992c014f04671c668f2c8f8519a0380",
+      "theorems": [
+        "two_mul_sq",
+        "two_mul_add_one_sq",
+        "nat_sq_parity_decomp",
+        "nat_two_mul_sq_ne_sq",
+        "int_natAbs_mul_self",
+        "int_two_mul_sq_ne_sq",
+        "exact_scalar_hadamard_and_t_obstruction",
+        "gnorm_mul",
+        "gmul_add",
+        "readout_quadratic_phase_invariant",
+        "readout_quartic_phase_invariant",
+        "readout_quadratic_ne_quartic",
+        "pythagorean_phase_unit_norm",
+        "triangle_holonomy_coboundary_invariant",
+        "gintPow34_mod5",
+        "gintPow34_im_ne_zero",
+        "same22_implies_same23",
+        "same23_preserves_loops",
+        "same23_preserves_two_way",
+        "same23_preserves_around",
+        "same24_balances_iff",
+        "same25_balances_iff",
+        "rat_le_ratAbs",
+        "rat_neg_le_ratAbs",
+        "rat_mul_le_mul_ratAbs",
+        "weighted_residual_shift_invariant",
+        "dual_pairing_coboundary_invariant",
+        "weighted_l1_weak_duality_triangle",
+        "certified_primal_dual_optimality",
+        "report_quotient_decoder_iff",
+        "report_fiber_decoder_iff",
+        "event_multiset_loses_final_state",
+        "final_state_loses_occurrence_count"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f5e71debc6fd22c8e394fdc1d1e5c4f774b99b329bd3cb4e61c66df2d42dd0e8",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0391_sameness_refinement_ledgers.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1a27d3d04c82ce7b44360ad5e9e7d122c462449bef20a4d271877d5fa718b510",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp/sameness_and_refinement.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PG-GEN-SAMENESS-REFINEMENTS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0391",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0391",
+    "EDGE::TFQ-1026::derives::TFQ-0391"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0544"
+    ],
+    "claim_type": "OPEN_OBLIGATION",
+    "parents": [
+      "TFQ-1026"
+    ],
+    "primary_rust_module": "code/rust/src/wdp/sameness_and_refinement.rs",
+    "stage": "06_wdp",
+    "uuid": "0e1431f4-8386-5b19-bd8d-4ce1f323a574"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0391::derives::DER-88",
+    "EDGE::TFQ-0391::derives::DER-97",
+    "EDGE::TFQ-0391::derives::TFQ-0544"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Genesis equivalence relations admit hierarchical refinements that progressively control cohomological excess on cycles. Relation $\\mathrm{Same23}$ preserves triangle circulations, while $\\mathrm{Same24}$ and $\\mathrm{Same25}$ enforce facial balance.",
+  "statement_sha256": "e689d892c19afbfe6feb3a37d5fc2247033b7a8765f4a4f9969a4d396efab82e",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "comparison-refinement-and-cycle-circulation",
+      "role": "primary",
+      "statement_sha256": "e689d892c19afbfe6feb3a37d5fc2247033b7a8765f4a4f9969a4d396efab82e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "comparison-refinement-and-cycle-circulation",
+      "role": "secondary",
+      "statement_sha256": "e689d892c19afbfe6feb3a37d5fc2247033b7a8765f4a4f9969a4d396efab82e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "TFQ-0580",
+      "statement_sha256": "c765c43ea46a7b82558734ad6ab6d190ec00cf31f54206e01488ec052fee4cb3"
+    },
+    "rationale": "The claim organizes successive comparison relations by what circulation and face balance they preserve. The registered module includes triangle holonomy invariance under a vertex coboundary.",
+    "reviewed_statement_sha256": "e689d892c19afbfe6feb3a37d5fc2247033b7a8765f4a4f9969a4d396efab82e",
+    "slug": "comparison-refinement-and-cycle-circulation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Sameness Refinement Ledgers"
+}

@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6177",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6177",
+  "incoming_edge_ids": [
+    "EDGE::DER-108::motivates_bridge::OWE-6177",
+    "EDGE::OWE-3000::supplies_terms::OWE-6177"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): OPEN: a common lemma of which obstruction_under_irrefl and seq_uncountable are both instances; a share-bridge instantiating diagFlip at PrimDiff binders. Legacy source: research/diagonal_identity/STATUS.md:What is not shown. Listed in the legacy claim map legacy_2026-11-09/L57-research-04.map.json as L57-research-04/diagonal-identity-open; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "b3c24a0a2291e6d579a1dbd7221e80a52ad5e74d732c9dce1194437e5a967ea1",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "common-diagonal-lemma-and-primitive-binder-bridge",
+      "role": "primary",
+      "statement_sha256": "b3c24a0a2291e6d579a1dbd7221e80a52ad5e74d732c9dce1194437e5a967ea1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03D",
+      "key": "computability",
+      "label": "Computability and recursion theory",
+      "review_slug": "common-diagonal-lemma-and-primitive-binder-bridge",
+      "role": "secondary",
+      "statement_sha256": "b3c24a0a2291e6d579a1dbd7221e80a52ad5e74d732c9dce1194437e5a967ea1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03F",
+      "key": "proof-theory",
+      "label": "Proof theory and constructive mathematics",
+      "review_slug": "common-diagonal-lemma-and-primitive-binder-bridge",
+      "role": "secondary",
+      "statement_sha256": "b3c24a0a2291e6d579a1dbd7221e80a52ad5e74d732c9dce1194437e5a967ea1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The open work concerns a shared statement behind two diagonal arguments and a separate instantiation for the primitive binders.",
+    "reviewed_statement_sha256": "b3c24a0a2291e6d579a1dbd7221e80a52ad5e74d732c9dce1194437e5a967ea1",
+    "slug": "common-diagonal-lemma-and-primitive-binder-bridge",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "OPEN: a common lemma of which obstruction_under_irrefl and seq_uncountable are both instances; a …"
+}

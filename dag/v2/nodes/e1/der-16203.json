@@ -1,0 +1,121 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ContractCorrespondence.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ContractCorrespondence",
+      "receipt_path": "dag/derivations/08_spine/obligation_derivations/evidence/ContractCorrespondence.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "725b93c9b2bad291d851996c3be8b49ba3e66fe05b6ef53ecad28d50082e5ffa",
+      "theorems": [
+        "equal_history_replay",
+        "bcnf_implies_3nf",
+        "axis_energy_quadrature"
+      ]
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "content_sha256": "47651d3ce26ae0b089e5e77ec63c454ecca40570b781daef3fb724a796e1a6ff",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/contract_correspondence.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "a4e543ed8a93a4dfd59d6274dca1d5866824462349ca38f27989cca239844fb1",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/geometry.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "736ff0c9d7113aec3e77db5a3d2ddf0c745a458dd949d766d58e3bb3aafcdf9a",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_16203_contract_correspondence.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "0628df488f07e961ff4969ea508fac26a5c35d53998f1f7bfeb69e92ada11d3d",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/atlas_summaries/der_16203_contract_correspondence.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "CONTRACTCORRESPONDENCE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16203",
+  "incoming_edge_ids": [
+    "EDGE::DER-12305::derives::DER-16203",
+    "EDGE::DER-179::derives::DER-16203",
+    "EDGE::DER-250::derives::DER-16203",
+    "EDGE::OWE-01::supplies_terms::DER-16203"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16203::extends_to::OWE-4378",
+    "EDGE::DER-16203::extends_to::OWE-50",
+    "EDGE::DER-16203::extends_to::OWE-7115"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16",
+    "N23",
+    "N24"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On lists of nontrivial dependencies, the superkey test implies the superkey-or-prime test. Equal event lists replay identically from each common state. For the named axis energy the quadratic trapezoid curvature budget 2 works on every grid and 1 fails. The Rust census checks grids 1 through 8, nontrivial dependency lists of length 0 through 3 whose sides are the subsets of {0,1}, and equal event lists of length 0 through 4 on one 14-event alphabet from genesisP: the two square-trapezoid comparisons hold on those grids, every such list whose determinants are superkeys is accepted by the superkey-or-prime checker, and the two copies of each event list replay to the same state; that census does not decide the claim for every grid, every attribute type, or every event list.",
+  "statement_sha256": "881b9f97998381e94ccb2a0e1922e708c36ad9e9c5b7261b47e89345d2f5a913",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68P15",
+      "key": "databases",
+      "label": "Database theory",
+      "review_slug": "bcnf-replay-and-quadratic-defect",
+      "role": "primary",
+      "statement_sha256": "881b9f97998381e94ccb2a0e1922e708c36ad9e9c5b7261b47e89345d2f5a913",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "bcnf-replay-and-quadratic-defect",
+      "role": "secondary",
+      "statement_sha256": "881b9f97998381e94ccb2a0e1922e708c36ad9e9c5b7261b47e89345d2f5a913",
+      "system": "MSC2020"
+    },
+    {
+      "code": "65",
+      "key": "numerical-analysis",
+      "label": "Numerical analysis",
+      "review_slug": "bcnf-replay-and-quadratic-defect",
+      "role": "secondary",
+      "statement_sha256": "881b9f97998381e94ccb2a0e1922e708c36ad9e9c5b7261b47e89345d2f5a913",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Three independent results share this row: a dependency implication, deterministic replay, and an exact named trapezoid bound. This row cannot supply a unique file owner.",
+    "reviewed_statement_sha256": "881b9f97998381e94ccb2a0e1922e708c36ad9e9c5b7261b47e89345d2f5a913",
+    "slug": "bcnf-replay-and-quadratic-defect",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "BCNF implication, deterministic replay and square-readout curvature"
+}

@@ -26,7 +26,7 @@ except ImportError:
     def analyze_finite_cochain(*args: Any, **kwargs: Any) -> Any:
         return None
 
-from omega_engine_research_papers.domain.models.paper_iteration.evaluation import (
+from apps.codex_papers.domain.models.paper_iteration.evaluation import (
     GateReceipt,
     GateVerdict,
     ResearchEvaluation,

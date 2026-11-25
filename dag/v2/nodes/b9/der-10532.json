@@ -1,0 +1,99 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/ResearchDossiers.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.ResearchDossiers",
+      "receipt_path": "dag/derivations/cw_migration/evidence/research_dossiers_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "c512783a7d8adf4f97cb53b7ab160604bb79adb5ef85b0800711a36f0570f62b",
+      "theorems": [
+        "diag_codes_are_listed",
+        "changed_bytes_not_checker_failure",
+        "contradictory_not_unsupported",
+        "matched_bytes_leave_claim_false",
+        "different_bytes_same_claim",
+        "inconsistent_is_not_supported",
+        "exec_failed_is_not_refuted",
+        "waiver_does_not_fill_missing",
+        "precaution_without_misconduct",
+        "outcome_channels_differ"
+      ]
+    },
+    {
+      "bound_sha256": "e4353e7490f11a01d6a7061516df6472cf8fb96ac3e204d0c4c7296c7893c9e2",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_research_dossiers.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_research_dossiers"
+    },
+    {
+      "content_sha256": "fa1b00953fa2e5818d6d4dbc110b54bed5f0a987936dfe8e1623f673f20a0258",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10531_research_dossiers.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "CW-M07-DIAG",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10532",
+  "incoming_edge_ids": [
+    "EDGE::DER-209::extends_to::DER-10532",
+    "EDGE::OWE-01::supplies_terms::DER-10532"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Seven diagnostic codes, from a wrong snapshot through checker failure, are the numbers 0 through 6. Changed bytes are not checker failure. A contradictory record is not an unsupported record. A packet can match its own bytes while its claim bit stays false, and two packets can differ in bytes while sharing that false bit. An inconsistent board state is not the supported state. An execution-failure state is not the refuted state. Marking an obligation waived leaves a missing record unsupported. A precaution bit can be true while a misconduct bit stays false. A triple of a true self-report, completion 0, and error count 1 keeps 0 distinct from 1. These are finite checks in CognitiveWarfare.ResearchDossiers. The fixed-bit side bound stays at DER-209. Accountability instances stay at DER-349 and OWE-121.",
+  "statement_sha256": "7fa488fb2679c1f24f24b3c375f156156309e4531dc7b9d69cb4cbc312f42a73",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "record-provenance-and-verdict-codes-have-separate-checks",
+      "role": "primary",
+      "statement_sha256": "7fa488fb2679c1f24f24b3c375f156156309e4531dc7b9d69cb4cbc312f42a73",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "record-provenance-and-verdict-codes-have-separate-checks",
+      "role": "secondary",
+      "statement_sha256": "7fa488fb2679c1f24f24b3c375f156156309e4531dc7b9d69cb4cbc312f42a73",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite record cases distinguish changed bytes, execution failure, unsupported claims and contradiction. A self-matching packet can carry a false claim bit.",
+    "reviewed_statement_sha256": "7fa488fb2679c1f24f24b3c375f156156309e4531dc7b9d69cb4cbc312f42a73",
+    "slug": "record-provenance-and-verdict-codes-have-separate-checks",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Diagnostic codes, bytes, and outcome channels stay separate"
+}

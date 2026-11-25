@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "c08b6796d8106608dc49b13277661adb3f94a43725c0f7da57c85992e8f9a8ce",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_02.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3467",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3467",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-3467",
+    "EDGE::TFQ-0586::motivates_bridge::OWE-3467"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Exact ML/min-weight decoding success probability under iid bit flips and least nontrivial cocycle weight for a GF(2) complex (legacy cochain_repair_code.rs); no node states it Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_02.md (sha256 c08b6796d810), row cochain_repair_code.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "6fef44bc7a3c30f2e66e805d6aa27eab3e5db2d35a3e74d3505624364f2676a5",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "94B",
+      "key": "codes",
+      "label": "Theory of error-correcting codes and error-detecting codes",
+      "review_slug": "binary-cochain-decoding-and-cocycle-distance",
+      "role": "primary",
+      "statement_sha256": "6fef44bc7a3c30f2e66e805d6aa27eab3e5db2d35a3e74d3505624364f2676a5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "binary-cochain-decoding-and-cocycle-distance",
+      "role": "secondary",
+      "statement_sha256": "6fef44bc7a3c30f2e66e805d6aa27eab3e5db2d35a3e74d3505624364f2676a5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "binary-cochain-decoding-and-cocycle-distance",
+      "role": "secondary",
+      "statement_sha256": "6fef44bc7a3c30f2e66e805d6aa27eab3e5db2d35a3e74d3505624364f2676a5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "For a declared binary complex it computes least nontrivial cocycle Hamming weight and the exact success probability for the two stated decoders on independent bit flips.",
+    "reviewed_statement_sha256": "6fef44bc7a3c30f2e66e805d6aa27eab3e5db2d35a3e74d3505624364f2676a5",
+    "slug": "binary-cochain-decoding-and-cocycle-distance",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Exact ML/min-weight decoding success probability under iid bit flips and least nontrivial cocycle weight …"
+}

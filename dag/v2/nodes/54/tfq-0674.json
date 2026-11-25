@@ -1,0 +1,114 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/FiniteRouting.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.FiniteRouting",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_finite_routing_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "01f28d36945e111e585c677cf5ff99cf3abad8efb1d3fc373440b0f4b5ab1a37",
+      "theorems": [
+        "transports_closed",
+        "transports_repairs",
+        "fixed_point_stationary"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d929199b87c8ccf602aa916c42b766e6ca6d4c7e7c7117bc618f8bcfd6d28e03",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0674_wdp_sc27_finite_routing_stationary_fixed_points.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PGW-WDP-SC27-FINITE-ROUTING",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0674",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0674",
+    "EDGE::TFQ-0673::derives::TFQ-0674"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0675"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0673"
+    ],
+    "stage": "06_wdp",
+    "uuid": "189f5fa9-946d-5336-ac46-9cd789301881"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0674::derives::TFQ-0675"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp sc27 finite routing stationary fixed points formalizes exact relations verified by Lean theorems transports_closed, fixed_point_stationary over declared finite carriers.",
+  "statement_sha256": "30e570a80ff6820701c45869c066f95eb392162ed20e1d8a5b64cd3bb721f1bd",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "closed-transport-repairs-and-stationary-routing-fixed-points",
+      "role": "primary",
+      "statement_sha256": "30e570a80ff6820701c45869c066f95eb392162ed20e1d8a5b64cd3bb721f1bd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "closed-transport-repairs-and-stationary-routing-fixed-points",
+      "role": "secondary",
+      "statement_sha256": "30e570a80ff6820701c45869c066f95eb392162ed20e1d8a5b64cd3bb721f1bd",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite operators preserve the stated closed and repaired classes. The fixed-point criterion gives stationarity.",
+    "reviewed_statement_sha256": "30e570a80ff6820701c45869c066f95eb392162ed20e1d8a5b64cd3bb721f1bd",
+    "slug": "closed-transport-repairs-and-stationary-routing-fixed-points",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Sc27 Finite Routing Stationary Fixed Points"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-10052::motivates_bridge::OWE-7326",
+  "edge_terms_docs": [],
+  "from_id": "DER-10052",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The BQNF repair port replays the boundary repair cases of nf.change.bqnf against pinned Python outputs; this does not discharge the obligation.",
+  "note_sha256": "34ad649ed46ae792329512fb3f3d29568b668504cd1096c814271b39ced8f43f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-7326"
+}

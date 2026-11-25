@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-13::derives::DER-42",
+  "edge_terms_docs": [],
+  "from_id": "DER-13",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Boundary annihilation d1 o d0 = 0 connects to parallel guarded history boundary cancellation.",
+  "note_sha256": "44d694a6c99b88e32b0d033cc2ee763e0d338b459a0d7794939bf2ca03d7a6d3",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-42"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-51::derives::DER-52",
+  "edge_terms_docs": [],
+  "from_id": "DER-51",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Obstruction repair quotients pair with local readout conditioning and circulation invariants.",
+  "note_sha256": "025a3bf543f37849df7246c624c1c021bdfe993e9cc0710e3941b9e467cb5319",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-52"
+}

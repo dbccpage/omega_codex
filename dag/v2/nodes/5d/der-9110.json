@@ -1,0 +1,137 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/LggrIZeroGate.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.LggrIZeroGate",
+      "receipt_path": "dag/derivations/09_information/der_9110/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "3fe15c179f4fa357c2dd4bc7ce24db925906145a809a1f5f4cc93dc55e768c42",
+      "theorems": [
+        "source_nonzero",
+        "source_egd_count",
+        "source_all_zdr",
+        "source_zero_gate_from_omega",
+        "egd_false_iff_zdr_true",
+        "egd_true_iff_zdr_false",
+        "egd_count_zero_iff_all_zdr",
+        "cancellation_sample_zero_delta_but_positive_egd",
+        "zero_mean_delta_does_not_force_zero_egd",
+        "E6_egd_zero_iff_all_zdr",
+        "all_zdr_bool_iff",
+        "empty_list_gate",
+        "cancellation_is_not_all_zdr"
+      ]
+    },
+    {
+      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/information.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_information"
+    },
+    {
+      "bound_sha256": "8ec4076d56a0837fceef14059c37c0c338756ad0e003d418779fac66318c4a72",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_lggr_zero_gate.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_zero_gate.json",
+      "role": "rust_check",
+      "target": "test:test_lggr_zero_gate"
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "content_sha256": "0f599fa53846665459c9e68d273a89f50352fd8f93c4c64aabd4a254aaf50e30",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/lggr_zero_gate.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "d95e9a516f79d406cd780b5b3469fbf2024979470e01ad82dac1c90e3de8d7e7",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9110_lggr_i_e6_zero_gate.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1bfde7e817bbafc70e2920c736c33a86b13e2fd72c57d4cefc1b855d67aff3bd",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9110/evidence/source_custody.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "LGGR-I-E6-ARBITRARY-LIST-ZERO-GATE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9110",
+  "incoming_edge_ids": [
+    "EDGE::DER-162::derives::DER-9110",
+    "EDGE::DER-9105::derives::DER-9110",
+    "EDGE::DER-9106::derives::DER-9110",
+    "EDGE::OWE-01::supplies_terms::DER-9110"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9110::derives::DER-9111",
+    "EDGE::DER-9110::derives::DER-9113",
+    "EDGE::DER-9110::derives::DER-9114",
+    "EDGE::DER-9110::derives::DER-9115",
+    "EDGE::DER-9110::derives::DER-9122",
+    "EDGE::DER-9110::extends_to::DER-31746",
+    "EDGE::DER-9110::motivates_bridge::OWE-4085"
+  ],
+  "research_map_refs": [
+    "N18",
+    "N28",
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For every finite list of supplied Boolean evaluation triples, the exact source EGD count is zero iff every member is ZDR, including empty lists and repeated occurrences. Source definitions, four matching leaf proofs and the complete root statement/delegation are retained unchanged after LF normalization. The original source induction elaborates with Classical.choice; its original archived bytes and proof text remain preserved, while the active proof of the unchanged statement explicitly reuses current Omega egd_zero_iff_all_zdr through count and quantified-membership adapters. Thirteen Lean declarations are checked: seven axiom-free and six using only propext and Quot.sound. An executable all check is related to the quantified source condition. The cancelling source list has signed sum zero, positive EGD count and fails all-ZDR. Rust independently computes nonzero occurrence counts from exact signed defects and the quantified Boolean condition; actual Lean source/Omega calculations agree on all 37449 ordered lists of lengths zero through five. Eleven corrupted tables and twelve false Lean variants are rejected. The finite numerical census is distinct from the arbitrary-list theorem. No empirical evaluator adequacy, nonbinary input, weighted-kernel or complete publication-migration claim is made.",
+  "statement_sha256": "9f916bfc55bd646359776f3c12c2b0da3c0f6bd021c676bd878aec1065b3dcf3",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "absence-of-nonzero-defects-iff-every-occurrence-has-zero-defect",
+      "role": "primary",
+      "statement_sha256": "9f916bfc55bd646359776f3c12c2b0da3c0f6bd021c676bd878aec1065b3dcf3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "62",
+      "key": "statistics",
+      "label": "Statistics",
+      "review_slug": "absence-of-nonzero-defects-iff-every-occurrence-has-zero-defect",
+      "role": "secondary",
+      "statement_sha256": "9f916bfc55bd646359776f3c12c2b0da3c0f6bd021c676bd878aec1065b3dcf3",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The arbitrary-list equivalence includes repeated and empty occurrences. A two-trace cancellation shows why a zero signed sum is a separate test.",
+    "reviewed_statement_sha256": "9f916bfc55bd646359776f3c12c2b0da3c0f6bd021c676bd878aec1065b3dcf3",
+    "slug": "absence-of-nonzero-defects-iff-every-occurrence-has-zero-defect",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR I E6: exact arbitrary-list EGD zero gate"
+}

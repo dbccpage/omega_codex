@@ -1,0 +1,127 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/MyrheimMeyer.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.MyrheimMeyer",
+      "receipt_path": "dag/derivations/09_information/myrheim_meyer/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "4b8bd856d67ffc19ac03b145f1c00e298432efef86368523747cc4e612d129e8",
+      "theorems": [
+        "chainWeakCount_two_mul",
+        "four_mul_diamondStrictCount",
+        "natToQ_mul",
+        "natToQ_ne_zero",
+        "two_mul_diamondTotalPairs",
+        "diamond_ordering_fraction",
+        "diamond_classifier_regimes",
+        "q_lt_of_sub_pos",
+        "diamond_bounds_of_ge4",
+        "band_iff",
+        "bor_iff",
+        "hasse_sub_rel",
+        "walkGen_sound",
+        "walkGen_append",
+        "hasse_generates_poset",
+        "hasse_minimal_subrelation",
+        "diamond2_mobius_values"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "198e4fc2c2131486d8dba9bc6f58e8454e46d0fffa9817c686f8befed6d097e5",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_relativity_m6_m7.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_relativity_m6_m7"
+    },
+    {
+      "content_sha256": "1d8103b1d0a0f1ab8bcfc73881122a3163ebc063415b442a7a4e40b127138b8d",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/myrheim_meyer.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "07331cb522efb45fb2deebcf5c1475e6aca0f5d25c58d46c8f0473e114152f79",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_12610_special_relativity_slices.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "SR-MYRHEIM-MEYER-DIAMOND-ORDERING-FRACTION-AND-HASSE-COVER",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-12612",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-12612",
+    "EDGE::TFQ-0617::derives::DER-12612"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "outgoing_edge_ids": [
+    "EDGE::DER-12612::derives::DER-15032",
+    "EDGE::DER-12612::derives::DER-15033"
+  ],
+  "research_map_refs": [
+    "N24",
+    "N25"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/MyrheimMeyer.lean, establishes for every n >= 2 that the n x n two-dimensional causal diamond (N = n^2 vertices) has exact ordering fraction (n + 3) / (2 (n + 1)) (diamond_ordering_fraction), bounded in (1/2, 3/4) for all n >= 4 (diamond_bounds_of_ge4), so the tie-reporting rational classifier against [1, 1/2, 8/35, 1/10] yields [1] at n = 2, the exact tie [1, 2] at n = 3, and [2] for n >= 4; also checks unique Hasse cover generation and minimality and 2 x 2 diamond Mobius inversion.",
+  "statement_sha256": "7df8421896b07a2cc3f83638ee727aaf273203ffe10d53747b5e920164a41041",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "causal-diamond-ordering-fraction-and-tie-aware-dimension-classifier",
+      "role": "primary",
+      "statement_sha256": "7df8421896b07a2cc3f83638ee727aaf273203ffe10d53747b5e920164a41041",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "causal-diamond-ordering-fraction-and-tie-aware-dimension-classifier",
+      "role": "secondary",
+      "statement_sha256": "7df8421896b07a2cc3f83638ee727aaf273203ffe10d53747b5e920164a41041",
+      "system": "MSC2020"
+    },
+    {
+      "code": "6d5b9a32-cad0-4d9f-a837-b0f239f5cdc6",
+      "key": "quantum-gravity",
+      "label": "Quantum gravity",
+      "review_slug": "causal-diamond-ordering-fraction-and-tie-aware-dimension-classifier",
+      "role": "secondary",
+      "statement_sha256": "7df8421896b07a2cc3f83638ee727aaf273203ffe10d53747b5e920164a41041",
+      "system": "PhySH"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite square diamond count gives the stated rational ordering fraction and classifier by grid size, alongside the Hasse and small inversion checks.",
+    "reviewed_statement_sha256": "7df8421896b07a2cc3f83638ee727aaf273203ffe10d53747b5e920164a41041",
+    "slug": "causal-diamond-ordering-fraction-and-tie-aware-dimension-classifier",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Milestone 6.5: Exact 2D Causal-Diamond Myrheim-Meyer Ordering Fraction, Tie-Reporting Dimension Classifier, Hasse Cover, and Mobius Inversion"
+}

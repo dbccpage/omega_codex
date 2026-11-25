@@ -1,0 +1,80 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "6788f237ba847fe05e9c452a95e427b2f037b7317e02cbbcf2dc705272fcf0d6",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/scalar_walk_no_mixing/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "0f08f5c475b2fb30d3710130b3380753cbbe6e149621573fc928367079fd61e4",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_14700_relativity_stage7.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "DECLARED-SCALAR-WALK-TERMS",
+  "defines_terms": [
+    "declared_scalar_walk_terms"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-10601",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::OWE-10601"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-10601::supplies_terms::DER-12602",
+    "EDGE::OWE-10601::supplies_terms::DER-14702"
+  ],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "OWED: Priced as NEEDED by DER-14702 (WitnessedDifference.ScalarWalkStepCohomology): every 1-component norm-preserving nearest-neighbour walk on Z/p (p >= 5) induces a deterministic shift graph detShiftGraph of p isolated chains with Stage 5 cycle rank b1 = 0 and trivial H1Class (detShiftGraph_all_h1_zero), whereas the 2-component Pythagorean spinor walk on Int -> G x G satisfies two-sided operator unitarity, mixes nontrivially onto two sites, and induces nonzero diamond H1Class interference holonomy (spinorDiamond_nonzero_h1), retiring declared_scalar_walk_terms as NEEDED DER-14702. DER-12602 holds on this declared 1-component architecture: one amplitude per site in the Gaussian rationals, sites Z read through p-periodic data, the update (U f)(x) = a f(x-1) + b f(x) + c f(x+1) with its adjoint, the squared norm re^2 + im^2, and graph distance |j| wrapping round Z/p. Owed: a reason, from earlier nodes, deriving this carrier, update, squared norm, and graph distance rather than supplying them as declared architecture.",
+  "statement_sha256": "3c071f4086599baa025cc8a10c7ce309ff4340f9c25a99e38fefac50ea860bbb",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "scalar-quantum-walk-architecture",
+      "role": "primary",
+      "statement_sha256": "3c071f4086599baa025cc8a10c7ce309ff4340f9c25a99e38fefac50ea860bbb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "scalar-quantum-walk-architecture",
+      "role": "secondary",
+      "statement_sha256": "3c071f4086599baa025cc8a10c7ce309ff4340f9c25a99e38fefac50ea860bbb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "47",
+      "key": "operator-theory",
+      "label": "Operator theory",
+      "review_slug": "scalar-quantum-walk-architecture",
+      "role": "secondary",
+      "statement_sha256": "3c071f4086599baa025cc8a10c7ce309ff4340f9c25a99e38fefac50ea860bbb",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The open construction concerns the amplitude carrier, nearest-neighbor update, squared norm and graph distance. A supplied spinor model carries a different holonomy result.",
+    "reviewed_statement_sha256": "3c071f4086599baa025cc8a10c7ce309ff4340f9c25a99e38fefac50ea860bbb",
+    "slug": "scalar-quantum-walk-architecture",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Terms of the scalar walk: one Gaussian-rational amplitude per site of Z/p, a translation-invariant nearest-neighbour update, the norm re^2 + im^2 and graph distance |j| are declared"
+}

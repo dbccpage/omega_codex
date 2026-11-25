@@ -1,0 +1,78 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18a465a26b76a23297154074c61933f517327985ef973415b375d99383cf898",
+      "kind": "local_disk",
+      "path": "atlas/archive/100_lggr/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "LGGR-O04-LP-CERTIFICATES-FOR-CF-AND-N-MIN-IN-RUST",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8111",
+  "incoming_edge_ids": [
+    "EDGE::DER-16027::extends_to::OWE-8111",
+    "EDGE::DER-16028::extends_to::OWE-8111",
+    "EDGE::OWE-01::supplies_terms::OWE-8111"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-O04"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Port the exact rational primal/dual LP certificates behind LGGR-C28 (and the isotropic CHSH/Mermin families) from the archived paper code to Rust.",
+  "statement_sha256": "dad6cab27bded53b1a52c327f8b6b0fe4b30692d830345e12e9a04c898f8bf70",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "exact-primal-dual-certificate-port-for-lggr-and-contextuality",
+      "role": "primary",
+      "statement_sha256": "dad6cab27bded53b1a52c327f8b6b0fe4b30692d830345e12e9a04c898f8bf70",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "exact-primal-dual-certificate-port-for-lggr-and-contextuality",
+      "role": "secondary",
+      "statement_sha256": "dad6cab27bded53b1a52c327f8b6b0fe4b30692d830345e12e9a04c898f8bf70",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "exact-primal-dual-certificate-port-for-lggr-and-contextuality",
+      "role": "secondary",
+      "statement_sha256": "dad6cab27bded53b1a52c327f8b6b0fe4b30692d830345e12e9a04c898f8bf70",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The pending implementation concerns the stated exact rational LP certificates, including the named CHSH and Mermin families.",
+    "reviewed_statement_sha256": "dad6cab27bded53b1a52c327f8b6b0fe4b30692d830345e12e9a04c898f8bf70",
+    "slug": "exact-primal-dual-certificate-port-for-lggr-and-contextuality",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR LP certificates for CF and N_min in Rust"
+}

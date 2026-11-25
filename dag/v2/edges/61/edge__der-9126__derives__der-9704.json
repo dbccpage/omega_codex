@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9126::derives::DER-9704",
+  "edge_terms_docs": [],
+  "from_id": "DER-9126",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "The activation score derivative and interior condition are imported and transported through the adapter.",
+  "note_sha256": "c64f64eabaabb239e58e2d8dd3f8101bd73e0b87fb184ee62d787954dc89bb5b",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9704"
+}

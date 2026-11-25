@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-04::supplies_terms::DER-147",
+  "edge_terms_docs": [],
+  "from_id": "OWE-04",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "The module works over step histories (runs of changes) of the declared change system.",
+  "note_sha256": "684d2100cd9b1f565103008dde454c421819c160e667e7c353e55fadf372bf06",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "M3_step_history_dynamics"
+  ],
+  "to_id": "DER-147"
+}

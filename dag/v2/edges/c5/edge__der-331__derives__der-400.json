@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-331::derives::DER-400",
+  "edge_terms_docs": [],
+  "from_id": "DER-331",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "DER-400 uses DER-331; see der_400_located_cell_prices_boolean_comprehension.md section 1.3.",
+  "note_sha256": "4f91c80eb071e5dcf8e8df493f4b4a231bff8e218b00853fb0d96d8f2d4b4a77",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-400"
+}

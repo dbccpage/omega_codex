@@ -1,0 +1,60 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6382",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6382",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-6382"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): A valid certificate with integers over 4300 digits makes independent_checker raise ValueError (Python int_max_str_digits); the reference checker rejects it as NONCANONICAL_RATIONAL. Legacy source: workflows/tasks/certified_challenges/c060_self_verifying_checker_synthesis/judge_packet/independent_checker.py:_parse_canonical_rat; reference_solver/checker.py:parse_canonical_rational. Listed in the legacy claim map legacy_2026-11-10/PFP-50.map.json as PFP-50/c060-bigint-crash; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ed5063f8d1ddfff8ec2ee090b5dde9b183fc1a391a7c87ad1c2b8c32fa6eb1ac",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "large-integer-certificate-parse-refusal-and-exception",
+      "role": "primary",
+      "statement_sha256": "ed5063f8d1ddfff8ec2ee090b5dde9b183fc1a391a7c87ad1c2b8c32fa6eb1ac",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "large-integer-certificate-parse-refusal-and-exception",
+      "role": "secondary",
+      "statement_sha256": "ed5063f8d1ddfff8ec2ee090b5dde9b183fc1a391a7c87ad1c2b8c32fa6eb1ac",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The recorded long-integer certificate raises a conversion exception in one checker and gives a typed rational-format refusal in the other.",
+    "reviewed_statement_sha256": "ed5063f8d1ddfff8ec2ee090b5dde9b183fc1a391a7c87ad1c2b8c32fa6eb1ac",
+    "slug": "large-integer-certificate-parse-refusal-and-exception",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A valid certificate with integers over 4300 digits makes independent_checker raise ValueError (Python …"
+}

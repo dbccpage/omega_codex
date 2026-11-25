@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16410::extends_to::OWE-3566",
+  "edge_terms_docs": [],
+  "from_id": "DER-16410",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Checks the fixed-point-free reflection result and the singleton counterexample to the unrestricted reading.",
+  "note_sha256": "af9a0004500515c6b881f9ece6ddc4f963a1a44d66e064f6db1c569634b14203",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-3566"
+}

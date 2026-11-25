@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-812::derives::DER-803",
+  "edge_terms_docs": [],
+  "from_id": "DER-812",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "The proposition door detects the UniqueChoiceBool price.",
+  "note_sha256": "a7173b0e1a1ca864c16b9b708693f19b9f46f3f9996bb93d07e73b7a76753d26",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-803"
+}

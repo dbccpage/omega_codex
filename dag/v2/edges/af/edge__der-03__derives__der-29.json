@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-03::derives::DER-29",
+  "edge_terms_docs": [],
+  "from_id": "DER-03",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "SymmetryFloor swap3 and offer12 on Fin 3 are intertwined by the endogenous pair quotients pairToFin3 and pairToFin3Dual",
+  "note_sha256": "bc62d765db9a6f781911ef8d7721f251c4e493ae2fdbd6bdfaa6f83cd38cb4f6",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-29"
+}

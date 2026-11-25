@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/PresentationObligations.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.PresentationObligations",
+      "receipt_path": "dag/derivations/integration/shortlist_44/evidence/source_layout/PresentationObligations.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "6b6c4713f09717f311678d30337c6a7fcad95bb6b024a55330cd012816f1ce14",
+      "theorems": [
+        "validResponse_ext"
+      ]
+    },
+    {
+      "content_sha256": "a36b963bb67660b15665c69ea3e685dfc17343975f14947f7f447999dcbbda94",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/shortlist_44/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "SHORTLIST-3323",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16404",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16404"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16404::extends_to::OWE-3323"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "RegimeExt preserves and reflects validResponse at the same indices and item list. Replacing a regime by an extensionally related regime therefore preserves the admissible responses.",
+  "statement_sha256": "e182d45812b7394525e044220c638954478642b5c555c91cd187b9e6b8edd754",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "extensional-regime-response-invariance",
+      "role": "primary",
+      "statement_sha256": "e182d45812b7394525e044220c638954478642b5c555c91cd187b9e6b8edd754",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "extensional-regime-response-invariance",
+      "role": "secondary",
+      "statement_sha256": "e182d45812b7394525e044220c638954478642b5c555c91cd187b9e6b8edd754",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The stated extensional equivalence preserves and reflects valid responses at common indices.",
+    "reviewed_statement_sha256": "e182d45812b7394525e044220c638954478642b5c555c91cd187b9e6b8edd754",
+    "slug": "extensional-regime-response-invariance",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Extensional regimes accept the same responses"
+}

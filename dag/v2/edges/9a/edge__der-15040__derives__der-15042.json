@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-15040::derives::DER-15042",
+  "edge_terms_docs": [],
+  "from_id": "DER-15040",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Uses canonicalSignedGens20 and Controls 1..3 from DER-15040 for D_5 covariance and mechanism separation.",
+  "note_sha256": "dd30e33dea0628c5f6dcae1d9a8be9d2fc5718dfc3953a3856f7db5eeaf18676",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-15042"
+}

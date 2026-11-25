@@ -1,0 +1,92 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.AgentFour.GenesisResults",
+      "receipt_path": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "34bd8b9b9769bb54725cc56424203f16a0483f996412117255d503317ca3843a",
+      "theorems": [
+        "orientations_same_apartness",
+        "orientations_differ",
+        "clos_oriented_iff",
+        "oriented_family_trivial"
+      ]
+    },
+    {
+      "content_sha256": "c37f2bd651d57c87ec0d2150c16a5302de371d26f1762790b510c67c18bcdfc1",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f19521f7f721abe395a13de2d0d2e0de0c1ea5684b742e209e60a7d0ee476712",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ab08fd0dc417d66ba8756672676b797f73d2281a0947435f2629c060821b0288",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Apartness.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "A4-GENESIS-4914",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-44914",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-44914"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-44914::extends_to::OWE-4914"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Opposite directed pairs have the same symmetrization and differ as directed data. Closure preserves orientation exactly when every generator does. Each member of such a Boolean endofunction family is the identity.",
+  "statement_sha256": "d63506d96e572c9fe9a95965033eca3dccb27542b0513acec7205ec47c4adfd0",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "oriented-pair-closure-on-two-points",
+      "role": "primary",
+      "statement_sha256": "d63506d96e572c9fe9a95965033eca3dccb27542b0513acec7205ec47c4adfd0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "oriented-pair-closure-on-two-points",
+      "role": "secondary",
+      "statement_sha256": "d63506d96e572c9fe9a95965033eca3dccb27542b0513acec7205ec47c4adfd0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Reversal preserves the symmetrized relation while changing directed data. Orientation preservation of the closure reduces to that of the generators, and every preserving Boolean endofunction is the identity.",
+    "reviewed_statement_sha256": "d63506d96e572c9fe9a95965033eca3dccb27542b0513acec7205ec47c4adfd0",
+    "slug": "oriented-pair-closure-on-two-points",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Orientation and closure on two points"
+}

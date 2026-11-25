@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-10050::derives::DER-10052",
+  "edge_terms_docs": [],
+  "from_id": "DER-10050",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "The BQNF repair in the cochain port applies coboundary deltas to defects; DER-10050 is the finite checker that refuses a defect with nonzero circulation, which no such delta makes exact.",
+  "note_sha256": "243025b29c08fe2c8776fc73e5b8438b23d5f372d304398861717aa937e7571c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10052"
+}

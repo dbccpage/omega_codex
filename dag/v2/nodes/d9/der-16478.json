@@ -1,0 +1,80 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/TreeSubstitutionLaws.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.TreeSubstitutionLaws",
+      "receipt_path": "dag/derivations/integration/parallel_50_after_3391/TreeSubstitutionLaws.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "0e04cac43299997cfcde66eec2512891808bfee445d26b86ab0f56af185d4976",
+      "theorems": [
+        "generated_occurrence_nonempty",
+        "generated_occurrence_proper",
+        "generated_occurrence_retains_failure",
+        "failed_child_cannot_be_erased"
+      ]
+    },
+    {
+      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "QUEUE-PROOF-3400",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16478",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16478"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16478::extends_to::OWE-3400"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The concrete generated occurrence ideal contains a failure and excludes the identity. Generated failures persist and substituting a failed child preserves its rejection.",
+  "statement_sha256": "6d4c0a0d1100e8a67d5c7eeff6c18b36a61cfeb614f69d98fd476311df5be438",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18M60",
+      "key": "operads",
+      "label": "Operads (general)",
+      "review_slug": "proper-hereditary-occurrence-ideal",
+      "role": "primary",
+      "statement_sha256": "6d4c0a0d1100e8a67d5c7eeff6c18b36a61cfeb614f69d98fd476311df5be438",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08",
+      "key": "universal-algebra",
+      "label": "General algebraic systems",
+      "review_slug": "proper-hereditary-occurrence-ideal",
+      "role": "secondary",
+      "statement_sha256": "6d4c0a0d1100e8a67d5c7eeff6c18b36a61cfeb614f69d98fd476311df5be438",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The generated ideal contains a failure, excludes the identity, and preserves failure under the specified substitution.",
+    "reviewed_statement_sha256": "6d4c0a0d1100e8a67d5c7eeff6c18b36a61cfeb614f69d98fd476311df5be438",
+    "slug": "proper-hereditary-occurrence-ideal",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Proper occurrence ideal and hereditary failure"
+}

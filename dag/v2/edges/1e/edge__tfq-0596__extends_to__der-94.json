@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0596::extends_to::DER-94",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0596",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "TFQ-0596 reads contextuality as a missing global table; CabelloParity carries one finite instance: no Nat valuation of the 18 Cabello rays sums to 1 on all nine orthogonal contexts.",
+  "note_sha256": "d4ccd3431516aea18fc5f26ca91460b7d1ad23fd0cd372fb96c7788f90e7c186",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-94"
+}

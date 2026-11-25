@@ -1,0 +1,84 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/StreamingRecovery.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.StreamingRecovery",
+      "receipt_path": "dag/derivations/integration/next_thousand/StreamingRecovery.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "79c648d9b5ddc90acdd1d435ca5dd62b34c7bf9f9319ab2c9519095877ef39f3",
+      "theorems": [
+        "variable_duration_burst_and_graceful_degradation_shedding"
+      ]
+    },
+    {
+      "content_sha256": "484d7f9417aaed029f380066d4686ec69af7ccb7ec93e90971227e90e943393a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "FINITE-RECOVERY-16708",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16708",
+  "incoming_edge_ids": [
+    "EDGE::DER-153::derives::DER-16708",
+    "EDGE::OWE-01::supplies_terms::DER-16708"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16708::extends_to::OWE-4107"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The registered theorem variable_duration_burst_and_graceful_degradation_shedding has the complete type of LGGR.LggrVIII, declaration LggrVIII.variable_duration_burst_and_graceful_degradation_shedding at lean4/LGGR/LggrVIII.lean line 2126. One conjunct is (∀ f1 f2 f3 tau_h : Int, (f1 > 0 ∧ f2 > 0 ∧ f3 > 0 ∧ f1 + f2 = tau_h ∧ f1 + f3 > tau_h) → (¬ (f1 + f2 + f3 ≤ tau_h) ∧ ¬ (f1 + f3 ≤ tau_h) ∧ (f1 + f2 ≤ tau_h) ∧ (f1 ≤ tau_h))). Quantifiers, fixed examples and numerical conventions are those in that declaration.",
+  "statement_sha256": "b363de550acd655058d503438a54004b9649860e9a5a54170254e663943ca721",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "90B35",
+      "key": "scheduling",
+      "label": "Deterministic scheduling theory in operations research",
+      "review_slug": "three-job-capacity-and-shedding-fixture",
+      "role": "primary",
+      "statement_sha256": "b363de550acd655058d503438a54004b9649860e9a5a54170254e663943ca721",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "three-job-capacity-and-shedding-fixture",
+      "role": "secondary",
+      "statement_sha256": "b363de550acd655058d503438a54004b9649860e9a5a54170254e663943ca721",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The three loads cannot fit the cap together, and the supplied two-job combinations distinguish feasible and infeasible schedules.",
+    "reviewed_statement_sha256": "b363de550acd655058d503438a54004b9649860e9a5a54170254e663943ca721",
+    "slug": "three-job-capacity-and-shedding-fixture",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Variable duration burst and graceful degradation shedding"
+}

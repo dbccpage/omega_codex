@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-03::supplies_terms::DER-82",
+  "edge_terms_docs": [],
+  "from_id": "OWE-03",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "TwoMoves Slices S7-S8 require the additive integer cost target (S5).",
+  "note_sha256": "341b91c3c3109d6f5f81261c258bfdb4d951886fb55218510a3b13c4d575942f",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S5_additive_cost_target"
+  ],
+  "to_id": "DER-82"
+}

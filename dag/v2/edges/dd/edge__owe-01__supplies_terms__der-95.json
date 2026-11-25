@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-95",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "ObstructionReadings requires the Lean core host S0_lean_core_host.",
+  "note_sha256": "59468c5d20adffa5a000a4348b68b54fc11e9789d98a266fc8462a44e182cd2c",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-95"
+}

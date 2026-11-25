@@ -1,0 +1,168 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/GuardedChainTransport.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.GuardedChainTransport",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_guarded_chain_transport_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f303509ee91e0cee81ca8aea28cdf7caf29cd8ced5e3f2a353b899bfdb2f7aa6",
+      "theorems": [
+        "addVec_zero",
+        "zeroVec_add",
+        "scaleVec_zero",
+        "subVec_as_add",
+        "subVec_zero_zero",
+        "addVec_subVec_cancel",
+        "empty_vector_eq_zero",
+        "embedTail_basis",
+        "vector_head_tail",
+        "WitnessedDifference.GuardedChainTransport.LinearMap.map_zero",
+        "map_sub",
+        "equal_of_equal_basis",
+        "checkEqualOnBasis_sound",
+        "checkEqualOnBasis_complete",
+        "checker_rejects_identity_as_zero",
+        "checker_accepts_empty_identity",
+        "boundary_is_cycle",
+        "zero_is_cycle",
+        "zero_bounds",
+        "cycles_subtract",
+        "no_lower_group_all_cycles",
+        "no_upper_group_bounds_iff_zero",
+        "maps_cycle",
+        "maps_boundary",
+        "source_cycle_equation",
+        "target_cycle_equation",
+        "reconstructed_boundary_equation",
+        "bounds_iff_report_bounds",
+        "homologous_iff_reports_homologous",
+        "source_roundtrip_homologous",
+        "target_roundtrip_homologous",
+        "report_fiber_preserves_bounds",
+        "report_fiber_cannot_mix_answers",
+        "sound_boundary_checker",
+        "WitnessedDifference.GuardedChainTransport.Cochain.map_zero",
+        "exact_is_closed",
+        "closed_zero_on_boundary",
+        "exact_zero_on_cycle",
+        "nonzero_pairing_not_boundary",
+        "nonzero_pairing_not_exact",
+        "pullback_closed",
+        "pullback_exact",
+        "strict_pairing_preserved",
+        "pairing_preserved",
+        "pairing_preserved_value",
+        "transported_obstruction"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e857d0297cea8e08295a7aaecf1b4690120b457efdf003fed09c6750bd1759e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0639_wdp_gb14_guarded_chain_transport_additive_vector_cancellation.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "bea4df956edb598ae0da846f31e0d19644fbf6925fe6b8faff3ac220321e9482",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_genesis_bridges/guarded_chain.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PGW-WDP-GB14-GUARDED-CHAIN",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0639",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0639",
+    "EDGE::TFQ-0638::derives::TFQ-0639"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0640"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0638"
+    ],
+    "primary_rust_module": "code/rust/src/wdp_genesis_bridges/guarded_chain.rs",
+    "stage": "06_wdp",
+    "uuid": "eab50c07-1c4f-50d4-9589-52f3b9980bcc"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0639::derives::DER-214",
+    "EDGE::TFQ-0639::derives::TFQ-0640",
+    "EDGE::TFQ-0639::extends_to::DER-204",
+    "EDGE::TFQ-0639::extends_to::DER-253",
+    "EDGE::TFQ-0639::extends_to::DER-254"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp gb14 guarded chain transport additive vector cancellation formalizes exact relations verified by Lean theorems addVec_subVec_cancel, empty_vector_eq_zero over declared finite carriers.",
+  "statement_sha256": "c127059a352500c0cc3ef3a67a849cb774ea4029432eabab2b4bf2b87a32ff5c",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "guarded-vector-cancellation-and-basis-check-soundness",
+      "role": "primary",
+      "statement_sha256": "c127059a352500c0cc3ef3a67a849cb774ea4029432eabab2b4bf2b87a32ff5c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "guarded-vector-cancellation-and-basis-check-soundness",
+      "role": "secondary",
+      "statement_sha256": "c127059a352500c0cc3ef3a67a849cb774ea4029432eabab2b4bf2b87a32ff5c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Finite vector subtraction cancels on the supplied operations. The basis equality check enforces equality of the declared linear maps.",
+    "reviewed_statement_sha256": "c127059a352500c0cc3ef3a67a849cb774ea4029432eabab2b4bf2b87a32ff5c",
+    "slug": "guarded-vector-cancellation-and-basis-check-soundness",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Gb14 Guarded Chain Transport Additive Vector Cancellation"
+}

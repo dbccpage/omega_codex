@@ -1,0 +1,135 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/UnitCalibration.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.UnitCalibration",
+      "receipt_path": "dag/derivations/08_l1_to_l2/evidence/lean_receipts/wdp_unit_calibration_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e2ecf6924039d89fb09242f40955b2c686693a25bd8c8fc711a12983e1314d33",
+      "theorems": [
+        "homogeneous_cannot_fix",
+        "split_homogeneous",
+        "mix_homogeneous",
+        "unit_reading",
+        "coprime_count_iff",
+        "L_unit",
+        "atom_agreement_iff",
+        "absI_mul_self",
+        "square_minus_mark",
+        "square_eq_mark_on_unit_box",
+        "exchange_iff",
+        "calibration_unique",
+        "normalization_sum",
+        "ratio_free",
+        "ratio_to_marks_reads_w"
+      ]
+    },
+    {
+      "bound_sha256": "7916d6b11ba2d2a5d0d8732b6c02c12999cc981201d10a39df974020b869f4f1",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_mixing_classification.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_mixing_classification"
+    },
+    {
+      "bound_sha256": "9095c69796b136083b803d9df43290a7be776b6a32122139e4629f2607fc6e1d",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_unit_calibration_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_unit_calibration_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_unit_calibration_mutations"
+    },
+    {
+      "content_sha256": "e7a16178cf42be8347d0802e40f9e586043292266e4ad6f924d5a83dcf572b9c",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/mixing_classification.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "66ac1572ebfe1bcc59dd52953bf0016a2bb399e4520496afbf1742e27d29813a",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_l1_to_l2/der_12305_unit_calibration.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "UNIT-OF-THE-SQUARE-READOUT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-12305",
+  "incoming_edge_ids": [
+    "EDGE::DER-12304::derives::DER-12305",
+    "EDGE::OWE-01::supplies_terms::DER-12305"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust module checks that w(m^2 + n^2) is split, doubles under M and reads w at (1, 0) for w in 1..=4 on the box -4..=4; that the gcd of the values on the box -3..=3 is w for w in 0..=4; that E - L = |m|(|m| - 1) + |n|(|n| - 1) and E = L iff both entries lie in -1..=1 on the box -4..=4; the coprime weights 1, 1/2, 2 on Z^2, M Z^2, M^-1 Z^2; the total 4 of E on (1,0), (0,1), (1,1); and cross ratios and q(1,0) = w L(1,0) for w in 1..=3."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-12305::derives::DER-14600",
+    "EDGE::DER-12305::derives::DER-14601",
+    "EDGE::DER-12305::derives::DER-16203",
+    "EDGE::DER-12305::motivates_bridge::OWE-10305",
+    "EDGE::DER-12305::motivates_bridge::OWE-10306",
+    "EDGE::DER-12305::motivates_bridge::OWE-10307",
+    "EDGE::DER-12305::motivates_bridge::OWE-10308",
+    "EDGE::DER-12305::motivates_bridge::OWE-10309"
+  ],
+  "research_map_refs": [
+    "N29",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/UnitCalibration.lean (new core-only derivation, imports WitnessedDifference.InnerSeparability, axioms within propext and Quot.sound; from an external model run (ChatGPT GPT-6 Astra Pro) whose Lean was axioms only; the Lean proofs are written here). For the readout qw w = w (m^2 + n^2) of DER-12304: w = q(1, 0) (unit_reading); a law that survives every positive integer rescaling and holds for one positive w holds for every positive w (homogeneous_cannot_fix), and inner separability and the mixing law are such laws (split_homogeneous, mix_homogeneous). Natural values on all integer pairs with no common divisor but units hold iff w = 1 (coprime_count_iff, term OWE-10306); one-atom agreement with the mark count L = |m| + |n|, q(1, 0) = L(1, 0), holds iff w = 1 (atom_agreement_iff, term OWE-10307); E - L = |m|(|m| - 1) + |n|(|n| - 1) (square_minus_mark), so E = L exactly on {-1, 0, 1}^2 (square_eq_mark_on_unit_box); two parties with fixed readouts agree on every record iff their weights are equal (exchange_iff); a linear calibration w D = t with D nonzero has at most one solution (calibration_unique) and the total over a finite list is w times the total of E (normalization_sum); cross ratios q(x) E(y) = q(y) E(x) hold for every w (ratio_free) while q(1, 0) = w L(1, 0) (ratio_to_marks_reads_w), so ratio-only observation (OWE-10308) is a chosen term, not a forced one. Not checked in Lean: rational weights (Rust replays the coprime weights 1, 1/2, 2 on the lattices Z^2, M Z^2, M^-1 Z^2 and the normalization 1/4 on three records). Physical unit, probability and hbar identification are owed (OWE-10309, OWE-10305).",
+  "statement_sha256": "5fab6904f2261f0e33d3814352368f0a21e8ba11dc9132538dad11ffebb9ee90",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "unit-weight-calibration-by-coprime-count-or-one-atom-agreement",
+      "role": "primary",
+      "statement_sha256": "5fab6904f2261f0e33d3814352368f0a21e8ba11dc9132538dad11ffebb9ee90",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "unit-weight-calibration-by-coprime-count-or-one-atom-agreement",
+      "role": "secondary",
+      "statement_sha256": "5fab6904f2261f0e33d3814352368f0a21e8ba11dc9132538dad11ffebb9ee90",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "unit-weight-calibration-by-coprime-count-or-one-atom-agreement",
+      "role": "secondary",
+      "statement_sha256": "5fab6904f2261f0e33d3814352368f0a21e8ba11dc9132538dad11ffebb9ee90",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Positive rescaling leaves the homogeneous terms in force. The stated primitive integer count and one-atom agreements each select unit weight.",
+    "reviewed_statement_sha256": "5fab6904f2261f0e33d3814352368f0a21e8ba11dc9132538dad11ffebb9ee90",
+    "slug": "unit-weight-calibration-by-coprime-count-or-one-atom-agreement",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "No rescaling-invariant law fixes the weight of the square readout; coprime counting or one-atom agreement with the mark count fixes it at 1"
+}

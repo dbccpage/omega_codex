@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "cd460c0b23c1751803412acc45d3cde8a4edfd244bd291791af71b54d4fc47be",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/omega_products_2026-11-13/S4_PROPOSAL.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4242",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4242",
+  "incoming_edge_ids": [
+    "EDGE::DER-32242::extends_to::OWE-4242",
+    "EDGE::DER-342::motivates_bridge::OWE-4242",
+    "EDGE::OWE-3000::supplies_terms::OWE-4242"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-32242 (digital_acceptance). Recovered claim (low value): Planned acceptance count: in each full 512-vector sweep exactly 16 all-zero-residual pairs versus 128 pairs with both faces flat (stated as expected, later checked in S4) Read in dag/derivations/integration/omega_products_2026-11-13/S4_PROPOSAL.md (sha256 cd460c0b23c1), Checks and acceptance table. A check exists (code/rust/src/atpu/atpu_c5 tests; AtpuC5Circuit.lean) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "3da2f19c7f78600d3664cc4ba040c4167d6399bfbb7ef749076e9971d3ac60da",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q06",
+      "key": "circuit-complexity",
+      "label": "Networks and circuits as models of computation; circuit complexity",
+      "review_slug": "c5-expected-zero-residual-and-flat-face-counts",
+      "role": "primary",
+      "statement_sha256": "3da2f19c7f78600d3664cc4ba040c4167d6399bfbb7ef749076e9971d3ac60da",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "c5-expected-zero-residual-and-flat-face-counts",
+      "role": "secondary",
+      "statement_sha256": "3da2f19c7f78600d3664cc4ba040c4167d6399bfbb7ef749076e9971d3ac60da",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The fixed digital domain supports both predicted counts, sixteen and 128.",
+    "reviewed_statement_sha256": "3da2f19c7f78600d3664cc4ba040c4167d6399bfbb7ef749076e9971d3ac60da",
+    "slug": "c5-expected-zero-residual-and-flat-face-counts",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Planned acceptance count: in each full 512-vector sweep exactly 16 all-zero-residual pairs versus 128 …"
+}

@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4117",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4117",
+  "incoming_edge_ids": [
+    "EDGE::DER-153::motivates_bridge::OWE-4117",
+    "EDGE::DER-16718::extends_to::OWE-4117",
+    "EDGE::OWE-3000::supplies_terms::OWE-4117"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16718. Recovered claim (low value): three_party_no_signalling_c3_interval_family_audit: Parameterized three-party no-signalling slice audit for c_3 ∈ [228/75, 7]: 1. general 8-context constructive bound & monotone slice laws: - For any scaled 8-context signed extension (S, N, CF) with U = S + N, R = 8 * N, and local packing mass G ≥ Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L2712. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.three_party_no_signalling_c3_interval_family_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "9ff2b229b2c7a040598181409562ea1df0591c28de2cc6f92744d59afc1c9575",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "integer-ratio-bounds-on-three-party-slice",
+      "role": "primary",
+      "statement_sha256": "9ff2b229b2c7a040598181409562ea1df0591c28de2cc6f92744d59afc1c9575",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "integer-ratio-bounds-on-three-party-slice",
+      "role": "secondary",
+      "statement_sha256": "9ff2b229b2c7a040598181409562ea1df0591c28de2cc6f92744d59afc1c9575",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16718",
+      "edge_note_sha256": "2e583c255a11f4dfc3e3af24457f76970b06bd6277171e73f6db4fab2df927f2",
+      "statement_sha256": "75d9e3c78947ad62b4168cdebf803ccae715f05cc04a400b08168f0fea048953"
+    },
+    "rationale": "The cross-multiplied inequalities bound the displayed integer family. The source treats the slice and packing lower bound as terms.",
+    "reviewed_statement_sha256": "9ff2b229b2c7a040598181409562ea1df0591c28de2cc6f92744d59afc1c9575",
+    "slug": "integer-ratio-bounds-on-three-party-slice",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "three_party_no_signalling_c3_interval_family_audit: Parameterized three-party no-signalling slice audit …"
+}

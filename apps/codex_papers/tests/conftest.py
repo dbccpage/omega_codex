@@ -14,7 +14,8 @@ from apps import codex_papers
 sys.modules.setdefault("omega_engine_research_papers", codex_papers)
 
 # Composition root for the tests: importing it registers the native paper-rules adapter.
-import omega_engine_research_papers.infrastructure.rules  # noqa: F401
+import apps.codex_papers.infrastructure.rules  # noqa: E402, F401
+import omega_engine_research_papers.infrastructure.rules  # noqa: E402, F401
 
 
 @pytest.fixture

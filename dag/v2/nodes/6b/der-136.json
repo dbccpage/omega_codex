@@ -1,0 +1,169 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/StakeDemandInertia.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.StakeDemandInertia",
+      "receipt_path": "dag/derivations/08_succession/evidence/lean_receipts/wdp_stake_demand_inertia_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "dfd46efb14ef8f7b1c3d75734bfd4591d133ea13108de25cacc38aa5ab7e80c4",
+      "theorems": [
+        "collapsed_of_no_insts",
+        "demand_iff_apart_of_no_insts",
+        "apart_demand_of_no_forms",
+        "demandAtPairBool_iff_demand_of_no_insts",
+        "no_insts_instance",
+        "needs_no_insts_fixture",
+        "demand_depends_only_on_label",
+        "label_locality_instance",
+        "separable_of_sameCore",
+        "demand_of_sameCore",
+        "not_derivable_of_new_form",
+        "separable_addForm",
+        "demand_inert_step",
+        "admitForm_needs_wf",
+        "admitDatum_not_inert",
+        "admitRuleAll_not_inert",
+        "admitInst_not_inert",
+        "demands_replay_inert",
+        "demandAt_inert_run",
+        "take_succ_split",
+        "stateAt_pred_some",
+        "no_first_demand_under_inert_run",
+        "first_demand_index_zero",
+        "no_demand_is_first_under_an_inert_run",
+        "run_needs_wf_fixture",
+        "inert_run_instance",
+        "datum_run_first_demand_two"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "e8e069819559932336043d3128e911481eb963e34dc2d328b076f281cf65567c",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_stake_demand_inertia_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_stake_demand_inertia_mutations"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "2b904507e0d9bec599792081b83c13fd90371d5cdf1222bb7f54b6935d91dec6",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_succession/der_136_stake_demand_inertia_wf_contexts.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "L57-STAKE-DEMAND-INERTIA-WF-CONTEXTS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "M2_indexed_context_family",
+    "M3_step_history_dynamics"
+  ],
+  "id": "DER-136",
+  "incoming_edge_ids": [
+    "EDGE::DER-106::derives::DER-136",
+    "EDGE::DER-72::derives::DER-136",
+    "EDGE::OWE-01::supplies_terms::DER-136",
+    "EDGE::OWE-04::supplies_terms::DER-136"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-136::extends_to::DER-31959",
+    "EDGE::DER-136::motivates_bridge::DER-36266",
+    "EDGE::DER-136::motivates_bridge::DER-36295",
+    "EDGE::DER-136::motivates_bridge::OWE-21",
+    "EDGE::DER-136::motivates_bridge::OWE-3672",
+    "EDGE::DER-136::motivates_bridge::OWE-3816",
+    "EDGE::DER-136::motivates_bridge::OWE-3972",
+    "EDGE::DER-136::motivates_bridge::OWE-6175",
+    "EDGE::DER-136::motivates_bridge::OWE-6176",
+    "EDGE::DER-136::motivates_bridge::OWE-6185",
+    "EDGE::DER-136::motivates_bridge::OWE-6186",
+    "EDGE::DER-136::motivates_bridge::OWE-6217",
+    "EDGE::DER-136::motivates_bridge::OWE-6218",
+    "EDGE::DER-136::motivates_bridge::OWE-6219",
+    "EDGE::DER-136::motivates_bridge::OWE-6220",
+    "EDGE::DER-136::motivates_bridge::OWE-6221",
+    "EDGE::DER-136::motivates_bridge::OWE-6222",
+    "EDGE::DER-136::motivates_bridge::OWE-6259",
+    "EDGE::DER-136::motivates_bridge::OWE-6260",
+    "EDGE::DER-136::motivates_bridge::OWE-6261",
+    "EDGE::DER-136::motivates_bridge::OWE-6262",
+    "EDGE::DER-136::motivates_bridge::OWE-6263",
+    "EDGE::DER-136::motivates_bridge::OWE-6264",
+    "EDGE::DER-136::motivates_bridge::OWE-6265",
+    "EDGE::DER-136::motivates_bridge::OWE-6266",
+    "EDGE::DER-136::motivates_bridge::OWE-6281",
+    "EDGE::DER-136::motivates_bridge::OWE-6282",
+    "EDGE::DER-136::motivates_bridge::OWE-6283",
+    "EDGE::DER-136::motivates_bridge::OWE-6284",
+    "EDGE::DER-136::motivates_bridge::OWE-6291",
+    "EDGE::DER-136::motivates_bridge::OWE-6292",
+    "EDGE::DER-136::motivates_bridge::OWE-6293",
+    "EDGE::DER-136::motivates_bridge::OWE-6294",
+    "EDGE::DER-136::motivates_bridge::OWE-6295",
+    "EDGE::DER-136::motivates_bridge::OWE-6296",
+    "EDGE::DER-136::motivates_bridge::OWE-6297",
+    "EDGE::DER-136::motivates_bridge::OWE-6298",
+    "EDGE::DER-136::motivates_bridge::OWE-6299"
+  ],
+  "research_map_refs": [
+    "N12",
+    "N27",
+    "N28"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/StakeDemandInertia.lean (core-only reconstruction of 19L57G1@217130a:research/second_nofirst/lean/SecondNoFirst/NoFirst.lean, Inert.lean, Run.lean; layer formal distinction), over RungIso's wf, separable, collapsed and Demand and WdpBatch10's declared two-sided Stake: a demand at a pair depends on the stake only through that pair's label (demand_depends_only_on_label, label_locality_instance); regimes with equal data count, forms, instances and rules have the same demands (separable_of_sameCore, demand_of_sameCore); on a well-formed regime appending a form changes no separability (not_derivable_of_new_form, separable_addForm), so an accepted supply, impose or admitForm event changes no demand of any stake (demand_inert_step), while datum, rule and instance admission are each shown not inert by one decided finite witness (admitDatum_not_inert, admitRuleAll_not_inert, admitInst_not_inert); an inert accepted history from a well-formed base reaches only regimes with exactly the base's demands (demands_replay_inert, demandAt_inert_run, take_succ_split, stateAt_pred_some), so no successor index is a first-demand index and the only possible index is 0, at which the base itself has the demand (no_first_demand_under_inert_run, first_demand_index_zero, via WdpBatch10.successor_first_demand_not_inert; inert_run_instance; the source form is no_demand_is_first_under_an_inert_run); at a regime with no instances a held pair i<j<data is a demand iff the stake labels it apart, with rules allowed, and at a regime with no forms every apart-labelled held pair is a demand, tied to WdpBatch10's Boolean demand test (collapsed_of_no_insts, demand_iff_apart_of_no_insts, apart_demand_of_no_forms, demandAtPairBool_iff_demand_of_no_insts, no_insts_instance). Negative fixtures: admitForm_needs_wf (a stray instance on an unadmitted form, so the well-formedness hypothesis is needed, also at run level in run_needs_wf_fixture), datum_run_first_demand_two (two admitDatum events give first-demand index 2, so the inertness hypothesis is needed), needs_no_insts_fixture (a regime with a form and an instance has an apart-labelled held pair that is no demand). Minima: none stated. Admissions without a catalog key, named in the module: chosen carrier RungRegime with Nat-indexed data and List components, declared stake supplied and not an event, InertEvent as the chosen predicate for the three inert kinds, well-formed base hypothesis. Differences from the source: Omega's carrier and RungIso.Demand replace the sealed kernel; the inert-run statement is for accepted histories only; collapsed_of_not_separable and demand_needs_label are cited from RungIso, not restated; inertness of the three kinds is stated per accepted event and not as a claim that no other event is inert for any stake. OPEN/OWED: whether datum or rule admission is inert at some regime and stake is not stated.",
+  "statement_sha256": "09f896d3fc39091d3eb4799400f4158fc4781a287f496c417fda7c078cf2632b",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "pair-label-locality-and-demand-inertia",
+      "role": "primary",
+      "statement_sha256": "09f896d3fc39091d3eb4799400f4158fc4781a287f496c417fda7c078cf2632b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "pair-label-locality-and-demand-inertia",
+      "role": "secondary",
+      "statement_sha256": "09f896d3fc39091d3eb4799400f4158fc4781a287f496c417fda7c078cf2632b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A demand depends on the local supplied label and the named core fields. The specified changes keep demands when they leave these determining data fixed.",
+    "reviewed_statement_sha256": "09f896d3fc39091d3eb4799400f4158fc4781a287f496c417fda7c078cf2632b",
+    "slug": "pair-label-locality-and-demand-inertia",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Stake Demand Locality and Inertia of Supply, Impose and Form Admission over Well-Formed Contexts, with Inert-Run First-Demand Index"
+}

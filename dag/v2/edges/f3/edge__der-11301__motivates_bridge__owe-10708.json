@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-11301::motivates_bridge::OWE-10708",
+  "edge_terms_docs": [],
+  "from_id": "DER-11301",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The corner turn of DER-11301 is the holonomy a loop readout over several steps could be compared with.",
+  "note_sha256": "2fe1576b41c0cbb2e9705e3685a567f41e41dda7f54ef5ad20657002aaf6583e",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-10708"
+}

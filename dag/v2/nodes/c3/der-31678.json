@@ -1,0 +1,103 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/SwapCycleEvidence.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.SwapCycleEvidence",
+      "receipt_path": "dag/derivations/integration/agent2_grade_one_remaining/SwapCycleEvidence.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "34fc2710db2ea903bfeb95a9c6fa507524f4fd1b06b4a9e7b30cc3c23f8e1ebf",
+      "theorems": [
+        "transposition_involutive",
+        "swap_regime_involutive",
+        "r1_instances_eval",
+        "r0_ne_r1",
+        "swap_returns_to_r0",
+        "gamma2_is_cycle",
+        "z1_extended_nontrivial",
+        "swap_step_isomorphic",
+        "quotient_cycle_collapse",
+        "presentation_quotient_obstruction",
+        "cycle2_mu1_circulation_zero",
+        "cycle2_mu2_circulation_strictly_positive",
+        "event_prices"
+      ]
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "GRADE1-AGENT2-3678",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-31678",
+  "incoming_edge_ids": [
+    "EDGE::DER-134::extends_to::DER-31678",
+    "EDGE::DER-141::extends_to::DER-31678",
+    "EDGE::OWE-01::supplies_terms::DER-31678"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-31678::extends_to::OWE-3678",
+    "EDGE::DER-31678::extends_to::OWE-3679",
+    "EDGE::DER-31678::extends_to::OWE-3680",
+    "EDGE::DER-31678::extends_to::OWE-3681"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Swap isomorphism, quotient obstruction and two-event prices. Checked declarations and their per-target source terms are listed in the linked results table.",
+  "statement_sha256": "effa4526351802e48362614a6d22a0ef3ada763afc0a8f2b17d29d7480205655",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "two-swap-cycle-quotient-obstruction-and-event-prices",
+      "role": "primary",
+      "statement_sha256": "effa4526351802e48362614a6d22a0ef3ada763afc0a8f2b17d29d7480205655",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "two-swap-cycle-quotient-obstruction-and-event-prices",
+      "role": "secondary",
+      "statement_sha256": "effa4526351802e48362614a6d22a0ef3ada763afc0a8f2b17d29d7480205655",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "two-swap-cycle-quotient-obstruction-and-event-prices",
+      "role": "secondary",
+      "statement_sha256": "effa4526351802e48362614a6d22a0ef3ada763afc0a8f2b17d29d7480205655",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "An invariant quotient identifies the ends of an edge carrying unit cochain value. The swap loop has cumulative prices zero and two under the distinct price rules.",
+    "reviewed_statement_sha256": "effa4526351802e48362614a6d22a0ef3ada763afc0a8f2b17d29d7480205655",
+    "slug": "two-swap-cycle-quotient-obstruction-and-event-prices",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Swap isomorphism, quotient obstruction and two-event prices"
+}

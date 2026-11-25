@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-343::derives::DER-344",
+  "edge_terms_docs": [],
+  "from_id": "DER-343",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "PhaseCarrier, pow, pathPhase and intPhases are imported; the weight of a path with a phase kernel is its phase.",
+  "note_sha256": "f3de2f37f69e6fb6170b90284343e940ca0030ae891df6db50a311d3ca340175",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-344"
+}

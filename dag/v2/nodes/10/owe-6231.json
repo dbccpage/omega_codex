@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6231",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6231",
+  "incoming_edge_ids": [
+    "EDGE::DER-125::motivates_bridge::OWE-6231",
+    "EDGE::OWE-3000::supplies_terms::OWE-6231"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): On the pure-square Target 7 complex, rule_span, width_at_admission, empty_admission and mention_deficit are all not cocycles (delta1 w != 0 on some pure square). Legacy source: research/m109_obstruction_homology/tests/test_homology.py:test_target7_native_candidates. Listed in the legacy claim map legacy_2026-11-09/L57-research-12.map.json as L57-research-12/m109-target7-costs-not-closed; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "8f605241f6f38e6724cd5f8e99688f10c975104052dab62a2528f5d6932fbce7",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "four-cost-cochains-fail-closure-on-pure-square-complex",
+      "role": "primary",
+      "statement_sha256": "8f605241f6f38e6724cd5f8e99688f10c975104052dab62a2528f5d6932fbce7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "four-cost-cochains-fail-closure-on-pure-square-complex",
+      "role": "secondary",
+      "statement_sha256": "8f605241f6f38e6724cd5f8e99688f10c975104052dab62a2528f5d6932fbce7",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The comparison checks each of the four named costs for a square where its coboundary is nonzero.",
+    "reviewed_statement_sha256": "8f605241f6f38e6724cd5f8e99688f10c975104052dab62a2528f5d6932fbce7",
+    "slug": "four-cost-cochains-fail-closure-on-pure-square-complex",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "On the pure-square Target 7 complex, rule_span, width_at_admission, empty_admission and mention_deficit …"
+}

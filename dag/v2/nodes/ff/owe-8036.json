@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "989f01562b915afcbe630afd7dd1f95932ce964e85e9111f4ae72b46f6a35eda",
+      "kind": "local_disk",
+      "path": "dag/derivations/test_civ/der_10604_identity_across_presentations.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "CIV-02-IDENTITY-EVIDENCE",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8036",
+  "incoming_edge_ids": [
+    "EDGE::DER-10604::motivates_bridge::OWE-8036",
+    "EDGE::OWE-01::supplies_terms::OWE-8036"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "DER-10604 checks a candidate identification against listed terms. Owed: a choice of keys and update relations for actors and institutions of the test civ, a rule for combining recognition, memories, clock records and accounts as evidence for an update (with DER-10603 origin counts so that repeated accounts do not count twice), and fixtures in which a mistaken identity and a false account are exposed by a further comparison.",
+  "statement_sha256": "5e38ba7543faa6cb40eab32c0a8ce8239220bd937ec23a7337c3e7548a93c202",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "epistemology",
+      "key": "epistemology",
+      "label": "Epistemology",
+      "review_slug": "test-civ-identity-update-keys-and-counterexamples",
+      "role": "primary",
+      "statement_sha256": "5e38ba7543faa6cb40eab32c0a8ce8239220bd937ec23a7337c3e7548a93c202",
+      "system": "PhilPapers"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "test-civ-identity-update-keys-and-counterexamples",
+      "role": "secondary",
+      "statement_sha256": "5e38ba7543faa6cb40eab32c0a8ce8239220bd937ec23a7337c3e7548a93c202",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "test-civ-identity-update-keys-and-counterexamples",
+      "role": "secondary",
+      "statement_sha256": "5e38ba7543faa6cb40eab32c0a8ce8239220bd937ec23a7337c3e7548a93c202",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The candidate check takes listed terms. The unresolved construction supplies keys, update relations, evidence accounting by origin and tests exposing mistaken identification and false accounts.",
+    "reviewed_statement_sha256": "5e38ba7543faa6cb40eab32c0a8ce8239220bd937ec23a7337c3e7548a93c202",
+    "slug": "test-civ-identity-update-keys-and-counterexamples",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Which identity keys and update relations a civ adopts, and the evidence that supports an update"
+}

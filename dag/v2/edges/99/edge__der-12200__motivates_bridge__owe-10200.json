@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12200::motivates_bridge::OWE-10200",
+  "edge_terms_docs": [],
+  "from_id": "DER-12200",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The maps test is run only on Z/n; the other families of Milestone 2 stay owed.",
+  "note_sha256": "eb7bdfa0b331585bba960035c2cf970b037edd45f75bb0176ff995e679f83f57",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-10200"
+}

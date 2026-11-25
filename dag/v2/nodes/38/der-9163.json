@@ -1,0 +1,147 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ReconstructionCertificate.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ReconstructionCertificate",
+      "receipt_path": "dag/derivations/03_finite_obstruction/reconstruction_certificate/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "ad922f2e1d0521d2e3f6152958795a6fd689c08d9fc51f906b285a42009ece70",
+      "theorems": [
+        "sum_congr",
+        "sum_zero",
+        "sum_add",
+        "sum_mul",
+        "mul_sum",
+        "sum_swap",
+        "sum_delta",
+        "dot_congr",
+        "dot_basis",
+        "mv_ident",
+        "mv_add",
+        "mv_smul",
+        "mv_mm",
+        "dot_transpose",
+        "form_symm",
+        "form_isometry",
+        "form_nondegenerate",
+        "check_iff",
+        "certificate_sound",
+        "accepted_shift_invariant",
+        "form_add_left",
+        "form_smul_left",
+        "form_add_right",
+        "form_smul_right",
+        "nonsymmetric_rejected",
+        "nonsymmetric_negative_control",
+        "positive_example_accepted",
+        "indefinite_example_accepted",
+        "example_next_values"
+      ]
+    },
+    {
+      "bound_sha256": "ccc2570c2ced04d6f68a2783d9ddeb52590045e882be989ca5242cad544c90ec",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/src/reconstruction_certificate.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "file:reconstruction_certificate"
+    },
+    {
+      "bound_sha256": "58cd9c424fb5eca373505a5652aba28ed2c4cd9fef8f4cc10e5cf1ca7e476e69",
+      "crate": "workspace",
+      "file": "code/rust/tests/port/reconstruction_certificate.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "file:reconstruction_certificate"
+    },
+    {
+      "bound_sha256": "0dd76c026df59e3afc25f6550bb82247b7491b895a29fdbcbdc0a62418ef663a",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/reconstruction_certificate.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:reconstruction_certificate"
+    },
+    {
+      "content_sha256": "d81a09cf6aefe710e09b6108c2ce4c633983b8218fc9e4be1366545601dcac0b",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/reconstruction_certificate/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f1bd676960935b4c658d620c988c0960070901508e0afa813a99f870ac330ad0",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/der_9163_reconstruction_certificate.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "RECONSTRUCTION-CERTIFICATE-SOUNDNESS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9163",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9163",
+    "EDGE::TFQ-0617::derives::DER-9163"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "rust_correspondence": "Arbitrary-precision independent checker; seven source fixtures; 3,125 direct scalar-equation comparisons with 24 accepted certificates; 22 cell/coefficient mutations; malformed and noncanonical scalar boundaries; a regression that the nonsymmetric input passes arithmetic checks but is rejected by the symmetry guard. Separate implementations, not verified extraction."
+  },
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N08",
+    "RT-03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "An accepted finite rational certificate supplies a symmetric nondegenerate bilinear form and a linear isometric spanning orbit reproducing every supplied receipt. Shift invariance follows inside the supplied window. Symmetry is independently checked; the nonsymmetric counterexample is rejected for every witness. Positive and indefinite examples are accepted. Certificate discovery, rank-stabilization completeness, uniqueness, positivity and physical continuation are not established. Rational carriers and comparison semantics remain supplied; OWE-05 and IMG-03 remain open.",
+  "statement_sha256": "288b6de35249dad19d4b0f8a165ab4c976668f23ac4a7cb26fd922f5a205ee63",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "finite-rational-certificate-soundness-for-a-spanning-isometric-orbit",
+      "role": "primary",
+      "statement_sha256": "288b6de35249dad19d4b0f8a165ab4c976668f23ac4a7cb26fd922f5a205ee63",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "finite-rational-certificate-soundness-for-a-spanning-isometric-orbit",
+      "role": "secondary",
+      "statement_sha256": "288b6de35249dad19d4b0f8a165ab4c976668f23ac4a7cb26fd922f5a205ee63",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "finite-rational-certificate-soundness-for-a-spanning-isometric-orbit",
+      "role": "secondary",
+      "statement_sha256": "288b6de35249dad19d4b0f8a165ab4c976668f23ac4a7cb26fd922f5a205ee63",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "An accepted certificate supplies the symmetric nondegenerate form and finite-window spanning orbit. A nonsymmetric witness is refused and both positive and indefinite examples are allowed.",
+    "reviewed_statement_sha256": "288b6de35249dad19d4b0f8a165ab4c976668f23ac4a7cb26fd922f5a205ee63",
+    "slug": "finite-rational-certificate-soundness-for-a-spanning-isometric-orbit",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Finite reconstruction certificate soundness"
+}

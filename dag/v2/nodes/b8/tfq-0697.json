@@ -1,0 +1,145 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/RelationLaws.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.RelationLaws",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_relation_laws_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "9d7d124c24e9a00f1b056ca4b7bcff5dcae76e7526bdec20eb13975920dfec3b",
+      "theorems": [
+        "original_coordinate_retained",
+        "update_twice",
+        "decoded_original_and_current",
+        "decoder_unique_on_nonempty_relation",
+        "same_current_set_need_not_decode_original"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "bound_sha256": "a24e76e3be92222ada0a7fcf42608a52fd39aa9cd61f4ae74abf0167b781e380",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/port/standalone_calculi.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:port_standalone_calculi"
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "content_sha256": "7a4fbc46914fc7ff2f78b0d22ba5ea4f4f22e0bc1eec8e58ef9691dc0f7539e3",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/relation_laws.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6ed479ba19bf0a14bd74e8727e4377901aee6dab57bc9d32461a3983d6daca17",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0697_relation_laws_coordinate_retention_and_destructive_overwrite.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "93fec7f3d2b1f4c0df66799c9fa791d0de094d97bc1fa27bdde09457ba7d3bf2",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_standalone_calculi/witnessed_reasoning.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "WDP-STANDALONE-RELATION-LAWS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0697",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0697",
+    "EDGE::TFQ-0696::derives::TFQ-0697"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0698"
+    ],
+    "claim_type": "DERIVED",
+    "parents": [
+      "TFQ-0696"
+    ],
+    "primary_rust_module": "code/rust/src/wdp_standalone_calculi/witnessed_reasoning.rs",
+    "stage": "06_wdp",
+    "uuid": "e0769b61-fd1d-5f32-96fd-f1b3643663f8"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0697::derives::TFQ-0698"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Retention of initial coordinates under product state extensions versus information loss under destructive state overwrite. Constructively formalized in Lean 4.33.0 module WitnessedDifference.RelationLaws across 5 checked declaration(s).",
+  "statement_sha256": "481dc6e35487f940719f34acb6ba7804de22000db24abb951f393babb255a247",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "product-update-retains-original-coordinate-but-overwrite-erases-it",
+      "role": "primary",
+      "statement_sha256": "481dc6e35487f940719f34acb6ba7804de22000db24abb951f393babb255a247",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "product-update-retains-original-coordinate-but-overwrite-erases-it",
+      "role": "secondary",
+      "statement_sha256": "481dc6e35487f940719f34acb6ba7804de22000db24abb951f393babb255a247",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Product extensions keep the initial coordinate accessible after further updates. Equal current overwrite images can hide different original coordinates.",
+    "reviewed_statement_sha256": "481dc6e35487f940719f34acb6ba7804de22000db24abb951f393babb255a247",
+    "slug": "product-update-retains-original-coordinate-but-overwrite-erases-it",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Relation Laws Coordinate Retention And Destructive Overwrite"
+}

@@ -1,0 +1,62 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "ac61521774fde14ee9ffaae85509689f48fa8deb0ea9b84733e1d2094164bf22",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_06_mub_part_1.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4717",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4717",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4717"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4717::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Tensor-product lower control gives 3 MUBs in d = 6, 10, 26. Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_06_mub_part_1.md (sha256 ac61521774fd), deep_run/tests.rs row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "bf7ae3c45f88f6f22269e110371b9f4f919ecd66b8ad00f040e7a53e0d7dc7b6",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81P55",
+      "key": "quantum-bases",
+      "label": "Special bases (entangled, mutual unbiased, etc.)",
+      "review_slug": "tensor-product-three-mubs-in-named-dimensions",
+      "role": "primary",
+      "statement_sha256": "bf7ae3c45f88f6f22269e110371b9f4f919ecd66b8ad00f040e7a53e0d7dc7b6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "tensor-product-three-mubs-in-named-dimensions",
+      "role": "secondary",
+      "statement_sha256": "bf7ae3c45f88f6f22269e110371b9f4f919ecd66b8ad00f040e7a53e0d7dc7b6",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The tested tensor products give the three-basis lower controls in dimensions six, ten and twenty-six.",
+    "reviewed_statement_sha256": "bf7ae3c45f88f6f22269e110371b9f4f919ecd66b8ad00f040e7a53e0d7dc7b6",
+    "slug": "tensor-product-three-mubs-in-named-dimensions",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Tensor-product lower control gives 3 MUBs in d = 6, 10, 26."
+}

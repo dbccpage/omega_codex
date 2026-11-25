@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-51::extends_to::DER-199",
+  "edge_terms_docs": [],
+  "from_id": "DER-51",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Obstruction.tri_d1_d0 states d1 d0 = 0 on the triangle over Int, d-side only; here d1 (d0 p) = 0 and d0^T (d1^T q) = 0 for every complex with d1 d0 = 0, plus the Hodge split on the filled triangle; cited, not imported.",
+  "note_sha256": "a023aa208da3ea446e64c9d9c389c746457153b2fb7de301f85ab298cd696196",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-199"
+}

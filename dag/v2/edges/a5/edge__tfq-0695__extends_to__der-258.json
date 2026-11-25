@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0695::extends_to::DER-258",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0695",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "QuantumImports.import6_unforced (an isometry cannot merge orthogonal vectors) is the zero-overlap case of the Gram preservation used by no_cloning_pair; cited, not imported.",
+  "note_sha256": "a90bd91e6af43fb072f28bda4696bbb6c530c1c3dec82c1edc0def3930e40695",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-258"
+}

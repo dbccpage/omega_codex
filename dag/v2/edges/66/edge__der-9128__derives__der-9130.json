@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9128::derives::DER-9130",
+  "edge_terms_docs": [],
+  "from_id": "DER-9128",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Reuses finite normalization/hard-veto proofs and the Rust log-domain helper; real exponential construction remains OWE-205.",
+  "note_sha256": "f14534e0743b4a5e9b7698166d7d3826189bc7b2a8c30de83b05c99421f10c70",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9130"
+}

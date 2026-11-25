@@ -1,0 +1,107 @@
+{
+  "artifacts": [
+    {
+      "file": "lean4/WitnessedDifference/LggrIFiveTraceSource.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.LggrIFiveTraceSource",
+      "receipt_path": "dag/derivations/09_information/der_364/evidence/lean_source.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
+      "theorems": [
+        "local_green_global_red_counterexample",
+        "deltaEval_range",
+        "phone_local_sum",
+        "phone_global_sum",
+        "phone_delta_sum",
+        "phone_identity_global_minus_local",
+        "phone_negative_defect_count"
+      ]
+    },
+    {
+      "bound_sha256": "a4e45a1c923a5f680aa26ad17d19ba9187c6ab3b0ef9dd8c1b8fa18dc81d0361",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_lggr_five_trace.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_five_trace.json",
+      "role": "rust_check",
+      "target": "test:test_lggr_five_trace"
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "content_sha256": "8c11020c592a2c54cde0749bb0911f8b888ec9dfad1d9412179e6caf7f4f208d",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_365_lggr_i_source_leaf.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5e9fcbd8680b2d0412b751054b8e13868679669c4bb9dfc2f1e6b6502003a84e",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_364/evidence/source_custody.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "LGGR-I-B2-BYTE-PRESERVED-SOURCE-LEAF",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-365",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-365"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-365::derives::DER-364",
+    "EDGE::DER-365::derives::DER-9104",
+    "EDGE::DER-365::derives::DER-9105",
+    "EDGE::DER-365::motivates_bridge::OWE-4295"
+  ],
+  "research_map_refs": [
+    "N18",
+    "N28",
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The byte-preserved standalone LGGR I source leaf at source revision 5a132051a6ca5f44eed0d3e72c964d524b04208f contains seven declarations under PaperAE004: the local-green/global-red Boolean witness, the three-valued Boolean defect range, and five proofs for the supplied five-trace fixture (local sum 3, global sum 1, defect sum -2, global-minus-local identity, negative-defect count 2). Each declaration re-elaborates under Lean 4.33.0 with an empty axiom set. This node owns the existing source leaf and its seven declarations; DER-364 owns the checked adapters to Omega counters, canonical rational rates and independent exact Rust comparison. The shared leaf is retained whole, with its original namespace, comments and proof terms. Scope is this supplied finite data and the stated Boolean range, not population rates or other Volume I claims. Admission: S0_lean_core_host plus the supplied Bool and Int presentation. The custody manifest binds the copied bytes to the source Git revision and preserves the published B2 aliases. No LGGR deletion is certified.",
+  "statement_sha256": "d57e98260390ffa2e4abd9a03c4fb43898d1848997864bff585b87957a713a68",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "source-boolean-witness-and-five-trace-counts",
+      "role": "primary",
+      "statement_sha256": "d57e98260390ffa2e4abd9a03c4fb43898d1848997864bff585b87957a713a68",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "source-boolean-witness-and-five-trace-counts",
+      "role": "secondary",
+      "statement_sha256": "d57e98260390ffa2e4abd9a03c4fb43898d1848997864bff585b87957a713a68",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The pinned source leaf records a Boolean verdict witness, the defect range and five arithmetic proofs for the given sample. DER-364 records the separate adapters and rates.",
+    "reviewed_statement_sha256": "d57e98260390ffa2e4abd9a03c4fb43898d1848997864bff585b87957a713a68",
+    "slug": "source-boolean-witness-and-five-trace-counts",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR I source leaf: retained Boolean witness and exact five-trace count proofs"
+}

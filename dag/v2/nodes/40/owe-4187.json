@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "a78f08bc5ae25c20f28a02955658a18b26eb75ac937b0108d14e31bf1074a459",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/owe_43_window_capacity_threshold_matching_construction.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4187",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4187",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4187",
+    "EDGE::OWE-43::motivates_bridge::OWE-4187"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Finite evidence (DER-167 script): for 12 pairs k<=4, d<=2 window-distinct lists of length k^(2d+1)+2d+1 exist (1,410 windows checked); exhaustive search finds none at the threshold for 7 pairs. Read in dag/derivations/09_information/owe_43_window_capacity_threshold_matching_construction.md (sha256 38a52a61d13f), §2. The reader could not decide whether a node carries it (DER-167). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "f46c33a4caa4080f4c525f3db7955ef70e5279123bcf7c1fd529883ecdbc4866",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "finite-window-capacity-matching-construction-census",
+      "role": "primary",
+      "statement_sha256": "f46c33a4caa4080f4c525f3db7955ef70e5279123bcf7c1fd529883ecdbc4866",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "finite-window-capacity-matching-construction-census",
+      "role": "secondary",
+      "statement_sha256": "f46c33a4caa4080f4c525f3db7955ef70e5279123bcf7c1fd529883ecdbc4866",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "finite-window-capacity-matching-construction-census",
+      "role": "secondary",
+      "statement_sha256": "f46c33a4caa4080f4c525f3db7955ef70e5279123bcf7c1fd529883ecdbc4866",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The historical tests cover twelve construction pairs and seven exhaustive threshold searches. The later OWE-43 discharge treats the general construction separately.",
+    "reviewed_statement_sha256": "f46c33a4caa4080f4c525f3db7955ef70e5279123bcf7c1fd529883ecdbc4866",
+    "slug": "finite-window-capacity-matching-construction-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Finite evidence (DER-167 script): for 12 pairs k<=4, d<=2 window-distinct lists of length k^(2d+1)+2d+1 …"
+}

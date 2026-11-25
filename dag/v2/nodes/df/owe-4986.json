@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4986",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4986",
+  "incoming_edge_ids": [
+    "EDGE::DER-34986::extends_to::OWE-4986",
+    "EDGE::DER-9102::motivates_bridge::OWE-4986",
+    "EDGE::OWE-3000::supplies_terms::OWE-4986"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-34986. Recovered claim (low value): permute(op,perm) mints a fresh op id op_p<perm>; permute(permute(op,(1,0)),(1,0)) yields op_p10_p10, not op, so the declared S_n equivariance is not a group action. Legacy source: operads/skill_operad/coloured_operad.py:permute,ensure_symmetric_closure. Listed in the legacy claim map legacy_2026-11-10/PFP-08.map.json as PFP-08/registry-permute-not-action; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "32e3b57dfbda33a3eb8c0c144fdc66a22f1942a22272a64d23d3fa031e86ad41",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "identifier-suffixing-fails-the-transposition-action-law",
+      "role": "primary",
+      "statement_sha256": "32e3b57dfbda33a3eb8c0c144fdc66a22f1942a22272a64d23d3fa031e86ad41",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "identifier-suffixing-fails-the-transposition-action-law",
+      "role": "secondary",
+      "statement_sha256": "32e3b57dfbda33a3eb8c0c144fdc66a22f1942a22272a64d23d3fa031e86ad41",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-34986",
+      "edge_note_sha256": "125a230e2a0271d3e6d4a8f811247ff854a78a074898d1abc266fe1495b1436f",
+      "statement_sha256": "b6f5286aaa7c4fcdcdca06359239a66f105c279a47ffd5536488aedc1a1b4caa"
+    },
+    "rationale": "Applying the binary transposition twice restores the pair. Two recorded suffixes give a different identifier.",
+    "reviewed_statement_sha256": "32e3b57dfbda33a3eb8c0c144fdc66a22f1942a22272a64d23d3fa031e86ad41",
+    "slug": "identifier-suffixing-fails-the-transposition-action-law",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "permute(op,perm) mints a fresh op id op_p<perm>; permute(permute(op,(1,0)),(1,0)) yields op_p10_p10, not …"
+}

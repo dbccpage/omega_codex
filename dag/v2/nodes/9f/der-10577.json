@@ -1,0 +1,98 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Source/PairwiseGlobalObstruction.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Source.PairwiseGlobalObstruction",
+      "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/pairwise_global_obstruction_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "908bf032c5628be4a5f909830ffce33c42731991706c55eb195d5a726b2c6350",
+      "theorems": [
+        "pairs_satisfiable",
+        "singleton_projections_full",
+        "no_global_assignment"
+      ]
+    },
+    {
+      "bound_sha256": "23dc097e260aaff6eddef6295997cc8f31903b177c09609a5f211e4454858a41",
+      "crate": "inquiry-boundary",
+      "file": "code/rust/src/cognitive_warfare/tests/constraint_triangle.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:constraint_triangle"
+    },
+    {
+      "content_sha256": "e31815a28f50aae7ba296da80b75c1396660966c78f524dd677a88279c1c6503",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/constraint_triangle.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "4bc1c48eadc594c54872519c4f9bec7425c8fe91442592ad8205561c4c9c21c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "CW-M26-PAIRWISE-OBSTRUCTION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10577",
+  "incoming_edge_ids": [
+    "EDGE::DER-200::extends_to::DER-10577",
+    "EDGE::OWE-01::supplies_terms::DER-10577"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In CognitiveWarfare.Source.PairwiseGlobalObstruction, 3 theorems check the following. On points with three Bool coordinates and the constraints a = b, b = c, and c different from a, each pair of constraints has a common point, each constraint has points with every single-coordinate value, and no point meets all three. No theorem uses an axiom. The Rust port code/rust/src/cognitive_warfare/src/constraint_triangle.rs is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/constraint_triangle.rs (2 tests) passed on 2026-11-17. These crate tests are this node's Rust checks. The binary cycle, CHSH gluing, and one-click Lean of the same milestone is OWE-8032.",
+  "statement_sha256": "70788f5efb7c0d775b8ca7e20153bc16d937b140077916722f128850842fc6e4",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "pairwise-boolean-constraint-satisfiability-without-joint-solution",
+      "role": "primary",
+      "statement_sha256": "70788f5efb7c0d775b8ca7e20153bc16d937b140077916722f128850842fc6e4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "pairwise-boolean-constraint-satisfiability-without-joint-solution",
+      "role": "secondary",
+      "statement_sha256": "70788f5efb7c0d775b8ca7e20153bc16d937b140077916722f128850842fc6e4",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Each pair of constraints on the three bits is jointly satisfiable. Their full conjunction is empty.",
+    "reviewed_statement_sha256": "70788f5efb7c0d775b8ca7e20153bc16d937b140077916722f128850842fc6e4",
+    "slug": "pairwise-boolean-constraint-satisfiability-without-joint-solution",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Three pairwise-satisfiable constraints with no common point"
+}

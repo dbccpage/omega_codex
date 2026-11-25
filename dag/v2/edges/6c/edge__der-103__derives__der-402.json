@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-103::derives::DER-402",
+  "edge_terms_docs": [],
+  "from_id": "DER-103",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "DER-402 uses DER-103; see der_402_pointing_extraction_unique_choice.md section 1.3.",
+  "note_sha256": "702e623b2b6e347b7837f9ac3d3e788bcdc9fc2149268b46ff0f2c3ef6ebbf46",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-402"
+}

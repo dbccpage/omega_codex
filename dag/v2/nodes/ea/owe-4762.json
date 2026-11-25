@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "73e7e879c425dc8e6ca6d828f32beeee636faa55c04b166f28eca5b7b53bd8d3",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_12.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4762",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4762",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4762"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4762::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Moore-Penrose pseudoinverse satisfies the four Penrose identities; [[1,2,3],[2,4,6]] has pseudoinverse C^T/70 Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_12.md (sha256 73e7e879c425), pinv row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "cafab3da5d5cc4c597caaad3993c75494fe0922c2890fdc30e3bb77cf4fa9eeb",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "rank-one-rectangular-moore-penrose-example",
+      "role": "primary",
+      "statement_sha256": "cafab3da5d5cc4c597caaad3993c75494fe0922c2890fdc30e3bb77cf4fa9eeb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "47",
+      "key": "operator-theory",
+      "label": "Operator theory",
+      "review_slug": "rank-one-rectangular-moore-penrose-example",
+      "role": "secondary",
+      "statement_sha256": "cafab3da5d5cc4c597caaad3993c75494fe0922c2890fdc30e3bb77cf4fa9eeb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "rank-one-rectangular-moore-penrose-example",
+      "role": "secondary",
+      "statement_sha256": "cafab3da5d5cc4c597caaad3993c75494fe0922c2890fdc30e3bb77cf4fa9eeb",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The named rank-one matrix has pseudoinverse its transpose divided by seventy, and the four Penrose identities are the replay criteria.",
+    "reviewed_statement_sha256": "cafab3da5d5cc4c597caaad3993c75494fe0922c2890fdc30e3bb77cf4fa9eeb",
+    "slug": "rank-one-rectangular-moore-penrose-example",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Moore-Penrose pseudoinverse satisfies the four Penrose identities; [[1,2,3],[2,4,6]] has pseudoinverse C^T/70"
+}

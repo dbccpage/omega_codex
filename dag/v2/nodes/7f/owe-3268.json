@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "ecc27a1882ac4a7ae444548446ed6249471fe8c6e791aacf0483b46cc342d4ac",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N09Information/Der9104/Evidence/Source/LggrIEvaluatedPathKernels.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "fa3683a9ab2dc09108495c27b95c2676787e9beabdac596f6f4b0ab95d3f7dd0",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_50_easy/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3268",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3268",
+  "incoming_edge_ids": [
+    "EDGE::DER-16424::extends_to::OWE-3268",
+    "EDGE::DER-9116::motivates_bridge::OWE-3268",
+    "EDGE::OWE-3000::supplies_terms::OWE-3268"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16424. Recovered claim (medium value): I7a: if Eg is invariant on joint carrier classes, the diagnostic pair (localProduct, Eg) factors through the packet quotient. Read in lean4/DerivationSources/N09Information/Der9104/Evidence/Source/LggrIEvaluatedPathKernels.lean (sha256 dfd2fe96d17f), Section I. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "5488cc521fa6cde62bb85b1e6e2a36ff2c27b8ac5e83c33fba656b25d748af08",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "invariant-global-evaluator-pairs-through-the-packet-quotient",
+      "role": "primary",
+      "statement_sha256": "5488cc521fa6cde62bb85b1e6e2a36ff2c27b8ac5e83c33fba656b25d748af08",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "invariant-global-evaluator-pairs-through-the-packet-quotient",
+      "role": "secondary",
+      "statement_sha256": "5488cc521fa6cde62bb85b1e6e2a36ff2c27b8ac5e83c33fba656b25d748af08",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16424",
+      "edge_note_sha256": "0ce2c69ceb8df92f71496e1cfc3a8f514c1cf9449c8dcd0fe99659e55366c839",
+      "statement_sha256": "23cfa33218057a08c1fa53da92c99ef4a91826cc74acb9d904c82c567f342d49"
+    },
+    "rationale": "Success for the diagnostic pair requires the supplied global fibre-constancy hypothesis.",
+    "reviewed_statement_sha256": "5488cc521fa6cde62bb85b1e6e2a36ff2c27b8ac5e83c33fba656b25d748af08",
+    "slug": "invariant-global-evaluator-pairs-through-the-packet-quotient",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "I7a: if Eg is invariant on joint carrier classes, the diagnostic pair (localProduct, Eg) factors through …"
+}

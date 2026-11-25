@@ -1,0 +1,130 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/ProjectionObstruction/GaugeRigidity/DiscreteCoordinateL1.lean",
+      "kind": "lean_decl",
+      "module": "ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1",
+      "receipt_path": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_gauge_rigidity_discrete_coordinate_l1_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "dd8a50e44dd046d8962ee242b9f4a1b2f95c77eeefec5b4fb01164c4e39e868d",
+      "theorems": [
+        "ce1_quadratic_not_l1_scalar",
+        "ce2_weighted_l1_not_uniform",
+        "ce3_cross_edge_coupling_not_edge_local",
+        "ce5_lp_not_homogeneous",
+        "edge_uniformity_collapses_two_edge_l1",
+        "list_weighted_sum_uniform"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4af1b9206b7291aa2a2b55b89acc25243feb169669c72fd633e1410ae77e2cd4",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/tfq_0602_gs000_coordinate_wise_additivity_and_local_l1_gauge.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "8bab8cee185ae82638bd08c2e6b102375f9d02aa43a5d0d9a5611d8b988c90e0",
+      "kind": "local_disk",
+      "path": "code/rust/src/gauge_selection/gs000_coord_additivity.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "PGW-GS-000-COORD-ADDITIVITY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0602",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0602",
+    "EDGE::TFQ-0601::derives::TFQ-0602"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0603"
+    ],
+    "claim_type": "PROVED_LEAN",
+    "parents": [
+      "TFQ-0601"
+    ],
+    "primary_rust_module": "code/rust/src/gauge_selection/gs000_coord_additivity.rs",
+    "stage": "03_finite_obstruction",
+    "uuid": "b9f5ba54-4a1d-52bf-a260-712d2c695240"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0602::derives::TFQ-0603",
+    "EDGE::TFQ-0602::motivates_bridge::OWE-4816"
+  ],
+  "research_map_refs": [
+    "N08",
+    "RT-03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Axioms H1 through H5 uniquely force the local gauge norm to be the l1 norm; quadratic or p != 1 norms fail additivity or homogeneity.",
+  "statement_sha256": "b50e2b46993a9d71288c9f75656ac7d07f32dab108679440612e179359ea26fe",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "46",
+      "key": "functional-analysis",
+      "label": "Functional analysis",
+      "review_slug": "coordinate-additivity-and-l1-gauges",
+      "role": "primary",
+      "statement_sha256": "b50e2b46993a9d71288c9f75656ac7d07f32dab108679440612e179359ea26fe",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "coordinate-additivity-and-l1-gauges",
+      "role": "secondary",
+      "statement_sha256": "b50e2b46993a9d71288c9f75656ac7d07f32dab108679440612e179359ea26fe",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "TFQ-0322",
+      "statement_sha256": "d2b701d72e830a3d513653f8164b787bb9ae00dc38c07b9edfe3e63bb0309e17"
+    },
+    "rationale": "The subject is characterization of L1 gauges by coordinate conditions. The registered Lean module supplies finite arithmetic controls, including failure of degree-one scaling for the quadratic gauge and failure of uniformity for unequal weights.",
+    "reviewed_statement_sha256": "b50e2b46993a9d71288c9f75656ac7d07f32dab108679440612e179359ea26fe",
+    "slug": "coordinate-additivity-and-l1-gauges",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Gs000 Coordinate Wise Additivity And Local L1 Gauge"
+}

@@ -1,0 +1,84 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/FiniteGateObligations.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.FiniteGateObligations",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one/FiniteGateObligations.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "aad432ba91bd1372aec8536e68590ebb1b24561815cd4becc7dcb83a132e5a53",
+      "theorems": [
+        "zero_geom_rejects_curvature",
+        "zero_geom_rejects_nonzero_curv"
+      ]
+    },
+    {
+      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ae143c0e9942f083c10cb45fb511fdd0f434bbae40574d6b0f53647b71979aec",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N018ConstraintLevelRegulationViaMultiChannelObstructionDiagnostics/Lean4/Regulate.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-4663",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24663",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24663"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24663::extends_to::OWE-4663"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "With zero geometry, any positive or negative rational curvature makes signatureOk false.",
+  "statement_sha256": "42211a5ee63d8f458955b44f427fe47309ecbf6929f66a037ef37ac89358cb0e",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "zero-geometry-excludes-nonzero-curvature-input",
+      "role": "primary",
+      "statement_sha256": "42211a5ee63d8f458955b44f427fe47309ecbf6929f66a037ef37ac89358cb0e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "12J15",
+      "key": "ordered-fields",
+      "label": "Ordered fields",
+      "review_slug": "zero-geometry-excludes-nonzero-curvature-input",
+      "role": "secondary",
+      "statement_sha256": "42211a5ee63d8f458955b44f427fe47309ecbf6929f66a037ef37ac89358cb0e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Either sign of nonzero rational curvature makes the stated signature test false at zero geometry.",
+    "reviewed_statement_sha256": "42211a5ee63d8f458955b44f427fe47309ecbf6929f66a037ef37ac89358cb0e",
+    "slug": "zero-geometry-excludes-nonzero-curvature-input",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Zero geometry rejects nonzero curvature"
+}

@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "688314264fb2881ab8f5f2db5b40722ed6abf84dd15e15cd9571492bab93d6b7",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/benchmarks/2026-11-14_hyp_b1_quotient/WAVE6.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4198",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4198",
+  "incoming_edge_ids": [
+    "EDGE::DER-39::motivates_bridge::OWE-4198",
+    "EDGE::OWE-3000::supplies_terms::OWE-4198"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Same six update lemmas as README (within-class, outside-cone, batched x2, closed carrier, fresh merge) Read in dag/derivations/integration/benchmarks/2026-11-14_hyp_b1_quotient/WAVE6.md (sha256 688314264fb2), Lean section. A check exists (lean4/OmegaCodex/WitnessedPackageComposition.lean (see README record)) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "7925c4aa831a74da98ed60dcc027ad52935e600aa8c465e622995aa9dfe5ee8e",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "behavioral-quotient-update-and-closed-carrier-lemmas",
+      "role": "primary",
+      "statement_sha256": "7925c4aa831a74da98ed60dcc027ad52935e600aa8c465e622995aa9dfe5ee8e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "behavioral-quotient-update-and-closed-carrier-lemmas",
+      "role": "secondary",
+      "statement_sha256": "7925c4aa831a74da98ed60dcc027ad52935e600aa8c465e622995aa9dfe5ee8e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The source names six update statements covering within-class changes, backward-cone scope, two batch cases, closed carriers and fresh merging.",
+    "reviewed_statement_sha256": "7925c4aa831a74da98ed60dcc027ad52935e600aa8c465e622995aa9dfe5ee8e",
+    "slug": "behavioral-quotient-update-and-closed-carrier-lemmas",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Same six update lemmas as README (within-class, outside-cone, batched x2, closed carrier, fresh merge)"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-155::motivates_bridge::DER-36031",
+  "edge_terms_docs": [],
+  "from_id": "DER-155",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The recovered source for OWE-6031 cites DER-155.",
+  "note_sha256": "4bf24852a8429197f39ab9dc914f210def1e9349fc9a64f33832d7d680807dc0",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-36031"
+}

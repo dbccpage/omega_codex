@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-02::derives::DER-102",
+  "edge_terms_docs": [],
+  "from_id": "DER-02",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "DER-02 carries D2_initial_pointed (existence only, Bool tables, irreflexive targets); PointedInitiality restates the oriented two-point initiality as a unique map into all pointed witnessed relations without irreflexivity, standalone and without importing TorsorAndOperations.",
+  "note_sha256": "228f27f4ce2965a27fd68b23f96160240ad8a7d762ee9099b1cf6ac859cb892b",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-102"
+}

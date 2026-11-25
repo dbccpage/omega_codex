@@ -1,0 +1,80 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "053533d8f4b19706fc5484fed69c0f3cf62f5222ac95cec75a46e1a066f85482",
+      "kind": "local_disk",
+      "path": "dag/derivations/29_computation/der_363/evidence/fixed_basis_fit_worked_example.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "88f052be9e540b5369a20ebc06b2e5d3200ca22fb77e265e1b2f988e3fbc0727",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_50/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "COMP-PRESENTATION-FAMILY-SEARCH-HARDNESS-OPEN",
+  "defines_terms": [
+    "presentation_family_search_hardness_open_question"
+  ],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "presentation_family_search_hardness_open_question"
+  ],
+  "id": "OWE-119",
+  "incoming_edge_ids": [
+    "EDGE::DER-12900::motivates_bridge::OWE-119",
+    "EDGE::DER-16300::extends_to::OWE-119",
+    "EDGE::DER-363::motivates_bridge::OWE-119"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N01",
+    "N21"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16300. OPEN: when a family of presentations of a problem is admitted, is the hardness of the search over the family ever lower than the hardness of the unpresented problem? Neither derived nor refuted here, and no node of this DAG depends on its answer. The question is not yet a mathematical statement: answering it needs a declared problem, a declared family of presentations, a cost model and a comparison class, and none of these is fixed. One worked case is recorded in dag/derivations/29_computation/der_363/evidence/fixed_basis_fit_worked_example.md: for a tensor fit with an admitted basis U the remaining fit is linear in G = w w^T with a convex relaxation (instances checked exactly in DER-363), and the reported float64 measurements show a loss of fit quality after one quantisation of U, without measuring its search cost. That is one example with one model family; it is not evidence for a general law in either direction, and the cost of finding U in that case is named and not measured. Separate from OWE-51: fixing a presentation changes the problem, so an answer here in either direction would not by itself bear on P versus NP. Source: the proposal of 2026-11-13, section 6 item 4, as entered in the atlas page, section 8. Discharge: a stated instance of the question (problem, family, cost model, comparison class) together with a derivation or a refutation for that instance; a general answer is not expected.",
+  "statement_sha256": "d0755306c37334ed27fbd277fa12532d9ce39cf55141418e13ff00b718f07b7b",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q25",
+      "key": "computational-complexity",
+      "label": "Analysis of algorithms and problem complexity",
+      "review_slug": "parity-query-cost-with-supplied-reversible-presentation",
+      "role": "primary",
+      "statement_sha256": "d0755306c37334ed27fbd277fa12532d9ce39cf55141418e13ff00b718f07b7b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "parity-query-cost-with-supplied-reversible-presentation",
+      "role": "secondary",
+      "statement_sha256": "d0755306c37334ed27fbd277fa12532d9ce39cf55141418e13ff00b718f07b7b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "parity-query-cost-with-supplied-reversible-presentation",
+      "role": "secondary",
+      "statement_sha256": "d0755306c37334ed27fbd277fa12532d9ce39cf55141418e13ff00b718f07b7b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The discharge treats two-bit parity with a supplied reversible coordinate change. The original tensor example fixes its basis and leaves the cost of obtaining it unmeasured.",
+    "reviewed_statement_sha256": "d0755306c37334ed27fbd277fa12532d9ce39cf55141418e13ff00b718f07b7b",
+    "slug": "parity-query-cost-with-supplied-reversible-presentation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Hardness of the search over an admitted family of presentations against the unpresented problem: open"
+}

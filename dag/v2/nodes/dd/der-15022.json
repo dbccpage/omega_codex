@@ -1,0 +1,113 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ResidueRefinement.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ResidueRefinement",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_residue_refinement_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "c76a269f227e7911849ec4319b4547e37b0e98187148a67b0cc277d40c0acb08",
+      "theorems": [
+        "findContinuation_spec",
+        "continuation_descends_iff_fibre_constant",
+        "recoversContinuation_iff_joint_fibre_constant",
+        "continuation_channel_lower_bound",
+        "twoState_continuation_recovery_exact_min",
+        "threeState_continuation_recovery_exact_min"
+      ]
+    },
+    {
+      "bound_sha256": "b08382a4f49f70c7b49887845049940217cf34b59cd0f85e5d9613ee6a0ca87d",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_residue_refinement.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_residue_refinement"
+    },
+    {
+      "bound_sha256": "2418ee2c1472cf3f16a84a8f80625cd55465d3fa77902d3558e69b1d042bb4c8",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_residue_refinement_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_residue_refinement_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_residue_refinement_mutations"
+    },
+    {
+      "content_sha256": "974329760107512623a05de63745b6996cc474439a12bd3f7499b13b46f0c4b0",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/residue_refinement.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "94f36379128a460111a31a811c4dbf0c187f27bf530db97de3d60d5ea6dd8fd9",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_15022_continuation_recovery.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "HYPOTHESIS-H-T1C-CONTINUATION-RECOVERY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-15022",
+  "incoming_edge_ids": [
+    "EDGE::DER-13002::derives::DER-15022",
+    "EDGE::DER-13004::derives::DER-15022",
+    "EDGE::DER-15020::derives::DER-15022",
+    "EDGE::OWE-01::supplies_terms::DER-15022"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "legacy_source_record": {
+    "rust_correspondence": "Replays finite operational continuation recovery on n = 2 (m_min = 2), n = 3 (m_min = 3 with exhaustive 8-channel binary falsification), and multi-fibre n = 5 (max fibre profile count 3) tables with zero floats and typed Refused paths."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-15022::derives::DER-16571",
+    "EDGE::DER-15022::derives::DER-16577",
+    "EDGE::DER-15022::motivates_bridge::OWE-11004"
+  ],
+  "research_map_refs": [
+    "N28"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/ResidueRefinement.lean (Wave 2 Test 1c exploratory operational slice, claim_version v1; imports Reasoning.ReportClosure and Reasoning.ReportDescent; dependencies within propext and Quot.sound): isolates a strictly finite operational report-descent question with zero interpretive or experiential claims, leaving OWE-11004 completely open. Given transmitted : Fin n -> K and allowed : Fin n -> (Fin k -> Bool), defines ContinuationEquiv, ContinuationDescends, and RecoversContinuation; establishes constructive descent equivalence via bounded lookup findContinuation (findContinuation_spec, continuation_descends_iff_fibre_constant) and joint supplementary recovery equivalence (recoversContinuation_iff_joint_fibre_constant); establishes the exact pigeonhole cardinality lower bound j <= m for any supplementary channel supp : Fin n -> Fin m separating j distinct continuation profiles inside one transmitted fibre (continuation_channel_lower_bound); and exhibits concrete minimal-cardinality witnesses at n = 2 (m_min = 2) and n = 3 (m_min = 3) (twoState_continuation_recovery_exact_min, threeState_continuation_recovery_exact_min). Replayed in exact Rust with exhaustive falsification of all 2^3 = 8 binary channels at n = 3 and killed Lean mutation M06.",
+  "statement_sha256": "511d03723f2c0074defaf8d16336730090f0c9c625ec6c27778748f0c93ba504",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "finite-continuation-profile-descent-and-supplementary-channel-cardinality",
+      "role": "primary",
+      "statement_sha256": "511d03723f2c0074defaf8d16336730090f0c9c625ec6c27778748f0c93ba504",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "finite-continuation-profile-descent-and-supplementary-channel-cardinality",
+      "role": "secondary",
+      "statement_sha256": "511d03723f2c0074defaf8d16336730090f0c9c625ec6c27778748f0c93ba504",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Supplementary recovery is joint fibre constancy. Distinct profiles in one transmitted fibre give a cardinality lower bound with exact small witnesses.",
+    "reviewed_statement_sha256": "511d03723f2c0074defaf8d16336730090f0c9c625ec6c27778748f0c93ba504",
+    "slug": "finite-continuation-profile-descent-and-supplementary-channel-cardinality",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Exploratory finite operational continuation recovery and minimal supplementary channel cardinality (H_participation operational slice; OWE-11004 stays open)"
+}

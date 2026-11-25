@@ -1,0 +1,88 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "2a4d222b9b0c34f63fbb0533b89b06cc8e625bae4dd0c3a67732f1ed38378a1a",
+      "kind": "local_disk",
+      "path": "code/rust/src/auth_incompleteness/replay_packet.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "f4895f694f7cdff4d2a854ba9981a50d3717509d37a687ea64aa57cf1ea19842",
+      "kind": "local_disk",
+      "path": "code/rust/src/auth_incompleteness/tests/replay_packet.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "2f6a9075292ebe3226d3689b3fc73b11958e62a33182a38c033ea810c2b62b5e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/recovered_sources/2026-11-06-authorization-incompleteness/authorization_incompleteness_theory_claim_ledger.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6ad93e664da0f7767bc929bc659c24e85331f8fb391e435497c2135c186479d1",
+      "kind": "local_disk",
+      "path": "dag/derivations/29_computation/owe_4264_auth_incompleteness_replay_audit.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4264",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4264",
+  "incoming_edge_ids": [
+    "EDGE::DER-190::motivates_bridge::OWE-4264",
+    "EDGE::OWE-3000::supplies_terms::OWE-4264"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): AIT-G3: concrete SHA-256 replay packet with 23 unit cases and 21 rejected mutations Read in dag/derivations/integration/recovered_sources/2026-11-06-authorization-incompleteness/authorization_incompleteness_theory_claim_ledger.md (sha256 2f6a9075292e), Ledger row AIT-G3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "6336153bbf58468c3332d1a9c4ed5f9a42248b6e4ab25ac86aa688743775fe69",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "authorization-replay-packet-case-and-mutation-receipt",
+      "role": "primary",
+      "statement_sha256": "6336153bbf58468c3332d1a9c4ed5f9a42248b6e4ab25ac86aa688743775fe69",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A60",
+      "key": "coding-and-cryptography",
+      "label": "Cryptography",
+      "review_slug": "authorization-replay-packet-case-and-mutation-receipt",
+      "role": "secondary",
+      "statement_sha256": "6336153bbf58468c3332d1a9c4ed5f9a42248b6e4ab25ac86aa688743775fe69",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "authorization-replay-packet-case-and-mutation-receipt",
+      "role": "secondary",
+      "statement_sha256": "6336153bbf58468c3332d1a9c4ed5f9a42248b6e4ab25ac86aa688743775fe69",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The historical ledger row records 23 unit cases and 21 rejected mutations for a particular hash-bound packet. The hash binds bytes and the case counts concern that replay.",
+    "reviewed_statement_sha256": "6336153bbf58468c3332d1a9c4ed5f9a42248b6e4ab25ac86aa688743775fe69",
+    "slug": "authorization-replay-packet-case-and-mutation-receipt",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "AIT-G3: concrete SHA-256 replay packet with 23 unit cases and 21 rejected mutations"
+}

@@ -1,0 +1,76 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "4e5e21ae939251b35a3c9ee3865b04834ce043cf842b81a61ab74c803f44a8fe",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10517_paper003_bell.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "CW-M04-NONFINITE",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8009",
+  "incoming_edge_ids": [
+    "EDGE::DER-201::motivates_bridge::OWE-8009",
+    "EDGE::OWE-01::supplies_terms::OWE-8009"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Real envelopes, complex operator ceilings, Gram and Clifford embeddings, continuum shadows, and the all-size smoothed comparison in the paper 003 archive are not finite theorems of CognitiveWarfare.Paper003Bell. They stay owed because they use analysis or an operator calculus rather than a finite Bool or Nat carrier. The checked fixtures are DER-10517, DER-10518, DER-10519, and DER-10520. CHSH repair stays at DER-200. Contextual fraction, the five-setting table, and the three-setting chain stay at DER-201. The Mermin table optima stay at DER-164. The fibre minimum stays at DER-153.",
+  "statement_sha256": "c46351733861da348a12ed5929e84af5e67814bd2360652e356257099f0d1f31",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "bell-continuum-operator-and-smoothed-bounds",
+      "role": "primary",
+      "statement_sha256": "c46351733861da348a12ed5929e84af5e67814bd2360652e356257099f0d1f31",
+      "system": "MSC2020"
+    },
+    {
+      "code": "47",
+      "key": "operator-theory",
+      "label": "Operator theory",
+      "review_slug": "bell-continuum-operator-and-smoothed-bounds",
+      "role": "secondary",
+      "statement_sha256": "c46351733861da348a12ed5929e84af5e67814bd2360652e356257099f0d1f31",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "bell-continuum-operator-and-smoothed-bounds",
+      "role": "secondary",
+      "statement_sha256": "c46351733861da348a12ed5929e84af5e67814bd2360652e356257099f0d1f31",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The real envelopes, operator ceilings, embeddings and all-size smoothed comparison remain outside the finite carrier fixtures.",
+    "reviewed_statement_sha256": "c46351733861da348a12ed5929e84af5e67814bd2360652e356257099f0d1f31",
+    "slug": "bell-continuum-operator-and-smoothed-bounds",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Operator bounds and continuum shadows stay unformalized"
+}

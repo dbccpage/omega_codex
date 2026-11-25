@@ -1,0 +1,79 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "bb9089dba9154eb350382071f69eb83f9b5d225b8d8abf9bc13c31b9efb9f46c",
+      "crate": "lggr_derivations",
+      "file": "code/rust/tests/lggr/archive_review.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:archive_review"
+    },
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18a465a26b76a23297154074c61933f517327985ef973415b375d99383cf898",
+      "kind": "local_disk",
+      "path": "atlas/archive/100_lggr/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "LGGR-C30-BOUNDARY-INSUFFICIENCY-FORCES-NGD",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16030",
+  "incoming_edge_ids": [
+    "EDGE::DER-16004::derives::DER-16030",
+    "EDGE::DER-16005::derives::DER-16030",
+    "EDGE::OWE-01::supplies_terms::DER-16030"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16030::extends_to::OWE-8107"
+  ],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-C30"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "If two locally passing traces share a report but disagree on the global oracle, at least one branch has Delta_E = -1.",
+  "statement_sha256": "4baeea9534474bfc0e06214c0945e4faa2183be3ba2f23b0af1bbe8f3ca432b1",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "locally-passing-report-collision-forces-defect",
+      "role": "primary",
+      "statement_sha256": "4baeea9534474bfc0e06214c0945e4faa2183be3ba2f23b0af1bbe8f3ca432b1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "locally-passing-report-collision-forces-defect",
+      "role": "secondary",
+      "statement_sha256": "4baeea9534474bfc0e06214c0945e4faa2183be3ba2f23b0af1bbe8f3ca432b1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two traces pass locally and disagree on the Boolean global oracle, so one has defect negative one. Their shared report prevents a single correct prediction on both.",
+    "reviewed_statement_sha256": "4baeea9534474bfc0e06214c0945e4faa2183be3ba2f23b0af1bbe8f3ca432b1",
+    "slug": "locally-passing-report-collision-forces-defect",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR Boundary insufficiency forces NGD"
+}

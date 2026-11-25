@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "97bc141fc485a6cc256b812c76d4f8a3ea7bbaf2c6b80db3bfd5439801eaf966",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_snf_retirement_m5"
+    },
+    {
+      "content_sha256": "a0f8fad7588bef86714236b084280e6fd9b47e7ee24ae329213478f06bcd4832",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "28b36aab9faf7fb9d511057986bd09ff8a6c791adc6796761a7833334f7bf36f",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "SNF-M5-MSSN-FIREWALL",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "snf_retirement_intake_2026_11_17"
+  ],
+  "id": "OWE-7316",
+  "incoming_edge_ids": [
+    "EDGE::OWE-7999::supplies_terms::OWE-7316"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The contract nf.mssn.mssnf declares this proof obligation, whitespace collapsed: id mssn.syntactic_firewall_soundness, status theorem_shaped, ref omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md, section 14 (grammar recognition and its semantic limits). The declaration does not discharge the obligation. No Lean module in this repo states it.",
+  "statement_sha256": "71123742ff9ef0ee8d87ccc59c882c2d1cc9c96da7043430bdac8dc32a58be23",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q",
+      "key": "automata-and-languages",
+      "label": "Theory of computing",
+      "review_slug": "syntactic-recognition-and-its-semantic-scope",
+      "role": "primary",
+      "statement_sha256": "71123742ff9ef0ee8d87ccc59c882c2d1cc9c96da7043430bdac8dc32a58be23",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "syntactic-recognition-and-its-semantic-scope",
+      "role": "secondary",
+      "statement_sha256": "71123742ff9ef0ee8d87ccc59c882c2d1cc9c96da7043430bdac8dc32a58be23",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The obligation concerns sound recognition by the stated grammar and the scope of the judgment that recognition can support.",
+    "reviewed_statement_sha256": "71123742ff9ef0ee8d87ccc59c882c2d1cc9c96da7043430bdac8dc32a58be23",
+    "slug": "syntactic-recognition-and-its-semantic-scope",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Open MSSN obligation on syntactic firewall soundness"
+}

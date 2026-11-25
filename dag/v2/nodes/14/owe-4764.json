@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "ca5bee82da918de2fc64b6d90c6f91beb5011bcac5027975ba093dc7f19f7dd8",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_13.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4764",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4764",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4764"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4764::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Galois groups of cubics and quartics (discriminant + Kappe-Warren C4 test) Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_13.md (sha256 ca5bee82da91), galois row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "6f6b498db28ccc0adc5021a3d8ae097c62a7ebc04456be09178b512f878e9919",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "irreducible-cubic-quartic-galois-group-classification",
+      "role": "primary",
+      "statement_sha256": "6f6b498db28ccc0adc5021a3d8ae097c62a7ebc04456be09178b512f878e9919",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "irreducible-cubic-quartic-galois-group-classification",
+      "role": "secondary",
+      "statement_sha256": "6f6b498db28ccc0adc5021a3d8ae097c62a7ebc04456be09178b512f878e9919",
+      "system": "MSC2020"
+    },
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "irreducible-cubic-quartic-galois-group-classification",
+      "role": "secondary",
+      "statement_sha256": "6f6b498db28ccc0adc5021a3d8ae097c62a7ebc04456be09178b512f878e9919",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The discriminant and resolvent factor pattern distinguish the possible groups on the named base fields. The two square tests distinguish the cyclic quartic case.",
+    "reviewed_statement_sha256": "6f6b498db28ccc0adc5021a3d8ae097c62a7ebc04456be09178b512f878e9919",
+    "slug": "irreducible-cubic-quartic-galois-group-classification",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Galois groups of cubics and quartics (discriminant + Kappe-Warren C4 test)"
+}

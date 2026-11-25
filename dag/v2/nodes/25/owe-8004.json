@@ -1,0 +1,67 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "ec1d3e314c41eadb1658f7e774d611ea3fc562fcfc6d673e6202802579d9dbfb",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10509_paper001_contextual.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "CW-M02-HOST-LOGS",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8004",
+  "incoming_edge_ids": [
+    "EDGE::DER-154::motivates_bridge::OWE-8004",
+    "EDGE::OWE-01::supplies_terms::OWE-8004"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N22"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Paper 001 host trial logs, deposit tooling, native logs, and campaign prose are observations or unchecked history. They are not finite theorems in CognitiveWarfare.Paper001Contextual.",
+  "statement_sha256": "02dffd96e7f4e1c3713490daee11ba15a9b8feb89ecd700468e8853f555b579b",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "contextual-host-trials-and-deposit-history",
+      "role": "primary",
+      "statement_sha256": "02dffd96e7f4e1c3713490daee11ba15a9b8feb89ecd700468e8853f555b579b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "contextual-host-trials-and-deposit-history",
+      "role": "secondary",
+      "statement_sha256": "02dffd96e7f4e1c3713490daee11ba15a9b8feb89ecd700468e8853f555b579b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The source documents host trials, deposit tooling and campaign history outside the contextual finite theorem inventory.",
+    "reviewed_statement_sha256": "02dffd96e7f4e1c3713490daee11ba15a9b8feb89ecd700468e8853f555b579b",
+    "slug": "contextual-host-trials-and-deposit-history",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Paper 001 host trial logs are observations"
+}

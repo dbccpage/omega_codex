@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "41d66f85238b6c49fccfb472ea0957bc3a1c64ca746e2329ff90daffe6f05e1a",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/NormalFormsCore.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a4e543ed8a93a4dfd59d6274dca1d5866824462349ca38f27989cca239844fb1",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/geometry.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4378",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4378",
+  "incoming_edge_ids": [
+    "EDGE::DER-16203::extends_to::OWE-4378",
+    "EDGE::DER-9108::motivates_bridge::OWE-4378",
+    "EDGE::OWE-3000::supplies_terms::OWE-4378"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4378::motivates_bridge::OWE-7006"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): A dependency list passing the BCNF checker (all determinants superkeys) passes the 3NF checker (bcnf_implies_3nf) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/NormalFormsCore.lean (sha256 41d66f85238b), lines 60-69. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed. Reconstruction: DER-16203 checks the following result. On lists of nontrivial dependencies, the superkey test implies the superkey-or-prime test. Equal event lists replay identically from each common state. For the named axis energy the quadratic trapezoid curvature budget 2 works on every grid and 1 fails.",
+  "statement_sha256": "6c1e7ca23ef77ecd3166b35e91b8846eac27572a977243d756c9be453b4e8ae0",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68P15",
+      "key": "databases",
+      "label": "Database theory",
+      "review_slug": "bcnf-checker-acceptance-implies-3nf-checker-acceptance",
+      "role": "primary",
+      "statement_sha256": "6c1e7ca23ef77ecd3166b35e91b8846eac27572a977243d756c9be453b4e8ae0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "bcnf-checker-acceptance-implies-3nf-checker-acceptance",
+      "role": "secondary",
+      "statement_sha256": "6c1e7ca23ef77ecd3166b35e91b8846eac27572a977243d756c9be453b4e8ae0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The implication is between the acceptance predicates for a supplied dependency list. DER-16203 records this part of a broader source review.",
+    "reviewed_statement_sha256": "6c1e7ca23ef77ecd3166b35e91b8846eac27572a977243d756c9be453b4e8ae0",
+    "slug": "bcnf-checker-acceptance-implies-3nf-checker-acceptance",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A dependency list passing the BCNF checker (all determinants superkeys) passes the 3NF checker …"
+}

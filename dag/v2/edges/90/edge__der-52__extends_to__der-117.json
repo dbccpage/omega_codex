@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-52::extends_to::DER-117",
+  "edge_terms_docs": [],
+  "from_id": "DER-52",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Sits beside overlap frustration: three models whose pairs share an action while no triple does.",
+  "note_sha256": "092958c1f0eeb81a799627babb2824897cd0a33ff6d2c1e517dadb66b415a86f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-117"
+}

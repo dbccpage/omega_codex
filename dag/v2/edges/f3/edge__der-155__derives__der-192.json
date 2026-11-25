@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-155::derives::DER-192",
+  "edge_terms_docs": [],
+  "from_id": "DER-155",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports SignedGraphBalance and uses its Edge records, switchings and RootPaths for the one-bit tag check.",
+  "note_sha256": "58ff1e3ed4927142296605ca30552ba8fe66de9aa47307927218d2a0b99b1bd8",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-192"
+}

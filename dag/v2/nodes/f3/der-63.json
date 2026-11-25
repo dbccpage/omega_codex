@@ -1,0 +1,133 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ComplexTensorBalancing.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ComplexTensorBalancing",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_complex_tensor_balancing_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f0094c7e1e3b1a5cc5515aca0f7451d23313d42f2c5adb6afd7dde71249cc6cb",
+      "theorems": [
+        "balance_section",
+        "twice_project_square",
+        "balance_kernel_iff",
+        "j_left_square",
+        "j_right_square",
+        "local_structures_commute",
+        "balance_intertwines_left",
+        "balance_intertwines_right",
+        "twice_project_formula",
+        "balance_annihilates_relation",
+        "kernel_is_relation_image",
+        "balance_left_action",
+        "balance_right_action",
+        "balance_associativity"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_admission_replay"
+    },
+    {
+      "bound_sha256": "6103907743991083ecb9edcd31383ea7e1bb8e3fc978d86e3e3e807f03d877bd",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/test_wdp_layer6_suites.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_wdp_layer6_suites"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "bfdd656185bba28972830c5ab38eed9d9983885e150acfc2a19323aacceddd04",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_63_wdp_complex_tensor_balancing_and_phase_equivalence.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "WDP-COMPLEX-TENSOR-BALANCING-AND-PHASE-EQUIVALENCE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "M1_carrier_multiplicity"
+  ],
+  "id": "DER-63",
+  "incoming_edge_ids": [
+    "EDGE::DER-25::derives::DER-63",
+    "EDGE::DER-62::derives::DER-63",
+    "EDGE::OWE-01::supplies_terms::DER-63",
+    "EDGE::OWE-04::supplies_terms::DER-63"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-63::extends_to::IMG-03",
+    "EDGE::DER-63::extends_to::IMG-05"
+  ],
+  "research_map_refs": [
+    "N20",
+    "N29",
+    "RT-04"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.ComplexTensorBalancing (14 theorems, zero sorry, zero Classical.choice): formalizes the bilinear tensor balancing quotient where opposite cyclic phase shifts on left and right factors identify tensor pairs, establishing well-definedness of composite norm readouts.",
+  "statement_sha256": "097d4a56ba1ac00efeaaf3abfc00dd54142d80d774531db122f6432af41fbf79",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "bilinear-tensor-balancing-with-phase-action",
+      "role": "primary",
+      "statement_sha256": "097d4a56ba1ac00efeaaf3abfc00dd54142d80d774531db122f6432af41fbf79",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "bilinear-tensor-balancing-with-phase-action",
+      "role": "secondary",
+      "statement_sha256": "097d4a56ba1ac00efeaaf3abfc00dd54142d80d774531db122f6432af41fbf79",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The tensor balancing map identifies opposite cyclic shifts of the factors. The construction uses a bilinear quotient and establishes descent of composite norm readouts on those terms.",
+    "reviewed_statement_sha256": "097d4a56ba1ac00efeaaf3abfc00dd54142d80d774531db122f6432af41fbf79",
+    "slug": "bilinear-tensor-balancing-with-phase-action",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Bilinear Tensor Balancing Quotient and Fourth-Root Phase Action Equivalence"
+}

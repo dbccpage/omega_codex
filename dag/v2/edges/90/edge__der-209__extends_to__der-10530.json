@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-209::extends_to::DER-10530",
+  "edge_terms_docs": [],
+  "from_id": "DER-209",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Records the evaluation gates beside the side-record minimum at DER-209.",
+  "note_sha256": "d3fa3e6f38ce1765e2c996cad30d7008bdae379709000f69c1662c78c2107efa",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10530"
+}

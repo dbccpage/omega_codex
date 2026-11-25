@@ -1,0 +1,120 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/NoisyTriangleMarginals.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.NoisyTriangleMarginals",
+      "receipt_path": "dag/derivations/03_finite_obstruction/noisy_triangle_marginals/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "11a25756c9fd23a239b8e16a2fb6e72222e39e4875e99df3d07a91b5cf241e84",
+      "theorems": [
+        "triangle_glues_iff",
+        "even_vertex_parity",
+        "positive_joint_iff",
+        "full_support_does_not_imply_positive_lift",
+        "canonical_reports",
+        "distribution_facets",
+        "expanded_positive",
+        "expanded_reports",
+        "reports_determine_atoms"
+      ]
+    },
+    {
+      "bound_sha256": "2ed4c9e21dbd603415d18eef39d2a3c4191423334d49a0c9f678f6c1553ec200",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_noisy_triangle_marginals.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_noisy_triangle_marginals"
+    },
+    {
+      "content_sha256": "2c8c7dc007daf9c9050bfb42202aa4da858c5abb0f39bb2204363276fcf3780f",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/noisy_triangle_marginals/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "NOISY-TRIANGLE-POSITIVE-JOINT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9160",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9160"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust replay compares feasibility over 783 rational triples to direct aggregation and checks normalization, uniform single marginals, and all mismatch counts of constructed joints. A full-support control violates the perimeter inequality."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9160::derives::DER-9161",
+    "EDGE::DER-9160::derives::DER-9165",
+    "EDGE::DER-9160::derives::DER-9166",
+    "EDGE::DER-9160::extends_to::DER-31662",
+    "EDGE::DER-9160::extends_to::DER-31997",
+    "EDGE::DER-9160::extends_to::DER-31999",
+    "EDGE::DER-9160::motivates_bridge::OWE-3227",
+    "EDGE::DER-9160::motivates_bridge::OWE-3231",
+    "EDGE::DER-9160::motivates_bridge::OWE-3235",
+    "EDGE::DER-9160::motivates_bridge::OWE-3240",
+    "EDGE::DER-9160::motivates_bridge::OWE-3999",
+    "EDGE::DER-9160::motivates_bridge::OWE-4000",
+    "EDGE::DER-9160::motivates_bridge::OWE-4010",
+    "EDGE::DER-9160::motivates_bridge::OWE-4012",
+    "EDGE::DER-9160::motivates_bridge::OWE-4013"
+  ],
+  "research_map_refs": [
+    "N08",
+    "RT-03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For three supplied binary edge tables with uniform single marginals and disagreement probabilities p/d, q/d and r/d, with d positive, one nonnegative joint exists exactly when the three triangle inequalities hold and p+q+r is at most 2d. The common scale is 4d. The full-support report p=q=r=3 and d=4 is infeasible. Rust compares the criterion with direct complementary-assignment enumeration on 783 bounded triples.",
+  "statement_sha256": "ec220ccd754a92d8b012fe3fd12b0976f28380140699d8b9906bf84cf782f719",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "positive-joint-feasibility-for-uniform-binary-triangle-marginals",
+      "role": "primary",
+      "statement_sha256": "ec220ccd754a92d8b012fe3fd12b0976f28380140699d8b9906bf84cf782f719",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "positive-joint-feasibility-for-uniform-binary-triangle-marginals",
+      "role": "secondary",
+      "statement_sha256": "ec220ccd754a92d8b012fe3fd12b0976f28380140699d8b9906bf84cf782f719",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "positive-joint-feasibility-for-uniform-binary-triangle-marginals",
+      "role": "secondary",
+      "statement_sha256": "ec220ccd754a92d8b012fe3fd12b0976f28380140699d8b9906bf84cf782f719",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The three triangle inequalities and the total disagreement bound characterize positivity. The full-support three-quarters report gives the specified obstruction.",
+    "reviewed_statement_sha256": "ec220ccd754a92d8b012fe3fd12b0976f28380140699d8b9906bf84cf782f719",
+    "slug": "positive-joint-feasibility-for-uniform-binary-triangle-marginals",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Positive joint feasibility for noisy triangle marginals"
+}

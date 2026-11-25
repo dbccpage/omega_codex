@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3800",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3800",
+  "incoming_edge_ids": [
+    "EDGE::DER-197::motivates_bridge::OWE-3800",
+    "EDGE::DER-31760::extends_to::OWE-3800",
+    "EDGE::OWE-3000::supplies_terms::OWE-3800"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-31760 (quaternion_counts). Recovered claim (low value): For the quaternion group Q8, brute-force enumeration over Q8 x Q8 gives:\n- the commutator distribution c(1) = 40 and c(-1) = 24;\n- |Hom(Z^2, Q8)| = 40 = |G| k(G) = 8*5;\n- |Hom(pi1 Sigma_2, Q8)| = sum_x c(x) c(x^-1) = 2176.\nThis last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17/4. Listed in the legacy claim map tfqm_pfprust_2026-11-11/gauge_field-0.map.json as gauge_field-0/q8-genus-two-hom-count; main carries only a special case or weaker form (DER-197). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "08e72bd0f12e82a20cb4caac89d4d9eb0053c9ad02707e0a7e5094e42062080c",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "q8-commutator-histogram-and-surface-pair-count",
+      "role": "primary",
+      "statement_sha256": "08e72bd0f12e82a20cb4caac89d4d9eb0053c9ad02707e0a7e5094e42062080c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "q8-commutator-histogram-and-surface-pair-count",
+      "role": "secondary",
+      "statement_sha256": "08e72bd0f12e82a20cb4caac89d4d9eb0053c9ad02707e0a7e5094e42062080c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "q8-commutator-histogram-and-surface-pair-count",
+      "role": "secondary",
+      "statement_sha256": "08e72bd0f12e82a20cb4caac89d4d9eb0053c9ad02707e0a7e5094e42062080c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite histogram records counts forty and twenty-four. Its inverse-pair contraction is 2176, agreeing with the stated surface formula at these inputs.",
+    "reviewed_statement_sha256": "08e72bd0f12e82a20cb4caac89d4d9eb0053c9ad02707e0a7e5094e42062080c",
+    "slug": "q8-commutator-histogram-and-surface-pair-count",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For the quaternion group Q8, brute-force enumeration over Q8 x Q8 gives:\n- the commutator distribution …"
+}

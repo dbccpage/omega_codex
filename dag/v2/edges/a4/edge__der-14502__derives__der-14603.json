@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-14502::derives::DER-14603",
+  "edge_terms_docs": [],
+  "from_id": "DER-14502",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports WitnessedDifference.LocalGlobalObstructionSchema to equate fixed points of ClassicalRetraction with contextualityInstance.GlobalExists.",
+  "note_sha256": "d04ae9970ea7e163cc28fb27c0d311f65298ac7d5939432f353f31660b8aba50",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14603"
+}

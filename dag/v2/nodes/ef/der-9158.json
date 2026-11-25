@@ -1,0 +1,100 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/IntervalCandidateSearch.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.IntervalCandidateSearch",
+      "receipt_path": "dag/derivations/06_wdp/interval_candidate_search/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "6ac49ae689cd1892f731224663f3863226956818380922b7b283be4867beeada",
+      "theorems": [
+        "sound_iff_all_cross",
+        "ordered_cross_encoding",
+        "passes_iff_sound",
+        "unique_survivor",
+        "bounded_sound_iff_unique"
+      ]
+    },
+    {
+      "bound_sha256": "c532a736a70ab8104e0ebc21b451a00a4a6ab35da69c30dfe4363418cf519e17",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_four_interval_gluing.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_four_interval_gluing"
+    },
+    {
+      "content_sha256": "dfa032fb4df375de06878602269e8f5f52c18835b89f5e018bfef352b2ddcd91",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/interval_candidate_search/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "INTERVAL-CANDIDATE-SEARCH-REPLAY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9158",
+  "incoming_edge_ids": [
+    "EDGE::DER-9155::derives::DER-9158",
+    "EDGE::OWE-01::supplies_terms::DER-9158"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "rust_correspondence": "Reuses the direct bounded search of the same 4096 masks on 50625 endpoint configurations and verifies the twelve omission witnesses. The Lean statement quantifies over arbitrary integer endpoints."
+  },
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For four nonempty closed integer intervals, the grammar of subsets of the twelve ordered cross inequalities has 4096 masks. The Lean result equates the Boolean acceptance test with soundness for all integer endpoint assignments. Mask 4095 selects all twelve inequalities and is the sole sound mask in this grammar. The independent Rust search reproduces that survivor on the 50625 bounded configurations. OWE-05 and IMG-03 remain open.",
+  "statement_sha256": "598eb25a29d1d40f9530bfed0e88eed0c7afc6f4998ec186953d7de68c730d10",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "only-the-full-twelve-inequality-mask-certifies-four-interval-intersection",
+      "role": "primary",
+      "statement_sha256": "598eb25a29d1d40f9530bfed0e88eed0c7afc6f4998ec186953d7de68c730d10",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "only-the-full-twelve-inequality-mask-certifies-four-interval-intersection",
+      "role": "secondary",
+      "statement_sha256": "598eb25a29d1d40f9530bfed0e88eed0c7afc6f4998ec186953d7de68c730d10",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "only-the-full-twelve-inequality-mask-certifies-four-interval-intersection",
+      "role": "secondary",
+      "statement_sha256": "598eb25a29d1d40f9530bfed0e88eed0c7afc6f4998ec186953d7de68c730d10",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The Boolean test is equivalent to universal soundness for the declared four-interval grammar. Exactly the full mask passes.",
+    "reviewed_statement_sha256": "598eb25a29d1d40f9530bfed0e88eed0c7afc6f4998ec186953d7de68c730d10",
+    "slug": "only-the-full-twelve-inequality-mask-certifies-four-interval-intersection",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Formal replay of the interval candidate search"
+}

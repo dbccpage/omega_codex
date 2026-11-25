@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-76::derives::DER-77",
+  "edge_terms_docs": [],
+  "from_id": "DER-76",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Declared-window counting cost in DER-76 evaluates the +4 two-sector defect and ceiling-4 table in DER-77.",
+  "note_sha256": "878ca2c2b5fb13742e0bf580c9af308e95f3efb95e55bde828d3df4cba8ae9df",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-77"
+}

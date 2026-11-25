@@ -1,0 +1,151 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/WdpBatch9.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.WdpBatch9",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch9_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "0cf9253ebb4396803f9b8ec0227a9d1b1f90eb6ac2603fd47ad4ed7060d1e02e",
+      "theorems": [
+        "delta_events_w1_fresh_label_collision",
+        "genesis_three_axis_verdict_and_w1_collision_certificate",
+        "collapsedRung_of_no_insts",
+        "replay_supplies_no_op",
+        "replay_admitDatum_growth",
+        "rung0_inheritance_replay_and_unbounded_supply_datum_inertia",
+        "profile_equality_renaming_invariant",
+        "rung2b_stake_menu_no_member_both_invariant_and_two_kinded",
+        "insertNew_length_le",
+        "insertNew_eq_or_succ",
+        "stepRung_elems_le",
+        "replayRung_elems_le",
+        "forced_census_column_twelve_row_verdict_and_countermodel",
+        "hol4_d0_zero",
+        "sector_weights_sum_to_unweightedL1",
+        "unweighted_and_sumsq_do_not_determine_sector_weights",
+        "weighted_l1_unique_minimal_mass_concentration",
+        "l1_residual_sector_weights_unweighted_and_weighted_characterization",
+        "stake_rule_observables_census"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_admission_replay"
+    },
+    {
+      "bound_sha256": "6103907743991083ecb9edcd31383ea7e1bb8e3fc978d86e3e3e807f03d877bd",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/test_wdp_layer6_suites.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_wdp_layer6_suites"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "763bc9cc95a06ee88ada33fffb60c6d37aa5ebd851e7f43dfcc8d5cd77c50328",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_50_wdp_batch9_primal_dual_repair_synthesis.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "WDP-BATCH9-PRIMAL-DUAL-REPAIR-SYNTHESIS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S5_additive_cost_target",
+    "M1_carrier_multiplicity",
+    "M3_step_history_dynamics"
+  ],
+  "id": "DER-50",
+  "incoming_edge_ids": [
+    "EDGE::DER-30::derives::DER-50",
+    "EDGE::DER-42::derives::DER-50",
+    "EDGE::DER-47::derives::DER-50",
+    "EDGE::OWE-01::supplies_terms::DER-50",
+    "EDGE::OWE-03::supplies_terms::DER-50",
+    "EDGE::OWE-04::supplies_terms::DER-50"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-50::derives::DER-106",
+    "EDGE::DER-50::derives::DER-51",
+    "EDGE::DER-50::derives::DER-72",
+    "EDGE::DER-50::derives::DER-85",
+    "EDGE::DER-50::extends_to::DER-114",
+    "EDGE::DER-50::extends_to::DER-121",
+    "EDGE::DER-50::extends_to::DER-159",
+    "EDGE::DER-50::extends_to::DER-216",
+    "EDGE::DER-50::motivates_bridge::OWE-3563",
+    "EDGE::DER-50::motivates_bridge::OWE-4842"
+  ],
+  "research_map_refs": [
+    "N26",
+    "N28",
+    "N29",
+    "N30"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/WdpBatch9.lean, synthesizes primal-dual cochain repair bounds with quotient descent stability, showing that gauge-equivalent 1-cochains share identical cycle holonomy charges, dual witness pairings lower-bound every repaired residual across the gauge class, and matching primal-dual witnesses certify exact minimum repair cost.",
+  "statement_sha256": "bb966a46cdb3a02697892286e9c0f11751463e32c013da34af01141f6c2489ce",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "cochain-repair-dual-lower-bound-and-optimality",
+      "role": "primary",
+      "statement_sha256": "bb966a46cdb3a02697892286e9c0f11751463e32c013da34af01141f6c2489ce",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "cochain-repair-dual-lower-bound-and-optimality",
+      "role": "secondary",
+      "statement_sha256": "bb966a46cdb3a02697892286e9c0f11751463e32c013da34af01141f6c2489ce",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Closed cycle pairings survive the supplied gauge shifts. A dual witness gives a common lower bound and a matching repair certifies the optimum.",
+    "reviewed_statement_sha256": "bb966a46cdb3a02697892286e9c0f11751463e32c013da34af01141f6c2489ce",
+    "slug": "cochain-repair-dual-lower-bound-and-optimality",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Witnessed-Difference Batch-9 Primal-Dual Repair Synthesis, Quotient Descent Stability, and Holonomy Defect Certification"
+}

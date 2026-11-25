@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-31877::extends_to::OWE-3877",
+  "edge_terms_docs": [],
+  "from_id": "DER-31877",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Resolved by DER-31877 (schroedinger_difference, prime_characters).",
+  "note_sha256": "100b0854c18e31020897ce822eb30e16c8fbb9525cd3d8c5591b19a58e1df476",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-3877"
+}

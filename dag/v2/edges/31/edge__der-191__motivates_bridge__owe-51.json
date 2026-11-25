@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-191::motivates_bridge::OWE-51",
+  "edge_terms_docs": [],
+  "from_id": "DER-191",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "P and NP are defined relative to the declared cost model; the open question is stated, not answered.",
+  "note_sha256": "7c66d673c36064f0d9a9bc239eccc4104d084f18a67942103188aa8ab4e67914",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-51"
+}

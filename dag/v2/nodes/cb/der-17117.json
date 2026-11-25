@@ -1,0 +1,90 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/SourceReadouts.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.SourceReadouts",
+      "receipt_path": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "9c1e0798b29f7abbf706291a45ed76be4689b1a9864969d28d5411ae35cbc681",
+      "theorems": [
+        "damping_probabilities"
+      ]
+    },
+    {
+      "content_sha256": "64e778a498f62ba50de80c040a918b34802747fa933d9c6b0c80a1293f9bb6b7",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_source_readouts/results.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c41873cc76594248415b4ded39a169b9882b303334cfbfcf992b2b5aff8158ea",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_source_readouts/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ed810db3979653c6a12de6cef1bd0cbac666207d367a5306876523e60dabe9cb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/tfqm_pfprust_2026-11-11/WAVE_T2A_REPORT.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "SOURCE-READOUT-4947",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-17117",
+  "incoming_edge_ids": [
+    "EDGE::DER-257::motivates_bridge::DER-17117",
+    "EDGE::OWE-01::supplies_terms::DER-17117"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-17117::extends_to::OWE-4947"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The two Kraus operators take the excited basis vector to excited amplitude 3/5 and ground amplitude 4/5. Their squared norms are 9/25 and 16/25 and sum to one.",
+  "statement_sha256": "93e6ae1dff660859d6f14470801ff5187cf72fd675f0a0a35cb6a63a46d5ba63",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "81P47",
+      "key": "quantum-channels",
+      "label": "Quantum channels, fidelity",
+      "review_slug": "kraus-damping-probabilities",
+      "role": "primary",
+      "statement_sha256": "93e6ae1dff660859d6f14470801ff5187cf72fd675f0a0a35cb6a63a46d5ba63",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "kraus-damping-probabilities",
+      "role": "secondary",
+      "statement_sha256": "93e6ae1dff660859d6f14470801ff5187cf72fd675f0a0a35cb6a63a46d5ba63",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The specified Kraus outputs have squared norms nine and sixteen twenty-fifths.",
+    "reviewed_statement_sha256": "93e6ae1dff660859d6f14470801ff5187cf72fd675f0a0a35cb6a63a46d5ba63",
+    "slug": "kraus-damping-probabilities",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The damping fixture has decay probability sixteen twenty-fifths"
+}

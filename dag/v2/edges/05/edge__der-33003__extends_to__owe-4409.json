@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-33003::extends_to::OWE-4409",
+  "edge_terms_docs": [],
+  "from_id": "DER-33003",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "The source tests three of the H1–H5 laws: max loses disjoint additivity (1 versus 2), squaring loses degree-one homogeneity (4 versus 2), and weights (2,1) lose permutation symmetry. A unit d₁d₀ defect changes every integer residual by one. Weights 2,3,5 give union mass 10 after subtracting overlap 3. Multiplication with J on both sides of a general integer 2×2 matrix gives exactly a=d and b=−c. The same entry equations apply over the reals. The archive supplies no five-way independence theorem.",
+  "note_sha256": "128288217da1e02a4c95a9d7193d0e8387a81bbbc83b314512eee6101669798a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-4409"
+}

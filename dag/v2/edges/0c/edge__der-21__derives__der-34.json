@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-21::derives::DER-34",
+  "edge_terms_docs": [],
+  "from_id": "DER-21",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Profile quotient refinement specializes to descending horizon relations R_{n+1} subseteq R_n and minimal quotient comparisonMap.",
+  "note_sha256": "1126bd6bbea14bb29abb19ee57137a93f27644611c50230a466ea2d20df2441d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-34"
+}

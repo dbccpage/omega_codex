@@ -2,11 +2,20 @@
 
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from typing import Any
 
 from ..rop import AtlasErrorCode, Err, Ok, Refusal, Result
 from .identifiers import Sha256Digest, SnapshotRevision
+
+V2_EXPORT_KINDS: tuple[str, ...] = (
+    "subject_systems",
+    "edge_transitions",
+    "edge_terms_docs",
+    "artifact_locators",
+    "gate_receipts",
+    "storage_objects",
+)
 
 
 @dataclass(frozen=True)
@@ -96,6 +105,7 @@ class ExportSummary:
     chunks_jsonl_sha256: Sha256Digest
     manifest_jsonl_sha256: Sha256Digest
     raw: dict[str, Any]
+    v2_sha256: dict[str, Sha256Digest] = field(default_factory=dict)
 
     @classmethod
     def from_dict(cls, data: Any) -> Result["ExportSummary", Refusal]:
@@ -127,6 +137,19 @@ class ExportSummary:
                 return Err(res.unwrap_err())
             digests[key] = res.unwrap()
 
+        raw_v2 = data.get("v2_sha256")
+        v2_digests: dict[str, Sha256Digest] = {}
+        if raw_v2 is not None:
+            if not isinstance(raw_v2, dict):
+                return Err(Refusal(AtlasErrorCode.VALIDATION_ERROR, "v2_sha256 in export_summary.json must be a mapping"))
+            for kind_key, digest_val in raw_v2.items():
+                if kind_key not in V2_EXPORT_KINDS:
+                    return Err(Refusal(AtlasErrorCode.VALIDATION_ERROR, f"Unknown v2_sha256 kind: {kind_key!r}"))
+                d_res = Sha256Digest.parse(digest_val, field_name=f"v2_sha256.{kind_key}")
+                if d_res.is_err:
+                    return Err(d_res.unwrap_err())
+                v2_digests[str(kind_key)] = d_res.unwrap()
+
         count_keys = (
             "total_result_cards",
             "total_exported_sections",
@@ -151,5 +174,6 @@ class ExportSummary:
                 chunks_jsonl_sha256=digests["chunks_jsonl_sha256"],
                 manifest_jsonl_sha256=digests["manifest_jsonl_sha256"],
                 raw=dict(data),
+                v2_sha256=v2_digests,
             )
         )

@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/Stabilization.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.Stabilization",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/Stabilization.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "ae8671365058923f9018de75b749f5ada76c79889dfddcd946d9374a9fb328fe",
+      "theorems": [
+        "frozen_absorbing"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ed224bdad3024df6bb5fa13680475af21dcc48f34d1a9feb9002044758e96792",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/PromptCivilization/BoundedStabilization.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-4549",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24549",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24549"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24549::extends_to::OWE-4549"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A frozen state is absorbing under the budgeted transition (frozen_absorbing).",
+  "statement_sha256": "ec303694090b919dfe74f48fcd735041d8453d636b28e731f0190d4bd0975663",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "absorbing-frozen-state-under-budgeted-update",
+      "role": "primary",
+      "statement_sha256": "ec303694090b919dfe74f48fcd735041d8453d636b28e731f0190d4bd0975663",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A state marked frozen remains fixed under the supplied budgeted transition.",
+    "reviewed_statement_sha256": "ec303694090b919dfe74f48fcd735041d8453d636b28e731f0190d4bd0975663",
+    "slug": "absorbing-frozen-state-under-budgeted-update",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A frozen state is absorbing under the budgeted transition (frozen_absorbing)."
+}

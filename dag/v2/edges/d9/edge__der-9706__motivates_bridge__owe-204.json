@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9706::motivates_bridge::OWE-204",
+  "edge_terms_docs": [],
+  "from_id": "DER-9706",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "States that a complete Archimedean F2 host entails LPO or LLPO; the real-host obligation stays open.",
+  "note_sha256": "a601622f52c6628a79821cdff9dd21fc07a3eacd74d10af0ef1bd37764a8f3ca",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-204"
+}

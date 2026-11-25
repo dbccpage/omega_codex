@@ -1,0 +1,102 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.AgentFour.GenesisResults",
+      "receipt_path": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "34bd8b9b9769bb54725cc56424203f16a0483f996412117255d503317ca3843a",
+      "theorems": [
+        "profile_iff_ray",
+        "profile_equivalence_positive",
+        "profile_support",
+        "profile_order",
+        "profile_forgets_total"
+      ]
+    },
+    {
+      "content_sha256": "c37f2bd651d57c87ec0d2150c16a5302de371d26f1762790b510c67c18bcdfc1",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f19521f7f721abe395a13de2d0d2e0de0c1ea5684b742e209e60a7d0ee476712",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "2a568d71625d3fbb5597a2a63064c5f1af3a6f988ab77b97494dc973c6021142",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/WeightProfile.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "A4-GENESIS-4975",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-44975",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-44975"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-44975::extends_to::OWE-4975"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On a finite list with both totals positive, equality of profiles is equivalent to proportionality by positive integer factors on the list. It is an equivalence on positive totals, preserves support and weak order there, and can hold for unequal totals.",
+  "statement_sha256": "e64655d0db5d102999e424f3d84fb7a1d5014ef3c282965ab3a2b8d662de98f6",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "positive-weight-profiles-and-proportionality",
+      "role": "primary",
+      "statement_sha256": "e64655d0db5d102999e424f3d84fb7a1d5014ef3c282965ab3a2b8d662de98f6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "positive-weight-profiles-and-proportionality",
+      "role": "secondary",
+      "statement_sha256": "e64655d0db5d102999e424f3d84fb7a1d5014ef3c282965ab3a2b8d662de98f6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "positive-weight-profiles-and-proportionality",
+      "role": "secondary",
+      "statement_sha256": "e64655d0db5d102999e424f3d84fb7a1d5014ef3c282965ab3a2b8d662de98f6",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "For finite nonnegative weights with positive totals, profile equality is equivalent to positive integer rescaling factors. It determines support and weak order and permits unequal totals.",
+    "reviewed_statement_sha256": "e64655d0db5d102999e424f3d84fb7a1d5014ef3c282965ab3a2b8d662de98f6",
+    "slug": "positive-weight-profiles-and-proportionality",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Projective profiles of positive finite weights"
+}

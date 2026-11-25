@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-14851::derives::DER-16039",
+  "edge_terms_docs": [],
+  "from_id": "DER-14851",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports WitnessedDifference.RungDemandAndClassCount in WitnessedDifference.StakeMenuTransport.",
+  "note_sha256": "7ce874ee51e82b02e18f051c4f8a05ab7e23ab1ffe82a0ef66916722f39bf869",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-16039"
+}

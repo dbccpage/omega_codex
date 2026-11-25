@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "5d38a734a1c0e373a357dbf4d58969ea8d5df5ac7a4c2c13b2711859a1a6919e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4903",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4903",
+  "incoming_edge_ids": [
+    "EDGE::OWE-07::motivates_bridge::OWE-4903",
+    "EDGE::OWE-3000::supplies_terms::OWE-4903"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): 19L57G1 legacy result not carried: identification-lab finite results. Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "02dc86e097db03d8d13e1ea14d98262c25f32da99d063282564576ce3a452e3b",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "bounded-identification-lab-response-and-rule-pruning-results",
+      "role": "primary",
+      "statement_sha256": "02dc86e097db03d8d13e1ea14d98262c25f32da99d063282564576ce3a452e3b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "bounded-identification-lab-response-and-rule-pruning-results",
+      "role": "secondary",
+      "statement_sha256": "02dc86e097db03d8d13e1ea14d98262c25f32da99d063282564576ce3a452e3b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "bounded-identification-lab-response-and-rule-pruning-results",
+      "role": "secondary",
+      "statement_sha256": "02dc86e097db03d8d13e1ea14d98262c25f32da99d063282564576ce3a452e3b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite searches compare matching replies, the rule-dropping shortcut and retained promises. The explicit three-item construction is a separate witness.",
+    "reviewed_statement_sha256": "02dc86e097db03d8d13e1ea14d98262c25f32da99d063282564576ce3a452e3b",
+    "slug": "bounded-identification-lab-response-and-rule-pruning-results",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "19L57G1 legacy result not carried: identification-lab finite results."
+}

@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwo/Transport.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwo.Transport",
+      "receipt_path": "dag/derivations/integration/grade_two_agent_5/Transport.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "328549b86da54e8adbe409b9f79b2865a15f27d4ed54644eaa8990fab9b42798",
+      "theorems": [
+        "horizontal_mixed"
+      ]
+    },
+    {
+      "content_sha256": "3ab819a65e809fe4b2ce1d4d7851adfe37fc01a5f3b509c81900efbbca1db218",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_two_agent_5/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "95d8ea763628b04f6f225d5c10afe3092d7c13fdf7438b1c0cf96dd7fb51869a",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/TransportIdentities.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-4628",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24628",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24628"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24628::extends_to::OWE-4628"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Expand (g+b)(f+a) − gf using both distributive laws. The mixed term is ba in this order, giving ga + bf + ba over a noncommutative ring.",
+  "statement_sha256": "fdc29212a856651ff5101bee15a90d0bea008fa5fdf0553e044d7dc1e14ce835",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "ordered-mixed-term-in-horizontal-transport-composition",
+      "role": "primary",
+      "statement_sha256": "fdc29212a856651ff5101bee15a90d0bea008fa5fdf0553e044d7dc1e14ce835",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "ordered-mixed-term-in-horizontal-transport-composition",
+      "role": "secondary",
+      "statement_sha256": "fdc29212a856651ff5101bee15a90d0bea008fa5fdf0553e044d7dc1e14ce835",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Distributivity gives ga plus bf plus ba after subtracting gf. The mixed term has the displayed multiplication order.",
+    "reviewed_statement_sha256": "fdc29212a856651ff5101bee15a90d0bea008fa5fdf0553e044d7dc1e14ce835",
+    "slug": "ordered-mixed-term-in-horizontal-transport-composition",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Expand (g+b)(f+a) − gf using both distributive laws"
+}

@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6086",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6086",
+  "incoming_edge_ids": [
+    "EDGE::DER-258::motivates_bridge::OWE-6086",
+    "EDGE::DER-36086::extends_to::OWE-6086",
+    "EDGE::OWE-3000::supplies_terms::OWE-6086"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-36086. Recovered claim (low value): a=(1+i)/2, U=a[[1,1],[1,-1]]: U*U=I and U Z U |0> = i|1>, so port 0 is dark with norm one; I/2 input stays I/2. Legacy source: pfp/documentation/qddc_finite_calculus.md:Quantum primitives. Listed in the legacy claim map legacy_2026-11-10/PFP-27.map.json as PFP-27/qddc-dark-port; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "a88abaa777181ca36fdc200378ede4644e7f7779f8b2af8c5c71587d24328840",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "two-port-unitary-dark-output-and-mixed-input-control",
+      "role": "primary",
+      "statement_sha256": "a88abaa777181ca36fdc200378ede4644e7f7779f8b2af8c5c71587d24328840",
+      "system": "PhySH"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "two-port-unitary-dark-output-and-mixed-input-control",
+      "role": "secondary",
+      "statement_sha256": "a88abaa777181ca36fdc200378ede4644e7f7779f8b2af8c5c71587d24328840",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-36086",
+      "edge_note_sha256": "702abfa71a0968afbd82c40b599d7b54ea42ef7fcc49cdedf275dd8b200b18e3",
+      "statement_sha256": "425b8d04c423d84226d394f19ca5ef4749c2e27f6eb9d9353460093268d9126a"
+    },
+    "rationale": "The two-by-two matrix is unitary. The stated pure input goes entirely to the other output port, and conjugation preserves the maximally mixed state.",
+    "reviewed_statement_sha256": "a88abaa777181ca36fdc200378ede4644e7f7779f8b2af8c5c71587d24328840",
+    "slug": "two-port-unitary-dark-output-and-mixed-input-control",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "a=(1+i)/2, U=a[[1,1],[1,-1]]: U*U=I and U Z U |0> = i|1>, so port 0 is dark with norm one; I/2 input stays …"
+}

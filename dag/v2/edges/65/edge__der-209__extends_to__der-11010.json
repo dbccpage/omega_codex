@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-209::extends_to::DER-11010",
+  "edge_terms_docs": [],
+  "from_id": "DER-209",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "code_count_minimum is the case of a summary that answers the query alone; this node carries a summary read with a later report, where the count can be lower or the query undetermined by the record alone; cited, not imported.",
+  "note_sha256": "e8b2e12b511393c5f3741877aae9eedb16fe0e28663d379a29084c9cca88af93",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-11010"
+}

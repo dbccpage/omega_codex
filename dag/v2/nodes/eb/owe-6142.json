@@ -1,0 +1,90 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d70f7cba5055ccc8bf46ace2f0d385dab94c7f6adcca3498c52fa4f2d63c6b93",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b695953653bc0a78a29aef901143abc270503e1b0d94771f4fd339c6d7cade66",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_final/pfp-sources.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5f159d4d2c84ce3f132df09851e361d19dcd9eb2737b7757b17cbfed902e665c",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g02/src/bin/check_grade_one_source_census.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6142",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6142",
+  "incoming_edge_ids": [
+    "EDGE::DER-26142::extends_to::OWE-6142",
+    "EDGE::OWE-3000::supplies_terms::OWE-6142"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "price_evidence": {
+    "derivation": "DER-26142",
+    "lean_theorems": [
+      "refusal_cascade"
+    ]
+  },
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "DER-26142. Removing the positive and repair fixtures triggers RR-NO-POSITIVE and RR-NO-FLIP together. The archive marks three injections as cascading, refuting the demand for exactly one code on every registered injection. Recovered claim (low value): Every registered refusal code (36 RR-*, 15 TC-*) has a fixture injection that fails with exactly that code. A census test refuses any code with no injection; 3 are marked exact=False because their failures cascade. Legacy source: pfp/infrastructure/tower_evidence/reach/INJECTIONS.md:Per-code fixtures (tests/test_reach_receipt.py::INJECTIONS, tests/test_reach_transport.py::INJECTIONS). Listed in the legacy claim map legacy_2026-11-10/PFP-34.map.json as PFP-34/exact-code-fixture-census; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "0241b61cdc03ef04885ea0ac6506128a188bcbfed7b5e064f7af25a45735d5f2",
+  "status_detail": "PRICED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "exact-refusal-code-per-fixture-injection",
+      "role": "primary",
+      "statement_sha256": "0241b61cdc03ef04885ea0ac6506128a188bcbfed7b5e064f7af25a45735d5f2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "exact-refusal-code-per-fixture-injection",
+      "role": "secondary",
+      "statement_sha256": "0241b61cdc03ef04885ea0ac6506128a188bcbfed7b5e064f7af25a45735d5f2",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "priced-obligation-counterexample",
+      "dag_id": "DER-26142",
+      "statement_sha256": "397c147d77e0be645e52763feedbe1098edc3cf5c8507b89295aa5ae437d0a95"
+    },
+    "rationale": "A single fixture modification can remove both the positive and repair cases. Their two simultaneous codes refute the exactly-one interpretation of the historical fixture demand.",
+    "reviewed_statement_sha256": "0241b61cdc03ef04885ea0ac6506128a188bcbfed7b5e064f7af25a45735d5f2",
+    "slug": "exact-refusal-code-per-fixture-injection",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Every registered refusal code (36 RR-*, 15 TC-*) has a fixture injection that fails with exactly that code"
+}

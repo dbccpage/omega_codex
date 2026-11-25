@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12700::motivates_bridge::OWE-10705",
+  "edge_terms_docs": [],
+  "from_id": "DER-12700",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The box Regge action is a vacuum action; a matter term is owed.",
+  "note_sha256": "959705904c09ad48cdc5d0adb4d7c3b489e9343229b29d92221d1bc890d1fa6c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-10705"
+}

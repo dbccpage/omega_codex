@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-401::derives::DER-811",
+  "edge_terms_docs": [],
+  "from_id": "DER-401",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "The host doors use supplied distinctions already compared in the supply study.",
+  "note_sha256": "b1633132ba23187c0838d23434d733cf893faacc6e2a66ec5ed99d508b59e1cd",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-811"
+}

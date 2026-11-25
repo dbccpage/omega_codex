@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0608::derives::DER-120",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0608",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports CurvedDerivation and uses delta2_delta1_eq_commutator_core, applied to the h_cancel derived here from additivity",
+  "note_sha256": "eba3744fad673329c21157298d24c0d02af96eee7d0c9d6114f054f3dace9d4d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-120"
+}

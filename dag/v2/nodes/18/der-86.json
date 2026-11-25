@@ -1,0 +1,214 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/OccurrenceLadder.lean",
+      "kind": "lean_decl",
+      "module": "OccurrenceLadder",
+      "receipt_path": "dag/derivations/01_pregenesis/lean_receipts/occurrence_ladder_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "946f8d0128b22a77ab3c39b398e2c96e813fe3ac3077f5eaacc5d576e5cc34ba",
+      "theorems": [
+        "irrefl_iff_witnessed_by_id",
+        "witnessed_implies_irrefl",
+        "constant_readout_witnesses_nothing",
+        "irrefl_iff_possibly_witnessed",
+        "no_readout_uniform_criterion",
+        "registerable_iff_ne",
+        "pair_has_separating_boolean_coarsening",
+        "triangle_needs_three",
+        "bit_cuts_incomparable",
+        "bit_register_on_prop_gives_wem",
+        "apart_irrefl",
+        "apart_symm",
+        "oriented_not_a_readout",
+        "gap_not_a_readout",
+        "apart_isApart_of_ne_dec",
+        "apart_isApart_of_decEq",
+        "located_dec",
+        "apart_isApart_of_located",
+        "prop_ne_cotrans_iff_wem",
+        "id_readout_on_prop_isApart_iff_wem",
+        "bit_register_on_prop_gives_isApart",
+        "W_irrefl",
+        "W_witnessed_by_Q",
+        "W_is_truncation",
+        "ne_statable_without_events",
+        "possible_not_witnessed",
+        "occurred_not_witnessed",
+        "occurred_witnessed",
+        "self_event_not_a_difference",
+        "multiplicity_invisible_event",
+        "orientation_lost_in_readout",
+        "forgotten_not_decodable",
+        "occurrence_not_decodable_from_W_Q",
+        "occModel_W",
+        "second_occurrence_not_decodable_from_W_Q",
+        "invariant_run_of_allowed",
+        "invariant_run",
+        "proj_preserved_run",
+        "observableNow_iff_W",
+        "readout_only_run_records_nothing",
+        "record_accepted",
+        "reread_same_inert",
+        "log_mem_persists",
+        "repetition_new_record_same_observable",
+        "observable_retained_under_reread_iff",
+        "record_persists_observable_lost",
+        "guarded_run_retains_observable",
+        "absorbing_stable_retains_nothing",
+        "reread_makes_observable_retroactively",
+        "toLog_step",
+        "witnessedAt_persists",
+        "record_witnessedAt_iff",
+        "observableNow_ne_witnessedAt",
+        "witnessedAt_ne_observableNow"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "76fe55c22aa456cbff1af65e6b7c1e5d3fd3f07d977b17d1fdd37c576022295c",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_occurrence_ladder_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_occurrence_ladder_mutations"
+    },
+    {
+      "bound_sha256": "f14c4e2e3f7a5ae52a13b5002a8fb6e99e62f0326b3f36c08bfee5420f2a3cc2",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/floor.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_floor"
+    },
+    {
+      "content_sha256": "989153b6d0b7ec722cc305f0906b480f4b0f3f0d73d3eba086960dced0d4f5fb",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/floor.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "82e5724d99e522edbe063ea1bf3965c4ff537e326df12efb999a5cedf00bb9fe",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/occurrence_ladder.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "847eef4759c37b08f688ee6a42d7878a39a3aa1d458c1f822dfa43bf79a23d4b",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_86_occurrence_ladder_possible_occurred_witnessed_retained.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "OCCURRENCE-LADDER-POSSIBLE-OCCURRED-WITNESSED-RETAINED",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S1_off_diagonal_pair_witness",
+    "S4_retention_state_bit",
+    "M3_step_history_dynamics"
+  ],
+  "id": "DER-86",
+  "incoming_edge_ids": [
+    "EDGE::DER-01::derives::DER-86",
+    "EDGE::DER-02::derives::DER-86",
+    "EDGE::DER-05::derives::DER-86",
+    "EDGE::DER-250::motivates_bridge::DER-86",
+    "EDGE::OWE-01::supplies_terms::DER-86",
+    "EDGE::OWE-02::supplies_terms::DER-86",
+    "EDGE::OWE-03::supplies_terms::DER-86",
+    "EDGE::OWE-04::supplies_terms::DER-86"
+  ],
+  "layer": "1_MINIMAL_CHAIN_CORE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-86::derives::DER-16617",
+    "EDGE::DER-86::motivates_bridge::DER-36325",
+    "EDGE::DER-86::motivates_bridge::OWE-3195",
+    "EDGE::DER-86::motivates_bridge::OWE-3572",
+    "EDGE::DER-86::motivates_bridge::OWE-3726",
+    "EDGE::DER-86::motivates_bridge::OWE-3729",
+    "EDGE::DER-86::motivates_bridge::OWE-3973",
+    "EDGE::DER-86::motivates_bridge::OWE-6323",
+    "EDGE::DER-86::motivates_bridge::OWE-6325",
+    "EDGE::DER-86::motivates_bridge::OWE-6337"
+  ],
+  "research_map_refs": [
+    "N03",
+    "N04",
+    "N08",
+    "N09",
+    "N12",
+    "RT-09"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/OccurrenceLadder.lean: separates asserted difference, irreflexive difference, readout separation, recorded occurrence, and retained observable consequence across the EvModel witness schema, LogState reread dynamics, and ReceiptState event-time receipts. Establishes that possible witnessing reduces to irreflexivity via the identity readout (irrefl_iff_possibly_witnessed), per-pair weak decidability or locatedness suffices for constructive cotransitivity of readout apartness while cotransitivity of the identity readout on Prop is equivalent to weak excluded middle (apart_isApart_of_ne_dec, apart_isApart_of_located, id_readout_on_prop_isApart_iff_wem), occurrence is not decodable from (W, Q) and readout-only runs record nothing (occurrence_not_decodable_from_W_Q, second_occurrence_not_decodable_from_W_Q, readout_only_run_records_nothing), current separation under reread persists iff the new readout preserves separation on logged pairs (observable_retained_under_reread_iff, guarded_run_retains_observable), and event-time receipts persist across all subsequent runs while separating from present-day observability in both directions (witnessedAt_persists, observableNow_ne_witnessedAt, witnessedAt_ne_observableNow).",
+  "statement_sha256": "dbefc07215e913fbc4045690b4223e37d6c8e7fdb961382d5366517db8c1d9f7",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "assertion-witness-occurrence-and-retention",
+      "role": "primary",
+      "statement_sha256": "dbefc07215e913fbc4045690b4223e37d6c8e7fdb961382d5366517db8c1d9f7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "assertion-witness-occurrence-and-retention",
+      "role": "secondary",
+      "statement_sha256": "dbefc07215e913fbc4045690b4223e37d6c8e7fdb961382d5366517db8c1d9f7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "assertion-witness-occurrence-and-retention",
+      "role": "secondary",
+      "statement_sha256": "dbefc07215e913fbc4045690b4223e37d6c8e7fdb961382d5366517db8c1d9f7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "assertion-witness-occurrence-and-retention",
+      "role": "secondary",
+      "statement_sha256": "dbefc07215e913fbc4045690b4223e37d6c8e7fdb961382d5366517db8c1d9f7",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Readout apartness, recorded occurrence, event-time receipts and current separation have separate criteria. The registration includes weak excluded middle as the cost of a particular unrestricted apartness law.",
+    "reviewed_statement_sha256": "dbefc07215e913fbc4045690b4223e37d6c8e7fdb961382d5366517db8c1d9f7",
+    "slug": "assertion-witness-occurrence-and-retention",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Occurrence Ladder: Asserted, Irreflexive, Readout-Separated, Occurred, and Retained Witnessing"
+}

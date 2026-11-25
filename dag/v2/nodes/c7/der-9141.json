@@ -1,0 +1,121 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/EnergySlopeExperiment.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.EnergySlopeExperiment",
+      "receipt_path": "dag/derivations/09_information/evidence/lean_receipts/energy_slope_recovery_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "29714fcd4084c083d94ea4e68bb5a3283d86cb2769b321872ac6f702ad55bebd",
+      "theorems": [
+        "fixture_polynomial_slope",
+        "fixture_values_at_q0_m1_k1",
+        "fixture_two_slot_energy_collapse",
+        "fixture_slope_not_recoverable_from_energy_quotient",
+        "fixture_pair_obstruction_H_vs_HS",
+        "fixture_identity_never_separates",
+        "fixture_one_shift_separates_shortest",
+        "compression_pullback_behavioralEq_iff"
+      ]
+    },
+    {
+      "content_sha256": "d0b61e577811aedf604bee15bf006ec485d30e3b4ca1e8e0ad1e7d9d2e1c2578",
+      "kind": "local_disk",
+      "path": "code/rust/src/tools/energy_slope_harness/main.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "369defc2d7b8954790cdbcc3f47c533a2bbcf2894f7958603dd5a7520b895eb7",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9141_energy_slope_recovery.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "46f0dacb98d61e1e2585b70b4b3b579871ca540a3cbbf11bb5cce946c17c9ea1",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9141/evidence/linux_scaling_receipt.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "90ea5c8d04fc56ba285effda8d13c4fe24bab22cece14a359dd564d2a44dcf5e",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9141/evidence/lean_axioms.txt",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a5053e740de9b22194a5ca63c0a4f6452fc2a4ffd3ff4311471e3a08f3c767f0",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9141/evidence/finite_replay.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "ENERGY-SLOPE-PRESENTATION-COMPARISON",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9141",
+  "incoming_edge_ids": [
+    "EDGE::DER-600::derives::DER-9141",
+    "EDGE::DER-9133::derives::DER-9141",
+    "EDGE::OWE-01::supplies_terms::DER-9141"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "legacy_source_record": {
+    "rust_correspondence": "The independent harness in code/rust/src/tools/energy_slope_harness/Cargo.toml runs the finite comparison. The historical scaling receipt and the fresh finite replay have separate scopes."
+  },
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N28",
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "With a supplied rational Hamiltonian and a five-state fixture, momenta minus one and one have equal energies and opposite polynomial slopes. Identity updates preserve that collision. One admitted clamped shift separates the pair and is a shortest separating word. For the supplied Compression data, the behavioral relation pulls back along the compression. Rust compares the declared small grids with Moore refinement, covering 14,040 pairs. The formula, grid, and updates are supplied modelling inputs.",
+  "statement_sha256": "9317553d832b03d24d1e8f92dafb229ba4be54ae87dcef23c33fd1dcfec21805",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "equal-energies-with-opposite-momentum-slopes-and-a-separating-shift",
+      "role": "primary",
+      "statement_sha256": "9317553d832b03d24d1e8f92dafb229ba4be54ae87dcef23c33fd1dcfec21805",
+      "system": "MSC2020"
+    },
+    {
+      "code": "49",
+      "key": "variational-calculus",
+      "label": "Calculus of variations and optimal control; optimization",
+      "review_slug": "equal-energies-with-opposite-momentum-slopes-and-a-separating-shift",
+      "role": "secondary",
+      "statement_sha256": "9317553d832b03d24d1e8f92dafb229ba4be54ae87dcef23c33fd1dcfec21805",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "equal-energies-with-opposite-momentum-slopes-and-a-separating-shift",
+      "role": "secondary",
+      "statement_sha256": "9317553d832b03d24d1e8f92dafb229ba4be54ae87dcef23c33fd1dcfec21805",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite rational Hamiltonian fixture collides on energy under identity updates. One supplied clamped shift separates the stated pair.",
+    "reviewed_statement_sha256": "9317553d832b03d24d1e8f92dafb229ba4be54ae87dcef23c33fd1dcfec21805",
+    "slug": "equal-energies-with-opposite-momentum-slopes-and-a-separating-shift",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Energy compression and momentum-slope recovery"
+}

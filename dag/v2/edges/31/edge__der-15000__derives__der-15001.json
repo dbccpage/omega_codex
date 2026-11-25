@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-15000::derives::DER-15001",
+  "edge_terms_docs": [],
+  "from_id": "DER-15000",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Compares the normalized dense modular action step V = K conj(G) / p against the periodic discrete Cayley evolution of DER-15000.",
+  "note_sha256": "3af7e07edf3774579f675a5a263ff7a654509a2fa03ca07a2e88a3b220532125",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-15001"
+}

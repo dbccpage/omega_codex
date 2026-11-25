@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-13::derives::DER-51",
+  "edge_terms_docs": [],
+  "from_id": "DER-13",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Triangle coboundary d1 o d0 = 0 lifts to the repair quotient H1 = C1 / im(d0) and exact sequence ker(kappa) = im(d0).",
+  "note_sha256": "1c58d788675a4fe5ce78f3139d60e4959b590e595c1463093e8f01483d236a49",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-51"
+}

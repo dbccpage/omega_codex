@@ -1,0 +1,144 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/DyadicPresentation.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.DyadicPresentation",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_dyadic_presentation_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "1aa5ba6becd7851246fc00274e845f7ed8fa13af96e43b92d19842efea29fc55",
+      "theorems": [
+        "order_positive",
+        "inclusion_bound",
+        "inclusion_injective",
+        "inclusion_addition",
+        "pairing_inclusion",
+        "pairing_restriction",
+        "restriction_bound",
+        "restriction_composition",
+        "lower_extension_restricts",
+        "upper_extension_restricts",
+        "extensions_in_carrier",
+        "extensions_distinct",
+        "restriction_fiber",
+        "tower_pairing",
+        "no_unique_adjacent_extension"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "755b785a0fe41381e6c648c499d44a3b9308810748fa18cf3780c062a3960c93",
+      "kind": "local_disk",
+      "path": "code/rust/src/presentation/completions/dyadic.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "bb536cd274819248a82a1419e19cb223e157a51b87baf7a15c23e9366c7348be",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0662_wdp_sc15_dyadic_presentation_inclusion_injectivity.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c69d71ce633ad2c0b035de0a64997e9882abd0af9f38a546a922e90d29944738",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_standalone_calculi/calculi.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PGW-WDP-SC15-DYADIC-PRESENTATION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0662",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0662",
+    "EDGE::TFQ-0661::derives::TFQ-0662"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0663"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0661"
+    ],
+    "primary_rust_module": "code/rust/src/wdp_standalone_calculi/calculi.rs",
+    "stage": "06_wdp",
+    "uuid": "bc0789ce-f6b3-5422-b12f-80c1e65ad61b"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0662::derives::TFQ-0663"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp sc15 dyadic presentation inclusion injectivity formalizes exact relations verified by Lean theorems order_positive, inclusion_injective over declared finite carriers.",
+  "statement_sha256": "92ca013423d96e0c10e74ffb23d053926a58a69fc0384b42291e5f04f8d007d7",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "dyadic-inclusion-is-injective",
+      "role": "primary",
+      "statement_sha256": "92ca013423d96e0c10e74ffb23d053926a58a69fc0384b42291e5f04f8d007d7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "54",
+      "key": "topology",
+      "label": "General topology",
+      "review_slug": "dyadic-inclusion-is-injective",
+      "role": "secondary",
+      "statement_sha256": "92ca013423d96e0c10e74ffb23d053926a58a69fc0384b42291e5f04f8d007d7",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "DER-67",
+      "statement_sha256": "25baea04a0c6b48011c580ed4413ee62aac0d1403df9e18f31faab68fbebc9b2"
+    },
+    "rationale": "The included arithmetic statement is 2a = 2b exactly when a = b on naturals. Its Lean file also carries the separate refinement and restriction results recorded under DER-67.",
+    "reviewed_statement_sha256": "92ca013423d96e0c10e74ffb23d053926a58a69fc0384b42291e5f04f8d007d7",
+    "slug": "dyadic-inclusion-is-injective",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Sc15 Dyadic Presentation Inclusion Injectivity"
+}

@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "d5db5dfdb6b00a2279ab97d03e67a9bdf9e16dd4a476edbc05b202148513ce62",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-10/ledgers/PFP_LEDGER.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4237",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4237",
+  "incoming_edge_ids": [
+    "EDGE::DER-114::motivates_bridge::OWE-4237",
+    "EDGE::OWE-3000::supplies_terms::OWE-4237"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): exact_math NameError (legacy code fault) Read in dag/derivations/integration/legacy_2026-11-10/ledgers/PFP_LEDGER.md (sha256 9ec900b4a7ec), refuted rows. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "c99cf045307e12256db3b6f3f4051a9efb9aa62f87b11e92f139b612a2aed310",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "legacy-exact-rational-solver-unbound-dependency-failure",
+      "role": "primary",
+      "statement_sha256": "c99cf045307e12256db3b6f3f4051a9efb9aa62f87b11e92f139b612a2aed310",
+      "system": "MSC2020"
+    },
+    {
+      "code": "65",
+      "key": "numerical-analysis",
+      "label": "Numerical analysis",
+      "review_slug": "legacy-exact-rational-solver-unbound-dependency-failure",
+      "role": "secondary",
+      "statement_sha256": "c99cf045307e12256db3b6f3f4051a9efb9aa62f87b11e92f139b612a2aed310",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The recorded rerun reaches an unbound core reference in compute_gamma2. This is an execution fault of that source snapshot.",
+    "reviewed_statement_sha256": "c99cf045307e12256db3b6f3f4051a9efb9aa62f87b11e92f139b612a2aed310",
+    "slug": "legacy-exact-rational-solver-unbound-dependency-failure",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "exact_math NameError (legacy code fault)"
+}

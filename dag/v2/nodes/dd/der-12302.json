@@ -1,0 +1,122 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/WeightKeepingNotForced.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.WeightKeepingNotForced",
+      "receipt_path": "dag/derivations/08_l1_to_l2/evidence/lean_receipts/wdp_weight_keeping_not_forced_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "7740995046c09c146fa9bef919cac6f37681207098e7afad6d6d6afb6078ddc1",
+      "theorems": [
+        "encode_mem",
+        "decode_encode",
+        "decode_mem",
+        "encode_decode",
+        "bijection",
+        "mix_not_onto",
+        "mix_twice",
+        "iterate_first",
+        "no_finite_closed_set",
+        "r1_zero",
+        "r1_unit_left",
+        "r1_unit_right",
+        "natAbs_add_compatible",
+        "r1_additive",
+        "r1_table_10",
+        "r1_table_11",
+        "no_common_scale",
+        "bookkeeping_does_not_force_keeping"
+      ]
+    },
+    {
+      "bound_sha256": "7916d6b11ba2d2a5d0d8732b6c02c12999cc981201d10a39df974020b869f4f1",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_mixing_classification.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_mixing_classification"
+    },
+    {
+      "bound_sha256": "e6b23b708142af6682fa3dbb392e33c98cd39dd77771e2dc64aa62fc15252a93",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_weight_keeping_not_forced_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_weight_keeping_not_forced_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_weight_keeping_not_forced_mutations"
+    },
+    {
+      "content_sha256": "e7a16178cf42be8347d0802e40f9e586043292266e4ad6f924d5a83dcf572b9c",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/mixing_classification.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "09a84c22d54ab8c89f3dc34fa6c3cc779212f7f02dff3203a4769b0c87f41ebe",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_l1_to_l2/der_12302_weight_keeping_not_forced.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "FINITE-BOOKKEEPING-DOES-NOT-FORCE-WEIGHT-KEEPING-UNDER-MIXING",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-12302",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-12302"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust module replays M and I on C n and D n for n in 0..=6 (each side (2n+1)^2 words, inverse both ways), checks that (1, 0) has no preimage, that R1 adds over every sign-compatible pair in C 2, the full nine-row C 1 table of the source, and that the scales R1(M s)/R1(s) on C 1 are exactly {1, 2}."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-12302::motivates_bridge::OWE-10300",
+    "EDGE::DER-12302::motivates_bridge::OWE-10302"
+  ],
+  "research_map_refs": [
+    "N29",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/WeightKeepingNotForced.lean (new core-only derivation, no imports, axioms within propext and Quot.sound; answers the question of OWE-10300 in the negative; formalises a result reported by an external model run (GPT-6.2 Astra), rewritten here and checked in Lean). Finite carriers and reversible recoding: the mixing code M(a, b) = (a + b, a - b) maps the box C n = {|a| <= n, |b| <= n} into D n = {u = v mod 2, |u + v| <= 2n, |u - v| <= 2n}, the integer decoder I(u, v) = ((u + v)/2, (u - v)/2) maps D n into C n, and they are inverse there (encode_mem, decode_encode, decode_mem, encode_decode, bijection). M is not onto the integer pairs (mix_not_onto), M M = 2 (mix_twice, iterate_first), and no finite list closed under M holds a pair with nonzero first coordinate (no_finite_closed_set). Additivity over disjoint pieces: R1(a, b) = |a| + |b| adds over sign-compatible pieces (natAbs_add_compatible, r1_additive) and is normalised (r1_zero, r1_unit_left, r1_unit_right). No common scale: no rational p/q with q != 0 has q R1(M s) = p R1(s) on C 1, since (1, 0) needs 2 and (1, 1) needs 1 (r1_table_10, r1_table_11, no_common_scale). Bundle: bookkeeping_does_not_force_keeping. So weight keeping under mixing is a term of its own, not a consequence of these four; the follow-ups (which recodings take disjoint partitions to disjoint partitions, and a pair-carrier refinement for the quadratic chart) are OWE-10302.",
+  "statement_sha256": "d8b63b2eef8a28b36207c830eb5bfe05070c6e520732b1c296ba29ebdc2c4b44",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "reversible-integer-recoding-without-a-common-weight-multiplier",
+      "role": "primary",
+      "statement_sha256": "d8b63b2eef8a28b36207c830eb5bfe05070c6e520732b1c296ba29ebdc2c4b44",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "reversible-integer-recoding-without-a-common-weight-multiplier",
+      "role": "secondary",
+      "statement_sha256": "d8b63b2eef8a28b36207c830eb5bfe05070c6e520732b1c296ba29ebdc2c4b44",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite box bijection, disjoint additivity and normalization have an explicit absolute-sum countermodel to weight keeping.",
+    "reviewed_statement_sha256": "d8b63b2eef8a28b36207c830eb5bfe05070c6e520732b1c296ba29ebdc2c4b44",
+    "slug": "reversible-integer-recoding-without-a-common-weight-multiplier",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Finite carriers, disjoint additivity, reversible recoding and normalisation do not force weight keeping under two-sector mixing"
+}

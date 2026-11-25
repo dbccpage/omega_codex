@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-51::derives::DER-195",
+  "edge_terms_docs": [],
+  "from_id": "DER-51",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "uses qabs of Obstruction, unfolded in the cost bounds",
+  "note_sha256": "36c2f2fb84ffcfb50375ad62de0f48a74c3c6f0d1ed31f699212d081d2362155",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-195"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-15::derives::DER-52",
+  "edge_terms_docs": [],
+  "from_id": "DER-15",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Twisted triangle holonomy connects to 3-window parity overlap frustration and local section compatibility.",
+  "note_sha256": "d84d8a576d94120faee5f0a7d4f942751c7a2656e4d1f5a03b10e3146192a8d5",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-52"
+}

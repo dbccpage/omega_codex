@@ -1,0 +1,81 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/CycleGaugeBounds.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.CycleGaugeBounds",
+      "receipt_path": "dag/derivations/integration/parallel_50_after_3391/CycleGaugeBounds.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "b5a3a38c9dc9b481f863e56c9549eb14c57a6facccf192469f9e66e1a13a5208",
+      "theorems": [
+        "gauge_fixed_l2_zero_difference",
+        "gauge_fixed_lp_zero_difference"
+      ]
+    },
+    {
+      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "QUEUE-PROOF-3417",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16493",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16493"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16493::extends_to::OWE-3417",
+    "EDGE::DER-16493::extends_to::OWE-3418",
+    "EDGE::DER-16493::extends_to::OWE-3443",
+    "EDGE::DER-16493::extends_to::OWE-3444"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On the oriented integer three-cycle, potentials fixed at vertex zero agree in every coordinate when their coboundary difference has zero squared L2 energy or zero Lp power energy for a natural exponent p at least one.",
+  "statement_sha256": "a0ad50f6ee27530ae30de9e9401b218feaecfc56be3bbe166b1bfdab5b53d96c",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "zero-coboundary-energy-identifies-root-fixed-potentials",
+      "role": "primary",
+      "statement_sha256": "a0ad50f6ee27530ae30de9e9401b218feaecfc56be3bbe166b1bfdab5b53d96c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "zero-coboundary-energy-identifies-root-fixed-potentials",
+      "role": "secondary",
+      "statement_sha256": "a0ad50f6ee27530ae30de9e9401b218feaecfc56be3bbe166b1bfdab5b53d96c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two zero-energy criteria imply coordinate equality on the oriented integer three-cycle with root value fixed. The power criterion assumes a positive natural exponent.",
+    "reviewed_statement_sha256": "a0ad50f6ee27530ae30de9e9401b218feaecfc56be3bbe166b1bfdab5b53d96c",
+    "slug": "zero-coboundary-energy-identifies-root-fixed-potentials",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Zero coboundary energy identifies gauge-fixed potentials"
+}

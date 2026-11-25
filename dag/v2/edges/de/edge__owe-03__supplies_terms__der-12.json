@@ -1,0 +1,16 @@
+{
+  "edge_id": "EDGE::OWE-03::supplies_terms::DER-12",
+  "edge_terms_docs": [],
+  "from_id": "OWE-03",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Node DER-12 requires explicit admission(s) provided by OWE-03.",
+  "note_sha256": "f70031bff1ae49c3f7fce69f08eb5c755234e1d30b6937aca093da3a0447b520",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S4_retention_state_bit",
+    "S5_additive_cost_target"
+  ],
+  "to_id": "DER-12"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-11301::extends_to::IMG-08",
+  "edge_terms_docs": [],
+  "from_id": "DER-11301",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Scale-free deficits as frame holonomy are the first step toward the simplicial gravity stage; dynamical lengths stay open.",
+  "note_sha256": "ceaee76e2d4bde87c79b2704c8273f2509d740f85974cbaefe886005b1efe55d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-08"
+}

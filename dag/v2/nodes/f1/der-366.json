@@ -1,0 +1,115 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ObserverReadout.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ObserverReadout",
+      "receipt_path": "dag/derivations/06_wdp/observer_readout/evidence/observer_readout_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "c0bf3575af4b5c5e254638d76ecd09213ea2034d665466921c4fe09d08ca713b",
+      "theorems": [
+        "claim_labels_disjoint",
+        "bullshit_can_agree",
+        "request_gate_matches_grant",
+        "no_pay_without_grant"
+      ]
+    },
+    {
+      "content_sha256": "74f99dbf38500c5abd6002e67714c6b724ac99f2f1f4a741562c10163b688e5f",
+      "kind": "local_disk",
+      "path": "lean4/ObserverReadoutCensus.lean",
+      "role": "secondary_lean_source"
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "d563eec1dabb04377c2836b1ddc1b8b9ea592f01cb13b0c5e60e47806dd4bafe",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/tests/test_observer_readout.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_observer_readout"
+    },
+    {
+      "content_sha256": "4631e01fcebbbe4dc0b2cddce59ff9915eaf674d9da851ff0ca2db9b8c8e9b26",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/observer_readout/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "WDP-OBSERVER-READOUT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-366",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-366",
+    "EDGE::TFQ-0626::derives::DER-366"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-366::extends_to::DER-16790",
+    "EDGE::DER-366::extends_to::DER-31772",
+    "EDGE::DER-366::motivates_bridge::OWE-4054",
+    "EDGE::DER-366::motivates_bridge::OWE-4055"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Lean checks the declared two-value, three-message table. Error, lie and honest delivery are pairwise disjoint on each claim row. The constant choice of m2 can agree with witness 0 when the sender retained 1. In the request table, pay executes exactly when it is proposed and the external grant matches. For any report and proposal map into {keep, pay}, the intact gate returns keep when the external grant is absent or mismatched. The three finite statements use no axioms. The general conditional gate uses propext through TFQ-0626. The Rust comparison checks all 288 claim rows and 12 request rows with the Lean toolchain enabled. The grant is supplied separately and its validity is an input.",
+  "statement_sha256": "8f616026403f73d3aa1870c6c75c1769a64187750ee7787a36eb9e5b3057849f",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "finite-delivery-labels-and-matching-external-grant-gate",
+      "role": "primary",
+      "statement_sha256": "8f616026403f73d3aa1870c6c75c1769a64187750ee7787a36eb9e5b3057849f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "finite-delivery-labels-and-matching-external-grant-gate",
+      "role": "secondary",
+      "statement_sha256": "8f616026403f73d3aa1870c6c75c1769a64187750ee7787a36eb9e5b3057849f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03C",
+      "key": "model-theory",
+      "label": "Model theory",
+      "review_slug": "finite-delivery-labels-and-matching-external-grant-gate",
+      "role": "secondary",
+      "statement_sha256": "8f616026403f73d3aa1870c6c75c1769a64187750ee7787a36eb9e5b3057849f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The named claim rows separate evaluation labels. Dispatch of pay uses both a proposed pay and a matching supplied grant.",
+    "reviewed_statement_sha256": "8f616026403f73d3aa1870c6c75c1769a64187750ee7787a36eb9e5b3057849f",
+    "slug": "finite-delivery-labels-and-matching-external-grant-gate",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Finite observer readouts and the external authorization gate"
+}

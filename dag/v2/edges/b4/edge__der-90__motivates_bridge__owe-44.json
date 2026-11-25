@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-90::motivates_bridge::OWE-44",
+  "edge_terms_docs": [],
+  "from_id": "DER-90",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "ApartnessSchemaPrices carries located_of_decidable and the schema-to-WLEM direction but not locatedness for the nine-readings cells.",
+  "note_sha256": "75a5f22c4d85349be91b063fa5ddbc88ad61381de6cc8768de163d5a0b1b4669",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-44"
+}

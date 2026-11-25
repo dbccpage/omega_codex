@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0617::derives::DER-9124",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0617",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Reuses the unchanged constructive Q quotient, arithmetic and inverse laws, order and decidable comparisons. Adds standard core field/order interfaces without reimplementing or modifying Q.",
+  "note_sha256": "f10c57b41eb13efa7005a397b8d10c28f342fb82da5764914da61948d63c7b96",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9124"
+}

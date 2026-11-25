@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/RefusalRoles.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.RefusalRoles",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/RefusalRoles.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "7d7becebc10f9efea80900345ed32581f4f1f847a671d3fe7bae1060b2497040",
+      "theorems": [
+        "unreplayed_token_invalid"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "26bcff6ac6fb89fea8200b0e9746dce17916397c06bfe70c6f4fda7499aee278",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N004RoleNonImpersonationAndAuthorityPreservation/Lean4/AuthorityResidual.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "projection-of-terms",
+  "code": "INTAKE-RESULT-4577",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24577",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24577"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24577::extends_to::OWE-4577"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A token with replayable = false is not valid (unreplayed_token_invalid).",
+  "statement_sha256": "44cbc4fd75eb4c6345b44b1396961166f2e978536509d75baa54a02bb39f9a0b",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "valid-token-requires-replay-flag",
+      "role": "primary",
+      "statement_sha256": "44cbc4fd75eb4c6345b44b1396961166f2e978536509d75baa54a02bb39f9a0b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The stated validity condition excludes a token with its replayable flag false.",
+    "reviewed_statement_sha256": "44cbc4fd75eb4c6345b44b1396961166f2e978536509d75baa54a02bb39f9a0b",
+    "slug": "valid-token-requires-replay-flag",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A token with replayable = false is not valid (unreplayed_token_invalid)."
+}

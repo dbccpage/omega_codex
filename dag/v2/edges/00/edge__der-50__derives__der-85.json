@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-50::derives::DER-85",
+  "edge_terms_docs": [],
+  "from_id": "DER-50",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Sector weights and readout non-determination.",
+  "note_sha256": "6d22a0a390f2edd305dfd03dbe332c68e97b9a7f25ce3051c6a62729cf789c86",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-85"
+}

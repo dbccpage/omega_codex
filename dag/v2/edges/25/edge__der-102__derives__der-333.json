@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-102::derives::DER-333",
+  "edge_terms_docs": [],
+  "from_id": "DER-102",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "uses, through the import of PointingFloor, PtdRel, Hom, Initial, comp, idH, d2, s2 and wideObj of PointedInitiality and its statements d2_initial, initial_unique, initial_a_ne_b, initial_edge_iff and wideObj_irrefl: the one-occurrence object is stated to be initial in that class and isomorphic to d2",
+  "note_sha256": "9ee2fa6375738ed4e9312ff216c59937db97327c7ce5e7d1f3787926ab7b3a5d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-333"
+}

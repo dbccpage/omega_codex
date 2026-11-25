@@ -1,0 +1,69 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "ad72fa69cdde17e4a33a35231e3f9184397f4c0cff30e7dceaf5211c2deca5e3",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_13.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4707",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4707",
+  "incoming_edge_ids": [
+    "EDGE::DER-24707::extends_to::OWE-4707",
+    "EDGE::DER-261::motivates_bridge::OWE-4707",
+    "EDGE::OWE-3000::supplies_terms::OWE-4707"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24707. Recovered claim (low value): For any state rho and any element a of the algebra, tr(a sum_s P_s rho P_s)=tr(a rho) when P_s are central projections (superselection_rule_holds is identically true). Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_13.md (sha256 ad72fa69cdde), superselection_sector.rs SUSPECT row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "7885fe3a5b3588bb9b97ff5180c1f7d0dcc3da17d098a6d9a4c5b628f949488c",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "trace-invariance-under-central-projection-pinching",
+      "role": "primary",
+      "statement_sha256": "7885fe3a5b3588bb9b97ff5180c1f7d0dcc3da17d098a6d9a4c5b628f949488c",
+      "system": "PhySH"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "trace-invariance-under-central-projection-pinching",
+      "role": "secondary",
+      "statement_sha256": "7885fe3a5b3588bb9b97ff5180c1f7d0dcc3da17d098a6d9a4c5b628f949488c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "matching_source": "DER-24707",
+    "rationale": "Inherited subject classification from discharged source DER-24707.",
+    "reviewed_statement_sha256": "7885fe3a5b3588bb9b97ff5180c1f7d0dcc3da17d098a6d9a4c5b628f949488c",
+    "slug": "trace-invariance-under-central-projection-pinching",
+    "status": "CURRENT",
+    "topic_review": "identical-claim-text"
+  },
+  "title": "For any state rho and any element a of the algebra, tr(a sum_s P_s rho P_s)=tr(a rho) when P_s are central …"
+}

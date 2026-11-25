@@ -1,0 +1,203 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/ProjectionObstruction/Factorization/ProjectionFactor.lean",
+      "kind": "lean_decl",
+      "module": "ProjectionObstruction.Factorization.ProjectionFactor",
+      "receipt_path": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_factorization_projection_factor_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "68ee97b010d12238235d2467ac5195a930dd8af65078ea9a10ddbc57ba486aa6",
+      "theorems": [
+        "retract_idempotent",
+        "retract_lands_on_slice",
+        "orbit_leaves",
+        "projected_identity",
+        "leftover_with_still_picture",
+        "residual_does_not_entail_authorization",
+        "collapse_disagrees_with_legal_engine",
+        "residual_not_coboundary_without_adapter"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "bound_sha256": "72a26d056cf478119ee881258f767c0d2eb61f4d3f1e30ee3319a98ba79bb771",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_projection_factor_boolean.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_projection_factor_boolean"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "eb21777cffa12df94f6ad1ba743f5b948a06ef98cce22ed2d02e6938e0b0f341",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/tfq_0600_po000_projection_obstruction_for_factorized_states.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "807f127f2b86040e773dae2174c9d58a7cfb6e4d2cc2f9718ce5daf61d464b92",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/evidence/action_projection_research/research_brief.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b8db11154f00ff0a867a53f06cf05849f6c1933693af0c8854d3e555187bfa68",
+      "kind": "local_disk",
+      "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "fc2a5296ae3f4549dd6ce1032676b9e4c5b6e879a521dfba47c2e4aeaa951a3d",
+      "kind": "local_disk",
+      "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction_claim_ledger.yaml",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f8393e546f5e6096620a96594bdf1039be26bf3be9a279dfffea8d48722fbe7d",
+      "kind": "local_disk",
+      "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/physical_review_a/manuscript.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "02c9b972404a291a1b2eddb62ef10769344334de25431dac3712fe757162c0ab",
+      "kind": "local_disk",
+      "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/republication_evidence/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d1b6001ddcc544b5c66086f508440f425ece1394362f72c009135240ee91a9f9",
+      "kind": "local_disk",
+      "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/republication_evidence/qpu_protocol.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d2ba67aaf934b87c19cc38c929be27bd5f7585256c327fa35109007cd482f25e",
+      "kind": "local_disk",
+      "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/code/rust/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "7d05205f53fbb149847148addcfbda41e7eedde1a6ceb7299180147cedcfe8c4",
+      "kind": "local_disk",
+      "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/release_review.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6c0beaee837b867b5eff1646590541b3906dc9fbf1f7e1a542531313de45a064",
+      "kind": "local_disk",
+      "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/release_identity.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "72a26d056cf478119ee881258f767c0d2eb61f4d3f1e30ee3319a98ba79bb771",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g09/tests/test_projection_factor_boolean.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "PGW-PO-000-MASTER-ANCHOR",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0600",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0600",
+    "EDGE::TFQ-0003::derives::TFQ-0600",
+    "EDGE::TFQ-0326::derives::TFQ-0600"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0606",
+      "TFQ-0607",
+      "TFQ-0609",
+      "TFQ-0610",
+      "TFQ-0611",
+      "TFQ-0612",
+      "TFQ-0613"
+    ],
+    "claim_type": "PROVED_LEAN",
+    "parents": [
+      "TFQ-0003",
+      "TFQ-0326"
+    ],
+    "primary_rust_module": "code/rust/src/checks/checks_g09/tests/test_projection_factor_boolean.rs",
+    "stage": "03_finite_obstruction",
+    "uuid": "fe3dd9fd-544b-50d3-9ce9-1bb8703fc783"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0600::derives::TFQ-0606",
+    "EDGE::TFQ-0600::derives::TFQ-0607",
+    "EDGE::TFQ-0600::derives::TFQ-0609",
+    "EDGE::TFQ-0600::derives::TFQ-0610",
+    "EDGE::TFQ-0600::derives::TFQ-0611",
+    "EDGE::TFQ-0600::derives::TFQ-0612",
+    "EDGE::TFQ-0600::derives::TFQ-0613",
+    "EDGE::TFQ-0600::motivates_bridge::OWE-3925"
+  ],
+  "research_map_refs": [
+    "N08",
+    "RT-03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For the supplied Boolean two-field state, retraction clears the leftover and is idempotent. From a state without leftover, the supplied ambient step creates a leftover while its retraction returns the original state. This finite model does not establish a product-state derivative or normal velocity.",
+  "statement_sha256": "c9d34c4727871b5c0b99ea4709205eb5160932f366ac51a45e90a004cdc2514e",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "boolean-slice-retraction-and-hidden-transition",
+      "role": "primary",
+      "statement_sha256": "c9d34c4727871b5c0b99ea4709205eb5160932f366ac51a45e90a004cdc2514e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "boolean-slice-retraction-and-hidden-transition",
+      "role": "secondary",
+      "statement_sha256": "c9d34c4727871b5c0b99ea4709205eb5160932f366ac51a45e90a004cdc2514e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "In the two-bit carrier, the ambient update changes the cleared bit and leaves the retraction unchanged on the slice. This gives a discrete witness of projection hiding an update.",
+    "reviewed_statement_sha256": "c9d34c4727871b5c0b99ea4709205eb5160932f366ac51a45e90a004cdc2514e",
+    "slug": "boolean-slice-retraction-and-hidden-transition",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Po000 Projection Obstruction For Factorized States"
+}

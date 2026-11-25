@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-9123",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Supplied core host and quantified Field/OrderedRing/lawful linear order with explicit DecidableLE; this conditional support does not construct the host or derive it from the initial mark.",
+  "note_sha256": "08400ffe739d607764d682ee11e6a821b8a44155985c73f0b2a05fdcbcd27806",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-9123"
+}

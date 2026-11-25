@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-03::supplies_terms::DER-51",
+  "edge_terms_docs": [],
+  "from_id": "OWE-03",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Uses S5 additive L1 cochain norm and dual Linfinity pairing for weak and strong duality.",
+  "note_sha256": "22fee0204faa125a558b72822f2651c351ed331b6836e2c9439b1a8f74897335",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S5_additive_cost_target"
+  ],
+  "to_id": "DER-51"
+}

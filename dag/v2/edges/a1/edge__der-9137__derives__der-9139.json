@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9137::derives::DER-9139",
+  "edge_terms_docs": [],
+  "from_id": "DER-9137",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Identifies absolute weighted circulation with the existing sector weight.",
+  "note_sha256": "e4c134d4b4cd4e04d66f0dc8959c5f8eaca6c5d27cf8814b857509d454e53523",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9139"
+}

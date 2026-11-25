@@ -1,0 +1,65 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "37620971d9ac8734da38965c426373118726360c38b15cd2f6d290b0fdc5ecaa",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m6.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_snf_retirement_m6"
+    },
+    {
+      "content_sha256": "146388d5d0b731106b0198ad19d744be8ad02b7447be111e08c5ad2373e10a71",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/m6_package_tooling.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "28b36aab9faf7fb9d511057986bd09ff8a6c791adc6796761a7833334f7bf36f",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "SNF-M6-TOWER-LAW5",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "snf_retirement_intake_2026_11_17"
+  ],
+  "id": "OWE-7602",
+  "incoming_edge_ids": [
+    "EDGE::OWE-7999::supplies_terms::OWE-7602"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The tower grammar module states parsing law 5: siblings require no commas because every child is self-delimiting. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+  "statement_sha256": "4dcfc2ebae527b9342f5f2d7b9f1655982db1077d6dbdd42420a4deebe89f012",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q",
+      "key": "automata-and-languages",
+      "label": "Theory of computing",
+      "review_slug": "self-delimiting-sibling-packets",
+      "role": "primary",
+      "statement_sha256": "4dcfc2ebae527b9342f5f2d7b9f1655982db1077d6dbdd42420a4deebe89f012",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The stated grammar relies on each child having a self-delimiting encoding so siblings need no comma.",
+    "reviewed_statement_sha256": "4dcfc2ebae527b9342f5f2d7b9f1655982db1077d6dbdd42420a4deebe89f012",
+    "slug": "self-delimiting-sibling-packets",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Open tower obligation on self-delimiting siblings"
+}

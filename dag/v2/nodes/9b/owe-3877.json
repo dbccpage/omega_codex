@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3877",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3877",
+  "incoming_edge_ids": [
+    "EDGE::DER-31877::extends_to::OWE-3877",
+    "EDGE::DER-62::motivates_bridge::OWE-3877",
+    "EDGE::OWE-3000::supplies_terms::OWE-3877"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-31877 (schroedinger_difference, prime_characters). Recovered claim (low value): H(F_p) with cocycle inv2*omega: for p = 3 and 5 and every central character c, the Schroedinger action satisfies the representation law on all group pairs, checked exhaustively. Listed in the legacy claim map tfqm_pfprust_2026-11-11/qm_python-0.map.json as qm_python-0/heisenberg-schroedinger-law; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "9ddffc6e2fa99d815c8435a7ec24c8b87a6c6f5395aa0c4f2710bda1505ff387",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "finite-heisenberg-schroedinger-phase-and-shift-congruence",
+      "role": "primary",
+      "statement_sha256": "9ddffc6e2fa99d815c8435a7ec24c8b87a6c6f5395aa0c4f2710bda1505ff387",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "finite-heisenberg-schroedinger-phase-and-shift-congruence",
+      "role": "secondary",
+      "statement_sha256": "9ddffc6e2fa99d815c8435a7ec24c8b87a6c6f5395aa0c4f2710bda1505ff387",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The phase composition error is the product of the shift and frequency with twice the half parameter minus one. The modulus term makes that error vanish in the character exponent.",
+    "reviewed_statement_sha256": "9ddffc6e2fa99d815c8435a7ec24c8b87a6c6f5395aa0c4f2710bda1505ff387",
+    "slug": "finite-heisenberg-schroedinger-phase-and-shift-congruence",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "H(F_p) with cocycle inv2*omega: for p = 3 and 5 and every central character c, the Schroedinger action …"
+}

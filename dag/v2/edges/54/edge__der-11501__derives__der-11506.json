@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-11501::derives::DER-11506",
+  "edge_terms_docs": [],
+  "from_id": "DER-11501",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "The nonzero side of quad_sum_zero_iff is gauss_norm of DER-11501 with p ones not zero.",
+  "note_sha256": "cbcffa8a17f9c0c5526f010ad5a6ed3ead326a08a2724f5d3fa5d199dd8d3aa4",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-11506"
+}

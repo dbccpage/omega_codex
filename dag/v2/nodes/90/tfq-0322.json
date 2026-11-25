@@ -1,0 +1,121 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/ProjectionObstruction/GaugeRigidity/DiscreteCoordinateL1.lean",
+      "kind": "lean_decl",
+      "module": "ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1",
+      "receipt_path": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_gauge_rigidity_discrete_coordinate_l1_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "dd8a50e44dd046d8962ee242b9f4a1b2f95c77eeefec5b4fb01164c4e39e868d",
+      "theorems": [
+        "ce1_quadratic_not_l1_scalar",
+        "ce2_weighted_l1_not_uniform",
+        "ce3_cross_edge_coupling_not_edge_local",
+        "ce5_lp_not_homogeneous",
+        "edge_uniformity_collapses_two_edge_l1",
+        "list_weighted_sum_uniform"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "47b8495522f84b18f01269b39dc70085fa35750100b3e3fa99cd3abfc8c982b3",
+      "kind": "local_disk",
+      "path": "code/rust/src/presentation/observers/kernels.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "131d42f8a16ca4003df754d8cd8aec67bb6b1416d6fb30a5c716ce6e39078bec",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/tfq_0322_carrier_comparison_residual_and_observer_gauge_extra_data.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "8bab8cee185ae82638bd08c2e6b102375f9d02aa43a5d0d9a5611d8b988c90e0",
+      "kind": "local_disk",
+      "path": "code/rust/src/gauge_selection/gs000_coord_additivity.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PGW-FO-EXTRA-DATA-OBSERVER-GAUGE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0322",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0322",
+    "EDGE::TFQ-0321::derives::TFQ-0322"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0323"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0321"
+    ],
+    "primary_rust_module": "code/rust/src/gauge_selection/gs000_coord_additivity.rs",
+    "stage": "03_finite_obstruction",
+    "uuid": "1dc9e1df-ccc7-516e-9997-3c086b257006"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0322::derives::TFQ-0323"
+  ],
+  "research_map_refs": [
+    "N08",
+    "RT-03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A comparison residual cochain R is independent of the choice of gauge potential until an explicit observer gauge is chosen.",
+  "statement_sha256": "d2b701d72e830a3d513653f8164b787bb9ae00dc38c07b9edfe3e63bb0309e17",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "comparison-cochain-and-supplied-gauge",
+      "role": "primary",
+      "statement_sha256": "d2b701d72e830a3d513653f8164b787bb9ae00dc38c07b9edfe3e63bb0309e17",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The registration separates the comparison cochain from the choice of gauge potential. The registered coordinate-gauge module concerns norm and weight identities, so it does not supply a direct proof of that claim.",
+    "reviewed_statement_sha256": "d2b701d72e830a3d513653f8164b787bb9ae00dc38c07b9edfe3e63bb0309e17",
+    "slug": "comparison-cochain-and-supplied-gauge",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Carrier Comparison Residual And Observer Gauge Extra Data"
+}

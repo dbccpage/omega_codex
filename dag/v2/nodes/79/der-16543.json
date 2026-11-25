@@ -1,0 +1,89 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/RecoveredStructures.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.RecoveredStructures",
+      "receipt_path": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "94a369abf190d75c036e24aac1cfe4930188581f4713757806fe33bc6f74fd30",
+      "theorems": [
+        "collapsed_congr"
+      ]
+    },
+    {
+      "content_sha256": "c7e4ff5af8466d7fad099542fa937f4e50c86c0be593fffbe7ee4e0d5a2b9f0b",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78f6d543b46d54e88b3c49fd6d16de1dd5ea7ca65e4971e436e0c8cf04b5c03f",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/Parallel5043054354/Statements.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "00129c45c7d99ff85c739efb174a03ee8c56e6aa1d1f455898570d43bc29525f",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/FormTransport.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "RECOVERED-4328",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16543",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16543"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16543::extends_to::OWE-4328"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Regimes with equal forms, data counts, instance lists and rule lists collapse exactly the same pairs. Their requirement fields may differ.",
+  "statement_sha256": "46b530cdc24dfcac1a257e04f8d700faa1a594aac5f16e1fb5bd9e0ce80dea95",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "requirements-erasure-preserves-collapse",
+      "role": "primary",
+      "statement_sha256": "46b530cdc24dfcac1a257e04f8d700faa1a594aac5f16e1fb5bd9e0ce80dea95",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "requirements-erasure-preserves-collapse",
+      "role": "secondary",
+      "statement_sha256": "46b530cdc24dfcac1a257e04f8d700faa1a594aac5f16e1fb5bd9e0ce80dea95",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Equality of the listed regime fields fixes the collapse relation without using the requirement field.",
+    "reviewed_statement_sha256": "46b530cdc24dfcac1a257e04f8d700faa1a594aac5f16e1fb5bd9e0ce80dea95",
+    "slug": "requirements-erasure-preserves-collapse",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Collapse depends only on data, forms, instances and rules"
+}

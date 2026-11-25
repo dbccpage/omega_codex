@@ -1,0 +1,101 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "f5d324ffbd44db599de5a7da67fb9e9182bf1d107e94b80e9129df9d2efdb5a7",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_finite_to_continuum/integration_2026-11-11/FTC_OWED.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "0f08f5c475b2fb30d3710130b3380753cbbe6e149621573fc928367079fd61e4",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_14700_relativity_stage7.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "FTC-INTEGER-SELECTION-ON-DYADIC-DUAL",
+  "defines_terms": [
+    "dyadic_integer_thread_selection_terms",
+    "integer_thread_discrete_topology_terms"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "dyadic_integer_thread_selection_terms",
+    "integer_thread_discrete_topology_terms"
+  ],
+  "id": "OWE-47",
+  "incoming_edge_ids": [
+    "EDGE::DER-16110::extends_to::OWE-47",
+    "EDGE::DER-177::motivates_bridge::OWE-47"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-47::motivates_bridge::OWE-10",
+    "EDGE::OWE-47::motivates_bridge::OWE-48",
+    "EDGE::OWE-47::supplies_terms::DER-14703"
+  ],
+  "price_evidence": {
+    "derivation": "DER-14703",
+    "lean_theorems": [
+      "not_isIntegerThread_thirdThread",
+      "thirdThread_prefix_indistinguishable",
+      "not_twoAdicContinuous_mod3Generator",
+      "discreteContinuous_all"
+    ]
+  },
+  "research_map_refs": [
+    "N23",
+    "N26",
+    "OQ-05"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The discrete starting group still needs subgroup selection and a change of topology. DER-16110 establishes the other route on the ordinary real-analysis host. Historical obligation: OWED: Discrete-route terms (a1) dyadic_integer_thread_selection_terms and (a2) integer_thread_discrete_topology_terms are priced as NEEDED by DER-14703 (WitnessedDifference.DyadicThreadTopologyPrices: Thread abelian group, intThread injective subgroup embedding vs thirdThread prefix-indistinguishable non-integer witness not_isIntegerThread_thirdThread and thirdThread_prefix_indistinguishable, and TwoAdicContinuous vs DiscreteContinuous modular characters showing twoAdicContinuous_mod3_trivial while mod3Generator fails TwoAdicContinuous, replayed across M = 1..=16 with 48 2-adic vs 136 discrete characters); route (b) topological circle U(1) completion remains open. Three constructions must be kept apart. (a) Discrete route. For the discrete Pruefer group A = Z[1/2]/Z, the direct limit of the dyadic tower, the dual is the compact group of compatible character threads, the 2-adic integers Z_2, and the dual of Z_2 is A again, not U(1). The integer threads form a proper subgroup Z of Z_2; DER-177 carries that the inverse-of-three thread is a thread of no integer while every finite prefix of it agrees with a natural number, so the finite tower alone does not pick out Z. Reaching U(1) from here takes two separate terms. (a1) Selection (dyadic_integer_thread_selection_terms): choose the subgroup Z of Z_2. Selected, Z carries the 2-adic topology it inherits, in which the subgroups 2^n Z are the neighbourhoods of 0 and Z is dense in Z_2. A character chi of Z is continuous there exactly when chi(2^n) = chi(1)^(2^n) tends to 1, that is, when chi(1) is a root of unity of order a power of 2 (write chi(1) = exp(2 pi i t): for t = m / 2^k, chi is trivial on 2^k Z; for t not a dyadic rational the binary digits of t change infinitely often, and at each change, digits n + 1 and n + 2 differing, the fractional part of 2^n t lies in [1/4, 3/4], so chi(2^n) stays away from 1); so the continuous dual of the selected Z is A again, and selection alone changes no dual. (a2) Retopologization (integer_thread_discrete_topology_terms): give the selected Z the discrete topology. Every character is then continuous, and the dual is U(1). This step, not the selection, produces the circle, and it does not follow from (a1). (b) Topological route. Give A the topology it inherits as the dyadic roots of unity inside the circle. A continuous character of A is uniformly continuous on a dense subgroup and extends to the completion U(1), so the continuous characters are indexed by Z. But A with this topology is not locally compact, so the reflexivity of locally compact Pontryagin duality does not apply to A: the dual of the discrete Z is the completion U(1), not A. Owed for (b): the topology, the characterization of the continuous characters as Z, and the completion of A to U(1) with its relation to the dual of Z. Reading the dual as Z and its dual as U(1) is therefore a priced input on either route, and on the discrete route it costs both (a1) and (a2). Written argument: atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/cs_q_presentation_completion.md sections 3-4 and lane_e_character_duality_completion.md.",
+  "statement_sha256": "c6b02b4b922ae8672ba83b7539e6534d1b8279138ac12c4f666e35a54e97ba67",
+  "status_detail": "PRICED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "22D35",
+      "key": "pontryagin-duality",
+      "label": "Duality theorems",
+      "review_slug": "integer-dual-selection-and-topology",
+      "role": "primary",
+      "statement_sha256": "c6b02b4b922ae8672ba83b7539e6534d1b8279138ac12c4f666e35a54e97ba67",
+      "system": "MSC2020"
+    },
+    {
+      "code": "54",
+      "key": "topology",
+      "label": "General topology",
+      "review_slug": "integer-dual-selection-and-topology",
+      "role": "secondary",
+      "statement_sha256": "c6b02b4b922ae8672ba83b7539e6534d1b8279138ac12c4f666e35a54e97ba67",
+      "system": "MSC2020"
+    },
+    {
+      "code": "43",
+      "key": "harmonic-analysis",
+      "label": "Abstract harmonic analysis",
+      "review_slug": "integer-dual-selection-and-topology",
+      "role": "secondary",
+      "statement_sha256": "c6b02b4b922ae8672ba83b7539e6534d1b8279138ac12c4f666e35a54e97ba67",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The statement prices selecting integer threads from the full dyadic threads and giving them the discrete topology separately. The ordinary topological route uses supplied analysis terms.",
+    "reviewed_statement_sha256": "c6b02b4b922ae8672ba83b7539e6534d1b8279138ac12c4f666e35a54e97ba67",
+    "slug": "integer-dual-selection-and-topology",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Integer Threads on the Dyadic Dual: Selecting the Subgroup Z of Z_2 and Giving It the Discrete Topology Are Two Admissions; the Topological Route (Circle Topology, Completion U(1)) Is a Third Construction"
+}

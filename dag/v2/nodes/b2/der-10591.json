@@ -1,0 +1,151 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Source/InterventionPlanning.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Source.InterventionPlanning",
+      "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/intervention_planning_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "caf7c8a190d6a85a3ece9fb5fd3d34914cfaba9d354dba7945e83ddf6d45c91d",
+      "theorems": [
+        "feasible_iff_plan",
+        "successor_in_child",
+        "forbidden_in_belief",
+        "max_child_cost_fits",
+        "closed_refusal_all_budgets",
+        "stable_winning_complement_closed",
+        "ranked_belief_feasible",
+        "cost_label_bounds_feasible",
+        "ranked_cost_label_exact",
+        "deterministic_support_membership",
+        "feasible_under_support_restriction",
+        "closed_refusal_under_support_expansion",
+        "abstract_child_covers_successor",
+        "abstraction_transfers_feasibility",
+        "abstraction_value_allowance",
+        "exact_quotient_child",
+        "exact_quotient_permission",
+        "exact_quotient_feasibility",
+        "exact_quotient_refines_split",
+        "stable_partition_realizes_quotient",
+        "intervention_refinement_round_limit",
+        "exact_quotient_refines_every_round",
+        "value_difference_excludes_exact_merge",
+        "outcome_difference_excludes_exact_merge",
+        "first_split_has_outcome",
+        "round_outcome_excludes_exact_merge",
+        "intervention_window_iff_deadline",
+        "intervention_prefix_cost_le_budget",
+        "intervention_prefix_preserves_margin",
+        "action_enclosure_safe_before_reset",
+        "updated_error_monotone",
+        "enclosed_plan_monotone",
+        "enclosure_feasible_iff_plan",
+        "lt_trim_error_limit",
+        "lt_action_error_limit",
+        "lt_max_error_limit",
+        "lt_error_limit_iff_feasible",
+        "maximum_integral_error",
+        "enclosure_feasible_mono_time",
+        "first_deadline_iff_adjacent",
+        "deadline_ceiling_refuses",
+        "bisect_deadline_correct",
+        "earliest_enclosed_plan",
+        "branch_table",
+        "dite_eq_left",
+        "ite_eq_left",
+        "ite_eq_right"
+      ]
+    },
+    {
+      "bound_sha256": "30d4a785208d04138723c740b0af5ffc68a6856280a2cde336379d76903d93eb",
+      "crate": "inquiry-boundary",
+      "file": "code/rust/src/cognitive_warfare/tests/intervention_planning.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:intervention_planning"
+    },
+    {
+      "content_sha256": "a351c6275dba2a8fd00a3ec4c881be4946a272a2fe01ad173a24a976f14b81ed",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/intervention_planning.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "4bc1c48eadc594c54872519c4f9bec7425c8fe91442592ad8205561c4c9c21c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "CW-M24-INTERVENTION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10591",
+  "incoming_edge_ids": [
+    "EDGE::DER-152::extends_to::DER-10591",
+    "EDGE::OWE-01::supplies_terms::DER-10591"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In CognitiveWarfare.Source.InterventionPlanning, 43 theorems check the following. Feasibility under state-changing interventions is equivalent to a bounded plan. An action with no outcome on a believed state is not permitted. Refusal sets closed under successors refuse every budget, and ranked cost labels bound and match feasibility. Feasibility transfers under support restriction, abstraction, and exact quotients, exact quotients refine every split round, and a value or outcome difference excludes an exact merge. The intervention window is equivalent to a deadline. Enclosure feasibility is equivalent to an enclosed plan and is monotone in time. For a monotone acceptance test accepted at the upper end and refused below the lower end, the bisection returns a first deadline no later than the upper end. Axioms used are within propext and Quot.sound. The Rust port code/rust/src/cognitive_warfare/src/intervention_planning.rs is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/intervention_planning.rs (19 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.",
+  "statement_sha256": "0673f3adbbad193a24f2e503b74a7e455378dea31a4664a799f397fc3ba25261",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "91A",
+      "key": "game-theory",
+      "label": "Game theory",
+      "review_slug": "bounded-intervention-plan-feasibility-and-exact-quotient",
+      "role": "primary",
+      "statement_sha256": "0673f3adbbad193a24f2e503b74a7e455378dea31a4664a799f397fc3ba25261",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "bounded-intervention-plan-feasibility-and-exact-quotient",
+      "role": "secondary",
+      "statement_sha256": "0673f3adbbad193a24f2e503b74a7e455378dea31a4664a799f397fc3ba25261",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "bounded-intervention-plan-feasibility-and-exact-quotient",
+      "role": "secondary",
+      "statement_sha256": "0673f3adbbad193a24f2e503b74a7e455378dea31a4664a799f397fc3ba25261",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The declared finite interventions characterize feasible plans, with closed refusal sets and rank costs. The exact quotient transports feasibility subject to its outcome and value terms.",
+    "reviewed_statement_sha256": "0673f3adbbad193a24f2e503b74a7e455378dea31a4664a799f397fc3ba25261",
+    "slug": "bounded-intervention-plan-feasibility-and-exact-quotient",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Bounded intervention planning with finite support"
+}

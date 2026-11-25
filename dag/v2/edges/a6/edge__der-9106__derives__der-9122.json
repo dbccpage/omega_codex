@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9106::derives::DER-9122",
+  "edge_terms_docs": [],
+  "from_id": "DER-9106",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Retained E1/E2 source definitions, triple map, predicate and count correspondence.",
+  "note_sha256": "b8ee562932bb8a7fb16a16abaa9f73cad296c3aa5a369ab244b6b8706789a1d5",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9122"
+}

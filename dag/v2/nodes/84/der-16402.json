@@ -1,0 +1,69 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/QuotientFactors.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.QuotientFactors",
+      "receipt_path": "dag/derivations/integration/shortlist_44/evidence/QuotientFactors.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d7ceb5913e2b41d8ec4bc183d68875a8788bd41e44e76060a75b98265b8eed47",
+      "theorems": [
+        "invariantFactor_pair_exists_iff_component_factors"
+      ]
+    },
+    {
+      "content_sha256": "a36b963bb67660b15665c69ea3e685dfc17343975f14947f7f447999dcbbda94",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/shortlist_44/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "SHORTLIST-3320",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16402",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16402"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16402::extends_to::OWE-3320",
+    "EDGE::DER-16402::extends_to::OWE-3456"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A pair of invariants factors through the residual quotient exactly when both components do. Projecting a factor gives the two component factors, and pairing those factors constructs the converse.",
+  "statement_sha256": "1af8f3eccb0a121e47973ceca700471b37dccdc5f40dc95b45511fcb7da63a2f",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "componentwise-factorization-of-paired-invariant",
+      "role": "primary",
+      "statement_sha256": "1af8f3eccb0a121e47973ceca700471b37dccdc5f40dc95b45511fcb7da63a2f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Projecting a factor gives the two component factors. Pairing the component factors gives the converse.",
+    "reviewed_statement_sha256": "1af8f3eccb0a121e47973ceca700471b37dccdc5f40dc95b45511fcb7da63a2f",
+    "slug": "componentwise-factorization-of-paired-invariant",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Pair descent is componentwise"
+}

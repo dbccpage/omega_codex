@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-09::derives::DER-10",
+  "edge_terms_docs": [],
+  "from_id": "DER-09",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "16/1024 retaining packet census and RT-02 idle-drift laws refine state retention.",
+  "note_sha256": "28d1d894ffdb9dc29f5f4594a968392ef0d53b3268625528bf8bbe21a6238412",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10"
+}

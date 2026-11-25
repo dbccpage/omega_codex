@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16812::extends_to::OWE-3597",
+  "edge_terms_docs": [],
+  "from_id": "DER-16812",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "On the directed triangle with weights (1,2,2) and claims (1,1,1), the least weighted residual costs 3 over integer vertex potentials. Every minimizer moves only edge a→b. The cut (1,1,−2) costs 6 as an edit, has circulation zero and has minimum residual zero on its own terms.",
+  "note_sha256": "f3dec8e0d5c61922bc58e73519baa3ad19c7df192f7cc23c7f98c4d39ae0aa8c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-3597"
+}

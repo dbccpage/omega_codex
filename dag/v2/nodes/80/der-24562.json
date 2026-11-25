@@ -1,0 +1,84 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/GradeTwo/AgentTwo.lean",
+      "kind": "lean_decl",
+      "module": "GradeTwo.AgentTwo",
+      "receipt_path": "dag/derivations/integration/grade2_agent2/AgentTwo.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a33be1efe2cee07e6c53f78ec6ef7ca6417298d084d8813c51a4f7c366e4d937",
+      "theorems": [
+        "checkedPermutation_roundtrip",
+        "checkedPermutation_vector"
+      ]
+    },
+    {
+      "content_sha256": "25233ca43c350b1fe0b0c8b7c1407d71e78ca67ec46ca4779c96dc8d5cb9767a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent2/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "418a016cd84bab6e2a6632f29e5408db1cf1d8bfd354d9faf14993d979aa4b17",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/NativeModelBridge.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-4562",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24562",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24562"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24562::extends_to::OWE-4562"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The finite lookup and index-of equations yield both permutation round trips. Neither theorem uses Classical.choice.",
+  "statement_sha256": "e3e2adc2b0cc15fe39bf174f7d35b71e3be52879fd1dac8a0c1db6670fb9fda2",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "checked-finite-permutation-round-trips",
+      "role": "primary",
+      "statement_sha256": "e3e2adc2b0cc15fe39bf174f7d35b71e3be52879fd1dac8a0c1db6670fb9fda2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03F",
+      "key": "proof-theory",
+      "label": "Proof theory and constructive mathematics",
+      "review_slug": "checked-finite-permutation-round-trips",
+      "role": "secondary",
+      "statement_sha256": "e3e2adc2b0cc15fe39bf174f7d35b71e3be52879fd1dac8a0c1db6670fb9fda2",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite lookup and index-of equations prove the two round trips with the recorded choice-free proofs.",
+    "reviewed_statement_sha256": "e3e2adc2b0cc15fe39bf174f7d35b71e3be52879fd1dac8a0c1db6670fb9fda2",
+    "slug": "checked-finite-permutation-round-trips",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A finite vector checked by PermutationValid gives a Permutation and back without choice …"
+}

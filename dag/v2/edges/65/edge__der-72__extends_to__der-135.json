@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-72::extends_to::DER-135",
+  "edge_terms_docs": [],
+  "from_id": "DER-72",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "WdpBatch10 stake labels and Demand are used through RungIso; adds regime-dependent readings and their invariance.",
+  "note_sha256": "e1a5032da92c7e9cc5b5905a0bad66c043017a113168f7d44f3a8acc2baa1c44",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-135"
+}

@@ -1,0 +1,84 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwo.RouteBridges",
+      "receipt_path": "dag/derivations/integration/grade2_agent3/RouteBridges.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d2632ddac3804ca5b9e8f2e1cfb7f0ee504a7f3982ea68c8f063e0563711b96f",
+      "theorems": [
+        "pg_root_coproduct_inert_diamond_and_six_operation_separation",
+        "tagged_channels_disjoint"
+      ]
+    },
+    {
+      "content_sha256": "a16430f15dbab6b918ba0067f9a998950b27e580dc0c1855517b3a43928fa114",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent3/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "00bdd9d49688fbf0c8028a3cea04aef1c7f19386e8b1f7b1ffaeada00d8741e9",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "G2-A3-4408",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-33002",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-33002"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-33002::extends_to::OWE-4408"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The root supplies distinct coproduct constructors. The two channel constructors differ for every pair of payloads. The integer coordinate projections reconstruct the supplied pair. With the six coded operations, only index 3 increments the ledger. The specified stage test accepts 0 and rejects every successor. Supplying the tag and stage rule is part of the construction.",
+  "statement_sha256": "54bf1c3565832eb11e9fea23ea62c12e50e0100afe7ee534f0a199cba53f4989",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "03B38",
+      "key": "type-theory",
+      "label": "Type theory",
+      "review_slug": "distinct-tagged-channels-and-single-increment-operation",
+      "role": "primary",
+      "statement_sha256": "54bf1c3565832eb11e9fea23ea62c12e50e0100afe7ee534f0a199cba53f4989",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "distinct-tagged-channels-and-single-increment-operation",
+      "role": "secondary",
+      "statement_sha256": "54bf1c3565832eb11e9fea23ea62c12e50e0100afe7ee534f0a199cba53f4989",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two coproduct constructors are distinct for any payloads. The supplied operations single out one ledger increment and the stage rule accepts zero alone.",
+    "reviewed_statement_sha256": "54bf1c3565832eb11e9fea23ea62c12e50e0100afe7ee534f0a199cba53f4989",
+    "slug": "distinct-tagged-channels-and-single-increment-operation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Two tagged channels and the MSS-0 stage rule"
+}

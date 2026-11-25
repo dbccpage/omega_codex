@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4991",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4991",
+  "incoming_edge_ids": [
+    "EDGE::DER-34991::extends_to::OWE-4991",
+    "EDGE::OWE-3000::supplies_terms::OWE-4991",
+    "EDGE::TFQ-0612::motivates_bridge::OWE-4991"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-34991. Recovered claim (low value): Gate claims d(x,im C)=||x-Cx||_1 for idempotent C. False in general: C(x,y)=(x+y,0) is idempotent, x=(0,1) gives ||x-Cx||_1=2 but L1 distance to im C=span(1,0) is 1. Legacy source: operads/skills/goo-quotient-general-factor-uniqueness-gate/SKILL.md:The single rule. Listed in the legacy claim map legacy_2026-11-10/PFP-09.map.json as PFP-09/idempotent-residual-not-l1-distance; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "6cc01cfab4f268b24d784615bf77c49d0ab84aa79e4fd21db9915b10b547cc56",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "idempotent-residual-and-image-distance-comparison",
+      "role": "primary",
+      "statement_sha256": "6cc01cfab4f268b24d784615bf77c49d0ab84aa79e4fd21db9915b10b547cc56",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "idempotent-residual-and-image-distance-comparison",
+      "role": "secondary",
+      "statement_sha256": "6cc01cfab4f268b24d784615bf77c49d0ab84aa79e4fd21db9915b10b547cc56",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-34991",
+      "edge_note_sha256": "ed7f6744d9f0720af12e70f805bbbd4823b5cfb6ee30b550545a5d2e2c299d88",
+      "statement_sha256": "76041bd60e01d80d5f168222ab353daed6ff36b38fb1e0e953426180cc245e08"
+    },
+    "rationale": "The universal identity in the historical assertion fails on the displayed rational projection. The L1 residual is two and the distance to the image is one.",
+    "reviewed_statement_sha256": "6cc01cfab4f268b24d784615bf77c49d0ab84aa79e4fd21db9915b10b547cc56",
+    "slug": "idempotent-residual-and-image-distance-comparison",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Gate claims d(x,im C)=||x-Cx||_1 for idempotent C"
+}

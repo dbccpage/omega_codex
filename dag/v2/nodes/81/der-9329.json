@@ -1,0 +1,79 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/H3AccountEleventh.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.H3AccountEleventh",
+      "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_account_eleventh.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "79d5ef08336d885924df115326563dfcab78983a86c23b08346c8fef430fe78b",
+      "theorems": [
+        "r_collision_not_s",
+        "labeled_cost_is_size",
+        "writing_not_identify"
+      ]
+    },
+    {
+      "content_sha256": "c92c22e9cecb56db3f0893dd5530a51ef23fc34187af26cb24455b0d482e4d4c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9313_eleventh.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "H3-ACCOUNT-ELEVENTH-MODULE",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9329",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9329"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9329::motivates_bridge::OWE-5010"
+  ],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Task: decide whether one writing of two terms determines each relation. Comparison class: writings of the two terms, against identification, which drops a term. Cost measure: the labeled size, which is the underlying size. The writing is not an extra assertion. A writing that sends both terms to one image collides on r when 0 r 1 is asserted and determines s when s asserts nothing. Lean module WitnessedDifference.H3AccountEleventh at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the eleventh seed (DER-9313; row full). It does not change any seed row.",
+  "statement_sha256": "602f48a77217937c993b6027dc672a74d7d4b2f527e9cbf6eb61a38f22d9558f",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "two-term-writing-collides-on-r-and-determines-s",
+      "role": "primary",
+      "statement_sha256": "602f48a77217937c993b6027dc672a74d7d4b2f527e9cbf6eb61a38f22d9558f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "two-term-writing-collides-on-r-and-determines-s",
+      "role": "secondary",
+      "statement_sha256": "602f48a77217937c993b6027dc672a74d7d4b2f527e9cbf6eb61a38f22d9558f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The chosen writing identifies terms in the first reading and fixes the empty second reading. Identifying the source terms changes the counted size.",
+    "reviewed_statement_sha256": "602f48a77217937c993b6027dc672a74d7d4b2f527e9cbf6eb61a38f22d9558f",
+    "slug": "two-term-writing-collides-on-r-and-determines-s",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Eleventh seed: a writing can collide on one relation only"
+}

@@ -1,0 +1,97 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Paper003Bell.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Paper003Bell",
+      "receipt_path": "dag/derivations/cw_migration/evidence/paper003_bell_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "05f8bdfb53d647101a1deb4bfdcc732315fd7bfb4418af7123aa173d11af1bd4",
+      "theorems": [
+        "bxor_false_left",
+        "bxor_false_right",
+        "quad_xor_clears",
+        "ghz_pattern_refused",
+        "ghz_hits_le_three",
+        "all_plus_hits_three"
+      ]
+    },
+    {
+      "bound_sha256": "794efa11b3dbb9574e24f4065ef3935b2331efe75465a5b3bec47f621851a846",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_paper003.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_paper003"
+    },
+    {
+      "content_sha256": "4e5e21ae939251b35a3c9ee3865b04834ce043cf842b81a61ab74c803f44a8fe",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10517_paper003_bell.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "CW-M04-GHZ",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10517",
+  "incoming_edge_ids": [
+    "EDGE::DER-164::extends_to::DER-10517",
+    "EDGE::OWE-01::supplies_terms::DER-10517"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-10517::motivates_bridge::OWE-8033"
+  ],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On six Bool signs, the xor of the four triple products is false, because each sign occurs twice. If the first three products are false, the fourth product is false. The pattern of three false products and one true product therefore matches at most 3 of the 4 products. The all-plus assignment matches exactly 3. This is a Bool count in CognitiveWarfare.Paper003Bell. It does not state an operator eigenvalue. The Mermin table optima stay at DER-164.",
+  "statement_sha256": "98a8963102fdc1142227f9074360ce041061a4a01b973d8601104878039030ac",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "mermin-sign-parity-allows-at-most-three-of-four-prescribed-products",
+      "role": "primary",
+      "statement_sha256": "98a8963102fdc1142227f9074360ce041061a4a01b973d8601104878039030ac",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "mermin-sign-parity-allows-at-most-three-of-four-prescribed-products",
+      "role": "secondary",
+      "statement_sha256": "98a8963102fdc1142227f9074360ce041061a4a01b973d8601104878039030ac",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Every sign enters the four products twice. The impossible parity pattern matches at most three, attained by the named assignment.",
+    "reviewed_statement_sha256": "98a8963102fdc1142227f9074360ce041061a4a01b973d8601104878039030ac",
+    "slug": "mermin-sign-parity-allows-at-most-three-of-four-prescribed-products",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Predetermined GHZ products cancel in pairs"
+}

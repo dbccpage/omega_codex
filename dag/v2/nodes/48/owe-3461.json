@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "051258a23fd26f57d1ed90e0371c73d0a0b4a250b5bcf444db441f9b02b5fd83",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/Tfqm/Legacy/PrimitiveDifference.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3461",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3461",
+  "incoming_edge_ids": [
+    "EDGE::DER-05::motivates_bridge::OWE-3461",
+    "EDGE::DER-16401::extends_to::OWE-3461",
+    "EDGE::OWE-3000::supplies_terms::OWE-3461"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16401. Recovered claim (medium value): Setoid-modulo invariant descent (duplicate) Read in lean4/DerivationSources/Integration/RecoveredSources/Tfqm/Legacy/PrimitiveDifference.lean (sha256 051258a23fd2), invariantFactorMod_exists_iff_invariantCongruentMod. A check exists (tfqm/legacy/PrimitiveDifference.lean:invariantFactorMod_exists_iff_invariantCongruentMod) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "d1e7756026e7243245910f182ba727c4a7985a00ee2a72bde3915b37899599d4",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "invariant-descent-modulo-a-setoid",
+      "role": "primary",
+      "statement_sha256": "d1e7756026e7243245910f182ba727c4a7985a00ee2a72bde3915b37899599d4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08",
+      "key": "universal-algebra",
+      "label": "General algebraic systems",
+      "review_slug": "invariant-descent-modulo-a-setoid",
+      "role": "secondary",
+      "statement_sha256": "d1e7756026e7243245910f182ba727c4a7985a00ee2a72bde3915b37899599d4",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16401",
+      "edge_note_sha256": "0ce2c69ceb8df92f71496e1cfc3a8f514c1cf9449c8dcd0fe99659e55366c839",
+      "statement_sha256": "d3fd829bcfd0cb6b12efbb3e576234920f56abe2f7730edc3f7ccd94dcbdfddd"
+    },
+    "rationale": "The recovered duplicate asks for single-invariant descent with a setoid-valued output.",
+    "reviewed_statement_sha256": "d1e7756026e7243245910f182ba727c4a7985a00ee2a72bde3915b37899599d4",
+    "slug": "invariant-descent-modulo-a-setoid",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Setoid-modulo invariant descent (duplicate)"
+}

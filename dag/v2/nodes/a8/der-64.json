@@ -1,0 +1,164 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/MarkedGaugeTransport.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.MarkedGaugeTransport",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_marked_gauge_transport_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "8c592eb72e295d8397ad424a34aad4d5da73dfff8c85f36dfd815be8087a5aba",
+      "theorems": [
+        "cyclic_diagnostic",
+        "diagnostic_after_shift",
+        "diagnostic_after_normal",
+        "diagnostic_pullback_rename",
+        "balance_record_after_shift",
+        "balance_record_after_normal",
+        "same_fixed_iff_gradient",
+        "one_raise_excess",
+        "one_raise_same_fixed",
+        "add_term_is_source_step",
+        "identify_01_is_source_step",
+        "added_term_triangle_obstruction",
+        "identified_triangle_obstruction",
+        "original_marked_triangles_balanced",
+        "identification_changes_marked_balance",
+        "filled_direction_changes_balance",
+        "nonzero_cycle_forbids_gradient",
+        "term_addition_result_not_gradient",
+        "identification_result_not_gradient"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_admission_replay"
+    },
+    {
+      "bound_sha256": "6103907743991083ecb9edcd31383ea7e1bb8e3fc978d86e3e3e807f03d877bd",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/test_wdp_layer6_suites.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_wdp_layer6_suites"
+    },
+    {
+      "bound_sha256": "29e67c40004987c13fdae80659efa4f03122d175f266d9098c6676935513792b",
+      "crate": "checks_g06",
+      "file": "code/rust/src/checks/checks_g06/src/bin/check_tree_dominant_chord.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_tree_dominant_chord"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "8683db2167c167b146e167af90da9149b1f53ddf77ee751c630612981bf7bce8",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_64_wdp_marked_gauge_transport_and_tree_defect_invariance.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "WDP-MARKED-GAUGE-TRANSPORT-AND-TREE-DEFECT-INVARIANCE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S5_additive_cost_target",
+    "M1_carrier_multiplicity"
+  ],
+  "id": "DER-64",
+  "incoming_edge_ids": [
+    "EDGE::DER-37::derives::DER-64",
+    "EDGE::DER-47::derives::DER-64",
+    "EDGE::OWE-01::supplies_terms::DER-64",
+    "EDGE::OWE-03::supplies_terms::DER-64",
+    "EDGE::OWE-04::supplies_terms::DER-64"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-64::derives::DER-75",
+    "EDGE::DER-64::derives::DER-97",
+    "EDGE::DER-64::extends_to::DER-132",
+    "EDGE::DER-64::extends_to::DER-148",
+    "EDGE::DER-64::extends_to::DER-155",
+    "EDGE::DER-64::extends_to::DER-198",
+    "EDGE::DER-64::extends_to::DER-214",
+    "EDGE::DER-64::extends_to::IMG-07",
+    "EDGE::DER-64::motivates_bridge::OWE-3612",
+    "EDGE::DER-64::motivates_bridge::OWE-3861",
+    "EDGE::DER-64::motivates_bridge::OWE-3879",
+    "EDGE::DER-64::motivates_bridge::OWE-4700",
+    "EDGE::DER-64::motivates_bridge::OWE-4769",
+    "EDGE::DER-64::motivates_bridge::OWE-4796",
+    "EDGE::DER-64::motivates_bridge::OWE-4827",
+    "EDGE::DER-64::motivates_bridge::OWE-6006",
+    "EDGE::DER-64::motivates_bridge::OWE-6075"
+  ],
+  "research_map_refs": [
+    "OQ-02",
+    "RT-04",
+    "N26",
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.MarkedGaugeTransport (19 theorems, zero sorry, zero Classical.choice): combines RootGaugeNormalization and Source25PairTransport to establish that marked gauge transformations annihilate tree-edge potentials while preserving fundamental cycle holonomies and identifying marked balance records.",
+  "statement_sha256": "186cbd8bcdddad585a4c6d18b92d437c63f943e3cb65ef4c5cd7604ba7f42385",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "marked-gauge-and-triangle-diagnostics",
+      "role": "primary",
+      "statement_sha256": "186cbd8bcdddad585a4c6d18b92d437c63f943e3cb65ef4c5cd7604ba7f42385",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "marked-gauge-and-triangle-diagnostics",
+      "role": "secondary",
+      "statement_sha256": "186cbd8bcdddad585a4c6d18b92d437c63f943e3cb65ef4c5cd7604ba7f42385",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The registered claim concerns gauge invariance on graphs. The Lean file proves fixed-mark gradient classification and triangle diagnostics for complete integer tables, with carrier-changing non-descent examples. The spanning-tree language of the registration is broader than the current Lean declarations.",
+    "reviewed_statement_sha256": "186cbd8bcdddad585a4c6d18b92d437c63f943e3cb65ef4c5cd7604ba7f42385",
+    "slug": "marked-gauge-and-triangle-diagnostics",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Marked Gauge Transport over Rooted Spanning Trees and Fundamental Cycle Holonomy Invariance"
+}

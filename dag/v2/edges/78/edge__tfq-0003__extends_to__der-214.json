@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0003::extends_to::DER-214",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0003",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Phi_1 on a declared carrier; here the K4 unit cochain has Phi_1 = 1 over rational potentials while holonomy sums take 1, 2 and 3. Cited, not imported.",
+  "note_sha256": "56286616d17363eaec15752f8ae77d9cbea39e0312d6999c51f4c7f50883e546",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-214"
+}

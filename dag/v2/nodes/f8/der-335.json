@@ -1,0 +1,176 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/MorphismClasses.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.MorphismClasses",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_morphism_classes_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "5d3f6b92065efb8885b492b1577dced8fb21f9b1a31201e39877510fba4e41fa",
+      "theorems": [
+        "not_both",
+        "injective_of_ne",
+        "D2_witness",
+        "D2_irrefl",
+        "S2_irrefl",
+        "irrefl_witness_ne",
+        "two_element_pointed_map_unique",
+        "D2_initial_P_E",
+        "FULL2_initial_P_NE",
+        "no_injection_into_point",
+        "no_surjection_onto_three",
+        "two_copies_not_unique",
+        "diagonal_candidate_not_pointed_into_D2",
+        "extra_edge_not_into_D2",
+        "non_edge_not_into_point",
+        "pointed_map_injective_of_irrefl",
+        "two_element_initial_P_I_irrefl",
+        "D2_initial_P_E_I_irrefl",
+        "S2_initial_P_NE_irrefl",
+        "S2_initial_P_NE_I_irrefl",
+        "S2_not_P_E_into_D2",
+        "D2_not_P_NE_into_S2",
+        "no_surjection_onto_three_irrefl",
+        "two_irrefl_copies_not_unique",
+        "initial_P_iff",
+        "initial_P_E_iff",
+        "initial_P_NE_iff",
+        "not_initial_P_E_NE",
+        "admits_primary_iff",
+        "admits_primary_exactly",
+        "admits_secondary_iff",
+        "admits_secondary_exactly",
+        "d2_initial_iff_P_E_cell",
+        "s2_no_hom_iff_P_E_cell"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "0e54f453936915fc9ff03a5370ed5e3d2fd1dcc47a18dd12dfbad2babb222956",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/src/bin/check_morphism_classes.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_morphism_classes"
+    },
+    {
+      "bound_sha256": "5dc9d110a7daca43b9bbbbfe4979966565ad879811bb31c2f21af30b39085680",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/tests/test_check_morphism_classes.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_check_morphism_classes"
+    },
+    {
+      "bound_sha256": "e86ac8b11c3fd78b882ce663c92a7fcea0f105dd8bebcdbb0e418c6026190cc0",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/tests/test_morphism_classes_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_morphism_classes_mutations"
+    },
+    {
+      "bound_sha256": "f14c4e2e3f7a5ae52a13b5002a8fb6e99e62f0326b3f36c08bfee5420f2a3cc2",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/floor.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_floor"
+    },
+    {
+      "content_sha256": "989153b6d0b7ec722cc305f0906b480f4b0f3f0d73d3eba086960dced0d4f5fb",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/floor.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5271ecf3295dbf41a15ee8f8c5be9dc212ca8e333141f462e35bc099bd098beb",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/notes/wdp_morphism_classes.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "L57-MORPHISM-CLASSES-INITIALITY-OVER-32-CLASSES",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-335",
+  "incoming_edge_ids": [
+    "EDGE::DER-102::derives::DER-335",
+    "EDGE::OWE-01::supplies_terms::DER-335"
+  ],
+  "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+  "outgoing_edge_ids": [
+    "EDGE::DER-335::motivates_bridge::OWE-3010",
+    "EDGE::DER-335::motivates_bridge::OWE-3011",
+    "EDGE::DER-335::motivates_bridge::OWE-3200",
+    "EDGE::DER-335::motivates_bridge::OWE-4049"
+  ],
+  "research_map_refs": [
+    "N03",
+    "N05"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/MorphismClasses.lean (a core-only reconstruction of 19L57G1 at revision 217130a61a1c591d42f746f7508ffa27b6f7b03b, file research/s9_obligations/lean/S9Obligations/MorphismClasses.lean, claim registry unit L57-research-18; formal distinctions only, none an operational specification or a performed witnessing). Declared setting, supplied and not derived: candidates are pointed relations on Bool with an asserted pair; objects of the primary class are carriers with a relation, two points and the pair asserted, with no irreflexivity and equal points allowed, and objects of the secondary class are those with an irreflexive relation; a class of maps is a subset of the menu P (points preserved), E (edges preserved), NE (non-edges preserved, in the not-to-not form), I (injective), S (surjective); a candidate is initial for a class when every object, on every carrier, has exactly one map of the class from it. Result over the 32 classes: over the primary object class a class leaves some candidate initial exactly when it contains P, contains neither I nor S, and does not contain both E and NE, that is, exactly for {P}, {P,E} and {P,NE} (admits_primary_iff, admits_primary_exactly); over the secondary object class exactly when it contains P, does not contain S and does not contain both E and NE, that is, for those three and the same with I added (admits_secondary_iff, admits_secondary_exactly). Per class over the primary object class: for {P} a candidate is initial exactly when its two points differ (initial_P_iff); for {P,E} exactly when they differ and it asserts only its designated pair (initial_P_E_iff); for {P,NE} with a decidable candidate exactly when they differ and it asserts every pair (initial_P_NE_iff); for {P,E,NE} never (not_initial_P_E_NE). Countermodel objects: the one-point object with a loop against I and against NE with a non-edge (no_injection_into_point, non_edge_not_into_point), three points against S (no_surjection_onto_three, no_surjection_onto_three_irrefl), two disjoint copies of the candidate against classes without P (two_copies_not_unique, two_irrefl_copies_not_unique), and D2 and S2 against each other (S2_not_P_E_into_D2, D2_not_P_NE_into_S2, extra_edge_not_into_D2). Over irreflexive objects a point-preserving map out of a candidate pointed at two distinct points is injective (pointed_map_injective_of_irrefl). Overlap with DER-102, stated: D2_initial_P_E is d2_initial and S2_not_P_E_into_D2 is s2_no_hom_to_d2 of PointedInitiality, restated in the unbundled form the classification needs. Bridge to DER-102, as equivalences of statements: Initial d2 of PointedInitiality holds exactly when the unbundled {P,E} cell of D2 holds (d2_initial_iff_P_E_cell), and its s2_no_hom_to_d2 holds exactly when the unbundled negative cell of S2 against D2 holds (s2_no_hom_iff_P_E_cell); the cells keep their own proofs. Scope: the declared menu, the two declared object classes and candidates on Bool; nothing is said about other conditions, other object classes or other candidate carriers; for {P} the initial candidate is not unique; no cost measure occurs. Admissions: S0_lean_core_host; the candidates, the menu and the object classes are declared parameters of the statements. Not carried: the bounded table of the source over objects of carrier at most 4; a derivation of the pointing, of the pair or of the two-element carrier.",
+  "statement_sha256": "2f95b103ef53967d0e75d37bb2b68268662b6a9be8112fa7a993d6e6119b9e51",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "pointed-initiality-across-32-declared-morphism-classes",
+      "role": "primary",
+      "statement_sha256": "2f95b103ef53967d0e75d37bb2b68268662b6a9be8112fa7a993d6e6119b9e51",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "pointed-initiality-across-32-declared-morphism-classes",
+      "role": "secondary",
+      "statement_sha256": "2f95b103ef53967d0e75d37bb2b68268662b6a9be8112fa7a993d6e6119b9e51",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "pointed-initiality-across-32-declared-morphism-classes",
+      "role": "secondary",
+      "statement_sha256": "2f95b103ef53967d0e75d37bb2b68268662b6a9be8112fa7a993d6e6119b9e51",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The exact map-menu subsets are classified over the primary and irreflexive object classes, with a supplied two-point candidate carrier.",
+    "reviewed_statement_sha256": "2f95b103ef53967d0e75d37bb2b68268662b6a9be8112fa7a993d6e6119b9e51",
+    "slug": "pointed-initiality-across-32-declared-morphism-classes",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Morphism Classes and Initiality: Which of 32 Classes of Maps Leave a Two-Element Pointed Candidate with Exactly One Map into Every Object"
+}

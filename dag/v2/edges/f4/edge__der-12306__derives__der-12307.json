@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12306::derives::DER-12307",
+  "edge_terms_docs": [],
+  "from_id": "DER-12306",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "DER-12307 imports WitnessedDifference.GaussianReadout.",
+  "note_sha256": "0eafed82355259384c9785f71ba117e47615451bf863e43e1bc70b747d1d508a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-12307"
+}

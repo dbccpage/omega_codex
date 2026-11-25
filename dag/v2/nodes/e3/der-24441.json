@@ -1,0 +1,89 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwo/QuantumReadouts.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwo.QuantumReadouts",
+      "receipt_path": "dag/derivations/integration/grade2_agent4/QuantumReadouts.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a4b5e2cd6c174cf6066349fa7fdf1dc7d9ae972f2196ab52a919a08e28710e59",
+      "theorems": [
+        "c500_scoped_blocks"
+      ]
+    },
+    {
+      "content_sha256": "38cb9edfc6b9f0daab15e96615388c5726e3b33de6be97593a93dea3ccb826ee",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent4/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "00bdd9d49688fbf0c8028a3cea04aef1c7f19386e8b1f7b1ffaeada00d8741e9",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154",
+      "kind": "local_disk",
+      "path": "lean4/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "INTAKE-RESULT-4441",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24441",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24441"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24441::extends_to::OWE-4441"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "All ten scoped block flags and the arithmetic 22<53 replay. The dated custody report gives 22/52 and the intake gives 22/53; the common file inventory remains unresolved.",
+  "statement_sha256": "7a9f599efeb1c1ebdef25e0a69aad5bcaa65feca5a480eae82e096bad00db502",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "ten-c500-block-controls-and-competing-custody-denominators",
+      "role": "primary",
+      "statement_sha256": "7a9f599efeb1c1ebdef25e0a69aad5bcaa65feca5a480eae82e096bad00db502",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "ten-c500-block-controls-and-competing-custody-denominators",
+      "role": "secondary",
+      "statement_sha256": "7a9f599efeb1c1ebdef25e0a69aad5bcaa65feca5a480eae82e096bad00db502",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The ten scoped flags and numerical inequality replay. The dated record and intake use different denominators, and their common inventory is unresolved.",
+    "reviewed_statement_sha256": "7a9f599efeb1c1ebdef25e0a69aad5bcaa65feca5a480eae82e096bad00db502",
+    "slug": "ten-c500-block-controls-and-competing-custody-denominators",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "C500 ten blocks and 22<53 custody audit counts (fq_gap_c500_ten_blocks_and_custody_axiom_audit_certificate)"
+}

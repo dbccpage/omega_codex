@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-154::extends_to::DER-10592",
+  "edge_terms_docs": [],
+  "from_id": "DER-154",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Records the card programs beside the relational no-go at DER-154.",
+  "note_sha256": "fd0fdc1ea9f356713bc1be5d6abe6c3f17d6857990305c73c20ee5cfeb20f981",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10592"
+}

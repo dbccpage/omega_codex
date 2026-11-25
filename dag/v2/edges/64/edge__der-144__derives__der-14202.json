@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-144::derives::DER-14202",
+  "edge_terms_docs": [],
+  "from_id": "DER-144",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports WitnessedDifference.FeedbackRecordCost to map RSt, Step16, and Reach16 into aggregate totals.",
+  "note_sha256": "5cbadd31b703d5a2b0f13f0a82549d9e658425f10a7980f7ae0900ca08236565",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14202"
+}

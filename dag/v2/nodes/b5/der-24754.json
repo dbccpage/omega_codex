@@ -1,0 +1,89 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/SmallMatrixFixtures.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.SmallMatrixFixtures",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_fixtures/SmallMatrixFixtures.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "8f979a9854c07a597cb01444f7bb0f6f4b0ab482dbdbcb7d8cd167c4a2a1e701",
+      "theorems": [
+        "swap_has_no_root"
+      ]
+    },
+    {
+      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a5ddf0f51df7eeb7b9729f399596645cef723d15a3ee56fbc0c5f45435180c09",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_09.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e945cc1b3da1883f7281611ce4785560eb199c0c710328dfe5762389a9106faa",
+      "kind": "local_disk",
+      "path": "code/rust/src/linear_algebra/src/semiring_matrix.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "impossibility",
+  "code": "INTAKE-RESULT-4754",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24754",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24754"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24754::extends_to::OWE-4754"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Boolean 2x2 swap matrix has no Boolean square root.",
+  "statement_sha256": "914eb3c4afa4d84dd8ba388ce71905fb59d12d329c9c7f1f89c25f8c8f4146ca",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "boolean-swap-matrix-has-no-square-root",
+      "role": "primary",
+      "statement_sha256": "914eb3c4afa4d84dd8ba388ce71905fb59d12d329c9c7f1f89c25f8c8f4146ca",
+      "system": "MSC2020"
+    },
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "boolean-swap-matrix-has-no-square-root",
+      "role": "secondary",
+      "statement_sha256": "914eb3c4afa4d84dd8ba388ce71905fb59d12d329c9c7f1f89c25f8c8f4146ca",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Squaring every Boolean two-by-two candidate excludes the swap matrix under the stated multiplication.",
+    "reviewed_statement_sha256": "914eb3c4afa4d84dd8ba388ce71905fb59d12d329c9c7f1f89c25f8c8f4146ca",
+    "slug": "boolean-swap-matrix-has-no-square-root",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Boolean 2x2 swap matrix has no Boolean square root"
+}

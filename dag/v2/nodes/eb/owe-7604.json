@@ -1,0 +1,75 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "37620971d9ac8734da38965c426373118726360c38b15cd2f6d290b0fdc5ecaa",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m6.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_snf_retirement_m6"
+    },
+    {
+      "content_sha256": "146388d5d0b731106b0198ad19d744be8ad02b7447be111e08c5ad2373e10a71",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/m6_package_tooling.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "28b36aab9faf7fb9d511057986bd09ff8a6c791adc6796761a7833334f7bf36f",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "SNF-M6-WIRE-ASSOC",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "snf_retirement_intake_2026_11_17"
+  ],
+  "id": "OWE-7604",
+  "incoming_edge_ids": [
+    "EDGE::DER-10055::motivates_bridge::OWE-7604",
+    "EDGE::OWE-7999::supplies_terms::OWE-7604"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The wiring module states sequential associativity: eval(seq(seq(A, B), C)) == eval(seq(A, seq(B, C))) == eval(seq(A, B, C)). The declaration does not discharge the obligation. No Lean module in this repo states it.",
+  "statement_sha256": "7277bfcee6c584b2990123ad6dea4060919467020faa71b76de8f906d143fb9d",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "sequential-wiring-associativity",
+      "role": "primary",
+      "statement_sha256": "7277bfcee6c584b2990123ad6dea4060919467020faa71b76de8f906d143fb9d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "sequential-wiring-associativity",
+      "role": "secondary",
+      "statement_sha256": "7277bfcee6c584b2990123ad6dea4060919467020faa71b76de8f906d143fb9d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The target compares two parenthesizations and the flat evaluation of three sequential stages.",
+    "reviewed_statement_sha256": "7277bfcee6c584b2990123ad6dea4060919467020faa71b76de8f906d143fb9d",
+    "slug": "sequential-wiring-associativity",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Open wiring obligation on sequential associativity"
+}

@@ -1,0 +1,236 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/OmegaCodex/Core.lean",
+      "kind": "lean_decl",
+      "module": "OmegaCodex.Core",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/omega_codex_core_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "cd502784359310a36602bf30de4063f223703ed93b23e6d303e917fa94fb7182",
+      "theorems": [
+        "vadd_comm",
+        "vsub_eq_neg_vsub",
+        "vsub_eq_vadd_vneg",
+        "vadd_vzero",
+        "vsub_vzero",
+        "vzero_vadd",
+        "vzero_vsub",
+        "vadd_self",
+        "vsub_self",
+        "vadd_vneg_self",
+        "vadd_vsub_self",
+        "vsub_vadd_vsub",
+        "vadd_vadd_right",
+        "vsub_vadd_right",
+        "vadd_vsub_right",
+        "vsub_vsub_right",
+        "vadd_vadd_vadd",
+        "vsub_vadd_vadd",
+        "vadd_vsub_vsub",
+        "vsub_vsub_vsub",
+        "vsmul_zero_cast",
+        "vsmul_succ",
+        "vsmul_neg",
+        "four_sq",
+        "cost_vzero",
+        "cost_head",
+        "decompose",
+        "disjoint_head_rest",
+        "supported_rest",
+        "weightedCount_congr",
+        "counting_cost_forced",
+        "weight_equal_along_relabeling",
+        "sector_bound",
+        "pairingOn_le_costOn",
+        "pairing_le_countCost",
+        "countCost_e1",
+        "countCost_e2",
+        "countCost_fplus",
+        "countCost_fminus",
+        "probeBound_fplus",
+        "probeBound_fminus",
+        "pr_correlators",
+        "pr_account_reaches_four",
+        "prob4_normalized",
+        "prob4_marginal_left",
+        "prob4_marginal_right",
+        "prob4_nonneg",
+        "basis_defect_four",
+        "comparison_changes_total",
+        "countCost_double",
+        "countCapacity_doubling",
+        "e1_independent_of_fminus",
+        "fminus_not_independent_of_e1",
+        "e1_certificate_family",
+        "fminus_certificate_unique",
+        "nonneg_pairs_self_dual",
+        "nonneg_pair_splits",
+        "axis_of_unit_cost",
+        "signed_permutation_of_counting_invariant",
+        "counting_symmetries_are_signed_permutations",
+        "iabs_of_nonneg",
+        "iabs_third_order_sum_zero",
+        "staging_bool_ext",
+        "nlSwapPair_involutive",
+        "nlSwap_involutive",
+        "nlSwapPair_neg",
+        "nlSwap_vneg",
+        "nlSwapPair_cost",
+        "nlSwap_countCost",
+        "nlSwap_not_additive",
+        "nlSwap_changes_counting_readout"
+      ]
+    },
+    {
+      "bound_sha256": "e14b1b6735494ca539d539fbcaf0a0a34d75f9b26046f9498ad126dc4fc927a0",
+      "crate": "checks_g06",
+      "file": "code/rust/src/checks/checks_g06/src/bin/check_omega_codex_seam.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_omega_codex_seam"
+    },
+    {
+      "bound_sha256": "d69a29eb3df9b309a2c60e727d031af266f14575dafb875beff04a234e339413",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/tests/test_one_way_of_seeing.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_one_way_of_seeing"
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/information.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_information"
+    },
+    {
+      "content_sha256": "ef9aec8777668dd13add434edf4552acc3da0c3b0738d47cdc78cf386161bc67",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/counting_account.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "e1b167c182679e81b7aeee2c2948845fe1b24039084d4f427a03f0912576b97b",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/one_way_of_seeing/02_glossary.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9b19d18f455ebb4e36ac2f017846f9131fd42eff4994529b45f49a17ca95d2d7",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/one_way_of_seeing/seam_slices.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "2202b124b2b989867332c45dcf14f33521ec447a93953fe129771e0d5c3e983b",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/one_way_of_seeing/03_master_chain.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "7f27589fd040e12cc033abb447095de1f9efeeb4bcadc3e6e414d8b67a9324df",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_83/evidence/04_module_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "df7aa67c33f943207a9b03765d21b70ec01da6c8d4b8a8ed5b0038ed5282e754",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_83_ows_core_counting_cost_account_independence_bookkeeping.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "OWS-CORE-COUNTING-COST-ACCOUNT-INDEPENDENCE-BOOKKEEPING",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S5_additive_cost_target"
+  ],
+  "id": "DER-83",
+  "incoming_edge_ids": [
+    "EDGE::DER-01::derives::DER-83",
+    "EDGE::DER-14::derives::DER-83",
+    "EDGE::DER-27::derives::DER-83",
+    "EDGE::DER-51::derives::DER-83",
+    "EDGE::OWE-01::supplies_terms::DER-83",
+    "EDGE::OWE-03::supplies_terms::DER-83"
+  ],
+  "layer": "8_ONE_WAY_OF_SEEING_SEAM",
+  "outgoing_edge_ids": [
+    "EDGE::DER-83::derives::DER-84",
+    "EDGE::DER-83::motivates_bridge::OWE-14",
+    "EDGE::DER-83::motivates_bridge::OWE-3152",
+    "EDGE::DER-83::motivates_bridge::OWE-3169",
+    "EDGE::DER-83::motivates_bridge::OWE-3264",
+    "EDGE::DER-83::motivates_bridge::OWE-3644",
+    "EDGE::DER-83::motivates_bridge::OWE-4960",
+    "EDGE::DER-83::motivates_bridge::OWE-6162"
+  ],
+  "research_map_refs": [
+    "N05",
+    "N06",
+    "N29",
+    "N30",
+    "OQ-07",
+    "RT-11"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean/OmegaCodex/Core.lean: on a declared repeat-free sector list, a cost that is disjoint-support additive, nonnegatively homogeneous, and sign-symmetric equals the counting cost with weights read off single cuts (counting_cost_forced, cost_head, decompose), and weights are equal along any cost-preserving relabeling (weight_equal_along_relabeling); a probe within the declared weights never reads more than the counting cost on a sector list (sector_bound, pairingOn_le_costOn) and on two sectors (pairing_le_countCost); the two-sector counting account with stagings (1, 0), (0, 1) and probes (1, 1), (1, -1) has correlators (1, 1, 1, -1), readout sum 4, basis defect +4, nonnegative normalized tables with both marginals 1/2 (pr_correlators, pr_account_reaches_four, basis_defect_four, prob4_nonneg, prob4_normalized, prob4_marginal_left, prob4_marginal_right), and its comparison changes the total cost pair-dependently (comparison_changes_total); (1, 0) is independent of (1, -1) for every rational multiple while the reverse fails at a = -1, b = 1, (1, 0) is read at full cost by the family (1, s) and (1, -1) by one probe only (e1_independent_of_fminus, fminus_not_independent_of_e1, e1_certificate_family, fminus_certificate_unique); nonnegative pairs are self-dual and split with zero pairing (nonneg_pairs_self_dual, nonneg_pair_splits); an additive, sign-respecting, cost-preserving map of the two-sector counting account sends the two unit stagings to one of the eight signed permutation pairs (signed_permutation_of_counting_invariant, counting_symmetries_are_signed_permutations); the counting cost doubles under the double map and the counting capacity scales by 4 (countCost_double, countCapacity_doubling); the third-order sum of iabs vanishes on nonnegative values (iabs_third_order_sum_zero). Declared: the sector list, the three cost laws, the probe bound, the readout prescription prob4.",
+  "statement_sha256": "4084daf7958c45f0240becb522152fd194540dd351c571435e6fb1d76f287e6a",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "46",
+      "key": "functional-analysis",
+      "label": "Functional analysis",
+      "review_slug": "sector-counting-cost-and-readout-controls",
+      "role": "primary",
+      "statement_sha256": "4084daf7958c45f0240becb522152fd194540dd351c571435e6fb1d76f287e6a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "sector-counting-cost-and-readout-controls",
+      "role": "secondary",
+      "statement_sha256": "4084daf7958c45f0240becb522152fd194540dd351c571435e6fb1d76f287e6a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "sector-counting-cost-and-readout-controls",
+      "role": "secondary",
+      "statement_sha256": "4084daf7958c45f0240becb522152fd194540dd351c571435e6fb1d76f287e6a",
+      "system": "PhySH"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Disjoint support, homogeneity and sign symmetry yield the weighted cost on the declared sector list. The finite probe tables, signed symmetries and scaling laws concern that cost.",
+    "reviewed_statement_sha256": "4084daf7958c45f0240becb522152fd194540dd351c571435e6fb1d76f287e6a",
+    "slug": "sector-counting-cost-and-readout-controls",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Counting Cost Forced on a Declared Sector List, Two-Sector Counting Account Reaching 4, One-Way Independence, Signed-Permutation Bookkeeping, and the Dual Bound on a Sector List"
+}

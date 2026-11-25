@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6261",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6261",
+  "incoming_edge_ids": [
+    "EDGE::DER-136::motivates_bridge::OWE-6261",
+    "EDGE::OWE-3000::supplies_terms::OWE-6261"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Reach root t -> Answered root -> AllPairsDemanded t -> Fixpoint t; Fixpoint excludes collapsed pairs; converse false (closed_F node 3). Legacy source: research/reachable/lean/Reachable.lean:reach_allPairsDemanded_fixpoint. Listed in the legacy claim map legacy_2026-11-09/L57-research-17.map.json as L57-research-17/allpairs-fixpoint; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "7fc3dc864e06dbf3b7d25bd4498019419e60a17b8993bc03a7f4b34f254b2909",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "all-demanded-pairs-reachable-answered-regime-is-fixpoint",
+      "role": "primary",
+      "statement_sha256": "7fc3dc864e06dbf3b7d25bd4498019419e60a17b8993bc03a7f4b34f254b2909",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "all-demanded-pairs-reachable-answered-regime-is-fixpoint",
+      "role": "secondary",
+      "statement_sha256": "7fc3dc864e06dbf3b7d25bd4498019419e60a17b8993bc03a7f4b34f254b2909",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Reachability from an answered root and coverage of all pairs supply the fixed-point result. The quoted node tests the reverse implication.",
+    "reviewed_statement_sha256": "7fc3dc864e06dbf3b7d25bd4498019419e60a17b8993bc03a7f4b34f254b2909",
+    "slug": "all-demanded-pairs-reachable-answered-regime-is-fixpoint",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Reach root t -> Answered root -> AllPairsDemanded t -> Fixpoint t; Fixpoint excludes collapsed pairs; …"
+}

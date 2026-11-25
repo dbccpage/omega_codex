@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::IMG-01::extends_to::IMG-07",
+  "edge_terms_docs": [],
+  "from_id": "IMG-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Higher simplicial cocycles and holonomy extend to finite lattice gauge sectors.",
+  "note_sha256": "ab2159bb368f2a8d4c319e2e466b87fb362e782b36f9c4a4b5b71911883de316",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-07"
+}

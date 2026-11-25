@@ -1,0 +1,82 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "233f3b3d3c5d932c3c06ec1c1b8a4ad6a3111c1dff063d01d3e714eb774426eb",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/tests/test_owe12_cost_replay.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_owe12_cost_replay"
+    },
+    {
+      "content_sha256": "2de09c9daf6d3a9c9416d9201ffc00341f20caaacf738e674b983532f33a4234",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6b34681e89924a11aaa68efd4da2bb0dc094c9c666aa738a3f72dcd9792dd421",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py",
+      "role": "legacy_audit_script_archived"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "OQ-08-LEGACY-REPRESENTED-HORIZON-BRIDGE",
+  "defines_terms": [
+    "wdp_ch01_d03_full_represented_world_bridge_terms"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "wdp_ch01_d03_full_represented_world_bridge_terms"
+  ],
+  "id": "OWE-12",
+  "incoming_edge_ids": [
+    "EDGE::DER-09::motivates_bridge::OWE-12",
+    "EDGE::DER-28::motivates_bridge::OWE-12",
+    "EDGE::DER-56::motivates_bridge::OWE-12",
+    "EDGE::DER-57::motivates_bridge::OWE-12"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-12::supplies_terms::DER-12"
+  ],
+  "research_map_refs": [
+    "N17",
+    "OQ-08"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/InternalMetatheory.lean (DER-19 and DER-28), lean4/WitnessedDifference/BridgeObligationReductions.lean (DER-56), and lean4/AdmissionReplay.lean (DER-33), adapted 5-gate FullWDPWorld commutes with Represented.replay at c_adm = c_ret = 0, singleton-view embedHWorld commutes iff v notin hw.views, increaseB = true, and licensed = true, multi-locus view carrier boundedness decomposes into singleton loci (multi_locus_view_bounded_iff_all_singleton_loci), positive auxiliary costs (cSup, cAdm, cRet) reduce to event-only admissibility under budget compensation (positive_cost_budget_compensation_iff), the 4-Pool Multi-Ledger world transition model (step_multi_ledger_wdp_world) commutes step-for-step with step_represented_world under positive event cost (cEv > 0) and funded auxiliary pools, and the synchronized auxiliary pool replenishment protocol (step_replenished_multi_ledger_wdp_world, replay_replenished_multi_ledger_commutes) bridges arbitrary-length traces from zero initial auxiliary pools while multi-locus mark refinement bridges singleton-to-multi-locus views when internal pairs are unrequested (multi_locus_mark_refinement_protocol_and_obstruction). Conversely, unreplenished auxiliary pool monotonicity (unreplenished_aux_pools_monotone_and_exhaustion_boundary), constituent singleton dominance blocking post-singleton multi-locus augmentation (increaseB_false_of_constituent_singletons_present), internal co-membership collapse (multi_locus_co_membership_collapses_pair), and zero-event-cost (cEv = 0) degeneracy remain irreducible admissions keeping OWE-12 OWED.",
+  "statement_sha256": "f528df551d541287cf2c647e9b57d061e432ebbaa1f6d4246bcd49dbba93d41f",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "represented-horizon-replay-comparison",
+      "role": "primary",
+      "statement_sha256": "f528df551d541287cf2c647e9b57d061e432ebbaa1f6d4246bcd49dbba93d41f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "represented-horizon-replay-comparison",
+      "role": "secondary",
+      "statement_sha256": "f528df551d541287cf2c647e9b57d061e432ebbaa1f6d4246bcd49dbba93d41f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The claimed step commutation is on named resource and view conditions. The pinned prose and Lean routes still have distinct limits.",
+    "reviewed_statement_sha256": "f528df551d541287cf2c647e9b57d061e432ebbaa1f6d4246bcd49dbba93d41f",
+    "slug": "represented-horizon-replay-comparison",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Source-Level Bridge Between Prose WDP-CH01-D03 and Pinned Legacy Represented/Horizon (OQ-08)"
+}

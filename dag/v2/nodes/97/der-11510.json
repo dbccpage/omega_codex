@@ -1,0 +1,153 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/PhaseKernels/RootOrderAllModuli.lean",
+      "kind": "lean_decl",
+      "module": "PhaseKernels.RootOrderAllModuli",
+      "receipt_path": "dag/derivations/10_finite_qm_core/phase_kernels/root_order_all_moduli/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "08f8205c5c16593b6d1cda40c4d3384558923a3c9e21dc6cf6f6cc81b2b4fd02",
+      "theorems": [
+        "pow_eq_one_iff_dvd",
+        "neg_neg_S",
+        "neg_zero_S",
+        "sq_eq_one_dichotomy",
+        "n2_mass_keeping_iff_order_four",
+        "n2_self_compose_diag_zero",
+        "choose_zero_right",
+        "choose_gt",
+        "choose_self",
+        "succ_mul_choose",
+        "prime_dvd_choose_p",
+        "prime_not_dvd_choose_lt",
+        "sumTo_add",
+        "natMulK_zero",
+        "natMulK_one",
+        "natMulK_succ",
+        "natMulK_add_nat",
+        "natMulK_add_val",
+        "natMulK_neg",
+        "natMulK_eq_mul_one",
+        "natMulK_dvd_zero",
+        "natMulK_not_dvd_ne_zero",
+        "fdiffIter_add_order",
+        "const_of_fdiff_zero",
+        "fdiffIter_const_zero",
+        "fdiffIter_binom",
+        "fdiffIter_p_periodic_zero",
+        "char_p_choose_pred_sign",
+        "fdiffIter_pred_eq_sum",
+        "fdiffIter_mul",
+        "sumTo_single_index",
+        "reciprocal_shift_rigidity",
+        "stripPrime_spec",
+        "ringHom_sumTo",
+        "ringHom_pow",
+        "prime_to_p_eliminated",
+        "list_sum_nonneg_of",
+        "list_sum_eq_zero_of",
+        "coset_quotient_single_spike",
+        "odd_prime_cyclic_product_pins_subgroup",
+        "odd_prime_quadratic_realizes_every_multiple",
+        "n4_even_modulus_rival"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "63693cc1067414a1a42625aa2def8140d9ac61af5610a6ad2751c94a3eb76fa9",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_phase_kernels_m5_extensions.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_phase_kernels_m5_extensions"
+    },
+    {
+      "content_sha256": "6b3267b039a4619f04ea5fbf0120963e1df2f8d686a7cfc04b292020ca3ecb1c",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/phase_kernels/root_order_all_moduli.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "bfe4560aea2eb163f0cd3cad92a0a115951f68ce2128d426dbdbbd536e31c42c",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_finite_qm_core/phase_kernels/der_11510_schrodinger_extensions.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "PHASE-KERNELS-ROOT-ORDER-FORCED-ALL-MODULI",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-11510",
+  "incoming_edge_ids": [
+    "EDGE::DER-11500::derives::DER-11510",
+    "EDGE::OWE-01::supplies_terms::DER-11510"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "outgoing_edge_ids": [
+    "EDGE::DER-11510::derives::DER-11517",
+    "EDGE::DER-11510::derives::DER-11518",
+    "EDGE::DER-11510::extends_to::OWE-9501"
+  ],
+  "research_map_refs": [
+    "N20",
+    "N23"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/PhaseKernels/RootOrderAllModuli.lean, discharges OWE-9501 across all moduli M >= 1: at N = 2 over any domain with 1 + 1 != 0, [0, c1] keeps mass iff 4 | M and c1 in {M/4, 3M/4} with zero K^2 diagonal (n2_mass_keeping_iff_order_four, n2_self_compose_diag_zero); at odd prime p, Newton forward differences in characteristic p (reciprocal_shift_rigidity), prime-to-p elimination (prime_to_p_eliminated), coset single-spike quotienting (coset_quotient_single_spike), and odd-prime cyclic telescoping (odd_prime_cyclic_product_pins_subgroup) force p | M and restrict z^(c(x)) to the exact-order-p subgroup; at N = 4, [0, 0, 0, q] keeps mass at every even modulus M = 2 q including odd q where 4 does not divide M (n4_even_modulus_rival).",
+  "statement_sha256": "5f76aa30dcd996a4c67851981f5e05b183386b6baae23298b2c6b7671c1f55b2",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "phase-root-order-classification-at-two-and-odd-prime-sites",
+      "role": "primary",
+      "statement_sha256": "5f76aa30dcd996a4c67851981f5e05b183386b6baae23298b2c6b7671c1f55b2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "43",
+      "key": "harmonic-analysis",
+      "label": "Abstract harmonic analysis",
+      "review_slug": "phase-root-order-classification-at-two-and-odd-prime-sites",
+      "role": "secondary",
+      "statement_sha256": "5f76aa30dcd996a4c67851981f5e05b183386b6baae23298b2c6b7671c1f55b2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "phase-root-order-classification-at-two-and-odd-prime-sites",
+      "role": "secondary",
+      "statement_sha256": "5f76aa30dcd996a4c67851981f5e05b183386b6baae23298b2c6b7671c1f55b2",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two-site condition forces the order-four subgroup. At odd prime sites the root modulus must admit the order-p subgroup and the phases lie there. The four-site rival is separate.",
+    "reviewed_statement_sha256": "5f76aa30dcd996a4c67851981f5e05b183386b6baae23298b2c6b7671c1f55b2",
+    "slug": "phase-root-order-classification-at-two-and-odd-prime-sites",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Phase-Kernel Root-Order Divisibility and Subgroup Reduction Across All Moduli M >= 1 at N = 2 and Odd Prime N, with N = 4 Even-Modulus Rival"
+}

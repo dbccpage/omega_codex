@@ -1,0 +1,98 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/GradeTwo/RecoveredContracts.lean",
+      "kind": "lean_decl",
+      "module": "GradeTwo.RecoveredContracts",
+      "receipt_path": "dag/derivations/integration/grade2_agent2/RecoveredContracts.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "5d190b842d34a50636715f3d112b5a6c37c964a06f4e1a3ca4eded4ecc0f3a61",
+      "theorems": [
+        "receipt_order_excludes_cycles",
+        "wrong_parent_refuses",
+        "open_writer_blocks",
+        "receipt_replay_example"
+      ]
+    },
+    {
+      "content_sha256": "25233ca43c350b1fe0b0c8b7c1407d71e78ca67ec46ca4779c96dc8d5cb9767a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent2/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d461b927661a331002b2a959844b196e79d8eafcbd726208452f0b778d8e7578",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent2/contracts.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4de52909ab68f9286cd4b2e35c0106657d50a1c6d14d0d4bfcf31ccb764e4983",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent2/legacy-fixtures.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-6123",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-26123",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-26123"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-26123::extends_to::OWE-6123"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Schedule replay excludes foreign reads and writes against an open last writer. The receipt order covers committed transactions, respects conflicts and binds both state digests. A strict receipt order excludes cycles.",
+  "statement_sha256": "27f080eeaa0e46f585a0fbe81c4fa84e0238b0ca05e035bddc1469a0fad7f723",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68P15",
+      "key": "databases",
+      "label": "Database theory",
+      "review_slug": "conflict-ordered-schedule-replay-and-state-digest-binding",
+      "role": "primary",
+      "statement_sha256": "27f080eeaa0e46f585a0fbe81c4fa84e0238b0ca05e035bddc1469a0fad7f723",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "conflict-ordered-schedule-replay-and-state-digest-binding",
+      "role": "secondary",
+      "statement_sha256": "27f080eeaa0e46f585a0fbe81c4fa84e0238b0ca05e035bddc1469a0fad7f723",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The replay excludes foreign access against an open last writer. Strict conflict-respecting receipt order rules out cycles and binds the before and after states.",
+    "reviewed_statement_sha256": "27f080eeaa0e46f585a0fbe81c4fa84e0238b0ca05e035bddc1469a0fad7f723",
+    "slug": "conflict-ordered-schedule-replay-and-state-digest-binding",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Schedule replay: no touching a key whose last writer is open; committed conflict graph acyclic; receipts …"
+}

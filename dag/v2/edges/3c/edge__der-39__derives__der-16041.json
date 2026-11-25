@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-39::derives::DER-16041",
+  "edge_terms_docs": [],
+  "from_id": "DER-39",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports WitnessedDifference.BehavioralQuotient in WitnessedDifference.MarkedGraphBounds.",
+  "note_sha256": "0299c6bb8e1c295794ac2ef66efde76c9c65b63c857e79c8a1ff1d40391f94e2",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-16041"
+}

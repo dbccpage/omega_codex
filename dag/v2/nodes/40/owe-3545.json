@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "1fb511a31f0d3613ed5a07e4373faddc25de58f9c8c015f89db48ca27583e8dc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/2026-11-06-route-reconciliation.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3545",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3545",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-3545",
+    "EDGE::TFQ-0664::motivates_bridge::OWE-3545"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Native-future retention: raw equality is the coarsest sufficient report on a 29,771-state two-edit domain; TFQ-0664 lacks the census. Read in dag/derivations/integration/source_reviews/2026-11-06-route-reconciliation.md (sha256 1fb511a31f0d), route table. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "3221a38ce5b3ab76fb38b997ebdea17928939cc9896b57a934b8182ec5bf6097",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "raw-state-equality-coarsest-retention-on-two-edit-domain",
+      "role": "primary",
+      "statement_sha256": "3221a38ce5b3ab76fb38b997ebdea17928939cc9896b57a934b8182ec5bf6097",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "raw-state-equality-coarsest-retention-on-two-edit-domain",
+      "role": "secondary",
+      "statement_sha256": "3221a38ce5b3ab76fb38b997ebdea17928939cc9896b57a934b8182ec5bf6097",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "raw-state-equality-coarsest-retention-on-two-edit-domain",
+      "role": "secondary",
+      "statement_sha256": "3221a38ce5b3ab76fb38b997ebdea17928939cc9896b57a934b8182ec5bf6097",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The future-sufficiency comparison fixes a 29771-state domain with the specified protected offers, continuation menu and prices.",
+    "reviewed_statement_sha256": "3221a38ce5b3ab76fb38b997ebdea17928939cc9896b57a934b8182ec5bf6097",
+    "slug": "raw-state-equality-coarsest-retention-on-two-edit-domain",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Native-future retention: raw equality is the coarsest sufficient report on a 29,771-state two-edit domain; …"
+}

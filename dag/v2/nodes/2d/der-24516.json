@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/FiniteFixturesA.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.FiniteFixturesA",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/FiniteFixturesA.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d27df32f7636d2acb173047c7033711a592b194ac1ad1cc5155c921647159428",
+      "theorems": [
+        "ConfirmedRunsVerdicts"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d151206b36880c405741a02efc03cbe52dea99743bb1d3bc7ab2b7535e5750ba",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/ConfirmedRuns.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "INTAKE-RESULT-4516",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24516",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24516"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24516::extends_to::OWE-4516"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recursion f(0)=1, f(n+1)=f(n)+2 with a strictly decreasing measure yields f(3)=7, recomputed externally; a self-confirming run is rejected.",
+  "statement_sha256": "3610668f1dc02ad4b4285742a8d38aaaabaf258730cc97c1070f41c6f5ac5661",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "measured-recursion-and-independent-replay",
+      "role": "primary",
+      "statement_sha256": "3610668f1dc02ad4b4285742a8d38aaaabaf258730cc97c1070f41c6f5ac5661",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "measured-recursion-and-independent-replay",
+      "role": "secondary",
+      "statement_sha256": "3610668f1dc02ad4b4285742a8d38aaaabaf258730cc97c1070f41c6f5ac5661",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The replay computes the third value of the supplied recursion under a decreasing measure and rejects a self-confirming run.",
+    "reviewed_statement_sha256": "3610668f1dc02ad4b4285742a8d38aaaabaf258730cc97c1070f41c6f5ac5661",
+    "slug": "measured-recursion-and-independent-replay",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Recursion f(0)=1, f(n+1)=f(n)+2 with a strictly decreasing measure yields f(3)=7, recomputed externally; a self-confirming run is rejected"
+}

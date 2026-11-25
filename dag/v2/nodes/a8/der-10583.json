@@ -1,0 +1,140 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Source/ReplayDeceptionCorrection.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Source.ReplayDeceptionCorrection",
+      "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/replay_deception_correction_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "629e3b767646e479d836d304cd00caa71d2f626aac01b85c9b9ee98679e91b6a",
+      "theorems": [
+        "manifest_partition",
+        "manifest_iff",
+        "hit_iff",
+        "classification_total",
+        "overlap_refutes_separation",
+        "example_separated",
+        "four_reachable",
+        "remainder_reachable",
+        "weakening_creates_tie",
+        "replay_exact",
+        "checkpoint_retained",
+        "blocked_and_correction_count",
+        "redisplay_keeps_log",
+        "overwrite_loses_checkpoint",
+        "promotion_iff",
+        "repeated_receipts_do_not_promote",
+        "true_without_support",
+        "breach_needs_logged_duty",
+        "later_entries_no_earlier_breach",
+        "rule_index_cannot_be_erased",
+        "missing_receipt_logged",
+        "storage_preserves_mandate",
+        "pass_without_mandate",
+        "scope_split"
+      ]
+    },
+    {
+      "bound_sha256": "1dd27a9623b0ac249cc42943bdaf70f6017bd5bd31abdb68e1868d9254491421",
+      "crate": "inquiry-boundary",
+      "file": "code/rust/src/cognitive_warfare/tests/m32_replay_deception_correction.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:m32_replay_deception_correction"
+    },
+    {
+      "content_sha256": "819bcf7e4e772e650f7522f1f0da53bf82bc7f92e7b18a7fd78be077d5fde4d4",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10583_replay_deception_correction.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4f2eda58255a93fbddc5ba1f4a2238c5cb01dd5c1ef8ed05ff1dbf856ffc27e6",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/astra_DER-10583_audit.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "955ea13ce4ad0b2964cb10b3537e794037e599c0bed57e98c51464b30d7a71e1",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-DEC-01/manuscript.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4bc1c48eadc594c54872519c4f9bec7425c8fe91442592ad8205561c4c9c21c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "CW-M32-REPLAY-DEC",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10583",
+  "incoming_edge_ids": [
+    "EDGE::DER-10525::motivates_bridge::DER-10583",
+    "EDGE::OWE-01::supplies_terms::DER-10583"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For the 2026-11-15 observer-context run, CognitiveWarfare.Source.ReplayDeceptionCorrection specifies the exact N-DEC-01 through N-DEC-15 and U-DEC-01 through U-DEC-15 manifest (90 files) and formalizes partial-mask separation, ordered checkpoint retention versus overwrite, fresh-receipt promotion, state-time obligations, rule-indexed validity, and storage without new mandate authority across 24 theorems. code/rust/src/cognitive_warfare/tests/m32_replay_deception_correction.rs reads the 90 copies, checks directory and leaf sets, byte lengths, SHA-256 digests, manuscript markers, JSON roles and mechanisms, and selected positive and negative witnesses. The edition binary replay_observer_context.rs has a separate target; this test neither runs it nor replaces DER-10525. The paper 009 to 014 warrant numerals stay at DER-10525.",
+  "statement_sha256": "b694d2178287bbac32007851a4996a456cbe203d02c57e4923b7017054be64e8",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "checkpoint-and-receipt-replay-custody-with-selected-controls",
+      "role": "primary",
+      "statement_sha256": "b694d2178287bbac32007851a4996a456cbe203d02c57e4923b7017054be64e8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "checkpoint-and-receipt-replay-custody-with-selected-controls",
+      "role": "secondary",
+      "statement_sha256": "b694d2178287bbac32007851a4996a456cbe203d02c57e4923b7017054be64e8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "checkpoint-and-receipt-replay-custody-with-selected-controls",
+      "role": "secondary",
+      "statement_sha256": "b694d2178287bbac32007851a4996a456cbe203d02c57e4923b7017054be64e8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The registered manifest binds ninety files. Selected formal controls check partial reports, checkpoint retention, rule-indexed validity and changes in the evidence terms.",
+    "reviewed_statement_sha256": "b694d2178287bbac32007851a4996a456cbe203d02c57e4923b7017054be64e8",
+    "slug": "checkpoint-and-receipt-replay-custody-with-selected-controls",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Deception-correction replay: 90 host byte pins and finite checks"
+}

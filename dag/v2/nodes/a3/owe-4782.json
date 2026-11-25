@@ -1,0 +1,62 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "0f7f4b4f866bfc70c2cc00866ce020fda63ffc0e6a849e9a3321320b923d893c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_01_anom_tests_a.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4782",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4782",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4782"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4782::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Piecewise-linear circle Riemann error 2/(3L^2) Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_01_anom_tests_a.md (sha256 0f7f4b4f866b), circle row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "894c38112a1365783b333fe35086aefc2ca205787170cbcb3888ed8c8085e6a8",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "65",
+      "key": "numerical-analysis",
+      "label": "Numerical analysis",
+      "review_slug": "triangle-profile-circle-quadrature-error",
+      "role": "primary",
+      "statement_sha256": "894c38112a1365783b333fe35086aefc2ca205787170cbcb3888ed8c8085e6a8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26",
+      "key": "real-analysis",
+      "label": "Real functions",
+      "review_slug": "triangle-profile-circle-quadrature-error",
+      "role": "secondary",
+      "statement_sha256": "894c38112a1365783b333fe35086aefc2ca205787170cbcb3888ed8c8085e6a8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The coefficient two thirds belongs to the squared triangle profile at the specified mesh sizes.",
+    "reviewed_statement_sha256": "894c38112a1365783b333fe35086aefc2ca205787170cbcb3888ed8c8085e6a8",
+    "slug": "triangle-profile-circle-quadrature-error",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Piecewise-linear circle Riemann error 2/(3L^2)"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0683::extends_to::DER-198",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0683",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "sits beside single-plaquette quaternion conjugation invariance; here open walks with two distinct ends; cited, not imported.",
+  "note_sha256": "c1f236a1d9738d4a23411241c96837aee535c3936309c0c6fd79ba8cec38ce83",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-198"
+}

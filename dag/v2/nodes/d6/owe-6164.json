@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6164",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6164",
+  "incoming_edge_ids": [
+    "EDGE::DER-36164::extends_to::OWE-6164",
+    "EDGE::DER-40::motivates_bridge::OWE-6164",
+    "EDGE::OWE-3000::supplies_terms::OWE-6164"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-36164. Recovered claim (low value): If countOn p false ≠ countOn p true then no q with q ~ map not p (List.Perm) equals p: side exchange is in no automorphism; shown over every permutation. Legacy source: research/boundary_seed/lean/BoundarySeed/Challenge3.lean:countOn_perm,countOn_map_not,reflect_not_undone_by_renaming,retainedPlus_reflection_is_not_an_automorphism. Listed in the legacy claim map legacy_2026-11-09/L57-research-02.map.json as L57-research-02/unequal-count-obstruction; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "a91a831ef3524d754e882b4219ae73b8145cde83c4b508bb04db403db57a9dfa",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "unequal-boolean-side-counts-preclude-reflection-automorphism",
+      "role": "primary",
+      "statement_sha256": "a91a831ef3524d754e882b4219ae73b8145cde83c4b508bb04db403db57a9dfa",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "unequal-boolean-side-counts-preclude-reflection-automorphism",
+      "role": "secondary",
+      "statement_sha256": "a91a831ef3524d754e882b4219ae73b8145cde83c4b508bb04db403db57a9dfa",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-36164",
+      "edge_note_sha256": "b0f872b4f672bee837811f8ee9a8bb826a5974d21022e899a176d958292f1d1b",
+      "statement_sha256": "34f8e959d91f409790a8c2c978b4e744d966db26803df495bbc6d6066f2cca86"
+    },
+    "rationale": "Reflection swaps the two side counts. Permuting the reflected list preserves the swapped counts and cannot restore the original unequal counts.",
+    "reviewed_statement_sha256": "a91a831ef3524d754e882b4219ae73b8145cde83c4b508bb04db403db57a9dfa",
+    "slug": "unequal-boolean-side-counts-preclude-reflection-automorphism",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "If countOn p false ≠ countOn p true then no q with q ~ map not p (List.Perm) equals p: side exchange is in …"
+}

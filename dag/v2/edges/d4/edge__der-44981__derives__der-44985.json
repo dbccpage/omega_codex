@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-44981::derives::DER-44985",
+  "edge_terms_docs": [],
+  "from_id": "DER-44981",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Equips OProg and diagOracle with exact output-length run charge (oOutLenModel diagOracle) to separate admitted grammar from run charge.",
+  "note_sha256": "2841006af7f5c6c7d8ab6f3f552176abc91908cc2337901458f54085f637c45f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-44985"
+}

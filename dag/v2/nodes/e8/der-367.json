@@ -1,0 +1,105 @@
+{
+  "artifacts": [
+    {
+      "file": "lean4/WitnessedDifference/WolandFinalCandidate.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.WolandFinalCandidate",
+      "receipt_path": "dag/derivations/06_wdp/woland_final_candidate/evidence/lean_receipts/woland_final_candidate_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d614bc3e24a6ce413b0285f25ad2c7bba100862cf4012c50a98c9de7701a93ce",
+      "theorems": [
+        "no_exact_recheck_decoder",
+        "sound_recheck_decoder_cannot_pass",
+        "decode_granted",
+        "decode_withheld"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "956b1c76e6d50a63bc63aed79bf3399b4a733aa9bd63885fab0285bb9a242b10",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/tests/test_woland_final_candidate.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_woland_final_candidate"
+    },
+    {
+      "content_sha256": "c988a39836e7974c549847c33d3b124c9af03a83a9d3c3ac3a30f255e7bb4929",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/woland_final_candidate/evidence/rust_verification.json",
+      "role": "rust_verification_receipt"
+    },
+    {
+      "content_sha256": "559de04582c93a0ea37861fccc61a36c3f4162ad50b191d6b7ea0417bdfcca98",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/woland_final_candidate/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c988a39836e7974c549847c33d3b124c9af03a83a9d3c3ac3a30f255e7bb4929",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/woland_final_candidate/evidence/rust_verification.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "WOLAND-FINAL-CANDIDATE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-367",
+  "incoming_edge_ids": [
+    "EDGE::DER-153::derives::DER-367",
+    "EDGE::OWE-01::supplies_terms::DER-367"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-367::derives::DER-368"
+  ],
+  "research_map_refs": [
+    "N14"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Fix a completed, correctly bound host recheck that exited zero on one checked manifest. Two endings expose the same recheck report. One retains that manifest and the other has a different final manifest. No deterministic decoder of the recheck report is exact on both endings. Any report-only decoder that avoids a false pass must withhold CHECK_PASSED on both. A host-custodied observation of manifest equality makes the verdict exact: matching manifests give CHECK_PASSED and differing manifests give OPEN_RESIDUAL with CHECK_NOT_ON_FINAL_CANDIDATE. With the observation withheld, the model leaves both endings open with the comparison unobserved. All four Lean theorems have empty axiom dependencies. The Rust fixture passes all four combinations.",
+  "statement_sha256": "bdc4118fce6182ad3e9b7eec2d0b849f9672dfa7d4f50c303f78b659c4c2ea98",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "same-recheck-report-with-different-final-manifests",
+      "role": "primary",
+      "statement_sha256": "bdc4118fce6182ad3e9b7eec2d0b849f9672dfa7d4f50c303f78b659c4c2ea98",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "same-recheck-report-with-different-final-manifests",
+      "role": "secondary",
+      "statement_sha256": "bdc4118fce6182ad3e9b7eec2d0b849f9672dfa7d4f50c303f78b659c4c2ea98",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Two endings share the recheck report and differ in whether it applies to the final candidate. A supplied manifest comparison restores the verdict distinction.",
+    "reviewed_statement_sha256": "bdc4118fce6182ad3e9b7eec2d0b849f9672dfa7d4f50c303f78b659c4c2ea98",
+    "slug": "same-recheck-report-with-different-final-manifests",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Woland final-candidate verdict refinement"
+}

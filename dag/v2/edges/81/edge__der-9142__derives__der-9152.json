@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9142::derives::DER-9152",
+  "edge_terms_docs": [],
+  "from_id": "DER-9142",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Uses exact finite normalization.",
+  "note_sha256": "d91380e8300c25e31dc3e48bc877425d8924f0be23d9297c5041d5f3fe07ecf1",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9152"
+}

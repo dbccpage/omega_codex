@@ -1,0 +1,89 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/FiniteGraphs.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.FiniteGraphs",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_fixtures/FiniteGraphs.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "61ba750b18bdb2c0742f587a9b36f04015897cd65abe5b7b63babde13f8c18b2",
+      "theorems": [
+        "diamond_trees"
+      ]
+    },
+    {
+      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d420865fda68a669c0662db93e16e9df6084bb017b4697d7aa75940ee61156a5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_14.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "46b8074f543fb3330a853532b096511ca8749020fe87cad5f26978ef5fc1b81a",
+      "kind": "local_disk",
+      "path": "code/rust/src/qed/src/campaigns/dressed_qed.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "finite-census",
+  "code": "INTAKE-RESULT-4769",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24769",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24769"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24769::extends_to::OWE-4769"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Diamond graph has 8 spanning trees.",
+  "statement_sha256": "eba46a9947c84e4b5d82a039df198b9ea7cc8021b383efaccc7b6e9d066dba86",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "05C05",
+      "key": "graph-trees",
+      "label": "Trees",
+      "review_slug": "diamond-spanning-tree-count",
+      "role": "primary",
+      "statement_sha256": "eba46a9947c84e4b5d82a039df198b9ea7cc8021b383efaccc7b6e9d066dba86",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "diamond-spanning-tree-count",
+      "role": "secondary",
+      "statement_sha256": "eba46a9947c84e4b5d82a039df198b9ea7cc8021b383efaccc7b6e9d066dba86",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The diamond fixture has eight spanning trees.",
+    "reviewed_statement_sha256": "eba46a9947c84e4b5d82a039df198b9ea7cc8021b383efaccc7b6e9d066dba86",
+    "slug": "diamond-spanning-tree-count",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Diamond graph has 8 spanning trees"
+}

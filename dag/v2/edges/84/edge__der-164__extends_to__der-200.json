@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-164::extends_to::DER-200",
+  "edge_terms_docs": [],
+  "from_id": "DER-164",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "sits beside the three-party contextual-fraction and negative-mass optima without importing them; adds the L1 repair distance on the CHSH isotropic line; CF and N_min along the line stay open (negative mass only bounded below, attained at v = 1).",
+  "note_sha256": "8bebd68b45245e8a6486ed54ce6b16c47f5ffcc58aa3a4971431a756bb05d58e",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-200"
+}

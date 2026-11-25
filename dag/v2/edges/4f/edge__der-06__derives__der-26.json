@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-06::derives::DER-26",
+  "edge_terms_docs": [],
+  "from_id": "DER-06",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Minimal separation regime hierarchy frames multi-round retention capacity and adaptive radius separation.",
+  "note_sha256": "9b1412e24838457e31ba250e3eb8e7d5d2455b3f23d547305371bf8d9b698d66",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-26"
+}

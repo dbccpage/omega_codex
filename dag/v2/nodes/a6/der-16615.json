@@ -1,0 +1,127 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/ThreeValuedSemantics.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.ThreeValuedSemantics",
+      "receipt_path": "dag/derivations/integration/next_thousand/ThreeValuedSemantics.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "374ccf5c4071203cd947584930b999ed0dd8f1275fea25783360a149d07f0083",
+      "theorems": [
+        "truth_val_le_refl",
+        "truth_val_le_trans",
+        "truth_val_le_antisymm",
+        "truth_val_meet_comm",
+        "truth_val_meet_assoc",
+        "truth_val_join_comm",
+        "truth_val_join_assoc",
+        "heyting_imp_self",
+        "heyting_modus_ponens",
+        "heyting_neg_refusal",
+        "constructive_non_contradiction",
+        "constructive_lem_fails",
+        "meet_eq_one_iff",
+        "join_eq_one_of_left",
+        "join_eq_one_of_right",
+        "neg_eq_one_iff",
+        "satisfaction_compositional_conj",
+        "satisfaction_compositional_disj",
+        "satisfaction_compositional_neg",
+        "satisfaction_modus_ponens",
+        "satisfaction_refuses_contradiction",
+        "iso_data_inj",
+        "translation_commutes_term",
+        "extendAssign_comm_transport",
+        "foldMeetDom_comm_transport",
+        "foldJoinDom_comm_transport",
+        "translation_commutes_formula",
+        "translation_commutes_satisfaction",
+        "intervention_apply_empty",
+        "intervention_discriminates_reference",
+        "empty_intervention_cannot_discriminate"
+      ]
+    },
+    {
+      "content_sha256": "484d7f9417aaed029f380066d4686ec69af7ccb7ec93e90971227e90e943393a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "FINITE-RECOVERY-16615",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16615",
+  "incoming_edge_ids": [
+    "EDGE::DER-90::derives::DER-16615",
+    "EDGE::OWE-01::supplies_terms::DER-16615"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16615::extends_to::OWE-3714",
+    "EDGE::DER-16615::extends_to::OWE-3715",
+    "EDGE::DER-16615::extends_to::OWE-3716",
+    "EDGE::DER-16615::extends_to::OWE-3717",
+    "EDGE::DER-16615::extends_to::OWE-6311"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The chain zero, half, one carries the given meet, join and Heyting implication. Satisfaction composes through conjunction, disjunction, negation and modus ponens. Renaming through a model isomorphism transports satisfaction. A listed intervention changing evaluation witnesses empirical reference in the model. The empty intervention preserves evaluation.",
+  "statement_sha256": "f7c32220f82a0b5cd371baa4648cb0d36a36d7cd05afa19537b0e24523884d31",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "three-valued-heyting-satisfaction-and-intervention",
+      "role": "primary",
+      "statement_sha256": "f7c32220f82a0b5cd371baa4648cb0d36a36d7cd05afa19537b0e24523884d31",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03C",
+      "key": "model-theory",
+      "label": "Model theory",
+      "review_slug": "three-valued-heyting-satisfaction-and-intervention",
+      "role": "secondary",
+      "statement_sha256": "f7c32220f82a0b5cd371baa4648cb0d36a36d7cd05afa19537b0e24523884d31",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "three-valued-heyting-satisfaction-and-intervention",
+      "role": "secondary",
+      "statement_sha256": "f7c32220f82a0b5cd371baa4648cb0d36a36d7cd05afa19537b0e24523884d31",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied three-element chain gives logical operations, transports evaluation along model isomorphisms and identifies which interventions change a stated value.",
+    "reviewed_statement_sha256": "f7c32220f82a0b5cd371baa4648cb0d36a36d7cd05afa19537b0e24523884d31",
+    "slug": "three-valued-heyting-satisfaction-and-intervention",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Three-valued satisfaction, transport and intervention"
+}

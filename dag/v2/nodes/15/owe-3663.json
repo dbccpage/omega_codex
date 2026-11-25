@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c3bf8e4289dffb427fea0b4c12156730eea8701db7d782d2ad807085dcd310e3",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_two_first20/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3663",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3663",
+  "incoming_edge_ids": [
+    "EDGE::DER-201::motivates_bridge::OWE-3663",
+    "EDGE::DER-33663::extends_to::OWE-3663",
+    "EDGE::OWE-3000::supplies_terms::OWE-3663"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-33663. Unrestricted cochain potentials and normalized nonnegative assignment weights have distinct feasible domains. Overlap disagreement compares local sections. Recovered claim (medium value): Cochain repair min ||delta - D eta||_1 (unrestricted eta) is not the contextuality LP min ||e - M d||_1 with d >= 0, sum d = 1; Phi_glue must range over families of local sections. Legacy source: papers/research/2026_10_23_rsi_review/supplied_packet/rsi_review_2026-10-23.txt:R09. Listed in the legacy claim map legacy_2026-11-10/CW-04.map.json as CW-04/contextuality-lp-vs-cochain-lp; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "b80771a9ba99586257ac93f509e5a1d7f2a00dbc556184001452575459ec5290",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "different-feasible-domains-for-cochain-repair-and-marginal-fitting",
+      "role": "primary",
+      "statement_sha256": "b80771a9ba99586257ac93f509e5a1d7f2a00dbc556184001452575459ec5290",
+      "system": "MSC2020"
+    },
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "different-feasible-domains-for-cochain-repair-and-marginal-fitting",
+      "role": "secondary",
+      "statement_sha256": "b80771a9ba99586257ac93f509e5a1d7f2a00dbc556184001452575459ec5290",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "different-feasible-domains-for-cochain-repair-and-marginal-fitting",
+      "role": "secondary",
+      "statement_sha256": "b80771a9ba99586257ac93f509e5a1d7f2a00dbc556184001452575459ec5290",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A normalized probability vector takes nonnegative weights on global assignments. Cochain potentials include signed and unnormalized witnesses. Overlap agreement is a question about the local section family.",
+    "reviewed_statement_sha256": "b80771a9ba99586257ac93f509e5a1d7f2a00dbc556184001452575459ec5290",
+    "slug": "different-feasible-domains-for-cochain-repair-and-marginal-fitting",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Cochain repair min ||delta - D eta||_1 (unrestricted eta) is not the contextuality LP min ||e - M d||_1 …"
+}

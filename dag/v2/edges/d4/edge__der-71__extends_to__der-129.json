@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-71::extends_to::DER-129",
+  "edge_terms_docs": [],
+  "from_id": "DER-71",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "DER-71 is zero-sum cycle conservation under coboundary edits on cochains; this module states a count criterion for pairing integers into opposites, a different statement, no import.",
+  "note_sha256": "d71a050c3c23d42e690f3b23cd88f4206a20cc5c794ef6b5120ab42d74ad89ae",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-129"
+}

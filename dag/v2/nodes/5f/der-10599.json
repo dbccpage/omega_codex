@@ -1,0 +1,107 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Source/FiberMinimax.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Source.FiberMinimax",
+      "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/fiber_minimax_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d9452c1d075d1cbebcd2a1b54c5b2c9cfc08ac9a43d8a7ac4beedd7ff6a2e25b",
+      "theorems": [
+        "midpoint_within",
+        "endpoints_force_radius",
+        "attained_minimax"
+      ]
+    },
+    {
+      "bound_sha256": "409a139b3ef26da1460c9be706ef782dabe867164b2e758e2e60186ab7a6f3f1",
+      "crate": "inquiry-boundary",
+      "file": "code/rust/src/cognitive_warfare/tests/fiber_minimax.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:fiber_minimax"
+    },
+    {
+      "content_sha256": "1db7f8bc623895bf92cc1edde27f738eb9c778f1216670d737e4742b0d925549",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/fiber_minimax.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "4bc1c48eadc594c54872519c4f9bec7425c8fe91442592ad8205561c4c9c21c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "CW-M29-FIBRE-MINIMAX",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10599",
+  "incoming_edge_ids": [
+    "EDGE::DER-219::extends_to::DER-10599",
+    "EDGE::OWE-01::supplies_terms::DER-10599"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In CognitiveWarfare.Source.FiberMinimax, 3 theorems check the following. With twice a prediction and twice an error allowance, a value between lo and hi is within hi - lo of the centre lo + hi, two endpoints within a radius force hi - lo at most the radius, and when every fibre has width at most the radius and one fibre attains it, the midpoint decoder meets the radius and every decoder needs an allowance of at least the radius. Axioms used are within propext and Quot.sound. The Rust port code/rust/src/cognitive_warfare/src/fiber_minimax.rs is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/fiber_minimax.rs (3 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.",
+  "statement_sha256": "7bd09842b3227ed418f1670bd08685b60afa97ef8b117e67d34000257240e7e2",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "midpoint-attains-uniform-fibre-radius-under-endpoint-terms",
+      "role": "primary",
+      "statement_sha256": "7bd09842b3227ed418f1670bd08685b60afa97ef8b117e67d34000257240e7e2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "midpoint-attains-uniform-fibre-radius-under-endpoint-terms",
+      "role": "secondary",
+      "statement_sha256": "7bd09842b3227ed418f1670bd08685b60afa97ef8b117e67d34000257240e7e2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "midpoint-attains-uniform-fibre-radius-under-endpoint-terms",
+      "role": "secondary",
+      "statement_sha256": "7bd09842b3227ed418f1670bd08685b60afa97ef8b117e67d34000257240e7e2",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Supplied lower and upper bounds give a midpoint decoder on the doubled integer scale. One attaining fibre forces the same allowance for every decoder.",
+    "reviewed_statement_sha256": "7bd09842b3227ed418f1670bd08685b60afa97ef8b117e67d34000257240e7e2",
+    "slug": "midpoint-attains-uniform-fibre-radius-under-endpoint-terms",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Fibre minimax in integer units with half-integer centres"
+}

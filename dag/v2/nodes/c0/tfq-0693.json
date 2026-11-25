@@ -1,0 +1,134 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/History.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.History",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_history_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "6f459972c8f30c66e56426536ef4aaa2d311824413bd49018151006f37479f72",
+      "theorems": [
+        "decomposeAt_reconstruct",
+        "historyWeight_append"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "content_sha256": "174ac97637f0782242e2af57c3066ea36bab8360e03d177ba1a264ac3fd6113b",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/finite_carrier_core.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "88cb996bb7112d0f03ce431e828d7db7d508461e7a5ca9acec199c05f3ab9e65",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0693_history_prefix_suffix_decomposition_and_weight_additivity.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "194d7993f724fafce7f64463c85f845ab570400d88fb03b299027a6ffd0cf3af",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp/chapters/ch17_weighted_histories.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "WDP-CORE-HISTORY-DECOMPOSITION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0693",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0693",
+    "EDGE::TFQ-0692::derives::TFQ-0693"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0694"
+    ],
+    "claim_type": "DERIVED",
+    "parents": [
+      "TFQ-0692"
+    ],
+    "primary_rust_module": "code/rust/src/wdp/chapters/ch17_weighted_histories.rs",
+    "stage": "06_wdp",
+    "uuid": "a1abddd5-af7b-50a3-afb1-8c82f95f7a55"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0693::derives::TFQ-0694"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Exact list prefix-suffix reconstruction and additive step-weight homomorphism across finite event histories. Constructively formalized in Lean 4.33.0 module WitnessedDifference.History across 2 checked declaration(s).",
+  "statement_sha256": "b845bd4f9740c6c08f4e21d0e3459b71162cfb715e061cdef0c7a9676d290d02",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "history-prefix-suffix-reconstruction-and-additive-weight",
+      "role": "primary",
+      "statement_sha256": "b845bd4f9740c6c08f4e21d0e3459b71162cfb715e061cdef0c7a9676d290d02",
+      "system": "MSC2020"
+    },
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "history-prefix-suffix-reconstruction-and-additive-weight",
+      "role": "secondary",
+      "statement_sha256": "b845bd4f9740c6c08f4e21d0e3459b71162cfb715e061cdef0c7a9676d290d02",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The list split concatenates to the original sequence. Appending histories adds their declared step-weight totals.",
+    "reviewed_statement_sha256": "b845bd4f9740c6c08f4e21d0e3459b71162cfb715e061cdef0c7a9676d290d02",
+    "slug": "history-prefix-suffix-reconstruction-and-additive-weight",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "History Prefix Suffix Decomposition And Weight Additivity"
+}

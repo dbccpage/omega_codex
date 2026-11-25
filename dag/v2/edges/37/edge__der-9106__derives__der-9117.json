@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9106::derives::DER-9117",
+  "edge_terms_docs": [],
+  "from_id": "DER-9106",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Source local/global verdict definitions.",
+  "note_sha256": "f05a72c4be48dc9b7c3c886152b96629e80a05d1dd617c93a84df504c7723c66",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9117"
+}

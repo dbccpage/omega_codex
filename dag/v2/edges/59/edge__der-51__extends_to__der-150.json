@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-51::extends_to::DER-150",
+  "edge_terms_docs": [],
+  "from_id": "DER-51",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "adds countermodels: a box and zero-gap check alone (without the cocycle and weak_duality clauses) accepts a non-minimal gauge; zero_gap_without_balance shows is_cocycle is independent of the other fields, not that optimality fails",
+  "note_sha256": "f1445fc71614261ac9fb2df56b27eecbdddeff87cf244f4d2665838804c5946c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-150"
+}

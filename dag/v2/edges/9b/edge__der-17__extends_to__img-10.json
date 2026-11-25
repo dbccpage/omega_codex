@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-17::extends_to::IMG-10",
+  "edge_terms_docs": [],
+  "from_id": "DER-17",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Diagonal non-exhaustion and reflective tower extend to self-hosting Cosmos metatheory.",
+  "note_sha256": "ec7ffdccd183e4eae8302e7ffaafc4bce02d794673f34175d4ec237936f41612",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-10"
+}

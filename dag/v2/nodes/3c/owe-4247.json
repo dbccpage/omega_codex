@@ -1,0 +1,80 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "85f8fcc9965a87a96671bcc0a24744bd790c55b9c0a93284ec22948d03de8485",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/omega_products_2026-11-13/s2/REPORT.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4247",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4247",
+  "incoming_edge_ids": [
+    "EDGE::DER-24247::extends_to::OWE-4247",
+    "EDGE::DER-339::motivates_bridge::OWE-4247",
+    "EDGE::OWE-3000::supplies_terms::OWE-4247"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24247. Recovered claim (low value): 65x65 join stops on candidate 4097 before inserting an excessive row; cumulative rows stop at 16,384 Read in dag/derivations/integration/omega_products_2026-11-13/s2/REPORT.md (sha256 85f8fcc9965a), Verification table. A check exists (code/rust/src/autop/autop_s2 tests) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "d43b85253853f714c07881141e2755b74d8856da03fb993d117db16ae1189fff",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68P15",
+      "key": "databases",
+      "label": "Database theory",
+      "review_slug": "join-candidate-and-cumulative-relation-row-cutoffs",
+      "role": "primary",
+      "statement_sha256": "d43b85253853f714c07881141e2755b74d8856da03fb993d117db16ae1189fff",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "join-candidate-and-cumulative-relation-row-cutoffs",
+      "role": "secondary",
+      "statement_sha256": "d43b85253853f714c07881141e2755b74d8856da03fb993d117db16ae1189fff",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-24247",
+      "edge_note_sha256": "d286a2cc53e726a57aced8168fcddf5566adefd0a547f77b6243d718877bfa9d",
+      "statement_sha256": "6c1e7efb03f304a5c8a11495cd92b2ae4d7ea39b952330582105da01f0176939"
+    },
+    "rationale": "The large equal-key join stops before inserting row 4097. A separate four-union fixture stops at the cumulative charge ceiling.",
+    "reviewed_statement_sha256": "d43b85253853f714c07881141e2755b74d8856da03fb993d117db16ae1189fff",
+    "slug": "join-candidate-and-cumulative-relation-row-cutoffs",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "65x65 join stops on candidate 4097 before inserting an excessive row; cumulative rows stop at 16,384"
+}

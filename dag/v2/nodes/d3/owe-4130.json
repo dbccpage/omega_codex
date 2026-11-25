@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4130",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4130",
+  "incoming_edge_ids": [
+    "EDGE::DER-153::motivates_bridge::OWE-4130",
+    "EDGE::DER-16731::extends_to::OWE-4130",
+    "EDGE::OWE-3000::supplies_terms::OWE-4130"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16731. Recovered claim (low value): pullback_square_mediator_uniqueness_and_interface_factorization_audit: Pullback square mediator uniqueness and ambiguous interface factorization audit: 1. general pullback cone mediator uniqueness vs. non-injective interface fiber multiplicity: - For any cone pA : W → A, pB : W → B and candidate m Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L3348. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.pullback_square_mediator_uniqueness_and_interface_factorization_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "02fc40654f4adf3f35e6a3bda3242b3d3b1755536626ddb0a0cbb2a4f29e620c",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "product-mediator-determined-by-two-projections",
+      "role": "primary",
+      "statement_sha256": "02fc40654f4adf3f35e6a3bda3242b3d3b1755536626ddb0a0cbb2a4f29e620c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "product-mediator-determined-by-two-projections",
+      "role": "secondary",
+      "statement_sha256": "02fc40654f4adf3f35e6a3bda3242b3d3b1755536626ddb0a0cbb2a4f29e620c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16731",
+      "edge_note_sha256": "2e583c255a11f4dfc3e3af24457f76970b06bd6277171e73f6db4fab2df927f2",
+      "statement_sha256": "63a6b28e4c864128f20d6ba3b811f42cf402ee90ff5282c53916584f5b9f3306"
+    },
+    "rationale": "A product mediator is fixed pointwise by its two projected values. The separate finite examples compare the stated fiber multiplicities.",
+    "reviewed_statement_sha256": "02fc40654f4adf3f35e6a3bda3242b3d3b1755536626ddb0a0cbb2a4f29e620c",
+    "slug": "product-mediator-determined-by-two-projections",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "pullback_square_mediator_uniqueness_and_interface_factorization_audit: Pullback square mediator uniqueness …"
+}

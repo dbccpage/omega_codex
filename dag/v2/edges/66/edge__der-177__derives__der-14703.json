@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-177::derives::DER-14703",
+  "edge_terms_docs": [],
+  "from_id": "DER-177",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports FiniteToContinuum.DyadicDualThreads for Thread, intThread, and thirdThread.",
+  "note_sha256": "6252dbbb84b86d7cd305968a4793f7a7f9d3f014e675b69fb853b66cb637e3f1",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14703"
+}

@@ -108,7 +108,7 @@ python apps/codex_search/vector_store_workflow.py search `
 # 4. Search Theory of Finite Quantum Mechanics (tfqm)
 python apps/codex_search/vector_store_workflow.py search `
   --corpus tfqm `
-  --query "CHSH norm admission projector" `
+  --query "CHSH norm terms projector" `
   --max-results 5
 
 # 5. Search specific newly added relational corpus

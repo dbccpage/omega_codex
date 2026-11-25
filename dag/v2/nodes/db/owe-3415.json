@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "8710d95814efec77fa6a4ce30537c6ea489e323aa390c4924f741f04c50cc837",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SymmetricGateQuotient.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3415",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3415",
+  "incoming_edge_ids": [
+    "EDGE::DER-16491::extends_to::OWE-3415",
+    "EDGE::DER-9108::motivates_bridge::OWE-3415",
+    "EDGE::OWE-3000::supplies_terms::OWE-3415"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16491. Recovered claim (medium value): Graft is rejected iff either part is, so occurrence rejection is an ideal; a failure of any of the 22 gates projects to bottom (graft_rejected_iff, occurrenceIdeal, any_gate_projects_to_bottom). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SymmetricGateQuotient.lean (sha256 8710d95814ef), graft_rejected_iff, any_gate_projects_to_bottom. A check exists (woland/SymmetricGateQuotient.lean:any_gate_projects_to_bottom) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ccc36e5c38f17b8585886c469ce851c5b701e66a2712a201a267f89d414f136a",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18M60",
+      "key": "operads",
+      "label": "Operads (general)",
+      "review_slug": "graft-rejection-and-gate-projections",
+      "role": "primary",
+      "statement_sha256": "ccc36e5c38f17b8585886c469ce851c5b701e66a2712a201a267f89d414f136a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "graft-rejection-and-gate-projections",
+      "role": "secondary",
+      "statement_sha256": "ccc36e5c38f17b8585886c469ce851c5b701e66a2712a201a267f89d414f136a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16491",
+      "edge_note_sha256": "0ce2c69ceb8df92f71496e1cfc3a8f514c1cf9449c8dcd0fe99659e55366c839",
+      "statement_sha256": "76b7566f0d4fd06246bb96045efb1e6571309bfd869334a298201ba84f7fb021"
+    },
+    "rationale": "The original obligation and its recorded result both concern graft rejection and gate projections.",
+    "reviewed_statement_sha256": "ccc36e5c38f17b8585886c469ce851c5b701e66a2712a201a267f89d414f136a",
+    "slug": "graft-rejection-and-gate-projections",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Graft is rejected iff either part is, so occurrence rejection is an ideal; a failure of any of the 22 …"
+}

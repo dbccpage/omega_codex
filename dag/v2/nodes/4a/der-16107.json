@@ -1,0 +1,103 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/UniversalRetention.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.UniversalRetention",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/der_16107.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "61eebef863d6d57b656d86a9283246db91cfe728d071b94e0d7d46f1214ab2fe",
+      "theorems": [
+        "pair_report_admissible",
+        "all_reports_iff",
+        "least_adequate_iff_chromatic"
+      ]
+    },
+    {
+      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/information.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_information"
+    },
+    {
+      "content_sha256": "c28ab83a54d5b7e5d2ac1bafcf30cfd86f18d957609e49775dc9c1a67de9cc67",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/sequential_retention.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "RETENTION-FOR-ALL-LATER-REPORTS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16107",
+  "incoming_edge_ids": [
+    "EDGE::DER-11010::derives::DER-16107",
+    "EDGE::OWE-01::supplies_terms::DER-16107"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16107::extends_to::OWE-9010"
+  ],
+  "research_map_refs": [
+    "N22"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Across all jointly determining later reports a summary is adequate exactly when merging distinct records forces equality for every cross-fibre pair of queries. The optimal count is one per mixed fibre plus one per distinct pure query value. For a fixed report the minimum feasible palette is exactly its conflict-graph chromatic number. The Rust oracle enumerates all equality partitions on up to four states.",
+  "statement_sha256": "ff7e8a57c4d8c33943ada11af4c1f02b800dd6e8c2beaf5a2cc969112940f19e",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "optimal-summary-for-all-jointly-determining-later-reports",
+      "role": "primary",
+      "statement_sha256": "ff7e8a57c4d8c33943ada11af4c1f02b800dd6e8c2beaf5a2cc969112940f19e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "optimal-summary-for-all-jointly-determining-later-reports",
+      "role": "secondary",
+      "statement_sha256": "ff7e8a57c4d8c33943ada11af4c1f02b800dd6e8c2beaf5a2cc969112940f19e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "optimal-summary-for-all-jointly-determining-later-reports",
+      "role": "secondary",
+      "statement_sha256": "ff7e8a57c4d8c33943ada11af4c1f02b800dd6e8c2beaf5a2cc969112940f19e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Across the declared later reports, merging records obeys cross-fibre agreement. A fixed later report yields the conflict-graph palette minimum.",
+    "reviewed_statement_sha256": "ff7e8a57c4d8c33943ada11af4c1f02b800dd6e8c2beaf5a2cc969112940f19e",
+    "slug": "optimal-summary-for-all-jointly-determining-later-reports",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Optimal retention against every admissible later report"
+}

@@ -1,0 +1,92 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/HigherCategories.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.HigherCategories",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/HigherCategories.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "03610f95c1947683ec574897c8e5acf845cbbe17a72f85a3a1d2564c1ebe58f1",
+      "theorems": [
+        "interchange_law_theorem_laws"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "093a78e4295db87030789e22bc4c890065cbbac6f16e8c9742b2f68f57262e3f",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/CoherenceTheorems.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "projection-of-terms",
+  "code": "INTAKE-RESULT-4477",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24477",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24477"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24477::extends_to::OWE-4477"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "interchange_law_theorem, monoidal_interchange_theorem, ribbon_twist_product_theorem: theorem only re-exports a structure field (assumed axiom), not a proof.",
+  "statement_sha256": "b4054078a3cee36aa1ad1bf0046d47280304fa98d0dee52e206223b20521dda6",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18N",
+      "key": "higher-categories",
+      "label": "Higher categories and homotopical algebra",
+      "review_slug": "interchange-and-ribbon-fields",
+      "role": "primary",
+      "statement_sha256": "b4054078a3cee36aa1ad1bf0046d47280304fa98d0dee52e206223b20521dda6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18M05",
+      "key": "monoidal-categories",
+      "label": "Monoidal categories, symmetric monoidal categories",
+      "review_slug": "interchange-and-ribbon-fields",
+      "role": "secondary",
+      "statement_sha256": "b4054078a3cee36aa1ad1bf0046d47280304fa98d0dee52e206223b20521dda6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18M15",
+      "key": "ribbon-categories",
+      "label": "Braided monoidal categories and ribbon categories",
+      "review_slug": "interchange-and-ribbon-fields",
+      "role": "secondary",
+      "statement_sha256": "b4054078a3cee36aa1ad1bf0046d47280304fa98d0dee52e206223b20521dda6",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The registration collects three consequences that project supplied interchange and ribbon fields.",
+    "reviewed_statement_sha256": "b4054078a3cee36aa1ad1bf0046d47280304fa98d0dee52e206223b20521dda6",
+    "slug": "interchange-and-ribbon-fields",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "interchange_law_theorem, monoidal_interchange_theorem, ribbon_twist_product_theorem: theorem only re-exports a structure field"
+}

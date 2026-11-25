@@ -1,0 +1,123 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/ProjectionObstruction/DualWitness/WeakDuality.lean",
+      "kind": "lean_decl",
+      "module": "ProjectionObstruction.DualWitness.WeakDuality",
+      "receipt_path": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_dual_witness_weak_duality_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "fdb703f9cd95b1029ed74ca312eefb310633b030cdca2caaafd67dce1bbfa51f",
+      "theorems": [
+        "weak_duality_bound",
+        "duality_gap_nonnegative"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "649bb82d6d6d8f031690d2d52c2e706988f9b1043804682dd8dab2f16a4628d9",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/tfq_0326_import_finite_obstruction_host_only_after_cochain_quotient.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4be50012d6de513ed980af2128554457bfe5952113ff58d01e5261312148ff74",
+      "kind": "local_disk",
+      "path": "code/rust/src/po/simplicial.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "projection-of-terms",
+  "code": "PGW-FO-HOST-COCHAIN-QUOTIENT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0326",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0326",
+    "EDGE::TFQ-0325::derives::TFQ-0326"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0600",
+      "TFQ-0601"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0325"
+    ],
+    "primary_rust_module": "code/rust/src/po/simplicial.rs",
+    "stage": "03_finite_obstruction",
+    "uuid": "077a51cc-ff72-5531-b181-94dd41cde988"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0326::derives::TFQ-0600",
+    "EDGE::TFQ-0326::derives::TFQ-0601",
+    "EDGE::TFQ-0326::extends_to::DER-115"
+  ],
+  "research_map_refs": [
+    "N08",
+    "RT-03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The quotient seminorm Phi_1([H]) = min_T ||H - d_0 T||_{1,w} on Q^1 = C^1 / im(d_0) is the written definition; this module records only the weak-duality interface. Scope note: in this node's module (ProjectionObstruction.DualWitness.WeakDuality) weak_duality_bound has the form dual <= primal -> dual <= primal, and the weak_duality field of DualWitnessCertificateCore is supplied by whoever builds a certificate. The derivation of dual <= primal from box feasibility and the cocycle condition is carried by DER-115 (weak_duality_of_box_cocycle, DualWitnessCertificateCore.ofBoxCocycle).",
+  "statement_sha256": "930aec16424c5c4558275569ecf614e6e91ea7309651ef80cefde4a8248df3e9",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "cochain-quotient-weak-duality-certificate-interface",
+      "role": "primary",
+      "statement_sha256": "930aec16424c5c4558275569ecf614e6e91ea7309651ef80cefde4a8248df3e9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "cochain-quotient-weak-duality-certificate-interface",
+      "role": "secondary",
+      "statement_sha256": "930aec16424c5c4558275569ecf614e6e91ea7309651ef80cefde4a8248df3e9",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The weak-duality field is supplied by the certificate constructor. The registered implication carries the same comparison in its premise and conclusion, while DER-115 obtains it from box and cocycle terms.",
+    "reviewed_statement_sha256": "930aec16424c5c4558275569ecf614e6e91ea7309651ef80cefde4a8248df3e9",
+    "slug": "cochain-quotient-weak-duality-certificate-interface",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Import Finite Obstruction Host Only After Cochain Quotient"
+}

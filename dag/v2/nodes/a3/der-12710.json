@@ -1,0 +1,153 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/FiniteGravityObstructions.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.FiniteGravityObstructions",
+      "receipt_path": "dag/derivations/03_finite_obstruction/gravity/evidence/finite_gravity_obstructions_lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "7328bfe4126adb32ddea687890609ca22218c45ff70d59573af58c4d5a9d76ed",
+      "theorems": [
+        "dot4_comm",
+        "dot4_add_r",
+        "dot4_sub_r",
+        "dot4_scale_r",
+        "foldTurn4_spec",
+        "foldTurn4_reverse_cancel_orthonormal",
+        "foldTurn4_reverse_cancel",
+        "four_cells_around_hinge_identity",
+        "three_cells_leave_quarter_turn",
+        "zoneTotal_append",
+        "zoneTotal_replicate",
+        "openSlab_bulk_zoneTotal",
+        "ghyBoundaryTerm_add",
+        "ghyBoundaryTerm_unit",
+        "ghyZoneTotal_append",
+        "ghyZoneTotal_replicate",
+        "openSlab_ghy_counterterm",
+        "openBlock_ghy_stationary",
+        "action_unit_rescaling",
+        "coupling_prefactor_invariant",
+        "matterWork_add",
+        "matterWork_unit",
+        "sourced_stationary_iff",
+        "sourced_geometry_dichotomy",
+        "multi_step_onsite_invariant",
+        "z5_two_step_loop_separation"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "198e4fc2c2131486d8dba9bc6f58e8454e46d0fffa9817c686f8befed6d097e5",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_relativity_m6_m7.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_relativity_m6_m7"
+    },
+    {
+      "content_sha256": "680bbd69e8416465814fec19297b8c4bd2f45b20d93bc833fef0403e26fb7ed1",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/finite_gravity_obstructions.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "a118131469e95d38c1bbb7ee959e702afc19f7eaca1a3475b5e5449f2a33adb7",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/gravity/der_12710_finite_gravity_obstructions.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "GR-FINITE-BOX-REGGE-METRIC-STIFFNESS-SEPARATION-AND-LOOP-HOLONOMY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "box_angle_terms",
+    "ruler_presentation_terms"
+  ],
+  "id": "DER-12710",
+  "incoming_edge_ids": [
+    "EDGE::DER-12700::derives::DER-12710",
+    "EDGE::DER-12703::derives::DER-12710",
+    "EDGE::OWE-01::supplies_terms::DER-12710",
+    "EDGE::OWE-10700::supplies_terms::DER-12710",
+    "EDGE::OWE-10707::supplies_terms::DER-12710"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-12710::derives::DER-14701",
+    "EDGE::DER-12710::extends_to::OWE-10701",
+    "EDGE::DER-12710::extends_to::OWE-10704",
+    "EDGE::DER-12710::extends_to::OWE-10705",
+    "EDGE::DER-12710::extends_to::OWE-10708"
+  ],
+  "research_map_refs": [
+    "N28",
+    "N30"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/FiniteGravityObstructions.lean, booked on OWE-10700 and OWE-10707: (1) checks 4D integer box-frame fold transport foldTurn4 around four-cell flat hinges vs three-cell quarter-turn hinges; (2) constructs the Gibbons-Hawking-York boundary counterterm -(8n + 4) making every slab zone of the open n x n x n block stationary (addressing OWE-10701 part b while keeping part a Schlafli open); (3) discharges OWE-10704 by showing positive integer length rescaling leaves stationarity invariant and selects no gravitational unit; (4) discharges OWE-10705 by deriving the sourced zone law zoneTotal hs z = J z and the metric-stiffness dichotomy separating fixed-angle box Regge from discrete Einstein equations; (5) discharges OWE-10708 by checking multi-step closed-loop transport conjugacy and onsite-potential invariance.",
+  "statement_sha256": "740214494986e3c6351ab5ec82e7787e74d88370ca34ba3e13ddc3941ce64548",
+  "status_detail": "DERIVED_CONDITIONALLY",
+  "subjects": [
+    {
+      "code": "53",
+      "key": "differential-geometry",
+      "label": "Differential geometry",
+      "review_slug": "fixed-angle-box-regge-stationarity-transport-and-scale-controls",
+      "role": "primary",
+      "statement_sha256": "740214494986e3c6351ab5ec82e7787e74d88370ca34ba3e13ddc3941ce64548",
+      "system": "MSC2020"
+    },
+    {
+      "code": "6d5b9a32-cad0-4d9f-a837-b0f239f5cdc6",
+      "key": "quantum-gravity",
+      "label": "Quantum gravity",
+      "review_slug": "fixed-angle-box-regge-stationarity-transport-and-scale-controls",
+      "role": "secondary",
+      "statement_sha256": "740214494986e3c6351ab5ec82e7787e74d88370ca34ba3e13ddc3941ce64548",
+      "system": "PhySH"
+    },
+    {
+      "code": "49",
+      "key": "variational-calculus",
+      "label": "Calculus of variations and optimal control; optimization",
+      "review_slug": "fixed-angle-box-regge-stationarity-transport-and-scale-controls",
+      "role": "secondary",
+      "statement_sha256": "740214494986e3c6351ab5ec82e7787e74d88370ca34ba3e13ddc3941ce64548",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81T13",
+      "key": "gauge-field-theory",
+      "label": "Yang-Mills and other gauge theories in quantum field theory",
+      "review_slug": "fixed-angle-box-regge-stationarity-transport-and-scale-controls",
+      "role": "secondary",
+      "statement_sha256": "740214494986e3c6351ab5ec82e7787e74d88370ca34ba3e13ddc3941ce64548",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The declared box model gives flat and quarter-turn hinge transports, an open-block counterterm and a sourced zone law. Scale and closed-loop results use their named model terms.",
+    "reviewed_statement_sha256": "740214494986e3c6351ab5ec82e7787e74d88370ca34ba3e13ddc3941ce64548",
+    "slug": "fixed-angle-box-regge-stationarity-transport-and-scale-controls",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Milestone 7.5: 4D Box Fold Transport, Open-Block GHY Boundary Counterterm, Scale-Invariance Unit Negative, Sourced Metric-Stiffness Dichotomy, and Multi-Step Loop Readout"
+}

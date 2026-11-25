@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-29::motivates_bridge::OWE-06",
+  "edge_terms_docs": [],
+  "from_id": "DER-29",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Endogenous Bool x Bool -> Fin 3 pair quotient narrows OWE-06 to non-product single-copy carrier generation beyond 2 elements",
+  "note_sha256": "4f03c586293d251cd851543c481951b0ab1034eda84f294a2e00bb30e891ca2c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-06"
+}

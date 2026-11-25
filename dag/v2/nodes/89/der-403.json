@@ -1,0 +1,138 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/HornAbovePointConverse.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.HornAbovePointConverse",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_horn_above_point_converse_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d00042bdb982f89ce76a894aecce027b638b397dbd4a4828cde24404260f0e45",
+      "theorems": [
+        "bool_pair_search",
+        "clause_search",
+        "set_search",
+        "exists_violation",
+        "atom_transfer",
+        "upd_keeps",
+        "falseCount_upd_lt",
+        "below_upd",
+        "one_round",
+        "search_ends",
+        "seed_below",
+        "transfers_above_point_imp_entails_forces_singleton",
+        "transfers_above_point_iff_entails_forces_singleton",
+        "predicate_carrier_instance"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "ce561f1867f2197bb14096bc98a5135d20dca5dedd2b633f5c24a754605c75a5",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_horn_above_point_converse_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_horn_above_point_converse_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_horn_above_point_converse_mutations"
+    },
+    {
+      "bound_sha256": "7cfe1b08df25c35f2808cb2893b92bf56ef362c671ab0cc2b1ad404edf5a6dc7",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/supply.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_supply"
+    },
+    {
+      "content_sha256": "21eff05124ff03f1e9f14a9ca5986ac00bfec859e675d52339f73e58271f1ac8",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/supply.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "57942847ad2a16704808f7830b5840b4716681225c41a02c6a8219ed5cdaf9c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/codex_spine.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e951ee4b72048650a15469255b53cb7432220663c71e2d575ddbbccc4290cad3",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_403_horn_above_point_converse_every_carrier.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "HORN-ABOVE-POINT-CONVERSE-EVERY-CARRIER",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-403",
+  "incoming_edge_ids": [
+    "EDGE::DER-112::derives::DER-403",
+    "EDGE::OWE-01::supplies_terms::DER-403"
+  ],
+  "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+  "outgoing_edge_ids": [
+    "EDGE::DER-403::extends_to::OWE-45"
+  ],
+  "research_map_refs": [
+    "N03",
+    "N05"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/HornAbovePointConverse.lean (formal distinction only, about the two-variable Horn grammar of DER-112): for every clause set phi with TransfersAbovePoint phi, every carrier alpha : Type with no DecidableEq argument, and every relation r on alpha with Holds r phi, the clause r x x -> x = y holds on r (transfers_above_point_imp_entails_forces_singleton); hence TransfersAbovePoint phi is equivalent to: on every type every model satisfies that clause (transfers_above_point_iff_entails_forces_singleton). The case split on x = y is replaced by a decidable search in the grammar: a Boolean table on Bool kept below the pullback of r along false to x, true to y is not a model, so some clause is violated at some pair (exists_violation); the head is falsum (absurd), the identity atom off the diagonal (x = y), or a relation atom that adds one entry (one_round); four entries bound the search (falseCount_upd_lt, search_ends). DERIVED; nothing about grammars with more variables, other atoms or carriers in other universes.",
+  "statement_sha256": "675c048c6f5bba3e8f9116dfff91e92e23f4aa0e40e6dac3789160c7cde15aa5",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03C",
+      "key": "model-theory",
+      "label": "Model theory",
+      "review_slug": "horn-transfer-above-singletons",
+      "role": "primary",
+      "statement_sha256": "675c048c6f5bba3e8f9116dfff91e92e23f4aa0e40e6dac3789160c7cde15aa5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "horn-transfer-above-singletons",
+      "role": "secondary",
+      "statement_sha256": "675c048c6f5bba3e8f9116dfff91e92e23f4aa0e40e6dac3789160c7cde15aa5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "horn-transfer-above-singletons",
+      "role": "secondary",
+      "statement_sha256": "675c048c6f5bba3e8f9116dfff91e92e23f4aa0e40e6dac3789160c7cde15aa5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "For the declared Horn grammar, transfer above one point is equivalent to every model satisfying the loop-forces-equality clause. The theorem quantifies over arbitrary carriers.",
+    "reviewed_statement_sha256": "675c048c6f5bba3e8f9116dfff91e92e23f4aa0e40e6dac3789160c7cde15aa5",
+    "slug": "horn-transfer-above-singletons",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Horn Above-Point Converse on Every Carrier: Transfer above the Point Is Entailment of r x x -> x = y, without Decidable Equality"
+}

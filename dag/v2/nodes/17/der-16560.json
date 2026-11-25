@@ -1,0 +1,89 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/RecoveredStructures.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.RecoveredStructures",
+      "receipt_path": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "94a369abf190d75c036e24aac1cfe4930188581f4713757806fe33bc6f74fd30",
+      "theorems": [
+        "toy_hash_has_collision"
+      ]
+    },
+    {
+      "content_sha256": "c7e4ff5af8466d7fad099542fa937f4e50c86c0be593fffbe7ee4e0d5a2b9f0b",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78f6d543b46d54e88b3c49fd6d16de1dd5ea7ca65e4971e436e0c8cf04b5c03f",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/Parallel5043054354/Statements.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "47f9674935d46d567d3ccc5b760f2f25fe775fe6a57f2ff64efae9de32d301d2",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Demo3ProtocolInvariants.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "RECOVERED-4345",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16560",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16560"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16560::extends_to::OWE-4345"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For the natural-number mixer with modulus 1000000007, prior digests zero and 1000000007 give the same output with both other inputs zero.",
+  "statement_sha256": "b33b75c5fb5c336d29ec827c0679195b4e90496b5c9b773ed080628cd2214ff4",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "modular-digest-mixer-collision",
+      "role": "primary",
+      "statement_sha256": "b33b75c5fb5c336d29ec827c0679195b4e90496b5c9b773ed080628cd2214ff4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "modular-digest-mixer-collision",
+      "role": "secondary",
+      "statement_sha256": "b33b75c5fb5c336d29ec827c0679195b4e90496b5c9b773ed080628cd2214ff4",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Two stated natural-number inputs collide for the named modulus and zero auxiliary inputs.",
+    "reviewed_statement_sha256": "b33b75c5fb5c336d29ec827c0679195b4e90496b5c9b773ed080628cd2214ff4",
+    "slug": "modular-digest-mixer-collision",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "An explicit collision for the modular teaching mixer"
+}

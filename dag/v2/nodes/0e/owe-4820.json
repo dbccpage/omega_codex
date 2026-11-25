@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "7943d902007ae760af1851d258b7ebc944d6e3db43f4c6836928ab3d9474c164",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_06_mub.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4820",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4820",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4820"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4820::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Real 78x78 Gram Q_P - c Q_4 is not PSD at c=1/1000 without the 1716-element moment kernel Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_06_mub.md (sha256 7943d902007a), row d6_exact_sos_real.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "06f657756c4952a34064dff36b3d8a91988604c8e74939452051f695cf4dcf8e",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "dimension-six-real-base-gram-negative-at-fixed-constant",
+      "role": "primary",
+      "statement_sha256": "06f657756c4952a34064dff36b3d8a91988604c8e74939452051f695cf4dcf8e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "dimension-six-real-base-gram-negative-at-fixed-constant",
+      "role": "secondary",
+      "statement_sha256": "06f657756c4952a34064dff36b3d8a91988604c8e74939452051f695cf4dcf8e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P55",
+      "key": "quantum-bases",
+      "label": "Special bases (entangled, mutual unbiased, etc.)",
+      "review_slug": "dimension-six-real-base-gram-negative-at-fixed-constant",
+      "role": "secondary",
+      "statement_sha256": "06f657756c4952a34064dff36b3d8a91988604c8e74939452051f695cf4dcf8e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The tested unmodified 78-by-78 Gram fails positivity at one thousandth. The kernel directions are available terms of a larger Gram search.",
+    "reviewed_statement_sha256": "06f657756c4952a34064dff36b3d8a91988604c8e74939452051f695cf4dcf8e",
+    "slug": "dimension-six-real-base-gram-negative-at-fixed-constant",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Real 78x78 Gram Q_P - c Q_4 is not PSD at c=1/1000 without the 1716-element moment kernel"
+}

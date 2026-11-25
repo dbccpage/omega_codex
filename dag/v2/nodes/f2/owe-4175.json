@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4175",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4175",
+  "incoming_edge_ids": [
+    "EDGE::DER-153::motivates_bridge::OWE-4175",
+    "EDGE::DER-16776::extends_to::OWE-4175",
+    "EDGE::OWE-3000::supplies_terms::OWE-4175"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16776. Recovered claim (low value): projective_tower_codebase_r1_limit_and_integral_lift_audit: Whenever `2 * stage_mismatches + 4 * r1_obstruction ≥ 4`, the net settlement payout `873 - (2 * stage_mismatches + 4 * r1_obstruction)` is at most `869 < 873`. 2. Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L6110. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.projective_tower_codebase_r1_limit_and_integral_lift_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "81c084e36d96e6113bd3d58fe5a2ba8b4592182ee375c357e1ac1b491777199c",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "stage-mismatch-and-integral-obstruction-penalty",
+      "role": "primary",
+      "statement_sha256": "81c084e36d96e6113bd3d58fe5a2ba8b4592182ee375c357e1ac1b491777199c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "stage-mismatch-and-integral-obstruction-penalty",
+      "role": "secondary",
+      "statement_sha256": "81c084e36d96e6113bd3d58fe5a2ba8b4592182ee375c357e1ac1b491777199c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16776",
+      "edge_note_sha256": "2e583c255a11f4dfc3e3af24457f76970b06bd6277171e73f6db4fab2df927f2",
+      "statement_sha256": "8c808e9bce80efcbe9d1a84f4fd5ca6ed1bf52e7a1218e5f23da7b3cce805e0e"
+    },
+    "rationale": "The original obligation frames this result in the stated model. The registered declaration has the following finite scope. This Lean type takes stage mismatches and an obstruction flag as integer inputs. It bounds their penalty and compares fixed cases.",
+    "reviewed_statement_sha256": "81c084e36d96e6113bd3d58fe5a2ba8b4592182ee375c357e1ac1b491777199c",
+    "slug": "stage-mismatch-and-integral-obstruction-penalty",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "projective_tower_codebase_r1_limit_and_integral_lift_audit: Whenever `2 * stage_mismatches + 4 * …"
+}

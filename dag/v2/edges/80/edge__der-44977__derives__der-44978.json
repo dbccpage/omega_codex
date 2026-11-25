@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-44977::derives::DER-44978",
+  "edge_terms_docs": [],
+  "from_id": "DER-44977",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "uses negGadget and AllMixed from DER-44977 to realize arbitrary pole-flip-invariant boundary relations.",
+  "note_sha256": "9ecf9467333e52272477e0f0d5f06728bacda17f72efa9728535283ea3da952c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-44978"
+}

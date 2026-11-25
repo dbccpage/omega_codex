@@ -1,0 +1,91 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/NamedRelationProjection.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.NamedRelationProjection",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/der_16108.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "187a7617cf55a654db59fdcfba24f012fa4444d07cdfd1004c0d8d36814ded27",
+      "theorems": [
+        "cost_splits",
+        "runs_append",
+        "erase_run",
+        "drop_atoms",
+        "load_atoms",
+        "runs_iff_bare",
+        "reach_iff_r_part"
+      ]
+    },
+    {
+      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "NAMED-RELATION-PROJECTION",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S5_additive_cost_target",
+    "M1_carrier_multiplicity",
+    "M3_step_history_dynamics"
+  ],
+  "id": "DER-16108",
+  "incoming_edge_ids": [
+    "EDGE::DER-95::derives::DER-16108",
+    "EDGE::DER-99::derives::DER-16108",
+    "EDGE::OWE-01::supplies_terms::DER-16108",
+    "EDGE::OWE-03::supplies_terms::DER-16108",
+    "EDGE::OWE-04::supplies_terms::DER-16108"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16108::extends_to::OWE-42"
+  ],
+  "research_map_refs": [
+    "N27",
+    "N28"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The two named terms follow the same identification as the assertion endpoints. The total potential is the DER-95 named cost of the r listing plus the number of s atoms. A run exists exactly when one exists on the r parts using r assertions only, for well-formed targets. The proof rebuilds the exact ordered lists with multiplicity.",
+  "statement_sha256": "aea7fb75f4f6377d03a4aac9274b6528bb4fa05464986b25e48c33d52f63ac69",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "named-two-relation-cost-and-exact-listing-reach-through-the-r-projection",
+      "role": "primary",
+      "statement_sha256": "aea7fb75f4f6377d03a4aac9274b6528bb4fa05464986b25e48c33d52f63ac69",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "named-two-relation-cost-and-exact-listing-reach-through-the-r-projection",
+      "role": "secondary",
+      "statement_sha256": "aea7fb75f4f6377d03a4aac9274b6528bb4fa05464986b25e48c33d52f63ac69",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The named terms follow the quotient map. Reach of well-formed exact targets reduces to the r-part, and the s-count adds to the potential.",
+    "reviewed_statement_sha256": "aea7fb75f4f6377d03a4aac9274b6528bb4fa05464986b25e48c33d52f63ac69",
+    "slug": "named-two-relation-cost-and-exact-listing-reach-through-the-r-projection",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Named two-relation cost and reachability through the r part"
+}

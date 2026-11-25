@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "73e7e879c425dc8e6ca6d828f32beeee636faa55c04b166f28eca5b7b53bd8d3",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_12.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3498",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3498",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-3498",
+    "EDGE::TFQ-0616::motivates_bridge::OWE-3498"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Sylvester inertia checked against principal minors on all 729 symmetric 3x3 matrices with entries in {-1,0,1}; zero-pivot witness has form value -1 Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_12.md (sha256 73e7e879c425), inertia row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "1bbeb407732697a8db87c1aa69fccf825c915fc5f843740782dc108d90e1b977",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "ternary-symmetric-matrix-inertia-and-ldl-census",
+      "role": "primary",
+      "statement_sha256": "1bbeb407732697a8db87c1aa69fccf825c915fc5f843740782dc108d90e1b977",
+      "system": "MSC2020"
+    },
+    {
+      "code": "12J15",
+      "key": "ordered-fields",
+      "label": "Ordered fields",
+      "review_slug": "ternary-symmetric-matrix-inertia-and-ldl-census",
+      "role": "secondary",
+      "statement_sha256": "1bbeb407732697a8db87c1aa69fccf825c915fc5f843740782dc108d90e1b977",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "ternary-symmetric-matrix-inertia-and-ldl-census",
+      "role": "secondary",
+      "statement_sha256": "1bbeb407732697a8db87c1aa69fccf825c915fc5f843740782dc108d90e1b977",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite grid compares PSD verdicts against principal minors and separately checks congruence inertia and the zero-pivot negative witness.",
+    "reviewed_statement_sha256": "1bbeb407732697a8db87c1aa69fccf825c915fc5f843740782dc108d90e1b977",
+    "slug": "ternary-symmetric-matrix-inertia-and-ldl-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Sylvester inertia checked against principal minors on all 729 symmetric 3x3 matrices with entries in …"
+}

@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6371",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6371",
+  "incoming_edge_ids": [
+    "EDGE::DER-207::motivates_bridge::OWE-6371",
+    "EDGE::OWE-3000::supplies_terms::OWE-6371"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Exact checker's cubic root test scans only [start,start+200]: polys q,q,-q with q=n^3-500n^2+n-500 on Fibonacci (d_max=3) pass exact, fail independent (root n=500). Legacy source: workflows/tasks/certified_challenges/c047_sequence_law_discovery/reference_solver/holonomic_guesser.py:leading_poly_has_integer_root_ge; judge_packet/independent_checker.py:_has_integer_root_at_or_after. Listed in the legacy claim map legacy_2026-11-10/PFP-49.map.json as PFP-49/c047-cubic-leading-root-gap; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ff0f088391a713db4935ab1efbc91de4d694697944aa43d05f4c338aba1a0fa7",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "26",
+      "key": "real-analysis",
+      "label": "Real functions",
+      "review_slug": "cubic-leading-coefficient-root-beyond-checker-window",
+      "role": "primary",
+      "statement_sha256": "ff0f088391a713db4935ab1efbc91de4d694697944aa43d05f4c338aba1a0fa7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "cubic-leading-coefficient-root-beyond-checker-window",
+      "role": "secondary",
+      "statement_sha256": "ff0f088391a713db4935ab1efbc91de4d694697944aa43d05f4c338aba1a0fa7",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The candidate leading coefficient vanishes at 500 outside the stated scan. The two checkers give different outcomes on the pinned recurrence case.",
+    "reviewed_statement_sha256": "ff0f088391a713db4935ab1efbc91de4d694697944aa43d05f4c338aba1a0fa7",
+    "slug": "cubic-leading-coefficient-root-beyond-checker-window",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Exact checker's cubic root test scans only [start,start+200]: polys q,q,-q with q=n^3-500n^2+n-500 on …"
+}

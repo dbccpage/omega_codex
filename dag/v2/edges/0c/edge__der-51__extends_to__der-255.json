@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-51::extends_to::DER-255",
+  "edge_terms_docs": [],
+  "from_id": "DER-51",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "tri_phi restates Phi1 = |d1 x| on the filled triangle with gauge repairs, the setting of the DER-51 filled-triangle operator norm; cited, not imported.",
+  "note_sha256": "f0982f38c95c68709936b70ffbabfe6959bc4490e0a371de64db9f9266c8a235",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-255"
+}

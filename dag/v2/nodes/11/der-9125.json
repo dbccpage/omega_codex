@@ -1,0 +1,151 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "file": "lean4/WitnessedDifference/LocalCalculus.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.LocalCalculus",
+      "receipt_path": "dag/derivations/09_information/der_9125/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "4456261c2caca02fbbae3aaa28a28e2e350342fdc6df18d8ce7a6ff7d81605f2",
+      "theorems": [
+        "meet_pos",
+        "meet_le_left",
+        "meet_le_right",
+        "mag_nonneg",
+        "le_mag",
+        "neg_le_mag",
+        "mag_le",
+        "mag_zero",
+        "mag_of_nonneg",
+        "mag_neg",
+        "mag_add",
+        "mag_sub_swap",
+        "mag_sub_bound",
+        "mag_mul",
+        "mag_lt_iff",
+        "mag_pos",
+        "two_pos",
+        "half_pos",
+        "half_add",
+        "half_lt",
+        "positive_div",
+        "bounded_mul",
+        "limit_congr",
+        "limit_const",
+        "limit_id",
+        "limit_add",
+        "limit_neg",
+        "limit_sub",
+        "mag_plus_one_pos",
+        "mag_le_plus_one",
+        "limit_mul",
+        "limit_unique",
+        "deriv_unique",
+        "deriv_const",
+        "deriv_id",
+        "deriv_add",
+        "deriv_neg",
+        "deriv_sub",
+        "deriv_continuous",
+        "deriv_mul",
+        "inv_neg_of_neg",
+        "local_max_deriv_zero",
+        "interior_local_max",
+        "interior_max_deriv_zero"
+      ]
+    },
+    {
+      "bound_sha256": "8f8bb8b1131dce78ae07cdbab93450e72554b5737930f46be636a6d825af4637",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_f2_calculus.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_f2_calculus"
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "content_sha256": "e7d1aa6a63d44d9aad1c1860abf70c814bbfe1df8bb2d7b124bb3882685ee558",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/f2_local_calculus.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "LOCAL-ORDERED-FIELD-CALCULUS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9125",
+  "incoming_edge_ids": [
+    "EDGE::DER-9123::derives::DER-9125",
+    "EDGE::OWE-01::supplies_terms::DER-9125"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9125::derives::DER-115",
+    "EDGE::DER-9125::derives::DER-219",
+    "EDGE::DER-9125::derives::DER-9126",
+    "EDGE::DER-9125::derives::DER-9132",
+    "EDGE::DER-9125::derives::DER-9133",
+    "EDGE::DER-9125::extends_to::OWE-204"
+  ],
+  "research_map_refs": [
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Over a supplied decidably linearly ordered field, punctured epsilon-delta limits obey constant, identity, sum, negation, product and uniqueness laws. Actual difference-quotient derivatives obey the product rule and are unique. A differentiable local maximum has derivative zero; this applies to a maximum relative to [0,1] only when 0<a<1. No completeness, Archimedean law, constructed real host or arbitrary extremum existence is asserted.",
+  "statement_sha256": "79ec6845f63d68f4aa484f632e3e7df622e5690bc9785e7afabd863a6a8cce29",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "26",
+      "key": "real-analysis",
+      "label": "Real functions",
+      "review_slug": "punctured-limits-and-local-differentiation-on-an-ordered-field",
+      "role": "primary",
+      "statement_sha256": "79ec6845f63d68f4aa484f632e3e7df622e5690bc9785e7afabd863a6a8cce29",
+      "system": "MSC2020"
+    },
+    {
+      "code": "12J15",
+      "key": "ordered-fields",
+      "label": "Ordered fields",
+      "review_slug": "punctured-limits-and-local-differentiation-on-an-ordered-field",
+      "role": "secondary",
+      "statement_sha256": "79ec6845f63d68f4aa484f632e3e7df622e5690bc9785e7afabd863a6a8cce29",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "punctured-limits-and-local-differentiation-on-an-ordered-field",
+      "role": "secondary",
+      "statement_sha256": "79ec6845f63d68f4aa484f632e3e7df622e5690bc9785e7afabd863a6a8cce29",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied ordered-field terms support limit algebra, uniqueness and the product rule. At an interior local maximum the existing derivative must vanish.",
+    "reviewed_statement_sha256": "79ec6845f63d68f4aa484f632e3e7df622e5690bc9785e7afabd863a6a8cce29",
+    "slug": "punctured-limits-and-local-differentiation-on-an-ordered-field",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Local epsilon-delta calculus over an ordered field"
+}

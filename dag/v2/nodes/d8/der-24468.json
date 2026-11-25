@@ -1,0 +1,91 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwo/QuantumReadouts.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwo.QuantumReadouts",
+      "receipt_path": "dag/derivations/integration/grade2_agent4/QuantumReadouts.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a4b5e2cd6c174cf6066349fa7fdf1dc7d9ae972f2196ab52a919a08e28710e59",
+      "theorems": [
+        "five_divides_square_root",
+        "no_rational_square_five",
+        "import_boundary"
+      ]
+    },
+    {
+      "content_sha256": "38cb9edfc6b9f0daab15e96615388c5726e3b33de6be97593a93dea3ccb826ee",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent4/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "00bdd9d49688fbf0c8028a3cea04aef1c7f19386e8b1f7b1ffaeada00d8741e9",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154",
+      "kind": "local_disk",
+      "path": "lean4/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "INTAKE-RESULT-4468",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24468",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24468"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24468::extends_to::OWE-4468"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The two matrices have common diagonal, the thresholds satisfy 10<14<20, and discriminant five is not the square of any rational number.",
+  "statement_sha256": "08e210d03347226d1a2abb5103cb5c18d6781e7df7918dda88ef55c5d4149eb6",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "equal-diagonals-threshold-order-and-nonsquare-discriminant",
+      "role": "primary",
+      "statement_sha256": "08e210d03347226d1a2abb5103cb5c18d6781e7df7918dda88ef55c5d4149eb6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "equal-diagonals-threshold-order-and-nonsquare-discriminant",
+      "role": "secondary",
+      "statement_sha256": "08e210d03347226d1a2abb5103cb5c18d6781e7df7918dda88ef55c5d4149eb6",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Two matrices share their diagonal. The supplied thresholds and the discriminant-five rational-square obstruction have separate conclusions.",
+    "reviewed_statement_sha256": "08e210d03347226d1a2abb5103cb5c18d6781e7df7918dda88ef55c5d4149eb6",
+    "slug": "equal-diagonals-threshold-order-and-nonsquare-discriminant",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Import boundary certificates: rho+/rho- share the diagonal; 10<14<20; [[2,1],[1,1]] discriminant 5 is not"
+}

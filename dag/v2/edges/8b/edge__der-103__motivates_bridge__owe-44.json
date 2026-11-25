@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-103::motivates_bridge::OWE-44",
+  "edge_terms_docs": [],
+  "from_id": "DER-103",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "NineReadings leaves the four implications into Bl open and carries only that no decidable setting is a countermodel.",
+  "note_sha256": "61ad432f4ac377be8eac48fc86417b66623be656524f584db0c5b89b6929476e",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-44"
+}

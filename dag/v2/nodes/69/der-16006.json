@@ -1,0 +1,79 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "bb9089dba9154eb350382071f69eb83f9b5d225b8d8abf9bc13c31b9efb9f46c",
+      "crate": "lggr_derivations",
+      "file": "code/rust/tests/lggr/archive_review.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:archive_review"
+    },
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18a465a26b76a23297154074c61933f517327985ef973415b375d99383cf898",
+      "kind": "local_disk",
+      "path": "atlas/archive/100_lggr/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "LGGR-C06-SIGNED-INCREMENTS-TELESCOPE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16006",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16006"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16006::derives::DER-16007",
+    "EDGE::DER-16006::derives::DER-16008",
+    "EDGE::DER-16006::derives::DER-16012"
+  ],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-C06"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For any history x_0, ..., x_n, the sum of signed steps equals x_n - x_0.",
+  "statement_sha256": "9f2a641d2c4aac749280185c5baa7c9e12ab0d0335bc389a77d9cfcf6081e4bf",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "signed-increment-telescope",
+      "role": "primary",
+      "statement_sha256": "9f2a641d2c4aac749280185c5baa7c9e12ab0d0335bc389a77d9cfcf6081e4bf",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "signed-increment-telescope",
+      "role": "secondary",
+      "statement_sha256": "9f2a641d2c4aac749280185c5baa7c9e12ab0d0335bc389a77d9cfcf6081e4bf",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Cancellation in the sum of signed increments gives the endpoint difference. The signature inventory lists two- and three-step Lean forms and the Rust test enumerates short histories.",
+    "reviewed_statement_sha256": "9f2a641d2c4aac749280185c5baa7c9e12ab0d0335bc389a77d9cfcf6081e4bf",
+    "slug": "signed-increment-telescope",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR Signed increments telescope"
+}

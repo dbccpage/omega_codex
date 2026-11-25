@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-51::extends_to::DER-133",
+  "edge_terms_docs": [],
+  "from_id": "DER-51",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "sits beside the Int-valued repair quotient C^1 / im d0 and H^1; here the phases are in a group and the price is the support mass; no bridge theorem is stated.",
+  "note_sha256": "3df7b0a29fcb9f7b3adee0f959ba79589ae4df341f37320f21c9a94985fff0f4",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-133"
+}

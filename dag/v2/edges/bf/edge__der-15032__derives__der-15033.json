@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-15032::derives::DER-15033",
+  "edge_terms_docs": [],
+  "from_id": "DER-15032",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Establishes the exact finite S_N x S_N random 2D order whose exact variance matches the M -> infty limit of DER-15032.",
+  "note_sha256": "c710969a15e41e3a8739709625eb506cbe87090dc0f97062173686e9c08f22b5",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-15033"
+}

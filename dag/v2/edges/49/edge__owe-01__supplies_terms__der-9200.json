@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-9200",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Lean core and the registered constructive rationals host the exact arithmetic.",
+  "note_sha256": "84f4c5e64ef301d0dfd3bc33c3c35e5dcc1c7bcde9a40b3d75e83dde78f9d15f",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-9200"
+}

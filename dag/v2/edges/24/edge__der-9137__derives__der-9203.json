@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9137::derives::DER-9203",
+  "edge_terms_docs": [],
+  "from_id": "DER-9137",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Uses simultaneous attainment at the common potential for all the independently measured local minima.",
+  "note_sha256": "a1b1923538c23e23b6bdebc27f9f498354653e34291734ede0809c9916d4bb76",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9203"
+}

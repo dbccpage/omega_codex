@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6275",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6275",
+  "incoming_edge_ids": [
+    "EDGE::DER-251::motivates_bridge::OWE-6275",
+    "EDGE::OWE-3000::supplies_terms::OWE-6275"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Without an enablement reading the tape, two states with one active datum and different tapes have one future: control gives data-driven branching and iteration but no record use. Legacy source: research/represented_execution/CLAIMS.md:CL-RE-14. Listed in the legacy claim map legacy_2026-11-09/L57-research-17.map.json as L57-research-17/no-retained-record-read; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "318a97cd305f7eea01956a08c5d14536c3e696d60b15f732234c49cce5c07b4e",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "retained-tape-is-invisible-without-record-reading-enablement",
+      "role": "primary",
+      "statement_sha256": "318a97cd305f7eea01956a08c5d14536c3e696d60b15f732234c49cce5c07b4e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "retained-tape-is-invisible-without-record-reading-enablement",
+      "role": "secondary",
+      "statement_sha256": "318a97cd305f7eea01956a08c5d14536c3e696d60b15f732234c49cce5c07b4e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A data-only enablement uses the active datum while leaving the tape irrelevant to the next control choice. The two tapes witness this on the named programs.",
+    "reviewed_statement_sha256": "318a97cd305f7eea01956a08c5d14536c3e696d60b15f732234c49cce5c07b4e",
+    "slug": "retained-tape-is-invisible-without-record-reading-enablement",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Without an enablement reading the tape, two states with one active datum and different tapes have one …"
+}

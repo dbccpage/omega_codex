@@ -1,0 +1,172 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/SimulationCycleCollapse.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.SimulationCycleCollapse",
+      "receipt_path": "dag/derivations/08_succession/evidence/lean_receipts/wdp_simulation_cycle_collapse_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "8dfc5b4b3e80451f0498d5513b86bad2c9d3f9cfcfc663bb22c80e42e5ea8477",
+      "theorems": [
+        "run_append",
+        "reach_trans",
+        "reach_step",
+        "mu_run",
+        "core_run_of_mu_le",
+        "cycle_core",
+        "swap_core",
+        "strict_reach_antisymm",
+        "plus_head",
+        "plus_of_run",
+        "strict_no_return_run",
+        "run_trHist",
+        "trHist_append",
+        "lift_reach",
+        "comp_trHist",
+        "lift_cycle_core",
+        "lift_cycle_core_comp",
+        "acyclic_of_core_injective",
+        "counter_core_injective",
+        "counter_acyclic",
+        "toggle_cycle",
+        "toggle_core_collapse",
+        "counter_encoding",
+        "toggle_counter_encoding",
+        "acyclic_needs_core_injective",
+        "cycle_core_needs_keep",
+        "cycle_core_needs_mono",
+        "rot_period_four",
+        "rot_cycle",
+        "rot_period_exact",
+        "rot_core_collapse",
+        "rot_no_faithful_counter",
+        "rot_const_sim_exists",
+        "replay_obs",
+        "obs_on_cycle",
+        "obs_const_on_cycle",
+        "toggle_no_faithful_obs",
+        "toggle_obs_sim_regHost",
+        "obs_const_needs_faithful",
+        "idObsSim_faithful",
+        "host_obs_const_on_cycle"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "842f5b8f8fa197087cdc82a91d94bd929fcf72e25e9615d5057a573639345c94",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_simulation_cycle_collapse_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_simulation_cycle_collapse_mutations"
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "content_sha256": "057481140817f4c3c7f8cf25472a11060409c4f55d9161ab581a3407c74c4fa1",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/simulation_cycle.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b4872c9447cf8a3edc5a62cf3f3bfc2558b53752946f9b7fb01bcccfb5605d82",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_succession/der_127_simulation_cycle_collapse_counter_encoding.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "impossibility",
+  "code": "L57-SIMULATION-CYCLE-COLLAPSE-COUNTER-ENCODING",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "M3_step_history_dynamics"
+  ],
+  "id": "DER-127",
+  "incoming_edge_ids": [
+    "EDGE::DER-18::derives::DER-127",
+    "EDGE::DER-59::extends_to::DER-127",
+    "EDGE::OWE-01::supplies_terms::DER-127",
+    "EDGE::OWE-04::supplies_terms::DER-127"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-127::derives::DER-14202",
+    "EDGE::DER-127::motivates_bridge::DER-34978",
+    "EDGE::DER-127::motivates_bridge::OWE-34",
+    "EDGE::DER-127::motivates_bridge::OWE-3594",
+    "EDGE::DER-127::motivates_bridge::OWE-4978",
+    "EDGE::DER-127::motivates_bridge::OWE-4979"
+  ],
+  "research_map_refs": [
+    "N14",
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/SimulationCycleCollapse.lean (core-only reconstruction of 19L57G1@217130a:research/native_bridge/lean/ResearchNativeBridge/Path.lean, Sim.lean, Observe.lean, research/domain_adapters/lean/ResearchDomainAdapters/Adapter.lean, Domains.lean and research/native_bridge/CLAIMS.md; layer structural obstruction, no physical reading): over total deterministic step functions, a host with a supplied measure that no step lowers and a core kept by every measure-keeping step has the same core at every state of a cycle (cycle_core, with mu_run, core_run_of_mu_le; swap_core for a reversible step); the strict case is rederived from it with core id (strict_reach_antisymm) and the no-return fact for nonempty runs is obtained from OmegaCodex.InternalMetatheory.strict_measure_no_return (DER-18) through plus_of_run (strict_no_return_run). A commuting translation Sim (enc, tr, comm) lifts runs and reachability (run_trHist, trHist_append, lift_reach), composes (comp_trHist), sends a source cycle to equal cores of the two encodings (lift_cycle_core, lift_cycle_core_comp), and forces the source to have no cycle through two states when the core of the encoding is injective (acyclic_of_core_injective). Instances on declared toy hosts: a faithful monotone counter into an occurrence-record host (counter_core_injective, counter_acyclic), the Bool toggle (toggle_cycle, toggle_core_collapse) and an Int period-4 quarter turn (rot_period_four, rot_cycle, rot_period_exact, rot_core_collapse, rot_no_faithful_counter, rot_const_sim_exists). Counter-encoding, a refutation: every system with an injective numbering commutes into a register host with an injective encoding whose core is constant (counter_encoding), and for the toggle the two encodings are distinct with one core on a cycle (toggle_counter_encoding); so a commuting square with an injective encoding does not force the core of the encoding to reproduce the source. Observation: with a target observation that factors through the core, a translation constant on cycles when the observation map is faithful (replay_obs, obs_on_cycle, obs_const_on_cycle, host_obs_const_on_cycle); the toggle observed by itself has no faithful observation map into any monotone host (toggle_no_faithful_obs) while non-faithful ones exist (toggle_obs_sim_regHost) and the identity translation and the regHost factoring are non-emptiness witnesses by construction (idObsSim_faithful, toggle_obs_sim_regHost first conjunct), not results. Negative fixtures: acyclic_needs_core_injective, cycle_core_needs_keep, cycle_core_needs_mono, obs_const_needs_faithful. No minimum is claimed. Admissions without a catalog key, named in the module: total step functions (Option-valued steps not adapted), supplied measure, core and keep-or-grow premises, supplied translation data, supplied observation and observation map with the factoring hypothesis, declared toy hosts, chosen carriers. Differences from the source: paths are the proposition Reach, not the dependent Path type; host-specific passage statements are restated for a generic or Omega-local host (the legacy passage is sealed); the register host replaces the budget field. OPEN/OWED: NB-15 (no rule selects a translation's event lists) and NB-17 stay open; OWE-12 is mentioned, not discharged; passage-specific cycle results (NB-6) not carried.",
+  "statement_sha256": "484a0ac8699d836501f0c91a6550173229b9e64ac0626857b98c8d09d1af049b",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "monotone-host-cycle-collapses-preserved-core",
+      "role": "primary",
+      "statement_sha256": "484a0ac8699d836501f0c91a6550173229b9e64ac0626857b98c8d09d1af049b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "monotone-host-cycle-collapses-preserved-core",
+      "role": "secondary",
+      "statement_sha256": "484a0ac8699d836501f0c91a6550173229b9e64ac0626857b98c8d09d1af049b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "monotone-host-cycle-collapses-preserved-core",
+      "role": "secondary",
+      "statement_sha256": "484a0ac8699d836501f0c91a6550173229b9e64ac0626857b98c8d09d1af049b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A host cycle makes the monotone measure constant and hence fixes the protected core. A simulation that must distinguish the two cycle cores meets the stated obstruction.",
+    "reviewed_statement_sha256": "484a0ac8699d836501f0c91a6550173229b9e64ac0626857b98c8d09d1af049b",
+    "slug": "monotone-host-cycle-collapses-preserved-core",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Simulation Into a Monotone Host: Cycle Core Collapse, Register Counter-Encoding and Observation Constancy"
+}

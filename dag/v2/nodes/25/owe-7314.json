@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "97bc141fc485a6cc256b812c76d4f8a3ea7bbaf2c6b80db3bfd5439801eaf966",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_snf_retirement_m5"
+    },
+    {
+      "content_sha256": "a0f8fad7588bef86714236b084280e6fd9b47e7ee24ae329213478f06bcd4832",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "28b36aab9faf7fb9d511057986bd09ff8a6c791adc6796761a7833334f7bf36f",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "SNF-M5-MSSN-RETRACT",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "snf_retirement_intake_2026_11_17"
+  ],
+  "id": "OWE-7314",
+  "incoming_edge_ids": [
+    "EDGE::OWE-7999::supplies_terms::OWE-7314"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The contract nf.mssn.mssnf declares this proof obligation, whitespace collapsed: id mssn.split_extension_retraction, status theorem_shaped, ref omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md, section 13.1 (chain-retraction obstruction). The declaration does not discharge the obligation. No Lean module in this repo states it.",
+  "statement_sha256": "9813a0444cc963429c877e3487a8870c762d9e2a3cc8450eb0314a898348640d",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "chain-retraction-for-a-split-extension",
+      "role": "primary",
+      "statement_sha256": "9813a0444cc963429c877e3487a8870c762d9e2a3cc8450eb0314a898348640d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "chain-retraction-for-a-split-extension",
+      "role": "secondary",
+      "statement_sha256": "9813a0444cc963429c877e3487a8870c762d9e2a3cc8450eb0314a898348640d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The contract cites the obstruction to a chain retraction as the required property of the split extension.",
+    "reviewed_statement_sha256": "9813a0444cc963429c877e3487a8870c762d9e2a3cc8450eb0314a898348640d",
+    "slug": "chain-retraction-for-a-split-extension",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Open MSSN obligation on split-extension retraction"
+}

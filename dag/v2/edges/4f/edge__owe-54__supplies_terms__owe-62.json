@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-54::supplies_terms::OWE-62",
+  "edge_terms_docs": [],
+  "from_id": "OWE-54",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "OWE-62 names tm_cost_model_laws, provided by OWE-54.",
+  "note_sha256": "ab28737a2892d574971bbdad244d6456a256a9fd4b9a94209ae1969b526551b9",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "tm_cost_model_laws"
+  ],
+  "to_id": "OWE-62"
+}

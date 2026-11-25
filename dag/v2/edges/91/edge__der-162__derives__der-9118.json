@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-162::derives::DER-9118",
+  "edge_terms_docs": [],
+  "from_id": "DER-162",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Current Omega delta-plus-bit reconstruction and kind-plus-bit diagnostic equivalences.",
+  "note_sha256": "4120021e9387c7599e50e6b80ab32ee3fe51c9b6173839c5680ac779e016acad",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9118"
+}

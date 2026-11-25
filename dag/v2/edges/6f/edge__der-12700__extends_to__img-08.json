@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12700::extends_to::IMG-08",
+  "edge_terms_docs": [],
+  "from_id": "DER-12700",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "A varied Regge action on a declared finite complex, with integer lengths on zones, is a step toward the simplicial gravity stage; length-dependent angles and any physical reading stay open.",
+  "note_sha256": "02667478da9db7e12b074f0299db28b439a12345618e62924e63544e5e220f28",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-08"
+}

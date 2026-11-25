@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-85::motivates_bridge::OWE-15",
+  "edge_terms_docs": [],
+  "from_id": "DER-85",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Counting capacity violates the law while quadratic capacity satisfies it.",
+  "note_sha256": "6ddc51835664bb126579c1daef1eebdb98428503970f315a875e1a5ec29840c2",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-15"
+}

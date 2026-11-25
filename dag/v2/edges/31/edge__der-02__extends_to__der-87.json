@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-02::extends_to::DER-87",
+  "edge_terms_docs": [],
+  "from_id": "DER-02",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "IdentificationObstruction extends the diagonal-merger collapse of TorsorAndOperations (merger_erases) to a criterion for when an identification creates a loop; bra-independence stays in offdiag_nonempty_iff.",
+  "note_sha256": "58a93752f0656a02363ff1f851bfec4bda551e883c52127d481b6a5442cef1fb",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-87"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-94::extends_to::DER-116",
+  "edge_terms_docs": [],
+  "from_id": "DER-94",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Same double-counting and parity pattern as CabelloParity.double_count, generalised to List (List Nat) contexts of any size and count; nothing imported.",
+  "note_sha256": "f9c2962eb2267a9f33f2b3cacf07daaf0bd1f08b18f7c69bcc14b9558bc9f924",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-116"
+}

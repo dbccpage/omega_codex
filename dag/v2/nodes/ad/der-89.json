@@ -1,0 +1,126 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/LocalToGlobalConfluence.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.LocalToGlobalConfluence",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_local_to_global_confluence_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "20a7c0fa0927c83f950618637668a2029c60700026ceaa6e1d3c950dbf68e96e",
+      "theorems": [
+        "reflTransStep_single",
+        "reflTransStep_trans",
+        "normal_form_terminal",
+        "normal_form_unique",
+        "local_to_global_confluence",
+        "normal_form_unique_of_terminating",
+        "eqv_of_reflTransStep",
+        "eqv_of_joinable",
+        "joinable_of_eqv",
+        "eqv_iff_joinable",
+        "canonical_minimizer_elimination",
+        "external_minimizer_subsumption",
+        "kleeneReach2_sound",
+        "kleene_locally_confluent",
+        "kleene_not_confluent",
+        "kleene_not_terminating",
+        "termination_hypothesis_needed"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "903f139d39e8ccf33d2490bcb08346d4e6ff06c3532ebc29a206c132ce1a0637",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/tests/test_local_to_global_confluence_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_local_to_global_confluence_mutations"
+    },
+    {
+      "content_sha256": "c54b3cd3b525d5477491172aaef08b9f18fb10c85eb38395e73993b1d009a778",
+      "kind": "local_disk",
+      "path": "code/rust/src/presentation/observers/rewriting.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "WDP-LOCAL-TO-GLOBAL-CONFLUENCE-AND-NORMAL-FORM-QUOTIENT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "M3_step_history_dynamics"
+  ],
+  "id": "DER-89",
+  "incoming_edge_ids": [
+    "EDGE::DER-31::derives::DER-89",
+    "EDGE::DER-35::derives::DER-89",
+    "EDGE::OWE-01::supplies_terms::DER-89",
+    "EDGE::OWE-04::supplies_terms::DER-89"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [
+    "EDGE::DER-89::derives::DER-600",
+    "EDGE::DER-89::motivates_bridge::OWE-3331",
+    "EDGE::DER-89::motivates_bridge::OWE-3408",
+    "EDGE::DER-89::motivates_bridge::OWE-3409",
+    "EDGE::DER-89::motivates_bridge::OWE-3917",
+    "EDGE::DER-89::motivates_bridge::OWE-4343",
+    "EDGE::DER-89::motivates_bridge::OWE-4344"
+  ],
+  "research_map_refs": [
+    "N14",
+    "N16",
+    "N18"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/LocalToGlobalConfluence.lean, over an arbitrary declared step relation: states that termination (every state Acc under the converse step) and local confluence give confluence by Acc induction (local_to_global_confluence), that confluence gives unique reachable normal forms (normal_form_terminal, normal_form_unique, normal_form_unique_of_terminating), that for confluent steps the equivalence closure coincides with joinability (eqv_of_reflTransStep, eqv_of_joinable, joinable_of_eqv, eqv_iff_joinable) and two states are equivalent exactly when their reachable normal forms coincide (canonical_minimizer_elimination), with external_minimizer_subsumption carried only as an immediate corollary of the selector fields. A Kleene-style fixture on Fin 4 (0<->1, 0->2, 1->3) is locally confluent, not confluent and not terminating, so the termination hypothesis cannot be dropped (kleene_locally_confluent, kleene_not_confluent, kleene_not_terminating, termination_hypothesis_needed). Termination, local confluence and confluence are supplied hypotheses, not derived.",
+  "statement_sha256": "6e941adbec162f10b019664077ad391b4353490cdf2fab862c94d3cd86f1660b",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "termination-and-local-confluence",
+      "role": "primary",
+      "statement_sha256": "6e941adbec162f10b019664077ad391b4353490cdf2fab862c94d3cd86f1660b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03F",
+      "key": "proof-theory",
+      "label": "Proof theory and constructive mathematics",
+      "review_slug": "termination-and-local-confluence",
+      "role": "secondary",
+      "statement_sha256": "6e941adbec162f10b019664077ad391b4353490cdf2fab862c94d3cd86f1660b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Newman's lemma works under supplied termination and local confluence. The finite cyclic control shows the need for the termination term.",
+    "reviewed_statement_sha256": "6e941adbec162f10b019664077ad391b4353490cdf2fab862c94d3cd86f1660b",
+    "slug": "termination-and-local-confluence",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Constructive Newman Lemma, Equivalence-Joinability Coincidence, and Normal-Form Quotient"
+}

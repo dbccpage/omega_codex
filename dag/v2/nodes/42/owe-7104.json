@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "dfbee33883b81f80257637c8cbe63de1308937bea6d5ad99beca003fc9e5fb98",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_snf_retirement_m3"
+    },
+    {
+      "content_sha256": "361d1b4828866c6bdd9c3d96fba652dc20071969a75c71787ac55e3a615be6fd",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "28b36aab9faf7fb9d511057986bd09ff8a6c791adc6796761a7833334f7bf36f",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "SNF-M3-AONF-STATION",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "snf_retirement_intake_2026_11_17"
+  ],
+  "id": "OWE-7104",
+  "incoming_edge_ids": [
+    "EDGE::OWE-7999::supplies_terms::OWE-7104"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.station_order_is_supplied_not_derived, status declared_upstream, ref 19L57G1, section paper/primitive_difference_passage.md. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+  "statement_sha256": "9bc8f2f52e1ba9931fe862a04c8867e9983b2679457521e24bbfa58e3fc1e3a1",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "supplied-station-order-for-primitive-passage",
+      "role": "primary",
+      "statement_sha256": "9bc8f2f52e1ba9931fe862a04c8867e9983b2679457521e24bbfa58e3fc1e3a1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "supplied-station-order-for-primitive-passage",
+      "role": "secondary",
+      "statement_sha256": "9bc8f2f52e1ba9931fe862a04c8867e9983b2679457521e24bbfa58e3fc1e3a1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The contract names the order of passage stations as supplied data. It asks what follows once that order is declared.",
+    "reviewed_statement_sha256": "9bc8f2f52e1ba9931fe862a04c8867e9983b2679457521e24bbfa58e3fc1e3a1",
+    "slug": "supplied-station-order-for-primitive-passage",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Open AONF obligation on a supplied station order"
+}

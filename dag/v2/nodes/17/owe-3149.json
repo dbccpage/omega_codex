@@ -1,0 +1,82 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d61feec24fe270823104ac513775141c2f4ccd4dcfd08a87e563d07b5261d6d5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1771deb910ab6bb5dc7884a6c88d209f34d811f88c6f383841c2970626a100fc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/results.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3149",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3149",
+  "incoming_edge_ids": [
+    "EDGE::DER-94::motivates_bridge::OWE-3149",
+    "EDGE::OWE-3000::supplies_terms::OWE-3149"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): On the rays of the rational sphere S^2 (primitive v in Z^3 with |v|^2 a perfect square), parity(v)=[v_3 odd] is two-valued and sums to exactly 1 on every orthogonal triple (exactly one coordinate of such a ray is odd, and the odd positions of three orthogonal rays differ), yet no symmetric rho has parity(v)=v^T rho v/|v|^2: the linear system on the six rays (1,0,0),(0,1,0),(0,0,1),(3,4,0),(0,3,4),(0,4,3) is inconsistent. A frame function on finite rational ray sets that is additive but not quadratic (Meyer-type rational countermodel to Gleason). Listed in the legacy claim map tfqm_pfprust_2026-11-11/qm_python-0.map.json as qm_python-0/parity-frame-function-rational-s2; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "029162e250def005dce11bc471e49fabee7b7c0e5fce487014414546223f6c6e",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "rational-sphere-parity-frame-nonquadraticity",
+      "role": "primary",
+      "statement_sha256": "029162e250def005dce11bc471e49fabee7b7c0e5fce487014414546223f6c6e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "rational-sphere-parity-frame-nonquadraticity",
+      "role": "secondary",
+      "statement_sha256": "029162e250def005dce11bc471e49fabee7b7c0e5fce487014414546223f6c6e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "rational-sphere-parity-frame-nonquadraticity",
+      "role": "secondary",
+      "statement_sha256": "029162e250def005dce11bc471e49fabee7b7c0e5fce487014414546223f6c6e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Third-coordinate parity on primitive rational ray representatives has frame sum one. Six selected rays obstruct a single symmetric quadratic representation.",
+    "reviewed_statement_sha256": "029162e250def005dce11bc471e49fabee7b7c0e5fce487014414546223f6c6e",
+    "slug": "rational-sphere-parity-frame-nonquadraticity",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "On the rays of the rational sphere S^2 (primitive v in Z^3 with |v|^2 a perfect square), parity(v)=[v_3 …"
+}

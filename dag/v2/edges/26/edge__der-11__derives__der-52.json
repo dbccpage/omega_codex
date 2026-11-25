@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-11::derives::DER-52",
+  "edge_terms_docs": [],
+  "from_id": "DER-11",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Choice-free report factorization on Fin n connects to section-backed and quotient-level decoder equivalence.",
+  "note_sha256": "ac3b3fb65d34772262649ff89cad65d5f0475dcd9175b6ae011e760dc0930a18",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-52"
+}

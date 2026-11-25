@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0617::derives::DER-12612",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0617",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "MyrheimMeyer imports FiniteHermitianization Q.",
+  "note_sha256": "faf1f1d8b2bd7f420e4c37030d2349e9a9068521b0d60858578b72f15c84c919",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-12612"
+}

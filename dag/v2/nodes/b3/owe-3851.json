@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3851",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3851",
+  "incoming_edge_ids": [
+    "EDGE::DER-62::motivates_bridge::OWE-3851",
+    "EDGE::OWE-3000::supplies_terms::OWE-3851"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Every integer 0 <= n < 150 is a sum of four integer squares, with explicit witnesses from a bounded descending search. For positive rationals a/b, a/b = sum_j (s_j/b)^2, where sum s_j^2 = a*b is a four-square witness of ab. Listed in the legacy claim map tfqm_pfprust_2026-11-11/mub_numbertheory-0.map.json as mub_numbertheory-0/four-squares-witnesses; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "96a2ceab0b162749f00f4592a08c0c9bc124059f41e7abb777d6fe4d928e9dce",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "bounded-four-square-witnesses-and-rational-rescaling",
+      "role": "primary",
+      "statement_sha256": "96a2ceab0b162749f00f4592a08c0c9bc124059f41e7abb777d6fe4d928e9dce",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "bounded-four-square-witnesses-and-rational-rescaling",
+      "role": "secondary",
+      "statement_sha256": "96a2ceab0b162749f00f4592a08c0c9bc124059f41e7abb777d6fe4d928e9dce",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The integer witness search has the explicit cutoff 150. Scaling an available witness for the numerator times denominator gives the rational representation.",
+    "reviewed_statement_sha256": "96a2ceab0b162749f00f4592a08c0c9bc124059f41e7abb777d6fe4d928e9dce",
+    "slug": "bounded-four-square-witnesses-and-rational-rescaling",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Every integer 0 <= n < 150 is a sum of four integer squares, with explicit witnesses from a bounded …"
+}

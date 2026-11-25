@@ -14,7 +14,7 @@ import tempfile
 from pathlib import Path
 from typing import Any
 
-from ..rop import Err, Ok, Refusal, Result
+from ...domain.rop import Err, Ok, Refusal, Result
 
 REQUEST_SCHEMA = "omega.symbol-game.runtime-request.v1"
 OUTCOME_SCHEMA = "omega.symbol-game.runtime-outcome.v1"

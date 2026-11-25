@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/LiftPatches.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.LiftPatches",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/LiftPatches.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "bc111f77f9845bfc1f06991de3b734e304cbb926462e1c16e79f1fb34f2d2a5a",
+      "theorems": [
+        "applyLift_is_licensed_laws"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "92cd272348c83a53a48c7741770220a6d2e3a5c8390cb455b0cb730ce991f7c4",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/LiftPatchSemantics.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-4367",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24367",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24367"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24367::extends_to::OWE-4367"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Applicable lift patch (cost>0, cost<=budget, nonempty addition): level n+1, budget strictly decreases, declaredMass strictly increases, so LicensedLift holds (applyLift_is_licensed).",
+  "statement_sha256": "de72a525488fdb544d5495201ef3a448560f51338d7ed2e849b04c990ac34a1c",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "priced-lift-decreases-budget-and-increases-mass",
+      "role": "primary",
+      "statement_sha256": "de72a525488fdb544d5495201ef3a448560f51338d7ed2e849b04c990ac34a1c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "priced-lift-decreases-budget-and-increases-mass",
+      "role": "secondary",
+      "statement_sha256": "de72a525488fdb544d5495201ef3a448560f51338d7ed2e849b04c990ac34a1c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "An applicable patch adds declared mass and advances the level while spending a positive price within its budget.",
+    "reviewed_statement_sha256": "de72a525488fdb544d5495201ef3a448560f51338d7ed2e849b04c990ac34a1c",
+    "slug": "priced-lift-decreases-budget-and-increases-mass",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Applicable lift patch"
+}

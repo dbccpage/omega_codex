@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-52::extends_to::DER-10553",
+  "edge_terms_docs": [],
+  "from_id": "DER-52",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Records the coboundary numerals beside the three-window obstruction at DER-52.",
+  "note_sha256": "5ed6b8451728373087691334646ba72d183bdb782328b45747e05bb26dadfd48",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10553"
+}

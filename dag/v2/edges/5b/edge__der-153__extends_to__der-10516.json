@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-153::extends_to::DER-10516",
+  "edge_terms_docs": [],
+  "from_id": "DER-153",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Records a Nat mandate gate and a finite access cut beside the contract reading at DER-153.",
+  "note_sha256": "8229f3e64957120c4cb65871e21d0ef0673986feff3737244dae17d36dd4f59a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10516"
+}

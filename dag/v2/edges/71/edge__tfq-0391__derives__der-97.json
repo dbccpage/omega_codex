@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0391::derives::DER-97",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0391",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "GaugeCostDistance uses the definition WdpBatch4.Same23 in the negative fixture same23_needs_window: read on whole excess functions it fails between two states of one seed-23 result, so the sameness is stated on the present terms.",
+  "note_sha256": "1fac14225022f83edf588c2c16500c46284f6a92510d594f178eaee18656b7fb",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-97"
+}

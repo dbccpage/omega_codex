@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-202::derives::DER-203",
+  "edge_terms_docs": [],
+  "from_id": "DER-202",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports ProjectionObstruction.DualWitness.LinearCertificates (DER-202, same wave) and builds on its statements.",
+  "note_sha256": "a56d1f0993e8fd316a879c491e21487e1b302f15eadf3d5d4a3ef263069e1465",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-203"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-44979::motivates_bridge::OWE-51",
+  "edge_terms_docs": [],
+  "from_id": "DER-44979",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Establishes Fano-free linear obstructions, parsimonious x1 double-punctured AG(2,3) compression, and hyperforest 3-boundary transparency without settling OWE-51.",
+  "note_sha256": "7e93063aa4f9fe3a0266eae7b2ed4594756032c413e317acd77577552bec7469",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-51"
+}

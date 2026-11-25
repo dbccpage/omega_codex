@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b5511fceeb179ba1c3161a7c20babff031d42fb459592baed57f9ed9dfc2afa6",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/omega_products_2026-11-13/s3/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4250",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4250",
+  "incoming_edge_ids": [
+    "EDGE::DER-24250::extends_to::OWE-4250",
+    "EDGE::DER-342::motivates_bridge::OWE-4250",
+    "EDGE::OWE-3000::supplies_terms::OWE-4250"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24250. Recovered claim (low value): receiver_lowering / receiver_value_preservation: receiver-method and binding constructors execute identically at equal fuel Read in dag/derivations/integration/omega_products_2026-11-13/s3/README.md (sha256 b5511fceeb17), Actual proof boundary. A check exists (lean4/AutoP/AutoPFinite/Core.lean:receiver_lowering) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "c43a226152ff8762eb82e17421d609b5446ab4d886d5a1ac5ba3628f0a1a2aef",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q",
+      "key": "automata-and-languages",
+      "label": "Theory of computing",
+      "review_slug": "receiver-lowering-preserves-execution-at-equal-fuel",
+      "role": "primary",
+      "statement_sha256": "c43a226152ff8762eb82e17421d609b5446ab4d886d5a1ac5ba3628f0a1a2aef",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "receiver-lowering-preserves-execution-at-equal-fuel",
+      "role": "secondary",
+      "statement_sha256": "c43a226152ff8762eb82e17421d609b5446ab4d886d5a1ac5ba3628f0a1a2aef",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "receiver-lowering-preserves-execution-at-equal-fuel",
+      "role": "secondary",
+      "statement_sha256": "c43a226152ff8762eb82e17421d609b5446ab4d886d5a1ac5ba3628f0a1a2aef",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-24250",
+      "edge_note_sha256": "b6500035dafeb190454ced08a5f69f553d2065b893770ae818651a3dad4d8488",
+      "statement_sha256": "a1e3b3d8c58db5928652c0b86625340fc2bf8f43b8313fb6ec65980ce0e83746"
+    },
+    "rationale": "Prepending the receiver into the explicit argument list gives the same result at the same verification and execution fuel.",
+    "reviewed_statement_sha256": "c43a226152ff8762eb82e17421d609b5446ab4d886d5a1ac5ba3628f0a1a2aef",
+    "slug": "receiver-lowering-preserves-execution-at-equal-fuel",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "receiver_lowering / receiver_value_preservation: receiver-method and binding constructors execute …"
+}

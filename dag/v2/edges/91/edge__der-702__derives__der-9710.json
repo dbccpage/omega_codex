@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-702::derives::DER-9710",
+  "edge_terms_docs": [],
+  "from_id": "DER-702",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "ReachCertificate and run_append are imported for certificate concatenation.",
+  "note_sha256": "665d32d0567c3edd733b3f343f8fa17ba33d12095ec0e28a09f81fd1fd19906e",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9710"
+}

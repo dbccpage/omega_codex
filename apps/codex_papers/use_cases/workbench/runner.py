@@ -13,30 +13,30 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Callable, Optional, Sequence
 
-from omega_engine_operations.domain.rop.result import Err, Ok, Refusal, Result
+from apps.codex_papers.domain.rop.result import Err, Ok, Refusal, Result
 
-from omega_engine_research_papers.domain.workbench.boundary import VerifierExecution
-from omega_engine_research_papers.domain.workbench.models import DemoReport, DemoRun
-from omega_engine_research_papers.domain.workbench.ports import (
+from apps.codex_papers.domain.workbench.boundary import VerifierExecution
+from apps.codex_papers.domain.workbench.models import DemoReport, DemoRun
+from apps.codex_papers.domain.workbench.ports import (
     ReceiptStorePort,
     SourceLoaderPort,
     VerifierPort,
 )
-from omega_engine_research_papers.infrastructure.workbench.receipt_store import FilesystemReceiptStore
-from omega_engine_research_papers.infrastructure.workbench.verifier_runner import run_verifier
-from omega_engine_research_papers.use_cases.workbench.demos_field import (
+from apps.codex_papers.infrastructure.workbench.receipt_store import FilesystemReceiptStore
+from apps.codex_papers.infrastructure.workbench.verifier_runner import run_verifier
+from apps.codex_papers.use_cases.workbench.demos_field import (
     demo_context_exposure,
     demo_exact_repair,
     demo_residual_projection,
 )
-from omega_engine_research_papers.use_cases.workbench.demos_gate import demo_terminalization, demo_typed_refusal
-from omega_engine_research_papers.use_cases.workbench.demos_omega import demo_omega
-from omega_engine_research_papers.use_cases.workbench.demos_trace import (
+from apps.codex_papers.use_cases.workbench.demos_gate import demo_terminalization, demo_typed_refusal
+from apps.codex_papers.use_cases.workbench.demos_omega import demo_omega
+from apps.codex_papers.use_cases.workbench.demos_trace import (
     demo_descent,
     demo_integration_tape,
     demo_structural_lift,
 )
-from omega_engine_research_papers.use_cases.workbench.normalize import available_operations, normalize_operation
+from apps.codex_papers.use_cases.workbench.normalize import available_operations, normalize_operation
 
 DemoBuilder = Callable[[Optional[SourceLoaderPort]], Result[DemoReport, Refusal]]
 

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-85::motivates_bridge::OWE-17",
+  "edge_terms_docs": [],
+  "from_id": "DER-85",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Quadratic readout satisfies sqrt 2-homogeneity; abstract law requires OWE-17.",
+  "note_sha256": "05ada4b074f94754d6339a1ab74f610a4c5becf32cd865d80fc701b15b47bd77",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-17"
+}

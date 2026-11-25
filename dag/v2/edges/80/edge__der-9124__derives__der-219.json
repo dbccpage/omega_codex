@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9124::derives::DER-219",
+  "edge_terms_docs": [],
+  "from_id": "DER-9124",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Constructed rational quotient, field/order instances and integer embedding used by the checked common-denominator transport.",
+  "note_sha256": "cc493ff516cfe66cd6292ca053867adacdb381361fcd9e512eb40b2e3b6a7eb4",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-219"
+}

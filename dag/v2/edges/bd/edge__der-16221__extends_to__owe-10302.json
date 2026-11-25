@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16221::extends_to::OWE-10302",
+  "edge_terms_docs": [],
+  "from_id": "DER-16221",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Natural pair bijection for mixing with recorded mark origins on the stated carrier.",
+  "note_sha256": "c1f76fbbcaa5eda4e94905e56bab2fa298b97a21e4cf8fc8fa769087efe9525a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-10302"
+}

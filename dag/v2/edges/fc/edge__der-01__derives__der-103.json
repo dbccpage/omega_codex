@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-01::derives::DER-103",
+  "edge_terms_docs": [],
+  "from_id": "DER-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "NineReadings carries the primitive difference readings over irreflexivity and endpoint inequality that PrimitiveDifference introduces.",
+  "note_sha256": "b91720899a1d619e9d145b58b903aabcba56add79facebca00694e0f5942763c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-103"
+}

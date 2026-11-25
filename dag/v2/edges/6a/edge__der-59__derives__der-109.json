@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-59::derives::DER-109",
+  "edge_terms_docs": [],
+  "from_id": "DER-59",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Joint-report kernel and fiber-constancy reading of knowledge, restated locally as determination by seat answers.",
+  "note_sha256": "4ddd910c3ff6250609c54625fd4cff5899f1c7cb2409b805225a6adb31fdfd27",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-109"
+}

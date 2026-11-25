@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-47::derives::DER-50",
+  "edge_terms_docs": [],
+  "from_id": "DER-47",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Rooted spanning-tree gauge normalization grounds Batch-9 repair class representatives.",
+  "note_sha256": "817e2b3b852dbcfb96ded498b38ff9163f420f430f04fee5c93148d68a83b9c3",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-50"
+}

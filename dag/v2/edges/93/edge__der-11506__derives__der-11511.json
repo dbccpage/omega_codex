@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-11506::derives::DER-11511",
+  "edge_terms_docs": [],
+  "from_id": "DER-11506",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "PlaceQuadraticCalculus imports SiteCost and classifies degree-two place-indexed mass-keeping at all odd primes.",
+  "note_sha256": "fce51f74dcfc070f1fbdd23b369a5cad9cc3552e8d6e8d46a500e89b499521b8",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-11511"
+}

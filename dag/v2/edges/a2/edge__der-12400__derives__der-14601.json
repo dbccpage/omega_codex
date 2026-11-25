@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12400::derives::DER-14601",
+  "edge_terms_docs": [],
+  "from_id": "DER-12400",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports BornObserver.DiagonalRetraction for dephase, cexp, Hermiticity, and PosRe on Gaussian-integer matrices.",
+  "note_sha256": "2a3b05c0eff0e7a7c2c6cb47764b6be354a85f01f870dcc937854a298edc0356",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14601"
+}

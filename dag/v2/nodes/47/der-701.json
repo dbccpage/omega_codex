@@ -1,0 +1,132 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/PresentationIdentity.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.PresentationIdentity",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_presentation_identity_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "44bec834caf190dcd8543958473bc79966192f68a05be6b87cf6196e99792af8",
+      "theorems": [
+        "PresIso.ofEq_rfl",
+        "ofEq_injective",
+        "univalent_at_iff_rigid",
+        "negIso_ne_refl",
+        "xorObs_aut_not_from_host_eq",
+        "iso_refl",
+        "iso_symm",
+        "iso_trans",
+        "identify_iff_iso",
+        "reading_factors",
+        "reading_factor_unique",
+        "truncation_forgets_choice"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "36496d1ebd55c2ce6d4dbba2b1bc9fd4018904e9c5042b92ac09e9666ad6f1a3",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/src/bin/check_presentation_identity.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_presentation_identity"
+    },
+    {
+      "bound_sha256": "a787a3dad19f9def1a817e6eb06ec329130e5e0fc0b4325e31725fae5f1facec",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/tests/test_check_presentation_identity.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_check_presentation_identity"
+    },
+    {
+      "content_sha256": "486bca2d7cfb8106a7d46b501ae17c28ff290ac2e831b01e1bb3324e9d2da5eb",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/identity.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "eb947e5bbbe74e9430d51729269109813d94aaf0b9d8fa6a0ef49e9f0f50fb4a",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_701_univalence_for_finite_presentations.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "SPINE-R6-UNIVALENCE-PRICE-AND-TRUNCATION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-701",
+  "incoming_edge_ids": [
+    "EDGE::DER-700::derives::DER-701",
+    "EDGE::OWE-01::supplies_terms::DER-701"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-701::extends_to::DER-14300",
+    "EDGE::DER-701::extends_to::DER-14302",
+    "EDGE::DER-701::motivates_bridge::OWE-350"
+  ],
+  "research_map_refs": [
+    "N11",
+    "N17",
+    "N18"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/PresentationIdentity.lean (spine rung 6 exit test: a univalence statement for finite presentations, or a recorded obstruction to one; layer formal distinction): PresIso.ofEq turns P = Q into an isomorphism, sends rfl to refl (PresIso.ofEq_rfl) and is one-to-one since a Lean equality has at most one proof (ofEq_injective). Untruncated univalence at P (every automorphism is ofEq h for some h : P = P) holds exactly when refl is the only automorphism (univalent_at_iff_rigid). xorObs (carrier Bool, readout xor, zero meaning false) has the automorphism negIso (negate the carrier, keep the readout), negIso is not refl (negIso_ne_refl), so not every automorphism there comes from a Lean equality (xorObs_aut_not_from_host_eq). This is a limit of the host's identity type (at most one proof of an equality), not a statement about the Codex; the untruncated form is owed to a host with univalent identity types (OWE-350, the planned Cubical Agda track). Truncated form: bundled presentations Pres (types vary, in Type 1) under 'some PresIso exists' form a setoid (iso_refl, iso_symm, iso_trans); in the quotient PresClass equal is the same as isomorphic (identify_iff_iso); a reading constant on isomorphic presentations factors through the quotient (reading_factors), uniquely (reading_factor_unique); the quotient keeps whether an isomorphism exists and forgets which, and at xorObs there are two (truncation_forgets_choice). Executable census, Rust code/rust/src/spine/identity.rs and the independent Rust census code/rust/src/checks/checks_g08 (check_presentation_identity), every lawful presentation with carrier size n and readout size m for (n, m) in (1,1), (1,2), (1,3), (2,1), (2,2), (2,3), (3,1), (3,2): presentations 1, 4, 12, 1, 20, 156, 1, 522; rigid 1, 4, 6, 0, 8, 72, 0, 420; classes 1, 2, 3, 1, 8, 21, 1, 55; a canonical form is constant on classes and isomorphic to its presentation, so isomorphism is decided by comparing canonical forms at these bounds (task: decide isomorphism; comparison class: carrier and readout permutations; cost: at most n! m! images per presentation; no lower bound stated). The decision procedure is not stated in Lean. Equality in the quotient iff isomorphism is not univalence in a univalent host; that stays open as OWE-350.",
+  "statement_sha256": "2573b72ecb6f7d1b0033c721b8c1eba40e6c26f94fbeaecde8e2d4f313c2540f",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03B38",
+      "key": "type-theory",
+      "label": "Type theory",
+      "review_slug": "host-equality-rigidity-and-truncated-presentation-isomorphism-quotient",
+      "role": "primary",
+      "statement_sha256": "2573b72ecb6f7d1b0033c721b8c1eba40e6c26f94fbeaecde8e2d4f313c2540f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18N",
+      "key": "higher-categories",
+      "label": "Higher categories and homotopical algebra",
+      "review_slug": "host-equality-rigidity-and-truncated-presentation-isomorphism-quotient",
+      "role": "secondary",
+      "statement_sha256": "2573b72ecb6f7d1b0033c721b8c1eba40e6c26f94fbeaecde8e2d4f313c2540f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "host-equality-rigidity-and-truncated-presentation-isomorphism-quotient",
+      "role": "secondary",
+      "statement_sha256": "2573b72ecb6f7d1b0033c721b8c1eba40e6c26f94fbeaecde8e2d4f313c2540f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Lean equality realizes every self-isomorphism exactly at rigid presentations. The setoid quotient records existence of an isomorphism and carries invariant readings.",
+    "reviewed_statement_sha256": "2573b72ecb6f7d1b0033c721b8c1eba40e6c26f94fbeaecde8e2d4f313c2540f",
+    "slug": "host-equality-rigidity-and-truncated-presentation-isomorphism-quotient",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Univalence for Presentations Relative to the Host: Isomorphic Presentations Are Identified in the Quotient; with Lean's Equality the Untruncated Form Holds Exactly at Presentations with No Automorphism but the Identity"
+}

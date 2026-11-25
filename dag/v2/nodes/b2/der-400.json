@@ -1,0 +1,158 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/LocatedCellPrices.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.LocatedCellPrices",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_located_cell_prices_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "2b4854e8053c3d53ebbc12479bd10ce2a1efaed3f9c9e1012186d34123c01c48",
+      "theorems": [
+        "boolComp_em",
+        "boolComp_uniqueChoice",
+        "boolComp_of_em_uniqueChoice",
+        "boolComp_iff",
+        "boolComp_of_decision",
+        "uniqueChoiceBool_iff_decided_readout",
+        "located_of_boolComp",
+        "lvlR_edge",
+        "lvlR_irrefl",
+        "lvlR_read",
+        "lvlS_read",
+        "lvlR_cotrans",
+        "encO_a",
+        "encO_f",
+        "encS_bs",
+        "twoR_irrefl",
+        "encTwo_bc",
+        "cell_bc_bl_em",
+        "char_of_located_lvlR",
+        "char_of_located_lvlS",
+        "cell_a_bl_iff",
+        "cell_bs_bl_iff",
+        "cell_bc_bl_iff",
+        "cell_f_bl_iff",
+        "open_cells_priced",
+        "open_cells_give_em",
+        "bl_iff_located_of_a",
+        "edge_located_iff",
+        "edge_located_schema_em",
+        "sumView_apart",
+        "located_schema_iff_negBoolComp",
+        "negBoolComp_wlem",
+        "negBoolComp_uniqueChoice",
+        "negBoolComp_of_wlem_uniqueChoice",
+        "negBoolComp_iff",
+        "located_schema_iff",
+        "negBoolComp_of_boolComp"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "1851813d1e0257314e09192190580f2b08f2448e3c20ba36835ed52febefb44e",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_located_cell_prices_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_located_cell_prices_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_located_cell_prices_mutations"
+    },
+    {
+      "bound_sha256": "7cfe1b08df25c35f2808cb2893b92bf56ef362c671ab0cc2b1ad404edf5a6dc7",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/supply.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_supply"
+    },
+    {
+      "content_sha256": "21eff05124ff03f1e9f14a9ca5986ac00bfec859e675d52339f73e58271f1ac8",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/supply.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "57942847ad2a16704808f7830b5840b4716681225c41a02c6a8219ed5cdaf9c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/codex_spine.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a4009f4dea4a11cb2fcd1bb7b277d339d8c5a49ea637122427a01849e52f37aa",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_400_located_cell_prices_boolean_comprehension.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "LOCATED-CELL-PRICES-BOOLEAN-COMPREHENSION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-400",
+  "incoming_edge_ids": [
+    "EDGE::DER-103::derives::DER-400",
+    "EDGE::DER-331::derives::DER-400",
+    "EDGE::DER-90::derives::DER-400",
+    "EDGE::OWE-01::supplies_terms::DER-400"
+  ],
+  "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+  "outgoing_edge_ids": [
+    "EDGE::DER-400::derives::DER-16120",
+    "EDGE::DER-400::derives::DER-401",
+    "EDGE::DER-400::derives::DER-402",
+    "EDGE::DER-400::derives::DER-812",
+    "EDGE::DER-400::motivates_bridge::OWE-200",
+    "EDGE::DER-400::motivates_bridge::OWE-44"
+  ],
+  "research_map_refs": [
+    "N03",
+    "N05"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/LocatedCellPrices.lean (formal distinction only): with EM (excluded middle over Prop), BoolComp (every predicate on every type has a Boolean characteristic function) and UniqueChoiceBool (a total single-valued relation into Bool is the graph of a function) as definitions, BoolComp is EM together with UniqueChoiceBool (boolComp_iff); each of the four implications into reading Bl that DER-103 leaves OPEN, quantified over every Setting, is equivalent to BoolComp (cell_a_bl_iff, cell_bs_bl_iff, cell_bc_bl_iff, cell_f_bl_iff, jointly open_cells_priced); UniqueChoiceBool is a Boolean readout of the decided propositions (uniqueChoiceBool_iff_decided_readout); the least relation on a pair is located exactly when identity with each endpoint has a Boolean characteristic function (edge_located_iff) and that, asked of every carrier with two distinct points, gives EM (edge_located_schema_em); locatedness of every observer apartness of DER-90 is equivalent to the weak law together with UniqueChoiceBool (located_schema_iff). PRICED, not derived free, not refuted; no statement that the principles lack a derivation in the host.",
+  "statement_sha256": "647eb1166c34276828b58480d044040903f4301486f5f46eeed48a500fe696ba",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03F",
+      "key": "proof-theory",
+      "label": "Proof theory and constructive mathematics",
+      "review_slug": "boolean-comprehension-prices-for-four-locatedness-implications",
+      "role": "primary",
+      "statement_sha256": "647eb1166c34276828b58480d044040903f4301486f5f46eeed48a500fe696ba",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "boolean-comprehension-prices-for-four-locatedness-implications",
+      "role": "secondary",
+      "statement_sha256": "647eb1166c34276828b58480d044040903f4301486f5f46eeed48a500fe696ba",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Each of four uniform implications into the located reading is equivalent to Boolean comprehension. The observer and least-edge schemas carry their own terms.",
+    "reviewed_statement_sha256": "647eb1166c34276828b58480d044040903f4301486f5f46eeed48a500fe696ba",
+    "slug": "boolean-comprehension-prices-for-four-locatedness-implications",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Located Cell Prices: Each of the Four Cells into the Located Reading Is Boolean Comprehension, and the Locatedness Schema Is the Weak Law plus Unique Choice into Bool"
+}

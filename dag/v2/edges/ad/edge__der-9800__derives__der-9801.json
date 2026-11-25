@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9800::derives::DER-9801",
+  "edge_terms_docs": [],
+  "from_id": "DER-9800",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "BookedPhase.AQEval imports BookedPhase.Kernel.",
+  "note_sha256": "8f6cf450a22d8f4ef7d24dea901b4d36f2c24bbe2875927a5f26f9e4d32e96e0",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9801"
+}

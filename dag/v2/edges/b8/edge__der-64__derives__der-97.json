@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-64::derives::DER-97",
+  "edge_terms_docs": [],
+  "from_id": "DER-64",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "GaugeCostDistance imports MarkedGaugeTransport and uses same_fixed_iff_gradient to state Same3 as equal term count plus SameFixed on the present terms (same3_iff_sameFixed).",
+  "note_sha256": "f8af3fcbdbf76c81690d55db74e50b3c47fad74e7a3fa18ce9f2d2de18060f2b",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-97"
+}

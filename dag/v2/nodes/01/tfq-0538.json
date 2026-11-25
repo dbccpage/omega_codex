@@ -1,0 +1,138 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/Difference.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.Difference",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_difference_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "50af42c7f401381fae86c4edbe3de9efc0678d22489534b678c32b1f01de6653",
+      "theorems": [
+        "parity_left",
+        "parity_right",
+        "parity_separates_marks",
+        "triangle_d1_d0"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "bound_sha256": "fddeffe4973190944e871d6c6368e2cb6bfcf55206b98dd3f738780e14de8b72",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/distinction.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_distinction"
+    },
+    {
+      "content_sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/distinction.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a8abd7a171b349690398cb55cc894f66760fcb0bf7a575e7e625272c3aa5d048",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0538_wdp_quotient_defect_root_p.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a9c155824b3c4e30c46c2534450f350fb067b6b21672af9ce5a55b867f5570d3",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp/chapters/ch01_admitted_cut.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PGW-WDP-QUOTIENT-DEFECT-ROOT-P",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0538",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0538",
+    "EDGE::TFQ-0537::derives::TFQ-0538"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0539"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0537"
+    ],
+    "primary_rust_module": "code/rust/src/wdp/chapters/ch01_admitted_cut.rs",
+    "stage": "06_wdp",
+    "uuid": "880d7ad8-af13-55eb-b1d2-a2173f6b1a46"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0538::derives::TFQ-0539",
+    "EDGE::TFQ-0538::extends_to::DER-32067",
+    "EDGE::TFQ-0538::motivates_bridge::OWE-4067"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Difference parity separates distinct marks and bounds the root quotient defect on the minimal separation boundary.",
+  "statement_sha256": "b339386193fcb7bbb17ac02924ac9e56eeeb6a34a4b403ca6e8230b8c51b8940",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "binary-difference-parity-and-triangle-boundary",
+      "role": "primary",
+      "statement_sha256": "b339386193fcb7bbb17ac02924ac9e56eeeb6a34a4b403ca6e8230b8c51b8940",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "binary-difference-parity-and-triangle-boundary",
+      "role": "secondary",
+      "statement_sha256": "b339386193fcb7bbb17ac02924ac9e56eeeb6a34a4b403ca6e8230b8c51b8940",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The registered parity maps distinguish the supplied marks and the finite triangle satisfies the stated boundary composite.",
+    "reviewed_statement_sha256": "b339386193fcb7bbb17ac02924ac9e56eeeb6a34a4b403ca6e8230b8c51b8940",
+    "slug": "binary-difference-parity-and-triangle-boundary",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Root P Defect Parity and Minimal Separation"
+}

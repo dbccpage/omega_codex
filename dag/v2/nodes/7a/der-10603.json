@@ -1,0 +1,143 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/TestCiv/WitnessIndependence.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.TestCiv.WitnessIndependence",
+      "receipt_path": "dag/derivations/test_civ/evidence/lean_receipts/witness_independence_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a695181c36387c092ccacbf5c421881db822b79b0ded9deb02f9a42e1af7aaaa",
+      "theorems": [
+        "mem_upto",
+        "length_upto",
+        "any_congr_mem",
+        "filter_congr_mem",
+        "any_false",
+        "filter_false",
+        "any_upto_eq",
+        "filter_upto_zero",
+        "filter_upto_all",
+        "length_filter_upto_lt",
+        "map_map_own",
+        "allFin_val",
+        "any_map_own",
+        "length_filter_map_own",
+        "count_allFin",
+        "decide_fin_eq",
+        "relay_inherits",
+        "unsourced_has_no_origin",
+        "no_observer_no_origin",
+        "no_observer_count_zero",
+        "ring_voices_without_witness",
+        "authority_not_counted",
+        "authority_same_origins",
+        "star_source",
+        "star_repeater",
+        "star_one_witness",
+        "fan_source",
+        "fan_outlet",
+        "fan_repeater",
+        "fan_count",
+        "fan_k_witnesses",
+        "fan_outlet_k_witnesses",
+        "six_sources_thousand_repeaters",
+        "star2_count",
+        "threeObservers_count",
+        "no_witness_count_from_voices"
+      ]
+    },
+    {
+      "bound_sha256": "437c74366fe9fbab49f2998c4bfb6cd8cae2a8e6dff593ddc6186fc15827f2a0",
+      "crate": "inquiry-boundary",
+      "file": "code/rust/src/cognitive_warfare/tests/witness_independence.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:witness_independence"
+    },
+    {
+      "content_sha256": "a2c621f6cfdfce3d0d20d4b3602772ebb5d400f0470542c03c851b6864bda012",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/witness_independence.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "b2d21d5b7dee36d9befd5ee71f50979ea8b9b35473d956004e575ac3ce8a2025",
+      "kind": "local_disk",
+      "path": "dag/derivations/test_civ/der_10603_witness_independence.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "CIV-01-WITNESS-INDEPENDENCE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10603",
+  "incoming_edge_ids": [
+    "EDGE::DER-10601::extends_to::DER-10603",
+    "EDGE::OWE-01::supplies_terms::DER-10603"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [
+    "EDGE::DER-10603::extends_to::DER-10604",
+    "EDGE::DER-10603::motivates_bridge::OWE-8035"
+  ],
+  "research_map_refs": [
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In CognitiveWarfare.TestCiv.WitnessIndependence, 36 theorems check the following for a civ whose actors are the elements of Fin size, so that every hearing link and every query names an actor of the civ; each actor may have observed a claim, may have heard it from listed actors, and may wear an authority mark. The origins of a belief are the observing actors reached by walking back along heard within a stated step budget, and the count is their number: the distinct declared observing actors reachable through the supplied hearing graph. A relay that did not observe and heard from one actor has that actor's origins one step later. An actor that neither observed nor heard has no origins. If nobody observed, every belief has zero origins however the actors cite each other, so a ring of n+1 citing voices has none. Reach does not read the authority mark, so changing the marks of a civ leaves its origins unchanged. With one observer and n repeaters each repeater has exactly 1 origin at budget 2, for every n. With k observers, one outlet that heard from all of them, and n repeaters of the outlet, each repeater has exactly k origins at budget 3 and the outlet k at budget 2, for every k and n; the instance k = 6, n = 1000 has 1007 actors and 6 origins. No function of the number of voices returns the count. That budget size always suffices is owed as OWE-8035. The count is provenance deduplication; it does not by itself make two signals independent. Axioms used are within propext and Quot.sound. The Rust twin code/rust/src/cognitive_warfare/src/witness_independence.rs is listed under rust_modules: its checked constructor refuses unequal tables and dangling hearing endpoints, and queries for unknown actors are refused. Its crate tests code/rust/src/cognitive_warfare/tests/witness_independence.rs (9 tests, including all 1,048,576 civs on 4 actors with self-links, where a cycle-safe graph search, the Lean mirror at budget 4 and transitive closure agree, and counterexamples showing that the size of a union of origin sets is not a two-signal criterion) passed on 2026-11-17 and are this node's Rust checks; the local gate cw_witness_independence runs them.",
+  "statement_sha256": "949eec41ad2ff33e398dc9f0833159c02a56ef4ee0a5ec9e327143569e0153c9",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "distinct-testimony-origins-by-bounded-graph-reachability",
+      "role": "primary",
+      "statement_sha256": "949eec41ad2ff33e398dc9f0833159c02a56ef4ee0a5ec9e327143569e0153c9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "distinct-testimony-origins-by-bounded-graph-reachability",
+      "role": "secondary",
+      "statement_sha256": "949eec41ad2ff33e398dc9f0833159c02a56ef4ee0a5ec9e327143569e0153c9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "epistemology",
+      "key": "epistemology",
+      "label": "Epistemology",
+      "review_slug": "distinct-testimony-origins-by-bounded-graph-reachability",
+      "role": "secondary",
+      "statement_sha256": "949eec41ad2ff33e398dc9f0833159c02a56ef4ee0a5ec9e327143569e0153c9",
+      "system": "PhilPapers"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "On the supplied actor graph, origins are distinct observing vertices reachable within the stated budget. Relay and empty-origin cases have explicit checks.",
+    "reviewed_statement_sha256": "949eec41ad2ff33e398dc9f0833159c02a56ef4ee0a5ec9e327143569e0153c9",
+    "slug": "distinct-testimony-origins-by-bounded-graph-reachability",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Test civ slice 1: repeaters add no witnesses"
+}

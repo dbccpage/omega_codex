@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6206",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6206",
+  "incoming_edge_ids": [
+    "EDGE::DER-251::motivates_bridge::OWE-6206",
+    "EDGE::DER-36206::extends_to::OWE-6206",
+    "EDGE::OWE-3000::supplies_terms::OWE-6206"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-36206. Recovered claim (low value): Any length-preserving post-processor of observations keeps the branching obstruction (adapter_cannot_bypass_branching). Legacy source: research/g010_primitive_removal/lean/Obstruction.lean:adapter_cannot_bypass_branching,LengthPreserving. Listed in the legacy claim map legacy_2026-11-09/L57-research-07.map.json as L57-research-07/g010-adapter; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "d0a01d1f9b91ad5e834d0c92b8b4193e035cae5c045bdd8d822b920a69ca9dd1",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "length-preserving-postprocessing-retains-branching-obstruction",
+      "role": "primary",
+      "statement_sha256": "d0a01d1f9b91ad5e834d0c92b8b4193e035cae5c045bdd8d822b920a69ca9dd1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "length-preserving-postprocessing-retains-branching-obstruction",
+      "role": "secondary",
+      "statement_sha256": "d0a01d1f9b91ad5e834d0c92b8b4193e035cae5c045bdd8d822b920a69ca9dd1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-36206",
+      "edge_note_sha256": "b1973d9a98dc3b326775ba3fa1637196df00fb7ff11d175222ea845bda4a301e",
+      "statement_sha256": "721615931988639adfff314f61d0c29a9a6073d99ed2155ebd6b8600841ce9bb"
+    },
+    "rationale": "The upstream branching obstruction persists under the stated observation-length preservation, on the original program and input terms.",
+    "reviewed_statement_sha256": "d0a01d1f9b91ad5e834d0c92b8b4193e035cae5c045bdd8d822b920a69ca9dd1",
+    "slug": "length-preserving-postprocessing-retains-branching-obstruction",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Any length-preserving post-processor of observations keeps the branching obstruction …"
+}

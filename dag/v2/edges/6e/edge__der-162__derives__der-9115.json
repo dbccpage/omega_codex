@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-162::derives::DER-9115",
+  "edge_terms_docs": [],
+  "from_id": "DER-162",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Existing arbitrary-list NGD bound transported to the exact source statement.",
+  "note_sha256": "f1f9a68fbcf562f2aacf3ffef050672971742cec54a1aa42261b482f560c3bc5",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9115"
+}

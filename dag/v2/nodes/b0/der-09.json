@@ -1,0 +1,139 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/RetentionAndRefusal.lean",
+      "kind": "lean_decl",
+      "module": "RetentionAndRefusal",
+      "receipt_path": "dag/derivations/integration/evidence/lean_receipts/retention_and_refusal_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "2734680344a49f7066e784cc9380f43518edb8ec4173f3d898d20d3ed69675bc",
+      "theorems": [
+        "silent_eq_metaMarker",
+        "nonreify_data_preserved_on_dup",
+        "fact_state_changes_on_dup",
+        "reifyUntagged_grows_carrier_on_dup",
+        "tag_separates_reified_modes"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "content_sha256": "71b6b8059a7daa5ffd00b08067d845ca67cf80cc44b902a072d4a7910c412a70",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "192c2d2cbac79aab2530b4ebe09090af8b923b0a65d5344d03cef677d3407907",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "63fd6466e08d8140667496a9328b5bf4ed7f70d7d067f85eada594e34334f123",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_09_wdp_ch02_five_mode_refusal_hierarchy.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "0313bc57a09edcd901c3370f1be6a2ed43de691aefd461f30151ffbd21b9f621",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py",
+      "role": "legacy_audit_script_archived"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "WDP-CH02-FIVE-MODE-REFUSAL-HIERARCHY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S4_retention_state_bit"
+  ],
+  "id": "DER-09",
+  "incoming_edge_ids": [
+    "EDGE::DER-02::derives::DER-09",
+    "EDGE::DER-05::derives::DER-09",
+    "EDGE::OWE-01::supplies_terms::DER-09",
+    "EDGE::OWE-03::supplies_terms::DER-09"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [
+    "EDGE::DER-09::derives::DER-10",
+    "EDGE::DER-09::derives::DER-12",
+    "EDGE::DER-09::derives::DER-17",
+    "EDGE::DER-09::derives::DER-21",
+    "EDGE::DER-09::derives::DER-28",
+    "EDGE::DER-09::derives::DER-35",
+    "EDGE::DER-09::derives::DER-36",
+    "EDGE::DER-09::derives::DER-44",
+    "EDGE::DER-09::derives::TFQ-0003",
+    "EDGE::DER-09::derives::TFQ-0679",
+    "EDGE::DER-09::extends_to::DER-10502",
+    "EDGE::DER-09::extends_to::DER-10504",
+    "EDGE::DER-09::extends_to::DER-10505",
+    "EDGE::DER-09::extends_to::DER-10509",
+    "EDGE::DER-09::extends_to::DER-10512",
+    "EDGE::DER-09::extends_to::DER-95",
+    "EDGE::DER-09::extends_to::DER-96",
+    "EDGE::DER-09::motivates_bridge::OWE-12",
+    "EDGE::DER-09::motivates_bridge::OWE-3450",
+    "EDGE::DER-09::motivates_bridge::OWE-3617",
+    "EDGE::DER-09::motivates_bridge::OWE-3974",
+    "EDGE::DER-09::motivates_bridge::OWE-4666",
+    "EDGE::DER-09::motivates_bridge::OWE-4667",
+    "EDGE::DER-09::motivates_bridge::OWE-4668",
+    "EDGE::DER-09::motivates_bridge::OWE-4669",
+    "EDGE::DER-09::motivates_bridge::OWE-4670",
+    "EDGE::DER-09::motivates_bridge::OWE-4671",
+    "EDGE::DER-09::motivates_bridge::OWE-4926"
+  ],
+  "research_map_refs": [
+    "N12",
+    "N24"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On duplicate inputs, silent refusal and external meta-markers leave data state unchanged; fact-bit recording mutates state without growing the item carrier; untagged and tagged reification grow the carrier by 1 while the tag bit separates their outputs.",
+  "statement_sha256": "3049bf4a54745b1d1a719587123fdf342ae8dce3c3933a7f8d640c94dfffdd03",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "duplicate-input-refusal-and-reification",
+      "role": "primary",
+      "statement_sha256": "3049bf4a54745b1d1a719587123fdf342ae8dce3c3933a7f8d640c94dfffdd03",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "duplicate-input-refusal-and-reification",
+      "role": "secondary",
+      "statement_sha256": "3049bf4a54745b1d1a719587123fdf342ae8dce3c3933a7f8d640c94dfffdd03",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The five declared reactions differ in which stored fields change and whether the item carrier grows.",
+    "reviewed_statement_sha256": "3049bf4a54745b1d1a719587123fdf342ae8dce3c3933a7f8d640c94dfffdd03",
+    "slug": "duplicate-input-refusal-and-reification",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Five-Mode Refusal Hierarchy and Tagged vs Untagged Reification"
+}

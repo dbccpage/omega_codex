@@ -1,0 +1,89 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/TowerCoordinates.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.TowerCoordinates",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/TowerCoordinates.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f6cc2f509432b6c2b42bf176640b0230e5bf7b92260e72658c2afc9e9ee2b54a",
+      "theorems": [
+        "positive_delta_tower_symbol_game_index_iff_first_coordinate_two_laws"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "8cc5d145752d3acc7a190f32433eed6a0262c58889df206c877ce8f63edeb8b5",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/N20261106TowerZeta/Er007TowerZeta.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ee783fc1678d45ef5314575e039d95147721af5704586ffa6487c0b77a6c0bf1",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/TowerZeta.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "INTAKE-RESULT-4271",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24271",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24271"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24271::extends_to::OWE-4271"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "First coordinate of deltaTower is injective in delta; positiveDeltaTower index has coord 1 = 2 iff index = 1.",
+  "statement_sha256": "dba14979f2d96f3c1d8aeb52378133167810ffcc440be00d34d42f7de64284fa",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "tower-increment-from-first-coordinate",
+      "role": "primary",
+      "statement_sha256": "dba14979f2d96f3c1d8aeb52378133167810ffcc440be00d34d42f7de64284fa",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "tower-increment-from-first-coordinate",
+      "role": "secondary",
+      "statement_sha256": "dba14979f2d96f3c1d8aeb52378133167810ffcc440be00d34d42f7de64284fa",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The first coordinate recovers the supplied increment. The shifted positive index has coordinate one equal to two precisely at index one.",
+    "reviewed_statement_sha256": "dba14979f2d96f3c1d8aeb52378133167810ffcc440be00d34d42f7de64284fa",
+    "slug": "tower-increment-from-first-coordinate",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "First coordinate of deltaTower is injective in delta; positiveDeltaTower index has coord 1 = 2 iff index = 1"
+}

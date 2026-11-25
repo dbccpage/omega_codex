@@ -1,0 +1,84 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "461b745a90d7336b6668b5974d69f8dbf4060a36eee97c5522e82b70e0bfbbb9",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_07_symbol_game_woland.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "38cb9edfc6b9f0daab15e96615388c5726e3b33de6be97593a93dea3ccb826ee",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent4/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4831",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4831",
+  "incoming_edge_ids": [
+    "EDGE::DER-24831::extends_to::OWE-4831",
+    "EDGE::OWE-3000::supplies_terms::OWE-4831"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4831::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24831. Recovered claim (low value): Exact ground-energy of commuting Pauli penalty Hamiltonians (<= 8 qubits, <= 24 terms): min over 2^k generator sign assignments of sum w(1 - target*lambda)/2, degeneracy 2^(n-k) times number of minimisers Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_07_symbol_game_woland.md (sha256 461b745a90d7), row stabilizer/solver.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "a6e46f757a6f108324458b09a3222cfe6b24fb3a991a7692a0663e54564c9d79",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "commuting-pauli-penalty-energy-and-degeneracy-on-bounded-inputs",
+      "role": "primary",
+      "statement_sha256": "a6e46f757a6f108324458b09a3222cfe6b24fb3a991a7692a0663e54564c9d79",
+      "system": "PhySH"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "commuting-pauli-penalty-energy-and-degeneracy-on-bounded-inputs",
+      "role": "secondary",
+      "statement_sha256": "a6e46f757a6f108324458b09a3222cfe6b24fb3a991a7692a0663e54564c9d79",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "commuting-pauli-penalty-energy-and-degeneracy-on-bounded-inputs",
+      "role": "secondary",
+      "statement_sha256": "a6e46f757a6f108324458b09a3222cfe6b24fb3a991a7692a0663e54564c9d79",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-24831",
+      "edge_note_sha256": "884442c936cd4c4d5dbc8d4692610abc7ab773cf6870d34e070297b9c7b124a2",
+      "statement_sha256": "766d3e37dc2d31fd88a11e284d0ee1f8f8d238547497440baed0b23e0ec5de49"
+    },
+    "rationale": "The source task covers the stated qubit and term bounds. Exact values use sector counts, and the finite output format has its own acceptance conditions.",
+    "reviewed_statement_sha256": "a6e46f757a6f108324458b09a3222cfe6b24fb3a991a7692a0663e54564c9d79",
+    "slug": "commuting-pauli-penalty-energy-and-degeneracy-on-bounded-inputs",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Exact ground-energy of commuting Pauli penalty Hamiltonians (<= 8 qubits, <= 24 terms): min over 2^k …"
+}

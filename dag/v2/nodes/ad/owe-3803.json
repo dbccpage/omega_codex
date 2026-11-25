@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3803",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3803",
+  "incoming_edge_ids": [
+    "EDGE::DER-199::motivates_bridge::OWE-3803",
+    "EDGE::OWE-3000::supplies_terms::OWE-3803"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): For a connected multigraph with positive rational edge weights: U_G(alpha) = sum over spanning trees of prod_{e not in T} alpha_e equals the scaled principal minor of the weighted Laplacian (diamond: 8 trees, U(1,...,1) = 8, U(1,2,3,5,7) = 101; triangle U = a1+a2+a3); with conserved external momenta, the 2-forest sum F0 equals U_G times the Kirchhoff-Schur complement q^T L^{-1} q (bubble, triangle with 3 two-forests, diamond with 10), and det of the loop-intersection matrix equals U_G. Listed in the legacy claim map tfqm_pfprust_2026-11-11/gauge_field-1.map.json as gauge_field-1/weighted-matrix-tree-and-two-forest; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "515b62877dfe53e147e90136cd921972727801f7f7f2b601f2bff00bdde1e83e",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "weighted-tree-and-two-forest-laplacian-identities",
+      "role": "primary",
+      "statement_sha256": "515b62877dfe53e147e90136cd921972727801f7f7f2b601f2bff00bdde1e83e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "weighted-tree-and-two-forest-laplacian-identities",
+      "role": "secondary",
+      "statement_sha256": "515b62877dfe53e147e90136cd921972727801f7f7f2b601f2bff00bdde1e83e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81T",
+      "key": "quantum-field-theory",
+      "label": "Quantum field theory; related classical field theories",
+      "review_slug": "weighted-tree-and-two-forest-laplacian-identities",
+      "role": "secondary",
+      "statement_sha256": "515b62877dfe53e147e90136cd921972727801f7f7f2b601f2bff00bdde1e83e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The positive-weight connected multigraph comparison uses spanning tree and forest polynomials, a principal minor and the conserved-momentum Schur expression.",
+    "reviewed_statement_sha256": "515b62877dfe53e147e90136cd921972727801f7f7f2b601f2bff00bdde1e83e",
+    "slug": "weighted-tree-and-two-forest-laplacian-identities",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For a connected multigraph with positive rational edge weights: U_G(alpha) = sum over spanning trees of …"
+}

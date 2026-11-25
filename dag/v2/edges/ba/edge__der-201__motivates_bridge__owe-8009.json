@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-201::motivates_bridge::OWE-8009",
+  "edge_terms_docs": [],
+  "from_id": "DER-201",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Operator and continuum comparisons stay owed beside the rational certificates at DER-201.",
+  "note_sha256": "be686eb0b6a83c39aae30166cba728d18cd3451f4932cad5e0f116560b35e5b6",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-8009"
+}

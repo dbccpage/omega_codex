@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "4cdf831bcf8d7b1e8ef05a1b2ccc19586ae0b3080fd53c2c366d6f704160696b",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r3-b.answer.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3239",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3239",
+  "incoming_edge_ids": [
+    "EDGE::DER-263::motivates_bridge::OWE-3239",
+    "EDGE::OWE-3000::supplies_terms::OWE-3239"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Continuous unitary group U(t) closing populations for all t has every U(t) diagonal; for U=e^{-itK/hbar} this holds iff K is diagonal in the report basis. Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r3-b.answer.md (sha256 a733daeecc8f), A1 monomial. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "13dc70422b041676fab1c92fcc25cb3a0b1a58e2d8827be9f31187e55dfd5ad4",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81P47",
+      "key": "quantum-channels",
+      "label": "Quantum channels, fidelity",
+      "review_slug": "all-time-population-closure-diagonal-unitary-generator",
+      "role": "primary",
+      "statement_sha256": "13dc70422b041676fab1c92fcc25cb3a0b1a58e2d8827be9f31187e55dfd5ad4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "17B",
+      "key": "lie-algebras",
+      "label": "Lie algebras and Lie superalgebras",
+      "review_slug": "all-time-population-closure-diagonal-unitary-generator",
+      "role": "secondary",
+      "statement_sha256": "13dc70422b041676fab1c92fcc25cb3a0b1a58e2d8827be9f31187e55dfd5ad4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "all-time-population-closure-diagonal-unitary-generator",
+      "role": "secondary",
+      "statement_sha256": "13dc70422b041676fab1c92fcc25cb3a0b1a58e2d8827be9f31187e55dfd5ad4",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A continuous unitary group with the all-state population property stays in the identity permutation component of monomial unitaries. Its generator is diagonal in the report basis.",
+    "reviewed_statement_sha256": "13dc70422b041676fab1c92fcc25cb3a0b1a58e2d8827be9f31187e55dfd5ad4",
+    "slug": "all-time-population-closure-diagonal-unitary-generator",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Continuous unitary group U(t) closing populations for all t has every U(t) diagonal; for U=e^{-itK/hbar} …"
+}

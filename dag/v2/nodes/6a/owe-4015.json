@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "4cdf831bcf8d7b1e8ef05a1b2ccc19586ae0b3080fd53c2c366d6f704160696b",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r3-b.answer.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4015",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4015",
+  "incoming_edge_ids": [
+    "EDGE::DER-31662::extends_to::OWE-4015",
+    "EDGE::DER-9159::motivates_bridge::OWE-4015",
+    "EDGE::OWE-3000::supplies_terms::OWE-4015"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-31662 (incompatible_diagonals, no_affine_section). Recovered claim (low value): Two binary singleton-mean reports: affinity would force delta++ + delta-- = delta+- + delta-+, so no admissibility-preserving affine section. Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r3-b.answer.md (sha256 a733daeecc8f), B4 response. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "6a7b223abaa8af7c3dcce8f997ce65c389f9648eb184299d1ed5eb43af9ebc9a",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "two-binary-means-no-positive-affine-section",
+      "role": "primary",
+      "statement_sha256": "6a7b223abaa8af7c3dcce8f997ce65c389f9648eb184299d1ed5eb43af9ebc9a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "two-binary-means-no-positive-affine-section",
+      "role": "secondary",
+      "statement_sha256": "6a7b223abaa8af7c3dcce8f997ce65c389f9648eb184299d1ed5eb43af9ebc9a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "two-binary-means-no-positive-affine-section",
+      "role": "secondary",
+      "statement_sha256": "6a7b223abaa8af7c3dcce8f997ce65c389f9648eb184299d1ed5eb43af9ebc9a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The four deterministic reports force distinct point masses and an affine parallelogram relation incompatible with those lifts. The registered comparison gives the finite affine obstruction.",
+    "reviewed_statement_sha256": "6a7b223abaa8af7c3dcce8f997ce65c389f9648eb184299d1ed5eb43af9ebc9a",
+    "slug": "two-binary-means-no-positive-affine-section",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Two binary singleton-mean reports: affinity would force delta++ + delta-- = delta+- + delta-+, so no …"
+}

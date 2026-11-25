@@ -1,0 +1,128 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/CountingCost.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.CountingCost",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_counting_cost_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "0e3fbba3e3b2231e8bdf83ac2231f509e9b86f1f6de05fd4e57585bae45d8ecd",
+      "theorems": [
+        "iabs_nonneg",
+        "iabs_of_nonneg",
+        "iabs_neg",
+        "cost_nonneg",
+        "counting_cost_forced",
+        "counting_cost_forced_weighted",
+        "single_sector_int",
+        "single_sector_nat",
+        "single_sector_zero",
+        "weighted_sector_int",
+        "weighted_sector_nat",
+        "weighted_sector_zero"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "3d8c72b140eb00210ba4690133a3c95194dce5178589518787fda78a13418739",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/src/bin/check_one_way_of_seeing.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_one_way_of_seeing"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "404fc9e87c2cacc7cad4974947deeddd096f0902955c6fe63c7f5880d2bc5a4e",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_76_wdp_counting_cost_forced_declared_window.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "WDP-COUNTING-COST-FORCED-DECLARED-WINDOW",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S5_additive_cost_target"
+  ],
+  "id": "DER-76",
+  "incoming_edge_ids": [
+    "EDGE::DER-14::derives::DER-76",
+    "EDGE::DER-27::derives::DER-76",
+    "EDGE::OWE-01::supplies_terms::DER-76",
+    "EDGE::OWE-03::supplies_terms::DER-76"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-76::derives::DER-77",
+    "EDGE::DER-76::derives::DER-78",
+    "EDGE::DER-76::derives::DER-80",
+    "EDGE::DER-76::derives::DER-81",
+    "EDGE::DER-76::extends_to::DER-129",
+    "EDGE::DER-76::motivates_bridge::OWE-4889",
+    "EDGE::DER-76::motivates_bridge::OWE-4976"
+  ],
+  "research_map_refs": [
+    "N14",
+    "OQ-07",
+    "RT-11"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Constructive Lean 4.33.0 formalization in WitnessedDifference.CountingCost (Slice S1, 12 theorems, zero placeholders, zero Classical.choice): bare counting with disjoint additivity forces an l1 cost on a declared window with declared weights (iabs_nonneg, iabs_of_nonneg, iabs_neg, cost_nonneg, counting_cost_forced, counting_cost_forced_weighted).",
+  "statement_sha256": "bfbbb9d40dfc1b261fc0f280e6d8fcc361893243e7ab06bc8a7aa6ac66136f9f",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "46",
+      "key": "functional-analysis",
+      "label": "Functional analysis",
+      "review_slug": "disjoint-counting-yields-weighted-l1",
+      "role": "primary",
+      "statement_sha256": "bfbbb9d40dfc1b261fc0f280e6d8fcc361893243e7ab06bc8a7aa6ac66136f9f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "disjoint-counting-yields-weighted-l1",
+      "role": "secondary",
+      "statement_sha256": "bfbbb9d40dfc1b261fc0f280e6d8fcc361893243e7ab06bc8a7aa6ac66136f9f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "On the supplied finite window, contribution of independent coordinates gives the stated L1 count with the declared weights.",
+    "reviewed_statement_sha256": "bfbbb9d40dfc1b261fc0f280e6d8fcc361893243e7ab06bc8a7aa6ac66136f9f",
+    "slug": "disjoint-counting-yields-weighted-l1",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Bare Counting with Disjoint Additivity Forces an l1 Cost on a Declared Window"
+}

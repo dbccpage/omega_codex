@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6004",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6004",
+  "incoming_edge_ids": [
+    "EDGE::DER-36004::extends_to::OWE-6004",
+    "EDGE::DER-9102::motivates_bridge::OWE-6004",
+    "EDGE::OWE-3000::supplies_terms::OWE-6004"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-36004. Recovered claim (low value): Equating im D intersect Z = {0} with evaluator soundness needs J(0)=0 for every evaluator; the constant evaluator J=1 is a countermodel. Legacy source: ops/research_papers/domain/rules/math_claim_rules.py:NonlinearEvaluatorZeroOriginRule. Listed in the legacy claim map legacy_2026-11-10/PFP-12.map.json as PFP-12/nonlinear-zero-origin; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "b514fc1a6cfee447cfaefd12994604461467b567f7a0fe2facf1aa04ada46196",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "zero-image-intersection-does-not-force-evaluator-vanishing",
+      "role": "primary",
+      "statement_sha256": "b514fc1a6cfee447cfaefd12994604461467b567f7a0fe2facf1aa04ada46196",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "zero-image-intersection-does-not-force-evaluator-vanishing",
+      "role": "secondary",
+      "statement_sha256": "b514fc1a6cfee447cfaefd12994604461467b567f7a0fe2facf1aa04ada46196",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-36004",
+      "edge_note_sha256": "348420a2026dc68c87295df1b27b2e6c757dd324502015511f31282f7b5313d7",
+      "statement_sha256": "dd233798b811a55c1d3e9d90e3558be8a732dc1273425c98f0761e52001f0b11"
+    },
+    "rationale": "The zero image and zero subspace intersect trivially. The constant-one evaluator returns one on their common element.",
+    "reviewed_statement_sha256": "b514fc1a6cfee447cfaefd12994604461467b567f7a0fe2facf1aa04ada46196",
+    "slug": "zero-image-intersection-does-not-force-evaluator-vanishing",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Equating im D intersect Z = {0} with evaluator soundness needs J(0)=0 for every evaluator; the constant …"
+}

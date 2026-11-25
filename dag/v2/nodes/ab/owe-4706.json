@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "ad72fa69cdde17e4a33a35231e3f9184397f4c0cff30e7dceaf5211c2deca5e3",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_13.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "38cb9edfc6b9f0daab15e96615388c5726e3b33de6be97593a93dea3ccb826ee",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent4/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4706",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4706",
+  "incoming_edge_ids": [
+    "EDGE::DER-24706::extends_to::OWE-4706",
+    "EDGE::OWE-3000::supplies_terms::OWE-4706",
+    "EDGE::TFQ-0595::motivates_bridge::OWE-4706"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24706. Recovered claim (low value): Row-stochastic rational matrix with T*T=I is a permutation (isometric_permutation); two-state stochastic embedding det=1-alpha-beta>0 criterion (untested). Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_13.md (sha256 ad72fa69cdde), stochastic_unitary_boundary.rs row. The reader could not decide whether a node carries it (TFQ-0595). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "f9708eff675334a0c3fb3429b8ac8acb7cc61986e1001326ad382ed5ad644ba2",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "stochastic-isometry-and-two-state-embedding-terms",
+      "role": "primary",
+      "statement_sha256": "f9708eff675334a0c3fb3429b8ac8acb7cc61986e1001326ad382ed5ad644ba2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "stochastic-isometry-and-two-state-embedding-terms",
+      "role": "secondary",
+      "statement_sha256": "f9708eff675334a0c3fb3429b8ac8acb7cc61986e1001326ad382ed5ad644ba2",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-24706",
+      "edge_note_sha256": "884442c936cd4c4d5dbc8d4692610abc7ab773cf6870d34e070297b9c7b124a2",
+      "statement_sha256": "a6e46419bcb9f85828f06e47be8bf6c6dc0ded5d7aa1efe2f351f4eb2d2f5e43"
+    },
+    "rationale": "The permutation-support result assumes nonnegative rational stochastic isometry. The embedding statement concerns the declared case of two states.",
+    "reviewed_statement_sha256": "f9708eff675334a0c3fb3429b8ac8acb7cc61986e1001326ad382ed5ad644ba2",
+    "slug": "stochastic-isometry-and-two-state-embedding-terms",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Row-stochastic rational matrix with T*T=I is a permutation (isometric_permutation); two-state stochastic …"
+}

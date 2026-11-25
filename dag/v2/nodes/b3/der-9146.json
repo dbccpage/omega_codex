@@ -1,0 +1,99 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/BinaryReturnLift.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.BinaryReturnLift",
+      "receipt_path": "dag/derivations/06_wdp/binary_return_lift/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "b12b4ee36cdeb2de12c3dea938b4b57e53ef24d5881be99b3f3a2aa73eb15b81",
+      "theorems": [
+        "WitnessedDifference.BinaryReturnLift.two_products_satisfy_lift_laws",
+        "WitnessedDifference.BinaryReturnLift.lift_product_is_determined_by_the_square",
+        "WitnessedDifference.BinaryReturnLift.split_lift_has_no_order_four_element",
+        "WitnessedDifference.BinaryReturnLift.nonsplit_lift_has_distinct_half_turn",
+        "WitnessedDifference.BinaryReturnLift.half_turn_is_independent_of_visible_lift",
+        "WitnessedDifference.BinaryReturnLift.reversing_lifts_preserves_product_and_projection",
+        "WitnessedDifference.BinaryReturnLift.no_visible_step_lift_fixed_by_reversal",
+        "WitnessedDifference.BinaryReturnLift.nonsplit_lift_acts_on_four_positions",
+        "WitnessedDifference.BinaryReturnLift.operation_reversal_effect_is_return_order_reversal",
+        "WitnessedDifference.BinaryReturnLift.c2_action_cannot_retain_a_half_turn",
+        "WitnessedDifference.BinaryReturnLift.one_place_hides_even_the_nonsplit_half_turn",
+        "WitnessedDifference.BinaryReturnLift.nonsplit_half_turn_can_change_a_staging"
+      ]
+    },
+    {
+      "bound_sha256": "38007150b4bc34b4e33c2fcc72861828f4435f233253c20fb1762eabe915621b",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_binary_return_lift.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_binary_return_lift"
+    },
+    {
+      "content_sha256": "67557b0dc52a1ae83569e923f67128a9cae907ed59d08572d144f9a7b17fee8f",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/binary_return_lift/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "BINARY-RETURN-CENTRAL-LIFT-CLASSIFICATION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9146",
+  "incoming_edge_ids": [
+    "EDGE::DER-02::derives::DER-9146",
+    "EDGE::DER-9145::derives::DER-9146",
+    "EDGE::OWE-01::supplies_terms::DER-9146"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9146::derives::DER-9147",
+    "EDGE::DER-9146::motivates_bridge::IMG-03"
+  ],
+  "research_map_refs": [
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On a supplied visible C2 coordinate and C2 kernel, associativity, visible projection and central kernel translation determine exactly two products by the square of a lifted step. The split product has all squares equal to identity. In the cyclic product either visible step lift squares to the nonidentity kernel element. These lifts act by opposite quarter turns on the four-position row, with reversal exchanging them and preserving the visible operation. The half turn can change the row's opposite-position readout while projecting to identity. An action of the original C2 always sends two steps to identity, and an action on Unit still hides the lifted half turn. The central lift and selection of its product remain supplied.",
+  "statement_sha256": "7576f049c91ad3d84b3e7a96a564d5b879ef8cb55253b0429a759dce18a362da",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "two-central-binary-lifts-distinguished-by-the-step-square",
+      "role": "primary",
+      "statement_sha256": "7576f049c91ad3d84b3e7a96a564d5b879ef8cb55253b0429a759dce18a362da",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "two-central-binary-lifts-distinguished-by-the-step-square",
+      "role": "secondary",
+      "statement_sha256": "7576f049c91ad3d84b3e7a96a564d5b879ef8cb55253b0429a759dce18a362da",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied visible group and kernel give split and cyclic products. Only the cyclic product supplies the nonidentity lifted half turn on the stated row.",
+    "reviewed_statement_sha256": "7576f049c91ad3d84b3e7a96a564d5b879ef8cb55253b0429a759dce18a362da",
+    "slug": "two-central-binary-lifts-distinguished-by-the-step-square",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Binary return lifts and the distinct half-turn criterion"
+}

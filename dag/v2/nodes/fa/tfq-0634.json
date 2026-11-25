@@ -1,0 +1,129 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/GenesisConstruction.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.GenesisConstruction",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_genesis_construction_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f1d9c3859de7ed4109600bb93ee59fa9cd3e1d1f2d9585183f8b4afa781a2904",
+      "theorems": [
+        "accepted_replay_has_typed_history",
+        "replay_commutes",
+        "replay_refusal_iff",
+        "replay_exact_result_iff",
+        "rootedHistory_events",
+        "literal_supply_replay",
+        "literal_root_construction"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b93423f68a6d5a3cfe7a48746f1803e307652f7186a3cfd633c3ce7a50c603e4",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0634_wdp_gb09_genesis_construction_history_replay.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "7c79e9e140f20d7a61a34b4252a1b5d3bca923c6f04f64b37b3c2cf25cb03f7b",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_genesis_bridges/vacuum_inscription.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PGW-WDP-GB09-GENESIS-CONSTRUCTION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0634",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0634",
+    "EDGE::TFQ-0633::derives::TFQ-0634"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0635"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0633"
+    ],
+    "primary_rust_module": "code/rust/src/wdp_genesis_bridges/vacuum_inscription.rs",
+    "stage": "06_wdp",
+    "uuid": "697ef27a-2657-5622-95f6-ac386aa55de7"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0634::derives::TFQ-0635"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp gb09 genesis construction history replay formalizes exact relations verified by Lean theorems accepted_replay_has_typed_history, replay_commutes over declared finite carriers.",
+  "statement_sha256": "5c5cc889b70090af856d7244c159686beb9b1a29bfe74f634f1daf09f633c288",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "successful-replay-and-history-transport",
+      "role": "primary",
+      "statement_sha256": "5c5cc889b70090af856d7244c159686beb9b1a29bfe74f634f1daf09f633c288",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "successful-replay-and-history-transport",
+      "role": "secondary",
+      "statement_sha256": "5c5cc889b70090af856d7244c159686beb9b1a29bfe74f634f1daf09f633c288",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "DER-32",
+      "statement_sha256": "9ee6a6f7558ed82cc029145938e0997ee87ada3e5601b337f09231a27b881456"
+    },
+    "rationale": "Accepted partial replay yields a typed history. The named replay transport law uses a commuting simulation between the two event systems.",
+    "reviewed_statement_sha256": "5c5cc889b70090af856d7244c159686beb9b1a29bfe74f634f1daf09f633c288",
+    "slug": "successful-replay-and-history-transport",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Gb09 Genesis Construction History Replay"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-05::derives::DER-189",
+  "edge_terms_docs": [],
+  "from_id": "DER-05",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports ZeroEquivalence and carries the bridge over Kernel, its quotient and class map.",
+  "note_sha256": "44c1808de8a72c5fe5091a33c32d3a7a78bf7667bebf72da19c3ffc0c4da98ce",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-189"
+}

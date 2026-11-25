@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-153::derives::DER-219",
+  "edge_terms_docs": [],
+  "from_id": "DER-153",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports FiberMinimaxAcceptor and uses ReportOnly (reportOnlyOn_of_reportOnly); replaces its supplied fibre bounds and attaining pair by bounds computed from a finite history set and states the minimum over all report-only decoders; its scale-2 pair_floor is recovered from the scaled pair floor (pair_floor_of_scaled).",
+  "note_sha256": "f1cd3d93c32e92e42d4a5aeaff17c2f66a0e0d2487c0c1291dd004f838ebbeab",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-219"
+}

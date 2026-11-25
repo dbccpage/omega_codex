@@ -1,0 +1,170 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/TwoMoves.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.TwoMoves",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_two_moves_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d5c4df5f96984e3f8ddd66a611932100d07c3d69908f11910730e88647936952",
+      "theorems": [
+        "upper_implies_law",
+        "polar_additive",
+        "polar_additive_right",
+        "polar_int_homogeneous",
+        "polar_int_homogeneous_right",
+        "four_N_linear_comb",
+        "law_implies_capacity_bound",
+        "law_implies_reciprocity",
+        "polar_is_the_readout",
+        "N_double",
+        "N_neg",
+        "N_nonneg",
+        "N_zero",
+        "add_sub_add_sub",
+        "add_sub_rearrange_neg",
+        "add_sub_rearrange_pos",
+        "polar_diag",
+        "polar_nat_homogeneous",
+        "polar_neg_left",
+        "polar_sum_diff",
+        "polar_symm",
+        "polar_zero_left",
+        "sub_add_sub",
+        "sub_self"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "3d8c72b140eb00210ba4690133a3c95194dce5178589518787fda78a13418739",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/src/bin/check_one_way_of_seeing.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_one_way_of_seeing"
+    },
+    {
+      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/information.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_information"
+    },
+    {
+      "content_sha256": "a4151908c276fffbb90ef75f38f0c7817cce606476144bf3d91a904e44a31943",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/recovery_two_moves.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "70a55b86f63eea6f45d8d4c8748c7c6a999c42488713e5a9c818a467dac433e0",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_82_wdp_two_moves_polar_pairing_and_uniqueness.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "WDP-TWO-MOVES-POLAR-PAIRING-AND-UNIQUENESS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S5_additive_cost_target",
+    "reciprocity_terms",
+    "capacity_conservation_terms",
+    "sqrt2_scalar_action_terms"
+  ],
+  "id": "DER-82",
+  "incoming_edge_ids": [
+    "EDGE::DER-51::derives::DER-82",
+    "EDGE::DER-61::derives::DER-82",
+    "EDGE::DER-62::derives::DER-82",
+    "EDGE::DER-78::derives::DER-82",
+    "EDGE::DER-79::derives::DER-82",
+    "EDGE::DER-80::derives::DER-82",
+    "EDGE::DER-81::derives::DER-82",
+    "EDGE::OWE-01::supplies_terms::DER-82",
+    "EDGE::OWE-03::supplies_terms::DER-82",
+    "EDGE::OWE-14::supplies_terms::DER-82",
+    "EDGE::OWE-15::supplies_terms::DER-82",
+    "EDGE::OWE-16::supplies_terms::DER-82"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-82::derives::DER-12300",
+    "EDGE::DER-82::derives::DER-14600",
+    "EDGE::DER-82::motivates_bridge::IMG-03"
+  ],
+  "research_map_refs": [
+    "N20",
+    "N29",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Constructive Lean 4.33.0 formalization in WitnessedDifference.TwoMoves (Slices S7-S8, 24 theorems, zero placeholders, zero Classical.choice): conditional on presentation-observation reciprocity (OWE-14), witness capacity conservation (OWE-15), and quadratic-surd scalar action (OWE-16), derives full capacity conservation from its upper half (upper_implies_law), bi-additivity and integer homogeneity of the polarised pairing (polar_additive, polar_additive_right, polar_int_homogeneous, polar_int_homogeneous_right, four_N_linear_comb), the discrete integer Cauchy-Schwarz capacity bound polar(u,v)^2 <= 16*N(u)*N(v) (law_implies_capacity_bound), presentation-observation reciprocity (law_implies_reciprocity), and uniqueness of the polarised readout on the integer carrier (polar_is_the_readout).",
+  "statement_sha256": "7e9105efa929994e10cd230dc6adde677078a61e85e7fe9b3360322329f75b04",
+  "status_detail": "DERIVED_CONDITIONALLY",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "conditional-polarization-and-integer-capacity",
+      "role": "primary",
+      "statement_sha256": "7e9105efa929994e10cd230dc6adde677078a61e85e7fe9b3360322329f75b04",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "conditional-polarization-and-integer-capacity",
+      "role": "secondary",
+      "statement_sha256": "7e9105efa929994e10cd230dc6adde677078a61e85e7fe9b3360322329f75b04",
+      "system": "MSC2020"
+    },
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "conditional-polarization-and-integer-capacity",
+      "role": "secondary",
+      "statement_sha256": "7e9105efa929994e10cd230dc6adde677078a61e85e7fe9b3360322329f75b04",
+      "system": "PhySH"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "With the supplied operational and scalar terms, polarization is biadditive and integer-homogeneous. The same terms govern the capacity inequalities.",
+    "reviewed_statement_sha256": "7e9105efa929994e10cd230dc6adde677078a61e85e7fe9b3360322329f75b04",
+    "slug": "conditional-polarization-and-integer-capacity",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Conditional Closure Under the Two Moves: Polar Bi-Additivity, Integer Homogeneity, Capacity Bound, Reciprocity, and Readout Uniqueness"
+}

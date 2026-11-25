@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "5d38a734a1c0e373a357dbf4d58969ea8d5df5ac7a4c2c13b2711859a1a6919e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4904",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4904",
+  "incoming_edge_ids": [
+    "EDGE::OWE-07::motivates_bridge::OWE-4904",
+    "EDGE::OWE-3000::supplies_terms::OWE-4904"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): 19L57G1 legacy result not carried: Horizon worldAt_spec. Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "8ff98139564668f1d838747eb30d01ff5980cfc47f466b7e80c947a1eb73af7c",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "horizon-tower-state-matches-per-stage-specification",
+      "role": "primary",
+      "statement_sha256": "8ff98139564668f1d838747eb30d01ff5980cfc47f466b7e80c947a1eb73af7c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "horizon-tower-state-matches-per-stage-specification",
+      "role": "secondary",
+      "statement_sha256": "8ff98139564668f1d838747eb30d01ff5980cfc47f466b7e80c947a1eb73af7c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "horizon-tower-state-matches-per-stage-specification",
+      "role": "secondary",
+      "statement_sha256": "8ff98139564668f1d838747eb30d01ff5980cfc47f466b7e80c947a1eb73af7c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The induction compares the tower state with its designated stage specification. Quiescence, well-formedness and budget are additional stated readings.",
+    "reviewed_statement_sha256": "8ff98139564668f1d838747eb30d01ff5980cfc47f466b7e80c947a1eb73af7c",
+    "slug": "horizon-tower-state-matches-per-stage-specification",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "19L57G1 legacy result not carried: Horizon worldAt_spec."
+}

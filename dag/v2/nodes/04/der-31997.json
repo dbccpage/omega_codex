@@ -1,0 +1,130 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/OrderedPolynomialControls.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.OrderedPolynomialControls",
+      "receipt_path": "dag/derivations/integration/agent2_grade_one_remaining/OrderedPolynomialControls.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "27803666511a4ab1c9d47cd5b34add5369db78b3cb2d3a8dc79a3c10bbbfd884",
+      "theorems": [
+        "atom_val",
+        "add_val",
+        "sub_val",
+        "mul_val",
+        "balance_eq",
+        "square_nonneg",
+        "conjugate_pair",
+        "paired_sector_mass",
+        "qubit_determinant",
+        "two_readout_bound",
+        "four_readout_bound",
+        "mass_mixture",
+        "attained_products",
+        "signed_product_control",
+        "report_disk",
+        "disk_coordinates",
+        "negative_free_coordinate"
+      ]
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "GRADE1-AGENT2-3997",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-31997",
+  "incoming_edge_ids": [
+    "EDGE::DER-84::extends_to::DER-31997",
+    "EDGE::DER-9137::extends_to::DER-31997",
+    "EDGE::DER-9154::extends_to::DER-31997",
+    "EDGE::DER-9159::extends_to::DER-31997",
+    "EDGE::DER-9160::extends_to::DER-31997",
+    "EDGE::OWE-01::supplies_terms::DER-31997"
+  ],
+  "layer": "8_ONE_WAY_OF_SEEING_SEAM",
+  "outgoing_edge_ids": [
+    "EDGE::DER-31997::extends_to::OWE-3997",
+    "EDGE::DER-31997::extends_to::OWE-4000",
+    "EDGE::DER-31997::extends_to::OWE-4022",
+    "EDGE::DER-31997::extends_to::OWE-4024",
+    "EDGE::DER-31997::extends_to::OWE-4025",
+    "EDGE::DER-31997::extends_to::OWE-4036"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Ordered-field bounds on four readouts, qubit reports, paired mass and product costs. Checked declarations and their per-target source terms are listed in the linked results table.",
+  "statement_sha256": "ba4f7a1bd5d0840e667bf43f04382d21aa2c27018f6498460b5adda36cd54c3d",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "ordered-polynomial-readout-bounds-and-product-cost-controls",
+      "role": "primary",
+      "statement_sha256": "ba4f7a1bd5d0840e667bf43f04382d21aa2c27018f6498460b5adda36cd54c3d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "ordered-polynomial-readout-bounds-and-product-cost-controls",
+      "role": "secondary",
+      "statement_sha256": "ba4f7a1bd5d0840e667bf43f04382d21aa2c27018f6498460b5adda36cd54c3d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "12J15",
+      "key": "ordered-fields",
+      "label": "Ordered fields",
+      "review_slug": "ordered-polynomial-readout-bounds-and-product-cost-controls",
+      "role": "secondary",
+      "statement_sha256": "ba4f7a1bd5d0840e667bf43f04382d21aa2c27018f6498460b5adda36cd54c3d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "ordered-polynomial-readout-bounds-and-product-cost-controls",
+      "role": "secondary",
+      "statement_sha256": "ba4f7a1bd5d0840e667bf43f04382d21aa2c27018f6498460b5adda36cd54c3d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "ordered-polynomial-readout-bounds-and-product-cost-controls",
+      "role": "secondary",
+      "statement_sha256": "ba4f7a1bd5d0840e667bf43f04382d21aa2c27018f6498460b5adda36cd54c3d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The bundle proves determinant arithmetic, a four-readout inequality, multiplicative cost comparisons and weighted-sum identities under the declared algebraic terms.",
+    "reviewed_statement_sha256": "ba4f7a1bd5d0840e667bf43f04382d21aa2c27018f6498460b5adda36cd54c3d",
+    "slug": "ordered-polynomial-readout-bounds-and-product-cost-controls",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Ordered-field bounds on four readouts, qubit reports, paired mass and product costs"
+}

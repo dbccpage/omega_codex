@@ -1,0 +1,87 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwo/SourceResults.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwo.SourceResults",
+      "receipt_path": "dag/derivations/integration/grade_two_agent_5/SourceResults.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d67e374f84104e7c31ed7ce76dcbdc8c434aefa1896da73e47fea7520a4ac843",
+      "theorems": [
+        "square_cofactor_exception"
+      ]
+    },
+    {
+      "content_sha256": "3ab819a65e809fe4b2ce1d4d7851adfe37fc01a5f3b509c81900efbbca1db218",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_two_agent_5/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f5ab181e19331fcfa21e5d021e92449a4c414788a36540c45056a1526eeb37c4",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_11_probability_state_numbers.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "0c872b94afe092543ec14006d718713a1490c8d901df86c39fefc3774b838f24",
+      "kind": "local_disk",
+      "path": "code/rust/src/number_theory/src/rational.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "INTAKE-RESULT-4852",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24852",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24852"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "After trial division, the implementation accepts a perfect square cofactor regardless of size. At limit 10 the remaining factor 37² exceeds 1000; the output is (1,37). The nonsquare 11²·13 is refused. The owner tests n = f·s² and squarefreeness over the signed range −3000 through 3000, with the explicit zero convention.",
+  "statement_sha256": "bf79d96954bac319b687011499333e751038a582ae9f0c8d10954ba26648c500",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "square-cofactor-exception-to-trial-division-limit",
+      "role": "primary",
+      "statement_sha256": "bf79d96954bac319b687011499333e751038a582ae9f0c8d10954ba26648c500",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "square-cofactor-exception-to-trial-division-limit",
+      "role": "secondary",
+      "statement_sha256": "bf79d96954bac319b687011499333e751038a582ae9f0c8d10954ba26648c500",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The large perfect-square cofactor is accepted and the stated nonsquare is refused. The owner checks the squarefree factorization equation on the recorded signed range.",
+    "reviewed_statement_sha256": "bf79d96954bac319b687011499333e751038a582ae9f0c8d10954ba26648c500",
+    "slug": "square-cofactor-exception-to-trial-division-limit",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "After trial division, the implementation accepts a perfect square cofactor regardless of size"
+}

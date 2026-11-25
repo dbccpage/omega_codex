@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-13002::extends_to::DER-13004",
+  "edge_terms_docs": [],
+  "from_id": "DER-13002",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "From one report to a family of jointly used reports: closure, its residue and the refinement bound.",
+  "note_sha256": "90366a878af13ec570b4c44b86f8f94f65c661907aca61ecf35507a22899ada5",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-13004"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9154::derives::DER-9701",
+  "edge_terms_docs": [],
+  "from_id": "DER-9154",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "normalized_total of ConditionalCoordinateLift is imported as the unit-sum law.",
+  "note_sha256": "6dbd0ab21bbc315a247b19875446ddf93149f431249023d3f25bee523b73f079",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9701"
+}

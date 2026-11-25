@@ -13,7 +13,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any, Mapping, Optional, Sequence
 
-from omega_engine_research_papers.domain.workbench.codec import (
+from apps.codex_papers.domain.workbench.codec import (
     freeze_value,
     hash_value,
     require_count,

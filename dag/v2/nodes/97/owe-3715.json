@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3715",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3715",
+  "incoming_edge_ids": [
+    "EDGE::DER-16615::extends_to::OWE-3715",
+    "EDGE::DER-90::motivates_bridge::OWE-3715",
+    "EDGE::OWE-3000::supplies_terms::OWE-3715"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16615. Recovered claim (medium value): TruthVal {zero<half<one} with meet=min, join=max, Heyting imp; order laws, imp_self=one, modus ponens meet a (imp a b) <= b, meet a (neg a)=zero (constructive_non_contradiction). Legacy source: research/x301_formal_semantics/lean/FormalSemantics.lean:heyting_modus_ponens. Listed in the legacy claim map legacy_2026-11-09/L57-research-25.map.json as L57-research-25/three-chain-heyting; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "147765edbcbf822e1639d645cdfcdb07bd682a9e3fa674c0a8358e9665e15599",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "heyting-operations-on-the-three-element-chain",
+      "role": "primary",
+      "statement_sha256": "147765edbcbf822e1639d645cdfcdb07bd682a9e3fa674c0a8358e9665e15599",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "heyting-operations-on-the-three-element-chain",
+      "role": "secondary",
+      "statement_sha256": "147765edbcbf822e1639d645cdfcdb07bd682a9e3fa674c0a8358e9665e15599",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16615",
+      "edge_note_sha256": "2e583c255a11f4dfc3e3af24457f76970b06bd6277171e73f6db4fab2df927f2",
+      "statement_sha256": "f7c32220f82a0b5cd371baa4648cb0d36a36d7cd05afa19537b0e24523884d31"
+    },
+    "rationale": "The declared meet, join, implication and negation give the finite order and modus ponens and noncontradiction laws.",
+    "reviewed_statement_sha256": "147765edbcbf822e1639d645cdfcdb07bd682a9e3fa674c0a8358e9665e15599",
+    "slug": "heyting-operations-on-the-three-element-chain",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "TruthVal {zero<half<one} with meet=min, join=max, Heyting imp; order laws, imp_self=one, modus ponens meet …"
+}

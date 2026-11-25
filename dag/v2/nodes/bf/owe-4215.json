@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "9ae2e70ebc9c931e2edb5ea3292bfa8933661b50cd0905152e77af140efcf0e8",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-10/ledgers/LGGR_LEDGER.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4215",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4215",
+  "incoming_edge_ids": [
+    "EDGE::DER-114::motivates_bridge::OWE-4215",
+    "EDGE::OWE-3000::supplies_terms::OWE-4215"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): xi lex selection: infimum not attained Read in dag/derivations/integration/legacy_2026-11-10/ledgers/LGGR_LEDGER.md (sha256 bb9e626065da), REFERENCE. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "9fbf92ba84b5ee373d3e201332f1c112e899238a1a80980beac9cd6c6330958f",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "support-first-lexicographic-infimum-unattained",
+      "role": "primary",
+      "statement_sha256": "9fbf92ba84b5ee373d3e201332f1c112e899238a1a80980beac9cd6c6330958f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "54",
+      "key": "topology",
+      "label": "General topology",
+      "review_slug": "support-first-lexicographic-infimum-unattained",
+      "role": "secondary",
+      "statement_sha256": "9fbf92ba84b5ee373d3e201332f1c112e899238a1a80980beac9cd6c6330958f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The first support stratum in the two-triangle comparison has a positive first coordinate approaching zero. The infimum lies outside that stratum.",
+    "reviewed_statement_sha256": "9fbf92ba84b5ee373d3e201332f1c112e899238a1a80980beac9cd6c6330958f",
+    "slug": "support-first-lexicographic-infimum-unattained",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "xi lex selection: infimum not attained"
+}

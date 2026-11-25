@@ -1,0 +1,89 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/FiniteQuantumModels.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.FiniteQuantumModels",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/FiniteQuantumModels.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e8d3bb2339e1c100ec758c9119b278c18ea8b0837843084d4dcc00e3e01a24a4",
+      "theorems": [
+        "l1_gs001_and_wdp_ch08_replica_extensivity_vs_homogeneity"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "00bdd9d49688fbf0c8028a3cea04aef1c7f19386e8b1f7b1ffaeada00d8741e9",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154",
+      "kind": "local_disk",
+      "path": "lean4/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "INTAKE-RESULT-4444",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24444",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24444"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24444::extends_to::OWE-4444"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "L1 is replica additive and degree-1 homogeneous; Euclidean L2 fails replica additivity (5 != 7), squared L2 fails homogeneity (100 != 50) (l1_gs001_and_wdp_ch08_replica_extensivity_vs_homogeneity; Section 21 wdp_ch08_c01_...).",
+  "statement_sha256": "76aaa1ec80d229e5d845bce0950ef3ddb56b789dbb91fa6e07da0641a2cc6b3b",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "46",
+      "key": "functional-analysis",
+      "label": "Functional analysis",
+      "review_slug": "replica-additivity-and-homogeneity",
+      "role": "primary",
+      "statement_sha256": "76aaa1ec80d229e5d845bce0950ef3ddb56b789dbb91fa6e07da0641a2cc6b3b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "replica-additivity-and-homogeneity",
+      "role": "secondary",
+      "statement_sha256": "76aaa1ec80d229e5d845bce0950ef3ddb56b789dbb91fa6e07da0641a2cc6b3b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "L1 meets both properties and the two L2 conventions fail different properties in the stated fixtures.",
+    "reviewed_statement_sha256": "76aaa1ec80d229e5d845bce0950ef3ddb56b789dbb91fa6e07da0641a2cc6b3b",
+    "slug": "replica-additivity-and-homogeneity",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "L1 is replica additive and degree-1 homogeneous; Euclidean L2 fails replica additivity"
+}

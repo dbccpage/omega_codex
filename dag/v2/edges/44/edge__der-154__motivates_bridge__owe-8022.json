@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-154::motivates_bridge::OWE-8022",
+  "edge_terms_docs": [],
+  "from_id": "DER-154",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Individual ledger rows stay owed beside the relational checks at DER-154.",
+  "note_sha256": "aab32e3fff139eb4bf12c9a6a3ec6b954aaa4f2565ab00d4e709bb498e8d65f6",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-8022"
+}

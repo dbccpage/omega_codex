@@ -1,0 +1,139 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/LggrIPacketInsufficiency.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.LggrIPacketInsufficiency",
+      "receipt_path": "dag/derivations/09_information/der_9117/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "3ca1f4881200a017c0557cdccffbbe041b670dd4084a8723e26de5fbd5fb5d45",
+      "theorems": [
+        "diagnostic_dashboard_zero_implies_defect_packet_eq",
+        "defect_packet_eq_does_not_imply_diagnostic_dashboard_zero",
+        "same_defect_packet_can_have_different_local_and_global_verdicts",
+        "defect_packet_does_not_determine_local_pass_count",
+        "defect_packet_does_not_determine_global_verdict",
+        "E13_defect_packet_non_sufficiency",
+        "omega_packet_eq_iff_delta_eq",
+        "source_packet_eq_iff_omega_kind",
+        "omega_packet_not_determine_local",
+        "omega_packet_not_determine_global",
+        "source_verdicts",
+        "omega_exact_witness",
+        "source_local_no_factor",
+        "source_global_no_factor",
+        "omega_local_no_factor",
+        "omega_global_no_factor"
+      ]
+    },
+    {
+      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/information.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_information"
+    },
+    {
+      "bound_sha256": "d3c8c85fa88c02d10f22a3f3e7912d402f44f46449e2d99061d7398fe93de822",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_packet_insufficiency.json",
+      "role": "rust_check",
+      "target": "test:test_lggr_packet_insufficiency"
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "content_sha256": "0c6df5f5893754568a452750d7a3ba6232bdf42ed1251d377a748a893aa088fc",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/lggr_packet_insufficiency.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "cb18d1b26773e2ab13be87fd1aed133d373c75b489a77ad2f6a6c7ffc3e7465b",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9117_lggr_i_e13_packet_insufficiency.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "7e636a300be409c9b7afd2c5ac4d53d079a0b963ffcfcb6dfea4887883f70867",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9117/evidence/source_custody.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "LGGR-I-E13-PACKET-INSUFFICIENCY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9117",
+  "incoming_edge_ids": [
+    "EDGE::DER-162::derives::DER-9117",
+    "EDGE::DER-9105::derives::DER-9117",
+    "EDGE::DER-9106::derives::DER-9117",
+    "EDGE::DER-9116::derives::DER-9117",
+    "EDGE::OWE-01::supplies_terms::DER-9117"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9117::derives::DER-9118",
+    "EDGE::DER-9117::derives::DER-9119",
+    "EDGE::DER-9117::derives::DER-9120",
+    "EDGE::DER-9117::extends_to::DER-31746",
+    "EDGE::DER-9117::motivates_bridge::OWE-4087"
+  ],
+  "research_map_refs": [
+    "N18",
+    "N28",
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "E13 full defect-packet non-sufficiency: the exact source triples 111 and 000 have equal signed delta, NGD, PGD, ZDR and EGD fields, while both local and global verdicts differ. All five source leaf statements and the published root are retained; four leaf proof terms and the root are reused verbatim after LF normalization. One finite proof is adapted constructively; the complete original leaf and its E12 quotient prerequisites are preserved and replayed historically. Full-packet/delta/kind bridges reuse current Omega delta_not_determine_local, delta_not_determine_global and kind_eq_iff_delta_eq; named-witness transport keeps both inequalities. Source and Omega no-factor theorems exclude any packet-to-Bool readout recovering either verdict on all eight traces. Sixteen active declarations are checked: fifteen axiom-free and one using only propext. Rust checks all 64 ordered pairs, the six diagnostic collisions, all eight Boolean readouts on the three legal packet values, and rejects malformed packets. The source theorem named local_pass_count is an individual Boolean-verdict claim, not a general list-count or empirical sufficiency theorem. Published papers remain unchanged; no LGGR deletion or complete publication migration is certified.",
+  "statement_sha256": "ee96c76965b591ff139f3b0c2ef992f4bdbe6eb3d4a4e963329c1d5859c2845d",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "same-defect-packet-with-opposite-local-and-global-verdicts",
+      "role": "primary",
+      "statement_sha256": "ee96c76965b591ff139f3b0c2ef992f4bdbe6eb3d4a4e963329c1d5859c2845d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "same-defect-packet-with-opposite-local-and-global-verdicts",
+      "role": "secondary",
+      "statement_sha256": "ee96c76965b591ff139f3b0c2ef992f4bdbe6eb3d4a4e963329c1d5859c2845d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The all-green and all-red triples share every packet field. Any Boolean factor on the packet then fails to recover either absolute verdict on the whole carrier.",
+    "reviewed_statement_sha256": "ee96c76965b591ff139f3b0c2ef992f4bdbe6eb3d4a4e963329c1d5859c2845d",
+    "slug": "same-defect-packet-with-opposite-local-and-global-verdicts",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR I E13: full defect packet does not determine either verdict"
+}

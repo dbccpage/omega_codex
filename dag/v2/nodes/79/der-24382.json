@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/ObserverRuntime.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.ObserverRuntime",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/ObserverRuntime.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "bbe7cfc75e22e63c48ba29739dc871dbbde21f74861c8dc1bf3438f758e18e25",
+      "theorems": [
+        "redacted_prompt_memory_is_public_safe_laws"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "cfd075ef41a78aab84b89605435b1adf3f251b53239dcdc64b07b279657b21d0",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/RuntimeLimits.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-4382",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24382",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24382"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24382::extends_to::OWE-4382"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Redaction yields PublicMemorySafe events; raw prompt or missing hash blocks safety; appending safe events preserves a raw-free ledger, a raw event makes raw count positive.",
+  "statement_sha256": "17444aff7b74dd3868a94bd771461484a61bac6897974335b2a1245c1347d6c0",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "redaction-and-raw-free-ledger-invariant",
+      "role": "primary",
+      "statement_sha256": "17444aff7b74dd3868a94bd771461484a61bac6897974335b2a1245c1347d6c0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "redaction-and-raw-free-ledger-invariant",
+      "role": "secondary",
+      "statement_sha256": "17444aff7b74dd3868a94bd771461484a61bac6897974335b2a1245c1347d6c0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The declared redaction and append rules preserve the encoded no-raw-prompt condition and require a hash.",
+    "reviewed_statement_sha256": "17444aff7b74dd3868a94bd771461484a61bac6897974335b2a1245c1347d6c0",
+    "slug": "redaction-and-raw-free-ledger-invariant",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Redaction yields PublicMemorySafe events; raw prompt or missing hash blocks safety; appending safe events preserves a raw-free ledger, a raw event makes raw count positive"
+}

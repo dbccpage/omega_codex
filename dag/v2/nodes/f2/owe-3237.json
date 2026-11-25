@@ -1,0 +1,82 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "990b7a822be8d7503590434e2a5560d8a1da5eeb5d6119e1e548505327257396",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r2-b.answer.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d61feec24fe270823104ac513775141c2f4ccd4dcfd08a87e563d07b5261d6d5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1771deb910ab6bb5dc7884a6c88d209f34d811f88c6f383841c2970626a100fc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/results.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3237",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3237",
+  "incoming_edge_ids": [
+    "EDGE::DER-263::motivates_bridge::OWE-3237",
+    "EDGE::OWE-3000::supplies_terms::OWE-3237"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Monomial-unitary classification needs imaginary coherences: U=(1 i; i 1)/sqrt2 closes populations on real states but rho_+- = (1 +-i; -+i 1)/2 separate its outputs. Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r2-b.answer.md (sha256 1115f0d818ad), A1. The reader could not decide whether a node carries it (DER-263). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "b2a91125d03d8ae88e976fc834a95978a83d2ca73a6a218ce83eabe65ceca139",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81P47",
+      "key": "quantum-channels",
+      "label": "Quantum channels, fidelity",
+      "review_slug": "population-closure-real-state-control-imaginary-coherence-split",
+      "role": "primary",
+      "statement_sha256": "b2a91125d03d8ae88e976fc834a95978a83d2ca73a6a218ce83eabe65ceca139",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P15",
+      "key": "quantum-measurement",
+      "label": "Quantum measurement theory, state operations, state preparations",
+      "review_slug": "population-closure-real-state-control-imaginary-coherence-split",
+      "role": "secondary",
+      "statement_sha256": "b2a91125d03d8ae88e976fc834a95978a83d2ca73a6a218ce83eabe65ceca139",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "population-closure-real-state-control-imaginary-coherence-split",
+      "role": "secondary",
+      "statement_sha256": "b2a91125d03d8ae88e976fc834a95978a83d2ca73a6a218ce83eabe65ceca139",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The stated unitary makes all real-state output populations equal. The two conjugate imaginary coherences have equal input diagonals and different output diagonals.",
+    "reviewed_statement_sha256": "b2a91125d03d8ae88e976fc834a95978a83d2ca73a6a218ce83eabe65ceca139",
+    "slug": "population-closure-real-state-control-imaginary-coherence-split",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Monomial-unitary classification needs imaginary coherences: U=(1 i; i 1)/sqrt2 closes populations on real …"
+}

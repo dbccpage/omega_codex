@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/ObserverRuntime.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.ObserverRuntime",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/ObserverRuntime.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "bbe7cfc75e22e63c48ba29739dc871dbbde21f74861c8dc1bf3438f758e18e25",
+      "theorems": [
+        "operation_output_not_authority_laws"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b5f2fbff9af9730b7fb0d2b34a4be0fa122d74e43f6014ef2382101a8318bd8e",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Sweeper.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-4390",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24390",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24390"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24390::extends_to::OWE-4390"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "No SgOperation output and no OperationTree output is ExtendedColor.authority (operation_output_not_authority, operation_tree_output_not_authority).",
+  "statement_sha256": "35c7e437330b9c397b098beffed602ea1a4d20be6c9888c6395d014510aae4ee",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "08",
+      "key": "universal-algebra",
+      "label": "General algebraic systems",
+      "review_slug": "operation-and-tree-outputs-exclude-authority",
+      "role": "primary",
+      "statement_sha256": "35c7e437330b9c397b098beffed602ea1a4d20be6c9888c6395d014510aae4ee",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "operation-and-tree-outputs-exclude-authority",
+      "role": "secondary",
+      "statement_sha256": "35c7e437330b9c397b098beffed602ea1a4d20be6c9888c6395d014510aae4ee",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The operation and its tree fold produce outputs outside the authority constructor in the supplied algebra.",
+    "reviewed_statement_sha256": "35c7e437330b9c397b098beffed602ea1a4d20be6c9888c6395d014510aae4ee",
+    "slug": "operation-and-tree-outputs-exclude-authority",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "No SgOperation output and no OperationTree output is ExtendedColor.authority"
+}

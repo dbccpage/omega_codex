@@ -1,0 +1,82 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwo/SourceChecks.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwo.SourceChecks",
+      "receipt_path": "dag/derivations/integration/grade2_agent3/SourceChecks.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "92616ea76d19fe51f0541c52c22cb5efb0d01362426bf9f850afb8b61bb3407b",
+      "theorems": [
+        "exchanged_wholes"
+      ]
+    },
+    {
+      "content_sha256": "5d38a734a1c0e373a357dbf4d58969ea8d5df5ac7a4c2c13b2711859a1a6919e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a16430f15dbab6b918ba0067f9a998950b27e580dc0c1855517b3a43928fa114",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent3/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4869",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4869",
+  "incoming_edge_ids": [
+    "EDGE::OWE-07::motivates_bridge::OWE-4869",
+    "EDGE::OWE-3000::supplies_terms::OWE-4869"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Open. OWE-07 is a priced proof obligation. The OWE-07 link supplies motivation. The finite replay still requires a selection rule. For internal separation of the two retained wholes, the seven-coordinate search has 192 points per reading. Among satisfying one-step points, cost 1 under U selects withdrawing mark permutations alone. Under O the same cost ties withdrawing permutations and keeping labels, two classes. The grouping-and-whole-naming bundle costs 2 and neither coordinate suffices alone. The replay reconstructs both readings. An endogenous rule supplying or choosing such a declaration change remains missing. Historical intake. Recovered claim (low value): 19L57G1 legacy result not carried: C4 minima. Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "3fb10bc73286dffed7e1af9f55fcc93bd115847db7394c316f5cd9f47ac03a16",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "retained-whole-separation-minima-and-endogenous-selector",
+      "role": "primary",
+      "statement_sha256": "3fb10bc73286dffed7e1af9f55fcc93bd115847db7394c316f5cd9f47ac03a16",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "retained-whole-separation-minima-and-endogenous-selector",
+      "role": "secondary",
+      "statement_sha256": "3fb10bc73286dffed7e1af9f55fcc93bd115847db7394c316f5cd9f47ac03a16",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite search gives different minimum classes under U and O. A rule selecting a declaration change from within either presentation is still owed.",
+    "reviewed_statement_sha256": "3fb10bc73286dffed7e1af9f55fcc93bd115847db7394c316f5cd9f47ac03a16",
+    "slug": "retained-whole-separation-minima-and-endogenous-selector",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "19L57G1 legacy result not carried: C4 minima."
+}

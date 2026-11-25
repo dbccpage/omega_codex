@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-87::derives::DER-95",
+  "edge_terms_docs": [],
+  "from_id": "DER-87",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "ObstructionReadings imports IdentificationObstruction: LoopFree is its Legal read on the asserted pairs, St.identify uses its merge, and the identification case of m1_iff_m2_of_loopFree is its identification_obstructed_iff (merge_eq_merge, merge_self_left, merge_self_right are used as stated there).",
+  "note_sha256": "8870a43c38a38b8645d595e732e98395c98f576369330025faa66dd57e390cdd",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-95"
+}

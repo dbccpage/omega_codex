@@ -1,0 +1,159 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext"
+      ],
+      "file": "lean4/PrimitiveDifference.lean",
+      "kind": "lean_decl",
+      "module": "PrimitiveDifference",
+      "receipt_path": "dag/derivations/01_pregenesis/lean_receipts/primitive_difference_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+      "theorems": [
+        "irrefl_witness_ne",
+        "irrefl_iff_soundness",
+        "universal_soundness_iff_entails_irrefl",
+        "local_pair_does_not_force_irrefl",
+        "S2_legacy_reading",
+        "S2_irrefl",
+        "counterpart_involution",
+        "counterpart_ne",
+        "counterpart_characterization",
+        "counterpart_unique",
+        "swap_preserves_relation",
+        "counterpart_equivariant",
+        "no_swap_fixed_participant",
+        "no_invariant_unary_separator",
+        "difference_correct",
+        "binary_difference_swap_invariant",
+        "binary_difference_nonconstant",
+        "nontrivial_output_action",
+        "identified_witness_violates_irrefl",
+        "reject_iff_identifies",
+        "reject_invariant_under_input_swap",
+        "reject_invariant_under_output_swap",
+        "registered_refusal_correct",
+        "registered_refusal_on_collapse",
+        "registered_acceptance_on_identity",
+        "static_relation_does_not_force_refusal"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "content_sha256": "1995a79d840d1b6b58acaaea126edf445ded279e3861c4a03ab72c2b1e28d866",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_01/evidence/symmetric_primitive_difference.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "7fb55c20bcba7c2ec39c87b5d2ef8ad90e17cd1c36c550b4dc0e2e8ed9603049",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "dc099aab73e1460644b5f09c7519f1c1790d8aa5c2c3a567b66b0287a46e7131",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_01_n03_n09_primitive_difference.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f73aafbb87993e3dd6feed130be16c27309d1e59d65a82e0f917b5fad1631a1a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/mark_i_mark_ii_witness/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f3ef18676c9dcf18f4138cef47398ecd9d1d8bf7727b7811d475384780e60861",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_checks.py",
+      "role": "legacy_audit_script_archived"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "N03-N09-PRIMITIVE-DIFFERENCE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S1_off_diagonal_pair_witness"
+  ],
+  "id": "DER-01",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-01",
+    "EDGE::OWE-02::supplies_terms::DER-01"
+  ],
+  "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+  "outgoing_edge_ids": [
+    "EDGE::DER-01::derives::DER-02",
+    "EDGE::DER-01::derives::DER-04",
+    "EDGE::DER-01::derives::DER-103",
+    "EDGE::DER-01::derives::DER-112",
+    "EDGE::DER-01::derives::DER-143",
+    "EDGE::DER-01::derives::DER-16002",
+    "EDGE::DER-01::derives::DER-16602",
+    "EDGE::DER-01::derives::DER-183",
+    "EDGE::DER-01::derives::DER-250",
+    "EDGE::DER-01::derives::DER-330",
+    "EDGE::DER-01::derives::DER-36",
+    "EDGE::DER-01::derives::DER-45",
+    "EDGE::DER-01::derives::DER-83",
+    "EDGE::DER-01::derives::DER-86",
+    "EDGE::DER-01::derives::DER-90",
+    "EDGE::DER-01::extends_to::DER-157",
+    "EDGE::DER-01::extends_to::DER-193",
+    "EDGE::DER-01::extends_to::OWE-7109",
+    "EDGE::DER-01::motivates_bridge::OWE-3949",
+    "EDGE::DER-01::motivates_bridge::OWE-3950",
+    "EDGE::DER-01::motivates_bridge::OWE-4436"
+  ],
+  "research_map_refs": [
+    "N03",
+    "N04",
+    "N05",
+    "N06",
+    "N08"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Global pairwise soundness of a relation R (every related pair is non-identical) is equivalent to irreflexivity of R; a local off-diagonal pair does not force global irreflexivity on larger carriers; on Bool, S2 is irreflexive, symmetric, and complete off-diagonal with unique counterpart involution.",
+  "statement_sha256": "b3f5737a5b6683df52d41b3ea689c91a3b5b32f314f97b1bed089213a8a98f72",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "primitive-difference",
+      "role": "primary",
+      "statement_sha256": "b3f5737a5b6683df52d41b3ea689c91a3b5b32f314f97b1bed089213a8a98f72",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "primitive-difference",
+      "role": "secondary",
+      "statement_sha256": "b3f5737a5b6683df52d41b3ea689c91a3b5b32f314f97b1bed089213a8a98f72",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Global pairwise non-identity is characterized by irreflexivity. The unique counterpart is a separate fact on the supplied Bool relation.",
+    "reviewed_statement_sha256": "b3f5737a5b6683df52d41b3ea689c91a3b5b32f314f97b1bed089213a8a98f72",
+    "slug": "primitive-difference",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Primitive Difference, Soundness Equivalence, and Two-Slot Counterpart Involution"
+}

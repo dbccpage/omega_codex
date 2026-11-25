@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-191::motivates_bridge::OWE-52",
+  "edge_terms_docs": [],
+  "from_id": "DER-191",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "step-bounded rewriting certificates are checked; NP membership and hardness are imported.",
+  "note_sha256": "9bf11a1085f9f3c2c209c06455e6575323db3dfc172a08f2221a834684949f60",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-52"
+}

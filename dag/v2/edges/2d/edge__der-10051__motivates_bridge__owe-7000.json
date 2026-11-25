@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-10051::motivates_bridge::OWE-7000",
+  "edge_terms_docs": [],
+  "from_id": "DER-10051",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The contract evaluator replays the 0NF to 1NF normalization of nf.classical.1nf against pinned Python outputs; this does not discharge the obligation.",
+  "note_sha256": "04f4302f36627abd4eab5c7d78158948a1a7f265a4a50f4ae82500bd8c5ade8f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-7000"
+}

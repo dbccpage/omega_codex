@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-22",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Node DER-22 requires explicit admission(s) provided by OWE-01.",
+  "note_sha256": "5b88bb5300b8c3d97b0adaf75e6d1e911a14bcc4d0e5d088a9def66b5cb6c587",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-22"
+}

@@ -1,0 +1,80 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "118cc478add19df72d6fd290495ab606bcd9db6aee1f991e32e69ca7245d9ef0",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/owe_05/evidence/fable_floor.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d61feec24fe270823104ac513775141c2f4ccd4dcfd08a87e563d07b5261d6d5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1771deb910ab6bb5dc7884a6c88d209f34d811f88c6f383841c2970626a100fc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/results.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3222",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3222",
+  "incoming_edge_ids": [
+    "EDGE::DER-16378::extends_to::OWE-3222",
+    "EDGE::DER-9143::motivates_bridge::OWE-3222",
+    "EDGE::OWE-3000::supplies_terms::OWE-3222"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16378. Recovered claim (medium value): Two free swaps under one cover agree pointwise (the partner is propositionally unique). Read in dag/derivations/01_pregenesis/owe_05/evidence/fable_floor.md (sha256 118cc478add1), Section 3 item 4. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "1e416e8f79ce479e4c285cd17fb1993b1e854db36bbae6e3afbcc27f346a1115",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "unique-free-partner-on-the-supplied-two-point-cover",
+      "role": "primary",
+      "statement_sha256": "1e416e8f79ce479e4c285cd17fb1993b1e854db36bbae6e3afbcc27f346a1115",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "unique-free-partner-on-the-supplied-two-point-cover",
+      "role": "secondary",
+      "statement_sha256": "1e416e8f79ce479e4c285cd17fb1993b1e854db36bbae6e3afbcc27f346a1115",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16378",
+      "edge_note_sha256": "437ed16df9702880020ed8a080e3f7ad7a12cef027db6512851d8535a848d442",
+      "statement_sha256": "25e3f2f5cbbd05490a65220edef57d99e3aea2c3858a90aecc731c623e8862a7"
+    },
+    "rationale": "Any two fixed-point-free maps agree at every point of the cover.",
+    "reviewed_statement_sha256": "1e416e8f79ce479e4c285cd17fb1993b1e854db36bbae6e3afbcc27f346a1115",
+    "slug": "unique-free-partner-on-the-supplied-two-point-cover",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Two free swaps under one cover agree pointwise (the partner is propositionally unique)."
+}

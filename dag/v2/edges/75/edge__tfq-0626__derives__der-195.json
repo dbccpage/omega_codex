@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0626::derives::DER-195",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0626",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "uses FactorsOnImage, ReportImage, imageReport and equal_report_opposite_decision_no_decoder of ProposalAdmissionBridge for the three factorisations and the two missing decoders",
+  "note_sha256": "1d71ea58da4cff11b2c0f9f5ebebfdfb988d3006efb091edc3ae5ca625c8f1e5",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-195"
+}

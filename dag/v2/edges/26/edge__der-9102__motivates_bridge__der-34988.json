@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9102::motivates_bridge::DER-34988",
+  "edge_terms_docs": [],
+  "from_id": "DER-9102",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The recovered source for OWE-4988 cites DER-9102.",
+  "note_sha256": "f74100efa7790cf5b26d458a8369a1b0cc5a983fec3328340eb0efb29de6428f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-34988"
+}

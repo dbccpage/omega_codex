@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-13010::derives::DER-15020",
+  "edge_terms_docs": [],
+  "from_id": "DER-13010",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports Reasoning.SummarySufficiency for quotient sufficiency context.",
+  "note_sha256": "37d1ca5b9e3e1a690907b921445332c3879ca023446757e81e943c914081cd07",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-15020"
+}

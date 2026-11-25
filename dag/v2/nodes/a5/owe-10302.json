@@ -1,0 +1,82 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "09a84c22d54ab8c89f3dc34fa6c3cc779212f7f02dff3203a4769b0c87f41ebe",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_l1_to_l2/der_12302_weight_keeping_not_forced.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b80b0b9ea48e89b60678128c2a9ae00d4088294e0d5555bf5793282c50e59921",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/readout.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "PARTITION-PRESERVING-RECODING-TERMS",
+  "defines_terms": [
+    "partition_preserving_recoding_terms"
+  ],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "partition_preserving_recoding_terms"
+  ],
+  "id": "OWE-10302",
+  "incoming_edge_ids": [
+    "EDGE::DER-12302::motivates_bridge::OWE-10302",
+    "EDGE::DER-16213::extends_to::OWE-10302",
+    "EDGE::DER-16221::extends_to::OWE-10302"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-10302::motivates_bridge::OWE-10300"
+  ],
+  "research_map_refs": [
+    "N29",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "OWED: DER-12302 shows weight keeping does not follow from finite carriers, disjoint additivity, reversible recoding and normalisation, because the mixing code does not take a disjoint partition of marks to a disjoint partition (the singletons (1,0) and (0,1) go to (1,1) and (1,-1), which cancel in the second column). Owed: (1) classify the lossless integer-linear recodings that take every disjoint marked partition to a disjoint partition, and say what calibration on singleton images then gives one common scale; (2) construct refined carriers P(s) from pairs of marks for the quadratic chart, with explicit bijections P(Ms) to P(s) + P(s) compatible with renaming the input marks. Either would be a candidate upstream source for the term OWE-10300 names. Reconstruction: Disjointness is equivalent to disjoint column supports. The singleton equations characterize common scale. Fixed-point counts obstruct the ordinary ordered-pair carrier with arbitrary mark renaming. Reconstruction: DER-16213 checks the following result. A finite integer matrix preserves disjointness exactly when its rows have at most one nonzero entry. Such a map is lossless exactly when each column is nonzero. Common weighted singleton calibration suffices for a common scale on all inputs. Eight fixed pairs obstruct the ordinary ordered-pair mixing bijection. Reconstruction: DER-16221 checks the following result. Refine each mixed mark by its previous slot and axis. Compatible ordered pairs in the output split equivariantly into two copies of the input pairs, with both inverse equations. Cross-source pairs cancel in sign-opposite pairs. Forgetting origins recovers the cardinality obstruction for ordinary pairs.",
+  "statement_sha256": "cac84fbc46181663acc81acde02633292b883b79001bed0a8dfa935e62bc8279",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "origin-refined-ordered-pair-bijection-and-cross-source-cancellation",
+      "role": "primary",
+      "statement_sha256": "cac84fbc46181663acc81acde02633292b883b79001bed0a8dfa935e62bc8279",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "origin-refined-ordered-pair-bijection-and-cross-source-cancellation",
+      "role": "secondary",
+      "statement_sha256": "cac84fbc46181663acc81acde02633292b883b79001bed0a8dfa935e62bc8279",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "origin-refined-ordered-pair-bijection-and-cross-source-cancellation",
+      "role": "secondary",
+      "statement_sha256": "cac84fbc46181663acc81acde02633292b883b79001bed0a8dfa935e62bc8279",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The registered reconstruction gives the compatible-pair split and its inverse equations with origin data retained.",
+    "reviewed_statement_sha256": "cac84fbc46181663acc81acde02633292b883b79001bed0a8dfa935e62bc8279",
+    "slug": "origin-refined-ordered-pair-bijection-and-cross-source-cancellation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Which reversible integer-linear recodings take disjoint partitions to disjoint partitions, and a pair-carrier refinement for the quadratic chart"
+}

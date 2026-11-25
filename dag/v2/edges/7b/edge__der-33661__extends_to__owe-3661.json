@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-33661::extends_to::OWE-3661",
+  "edge_terms_docs": [],
+  "from_id": "DER-33661",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "The partial guard accepts exactly one false green for every nonzero integer reported-sum error. Its induced cycle sum is the negative error, so the weighted absolute repair cost is positive when the chosen edge weight is positive.",
+  "note_sha256": "c54477ce949a44043b26b16e92c5b3016daf6b3d3c28a91de48f641d0aa99f59",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-3661"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0660::derives::DER-219",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0660",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports ComponentReports directly and applies fiber_diameter_le to absMetric at k f x, k f y (scaled_pair_floor); uses qabs.",
+  "note_sha256": "cdeaf728cae62d81fae299aea634ed74c6d57056bda3940525574d9054938bd5",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-219"
+}

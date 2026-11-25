@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "6a8514100412e23923e3fcd081321c1feee80c032da04641880f2110e61a87a5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/omega_products_2026-11-13/s2/review/REPORT.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4248",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4248",
+  "incoming_edge_ids": [
+    "EDGE::DER-24248::extends_to::OWE-4248",
+    "EDGE::DER-339::motivates_bridge::OWE-4248",
+    "EDGE::OWE-3000::supplies_terms::OWE-4248"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24248. Recovered claim (low value): Six-binding source with eight-way type sharing expands inferred schema to 299,593 nodes (resource-bound counterexample, fixed) Read in dag/derivations/integration/omega_products_2026-11-13/s2/review/REPORT.md (sha256 6a8514100412), Fixed findings P1. A check exists (code/rust/src/autop/autop_s2/tests/review_regressions.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "b007e93bcf4b371eac7346e78f03d9ebed1dc7c3c174700d4b84e1ea1c65f448",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03B38",
+      "key": "type-theory",
+      "label": "Type theory",
+      "review_slug": "shared-schema-type-expansion-exceeds-compiler-cap",
+      "role": "primary",
+      "statement_sha256": "b007e93bcf4b371eac7346e78f03d9ebed1dc7c3c174700d4b84e1ea1c65f448",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q25",
+      "key": "computational-complexity",
+      "label": "Analysis of algorithms and problem complexity",
+      "review_slug": "shared-schema-type-expansion-exceeds-compiler-cap",
+      "role": "secondary",
+      "statement_sha256": "b007e93bcf4b371eac7346e78f03d9ebed1dc7c3c174700d4b84e1ea1c65f448",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "shared-schema-type-expansion-exceeds-compiler-cap",
+      "role": "secondary",
+      "statement_sha256": "b007e93bcf4b371eac7346e78f03d9ebed1dc7c3c174700d4b84e1ea1c65f448",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-24248",
+      "edge_note_sha256": "b6500035dafeb190454ced08a5f69f553d2065b893770ae818651a3dad4d8488",
+      "statement_sha256": "3a1b8d0602f968bed007dc6581d3804b8a81a0299c020708cb7bb55f7d11a7d4"
+    },
+    "rationale": "The six nested bindings give the stated expanded type size and the compiler rejects that fixture even with a literal-zero result.",
+    "reviewed_statement_sha256": "b007e93bcf4b371eac7346e78f03d9ebed1dc7c3c174700d4b84e1ea1c65f448",
+    "slug": "shared-schema-type-expansion-exceeds-compiler-cap",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Six-binding source with eight-way type sharing expands inferred schema to 299,593 nodes (resource-bound …"
+}

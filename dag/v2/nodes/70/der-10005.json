@@ -1,0 +1,95 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/SnfRetirement/BqnfSlice.lean",
+      "kind": "lean_decl",
+      "module": "SnfRetirement.BqnfSlice",
+      "receipt_path": "dag/derivations/10_snf_retirement/evidence/lean_receipts/bqnf_slice_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "b0c7ee1a7a21ccba36ab0c41567c6ccd2a4b7722a59fe9f05f95c64bcb13672f",
+      "theorems": [
+        "d1_d0_does_not_determine_group_sum"
+      ]
+    },
+    {
+      "bound_sha256": "dc60a717c1da3c7d8c5b6d93b1aaf45fa0c2e68cd6ea5d9ba48f2fa20e8ad349",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m9.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_snf_retirement_m9"
+    },
+    {
+      "content_sha256": "c2e992919fd5a208be8e2c35072c3906dce096afe82c375fc96f66f83ee037d0",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g03/src/bqnf_slice.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "c4a53f43add9ed1764b88842e55a6ac39e25314671ee2f23162d3d13b9ea3113",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/m9_bqnf_slice.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "28b36aab9faf7fb9d511057986bd09ff8a6c791adc6796761a7833334f7bf36f",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "SNF-M9-FACE-NOT-SUM",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10005",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-10005"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The conjunction of d1_d0_of_declared_face (d1 composed with d0 is zero on a declared face) with the closed fact that the one-row lists (North, 0) and (North, 1) have different group sums. The theorem does not relate the two conjuncts: d1 does not take rows as input, so it records only that face nilpotence carries no information about a grouped sum. This is d1_d0_does_not_determine_group_sum in lean4/SnfRetirement/BqnfSlice.lean, a faithful port of the source statement. The source file lean4/SimplexNf/BqnfSlice.lean at commit eae17dd09e441288aaea7ace9d5f1c1859abb0ee has sha256 2653882e5663d902fcd68909089c3abf7411f6e3b59288024dd70db446c4d341.",
+  "statement_sha256": "d6c74011fd9e6da42b307f7689723f6a4f6b22240f7ac7b4368604c53cbe0af6",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "face-boundary-identity-and-unequal-group-sums",
+      "role": "primary",
+      "statement_sha256": "d6c74011fd9e6da42b307f7689723f6a4f6b22240f7ac7b4368604c53cbe0af6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68P15",
+      "key": "databases",
+      "label": "Database theory",
+      "review_slug": "face-boundary-identity-and-unequal-group-sums",
+      "role": "secondary",
+      "statement_sha256": "d6c74011fd9e6da42b307f7689723f6a4f6b22240f7ac7b4368604c53cbe0af6",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The checked conjunction contains one face identity and two different one-row sums. There is no row-to-cochain map in this declaration.",
+    "reviewed_statement_sha256": "d6c74011fd9e6da42b307f7689723f6a4f6b22240f7ac7b4368604c53cbe0af6",
+    "slug": "face-boundary-identity-and-unequal-group-sums",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Declared-face nilpotence beside two unequal one-row group sums"
+}

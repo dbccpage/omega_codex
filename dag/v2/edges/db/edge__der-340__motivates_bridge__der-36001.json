@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-340::motivates_bridge::DER-36001",
+  "edge_terms_docs": [],
+  "from_id": "DER-340",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The recovered source for OWE-6001 cites DER-340.",
+  "note_sha256": "fa1ccd46d34af2bb7839598019096127d6d27a1dd6ac9828dd41ce8e835c0b92",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-36001"
+}

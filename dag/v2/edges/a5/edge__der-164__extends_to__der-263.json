@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-164::extends_to::DER-263",
+  "edge_terms_docs": [],
+  "from_id": "DER-164",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "negative-mass fixtures; here the general bound |sum w f| <= B (sum w + 2 N) and the lumpability criterion for signed hidden models; cited, not imported.",
+  "note_sha256": "55b984e91e7d7977732bc17b8613270df8addbdfbbf1271200ab489f1c77a9af",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-263"
+}

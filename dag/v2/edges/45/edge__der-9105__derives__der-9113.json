@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9105::derives::DER-9113",
+  "edge_terms_docs": [],
+  "from_id": "DER-9105",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Exact source class-count and NGD/PGD/ZDR predicate correspondence.",
+  "note_sha256": "1a0cf6604cfb1e8b7e1411702c5f7d7e3f7df161c72aea56930488431cfcf9e4",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9113"
+}

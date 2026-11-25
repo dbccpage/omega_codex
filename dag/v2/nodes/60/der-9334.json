@@ -1,0 +1,78 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/H3AccountNinth.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.H3AccountNinth",
+      "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_account_ninth.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "8511eefb0d2765b6188f3a0fb67629a4ddce20a0b85fb36a050859fc6480f63a",
+      "theorems": [
+        "past_total_bound",
+        "fixed_term_at_eight"
+      ]
+    },
+    {
+      "content_sha256": "f46be4df081cdfdd269a890828590b09095f0c3c9de74554393ddf155029b7d0",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9311_ninth.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "H3-ACCOUNT-NINTH-MODULE",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9334",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9334"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9334::motivates_bridge::OWE-5008"
+  ],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Task: evaluate the two-term closed form at totals 7 and 8, past that bound. Comparison class: two-term orbits of total t, with the swap-fixed term present. Cost measure: (C(t + 7, 7) + (C(t / 2 + 3, 3) when t is even, else 0)) / 2. At total 8 the fixed term changes the count: 3217 without it, 3235 with it. Lean module WitnessedDifference.H3AccountNinth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the ninth seed (DER-9311; row partial). It does not change any seed row.",
+  "statement_sha256": "6af649fb8a4d8e1b63653313d76853202be5fe3c49e6cac9f766677ed7acae8e",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "two-term-orbit-counts-at-totals-seven-and-eight",
+      "role": "primary",
+      "statement_sha256": "6af649fb8a4d8e1b63653313d76853202be5fe3c49e6cac9f766677ed7acae8e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "two-term-orbit-counts-at-totals-seven-and-eight",
+      "role": "secondary",
+      "statement_sha256": "6af649fb8a4d8e1b63653313d76853202be5fe3c49e6cac9f766677ed7acae8e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The formula gives 1716 and 3235. At total eight the swap-fixed contribution changes the floor-halved uncorrected value of 3217.",
+    "reviewed_statement_sha256": "6af649fb8a4d8e1b63653313d76853202be5fe3c49e6cac9f766677ed7acae8e",
+    "slug": "two-term-orbit-counts-at-totals-seven-and-eight",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Ninth seed: two-term counts past the shipped total bound"
+}

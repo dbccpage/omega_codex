@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-10006::derives::DER-10012",
+  "edge_terms_docs": [],
+  "from_id": "DER-10006",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Both read the same route_transition; DER-10012 covers the defect branches.",
+  "note_sha256": "c3337a404693ff5f72a4aff86c0f943718c7d6ae7b0c1b6dc0f2625eb9410e78",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10012"
+}

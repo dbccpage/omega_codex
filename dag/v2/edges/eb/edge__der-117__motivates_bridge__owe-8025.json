@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-117::motivates_bridge::OWE-8025",
+  "edge_terms_docs": [],
+  "from_id": "DER-117",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Actor names and flight labels stay owed beside the fibre criterion at DER-117.",
+  "note_sha256": "891b9131d2fcb2d710067bed92549c993ac85767b79d6b770b88357822f0d1ba",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-8025"
+}

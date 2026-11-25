@@ -1,0 +1,69 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "a5ddf0f51df7eeb7b9729f399596645cef723d15a3ee56fbc0c5f45435180c09",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_09.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4754",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4754",
+  "incoming_edge_ids": [
+    "EDGE::DER-24754::extends_to::OWE-4754",
+    "EDGE::OWE-3000::supplies_terms::OWE-4754",
+    "EDGE::TFQ-0594::motivates_bridge::OWE-4754"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24754. Recovered claim (low value): Boolean 2x2 swap matrix has no Boolean square root Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_09.md (sha256 a5ddf0f51df7), boolean matrix row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "e5c3cab1e9ec43a0f6d7140d66b40e4f65ed01afbcd47a1f2f45d923a9b96370",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "boolean-swap-matrix-has-no-square-root",
+      "role": "primary",
+      "statement_sha256": "e5c3cab1e9ec43a0f6d7140d66b40e4f65ed01afbcd47a1f2f45d923a9b96370",
+      "system": "MSC2020"
+    },
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "boolean-swap-matrix-has-no-square-root",
+      "role": "secondary",
+      "statement_sha256": "e5c3cab1e9ec43a0f6d7140d66b40e4f65ed01afbcd47a1f2f45d923a9b96370",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "matching_source": "DER-24754",
+    "rationale": "Inherited subject classification from discharged source DER-24754.",
+    "reviewed_statement_sha256": "e5c3cab1e9ec43a0f6d7140d66b40e4f65ed01afbcd47a1f2f45d923a9b96370",
+    "slug": "boolean-swap-matrix-has-no-square-root",
+    "status": "CURRENT",
+    "topic_review": "identical-claim-text"
+  },
+  "title": "Boolean 2x2 swap matrix has no Boolean square root"
+}

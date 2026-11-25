@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-187::extends_to::DER-188",
+  "edge_terms_docs": [],
+  "from_id": "DER-187",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "the rewriting bridge takes a simulation iff of the shape carried by the Turing node as a hypothesis; cited, not imported.",
+  "note_sha256": "649ccd2dca84e52f3c364f470039d53ee5849ec66ae5a936550d8b56f00841a4",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-188"
+}

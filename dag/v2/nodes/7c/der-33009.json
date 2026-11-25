@@ -1,0 +1,85 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwo.RouteBridges",
+      "receipt_path": "dag/derivations/integration/grade2_agent3/RouteBridges.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d2632ddac3804ca5b9e8f2e1cfb7f0ee504a7f3982ea68c8f063e0563711b96f",
+      "theorems": [
+        "ds_qm021_040_041_043_commutator_heisenberg_global_weight_and_conditioning",
+        "swap_pictures",
+        "pinching_idempotent"
+      ]
+    },
+    {
+      "content_sha256": "a16430f15dbab6b918ba0067f9a998950b27e580dc0c1855517b3a43928fa114",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent3/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "00bdd9d49688fbf0c8028a3cea04aef1c7f19386e8b1f7b1ffaeada00d8741e9",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "G2-A3-4416",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-33009",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-33009"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-33009::extends_to::OWE-4416"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For every pair of 2×2 matrices over a commutative ring the swap-conjugated state and the swap-conjugated observable give equal paired traces. On the source two-path symmetric form, the total minus diagonal mass equals 2d₁₂. Pinching to the diagonal is idempotent. The source includes a nonzero commutator and an order-sensitive update.",
+  "statement_sha256": "450abb7073f4551ca578742963871ca3a435ebb4d1d5cf9628a34acf9a1a7ca8",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "swap-conjugation-trace-duality-and-diagonal-pinching",
+      "role": "primary",
+      "statement_sha256": "450abb7073f4551ca578742963871ca3a435ebb4d1d5cf9628a34acf9a1a7ca8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "swap-conjugation-trace-duality-and-diagonal-pinching",
+      "role": "secondary",
+      "statement_sha256": "450abb7073f4551ca578742963871ca3a435ebb4d1d5cf9628a34acf9a1a7ca8",
+      "system": "PhySH"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two paired traces agree for the supplied swap. The total-minus-diagonal identity and idempotent pinching use the declared two-by-two model.",
+    "reviewed_statement_sha256": "450abb7073f4551ca578742963871ca3a435ebb4d1d5cf9628a34acf9a1a7ca8",
+    "slug": "swap-conjugation-trace-duality-and-diagonal-pinching",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Swap pictures, interference weight and conditioning"
+}

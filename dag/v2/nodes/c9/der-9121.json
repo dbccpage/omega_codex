@@ -1,0 +1,155 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "file": "lean4/WitnessedDifference/LggrICarrierKernel.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.LggrICarrierKernel",
+      "receipt_path": "dag/derivations/09_information/der_9121/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a77fbd7ea70f1c2eecd96ff67e174ef49411581725ab350629c88ef13ef8da87",
+      "theorems": [
+        "carrierKernelPD_zeroRel",
+        "kernel_constancy",
+        "E17_carrier_collision_induces_zero_relation",
+        "E17_carrier_cannot_separate_witness",
+        "omega_relation",
+        "relation_correspondence",
+        "to_omega_mk",
+        "from_omega_mk",
+        "quotient_left_inverse",
+        "quotient_right_inverse",
+        "source_class_eq_iff_carrier",
+        "collision_classes",
+        "separation_classes",
+        "source_key_mk",
+        "omega_key_mk",
+        "key_correspondence",
+        "source_key_injective",
+        "source_key_realized",
+        "source_readout_mk",
+        "omega_readout_mk",
+        "readout_correspondence",
+        "source_readout_unique",
+        "source_readout_from_key",
+        "empty_source_quotient",
+        "empty_omega_quotient",
+        "source_quotient_subsingleton_iff"
+      ]
+    },
+    {
+      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/information.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_information"
+    },
+    {
+      "bound_sha256": "18d05f4d1f626533beaade7eb9da63f3415b2d5dc9c8d304a430d1a33cbfbf88",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_lggr_carrier_kernel.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_carrier_kernel.json",
+      "role": "rust_check",
+      "target": "test:test_lggr_carrier_kernel"
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "content_sha256": "df8bdfcf0596f3386877bff24c6d4676ac34a8ed16da32cd84857e2be9837bdf",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/lggr_carrier_kernel.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "fc2c7c9ae15dbc35074e93a6442149180039655863ab4a9b32c0cf2e8c81bf7d",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9121_lggr_i_e17_carrier_kernel.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4ff745d527c73a1339a878c69b4c956ee2fd890839a8364b6fe668169afb930f",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9121/evidence/source_custody.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "0d42d71e5106a33044308f31380895530f48f5b7a53fa582ffba735aa30b2a73",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9121/evidence/legacy_checker_reference.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "LGGR-I-E17-CARRIER-KERNEL-QUOTIENT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9121",
+  "incoming_edge_ids": [
+    "EDGE::DER-05::derives::DER-9121",
+    "EDGE::DER-9108::derives::DER-9121",
+    "EDGE::OWE-01::supplies_terms::DER-9121"
+  ],
+  "layer": "2_SEAL_AND_ZERO_EQUIVALENCE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9121::extends_to::DER-16791",
+    "EDGE::DER-9121::motivates_bridge::OWE-3267",
+    "EDGE::DER-9121::motivates_bridge::OWE-4084"
+  ],
+  "research_map_refs": [
+    "N18",
+    "N28",
+    "N29",
+    "N30",
+    "N31",
+    "N32",
+    "N33"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "E17: equality of two supplied carrier values is exactly the carrier-kernel zero relation and exactly equality of their quotient classes. The source carrierKernelPD, induced evaluator, two source proof texts and both published root/compatibility declarations are preserved unchanged. Existing Omega classOf_eq_iff_zeroRel, unary factor/uniqueness and quotient-subsingleton results support actual mutually inverse source/Omega quotient maps, faithful realized carrier keys and induced Boolean readout factors. Empty carriers have no quotient elements; a constant carrier has a subsingleton quotient, without assuming its codomain is realized or the projection is surjective. Twenty-six active declarations: thirteen axiom-free, eight with Quot.sound only and five with propext plus Quot.sound. Rust and actual Lean compare all 499 projections for domain/codomain sizes 0..4, 6,694 ordered pairs and 6,559 Boolean evaluators. Rust additionally checks three eight-point boundary maps and 768 evaluators. The exact legacy Python fixture is retained in Rust; noncolliding pairs, malformed maps, invalid classes and non-Boolean tables are refused. The alias E17_carrier_cannot_separate_witness denotes only the collision relation; verdict impossibility belongs to I1. No semantic witness classifier, evaluator adequacy or complete publication migration is inferred. Published papers remain unchanged and LGGR deletion remains disabled.",
+  "statement_sha256": "02d8426c2af6461160fbbf76cac21e8c26faa34e637f4f939a9a53bab676f53c",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "carrier-kernel-quotient-identifies-the-attained-carrier-values",
+      "role": "primary",
+      "statement_sha256": "02d8426c2af6461160fbbf76cac21e8c26faa34e637f4f939a9a53bab676f53c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "carrier-kernel-quotient-identifies-the-attained-carrier-values",
+      "role": "secondary",
+      "statement_sha256": "02d8426c2af6461160fbbf76cac21e8c26faa34e637f4f939a9a53bab676f53c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Equal carrier values are exactly zero-related and have the same quotient class. The checked maps recover attained keys and induced readouts.",
+    "reviewed_statement_sha256": "02d8426c2af6461160fbbf76cac21e8c26faa34e637f4f939a9a53bab676f53c",
+    "slug": "carrier-kernel-quotient-identifies-the-attained-carrier-values",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR I E17: exact carrier-kernel quotient and induced readout transport"
+}

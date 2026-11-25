@@ -1,0 +1,157 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/Obstruction.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.Obstruction",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_obstruction_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "1e2b2df682d685ee84914b75707c4931be1b823368900a02f5c2372a86f07346",
+      "theorems": [
+        "mk_repair",
+        "kappa_well_defined",
+        "kappa_mk",
+        "kappa_exact_sequence",
+        "closure_ratio_le_opnorm",
+        "closure_ratio_nonneg",
+        "closure_charge_le_opnorm_mul_phi",
+        "closure_ratio_bound_of_infimum",
+        "closure_ratio_signature",
+        "sumOver_nil",
+        "sumOver_cons",
+        "sumOver_add",
+        "sumOver_le",
+        "mul_le_weight_mul_qabs",
+        "dual_certificate_lower_bound",
+        "matching_certificate_is_optimal",
+        "tri_d1_d0",
+        "tri_dual_annihilates",
+        "tri_dual_bounded",
+        "tri_dual_pairing",
+        "tri_residual_lower_bound",
+        "tri_residual_at_witness",
+        "tri_closure_charge",
+        "tri_dual_linf",
+        "tri_closure_ratio",
+        "tri_d1_row",
+        "tri_d1_row_bounded",
+        "tri_d1_opbound",
+        "tri_d1_opnorm_least",
+        "filled_triangle_signature",
+        "observer_passivity_of_infimum",
+        "induced_observer_norm_largest_passive",
+        "observer_exact_class_stays_exact"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "70f2b040a09ee687227281e1eefcd27da093972c3760cf2231c3c4c400be094b",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0548_wdp_filled_triangle.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "7492f168d7b156ae412a0d05ef659ec71b99dd470896c03bb5062811c577136e",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp/chapters/ch04_cochains_quotients.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "PGW-WDP-FILLED-TRIANGLE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0548",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0548",
+    "EDGE::TFQ-0546::derives::TFQ-0548"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0550"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0546"
+    ],
+    "primary_rust_module": "code/rust/src/wdp/chapters/ch04_cochains_quotients.rs",
+    "stage": "06_wdp",
+    "uuid": "38fc9b45-ab2a-5ad0-a960-041d06596531"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0548::derives::TFQ-0550",
+    "EDGE::TFQ-0548::extends_to::DER-216"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The filled triangle K3 admits an exact two-phase LP dual circulation certificate with zero duality gap.",
+  "statement_sha256": "907af50e473e967fe256f8efab224936c44873a7380e054f72c006c85272cb6d",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "filled-triangle-primal-dual-certificate",
+      "role": "primary",
+      "statement_sha256": "907af50e473e967fe256f8efab224936c44873a7380e054f72c006c85272cb6d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "filled-triangle-primal-dual-certificate",
+      "role": "secondary",
+      "statement_sha256": "907af50e473e967fe256f8efab224936c44873a7380e054f72c006c85272cb6d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "TFQ-0542",
+      "statement_sha256": "86018d27604c00595605165d5f6d879e1076d2c5cc1ddf6817346fbae9f4cdfc"
+    },
+    "rationale": "On the supplied filled triangle, a dual circulation proves a lower bound for all vertex-potential repairs and the given potential attains it. Both values are 2.",
+    "reviewed_statement_sha256": "907af50e473e967fe256f8efab224936c44873a7380e054f72c006c85272cb6d",
+    "slug": "filled-triangle-primal-dual-certificate",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Filled Triangle K3 Primal-Dual Circulation Signature"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-09::motivates_bridge::OWE-12",
+  "edge_terms_docs": [],
+  "from_id": "DER-09",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Simplified-model commutation and DER-19 guard regressions isolate the open prose-to-legacy Represented/Horizon bridge.",
+  "note_sha256": "13c0f02e809a78bd28a8810870a5bf4a24fe10557de7d026ff45983dda5aa92b",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-12"
+}

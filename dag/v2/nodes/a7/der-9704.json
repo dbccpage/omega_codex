@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/F2/CompatibilityProbe.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.F2.CompatibilityProbe",
+      "receipt_path": "dag/derivations/09_information/f2_real_host_audit/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a37593537750c7cbd552be6180dbd2a0fdea9387782d9a74918b5a32468dd724",
+      "theorems": [
+        "point_iff_increment",
+        "max_iff_increment",
+        "native_product_rule",
+        "native_interior_condition",
+        "coordinateAdapter"
+      ]
+    },
+    {
+      "content_sha256": "49ca243e0d5826d9ea8e3ec51b5e80573becd6a1470895e70923d76186fa503f",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/f2_real_host_audit/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "LGGR-F2-COMPATIBILITY-PROBE",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9704",
+  "incoming_edge_ids": [
+    "EDGE::DER-9126::derives::DER-9704",
+    "EDGE::OWE-01::supplies_terms::DER-9704"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9704::derives::DER-9706",
+    "EDGE::DER-9704::motivates_bridge::OWE-204"
+  ],
+  "research_map_refs": [
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/F2/CompatibilityProbe.lean (scoped audit fixture of the F2 real-host audit; imports ActivationScore (DER-9126); no constructed real host). For a host given by native point and maximum predicates, the native derivative at a point is equivalent to the increment form of the F2 interface (point_iff_increment) and the native local maximum is equivalent to the increment form of the relative maximum (max_iff_increment); the product rule and the interior balance C'(a)(1 - D(a)) = C(a)D'(a) then hold in the native vocabulary (native_product_rule, native_interior_condition), and the coordinate adapter packages these equivalences (coordinateAdapter). The audit found no compatible constructed real host in the audited sources; OWE-204 stays owed.",
+  "statement_sha256": "f1e607d2786be1bb4a1ccc91b594891f11596684f05d4713bbd71bb6ac60a240",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "26",
+      "key": "real-analysis",
+      "label": "Real functions",
+      "review_slug": "coordinate-adapter-for-supplied-native-derivative-and-maximum-predicates",
+      "role": "primary",
+      "statement_sha256": "f1e607d2786be1bb4a1ccc91b594891f11596684f05d4713bbd71bb6ac60a240",
+      "system": "MSC2020"
+    },
+    {
+      "code": "12J15",
+      "key": "ordered-fields",
+      "label": "Ordered fields",
+      "review_slug": "coordinate-adapter-for-supplied-native-derivative-and-maximum-predicates",
+      "role": "secondary",
+      "statement_sha256": "f1e607d2786be1bb4a1ccc91b594891f11596684f05d4713bbd71bb6ac60a240",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The derivative and maximum equivalences transport the product rule and interior condition to the supplied host predicates.",
+    "reviewed_statement_sha256": "f1e607d2786be1bb4a1ccc91b594891f11596684f05d4713bbd71bb6ac60a240",
+    "slug": "coordinate-adapter-for-supplied-native-derivative-and-maximum-predicates",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR F2: a host adapter probe for the activation score interface"
+}

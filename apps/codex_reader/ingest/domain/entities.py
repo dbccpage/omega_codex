@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-from .value_objects import GitRevision, PlaceGroup, StatusCategory
+from .value_objects import GitRevision, LocatorHealthStatus, PlaceGroup, StatusCategory
 
 
 @dataclass(frozen=True)
@@ -29,6 +29,14 @@ class ClaimRecord:
     defines_terms: tuple[str, ...]
     statement_sha256: str
     metadata: dict[str, object]
+    gate_status: str = "LEGACY_UNATTESTED"
+    revision: int = 1
+    gate_receipt_sha256: str | None = None
+    primary_subject_key: str | None = None
+    primary_subject_code: str | None = None
+    taxonomy_review: dict[str, object] | None = None
+    outgoing_edge_ids: tuple[str, ...] = ()
+    incoming_edge_ids: tuple[str, ...] = ()
 
 
 @dataclass(frozen=True)
@@ -64,6 +72,9 @@ class BlobRecord:
     head_excerpt: str | None
     head_excerpt_lines: int
     sample_path: str
+    is_truncated: bool = False
+    storage_object_sha256: str | None = None
+    cas_provider: str = "supabase"
 
 
 @dataclass(frozen=True)
@@ -212,6 +223,90 @@ class WallAssetRecord:
 
 
 @dataclass(frozen=True)
+class SubjectSystemRecord:
+    system: str
+    domain: str
+    label: str
+    url: str | None
+    code_pattern: str | None
+    cross_domain_default_edge: str
+    verifier_adapter: str | None = None
+
+
+@dataclass(frozen=True)
+class SubjectRefRecord:
+    claim_id: str
+    subject_role: str
+    subject_system: str
+    subject_code: str
+    subject_key: str
+    subject_label: str
+    review_slug: str | None = None
+    statement_sha256: str | None = None
+
+
+@dataclass(frozen=True)
+class ArtifactLocatorRecord:
+    owner_kind: str
+    owner_id: str
+    locator_ordinal: int
+    kind: str
+    role: str
+    target_ref: str
+    content_sha256: str | None
+    health_status: LocatorHealthStatus
+    byte_size: int | None
+    is_truncated: bool
+    body_omitted: bool
+    head_excerpt: str | None
+    storage_object_sha256: str | None
+    locator_json: dict[str, object]
+
+
+@dataclass(frozen=True)
+class EdgeTermsDocRecord:
+    edge_id: str
+    doc_ordinal: int
+    doc_id: str
+    title: str
+    rule_ids: tuple[str, ...]
+    terms_applied: tuple[str, ...]
+    rationale: str
+    countermodels_and_excluded_scope: tuple[str, ...]
+    witness_locators: tuple[dict[str, object], ...]
+    approval_status: str
+    doc_sha256: str
+    reviewer_ref: str | None = None
+
+
+@dataclass(frozen=True)
+class EdgeTransitionV2Record:
+    edge_id: str
+    from_id: str
+    to_id: str
+    kind: str
+    is_deductive: bool
+    premise_group_ids: tuple[str, ...]
+    terms_applied: tuple[str, ...]
+    gate_status: str
+    gate_receipt_sha256: str | None
+    note: str
+    note_sha256: str | None = None
+
+
+@dataclass(frozen=True)
+class GateReceiptRecord:
+    receipt_sha256: str
+    target_id: str
+    target_kind: str
+    mode: str | None
+    status: str
+    checks: tuple[dict[str, object], ...]
+    summary: dict[str, object]
+    evaluated_at_utc: str
+
+
+@dataclass(frozen=True)
 class SnapshotBundle:
     revision: GitRevision
     claim_map_revision: str | None
@@ -235,3 +330,11 @@ class SnapshotBundle:
     wall_assets: tuple[WallAssetRecord, ...]
     tfqm_migration_markdown: str
     atlas_readme_markdown: str
+    dag_schema_version: str = "1.0.0"
+    snapshot_seq: int = 1
+    subject_systems: tuple[SubjectSystemRecord, ...] = ()
+    claim_subjects: tuple[SubjectRefRecord, ...] = ()
+    edges_v2: tuple[EdgeTransitionV2Record, ...] = ()
+    edge_terms_docs: tuple[EdgeTermsDocRecord, ...] = ()
+    artifact_locators: tuple[ArtifactLocatorRecord, ...] = ()
+    gate_receipts: tuple[GateReceiptRecord, ...] = ()

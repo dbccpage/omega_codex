@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-94::extends_to::DER-164",
+  "edge_terms_docs": [],
+  "from_id": "DER-94",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "sits beside the shared-table obstruction without importing it; the exact Rust CF and negative-mass certificates of code/rust/src/checks/checks_g03/src/bin/check_cf_negative_mass.rs are the evidence replayed here as Lean decisions",
+  "note_sha256": "a1d371fe27863251eecf906c16c058cf0b05e16fe00003665c7352f20cf8476c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-164"
+}

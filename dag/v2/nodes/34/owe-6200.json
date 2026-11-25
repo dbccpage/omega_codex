@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6200",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6200",
+  "incoming_edge_ids": [
+    "EDGE::DER-195::motivates_bridge::OWE-6200",
+    "EDGE::OWE-3000::supplies_terms::OWE-6200"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Q/Z receiver as Nat x Nat pairs mod cross-multiplication: layers inject (layer_inj), every element has a fresh (gcd=1) representative (fresh_rep_exists), unique (fresh_rep_unique). Legacy source: research/fresh_characters/lean/FreshCharacters/Balance.lean:layer_inj,fresh_not_below,reduce_below,fresh_rep_exists,fresh_rep_unique. Listed in the legacy claim map legacy_2026-11-09/L57-research-07.map.json as L57-research-07/fc-fresh-rep; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "bd9ef0dd358d1e1987599c6126e6c92ff4243e524597331a52628d775d7376f8",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "rational-mod-one-layer-injectivity-and-fresh-representatives",
+      "role": "primary",
+      "statement_sha256": "bd9ef0dd358d1e1987599c6126e6c92ff4243e524597331a52628d775d7376f8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "rational-mod-one-layer-injectivity-and-fresh-representatives",
+      "role": "secondary",
+      "statement_sha256": "bd9ef0dd358d1e1987599c6126e6c92ff4243e524597331a52628d775d7376f8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied quotient uses rational classes. Coprimality gives existence and uniqueness of a fresh representative, with a separate layer injectivity result.",
+    "reviewed_statement_sha256": "bd9ef0dd358d1e1987599c6126e6c92ff4243e524597331a52628d775d7376f8",
+    "slug": "rational-mod-one-layer-injectivity-and-fresh-representatives",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Q/Z receiver as Nat x Nat pairs mod cross-multiplication: layers inject (layer_inj), every element has a …"
+}

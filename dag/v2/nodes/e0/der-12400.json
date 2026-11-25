@@ -1,0 +1,147 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/BornObserver/DiagonalRetraction.lean",
+      "kind": "lean_decl",
+      "module": "BornObserver.DiagonalRetraction",
+      "receipt_path": "dag/derivations/10_finite_qm_core/born_observer/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "b9380ed95399d0aaa336c0c88505950b05a332026eacb6d742c77736f3f513a2",
+      "theorems": [
+        "cexp_apply",
+        "dephase_incl",
+        "cexp_diag",
+        "cexp_incl",
+        "cexp_idem",
+        "cexp_eq_self_iff",
+        "cexp_hermitian",
+        "cexp_add",
+        "cexp_bimodule",
+        "unit_conj_cancel",
+        "cexp_phase_invariant",
+        "quadRe_unitVec",
+        "pos_diag_nonneg",
+        "conj_mul_mul_re",
+        "quadRe_cexp",
+        "cexp_pos",
+        "phase_sum_eq_scaled_cexp",
+        "count_ne_zero",
+        "phase_sum_determines_cexp",
+        "empty_phase_sum_zero",
+        "empty_phase_list_loses_cexp",
+        "ones_id_same_population",
+        "ones_ne_id",
+        "dephase_no_left_inverse",
+        "adH_ones_population",
+        "adH_id_population",
+        "hadamard_dynamics_not_descend"
+      ]
+    },
+    {
+      "bound_sha256": "1184cff483ca5de2396c7dcce53b2fe1699ac94b4e1537b3d757633c1e1ff11e",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_diagonal_retraction.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_diagonal_retraction"
+    },
+    {
+      "bound_sha256": "48cc3fb62e077e2c1bc5f139e482e936b771518f773a7c3c9391fecc6de6e3d3",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_diagonal_retraction_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_diagonal_retraction_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_diagonal_retraction_mutations"
+    },
+    {
+      "content_sha256": "285959568e641002fb36f0416808d4e46efb718c457cb5090ea7f6cffb90f64e",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/diagonal_retraction.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "7a0eaa6670aa46da4c96897ecd5f2dafb1042f883481359c9dca6a845a9f4ba2",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_finite_qm_core/born_observer/der_12400_diagonal_retraction.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5ec37fd0204774e7fd13368717f819ff915aa10550c709e20c6e35e9f5498126",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/milestones/top_ten_milestones.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "BORN-OBSERVER-DIAGONAL-RETRACTION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-12400",
+  "incoming_edge_ids": [
+    "EDGE::DER-263::extends_to::DER-12400",
+    "EDGE::OWE-01::supplies_terms::DER-12400"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust module stores Gaussian integers as i64 pairs and matrices as row-major vectors, and implements dephase, incl, cexp, sandwich, dconj, quadRe, the matrix product and the Hadamard conjugation as in the Lean module. The test checks the retraction, idempotence, additivity, the fixed-point set, the bimodule law against explicit products, invariance under every mu4 diagonal unitary, the phase sum enumerated term by term against the count times cexp, and positivity on Gram matrices; the empty list and a single phase are checked as the cases that do not dephase."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-12400::derives::DER-12410",
+    "EDGE::DER-12400::derives::DER-14601",
+    "EDGE::DER-12400::extends_to::IMG-04"
+  ],
+  "research_map_refs": [
+    "N31"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/BornObserver/DiagonalRetraction.lean (new core-only derivation for Milestone 4, slice 1, of dag/derivations/08_spine/milestones/top_ten_milestones.md; imports ShadowPhaseBlindDescent (DER-263) for Z[i], finite sums and the phase-sum identity; axioms within propext and Quot.sound; formal distinction on a stated carrier, no physical reading). Carrier: square matrices over the Gaussian integers Z[i] and population vectors over Z[i]; no division, every average is a sum with its count |G|^n kept beside it. dephase reads the diagonal, incl builds the diagonal matrix, cexp = incl after dephase. (1) Retraction: dephase (incl p) = p (dephase_incl); cexp keeps each diagonal entry (cexp_diag), fixes diagonal matrices (cexp_incl), is idempotent (cexp_idem), fixes exactly the diagonal matrices (cexp_eq_self_iff) and keeps Hermitian matrices Hermitian (cexp_hermitian; cexp_apply unfolds it). (2) Conditional-expectation laws: cexp is additive (cexp_add), commutes with diagonal multiplication on both sides, cexp (diag a rho diag b) = diag a (cexp rho) diag b (cexp_bimodule), and is unchanged by conjugation with any diagonal unitary of Z[i] (cexp_phase_invariant, from unit_conj_cancel). (3) Positivity: with quadRe rho v the real part of sum_jk conj(v_j) rho_jk v_k, the unit vectors read the diagonal (quadRe_unitVec), so a form nonnegative on all of Z[i]^n has nonnegative real diagonal parts (pos_diag_nonneg); quadRe (cexp rho) v = sum_j |v_j|^2 Re rho_jj (conj_mul_mul_re, quadRe_cexp), so cexp keeps that positivity (cexp_pos). (4) Normalization explicit: for a declared phase list G (unit entries summing to zero), the sum of D rho D* over the |G|^n diagonal unitaries is |G|^n times cexp rho entrywise (phase_sum_eq_scaled_cexp, from DER-263 phase_average_dephases); for a nonempty list the phase sums determine cexp rho (count_ne_zero, phase_sum_determines_cexp). The empty list also meets the PhaseList fields (emptyPhases); its phase sums are zero for every matrix (empty_phase_sum_zero), so two matrices with different cexp share them and the nonempty term cannot be dropped (empty_phase_list_loses_cexp). What is not given, each with a fixture: [[1,1],[1,1]] and I share the population (1,1) and differ (ones_id_same_population, ones_ne_id), so dephase has no left inverse on 2 x 2 matrices (dephase_no_left_inverse) and the amplitude-to-population report is not inverted; conjugation by the integer Hadamard [[1,1],[1,-1]] sends those two to populations (4,0) and (2,2) (adH_ones_population, adH_id_population), so it descends to no map on populations (hadamard_dynamics_not_descend) and arbitrary dynamics does not descend. Not carried: the Gaussian rationals and division by |G|^n, the Born reading of the diagonal (Milestone 4.2), measurement, and frame additivity (frame_additivity_terms stays with IMG-04). No minimum or bound is claimed. Rust mirrors the maps on i64 Gaussian integers and checks every 2 x 2 matrix with entries in {-1,0,1} + i{-1,0,1}, sampled matrices up to 4 x 4, every mu4 diagonal unitary up to n = 3, phase sums over mu4^n and mu2^n against |G|^n cexp, and positivity on Gram matrices A A*. Eight statement mutations fail to compile.",
+  "statement_sha256": "b54930f70d06d54f6504f1b82a4f5636e755d3cd3b6b4c348947b2c370e47dd9",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "gaussian-integer-diagonal-retraction-and-counted-phase-average",
+      "role": "primary",
+      "statement_sha256": "b54930f70d06d54f6504f1b82a4f5636e755d3cd3b6b4c348947b2c370e47dd9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "gaussian-integer-diagonal-retraction-and-counted-phase-average",
+      "role": "secondary",
+      "statement_sha256": "b54930f70d06d54f6504f1b82a4f5636e755d3cd3b6b4c348947b2c370e47dd9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "47",
+      "key": "operator-theory",
+      "label": "Operator theory",
+      "review_slug": "gaussian-integer-diagonal-retraction-and-counted-phase-average",
+      "role": "secondary",
+      "statement_sha256": "b54930f70d06d54f6504f1b82a4f5636e755d3cd3b6b4c348947b2c370e47dd9",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The diagonal map is an idempotent positive conditional expectation in the declared algebraic terms. The phase sum is expressed with its count retained.",
+    "reviewed_statement_sha256": "b54930f70d06d54f6504f1b82a4f5636e755d3cd3b6b4c348947b2c370e47dd9",
+    "slug": "gaussian-integer-diagonal-retraction-and-counted-phase-average",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Diagonal retraction on Z[i] matrices: dephasing after inclusion is the identity, the diagonal map is a phase-invariant positive conditional expectation, and the phase sum is its count times the diagonal part"
+}

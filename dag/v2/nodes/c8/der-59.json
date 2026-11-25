@@ -1,0 +1,155 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ObserverAdapterCompleteness.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ObserverAdapterCompleteness",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_observer_adapter_completeness_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "97bdac1e3919c830b55c79ba4471d65e640bdf0476c1a24f1b2d478e750a3a0e",
+      "theorems": [
+        "unique_factorization_iff",
+        "tuple_map_onto",
+        "mapped_partial_eq_iff",
+        "adapted_undefined_iff",
+        "unique_partial_operation_adapter_iff",
+        "partial_adapter_reflects_definedness",
+        "partial_operation_family_adapter_iff",
+        "partial_operation_family_adapter_unique",
+        "unique_predicate_adapter_iff",
+        "total_semantic_family_adapter_iff",
+        "total_semantic_family_adapter_unique",
+        "complete_recovery_iff_injective",
+        "joint_report_kernel_iff",
+        "faithful_completion_retains_joint_report",
+        "faithful_completion_iff_joint_fiber_constancy",
+        "joint_completion_onto",
+        "joint_completion_recovers_both_fields",
+        "unique_joint_completion_comparison_iff",
+        "indistinguishable_admitted_completions_refute_recovery",
+        "missing_product_field_cannot_be_recovered",
+        "partial_definedness_countermodel",
+        "partial_output_fiber_countermodel",
+        "predicate_truth_countermodel",
+        "missing_surjectivity_refutes_uniqueness",
+        "missing_memory_update_countermodel",
+        "missing_terminalizer_countermodel",
+        "missing_policy_countermodel"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_admission_replay"
+    },
+    {
+      "bound_sha256": "6103907743991083ecb9edcd31383ea7e1bb8e3fc978d86e3e3e807f03d877bd",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/test_wdp_layer6_suites.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_wdp_layer6_suites"
+    },
+    {
+      "content_sha256": "3b0424e9a409c885db10a3487c5a7a5710c47462704ca69dd40ca4cd5acad2f1",
+      "kind": "local_disk",
+      "path": "code/rust/src/presentation/observers/adapters.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "43268f1d1407470793e9305ad7aa44ac531a76e6e44b52bb5d025e85d5be520c",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_59_wdp_observer_adapter_completeness_and_readout_factorization.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "WDP-OBSERVER-ADAPTER-COMPLETENESS-AND-READOUT-FACTORIZATION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "M2_indexed_context_family"
+  ],
+  "id": "DER-59",
+  "incoming_edge_ids": [
+    "EDGE::DER-39::derives::DER-59",
+    "EDGE::DER-43::derives::DER-59",
+    "EDGE::OWE-01::supplies_terms::DER-59",
+    "EDGE::OWE-04::supplies_terms::DER-59"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-59::derives::DER-109",
+    "EDGE::DER-59::derives::DER-66",
+    "EDGE::DER-59::extends_to::DER-127",
+    "EDGE::DER-59::extends_to::IMG-02",
+    "EDGE::DER-59::motivates_bridge::OWE-4731"
+  ],
+  "research_map_refs": [
+    "N14",
+    "N15",
+    "OQ-06"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.ObserverAdapterCompleteness (27 theorems, zero sorry, zero Classical.choice): replaces non-constructive classical choice sections with explicit section witnesses to establish that an observer readout factors through a candidate adapter if and only if the adapter kernel refines the observer kernel, with concrete finite witness models.",
+  "statement_sha256": "8a2ef985bca15eea20568c3ac3a5c22e7771e3c98456022c21602eedd6535b2c",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "observer-factorization-through-adapter-fibers",
+      "role": "primary",
+      "statement_sha256": "8a2ef985bca15eea20568c3ac3a5c22e7771e3c98456022c21602eedd6535b2c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "observer-factorization-through-adapter-fibers",
+      "role": "secondary",
+      "statement_sha256": "8a2ef985bca15eea20568c3ac3a5c22e7771e3c98456022c21602eedd6535b2c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "An observer readout descends through an adapter with a supplied section exactly when it is constant on that adapter's fibers. The registration includes concrete countermodels to missing conditions.",
+    "reviewed_statement_sha256": "8a2ef985bca15eea20568c3ac3a5c22e7771e3c98456022c21602eedd6535b2c",
+    "slug": "observer-factorization-through-adapter-fibers",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Constructive Observer Adapter Completeness, Section-Backed Readout Factorization, and Kernel Inclusion"
+}

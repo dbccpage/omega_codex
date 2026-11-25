@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "192c2d2cbac79aab2530b4ebe09090af8b923b0a65d5344d03cef677d3407907",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3945",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3945",
+  "incoming_edge_ids": [
+    "EDGE::DER-07::motivates_bridge::OWE-3945",
+    "EDGE::OWE-3000::supplies_terms::OWE-3945"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Dropping phi(1)<phi(k): phi(1)=phi(2)=1 binary responses [newForm 2, newInst 0 [0,0]] reach phiSum 1 with forms [2], not iso to U0 Read in dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md (sha256 51bed5c207b4), B.3 item 5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "7c6c0399a44affb7de501f63ff372d6876c725b681ce87a4576cb33fc8994101",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03B38",
+      "key": "type-theory",
+      "label": "Type theory",
+      "review_slug": "flat-arity-price-binary-response-ties-unary-floor",
+      "role": "primary",
+      "statement_sha256": "7c6c0399a44affb7de501f63ff372d6876c725b681ce87a4576cb33fc8994101",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "flat-arity-price-binary-response-ties-unary-floor",
+      "role": "secondary",
+      "statement_sha256": "7c6c0399a44affb7de501f63ff372d6876c725b681ce87a4576cb33fc8994101",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "flat-arity-price-binary-response-ties-unary-floor",
+      "role": "secondary",
+      "statement_sha256": "7c6c0399a44affb7de501f63ff372d6876c725b681ce87a4576cb33fc8994101",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Equal costs for unary and binary forms allow the displayed binary form and instance to attain the same arity-price floor. The different arity distinguishes it from the unary target.",
+    "reviewed_statement_sha256": "7c6c0399a44affb7de501f63ff372d6876c725b681ce87a4576cb33fc8994101",
+    "slug": "flat-arity-price-binary-response-ties-unary-floor",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Dropping phi(1)<phi(k): phi(1)=phi(2)=1 binary responses [newForm 2, newInst 0 [0,0]] reach phiSum 1 with …"
+}

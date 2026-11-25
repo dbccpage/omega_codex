@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "aecac57e222eba29987161af83c973d5b8a427759a7cefdfc33a165eadb18fab",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/recovered_sources/2026-11-06-tower-zeta/rh-local/mssn_infinity_and_riemann_shadow.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4286",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4286",
+  "incoming_edge_ids": [
+    "EDGE::DER-40::motivates_bridge::OWE-4286",
+    "EDGE::OWE-3000::supplies_terms::OWE-4286"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): No-Escape theorem: under axioms A1-A4 an MSS tower either has Q_inf = 0 or unbounded generator rank sup S(n) = infinity Read in dag/derivations/integration/recovered_sources/2026-11-06-tower-zeta/rh-local/mssn_infinity_and_riemann_shadow.md (sha256 aecac57e222e), Section 9.5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "be78020abe8f85665690dfe1fbfbeada01253adc43e54fbf1a904b9d991cfa69",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "mss-tower-no-escape-rank-dichotomy-terms",
+      "role": "primary",
+      "statement_sha256": "be78020abe8f85665690dfe1fbfbeada01253adc43e54fbf1a904b9d991cfa69",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08",
+      "key": "universal-algebra",
+      "label": "General algebraic systems",
+      "review_slug": "mss-tower-no-escape-rank-dichotomy-terms",
+      "role": "secondary",
+      "statement_sha256": "be78020abe8f85665690dfe1fbfbeada01253adc43e54fbf1a904b9d991cfa69",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "mss-tower-no-escape-rank-dichotomy-terms",
+      "role": "secondary",
+      "statement_sha256": "be78020abe8f85665690dfe1fbfbeada01253adc43e54fbf1a904b9d991cfa69",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The source proposes an initial-lift and quotient-separability dichotomy. Its categorical premises need a derivation linking a surviving quotient to unbounded distinct generators.",
+    "reviewed_statement_sha256": "be78020abe8f85665690dfe1fbfbeada01253adc43e54fbf1a904b9d991cfa69",
+    "slug": "mss-tower-no-escape-rank-dichotomy-terms",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "No-Escape theorem: under axioms A1-A4 an MSS tower either has Q_inf = 0 or unbounded generator rank sup …"
+}

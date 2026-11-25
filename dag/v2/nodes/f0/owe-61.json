@@ -1,0 +1,85 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "82bab9bca64cbc41f8d7edb8b95b5af6e8f95a7ea4ea0c0cc4f0998bebd850fa",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/computation_2026-11-11/REPORT.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a4e543ed8a93a4dfd59d6274dca1d5866824462349ca38f27989cca239844fb1",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/geometry.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "QCV-TRACE-DISTANCE-DECAY-COMPLEX-HOST",
+  "defines_terms": [
+    "complex_matrix_host_terms"
+  ],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "complex_matrix_host_terms"
+  ],
+  "id": "OWE-61",
+  "incoming_edge_ids": [
+    "EDGE::DER-16209::extends_to::OWE-61",
+    "EDGE::DER-194::motivates_bridge::OWE-61"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-61::motivates_bridge::OWE-3122",
+    "EDGE::OWE-61::motivates_bridge::OWE-3140",
+    "EDGE::OWE-61::motivates_bridge::OWE-3474",
+    "EDGE::OWE-61::motivates_bridge::OWE-3518",
+    "EDGE::OWE-61::motivates_bridge::OWE-3522"
+  ],
+  "research_map_refs": [
+    "N22",
+    "N23"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "OWED: for d x d complex matrices, depolarizing at rate p multiplies the trace distance of equal-trace states by exactly (1 - p), unitaries preserve it, and along a history with rates p_i the distance is multiplied by prod (1 - p_i) <= (1 - p)^t <= 1/(1 + p t); on rational Bloch vectors with rational rotations the squared distance is multiplied by prod (1 - p_i)^2 and (v.sigma)^2 = (v.v) I. TFQM@fdf9bbd6 lean4/QcEntropySink.lean carries these with Mathlib (tn_conj, depol_dist, run_dist, run_dist_le, decay_le_inv, sqDist_runB, blochMat_sq); the supremum over the unitary group is not core Lean. The scalar parts ((1-p)^t <= 1/(1+pt) by Bernoulli) are rational and could be carried in core. The models are recurrences, not a physical device. Source: atlas computation_proofs.md sections 2.6, 2.7. Discharge: a declared complex-matrix host, or a core restatement on rational Bloch vectors only. Reconstruction: DER-16209 checks the following result. For rational orthogonal frames the squared Bloch distance scales by the square of the product of the per-step attenuation factors, and the traceless Bloch matrix squares to the squared vector length times the identity. The scalar rate and reciprocal bounds are also checked.",
+  "statement_sha256": "068e8010f66417a7a04c0c9a0e4278ba007941a06bc715e9b3b2651c2b3c8fba",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81P47",
+      "key": "quantum-channels",
+      "label": "Quantum channels, fidelity",
+      "review_slug": "rational-bloch-attenuation-and-complex-trace-distance-terms",
+      "role": "primary",
+      "statement_sha256": "068e8010f66417a7a04c0c9a0e4278ba007941a06bc715e9b3b2651c2b3c8fba",
+      "system": "MSC2020"
+    },
+    {
+      "code": "47",
+      "key": "operator-theory",
+      "label": "Operator theory",
+      "review_slug": "rational-bloch-attenuation-and-complex-trace-distance-terms",
+      "role": "secondary",
+      "statement_sha256": "068e8010f66417a7a04c0c9a0e4278ba007941a06bc715e9b3b2651c2b3c8fba",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "rational-bloch-attenuation-and-complex-trace-distance-terms",
+      "role": "secondary",
+      "statement_sha256": "068e8010f66417a7a04c0c9a0e4278ba007941a06bc715e9b3b2651c2b3c8fba",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The reconstruction proves rational Bloch attenuation and scalar bounds. The historical complex trace-distance statement uses its declared matrix host.",
+    "reviewed_statement_sha256": "068e8010f66417a7a04c0c9a0e4278ba007941a06bc715e9b3b2651c2b3c8fba",
+    "slug": "rational-bloch-attenuation-and-complex-trace-distance-terms",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Noisy-history trace-distance contraction and qubit Bloch decay need complex matrices"
+}

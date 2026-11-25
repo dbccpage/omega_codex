@@ -1,0 +1,95 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "IMAGINED",
+  "claim_role": "planned-target",
+  "code": "STAGE-07-FINITE-QM-BORN-GLEASON-CPTP",
+  "defines_terms": [
+    "frame_additivity_terms"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "frame_additivity_terms"
+  ],
+  "id": "IMG-04",
+  "incoming_edge_ids": [
+    "EDGE::DER-12400::extends_to::IMG-04",
+    "EDGE::DER-14601::motivates_bridge::IMG-04",
+    "EDGE::DER-258::extends_to::IMG-04",
+    "EDGE::DER-262::extends_to::IMG-04",
+    "EDGE::DER-263::extends_to::IMG-04",
+    "EDGE::DER-61::extends_to::IMG-04",
+    "EDGE::DER-62::extends_to::IMG-04",
+    "EDGE::DER-75::extends_to::IMG-04",
+    "EDGE::DER-79::motivates_bridge::IMG-04",
+    "EDGE::DER-85::extends_to::IMG-04",
+    "EDGE::DER-94::extends_to::IMG-04",
+    "EDGE::IMG-03::extends_to::IMG-04",
+    "EDGE::OWE-15::extends_to::IMG-04",
+    "EDGE::OWE-3057::motivates_bridge::IMG-04",
+    "EDGE::OWE-3064::motivates_bridge::IMG-04",
+    "EDGE::OWE-3067::motivates_bridge::IMG-04",
+    "EDGE::OWE-3354::motivates_bridge::IMG-04",
+    "EDGE::OWE-3470::motivates_bridge::IMG-04",
+    "EDGE::OWE-3499::motivates_bridge::IMG-04",
+    "EDGE::OWE-3500::motivates_bridge::IMG-04",
+    "EDGE::OWE-3502::motivates_bridge::IMG-04",
+    "EDGE::OWE-4692::motivates_bridge::IMG-04"
+  ],
+  "layer": "7_IMAGINED_COSMOS_EXTENSION",
+  "outgoing_edge_ids": [
+    "EDGE::IMG-04::extends_to::IMG-05"
+  ],
+  "research_map_refs": [
+    "N31",
+    "N32"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Connect the Omega Codex minimal chain to finite-dimensional quantum probability: frame-function additivity, Born rule weights, Stinespring dilation, and completely positive trace-preserving (CPTP) channel dynamics. Remains IMAGINED: while DER-79 bounds capacity-respecting two-setting readouts by s^2 <= 8, full frame additivity across multi-outcome projectors still requires discharging frame_additivity_terms.",
+  "statement_sha256": "b933d2606cf44bb1a1c0eeae090a533eefd36ba4c6425ae65854e9eb6aa14d42",
+  "status_detail": "PLANNED_STAGE",
+  "subjects": [
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "finite-quantum-probability",
+      "role": "primary",
+      "statement_sha256": "b933d2606cf44bb1a1c0eeae090a533eefd36ba4c6425ae65854e9eb6aa14d42",
+      "system": "PhySH"
+    },
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "finite-quantum-probability",
+      "role": "secondary",
+      "statement_sha256": "b933d2606cf44bb1a1c0eeae090a533eefd36ba4c6425ae65854e9eb6aa14d42",
+      "system": "MSC2020"
+    },
+    {
+      "code": "47",
+      "key": "operator-theory",
+      "label": "Operator theory",
+      "review_slug": "finite-quantum-probability",
+      "role": "secondary",
+      "statement_sha256": "b933d2606cf44bb1a1c0eeae090a533eefd36ba4c6425ae65854e9eb6aa14d42",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Born weights, frame additivity, and completely positive channels specify a prospective mathematical physics target.",
+    "reviewed_statement_sha256": "b933d2606cf44bb1a1c0eeae090a533eefd36ba4c6425ae65854e9eb6aa14d42",
+    "slug": "finite-quantum-probability",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Finite Quantum Mechanics: Born Rule, Finite Gleason Frame, and CPTP Channels"
+}

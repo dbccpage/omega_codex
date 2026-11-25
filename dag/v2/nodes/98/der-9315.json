@@ -1,0 +1,96 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/H3DischargeThirteenth.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.H3DischargeThirteenth",
+      "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_thirteenth.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "5d4d0687da9e61bd45d0c3025ef4b14c0ec79c428c7984c72ced6752ef731a4e",
+      "theorems": [
+        "Cell4.ext",
+        "coarse_swap",
+        "quotient_pairs"
+      ]
+    },
+    {
+      "bound_sha256": "7f82d872426f0b49040ba9b3be1624a1f0a3d11669031c7546e6e049aa55956e",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/tests/h3_discharge_thirteenth.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:h3_discharge_thirteenth"
+    },
+    {
+      "content_sha256": "f89c94ad700a269102ec39fae47979c12e6839ff4d0af9fafa0cbcd1d6fddb34",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9315_thirteenth.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "H3-THIRTEENTH-COARSER-SUM",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9315",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9315"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_thirteenth."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9315::extends_to::OWE-5012"
+  ],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On the thirteenth pin carrier, the r side and the s side are unequal as pairs, their coarser sums agree, and both canonicalize to the same ninth cell. Task: separate 0 r 1 from 0 s 1 after the coarser sum. Comparison class: the two pair writings and the ninth cell of each. Cost: the coarser sum, which agrees, against the pair, which does not.",
+  "statement_sha256": "cdb16b34c241212e8f36445d7856c10bcc7d9f80eaea905eef2e4ba58913da41",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "coarser-multiplicity-and-canonical-cell-merge-two-relations",
+      "role": "primary",
+      "statement_sha256": "cdb16b34c241212e8f36445d7856c10bcc7d9f80eaea905eef2e4ba58913da41",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "coarser-multiplicity-and-canonical-cell-merge-two-relations",
+      "role": "secondary",
+      "statement_sha256": "cdb16b34c241212e8f36445d7856c10bcc7d9f80eaea905eef2e4ba58913da41",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two unequal relation-labelled pairs have the same sum and canonical ninth cell. The exchange interchanges them.",
+    "reviewed_statement_sha256": "cdb16b34c241212e8f36445d7856c10bcc7d9f80eaea905eef2e4ba58913da41",
+    "slug": "coarser-multiplicity-and-canonical-cell-merge-two-relations",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The coarser sum does not separate r from s"
+}

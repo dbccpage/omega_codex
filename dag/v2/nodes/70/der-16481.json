@@ -1,0 +1,81 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/TreeSubstitutionLaws.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.TreeSubstitutionLaws",
+      "receipt_path": "dag/derivations/integration/parallel_50_after_3391/TreeSubstitutionLaws.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "0e04cac43299997cfcde66eec2512891808bfee445d26b86ab0f56af185d4976",
+      "theorems": [
+        "compose_assoc",
+        "compose_left_identity",
+        "compose_right_identity",
+        "fill_compose",
+        "compose_index"
+      ]
+    },
+    {
+      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "QUEUE-PROOF-3405",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16481",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16481"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16481::extends_to::OWE-3405"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Planar context composition is associative, has left and right hole identities, and respects filling. The nested index is the sum of the two indices.",
+  "statement_sha256": "77c9abea8b41fd42ababfc5eba5a8b776c2914a0e2bbf328c08eb21f32cd16d5",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18M60",
+      "key": "operads",
+      "label": "Operads (general)",
+      "review_slug": "planar-context-composition",
+      "role": "primary",
+      "statement_sha256": "77c9abea8b41fd42ababfc5eba5a8b776c2914a0e2bbf328c08eb21f32cd16d5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C05",
+      "key": "graph-trees",
+      "label": "Trees",
+      "review_slug": "planar-context-composition",
+      "role": "secondary",
+      "statement_sha256": "77c9abea8b41fd42ababfc5eba5a8b776c2914a0e2bbf328c08eb21f32cd16d5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The context operation has associative composition, hole units and the stated nested index.",
+    "reviewed_statement_sha256": "77c9abea8b41fd42ababfc5eba5a8b776c2914a0e2bbf328c08eb21f32cd16d5",
+    "slug": "planar-context-composition",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Composition and indices of planar contexts"
+}

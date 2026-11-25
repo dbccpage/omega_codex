@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "IMAGINED",
+  "claim_role": "planned-target",
+  "code": "STAGE-09-DISCRETE-NOETHER-AND-CANONICAL-PAIRS",
+  "defines_terms": [
+    "discrete_variational_stationarity_terms"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "discrete_variational_stationarity_terms"
+  ],
+  "id": "IMG-06",
+  "incoming_edge_ids": [
+    "EDGE::DER-107::extends_to::IMG-06",
+    "EDGE::DER-113::extends_to::IMG-06",
+    "EDGE::DER-62::extends_to::IMG-06",
+    "EDGE::DER-70::extends_to::IMG-06",
+    "EDGE::DER-71::extends_to::IMG-06",
+    "EDGE::IMG-03::extends_to::IMG-06"
+  ],
+  "layer": "7_IMAGINED_COSMOS_EXTENSION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N29",
+    "N31"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Formulate discrete variational path sums over finite cochain histories, deriving discrete Noether currents and conjugate position-momentum commutation relations.",
+  "statement_sha256": "ca026fbd77a6808e7b1dcc115bde49436ce2bfc0fa9dec2f6d46358ebcd249cf",
+  "status_detail": "PLANNED_STAGE",
+  "subjects": [
+    {
+      "code": "49",
+      "key": "variational-calculus",
+      "label": "Calculus of variations and optimal control; optimization",
+      "review_slug": "discrete-noether-and-canonical-pairs",
+      "role": "primary",
+      "statement_sha256": "ca026fbd77a6808e7b1dcc115bde49436ce2bfc0fa9dec2f6d46358ebcd249cf",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "discrete-noether-and-canonical-pairs",
+      "role": "secondary",
+      "statement_sha256": "ca026fbd77a6808e7b1dcc115bde49436ce2bfc0fa9dec2f6d46358ebcd249cf",
+      "system": "MSC2020"
+    },
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "discrete-noether-and-canonical-pairs",
+      "role": "secondary",
+      "statement_sha256": "ca026fbd77a6808e7b1dcc115bde49436ce2bfc0fa9dec2f6d46358ebcd249cf",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The planned path-sum formalism seeks variational identities and canonical pairs. Noether-style conservation and commutation relations are separate objectives.",
+    "reviewed_statement_sha256": "ca026fbd77a6808e7b1dcc115bde49436ce2bfc0fa9dec2f6d46358ebcd249cf",
+    "slug": "discrete-noether-and-canonical-pairs",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Discrete Action Variational Principle, Noether Conservation, and Canonical Pairs"
+}

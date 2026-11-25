@@ -1,0 +1,162 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ZeroObstructionWithoutFidelity.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ZeroObstructionWithoutFidelity",
+      "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_zero_obstruction_without_fidelity_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "dcede026364b0ff09f7e376bbcc564b0ea45275cd7e1a9bdf82338c64de806c3",
+      "theorems": [
+        "phi1_nonneg",
+        "phi1_gauge_invariant",
+        "residual_expand",
+        "hol_le_residual",
+        "neg_hol_le_residual",
+        "residual_tight",
+        "phi1_is_min",
+        "phi1_zero_iff_exact",
+        "admission_blind",
+        "phi1_zero_table",
+        "zero_cut_admitted",
+        "zero_cut_faithful_iff",
+        "phi1_closeOnUnshared",
+        "faithful_zero_repair_exists",
+        "incomplete_refused",
+        "ground_phi1",
+        "faithful_fixture",
+        "zeroed_fixture",
+        "incomplete_fixture",
+        "fidelity_not_function_of_phi1",
+        "admission_needs_same_completeness",
+        "admission_needs_same_phi1",
+        "zero_fill_loses_fidelity",
+        "refusal_needs_incomplete",
+        "keeps_phi1_needs_fidelity",
+        "all_shared_keeps_phi1",
+        "all_shared_no_zero_repair"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "9609577ec14db21f8f0b06f2038899c86087680eae1f215a7cb5460424a300d3",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_zero_obstruction_without_fidelity_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_zero_obstruction_without_fidelity_mutations"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6e5908373af87fa545b980bfce80ae3213b6cfb7a92347fd185c1ebd3dacbb02",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "WDP-ZERO-OBSTRUCTION-WITHOUT-SHARED-EDGE-FIDELITY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S5_additive_cost_target"
+  ],
+  "id": "DER-215",
+  "incoming_edge_ids": [
+    "EDGE::DER-114::extends_to::DER-215",
+    "EDGE::DER-51::derives::DER-215",
+    "EDGE::DER-71::derives::DER-215",
+    "EDGE::OWE-01::supplies_terms::DER-215",
+    "EDGE::OWE-03::supplies_terms::DER-215"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-215::motivates_bridge::DER-17118",
+    "EDGE::DER-215::motivates_bridge::DER-36024",
+    "EDGE::DER-215::motivates_bridge::DER-36029",
+    "EDGE::DER-215::motivates_bridge::DER-36035",
+    "EDGE::DER-215::motivates_bridge::DER-36043",
+    "EDGE::DER-215::motivates_bridge::DER-36091",
+    "EDGE::DER-215::motivates_bridge::OWE-3387",
+    "EDGE::DER-215::motivates_bridge::OWE-3606",
+    "EDGE::DER-215::motivates_bridge::OWE-4847",
+    "EDGE::DER-215::motivates_bridge::OWE-4953",
+    "EDGE::DER-215::motivates_bridge::OWE-4962",
+    "EDGE::DER-215::motivates_bridge::OWE-4987",
+    "EDGE::DER-215::motivates_bridge::OWE-6024",
+    "EDGE::DER-215::motivates_bridge::OWE-6025",
+    "EDGE::DER-215::motivates_bridge::OWE-6029",
+    "EDGE::DER-215::motivates_bridge::OWE-6035",
+    "EDGE::DER-215::motivates_bridge::OWE-6043",
+    "EDGE::DER-215::motivates_bridge::OWE-6044",
+    "EDGE::DER-215::motivates_bridge::OWE-6045",
+    "EDGE::DER-215::motivates_bridge::OWE-6046",
+    "EDGE::DER-215::motivates_bridge::OWE-6091"
+  ],
+  "research_map_refs": [
+    "OQ-02",
+    "RT-04",
+    "N26",
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/ZeroObstructionWithoutFidelity.lean (core-only reconstruction of the negative control native_zero_does_not_establish_shared_edge_fidelity of PFP@8050c66900899771766f33e8f5fdd200b7dd9120:papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/aggregate_recreated_run/execution_machinery_affected_v4/aggregate_recreations.py geometry, with the relational CUT of papers/pfp/004_pfp_native_verification_and_evidence_custody/code/l1_symbol_game_governor.py L1SymbolGameGovernor.step_cut and the recorded rows of affected_v4/observations.jsonl; layer formal distinction with an operational specification of one repair step; the legacy is a K4 instance checked in Python, this module is a single-triangle model and does not reproduce the K4 L1SymbolGameGovernor): on the directed triangle 0 -> 1 -> 2 -> 0 with integer claims c : Nat -> Nat -> Int, phi1 c = |BalancePreservingEdits.cycle c (0,1,2)| is the minimum unit-weight l1 residual sum_e |c e - (f u - f v)| over every integer potential f and is attained (phi1_is_min, lower bound from Obstruction.dual_certificate_lower_bound with duals (1,1,1) and (-1,-1,-1), hol_le_residual, neg_hol_le_residual, attained by an explicit potential, residual_tight; this is the triangle instance, restated on a claim table, of the unit-weight k-cycle minimum CycleL1Minimum.cycle_unit_minimum, whose qabs_nonneg and qabs_eq_zero are imported); phi1 is invariant under adding a coboundary (phi1_gauge_invariant, from cycle_add and gradient_balanced) and vanishes exactly on coboundaries of the declared edges (phi1_zero_iff_exact). A proposal Nat -> Nat -> Option Int is refused by the step cut when a declared edge is missing, with the state and phi1 unchanged (incomplete_refused), and otherwise admitted exactly when phi1 does not increase; the verdict reads only completeness and the two phi1 values (admission_blind); admission_blind, incomplete_refused and zero_cut_admitted hold by the definition of cut, which mirrors the completeness check and the phi_after > phi_before refusal of step_cut, and are not theorems about L1SymbolGameGovernor. Fidelity is agreement with the ground claims on the declared shared edges 0 -> 1, 1 -> 2. For every ground state the all-zero complete proposal is admitted with phi1 = 0 (zero_cut_admitted) and is faithful exactly when the ground vanishes on both shared edges (zero_cut_faithful_iff), and the proposal that keeps the shared edges and sets 2 -> 0 to minus their sum is admitted, reaches phi1 = 0 and is faithful (faithful_zero_repair_exists). Decided fixture with ground claims (1, 2, 3) (phi1 = 6, ground_phi1): claims (1, 2, -3) admitted, phi1 0, faithful (faithful_fixture); all-zero claims admitted, phi1 0, not faithful (zeroed_fixture); the faithful proposal with 0 -> 1 omitted refused, phi1 stays 6 (incomplete_fixture); hence no function of the phi1 value after an admitted step decides fidelity (fidelity_not_function_of_phi1). Countermodels: admission_needs_same_completeness, admission_needs_same_phi1 (each hypothesis of admission_blind is needed), refusal_needs_incomplete, keeps_phi1_needs_fidelity; the zero-fill policy that reads an omitted edge as 0 admits the incomplete fixture and breaks fidelity (zero_fill_loses_fidelity); if all three edges were shared, a faithful claim set keeps the ground phi1, so the fixture has no faithful zero repair (all_shared_keeps_phi1, all_shared_no_zero_repair). Minimum: TASK repair the triangle claims by a vertex potential; COMPARISON CLASS every integer potential Nat -> Int; COST MEASURE the unit-weight l1 residual over the three declared edges. Integer data only; rational claims only after clearing denominators; no real-valued version. Differences from the source: the legacy instance is K4 (cycle rank 3, edge weights 1, 2, 3, 1, 2, 1 (inferred from the third entry of each recorded edge triple, since the K4 script is absent at the pin; unit weights would give 6, not the recorded 8), shared edges ab, bc, da, Phi1 from 8 to 0); here a triangle (cycle rank 1) with unit weights, Phi1 from 6 to 0, two shared edges; the ground values (1, 2, 3) equal the legacy claims on the face a -> b -> c -> a and the repair value -3 equals the legacy repair claim on c -> a; Phi1 by spanning-forest enumeration is replaced by the closed form |holonomy| with a dual lower bound; the governor's ASSERT, VERIFY, RETRACT, history, section projection, idempotence and carrier checks are not carried; admission blindness, the faithful repair and the refusal are stated for every ground state. Admissions: Lean core host, S5_additive_cost_target (unit-weight l1 residual as repair cost), chosen carrier (Nat vertices, the directed triangle, Int claim tables, Option Int proposals), unit l1 weights, supplied ground claims, declared shared-edge set, DecidableEq on Nat and Int. OPEN/OWED: the K4 fixture with its weights and the value 8, cycle rank above 1, a weighted fidelity fixture, a fidelity-checking admission rule.",
+  "statement_sha256": "04049f01722f09fa89878a61105ab9baf97b3d284d6f091a964eb3ee72e41a6e",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "zero-triangle-repair-residual-without-shared-edge-fidelity",
+      "role": "primary",
+      "statement_sha256": "04049f01722f09fa89878a61105ab9baf97b3d284d6f091a964eb3ee72e41a6e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "zero-triangle-repair-residual-without-shared-edge-fidelity",
+      "role": "secondary",
+      "statement_sha256": "04049f01722f09fa89878a61105ab9baf97b3d284d6f091a964eb3ee72e41a6e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "zero-triangle-repair-residual-without-shared-edge-fidelity",
+      "role": "secondary",
+      "statement_sha256": "04049f01722f09fa89878a61105ab9baf97b3d284d6f091a964eb3ee72e41a6e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The minimum is the absolute circulation. The repaired fixture reaches zero while changing a shared edge, separating the two acceptance conditions.",
+    "reviewed_statement_sha256": "04049f01722f09fa89878a61105ab9baf97b3d284d6f091a964eb3ee72e41a6e",
+    "slug": "zero-triangle-repair-residual-without-shared-edge-fidelity",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Zero Obstruction Without Proposal Fidelity on a Triangle: Phi1 Is the Minimum l1 Residual, Admission Reads Only Completeness and Phi1, an Admitted Zero Repair Can Break Declared Shared Edges, a Faithful Zero Repair Exists, an Incomplete Proposal Is Refused"
+}

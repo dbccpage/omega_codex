@@ -1,0 +1,129 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/ProjectionObstruction/HigherCell/Theorem42Isolation.lean",
+      "kind": "lean_decl",
+      "module": "ProjectionObstruction.HigherCell.Theorem42Isolation",
+      "receipt_path": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_higher_cell_theorem42_isolation_verification.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "cbef1f6519a69bd15deadbb43288ad33721f5bad26cf91e86619555a86f8982a",
+      "theorems": [
+        "sumTangent_iota_ge",
+        "sumTangent_iota_lt",
+        "theorem42_P_sigma_one_local",
+        "theorem42_one_local_isolation",
+        "theorem42_tangent_isolation",
+        "theorem42_tangent_fixed"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "66cedd02f1837d24ad2ba9f406e0f9fe008b44de07cb50498be5347c224dcda1",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/tfq_0685_higher_cell_tangent_isolation_and_local_projector_support.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "52ade5ee9adcc98db6aba7aa3e06f871b6001b7a0d552da53cc7ecfff07e3921",
+      "kind": "local_disk",
+      "path": "code/rust/src/po/higher_cell.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PO-HIGHER-CELL-THEOREM42-ISOLATION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0685",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0685",
+    "EDGE::TFQ-0684::derives::TFQ-0685"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "children": [],
+    "claim_type": "DERIVED",
+    "parents": [
+      "TFQ-0684"
+    ],
+    "primary_rust_module": "code/rust/src/po/higher_cell.rs",
+    "stage": "03_finite_obstruction",
+    "uuid": "70ccf2ec-779e-5af4-9316-5857b3930fe9"
+  },
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N08",
+    "RT-03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Higher-cell tangent isolation and support locality of degree-k cochain projectors on finite cellular complexes. Constructively formalized in Lean 4.33.0 module ProjectionObstruction.HigherCell.Theorem42Isolation across 6 checked declaration(s).",
+  "statement_sha256": "61cbb833183fd814a0cbc2b40f3be5ef808af3aa02df9734deca99f04cfbeb46",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "47",
+      "key": "operator-theory",
+      "label": "Operator theory",
+      "review_slug": "one-local-tangent-isolation-by-conditional-projector",
+      "role": "primary",
+      "statement_sha256": "61cbb833183fd814a0cbc2b40f3be5ef808af3aa02df9734deca99f04cfbeb46",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "one-local-tangent-isolation-by-conditional-projector",
+      "role": "secondary",
+      "statement_sha256": "61cbb833183fd814a0cbc2b40f3be5ef808af3aa02df9734deca99f04cfbeb46",
+      "system": "MSC2020"
+    },
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "one-local-tangent-isolation-by-conditional-projector",
+      "role": "secondary",
+      "statement_sha256": "61cbb833183fd814a0cbc2b40f3be5ef808af3aa02df9734deca99f04cfbeb46",
+      "system": "PhySH"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied tangent projector fixes the local variation under its index and trace terms. The registered sum identities supply the isolation checks.",
+    "reviewed_statement_sha256": "61cbb833183fd814a0cbc2b40f3be5ef808af3aa02df9734deca99f04cfbeb46",
+    "slug": "one-local-tangent-isolation-by-conditional-projector",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Higher Cell Tangent Isolation And Local Projector Support"
+}

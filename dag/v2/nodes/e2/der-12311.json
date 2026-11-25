@@ -1,0 +1,102 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/GaussianQuadraticSelector.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.GaussianQuadraticSelector",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_gaussian_quadratic_selector_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "41f826dd0689839078b694b84c470d0dee56b830af63afaca05129c722246da3",
+      "theorems": [
+        "add_congr",
+        "sub_congr",
+        "four_sub_two",
+        "cyclic_c4_forces_isotropic"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "2cd6ca79d6cd6f51ecbbb373f21c737cea046abfb82b18846d887bce1d8848a5",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_gaussian_born_and_ladder.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_gaussian_born_and_ladder"
+    },
+    {
+      "content_sha256": "19a36bb9e7e518c8b39fe1e9ea8a11a5e1270291c88a767ed5109d8901ac5b5c",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/gaussian_quadratic_selector.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "41fce6dab6c246c2b4a8f339fe63dc877b2c0ec45ecc20fe9d0aa801576b98f5",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_l1_to_l2/der_12310_gaussian_quadratic_selector.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "WDP-CYCLIC-C4-MIXING-FORCES-ISOTROPIC-NORM",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-12311",
+  "incoming_edge_ids": [
+    "EDGE::DER-12310::derives::DER-12311",
+    "EDGE::OWE-01::supplies_terms::DER-12311"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N20",
+    "N21"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/GaussianQuadraticSelector.lean, establishes that under the four-sector cyclic discrete Fourier mixer c4Mix on Z[i]^4, separable anchored nonnegative nontrivial weight-keeping holds iff c = 4 and all four sector readouts equal A (m^2 + n^2) with A > 0 (cyclic_c4_forces_isotropic), because c4Mix embeds the quarter turn i inside its odd frequency rows.",
+  "statement_sha256": "70072b2a62976b0f362e439cecf1b0d53d4f01f1814b3398894d8fc7635a2f6e",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "four-sector-cyclic-fourier-mixer-selects-the-isotropic-readout",
+      "role": "primary",
+      "statement_sha256": "70072b2a62976b0f362e439cecf1b0d53d4f01f1814b3398894d8fc7635a2f6e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "43",
+      "key": "harmonic-analysis",
+      "label": "Abstract harmonic analysis",
+      "review_slug": "four-sector-cyclic-fourier-mixer-selects-the-isotropic-readout",
+      "role": "secondary",
+      "statement_sha256": "70072b2a62976b0f362e439cecf1b0d53d4f01f1814b3398894d8fc7635a2f6e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The cyclic mixer includes the quarter turn. Under the stated separable anchored nonnegative terms, it forces scale four and a common positive scalar norm square.",
+    "reviewed_statement_sha256": "70072b2a62976b0f362e439cecf1b0d53d4f01f1814b3398894d8fc7635a2f6e",
+    "slug": "four-sector-cyclic-fourier-mixer-selects-the-isotropic-readout",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Four-Sector Cyclic DFT Mixing Forces Multiplier 4 and Isotropic Norm Readout Without Extra Quarter-Turn Terms"
+}

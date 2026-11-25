@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-132::extends_to::DER-197",
+  "edge_terms_docs": [],
+  "from_id": "DER-132",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "walks with invertible transports there; here products along vertex paths in a group record with gauge conjugation of a closed product and the torus seam. Cited, not imported directly.",
+  "note_sha256": "c4bb25b60a5097a0196b8533b929225202681bd079051bf8de04cccfa7b4e21c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-197"
+}

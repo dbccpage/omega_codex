@@ -1,0 +1,86 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "71b6b8059a7daa5ffd00b08067d845ca67cf80cc44b902a072d4a7910c412a70",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d61feec24fe270823104ac513775141c2f4ccd4dcfd08a87e563d07b5261d6d5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1771deb910ab6bb5dc7884a6c88d209f34d811f88c6f383841c2970626a100fc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/results.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3188",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3188",
+  "incoming_edge_ids": [
+    "EDGE::DER-03::motivates_bridge::OWE-3188",
+    "EDGE::DER-16818::extends_to::OWE-3188",
+    "EDGE::OWE-3000::supplies_terms::OWE-3188"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16818. Recovered claim (medium value): WDP-CH06-O01: for |M|>=2, no nonempty Sym(M)-invariant strict partial order on M exists (Sym(M) transitive on off-diagonal pairs); only Bool case covered by DER-03 Read in dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md (sha256 71b6b8059a7d), 2.6 Chapter 6. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "d68f905628afb51a1f952776d2636f5b92c38f0713e7c94b1f9de591d216ca1a",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "exchangeable-pairs-preclude-invariant-strict-order",
+      "role": "primary",
+      "statement_sha256": "d68f905628afb51a1f952776d2636f5b92c38f0713e7c94b1f9de591d216ca1a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "exchangeable-pairs-preclude-invariant-strict-order",
+      "role": "secondary",
+      "statement_sha256": "d68f905628afb51a1f952776d2636f5b92c38f0713e7c94b1f9de591d216ca1a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16818",
+      "edge_note_sha256": "a6f5d83b20f3bf9f399004b0663a8446b977bae54fb13f7136945bded53a90e8",
+      "statement_sha256": "a6f5d83b20f3bf9f399004b0663a8446b977bae54fb13f7136945bded53a90e8"
+    },
+    "rationale": "Invariance under exchanges of each pair and strict-order transitivity contradict irreflexivity for any strict comparison. With decidable equality the needed permutation is constructed.",
+    "reviewed_statement_sha256": "d68f905628afb51a1f952776d2636f5b92c38f0713e7c94b1f9de591d216ca1a",
+    "slug": "exchangeable-pairs-preclude-invariant-strict-order",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "WDP-CH06-O01: for |M|>=2, no nonempty Sym(M)-invariant strict partial order on M exists (Sym(M) transitive …"
+}

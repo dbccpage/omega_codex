@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0548::extends_to::DER-216",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0548",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "the filled-triangle certificate y = (1, 1, -1) with zero duality gap is an instance of a zero-slack witness; forced_sign states that any such witness equals sgn of the optimal residual on its support. Same module imported, no new triangle fixture.",
+  "note_sha256": "a7ca57ef37139e6aa43c52f83d7142240b320ead7ed4e2e662abeb68d0319c22",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-216"
+}

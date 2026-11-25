@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-82",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "TwoMoves Slices S7-S8 require the Lean 4.33.0 core host substrate (S0).",
+  "note_sha256": "c4046506678b93171cefd6201c42a64ac6366699c7572c6fcff6f74ba9d41c40",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-82"
+}

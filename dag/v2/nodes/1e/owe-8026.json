@@ -1,0 +1,76 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "242b678f66a2809ab46dda5442f1a756475dc702df6e7522f82311ed40e48e4e",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10545_deficiency_lp.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "CW-M11-PROSE",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8026",
+  "incoming_edge_ids": [
+    "EDGE::DER-200::motivates_bridge::OWE-8026",
+    "EDGE::OWE-01::supplies_terms::OWE-8026"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Pivot search order, named error enumerations, and malformed-row branches in the deficiency comparison are not finite Bool or Int identities in CognitiveWarfare.DeficiencyLp. They stay owed. The loss-gap numerals are DER-10545. Bell checks stay at DER-200.",
+  "statement_sha256": "ffb72e10c6e9cb7035441b5eb946ce1aee580345959f94400aa9e8dd3c3f5f97",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "deficiency-lp-pivot-and-invalid-row-behavior",
+      "role": "primary",
+      "statement_sha256": "ffb72e10c6e9cb7035441b5eb946ce1aee580345959f94400aa9e8dd3c3f5f97",
+      "system": "MSC2020"
+    },
+    {
+      "code": "65",
+      "key": "numerical-analysis",
+      "label": "Numerical analysis",
+      "review_slug": "deficiency-lp-pivot-and-invalid-row-behavior",
+      "role": "secondary",
+      "statement_sha256": "ffb72e10c6e9cb7035441b5eb946ce1aee580345959f94400aa9e8dd3c3f5f97",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "deficiency-lp-pivot-and-invalid-row-behavior",
+      "role": "secondary",
+      "statement_sha256": "ffb72e10c6e9cb7035441b5eb946ce1aee580345959f94400aa9e8dd3c3f5f97",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The source algorithm includes specific pivot and malformed-row behavior beyond the loss-gap identities.",
+    "reviewed_statement_sha256": "ffb72e10c6e9cb7035441b5eb946ce1aee580345959f94400aa9e8dd3c3f5f97",
+    "slug": "deficiency-lp-pivot-and-invalid-row-behavior",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Pivot search and named error enumerations stay unformalized"
+}

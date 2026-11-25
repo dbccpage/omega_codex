@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b80c37ef1b30460f5d47cc70bf7c0dadb4f5001486329929bb4929ccf6914e5a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4208",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4208",
+  "incoming_edge_ids": [
+    "EDGE::DER-165::motivates_bridge::OWE-4208",
+    "EDGE::OWE-3000::supplies_terms::OWE-4208"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): History depth selection finite check Read in dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md (sha256 b80c37ef1b30), S54. A check exists (code/rust/src/checks/checks_g06/src/history_depth_selection.rs:main) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "c5a313b7d82875da77fe659b2d93b659b2c61ea4e15830a1c43d3ec009f4f814",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "finite-history-depth-selection-census",
+      "role": "primary",
+      "statement_sha256": "c5a313b7d82875da77fe659b2d93b659b2c61ea4e15830a1c43d3ec009f4f814",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "finite-history-depth-selection-census",
+      "role": "secondary",
+      "statement_sha256": "c5a313b7d82875da77fe659b2d93b659b2c61ea4e15830a1c43d3ec009f4f814",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "finite-history-depth-selection-census",
+      "role": "secondary",
+      "statement_sha256": "c5a313b7d82875da77fe659b2d93b659b2c61ea4e15830a1c43d3ec009f4f814",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The reported finite enumeration prices laws and programs for the stated record carrier, fuel, pool and subset sizes.",
+    "reviewed_statement_sha256": "c5a313b7d82875da77fe659b2d93b659b2c61ea4e15830a1c43d3ec009f4f814",
+    "slug": "finite-history-depth-selection-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "History depth selection finite check"
+}

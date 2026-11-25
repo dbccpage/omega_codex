@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-06::motivates_bridge::OWE-13",
+  "edge_terms_docs": [],
+  "from_id": "DER-06",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Radius-d interior profile collisions in reflState isolate the open multi-round retention scaling and repair persistence obligation.",
+  "note_sha256": "439b7168255fe1f27bccaf18e70d15fd7b0fc2521ae5c53aaec44f1c7ebacfb1",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-13"
+}

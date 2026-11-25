@@ -1,0 +1,96 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/RationalLorentzBoost.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.RationalLorentzBoost",
+      "receipt_path": "dag/derivations/11_registered_modules/rational_lorentz_boost/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e9f5a0d7fac5cb42d046a2c1c58ad736b3ad173e8daf7aed27ab437c204a5521",
+      "theorems": [
+        "boost_preserves_interval",
+        "three_fifths_boost_preserves_interval"
+      ]
+    },
+    {
+      "bound_sha256": "3fef2539b41047c85196ddb83846c77fe897686a575445ac2bebe7fa58408edb",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/rational_lorentz_boost.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:rational_lorentz_boost"
+    },
+    {
+      "content_sha256": "0ac4e5de6f55fbe3a18d649f2fdbe6e0956d16b1ca8bc4bcc67a524aff1bc8af",
+      "kind": "local_disk",
+      "path": "dag/derivations/11_registered_modules/rational_lorentz_boost/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1f58c07b4680cc6f863460d5c893714f6dcf4861eb26d0933f41b726b10361ff",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/rational_lorentz_boost.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "RATIONAL-LORENTZ-BOOST-INTERVAL",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9708",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9708",
+    "EDGE::TFQ-0617::derives::DER-9708"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "rust_correspondence": "Checks the interval on 169 rational displacements and the elapsed times of two histories in both frames."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9708::derives::DER-12600"
+  ],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/RationalLorentzBoost.lean (imports FiniteHermitianization (TFQ-0617) for the constructive rational quotient; c = 1). For rational a and b with a^2 - b^2 = 1 supplied as a hypothesis, the map (t, x) to (a t - b x, a x - b t) preserves t^2 - x^2 for every rational displacement (boost_preserves_interval); with a = 5/4 and b = 3/4 the map ((5t - 3x)/4, (5x - 3t)/4) preserves it (three_fifths_boost_preserves_interval). A Rust check covers 169 exact rational displacements and compares the elapsed time of a direct and a two-leg history in both frames under the declared ideal clock law. The calibrated Lorentzian interval and the clock law are physical inputs, not derived here.",
+  "statement_sha256": "a76d2fe1beafd5ffddf1b73b47c475067f50f93c6021c44680366520fbf13359",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "661293d0-1ffe-42d0-87fa-4c769446ecf8",
+      "key": "special-relativity",
+      "label": "Special relativity",
+      "review_slug": "normalized-rational-boost-preserves-the-supplied-interval",
+      "role": "primary",
+      "statement_sha256": "a76d2fe1beafd5ffddf1b73b47c475067f50f93c6021c44680366520fbf13359",
+      "system": "PhySH"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "normalized-rational-boost-preserves-the-supplied-interval",
+      "role": "secondary",
+      "statement_sha256": "a76d2fe1beafd5ffddf1b73b47c475067f50f93c6021c44680366520fbf13359",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The quadratic interval is invariant under the stated map with coefficient normalization a squared minus b squared equal to one.",
+    "reviewed_statement_sha256": "a76d2fe1beafd5ffddf1b73b47c475067f50f93c6021c44680366520fbf13359",
+    "slug": "normalized-rational-boost-preserves-the-supplied-interval",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Rational Lorentz boosts in one spatial dimension preserve the squared interval"
+}

@@ -1,0 +1,72 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b94f95b02e218e1bd2a7d25a81b2b1189eb4cf16ab5043ff905170da9c6095a8",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_12.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4705",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4705",
+  "incoming_edge_ids": [
+    "EDGE::DER-11507::extends_to::OWE-4705",
+    "EDGE::DER-11508::extends_to::OWE-4705",
+    "EDGE::DER-156::motivates_bridge::OWE-4705",
+    "EDGE::OWE-3000::supplies_terms::OWE-4705"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-11507 and DER-11508. Recovered claim (low value): Euler step U=I-i tau H satisfies U*U-I = tau^2 H^2 exactly (not unitary); signed vs absolute closed-path transfer sums Tr(T^m), Tr(|T|^m) behind the ERRATA Euler-transfer entry. Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_12.md (sha256 b94f95b02e21), signed_sampling.rs row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "c8e6800c56c12d2e8c5a24b8c782d86938d80118707dbaf0ae10fc6f1c5a6fb8",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "euler-norm-defect-and-signed-versus-absolute-transfer-bound",
+      "role": "primary",
+      "statement_sha256": "c8e6800c56c12d2e8c5a24b8c782d86938d80118707dbaf0ae10fc6f1c5a6fb8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "euler-norm-defect-and-signed-versus-absolute-transfer-bound",
+      "role": "secondary",
+      "statement_sha256": "c8e6800c56c12d2e8c5a24b8c782d86938d80118707dbaf0ae10fc6f1c5a6fb8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P47",
+      "key": "quantum-channels",
+      "label": "Quantum channels, fidelity",
+      "review_slug": "euler-norm-defect-and-signed-versus-absolute-transfer-bound",
+      "role": "secondary",
+      "statement_sha256": "c8e6800c56c12d2e8c5a24b8c782d86938d80118707dbaf0ae10fc6f1c5a6fb8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "One source proves the Euler defect in its star algebra. The other compares absolute and signed paths for finite integer transfer matrices.",
+    "reviewed_statement_sha256": "c8e6800c56c12d2e8c5a24b8c782d86938d80118707dbaf0ae10fc6f1c5a6fb8",
+    "slug": "euler-norm-defect-and-signed-versus-absolute-transfer-bound",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Euler step U=I-i tau H satisfies U*U-I = tau^2 H^2 exactly (not unitary); signed vs absolute closed-path …"
+}

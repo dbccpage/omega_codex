@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-57::extends_to::DER-208",
+  "edge_terms_docs": [],
+  "from_id": "DER-57",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "sits beside the PrefixSafe supply-count criterion of GuardedScheduleTopology; a different predicate (state distance from the start), cited, not imported.",
+  "note_sha256": "3a849a9203359a959c51da45ad62844929a567e1560cc455daf6891b68373046",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-208"
+}

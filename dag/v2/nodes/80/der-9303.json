@@ -1,0 +1,113 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/H3DischargeBase.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.H3DischargeBase",
+      "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_base.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "4b2b8a861a62e0e877479e3ee941dd131771e38cfeb3477631e6dd9739ce80c8",
+      "theorems": [
+        "answer_table_zero",
+        "answer_table_one",
+        "loop_cost_equals_rounds",
+        "explored_cost_equals_round",
+        "given_distinct",
+        "image_loop_iff",
+        "identification_obstructed_iff",
+        "costA_givenA",
+        "costB_givenB",
+        "lostA_givenA",
+        "lostB_givenB",
+        "miss_of_mem",
+        "appendAtom_length",
+        "reach_anchor",
+        "fewest_changes_lower_A",
+        "fewest_changes_lower_B",
+        "identify_given_loops"
+      ]
+    },
+    {
+      "bound_sha256": "ee7bb1d341ee324974c1d9c6a275a343af11a62fdd2a04c7e095c027ceab44da",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/tests/h3_discharge_base.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:h3_discharge_base"
+    },
+    {
+      "content_sha256": "d84c89783eccd5c1199948500a0443c1f4a6d0ca1017578962f2f680d943b4e4",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9303_base.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "H3-BASE-ANSWER-AND-COST",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9303",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9303"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_base."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9303::motivates_bridge::OWE-5000"
+  ],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On the base pin carrier, the answer table at round 0 lists the two given states and the answer table at round 1 lists the looped state, and the explored cost of that loop equals the round count. Legal forbids a loop on Bool. given_distinct follows from Legal and one asserted pair. Image, merge, and identification_obstructed_iff are stated on Bool. costA of givenA is 3 and costB of givenB is 4. On the append-only Reach, fewest_changes_lower_A bounds costA by n plus 3 and fewest_changes_lower_B bounds costB by n plus 4. Task: bound the cost of an append-only walk from the two anchors. Comparison class: states reached by appending a fresh atom. Cost: size plus two for each destroyed given. Historical remove and identify steps are not restated one by one.",
+  "statement_sha256": "20e6efe695a69d26a9fc751cd53634513968f51c70afaa1d369fbdd926c79d81",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "base-orbit-tables-and-append-only-anchor-cost-bounds",
+      "role": "primary",
+      "statement_sha256": "20e6efe695a69d26a9fc751cd53634513968f51c70afaa1d369fbdd926c79d81",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "base-orbit-tables-and-append-only-anchor-cost-bounds",
+      "role": "secondary",
+      "statement_sha256": "20e6efe695a69d26a9fc751cd53634513968f51c70afaa1d369fbdd926c79d81",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "base-orbit-tables-and-append-only-anchor-cost-bounds",
+      "role": "secondary",
+      "statement_sha256": "20e6efe695a69d26a9fc751cd53634513968f51c70afaa1d369fbdd926c79d81",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two anchor costs and loop round are read under their respective cost functions. The quantified reach bound uses appending fresh atoms.",
+    "reviewed_statement_sha256": "20e6efe695a69d26a9fc751cd53634513968f51c70afaa1d369fbdd926c79d81",
+    "slug": "base-orbit-tables-and-append-only-anchor-cost-bounds",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Answer tables and explored cost on the base carrier"
+}

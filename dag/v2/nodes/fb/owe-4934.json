@@ -1,0 +1,69 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "dc75aae7ec4bcf02af35aa979c3f2dc977586576e96b54ed932d7fb9364238cb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/tfqm-proof-review-repair-lift.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c37f2bd651d57c87ec0d2150c16a5302de371d26f1762790b510c67c18bcdfc1",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4934",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4934",
+  "incoming_edge_ids": [
+    "EDGE::DER-189::motivates_bridge::OWE-4934",
+    "EDGE::DER-44934::extends_to::OWE-4934",
+    "EDGE::OWE-3000::supplies_terms::OWE-4934"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-44934. Inspect the first three of four candidates with costs 4, 3, 5 and 1. Every inspected candidate fails to repair. The fourth repairs at cost 1, strictly below every inspected cost and the prefix minimum of 3. Historical intake: Recovered claim (low value): uninspected_tail_witness_refutes_budget_stop_claims: a concrete four-element cost/repair example refutes budget-stop claims. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-repair-lift.md (sha256 dc75aae7ec4b), Finding 2. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "1d5d5833d371a1538867bf11536002ff915b4f1dcb368c44d8d7505619a14551",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "budget-stop-misses-cheaper-repair-in-unchecked-tail",
+      "role": "primary",
+      "statement_sha256": "1d5d5833d371a1538867bf11536002ff915b4f1dcb368c44d8d7505619a14551",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "budget-stop-misses-cheaper-repair-in-unchecked-tail",
+      "role": "secondary",
+      "statement_sha256": "1d5d5833d371a1538867bf11536002ff915b4f1dcb368c44d8d7505619a14551",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "matching_source": "DER-44934",
+    "rationale": "Inherited subject classification from discharged source DER-44934.",
+    "reviewed_statement_sha256": "1d5d5833d371a1538867bf11536002ff915b4f1dcb368c44d8d7505619a14551",
+    "slug": "budget-stop-misses-cheaper-repair-in-unchecked-tail",
+    "status": "CURRENT",
+    "topic_review": "identical-claim-text"
+  },
+  "title": "uninspected_tail_witness_refutes_budget_stop_claims: a concrete four-element cost/repair example refutes …"
+}

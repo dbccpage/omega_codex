@@ -1,0 +1,178 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/PhaseKernels/PrimeGaussSignLaw.lean",
+      "kind": "lean_decl",
+      "module": "PhaseKernels.PrimeGaussSignLaw",
+      "receipt_path": "dag/derivations/10_finite_qm_core/phase_kernels/prime_gauss_sign_law/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a67fb7ad816bdc4ee046d98bb91c09e8b1d8b910f51b703fea595f3e56132c21",
+      "theorems": [
+        "mul_eq_zero_of_dvd_strict_lt",
+        "mul_eq_one_of_dvd_between",
+        "sumList_append",
+        "finRange_succ_perm",
+        "sumTo_eq_sumFin",
+        "nodup_length_le_of_subset",
+        "surj_of_inj_fin",
+        "list_map_sum_add",
+        "countEq_append",
+        "countEq_perm",
+        "countEq_pos_iff",
+        "countEq_eq_zero_of_not_mem",
+        "sum_countEq_finRange",
+        "all_eq_two_of_le_two_and_sum",
+        "countEq_le_one_of_nodup",
+        "countEq_finRange_eq_one",
+        "perm_of_countEq",
+        "sumFin_bijection_of_inj",
+        "odd_prime_ge_three",
+        "odd_prime_mod4",
+        "mul_mod_inj",
+        "exists_mul_inv",
+        "invFin_mul_eq_one",
+        "invFin_ne_zero",
+        "invFin_unique",
+        "invFin_involutive",
+        "invFin_fixed_iff",
+        "prodInt_append",
+        "prodInt_perm",
+        "dvd_prodInt_map_sub",
+        "prodInt_map_mul",
+        "not_dvd_prodInt",
+        "mem_unitsFin",
+        "unitsFin_nodup",
+        "unitsFin_length",
+        "fermat_little",
+        "neg_one_not_square_of_mod4_eq_three",
+        "prodInt_involution",
+        "pm1_sq_mod",
+        "wilson_units",
+        "neg_one_is_square_of_mod4_eq_one",
+        "gaussSum_mul_partner",
+        "gaussSumScaled_of_isSquare",
+        "quad_fiber_count_le_two",
+        "quad_zero_fiber_count_eq_one",
+        "gaussSumScaled_of_not_isSquare",
+        "prime_gauss_sum_partner_mod4_eq_one",
+        "prime_gauss_sum_partner_mod4_eq_three",
+        "prime_gauss_sum_sq_mod4_eq_one",
+        "prime_gauss_sum_sq_mod4_eq_three",
+        "prime_gauss_sum_sq",
+        "prime_gauss_sum_real_iff",
+        "map_sumTo_hom",
+        "map_pow_hom",
+        "hom_gaussSum_eq_scaled",
+        "prime_gauss_sum_hom_isSquare",
+        "prime_gauss_sum_hom_not_isSquare",
+        "g3_eisenstein_sq_eq_neg_three",
+        "euclid5",
+        "g5_mod11_sq_eq_five",
+        "char2_gf4_real_iff_countermodel"
+      ]
+    },
+    {
+      "bound_sha256": "95214ff681bd6ee2d0c2e591006aa48db6a1cc27b8a2bdbae8c54219e4e1294d",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_prime_gauss_sign_law.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_prime_gauss_sign_law"
+    },
+    {
+      "bound_sha256": "6e22d9cdfb501ac04051a1f78a3fa09834e81500a9d9e1b6b3e36d58e85a5989",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_prime_gauss_sign_law_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_prime_gauss_sign_law_mutations"
+    },
+    {
+      "content_sha256": "9da04cca4c0aba16c3c8bb04500c4797b45e5b2e72d6824e9469f6d5aa7b4025",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/phase_kernels/gauss_norm.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "aa18e3962d20f94ac8d2aa0c76259d7fbc49aeed09c6aa02c9b7e7e9e7fef68d",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/phase_kernels/ring.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "7b68ada6b398ebff2be2576b3570df864ed2ebd20bce2733483e19ac4cf3da1b",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_finite_qm_core/phase_kernels/prime_gauss_sign_law/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PHASE-KERNELS-PRIME-GAUSS-SIGN-LAW",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-11516",
+  "incoming_edge_ids": [
+    "EDGE::DER-11515::derives::DER-11516",
+    "EDGE::OWE-01::supplies_terms::DER-11516"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-11516::derives::DER-11517",
+    "EDGE::DER-11516::derives::DER-11518",
+    "EDGE::DER-11516::extends_to::OWE-3123"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/PhaseKernels/PrimeGaussSignLaw.lean (core Lean 4.33.0 only, axioms within propext and Quot.sound; imports PhaseKernels.FiniteFieldGaussNorm, DER-11515; reconstructs Mathlib gaussSum_sq and GRH GaussRoot.exists_gauss at 40e56bab on DER-11501 ring terms without Mathlib, Field, or CharZero). Over any commutative domain (Scalars R, NoZeroDivisors S) with a root z of exact odd-prime order p (ExactOrder S p z, euclid, not p | 2), derives Fermat little theorem (fermat_little), Wilson theorem (wilson_units), -1 is a square mod p for p = 1 mod 4 (neg_one_is_square_of_mod4_eq_one) and a non-square for p = 3 mod 4 (neg_one_not_square_of_mod4_eq_three), and the multiplicative-shift dichotomy G(a) = g_p for quadratic residues (gaussSumScaled_of_isSquare) and G(a) = -g_p for non-residues via choice-free 2-to-1 fiber counting (perm_of_countEq, gaussSumScaled_of_not_isSquare). Setting a = -1 and combining with DER-11501 gauss_norm gives g_p^- = g_p for p = 1 mod 4, g_p^- = -g_p for p = 3 mod 4, and the sign law g_p^2 = (-1)^((p-1)/2) * p (prime_gauss_sum_sq, prime_gauss_sum_sq_mod4_eq_one, prime_gauss_sum_sq_mod4_eq_three). Under the explicit term 2*p != 0 in R, g_p^- = g_p iff p = 1 mod 4 (prime_gauss_sum_real_iff), with characteristic-2 GF(4) countermodel (char2_gf4_real_iff_countermodel) showing g_3^- = g_3 despite 3 = 3 mod 4 when 2 = 0. Also establishes the ring-endomorphism Galois shift law (prime_gauss_sum_hom_isSquare, prime_gauss_sum_hom_not_isSquare) and inhabited fixtures in Eisenstein Z[omega] (p = 3) and Z/11 (p = 5). Together with DER-11515, discharges OWE-3123 natively. Exact Rust checks verify p <= 61, all nonzero residues for p <= 31, and controls (GF(4), n = 2, 6, and n = 9 at a = 3). Five real-Lean statement mutations fail to compile.",
+  "statement_sha256": "8989a1c5bf842a7741556865fcab0f00606c84ca0546208b54bc08a543336784",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "odd-prime-quadratic-gauss-sign-and-reality-laws",
+      "role": "primary",
+      "statement_sha256": "8989a1c5bf842a7741556865fcab0f00606c84ca0546208b54bc08a543336784",
+      "system": "MSC2020"
+    },
+    {
+      "code": "43",
+      "key": "harmonic-analysis",
+      "label": "Abstract harmonic analysis",
+      "review_slug": "odd-prime-quadratic-gauss-sign-and-reality-laws",
+      "role": "secondary",
+      "statement_sha256": "8989a1c5bf842a7741556865fcab0f00606c84ca0546208b54bc08a543336784",
+      "system": "MSC2020"
+    },
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "odd-prime-quadratic-gauss-sign-and-reality-laws",
+      "role": "secondary",
+      "statement_sha256": "8989a1c5bf842a7741556865fcab0f00606c84ca0546208b54bc08a543336784",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The exact-order prime root carries the Gauss square identity and multiplicative-shift law. The reality criterion takes the stated nonvanishing term.",
+    "reviewed_statement_sha256": "8989a1c5bf842a7741556865fcab0f00606c84ca0546208b54bc08a543336784",
+    "slug": "odd-prime-quadratic-gauss-sign-and-reality-laws",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Prime-field quadratic Gauss-sum sign law, reality characterization, and multiplicative-shift action"
+}

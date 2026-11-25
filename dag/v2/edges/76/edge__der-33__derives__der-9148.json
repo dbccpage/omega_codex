@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-33::derives::DER-9148",
+  "edge_terms_docs": [],
+  "from_id": "DER-33",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Uses PresentedEvent and presentedStep, and compares the receipt against the DER-33 replay fixtures.",
+  "note_sha256": "0f2a01d61c71bac9ad245d8a46287623ca27e19031a3a3fba8fe4d06410e0b70",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9148"
+}

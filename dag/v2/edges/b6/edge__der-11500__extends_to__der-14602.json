@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-11500::extends_to::DER-14602",
+  "edge_terms_docs": [],
+  "from_id": "DER-11500",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Connects Milestone 5 cyclotomic quadratic phase sums to Stage 5 integer graph H1Class holonomy on time-sliced step graphs.",
+  "note_sha256": "ded0aff7aa4e1706564ff72247be3eb84fc6ada49953c242ee44f32c0db8c731",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14602"
+}

@@ -1,0 +1,95 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Papers004to008.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Papers004to008",
+      "receipt_path": "dag/derivations/cw_migration/evidence/papers004to008_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f030324f1bfce4da0ab9108677327fba280e330995b81535166cf2d8229f4588",
+      "theorems": [
+        "rule30_same_key",
+        "rule30_futures",
+        "rule110_same_key",
+        "rule110_futures",
+        "rule90_left_commutes",
+        "rule90_flip_left"
+      ]
+    },
+    {
+      "bound_sha256": "7477d880f2ef55dc0683847ec6c6081a8b9562a6b692eb4e5e86de97888e5129",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_papers004.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_papers004"
+    },
+    {
+      "content_sha256": "ead8cd2eb43c4a7e667849cbaf2159599e0651d7ac37951c52d494c4a016c8ab",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10521_papers004to008.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "CW-M05-COARSE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10522",
+  "incoming_edge_ids": [
+    "EDGE::DER-117::extends_to::DER-10522",
+    "EDGE::OWE-01::supplies_terms::DER-10522"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Block-OR sends the masks 000100 and 001000 to the key (0, 1, 0), and rule 30 futures on those masks differ. The masks 000101 and 001010 share one key, and rule 110 futures on those masks differ. For rule 90, the left cell after two steps equals rule 90 on the three left cells. The flipped left cell equals rule 165 on the three flipped left cells. The searched table of other rules stays a host log. The fibre criterion stays at DER-117.",
+  "statement_sha256": "376ae23b725d786d9b874bac13e0242ba07f85f1bfc22439e9b01280c22062dd",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "block-or-collisions-in-cellular-automaton-futures",
+      "role": "primary",
+      "statement_sha256": "376ae23b725d786d9b874bac13e0242ba07f85f1bfc22439e9b01280c22062dd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "block-or-collisions-in-cellular-automaton-futures",
+      "role": "secondary",
+      "statement_sha256": "376ae23b725d786d9b874bac13e0242ba07f85f1bfc22439e9b01280c22062dd",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The named block reports merge two inputs whose futures differ under the tested rules. Separate left-cell identities check the stated local rules.",
+    "reviewed_statement_sha256": "376ae23b725d786d9b874bac13e0242ba07f85f1bfc22439e9b01280c22062dd",
+    "slug": "block-or-collisions-in-cellular-automaton-futures",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Two block-OR keys split elementary rule futures"
+}

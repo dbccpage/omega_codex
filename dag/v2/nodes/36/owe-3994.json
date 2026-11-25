@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "cc33a4c9451ddc0c7faec9c533034c4555b5cf65a4f4f4cb842557fcdbd13873",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/evidence/action_projection_research/astra_proposals.answer.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3994",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3994",
+  "incoming_edge_ids": [
+    "EDGE::DER-9159::motivates_bridge::OWE-3994",
+    "EDGE::OWE-3000::supplies_terms::OWE-3994"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Twin worldlines T=5 s, v=3c/5 give proper times 5 and 4; product reconstruction of (H,E),(E,C) puts mass on physically wrong (H,C) pairs. Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/astra_proposals.answer.md (sha256 cc33a4c9451d), Proposal 4, App. B. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "2ef96db20a4f2c118743bd34637f395a9e126d78f3bd18ecc6cc67e96f518d2b",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "661293d0-1ffe-42d0-87fa-4c769446ecf8",
+      "key": "special-relativity",
+      "label": "Special relativity",
+      "review_slug": "proper-time-fixture-conditional-product-support-failure",
+      "role": "primary",
+      "statement_sha256": "2ef96db20a4f2c118743bd34637f395a9e126d78f3bd18ecc6cc67e96f518d2b",
+      "system": "PhySH"
+    },
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "proper-time-fixture-conditional-product-support-failure",
+      "role": "secondary",
+      "statement_sha256": "2ef96db20a4f2c118743bd34637f395a9e126d78f3bd18ecc6cc67e96f518d2b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "proper-time-fixture-conditional-product-support-failure",
+      "role": "secondary",
+      "statement_sha256": "2ef96db20a4f2c118743bd34637f395a9e126d78f3bd18ecc6cc67e96f518d2b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two idealized worldlines give proper times five and four on the supplied metric and coordinate time. The independent reconstruction assigns half its mass outside the declared physical relation.",
+    "reviewed_statement_sha256": "2ef96db20a4f2c118743bd34637f395a9e126d78f3bd18ecc6cc67e96f518d2b",
+    "slug": "proper-time-fixture-conditional-product-support-failure",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Twin worldlines T=5 s, v=3c/5 give proper times 5 and 4; product reconstruction of (H,E),(E,C) puts mass …"
+}

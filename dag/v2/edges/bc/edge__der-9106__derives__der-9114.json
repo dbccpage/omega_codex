@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9106::derives::DER-9114",
+  "edge_terms_docs": [],
+  "from_id": "DER-9106",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Exact signed-sum correspondence and signed Rust kernel.",
+  "note_sha256": "cfc4f34498fa2bd8deda9782462942ebce79567aab5ce915ef0f1354c5c20e61",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9114"
+}

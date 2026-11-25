@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "9dcc2a4e73620c8946b309e3a862f33f13a7f1f32c640afe0fa7bca19db4cc93",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N028FiniteAuthorityAndNonTerminalComputation/Lean4/FiniteAuthority.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4591",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4591",
+  "incoming_edge_ids": [
+    "EDGE::DER-24591::extends_to::OWE-4591",
+    "EDGE::DER-349::motivates_bridge::OWE-4591",
+    "EDGE::OWE-3000::supplies_terms::OWE-4591"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24591. Recovered claim (low value): Counterfeit status: positive residual refuses (counterfeitRefusal if surfaced), zero residual follows the gate/witness ladder, unhalted is proposal. Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N028FiniteAuthorityAndNonTerminalComputation/Lean4/FiniteAuthority.lean (sha256 9dcc2a4e7362), evalCounterfeit theorems. A check exists (pfp papers/170_finite_authority_and_non_terminal_computation/lean4/FiniteAuthority.lean:residual_surface_counterfeit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "0e5801f3d5fdb717c4d9f095d94124d60d7ddb6f270241c8a24b36baabc89055",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "counterfeit-residual-and-gate-witness-classification",
+      "role": "primary",
+      "statement_sha256": "0e5801f3d5fdb717c4d9f095d94124d60d7ddb6f270241c8a24b36baabc89055",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "counterfeit-residual-and-gate-witness-classification",
+      "role": "secondary",
+      "statement_sha256": "0e5801f3d5fdb717c4d9f095d94124d60d7ddb6f270241c8a24b36baabc89055",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-24591",
+      "edge_note_sha256": "b6500035dafeb190454ced08a5f69f553d2065b893770ae818651a3dad4d8488",
+      "statement_sha256": "6533095617dfb6f2b7860e80d31ee76ab1449861739c36a99e3442912296065f"
+    },
+    "rationale": "The verdict table distinguishes unhalted evaluation, surfaced and unsurfaced positive residuals, and the gate and witness cases at zero residual.",
+    "reviewed_statement_sha256": "0e5801f3d5fdb717c4d9f095d94124d60d7ddb6f270241c8a24b36baabc89055",
+    "slug": "counterfeit-residual-and-gate-witness-classification",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Counterfeit status: positive residual refuses (counterfeitRefusal if surfaced), zero residual follows the …"
+}

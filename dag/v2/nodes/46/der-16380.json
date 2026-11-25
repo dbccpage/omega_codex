@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/ForestObstructions.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.ForestObstructions",
+      "receipt_path": "dag/derivations/integration/shortlist_44/evidence/source_layout/ForestObstructions.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "86477dbab82dc61e36d0c306e513878eff16e5bb2234ae038ab0391cb0df12bc",
+      "theorems": [
+        "unordered_path_is_acyclic_not_peel"
+      ]
+    },
+    {
+      "content_sha256": "a36b963bb67660b15665c69ea3e685dfc17343975f14947f7f447999dcbbda94",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/shortlist_44/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "SHORTLIST-3257",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16380",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16380"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16380::extends_to::OWE-3257"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The supplied order [(1,2),(0,1),(2,3)] gives an acyclic undirected graph. Neither endpoint of its first edge is fresh in the remaining edges, so the supplied-order Peel predicate fails.",
+  "statement_sha256": "654883ea63df2eba0411957474240171d5de4798f61b4b8c29de90281e4901c6",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "05C05",
+      "key": "graph-trees",
+      "label": "Trees",
+      "review_slug": "acyclic-graph-fails-supplied-peel-order",
+      "role": "primary",
+      "statement_sha256": "654883ea63df2eba0411957474240171d5de4798f61b4b8c29de90281e4901c6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "acyclic-graph-fails-supplied-peel-order",
+      "role": "secondary",
+      "statement_sha256": "654883ea63df2eba0411957474240171d5de4798f61b4b8c29de90281e4901c6",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The given graph is acyclic while its declared first edge has no fresh endpoint in the remaining list.",
+    "reviewed_statement_sha256": "654883ea63df2eba0411957474240171d5de4798f61b4b8c29de90281e4901c6",
+    "slug": "acyclic-graph-fails-supplied-peel-order",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "An acyclic path with a failing peel order"
+}

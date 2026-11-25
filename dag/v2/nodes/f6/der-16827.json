@@ -1,0 +1,97 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOneRetained.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOneRetained",
+      "receipt_path": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneRetained.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "14b3a81f5330008cfc5cd054cd995308466befdbcd24710e623ebdd040c2943b",
+      "theorems": [
+        "preparation_preserves",
+        "evidence_binding",
+        "finite_repair_correct",
+        "accepted_repair_bound_and_minimum"
+      ]
+    },
+    {
+      "bound_sha256": "5af1d83030c3f3ba9f0e108307ddb22aaf36edbe71002cf956fc40106464c25e",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/src/autop/autop_s2/tests/c5.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "file:c5"
+    },
+    {
+      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "A1-OWE-3309-PAIRED",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16827",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16827"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16827::extends_to::OWE-3309"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Preparation preserves the board, offer list and budget. An accepted repair requires matching context, offered price, ledger membership and an edit of minimum cardinality among feasible C5 edits.",
+  "statement_sha256": "413b78bb059a02795e62f6d834c2f3df34319dd18955ea7c40e2ccd1fc696655",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "accepted-c5-repair-evidence-and-minimum-edit-cost",
+      "role": "primary",
+      "statement_sha256": "413b78bb059a02795e62f6d834c2f3df34319dd18955ea7c40e2ccd1fc696655",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "accepted-c5-repair-evidence-and-minimum-edit-cost",
+      "role": "secondary",
+      "statement_sha256": "413b78bb059a02795e62f6d834c2f3df34319dd18955ea7c40e2ccd1fc696655",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "accepted-c5-repair-evidence-and-minimum-edit-cost",
+      "role": "secondary",
+      "statement_sha256": "413b78bb059a02795e62f6d834c2f3df34319dd18955ea7c40e2ccd1fc696655",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Preparation preserves the board, offers and budget. Acceptance binds the edit to the context, offer and ledger and gives minimum cardinality in the feasible C5 class.",
+    "reviewed_statement_sha256": "413b78bb059a02795e62f6d834c2f3df34319dd18955ea7c40e2ccd1fc696655",
+    "slug": "accepted-c5-repair-evidence-and-minimum-edit-cost",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Accepted finite repairs bind evidence and attain minimum edit cost"
+}

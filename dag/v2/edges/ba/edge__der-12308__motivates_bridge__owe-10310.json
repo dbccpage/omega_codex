@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12308::motivates_bridge::OWE-10310",
+  "edge_terms_docs": [],
+  "from_id": "DER-12308",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Identifies five mutually equivalent non-complex operational record terms for B = 0 and shows upstream OWE-10300, OWE-14, and OWE-15 do not supply them.",
+  "note_sha256": "71c493c5565cb80fac071983cb0cd091e920f5c82f2353d11968388ab47eb617",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-10310"
+}

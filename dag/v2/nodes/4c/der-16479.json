@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/TreeSubstitutionLaws.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.TreeSubstitutionLaws",
+      "receipt_path": "dag/derivations/integration/parallel_50_after_3391/TreeSubstitutionLaws.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "0e04cac43299997cfcde66eec2512891808bfee445d26b86ab0f56af185d4976",
+      "theorems": [
+        "output_failure_not_postcomposition_closed"
+      ]
+    },
+    {
+      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "QUEUE-PROOF-3401",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16479",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16479"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16479::extends_to::OWE-3401"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In the concrete occurrence system a final-output failure predicate can cease to hold under postcomposition, violating the required closure.",
+  "statement_sha256": "8baf283d83366f2664ae0fce9d1a2dd626f9caa33bd29bb686a94a39e97a0d94",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18M60",
+      "key": "operads",
+      "label": "Operads (general)",
+      "review_slug": "output-failure-ideal-nonclosure",
+      "role": "primary",
+      "statement_sha256": "8baf283d83366f2664ae0fce9d1a2dd626f9caa33bd29bb686a94a39e97a0d94",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "output-failure-ideal-nonclosure",
+      "role": "secondary",
+      "statement_sha256": "8baf283d83366f2664ae0fce9d1a2dd626f9caa33bd29bb686a94a39e97a0d94",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The declared final-output failure can disappear after composition, defeating ideal closure.",
+    "reviewed_statement_sha256": "8baf283d83366f2664ae0fce9d1a2dd626f9caa33bd29bb686a94a39e97a0d94",
+    "slug": "output-failure-ideal-nonclosure",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "An output predicate can fail ideal closure"
+}

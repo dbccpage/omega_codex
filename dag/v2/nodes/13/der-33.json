@@ -1,0 +1,205 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/AdmissionReplay.lean",
+      "kind": "lean_decl",
+      "module": "AdmissionReplay",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/admission_replay_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f3e967ab5dc07316853f2dc7b2dc05fe8003a279e2e6c4a2e76e5124d7d53010",
+      "theorems": [
+        "replay_eq_applyDelta",
+        "accepted_iff_history",
+        "history_endpoint",
+        "refusal_iff_no_history",
+        "composed_events",
+        "composed_cost",
+        "endpoint_question",
+        "history_keeps_separation",
+        "move_step_commutes",
+        "presented_moves_replay",
+        "literal_prefix_replay",
+        "rooted_accepted_history",
+        "rooted_refusal",
+        "supply_empty",
+        "datum_changes_empty",
+        "data_prefix_replay",
+        "reading_initializations",
+        "unary_endpoints",
+        "unary_separations",
+        "unary_prices",
+        "invalid_order_refuses",
+        "malformed_refuses",
+        "same_endpoint_different_occurrences",
+        "accepted_idle_not_refusal",
+        "fresh_response_has_history",
+        "multi_ledger_scaled_budget_arithmetic",
+        "step_multi_ledger_wdp_world_admit_commutes_of_funded",
+        "step_multi_ledger_wdp_world_require_commutes_of_funded",
+        "step_multi_ledger_wdp_world_non_aux_events_commute",
+        "multi_ledger_resolves_interleaved_embezzlement_trace",
+        "multi_ledger_prevents_intra_auxiliary_cross_subsidization",
+        "multi_ledger_residual_boundaries_cEv_zero_and_underfunded",
+        "multi_locus_co_membership_collapses_pair",
+        "sepB_multi_locus_false_of_all_singletons_false",
+        "sepB_multi_locus_implies_exists_singleton_sepB",
+        "increaseB_false_of_constituent_singletons_present",
+        "multi_locus_mark_refinement_protocol_and_obstruction",
+        "proj_replenish_aux_pools_invariant",
+        "step_replenished_multi_ledger_commutes_all_events",
+        "replay_replenished_multi_ledger_commutes",
+        "unreplenished_aux_pools_monotone_and_exhaustion_boundary"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_admission_replay"
+    },
+    {
+      "bound_sha256": "2522ec2fd9db7261e09272fefe891053f29ca614f4b116b1be0d61397ae05035",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_admission_replay.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_admission_replay"
+    },
+    {
+      "bound_sha256": "233f3b3d3c5d932c3c06ec1c1b8a4ad6a3111c1dff063d01d3e714eb774426eb",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/tests/test_owe12_cost_replay.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_owe12_cost_replay"
+    },
+    {
+      "content_sha256": "24bc2267776c710074cecd80290d7e1d5bb6cdbd54aa6a7ee99c881cc0d624c0",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/route/2026-11-06-admission-replay-report.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "63a5da1cbfeaed733b629fe028fcb4a2e74eec43847500089b992a352554508f",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_33_omega_admission_replay_wdp_bridge.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_alignment": {
+    "note": "Earlier statement: separation retention across composed histories. history_keeps_separation assumes separation at the final state; restated to endpoint readout, with the recollapse counterexample named. A guarded persistence theorem is not stated in Lean.",
+    "reviewed": "2026-11-17",
+    "status": "MATCHED"
+  },
+  "claim_role": "theorem",
+  "code": "OMEGA-ADMISSION-REPLAY-WDP-BRIDGE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S5_additive_cost_target",
+    "M1_carrier_multiplicity",
+    "M2_indexed_context_family",
+    "M3_step_history_dynamics"
+  ],
+  "id": "DER-33",
+  "incoming_edge_ids": [
+    "EDGE::DER-06::derives::DER-33",
+    "EDGE::DER-08::derives::DER-33",
+    "EDGE::DER-24::derives::DER-33",
+    "EDGE::DER-31::derives::DER-33",
+    "EDGE::DER-32::derives::DER-33",
+    "EDGE::DER-93::extends_to::DER-33",
+    "EDGE::OWE-01::supplies_terms::DER-33",
+    "EDGE::OWE-03::supplies_terms::DER-33",
+    "EDGE::OWE-04::supplies_terms::DER-33"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [
+    "EDGE::DER-33::derives::DER-37",
+    "EDGE::DER-33::derives::DER-57",
+    "EDGE::DER-33::derives::DER-70",
+    "EDGE::DER-33::derives::DER-9148",
+    "EDGE::DER-33::extends_to::DER-31772",
+    "EDGE::DER-33::motivates_bridge::DER-17105",
+    "EDGE::DER-33::motivates_bridge::OWE-3824",
+    "EDGE::DER-33::motivates_bridge::OWE-3825",
+    "EDGE::DER-33::motivates_bridge::OWE-4060",
+    "EDGE::DER-33::motivates_bridge::OWE-4920"
+  ],
+  "research_map_refs": [
+    "N16",
+    "N18",
+    "OQ-05",
+    "RT-09"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/AdmissionReplay.lean, bridges OmegaCodex.MinimalSeparation (Regime4, Item4, applyItem4, applyDelta4, collapsed4Bool) with WitnessedDifference.GenerativeHistoryCompression and WitnessedDifference.GenesisConstruction: establishes exact equivalence between TransitionSystem.replay and applyDelta4 (replay_eq_applyDelta, accepted_iff_history, history_endpoint, refusal_iff_no_history), additive occurrence pricing and endpoint readouts of composed histories (composed_events, composed_cost, endpoint_question, history_keeps_separation; the last takes separation at the final regime as a premise and returns it at the replayed endpoint, so it carries no separation from the initial regime forward, and an accepted event can collapse a separated pair: newInst 0 [2] takes R3_round1, where 0 and 2 are separable, to R3_round2_recollapse, where they are collapsed, rt09_unrequested_pair_recollapse_witness in MinimalSeparation), literal genesis move compilation and supply-vs-admission distinction (move_step_commutes, presented_moves_replay, literal_prefix_replay, rooted_accepted_history, rooted_refusal, supply_empty, datum_changes_empty, data_prefix_replay, reading_initializations), concrete unary separation, order/well-formedness refusal, and fresh-response continuation witnesses (unary_endpoints, unary_separations, unary_prices, invalid_order_refuses, malformed_refuses, same_endpoint_different_occurrences, accepted_idle_not_refusal, fresh_response_has_history), 4-Pool Multi-Ledger world transition semantics (step_multi_ledger_wdp_world, replay_multi_ledger_wdp_world) under positive event cost (multi_ledger_scaled_budget_arithmetic, step_multi_ledger_wdp_world_admit_commutes_of_funded, step_multi_ledger_wdp_world_require_commutes_of_funded, step_multi_ledger_wdp_world_non_aux_events_commute, multi_ledger_resolves_interleaved_embezzlement_trace, multi_ledger_prevents_intra_auxiliary_cross_subsidization, multi_ledger_residual_boundaries_cEv_zero_and_underfunded), and multi-locus view refinement and auxiliary pool replenishment protocols (multi_locus_co_membership_collapses_pair, sepB_multi_locus_false_of_all_singletons_false, sepB_multi_locus_implies_exists_singleton_sepB, increaseB_false_of_constituent_singletons_present, multi_locus_mark_refinement_protocol_and_obstruction, proj_replenish_aux_pools_invariant, step_replenished_multi_ledger_commutes_all_events, replay_replenished_multi_ledger_commutes, unreplenished_aux_pools_monotone_and_exhaustion_boundary), paired with 365 bounded corpus cases and 6 Lean kernel negative mutation controls in code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs.",
+  "statement_sha256": "70543a28ac4c8b168efdfedb4538152c877e8d68dffe651f37172ec69592de1e",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "finite-regime-replay-and-priced-histories",
+      "role": "primary",
+      "statement_sha256": "70543a28ac4c8b168efdfedb4538152c877e8d68dffe651f37172ec69592de1e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "finite-regime-replay-and-priced-histories",
+      "role": "secondary",
+      "statement_sha256": "70543a28ac4c8b168efdfedb4538152c877e8d68dffe651f37172ec69592de1e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "finite-regime-replay-and-priced-histories",
+      "role": "secondary",
+      "statement_sha256": "70543a28ac4c8b168efdfedb4538152c877e8d68dffe651f37172ec69592de1e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The adapter identifies accepted delta execution with typed replay and transports its endpoints, refusals and occurrence counts.",
+    "reviewed_statement_sha256": "70543a28ac4c8b168efdfedb4538152c877e8d68dffe651f37172ec69592de1e",
+    "slug": "finite-regime-replay-and-priced-histories",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Omega Regime4-to-WitnessedDifference Admission Replay Adapter, Occurrence Pricing, and 365-Case Bounded Corpus"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-401::derives::DER-12101",
+  "edge_terms_docs": [],
+  "from_id": "DER-401",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "FloorDependencyLedger imports TwonessSupply and extends Code to ClosedFormer.",
+  "note_sha256": "7e2a9a7d18199015195e82678c02c675ba62ed53b43b0af92c9ef464b4b2136a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-12101"
+}

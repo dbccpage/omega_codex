@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "580155d95186e62314dfefbc0be85f8814a394a83be63708e92f6e5107095153",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_72_wdp_batch_10_canonical_transport_synthesis.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4033",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4033",
+  "incoming_edge_ids": [
+    "EDGE::DER-72::motivates_bridge::OWE-4033",
+    "EDGE::OWE-3000::supplies_terms::OWE-4033"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Prose: multi-step transport composition identities, guarded trace concatenation invariants, quotient coherence lemmas. Read in dag/derivations/06_wdp/der_72_wdp_batch_10_canonical_transport_synthesis.md (sha256 b9964893527e), 1.2. The reader could not decide whether a node carries it (no reference). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "556f456d08acef85a61dd3138a136218f6a5a7c3ae17656e0edffe09049a1faa",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "guarded-trace-transport-composition-and-quotient-coherence",
+      "role": "primary",
+      "statement_sha256": "556f456d08acef85a61dd3138a136218f6a5a7c3ae17656e0edffe09049a1faa",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "guarded-trace-transport-composition-and-quotient-coherence",
+      "role": "secondary",
+      "statement_sha256": "556f456d08acef85a61dd3138a136218f6a5a7c3ae17656e0edffe09049a1faa",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "guarded-trace-transport-composition-and-quotient-coherence",
+      "role": "secondary",
+      "statement_sha256": "556f456d08acef85a61dd3138a136218f6a5a7c3ae17656e0edffe09049a1faa",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The quoted targets bundle multi-step transports and quotient coherence. The current batch registration describes concrete demand, symmetry and rung results.",
+    "reviewed_statement_sha256": "556f456d08acef85a61dd3138a136218f6a5a7c3ae17656e0edffe09049a1faa",
+    "slug": "guarded-trace-transport-composition-and-quotient-coherence",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Prose: multi-step transport composition identities, guarded trace concatenation invariants, quotient …"
+}

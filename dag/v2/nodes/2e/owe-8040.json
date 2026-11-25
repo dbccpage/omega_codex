@@ -1,0 +1,62 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "45d6c694dd060ee90750137fa26fc9b80b340104039d561819e5c57e8de1c427",
+      "kind": "local_disk",
+      "path": "experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "supplied-terms",
+  "code": "CW-AST06-FIXTURE-TERMS",
+  "defines_terms": [
+    "ast06_shared_probe_fixture_terms"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "ast06_shared_probe_fixture_terms"
+  ],
+  "id": "OWE-8040",
+  "incoming_edge_ids": [],
+  "layer": "0_HOST_AND_ADMISSIONS",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-8040::supplies_terms::DER-10606"
+  ],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The Rust fixture supplies seed 20261115, the 27 submissions, trusted receipt registry, synthetic probe replies, grading labels, two provenance-disjoint splits and a unit charge per probe call. Both rules get the same per-case probe schedule selected by the warrant audit and the same per-case probe budget. The control decides independently after reissuing the schedule. Only the grading harness uses fixture labels to score predictions. These terms specify the comparison without a claim about an external population.",
+  "statement_sha256": "6f4c88c8fe02288e582897a68d44a2684730aee93079f312f10b7f987bacf186",
+  "status_detail": "SUPPLIED_HOST_TERMS",
+  "subjects": [
+    {
+      "code": "62",
+      "key": "statistics",
+      "label": "Statistics",
+      "review_slug": "synthetic-corpus-and-paired-probe-comparison",
+      "role": "primary",
+      "statement_sha256": "6f4c88c8fe02288e582897a68d44a2684730aee93079f312f10b7f987bacf186",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "synthetic-corpus-and-paired-probe-comparison",
+      "role": "secondary",
+      "statement_sha256": "6f4c88c8fe02288e582897a68d44a2684730aee93079f312f10b7f987bacf186",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The experiment supplies the same schedule and budget to both controls. Provenance-disjoint splits and independently retained grading labels delimit the comparison.",
+    "reviewed_statement_sha256": "6f4c88c8fe02288e582897a68d44a2684730aee93079f312f10b7f987bacf186",
+    "slug": "synthetic-corpus-and-paired-probe-comparison",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Supplied synthetic corpus and paired probe terms for AST-06"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-03::derives::DER-21",
+  "edge_terms_docs": [],
+  "from_id": "DER-03",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Zero-equivalence and preorder quotient machinery underpin the general profile-preorder equivalence theorem.",
+  "note_sha256": "d55ea1bc17cb1e77060b8130c9dc985799a445f3e7826b2b7901e5c276fbaef0",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-21"
+}

@@ -1,0 +1,180 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/SparseChainTransportBounds.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.SparseChainTransportBounds",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_sparse_chain_transport_bounds_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "b598bc9a25b0202eec277237db06105e3ca66862a12e37864a25435249cae6e7",
+      "theorems": [
+        "geometricSum_zero",
+        "geometricSum_succ",
+        "geometricSum_balance",
+        "geometricSum_eq_powerSum",
+        "geometricSum_add_term",
+        "geometricSum_step_le",
+        "geometricSum_mono_depth",
+        "geometricSum_mono_branch",
+        "geometricSum_one",
+        "geometricSum_zero_branch",
+        "geometricSum_positive",
+        "positive_base_power",
+        "geometricSum_le_successor_power",
+        "geometricSum_add_one_le_power",
+        "zero_start_recurrence_bound",
+        "root_recurrence_bound",
+        "unit_root_recurrence_bound",
+        "recurrence_bound_at_rank",
+        "recurrence_exponential_bound",
+        "level_branching_bound",
+        "cumulative_branching_bound",
+        "descending_path_length",
+        "descending_path_length_at_rank",
+        "descending_path_edges_at_rank",
+        "column_cost_sum_bound",
+        "coefficient_le_mass",
+        "support_le_mass",
+        "mass_bound_controls_support_and_coefficients",
+        "binary_envelope",
+        "binary_envelope_strict",
+        "coefficient_binary_bound",
+        "facetMajorant_zero",
+        "branchingMajorant_zero",
+        "rankMajorant_zero",
+        "rankMajorant_one",
+        "branchingMajorant_at_least_two",
+        "sparse_transport_bound",
+        "sparse_transport_exponential_bound",
+        "degree_zero_transport_bound",
+        "finite_recurrence_extension",
+        "sweepGrowth_ge_two",
+        "sweepGrowth_ge_product",
+        "map_degree_bound",
+        "map_degree_bound_up_to",
+        "sweep_map_degree_bound",
+        "composed_map_degree_bound",
+        "sweep_homotopy_degree_bound",
+        "sweep_homotopy_degree_bound_with_growth",
+        "sweep_homotopy_degree_bound_up_to",
+        "rankMajorant_le_square",
+        "sweepGrowth_le_fixedDegreeBase",
+        "fixed_degree_map_bound",
+        "fixed_degree_homotopy_bound"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "bda17896ecf2546f89bdb8f7dd3ba5b22225d4a15e2f58bacc92d2ea6b464e30",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0665_wdp_sc18_sparse_chain_transport_geometric_balance.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c69d71ce633ad2c0b035de0a64997e9882abd0af9f38a546a922e90d29944738",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_standalone_calculi/calculi.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "PGW-WDP-SC18-SPARSE-CHAIN",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0665",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0665",
+    "EDGE::TFQ-0664::derives::TFQ-0665"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0666"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0664"
+    ],
+    "primary_rust_module": "code/rust/src/wdp_standalone_calculi/calculi.rs",
+    "stage": "06_wdp",
+    "uuid": "969d439a-e488-57e2-a96a-b43fa063f1cb"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0665::derives::TFQ-0666"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp sc18 sparse chain transport geometric balance formalizes exact relations verified by Lean theorems geometricSum_balance, geometricSum_eq_powerSum over declared finite carriers.",
+  "statement_sha256": "0b31f6dca72a8588c2fff7ec1861ba843ce2b0ca76ad8d8ff6ea79aa5fe2457f",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "sparse-transport-geometric-sum-identities-and-count-bounds",
+      "role": "primary",
+      "statement_sha256": "0b31f6dca72a8588c2fff7ec1861ba843ce2b0ca76ad8d8ff6ea79aa5fe2457f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "sparse-transport-geometric-sum-identities-and-count-bounds",
+      "role": "secondary",
+      "statement_sha256": "0b31f6dca72a8588c2fff7ec1861ba843ce2b0ca76ad8d8ff6ea79aa5fe2457f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "sparse-transport-geometric-sum-identities-and-count-bounds",
+      "role": "secondary",
+      "statement_sha256": "0b31f6dca72a8588c2fff7ec1861ba843ce2b0ca76ad8d8ff6ea79aa5fe2457f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The geometric sum balances by powers and obeys the stated depth and branch monotonicity and boundary cases.",
+    "reviewed_statement_sha256": "0b31f6dca72a8588c2fff7ec1861ba843ce2b0ca76ad8d8ff6ea79aa5fe2457f",
+    "slug": "sparse-transport-geometric-sum-identities-and-count-bounds",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Sc18 Sparse Chain Transport Geometric Balance"
+}

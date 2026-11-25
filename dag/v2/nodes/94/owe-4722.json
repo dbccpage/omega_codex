@@ -1,0 +1,88 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "ccdcfcae10ac90ae2bd84347a75087d428985aa960a4e012b473bd1ee165f47e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_06_mub_part_5.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "7a0d3ea9499ef3b6704e75334a3e2666a39686bd3daf513cc4e043ea59a13e9a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_two_agent_6/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b9cab1aab567b242e43a37fe8bc6f665cbf561d1fc76fc435450a3de31477225",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_two_native_follow_up/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "aabf7ad0cf84bda0c7e138579da79b62a730ae7fc81ca57c0333cca4eda9ec36",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_two_nine_row_follow_up/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4722",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4722",
+  "incoming_edge_ids": [
+    "EDGE::DER-179::motivates_bridge::OWE-4722",
+    "EDGE::OWE-3000::supplies_terms::OWE-4722"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Rational enclosure of w(s) = 2exp(is)+exp(-2is) for |s|<=delta<=1: Re in 3-3s^2+(3/4)s^4 +- (11/120)delta^6 and Im in s^3-(1/4)s^5 +- (13/504)delta^7 (remainder constants (2+2^6)/6!, (2+2^7)/7!). Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_06_mub_part_5.md (sha256 ccdcfcae10ac), mub6_deltoid_cusp_asymptotics.rs row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "b6a3a5113ee6e5a65c68ea0eec730ab5557276bff511d38cc9a8d0aec52b3a80",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "65",
+      "key": "numerical-analysis",
+      "label": "Numerical analysis",
+      "review_slug": "deltoid-cusp-taylor-enclosures",
+      "role": "primary",
+      "statement_sha256": "b6a3a5113ee6e5a65c68ea0eec730ab5557276bff511d38cc9a8d0aec52b3a80",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26",
+      "key": "real-analysis",
+      "label": "Real functions",
+      "review_slug": "deltoid-cusp-taylor-enclosures",
+      "role": "secondary",
+      "statement_sha256": "b6a3a5113ee6e5a65c68ea0eec730ab5557276bff511d38cc9a8d0aec52b3a80",
+      "system": "MSC2020"
+    },
+    {
+      "code": "51",
+      "key": "geometry",
+      "label": "Geometry",
+      "review_slug": "deltoid-cusp-taylor-enclosures",
+      "role": "secondary",
+      "statement_sha256": "b6a3a5113ee6e5a65c68ea0eec730ab5557276bff511d38cc9a8d0aec52b3a80",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The real and imaginary polynomials and their explicit constants enclose the stated parametrization for absolute parameter at most the declared delta.",
+    "reviewed_statement_sha256": "b6a3a5113ee6e5a65c68ea0eec730ab5557276bff511d38cc9a8d0aec52b3a80",
+    "slug": "deltoid-cusp-taylor-enclosures",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Rational enclosure of w(s) = 2exp(is)+exp(-2is) for |s|<=delta<=1: Re in 3-3s^2+(3/4)s^4 +- …"
+}

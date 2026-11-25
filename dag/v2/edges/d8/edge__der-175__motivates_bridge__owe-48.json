@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-175::motivates_bridge::OWE-48",
+  "edge_terms_docs": [],
+  "from_id": "DER-175",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "the normalized finite sums are the finite side of the Haar integral of characters",
+  "note_sha256": "03bc252119728ac787fff9543877e69584efd4aefd8591b9c2eee0dfb2ed6c27",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-48"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-343::motivates_bridge::OWE-120",
+  "edge_terms_docs": [],
+  "from_id": "DER-343",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "the phase is a power of a supplied element for a natural-number action; a phase for a real action is owed.",
+  "note_sha256": "73149c7f63831fe1654c476caa139034ddb72258e6cb1f98fdfe7864c4552a26",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-120"
+}

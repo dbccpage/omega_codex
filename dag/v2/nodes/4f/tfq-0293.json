@@ -1,0 +1,137 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/WdpBatch5.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.WdpBatch5",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch5_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "2b0640b4e30fa7f6295f20915ec37e92e2e11ec6978f16286a7080f2ae380d91",
+      "theorems": [
+        "gaussian_int_one_plus_i_not_invertible",
+        "gaussian_rat_one_plus_i_inverse",
+        "skew_complex_structure_two_orientations",
+        "perm_intertwines_d0",
+        "perm_intertwines_d1",
+        "edge_sign_transport_preserves_d1_d0_zero",
+        "edge_sign_transport_preserves_l1_residual",
+        "antisym_excess_loop_zero",
+        "antisym_excess_skew",
+        "antisym_excess_raising_is_coboundary",
+        "symmetric_excess_invisible_to_antisym",
+        "partial_filled_kernel_strictly_larger",
+        "carrier_identification_breaks_same23_loop",
+        "boundary_leakage_ne_quotient_on_harmonic_cycle",
+        "l1_and_l2sq_disjoint_replica_additive",
+        "ratAbs_nonneg_mul",
+        "l1_degree_one_homogeneous",
+        "l2sq_fails_degree_one_homogeneity",
+        "unsquared_l2_fails_disjoint_additivity"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e9af69071eee9a163f8cd6f285246979be883cbc0f87d700fd495494f0a91db8",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0293_complex_field_as_a_declared_carrier.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e414e869cd04a30dd16d85ad3aac86f40d11daab2fe6294759f4655a55cc18c7",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp/core_types.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "L1-IMP-COMPLEX-FIELD",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0293",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0293",
+    "EDGE::TFQ-0556::derives::TFQ-0293"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0543"
+    ],
+    "claim_type": "GAP",
+    "parents": [
+      "TFQ-0556"
+    ],
+    "primary_rust_module": "code/rust/src/wdp/core_types.rs",
+    "stage": "06_wdp",
+    "uuid": "df25fd2a-a9a7-58b1-880a-f11321a15b8d"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0293::derives::TFQ-0543"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Admitting phase rotations requires passing from Gaussian integers to the Gaussian rational field $\\mathbb{Q}(i)$. $\\mathbb{Z}[i]$ is not a field while $\\mathbb{Q}(i)$ is; orthogonal complex structures on $\\mathbb{Q}^2$ are classified by $\\pm J_0$.",
+  "statement_sha256": "7f38993df7ca545edd844b95c3c24162c107c4d1e87d81165099b750e0ed71bc",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "gaussian-scalars-and-orthogonal-complex-structures",
+      "role": "primary",
+      "statement_sha256": "7f38993df7ca545edd844b95c3c24162c107c4d1e87d81165099b750e0ed71bc",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "gaussian-scalars-and-orthogonal-complex-structures",
+      "role": "secondary",
+      "statement_sha256": "7f38993df7ca545edd844b95c3c24162c107c4d1e87d81165099b750e0ed71bc",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The claim concerns a Gaussian scalar field and compatible orthogonal complex structures. Any necessity of enlarging scalars depends on the required rotations and their denominators.",
+    "reviewed_statement_sha256": "7f38993df7ca545edd844b95c3c24162c107c4d1e87d81165099b750e0ed71bc",
+    "slug": "gaussian-scalars-and-orthogonal-complex-structures",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Complex Field As A Declared Carrier"
+}

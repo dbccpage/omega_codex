@@ -27,6 +27,7 @@ from apps.codex_search.atlas.domain.services import (
     parse_atlas_relocations_tsv,
     parse_subject_taxonomy,
     resolve_evidence_state,
+    resolve_v2_locators_for_target,
     section_witnesses,
     slugify,
     split_markdown_sections,
@@ -117,8 +118,44 @@ class ExportSnapshotUseCase:
         if "dag/taxonomy/dag_subjects.tsv" in blobs and "dag/taxonomy/vocabulary.json" in blobs:
             vocab_raw = json.loads(read_blob("dag/taxonomy/vocabulary.json"))
             subj_tsv = read_blob("dag/taxonomy/dag_subjects.tsv").decode("utf-8", errors="replace")
+            extensions_raw: list[list[dict[str, Any]]] = []
+            for p in sorted(blobs):
+                if p.startswith("dag/taxonomy/vocabulary_extensions/") and p.endswith(".json"):
+                    ext_data = json.loads(read_blob(p))
+                    if isinstance(ext_data, list):
+                        extensions_raw.append(ext_data)
             if isinstance(vocab_raw, list):
-                taxonomy_by_id = parse_subject_taxonomy(subj_tsv, vocab_raw)
+                taxonomy_by_id = parse_subject_taxonomy(subj_tsv, vocab_raw, extensions_raw)
+
+        # Auto-detect DAG v2 sharded store when present while preserving v1 fallback
+        has_dag_v2 = "dag/v2/manifest.json" in blobs
+        v2_nodes_by_id: dict[str, dict[str, Any]] = {}
+        v2_edges_list: list[dict[str, Any]] = []
+        v2_terms_docs_by_id: dict[str, dict[str, Any]] = {}
+        v2_receipts_list: list[dict[str, Any]] = []
+        v2_subject_systems: list[dict[str, Any]] = []
+        if "dag/taxonomy/subject_systems.json" in blobs:
+            sys_raw = json.loads(read_blob("dag/taxonomy/subject_systems.json"))
+            if isinstance(sys_raw, list):
+                v2_subject_systems = [s for s in sys_raw if isinstance(s, dict)]
+        if has_dag_v2:
+            for p in sorted(blobs):
+                if p.startswith("dag/v2/nodes/") and p.endswith(".json"):
+                    node_obj = json.loads(read_blob(p))
+                    if isinstance(node_obj, dict) and node_obj.get("id"):
+                        v2_nodes_by_id[str(node_obj["id"])] = node_obj
+                elif p.startswith("dag/v2/edges/") and p.endswith(".json"):
+                    edge_obj = json.loads(read_blob(p))
+                    if isinstance(edge_obj, dict) and edge_obj.get("edge_id"):
+                        v2_edges_list.append(edge_obj)
+                elif p.startswith("dag/v2/terms_docs/") and p.endswith(".json"):
+                    doc_obj = json.loads(read_blob(p))
+                    if isinstance(doc_obj, dict) and doc_obj.get("doc_id"):
+                        v2_terms_docs_by_id[str(doc_obj["doc_id"])] = doc_obj
+                elif p.startswith("dag/v2/receipts/gates/") and p.endswith(".json"):
+                    rec_obj = json.loads(read_blob(p))
+                    if isinstance(rec_obj, dict) and rec_obj.get("target_id"):
+                        v2_receipts_list.append(rec_obj)
 
         nodes_by_id = {n["id"]: n for n in dag.get("nodes", [])}
         audit_by_id = {n["id"]: n for n in audit.get("nodes", [])}
@@ -544,7 +581,101 @@ class ExportSnapshotUseCase:
                 taxonomy_by_id=taxonomy_by_id,
             )
             for card in cards:
-                streams.write_card(json.dumps(card.to_dict(), ensure_ascii=False, sort_keys=True) + "\n")
+                card_dict = card.to_dict()
+                v2_node = v2_nodes_by_id.get(card.result_id)
+                if v2_node is not None:
+                    card_dict["outgoing_edge_ids"] = list(v2_node.get("outgoing_edge_ids") or ())
+                    card_dict["incoming_edge_ids"] = list(v2_node.get("incoming_edge_ids") or ())
+                    card_dict["gate_status"] = str(v2_node.get("gate_status", "LEGACY_UNATTESTED"))
+                    card_dict["statement_sha256"] = v2_node.get("statement_sha256")
+                    card_dict["revision"] = int(v2_node.get("revision", 1))
+                    card_dict["artifacts"] = list(v2_node.get("artifacts") or ())
+                streams.write_card(json.dumps(card_dict, ensure_ascii=False, sort_keys=True) + "\n")
+
+            if hasattr(streams, "write_v2_record") and (has_dag_v2 or v2_subject_systems):
+                seen_storage_shas: set[str] = set()
+                for sys_row in v2_subject_systems:
+                    streams.write_v2_record(
+                        "subject_systems",
+                        json.dumps(sys_row, ensure_ascii=False, sort_keys=True) + "\n",
+                    )
+                for edge_obj in v2_edges_list:
+                    streams.write_v2_record(
+                        "edge_transitions",
+                        json.dumps({**edge_obj, "snapshot_revision": commit_sha}, ensure_ascii=False, sort_keys=True)
+                        + "\n",
+                    )
+                    for doc_ref in edge_obj.get("edge_terms_docs") or ():
+                        doc_dict = (
+                            doc_ref
+                            if isinstance(doc_ref, dict)
+                            else v2_terms_docs_by_id.get(str(doc_ref))
+                        )
+                        if isinstance(doc_dict, dict):
+                            streams.write_v2_record(
+                                "edge_terms_docs",
+                                json.dumps(
+                                    {
+                                        **doc_dict,
+                                        "edge_id": edge_obj["edge_id"],
+                                        "snapshot_revision": commit_sha,
+                                    },
+                                    ensure_ascii=False,
+                                    sort_keys=True,
+                                )
+                                + "\n",
+                            )
+                            loc_rows, sto_rows = resolve_v2_locators_for_target(
+                                target_kind="edge_terms_doc",
+                                target_id=str(doc_dict.get("doc_id", "")),
+                                raw_locators=list(doc_dict.get("witness_locators") or ()),
+                                tracked_set=tracked_set,
+                                reloc_map=reloc_map,
+                                source_digest=source_digest,
+                                read_blob=read_blob,
+                            )
+                            for lr in loc_rows:
+                                streams.write_v2_record(
+                                    "artifact_locators",
+                                    json.dumps({**lr, "snapshot_revision": commit_sha}, ensure_ascii=False, sort_keys=True)
+                                    + "\n",
+                                )
+                            for sr in sto_rows:
+                                if sr["object_sha256"] not in seen_storage_shas:
+                                    seen_storage_shas.add(sr["object_sha256"])
+                                    streams.write_v2_record(
+                                        "storage_objects",
+                                        json.dumps(sr, ensure_ascii=False, sort_keys=True) + "\n",
+                                    )
+                for nid_v2, node_obj in sorted(v2_nodes_by_id.items()):
+                    loc_rows, sto_rows = resolve_v2_locators_for_target(
+                        target_kind="node",
+                        target_id=nid_v2,
+                        raw_locators=list(node_obj.get("artifacts") or ()),
+                        tracked_set=tracked_set,
+                        reloc_map=reloc_map,
+                        source_digest=source_digest,
+                        read_blob=read_blob,
+                    )
+                    for lr in loc_rows:
+                        streams.write_v2_record(
+                            "artifact_locators",
+                            json.dumps({**lr, "snapshot_revision": commit_sha}, ensure_ascii=False, sort_keys=True)
+                            + "\n",
+                        )
+                    for sr in sto_rows:
+                        if sr["object_sha256"] not in seen_storage_shas:
+                            seen_storage_shas.add(sr["object_sha256"])
+                            streams.write_v2_record(
+                                "storage_objects",
+                                json.dumps(sr, ensure_ascii=False, sort_keys=True) + "\n",
+                            )
+                for rec_obj in v2_receipts_list:
+                    streams.write_v2_record(
+                        "gate_receipts",
+                        json.dumps({**rec_obj, "snapshot_revision": commit_sha}, ensure_ascii=False, sort_keys=True)
+                        + "\n",
+                    )
             for row in manifest_rows:
                 streams.write_manifest_jsonl(json.dumps(row, ensure_ascii=False, sort_keys=True) + "\n")
             streams.write_manifest_tsv_header(
@@ -586,7 +717,8 @@ class ExportSnapshotUseCase:
                 )
 
             digests = streams.finalize_digests()
-            summary = {
+            v2_digests = digests.get("v2_sha256", {})
+            summary: dict[str, Any] = {
                 "embedding_text_format": "semantic_header_v2",
                 "snapshot_revision": commit_sha,
                 "declared_input_scope": (
@@ -609,6 +741,12 @@ class ExportSnapshotUseCase:
                 "chunks_jsonl_sha256": digests["chunks"],
                 "result_cards_jsonl_sha256": digests["cards"],
                 "manifest_jsonl_sha256": digests["manifest"],
+                "dag_schema_version": "2.0.0" if has_dag_v2 else "1.0.0",
+                "v2_edge_count": len(v2_edges_list),
+                "v2_terms_doc_count": len(v2_terms_docs_by_id),
+                "v2_subject_system_count": len(v2_subject_systems),
             }
+            if has_dag_v2 or v2_digests:
+                summary["v2_sha256"] = dict(v2_digests)
             streams.write_summary(summary)
         return Ok(summary)

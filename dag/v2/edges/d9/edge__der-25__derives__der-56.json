@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-25::derives::DER-56",
+  "edge_terms_docs": [],
+  "from_id": "DER-25",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Two-sheet fiber holonomy dichotomy grounds two_step_irreflexivity_uniquely_forces_sheet_flip and disjoint 3-slot stick thresholds.",
+  "note_sha256": "2b1f18d760435943d2dddae4ee1aa8155943d1ef3978fde75882a48dbc2a88d6",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-56"
+}

@@ -1,0 +1,103 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOneCensus.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOneCensus",
+      "receipt_path": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneCensus.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a745886112ab5ce94bade79fbd461edf6f92d4600fbcd93a6994e171051f30f8",
+      "theorems": [
+        "count_absent",
+        "census_decision",
+        "balances_step",
+        "length_six_census"
+      ]
+    },
+    {
+      "bound_sha256": "0fe28b764f5463570db83bd40b1c5a89341c2da07923cf11cf5927f0dc484942",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/src/bin/check_certificate_refusal.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_certificate_refusal"
+    },
+    {
+      "bound_sha256": "c53ac126955489ebdf75cbbb762d3701b1bed3231b5a361c571f74c06252ee18",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_check_certificate_refusal.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_check_certificate_refusal"
+    },
+    {
+      "content_sha256": "01b4578a8d17029fc68032d17d122e6041d852172a3d614d1c1991d81ccd8e84",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "finite-census",
+  "code": "LENGTH-SIX-CANCELLATION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16807",
+  "incoming_edge_ids": [
+    "EDGE::DER-129::extends_to::DER-16807",
+    "EDGE::OWE-01::supplies_terms::DER-16807"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16807::extends_to::OWE-3290"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The two count imbalances decide certificate existence on lists over −2 to 2. Enumerating all five extensions at six steps gives 11,301 certificates and 4,324 refusals. The independent Rust search agrees on all 15,625 words.",
+  "statement_sha256": "335584d23422ff24885f897e81e9730dd23e19b140d3a81065deb9ac20dcf675",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "length-six-cancellation-census",
+      "role": "primary",
+      "statement_sha256": "335584d23422ff24885f897e81e9730dd23e19b140d3a81065deb9ac20dcf675",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "length-six-cancellation-census",
+      "role": "secondary",
+      "statement_sha256": "335584d23422ff24885f897e81e9730dd23e19b140d3a81065deb9ac20dcf675",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The balance criterion and independent exhaustive search agree on 15,625 signed words. Exactly 11,301 have certificates and 4,324 are refused.",
+    "reviewed_statement_sha256": "335584d23422ff24885f897e81e9730dd23e19b140d3a81065deb9ac20dcf675",
+    "slug": "length-six-cancellation-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Exact length-six cancellation census"
+}

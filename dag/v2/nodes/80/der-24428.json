@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/ConstructiveBounds.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.ConstructiveBounds",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/ConstructiveBounds.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "4a3bd77b33c91d5792f5076044efd6fa2042f9e9fd49af0737eb60df532c5d82",
+      "theorems": [
+        "exchange_and_gate"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "00bdd9d49688fbf0c8028a3cea04aef1c7f19386e8b1f7b1ffaeada00d8741e9",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "INTAKE-RESULT-4428",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24428",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24428"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24428::extends_to::OWE-4428"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Exchange-antisymmetric weight on a diagonal locus vanishes over Int (c=-c iff c=0) but not in Z/4Z (c=2); three-clause Bell nature-claim gate (ds_qm073_diagonal_exchange_suppression_and_bell_three_clause_obstruction).",
+  "statement_sha256": "79522f8fb5cceda8a8c56c1f12eea081bc7f18614348d89210d3e8059288a6c2",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "diagonal-exchange-and-two-torsion",
+      "role": "primary",
+      "statement_sha256": "79522f8fb5cceda8a8c56c1f12eea081bc7f18614348d89210d3e8059288a6c2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "diagonal-exchange-and-two-torsion",
+      "role": "secondary",
+      "statement_sha256": "79522f8fb5cceda8a8c56c1f12eea081bc7f18614348d89210d3e8059288a6c2",
+      "system": "PhySH"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The integer diagonal antisymmetry equation implies zero, while the ring modulo four supplies a nonzero two-torsion control. A separate Bell claim gate is bundled.",
+    "reviewed_statement_sha256": "79522f8fb5cceda8a8c56c1f12eea081bc7f18614348d89210d3e8059288a6c2",
+    "slug": "diagonal-exchange-and-two-torsion",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Exchange-antisymmetric weight on a diagonal locus vanishes over Int"
+}

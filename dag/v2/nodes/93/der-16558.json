@@ -1,0 +1,89 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/RecoveredStructures.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.RecoveredStructures",
+      "receipt_path": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "94a369abf190d75c036e24aac1cfe4930188581f4713757806fe33bc6f74fd30",
+      "theorems": [
+        "starStep_from_nf"
+      ]
+    },
+    {
+      "content_sha256": "c7e4ff5af8466d7fad099542fa937f4e50c86c0be593fffbe7ee4e0d5a2b9f0b",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78f6d543b46d54e88b3c49fd6d16de1dd5ea7ca65e4971e436e0c8cf04b5c03f",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/Parallel5043054354/Statements.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "34c9c5ad20a043d4af73d22394eac94ce512048b39d061b86d7be949a39dc970",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ConfluenceFlip.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "RECOVERED-4343",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16558",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16558"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16558::extends_to::OWE-4343"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For any rule list over an alphabet with decidable equality, a reflexive-transitive reduction starting at a normal form has the same source and target.",
+  "statement_sha256": "f5b86809ff1af3470958a726a1f5ba5d98ecdb5015db2afa97512c8f633e1a8c",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "reduction-from-normal-form-is-trivial",
+      "role": "primary",
+      "statement_sha256": "f5b86809ff1af3470958a726a1f5ba5d98ecdb5015db2afa97512c8f633e1a8c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "reduction-from-normal-form-is-trivial",
+      "role": "secondary",
+      "statement_sha256": "f5b86809ff1af3470958a726a1f5ba5d98ecdb5015db2afa97512c8f633e1a8c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A reflexive-transitive reduction starting at a normal form cannot change its target.",
+    "reviewed_statement_sha256": "f5b86809ff1af3470958a726a1f5ba5d98ecdb5015db2afa97512c8f633e1a8c",
+    "slug": "reduction-from-normal-form-is-trivial",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Reduction sequences from a normal form"
+}

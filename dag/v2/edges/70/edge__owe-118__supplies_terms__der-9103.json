@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-118::supplies_terms::DER-9103",
+  "edge_terms_docs": [],
+  "from_id": "OWE-118",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Supplied amplitude carrier; additive inverse and cancellation law are explicit additional arguments.",
+  "note_sha256": "e1113585a0ebeeb8ed21903e615442c4a1c0e8e3d7b21c78526a238802acab8b",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "path_amplitude_carrier"
+  ],
+  "to_id": "DER-9103"
+}

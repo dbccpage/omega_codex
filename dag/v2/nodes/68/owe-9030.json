@@ -1,0 +1,96 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "694cf3e753a89625c55ba305fdcbed7554f93c903e3c1fe1c133bdc4319db886",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_obligation_derivations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_obligation_derivations"
+    },
+    {
+      "content_sha256": "1f420ec33def97bf311f29e04062593b8f3a07eed57b55479db4706a5dc08316",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/forest_repair.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "db2be877508f96eaacff90896044c067dae63f1711416f3d843cb13886a61fa1",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_11030_repair_pieces.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "3e80ff7005d7bd6dc4ed83ebcbb39d74b739ccaa98d756d730f5fe55191b513e",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/repair.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "REPAIR-COST-PIECES-AND-CYCLE-DISJOINTNESS-EVERY-GRAPH",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-9030",
+  "incoming_edge_ids": [
+    "EDGE::DER-11030::extends_to::OWE-9030",
+    "EDGE::OWE-01::supplies_terms::OWE-9030"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N26"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Three statements of the Omega Engine synthesis of 2026-11-16 (document 02, sections 3 and 4) are written by hand there and are carried here only on fixtures. Setting: a finite directed multigraph, an integer edge load, repair by a vertex potential, cost the sum of absolute residuals with unit weights. (a) Counting rule: the least cost is the largest value y.w over the edge labellings y with entries in {-1, 0, 1} that are conserved at every vertex and whose zero edges contain no cycle, and no such labelling can be left out. DER-11030 carries the counts on five graphs and the case of sign lists; Rust agrees on ten graphs and on small loads. (b) Cycle-disjointness criterion: the balanced residual has least cost for every load exactly when every edge lies on at most one cycle. DER-11020 carries one graph on each side. (c) Spanning-forest lemma: some least-cost potential has zero residual on a spanning forest, so an integer load has an integer least-cost potential. Owed: state each in Lean or Rust for every finite graph and register it, or record why it is not needed. Finite checks on 771 simple graphs and 236 multigraphs exist outside this repository. Reconstruction: The proof characterizes each vertex of the circulation polytope, establishes the cactus criterion for the balanced projection, and establishes existence of an integral spanning-forest minimizer. Rust implements the structural criterion and the minimum for arbitrary finite directed multigraphs.",
+  "statement_sha256": "2c3e8b811bf7a70e69a89f5fb0c639a075a8243fa32750ebbb85e90f1117e5a3",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "unit-weight-multigraph-repair-sign-pieces-cactus-criterion-and-integral-minimum",
+      "role": "primary",
+      "statement_sha256": "2c3e8b811bf7a70e69a89f5fb0c639a075a8243fa32750ebbb85e90f1117e5a3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "unit-weight-multigraph-repair-sign-pieces-cactus-criterion-and-integral-minimum",
+      "role": "secondary",
+      "statement_sha256": "2c3e8b811bf7a70e69a89f5fb0c639a075a8243fa32750ebbb85e90f1117e5a3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "unit-weight-multigraph-repair-sign-pieces-cactus-criterion-and-integral-minimum",
+      "role": "secondary",
+      "statement_sha256": "2c3e8b811bf7a70e69a89f5fb0c639a075a8243fa32750ebbb85e90f1117e5a3",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The general written argument uses real compactness and LP duality. The Rust solver enumerates forests and the linked Lean files supply the named finite comparisons.",
+    "reviewed_statement_sha256": "2c3e8b811bf7a70e69a89f5fb0c639a075a8243fa32750ebbb85e90f1117e5a3",
+    "slug": "unit-weight-multigraph-repair-sign-pieces-cactus-criterion-and-integral-minimum",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "On every finite graph: the counting rule for linear pieces, the cycle-disjointness criterion for the balanced residual, and the spanning-forest lemma"
+}

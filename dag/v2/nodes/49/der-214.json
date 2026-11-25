@@ -1,0 +1,261 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/DetectorCarrierCollapse.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.DetectorCarrierCollapse",
+      "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_detector_carrier_collapse_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e49a355d57bfa6d1d5e070bcacf7f207e2949e9d00a91caa79444b89222cf0a9",
+      "theorems": [
+        "occB_iff",
+        "mem_occurs",
+        "pot_cons",
+        "pot_old",
+        "pot_head",
+        "peel_exact",
+        "forest_exact",
+        "peel_needs_no_loop",
+        "digon_not_exact",
+        "peel_needs_fresh_end",
+        "e0Edge_spec",
+        "e0_tree_inv",
+        "e0_tree_exact",
+        "e0_tree_needs_earlier_citations",
+        "in_star_sink_exact",
+        "in_star_needs_sink",
+        "cyc_exact_iff",
+        "cyc_cancel_exact",
+        "cyc_single_not_exact",
+        "gtri_exact_iff",
+        "gtri_exact_iff_kernel",
+        "gtri_cancel_literal_not_exact",
+        "e1_triangle_exact_iff",
+        "e1_defects_zero",
+        "e1_weights_zero",
+        "e1_exact_iff_all_zero",
+        "digon_sum_zero",
+        "single_edge_exact",
+        "zero_sum_neither_necessary_nor_sufficient",
+        "digon_cycle_is_cycle",
+        "digon_pairing",
+        "digon_window_values_sum_zero",
+        "digon_window_not_exact",
+        "iabs_nonneg",
+        "iabs_ge",
+        "iabs_eq_zero",
+        "l1Scaled_append",
+        "l1_zero_of_exact",
+        "l1_chords",
+        "tree_potential_l1",
+        "holSum_zero_iff_each",
+        "not_occurs_nil",
+        "connPeel_peel",
+        "gauge_constant",
+        "holSum_zero_iff",
+        "holSum_iff_needs_connected",
+        "holSum_iff_needs_chord_on_tree",
+        "k4_bases_connected",
+        "k4_holonomy_sums",
+        "k4_star3_not_exact",
+        "k4_unit_not_exact",
+        "k4_phi1_lower",
+        "k4_phi1_attained",
+        "k4_reorder",
+        "k4_phi1_basis_free"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "081de5e7354c4d4f1b12df597c396646a3f7c06bd88f9fe5d8794f4b293be988",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_detector_carrier_collapse_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_detector_carrier_collapse_mutations"
+    },
+    {
+      "bound_sha256": "a421cb6ad1f796d0acdba9182741d585c3ac583e23796c9b0727cfeec5012d90",
+      "crate": "checks_g05",
+      "file": "code/rust/src/checks/checks_g05/tests/test_lggr_cochain_recovery.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_lggr_cochain_recovery"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6e5908373af87fa545b980bfce80ae3213b6cfb7a92347fd185c1ebd3dacbb02",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "dabbcf2278ace19a3e40f13d8ec324b84593a5eac7fe30d74c8c655f63f8a0a2",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/lggr_cochain_recovery/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "31940d7e3733b2a62a966efbd5e4d686e9688c1d68b20e0d3b9aeedfaec04644",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/lggr_cochain_recovery/recovery.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a6799e665b2963dd218d0ad526227e736423a3a21ab5d686b87a339475d95d45",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/lggr_cochain_recovery/source_claims.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f2ec960af0b872302c0aa9b40ec72c7a59682d2e42175532c8b9299fe5ff6c6c",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/lggr_cochain_recovery/source_custody.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "12eda10b871a235bae913068e52657cec6811a60778ac9c21aa6eb91aeed3ccb",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/lggr_cochain_recovery/inputs.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "18b9652804f24e66b5ef02d48b7a5bb8ed0cf6ff31021c41cddf4657ed378994",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N06Wdp/LggrCochainRecovery/CochainRecovery.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9626e1b365979e99974fad2fc3c4f2645b64cbe3fed059a007f9fec235a93917",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N06Wdp/LggrCochainRecovery/RationalCycle.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "3b3ddd2a58405cbfd0bb6dfc831ba4f7ecb0d88984a65cd56b30cbde4b50fabc",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N06Wdp/LggrCochainRecovery/RationalForest.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d9cc68424c1298f401a3e06c09bb997b4fc5f718b849bf65b188b148a1ee8077",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N06Wdp/LggrCochainRecovery/Statements.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1c1bdd61e569c29637a9be9c50ace2b903efdba63e154b18eed699b5302d7a99",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N06Wdp/LggrCochainRecovery/Oracle.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1d436c80fd6f68e376a3dab26678da8e1e54936ab14c5369d6a72b5565def719",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/summary.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "WDP-DETECTOR-CARRIER-COLLAPSE-FOREST-DIGON-HOLONOMY-BASIS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-214",
+  "incoming_edge_ids": [
+    "EDGE::DER-132::extends_to::DER-214",
+    "EDGE::DER-13::extends_to::DER-214",
+    "EDGE::DER-192::extends_to::DER-214",
+    "EDGE::DER-219::derives::DER-214",
+    "EDGE::DER-47::extends_to::DER-214",
+    "EDGE::DER-64::extends_to::DER-214",
+    "EDGE::OWE-01::supplies_terms::DER-214",
+    "EDGE::TFQ-0003::extends_to::DER-214",
+    "EDGE::TFQ-0558::extends_to::DER-214",
+    "EDGE::TFQ-0621::extends_to::DER-214",
+    "EDGE::TFQ-0632::extends_to::DER-214",
+    "EDGE::TFQ-0639::derives::DER-214",
+    "EDGE::TFQ-0692::derives::DER-214"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-214::extends_to::DER-31829",
+    "EDGE::DER-214::motivates_bridge::DER-36397",
+    "EDGE::DER-214::motivates_bridge::OWE-3022",
+    "EDGE::DER-214::motivates_bridge::OWE-3257",
+    "EDGE::DER-214::motivates_bridge::OWE-3664",
+    "EDGE::DER-214::motivates_bridge::OWE-3666",
+    "EDGE::DER-214::motivates_bridge::OWE-4044",
+    "EDGE::DER-214::motivates_bridge::OWE-4239",
+    "EDGE::DER-214::motivates_bridge::OWE-6058",
+    "EDGE::DER-214::motivates_bridge::OWE-6081",
+    "EDGE::DER-214::motivates_bridge::OWE-6082",
+    "EDGE::DER-214::motivates_bridge::OWE-6083",
+    "EDGE::DER-214::motivates_bridge::OWE-6093",
+    "EDGE::DER-214::motivates_bridge::OWE-6397"
+  ],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/DetectorCarrierCollapse.lean (core-only reconstruction of PFP@8050c66900899771766f33e8f5fdd200b7dd9120: pfp/documentation/detector_adequacy/prereg_da_001.md section 3 (detector table D0_E0_tree, D1_E0b_citation_graph, D2_E1_disjoint_triangles), pfp/use_cases/detector_adequacy/detectors.py (extract_e0_tree, extract_e0b_citation_graph, extract_e1_disjoint_triangles), workflows/wf21_structural_prompt_rewriting/pilots/acset_cochain_rewriting/checker.py (check_gradient) with tests/test_acset_cochain_rewriting.py (test_parallel_cancellation_does_not_establish_exactness), pfp/domain/solvers/simplicial_cochain.py (cycle_holonomy_sum, find_fundamental_cycles) and cochain_gradient_hook.py (run_simplicial_retraction_loop); layer structural obstruction with formal distinctions, no detector rate is explained): on a weighted edge list (finite directed multigraph with an integer 1-cochain; Exact means some potential p : Nat -> Int has w = p(tgt) - p(src) on every edge), every weighting of a leaf-peeling order (each edge has distinct ends, one new to the edges after it) is exact by the prefix-sum potential pot (peel_exact, forest_exact); the E0 extractor (one edge per step from its first citation, carrying the evaluated defect) gives an exact cochain for every defect assignment when every first citation (the only one read) points to an earlier step (e0_tree_exact). The cochain equal to d on every in-edge of v and 0 elsewhere is the coboundary of d times delta_v when no edge leaves v (in_star_sink_exact). On the cyclic triangle 0->1->2->0 exactness is a zero weight sum (cyc_exact_iff), so (d,-d,0) is the coboundary of d delta_1 for every d (cyc_cancel_exact) and one nonzero edge is not exact (cyc_single_not_exact); on the GenesisIncidence edge basis (01,02,12) exactness is vanishing on the kernel of GenesisIncidence.d1, i.e. x - y + z = 0 (gtri_exact_iff_kernel, gtri_exact_iff), where the literal (d,-d,0) is not exact for d != 0 (gtri_cancel_literal_not_exact); an E1 triangle (0,0,d) is exact iff d = 0 and a list of them on disjoint vertex labels 3k, 3k+1, 3k+2 iff every defect is zero (e1_triangle_exact_iff, e1_exact_iff_all_zero; only the disjoint labelling is stated). Two parallel edges 0->1 with +1 and -1 have weight sum 0 and are not exact, while one edge with 1 is exact with sum 1 (digon_not_exact, zero_sum_neither_necessary_nor_sufficient); the same digon as a GuardedChainTransport ChainWindow with parallel boundary columns is not exact as an instance of Cochain.nonzero_pairing_not_exact on the cycle (1,-1) with pairing 2 (digon_window_not_exact). For a tree list T and chords C the holonomy sum (sum of |chord weight - tree potential difference|) is the L1 residual of T ++ C at the tree potential, so an upper bound on the minimum residual (tree_potential_l1), and under a connected peeling order with chord ends on the tree it is zero iff T ++ C is exact (gauge_constant, holSum_zero_iff). On K4 (vertices 1 to 4) with the unit cochain on edge 12 the sums are 1 (star at 3), 3 (path 3-1-2-4), 2 (star at 1), 2 (path 1-2-3-4) (k4_holonomy_sums), the cochain k4Unit is not exact (k4_unit_not_exact, from k4_star3_not_exact on the star-at-3 ordering), and the L1 distance to coboundaries over rational potentials q/N (denominators cleared) is 1 on all four orderings of the same six edges (k4_phi1_lower, k4_phi1_attained, k4_reorder, k4_phi1_basis_free). Negative fixtures: a loop of weight 1 (peel_needs_no_loop), the digon (peel_needs_fresh_end), two steps citing each other (e0_tree_needs_earlier_citations), the in-star at a non-sink vertex of the triangle (in_star_needs_sink), a disconnected tree under an exact path cochain with holonomy sum 1 (holSum_iff_needs_connected), a chord to a vertex off the tree (holSum_iff_needs_chord_on_tree). Minimum: k4_phi1_lower, task writing the unit cochain on edge 12 of K4 as a coboundary plus residual, comparison class rational potentials q/N with N > 0, cost measure unweighted L1 norm of the residual scaled by N; the value 1 is attained at the zero potential. Differences from the source: forest collapse is a theorem here, not a design rationale, and the forest is a leaf-peeling order (the converse that every forest has one is not derived); E0 is restated on steps 0..n-1 with first citations to earlier steps; the in-star statement is sink-only and no general reason for citation-graph greens is claimed (the Stage A greens of D1 on M3, H1, H6 come from skipped, drifted and leniently paired relations and are not addressed); exactness means some potential fits, while check_gradient tests one supplied potential; the K4 instance follows the corrected pairing star at 3 against path 3-1-2-4; the self-loop check is on main; edge reversal is not carried, since the multigraph part is narrowed to the digon and the legacy judge refuses a reversed edge on topology grounds (test_orientation_change_is_refused); the forest slice of NaturalSectionHolonomy treats forests as walk data over observer sections without an integer cochain and is cited, not imported. The original module has integer data, and rational data through cleared denominators in the K4 minimum; the linked recovery extends leaf-peeling exactness to rational data. No real-valued version. Admissions: Lean core host, chosen carrier (Nat vertices, Int weights and potentials, edge identity by list position), supplied citation function and Option Int defects, supplied tree/chord split and list order of each K4 basis, DecidableEq on Nat, Int and WEdge for fixtures. OPEN/OWED: every forest has a peeling order; the weighted L1 distance and its dual certificate on general carriers; a proof-level account of any Stage A rate. LGGR C18 recovery in lean4/DerivationSources/N06Wdp/LggrCochainRecovery/RationalForest.lean lifts forest_exact to arbitrary rational edge values on a supplied leaf-peeling order using DER-219 finite_common_scale. The executable peelB predicate has a checked equivalence to the existing Peel premise; native Lean verifies edge permutations and exact potentials in all 603 rational cases over all 38 forests on four labelled vertices and their orientations. All three conjuncts of the original two-edge chain theorem reuse the unchanged LggrVIII.open_chain_exactness proof, with the original tree checked in Rust. The independent graph-acyclicity-to-peeling-order existence bridge remains OPEN. This rational extension excludes a general graph predicate equivalence, runtime solver correctness and LGGR retirement.",
+  "statement_sha256": "405cdd70c6f14e07f3231554d322bff813a4615093a41092051d06e4c22bcac1",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "peelable-forest-cochains-are-exact-and-cycle-tests-can-miss",
+      "role": "primary",
+      "statement_sha256": "405cdd70c6f14e07f3231554d322bff813a4615093a41092051d06e4c22bcac1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C05",
+      "key": "graph-trees",
+      "label": "Trees",
+      "review_slug": "peelable-forest-cochains-are-exact-and-cycle-tests-can-miss",
+      "role": "secondary",
+      "statement_sha256": "405cdd70c6f14e07f3231554d322bff813a4615093a41092051d06e4c22bcac1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "peelable-forest-cochains-are-exact-and-cycle-tests-can-miss",
+      "role": "secondary",
+      "statement_sha256": "405cdd70c6f14e07f3231554d322bff813a4615093a41092051d06e4c22bcac1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The peeling order constructs a potential when each new edge has the stated fresh-end terms. Loop, parallel-edge and overlapping-cycle controls delimit the test.",
+    "reviewed_statement_sha256": "405cdd70c6f14e07f3231554d322bff813a4615093a41092051d06e4c22bcac1",
+    "slug": "peelable-forest-cochains-are-exact-and-cycle-tests-can-miss",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Detector Carrier Collapse: Peeling-Order (Forest) Cochains Are Exact, Sink In-Stars Are Coboundaries, Triangle and Digon Countermodels, and Basis-Dependent Holonomy Sums on K4"
+}

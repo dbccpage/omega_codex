@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/FiniteAuthorityObligations.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.FiniteAuthorityObligations",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one/FiniteAuthorityObligations.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "00062d2bd94b741046eaf7985edcaa4f4c82fe47dd7d220d6a984891a92bfa0e",
+      "theorems": [
+        "cochain_bridge_obstruction_not_auth_s"
+      ]
+    },
+    {
+      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "cfa5690056db7af1d5a08d3312088eb297bb8a2ee2a9c43deb9f3fc717891d40",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N027TheAuthorityFirewallAMachineCheckedSeparationOfEvidenceFromAuthorityInFiniteSystems/Lean4/ResidualNonCreation.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-4667",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24667",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24667"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24667::extends_to::OWE-4667"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A supplied cochain obstruction mapped to its diagnostic terminal cannot satisfy scoped authority.",
+  "statement_sha256": "d8846702caf9c68347981247d1896710c58429fedb4e351f9f993047bce73b19",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "cochain-diagnostic-cannot-satisfy-scoped-authority",
+      "role": "primary",
+      "statement_sha256": "d8846702caf9c68347981247d1896710c58429fedb4e351f9f993047bce73b19",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "cochain-diagnostic-cannot-satisfy-scoped-authority",
+      "role": "secondary",
+      "statement_sha256": "d8846702caf9c68347981247d1896710c58429fedb4e351f9f993047bce73b19",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Mapping a supplied cochain obstruction to the diagnostic branch excludes the scoped-authority judgment on that terminal.",
+    "reviewed_statement_sha256": "d8846702caf9c68347981247d1896710c58429fedb4e351f9f993047bce73b19",
+    "slug": "cochain-diagnostic-cannot-satisfy-scoped-authority",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Cochain bridge obstruction is not scoped authority"
+}

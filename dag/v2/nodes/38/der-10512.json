@@ -1,0 +1,97 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Paper001Contextual.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Paper001Contextual",
+      "receipt_path": "dag/derivations/cw_migration/evidence/paper001_contextual_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "2365fc4bbca2bcd02dc24058966cddf12bf386b1c9798b7b00f9aa36856dd5b0",
+      "theorems": [
+        "self_proposer_refused",
+        "self_evaluator_refused",
+        "prose_refused",
+        "missing_root_refused",
+        "delegated_nats_pass",
+        "root_equals_proposer_refused",
+        "pass_leaves_action_unmarked",
+        "chain_refuses_false"
+      ]
+    },
+    {
+      "bound_sha256": "02170f3d7b4d5085553b10460a6e120b3c9837776676b743fb102128d5f9a17f",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_paper001.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_paper001"
+    },
+    {
+      "content_sha256": "ec1d3e314c41eadb1658f7e774d611ea3fc562fcfc6d673e6202802579d9dbfb",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10509_paper001_contextual.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "CW-M02-ROLE-GATE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10512",
+  "incoming_edge_ids": [
+    "EDGE::DER-09::extends_to::DER-10512",
+    "EDGE::OWE-01::supplies_terms::DER-10512"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N22"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The gate on Nat role identifiers accepts proposer 1, evaluator 2, authorizer 3, prose false, and root 4 against the root list [4]. It refuses a proposer equal to the authorizer, an evaluator equal to the authorizer, a prose flag, a missing root, and a root equal to the proposer. Acceptance of that packet leaves the mark (1 == 0) false, so a passed identifier gate does not mark an action. A Bool chain is false when any step is false. This is an identifier gate on Nat tokens, not a claim about persons.",
+  "statement_sha256": "f3d28fdd9a053f63deac5f75004de7649b74f9ace9affcb5e469317ccf02b316",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "finite-role-token-and-root-packet-gates",
+      "role": "primary",
+      "statement_sha256": "f3d28fdd9a053f63deac5f75004de7649b74f9ace9affcb5e469317ccf02b316",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "finite-role-token-and-root-packet-gates",
+      "role": "secondary",
+      "statement_sha256": "f3d28fdd9a053f63deac5f75004de7649b74f9ace9affcb5e469317ccf02b316",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The identifier and root-list conditions classify the supplied packets. A fixture passes the gate while its action mark remains false.",
+    "reviewed_statement_sha256": "f3d28fdd9a053f63deac5f75004de7649b74f9ace9affcb5e469317ccf02b316",
+    "slug": "finite-role-token-and-root-packet-gates",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A Nat three-role gate refuses a self-role, prose, or a missing root"
+}

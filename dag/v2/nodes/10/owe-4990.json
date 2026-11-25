@@ -1,0 +1,52 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4990",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4990",
+  "incoming_edge_ids": [
+    "EDGE::DER-9102::motivates_bridge::OWE-4990",
+    "EDGE::OWE-3000::supplies_terms::OWE-4990"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Disjoint slots commute with reindexing: (A o_0 B) o_2 C = (A o_1 C) o_0 B; countermodel: (A o_1 B) o_0 C differs from A o_1 (B o_0 C). Legacy source: operads/skill_operad/tests/test_operad_laws_on_values.py:test_nested_slot_reindexing_and_disjoint_interchange_on_values. Listed in the legacy claim map legacy_2026-11-10/PFP-08.map.json as PFP-08/planar-parallel-interchange; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "3d55eb708ee7210304e516a44ff7cf89ba7ab98483b9a0e77859cd0be405259d",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18M60",
+      "key": "operads",
+      "label": "Operads (general)",
+      "review_slug": "planar-disjoint-interchange-and-misnested-slot-countermodel",
+      "role": "primary",
+      "statement_sha256": "3d55eb708ee7210304e516a44ff7cf89ba7ab98483b9a0e77859cd0be405259d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The correct disjoint insertions agree after reindexing. The second example compares a disjoint insertion and a nested one with different results.",
+    "reviewed_statement_sha256": "3d55eb708ee7210304e516a44ff7cf89ba7ab98483b9a0e77859cd0be405259d",
+    "slug": "planar-disjoint-interchange-and-misnested-slot-countermodel",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Disjoint slots commute with reindexing: (A o_0 B) o_2 C = (A o_1 C) o_0 B; countermodel: (A o_1 B) o_0 C …"
+}

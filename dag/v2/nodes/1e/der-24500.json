@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/HigherCategories.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.HigherCategories",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/HigherCategories.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "03610f95c1947683ec574897c8e5acf845cbbe17a72f85a3a1d2564c1ebe58f1",
+      "theorems": [
+        "comp_weak_equiv_laws"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b011e1b9e7a41018c86b16b5e91a1f31bd4482fb72d3971331784db3606610ef",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/ModelCategory.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "projection-of-terms",
+  "code": "INTAKE-RESULT-4500",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24500",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24500"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24500::extends_to::OWE-4500"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "comp_weak_equiv, left_cancel_weak_equiv, right_cancel_weak_equiv: theorem only re-exports a structure field (assumed axiom), not a proof (2-out-of-3).",
+  "statement_sha256": "feabe546dc8366640d4e57e4ee72bdae1cb690d3ee2805ad785a28bf594345e6",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18N",
+      "key": "higher-categories",
+      "label": "Higher categories and homotopical algebra",
+      "review_slug": "weak-equivalence-closure-fields",
+      "role": "primary",
+      "statement_sha256": "feabe546dc8366640d4e57e4ee72bdae1cb690d3ee2805ad785a28bf594345e6",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The three weak-equivalence laws expose fields of the supplied structure.",
+    "reviewed_statement_sha256": "feabe546dc8366640d4e57e4ee72bdae1cb690d3ee2805ad785a28bf594345e6",
+    "slug": "weak-equivalence-closure-fields",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "comp_weak_equiv, left_cancel_weak_equiv, right_cancel_weak_equiv: theorem only re-exports a structure field"
+}

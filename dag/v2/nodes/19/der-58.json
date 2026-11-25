@@ -1,0 +1,165 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/FoundationalBridges.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.FoundationalBridges",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_foundational_bridges_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "db73a2d6fb9df748ac73d6c21fe4c8aa85a92a35047f4b05ed3408ca8eed831c",
+      "theorems": [
+        "inscription_distinct_marks_apart",
+        "markA_neq_markB_bool",
+        "binary_triangle_coboundary_zero",
+        "product_state_space_bound",
+        "finite_history_prefix_step",
+        "multiplicity_disjoint_additive",
+        "multiplicity_bounded",
+        "evaluation_outside_profile_iff",
+        "mathematical_receipt_zero_authority",
+        "no_self_authorization",
+        "triangle_parity_equal_ab",
+        "triangle_parity_equal_bc",
+        "triangle_parity_equal_ac",
+        "triangle_parity_pairwise_distinct",
+        "l1_attainment_at_zero",
+        "zero_curvature_of_nilpotent",
+        "frustrated_spin_cycle_no_joint_assignment",
+        "deterministic_unique_successor"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_admission_replay"
+    },
+    {
+      "bound_sha256": "6103907743991083ecb9edcd31383ea7e1bb8e3fc978d86e3e3e807f03d877bd",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/test_wdp_layer6_suites.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_wdp_layer6_suites"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "33db2ed77c99b0d9eb35f3c9417d2e1b63544b57577628ece041b2ae806752cf",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_58_wdp_foundational_bridges_and_substrate_certificates.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "WDP-FOUNDATIONAL-BRIDGES-AND-SUBSTRATE-CERTIFICATES",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S5_additive_cost_target",
+    "M1_carrier_multiplicity"
+  ],
+  "id": "DER-58",
+  "incoming_edge_ids": [
+    "EDGE::DER-27::derives::DER-58",
+    "EDGE::DER-56::derives::DER-58",
+    "EDGE::OWE-01::supplies_terms::DER-58",
+    "EDGE::OWE-03::supplies_terms::DER-58",
+    "EDGE::OWE-04::supplies_terms::DER-58"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-58::derives::DER-67",
+    "EDGE::DER-58::motivates_bridge::OWE-05",
+    "EDGE::DER-58::motivates_bridge::OWE-06",
+    "EDGE::DER-58::motivates_bridge::OWE-09",
+    "EDGE::DER-58::motivates_bridge::OWE-10",
+    "EDGE::DER-58::motivates_bridge::OWE-3349",
+    "EDGE::DER-58::motivates_bridge::OWE-3350",
+    "EDGE::DER-58::motivates_bridge::OWE-4472",
+    "EDGE::DER-58::motivates_bridge::OWE-6161"
+  ],
+  "research_map_refs": [
+    "N01",
+    "N10",
+    "N23",
+    "OQ-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.FoundationalBridges (18 theorems, zero sorry, zero Classical.choice): formalizes substrate admission boundary certificates for OWE-01 through OWE-06 and OWE-09 through OWE-10, showing that single-element carriers support zero non-trivial distinctions, monotone bounded refinement chains terminate within N steps, and transitive automorphism actions force uniform L1 cochain edge weights.",
+  "statement_sha256": "0b7e8afe15c8ebea033018ffcd0d95f156f074a0a663694eab97bdc244495244",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "foundational-bridge-certificates",
+      "role": "primary",
+      "statement_sha256": "0b7e8afe15c8ebea033018ffcd0d95f156f074a0a663694eab97bdc244495244",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "foundational-bridge-certificates",
+      "role": "secondary",
+      "statement_sha256": "0b7e8afe15c8ebea033018ffcd0d95f156f074a0a663694eab97bdc244495244",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "foundational-bridge-certificates",
+      "role": "secondary",
+      "statement_sha256": "0b7e8afe15c8ebea033018ffcd0d95f156f074a0a663694eab97bdc244495244",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "foundational-bridge-certificates",
+      "role": "secondary",
+      "statement_sha256": "0b7e8afe15c8ebea033018ffcd0d95f156f074a0a663694eab97bdc244495244",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The registration groups boundary certificates, refinement height and cochain weight claims. The registered Lean inventory covers inscription, parity, transducer, multiplicity and authority laws, without a general refinement-height or orbit-weight declaration. The named Rust refinement test is a single countdown fixture.",
+    "reviewed_statement_sha256": "0b7e8afe15c8ebea033018ffcd0d95f156f074a0a663694eab97bdc244495244",
+    "slug": "foundational-bridge-certificates",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Formal Substrate Admission Certificates, Strict Refinement Height Bounds, and Endogenous Orbit-Weight Forcing"
+}

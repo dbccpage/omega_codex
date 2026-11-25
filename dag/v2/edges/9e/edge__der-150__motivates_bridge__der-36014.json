@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-150::motivates_bridge::DER-36014",
+  "edge_terms_docs": [],
+  "from_id": "DER-150",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The recovered source for OWE-6014 cites DER-150.",
+  "note_sha256": "526ae27a395a816c467a22ed0211a3ca6b04ff2776c9f8f4f77a0b3ec0f3ba8d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-36014"
+}

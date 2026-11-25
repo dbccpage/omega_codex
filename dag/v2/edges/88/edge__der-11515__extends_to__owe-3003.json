@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-11515::extends_to::OWE-3003",
+  "edge_terms_docs": [],
+  "from_id": "DER-11515",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Supplies native Gram and orthogonality identities and supplies the corrected basis theorem under q-invertibility. The GF(9)/Z[omega] counterexample refutes the broader spanning claim.",
+  "note_sha256": "70e52a45e72cbda0dabac2eac7a19489e802df7d234ec30ef82b03747c40a453",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-3003"
+}

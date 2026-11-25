@@ -5,6 +5,7 @@ import remarkGfm from "remark-gfm";
 import { Loader2, MessageSquare, Send, Sparkles, X } from "lucide-react";
 import type { ChatCitation, ChatProviderInfo } from "../../domain/models";
 import { useReader } from "../context/ReaderContext";
+import { ContextPacketViewer } from "./ContextPacketViewer";
 
 interface UiMessage {
   readonly id: string;
@@ -26,6 +27,7 @@ export function ChatPanel() {
   const [messages, setMessages] = useState<UiMessage[]>([]);
   const [input, setInput] = useState("");
   const [isSending, setIsSending] = useState(false);
+  const [showPacketBuilder, setShowPacketBuilder] = useState(false);
   const textareaRef = useRef<HTMLTextAreaElement | null>(null);
   const bottomRef = useRef<HTMLDivElement | null>(null);
 
@@ -185,7 +187,20 @@ export function ChatPanel() {
             </option>
           ))}
         </select>
+        <button
+          type="button"
+          onClick={() => setShowPacketBuilder((v) => !v)}
+          className="codex-btn-ghost px-2 py-1 text-[11px]"
+        >
+          {showPacketBuilder ? "Hide Packet" : "Packet"}
+        </button>
       </div>
+
+      {showPacketBuilder && (
+        <div className="border-b p-3" style={{ borderColor: "var(--border)" }}>
+          <ContextPacketViewer defaultQuestion={activeClaimId ?? "DER-52"} />
+        </div>
+      )}
 
       {/* Messages area */}
       <div className="flex-1 space-y-4 overflow-y-auto p-4">

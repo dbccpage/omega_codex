@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b94f95b02e218e1bd2a7d25a81b2b1189eb4cf16ab5043ff905170da9c6095a8",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_12.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3477",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3477",
+  "incoming_edge_ids": [
+    "EDGE::DER-260::motivates_bridge::OWE-3477",
+    "EDGE::OWE-3000::supplies_terms::OWE-3477"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Shor nine-qubit code: distance 3 computed by search; all 27 single-qubit Pauli errors recovered by the block decoder (correction*error commutes with generators and logicals); dropping the two X checks gives [[9,3,1]]. Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_12.md (sha256 b94f95b02e21), shor.rs row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "438f900d9acd8e874331ba8cf02a82410066dc363701d5bdd4d0127e93338a15",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "94B",
+      "key": "codes",
+      "label": "Theory of error-correcting codes and error-detecting codes",
+      "review_slug": "shor-nine-qubit-distance-and-pauli-recovery",
+      "role": "primary",
+      "statement_sha256": "438f900d9acd8e874331ba8cf02a82410066dc363701d5bdd4d0127e93338a15",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "shor-nine-qubit-distance-and-pauli-recovery",
+      "role": "secondary",
+      "statement_sha256": "438f900d9acd8e874331ba8cf02a82410066dc363701d5bdd4d0127e93338a15",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The source computes distance from the generators and checks recovery on the 27 single-qubit Pauli words modulo phase. Dropping two X checks gives the stated smaller-distance code.",
+    "reviewed_statement_sha256": "438f900d9acd8e874331ba8cf02a82410066dc363701d5bdd4d0127e93338a15",
+    "slug": "shor-nine-qubit-distance-and-pauli-recovery",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Shor nine-qubit code: distance 3 computed by search; all 27 single-qubit Pauli errors recovered by the …"
+}

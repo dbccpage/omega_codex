@@ -1,0 +1,96 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Paper000Relational.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Paper000Relational",
+      "receipt_path": "dag/derivations/cw_migration/evidence/paper000_relational_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "401a1c37de8050f853314a048fbfe20722ecbd15ef72ea60135332523ebff8f2",
+      "theorems": [
+        "spending_prefix_invariant",
+        "unit_spending",
+        "refinement_prefix_bound",
+        "lift_prefix_bound",
+        "interleaved_lift_event_bound"
+      ]
+    },
+    {
+      "bound_sha256": "479502ef51b500e74ce6169707a73bd4bf3fb3a94c9417414d3e83d05d44e07c",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_paper000.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_paper000"
+    },
+    {
+      "content_sha256": "6bf1fb8e631d6bde0e7ab6e93f1e0b334e616c0e429c8d4e1c73ff0da0aed288",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10500_paper000_relational.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "CW-M01-PREFIX-SPENDING",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10500",
+  "incoming_edge_ids": [
+    "EDGE::DER-154::extends_to::DER-10500",
+    "EDGE::OWE-01::supplies_terms::DER-10500"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [
+    "EDGE::DER-10500::extends_to::OWE-3624"
+  ],
+  "research_map_refs": [
+    "N22"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For a supplied Nat budget and a supplied step cost, if each step below a bound L drops the budget by at least that cost, then spent cost plus the remaining budget at every k at most L stays at most the budget at 0. Unit costs spend exactly k. A strict refinement count and a strict budget drop obey the same prefix bound, and Bool lift events inside the prefix are counted by the same inequality. The statement is about supplied Nat functions in CognitiveWarfare.Paper000Relational.",
+  "statement_sha256": "b2d257964b5d44d644f9d6e7c5dc75425be83e37756de676b36a82f1d1dfc072",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "finite-prefix-budget-and-charged-lift-count",
+      "role": "primary",
+      "statement_sha256": "b2d257964b5d44d644f9d6e7c5dc75425be83e37756de676b36a82f1d1dfc072",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "finite-prefix-budget-and-charged-lift-count",
+      "role": "secondary",
+      "statement_sha256": "b2d257964b5d44d644f9d6e7c5dc75425be83e37756de676b36a82f1d1dfc072",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Each declared cost is at most its local budget drop. Summing over any prefix bounds spent cost plus the remaining budget, including unit costs and counted lift events.",
+    "reviewed_statement_sha256": "b2d257964b5d44d644f9d6e7c5dc75425be83e37756de676b36a82f1d1dfc072",
+    "slug": "finite-prefix-budget-and-charged-lift-count",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Finite prefix spending for a supplied Nat budget"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-19::derives::DER-28",
+  "edge_terms_docs": [],
+  "from_id": "DER-19",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Single-step FullWDPWorld commutation and 4 guard regressions lift to multi-step trace replay commutation and exact embedHWorld addView guard iff",
+  "note_sha256": "66fd7c3b8690f26b67f78c46de1ba78bc816df4f19a6f41e692837c6da9812d7",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-28"
+}

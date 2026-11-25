@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/TowerReadouts.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.TowerReadouts",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/TowerReadouts.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "8ec504251fff0841e3938820f8afbdac4ac0c4d62a455b44d62fbf5cdeb90212",
+      "theorems": [
+        "evidence_only_zeta_family_no_authority_laws"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ee783fc1678d45ef5314575e039d95147721af5704586ffa6487c0b77a6c0bf1",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/TowerZeta.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "INTAKE-RESULT-4397",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24397",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24397"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24397::extends_to::OWE-4397"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Every delta has an evidence-only zeta family with authorityEffect none; bridges inherit first-coordinate, injectivity and delta-2 characterizations (tower_family_bridge_*, positive_tower_family_bridge_*).",
+  "statement_sha256": "df8686a2c72419793287425f732644125a67987a6dbc2a923c8660ef01fa9c84",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "arithmetic-tower-evidence-family",
+      "role": "primary",
+      "statement_sha256": "df8686a2c72419793287425f732644125a67987a6dbc2a923c8660ef01fa9c84",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "arithmetic-tower-evidence-family",
+      "role": "secondary",
+      "statement_sha256": "df8686a2c72419793287425f732644125a67987a6dbc2a923c8660ef01fa9c84",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The family packages arithmetic-coordinate facts about a declared increment with its evidence-only authority field.",
+    "reviewed_statement_sha256": "df8686a2c72419793287425f732644125a67987a6dbc2a923c8660ef01fa9c84",
+    "slug": "arithmetic-tower-evidence-family",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Every delta has an evidence-only zeta family with authorityEffect none; bridges inherit first-coordinate, injectivity and delta-2 characterizations"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-10525::extends_to::DER-10606",
+  "edge_terms_docs": [],
+  "from_id": "DER-10525",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Tests a source-checking verdict control beside the earlier split-fibre and warrant fixtures.",
+  "note_sha256": "8106547e73591270d94729af6fecdb09276e044c9237994363fb9657daea9d27",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10606"
+}

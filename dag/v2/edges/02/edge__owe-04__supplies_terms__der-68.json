@@ -1,0 +1,16 @@
+{
+  "edge_id": "EDGE::OWE-04::supplies_terms::DER-68",
+  "edge_terms_docs": [],
+  "from_id": "OWE-04",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "DER-68 requires host/mechanism admissions supplied by OWE-04.",
+  "note_sha256": "5b5e63fc75d99a23b382c2d37f6e1862791dd04cec68be4c2e3c564bc1b753e4",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "M2_indexed_context_family",
+    "M3_step_history_dynamics"
+  ],
+  "to_id": "DER-68"
+}

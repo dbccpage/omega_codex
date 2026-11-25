@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9102::derives::DER-9131",
+  "edge_terms_docs": [],
+  "from_id": "DER-9102",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "The supplied-carrier evaluator residual identity explains the synthetic broken-G3 and cancellation views.",
+  "note_sha256": "dbb3b9dd1e7b803b9dd63403b217842f910efcf1fef029bc0849d0cfa12b93e0",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9131"
+}

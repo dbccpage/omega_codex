@@ -1,0 +1,111 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/ReportFibers.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.ReportFibers",
+      "receipt_path": "dag/derivations/cw_migration/evidence/report_fibers_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "71a44cb9b80aa2f82a0021b952442e18b28773da148454eeb8659ebc99daf369",
+      "theorems": [
+        "longest_ranks",
+        "pair_and_cycle",
+        "trace_collision",
+        "serial_deadline",
+        "hold_cases",
+        "mixed_band",
+        "mixed_examples",
+        "admission_bound",
+        "admission_split",
+        "grounded_order",
+        "repeat_step"
+      ]
+    },
+    {
+      "bound_sha256": "3ddc24b6a7362f90a3934cc077d8944fa27d98afb619c7b256e9c68192a32720",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_report_fibers.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_report_fibers"
+    },
+    {
+      "content_sha256": "6ed714520f71779c3e6b4270b3b78d02c0356ade53382ac5aa09e08025cfec44",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10559_report_fibers.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "CW-M15-RANK",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10562",
+  "incoming_edge_ids": [
+    "EDGE::DER-153::extends_to::DER-10562",
+    "EDGE::OWE-01::supplies_terms::DER-10562"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [
+    "EDGE::DER-10562::extends_to::DER-10597"
+  ],
+  "research_map_refs": [
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On the six states, the longest-path ranks are 0, 0, 1, 2, 3, 0. The pairs 0 to 1, 1 to 2, and 2 to 0 are present, and the opposite edges are absent. Trace 0, 1, 0 collides at the first and third positions, and position 100 is absent. For each count from 1 through 8 and each hold from 0 through 6, one fewer than count windows stay open and the next window refuses. The band size is 8 * 7 = 56. The window 2, 1, 2 with hold 2 refuses at the first attempt, with an increase and without stability. The windows 1 and then 2, 2 stay open. An empty window is invalid. Hold 0 on 1, 1 is invalid. Report 3 is unknown. Mixed steps with one budget and two free admissions stay open, the same steps with one free admission stop for a budget reason, a zero budget stops at the first step, and a large budget stays open. Across counts, budgets, and free counts below 6, the capped prefix stays open and the next step stops at the cap. The band size is 216. Across counts 1 through 8 and initial budgets 0 through 8, the charged prefix stays open and the next charged step is a joint refusal. The band size is 8 * 9 = 72. A charged step from budget 0 stops for a budget reason. Report 2 lies outside a local order of size 2. The grounded rows on reports 0, 1, 0 are irreflexive, the two rows for report 0 agree, and the relation is transitive on 0, 1, 2. Report 1 ranks above 0, and report 0 does not rank above 1. These are finite identities in CognitiveWarfare.ReportFibers. Report-only acceptance stays at DER-153.",
+  "statement_sha256": "f139a4a308e34a00fec10a47382b629c4ae0a69cfb5a12a9eff05c74f47ebf9e",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "finite-trace-ranks-hold-windows-and-mixed-budget-controls",
+      "role": "primary",
+      "statement_sha256": "f139a4a308e34a00fec10a47382b629c4ae0a69cfb5a12a9eff05c74f47ebf9e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "finite-trace-ranks-hold-windows-and-mixed-budget-controls",
+      "role": "secondary",
+      "statement_sha256": "f139a4a308e34a00fec10a47382b629c4ae0a69cfb5a12a9eff05c74f47ebf9e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "finite-trace-ranks-hold-windows-and-mixed-budget-controls",
+      "role": "secondary",
+      "statement_sha256": "f139a4a308e34a00fec10a47382b629c4ae0a69cfb5a12a9eff05c74f47ebf9e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The ranking and cycle fixtures compare report traces. The declared serial and mixed bands test the cap and budget stop conditions.",
+    "reviewed_statement_sha256": "f139a4a308e34a00fec10a47382b629c4ae0a69cfb5a12a9eff05c74f47ebf9e",
+    "slug": "finite-trace-ranks-hold-windows-and-mixed-budget-controls",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Ranking, hold sync, and grounded order"
+}

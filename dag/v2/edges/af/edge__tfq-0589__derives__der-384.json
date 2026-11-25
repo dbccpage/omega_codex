@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0589::derives::DER-384",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0589",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Reuses the observer packet and its memory law for retaining and retrieving local clock readouts.",
+  "note_sha256": "6a402a9d5e5ce9a6c414f9eb3146622dc5f939c51f4274237fdf70f44ce47a25",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-384"
+}

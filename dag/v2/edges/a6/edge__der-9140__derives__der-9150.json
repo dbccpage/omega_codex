@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9140::derives::DER-9150",
+  "edge_terms_docs": [],
+  "from_id": "DER-9140",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Transports tagged links to the incidence completion criterion.",
+  "note_sha256": "9fcc0e75090851940b6a9932611cc88633377e5c314412d615914d8c8a6b1e17",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9150"
+}

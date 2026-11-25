@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-03::supplies_terms::DER-80",
+  "edge_terms_docs": [],
+  "from_id": "OWE-03",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "ReadoutPlurality Slice S5 requires the additive integer cost target (S5).",
+  "note_sha256": "33686fbac0e1235988e98ae92b55838e1b164b1b66f3f9a0fe3138a5ab566665",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S5_additive_cost_target"
+  ],
+  "to_id": "DER-80"
+}

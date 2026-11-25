@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/FiniteGaugeIdentities.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.FiniteGaugeIdentities",
+      "receipt_path": "dag/derivations/integration/next_50_easy/evidence/FiniteGaugeIdentities.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "08432211c4a0f515944c30c105538f3cecbf4b0a0664d8a5514261cf428bb621",
+      "theorems": [
+        "gs003_coordinate_l1_weighted_sum_and_orbit_collapse"
+      ]
+    },
+    {
+      "content_sha256": "fa3683a9ab2dc09108495c27b95c2676787e9beabdac596f6f4b0ab95d3f7dd0",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_50_easy/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "QUEUE-PROOF-3349",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16440",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16440"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16440::extends_to::OWE-3349"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On three natural-number coordinates, additivity and single-axis homogeneity give a weighted ℓ¹ sum. Equal unit-edge weights reduce it to a constant times the coordinate sum.",
+  "statement_sha256": "632b5dfd23ba146e33e6324d8cfcbf6434c8b1e77a911bdb4022c92b1d6eef92",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "46",
+      "key": "functional-analysis",
+      "label": "Functional analysis",
+      "review_slug": "coordinatewise-weighted-l1-gauge",
+      "role": "primary",
+      "statement_sha256": "632b5dfd23ba146e33e6324d8cfcbf6434c8b1e77a911bdb4022c92b1d6eef92",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "coordinatewise-weighted-l1-gauge",
+      "role": "secondary",
+      "statement_sha256": "632b5dfd23ba146e33e6324d8cfcbf6434c8b1e77a911bdb4022c92b1d6eef92",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Additivity and single-axis homogeneity on the three coordinates give the declared weighted sum.",
+    "reviewed_statement_sha256": "632b5dfd23ba146e33e6324d8cfcbf6434c8b1e77a911bdb4022c92b1d6eef92",
+    "slug": "coordinatewise-weighted-l1-gauge",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Coordinatewise gauge additivity gives weighted ℓ¹"
+}

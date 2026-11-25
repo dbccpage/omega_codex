@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "ed810db3979653c6a12de6cef1bd0cbac666207d367a5306876523e60dabe9cb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/tfqm_pfprust_2026-11-11/WAVE_T2A_REPORT.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "64e778a498f62ba50de80c040a918b34802747fa933d9c6b0c80a1293f9bb6b7",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_source_readouts/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4947",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4947",
+  "incoming_edge_ids": [
+    "EDGE::DER-17117::extends_to::OWE-4947",
+    "EDGE::DER-257::motivates_bridge::OWE-4947",
+    "EDGE::OWE-3000::supplies_terms::OWE-4947"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-17117. Recovered claim (low value): Amplitude damping: gamma = 9/25 is the survival amplitude squared; decay probability is 16/25. Read in dag/derivations/integration/tfqm_pfprust_2026-11-11/WAVE_T2A_REPORT.md (sha256 ed810db39796), section 4 item 8. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "a68f582b652d040162271c1463bea8f64946d1ec0139b32c5900378df61d9846",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81P47",
+      "key": "quantum-channels",
+      "label": "Quantum channels, fidelity",
+      "review_slug": "amplitude-damping-survival-and-decay-probabilities",
+      "role": "primary",
+      "statement_sha256": "a68f582b652d040162271c1463bea8f64946d1ec0139b32c5900378df61d9846",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "amplitude-damping-survival-and-decay-probabilities",
+      "role": "secondary",
+      "statement_sha256": "a68f582b652d040162271c1463bea8f64946d1ec0139b32c5900378df61d9846",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "amplitude-damping-survival-and-decay-probabilities",
+      "role": "secondary",
+      "statement_sha256": "a68f582b652d040162271c1463bea8f64946d1ec0139b32c5900378df61d9846",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The discharge computes excited and ground output amplitudes three fifths and four fifths in separate Kraus branches from the excited input. Their squared norms determine survival and decay.",
+    "reviewed_statement_sha256": "a68f582b652d040162271c1463bea8f64946d1ec0139b32c5900378df61d9846",
+    "slug": "amplitude-damping-survival-and-decay-probabilities",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Amplitude damping: gamma = 9/25 is the survival amplitude squared; decay probability is 16/25."
+}

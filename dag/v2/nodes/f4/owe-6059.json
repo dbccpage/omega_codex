@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6059",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6059",
+  "incoming_edge_ids": [
+    "EDGE::DER-155::motivates_bridge::OWE-6059",
+    "EDGE::OWE-3000::supplies_terms::OWE-6059"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Demo 2 TFI gate yields RestrictedSignGaugeRepair with no Phi certificate on the open 4-site chain (ring fixture fails); a 2-step run announces exact repair at defect (4,1) with 4 active defects. Legacy source: papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/paper.md:Current evidence and remaining work. Listed in the legacy claim map legacy_2026-11-10/PFP-22.map.json as PFP-22/demo2-tfi-and-false-terminal; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "733972ef0cd3275dca7b517356b34f77d961a4d134bb9cb8dbced5031e5d302d",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "tfi-restricted-sign-gauge-replay-and-false-exact-terminal",
+      "role": "primary",
+      "statement_sha256": "733972ef0cd3275dca7b517356b34f77d961a4d134bb9cb8dbced5031e5d302d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "82",
+      "key": "statistical-mechanics",
+      "label": "Statistical mechanics, structure of matter",
+      "review_slug": "tfi-restricted-sign-gauge-replay-and-false-exact-terminal",
+      "role": "secondary",
+      "statement_sha256": "733972ef0cd3275dca7b517356b34f77d961a4d134bb9cb8dbced5031e5d302d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "tfi-restricted-sign-gauge-replay-and-false-exact-terminal",
+      "role": "secondary",
+      "statement_sha256": "733972ef0cd3275dca7b517356b34f77d961a4d134bb9cb8dbced5031e5d302d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The open chain supplies a restricted sign-gauge result. The ring check and the terminal label with nonzero defects delimit the comparison.",
+    "reviewed_statement_sha256": "733972ef0cd3275dca7b517356b34f77d961a4d134bb9cb8dbced5031e5d302d",
+    "slug": "tfi-restricted-sign-gauge-replay-and-false-exact-terminal",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Demo 2 TFI gate yields RestrictedSignGaugeRepair with no Phi certificate on the open 4-site chain (ring …"
+}

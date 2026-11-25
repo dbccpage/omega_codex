@@ -1,0 +1,72 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "eb4246f8693b9b4aa2a8559431e6641137437b4284dc3bde7a0cd41b988fa6ca",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "H3-FOURTH-OPEN-REMAINDER",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-5003",
+  "incoming_edge_ids": [
+    "EDGE::DER-9306::motivates_bridge::OWE-5003",
+    "EDGE::DER-9332::motivates_bridge::OWE-5003",
+    "EDGE::DER-9353::motivates_bridge::OWE-5003",
+    "EDGE::OWE-01::supplies_terms::OWE-5003"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Historical helper declarations of the fourth seed are not restated one by one. D17, D18 on a general counted state, and the Answers, State, and Step declarations stay open on DER-9306. This node records that open remainder.",
+  "statement_sha256": "5b4e5d601f97e6a4f76c83684946596ce212385923874e542821769a65c3bec0",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "fourth-seed-counted-state-answers-and-step-helper-recovery",
+      "role": "primary",
+      "statement_sha256": "5b4e5d601f97e6a4f76c83684946596ce212385923874e542821769a65c3bec0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "fourth-seed-counted-state-answers-and-step-helper-recovery",
+      "role": "secondary",
+      "statement_sha256": "5b4e5d601f97e6a4f76c83684946596ce212385923874e542821769a65c3bec0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "fourth-seed-counted-state-answers-and-step-helper-recovery",
+      "role": "secondary",
+      "statement_sha256": "5b4e5d601f97e6a4f76c83684946596ce212385923874e542821769a65c3bec0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The open terms name D17 and D18 on general counted states plus the stated answer, state and step declarations.",
+    "reviewed_statement_sha256": "5b4e5d601f97e6a4f76c83684946596ce212385923874e542821769a65c3bec0",
+    "slug": "fourth-seed-counted-state-answers-and-step-helper-recovery",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Unrestated helpers of the fourth seed"
+}

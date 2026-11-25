@@ -1,0 +1,96 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Papers009to014.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Papers009to014",
+      "receipt_path": "dag/derivations/cw_migration/evidence/papers009to014_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
+      "theorems": [
+        "masks_differ_only_at_world_one",
+        "salience_changes",
+        "hope_changes_salience_not_mask",
+        "overlap_conflict_empty",
+        "kiss_cover_follows_consent",
+        "triangle_agreement_is_exact",
+        "triangle_conflict_is_not_a_coboundary"
+      ]
+    },
+    {
+      "bound_sha256": "d2945bf5a6e9ae80ad8eaf121a6a39be001256c39a4d53bc6be50d238cd36a59",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_papers009.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_papers009"
+    },
+    {
+      "content_sha256": "eab72f9ff46af6fdda9113cdd8b42346db44d25730861c3d19061a140b77a1c3",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10525_papers009to014.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "CW-M06-ASSERT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10529",
+  "incoming_edge_ids": [
+    "EDGE::DER-52::extends_to::DER-10529",
+    "EDGE::OWE-01::supplies_terms::DER-10529"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On worlds 0, 1, 2, and 3 the consent mask is false, true, false, true and the welcome mask is false, false, false, true. World 0 differs from world 1. A hope flag can change salience while the mask flag stays false. The overlap of a bit with its opposite is empty. The kiss cover follows the consent bit. The all-false triangle labels have a Bool solution, and the all-true labels have none. This triangle is a three-edge control in CognitiveWarfare.Papers009to014. The 3-window obstruction stays at DER-52.",
+  "statement_sha256": "2c2ee39ac394add1ce0dc7014ad7d4b63e3cb7cb06eb8f3b72a33ad37ff1b9b4",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "four-world-mask-and-triangle-compatibility-controls",
+      "role": "primary",
+      "statement_sha256": "2c2ee39ac394add1ce0dc7014ad7d4b63e3cb7cb06eb8f3b72a33ad37ff1b9b4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "four-world-mask-and-triangle-compatibility-controls",
+      "role": "secondary",
+      "statement_sha256": "2c2ee39ac394add1ce0dc7014ad7d4b63e3cb7cb06eb8f3b72a33ad37ff1b9b4",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The four mask rows give the stated distinctions, and the triangle tests separate compatible and incompatible Boolean label choices.",
+    "reviewed_statement_sha256": "2c2ee39ac394add1ce0dc7014ad7d4b63e3cb7cb06eb8f3b72a33ad37ff1b9b4",
+    "slug": "four-world-mask-and-triangle-compatibility-controls",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Masks, salience, and a three-edge control"
+}

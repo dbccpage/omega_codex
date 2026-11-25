@@ -1,0 +1,102 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/AgentFour/Aliases.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.AgentFour.Aliases",
+      "receipt_path": "dag/derivations/integration/agent4_final_grade_one/Aliases.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "b5fb8eb5d395395a789018dd7b12516eabe9545c728e096ee22d0032ab654bc3",
+      "theorems": [
+        "parity_obstructions"
+      ]
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ad8aefa663a44761068864baa7d465c4fd3af39679c2163957c4eaa03a91d2bc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6647e85e7a57d76df2e6cc5a7bbb39feb3c179ec442a65d280e2c88cb5e74e54",
+      "kind": "local_disk",
+      "path": "lean4/Reasoning/AgentFour/ReportCalculus.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "7a0b5b3de7f5848ea8d31cd084c0cd5fd315c886639aa63cd1f7a42c3d16171d",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/ReportCalculus.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "da6e8b70ef01232d4d0acc39fd8931d9fe08105b87dc2140e90745e68b47a394",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "A4-FINAL-6031",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-36031",
+  "incoming_edge_ids": [
+    "EDGE::DER-155::motivates_bridge::DER-36031",
+    "EDGE::OWE-01::supplies_terms::DER-36031"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-36031::extends_to::OWE-6031"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "An odd self-loop cannot be a Boolean coboundary. The labels (0,1,0) realize triangle bits (1,1,0), while no Boolean labelling realizes (1,1,1).",
+  "statement_sha256": "b29654caf0585ef36238686b1cb11278915ef851049b99082ddca9684ef3c83b",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "boolean-coboundary-loop-and-triangle-controls",
+      "role": "primary",
+      "statement_sha256": "b29654caf0585ef36238686b1cb11278915ef851049b99082ddca9684ef3c83b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "boolean-coboundary-loop-and-triangle-controls",
+      "role": "secondary",
+      "statement_sha256": "b29654caf0585ef36238686b1cb11278915ef851049b99082ddca9684ef3c83b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "An odd self-loop cannot be a Boolean coboundary. The triangle of even parity is realized by the displayed labels, and the triangle of odd parity is obstructed.",
+    "reviewed_statement_sha256": "b29654caf0585ef36238686b1cb11278915ef851049b99082ddca9684ef3c83b",
+    "slug": "boolean-coboundary-loop-and-triangle-controls",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Parity on self-loops and triangles"
+}

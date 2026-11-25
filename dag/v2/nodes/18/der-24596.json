@@ -1,0 +1,84 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/Topology.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.Topology",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/Topology.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "9202e389f37786c227904a4f70c8a6df4254b68f3d4e2e81faf4d90bec30337b",
+      "theorems": [
+        "thm_05_isClosed_union_laws",
+        "open_intersection_closed_complement"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1075f465d704a209fbf04916feee6370bd4b65fa0b4ae0698a097bf59a83c6a6",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/Publication/AuthorReview20261023/N004/Lean4/Topology50.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "INTAKE-RESULT-4596",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24596",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24596"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24596::extends_to::OWE-4596"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Open sets are closed under binary union and intersection. Closedness is openness of the complement. Interior and closure are monotone. The accompanying benchmark covers declarations 11 through 22.",
+  "statement_sha256": "575f72a163699f9deaa720613c3e5778b27db2981397b5650e3a74daabf784d7",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "54",
+      "key": "topology",
+      "label": "General topology",
+      "review_slug": "open-closed-interior-and-closure-benchmarks",
+      "role": "primary",
+      "statement_sha256": "575f72a163699f9deaa720613c3e5778b27db2981397b5650e3a74daabf784d7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "open-closed-interior-and-closure-benchmarks",
+      "role": "secondary",
+      "statement_sha256": "575f72a163699f9deaa720613c3e5778b27db2981397b5650e3a74daabf784d7",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The numbered suite includes binary open unions and intersections, closedness by complement and monotonicity of interior and closure.",
+    "reviewed_statement_sha256": "575f72a163699f9deaa720613c3e5778b27db2981397b5650e3a74daabf784d7",
+    "slug": "open-closed-interior-and-closure-benchmarks",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Open sets are closed under binary union and intersection. Closedness is openness of the complement. Interior and closure are monotone. The accompanying benchmark covers declarations 11 through 22"
+}

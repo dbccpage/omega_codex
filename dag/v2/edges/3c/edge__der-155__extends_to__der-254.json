@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-155::extends_to::DER-254",
+  "edge_terms_docs": [],
+  "from_id": "DER-155",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "the F2 triangle gauge and minimum on a single cycle; here general boards with faces and the separator witness; cited, not imported.",
+  "note_sha256": "392154b51cb6dd81d0d74aca2ac7e03bdee8d1069fb28fbcd40561863acb446d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-254"
+}

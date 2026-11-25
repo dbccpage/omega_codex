@@ -1,0 +1,150 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/FiniteConstraintRepresentation.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.FiniteConstraintRepresentation",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_finite_constraint_representation_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "4eb1829ae5f0c0701c42fdf29e23525d5d9591b47df90d5f49ec889eb289a711",
+      "theorems": [
+        "restrict_compatible",
+        "restrict_local",
+        "glue_restrict",
+        "restrict_glue",
+        "glue_global",
+        "unique_gluing",
+        "concrete_system_sound",
+        "concrete_solution_iff_certificate",
+        "concrete_history_sound",
+        "concrete_history_solution_iff",
+        "indicator_difference_zero_iff",
+        "zero_defect_iff_compatible",
+        "augmentation_preserves_original_goal",
+        "arbitrary_network_faithful",
+        "cartesian_exact",
+        "cartesian_empty_domain",
+        "constructed_exhaustion",
+        "rename_predicate_iff",
+        "join_exact",
+        "projection_join_contains_original",
+        "lossless_split_iff_no_spurious",
+        "auxiliary_forward",
+        "auxiliary_backward",
+        "auxiliary_roundtrip",
+        "empty_domain_refutes",
+        "empty_relation_refutes"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_admission_replay"
+    },
+    {
+      "bound_sha256": "6103907743991083ecb9edcd31383ea7e1bb8e3fc978d86e3e3e807f03d877bd",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/test_wdp_layer6_suites.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_wdp_layer6_suites"
+    },
+    {
+      "content_sha256": "f62f8dac4a99268b47df300d47adf202d6affb590892157cc92f8f0a17dfde96",
+      "kind": "local_disk",
+      "path": "code/rust/src/presentation/completions/constraints.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "378346af70015bd7faf4eb358138d4128b424028a71807fffbacb751640f234e",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_66_wdp_finite_constraint_representation_and_canonical_cover.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "representation",
+  "code": "WDP-FINITE-CONSTRAINT-REPRESENTATION-AND-CANONICAL-COVER",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "M1_carrier_multiplicity",
+    "M2_indexed_context_family"
+  ],
+  "id": "DER-66",
+  "incoming_edge_ids": [
+    "EDGE::DER-41::derives::DER-66",
+    "EDGE::DER-59::derives::DER-66",
+    "EDGE::OWE-01::supplies_terms::DER-66",
+    "EDGE::OWE-04::supplies_terms::DER-66"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N14",
+    "N15",
+    "OQ-05",
+    "OQ-06"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.FiniteConstraintRepresentation (26 theorems, zero sorry, zero Classical.choice): replaces classical choice witness extraction with the explicit sum index AugIndex V I = Sum I V and canonical singleton cover, establishing that every finite separation system embeds faithfully into boolean constraint evaluation vectors.",
+  "statement_sha256": "218d1c64c0e3a54c7d9a5f5a9b1351e5682a66a024b6d6bb432d79ab39b1dda5",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "finite-separation-by-constraint-evaluation",
+      "role": "primary",
+      "statement_sha256": "218d1c64c0e3a54c7d9a5f5a9b1351e5682a66a024b6d6bb432d79ab39b1dda5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "finite-separation-by-constraint-evaluation",
+      "role": "secondary",
+      "statement_sha256": "218d1c64c0e3a54c7d9a5f5a9b1351e5682a66a024b6d6bb432d79ab39b1dda5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The augmented constraint network embeds the supplied finite separation system into Boolean evaluation vectors. Its explicit index and singleton cover supply the required witnesses.",
+    "reviewed_statement_sha256": "218d1c64c0e3a54c7d9a5f5a9b1351e5682a66a024b6d6bb432d79ab39b1dda5",
+    "slug": "finite-separation-by-constraint-evaluation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Constructive Sum-Indexed Constraint Representation and Canonical Evaluation Embedding"
+}

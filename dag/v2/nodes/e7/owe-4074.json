@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "33c137be89fa9a71cf9b52f694b2289dd2ddfa8c0dc7facb283a3aa48018bb25",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0597_wdp_ch20_relative_completeness_observer_indexing.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4074",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4074",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4074",
+    "EDGE::TFQ-0597::motivates_bridge::OWE-4074"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Every query evaluates to exactly one of five statuses; the five statuses partition the query set. Read in dag/derivations/06_wdp/tfq_0597_wdp_ch20_relative_completeness_observer_indexing.md (sha256 33c137be89fa), sec. 1.2. A check exists (code/rust/src/wdp/chapters/ch20_relative_completeness.rs:QueryStatus/evaluate_ch20) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "121c1473efd4ad1a1b73e07f781382588fab5904dedf3875471935d53ee1abb4",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "five-observer-query-statuses-partition",
+      "role": "primary",
+      "statement_sha256": "121c1473efd4ad1a1b73e07f781382588fab5904dedf3875471935d53ee1abb4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "five-observer-query-statuses-partition",
+      "role": "secondary",
+      "statement_sha256": "121c1473efd4ad1a1b73e07f781382588fab5904dedf3875471935d53ee1abb4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "five-observer-query-statuses-partition",
+      "role": "secondary",
+      "statement_sha256": "121c1473efd4ad1a1b73e07f781382588fab5904dedf3875471935d53ee1abb4",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The target concerns arbitrary query evaluation. The Rust fixture validates membership of supplied verdict strings in the five-status vocabulary.",
+    "reviewed_statement_sha256": "121c1473efd4ad1a1b73e07f781382588fab5904dedf3875471935d53ee1abb4",
+    "slug": "five-observer-query-statuses-partition",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Every query evaluates to exactly one of five statuses; the five statuses partition the query set."
+}

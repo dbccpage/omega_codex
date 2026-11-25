@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-500::extends_to::DER-149",
+  "edge_terms_docs": [],
+  "from_id": "DER-500",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "reading only: the unique length of additions-only reachability is a count of steps; no theorem links the two modules.",
+  "note_sha256": "26bc5c46db4f22f928cfe31e2ce991205415a927cdf850c6c87fae9f4af88926",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-149"
+}

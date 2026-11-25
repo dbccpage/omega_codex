@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-14600::derives::DER-14601",
+  "edge_terms_docs": [],
+  "from_id": "DER-14600",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports WitnessedDifference.InnerSeparabilityCountermodel for the qCoupled non-redundancy witness.",
+  "note_sha256": "e9bc9f7615f09052d997fc0a099545e25dc3d5435015a97c4635f325d37563ac",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14601"
+}

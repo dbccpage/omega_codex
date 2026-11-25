@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-31730::extends_to::DER-33695",
+  "edge_terms_docs": [],
+  "from_id": "DER-31730",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Extends the existing eight-round total and bounded examples to the stated horizons.",
+  "note_sha256": "f1b78c9799782dcf273f741651b8fca6f7cb03d904791b4b286a4cee4c306c3d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-33695"
+}

@@ -1,0 +1,148 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ChoicePrinciplePrices.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ChoicePrinciplePrices",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_choice_principle_prices_verification.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "9718600b44aee796808c6e0c8539d26ce94bcd1efa794b89bacc82e332c64485",
+      "theorems": [
+        "ends_twoElement",
+        "binarySelection_implies_uniqueChoiceBool",
+        "sigma_snd_eq_of_mk_eq",
+        "binarySelection_twoElement_sections",
+        "binarySelection_implies_u0FamilySection",
+        "u0FamilySection_implies_uniqueChoice",
+        "other_point_unique",
+        "uniqueChoice_uniform_ends",
+        "binarySelection_iff_uniqueChoice_and_u0FamilySection",
+        "binarySelection_iff_u0FamilySection",
+        "partialTests_iff_uniqueChoiceBool",
+        "twoElement_eq_or_ne",
+        "uniqueChoiceBool_uniform_twoFibre_eqb",
+        "familyOrientation_iff_binarySelection",
+        "pointed_initial_iff_decidableEq",
+        "u0_decidableEq_schema_iff_uniqueChoiceBool",
+        "carrier_decidableEq_schema_iff_boolComp",
+        "dne_iff_em",
+        "em_implies_wlem",
+        "observer_cotransitivity_iff_wlem",
+        "observer_stability_iff_dne",
+        "undone_totality_schema_iff_em",
+        "relUndone_decidable_of_enumerated",
+        "z2_graph_equivariant_unique",
+        "fin_total_rel_has_selector",
+        "z2_finiteSource_uniqueChoice",
+        "z2_finiteTarget_choice_iff_uniqueChoiceBool",
+        "z2_flip_no_global_selector",
+        "z2_bundle_global_section_refuted",
+        "sameFlip_all",
+        "z2_quotient_modulo_flip_obstruction",
+        "z2_cover_lift_holds"
+      ]
+    },
+    {
+      "bound_sha256": "459b0ac6e3282d7115a529d107c11da65d955ee9b7df4bfddac8ca01168f1b34",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_left_tail_stage1.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_left_tail_stage1"
+    },
+    {
+      "bound_sha256": "cf718755a00103766c6b0d17947ffe5b2bf3ad643e45e71a49856baac4c0b266",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_left_tail_stage1_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_left_tail_stage1_mutations"
+    },
+    {
+      "content_sha256": "4b106bbfdf4aa8d508fc85eb4cdae9dde2f6e86d955c18e6205a638f64dc6926",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/left_tail_stage1.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "6e37e48402ac586f1283483817e140848595b8d4957153d439d321af5dd7b9d2",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_14100_left_tail_stage1.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "LEFT-TAIL-STAGE1-CHOICE-PRINCIPLE-PRICES",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-14102",
+  "incoming_edge_ids": [
+    "EDGE::DER-800::derives::DER-14102",
+    "EDGE::DER-802::derives::DER-14102",
+    "EDGE::DER-803::extends_to::DER-14102",
+    "EDGE::DER-90::extends_to::DER-14102",
+    "EDGE::OWE-01::supplies_terms::DER-14102"
+  ],
+  "layer": "2_SYMMETRY_QUOTIENT_AND_LOGIC",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust module exhaustively checks all 48 Z/2-equivariant contexts (|I| in 1..=2, |Y| in 2..=4, 1122 invariant relations), confirming 136/136 total single-valued relations admit a unique equivariant selector while 50 unordered two-per-row relations have zero global equivariant selectors (minimal obstruction at |I|=1, |Y|=2 with triv and flip), alongside orbit-unique non-selectable instances on |Y|=3."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-14102::motivates_bridge::OWE-200",
+    "EDGE::DER-14102::motivates_bridge::OWE-36"
+  ],
+  "research_map_refs": [
+    "N05",
+    "N14"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/ChoicePrinciplePrices.lean (formal distinction and structural obstruction only; imports OrientationPrice; dependencies within propext and Quot.sound): BinarySelection implies UniqueChoice and UniqueChoiceBool (binarySelection_implies_uniqueChoiceBool), and U0FamilySection directly implies UniqueChoice by padding {y : Y // R i y} with a Bool flip coordinate (u0FamilySection_implies_uniqueChoice), collapsing BinarySelection <-> UniqueChoice and U0FamilySection to BinarySelection <-> U0FamilySection (binarySelection_iff_u0FamilySection) and matching pointed FamilyOrientation (familyOrientation_iff_binarySelection). UniqueChoiceBool matches PartialTests (partialTests_iff_uniqueChoiceBool) and supplies a uniform Bool equality test across any family of two-element fibres without EM or WLEM (uniqueChoiceBool_uniform_twoFibre_eqb). Pointed initiality Initial (orient p a) matches Nonempty (DecidableEq p.H) (pointed_initial_iff_decidableEq) alongside u0_decidableEq_schema_iff_uniqueChoiceBool and carrier_decidableEq_schema_iff_boolComp (scoped separately from OWE-45, discharged by DER-403); observer cotransitivity matches WLEM (observer_cotransitivity_iff_wlem), observer zero-stability matches DNE (observer_stability_iff_dne), and unrestricted RelUndone totality across arbitrary transition systems matches EM (undone_totality_schema_iff_em), while enumerated finite reachability is decidable via relUndone_decidable_of_enumerated and OWE-36's concrete PairExcessCost four-change decision procedure remains open. For Z/2-actions, equivariant single-valued graphs force equivariant unique selectors on Fin n unconditionally (z2_graph_equivariant_unique, z2_finiteSource_uniqueChoice) whereas arbitrary triv X sources into finite target Bool cost UniqueChoiceBool (z2_finiteTarget_choice_iff_uniqueChoiceBool); global equivariant selectors and Z2U0Bundle sections fail on triv Unit -> flip Bool and Quot SameFlip -> flip Bool (z2_flip_no_global_selector, z2_bundle_global_section_refuted, z2_quotient_modulo_flip_obstruction) while Kripke-Joyal cover lifting holds (z2_cover_lift_holds). External host non-derivability transfer remains open in OWE-200.",
+  "statement_sha256": "a3051a82a2b2eeb729425bcb2645ec85e44f8cf9790e339d32becc14940fb342",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03F",
+      "key": "proof-theory",
+      "label": "Proof theory and constructive mathematics",
+      "review_slug": "choice-and-decision-terms-for-family-orientation-and-observer-laws",
+      "role": "primary",
+      "statement_sha256": "a3051a82a2b2eeb729425bcb2645ec85e44f8cf9790e339d32becc14940fb342",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "choice-and-decision-terms-for-family-orientation-and-observer-laws",
+      "role": "secondary",
+      "statement_sha256": "a3051a82a2b2eeb729425bcb2645ec85e44f8cf9790e339d32becc14940fb342",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B38",
+      "key": "type-theory",
+      "label": "Type theory",
+      "review_slug": "choice-and-decision-terms-for-family-orientation-and-observer-laws",
+      "role": "secondary",
+      "statement_sha256": "a3051a82a2b2eeb729425bcb2645ec85e44f8cf9790e339d32becc14940fb342",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Binary selection, uniform sections and the stated decidable-equality and observer schemas have explicit equivalences. The two-valued actions separate local lifts from global selectors.",
+    "reviewed_statement_sha256": "a3051a82a2b2eeb729425bcb2645ec85e44f8cf9790e339d32becc14940fb342",
+    "slug": "choice-and-decision-terms-for-family-orientation-and-observer-laws",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Choice, global decidable-equality, and generic RelUndone schema prices on U0 families and global Z/2-equivariant selector separations"
+}

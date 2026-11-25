@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-32::derives::DER-33",
+  "edge_terms_docs": [],
+  "from_id": "DER-32",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "GenesisConstruction replay_commutes, accepted_replay_has_typed_history, and literal_root_construction instantiate Regime4 presentedMove replay.",
+  "note_sha256": "94dd73bc482d6cf87bc05d27c2d384d1828442ad94be231412cd96c1e7277654",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-33"
+}

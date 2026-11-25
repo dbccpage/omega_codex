@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-10545::extends_to::DER-10576",
+  "edge_terms_docs": [],
+  "from_id": "DER-10545",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Records the bounded-loss theorems beside the deficiency numerals at DER-10545.",
+  "note_sha256": "693b5e0f4a1b496964a289f81baee69ff65bc8e8c2b5063c61d91674915c46a5",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10576"
+}

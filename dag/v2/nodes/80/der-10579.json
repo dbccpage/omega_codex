@@ -1,0 +1,109 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Source/JointReportStopping.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Source.JointReportStopping",
+      "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/joint_report_stopping_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "7c2781a85d019315fc44531488d5973464ada4f596581057fb341927411ea284",
+      "theorems": [
+        "carrier_forces_repeat",
+        "joint_carrier_length",
+        "joint_reports_repeat",
+        "earliest_trigger_bounded",
+        "joint_stopping_exists",
+        "no_continuation_past_joint_bound",
+        "joint_stopping_bound",
+        "joint_stopping_bound_attained",
+        "list_pigeonhole",
+        "prefix_length",
+        "prefix_mem",
+        "prefix_nodup",
+        "prefix_pair",
+        "split_members"
+      ]
+    },
+    {
+      "bound_sha256": "22fab2d62dc63ac15d94880ac42242f139b289d6b851028a091df4c70cdbaa38",
+      "crate": "inquiry-boundary",
+      "file": "code/rust/src/cognitive_warfare/tests/joint_report_stopping.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:joint_report_stopping"
+    },
+    {
+      "content_sha256": "ce682d1bee5280ea85804f0ee431dad7a8cd15b4899e17862512d029683a9918",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/joint_report_stopping.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "4bc1c48eadc594c54872519c4f9bec7425c8fe91442592ad8205561c4c9c21c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "CW-M28-JOINT-STOP",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10579",
+  "incoming_edge_ids": [
+    "EDGE::DER-153::extends_to::DER-10579",
+    "EDGE::OWE-01::supplies_terms::DER-10579"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In CognitiveWarfare.Source.JointReportStopping, 8 theorems check the following. A report sequence that stays in a finite carrier repeats within the carrier length. The joint carrier of two lists has the product length, so a joint report repeats within left length times right length. With a decidable refusal, a first trigger exists at or below that bound, no observed-trigger stop lies past it, and the mixed-radix report attains the bound for positive width and height. Axioms used are within propext and Quot.sound. The Rust port code/rust/src/cognitive_warfare/src/joint_report_stopping.rs is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/joint_report_stopping.rs (3 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.",
+  "statement_sha256": "fb47c0507bc0664a693dc5df01e53534fc58caca7ba1224f148cae8522b9c2fd",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "joint-finite-report-first-trigger-bound-and-mixed-radix-attainment",
+      "role": "primary",
+      "statement_sha256": "fb47c0507bc0664a693dc5df01e53534fc58caca7ba1224f148cae8522b9c2fd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "joint-finite-report-first-trigger-bound-and-mixed-radix-attainment",
+      "role": "secondary",
+      "statement_sha256": "fb47c0507bc0664a693dc5df01e53534fc58caca7ba1224f148cae8522b9c2fd",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The product carrier bounds the first observed repeat or earlier refusal. On positive side lengths a mixed-radix sequence attains the repeat bound.",
+    "reviewed_statement_sha256": "fb47c0507bc0664a693dc5df01e53534fc58caca7ba1224f148cae8522b9c2fd",
+    "slug": "joint-finite-report-first-trigger-bound-and-mixed-radix-attainment",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Joint report stopping within the product of two carriers"
+}

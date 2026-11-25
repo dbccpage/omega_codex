@@ -1,0 +1,98 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Papers009to014.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Papers009to014",
+      "receipt_path": "dag/derivations/cw_migration/evidence/papers009to014_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
+      "theorems": [
+        "reported_does_not_entail_finding",
+        "finding_does_not_entail_authorization",
+        "full_mandate_authorizes",
+        "out_of_scope_no_authorization",
+        "high_salience_does_not_create_finding",
+        "high_confidence_does_not_create_authorization",
+        "salience_follows_packet",
+        "confidence_follows_packet",
+        "no_mandate_no_authority"
+      ]
+    },
+    {
+      "bound_sha256": "d2945bf5a6e9ae80ad8eaf121a6a39be001256c39a4d53bc6be50d238cd36a59",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_papers009.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_papers009"
+    },
+    {
+      "content_sha256": "eab72f9ff46af6fdda9113cdd8b42346db44d25730861c3d19061a140b77a1c3",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10525_papers009to014.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "CW-M06-EVAL",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10530",
+  "incoming_edge_ids": [
+    "EDGE::DER-209::extends_to::DER-10530",
+    "EDGE::OWE-01::supplies_terms::DER-10530"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A hostile report is reported and is not a finding. A checked finding is a finding and is not authorized. A full in-scope mandate is authorized. An out-of-scope packet is a finding and is not authorized. Salience 9 leaves the finding false. Confidence 9 leaves authorization false. Equal packets give equal finding bits and equal authorization bits. A checked audit with the mandate bit false grants no authority bit. These are finite packet gates in CognitiveWarfare.Papers009to014. The fixed-bit side bound stays at DER-209. Accountability instances stay at DER-349, and the operational binding stays at OWE-121.",
+  "statement_sha256": "d668ca4d836c4a6f3c8c20cd771a96179b83bf69106ab5463f9fd3adf97b28ed",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "reported-checked-and-mandated-packet-classification",
+      "role": "primary",
+      "statement_sha256": "d668ca4d836c4a6f3c8c20cd771a96179b83bf69106ab5463f9fd3adf97b28ed",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "reported-checked-and-mandated-packet-classification",
+      "role": "secondary",
+      "statement_sha256": "d668ca4d836c4a6f3c8c20cd771a96179b83bf69106ab5463f9fd3adf97b28ed",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied packet rules separate reporting, findings and authorization. A checked out-of-scope packet supplies a finding and no authorization bit.",
+    "reviewed_statement_sha256": "d668ca4d836c4a6f3c8c20cd771a96179b83bf69106ab5463f9fd3adf97b28ed",
+    "slug": "reported-checked-and-mandated-packet-classification",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Reported, finding, and authorization stay separate gates"
+}

@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "eb4246f8693b9b4aa2a8559431e6641137437b4284dc3bde7a0cd41b988fa6ca",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "H3-SIXTH-OPEN-REMAINDER",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-5005",
+  "incoming_edge_ids": [
+    "EDGE::DER-9308::motivates_bridge::OWE-5005",
+    "EDGE::DER-9351::motivates_bridge::OWE-5005",
+    "EDGE::OWE-01::supplies_terms::OWE-5005"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Historical helper declarations of the sixth seed are not restated one by one. D2 through D7, D9, and D10 stay open on DER-9308. This node records that open remainder.",
+  "statement_sha256": "fa3eb0b9106ec03ef52c3d8e14a806fbe7383f622db5cf1eb0bed2b98695f911",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "sixth-seed-specified-loop-and-cost-helper-recovery",
+      "role": "primary",
+      "statement_sha256": "fa3eb0b9106ec03ef52c3d8e14a806fbe7383f622db5cf1eb0bed2b98695f911",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "sixth-seed-specified-loop-and-cost-helper-recovery",
+      "role": "secondary",
+      "statement_sha256": "fa3eb0b9106ec03ef52c3d8e14a806fbe7383f622db5cf1eb0bed2b98695f911",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "sixth-seed-specified-loop-and-cost-helper-recovery",
+      "role": "secondary",
+      "statement_sha256": "fa3eb0b9106ec03ef52c3d8e14a806fbe7383f622db5cf1eb0bed2b98695f911",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The remaining declaration group has the original sixth carrier and extends beyond the single merged-loop example.",
+    "reviewed_statement_sha256": "fa3eb0b9106ec03ef52c3d8e14a806fbe7383f622db5cf1eb0bed2b98695f911",
+    "slug": "sixth-seed-specified-loop-and-cost-helper-recovery",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Unrestated helpers of the sixth seed"
+}

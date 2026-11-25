@@ -1,0 +1,87 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext"
+      ],
+      "file": "lean4/Reasoning/QueueTerms.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.QueueTerms",
+      "receipt_path": "dag/derivations/integration/ready_intake_100/evidence/QueueTerms.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "97e71f52aac5d2a02626cb1d3ea8bf0b55b67936fff563afb08a17e1abc4a825",
+      "theorems": [
+        "disagreement_has_admissible_model"
+      ]
+    },
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d61feec24fe270823104ac513775141c2f4ccd4dcfd08a87e563d07b5261d6d5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1771deb910ab6bb5dc7884a6c88d209f34d811f88c6f383841c2970626a100fc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/results.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3177",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3177",
+  "incoming_edge_ids": [
+    "EDGE::DER-152::motivates_bridge::OWE-3177",
+    "EDGE::OWE-3000::supplies_terms::OWE-3177"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): LEVIN-002: actions classed Excluded (all compatible models rule out), Established (admissible in all), Unresolved (models disagree); Unresolved must not be collapsed into Excluded. Legacy source: LEVIN-002_wcgr_constraint_aware_tree_search_control_2026-10-30.md:3. Listed in the legacy claim map legacy_2026-11-10/CW-05.map.json as CW-05/excluded-established-unresolved; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "8929d0b2758d8cb6ffb90438a1fc8039b66e9544098a68b8f6d24652e28efa4f",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03C",
+      "key": "model-theory",
+      "label": "Model theory",
+      "review_slug": "excluded-established-and-unresolved-action-statuses",
+      "role": "primary",
+      "statement_sha256": "8929d0b2758d8cb6ffb90438a1fc8039b66e9544098a68b8f6d24652e28efa4f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "excluded-established-and-unresolved-action-statuses",
+      "role": "secondary",
+      "statement_sha256": "8929d0b2758d8cb6ffb90438a1fc8039b66e9544098a68b8f6d24652e28efa4f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The target distinguishes actions across a family of compatible models. The registered lemma rules out exclusion when one compatible model admits the action.",
+    "reviewed_statement_sha256": "8929d0b2758d8cb6ffb90438a1fc8039b66e9544098a68b8f6d24652e28efa4f",
+    "slug": "excluded-established-and-unresolved-action-statuses",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LEVIN-002: actions classed Excluded (all compatible models rule out), Established (admissible in all), …"
+}

@@ -1,0 +1,93 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/GradeTwo/FiniteLedgers.lean",
+      "kind": "lean_decl",
+      "module": "GradeTwo.FiniteLedgers",
+      "receipt_path": "dag/derivations/integration/grade2_agent2/FiniteLedgers.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d6ce0abf7fd6a8d0453b6229b13301d12b735377f1977fcb807b4c70a3dbf33f",
+      "theorems": [
+        "stationary_charge",
+        "unrestricted_charge_moves",
+        "ladder_counts"
+      ]
+    },
+    {
+      "bound_sha256": "647c36f050ad09a1d3798478eb2e70988f3ddeda49657fcaf869db2fef70ee7b",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/grade_two_ladder.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:grade_two_ladder"
+    },
+    {
+      "content_sha256": "25233ca43c350b1fe0b0c8b7c1407d71e78ca67ec46ca4779c96dc8d5cb9767a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent2/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5d38a734a1c0e373a357dbf4d58969ea8d5df5ac7a4c2c13b2711859a1a6919e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "finite-census",
+  "code": "INTAKE-RESULT-4876",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24876",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24876"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24876::extends_to::OWE-4876"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On the 5×5 grid with five coefficients and three variation directions the census is 9,375 derivative checks, 400 anisotropic failures, 3,125 stationary histories, and 1,528 moving charges among 2,197 unrestricted triples.",
+  "statement_sha256": "d62ba506506b2b262ab9912b8f514eaa5778e561bb3746b12ab60c070f611e1e",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "finite-grid-derivative-and-charge-conservation-census",
+      "role": "primary",
+      "statement_sha256": "d62ba506506b2b262ab9912b8f514eaa5778e561bb3746b12ab60c070f611e1e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "49",
+      "key": "variational-calculus",
+      "label": "Calculus of variations and optimal control; optimization",
+      "review_slug": "finite-grid-derivative-and-charge-conservation-census",
+      "role": "secondary",
+      "statement_sha256": "d62ba506506b2b262ab9912b8f514eaa5778e561bb3746b12ab60c070f611e1e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite grid and coefficient range produce the four specified counts. Charge conservation concerns generated histories, and the unrestricted triple census includes moving charges.",
+    "reviewed_statement_sha256": "d62ba506506b2b262ab9912b8f514eaa5778e561bb3746b12ab60c070f611e1e",
+    "slug": "finite-grid-derivative-and-charge-conservation-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "19L57G1 legacy result not carried: ladder census 9375/400/3125/1528."
+}

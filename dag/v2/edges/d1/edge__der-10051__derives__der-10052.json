@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-10051::derives::DER-10052",
+  "edge_terms_docs": [],
+  "from_id": "DER-10051",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "The SN dispatch of the cochain port reads the contract JSON copies that the contract layer of DER-10051 loads and validates.",
+  "note_sha256": "f95aebbf08398845f508def8e02699e67d83675664a87547ea6080d5fe18b475",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10052"
+}

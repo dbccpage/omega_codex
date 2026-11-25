@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/FiniteFixturesA.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.FiniteFixturesA",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/FiniteFixturesA.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d27df32f7636d2acb173047c7033711a592b194ac1ad1cc5155c921647159428",
+      "theorems": [
+        "AnswerKeepingVerdicts"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4acff10358fdfec9a8cdd2f48cc25c79fcfaa67768923e0257f0533cd3edbf87",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/AnswerKeeping.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "INTAKE-RESULT-4513",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24513",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24513"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24513::extends_to::OWE-4513"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Fixture pos: moduli declared, instances counted and answers kept for the declared mod-2 to mod-3 reduction; near_* variants fail the named check.",
+  "statement_sha256": "c9251bee5ac409e07213abb9f2c2805e80615447b2d9768cc946ae463f71b642",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "declared-modular-reduction-fixture",
+      "role": "primary",
+      "statement_sha256": "c9251bee5ac409e07213abb9f2c2805e80615447b2d9768cc946ae463f71b642",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "declared-modular-reduction-fixture",
+      "role": "secondary",
+      "statement_sha256": "c9251bee5ac409e07213abb9f2c2805e80615447b2d9768cc946ae463f71b642",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The fixture checks the supplied mod-two and mod-three instance counts, reduction answers and each named refusal control.",
+    "reviewed_statement_sha256": "c9251bee5ac409e07213abb9f2c2805e80615447b2d9768cc946ae463f71b642",
+    "slug": "declared-modular-reduction-fixture",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Fixture pos: moduli declared, instances counted and answers kept for the declared mod-2 to mod-3 reduction; near_* variants fail the named check"
+}

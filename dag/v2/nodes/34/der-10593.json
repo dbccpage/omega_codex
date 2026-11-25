@@ -1,0 +1,125 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Source/FiniteSupportGluing.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Source.FiniteSupportGluing",
+      "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/finite_support_gluing_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "ec3f8bf44dab0489028a7d0e2d8a23cbfcd886d0655daa3d2e4b95c7e13596b8",
+      "theorems": [
+        "overlap_zero_iff",
+        "defect_zero_iff_pairwise",
+        "pairwise_assembles",
+        "common_extension_has_zero_defect",
+        "extension_unique_on_cover",
+        "local_projection_iff_partial_support",
+        "partial_support_on_cover_iff_global",
+        "support_product_nonempty_iff",
+        "supported_iff_family_extension",
+        "solver_none_iff",
+        "solver_attains_minimum",
+        "minimum_zero_iff_global_support",
+        "positive_minimum_iff_no_global",
+        "full_support_can_disagree",
+        "append_row",
+        "extend_child",
+        "join_supported",
+        "join_minimum_zero",
+        "cheapest_correct",
+        "countP_eq_zero_local",
+        "incident_zero_iff"
+      ]
+    },
+    {
+      "bound_sha256": "90c7e7de8dd380aac63c2cd73f054ee4320e6f227c62be92a28c58362ee0201e",
+      "crate": "inquiry-boundary",
+      "file": "code/rust/src/cognitive_warfare/tests/finite_support_gluing.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:finite_support_gluing"
+    },
+    {
+      "content_sha256": "d068445b82327a81d1defca1116aa332ec4a6b9c5c21fce3ed8400af0d6c72a2",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/finite_support_gluing.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "4bc1c48eadc594c54872519c4f9bec7425c8fe91442592ad8205561c4c9c21c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "CW-M27-SUPPORT-GLUING",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10593",
+  "incoming_edge_ids": [
+    "EDGE::DER-10553::extends_to::DER-10593",
+    "EDGE::OWE-01::supplies_terms::DER-10593"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In CognitiveWarfare.Source.FiniteSupportGluing, 18 theorems check the following. The overlap cost of two sections is zero exactly when they agree, the defect of a selection is zero exactly when it agrees pairwise, and a pairwise-agreeing selection assembles to a common extension, unique on its cover. A global function is supported exactly when some family of local supports extends to it. The solver returns none exactly when some context has empty support, and otherwise attains the minimum defect, which is zero exactly when a global supported function exists. Two overlapping pair contexts with full support have a zero-defect solution and also a selection of positive defect. On a running-intersection order, a row appended to supported earlier contexts keeps support, and join-ready contexts have a global support and a zero minimum. Axioms used are within propext and Quot.sound. The Rust port code/rust/src/cognitive_warfare/src/finite_support_gluing.rs is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/finite_support_gluing.rs (9 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.",
+  "statement_sha256": "e164b8108ad3b9086cd6b1ec08c2cb66c3d1077eaceb1f0b6e8f0137746a469f",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "finite-support-gluing-and-minimum-overlap-defect",
+      "role": "primary",
+      "statement_sha256": "e164b8108ad3b9086cd6b1ec08c2cb66c3d1077eaceb1f0b6e8f0137746a469f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "finite-support-gluing-and-minimum-overlap-defect",
+      "role": "secondary",
+      "statement_sha256": "e164b8108ad3b9086cd6b1ec08c2cb66c3d1077eaceb1f0b6e8f0137746a469f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "finite-support-gluing-and-minimum-overlap-defect",
+      "role": "secondary",
+      "statement_sha256": "e164b8108ad3b9086cd6b1ec08c2cb66c3d1077eaceb1f0b6e8f0137746a469f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Pairwise agreement assembles a common extension that is unique on the cover. The solver reaches a minimum among finite selections, with zero exactly for global support.",
+    "reviewed_statement_sha256": "e164b8108ad3b9086cd6b1ec08c2cb66c3d1077eaceb1f0b6e8f0137746a469f",
+    "slug": "finite-support-gluing-and-minimum-overlap-defect",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Finite-support gluing, the minimum-defect solver, and running intersection"
+}

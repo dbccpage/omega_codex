@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/FiniteCheckers.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.FiniteCheckers",
+      "receipt_path": "dag/derivations/integration/shortlist_44/evidence/source_layout/FiniteCheckers.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "18db374932214bb0605dd9529561e987e8a44b5e38c9ce0cadc091104c2371c8",
+      "theorems": [
+        "flat_iff_assembles"
+      ]
+    },
+    {
+      "content_sha256": "a36b963bb67660b15665c69ea3e685dfc17343975f14947f7f447999dcbbda94",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/shortlist_44/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "SHORTLIST-3312",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16397",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16397"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16397::extends_to::OWE-3312"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Both circuit face bits vanish exactly when the five-edge word assembles in the editable chord-square model. The equivalence holds for every input label word.",
+  "statement_sha256": "9abe07bb3ff22c6134f64e3062373e8d1bb76af5257bbdb3a6d2500547f14e88",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "editable-chord-square-assembly-criterion",
+      "role": "primary",
+      "statement_sha256": "9abe07bb3ff22c6134f64e3062373e8d1bb76af5257bbdb3a6d2500547f14e88",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "editable-chord-square-assembly-criterion",
+      "role": "secondary",
+      "statement_sha256": "9abe07bb3ff22c6134f64e3062373e8d1bb76af5257bbdb3a6d2500547f14e88",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Vanishing of both circuit bits exactly detects assembly for every named label word.",
+    "reviewed_statement_sha256": "9abe07bb3ff22c6134f64e3062373e8d1bb76af5257bbdb3a6d2500547f14e88",
+    "slug": "editable-chord-square-assembly-criterion",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Flat circuit outputs characterize assembly"
+}

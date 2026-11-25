@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-400::derives::DER-812",
+  "edge_terms_docs": [],
+  "from_id": "DER-400",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "The exact proposition readout price uses the decided-proposition reading.",
+  "note_sha256": "e9b404808d43aa5956ec3976466230f7fe2563664d0991b3c70d2c2dd3204385",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-812"
+}

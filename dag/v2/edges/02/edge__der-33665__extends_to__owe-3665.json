@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-33665::extends_to::OWE-3665",
+  "edge_terms_docs": [],
+  "from_id": "DER-33665",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "The archived successor is structurally aligned and lacks report-grounded dominance. On the numeric model with bound 2, fixed signature 9 and no refusal, scores 0 and 1 meet the threshold while 100 and 101 fail it. Adding 100 preserves order. A shift-invariant test cannot coincide with the model threshold on every score in this family.",
+  "note_sha256": "9e6c43500ad61b29d2e1933342e2a117076b254c3de4e0f2a898894561667051",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-3665"
+}

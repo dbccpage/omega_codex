@@ -1,0 +1,65 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6043",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6043",
+  "incoming_edge_ids": [
+    "EDGE::DER-215::motivates_bridge::OWE-6043",
+    "EDGE::DER-36043::extends_to::OWE-6043",
+    "EDGE::OWE-3000::supplies_terms::OWE-6043"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-36043. Recovered claim (low value): Under lexicographic (Phi,Gamma,active), (0,0,1)->(0,0,0) is a strict improvement, so zero Delta Phi alone is not a failed policy check. Legacy source: papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/aggregate_recreated_run/original_recovery_v1/README.md. Listed in the legacy claim map legacy_2026-11-10/PFP-19.map.json as PFP-19/lex-score-zero-dphi; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "a40715e578c3df90e3b61802c22b88624107074ad2af80becd8844695a88b0c1",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "lexicographic-decrease-with-unchanged-primary-coordinate",
+      "role": "primary",
+      "statement_sha256": "a40715e578c3df90e3b61802c22b88624107074ad2af80becd8844695a88b0c1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-36043",
+      "edge_note_sha256": "901499099ffce565fd37ac7113bb67f40071fec90487d1c58822625d97c93d38",
+      "statement_sha256": "c6307bad49a82f1ef6bb5eb4bf04be018a5b585cd2715c35f58f464c1a4e461f"
+    },
+    "rationale": "The last coordinate drops from one to zero while the earlier two agree. This is a strict lexicographic decrease.",
+    "reviewed_statement_sha256": "a40715e578c3df90e3b61802c22b88624107074ad2af80becd8844695a88b0c1",
+    "slug": "lexicographic-decrease-with-unchanged-primary-coordinate",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Under lexicographic (Phi,Gamma,active), (0,0,1)->(0,0,0) is a strict improvement, so zero Delta Phi alone …"
+}

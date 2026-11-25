@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "57942847ad2a16704808f7830b5840b4716681225c41a02c6a8219ed5cdaf9c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/codex_spine.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c91fb62613d210d88a3a9971c9f25982b1297f2fb9a134f5dbcc98f6cb3a5330",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_14200_code_universe_stage2.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "SPINE-R3-HOST-FREE-NATURALS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-250",
+  "incoming_edge_ids": [
+    "EDGE::DER-14201::extends_to::OWE-250",
+    "EDGE::DER-500::motivates_bridge::OWE-250",
+    "EDGE::OWE-01::supplies_terms::OWE-250"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N12"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-14201 inside the reflected code universe U Bool (and SuccCodeU0 over any decidable Ends floor) on S0_lean_core_host. Sections 1 through 5 of WitnessedDifference.WCodeSuccession construct SuccCode, NCode := El SuccCode, zeroC, succC, OccHistCode, appendH, and countH with zero mention of host Nat or host List, establishing succC_ne_zeroC, succC_inj, ncode_ind, countH_append, and countH_unique, and separated Section 6 establishes ncodePointed_isSuccession and CodeEquiv NCode Nat using host Nat solely as an afterward comparison target for DER-500. Operational generation of the step itself remains tracked separately in OWE-07.",
+  "statement_sha256": "788a2cdb9c1b77a855be3dffa333fcf60371f8b6bb110ca58393918738c0e72c",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03B38",
+      "key": "type-theory",
+      "label": "Type theory",
+      "review_slug": "succession-and-histories-inside-the-reflected-w-code-grammar",
+      "role": "primary",
+      "statement_sha256": "788a2cdb9c1b77a855be3dffa333fcf60371f8b6bb110ca58393918738c0e72c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "succession-and-histories-inside-the-reflected-w-code-grammar",
+      "role": "secondary",
+      "statement_sha256": "788a2cdb9c1b77a855be3dffa333fcf60371f8b6bb110ca58393918738c0e72c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-14201",
+      "edge_note_sha256": "87f2d85b99715f993533bc3031c3c2812dafa20a74559ed93c17c6ced58d633c",
+      "statement_sha256": "64a287056b5a212e51cea965d24737ba7a2257d7e172a7a4c25912bad8d75789"
+    },
+    "rationale": "The native construction supplies zero, successor, dependent recursion and the stated counting laws inside the code carrier.",
+    "reviewed_statement_sha256": "788a2cdb9c1b77a855be3dffa333fcf60371f8b6bb110ca58393918738c0e72c",
+    "slug": "succession-and-histories-inside-the-reflected-w-code-grammar",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Naturals Recovered without the Host's Nat as Iteration Index or the Host's List as Histories"
+}

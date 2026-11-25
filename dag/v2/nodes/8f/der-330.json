@@ -1,0 +1,180 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ExchangeSignCharacter.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ExchangeSignCharacter",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_exchange_sign_character_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "7347957bfa1f1397c21a7e3343966423d48ec41464186de305dd7859672eaed2",
+      "theorems": [
+        "toInt_mul",
+        "character_classification",
+        "trivial_and_sign_are_characters",
+        "ExchangeCharacter.ext",
+        "character_eq_trivial_or_sign",
+        "trivial_ne_sign",
+        "exactly_two_characters",
+        "characterIndex_lt_two",
+        "indexCharacter_characterIndex",
+        "characterIndex_indexCharacter",
+        "characterIndex_injective",
+        "characterIndex_eq_one_iff_nontrivial",
+        "der174_character_has_exchange_character",
+        "character_laws_do_not_force_nontrivial",
+        "nontrivial_exchange_is_negative",
+        "nontrivial_character_unique",
+        "nontrivial_exchange_toInt",
+        "operational_nontrivial_iff_faithful",
+        "operational_nontrivial_iff_labels_separate",
+        "sign_exchange_relative",
+        "sign_global_basepoint_flip",
+        "sign_relative_is_label",
+        "relative_label_classification",
+        "relative_label_unique_after_basepoint",
+        "falsePositive_isRelativeLabel",
+        "falseNegative_isRelativeLabel",
+        "falsePositive_ne_falseNegative",
+        "global_neg_preserves_relative",
+        "three_cycle_is_not_involution",
+        "three_involution_has_fixed_point",
+        "no_free_three_involution"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "b840d8c1882968a6998a4eed93327a75c80eef1478b347f243cded3203cf3f93",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/src/bin/check_exchange_sign_character.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_exchange_sign_character"
+    },
+    {
+      "bound_sha256": "64dec05b971c8b9c0fc1eb106512b5cc624e0addb745735172b71657a743afae",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/tests/test_check_exchange_sign_character.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_check_exchange_sign_character"
+    },
+    {
+      "bound_sha256": "aba0f6d7781ae25a6ff117aa1de8224cf99e67749c073a4fde65153a974a51e7",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/tests/test_exchange_sign_character_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_exchange_sign_character_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_exchange_sign_character_mutations"
+    },
+    {
+      "bound_sha256": "59699e5b195f6758d0ac5f45e811a7a90737eaa4cb3eb010988100da85834139",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/test_gated_execution.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_gated_execution"
+    },
+    {
+      "bound_sha256": "fddeffe4973190944e871d6c6368e2cb6bfcf55206b98dd3f738780e14de8b72",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/distinction.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_distinction"
+    },
+    {
+      "content_sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/distinction.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "732f3d57da5af5b7ed954c515196a9760767459322944718261adf10b3dbb1b7",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/notes/wdp_exchange_sign_character.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "ASS-EXCHANGE-CHARACTER-SIGN-NOT-FORCED",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-330",
+  "incoming_edge_ids": [
+    "EDGE::DER-01::derives::DER-330",
+    "EDGE::DER-02::derives::DER-330",
+    "EDGE::DER-174::derives::DER-330",
+    "EDGE::OWE-01::supplies_terms::DER-330"
+  ],
+  "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+  "outgoing_edge_ids": [
+    "EDGE::DER-330::derives::DER-16101",
+    "EDGE::DER-330::extends_to::DER-261",
+    "EDGE::DER-330::extends_to::DER-32046",
+    "EDGE::DER-330::motivates_bridge::OWE-110",
+    "EDGE::DER-330::motivates_bridge::OWE-3553",
+    "EDGE::DER-330::motivates_bridge::OWE-3804",
+    "EDGE::DER-330::motivates_bridge::OWE-3805",
+    "EDGE::DER-330::motivates_bridge::OWE-4046",
+    "EDGE::DER-330::motivates_bridge::OWE-4047"
+  ],
+  "research_map_refs": [
+    "N04",
+    "N08"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/ExchangeSignCharacter.lean (a core-only reconstruction of part of 19L57G1 at revision 217130a61a1c591d42f746f7508ffa27b6f7b03b, file research/admission_sign_shadow/lean/AdmissionSignShadow/Core.lean, claim ledger entries ASS-01 to ASS-03; restated on the C2 torsor of DER-02 instead of the source's own carrier; formal distinctions over declared two-element carriers, none an operational specification or a performed witnessing, and none a statement about a physical system, a fermion or an experiment). An exchange character is a map from the DER-02 group (C2, c2Mul) to the polarities {positive, negative} that sends e to positive and products to products. There are exactly two, the trivial character and the sign (character_classification, trivial_and_sign_are_characters), as elements of the structure every character equals one of the two and the two differ, so ExchangeCharacter has exactly two elements (ExchangeCharacter.ext, by funext and proof irrelevance; character_eq_trivial_or_sign, trivial_ne_sign, exactly_two_characters); at N = 2 these are the two DER-174 index pairings: the index (0 for trivial, 1 for sign) is a bijection onto the indices below 2, index 1 is exactly operational nontriviality, and every DER-174 character of Z/2 is the index pairing of one exchange character through character_is_index (characterIndex_lt_two, indexCharacter_characterIndex, characterIndex_indexCharacter, characterIndex_injective, characterIndex_eq_one_iff_nontrivial, der174_character_has_exchange_character); and the character laws allow the trivial one (character_laws_do_not_force_nontrivial). If operational nontriviality (the exchange r is not sent to positive) is supplied, r is sent to negative, the character is the sign, and the integer calibration gives -1 (nontrivial_exchange_is_negative, nontrivial_character_unique, nontrivial_exchange_toInt, with toInt_mul). Operational nontriviality is equivalent to faithfulness of the character, through DER-02 c2_faithful_injective (operational_nontrivial_iff_faithful), and, for every basepoint, to the value of the counterpart relative to the basepoint differing from the value of the basepoint, where relative values are the character of c2Displacement (operational_nontrivial_iff_labels_separate). A relative label on Bool (the counterpart negates the label) is one of at most two (relative_label_classification), both exist and differ (falsePositive_isRelativeLabel, falseNegative_isRelativeLabel, falsePositive_ne_falseNegative), the value positive at false fixes it (relative_label_unique_after_basepoint), and global negation preserves the property (global_neg_preserves_relative); the sign read from either basepoint is such a label, and the two readings differ by global negation (sign_exchange_relative, sign_relative_is_label, sign_global_basepoint_flip). The two equivalences relate two readings of one supplied character; they are not evidence that nontriviality has been witnessed. No theorem of the module uses the multiplicativity field: on these carriers the identity law alone fixes the two maps. Finite computation in code/rust/src/checks/checks_g08/src/bin/check_exchange_sign_character.rs, independent of Lean: all 4 maps from C2 to {+1, -1} give exactly the trivial and the sign character (the identity law alone gives the same two), nontriviality agrees with injectivity and with label separation at both basepoints, all 4 maps from Bool to {+1, -1} give exactly 2 relative labels related by negation and 1 after the basepoint value, and no fixed-point-free involution of three points exists. Not restated because already in the repository: the free transitive action and the unique displacement (DER-02), the additive classification of characters of Z/N (DER-174 character_is_index, used here at N = 2), the involution and fixed-point freeness of the counterpart (DER-01 counterpart_involution, counterpart_ne). Also carried from the source, since no module of the repository states it: on three points a rotation is not an involution, every involution has a fixed point, and no fixed-point-free involution exists (three_cycle_is_not_involution, three_involution_has_fixed_point, no_free_three_involution). Admissions: S0_lean_core_host and the DER-02 carrier; operational nontriviality and a basepoint value enter only as hypotheses; toInt is a chosen calibration. OPEN/OWED, not carried: a source inside the Codex for operational nontriviality, that is, a connector from an observation independent of the character (ASS-11 of the source keeps the end-to-end connector open; recorded as the open obligation OWE-110, which this node motivates and does not require); the occurrence count, the count calibration, the pair correspondence and the mixing readouts of the same source file; any statement about a double cover with loops.",
+  "statement_sha256": "db4878ae5a53b3061bcab40d03ba46e03bfa1609379da7ffdd9a71dbfb740c26",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "trivial-and-sign-characters-of-the-two-point-exchange",
+      "role": "primary",
+      "statement_sha256": "db4878ae5a53b3061bcab40d03ba46e03bfa1609379da7ffdd9a71dbfb740c26",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "trivial-and-sign-characters-of-the-two-point-exchange",
+      "role": "secondary",
+      "statement_sha256": "db4878ae5a53b3061bcab40d03ba46e03bfa1609379da7ffdd9a71dbfb740c26",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "There are exactly two homomorphisms into polarity on the supplied two-element group. The additional nontriviality term selects the sign.",
+    "reviewed_statement_sha256": "db4878ae5a53b3061bcab40d03ba46e03bfa1609379da7ffdd9a71dbfb740c26",
+    "slug": "trivial-and-sign-characters-of-the-two-point-exchange",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Characters of the Two-Point Exchange: Exactly Trivial and Sign; the Sign Follows Only from Supplied Nontriviality, and Relative Labels Need a Basepoint"
+}

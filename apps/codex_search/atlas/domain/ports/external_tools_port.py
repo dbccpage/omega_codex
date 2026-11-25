@@ -2,13 +2,13 @@
 
 from __future__ import annotations
 
-from typing import Any, Protocol
+from typing import Any, Protocol, Sequence
 
 from ..rop import Refusal, Result
 
 
 class OpenAIVectorStorePort(Protocol):
-    """Protocol for optional OpenAI Vector Store lookups."""
+    """Protocol for optional OpenAI Vector Store lookups and batch uploads."""
 
     def fetch_store_metadata(self, api_key: str, store_ids: list[str]) -> list[dict[str, Any]]:
         ...
@@ -16,6 +16,15 @@ class OpenAIVectorStorePort(Protocol):
     def search_stores(
         self, api_key: str, query: str, store_ids: list[str], max_num_results: int
     ) -> list[dict[str, Any]]:
+        ...
+
+    def upload_and_attach_batch(
+        self,
+        api_key: str,
+        store_id: str,
+        items: Sequence[dict[str, Any]],
+    ) -> Result[dict[str, Any], Refusal]:
+        """Upload item payloads to /v1/files and attach them to `store_id` via file_batches."""
         ...
 
 

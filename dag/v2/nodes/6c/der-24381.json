@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/ObserverRuntime.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.ObserverRuntime",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/ObserverRuntime.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "bbe7cfc75e22e63c48ba29739dc871dbbde21f74861c8dc1bf3438f758e18e25",
+      "theorems": [
+        "same_level_target_not_licensed_lift_laws"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "cfd075ef41a78aab84b89605435b1adf3f251b53239dcdc64b07b279657b21d0",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/RuntimeLimits.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-4381",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24381",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24381"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24381::extends_to::OWE-4381"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A same-level target, or a target with unchanged lift budget, is never a LicensedLift; a lift trigger alone does not license (same_level_target_not_licensed_lift, no_budget_drop_blocks_licensed_lift).",
+  "statement_sha256": "af22a7d7221677467cedcaaec8160ebce0c7c8fe55dff342a3f21df69a101bb3",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "same-level-or-same-budget-blocks-licensed-lift",
+      "role": "primary",
+      "statement_sha256": "af22a7d7221677467cedcaaec8160ebce0c7c8fe55dff342a3f21df69a101bb3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "same-level-or-same-budget-blocks-licensed-lift",
+      "role": "secondary",
+      "statement_sha256": "af22a7d7221677467cedcaaec8160ebce0c7c8fe55dff342a3f21df69a101bb3",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The lift relation requires a successor level and a strict decrease in remaining budget.",
+    "reviewed_statement_sha256": "af22a7d7221677467cedcaaec8160ebce0c7c8fe55dff342a3f21df69a101bb3",
+    "slug": "same-level-or-same-budget-blocks-licensed-lift",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A same-level target, or a target with unchanged lift budget, is never a LicensedLift; a lift trigger alone does not license"
+}

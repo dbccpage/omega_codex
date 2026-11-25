@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-13003::motivates_bridge::OWE-11002",
+  "edge_terms_docs": [],
+  "from_id": "DER-13003",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The scream witness is derived; reporting it from the engine is owed.",
+  "note_sha256": "17d5e1f17096288123eca8363de7cbc755167d3be69f14f6da3015eb917bf5a2",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-11002"
+}

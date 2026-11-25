@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-14502::derives::DER-15042",
+  "edge_terms_docs": [],
+  "from_id": "DER-14502",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Aligns the strict F_2 cohomology gate on star_6 vs C_3 with WitnessedDifference.LocalGlobalObstructionSchema.",
+  "note_sha256": "8bee6a95b4657cd39f994d405cfb3fdf5e0ff28f21806af9787452f647ff5aab",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-15042"
+}

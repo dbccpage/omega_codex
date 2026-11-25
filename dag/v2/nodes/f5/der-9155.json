@@ -1,0 +1,108 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/FourIntervalGluing.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.FourIntervalGluing",
+      "receipt_path": "dag/derivations/06_wdp/four_interval_gluing/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "4ec1a2e6bb88b090c5394d3f488eb0d8356408ee577ac3f68bc690bd12f7ab0a",
+      "theorems": [
+        "median_mem",
+        "median_swap",
+        "median_rotate",
+        "triple_helly",
+        "pairwise_joint_attainment_gives_three",
+        "four_closed_helly",
+        "each_cross_inequality_is_needed",
+        "three_binary_links_can_conflict"
+      ]
+    },
+    {
+      "bound_sha256": "c532a736a70ab8104e0ebc21b451a00a4a6ab35da69c30dfe4363418cf519e17",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_four_interval_gluing.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_four_interval_gluing"
+    },
+    {
+      "content_sha256": "7d00a3667e25f60204073543d25279a2c8c14a1864c1dac77a7d3bf34c90fb1e",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/four_interval_gluing/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "PAIRWISE-INTERVAL-REPAIR-GLUING",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9155",
+  "incoming_edge_ids": [
+    "EDGE::DER-9152::derives::DER-9155",
+    "EDGE::OWE-01::supplies_terms::DER-9155"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "rust_correspondence": "Reproduces the bounded 4096-rule falsification over 50625 configurations and checks all omitted-inequality countermodels and binary-link obstruction."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9155::derives::DER-9156",
+    "EDGE::DER-9155::derives::DER-9158",
+    "EDGE::DER-9155::motivates_bridge::IMG-03",
+    "EDGE::DER-9155::motivates_bridge::OWE-05"
+  ],
+  "research_map_refs": [
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For three supplied split-cycle charts with declared shared root and overlap, pairwise joint attainment gives a shared overlap value and separately minimum-attaining potentials for all three charts. For four supplied nonempty integer intervals, the twelve directed cross-inequalities give a common point, and each condition is necessary within that grammar. Rust checks all 4096 candidate subsets on 50625 bounded configurations and checks a separate binary-link obstruction. A global vertex-carrier gluing map has not been supplied. OWE-05 and IMG-03 remain open.",
+  "statement_sha256": "6b160b8d0e872f5523977c31a26afedb318f419cb352f92f9b90e44c56442af9",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "shared-optimum-for-split-cycle-charts-and-four-interval-conditions",
+      "role": "primary",
+      "statement_sha256": "6b160b8d0e872f5523977c31a26afedb318f419cb352f92f9b90e44c56442af9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "shared-optimum-for-split-cycle-charts-and-four-interval-conditions",
+      "role": "secondary",
+      "statement_sha256": "6b160b8d0e872f5523977c31a26afedb318f419cb352f92f9b90e44c56442af9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "shared-optimum-for-split-cycle-charts-and-four-interval-conditions",
+      "role": "secondary",
+      "statement_sha256": "6b160b8d0e872f5523977c31a26afedb318f419cb352f92f9b90e44c56442af9",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Pairwise attainment on the stated chart family supplies a common overlap value. Each of the twelve inequalities is needed within the declared interval grammar.",
+    "reviewed_statement_sha256": "6b160b8d0e872f5523977c31a26afedb318f419cb352f92f9b90e44c56442af9",
+    "slug": "shared-optimum-for-split-cycle-charts-and-four-interval-conditions",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Pairwise overlap for supplied repair charts"
+}

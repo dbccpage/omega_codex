@@ -1,0 +1,117 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/FiniteCommutatorTrace.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.FiniteCommutatorTrace",
+      "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_finite_commutator_trace_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "7bbd06976978eab486b866ccbf2200bf1dad0494df0fc396a671d5eef857a340",
+      "theorems": [
+        "lsum_congr",
+        "lsum_add",
+        "lsum_sub",
+        "lsum_const",
+        "lsum_swap",
+        "trace_mul_comm",
+        "trace_commutator",
+        "trace_scalar",
+        "no_ccr",
+        "ccr_dim_zero",
+        "ccr_c_zero",
+        "product_two",
+        "trace_product_two",
+        "trace_swap_two",
+        "commuting_pair_two",
+        "scalarId_two",
+        "commutator_nonzero_two"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "9973895dc57256462351bd91a8958c133381f5a3a5aed3f359ada78dd7979c28",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/tests/test_finite_commutator_trace_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_finite_commutator_trace_mutations"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "impossibility",
+  "code": "L57-FINITE-COMMUTATOR-TRACE-ALL-N",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-113",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-113"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-113::extends_to::IMG-06",
+    "EDGE::DER-113::motivates_bridge::OWE-3105",
+    "EDGE::DER-113::motivates_bridge::OWE-3114",
+    "EDGE::DER-113::motivates_bridge::OWE-3158",
+    "EDGE::DER-113::motivates_bridge::OWE-3168",
+    "EDGE::DER-113::motivates_bridge::OWE-3857",
+    "EDGE::DER-113::motivates_bridge::OWE-3876",
+    "EDGE::DER-113::motivates_bridge::OWE-4458"
+  ],
+  "research_map_refs": [
+    "N29",
+    "N31"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/FiniteCommutatorTrace.lean (core-only reconstruction of 19L57G1@217130a:research/p208c_commutator_tomography/lean/CommutatorTomography.lean; structural obstruction over the class of n x n Int matrices, a trace identity only, not a statement about quantum mechanics): for every n and all Int matrices, Tr(AB) = Tr(BA) (trace_mul_comm), Tr(AB - BA) = 0 (trace_commutator) and Tr(c I_n) = n * c (trace_scalar), from list-sum lemmas over List.finRange (lsum_congr, lsum_add, lsum_sub, lsum_const, lsum_swap); hence for n >= 1 and c != 0 there are no Q, P with QP - PQ = c I_n (no_ccr). Generalizes the 2 x 2 atlas instance heisenberg_trace_obstruction in atlas/finite_obstruction_calculus/pregenesis_to_minimal_symbol_systems/lean4/MssnFiniteAlgebra.lean. Negative fixtures: at n = 0 the equation holds with c = 1 (ccr_dim_zero) and at c = 0 every matrix commutes with itself (ccr_c_zero, commuting_pair_two); the commutator is nonzero in general (commutator_nonzero_two); decided 2 x 2 checks that mul and trace are the usual product and trace (product_two with a non-symmetric second factor, trace_product_two, trace_swap_two, scalarId_two pinning the off-diagonal entries of c I_n). Differences from the source: scalarId defines c I_n directly; the obstruction is entrywise, so no decidable equality on matrices. Admissions: Int entries only (no field), sums over List.finRange through the module's own lsum. OPEN/OWED: infinite-dimensional carriers; the source file's microcausality and MUB content are other slices.",
+  "statement_sha256": "ce9a068ca1aaa6a3a7dd9297e55c557c7e94d3712207465848cc012ba116b7b9",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "integer-matrix-commutator-trace-obstruction",
+      "role": "primary",
+      "statement_sha256": "ce9a068ca1aaa6a3a7dd9297e55c557c7e94d3712207465848cc012ba116b7b9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "integer-matrix-commutator-trace-obstruction",
+      "role": "secondary",
+      "statement_sha256": "ce9a068ca1aaa6a3a7dd9297e55c557c7e94d3712207465848cc012ba116b7b9",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Finite integer matrix commutators have trace zero in every dimension. Positive dimension and a nonzero scalar then obstruct a scalar-identity commutator.",
+    "reviewed_statement_sha256": "ce9a068ca1aaa6a3a7dd9297e55c557c7e94d3712207465848cc012ba116b7b9",
+    "slug": "integer-matrix-commutator-trace-obstruction",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Finite Commutator Trace Obstruction for All Dimensions over Int"
+}

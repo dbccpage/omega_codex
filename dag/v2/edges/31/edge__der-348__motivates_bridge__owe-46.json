@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-348::motivates_bridge::OWE-46",
+  "edge_terms_docs": [],
+  "from_id": "DER-348",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "the statement is for one relabelling with an inverse and a finite difference; the statement over real configurations with a one-parameter group and a derivative stays owed.",
+  "note_sha256": "8162f37420754fdf9a710d9313324754d95770096966ea8ada4e21c97a9f8d1d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-46"
+}

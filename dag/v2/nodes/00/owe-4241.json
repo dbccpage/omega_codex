@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "0a9688f10ca471524f6513b4dbd71a3711492bd4665da8317008dfcf1132b1cf",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/omega_products_2026-11-13/PROVENANCE.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4241",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4241",
+  "incoming_edge_ids": [
+    "EDGE::DER-342::motivates_bridge::OWE-4241",
+    "EDGE::OWE-3000::supplies_terms::OWE-4241"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): C5 TSV netlist vs direct r_ij = h_ij xor u_i xor u_j: 512 inputs, 0 disagreements; 16 pairs all residuals zero, 128 pairs both face defects zero (tool-session calc, not in repo checks) Read in dag/derivations/integration/omega_products_2026-11-13/PROVENANCE.md (sha256 0a9688f10ca4), Checks performed. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "96b15d9bcff457438921037cc232dd440b43c2b8eacdb15d904acbdb608247e5",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q06",
+      "key": "circuit-complexity",
+      "label": "Networks and circuits as models of computation; circuit complexity",
+      "review_slug": "c5-xor-netlist-and-face-defect-census",
+      "role": "primary",
+      "statement_sha256": "96b15d9bcff457438921037cc232dd440b43c2b8eacdb15d904acbdb608247e5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "c5-xor-netlist-and-face-defect-census",
+      "role": "secondary",
+      "statement_sha256": "96b15d9bcff457438921037cc232dd440b43c2b8eacdb15d904acbdb608247e5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "c5-xor-netlist-and-face-defect-census",
+      "role": "secondary",
+      "statement_sha256": "96b15d9bcff457438921037cc232dd440b43c2b8eacdb15d904acbdb608247e5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The pinned report records a tool-session comparison of 512 inputs and counts of the two specified residual predicates. The hardware report alone supplies these counts.",
+    "reviewed_statement_sha256": "96b15d9bcff457438921037cc232dd440b43c2b8eacdb15d904acbdb608247e5",
+    "slug": "c5-xor-netlist-and-face-defect-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "C5 TSV netlist vs direct r_ij = h_ij xor u_i xor u_j: 512 inputs, 0 disagreements; 16 pairs all residuals …"
+}

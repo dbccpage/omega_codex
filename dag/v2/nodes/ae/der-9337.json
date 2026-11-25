@@ -1,0 +1,81 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/H3AccountSixteenth.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.H3AccountSixteenth",
+      "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_account_sixteenth.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d6dfabe5222997899c723e9324e5ad7a9adc7cf26ee939447679cfbb979785b9",
+      "theorems": [
+        "identify_keeps",
+        "one_term_bounds",
+        "one_term_four",
+        "one_term_pairs",
+        "totals_loop",
+        "totals_pair",
+        "identify_pair"
+      ]
+    },
+    {
+      "content_sha256": "2ff79846bfc489dbc53b7ad9d507fa2544fc29525ecaa8dbe8795dc76a44cea9",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9318_sixteenth.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "H3-ACCOUNT-SIXTEENTH-MODULE",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9337",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9337"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Task: send a one-term record to its r count, s count, and recorded pairs, and show that identification keeps those three and loses one term. Comparison class: the four one-term states whose potential is at most 2. Cost measure: recorded pairs, and the one term identification drops. This fragment has 4 results and 4 * 4 = 16 pairs. The search of 27889 pairs stays the Rust census carrying_census. Lean module WitnessedDifference.H3AccountSixteenth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the sixteenth seed (DER-9318; row partial). It does not change any seed row.",
+  "statement_sha256": "8cd2a0ea074930d4cbec73ec93cc331550b7e69315239818ce21db86f96dbd6b",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "identification-preserves-three-totals-and-drops-one-term",
+      "role": "primary",
+      "statement_sha256": "8cd2a0ea074930d4cbec73ec93cc331550b7e69315239818ce21db86f96dbd6b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "identification-preserves-three-totals-and-drops-one-term",
+      "role": "secondary",
+      "statement_sha256": "8cd2a0ea074930d4cbec73ec93cc331550b7e69315239818ce21db86f96dbd6b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The aggregate map retains both relation counts and the record count. The one-term bounded inventory has four states and sixteen ordered pairs.",
+    "reviewed_statement_sha256": "8cd2a0ea074930d4cbec73ec93cc331550b7e69315239818ce21db86f96dbd6b",
+    "slug": "identification-preserves-three-totals-and-drops-one-term",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Sixteenth seed: the totals map on the one-term fragment"
+}

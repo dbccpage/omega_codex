@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-173::extends_to::DER-212",
+  "edge_terms_docs": [],
+  "from_id": "DER-173",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "two_edge_minimum already carries the diagonal l1 minimum value |x1 - x2| as the k = 2 instance of cycle_unit_minimum; this node adds the attainment interval, the l2sq and linf minima, the skew line and the (1, -1) instance; cited, not imported.",
+  "note_sha256": "bc818285f848429672fd67551b2a05cf506abdf1d7c745becafa7f86277fe26a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-212"
+}

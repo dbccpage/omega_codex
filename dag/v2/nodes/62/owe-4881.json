@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "5d38a734a1c0e373a357dbf4d58969ea8d5df5ac7a4c2c13b2711859a1a6919e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "3ab819a65e809fe4b2ce1d4d7851adfe37fc01a5f3b509c81900efbbca1db218",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_two_agent_5/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4881",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4881",
+  "incoming_edge_ids": [
+    "EDGE::DER-24881::extends_to::OWE-4881",
+    "EDGE::OWE-07::motivates_bridge::OWE-4881",
+    "EDGE::OWE-3000::supplies_terms::OWE-4881"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24881. Recovered claim (low value): 19L57G1 legacy result not carried: idd floor 1 with 43/8 probes. Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ace195d19365cb1294520805bff08d03cc86da7ad42850686706db41d010218a",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "nineteen-state-separated-pair-response-floor-census",
+      "role": "primary",
+      "statement_sha256": "ace195d19365cb1294520805bff08d03cc86da7ad42850686706db41d010218a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "nineteen-state-separated-pair-response-floor-census",
+      "role": "secondary",
+      "statement_sha256": "ace195d19365cb1294520805bff08d03cc86da7ad42850686706db41d010218a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-24881",
+      "edge_note_sha256": "4f3c33d7681b458a49536f50ca07f6441888f27cf1c5c13d74ef86daf0299c5a",
+      "statement_sha256": "a3ea5a1316b455ef2eeeaec98b07d3fb2e2527a1b9b02541380b9daf0b204e51"
+    },
+    "rationale": "The declared probe sets have minimum RequireSame response size one at every named state. The first cost coordinates have the stated two-bin histogram.",
+    "reviewed_statement_sha256": "ace195d19365cb1294520805bff08d03cc86da7ad42850686706db41d010218a",
+    "slug": "nineteen-state-separated-pair-response-floor-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "19L57G1 legacy result not carried: idd floor 1 with 43/8 probes."
+}

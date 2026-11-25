@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "57ee5fc68794ed14f243efb6607090f5c3bfb8cc8681eb0ff1729ddc9ad241e4",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_15.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "7a0d3ea9499ef3b6704e75334a3e2666a39686bd3daf513cc4e043ea59a13e9a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_two_agent_6/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4772",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4772",
+  "incoming_edge_ids": [
+    "EDGE::DER-34772::extends_to::OWE-4772",
+    "EDGE::DER-49::motivates_bridge::OWE-4772",
+    "EDGE::OWE-3000::supplies_terms::OWE-4772"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Two-site transverse Ising characteristic polynomial (x^2-J^2)(x^2-J^2-4h^2) Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_15.md (sha256 57ee5fc68794), ising row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "b12fb4dc6b47bc27fb410216cc6024c24490c55c5733523015f820d1e018b0ae",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "two-site-transverse-ising-characteristic-factorization",
+      "role": "primary",
+      "statement_sha256": "b12fb4dc6b47bc27fb410216cc6024c24490c55c5733523015f820d1e018b0ae",
+      "system": "MSC2020"
+    },
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "two-site-transverse-ising-characteristic-factorization",
+      "role": "secondary",
+      "statement_sha256": "b12fb4dc6b47bc27fb410216cc6024c24490c55c5733523015f820d1e018b0ae",
+      "system": "PhySH"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-34772",
+      "edge_note_sha256": "2db779b342432d384b9d8aabb4fd03634e925a44e207f96fca08514b874d679c",
+      "statement_sha256": "b3d2e4670003b10257b58c9cc9f107f3b7f9b9602533d79bb7db92009392a3b2"
+    },
+    "rationale": "The characteristic determinant factors as the two stated quadratics in the integer polynomial model.",
+    "reviewed_statement_sha256": "b12fb4dc6b47bc27fb410216cc6024c24490c55c5733523015f820d1e018b0ae",
+    "slug": "two-site-transverse-ising-characteristic-factorization",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Two-site transverse Ising characteristic polynomial (x^2-J^2)(x^2-J^2-4h^2)"
+}

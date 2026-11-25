@@ -1,0 +1,105 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ResolvedRepairCapacity.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ResolvedRepairCapacity",
+      "receipt_path": "dag/derivations/06_wdp/resolved_repair_capacity/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "58e3d860055bcc19abab4f669f3c1133d806f61a2e30d8d278f15390db57adac",
+      "theorems": [
+        "WitnessedDifference.ResolvedRepairCapacity.resolved_capacity_is_diagonal",
+        "WitnessedDifference.ResolvedRepairCapacity.resolved_capacity_conserves",
+        "WitnessedDifference.ResolvedRepairCapacity.resolved_pairing_is_dot_of_signed_charges",
+        "WitnessedDifference.ResolvedRepairCapacity.capacity_factoring_through_shared_root_total_is_zero",
+        "WitnessedDifference.ResolvedRepairCapacity.resolved_capacity_distinguishes_equal_totals"
+      ]
+    },
+    {
+      "bound_sha256": "c00e4363c77a7bb484a9cd2439137b6e91496bf1edd5a53cb107eb7ddeea417c",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_resolved_repair_capacity.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_resolved_repair_capacity"
+    },
+    {
+      "content_sha256": "daa3488adea8dc2bc07ba7a0a834032ed02a09a06c2df152c342c22e3ec39537",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/resolved_repair_capacity/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "RESOLVED-REPAIR-MINIMA-AND-REAL-PAIRING",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9203",
+  "incoming_edge_ids": [
+    "EDGE::DER-9137::derives::DER-9203",
+    "EDGE::DER-9139::derives::DER-9203",
+    "EDGE::DER-9202::derives::DER-9203",
+    "EDGE::OWE-01::supplies_terms::DER-9203"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9203::derives::DER-9144",
+    "EDGE::DER-9203::derives::DER-9153",
+    "EDGE::DER-9203::extends_to::DER-31772",
+    "EDGE::DER-9203::motivates_bridge::IMG-03",
+    "EDGE::DER-9203::motivates_bridge::OWE-4057"
+  ],
+  "research_map_refs": [
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For a supplied weighted shared-root cycle family, multiply the claims of each sector by its integer staging coordinate. Squaring each separately attained minimum before summing gives the diagonal capacity with weights equal to the squares of the base weighted signed circulations. This capacity satisfies the parallelogram law and independent sign invariance. Polarization is four times the real dot product of the signed charge vectors. In the unit-price two-cycle model, every integer parallelogram capacity factoring through the scalar total minimum vanishes. The stages (2,0) and (1,1) share that minimum and their separate minima produce squared sums 4 and 2. The readout rule, fixed cycles and prices are supplied; complex phase and selection remain open.",
+  "statement_sha256": "2bf60bc53cc4bd04fc3cedf55370a0674b84a4fc22008c7cf54eb8a397af9842",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "polarization-of-separate-cycle-minima-and-collapse-through-the-total",
+      "role": "primary",
+      "statement_sha256": "2bf60bc53cc4bd04fc3cedf55370a0674b84a4fc22008c7cf54eb8a397af9842",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "polarization-of-separate-cycle-minima-and-collapse-through-the-total",
+      "role": "secondary",
+      "statement_sha256": "2bf60bc53cc4bd04fc3cedf55370a0674b84a4fc22008c7cf54eb8a397af9842",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "polarization-of-separate-cycle-minima-and-collapse-through-the-total",
+      "role": "secondary",
+      "statement_sha256": "2bf60bc53cc4bd04fc3cedf55370a0674b84a4fc22008c7cf54eb8a397af9842",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Squared separate minima give the declared diagonal capacity and polarization. The stated total-minimum factor forces every such parallelogram capacity to vanish.",
+    "reviewed_statement_sha256": "2bf60bc53cc4bd04fc3cedf55370a0674b84a4fc22008c7cf54eb8a397af9842",
+    "slug": "polarization-of-separate-cycle-minima-and-collapse-through-the-total",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Real pairing from separate repair minima and collapse through their total"
+}

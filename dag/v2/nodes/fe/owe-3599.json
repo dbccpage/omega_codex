@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "01b4578a8d17029fc68032d17d122e6041d852172a3d614d1c1991d81ccd8e84",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3599",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3599",
+  "incoming_edge_ids": [
+    "EDGE::DER-114::motivates_bridge::OWE-3599",
+    "EDGE::DER-16812::extends_to::OWE-3599",
+    "EDGE::OWE-3000::supplies_terms::OWE-3599"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16812. Recovered claim (medium value): Under weights (1,2,2), repairing claims (1,1,1) by c(c->a):=-2 costs 2*3=6 > Phi1=3; the weighted-L1 nearest coboundary moves a->b (weight 1) instead. Scene 1 labels the CUT 'nearest coboundary'. Legacy source: education/004_oepfp/curriculum/scenes/scene1_symbol_game_state_machine.py:269; education/004_oepfp/curriculum/scenes/narration/scene1_narration.md. Listed in the legacy claim map legacy_2026-11-10/PFP-03.map.json as PFP-03/cut-is-not-l1-projection; main carries only a special case or weaker form (DER-114). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "3d2b5cc89f200dbb330483bdbf5ccf551f8afeae76c180cbe61dd327d183ae5e",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "feasible-weighted-triangle-cut-and-its-cost-gap",
+      "role": "primary",
+      "statement_sha256": "3d2b5cc89f200dbb330483bdbf5ccf551f8afeae76c180cbe61dd327d183ae5e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "feasible-weighted-triangle-cut-and-its-cost-gap",
+      "role": "secondary",
+      "statement_sha256": "3d2b5cc89f200dbb330483bdbf5ccf551f8afeae76c180cbe61dd327d183ae5e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16812",
+      "edge_note_sha256": "f3dec8e0d5c61922bc58e73519baa3ad19c7df192f7cc23c7f98c4d39ae0aa8c",
+      "statement_sha256": "f3dec8e0d5c61922bc58e73519baa3ad19c7df192f7cc23c7f98c4d39ae0aa8c"
+    },
+    "rationale": "The selected edit uses an edge of weight two. Every least-cost repair uses the edge of weight one.",
+    "reviewed_statement_sha256": "3d2b5cc89f200dbb330483bdbf5ccf551f8afeae76c180cbe61dd327d183ae5e",
+    "slug": "feasible-weighted-triangle-cut-and-its-cost-gap",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Under weights (1,2,2), repairing claims (1,1,1) by c(c->a):=-2 costs 2*3=6 > Phi1=3; the weighted-L1 …"
+}

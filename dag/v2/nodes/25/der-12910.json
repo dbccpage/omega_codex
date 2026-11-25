@@ -1,0 +1,125 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Computation/PhiOneDichotomyFixtures.lean",
+      "kind": "lean_decl",
+      "module": "Computation.PhiOneDichotomyFixtures",
+      "receipt_path": "dag/derivations/29_computation/evidence/lean_receipts/computation_phi_one_dichotomy_fixtures_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "1f94097b44a67f5c51f60d67d6df7a8848c3e64b62cfb5b1f55cc48b878a3caa",
+      "theorems": [
+        "qSum_add",
+        "qSum_sub",
+        "qSum_mul_left",
+        "qSum_mul_right",
+        "qSum_zero",
+        "qSum_swap",
+        "qSum_le",
+        "q_le_trans",
+        "mul_le_abs_mul",
+        "phi1_weak_duality",
+        "zero_gap_certifies_global_min",
+        "rp2_torsion_q_vs_z_gap",
+        "allZpAssign_length",
+        "zp3_five_face_obstruction",
+        "peel_f2_4_contraction_pruning"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "899f8226a3b9a6652a5cbd468d7f0c357586261b6d2a936922d9a9654e3dff1b",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_black_holes_and_phi1_m8_m9.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_black_holes_and_phi1_m8_m9"
+    },
+    {
+      "content_sha256": "255158127800e3c540d80ebc8295b8e5f9e50fe18655f837cc330982bafdc704",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/phi_one_dichotomy_fixtures.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "6274ba5a18bae755585d19311dba7d74d09f8921d6c4c9268a7167351dc793c9",
+      "kind": "local_disk",
+      "path": "dag/derivations/12_reasoning/der_13010_nonlying_engine_and_m8_m9.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "COMP-PHI-ONE-DICHOTOMY-FIXTURES-AND-CERTIFICATE-GAP",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-12910",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-12910"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-12910::derives::DER-16205",
+    "EDGE::DER-12910::derives::DER-16208",
+    "EDGE::DER-12910::extends_to::OWE-58"
+  ],
+  "research_map_refs": [
+    "N17",
+    "N27"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/Computation/PhiOneDichotomyFixtures.lean, checks linear-size primal-dual zero-gap certificate optimality on L1 coboundary residuals over Q, verifies integer-potential attainment on K_4 graphic coboundary fixtures, and exhibits a folded det = 2 basis [2, 0] whose Q-optimal multiplier 1/2 strictly beats every integer multiplier (residual 1 vs >= 2). Provides finite evidence toward OWE-58 while keeping OWE-58 and OWE-51 (P vs NP) open.",
+  "statement_sha256": "3339d68a59c786c5183fe27716cd81523851de0356b7744276eae0252c6c596b",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "zero-gap-residual-certificates-and-integral-attainment-controls",
+      "role": "primary",
+      "statement_sha256": "3339d68a59c786c5183fe27716cd81523851de0356b7744276eae0252c6c596b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "zero-gap-residual-certificates-and-integral-attainment-controls",
+      "role": "secondary",
+      "statement_sha256": "3339d68a59c786c5183fe27716cd81523851de0356b7744276eae0252c6c596b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "zero-gap-residual-certificates-and-integral-attainment-controls",
+      "role": "secondary",
+      "statement_sha256": "3339d68a59c786c5183fe27716cd81523851de0356b7744276eae0252c6c596b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Exact dual equality certifies the stated coboundary optimum. The graphic fixture attains integrally and the folded fixture separates rational from integer multipliers.",
+    "reviewed_statement_sha256": "3339d68a59c786c5183fe27716cd81523851de0356b7744276eae0252c6c596b",
+    "slug": "zero-gap-residual-certificates-and-integral-attainment-controls",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Milestone 9: Linear-Size Zero-Gap L1 Coboundary Certificate Verification vs Potential Search, Graphic K_4 Unimodularity, and Folded Half-Integral Gap"
+}

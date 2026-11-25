@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e0caa0cc792e0f919d5b322dc8cac2ef4223a3d9265675080ebb5d4689b45766",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_25/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3086",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3086",
+  "incoming_edge_ids": [
+    "EDGE::DER-16367::extends_to::OWE-3086",
+    "EDGE::DER-809::motivates_bridge::OWE-3086",
+    "EDGE::OWE-3000::supplies_terms::OWE-3086"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Rust result registered at DER-16367. Native Lean discharge remains open. Recovered claim (medium value): (Lemma A2) If one of the components K (cover), Adm (admissible polytope), norm or Term (terminal rule) is left undeclared, no evaluation's receipt is invariant across all admissible completions. PR-box witnesses: Bell cover defect 2 vs acyclic sub-cover {ab,ab'} defect 0; noncontextual polytope 2 vs no-signalling polytope 0; l1 gives 2 vs 2*l1 gives 4; two terminal rules give OpenObstruction vs ExactRepair. Listed in the legacy claim map tfqm_pfprust_2026-11-11/contextuality-0.map.json as contextuality-0/underdetermination-a2; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "81a7ba82d0dce8c0127938be23cf86f244056baffd03f7fc240d023f022b6650",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "native-pr-box-receipt-changes-under-four-term-completions",
+      "role": "primary",
+      "statement_sha256": "81a7ba82d0dce8c0127938be23cf86f244056baffd03f7fc240d023f022b6650",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "native-pr-box-receipt-changes-under-four-term-completions",
+      "role": "secondary",
+      "statement_sha256": "81a7ba82d0dce8c0127938be23cf86f244056baffd03f7fc240d023f022b6650",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The recovered wording claims inputwise noninvariance. The registered PR-box witnesses establish a failure of uniform evaluation across inputs, leaving invariant individual inputs possible.",
+    "reviewed_statement_sha256": "81a7ba82d0dce8c0127938be23cf86f244056baffd03f7fc240d023f022b6650",
+    "slug": "native-pr-box-receipt-changes-under-four-term-completions",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "(Lemma A2) If one of the components K (cover), Adm (admissible polytope), norm or Term (terminal rule) is …"
+}

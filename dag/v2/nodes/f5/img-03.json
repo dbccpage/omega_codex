@@ -1,0 +1,128 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "IMAGINED",
+  "claim_role": "planned-target",
+  "code": "STAGE-06-L1-TO-L2-COMPLEX-AMPLITUDE-LIFT",
+  "defines_terms": [
+    "parseval_l2_pairing_terms"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "parseval_l2_pairing_terms",
+    "quarter_turn_invariance_terms",
+    "weight_as_probability_terms",
+    "physical_unit_identification_terms",
+    "inner_slot_independence_terms",
+    "inner_axis_exchange_terms"
+  ],
+  "id": "IMG-03",
+  "incoming_edge_ids": [
+    "EDGE::DER-12300::motivates_bridge::IMG-03",
+    "EDGE::DER-12301::motivates_bridge::IMG-03",
+    "EDGE::DER-12307::motivates_bridge::IMG-03",
+    "EDGE::DER-13::extends_to::IMG-03",
+    "EDGE::DER-14602::motivates_bridge::IMG-03",
+    "EDGE::DER-14702::motivates_bridge::IMG-03",
+    "EDGE::DER-174::extends_to::IMG-03",
+    "EDGE::DER-175::extends_to::IMG-03",
+    "EDGE::DER-60::extends_to::IMG-03",
+    "EDGE::DER-61::extends_to::IMG-03",
+    "EDGE::DER-62::extends_to::IMG-03",
+    "EDGE::DER-63::extends_to::IMG-03",
+    "EDGE::DER-82::motivates_bridge::IMG-03",
+    "EDGE::DER-84::extends_to::IMG-03",
+    "EDGE::DER-85::extends_to::IMG-03",
+    "EDGE::DER-9136::motivates_bridge::IMG-03",
+    "EDGE::DER-9137::motivates_bridge::IMG-03",
+    "EDGE::DER-9138::motivates_bridge::IMG-03",
+    "EDGE::DER-9139::motivates_bridge::IMG-03",
+    "EDGE::DER-9144::motivates_bridge::IMG-03",
+    "EDGE::DER-9145::motivates_bridge::IMG-03",
+    "EDGE::DER-9146::motivates_bridge::IMG-03",
+    "EDGE::DER-9147::motivates_bridge::IMG-03",
+    "EDGE::DER-9151::motivates_bridge::IMG-03",
+    "EDGE::DER-9153::motivates_bridge::IMG-03",
+    "EDGE::DER-9154::motivates_bridge::IMG-03",
+    "EDGE::DER-9155::motivates_bridge::IMG-03",
+    "EDGE::DER-9157::motivates_bridge::IMG-03",
+    "EDGE::DER-9200::motivates_bridge::IMG-03",
+    "EDGE::DER-9201::motivates_bridge::IMG-03",
+    "EDGE::DER-9202::motivates_bridge::IMG-03",
+    "EDGE::DER-9203::motivates_bridge::IMG-03",
+    "EDGE::DER-9700::motivates_bridge::IMG-03",
+    "EDGE::DER-9701::motivates_bridge::IMG-03",
+    "EDGE::OWE-09::motivates_bridge::IMG-03",
+    "EDGE::OWE-10300::motivates_bridge::IMG-03",
+    "EDGE::OWE-10301::supplies_terms::IMG-03",
+    "EDGE::OWE-10304::motivates_bridge::IMG-03",
+    "EDGE::OWE-10305::supplies_terms::IMG-03",
+    "EDGE::OWE-10306::motivates_bridge::IMG-03",
+    "EDGE::OWE-10307::motivates_bridge::IMG-03",
+    "EDGE::OWE-10308::motivates_bridge::IMG-03",
+    "EDGE::OWE-10309::supplies_terms::IMG-03",
+    "EDGE::OWE-10310::supplies_terms::IMG-03",
+    "EDGE::OWE-14::extends_to::IMG-03",
+    "EDGE::OWE-15::extends_to::IMG-03",
+    "EDGE::OWE-17::extends_to::IMG-03",
+    "EDGE::OWE-3892::motivates_bridge::IMG-03"
+  ],
+  "layer": "7_IMAGINED_COSMOS_EXTENSION",
+  "outgoing_edge_ids": [
+    "EDGE::IMG-03::extends_to::IMG-04",
+    "EDGE::IMG-03::extends_to::IMG-06"
+  ],
+  "research_map_refs": [
+    "N29",
+    "N30",
+    "N31"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Bridge discrete L1 cochain transport defects and cyclic C2/C4 phase holonomies to L2 inner-product amplitudes via discrete Fourier/Parseval duality on finite groupoids. Remains IMAGINED: integer polarization uniqueness (DER-82) requires pricing reciprocity (OWE-14), capacity conservation (OWE-15), and a fixed real-embedded sqrt(2) scalar action (OWE-16) to cross the Z[sqrt(2)] Galois plurality boundary (DER-80). OmegaCodex carrier: the pairing exists under capacity conservation (DER-84, DER-85: pairing_from_law); capacity conservation is a priced admission (OWE-15) refuted by the counting capacity (DER-85: countCapacity_violates_law); this node stays IMAGINED. The chosen isotropic, normalized readout explicitly prices quarter turns, independent inner-slot sign reversal with inner-axis exchange, and a finite positive-total outcome normalization. The alternative absolute-unit protocols and the ratio-only chart are specified separately.",
+  "statement_sha256": "8c309bd5bde01d45c4f7c63df43a8d4571ca5ce1611c46c6142f1a00f2d3aa3c",
+  "status_detail": "PLANNED_STAGE",
+  "subjects": [
+    {
+      "code": "43",
+      "key": "harmonic-analysis",
+      "label": "Abstract harmonic analysis",
+      "review_slug": "parseval-phase-bridge",
+      "role": "primary",
+      "statement_sha256": "8c309bd5bde01d45c4f7c63df43a8d4571ca5ce1611c46c6142f1a00f2d3aa3c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "46",
+      "key": "functional-analysis",
+      "label": "Functional analysis",
+      "review_slug": "parseval-phase-bridge",
+      "role": "secondary",
+      "statement_sha256": "8c309bd5bde01d45c4f7c63df43a8d4571ca5ce1611c46c6142f1a00f2d3aa3c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "parseval-phase-bridge",
+      "role": "secondary",
+      "statement_sha256": "8c309bd5bde01d45c4f7c63df43a8d4571ca5ce1611c46c6142f1a00f2d3aa3c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The proposed construction uses Fourier and Parseval duality to connect cochain defects to amplitudes. Its listed reciprocity and capacity terms carry independent prices.",
+    "reviewed_statement_sha256": "8c309bd5bde01d45c4f7c63df43a8d4571ca5ce1611c46c6142f1a00f2d3aa3c",
+    "slug": "parseval-phase-bridge",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "L1-to-L2 Parseval Phase Bridge and Complex Hilbert Amplitude Emergence"
+}

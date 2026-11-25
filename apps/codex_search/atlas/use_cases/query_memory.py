@@ -32,9 +32,72 @@ class GetDependenciesUseCase:
         self._store = store
 
     def execute(
-        self, result_id: str, depth: int = 2, snapshot: str | None = None
+        self,
+        result_id: str,
+        depth: int = 2,
+        snapshot: str | None = None,
+        include_non_deductive: bool = False,
     ) -> Result[dict[str, Any], Refusal]:
-        return self._store.get_dependencies(result_id, depth=depth, snapshot=snapshot)
+        res = self._store.get_dependencies(result_id, depth=depth, snapshot=snapshot)
+        if res.is_err:
+            return res
+        payload = dict(res.unwrap())
+        if hasattr(self._store, "list_node_edges"):
+            edges_res = self._store.list_node_edges(
+                result_id,
+                snapshot=payload.get("snapshot_revision", snapshot),
+                include_non_deductive=include_non_deductive,
+            )
+            if edges_res.is_ok:
+                payload["v2_edges"] = edges_res.unwrap()
+        return Ok(payload)
+
+
+class GetEdgeUseCase:
+    def __init__(self, store: ResearchMemoryStorePort) -> None:
+        self._store = store
+
+    def execute(self, edge_id: str, snapshot: str | None = None) -> Result[dict[str, Any], Refusal]:
+        if not hasattr(self._store, "get_edge"):
+            return Err(Refusal(AtlasErrorCode.STORAGE_ERROR, "Store does not support DAG v2 edge queries"))
+        res = self._store.get_edge(edge_id, snapshot=snapshot)
+        if res.is_err:
+            return Err(res.unwrap_err())
+        edge = res.unwrap()
+        if edge is None:
+            return Err(Refusal(AtlasErrorCode.UNKNOWN_RESULT, f"Unknown edge: {edge_id}"))
+        return Ok(edge)
+
+
+class VerifyLocatorsUseCase:
+    def __init__(self, store: ResearchMemoryStorePort) -> None:
+        self._store = store
+
+    def execute(
+        self,
+        target_id: str,
+        target_kind: str = "node",
+        snapshot: str | None = None,
+    ) -> Result[dict[str, Any], Refusal]:
+        if not hasattr(self._store, "get_artifact_locators"):
+            return Err(Refusal(AtlasErrorCode.STORAGE_ERROR, "Store does not support ArtifactLocator queries"))
+        res = self._store.get_artifact_locators(target_id, target_kind=target_kind, snapshot=snapshot)
+        if res.is_err:
+            return Err(res.unwrap_err())
+        locators = res.unwrap()
+        receipt = None
+        if hasattr(self._store, "get_gate_receipt"):
+            rec_res = self._store.get_gate_receipt(target_id, target_kind=target_kind, snapshot=snapshot)
+            if rec_res.is_ok:
+                receipt = rec_res.unwrap()
+        return Ok(
+            {
+                "target_id": target_id,
+                "target_kind": target_kind,
+                "locators": locators,
+                "gate_receipt": receipt,
+            }
+        )
 
 
 class GetTermClusterUseCase:

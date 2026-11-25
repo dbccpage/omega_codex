@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-10604::motivates_bridge::OWE-8036",
+  "edge_terms_docs": [],
+  "from_id": "DER-10604",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Identifications are checked against listed terms; choosing the terms and their evidence is owed.",
+  "note_sha256": "6b5e026e3414681b82982e4633cd59d5ec68b8b608d7884a8ad78592127c4211",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-8036"
+}

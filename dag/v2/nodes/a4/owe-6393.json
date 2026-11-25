@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6393",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6393",
+  "incoming_edge_ids": [
+    "EDGE::DER-12601::extends_to::OWE-6393",
+    "EDGE::OWE-3000::supplies_terms::OWE-6393",
+    "EDGE::TFQ-0608::motivates_bridge::OWE-6393"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-12601. In one spatial dimension in Lean (interval_dilate, dilate_cone_iff, dilate_keeps_interval_iff, interval_not_function_of_cone, dilation_fixture); the two-dimensional fixture below and the Euclidean/Manhattan split are Rust checks there. Recovered claim (low value): Positive spacetime dilation (t,x)->(L t, L x) preserves the cone order but scales the interval by L^2; fixture c=1,t=1,x=(1,1),L=2: l1 radius 2, euclidean radius^2 2, interval -1 -> -4. Causal order alone fixes neither scale nor isotropy. Legacy source: workflows/wf20_derivation_loop_with_lift_grants/pilots/relational_spacetime/finite_checks.py:causal. Listed in the legacy claim map legacy_2026-11-10/PFP-55.map.json as PFP-55/po035-dilation-cone-order; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "42a9db7c210ab78f47db2ca3e0d7a5f551ee950ccebcf95ed131226d993d51cc",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "661293d0-1ffe-42d0-87fa-4c769446ecf8",
+      "key": "special-relativity",
+      "label": "Special relativity",
+      "review_slug": "positive-dilation-preserves-cone-and-leaves-interval-scale-free",
+      "role": "primary",
+      "statement_sha256": "42a9db7c210ab78f47db2ca3e0d7a5f551ee950ccebcf95ed131226d993d51cc",
+      "system": "PhySH"
+    },
+    {
+      "code": "51",
+      "key": "geometry",
+      "label": "Geometry",
+      "review_slug": "positive-dilation-preserves-cone-and-leaves-interval-scale-free",
+      "role": "secondary",
+      "statement_sha256": "42a9db7c210ab78f47db2ca3e0d7a5f551ee950ccebcf95ed131226d993d51cc",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-12601",
+      "edge_note_sha256": "7e07102781d890a51f53d046afb2e1313090275c3f04d98e4e38263c89b5f84d",
+      "statement_sha256": "21e27a8b3d3df8dd255715734fafb3e81d0680ce84913b5c0aa0d5cab128e4b3"
+    },
+    "rationale": "Lean proves the stated scaling and cone identities in one spatial dimension. The two-dimensional and alternative-cone examples have exact Rust checks.",
+    "reviewed_statement_sha256": "42a9db7c210ab78f47db2ca3e0d7a5f551ee950ccebcf95ed131226d993d51cc",
+    "slug": "positive-dilation-preserves-cone-and-leaves-interval-scale-free",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Positive spacetime dilation (t,x)->(L t, L x) preserves the cone order but scales the interval by L^2; …"
+}

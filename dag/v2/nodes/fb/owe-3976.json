@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "696bf7a3c52640a487516007519535bb2e9d3502a1a74894fa0bc9dc883dab5d",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3976",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3976",
+  "incoming_edge_ids": [
+    "EDGE::DER-331::motivates_bridge::OWE-3976",
+    "EDGE::DER-706::extends_to::OWE-3976",
+    "EDGE::OWE-3000::supplies_terms::OWE-3976"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-706. The reading O holds of the least relation on a supplied pair exactly when the endpoints differ, because O is the predicate OneWay of DER-331 (o_iff_oneway, rebuild_o_iff). Source: dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N8.",
+  "statement_sha256": "f8c32a4eecf609e8c1f0c86e5426f3b102152488bdcce696f89aadce6e1cf379",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "least-relation-one-way-iff-distinct-pair",
+      "role": "primary",
+      "statement_sha256": "f8c32a4eecf609e8c1f0c86e5426f3b102152488bdcce696f89aadce6e1cf379",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "least-relation-one-way-iff-distinct-pair",
+      "role": "secondary",
+      "statement_sha256": "f8c32a4eecf609e8c1f0c86e5426f3b102152488bdcce696f89aadce6e1cf379",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-706",
+      "edge_note_sha256": "4b2d821c27d3ee0dcce2c25f96edd663012354a2f2a3c7fc7e1a1b7815eb0180",
+      "statement_sha256": "db9e81d7d72245605504e80645ae67020e952c7f97137ae5a26d7c1aea7cdbcd"
+    },
+    "rationale": "The claim concerns the least relation containing the supplied pair, where the one-way predicate is equivalent to endpoint inequality.",
+    "reviewed_statement_sha256": "f8c32a4eecf609e8c1f0c86e5426f3b102152488bdcce696f89aadce6e1cf379",
+    "slug": "least-relation-one-way-iff-distinct-pair",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "rebuild_o_iff: one-way reading rebuild characterization (near-duplicate of DER-331 rebuild_oneway_iff)."
+}

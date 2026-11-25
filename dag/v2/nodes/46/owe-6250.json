@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6250",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6250",
+  "incoming_edge_ids": [
+    "EDGE::DER-250::motivates_bridge::OWE-6250",
+    "EDGE::OWE-3000::supplies_terms::OWE-6250"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Two aggregate candidates tie under the declared cost/status classification and are retained; the two-pair swap rejects a stable singleton choice in that orbit. Legacy source: research/primitive_difference_tower/finite_tower.py:candidate_grammar,retained_ties,symmetric_single_pair_failure. Listed in the legacy claim map legacy_2026-11-09/L57-research-16.map.json as L57-research-16/pdt-aggregate-ties; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "29dbdafc1c8674f94c1102eaee3876d2b693a9e0f488e8c4c9248f2370097122",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "two-pair-aggregate-tie-and-invariant-singleton-obstruction",
+      "role": "primary",
+      "statement_sha256": "29dbdafc1c8674f94c1102eaee3876d2b693a9e0f488e8c4c9248f2370097122",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "two-pair-aggregate-tie-and-invariant-singleton-obstruction",
+      "role": "secondary",
+      "statement_sha256": "29dbdafc1c8674f94c1102eaee3876d2b693a9e0f488e8c4c9248f2370097122",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "two-pair-aggregate-tie-and-invariant-singleton-obstruction",
+      "role": "secondary",
+      "statement_sha256": "29dbdafc1c8674f94c1102eaee3876d2b693a9e0f488e8c4c9248f2370097122",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two candidates tie under the stated cost and verdict conditions. The pair swap has no fixed singleton among them.",
+    "reviewed_statement_sha256": "29dbdafc1c8674f94c1102eaee3876d2b693a9e0f488e8c4c9248f2370097122",
+    "slug": "two-pair-aggregate-tie-and-invariant-singleton-obstruction",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Two aggregate candidates tie under the declared cost/status classification and are retained; the two-pair …"
+}

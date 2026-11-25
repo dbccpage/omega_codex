@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6109",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6109",
+  "incoming_edge_ids": [
+    "EDGE::DER-53::motivates_bridge::OWE-6109",
+    "EDGE::OWE-3000::supplies_terms::OWE-6109"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): det over List (List QN) by first-row Laplace expansion with a fuel bound; leadingMinors, minorsPositive and isSymmetric are kernel-decidable; only det_one_by_one and det_two_by_two are shown. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/engine/lean/ExactRat/Linear.lean:detAux,det,leadingMinors,det_two_by_two. Listed in the legacy claim map legacy_2026-11-10/PFP-32.map.json as PFP-32/laplace-det-leading-minors; main carries only a special case or weaker form (code/rust/src/checks/checks_g06/src/regge_rational_turn.rs:leading_minors). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "8a8f2e0216ab0b6e27891d37dc4555a91c27557e3accb9066f079b14c310eb8b",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "fuel-bounded-laplace-determinant-and-low-dimension-lemmas",
+      "role": "primary",
+      "statement_sha256": "8a8f2e0216ab0b6e27891d37dc4555a91c27557e3accb9066f079b14c310eb8b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "fuel-bounded-laplace-determinant-and-low-dimension-lemmas",
+      "role": "secondary",
+      "statement_sha256": "8a8f2e0216ab0b6e27891d37dc4555a91c27557e3accb9066f079b14c310eb8b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The determinant expands along the first row with fuel. The listed theorem coverage concerns the one- and two-dimensional formulas.",
+    "reviewed_statement_sha256": "8a8f2e0216ab0b6e27891d37dc4555a91c27557e3accb9066f079b14c310eb8b",
+    "slug": "fuel-bounded-laplace-determinant-and-low-dimension-lemmas",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "det over List (List QN) by first-row Laplace expansion with a fuel bound; leadingMinors, minorsPositive …"
+}

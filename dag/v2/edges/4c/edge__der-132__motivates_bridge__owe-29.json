@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-132::motivates_bridge::OWE-29",
+  "edge_terms_docs": [],
+  "from_id": "DER-132",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The walk transport and generator results range over every HFamily but no instance with two carrier types is exhibited.",
+  "note_sha256": "0b028cc0cb5ca75051b824cc0dba7af8af04a4034504a04a2ae19c170de642c5",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-29"
+}

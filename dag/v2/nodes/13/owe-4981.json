@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4981",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4981",
+  "incoming_edge_ids": [
+    "EDGE::DER-157::motivates_bridge::OWE-4981",
+    "EDGE::DER-34981::extends_to::OWE-4981",
+    "EDGE::OWE-3000::supplies_terms::OWE-4981"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-34981. Recovered claim (low value): For 1/2-c*theta: 1/4 at theta*, 1/8 at 3theta*/2, 0 at 2theta*; a zero lower bound at an endpoint does not make the value zero; arithmetic Lean does not verify the analytic bound. Legacy source: operads/catalog/contracts/v1/instructions/adversary-proof-scope-rule.md. Listed in the legacy claim map legacy_2026-11-10/PFP-07.map.json as PFP-07/proof-scope-endpoint; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "1082f9dc64fc91e5d2fb5e468d2d1dd9aafdefb247275294df5856bbd488c1c0",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "12J15",
+      "key": "ordered-fields",
+      "label": "Ordered fields",
+      "review_slug": "rational-margin-arithmetic-and-analytic-boundary",
+      "role": "primary",
+      "statement_sha256": "1082f9dc64fc91e5d2fb5e468d2d1dd9aafdefb247275294df5856bbd488c1c0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "rational-margin-arithmetic-and-analytic-boundary",
+      "role": "secondary",
+      "statement_sha256": "1082f9dc64fc91e5d2fb5e468d2d1dd9aafdefb247275294df5856bbd488c1c0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-34981",
+      "edge_note_sha256": "c92b7d49e9b5c8b2759514faf4786564622b46e5fbfb29286e0341c57cf3bc24",
+      "statement_sha256": "47af0c5893385f91e02d9332ea2237eb4a115a8e057a49b1feebcbbedb50dba7"
+    },
+    "rationale": "The three values follow from the supplied calibration. The declared arithmetic leaves the analytic lower bound for the observed quantity as a separate claim.",
+    "reviewed_statement_sha256": "1082f9dc64fc91e5d2fb5e468d2d1dd9aafdefb247275294df5856bbd488c1c0",
+    "slug": "rational-margin-arithmetic-and-analytic-boundary",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For 1/2-c*theta: 1/4 at theta*, 1/8 at 3theta*/2, 0 at 2theta*; a zero lower bound at an endpoint does not …"
+}

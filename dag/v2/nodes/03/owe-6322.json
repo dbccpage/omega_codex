@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6322",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6322",
+  "incoming_edge_ids": [
+    "EDGE::DER-250::motivates_bridge::OWE-6322",
+    "EDGE::OWE-3000::supplies_terms::OWE-6322"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): PrimitivePassage.inducedSetting has carrier Nat, not the occurrence list; extension_always_available's hprot follows from hobst via gates_of_obst; replay determinism is congruence. Legacy source: textbook/audit/probes/D/passage_probe.lean; textbook/audit/modules/PrimitivePassage.md:§11.4. Listed in the legacy claim map legacy_2026-11-09/L57-textbook-00.map.json as L57-textbook-00/passage-scope-notes; main carries only a special case or weaker form (DER-250). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "3ff153def7ae8067f260b93b00529649817038446a25865cc39e5901e4e273e0",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "primitive-passage-induced-carrier-and-replay-term-scope",
+      "role": "primary",
+      "statement_sha256": "3ff153def7ae8067f260b93b00529649817038446a25865cc39e5901e4e273e0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "primitive-passage-induced-carrier-and-replay-term-scope",
+      "role": "secondary",
+      "statement_sha256": "3ff153def7ae8067f260b93b00529649817038446a25865cc39e5901e4e273e0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "primitive-passage-induced-carrier-and-replay-term-scope",
+      "role": "secondary",
+      "statement_sha256": "3ff153def7ae8067f260b93b00529649817038446a25865cc39e5901e4e273e0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The induced carrier is Nat. The gate implication and replay congruence account for the other noted dependencies.",
+    "reviewed_statement_sha256": "3ff153def7ae8067f260b93b00529649817038446a25865cc39e5901e4e273e0",
+    "slug": "primitive-passage-induced-carrier-and-replay-term-scope",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "PrimitivePassage.inducedSetting has carrier Nat, not the occurrence list; extension_always_available's …"
+}

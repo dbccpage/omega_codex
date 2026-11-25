@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "omega-codex-e2e-dag-v2"
+version = "0.1.0"
+description = "Opaque-box 4-tier E2E pytest suite for Omega Codex Research DAG v2 and interactive platform"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["."]
+addopts = "--strict-markers -ra"
+filterwarnings = ["error"]
+asyncio_default_fixture_loop_scope = "function"
+markers = [
+    "harness_selfcheck: Hermetic positive and negative-control harness self-tests",
+    "tier1: Feature happy-path and core contract invariant tests",
+    "tier2: Boundary, adversarial, and edge-case tests (E1-E12)",
+    "tier3: Cross-feature pairwise integration tests",
+    "tier4: Real-world multi-domain application scenarios",
+]

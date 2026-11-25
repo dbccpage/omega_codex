@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-102::derives::DER-335",
+  "edge_terms_docs": [],
+  "from_id": "DER-102",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports PointedInitiality and uses its candidates D2 and S2 and its predicate Irrefl; two cells restate d2_initial and s2_no_hom_to_d2 in the unbundled form of the menu, and the conditions NE, I, S, the irreflexive object class and the classification over 32 classes are added; two equivalences tie those cells to the bundled statements of PointedInitiality",
+  "note_sha256": "23ba6ead0308aa6e9647d16d15cba1d0afb5940a53952e88d858123af13f0390",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-335"
+}

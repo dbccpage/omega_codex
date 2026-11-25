@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "d30c0359fe85defd17bac467cb8d7e1d16acf2ba1519cf2bba2b0c4bad9d2b18",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-10/ledgers/CW_LEDGER.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3295",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3295",
+  "incoming_edge_ids": [
+    "EDGE::DER-114::motivates_bridge::OWE-3295",
+    "EDGE::DER-16823::extends_to::OWE-3295",
+    "EDGE::OWE-3000::supplies_terms::OWE-3295"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16823. Recovered claim (medium value): authorized = evaluated && mandate no-promotion lemmas Read in dag/derivations/integration/legacy_2026-11-10/ledgers/CW_LEDGER.md (sha256 d84614331e4a), REFERENCE. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "8f3f63a1b1180872373b0f7d323310212b7ae23cb5cf47a9d899f537a83a5443",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "evaluation-and-mandate-required-for-authorization",
+      "role": "primary",
+      "statement_sha256": "8f3f63a1b1180872373b0f7d323310212b7ae23cb5cf47a9d899f537a83a5443",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "evaluation-and-mandate-required-for-authorization",
+      "role": "secondary",
+      "statement_sha256": "8f3f63a1b1180872373b0f7d323310212b7ae23cb5cf47a9d899f537a83a5443",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16823",
+      "edge_note_sha256": "80354a038ca75fd58c81b26fb6fa148750465d8f02c0a495618d7d42ade72144",
+      "statement_sha256": "80354a038ca75fd58c81b26fb6fa148750465d8f02c0a495618d7d42ade72144"
+    },
+    "rationale": "The authorization rule requires both flags. Transmission clears them and revision clears evaluation.",
+    "reviewed_statement_sha256": "8f3f63a1b1180872373b0f7d323310212b7ae23cb5cf47a9d899f537a83a5443",
+    "slug": "evaluation-and-mandate-required-for-authorization",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "authorized = evaluated && mandate no-promotion lemmas"
+}

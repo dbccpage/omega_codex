@@ -1,0 +1,82 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "bfe38af109a618b13277a13fc351483462886c4721fbb9247337c70970133ee6",
+      "crate": "tfqm_engine_integration_tests",
+      "file": "code/rust/tests/ready_followup.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:ready_followup"
+    },
+    {
+      "content_sha256": "99ec66d935d6884211a08b118033f136e4df530985b66890ac7d07dc5322adba",
+      "kind": "local_disk",
+      "path": "code/rust/src/sheaf_theory/src/empirical_presheaf/lp.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "e0caa0cc792e0f919d5b322dc8cac2ef4223a3d9265675080ebb5d4689b45766",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_25/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "254ad85c8cecb72d015ee7a9bba3ea7abb991348b8670b8cc728986a9a2c1f54",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "READY-FOLLOWUP-3082",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16363",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16363"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16363::extends_to::OWE-3082"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Take c ≥ 0 with Σcᵢ=1, generators gᵢ, target e and residual r=e−Gc. If ‖y‖∞≤1 and y·gᵢ+z≤0 for all i, weighting by any simplex vector c′ gives y·e+z ≤ y·(e−Gc′) ≤ ‖e−Gc′‖₁. Equality at c certifies the minimum. The Rust test verifies a positive-defect receipt and rejects a changed dual offset.",
+  "statement_sha256": "32897b244aae98a4b92e97b50d60bd790da45df7f93f2d204b87fd830d8862d6",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "contextual-hull-l1-primal-dual-certificate",
+      "role": "primary",
+      "statement_sha256": "32897b244aae98a4b92e97b50d60bd790da45df7f93f2d204b87fd830d8862d6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "contextual-hull-l1-primal-dual-certificate",
+      "role": "secondary",
+      "statement_sha256": "32897b244aae98a4b92e97b50d60bd790da45df7f93f2d204b87fd830d8862d6",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Dual constraints give a lower bound for every simplex mixture. Matching primal and dual values certifies the minimum. The test rejects a changed dual offset.",
+    "reviewed_statement_sha256": "32897b244aae98a4b92e97b50d60bd790da45df7f93f2d204b87fd830d8862d6",
+    "slug": "contextual-hull-l1-primal-dual-certificate",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "An exact certificate for the L¹ hull defect"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-14602::motivates_bridge::IMG-03",
+  "edge_terms_docs": [],
+  "from_id": "DER-14602",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Identifies relative path-sum interference with degree-1 step-graph H1Class holonomy and reproduces quadratic middle sums toward IMG-03.",
+  "note_sha256": "33d06f2dac5662f5410869071542bbe84d1950aed9f24f4660519d5d2c4deae2",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-03"
+}

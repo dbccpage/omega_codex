@@ -1,0 +1,84 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/GradeTwo/AgentTwo.lean",
+      "kind": "lean_decl",
+      "module": "GradeTwo.AgentTwo",
+      "receipt_path": "dag/derivations/integration/grade2_agent2/AgentTwo.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a33be1efe2cee07e6c53f78ec6ef7ca6417298d084d8813c51a4f7c366e4d937",
+      "theorems": [
+        "epk_spine_not_ready_iff_repaired_without_certificate",
+        "terminal_packet_controls"
+      ]
+    },
+    {
+      "content_sha256": "25233ca43c350b1fe0b0c8b7c1407d71e78ca67ec46ca4779c96dc8d5cb9767a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent2/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e08e7c97d3e99e131cfd4efe7db4885682fabfa04125a4926e352b07c14aa9cb",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02541PrimitiveSpineSummaryGate.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "INTAKE-RESULT-4300",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24300",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24300"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24300::extends_to::OWE-4300"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Readiness fails exactly for repaired boundary and absent certificate. A blocked boundary and a certified repaired boundary both pass.",
+  "statement_sha256": "f64283a0ada57e4500f5d7b59964b373920c5679a13a5e0e43262a984cb78886",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "terminal-readiness-fails-for-uncertified-repaired-boundary",
+      "role": "primary",
+      "statement_sha256": "f64283a0ada57e4500f5d7b59964b373920c5679a13a5e0e43262a984cb78886",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "terminal-readiness-fails-for-uncertified-repaired-boundary",
+      "role": "secondary",
+      "statement_sha256": "f64283a0ada57e4500f5d7b59964b373920c5679a13a5e0e43262a984cb78886",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The only failure class is a repaired boundary with no certificate. Blocked and certified repaired boundaries pass.",
+    "reviewed_statement_sha256": "f64283a0ada57e4500f5d7b59964b373920c5679a13a5e0e43262a984cb78886",
+    "slug": "terminal-readiness-fails-for-uncertified-repaired-boundary",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Terminal packet not ready iff boundary=repaired and hasCertificate=false …"
+}

@@ -6,7 +6,7 @@ from collections.abc import Callable
 from pathlib import Path
 from typing import TypeVar
 
-from omega_engine_operations.domain.rop import Err, Ok, Refusal, Result
+from apps.codex_papers.domain.rop import Err, Ok, Refusal, Result
 
 T = TypeVar("T")
 

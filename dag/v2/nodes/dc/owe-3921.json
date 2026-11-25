@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3921",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3921",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-3921",
+    "EDGE::TFQ-0609::motivates_bridge::OWE-3921"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Section 5.4.1 Lindblad extension: ||L^dagger A_S|| <= |S| Lambda*, and the counting constants for (L^dagger)^2 are 2 Lambda*^2 and 6 Lambda*^2, with ||F''|| <= 12 Lambda*^2, so D >= nu t - 6 Lambda*^2 t^2. Without jumps Lambda* = 2g, and 6(2g)^2 = 24 g^2 recovers the Hamiltonian constant. On damped_pair, Lambda* = 3/2 exactly and the lower bound holds at four times. Listed in the legacy claim map tfqm_pfprust_2026-11-11/wdp_functional-1.map.json as wdp_functional-1/po000-lindblad-counting-constants; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "3bd05190ef1e489a052422e8bfdffaad465e7eb91bb8ddf30c5120a682256b6a",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "lindblad-defect-short-time-counting-bound",
+      "role": "primary",
+      "statement_sha256": "3bd05190ef1e489a052422e8bfdffaad465e7eb91bb8ddf30c5120a682256b6a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "lindblad-defect-short-time-counting-bound",
+      "role": "secondary",
+      "statement_sha256": "3bd05190ef1e489a052422e8bfdffaad465e7eb91bb8ddf30c5120a682256b6a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "35",
+      "key": "differential-equations",
+      "label": "Partial differential equations",
+      "review_slug": "lindblad-defect-short-time-counting-bound",
+      "role": "secondary",
+      "statement_sha256": "3bd05190ef1e489a052422e8bfdffaad465e7eb91bb8ddf30c5120a682256b6a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Support-growth estimates bound the first and second adjoint-generator actions. The no-jump value matches the Hamiltonian coefficient and the damped fixture tests four times.",
+    "reviewed_statement_sha256": "3bd05190ef1e489a052422e8bfdffaad465e7eb91bb8ddf30c5120a682256b6a",
+    "slug": "lindblad-defect-short-time-counting-bound",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Section 5.4.1 Lindblad extension: ||L^dagger A_S|| <= |S| Lambda*, and the counting constants for …"
+}

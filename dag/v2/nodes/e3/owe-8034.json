@@ -1,0 +1,82 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "a69a8eb9caa12a5426d9c1c824d352c1d2c5f663d166cb1bd9796c31fe45f291",
+      "kind": "local_disk",
+      "path": "lean4/CognitiveWarfare/Source/Institution.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4bc1c48eadc594c54872519c4f9bec7425c8fe91442592ad8205561c4c9c21c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "CW-M29-INSTITUTION-RECEIPT",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8034",
+  "incoming_edge_ids": [
+    "EDGE::DER-209::motivates_bridge::OWE-8034",
+    "EDGE::OWE-01::supplies_terms::OWE-8034"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "CognitiveWarfare.Source.Institution builds in the CognitiveWarfareSource library, but it imports Std.Tactic, whose source the receipt checker cannot hash, and its bytes are pinned by code/rust/src/cognitive_warfare/src/proof_obligations.rs, so the import is not dropped here. It has no receipt, and its 8 theorems are not in the Lean inventory. They stay owed. The proof-knowledge theorems are DER-10602.",
+  "statement_sha256": "a84b35b258cb847e2b58a179ee578adf8c8a5f46993a9909c057a60e61a60dac",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "institution-lean-theorem-receipt-coverage-gap",
+      "role": "primary",
+      "statement_sha256": "a84b35b258cb847e2b58a179ee578adf8c8a5f46993a9909c057a60e61a60dac",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "institution-lean-theorem-receipt-coverage-gap",
+      "role": "secondary",
+      "statement_sha256": "a84b35b258cb847e2b58a179ee578adf8c8a5f46993a9909c057a60e61a60dac",
+      "system": "MSC2020"
+    },
+    {
+      "code": "epistemology",
+      "key": "epistemology",
+      "label": "Epistemology",
+      "review_slug": "institution-lean-theorem-receipt-coverage-gap",
+      "role": "secondary",
+      "statement_sha256": "a84b35b258cb847e2b58a179ee578adf8c8a5f46993a9909c057a60e61a60dac",
+      "system": "PhilPapers"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The registration records successful library compilation and eight named source theorems. It still records no receipt covering that module, with a separate proof-knowledge owner.",
+    "reviewed_statement_sha256": "a84b35b258cb847e2b58a179ee578adf8c8a5f46993a9909c057a60e61a60dac",
+    "slug": "institution-lean-theorem-receipt-coverage-gap",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Institution Lean module builds but has no receipt"
+}

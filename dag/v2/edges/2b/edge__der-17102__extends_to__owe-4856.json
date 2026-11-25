@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-17102::extends_to::OWE-4856",
+  "edge_terms_docs": [],
+  "from_id": "DER-17102",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Reasoning.SourceReadouts.shear_cycle establishes the source result for OWE-4856.",
+  "note_sha256": "4f5fb36b064c06b099c836d8d8641259d16144bb1c16f4326f64e58c7ff912d0",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-4856"
+}

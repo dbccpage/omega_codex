@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6001",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6001",
+  "incoming_edge_ids": [
+    "EDGE::DER-340::motivates_bridge::OWE-6001",
+    "EDGE::DER-36001::extends_to::OWE-6001",
+    "EDGE::OWE-3000::supplies_terms::OWE-6001"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-36001. Recovered claim (low value): maxL [10,9]=maxL [10,2] but post-deletion maxima 9 vs 2 differ; the pair (max, runner-up) determines maxL(eraseMax xs). Legacy source: ops/lean4/NormalFormsCore.lean:scalar_max_fails_quotient_descent, extremum_cochain_quotient_descent. Listed in the legacy claim map legacy_2026-11-10/PFP-11.map.json as PFP-11/scalar-max-nondescent; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "cb85c07ab8a5fb447aa94692f3b51f2823de0556003a60582f61da95b04812db",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "max-and-runner-up-determine-maximum-after-one-deletion",
+      "role": "primary",
+      "statement_sha256": "cb85c07ab8a5fb447aa94692f3b51f2823de0556003a60582f61da95b04812db",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "max-and-runner-up-determine-maximum-after-one-deletion",
+      "role": "secondary",
+      "statement_sha256": "cb85c07ab8a5fb447aa94692f3b51f2823de0556003a60582f61da95b04812db",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-36001",
+      "edge_note_sha256": "8538584133e54cc424d920b9ec9088198f0276f093f2ba4730883c94f451f361",
+      "statement_sha256": "fcc91e6020ef012f69688bfc723f682d4c18477e16e6c82d5a7ec4fa8e397890"
+    },
+    "rationale": "Equal maxima allow different post-deletion maxima. Matching the second coordinate of the maximum and runner-up pair determines the post-deletion value, including ties.",
+    "reviewed_statement_sha256": "cb85c07ab8a5fb447aa94692f3b51f2823de0556003a60582f61da95b04812db",
+    "slug": "max-and-runner-up-determine-maximum-after-one-deletion",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "maxL [10,9]=maxL [10,2] but post-deletion maxima 9 vs 2 differ; the pair (max, runner-up) determines …"
+}

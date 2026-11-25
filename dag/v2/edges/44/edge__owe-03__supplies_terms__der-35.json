@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-03::supplies_terms::DER-35",
+  "edge_terms_docs": [],
+  "from_id": "OWE-03",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Uses S4 retention state bit and report-preserving transition semantics for relational bisimulation.",
+  "note_sha256": "0d9b4e7cfe009a848980cb1d5f1581f03d879272897399ad713035e7becc865d",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S4_retention_state_bit"
+  ],
+  "to_id": "DER-35"
+}

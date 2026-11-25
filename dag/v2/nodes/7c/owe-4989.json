@@ -1,0 +1,52 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4989",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4989",
+  "incoming_edge_ids": [
+    "EDGE::DER-9102::motivates_bridge::OWE-4989",
+    "EDGE::OWE-3000::supplies_terms::OWE-4989"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): For binary coloured ops A,B,C, substitute(substitute(A,i,B),i+j,C) = substitute(A,i,substitute(B,j,C)) on sources and on values, all i,j in {0,1}. Legacy source: operads/skill_operad/tests/test_operad_laws_on_values.py:test_nested_slot_reindexing_and_disjoint_interchange_on_values. Listed in the legacy claim map legacy_2026-11-10/PFP-08.map.json as PFP-08/planar-sequential-assoc; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "f5c5a3b2682051bc0614b16ddbedeacdbf32361ec3b6abcb7dc8a73296348ab1",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18M60",
+      "key": "operads",
+      "label": "Operads (general)",
+      "review_slug": "binary-coloured-nested-substitution-value-associativity",
+      "role": "primary",
+      "statement_sha256": "f5c5a3b2682051bc0614b16ddbedeacdbf32361ec3b6abcb7dc8a73296348ab1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite comparison uses four pairs of binary slots and checks equality of ordered sources and composed values.",
+    "reviewed_statement_sha256": "f5c5a3b2682051bc0614b16ddbedeacdbf32361ec3b6abcb7dc8a73296348ab1",
+    "slug": "binary-coloured-nested-substitution-value-associativity",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For binary coloured ops A,B,C, substitute(substitute(A,i,B),i+j,C) = substitute(A,i,substitute(B,j,C)) on …"
+}

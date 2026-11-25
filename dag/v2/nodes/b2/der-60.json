@@ -1,0 +1,192 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/AdditiveTensorCompletion.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.AdditiveTensorCompletion",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_additive_tensor_completion_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+      "theorems": [
+        "CommMonoid.interchange",
+        "evalList_append",
+        "alternativeEq_refl",
+        "alternativeEq_symm",
+        "alternativeEq_trans",
+        "alternativeEq_append",
+        "alternative_add_zero",
+        "alternative_zero_add",
+        "alternative_add_assoc",
+        "alternative_add_comm",
+        "alternativeLift_zero",
+        "alternativeLift_unit",
+        "alternativeLift_add",
+        "alternativeLift_unique",
+        "signedEq_refl",
+        "signedEq_symm",
+        "signedEq_trans",
+        "evalSigned_add_pair",
+        "evalSigned_neg_pair",
+        "signedEq_add",
+        "signedEq_neg",
+        "signed_zero_add",
+        "signed_add_zero",
+        "signed_add_assoc",
+        "signed_add_comm",
+        "signed_neg_zero",
+        "signed_neg_add",
+        "signed_neg_neg",
+        "signed_add_neg",
+        "alternativeToSigned_zero",
+        "alternativeToSigned_unit",
+        "alternativeToSigned_add",
+        "signed_is_difference",
+        "GroupHom.ext",
+        "signedLift_zero",
+        "signedLift_unit",
+        "signedLift_add",
+        "signedLift_neg",
+        "signedLift_positive_list",
+        "signedHom_eq_lift",
+        "grothendieck_extension",
+        "tensor_unit_unit",
+        "tensor_zero_left",
+        "tensor_add_left",
+        "tensor_neg_left",
+        "tensor_zero_right",
+        "tensor_add_right",
+        "tensor_neg_right",
+        "extendBinary_unit_unit",
+        "extendBinary_add_left",
+        "extendBinary_add_right",
+        "tensorFactor_right_generator",
+        "tensorFactor_factors",
+        "tensorFactor_unique"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_admission_replay"
+    },
+    {
+      "bound_sha256": "6103907743991083ecb9edcd31383ea7e1bb8e3fc978d86e3e3e807f03d877bd",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/test_wdp_layer6_suites.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_wdp_layer6_suites"
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "content_sha256": "7abc1b36d47c891c586d39ae608b6c8b215bd47956dab55ca3840816fda406e4",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/additive_tensor_completion.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4400cc9f032671eb39e7f005658da90aa49c27496f8583c089b272a1758c7fdf",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_60_wdp_additive_tensor_completion_and_grothendieck_factorization.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "WDP-ADDITIVE-TENSOR-COMPLETION-AND-GROTHENDIECK-FACTORIZATION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S5_additive_cost_target"
+  ],
+  "id": "DER-60",
+  "incoming_edge_ids": [
+    "EDGE::DER-34::derives::DER-60",
+    "EDGE::DER-500::extends_to::DER-60",
+    "EDGE::DER-51::derives::DER-60",
+    "EDGE::OWE-01::supplies_terms::DER-60",
+    "EDGE::OWE-03::supplies_terms::DER-60"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-60::derives::DER-61",
+    "EDGE::DER-60::derives::DER-85",
+    "EDGE::DER-60::extends_to::IMG-03",
+    "EDGE::DER-60::motivates_bridge::OWE-3315",
+    "EDGE::DER-60::motivates_bridge::OWE-3316",
+    "EDGE::DER-60::motivates_bridge::OWE-3317"
+  ],
+  "research_map_refs": [
+    "N26",
+    "N29",
+    "OQ-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.AdditiveTensorCompletion (54 theorems, zero sorry, zero Classical.choice): constructs the formal difference quotient completion K(M) of a cancellative commutative monoid M via Setoid and Quot.lift, establishes the unique initial group-completion factorization property, and formalizes independent-subsystem additive tensor cost combination.",
+  "statement_sha256": "eebce641af6c0a68b41338a8dfc07f220450eee6f58b08626e6201d19b54e769",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08",
+      "key": "universal-algebra",
+      "label": "General algebraic systems",
+      "review_slug": "cancellative-monoid-group-completion",
+      "role": "primary",
+      "statement_sha256": "eebce641af6c0a68b41338a8dfc07f220450eee6f58b08626e6201d19b54e769",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "cancellative-monoid-group-completion",
+      "role": "secondary",
+      "statement_sha256": "eebce641af6c0a68b41338a8dfc07f220450eee6f58b08626e6201d19b54e769",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Formal differences construct an additive group from a cancellative commutative monoid and extend homomorphisms by an initial factorization. The registration also includes an independent subsystem cost construction.",
+    "reviewed_statement_sha256": "eebce641af6c0a68b41338a8dfc07f220450eee6f58b08626e6201d19b54e769",
+    "slug": "cancellative-monoid-group-completion",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Cancellative Commutative Monoid Grothendieck Group Completion and Independent-Subsystem Tensor Costs"
+}

@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6018",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6018",
+  "incoming_edge_ids": [
+    "EDGE::DER-119::motivates_bridge::OWE-6018",
+    "EDGE::OWE-3000::supplies_terms::OWE-6018"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Paper C1–C8 gate stack and Lean DescentGateVector are different 8-tuples (4/8 correspond); the conjunction ∧C_i is not mechanized. Legacy source: papers/170_finite_authority_and_non_terminal_computation/finite_authority_and_non_terminal_computation_claim_ledger.md:FA-D3A. Listed in the legacy claim map legacy_2026-11-10/LGGR-01.map.json as LGGR-01/fa-gate-vector-mismatch; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "4f2389e16d85d3714362e504ba8a05ed1c5c400d5081eda7de0b8d69028542a6",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "paper-gate-stack-and-lean-vector-coverage-mismatch",
+      "role": "primary",
+      "statement_sha256": "4f2389e16d85d3714362e504ba8a05ed1c5c400d5081eda7de0b8d69028542a6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "paper-gate-stack-and-lean-vector-coverage-mismatch",
+      "role": "secondary",
+      "statement_sha256": "4f2389e16d85d3714362e504ba8a05ed1c5c400d5081eda7de0b8d69028542a6",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Four fields correspond between the two eight-field bundles. Matching arity leaves the paper conjunction without full declaration coverage.",
+    "reviewed_statement_sha256": "4f2389e16d85d3714362e504ba8a05ed1c5c400d5081eda7de0b8d69028542a6",
+    "slug": "paper-gate-stack-and-lean-vector-coverage-mismatch",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Paper C1–C8 gate stack and Lean DescentGateVector are different 8-tuples (4/8 correspond); the conjunction …"
+}

@@ -1,0 +1,69 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "00bdd9d49688fbf0c8028a3cea04aef1c7f19386e8b1f7b1ffaeada00d8741e9",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4445",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4445",
+  "incoming_edge_ids": [
+    "EDGE::DER-24445::extends_to::OWE-4445",
+    "EDGE::DER-62::motivates_bridge::OWE-4445",
+    "EDGE::OWE-3000::supplies_terms::OWE-4445"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24445. Recovered claim (low value): Cone bracketing CHSH 50<70<100 (scaled) and product tables have zero correlation determinant for all a0,a1,b0,b1 (fq_gap_tensor_uniqueness_min_vs_max_tensor_and_covariance) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.1258. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "efd07d3ee8fc9fa6d3cf23e24be77884007dab53ac286b84f62ecd03b757a1e7",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "finite-chsh-cone-bracketing",
+      "role": "primary",
+      "statement_sha256": "efd07d3ee8fc9fa6d3cf23e24be77884007dab53ac286b84f62ecd03b757a1e7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "finite-chsh-cone-bracketing",
+      "role": "secondary",
+      "statement_sha256": "efd07d3ee8fc9fa6d3cf23e24be77884007dab53ac286b84f62ecd03b757a1e7",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "matching_source": "DER-24445",
+    "rationale": "Inherited subject classification from discharged source DER-24445.",
+    "reviewed_statement_sha256": "efd07d3ee8fc9fa6d3cf23e24be77884007dab53ac286b84f62ecd03b757a1e7",
+    "slug": "finite-chsh-cone-bracketing",
+    "status": "CURRENT",
+    "topic_review": "identical-claim-text"
+  },
+  "title": "Cone bracketing CHSH 50<70<100 (scaled) and product tables have zero correlation determinant for all …"
+}

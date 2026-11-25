@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0629::derives::DER-9350",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0629",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "WitnessedDifference.H3SeedSixteenth imports WitnessedDifference.AdmissionCount.",
+  "note_sha256": "4f9c4f098aa11d3c0c9a89fed347252b3be5a700feeb7c6ca9e83feea6f479f4",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9350"
+}

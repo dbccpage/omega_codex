@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "795256899f95d813464b25447c60a576e72c4a54407f705dadd4c773481cc8f9",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/notes/wdp_relative_phase_witness.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4053",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4053",
+  "incoming_edge_ids": [
+    "EDGE::DER-195::motivates_bridge::OWE-4053",
+    "EDGE::OWE-3000::supplies_terms::OWE-4053"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Written argument (not a theorem): on one cycle the cost with one orientation bit determines the class Read in dag/derivations/06_wdp/notes/wdp_relative_phase_witness.md (sha256 afa8469e12e3), Not shown. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "c97a225b0b4f5793060cd5f3429f7f1e21a87687f504602c58004204c579e9d3",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "one-cycle-cost-and-orientation-class-recovery",
+      "role": "primary",
+      "statement_sha256": "c97a225b0b4f5793060cd5f3429f7f1e21a87687f504602c58004204c579e9d3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "one-cycle-cost-and-orientation-class-recovery",
+      "role": "secondary",
+      "statement_sha256": "c97a225b0b4f5793060cd5f3429f7f1e21a87687f504602c58004204c579e9d3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "one-cycle-cost-and-orientation-class-recovery",
+      "role": "secondary",
+      "statement_sha256": "c97a225b0b4f5793060cd5f3429f7f1e21a87687f504602c58004204c579e9d3",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The written argument concerns the declared single-cycle cost and an orientation bit determining the quotient class. Its scope is separate from the finite Lean quadratic readouts.",
+    "reviewed_statement_sha256": "c97a225b0b4f5793060cd5f3429f7f1e21a87687f504602c58004204c579e9d3",
+    "slug": "one-cycle-cost-and-orientation-class-recovery",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Written argument (not a theorem): on one cycle the cost with one orientation bit determines the class"
+}

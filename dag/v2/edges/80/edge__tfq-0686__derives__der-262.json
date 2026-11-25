@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0686::derives::DER-262",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0686",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports ClassicalCorner and uses GaussInt with GaussInt.mul, conj, norm and int_sq_nonneg as the Z[i] carrier.",
+  "note_sha256": "e6947f9428a157fe2efe60e203f5005b41bb2fe2f5ec9d204af6b1f1c6d44be7",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-262"
+}

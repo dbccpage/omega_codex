@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-33013::extends_to::OWE-4421",
+  "edge_terms_docs": [],
+  "from_id": "DER-33013",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "For every pair of Boolean inputs the route passes iff both its shadow and its import pass. A verified shadow with the import false fails. For each of the 16 positions the source constructs a mask omitting that position alone. The result checks the supplied gate rule. Physical import requires its own terms.",
+  "note_sha256": "f71d18747ca11839021cde061efe379318f61fb27a62ed5fdcc717e2b0c32308",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-4421"
+}

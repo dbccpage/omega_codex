@@ -1,0 +1,108 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Computation/Rewriting.lean",
+      "kind": "lean_decl",
+      "module": "Computation.Rewriting",
+      "receipt_path": "dag/derivations/29_computation/evidence/lean_receipts/computation_rewriting_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13",
+      "theorems": [
+        "Reach.single",
+        "Reach.trans",
+        "Reach.head",
+        "Step.context",
+        "Reach.context"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "e7e6bfb7f13da578370c8ec51e822fc63b66e9b21394bf14fad9e0bcf3310538",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/tests/test_rewriting_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_rewriting_mutations"
+    },
+    {
+      "content_sha256": "2b38931befc0e6a1d6e429902702c137add6bf8c006774e2c7a517d86ff3c836",
+      "kind": "local_disk",
+      "path": "dag/derivations/29_computation/der_182_rewriting.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "82bab9bca64cbc41f8d7edb8b95b5af6e8f95a7ea4ea0c0cc4f0998bebd850fa",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/computation_2026-11-11/REPORT.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "COMP-WORD-REWRITING-BASE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-182",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-182"
+  ],
+  "layer": "9_COMPUTATION_AND_COMPLEXITY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-182::derives::DER-186",
+    "EDGE::DER-182::derives::DER-187",
+    "EDGE::DER-182::derives::DER-188",
+    "EDGE::DER-182::derives::DER-191",
+    "EDGE::DER-182::extends_to::DER-702"
+  ],
+  "research_map_refs": [
+    "N02",
+    "N12"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/Computation/Rewriting.lean (core-only restatement of the rewriting relation of TFQM@fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d:lean4/GenesisComputation.lean, Step, Reach and inRules; layer operational specification, no physical reading): for a declared rule relation R on words over a mark type, one step replaces an occurrence of a left side l by its right side r inside u ++ l ++ v (Step), Reach is its reflexive transitive closure grown at the end, inRules reads a finite rule list as a relation and Irreducible means no step applies. Carried: one step is a reach (Reach.single), reaches compose (Reach.trans), a step can be put in front of a reach (Reach.head), and steps and reaches are preserved under putting the words into a context (Step.context, Reach.context). The shared base of the computation slices; the legacy definitions are kept, with Mathlib's ReflTransGen replaced by an own inductive. Admission: the declared rule relation, an input of every statement.",
+  "statement_sha256": "cadc795002647357955ef4bce13657492a72ed486b936032de20c5d9d85bb500",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "word-rewriting",
+      "role": "primary",
+      "statement_sha256": "cadc795002647357955ef4bce13657492a72ed486b936032de20c5d9d85bb500",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q",
+      "key": "automata-and-languages",
+      "label": "Theory of computing",
+      "review_slug": "word-rewriting",
+      "role": "secondary",
+      "statement_sha256": "cadc795002647357955ef4bce13657492a72ed486b936032de20c5d9d85bb500",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "One-step rewriting and contextual reachability are constructed for supplied rules.",
+    "reviewed_statement_sha256": "cadc795002647357955ef4bce13657492a72ed486b936032de20c5d9d85bb500",
+    "slug": "word-rewriting",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Word Rewriting over Admitted Marks: One Step, Reach, Contexts"
+}

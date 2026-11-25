@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "d5db5dfdb6b00a2279ab97d03e67a9bdf9e16dd4a476edbc05b202148513ce62",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-10/ledgers/PFP_LEDGER.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4223",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4223",
+  "incoming_edge_ids": [
+    "EDGE::DER-114::motivates_bridge::OWE-4223",
+    "EDGE::DER-31753::extends_to::OWE-4223",
+    "EDGE::OWE-3000::supplies_terms::OWE-4223"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-31753 (halving_never_ends). Recovered claim (low value): Strict descent without termination Read in dag/derivations/integration/legacy_2026-11-10/ledgers/PFP_LEDGER.md (sha256 9ec900b4a7ec), REFERENCE. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "343e5ab869160624c6ec8d1afa7f05e202ce6c996d8f5905c3021beaba234298",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "nonzero-dyadic-halving-at-every-finite-step",
+      "role": "primary",
+      "statement_sha256": "343e5ab869160624c6ec8d1afa7f05e202ce6c996d8f5905c3021beaba234298",
+      "system": "MSC2020"
+    },
+    {
+      "code": "12J15",
+      "key": "ordered-fields",
+      "label": "Ordered fields",
+      "review_slug": "nonzero-dyadic-halving-at-every-finite-step",
+      "role": "secondary",
+      "statement_sha256": "343e5ab869160624c6ec8d1afa7f05e202ce6c996d8f5905c3021beaba234298",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The denominator remains positive and strictly grows at each step while the numerator stays one.",
+    "reviewed_statement_sha256": "343e5ab869160624c6ec8d1afa7f05e202ce6c996d8f5905c3021beaba234298",
+    "slug": "nonzero-dyadic-halving-at-every-finite-step",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Strict descent without termination"
+}

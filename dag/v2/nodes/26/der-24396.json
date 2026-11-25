@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/TowerReadouts.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.TowerReadouts",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/TowerReadouts.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "8ec504251fff0841e3938820f8afbdac4ac0c4d62a455b44d62fbf5cdeb90212",
+      "theorems": [
+        "tower_step_law_laws"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ee783fc1678d45ef5314575e039d95147721af5704586ffa6487c0b77a6c0bf1",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/TowerZeta.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-4396",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24396",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24396"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24396::extends_to::OWE-4396"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Tower coordinate base + delta*k satisfies coord(k+1) = coord k + delta; positive delta gives strict increase and no terminal coordinate (tower_step_law, positive_delta_step_strict, positive_delta_no_terminal_coordinate).",
+  "statement_sha256": "cfd37427fcb1036e49f5b6f403edf9ab5ed379f8633fc93847ee3cb30e5df534",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "arithmetic-tower-step-and-unbounded-index",
+      "role": "primary",
+      "statement_sha256": "cfd37427fcb1036e49f5b6f403edf9ab5ed379f8633fc93847ee3cb30e5df534",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "arithmetic-tower-step-and-unbounded-index",
+      "role": "secondary",
+      "statement_sha256": "cfd37427fcb1036e49f5b6f403edf9ab5ed379f8633fc93847ee3cb30e5df534",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "An arithmetic-coordinate tower with positive increment strictly increases and has no last coordinate.",
+    "reviewed_statement_sha256": "cfd37427fcb1036e49f5b6f403edf9ab5ed379f8633fc93847ee3cb30e5df534",
+    "slug": "arithmetic-tower-step-and-unbounded-index",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Tower coordinate base + delta*k satisfies coord(k+1) = coord k + delta; positive delta gives strict increase and no terminal coordinate"
+}

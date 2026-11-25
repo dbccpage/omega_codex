@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-42::extends_to::DER-212",
+  "edge_terms_docs": [],
+  "from_id": "DER-42",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "the paid defect lower bound there is a positive floor; here the floors on the two one-parameter repair lines are exact for three cost measures, with their attainment sets; cited, not imported.",
+  "note_sha256": "7a71323b9e59ebb703f0d753f6a9ac7474d73be16551fbe9f2ff857e7b64c59c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-212"
+}

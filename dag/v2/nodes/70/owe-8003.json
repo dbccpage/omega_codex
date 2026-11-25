@@ -1,0 +1,76 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "ec1d3e314c41eadb1658f7e774d611ea3fc562fcfc6d673e6202802579d9dbfb",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10509_paper001_contextual.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "CW-M02-REAL-ENVELOPE",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8003",
+  "incoming_edge_ids": [
+    "EDGE::DER-201::motivates_bridge::OWE-8003",
+    "EDGE::OWE-01::supplies_terms::OWE-8003"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N22"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Real Lipschitz, Duhamel, and continuous integral envelopes, and the real or rational simplex and linear-program certificates in the paper 001 archive, stay unreconstructed because the source uses analysis or choice-bearing tactics. They are not finite theorems in CognitiveWarfare.Paper001Contextual. Integer contextuality certificates remain at DER-201. The Nat envelope is the separate checked statement at DER-10510.",
+  "statement_sha256": "8fe730789e8b4c96cac64401707e68fc3faee20f78ef961bc39e2a670a724c82",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "26",
+      "key": "real-analysis",
+      "label": "Real functions",
+      "review_slug": "contextuality-continuous-envelopes-and-certificate-port",
+      "role": "primary",
+      "statement_sha256": "8fe730789e8b4c96cac64401707e68fc3faee20f78ef961bc39e2a670a724c82",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "contextuality-continuous-envelopes-and-certificate-port",
+      "role": "secondary",
+      "statement_sha256": "8fe730789e8b4c96cac64401707e68fc3faee20f78ef961bc39e2a670a724c82",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "contextuality-continuous-envelopes-and-certificate-port",
+      "role": "secondary",
+      "statement_sha256": "8fe730789e8b4c96cac64401707e68fc3faee20f78ef961bc39e2a670a724c82",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The real envelopes and simplex or linear-program certificates remain source-port obligations. The natural-number envelope and integer certificates have separate registrations.",
+    "reviewed_statement_sha256": "8fe730789e8b4c96cac64401707e68fc3faee20f78ef961bc39e2a670a724c82",
+    "slug": "contextuality-continuous-envelopes-and-certificate-port",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Real Lipschitz envelopes and real simplex certificates stay unreconstructed"
+}

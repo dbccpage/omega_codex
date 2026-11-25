@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-114::motivates_bridge::OWE-37",
+  "edge_terms_docs": [],
+  "from_id": "DER-114",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The unit-weight Phi1 minimum is carried for a k-cycle only, not for the ordered-pair carrier of a state.",
+  "note_sha256": "55eb559c86e50fac5b26bb153486271fff19c7c0cba049a5e35e2c2f32dd2e54",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-37"
+}

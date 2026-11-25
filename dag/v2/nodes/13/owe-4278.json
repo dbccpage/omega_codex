@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "010d34f07ec7eccaf4dd7df114a747a2f2854080abd1ab425e29492bf14cdccd",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/recovered_sources/2026-11-06-tower-zeta/mssn_infinity_and_riemann_shadow.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4278",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4278",
+  "incoming_edge_ids": [
+    "EDGE::DER-51::motivates_bridge::OWE-4278",
+    "EDGE::OWE-3000::supplies_terms::OWE-4278"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Survivor Euler product: if N_inf = N^(G_inf) and a additive, prod_g (1-e^{-s a(g)})^{-1} = sum_x e^{-s a(x)} for Re s > sigma_0 = limsup log A(T)/T Read in dag/derivations/integration/recovered_sources/2026-11-06-tower-zeta/mssn_infinity_and_riemann_shadow.md (sha256 010d34f07ec7), Sections 6, 17 Thm 2. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "163aa4be3c1b28b2220f0b020b70dce359d392c952fb6a37b76330d2e2a8d465",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "free-primitive-survivor-dirichlet-series-and-product-terms",
+      "role": "primary",
+      "statement_sha256": "163aa4be3c1b28b2220f0b020b70dce359d392c952fb6a37b76330d2e2a8d465",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26",
+      "key": "real-analysis",
+      "label": "Real functions",
+      "review_slug": "free-primitive-survivor-dirichlet-series-and-product-terms",
+      "role": "secondary",
+      "statement_sha256": "163aa4be3c1b28b2220f0b020b70dce359d392c952fb6a37b76330d2e2a8d465",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08",
+      "key": "universal-algebra",
+      "label": "General algebraic systems",
+      "review_slug": "free-primitive-survivor-dirichlet-series-and-product-terms",
+      "role": "secondary",
+      "statement_sha256": "163aa4be3c1b28b2220f0b020b70dce359d392c952fb6a37b76330d2e2a8d465",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Finite-support factorization accounts for the expansion, and absolute convergence justifies the infinite equality in its stated half-plane under the cost-counting terms.",
+    "reviewed_statement_sha256": "163aa4be3c1b28b2220f0b020b70dce359d392c952fb6a37b76330d2e2a8d465",
+    "slug": "free-primitive-survivor-dirichlet-series-and-product-terms",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Survivor Euler product: if N_inf = N^(G_inf) and a additive, prod_g (1-e^{-s a(g)})^{-1} = sum_x e^{-s …"
+}

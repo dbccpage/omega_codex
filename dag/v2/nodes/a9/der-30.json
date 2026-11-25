@@ -1,0 +1,152 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/LocalGlobalObstruction.lean",
+      "kind": "lean_decl",
+      "module": "LocalGlobalObstruction",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/local_global_obstruction_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "cbfc21e395e4b77d3b03faa6b4c12363edc4ef09ca66301e450b0ad7bae5516d",
+      "theorems": [
+        "triangle_f2_exact_iff",
+        "triangle_int_exact_iff",
+        "tet_int_exact_iff",
+        "d1SignedCycInt_residual_invariant",
+        "triangle_l1_weak_duality_bound",
+        "triangle_l1_strong_duality_attained"
+      ]
+    },
+    {
+      "bound_sha256": "094948846a9808f299f32995f2b6f4e17246e355ac7bfa60206933479a3f64ed",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/tests/test_orbit_decomposed_l1_weights.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_orbit_decomposed_l1_weights"
+    },
+    {
+      "content_sha256": "2de09c9daf6d3a9c9416d9201ffc00341f20caaacf738e674b983532f33a4234",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "192c2d2cbac79aab2530b4ebe09090af8b923b0a65d5344d03cef677d3407907",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "097992bf92f060f8892069ac774b28e57dafb5cf64d9d90786b5b51b694a0c9d",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_30_slice_xv_simplicial_cochain_exactness_and_primal_dual_l1_min.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6b34681e89924a11aaa68efd4da2bb0dc094c9c666aa738a3f72dcd9792dd421",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py",
+      "role": "legacy_audit_script_archived"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "SLICE-XV-SIMPLICIAL-COCHAIN-EXACTNESS-AND-PRIMAL-DUAL-L1-MIN",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "M1_carrier_multiplicity",
+    "S5_additive_cost_target"
+  ],
+  "id": "DER-30",
+  "incoming_edge_ids": [
+    "EDGE::DER-13::derives::DER-30",
+    "EDGE::OWE-01::supplies_terms::DER-30",
+    "EDGE::OWE-03::supplies_terms::DER-30",
+    "EDGE::OWE-04::supplies_terms::DER-30"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-30::derives::DER-47",
+    "EDGE::DER-30::derives::DER-50",
+    "EDGE::DER-30::derives::DER-51",
+    "EDGE::DER-30::derives::DER-53",
+    "EDGE::DER-30::derives::DER-55",
+    "EDGE::DER-30::derives::DER-56",
+    "EDGE::DER-30::extends_to::DER-199",
+    "EDGE::DER-30::extends_to::DER-202",
+    "EDGE::DER-30::extends_to::DER-32062",
+    "EDGE::DER-30::extends_to::DER-91",
+    "EDGE::DER-30::extends_to::IMG-01",
+    "EDGE::DER-30::motivates_bridge::OWE-10",
+    "EDGE::DER-30::motivates_bridge::OWE-3272",
+    "EDGE::DER-30::motivates_bridge::OWE-4097"
+  ],
+  "research_map_refs": [
+    "N26",
+    "N27",
+    "N28",
+    "N30",
+    "OQ-02",
+    "RT-04"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Establishes exactness of the simplicial cochain complexes on the 2-simplex Delta^2 over F2 and Z (ker d1 = im d0 via explicit rooted primitives primTriangleF2 and primTriangleInt in triangle_f2_exact_iff and triangle_int_exact_iff) and on the 3-simplex tetrahedron Delta^3 over Z (ker d2 = im d1 via primTet1Int in tet_int_exact_iff), and establishes the primal-dual L1 minimum defect theorem on Delta^2 showing that d1SignedCycInt is gauge-invariant across all 0-cochain shifts (d1SignedCycInt_residual_invariant), |d1 h| lower-bounds ||h - d0 c||_1 for every c in C^0 (triangle_l1_weak_duality_bound), and c* = primTriangleInt h attains ||h - d0 c*||_1 = |d1 h| with zero duality gap (triangle_l1_strong_duality_attained), narrowing OWE-10 and grounding IMG-01.",
+  "statement_sha256": "87c0797b9f7314347334d448358f614873250eca8e0e740d0063bfabffa81a16",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "simplicial-exactness-and-triangle-l1-minimum",
+      "role": "primary",
+      "statement_sha256": "87c0797b9f7314347334d448358f614873250eca8e0e740d0063bfabffa81a16",
+      "system": "MSC2020"
+    },
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "simplicial-exactness-and-triangle-l1-minimum",
+      "role": "secondary",
+      "statement_sha256": "87c0797b9f7314347334d448358f614873250eca8e0e740d0063bfabffa81a16",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "simplicial-exactness-and-triangle-l1-minimum",
+      "role": "secondary",
+      "statement_sha256": "87c0797b9f7314347334d448358f614873250eca8e0e740d0063bfabffa81a16",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Explicit primitives give exactness on the stated simplices and coefficient domains. The triangle circulation bound is attained by the supplied repair construction.",
+    "reviewed_statement_sha256": "87c0797b9f7314347334d448358f614873250eca8e0e740d0063bfabffa81a16",
+    "slug": "simplicial-exactness-and-triangle-l1-minimum",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Triangle and Tetrahedron Simplicial Cochain Exactness (ker d1 = im d0 on Δ², ker d2 = im d1 on Δ³) and Primal-Dual L1 Minimum Defect Theorem"
+}

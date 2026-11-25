@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "cd1fd8798119471bdefef991343e3a4009a21e2dd8088793bdee6d2d62ff6dde",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/omega_products_2026-11-13/s1/REPORT.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4243",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4243",
+  "incoming_edge_ids": [
+    "EDGE::DER-339::motivates_bridge::OWE-4243",
+    "EDGE::OWE-3000::supplies_terms::OWE-4243"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Priced policy exhaustive over prices {0,1,2,3}^3: 392 both-feasible cases x 64 price triples = 25,088 policy cases, 50,176 executions agree (extends DER-339's 10,584 positive-price cases to zero prices) Read in dag/derivations/integration/omega_products_2026-11-13/s1/REPORT.md (sha256 cd1fd8798119), Performed checks. A check exists (code/rust/src/autop/autop_s1 tests) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "4a45e60b39c7b888eb0525e6ba3585ccd546e4169fa59f7d83c01ecae43c6520",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "zero-inclusive-price-grid-policy-execution-census",
+      "role": "primary",
+      "statement_sha256": "4a45e60b39c7b888eb0525e6ba3585ccd546e4169fa59f7d83c01ecae43c6520",
+      "system": "MSC2020"
+    },
+    {
+      "code": "91A",
+      "key": "game-theory",
+      "label": "Game theory",
+      "review_slug": "zero-inclusive-price-grid-policy-execution-census",
+      "role": "secondary",
+      "statement_sha256": "4a45e60b39c7b888eb0525e6ba3585ccd546e4169fa59f7d83c01ecae43c6520",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "zero-inclusive-price-grid-policy-execution-census",
+      "role": "secondary",
+      "statement_sha256": "4a45e60b39c7b888eb0525e6ba3585ccd546e4169fa59f7d83c01ecae43c6520",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The reported census crosses 392 both-feasible instances with 64 nonnegative price triples and compares 50176 executions. Inclusion of zero prices extends the earlier positive-price grid.",
+    "reviewed_statement_sha256": "4a45e60b39c7b888eb0525e6ba3585ccd546e4169fa59f7d83c01ecae43c6520",
+    "slug": "zero-inclusive-price-grid-policy-execution-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Priced policy exhaustive over prices {0,1,2,3}^3: 392 both-feasible cases x 64 price triples = 25,088 …"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-24756::extends_to::OWE-4756",
+  "edge_terms_docs": [],
+  "from_id": "DER-24756",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Discharges the recovered obligation on the terms of the checked declarations.",
+  "note_sha256": "d286a2cc53e726a57aced8168fcddf5566adefd0a547f77b6243d718877bfa9d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-4756"
+}

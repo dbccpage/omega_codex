@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6076",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6076",
+  "incoming_edge_ids": [
+    "EDGE::DER-189::motivates_bridge::OWE-6076",
+    "EDGE::OWE-3000::supplies_terms::OWE-6076"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): replay_adversary_gate_falsifiers.py replays F1-F4 on the legacy Adversary gate: zeros-on-lift laundering of cochain (1,1,1), keyword critique, SHA-of-run-key evidence, templated C012 receipts. Legacy source: papers/pfp/tools/replay_adversary_gate_falsifiers.py; papers/pfp/009_pfp_adversarial_dialectics_and_terminal_reality_gates/docs/historical_evidence/adversary_gate_falsifiers.json. Listed in the legacy claim map legacy_2026-11-10/PFP-26.map.json as PFP-26/adversary-gate-falsifiers; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "bfb787765af4d2a50f74cae1eb927a70343630bafff843bf7ef1c85a793e8457",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "adversary-gate-four-recovered-falsifier-replays",
+      "role": "primary",
+      "statement_sha256": "bfb787765af4d2a50f74cae1eb927a70343630bafff843bf7ef1c85a793e8457",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "adversary-gate-four-recovered-falsifier-replays",
+      "role": "secondary",
+      "statement_sha256": "bfb787765af4d2a50f74cae1eb927a70343630bafff843bf7ef1c85a793e8457",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The four historical replays cover cochain replacement, keyword critique, the run-key digest and templated receipts.",
+    "reviewed_statement_sha256": "bfb787765af4d2a50f74cae1eb927a70343630bafff843bf7ef1c85a793e8457",
+    "slug": "adversary-gate-four-recovered-falsifier-replays",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "replay_adversary_gate_falsifiers.py replays F1-F4 on the legacy Adversary gate: zeros-on-lift laundering …"
+}

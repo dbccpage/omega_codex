@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b94f95b02e218e1bd2a7d25a81b2b1189eb4cf16ab5043ff905170da9c6095a8",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_12.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3476",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3476",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-3476"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-3476::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Finite scattering: for unitary S (Cayley transform of a 2x2 K-matrix) the optical-theorem defect T-T*-2iT*T is zero with probabilities 9/25,16/25; Lippmann-Schwinger T=V+VG0T and G=G0+G0VG hold exactly at z=4; T minus Born sum equals closed remainder VK^(n+1)(1-K)^-1 at orders 0,1,4. Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_12.md (sha256 b94f95b02e21), scattering_amplitude.rs row (tests 218-268). Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "2b98de7b2bbea9b59536f5ffc9143fde638ab67e03bca4b2931b16b26d1c7cce",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "finite-scattering-resolvent-and-born-remainder",
+      "role": "primary",
+      "statement_sha256": "2b98de7b2bbea9b59536f5ffc9143fde638ab67e03bca4b2931b16b26d1c7cce",
+      "system": "MSC2020"
+    },
+    {
+      "code": "47",
+      "key": "operator-theory",
+      "label": "Operator theory",
+      "review_slug": "finite-scattering-resolvent-and-born-remainder",
+      "role": "secondary",
+      "statement_sha256": "2b98de7b2bbea9b59536f5ffc9143fde638ab67e03bca4b2931b16b26d1c7cce",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "finite-scattering-resolvent-and-born-remainder",
+      "role": "secondary",
+      "statement_sha256": "2b98de7b2bbea9b59536f5ffc9143fde638ab67e03bca4b2931b16b26d1c7cce",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The stated K-matrix, energy and partial-sum orders identify the exact optical-defect, resolvent and remainder checks.",
+    "reviewed_statement_sha256": "2b98de7b2bbea9b59536f5ffc9143fde638ab67e03bca4b2931b16b26d1c7cce",
+    "slug": "finite-scattering-resolvent-and-born-remainder",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Finite scattering: for unitary S (Cayley transform of a 2x2 K-matrix) the optical-theorem defect …"
+}

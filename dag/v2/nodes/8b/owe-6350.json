@@ -1,0 +1,73 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "38cb9edfc6b9f0daab15e96615388c5726e3b33de6be97593a93dea3ccb826ee",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent4/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6350",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6350",
+  "incoming_edge_ids": [
+    "EDGE::DER-26350::extends_to::OWE-6350",
+    "EDGE::OWE-3000::supplies_terms::OWE-6350"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-26350. Recovered claim (low value): poison_02 \"pairwise_satisfiable\" has every pair of terms already frustrated (pair kernels dim 0); poison_01 \"entangled_only_kernel\" has K=span{|100>,|010>}, both product states. Legacy source: workflows/tasks/certified_challenges/c026_frustration_free_projector_hamiltonians/judge_packet/generate_cases.py:534-554; judge_packet/cases/poison_01_entangled_only_kernel.json, poison_02_pairwise_satisfiable_frustrated.json. Listed in the legacy claim map legacy_2026-11-10/PFP-46.map.json as PFP-46/c026-poison-labels-wrong; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "bd6419db6ca149ba0f8628dd7288738bb9f33fc4de9f006325864f807e1646c0",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "projector-fixtures-refute-pairwise-and-entangled-kernel-labels",
+      "role": "primary",
+      "statement_sha256": "bd6419db6ca149ba0f8628dd7288738bb9f33fc4de9f006325864f807e1646c0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "projector-fixtures-refute-pairwise-and-entangled-kernel-labels",
+      "role": "secondary",
+      "statement_sha256": "bd6419db6ca149ba0f8628dd7288738bb9f33fc4de9f006325864f807e1646c0",
+      "system": "PhySH"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-26350",
+      "edge_note_sha256": "884442c936cd4c4d5dbc8d4692610abc7ab773cf6870d34e070297b9c7b124a2",
+      "statement_sha256": "e6d5ad4b225453a14348324bfa7801decbda8ece7935cc192025fd2c216c5cf5"
+    },
+    "rationale": "Every term pair in the second fixture has zero common kernel. The first fixture has a kernel basis consisting of two product vectors.",
+    "reviewed_statement_sha256": "bd6419db6ca149ba0f8628dd7288738bb9f33fc4de9f006325864f807e1646c0",
+    "slug": "projector-fixtures-refute-pairwise-and-entangled-kernel-labels",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "poison_02 \"pairwise_satisfiable\" has every pair of terms already frustrated (pair kernels dim 0); …"
+}

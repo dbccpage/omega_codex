@@ -1,0 +1,76 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/Remaining/ArchiveFacts.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.Remaining.ArchiveFacts",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_final/ArchiveFacts.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "54a2ba5c5beb09b727140c79077ad7331183cf7fc69044dbc97a32e55d112eba",
+      "theorems": [
+        "classified_moves"
+      ]
+    },
+    {
+      "content_sha256": "d70f7cba5055ccc8bf46ace2f0d385dab94c7f6adcca3498c52fa4f2d63c6b93",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b695953653bc0a78a29aef901143abc270503e1b0d94771f4fd339c6d7cade66",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_final/pfp-sources.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5f159d4d2c84ce3f132df09851e361d19dcd9eb2737b7757b17cbfed902e665c",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g02/src/bin/check_grade_one_source_census.rs",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ce62f4c9d8cba0401b0db08758ff89aa1680b225a6d4a4a92d5ec54698cce7bb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-10/units/PFP-40.map.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "catalogue-record",
+  "code": "INTAKE-RESULT-6157",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-26157",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-26157"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-26157::extends_to::OWE-6157"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The taxonomy assigns false to homology preservation for ATTACH_2CELL and REMOVE_1CELL and true for CONTRACT_EDGE, GAUGE_TRANSFORM and REWRITE_EXPRESSION. These are the author's declared flags.",
+  "statement_sha256": "58f33b688acef0ad4ba96dce500c17d57c381625c1db96b48a0e5c1e45283aff",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [],
+  "taxonomy_review": {
+    "rationale": "The archive assigns a Boolean flag to each listed move. The checked statement reads those declarations.",
+    "reviewed_statement_sha256": "58f33b688acef0ad4ba96dce500c17d57c381625c1db96b48a0e5c1e45283aff",
+    "slug": "declared-move-homology-preservation-flags",
+    "status": "CURRENT",
+    "topic_review": "reviewed-catalogue-record"
+  },
+  "title": "Move taxonomy flags ATTACH_2CELL and REMOVE_1CELL as homology-changing and CONTRACT_EDGE, GAUGE_TRANSFORM, …"
+}

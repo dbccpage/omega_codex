@@ -1,0 +1,78 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "6e7d4295a7d2ba567f4365ccdb80cfe7d0c30e67d8750b97edbc59220a54138e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_11.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4700",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4700",
+  "incoming_edge_ids": [
+    "EDGE::DER-24700::extends_to::OWE-4700",
+    "EDGE::DER-64::motivates_bridge::OWE-4700",
+    "EDGE::OWE-3000::supplies_terms::OWE-4700"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24700. Recovered claim (low value): Z/3 labellings of the 5-edge diamond: 243 labellings in 9 gauge classes of 27 (3^b1 classes of size 3^(V-1)) Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_11.md (sha256 6e7d4295a7d2), row QM-207. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "f73a06529231dd9aed689236f3a3566f3cce96863266858f5af38ebe24c32ab0",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "diamond-graph-gauge-class-count",
+      "role": "primary",
+      "statement_sha256": "f73a06529231dd9aed689236f3a3566f3cce96863266858f5af38ebe24c32ab0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "diamond-graph-gauge-class-count",
+      "role": "secondary",
+      "statement_sha256": "f73a06529231dd9aed689236f3a3566f3cce96863266858f5af38ebe24c32ab0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "diamond-graph-gauge-class-count",
+      "role": "secondary",
+      "statement_sha256": "f73a06529231dd9aed689236f3a3566f3cce96863266858f5af38ebe24c32ab0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "matching_source": "DER-24700",
+    "rationale": "Inherited subject classification from discharged source DER-24700.",
+    "reviewed_statement_sha256": "f73a06529231dd9aed689236f3a3566f3cce96863266858f5af38ebe24c32ab0",
+    "slug": "diamond-graph-gauge-class-count",
+    "status": "CURRENT",
+    "topic_review": "identical-claim-text"
+  },
+  "title": "Z/3 labellings of the 5-edge diamond: 243 labellings in 9 gauge classes of 27 (3^b1 classes of size 3^(V-1))"
+}

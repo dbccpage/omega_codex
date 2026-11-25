@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3764",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3764",
+  "incoming_edge_ids": [
+    "EDGE::DER-197::motivates_bridge::OWE-3764",
+    "EDGE::OWE-3000::supplies_terms::OWE-3764"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): For finite groups given by checked Cayley tables (closure, identity, inverses, associativity), the number of commuting ordered pairs equals |G| times the number of conjugacy classes; checked for seven groups including S3 (18), Q8 (40, commuting probability 5/8), D4, A4 and S4; class equation with the computed centre, commutator subgroup and abelianisation (S4/V4 has order 6); a Latin square loop with inverses that is not associative is refused. Listed in the legacy claim map tfqm_pfprust_2026-11-11/fermion_lie-0.map.json as fermion_lie-0/finite-group-commuting-pairs; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "74f3c13f22de13c7ce76d4fb3d1f32e2ed944642b0c589926a5fbca6a8dcce52",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "finite-group-commuting-pair-and-conjugacy-class-counts",
+      "role": "primary",
+      "statement_sha256": "74f3c13f22de13c7ce76d4fb3d1f32e2ed944642b0c589926a5fbca6a8dcce52",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "finite-group-commuting-pair-and-conjugacy-class-counts",
+      "role": "secondary",
+      "statement_sha256": "74f3c13f22de13c7ce76d4fb3d1f32e2ed944642b0c589926a5fbca6a8dcce52",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "For checked group tables the commuting-pair count is the group order times its conjugacy-class count. The nonassociative loop supplies a refusal control.",
+    "reviewed_statement_sha256": "74f3c13f22de13c7ce76d4fb3d1f32e2ed944642b0c589926a5fbca6a8dcce52",
+    "slug": "finite-group-commuting-pair-and-conjugacy-class-counts",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For finite groups given by checked Cayley tables (closure, identity, inverses, associativity), the number …"
+}

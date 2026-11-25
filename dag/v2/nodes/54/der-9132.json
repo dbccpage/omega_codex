@@ -1,0 +1,194 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "file": "lean4/WitnessedDifference/SingleCrossing.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.SingleCrossing",
+      "receipt_path": "dag/derivations/09_information/der_9127/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "eb8e6f56bb8f7f2904adc90feab337ae6bf03c8eebacb6f0cf0765fe55eb8a2e",
+      "theorems": [
+        "secant_from_derivative",
+        "increasing_before",
+        "decreasing_after",
+        "strict_maximum",
+        "maximum_unique",
+        "unit_maximum",
+        "unit_crossing_stationary",
+        "derivative_of_nearby_agreement",
+        "activation_reversal",
+        "sign_positive_before_single_crossing",
+        "sign_negative_after_single_crossing",
+        "always_positive_derivative_has_no_negative_side",
+        "peak_derivative_on",
+        "peak_mean_value",
+        "peak_strict_crossing",
+        "peak_strict_global_maximum",
+        "peak_unique_maximizer",
+        "endpoint_spike_derivative",
+        "endpoint_spike_wins",
+        "endpoint_spike_not_mean_value"
+      ]
+    },
+    {
+      "bound_sha256": "7fa043f857ac5b905a5b213a7f4055d0d9226ff52cf0ec5c98d1b5cd5ce55cc3",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_single_crossing_registered.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_single_crossing_registered"
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "6325af595048881b8f9c4d52dead79e98bcc1d54f858de9156df16d4e7f98dbc",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_activation_density.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_activation_density"
+    },
+    {
+      "content_sha256": "2358d642c937922fb82ff894f8120d845106575d1d2c5d560fa8fc7f869f0c9c",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g09/src/activation_density.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "5fc097cb168845b41dee0448b5ea1a812d8ae7aac0634ae5e6807a65d79ab0d8",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9127_lggr_i_f3_single_crossing.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9198429cf7eddc8ed91e9581d982ca3b25ae1de41f0909d0b305cc6626ee32fc",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9127/evidence/source_custody.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "86fb564a933380a65772e319ad0b6d4b966b563e727f81bddf86ed04bf9e3ad0",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9127/evidence/validation.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "09749119076d1a18775cea59ef71de7f681bb8cf7144261d141914952d44cae3",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N09Information/Der9127/Evidence/CrossingOracle.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "8be9ceaa1c923bcae4d11f1e4477bdbbe75887ede6b4a11b12b978465c744bfa",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/f3_main_integration/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "0c399042169cf3b2accdceeddf9a15e6a4d51aab0cc4d22a008f97d4cec978c7",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/f3_activation_numerics.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "30b5c97fa3a2348afae0ac4a06dd48ade585ba404224d0643a0529260ee7d7ea",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9127/numerical_port/source_custody.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1da39088220950e92bdb459485f71eb02e3a6ccb33b7282691f355a30ac53cad",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9127/numerical_port/validation.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f4d5b5a4998090832be1d0d75c5954bec0ecfe4782495f748d2ac5b149c51476",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9127/numerical_port/numpy_reference.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d74b2d75d9fee1d8009d7b207b4772208781d70ca3255fc3ffcbf1b2253b14ea",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/external_hosts.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "LGGR-F3-CONDITIONAL-SINGLE-CROSSING",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "f3_mean_value_witness_terms"
+  ],
+  "id": "DER-9132",
+  "incoming_edge_ids": [
+    "EDGE::DER-9125::derives::DER-9132",
+    "EDGE::DER-9126::derives::DER-9132",
+    "EDGE::OWE-01::supplies_terms::DER-9132",
+    "EDGE::OWE-204::supplies_terms::DER-9132"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9132::derives::DER-9130",
+    "EDGE::DER-9132::derives::DER-9131"
+  ],
+  "research_map_refs": [
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For a supplied decidably ordered field and lo<=star<=hi, derivatives on the open interval, strict positive/negative signs on the two sides, and an explicit interior mean-value witness for every closed subinterval imply strict increase to star, strict decrease after star and a unique global maximizer. An interior crossing on [0,1] is stationary. Existing derivative uniqueness, activation-score differentiation and Fermat proofs are reused. The rational quadratic constructs every required witness; a checked endpoint spike preserves all interior derivatives but defeats the maximum and mean-value property. Three archived integer sign proofs are reused unchanged. This conditional theorem does not construct a real host or derive mean-value existence for the paper curves, and does not establish an all-input numerical equivalence theorem. A source-bound Rust port now covers the original float64 curve and grid optimizer with explicit platform and API limits. Full F3 import and LGGR deletion eligibility remain false. The real-analysis host for the default curves and the regular real-curve theorem are now supplied by OWE-204. The core schema retains the explicit mean-value premise on other fields and other curves.",
+  "statement_sha256": "f5efc0b01b28c228e3fddaa23479935a68e9935dd39175a8dfedcd56f5e6bf7b",
+  "status_detail": "LEAN4_VERIFIED_WITH_RUST_ARTIFACT_CHECKS",
+  "subjects": [
+    {
+      "code": "26",
+      "key": "real-analysis",
+      "label": "Real functions",
+      "review_slug": "strict-single-crossing-maximizer-with-mean-value-witnesses",
+      "role": "primary",
+      "statement_sha256": "f5efc0b01b28c228e3fddaa23479935a68e9935dd39175a8dfedcd56f5e6bf7b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "strict-single-crossing-maximizer-with-mean-value-witnesses",
+      "role": "secondary",
+      "statement_sha256": "f5efc0b01b28c228e3fddaa23479935a68e9935dd39175a8dfedcd56f5e6bf7b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "12J15",
+      "key": "ordered-fields",
+      "label": "Ordered fields",
+      "review_slug": "strict-single-crossing-maximizer-with-mean-value-witnesses",
+      "role": "secondary",
+      "statement_sha256": "f5efc0b01b28c228e3fddaa23479935a68e9935dd39175a8dfedcd56f5e6bf7b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A positive-to-negative derivative sign pattern yields the unique maximizer on the stated interval when interior mean-value witnesses are supplied. The endpoint spike explains the force of those terms.",
+    "reviewed_statement_sha256": "f5efc0b01b28c228e3fddaa23479935a68e9935dd39175a8dfedcd56f5e6bf7b",
+    "slug": "strict-single-crossing-maximizer-with-mean-value-witnesses",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR F3: strict reversal with an explicit mean-value premise"
+}

@@ -1,0 +1,118 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/AgentFour/UpstreamProofs.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.AgentFour.UpstreamProofs",
+      "receipt_path": "dag/derivations/integration/agent4_final_grade_one/UpstreamProofs.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d96b57ed80461d247ef4ba28a12ff375cad016805dc06875e16e67d2d64931a2",
+      "theorems": [
+        "up_instance_information",
+        "up_instance_not_knows"
+      ]
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ad8aefa663a44761068864baa7d465c4fd3af39679c2163957c4eaa03a91d2bc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "8dc9dfa41155c77075709e5ad22c583fd477e7eca1a15e8cd5c5bd587b5da90e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/replay_upstream.py",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78a7806ead58b313cd4a74c4337efaa5ecafdf23edfb137b9031e24e7fe3ae7e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/upstream.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "da6e8b70ef01232d4d0acc39fd8931d9fe08105b87dc2140e90745e68b47a394",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f06d9f1da82f0d6c9906d5088d56297df89bb5c044055176267197d0ac46ef10",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/upstream.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "A4-FINAL-6252",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-36252",
+  "incoming_edge_ids": [
+    "EDGE::DER-111::motivates_bridge::DER-36252",
+    "EDGE::OWE-01::supplies_terms::DER-36252"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-36252::extends_to::OWE-6252"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In the original three-element amplitude fixture, weights alone carry information 1 and combining them with the readout gives 3. The weights fail to determine that readout.",
+  "statement_sha256": "5fcab205c27756af9a0d2b36a13ab353a894ab9e48d6b62e2d2712265dd68776",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "three-amplitude-weight-profile-and-readout-separation",
+      "role": "primary",
+      "statement_sha256": "5fcab205c27756af9a0d2b36a13ab353a894ab9e48d6b62e2d2712265dd68776",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "three-amplitude-weight-profile-and-readout-separation",
+      "role": "secondary",
+      "statement_sha256": "5fcab205c27756af9a0d2b36a13ab353a894ab9e48d6b62e2d2712265dd68776",
+      "system": "MSC2020"
+    },
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "three-amplitude-weight-profile-and-readout-separation",
+      "role": "secondary",
+      "statement_sha256": "5fcab205c27756af9a0d2b36a13ab353a894ab9e48d6b62e2d2712265dd68776",
+      "system": "PhySH"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The stated amplitudes have one weight profile and three combined readout profiles. Equal weights therefore leave the readout undetermined.",
+    "reviewed_statement_sha256": "5fcab205c27756af9a0d2b36a13ab353a894ab9e48d6b62e2d2712265dd68776",
+    "slug": "three-amplitude-weight-profile-and-readout-separation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A three-element weight observation loses the readout"
+}

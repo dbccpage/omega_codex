@@ -1,0 +1,134 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/RefinementFactorization.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.RefinementFactorization",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_refinement_factorization_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "247a7b1a104b177010a16b3eb60a5c8e2764b92c7f9033db68393531698ffea3",
+      "theorems": [
+        "factorization_requires_kernel",
+        "section_factorization",
+        "surjective_factorization_iff",
+        "separated_fiber_refutes_factorization",
+        "collapsed_bool_identity_does_not_factor",
+        "reflecting_unit_requires_source_congruence",
+        "contextual_factorization"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "a72b6037cf2933cb7dd7410fa63b77bbef5adb8bb3cd83e488737e8cc8ae12aa",
+      "kind": "local_disk",
+      "path": "code/rust/src/presentation/completions/protected.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "28f6c3840d6db555ad17527205620ca2d7f3eda4532b2812a42a68a3f104c1c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0645_wdp_gb20_refinement_factorization_kernel_condition.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "dd5ad3eaa2a1a96ade2f399c70b041aa1ad0bbdbc658bf8597a3ae705ab604c9",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_genesis_bridges/refinement_factorization.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "PGW-WDP-GB20-REFINEMENT-FACTOR",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0645",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0645",
+    "EDGE::TFQ-0644::derives::TFQ-0645"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0646"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0644"
+    ],
+    "primary_rust_module": "code/rust/src/wdp_genesis_bridges/refinement_factorization.rs",
+    "stage": "06_wdp",
+    "uuid": "f15674e0-e711-52a1-ae9e-7710cc1e504d"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0645::derives::TFQ-0646",
+    "EDGE::TFQ-0645::extends_to::DER-163",
+    "EDGE::TFQ-0645::motivates_bridge::OWE-3576",
+    "EDGE::TFQ-0645::motivates_bridge::OWE-4846"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp gb20 refinement factorization kernel condition formalizes exact relations verified by Lean theorems factorization_requires_kernel, section_factorization over declared finite carriers.",
+  "statement_sha256": "f01a063463aa6e8e741fce187b9461928e8e2bb3ca7d0ade81248a93ba5e5055",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "kernel-inclusion-and-section-factorization",
+      "role": "primary",
+      "statement_sha256": "f01a063463aa6e8e741fce187b9461928e8e2bb3ca7d0ade81248a93ba5e5055",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "kernel-inclusion-and-section-factorization",
+      "role": "secondary",
+      "statement_sha256": "f01a063463aa6e8e741fce187b9461928e8e2bb3ca7d0ade81248a93ba5e5055",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Factorization requires equality on first-stage fibres. The section supplies a factor on the stated invariance terms and separating collisions refute it.",
+    "reviewed_statement_sha256": "f01a063463aa6e8e741fce187b9461928e8e2bb3ca7d0ade81248a93ba5e5055",
+    "slug": "kernel-inclusion-and-section-factorization",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Gb20 Refinement Factorization Kernel Condition"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9702::derives::DER-9703",
+  "edge_terms_docs": [],
+  "from_id": "DER-9702",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Partition, Refines, Schedule, MeshFamily, LinearControl, SeqLimit and Completion are imported.",
+  "note_sha256": "a9f2fe73faa6b563deeb149ed950b76324f9be2e762e12b8c2cd2dc8c98dedfc",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9703"
+}

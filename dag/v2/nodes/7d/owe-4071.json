@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "5af4787f54e05001245eca8a0bfc561808c0e618bc80682a073a0c04d5b44812",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0550_wdp_succession_strict_order.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4071",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4071",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4071",
+    "EDGE::TFQ-0550::motivates_bridge::OWE-4071"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Succession reachability is irreflexive iff the directed event graph has no directed cycle; Tarjan condensation yields an acyclic poset of SCCs Read in dag/derivations/06_wdp/tfq_0550_wdp_succession_strict_order.md (sha256 5af4787f54e0), 1.2, 1.5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "0516512079cdf1f9597b7368ad41d36841f475e63496d3da0dec3084eaa71e63",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "strict-reachability-and-acyclic-component-condensation",
+      "role": "primary",
+      "statement_sha256": "0516512079cdf1f9597b7368ad41d36841f475e63496d3da0dec3084eaa71e63",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "strict-reachability-and-acyclic-component-condensation",
+      "role": "secondary",
+      "statement_sha256": "0516512079cdf1f9597b7368ad41d36841f475e63496d3da0dec3084eaa71e63",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03D",
+      "key": "computability",
+      "label": "Computability and recursion theory",
+      "review_slug": "strict-reachability-and-acyclic-component-condensation",
+      "role": "secondary",
+      "statement_sha256": "0516512079cdf1f9597b7368ad41d36841f475e63496d3da0dec3084eaa71e63",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Strict reachability is irreflexive exactly in the absence of directed cycles. The strongly connected component quotient provides the acyclic order comparison.",
+    "reviewed_statement_sha256": "0516512079cdf1f9597b7368ad41d36841f475e63496d3da0dec3084eaa71e63",
+    "slug": "strict-reachability-and-acyclic-component-condensation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Succession reachability is irreflexive iff the directed event graph has no directed cycle; Tarjan …"
+}

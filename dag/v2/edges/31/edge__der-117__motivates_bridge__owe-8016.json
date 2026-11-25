@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-117::motivates_bridge::OWE-8016",
+  "edge_terms_docs": [],
+  "from_id": "DER-117",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Host logs stay owed beside the fibre criterion at DER-117.",
+  "note_sha256": "57235bb9d2f298f9c4bf1e24ec6665b8fe464fb49500c227f7f8307fa1c8e380",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-8016"
+}

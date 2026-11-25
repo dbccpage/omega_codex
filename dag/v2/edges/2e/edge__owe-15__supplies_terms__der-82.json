@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-15::supplies_terms::DER-82",
+  "edge_terms_docs": [],
+  "from_id": "OWE-15",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "TwoMoves Slices S7-S8 price witness capacity conservation via OWE-15.",
+  "note_sha256": "eaf14eb51763b1527d392ac664aabb67a5756232f2738f382be791fef64ab7f0",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "capacity_conservation_terms"
+  ],
+  "to_id": "DER-82"
+}

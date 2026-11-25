@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-13::derives::DER-55",
+  "edge_terms_docs": [],
+  "from_id": "DER-13",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Simplicial boundary signs extend to hollow-tetrahedron H^2(S^2; Z), octahedron, and 4-simplex pentachoron coboundaries.",
+  "note_sha256": "034973e3bb1fc6c4afe570e06dd2d717eab0132043ee5c182f6621d92b694807",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-55"
+}

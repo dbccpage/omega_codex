@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "98bfbce363b7394a5b7393c3274d4f580bf97bcbd663bbbcf07a232c1c06de55",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/tfqm-review-progress.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4938",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4938",
+  "incoming_edge_ids": [
+    "EDGE::DER-189::motivates_bridge::OWE-4938",
+    "EDGE::OWE-3000::supplies_terms::OWE-4938"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Of 207 imported TFQM files, 205 bodies match their recorded atlas source after removing wrapper and import lines; Imported/GenesisDerivation/Derivation/PrimitiveContact.lean (comment paths) and Imported/GenesisOngoing/Second/Rename.lean (proof text) differ. Read in dag/derivations/integration/source_reviews/tfqm-review-progress.md (sha256 98bfbce363b7), Imported copies. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "1f30a91382f5aa065d2e5116bf8ece3ffc6fabafef9f5db73c2a04928a7034ad",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "imported-tfqm-body-comparison-and-two-source-differences",
+      "role": "primary",
+      "statement_sha256": "1f30a91382f5aa065d2e5116bf8ece3ffc6fabafef9f5db73c2a04928a7034ad",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "imported-tfqm-body-comparison-and-two-source-differences",
+      "role": "secondary",
+      "statement_sha256": "1f30a91382f5aa065d2e5116bf8ece3ffc6fabafef9f5db73c2a04928a7034ad",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The recorded normalization compares 207 imported bodies with wrapper and import lines removed. Comment paths differ in one pair and proof text differs in the other.",
+    "reviewed_statement_sha256": "1f30a91382f5aa065d2e5116bf8ece3ffc6fabafef9f5db73c2a04928a7034ad",
+    "slug": "imported-tfqm-body-comparison-and-two-source-differences",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Of 207 imported TFQM files, 205 bodies match their recorded atlas source after removing wrapper and import …"
+}

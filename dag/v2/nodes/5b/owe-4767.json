@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "d420865fda68a669c0662db93e16e9df6084bb017b4697d7aa75940ee61156a5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_14.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "38cb9edfc6b9f0daab15e96615388c5726e3b33de6be97593a93dea3ccb826ee",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent4/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4767",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4767",
+  "incoming_edge_ids": [
+    "EDGE::DER-24767::extends_to::OWE-4767",
+    "EDGE::OWE-3000::supplies_terms::OWE-4767",
+    "EDGE::TFQ-0661::motivates_bridge::OWE-4767"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24767. Recovered claim (low value): Rational Kraus dilation via four-squares, ranks 1,2,2,2,4,4,2,2 on fixtures Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_14.md (sha256 d420865fda68), kraus row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "9a0526674207296af6448579519d6f1f6c76c3f159c8bf1c2fea0d2dd6261a9e",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81P47",
+      "key": "quantum-channels",
+      "label": "Quantum channels, fidelity",
+      "review_slug": "rational-kraus-splitting-and-eight-choi-rank-fixtures",
+      "role": "primary",
+      "statement_sha256": "9a0526674207296af6448579519d6f1f6c76c3f159c8bf1c2fea0d2dd6261a9e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "rational-kraus-splitting-and-eight-choi-rank-fixtures",
+      "role": "secondary",
+      "statement_sha256": "9a0526674207296af6448579519d6f1f6c76c3f159c8bf1c2fea0d2dd6261a9e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "rational-kraus-splitting-and-eight-choi-rank-fixtures",
+      "role": "secondary",
+      "statement_sha256": "9a0526674207296af6448579519d6f1f6c76c3f159c8bf1c2fea0d2dd6261a9e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-24767",
+      "edge_note_sha256": "884442c936cd4c4d5dbc8d4692610abc7ab773cf6870d34e070297b9c7b124a2",
+      "statement_sha256": "27cec7846bb498a5d022cbc3453d6b99b0d0e5ab4806300ce7ce43121193ac18"
+    },
+    "rationale": "The rank tuple belongs to the eight named channel fixtures. The separate four-square argument preserves each outer product.",
+    "reviewed_statement_sha256": "9a0526674207296af6448579519d6f1f6c76c3f159c8bf1c2fea0d2dd6261a9e",
+    "slug": "rational-kraus-splitting-and-eight-choi-rank-fixtures",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Rational Kraus dilation via four-squares, ranks 1,2,2,2,4,4,2,2 on fixtures"
+}

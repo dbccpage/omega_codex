@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "053533d8f4b19706fc5484fed69c0f3cf62f5222ac95cec75a46e1a066f85482",
+      "kind": "local_disk",
+      "path": "dag/derivations/29_computation/der_363/evidence/fixed_basis_fit_worked_example.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4077",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4077",
+  "incoming_edge_ids": [
+    "EDGE::DER-363::motivates_bridge::OWE-4077",
+    "EDGE::OWE-3000::supplies_terms::OWE-4077"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Projectors are linearly dependent whenever B > n(n+1)/2, K is then singular and M has a kernel, so the zero-residual PSD G need not be unique; w and wR give the same G for orthogonal R. Read in dag/derivations/29_computation/der_363/evidence/fixed_basis_fit_worked_example.md (sha256 053533d8f4b1), sec. 3 item 3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "3c3f13db722c3015c34561062df43e381d3d5a9837da257dd0801516196f0663",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "projector-gram-kernel-psd-fit-nonuniqueness",
+      "role": "primary",
+      "statement_sha256": "3c3f13db722c3015c34561062df43e381d3d5a9837da257dd0801516196f0663",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "projector-gram-kernel-psd-fit-nonuniqueness",
+      "role": "secondary",
+      "statement_sha256": "3c3f13db722c3015c34561062df43e381d3d5a9837da257dd0801516196f0663",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Projector dependence follows above the dimension of real symmetric matrices. Kernel directions preserve the fitted tensor and can preserve positive semidefiniteness.",
+    "reviewed_statement_sha256": "3c3f13db722c3015c34561062df43e381d3d5a9837da257dd0801516196f0663",
+    "slug": "projector-gram-kernel-psd-fit-nonuniqueness",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Projectors are linearly dependent whenever B > n(n+1)/2, K is then singular and M has a kernel, so the …"
+}

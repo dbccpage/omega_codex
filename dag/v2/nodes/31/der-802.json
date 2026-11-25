@@ -1,0 +1,110 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Research/UnnamedStructure/C6/Rebuild.lean",
+      "kind": "lean_decl",
+      "module": "Research.UnnamedStructure.C6.Rebuild",
+      "receipt_path": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C6_Rebuild.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a240ac72cf4f8c633149b3dd507afe0506d6fa770b3d39736156c0c6e975641e",
+      "theorems": [
+        "bool_orientation_is_d2",
+        "d2_initial_rebuilt",
+        "oriented_local_iff_decidable_eq",
+        "selection_rebuilds_local",
+        "ne_forced_rebuilt",
+        "bill_leaves_open_from_pair",
+        "floor_supply_iff_pair_embeds",
+        "floor_supply_iff_bool_embeds_rebuilt"
+      ]
+    },
+    {
+      "content_sha256": "d6adafe447fa539553703350d80e9cf054e253f8bce9445dab4f201efc0b7456",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b3e1da3c2b7d1a0b3129e91a73286e48a3b98909ecab1718505db44e18522abd",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/unnamed_structure/record/C6/REPORT.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "U0-REBUILD",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "U0_free_single_orbit"
+  ],
+  "id": "DER-802",
+  "incoming_edge_ids": [
+    "EDGE::DER-102::derives::DER-802",
+    "EDGE::DER-333::derives::DER-802",
+    "EDGE::DER-401::derives::DER-802",
+    "EDGE::DER-800::derives::DER-802",
+    "EDGE::DER-804::derives::DER-802",
+    "EDGE::OWE-01::supplies_terms::DER-802",
+    "EDGE::OWE-203::supplies_terms::DER-802"
+  ],
+  "layer": "1_MINIMAL_CHAIN_CORE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-802::derives::DER-14100",
+    "EDGE::DER-802::derives::DER-14102",
+    "EDGE::DER-802::derives::DER-803"
+  ],
+  "research_map_refs": [
+    "N03",
+    "N04",
+    "N05"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Selecting an end gives the oriented relation from U0. For that selected end the C1 local bill, hence DER-102 pointed initiality, is equivalent to existence of decidable carrier equality. The Boolean fixture reproduces d2 and its initiality. The endpoint inequality, limits of the local bill and supply comparison with an embedded Boolean pair are replayed. DER-331 also has a directionless half-occurrence comparison.",
+  "statement_sha256": "209b77dca89ba59f24a3fe46dac0fb59c2c57501c21b2c2aa993158068d1cf6c",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "selected-end-gives-pointed-initiality-under-decidable-equality",
+      "role": "primary",
+      "statement_sha256": "209b77dca89ba59f24a3fe46dac0fb59c2c57501c21b2c2aa993158068d1cf6c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "selected-end-gives-pointed-initiality-under-decidable-equality",
+      "role": "secondary",
+      "statement_sha256": "209b77dca89ba59f24a3fe46dac0fb59c2c57501c21b2c2aa993158068d1cf6c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "selected-end-gives-pointed-initiality-under-decidable-equality",
+      "role": "secondary",
+      "statement_sha256": "209b77dca89ba59f24a3fe46dac0fb59c2c57501c21b2c2aa993158068d1cf6c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "On a supplied selected end, the local terms for the oriented construction are equivalent to decidable carrier equality. The Boolean case exhibits the pointed initial object.",
+    "reviewed_statement_sha256": "209b77dca89ba59f24a3fe46dac0fb59c2c57501c21b2c2aa993158068d1cf6c",
+    "slug": "selected-end-gives-pointed-initiality-under-decidable-equality",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The Oriented Floor from a Selected End of U0"
+}

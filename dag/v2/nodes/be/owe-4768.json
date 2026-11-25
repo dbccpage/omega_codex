@@ -1,0 +1,62 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "d420865fda68a669c0662db93e16e9df6084bb017b4697d7aa75940ee61156a5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_14.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4768",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4768",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4768"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4768::motivates_bridge::IMG-02"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Labelled poset counts: 19 labelled (5 unlabelled) posets on 3 points, 219 (16) on 4 Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_14.md (sha256 d420865fda68), poset row. The reader could not decide whether a node carries it (IMG-02). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "5e2f6864878caccec924909265e69e0df7acaf14c60ca860c2d1b5b65c72eefb",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "three-and-four-point-poset-isomorphism-census",
+      "role": "primary",
+      "statement_sha256": "5e2f6864878caccec924909265e69e0df7acaf14c60ca860c2d1b5b65c72eefb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "three-and-four-point-poset-isomorphism-census",
+      "role": "secondary",
+      "statement_sha256": "5e2f6864878caccec924909265e69e0df7acaf14c60ca860c2d1b5b65c72eefb",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two labelled counts and their isomorphism class counts concern the three- and four-point carriers.",
+    "reviewed_statement_sha256": "5e2f6864878caccec924909265e69e0df7acaf14c60ca860c2d1b5b65c72eefb",
+    "slug": "three-and-four-point-poset-isomorphism-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Labelled poset counts: 19 labelled (5 unlabelled) posets on 3 points, 219 (16) on 4"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9140::derives::DER-707",
+  "edge_terms_docs": [],
+  "from_id": "DER-9140",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "DER-707 uses the two-pole identification of DER-9140.",
+  "note_sha256": "8c4ff87566ae01320fe03f0fcc7025bbedbbcc1a1aa5e3ecb9688888ded65dfe",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-707"
+}

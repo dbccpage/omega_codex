@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-33669::extends_to::OWE-3669",
+  "edge_terms_docs": [],
+  "from_id": "DER-33669",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "On the declared six-corner, ten-face F2 complex the mask 4262 is a cocycle whose front/back-edge cup square is outside the coboundary span. DER-16456 supplies the existing representative-change and naturality results.",
+  "note_sha256": "79d0c8908d31e09423780122591f743dc923a4ce0d6066a97b0db940024f9633",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-3669"
+}

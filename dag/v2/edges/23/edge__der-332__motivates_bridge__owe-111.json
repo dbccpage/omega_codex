@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-332::motivates_bridge::OWE-111",
+  "edge_terms_docs": [],
+  "from_id": "DER-332",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "the definitions are Supplied from a paraphrase of the source.",
+  "note_sha256": "d37f5ff9b0e144593f76a3ebd74f44a85b595a4ae0131e8e0545adb7ca04697c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-111"
+}

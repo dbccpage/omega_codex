@@ -1,0 +1,120 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/JointErrorLineage.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.JointErrorLineage",
+      "receipt_path": "dag/derivations/12_reasoning/evidence/lean_receipts/reasoning_joint_error_lineage_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "5d92fb92a3ff624f389835ba7b88818ac89bd4acdcb96669a666d9063c82d22a",
+      "theorems": [
+        "checkStatIndependent_iff",
+        "q_sub_pos_of_lt",
+        "statIndependent_iff_det_zero",
+        "productDist_independent",
+        "sharedUpstream_valid",
+        "sharedUpstream_covariance",
+        "sharedUpstream_not_independent",
+        "negative_control_shared_upstream_collapses",
+        "honest_relay_matches_custody",
+        "source_dropping_relay_caught"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "29bb227247f2cc949f9102613329a64c5a0b1124f03e2149c1b38538c4e3ded0",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_reasoning_m10_gates.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_reasoning_m10_gates"
+    },
+    {
+      "content_sha256": "58b91b1733d50f451432ce5d5ef8480741daacf3df9b052720eb35ccfdcbeaad",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/joint_error_lineage.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "6274ba5a18bae755585d19311dba7d74d09f8921d6c4c9268a7167351dc793c9",
+      "kind": "local_disk",
+      "path": "dag/derivations/12_reasoning/der_13010_nonlying_engine_and_m8_m9.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "REASONING-JOINT-ERROR-COVARIANCE-AND-CUSTODY-LINEAGE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-13012",
+  "incoming_edge_ids": [
+    "EDGE::DER-13001::derives::DER-13012",
+    "EDGE::OWE-01::supplies_terms::DER-13012"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-13012::derives::DER-13013",
+    "EDGE::DER-13012::extends_to::OWE-11001"
+  ],
+  "research_map_refs": [
+    "N31",
+    "N32"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/Reasoning/JointErrorLineage.lean, discharges OWE-11001: characterizes statistical error independence on rational 2 x 2 joint error tables by p00 p11 = p01 p10, computes exact positive error covariance s(1 - s)(1 - a)(1 - b) > 0 under a shared upstream failure rate s (collapsing effective pair witness count from 2 to 1), and checks reported lineages against an append-only custody event log to reject source-dropping relays.",
+  "statement_sha256": "09d062dad2fe8fbac495e8c6f7bf0044b5450b1ea0b78ee77ff4418621cbf11a",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "rational-joint-error-independence-and-custody-lineage",
+      "role": "primary",
+      "statement_sha256": "09d062dad2fe8fbac495e8c6f7bf0044b5450b1ea0b78ee77ff4418621cbf11a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "62",
+      "key": "statistics",
+      "label": "Statistics",
+      "review_slug": "rational-joint-error-independence-and-custody-lineage",
+      "role": "secondary",
+      "statement_sha256": "09d062dad2fe8fbac495e8c6f7bf0044b5450b1ea0b78ee77ff4418621cbf11a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "rational-joint-error-independence-and-custody-lineage",
+      "role": "secondary",
+      "statement_sha256": "09d062dad2fe8fbac495e8c6f7bf0044b5450b1ea0b78ee77ff4418621cbf11a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Valid rational binary error tables have a determinant-zero independence criterion. The shared-upstream model yields covariance and the custody control detects a dropped origin.",
+    "reviewed_statement_sha256": "09d062dad2fe8fbac495e8c6f7bf0044b5450b1ea0b78ee77ff4418621cbf11a",
+    "slug": "rational-joint-error-independence-and-custody-lineage",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Statistical Error Independence over Q, Shared-Upstream Positive Covariance Control, and Append-Only Custody Lineage Check"
+}

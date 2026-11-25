@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "462e418db9cc22291ee5e1ec1b9d83c414a9bae0691d7f7dbb97c40aba9dc181",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/evidence/action_projection_research/sources/tfqm_review_expanded.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3244",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3244",
+  "incoming_edge_ids": [
+    "EDGE::DER-9159::motivates_bridge::OWE-3244",
+    "EDGE::OWE-3000::supplies_terms::OWE-3244"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Complex action: S[e^{iW/hbar}] = -K[W] e^{iW/hbar} with bilinear square; K[phi - i hbar ln a] = (H+Q) - i hbar C/(2a^2); conjugated square fails on the oscillator ground state. Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/sources/tfqm_review_expanded.md (sha256 462e418db9cc), Section 5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "a06d2469dfc8e443dd9fd93dafcd9ba65639941afaaad114b186609b06e1874f",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "645b6143-f550-4fbd-9800-3a1da372088f",
+      "key": "schrodinger-equation",
+      "label": "Schroedinger equation",
+      "review_slug": "complex-action-schrodinger-residual-bilinear-square",
+      "role": "primary",
+      "statement_sha256": "a06d2469dfc8e443dd9fd93dafcd9ba65639941afaaad114b186609b06e1874f",
+      "system": "PhySH"
+    },
+    {
+      "code": "35",
+      "key": "differential-equations",
+      "label": "Partial differential equations",
+      "review_slug": "complex-action-schrodinger-residual-bilinear-square",
+      "role": "secondary",
+      "statement_sha256": "a06d2469dfc8e443dd9fd93dafcd9ba65639941afaaad114b186609b06e1874f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "49",
+      "key": "variational-calculus",
+      "label": "Calculus of variations and optimal control; optimization",
+      "review_slug": "complex-action-schrodinger-residual-bilinear-square",
+      "role": "secondary",
+      "statement_sha256": "a06d2469dfc8e443dd9fd93dafcd9ba65639941afaaad114b186609b06e1874f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The complex logarithmic substitution produces the bilinear gradient contraction and the stated Hamilton–Jacobi and continuity split. The ground-state example distinguishes the conjugated contraction.",
+    "reviewed_statement_sha256": "a06d2469dfc8e443dd9fd93dafcd9ba65639941afaaad114b186609b06e1874f",
+    "slug": "complex-action-schrodinger-residual-bilinear-square",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Complex action: S[e^{iW/hbar}] = -K[W] e^{iW/hbar} with bilinear square; K[phi - i hbar ln a] = (H+Q) - i …"
+}

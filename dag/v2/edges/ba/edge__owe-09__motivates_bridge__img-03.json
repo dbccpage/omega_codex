@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::OWE-09::motivates_bridge::IMG-03",
+  "edge_terms_docs": [],
+  "from_id": "OWE-09",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Canonical cochain weights feed into the L1-to-L2 Parseval bridge.",
+  "note_sha256": "9004ea825b209da2bc3c0a7e5adfd56f11ac7a44d0582fef3b908e6d3ef86926",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-03"
+}

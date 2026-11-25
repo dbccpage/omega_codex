@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9200::derives::DER-9201",
+  "edge_terms_docs": [],
+  "from_id": "DER-9200",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Uses the explicit unit-normalized thirds blocks and Gaussian-rational quarter turn.",
+  "note_sha256": "d7473471d0d18167a6bffa786d92fcf8f5305d37d434b81a4537bf853f4ab0a6",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9201"
+}

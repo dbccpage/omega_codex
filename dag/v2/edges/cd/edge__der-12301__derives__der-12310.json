@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12301::derives::DER-12310",
+  "edge_terms_docs": [],
+  "from_id": "DER-12301",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Extends Gaussian-integer PSD readout classification to all recursive Sylvester Hadamard powers 2^k and finite-pair-list non-forcing.",
+  "note_sha256": "75c5c231d2ebf60984ada024a326bf562561fe734e28ba0470dc99022a92e197",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-12310"
+}

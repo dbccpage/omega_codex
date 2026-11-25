@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-03::derives::DER-26",
+  "edge_terms_docs": [],
+  "from_id": "DER-03",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Binary 2^k tree counting and finite injection bounds underpin multi-round memory capacity scaling.",
+  "note_sha256": "799bccf54a929d891cd6c86db5bdb896d3868c2547ff3f10402bb3fcbcb29286",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-26"
+}

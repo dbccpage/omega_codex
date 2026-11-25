@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6227",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6227",
+  "incoming_edge_ids": [
+    "EDGE::DER-100::motivates_bridge::OWE-6227",
+    "EDGE::DER-36227::extends_to::OWE-6227",
+    "EDGE::OWE-3000::supplies_terms::OWE-6227"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-36227. Recovered claim (low value): Under parity aggregation, adding a context can lower the block count: one arity-2 form, no rule, instance (0,(0,0)); 2 blocks at one context, 1 at two. Legacy source: research/limit_and_observer/FINDINGS.md:sec4 LIM-R; tests/test_obstructions.py. Listed in the legacy claim map legacy_2026-11-09/L57-research-11.map.json as L57-research-11/parity-aggregation-nonmonotone; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "4cae73bf610634c39be3c381752c0fa2f2031afe2d02cb68764e06fb96e599a4",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "parity-aggregation-can-merge-observation-blocks",
+      "role": "primary",
+      "statement_sha256": "4cae73bf610634c39be3c381752c0fa2f2031afe2d02cb68764e06fb96e599a4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "parity-aggregation-can-merge-observation-blocks",
+      "role": "secondary",
+      "statement_sha256": "4cae73bf610634c39be3c381752c0fa2f2031afe2d02cb68764e06fb96e599a4",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-36227",
+      "edge_note_sha256": "3af0c136654c7a3d4d4b8b59a80107cb3bddbd902bcc03467fa17cc9e0cc898e",
+      "statement_sha256": "7c4120408e0cc3e35bb9f5e430597ec0964bcc2102c75a3cefadaf2e67fab6f5"
+    },
+    "rationale": "The displayed form and tuple give two blocks with one context. The second context cancels the distinction under parity and gives one block.",
+    "reviewed_statement_sha256": "4cae73bf610634c39be3c381752c0fa2f2031afe2d02cb68764e06fb96e599a4",
+    "slug": "parity-aggregation-can-merge-observation-blocks",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Under parity aggregation, adding a context can lower the block count: one arity-2 form, no rule, instance …"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9151::motivates_bridge::IMG-03",
+  "edge_terms_docs": [],
+  "from_id": "DER-9151",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Records a scoped checked input and preserves the wider open comparison.",
+  "note_sha256": "ceb8bd381d6139dab4b20176b873d09b4aa479f3f549aee7bddbe4b729d63b61",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-03"
+}

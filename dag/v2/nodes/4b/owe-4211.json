@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "a3798fa1ca493e0af98e72e354d6ff9ee2c883a7b32399ff149681f51b6d8986",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-10/WAVEB_REPORT.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4211",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4211",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4211",
+    "EDGE::TFQ-0549::motivates_bridge::OWE-4211"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Torsion-witness checks (B15) Read in dag/derivations/integration/legacy_2026-11-10/WAVEB_REPORT.md (sha256 649ccd4638a9), B15. The reader could not decide whether a node carries it (no reference). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "f106905112cdb9f078218593941229ae485b792a68c8061d2cd9748606b2c861",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "finite-modular-torsion-witness-checks",
+      "role": "primary",
+      "statement_sha256": "f106905112cdb9f078218593941229ae485b792a68c8061d2cd9748606b2c861",
+      "system": "MSC2020"
+    },
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "finite-modular-torsion-witness-checks",
+      "role": "secondary",
+      "statement_sha256": "f106905112cdb9f078218593941229ae485b792a68c8061d2cd9748606b2c861",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "finite-modular-torsion-witness-checks",
+      "role": "secondary",
+      "statement_sha256": "f106905112cdb9f078218593941229ae485b792a68c8061d2cd9748606b2c861",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The reported witnesses pair integer data modulo the specified modulus. The legacy Python instances leave a general Lean statement due.",
+    "reviewed_statement_sha256": "f106905112cdb9f078218593941229ae485b792a68c8061d2cd9748606b2c861",
+    "slug": "finite-modular-torsion-witness-checks",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Torsion-witness checks (B15)"
+}

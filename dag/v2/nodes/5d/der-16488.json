@@ -1,0 +1,79 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/TreeSubstitutionLaws.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.TreeSubstitutionLaws",
+      "receipt_path": "dag/derivations/integration/parallel_50_after_3391/TreeSubstitutionLaws.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "0e04cac43299997cfcde66eec2512891808bfee445d26b86ab0f56af185d4976",
+      "theorems": [
+        "compositionContext_correct",
+        "compose_by_selected_fill",
+        "bound_label_ideal"
+      ]
+    },
+    {
+      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "QUEUE-PROOF-3412",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16488",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16488"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16488::extends_to::OWE-3412"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Composition fills the context selected numerically from the outer typed tree. Bound-label rejection is the rejected predicate of a substitution ideal on this system.",
+  "statement_sha256": "6c9b3b7998f1e2b17d4fb8e6fbd3b6a4c650b891a78cc0d7010615f9b0b25b40",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18M60",
+      "key": "operads",
+      "label": "Operads (general)",
+      "review_slug": "typed-tree-composition-with-rejection",
+      "role": "primary",
+      "statement_sha256": "6c9b3b7998f1e2b17d4fb8e6fbd3b6a4c650b891a78cc0d7010615f9b0b25b40",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08",
+      "key": "universal-algebra",
+      "label": "General algebraic systems",
+      "review_slug": "typed-tree-composition-with-rejection",
+      "role": "secondary",
+      "statement_sha256": "6c9b3b7998f1e2b17d4fb8e6fbd3b6a4c650b891a78cc0d7010615f9b0b25b40",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The indexed context defines typed composition and the bound-label predicate gives a substitution ideal.",
+    "reviewed_statement_sha256": "6c9b3b7998f1e2b17d4fb8e6fbd3b6a4c650b891a78cc0d7010615f9b0b25b40",
+    "slug": "typed-tree-composition-with-rejection",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Numerical composition of typed trees with a rejection ideal"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-13003::derives::DER-14500",
+  "edge_terms_docs": [],
+  "from_id": "DER-13003",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports Reasoning.WalkHolonomy for Graph, Walk, Exact, reunion, and chain.",
+  "note_sha256": "32107cac5162f134a3e784f2e0ce04ac2b67985c425a2a9fff4421fa0b982b34",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14500"
+}

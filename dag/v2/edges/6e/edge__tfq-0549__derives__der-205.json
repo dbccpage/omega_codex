@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0549::derives::DER-205",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0549",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports WdpBatch2; the six-vertex RP^2 rows are rp2Delta0Table (transposed) and rp2Delta1Table reduced mod 2, decided; the F2 plaquette rank 9 sits one below the rational rank 10 stated there.",
+  "note_sha256": "1fc5d7dc70abbaa3bb6d3868e9f2373969b58f1621157bb7b3a42fe87de29f87",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-205"
+}

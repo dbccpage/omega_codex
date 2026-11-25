@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6080",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6080",
+  "incoming_edge_ids": [
+    "EDGE::DER-219::motivates_bridge::OWE-6080",
+    "EDGE::DER-36080::extends_to::OWE-6080",
+    "EDGE::OWE-3000::supplies_terms::OWE-6080"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-36080. Recovered claim (low value): Stale-update helper injects Phi_1=1/6 even when emitted and delivered reports are equal (0,0); the 100% 'distribution shift' is a property of the injection rule. Legacy source: papers/research/2026_10_23_rsi_review/supplied_packet/rsi_review_2026-10-23.txt:R14; review_probes.json:equal_reports_receive_prescribed_stale_defect. Listed in the legacy claim map legacy_2026-11-10/CW-04.map.json as CW-04/prescribed-defect-fixture; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "18db8e2a5baded7b2ea884096d25f88f839ad2f91cf57f95d2aa22522acd3178",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "prescribed-stale-update-score-with-equal-report-pairs",
+      "role": "primary",
+      "statement_sha256": "18db8e2a5baded7b2ea884096d25f88f839ad2f91cf57f95d2aa22522acd3178",
+      "system": "MSC2020"
+    },
+    {
+      "code": "62",
+      "key": "statistics",
+      "label": "Statistics",
+      "review_slug": "prescribed-stale-update-score-with-equal-report-pairs",
+      "role": "secondary",
+      "statement_sha256": "18db8e2a5baded7b2ea884096d25f88f839ad2f91cf57f95d2aa22522acd3178",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-36080",
+      "edge_note_sha256": "b18bfc3b7f9267e1b382fc0de59bbbfe101229c7d9ad020b43bc83d4057476b0",
+      "statement_sha256": "93016092d5fdaab29159d28b1f92ac9ccfcd958b1ee990340d7ef594110e5888"
+    },
+    "rationale": "The emitted and delivered reports are both the zero pair. The archived rule prescribes the positive value one sixth for the stale case.",
+    "reviewed_statement_sha256": "18db8e2a5baded7b2ea884096d25f88f839ad2f91cf57f95d2aa22522acd3178",
+    "slug": "prescribed-stale-update-score-with-equal-report-pairs",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Stale-update helper injects Phi_1=1/6 even when emitted and delivered reports are equal (0,0); the 100% …"
+}

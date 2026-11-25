@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c3bf8e4289dffb427fea0b4c12156730eea8701db7d782d2ad807085dcd310e3",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_two_first20/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3661",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3661",
+  "incoming_edge_ids": [
+    "EDGE::DER-114::motivates_bridge::OWE-3661",
+    "EDGE::DER-33661::extends_to::OWE-3661",
+    "EDGE::OWE-3000::supplies_terms::OWE-3661"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-33661. The partial guard accepts exactly one false green for every nonzero integer reported-sum error. Its induced cycle sum is the negative error, so the weighted absolute repair cost is positive when the chosen edge weight is positive. Recovered claim (medium value): Guard checking (i*, c_i*, c'_i*=c_i*-s_hat) but not s_hat=sum c admits exactly z1(ds), ds!=0, a bijection with Z\\{0}; the induced cochain has cycle sum -ds, so Layer 3 refuses it. Legacy source: papers/pfp/publication/author_review_2026_10_23/027/paper.md:Theorem 6; 027/code/replay.py:verify_partial_vs_complete_guard_kernel. Listed in the legacy claim map legacy_2026-11-10/PFP-24.map.json as PFP-24/partial-guard-false-green-kernel; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "d824e25e46b38ac338f597fcf6cc9ee2cbdd4d70ddef7e2dbda96aea2641cf52",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "false-greens-indexed-by-nonzero-cycle-sum-error",
+      "role": "primary",
+      "statement_sha256": "d824e25e46b38ac338f597fcf6cc9ee2cbdd4d70ddef7e2dbda96aea2641cf52",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "false-greens-indexed-by-nonzero-cycle-sum-error",
+      "role": "secondary",
+      "statement_sha256": "d824e25e46b38ac338f597fcf6cc9ee2cbdd4d70ddef7e2dbda96aea2641cf52",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "false-greens-indexed-by-nonzero-cycle-sum-error",
+      "role": "secondary",
+      "statement_sha256": "d824e25e46b38ac338f597fcf6cc9ee2cbdd4d70ddef7e2dbda96aea2641cf52",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The partial guard leaves the reported sum free. A nonzero discrepancy gives one accepted parameter setting with a nonzero residual.",
+    "reviewed_statement_sha256": "d824e25e46b38ac338f597fcf6cc9ee2cbdd4d70ddef7e2dbda96aea2641cf52",
+    "slug": "false-greens-indexed-by-nonzero-cycle-sum-error",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Guard checking (i*, c_i*, c'_i*=c_i*-s_hat) but not s_hat=sum c admits exactly z1(ds), ds!=0, a bijection …"
+}

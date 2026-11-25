@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4995",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4995",
+  "incoming_edge_ids": [
+    "EDGE::DER-216::motivates_bridge::OWE-4995",
+    "EDGE::OWE-3000::supplies_terms::OWE-4995"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Doc says slackness 'requires non-zero edge flow only when |r_e|=0'. Correct L1 slackness: r_e!=0 forces y_e=w_e sign(r_e); |y_e|<w_e forces r_e=0. Text reverses the implication. Legacy source: operads/skills/techne-documentation-manager/references/rule_details/math/rl_terminal_routing_and_curved_witness_invariants_01.md:Zero-Residual Flow Freedom. Listed in the legacy claim map legacy_2026-11-10/PFP-09.map.json as PFP-09/complementary-slackness-misstated; main carries only a special case or weaker form (DER-216 ForcedSignSlackness.lean). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "d0d61b88b02d1530aceea4a61f48b1602db92ea011354379c66e072b6b35ffd3",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "weighted-l1-complementary-slackness-implication-directions",
+      "role": "primary",
+      "statement_sha256": "d0d61b88b02d1530aceea4a61f48b1602db92ea011354379c66e072b6b35ffd3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "weighted-l1-complementary-slackness-implication-directions",
+      "role": "secondary",
+      "statement_sha256": "d0d61b88b02d1530aceea4a61f48b1602db92ea011354379c66e072b6b35ffd3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "weighted-l1-complementary-slackness-implication-directions",
+      "role": "secondary",
+      "statement_sha256": "d0d61b88b02d1530aceea4a61f48b1602db92ea011354379c66e072b6b35ffd3",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A nonzero residual saturates the dual magnitude with matching sign. A strictly interior dual value forces a zero residual. These directions replace the misstated implication.",
+    "reviewed_statement_sha256": "d0d61b88b02d1530aceea4a61f48b1602db92ea011354379c66e072b6b35ffd3",
+    "slug": "weighted-l1-complementary-slackness-implication-directions",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Doc says slackness 'requires non-zero edge flow only when |r_e|=0'"
+}

@@ -1,0 +1,113 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/BookedPhase/AffineBook.lean",
+      "kind": "lean_decl",
+      "module": "BookedPhase.AffineBook",
+      "receipt_path": "dag/derivations/10_finite_qm_core/booked_phase_registered/affine_book/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "199a3af7a07ccc990f94446d4917f15bf0e606347582e0b73c04e98998f6ae89",
+      "theorems": [
+        "gsum_zero",
+        "gsum_comm",
+        "gsum_delta",
+        "quadVal_filter",
+        "getB_map_fval",
+        "rowsOK_append",
+        "bookedEvalCQ_correct",
+        "branch_count",
+        "hiddenCCZ_value",
+        "sharedCCZ_value"
+      ]
+    },
+    {
+      "bound_sha256": "c971f7223ec37681a667e52f7cc3218eeb0078ea3c9fd114676777332a1b6554",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_booked_phase.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_booked_phase"
+    },
+    {
+      "bound_sha256": "5bc667068126e4466b6d1f4b4354da2cdf089217d5c94cdd9720f6b4118a0b04",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_booked_phase_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_booked_phase_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_booked_phase_mutations"
+    },
+    {
+      "content_sha256": "e0f1849a685b0f460f5e8dadeb9e24c0c1ee37ded1b226a4c73a98ffa7d1cea3",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_finite_qm_core/booked_phase_registered/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ea41fa70c284094efe0488ee451664206b6b36ed23962d19272de3a1ab07f43a",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_finite_qm_core/booked_phase/llm.txt",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "BOOKED-PHASE-AFFINE-BOOKING",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9804",
+  "incoming_edge_ids": [
+    "EDGE::DER-9802::derives::DER-9804",
+    "EDGE::OWE-01::supplies_terms::DER-9804"
+  ],
+  "layer": "9_COMPUTATION_AND_COMPLEXITY",
+  "legacy_source_record": {
+    "rust_correspondence": "Exercised through the Clifford+CCZ path-sum replay."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9804::derives::DER-9805"
+  ],
+  "research_map_refs": [
+    "N23"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/BookedPhase/AffineBook.lean (Namespaced copy of lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/AffineBook.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.Clifford (DER-9802).) Booking a list of affine forms over F2 (rows) in place of coordinates evaluates cubic-over-quadratic presentations exactly (bookedEvalCQ_correct), with hidden and shared CCZ fixtures. Booking by linear forms corresponds to the known linear-rank or strength measure. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.",
+  "statement_sha256": "09b3a5a26cfcbee4a3c4c26b4ff1e41fb99cc5947c95c231299412fefb4d16e9",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "81P65",
+      "key": "quantum-circuits",
+      "label": "Quantum gates",
+      "review_slug": "exact-cubic-phase-evaluation-by-conditioning-on-affine-forms",
+      "role": "primary",
+      "statement_sha256": "09b3a5a26cfcbee4a3c4c26b4ff1e41fb99cc5947c95c231299412fefb4d16e9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "exact-cubic-phase-evaluation-by-conditioning-on-affine-forms",
+      "role": "secondary",
+      "statement_sha256": "09b3a5a26cfcbee4a3c4c26b4ff1e41fb99cc5947c95c231299412fefb4d16e9",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Conditioning on the listed affine forms gives exact amplitude evaluation with the stated quadratic branches. Shared and hidden-factor fixtures test the construction.",
+    "reviewed_statement_sha256": "09b3a5a26cfcbee4a3c4c26b4ff1e41fb99cc5947c95c231299412fefb4d16e9",
+    "slug": "exact-cubic-phase-evaluation-by-conditioning-on-affine-forms",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Booking affine forms instead of coordinates"
+}

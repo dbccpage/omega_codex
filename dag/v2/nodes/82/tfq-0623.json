@@ -1,0 +1,155 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/RationalUnitaryReachability.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.RationalUnitaryReachability",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_rational_unitary_reachability_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "9d12880cd3b5885b87800de8b72594d1744ba6c60c5d0452527207a12edfe921",
+      "theorems": [
+        "gdivide_self",
+        "gmul_comm",
+        "ginverse_gmul",
+        "gdivide_mul_cancel",
+        "gconj_ginverse",
+        "gconj_gdivide",
+        "gconj_ne_zero",
+        "gdivide_add",
+        "gneg_add",
+        "rankOne_add",
+        "rankOne_smul",
+        "rankOne_inner_cancel",
+        "rankOne_conj_inner_cancel",
+        "rankOne_preserves",
+        "rankOne_inverse_scalar",
+        "rankOne_inverse",
+        "equal_norm_unitary",
+        "ray_reachable_iff_gaussian_norm",
+        "gaussian_norm_iff_two_rational_squares",
+        "gaussian_norm_iff_prime_parity",
+        "reachability_from_two_squares",
+        "pythagoreanPhase_unit_norm",
+        "pythagoreanPhase_conj_mul",
+        "pythagoreanPhase_mul_conj",
+        "pythagorean_rotation_maps_5_0_to_3_4"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "724df94e6a65b57822845e7baefcc9d7f95763bd5a0a49a3bac971d692f40b74",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0623_wdp_qs09_rational_unitary_reachability_two_squares.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "23c6253c0077a15198748cf4cc344aefc3cf2f2728f1dd53bbdf93dc99796c24",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_quantum_supplements/unitary_dynamics.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "PGW-WDP-QS09-UNITARY-REACH",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0623",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0623",
+    "EDGE::TFQ-0622::derives::TFQ-0623"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0624"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0622"
+    ],
+    "primary_rust_module": "code/rust/src/wdp_quantum_supplements/unitary_dynamics.rs",
+    "stage": "06_wdp",
+    "uuid": "fc8b1e23-1c12-5169-8c8b-add23e87e57c"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0623::derives::TFQ-0624",
+    "EDGE::TFQ-0623::extends_to::DER-262",
+    "EDGE::TFQ-0623::motivates_bridge::OWE-3473",
+    "EDGE::TFQ-0623::motivates_bridge::OWE-3519"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp qs09 rational unitary reachability two squares formalizes exact relations verified by Lean theorems equal_norm_unitary, ray_reachable_iff_gaussian_norm, reachability_from_two_squares, pythagorean_rotation_maps_5_0_to_3_4 over declared finite carriers.",
+  "statement_sha256": "4183ff454698505207aae8f68a25790d4e66836201aeabf7df6fa147f1037f09",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "gaussian-rational-unitary-reachability-by-equal-norm",
+      "role": "primary",
+      "statement_sha256": "4183ff454698505207aae8f68a25790d4e66836201aeabf7df6fa147f1037f09",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "gaussian-rational-unitary-reachability-by-equal-norm",
+      "role": "secondary",
+      "statement_sha256": "4183ff454698505207aae8f68a25790d4e66836201aeabf7df6fa147f1037f09",
+      "system": "MSC2020"
+    },
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "gaussian-rational-unitary-reachability-by-equal-norm",
+      "role": "secondary",
+      "statement_sha256": "4183ff454698505207aae8f68a25790d4e66836201aeabf7df6fa147f1037f09",
+      "system": "PhySH"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Equal norms give a unitary reachability witness and the ray result carries the stated Gaussian norm term. The module checks the concrete 3-4-5 rotation.",
+    "reviewed_statement_sha256": "4183ff454698505207aae8f68a25790d4e66836201aeabf7df6fa147f1037f09",
+    "slug": "gaussian-rational-unitary-reachability-by-equal-norm",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Qs09 Rational Unitary Reachability Two Squares"
+}

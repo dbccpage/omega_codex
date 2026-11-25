@@ -1,0 +1,166 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ExecutableReasoning.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ExecutableReasoning",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_executable_reasoning_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "8327aa35fb43b83c06ca3110b628e63cd09884fd8d00db3be73890a3086e9087",
+      "theorems": [
+        "references_sound",
+        "checkStep_sound",
+        "replay_sound",
+        "checkStep_justified",
+        "replay_refines_trace",
+        "checkProof_binding",
+        "checkProof_sound",
+        "checkCountermodel_binding",
+        "checkCountermodel_models",
+        "checkCountermodel_sound",
+        "checked_verdicts_exclusive",
+        "checked_interpretation",
+        "graph_derivable_reachable",
+        "graph_reachable_derivable",
+        "graph_derivable_iff_reachable",
+        "checked_graph_proof",
+        "checked_graph_countermodel"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "bound_sha256": "a24e76e3be92222ada0a7fcf42608a52fd39aa9cd61f4ae74abf0167b781e380",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/port/standalone_calculi.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:port_standalone_calculi"
+    },
+    {
+      "bound_sha256": "fddeffe4973190944e871d6c6368e2cb6bfcf55206b98dd3f738780e14de8b72",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/distinction.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_distinction"
+    },
+    {
+      "content_sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/distinction.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9c6b98a1978c53597d231834e4677855beb0439ab241443284dcaabf0ebe6782",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0691_executable_reasoning_boolean_horn_derivations_and_soundness.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "93fec7f3d2b1f4c0df66799c9fa791d0de094d97bc1fa27bdde09457ba7d3bf2",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_standalone_calculi/witnessed_reasoning.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "WDP-STANDALONE-EXECUTABLE-REASONING",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0691",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0691",
+    "EDGE::TFQ-0690::derives::TFQ-0691"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0692"
+    ],
+    "claim_type": "DERIVED",
+    "parents": [
+      "TFQ-0690"
+    ],
+    "primary_rust_module": "code/rust/src/wdp_standalone_calculi/witnessed_reasoning.rs",
+    "stage": "06_wdp",
+    "uuid": "b7fd0b78-549e-55d2-b23a-a67f9638a81b"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0691::derives::TFQ-0692"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Decidable step checker and replay soundness for finite Horn-clause derivations with explicit premise references. Constructively formalized in Lean 4.33.0 module WitnessedDifference.ExecutableReasoning across 17 checked declaration(s).",
+  "statement_sha256": "5af384f91a352d63add5d90b3348f32722719f18807e344fd347b771ee3a3947",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "finite-horn-step-checker-and-replay-soundness",
+      "role": "primary",
+      "statement_sha256": "5af384f91a352d63add5d90b3348f32722719f18807e344fd347b771ee3a3947",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03F",
+      "key": "proof-theory",
+      "label": "Proof theory and constructive mathematics",
+      "review_slug": "finite-horn-step-checker-and-replay-soundness",
+      "role": "secondary",
+      "statement_sha256": "5af384f91a352d63add5d90b3348f32722719f18807e344fd347b771ee3a3947",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "finite-horn-step-checker-and-replay-soundness",
+      "role": "secondary",
+      "statement_sha256": "5af384f91a352d63add5d90b3348f32722719f18807e344fd347b771ee3a3947",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A passing proof step has justified premise references, and replay preserves derivability. The registered countermodel checks bind the interpreted claim.",
+    "reviewed_statement_sha256": "5af384f91a352d63add5d90b3348f32722719f18807e344fd347b771ee3a3947",
+    "slug": "finite-horn-step-checker-and-replay-soundness",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Executable Reasoning Boolean Horn Derivations And Soundness"
+}

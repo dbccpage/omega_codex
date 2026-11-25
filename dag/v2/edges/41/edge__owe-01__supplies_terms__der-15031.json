@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-15031",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Supplies Lean 4.33.0 core host types, rational boost arithmetic, propext, and Quot.sound for ray-dependent box escape and lattice denominator blowup.",
+  "note_sha256": "0d8ef599fb5be7ed523ea223f123232b5e8dafca451bae16837951f51e472634",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-15031"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-800::motivates_bridge::OWE-200",
+  "edge_terms_docs": [],
+  "from_id": "DER-800",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The reverse implication from UniqueChoice to BinarySelection or a separation remains open.",
+  "note_sha256": "e05714ae664381b7fa76208f3b32cb9d0dde76cd8400eff0f7a5aeefc2256291",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-200"
+}

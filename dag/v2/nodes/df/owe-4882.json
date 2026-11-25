@@ -1,0 +1,80 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "5d38a734a1c0e373a357dbf4d58969ea8d5df5ac7a4c2c13b2711859a1a6919e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "7a0d3ea9499ef3b6704e75334a3e2666a39686bd3daf513cc4e043ea59a13e9a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_two_agent_6/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b9cab1aab567b242e43a37fe8bc6f665cbf561d1fc76fc435450a3de31477225",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_two_native_follow_up/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4882",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4882",
+  "incoming_edge_ids": [
+    "EDGE::DER-36282::extends_to::OWE-4882",
+    "EDGE::OWE-07::motivates_bridge::OWE-4882",
+    "EDGE::OWE-3000::supplies_terms::OWE-4882"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): 19L57G1 legacy result not carried: 208/288 third-party census. Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ad5f7112cdd59a342dbad1ffa9db9b9938920b16bd424591f27dc8e35b877c24",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "third-party-profile-change-count-208-of-288",
+      "role": "primary",
+      "statement_sha256": "ad5f7112cdd59a342dbad1ffa9db9b9938920b16bd424591f27dc8e35b877c24",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "third-party-profile-change-count-208-of-288",
+      "role": "secondary",
+      "statement_sha256": "ad5f7112cdd59a342dbad1ffa9db9b9938920b16bd424591f27dc8e35b877c24",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-36282",
+      "edge_note_sha256": "113a83bc2b7277c2a100b95e76d569aec58ef6fd4e6aebd845fc8492feb837c8",
+      "statement_sha256": "d53193f5ee126e519cc743a85d66666fa59b1931e0a7f566dcb19bb77e783d4e"
+    },
+    "rationale": "The registration concerns the pinned reading-R run table and its accepted minima.",
+    "reviewed_statement_sha256": "ad5f7112cdd59a342dbad1ffa9db9b9938920b16bd424591f27dc8e35b877c24",
+    "slug": "third-party-profile-change-count-208-of-288",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "19L57G1 legacy result not carried: 208/288 third-party census."
+}

@@ -1,0 +1,69 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "f682a691d018f74de41f5cf0c384da08077a239aa1ef840f6ce1ec079a4688f1",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_02_anom_tests_b.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4789",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4789",
+  "incoming_edge_ids": [
+    "EDGE::DER-24789::extends_to::OWE-4789",
+    "EDGE::OWE-3000::supplies_terms::OWE-4789",
+    "EDGE::TFQ-0616::motivates_bridge::OWE-4789"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24789. Recovered claim (low value): Fermion signs (+,-,-,+); CAR ring traces 1/4, 0, 1/2 Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_02_anom_tests_b.md (sha256 f682a691d018), car row. The reader could not decide whether a node carries it (TFQ-0616). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "a4d2f6c21536ff922ee0f78fa185bb12aa44b8b4d040e9fa07d5dab443906882",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "finite-car-signs-and-traces",
+      "role": "primary",
+      "statement_sha256": "a4d2f6c21536ff922ee0f78fa185bb12aa44b8b4d040e9fa07d5dab443906882",
+      "system": "PhySH"
+    },
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "finite-car-signs-and-traces",
+      "role": "secondary",
+      "statement_sha256": "a4d2f6c21536ff922ee0f78fa185bb12aa44b8b4d040e9fa07d5dab443906882",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "matching_source": "DER-24789",
+    "rationale": "Inherited subject classification from discharged source DER-24789.",
+    "reviewed_statement_sha256": "a4d2f6c21536ff922ee0f78fa185bb12aa44b8b4d040e9fa07d5dab443906882",
+    "slug": "finite-car-signs-and-traces",
+    "status": "CURRENT",
+    "topic_review": "identical-claim-text"
+  },
+  "title": "Fermion signs (+,-,-,+); CAR ring traces 1/4, 0, 1/2"
+}

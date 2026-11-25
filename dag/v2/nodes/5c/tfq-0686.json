@@ -1,0 +1,153 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ClassicalCorner.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ClassicalCorner",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_classical_corner_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "ca39770d96582e4b95eafa1cfa4f549496b98086272dba9ac957a9b42500bf7b",
+      "theorems": [
+        "Vec2Q.ext",
+        "Mat2Q.ext",
+        "mulVec_single_apply",
+        "stochastic_of_preservesStates",
+        "preservesStates_of_stochastic",
+        "preservesStates_iff_stochastic",
+        "column_eq_single_of_pos",
+        "permMatrix_isStochastic",
+        "perm_of_stochastic_inverse",
+        "reversible_iff_permutation",
+        "nonnegative_weights_force_permutations",
+        "permutation_update_relabels",
+        "permutation_isometry_int",
+        "signed_weights_break_the_corner",
+        "star_mul_self_eq_norm",
+        "int_sq_nonneg",
+        "gaussian_norm_nonneg",
+        "gaussian_unit_cases",
+        "unitary_column",
+        "gaussian_unitary_is_monomial",
+        "readout_of_monomial",
+        "gaussian_unitary_readout",
+        "gaussian_unitary_preserves_readout_fibres",
+        "unitary_package_is_classical",
+        "gaussian_run_readout",
+        "hadamard_similitude",
+        "hadamard_separates_fibre",
+        "hadamard_not_unitary",
+        "pythagorean_rotation_separates_fibre",
+        "half_mixer_separates_fibre",
+        "classical_corner_ends"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "69c5796cebba49ceaa8ebf669ef02aeefc2a662af2a5cdc30cd0e193c67a8a59",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0686_classical_corner_stochastic_preservation_and_signed_witness.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "05878c6abccf8846f597d5a8eb4182f0342cfb6bdd2cbcaa2aaf4f3c9ea9507c",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp/chapters/ch18_quantum_audit.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "WDP-CH18-CLASSICAL-CORNER-KERNELS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0686",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0686",
+    "EDGE::TFQ-0678::derives::TFQ-0686"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0687"
+    ],
+    "claim_type": "DERIVED",
+    "parents": [
+      "TFQ-0678"
+    ],
+    "primary_rust_module": "code/rust/src/wdp/chapters/ch18_quantum_audit.rs",
+    "stage": "06_wdp",
+    "uuid": "d6b32075-8b4e-53ab-8d7b-91b60ca49683"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0686::derives::DER-261",
+    "EDGE::TFQ-0686::derives::DER-262",
+    "EDGE::TFQ-0686::derives::DER-263",
+    "EDGE::TFQ-0686::derives::TFQ-0687",
+    "EDGE::TFQ-0686::motivates_bridge::OWE-3916"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Equivalence between column-stochastic matrices and probability simplex preservation, contrasted with signed quasi-bistochastic kernels. Constructively formalized in Lean 4.33.0 module WitnessedDifference.ClassicalCorner across 31 checked declaration(s).",
+  "statement_sha256": "24e6bd50007bf2f29f4d0f5371be76718b8a7830d078ba43257aebf5fe244e38",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "two-dimensional-stochastic-simplex-preservation-and-permutation-controls",
+      "role": "primary",
+      "statement_sha256": "24e6bd50007bf2f29f4d0f5371be76718b8a7830d078ba43257aebf5fe244e38",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "two-dimensional-stochastic-simplex-preservation-and-permutation-controls",
+      "role": "secondary",
+      "statement_sha256": "24e6bd50007bf2f29f4d0f5371be76718b8a7830d078ba43257aebf5fe244e38",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Simplex preservation and column-stochasticity are equivalent on the rational two-dimensional terms. The inverse-named declaration shows self-inverses for the two supplied permutation matrices.",
+    "reviewed_statement_sha256": "24e6bd50007bf2f29f4d0f5371be76718b8a7830d078ba43257aebf5fe244e38",
+    "slug": "two-dimensional-stochastic-simplex-preservation-and-permutation-controls",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Classical Corner Stochastic Preservation And Signed Witness"
+}

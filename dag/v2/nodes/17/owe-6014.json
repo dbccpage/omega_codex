@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6014",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6014",
+  "incoming_edge_ids": [
+    "EDGE::DER-150::motivates_bridge::OWE-6014",
+    "EDGE::DER-36014::extends_to::OWE-6014",
+    "EDGE::OWE-3000::supplies_terms::OWE-6014"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-36014. Recovered claim (low value): Ratio ceiling plus non-increase admits deletion-shaped candidates (geom 3 -> 0, curv 0) and the collapsed 0/0 pair, so it does not preserve constraints against deletion. Legacy source: papers/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean:deletion_shaped_passes,collapsed_pair_passes. Listed in the legacy claim map legacy_2026-11-10/LGGR-00.map.json as LGGR-00/reg-ratio-ceiling-deletion; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "8560bb8a80335eafdc20f93f1717b2e7d0d0cb75ecc9926ce17322f05aa1bcbd",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "ratio-guard-passes-deletion-and-zero-pair",
+      "role": "primary",
+      "statement_sha256": "8560bb8a80335eafdc20f93f1717b2e7d0d0cb75ecc9926ce17322f05aa1bcbd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "12J15",
+      "key": "ordered-fields",
+      "label": "Ordered fields",
+      "review_slug": "ratio-guard-passes-deletion-and-zero-pair",
+      "role": "secondary",
+      "statement_sha256": "8560bb8a80335eafdc20f93f1717b2e7d0d0cb75ecc9926ce17322f05aa1bcbd",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-36014",
+      "edge_note_sha256": "3cfc7c86a9952b35eee0f7d239f29c1a00d8eaa5fa1f5a0df798f4bcd007fb9d",
+      "statement_sha256": "76ce27d9c9838fa0ff9459d0c20eaa129829e6d113ea8fef0d49bd182d286f2c"
+    },
+    "rationale": "The original guards accept the stated deletion and the collapsed pair for every positive rational ceiling.",
+    "reviewed_statement_sha256": "8560bb8a80335eafdc20f93f1717b2e7d0d0cb75ecc9926ce17322f05aa1bcbd",
+    "slug": "ratio-guard-passes-deletion-and-zero-pair",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Ratio ceiling plus non-increase admits deletion-shaped candidates (geom 3 -> 0, curv 0) and the collapsed …"
+}

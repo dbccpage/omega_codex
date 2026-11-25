@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-201::extends_to::DER-10565",
+  "edge_terms_docs": [],
+  "from_id": "DER-201",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Records the query-closure numerals beside the contextual checks at DER-201.",
+  "note_sha256": "fea6568c78aac48aed44fa89e4d4ac9d1586ed6adc923b25ccd7f45798a30f7e",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10565"
+}

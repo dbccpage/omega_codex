@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6262",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6262",
+  "incoming_edge_ids": [
+    "EDGE::DER-136::motivates_bridge::OWE-6262",
+    "EDGE::OWE-3000::supplies_terms::OWE-6262"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Reach root t -> Answered root -> Answered t: every pair in reqs stays separable; a round answers its target and keeps earlier ones; supply keeps witnesses. Legacy source: research/reachable/lean/Reachable.lean:reach_answered. Listed in the legacy claim map legacy_2026-11-09/L57-research-17.map.json as L57-research-17/reach-answered; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "556e4cb899c9cb5d25519928a395e4b309b28accfa949198d58c67b64ae53fc6",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "minimal-round-reachability-preserves-answered-requirements",
+      "role": "primary",
+      "statement_sha256": "556e4cb899c9cb5d25519928a395e4b309b28accfa949198d58c67b64ae53fc6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "minimal-round-reachability-preserves-answered-requirements",
+      "role": "secondary",
+      "statement_sha256": "556e4cb899c9cb5d25519928a395e4b309b28accfa949198d58c67b64ae53fc6",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A response answers its target and preserves old witnesses. Fresh supply preserves the required pair separations as well.",
+    "reviewed_statement_sha256": "556e4cb899c9cb5d25519928a395e4b309b28accfa949198d58c67b64ae53fc6",
+    "slug": "minimal-round-reachability-preserves-answered-requirements",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Reach root t -> Answered root -> Answered t: every pair in reqs stays separable; a round answers its …"
+}

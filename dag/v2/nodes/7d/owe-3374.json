@@ -1,0 +1,65 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "62dec60ecec61009c56e660612edafbf81de816a5b553023fa38ccc084bc8129",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/ClassOperations.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "fa3683a9ab2dc09108495c27b95c2676787e9beabdac596f6f4b0ab95d3f7dd0",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_50_easy/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3374",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3374",
+  "incoming_edge_ids": [
+    "EDGE::DER-16456::extends_to::OWE-3374",
+    "EDGE::DER-206::motivates_bridge::OWE-3374",
+    "EDGE::OWE-3000::supplies_terms::OWE-3374"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16456. Recovered claim (medium value): On minimal RP^2 over F2, the per-face cup-square formula a -> a∪a sends cohomologous test cocycles (e.g. 4262) to cohomologous results (class kept). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/ClassOperations.lean (sha256 62dec60ecec6), pos_test_cocycles, pos_class_kept. A check exists (level_engine/ClassOperations.lean:pos_class_kept) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "4ad154909b4a492cf4ef6cf7fbe0350763d3ee8f5e5194edc3ed3c49630683e6",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "projective-plane-cup-square-class",
+      "role": "primary",
+      "statement_sha256": "4ad154909b4a492cf4ef6cf7fbe0350763d3ee8f5e5194edc3ed3c49630683e6",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16456",
+      "edge_note_sha256": "0ce2c69ceb8df92f71496e1cfc3a8f514c1cf9449c8dcd0fe99659e55366c839",
+      "statement_sha256": "0ca809b9be7aee7ae81292f289554556e5c9081b0b06d994fbf55d6ce37516e8"
+    },
+    "rationale": "This record concerns the cohomology class of the square for named cohomologous projective-plane cocycles.",
+    "reviewed_statement_sha256": "4ad154909b4a492cf4ef6cf7fbe0350763d3ee8f5e5194edc3ed3c49630683e6",
+    "slug": "projective-plane-cup-square-class",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "On minimal RP^2 over F2, the per-face cup-square formula a -> a∪a sends cohomologous test cocycles (e.g"
+}

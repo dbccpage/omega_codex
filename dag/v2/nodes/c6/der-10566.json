@@ -1,0 +1,95 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/SyntheticTrials.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.SyntheticTrials",
+      "receipt_path": "dag/derivations/cw_migration/evidence/synthetic_trials_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e0d8c5e6ea49463727be865df2c72b7a6d3034ec0c6ac1c56b1f8e2c83875eef",
+      "theorems": [
+        "method_rotation",
+        "reserve_counts",
+        "total_sum",
+        "budget_gate",
+        "econ_positions",
+        "econ_cells"
+      ]
+    },
+    {
+      "bound_sha256": "56f434898e8b1b23c49ab118a147df9bd32202dafc6120eee547a688a5b7b3b0",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_synthetic_trials.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_synthetic_trials"
+    },
+    {
+      "content_sha256": "3d486daf8e66fe052fbd9200d2ebdc5fcac1c309ef50f717949c405f099c8595",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10563_synthetic_trials.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "finite-census",
+  "code": "CW-M16-RESERVE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10566",
+  "incoming_edge_ids": [
+    "EDGE::DER-209::extends_to::DER-10566",
+    "EDGE::OWE-01::supplies_terms::DER-10566"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Over the 121 splits a + b = 100 with a from 0 through 120, the reserve b is nonnegative in 101 splits and negative in 20. Exactly one split has b = 20, at a = 80, and exactly one has b = -20, at a = 120. No split has both. The scan opens at a limit of 121 and not at 120. In each of the blocks 0 through 7, the methods at offsets 0, 1, and 2 are distinct, and blocks 0 and 1 start with methods 0 and 1. Over the six orders of three methods, each method stands at each position twice. The numerals 4 * 6 * 3 = 72, b = 100 at a = 0, b = 0 at a = 100, and b = -1 at a = 101 are recorded. These are finite identities in CognitiveWarfare.SyntheticTrials. Institutional reading stays at DER-209.",
+  "statement_sha256": "1ef0d00906ec7cda76d9fcb5e70edb88c2c03b1cff5f59e5d70d6be9134627cf",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "fixed-total-reserve-sign-and-method-order-census",
+      "role": "primary",
+      "statement_sha256": "1ef0d00906ec7cda76d9fcb5e70edb88c2c03b1cff5f59e5d70d6be9134627cf",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "fixed-total-reserve-sign-and-method-order-census",
+      "role": "secondary",
+      "statement_sha256": "1ef0d00906ec7cda76d9fcb5e70edb88c2c03b1cff5f59e5d70d6be9134627cf",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite splits have 101 nonnegative and 20 negative reserves. The separate method-order cases give the stated balanced positions.",
+    "reviewed_statement_sha256": "1ef0d00906ec7cda76d9fcb5e70edb88c2c03b1cff5f59e5d70d6be9134627cf",
+    "slug": "fixed-total-reserve-sign-and-method-order-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Reserve pairs, method rotation, and order balance"
+}

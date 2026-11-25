@@ -1,0 +1,109 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ComponentHolonomy.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ComponentHolonomy",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_component_holonomy_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "ada0d70ab05d857539f59aafe4af9efa75afc86f56dcc636ec2605b127041f70",
+      "theorems": [
+        "root_loop_pairs_iff",
+        "component_values_iff_unique_section",
+        "unrestricted_gluing_implies_weak_excluded_middle",
+        "based_at",
+        "based_natural",
+        "loop_fixes_with_sign",
+        "sign_family_local",
+        "signed_iso_eq",
+        "transport_across_arrow",
+        "transport_to_representative"
+      ]
+    },
+    {
+      "bound_sha256": "79672606f4e1c5400eeaf684f6f5fb968a9b4e1a1af72518647b9148d822a7f2",
+      "crate": "checks_g04",
+      "file": "code/rust/src/checks/checks_g04/tests/test_check_natural_section_holonomy_census.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_check_natural_section_holonomy_census"
+    },
+    {
+      "content_sha256": "9c4f9617731be4319951753aa8c54f1f29422e1061b52be67b72855e32293807",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_361_component_holonomy_and_weak_excluded_middle.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "COMPONENT-HOLONOMY-GLUING-AND-LOGICAL-PRICE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-361",
+  "incoming_edge_ids": [
+    "EDGE::DER-132::derives::DER-361",
+    "EDGE::OWE-01::supplies_terms::DER-361"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-361::derives::DER-14502",
+    "EDGE::DER-361::derives::DER-16040",
+    "EDGE::DER-361::extends_to::DER-13003",
+    "EDGE::DER-361::motivates_bridge::OWE-28"
+  ],
+  "research_map_refs": [
+    "N11",
+    "N17",
+    "N18"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For any supplied forest, loop-fixed assignments at its selected roots exist exactly when there is a loop-fixed assignment at every object. Given component representatives, routes, and a component map constant along declared arrows, prescribed loop-fixed values at the representatives extend uniquely to a natural section, and every such section forces those loop fixes. An unrestricted local-to-global principle for all HFamily instances implies weak excluded middle: on two objects, an identity crossing carries a proof of p and a flipped crossing carries a proof of not p. Each local pair is loop-fixed, and comparing first Boolean coordinates of a natural section recovers not p or not not p.",
+  "statement_sha256": "fea9cb78f5c780978caa7d1b2353902c67037f232683c12bf911f842b1bd6514",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "routed-component-holonomy-gluing-and-unrestricted-wlem-term",
+      "role": "primary",
+      "statement_sha256": "fea9cb78f5c780978caa7d1b2353902c67037f232683c12bf911f842b1bd6514",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03F",
+      "key": "proof-theory",
+      "label": "Proof theory and constructive mathematics",
+      "review_slug": "routed-component-holonomy-gluing-and-unrestricted-wlem-term",
+      "role": "secondary",
+      "statement_sha256": "fea9cb78f5c780978caa7d1b2353902c67037f232683c12bf911f842b1bd6514",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "routed-component-holonomy-gluing-and-unrestricted-wlem-term",
+      "role": "secondary",
+      "statement_sha256": "fea9cb78f5c780978caa7d1b2353902c67037f232683c12bf911f842b1bd6514",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Prescribed loop-fixed values extend uniquely through the supplied component routes. Unrestricted gluing across the sign family implies weak excluded middle.",
+    "reviewed_statement_sha256": "fea9cb78f5c780978caa7d1b2353902c67037f232683c12bf911f842b1bd6514",
+    "slug": "routed-component-holonomy-gluing-and-unrestricted-wlem-term",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Unique componentwise gluing and a weak excluded middle lower bound"
+}

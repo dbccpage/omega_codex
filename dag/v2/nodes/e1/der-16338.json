@@ -1,0 +1,82 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "8667f484857e4394a5e1bceff2afc9bb9cb3adaf8f253a00d7e0935c8fc0767c",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/tests/test_ready_intake_receipts.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_ready_intake_receipts"
+    },
+    {
+      "content_sha256": "88f052be9e540b5369a20ebc06b2e5d3200ca22fb77e265e1b2f988e3fbc0727",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_50/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "69eac2ae316cc6aefb8bef5707450c7a67804f2b4cdd8a7828224ae673c703f3",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "8bc5ffb291611f94a67d1f06cf4e8b4bfdd842626c7733453906c6a3782f6f37",
+      "kind": "local_disk",
+      "path": "atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/five_derivations_verification.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "READY-INTAKE-3052",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16338",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16338"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16338::extends_to::OWE-3052"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The original Lean host records the following theorem. For coefficients in endpoint-dependent Hom spaces, the faithful block embedding preserves product and differential, transporting the graded Leibniz rule. The Rust check binds the declaration and its recorded dependencies to the archived source and successful elaboration.",
+  "statement_sha256": "cac46ffb4f1a24fb615ef30763779453e43a5086c5edcc5255614ea01a6a3daa",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "endpoint-hom-graded-leibniz-via-block-embedding",
+      "role": "primary",
+      "statement_sha256": "cac46ffb4f1a24fb615ef30763779453e43a5086c5edcc5255614ea01a6a3daa",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "endpoint-hom-graded-leibniz-via-block-embedding",
+      "role": "secondary",
+      "statement_sha256": "cac46ffb4f1a24fb615ef30763779453e43a5086c5edcc5255614ea01a6a3daa",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A faithful block embedding preserves the endpoint-dependent product and differential and transports Leibniz.",
+    "reviewed_statement_sha256": "cac46ffb4f1a24fb615ef30763779453e43a5086c5edcc5255614ea01a6a3daa",
+    "slug": "endpoint-hom-graded-leibniz-via-block-embedding",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Recorded Lean proof for OWE-3052 on its declared host"
+}

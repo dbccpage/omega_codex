@@ -1,0 +1,124 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Source/SharedReportRanking.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Source.SharedReportRanking",
+      "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/shared_report_ranking_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d1c8a7ef0beeef32dce8a4c7f006248d9ff0d7388ad14292b3b25ce726139f0f",
+      "theorems": [
+        "ranking_excludes_cycles",
+        "acyclic_chain_distinct",
+        "acyclic_has_bounded_rank",
+        "shared_rank_iff_acyclic",
+        "trace_family_rank_iff_acyclic",
+        "pairwise_rankings_can_fail_jointly",
+        "adjacentB_iff",
+        "bestBelow_cases",
+        "bestBelow_ge",
+        "chain_snoc",
+        "chain_split",
+        "dropFirst_keeps",
+        "dropFirst_length",
+        "height_dominates",
+        "height_outside",
+        "height_pos",
+        "height_witness",
+        "nodup_length_le",
+        "reaches_member",
+        "tail_covered"
+      ]
+    },
+    {
+      "bound_sha256": "ecaeb079c371aa3900225f5ebb7302378322bdd2fb68181a608deda693e738ea",
+      "crate": "inquiry-boundary",
+      "file": "code/rust/src/cognitive_warfare/tests/shared_report_ranking.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:shared_report_ranking"
+    },
+    {
+      "content_sha256": "62cdb9bf8e2227217d44acb846ecb1e11478fe009459564364b460d79d782ff8",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/shared_report_ranking.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "4bc1c48eadc594c54872519c4f9bec7425c8fe91442592ad8205561c4c9c21c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "CW-M28-SHARED-RANKING",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10597",
+  "incoming_edge_ids": [
+    "EDGE::DER-10562::extends_to::DER-10597",
+    "EDGE::OWE-01::supplies_terms::DER-10597"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In CognitiveWarfare.Source.SharedReportRanking, 6 theorems check the following. A ranking excludes cycles, an acyclic chain has distinct entries, and an acyclic relation on a finite covering carrier has a rank bounded by the carrier length, so a shared rank exists exactly when the relation is acyclic, also for the relation of a finite family of traces. On three reports, the three relations 0 to 1 with 1 to 2, 1 to 2 with 2 to 0, and 2 to 0 with 0 to 1 each have a rank, and their union has none. Axioms used are within propext and Quot.sound. The Rust port code/rust/src/cognitive_warfare/src/shared_report_ranking.rs is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/shared_report_ranking.rs (3 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.",
+  "statement_sha256": "8afadcca98bd7690894c5f269a20034499290f213bb5d2ea5002a2bb1bbe3da5",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "shared-finite-report-rank-exists-iff-union-is-acyclic",
+      "role": "primary",
+      "statement_sha256": "8afadcca98bd7690894c5f269a20034499290f213bb5d2ea5002a2bb1bbe3da5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "shared-finite-report-rank-exists-iff-union-is-acyclic",
+      "role": "secondary",
+      "statement_sha256": "8afadcca98bd7690894c5f269a20034499290f213bb5d2ea5002a2bb1bbe3da5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "shared-finite-report-rank-exists-iff-union-is-acyclic",
+      "role": "secondary",
+      "statement_sha256": "8afadcca98bd7690894c5f269a20034499290f213bb5d2ea5002a2bb1bbe3da5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite carrier admits a rank exactly when the shared comparison relation is acyclic. Individually rankable traces can form a cycle together.",
+    "reviewed_statement_sha256": "8afadcca98bd7690894c5f269a20034499290f213bb5d2ea5002a2bb1bbe3da5",
+    "slug": "shared-finite-report-rank-exists-iff-union-is-acyclic",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Shared report ranking exists exactly for acyclic relations"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-55::extends_to::DER-206",
+  "edge_terms_docs": [],
+  "from_id": "DER-55",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "the same five-term cocycle shape as the pentachoron 3-cocycle exactness, here for group cochains on Z/2 with trivial action; cited, not imported (DER-55 is simplicial, not group cohomology).",
+  "note_sha256": "094c9e3033a76b3948dc8c861948c5a860a4d544926aabaa1e4f5a5513699de9",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-206"
+}

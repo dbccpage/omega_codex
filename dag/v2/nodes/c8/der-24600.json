@@ -1,0 +1,85 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/ConstructiveTopology.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.ConstructiveTopology",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_fixtures/ConstructiveTopology.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "6e4a8a6b8be4d1a5c4f6be0f5da07f9412345afc032ed3e7b7cffe177e66db97",
+      "theorems": [
+        "benchmark_41_43",
+        "separate_finite",
+        "compact_hausdorff_closed"
+      ]
+    },
+    {
+      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1075f465d704a209fbf04916feee6370bd4b65fa0b4ae0698a097bf59a83c6a6",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/Publication/AuthorReview20261023/N004/Lean4/Topology50.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "INTAKE-RESULT-4600",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24600",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24600"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24600::extends_to::OWE-4600"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The three numbered declarations establish the identity and composition rules for preimages and Hausdorff separation. An additional finite-subcover proof shows every compact subset of a Hausdorff space is closed.",
+  "statement_sha256": "7b57f74848432b4d8416ce0ad15c7200af51dfacc638759566835360fd839138",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "54",
+      "key": "topology",
+      "label": "General topology",
+      "review_slug": "hausdorff-and-compact-closed-topology-benchmarks",
+      "role": "primary",
+      "statement_sha256": "7b57f74848432b4d8416ce0ad15c7200af51dfacc638759566835360fd839138",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "hausdorff-and-compact-closed-topology-benchmarks",
+      "role": "secondary",
+      "statement_sha256": "7b57f74848432b4d8416ce0ad15c7200af51dfacc638759566835360fd839138",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The three numbered declarations give inverse-image laws and Hausdorff separation. A finite-subcover argument proves closedness of compact subsets in Hausdorff spaces.",
+    "reviewed_statement_sha256": "7b57f74848432b4d8416ce0ad15c7200af51dfacc638759566835360fd839138",
+    "slug": "hausdorff-and-compact-closed-topology-benchmarks",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Hausdorff and compact-closed benchmarks (thm_41-thm_43) (Mathlib-standard, benchmark only)"
+}

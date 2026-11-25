@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-10700::supplies_terms::DER-12700",
+  "edge_terms_docs": [],
+  "from_id": "OWE-10700",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "DER-12700 is booked against the box-angle term.",
+  "note_sha256": "7ab4c67a1ece5e6588433cd914231d512dc8e5e20b7b44450747bfae50186edf",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "box_angle_terms"
+  ],
+  "to_id": "DER-12700"
+}

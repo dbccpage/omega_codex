@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0626::extends_to::DER-153",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0626",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "sits beside the report-only error floor; adds the k-pair count with its disjointness countermodel and the greatest sound acceptor",
+  "note_sha256": "200949e519c439eea3fa5d08f8797441537e181692b4515d1467268186e09945",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-153"
+}

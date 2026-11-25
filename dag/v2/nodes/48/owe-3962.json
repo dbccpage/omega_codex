@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "92cd6e5cc34033c77034996bef9c9d685bf70d0e80ffb67471606284582d4a30",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/audit.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3962",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3962",
+  "incoming_edge_ids": [
+    "EDGE::DER-16606::extends_to::OWE-3962",
+    "EDGE::DER-20::motivates_bridge::OWE-3962",
+    "EDGE::OWE-3000::supplies_terms::OWE-3962"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16606. Recovered claim (low value): Binary receipt: a swap of the two states preserves the XOR readout. Read in dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/audit.md (sha256 92cd6e5cc340), binary receipt section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "1f1365d58796379fc509a072147b64e72a3f4f4181567274c6295cba03127cf5",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "binary-receipt-xor-preserved-by-a-swap",
+      "role": "primary",
+      "statement_sha256": "1f1365d58796379fc509a072147b64e72a3f4f4181567274c6295cba03127cf5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "binary-receipt-xor-preserved-by-a-swap",
+      "role": "secondary",
+      "statement_sha256": "1f1365d58796379fc509a072147b64e72a3f4f4181567274c6295cba03127cf5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16606",
+      "edge_note_sha256": "2e583c255a11f4dfc3e3af24457f76970b06bd6277171e73f6db4fab2df927f2",
+      "statement_sha256": "a825f168c7dc739df9e42a84163436d7577f26ab45835ea8ee18cc3d781e66c0"
+    },
+    "rationale": "The swap preserves the stated XOR reading for both equal and unequal Boolean arguments.",
+    "reviewed_statement_sha256": "1f1365d58796379fc509a072147b64e72a3f4f4181567274c6295cba03127cf5",
+    "slug": "binary-receipt-xor-preserved-by-a-swap",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Binary receipt: a swap of the two states preserves the XOR readout."
+}

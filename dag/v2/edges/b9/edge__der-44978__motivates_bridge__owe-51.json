@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-44978::motivates_bridge::OWE-51",
+  "edge_terms_docs": [],
+  "from_id": "DER-44978",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Characterizes all boundary relations forced by finite difference patches as the pole-flip-invariant clone without settling OWE-51.",
+  "note_sha256": "f9a1055e2ab2e268c0b789e5d2f3ddee471b6267b368b753aa5891823fa7b500",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-51"
+}

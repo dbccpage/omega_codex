@@ -1,0 +1,128 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/BookkeepingObstruction.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.BookkeepingObstruction",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_bookkeeping_obstruction_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "fdb8f3ad319a8c2b6d185fcb3a4c70245e4ff6c2a98b43037a1f3785f17d788c",
+      "theorems": [
+        "nonneg_pairs_self_dual",
+        "nonneg_splits_with_zero_pairing",
+        "cost_preserving_is_signed_permutation",
+        "iabs_add_eq_one"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "3d8c72b140eb00210ba4690133a3c95194dce5178589518787fda78a13418739",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/src/bin/check_one_way_of_seeing.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_one_way_of_seeing"
+    },
+    {
+      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/information.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_information"
+    },
+    {
+      "content_sha256": "ef9aec8777668dd13add434edf4552acc3da0c3b0738d47cdc78cf386161bc67",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/counting_account.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ee460608df98c3f1768b1e8bf53db710b23945ba65c542ba1d07125c5b8da02c",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_81_wdp_reducible_bookkeeping_and_finite_symmetry_obstruction.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "WDP-REDUCIBLE-BOOKKEEPING-AND-FINITE-SYMMETRY-OBSTRUCTION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S5_additive_cost_target"
+  ],
+  "id": "DER-81",
+  "incoming_edge_ids": [
+    "EDGE::DER-55::derives::DER-81",
+    "EDGE::DER-76::derives::DER-81",
+    "EDGE::OWE-01::supplies_terms::DER-81",
+    "EDGE::OWE-03::supplies_terms::DER-81"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-81::derives::DER-82",
+    "EDGE::DER-81::motivates_bridge::OWE-3253"
+  ],
+  "research_map_refs": [
+    "N20",
+    "RT-11"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Constructive Lean 4.33.0 formalization in WitnessedDifference.BookkeepingObstruction (Slice S6, 4 theorems, zero placeholders, zero Classical.choice): shows that the two-sector nonnegative cone is self-dual (nonneg_pairs_self_dual), decomposes into single-sector components with zero cross-pairing (nonneg_splits_with_zero_pairing), and admits only 8 cost-preserving integer linear automorphisms (cost_preserving_is_signed_permutation).",
+  "statement_sha256": "f94a922df1c4ce6b4eacdfed3d98724164c99a5b18bf0bfad6358b24ea2ff8f8",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "nonnegative-cone-and-signed-permutation-symmetries",
+      "role": "primary",
+      "statement_sha256": "f94a922df1c4ce6b4eacdfed3d98724164c99a5b18bf0bfad6358b24ea2ff8f8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "nonnegative-cone-and-signed-permutation-symmetries",
+      "role": "secondary",
+      "statement_sha256": "f94a922df1c4ce6b4eacdfed3d98724164c99a5b18bf0bfad6358b24ea2ff8f8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two-coordinate nonnegative cone is self-dual and splits orthogonally. The integer linear automorphisms preserving the counting cost are the eight signed permutations.",
+    "reviewed_statement_sha256": "f94a922df1c4ce6b4eacdfed3d98724164c99a5b18bf0bfad6358b24ea2ff8f8",
+    "slug": "nonnegative-cone-and-signed-permutation-symmetries",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Self-Dual Nonnegative Cone Reducibility and Order-8 Counting Symmetry Obstruction"
+}

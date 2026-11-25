@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/GrammarCeilingBound.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.GrammarCeilingBound",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/GrammarCeilingBound.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a60b6d30c9568d1ba39bf30c1b4fe252b104083159ecf031fe8f8fe576865e53",
+      "theorems": [
+        "expressivity_norm_le_grammar_ceiling"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "54eb7a815ed7e6db69c45d765eb12d087f5ed0e4b4308aa27adae88e1c97c1ae",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/GrammarCeiling.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "INTAKE-RESULT-4359",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24359",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24359"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24359::extends_to::OWE-4359"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Grammar-ceiling bound: length <= n and |x| <= n-1 imply sum |x| <= n(n-1) (0 for n<2) (expressivity_norm_le_grammar_ceiling).",
+  "statement_sha256": "749aecba40003bc1a1d5fd8489686fd1456971096bfa3a66509a2fdbc0d56555",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "quadratic-grammar-ceiling-for-history-norm",
+      "role": "primary",
+      "statement_sha256": "749aecba40003bc1a1d5fd8489686fd1456971096bfa3a66509a2fdbc0d56555",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "quadratic-grammar-ceiling-for-history-norm",
+      "role": "secondary",
+      "statement_sha256": "749aecba40003bc1a1d5fd8489686fd1456971096bfa3a66509a2fdbc0d56555",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Bounding the history length and every absolute value yields the stated quadratic estimate with a separate small-length convention.",
+    "reviewed_statement_sha256": "749aecba40003bc1a1d5fd8489686fd1456971096bfa3a66509a2fdbc0d56555",
+    "slug": "quadratic-grammar-ceiling-for-history-norm",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Grammar-ceiling bound: length <= n and |x| <= n-1 imply sum |x| <= n(n-1)"
+}

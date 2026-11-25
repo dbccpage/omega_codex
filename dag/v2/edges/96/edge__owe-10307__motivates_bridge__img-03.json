@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::OWE-10307::motivates_bridge::IMG-03",
+  "edge_terms_docs": [],
+  "from_id": "OWE-10307",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "An L2 reading with unit weight can hold on atomic_shared_unit_terms instead.",
+  "note_sha256": "8f07bca79214764a107fbfa4729bdec085233f188980b50e4df87a5842da20fb",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-03"
+}

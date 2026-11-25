@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "1d72a022bd703da051144c4df4e440c087079385ab74c9b0fd53e033b9130ae2",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_07.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3494",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3494",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-3494"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-3494::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Exact inertia by congruence and LDL^T/LDL^dagger PSD decision with a negative-direction witness v (v*Av < 0) over any ordered field; Petersen graph inertia (6,4,0); Sylvester invariance on random congruences. Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_07.md (sha256 1d72a022bd70), exact_field/ordered.rs row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "83a06b600ec0960115bdb0b63c7200f7d89114b6fbe047225d1a33cd74b974ec",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "12J15",
+      "key": "ordered-fields",
+      "label": "Ordered fields",
+      "review_slug": "ordered-field-inertia-and-psd-negative-direction",
+      "role": "primary",
+      "statement_sha256": "83a06b600ec0960115bdb0b63c7200f7d89114b6fbe047225d1a33cd74b974ec",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "ordered-field-inertia-and-psd-negative-direction",
+      "role": "secondary",
+      "statement_sha256": "83a06b600ec0960115bdb0b63c7200f7d89114b6fbe047225d1a33cd74b974ec",
+      "system": "MSC2020"
+    },
+    {
+      "code": "47",
+      "key": "operator-theory",
+      "label": "Operator theory",
+      "review_slug": "ordered-field-inertia-and-psd-negative-direction",
+      "role": "secondary",
+      "statement_sha256": "83a06b600ec0960115bdb0b63c7200f7d89114b6fbe047225d1a33cd74b974ec",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Congruence gives inertia and the LDL test returns an explicit negative direction for the supplied failure cases over the ordered-field interface.",
+    "reviewed_statement_sha256": "83a06b600ec0960115bdb0b63c7200f7d89114b6fbe047225d1a33cd74b974ec",
+    "slug": "ordered-field-inertia-and-psd-negative-direction",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Exact inertia by congruence and LDL^T/LDL^dagger PSD decision with a negative-direction witness v (v*Av < …"
+}

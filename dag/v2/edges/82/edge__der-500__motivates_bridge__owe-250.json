@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-500::motivates_bridge::OWE-250",
+  "edge_terms_docs": [],
+  "from_id": "DER-500",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "recovery without host Nat as iteration index and host List as histories is open.",
+  "note_sha256": "aac2d9b56341fe87950a6001e586bbb5d75c0a78f94374f0000e784c96fd6e75",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-250"
+}

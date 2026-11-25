@@ -1,0 +1,81 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "bb9089dba9154eb350382071f69eb83f9b5d225b8d8abf9bc13c31b9efb9f46c",
+      "crate": "lggr_derivations",
+      "file": "code/rust/tests/lggr/archive_review.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:archive_review"
+    },
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18a465a26b76a23297154074c61933f517327985ef973415b375d99383cf898",
+      "kind": "local_disk",
+      "path": "atlas/archive/100_lggr/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "LGGR-C02-DECODER-OR-COLLISION-DICHOTOMY-ON-A-FINI",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16002",
+  "incoming_edge_ids": [
+    "EDGE::DER-01::derives::DER-16002",
+    "EDGE::DER-16001::derives::DER-16002",
+    "EDGE::OWE-01::supplies_terms::DER-16002"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16002::derives::DER-16035",
+    "EDGE::DER-16002::derives::DER-16600",
+    "EDGE::DER-16002::extends_to::OWE-8108"
+  ],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-C02"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On a supplied finite table, exactly one holds: q is constant on every realized fiber of p (and the fiberwise decoder replays on every row), or an explicit colliding pair exists.",
+  "statement_sha256": "a70a32b97f8a0263da564b1f877a3e3608755e07a4cbd7ab391dad6aef834df8",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "finite-report-decoder-or-collision",
+      "role": "primary",
+      "statement_sha256": "a70a32b97f8a0263da564b1f877a3e3608755e07a4cbd7ab391dad6aef834df8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "finite-report-decoder-or-collision",
+      "role": "secondary",
+      "statement_sha256": "a70a32b97f8a0263da564b1f877a3e3608755e07a4cbd7ab391dad6aef834df8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Constancy on each realized fibre constructs a decoder on the reported values. Failure returns a pair with equal reports and unequal queries. The Rust census is bounded to its supplied finite table family.",
+    "reviewed_statement_sha256": "a70a32b97f8a0263da564b1f877a3e3608755e07a4cbd7ab391dad6aef834df8",
+    "slug": "finite-report-decoder-or-collision",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR Decoder-or-collision dichotomy on a finite table"
+}

@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "d420865fda68a669c0662db93e16e9df6084bb017b4697d7aa75940ee61156a5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_14.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3502",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3502",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-3502"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-3502::motivates_bridge::IMG-04"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Qubit function t/2+z^3/(2t^2) is not additive (non-Born valuation counterexample) Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_14.md (sha256 d420865fda68), valuation row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "bfb9a9d7e56e2ccc0ab4d39bbb4618127241ddf9941ab24203044293b2bb0aa6",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81P15",
+      "key": "quantum-measurement",
+      "label": "Quantum measurement theory, state operations, state preparations",
+      "review_slug": "qubit-cubic-effect-function-nonadditivity",
+      "role": "primary",
+      "statement_sha256": "bfb9a9d7e56e2ccc0ab4d39bbb4618127241ddf9941ab24203044293b2bb0aa6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "qubit-cubic-effect-function-nonadditivity",
+      "role": "secondary",
+      "statement_sha256": "bfb9a9d7e56e2ccc0ab4d39bbb4618127241ddf9941ab24203044293b2bb0aa6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "qubit-cubic-effect-function-nonadditivity",
+      "role": "secondary",
+      "statement_sha256": "bfb9a9d7e56e2ccc0ab4d39bbb4618127241ddf9941ab24203044293b2bb0aa6",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The cubic formula gives one half and one quarter separately and nine sixteenths on their sum in the stated effect fixture.",
+    "reviewed_statement_sha256": "bfb9a9d7e56e2ccc0ab4d39bbb4618127241ddf9941ab24203044293b2bb0aa6",
+    "slug": "qubit-cubic-effect-function-nonadditivity",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Qubit function t/2+z^3/(2t^2) is not additive (non-Born valuation counterexample)"
+}

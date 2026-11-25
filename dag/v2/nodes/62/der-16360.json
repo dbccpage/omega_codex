@@ -1,0 +1,88 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "0c6a1e6baee25a21916af0f44f9eaa404b9eac58c643c7474ecb69656617845c",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/tests/test_ready_followup_evidence.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_ready_followup_evidence"
+    },
+    {
+      "content_sha256": "e0caa0cc792e0f919d5b322dc8cac2ef4223a3d9265675080ebb5d4689b45766",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_25/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "254ad85c8cecb72d015ee7a9bba3ea7abb991348b8670b8cc728986a9a2c1f54",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9070c66433fbacda4660d709eac33c5a072d179be2f1e13589f27693b01feaac",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_25/iso_replay.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "0a96bf35e88a5b3de20bdf3b7cb090164d9eddfa335dd114a8b3c1a1f68a49b6",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_25/replay_census.py",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "finite-census",
+  "code": "READY-FOLLOWUP-3079",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16360",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16360"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16360::extends_to::OWE-3079"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Enumerate well-formed dummy-token regimes with up to three data, two forms, arity two and three instances. Compare the refined key with exhaustive relabeling in both directions by grouping keys. A split or a merge gives a falsifying pair. The replay found 56,020 regimes, 5,698 classes on each side and zero falsifiers. Every output field matched the pinned record.",
+  "statement_sha256": "355275810f2630d1ecc816e2644d9b2f286ba706dd13661847f1f04518ff3378",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "bounded-dummy-token-regime-key-partition-census",
+      "role": "primary",
+      "statement_sha256": "355275810f2630d1ecc816e2644d9b2f286ba706dd13661847f1f04518ff3378",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "bounded-dummy-token-regime-key-partition-census",
+      "role": "secondary",
+      "statement_sha256": "355275810f2630d1ecc816e2644d9b2f286ba706dd13661847f1f04518ff3378",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The Python replay compares refined and exhaustive relabeling partitions on 56020 regimes and produces 5698 classes with zero falsifiers. Rust checks the pinned receipt fields.",
+    "reviewed_statement_sha256": "355275810f2630d1ecc816e2644d9b2f286ba706dd13661847f1f04518ff3378",
+    "slug": "bounded-dummy-token-regime-key-partition-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Canonical keys on 56,020 regimes"
+}

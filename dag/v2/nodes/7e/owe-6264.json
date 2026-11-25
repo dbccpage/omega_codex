@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6264",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6264",
+  "incoming_edge_ids": [
+    "EDGE::DER-136::motivates_bridge::OWE-6264",
+    "EDGE::OWE-3000::supplies_terms::OWE-6264"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Reach root t -> t.rules = root.rules: from rootL=<2,[],[],[],[]> or rootF=<3,...>, supplies and shortest in-bounds valid responses never add a uniform rule. Legacy source: research/reachable/lean/Reachable.lean:reach_rules. Listed in the legacy claim map legacy_2026-11-09/L57-research-17.map.json as L57-research-17/reach-no-rule; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "220982cab700cd1ce7b49aa4571c3baf2ef3a77b3ce1fa344d33d7c1117efeac",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "bounded-minimal-response-reachability-preserves-rule-set",
+      "role": "primary",
+      "statement_sha256": "220982cab700cd1ce7b49aa4571c3baf2ef3a77b3ce1fa344d33d7c1117efeac",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "bounded-minimal-response-reachability-preserves-rule-set",
+      "role": "secondary",
+      "statement_sha256": "220982cab700cd1ce7b49aa4571c3baf2ef3a77b3ce1fa344d33d7c1117efeac",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Supplies and the stipulated bounded minimal responses leave the root rules unchanged.",
+    "reviewed_statement_sha256": "220982cab700cd1ce7b49aa4571c3baf2ef3a77b3ce1fa344d33d7c1117efeac",
+    "slug": "bounded-minimal-response-reachability-preserves-rule-set",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Reach root t -> t.rules = root.rules: from rootL=<2,[],[],[],[]> or rootF=<3,...>, supplies and shortest …"
+}

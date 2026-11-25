@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12703::extends_to::IMG-08",
+  "edge_terms_docs": [],
+  "from_id": "DER-12703",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "A nontrivial transport class is the finite candidate for a ruler that varies; reading it as curvature stays open.",
+  "note_sha256": "8aa1fe7f8ac1ed6c0d1d9900f9949b8ad369254563fab0d5725aa016c685ac4c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-08"
+}

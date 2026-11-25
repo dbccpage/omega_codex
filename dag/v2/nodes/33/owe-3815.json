@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3815",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3815",
+  "incoming_edge_ids": [
+    "EDGE::DER-255::motivates_bridge::OWE-3815",
+    "EDGE::OWE-3000::supplies_terms::OWE-3815"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Over a linear ordered field K: (a) Farkas: for A in K^{m x n} and b in K^m, either Ax <= b has a solution or there is y >= 0 with yA = 0 and yb < 0, and not both. (b) LP strong duality: if max{cx : Ax <= b} is feasible and bounded, then min{yb : y >= 0, yA = c} is attained with an equal value. (c) Weighted l1 strong duality: min over vertex potentials alpha of sum_e w_e |x_e - (d0 alpha)_e| equals max{<gamma,x> : |gamma_e| <= w_e, d0^T gamma = 0}. Listed in the legacy claim map tfqm_pfprust_2026-11-11/genesis_computation-0.map.json as genesis_computation-0/lp-strong-duality-farkas; main carries only a special case or weaker form (DER-255). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "55631b206fa96b32b2e086a3247ba192ab9a4855a581373e2d7ea7c102ee196f",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "ordered-field-farkas-and-attained-linear-program-duality",
+      "role": "primary",
+      "statement_sha256": "55631b206fa96b32b2e086a3247ba192ab9a4855a581373e2d7ea7c102ee196f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "12J15",
+      "key": "ordered-fields",
+      "label": "Ordered fields",
+      "review_slug": "ordered-field-farkas-and-attained-linear-program-duality",
+      "role": "secondary",
+      "statement_sha256": "55631b206fa96b32b2e086a3247ba192ab9a4855a581373e2d7ea7c102ee196f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "ordered-field-farkas-and-attained-linear-program-duality",
+      "role": "secondary",
+      "statement_sha256": "55631b206fa96b32b2e086a3247ba192ab9a4855a581373e2d7ea7c102ee196f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The target includes both alternatives in Farkas, attainment for a feasible bounded primal and its specialization to nonnegative weighted cochain repair.",
+    "reviewed_statement_sha256": "55631b206fa96b32b2e086a3247ba192ab9a4855a581373e2d7ea7c102ee196f",
+    "slug": "ordered-field-farkas-and-attained-linear-program-duality",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Over a linear ordered field K: (a) Farkas: for A in K^{m x n} and b in K^m, either Ax <= b has a solution …"
+}

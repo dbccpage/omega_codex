@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::OWE-15::extends_to::IMG-04",
+  "edge_terms_docs": [],
+  "from_id": "OWE-15",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Priced capacity conservation admission supporting downstream readout.",
+  "note_sha256": "dbaa8f15c622ba82bf9d67378057ccc5b40db35ac4266fb5120d97e0390e1b77",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-04"
+}

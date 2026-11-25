@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-28",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Uses Lean 4 core types, Bool, Nat, and List for FullWDPWorld replay and singleton-view embedding",
+  "note_sha256": "543e7c6570d33585b9022153a252a97b83b660faef9bcf16ead6ccb16c5111b6",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-28"
+}

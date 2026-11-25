@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "462e418db9cc22291ee5e1ec1b9d83c414a9bae0691d7f7dbb97c40aba9dc181",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/evidence/action_projection_research/sources/tfqm_review_expanded.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3016",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3016",
+  "incoming_edge_ids": [
+    "EDGE::DER-11514::extends_to::OWE-3016",
+    "EDGE::DER-9159::motivates_bridge::OWE-3016",
+    "EDGE::OWE-3000::supplies_terms::OWE-3016"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-11514. Recovered claim (high value): Theorem B: with C=0, H+Q=0 gives an exact solution and H=0 leaves residual -Q psi, Q = -(hbar^2/2m) Delta a / a. Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/sources/tfqm_review_expanded.md (sha256 462e418db9cc), Section 5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "39218ca9adee614547b7d9b67051f34f1a60b70138575680332cae5d7c8ae1cb",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "35",
+      "key": "differential-equations",
+      "label": "Partial differential equations",
+      "review_slug": "quantum-potential-modified-hamilton-jacobi-balance",
+      "role": "primary",
+      "statement_sha256": "39218ca9adee614547b7d9b67051f34f1a60b70138575680332cae5d7c8ae1cb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "645b6143-f550-4fbd-9800-3a1da372088f",
+      "key": "schrodinger-equation",
+      "label": "Schroedinger equation",
+      "review_slug": "quantum-potential-modified-hamilton-jacobi-balance",
+      "role": "secondary",
+      "statement_sha256": "39218ca9adee614547b7d9b67051f34f1a60b70138575680332cae5d7c8ae1cb",
+      "system": "PhySH"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-11514",
+      "edge_note_sha256": "6798cabcb64608dc4b0214fc83983c9d354650405942bbe023e0491cb630aa23",
+      "statement_sha256": "816e2add1bc6e8c997b0a4a115aa7163e6217d7b5173758adc91970c8f0b8a01"
+    },
+    "rationale": "With continuity and the supplied quantum-potential correction, the formal identity gives the exact branch equation.",
+    "reviewed_statement_sha256": "39218ca9adee614547b7d9b67051f34f1a60b70138575680332cae5d7c8ae1cb",
+    "slug": "quantum-potential-modified-hamilton-jacobi-balance",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Theorem B: with C=0, H+Q=0 gives an exact solution and H=0 leaves residual -Q psi, Q = -(hbar^2/2m) Delta …"
+}

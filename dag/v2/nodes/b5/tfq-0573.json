@@ -1,0 +1,163 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/WdpBatch3.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.WdpBatch3",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch3_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "66a624574fcf88645e5c9820576f801c027c42ee3396aa93e72c22b718837d7e",
+      "theorems": [
+        "legalSwapPath_trans",
+        "legalSwapPath_left_legal",
+        "legalSwapPath_symm",
+        "star_contraction_to_center_aux",
+        "star_contraction_reaches_center",
+        "star_shaped_swap_complex_connected",
+        "swapTotal_append",
+        "swapMoves_preserve_total",
+        "star_shaped_loop_cochain_zero",
+        "punctured_square_loop_not_contractible",
+        "obs_decoder_unique_on_nonempty",
+        "eight_state_realizable_observation_gen_wdp_71",
+        "reuse_g10_f01",
+        "reuse_g21_f12",
+        "reuse_decode_encode2",
+        "reuse_encode_decode_image",
+        "reuse_soundness_iff",
+        "reuse_coverage_iff",
+        "reuse_scan_thresholds_and_task2_trap",
+        "clippedAt_eq_self_of_sum_le",
+        "minH_eq_of_lt",
+        "minH_ge_of_not_lt",
+        "signedCountSum_tail_eq",
+        "signedCountSum_head_eq",
+        "natSum_tail_le_two_h",
+        "natSum_tail_le_h",
+        "general_horizon_clipped_signed_counts_unique",
+        "general_horizon_sharp_collision",
+        "horizonLayerPath_length",
+        "general_horizon_composition_bound",
+        "deformed_probability_normalized",
+        "deformed_probability_nonnegative",
+        "born_rule_nonselection_gen_wdp_65"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "301b0d29ff42c4ec38251d2eb2a2772410b12005856ac5b4139a5fe10bbade09",
+      "kind": "local_disk",
+      "path": "code/rust/src/presentation/observers/histories.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a784d84bb38b2a9ae5f494b7627d500d8d2f4a27b305477a3f57964067c6f2b0",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0573_wdp_out_3_realizable_future_observation.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "15aba8624a7c5fd037f577ff074e5c093df00806f3ed33e3efd46cdd1f009a37",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp/observer_completion.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "PGW-WDP-OUT-3-REALIZABLE-FUTURE-OBSERVATION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0573",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0573",
+    "EDGE::TFQ-0572::derives::TFQ-0573"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0574"
+    ],
+    "claim_type": "PROVED_LEAN",
+    "parents": [
+      "TFQ-0572"
+    ],
+    "primary_rust_module": "code/rust/src/wdp/observer_completion.rs",
+    "stage": "06_wdp",
+    "uuid": "ef47fc84-c860-5afe-8129-c0e53414e010"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0573::derives::TFQ-0574",
+    "EDGE::TFQ-0573::motivates_bridge::OWE-3514"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Evaluating future observations from finite histories requires optimizing cost across transition graphs with state restoration. In the declared 8-state model, optimal observation costs satisfy $15/4 < 4 < 6$.",
+  "statement_sha256": "6aa88b91cf9d8c7b15a010e3314b9af9f125de576403475395fc8bdb2b6ea9fd",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "eight-state-observation-and-restoration-costs",
+      "role": "primary",
+      "statement_sha256": "6aa88b91cf9d8c7b15a010e3314b9af9f125de576403475395fc8bdb2b6ea9fd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "eight-state-observation-and-restoration-costs",
+      "role": "secondary",
+      "statement_sha256": "6aa88b91cf9d8c7b15a010e3314b9af9f125de576403475395fc8bdb2b6ea9fd",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "TFQ-0572",
+      "statement_sha256": "be333f599e2e964c24bcc75ea9711b00de26843c3733c2f42645c0f9d650e084"
+    },
+    "rationale": "The Lean fixture compares the declared flip/read/restore, branch/read and full read costs on the eight states. It verifies the displayed execution and cost comparisons, without minimizing over arbitrary strategies.",
+    "reviewed_statement_sha256": "6aa88b91cf9d8c7b15a010e3314b9af9f125de576403475395fc8bdb2b6ea9fd",
+    "slug": "eight-state-observation-and-restoration-costs",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Out 3 Realizable Future Observation"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-09::derives::DER-17",
+  "edge_terms_docs": [],
+  "from_id": "DER-09",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "InternalMetatheory imports RetentionAndRefusal.",
+  "note_sha256": "21a5e4a83f7bb2edb95092f0242ca05a95106349cd6c2e905d467e4dbe5c434f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-17"
+}

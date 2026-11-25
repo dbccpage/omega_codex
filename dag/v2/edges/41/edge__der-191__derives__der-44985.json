@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-191::derives::DER-44985",
+  "edge_terms_docs": [],
+  "from_id": "DER-191",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Unfolds InP, NP, and PEqualsNP for the 0-axiom second-end erasure equivalence and qualifies fnModel by Nonempty (DecidablePred L).",
+  "note_sha256": "543948f5c0d0e5d4b8f5c53e94dcea1d5defe0f1e6ecc73bb15a69cc92b3a8b2",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-44985"
+}

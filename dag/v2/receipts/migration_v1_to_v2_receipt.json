@@ -1,0 +1,28 @@
+{
+  "counts": {
+    "edge_kinds": {
+      "derives": 1444,
+      "extends_to": 1971,
+      "motivates_bridge": 2829,
+      "supplies_terms": 4972
+    },
+    "edges": 11216,
+    "lean_modules": 967,
+    "lean_theorems": 23520,
+    "legacy_unattested_edges": 11216,
+    "max_shard_path_chars": 58,
+    "node_gate_status": {
+      "APPROVED": 1010,
+      "LEGACY_UNATTESTED": 2364,
+      "OWED": 1422
+    },
+    "nodes": 4796,
+    "terms_catalog": 116
+  },
+  "manifest_sha256": "31241d59503c9f1750a11335ff168f0e5ca722409bc353d391776f81ee74fa66",
+  "schema_version": "omega_codex.dag_v2_migration_receipt/1",
+  "source_v1_path": "dag/derivation_dag.json",
+  "source_v1_sha256": "30a9157dbf30105146cbeda8294a6908206e2ba2194159ef8980bcd52dafae28",
+  "status": "PASS",
+  "target_v2_root": "dag/v2"
+}

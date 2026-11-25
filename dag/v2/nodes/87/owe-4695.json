@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "ac732f6be1c944796ad1566af30fbe2187cbfa0be2a428579e06ecc644430ff8",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_08.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4695",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4695",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4695"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4695::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Robertson-Schroedinger inequality sides as exact rationals: 49/625 = 49/625 for ray (3,4) with (X,Y) Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_08.md (sha256 ac732f6be1c9), row observable.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "15a6e1cda93977f784eb2875a2d36f3da6d4bd35e5ec2dde36f37ecaa42d91a7",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81P15",
+      "key": "quantum-measurement",
+      "label": "Quantum measurement theory, state operations, state preparations",
+      "review_slug": "pauli-xy-robertson-schrodinger-equality-fixture",
+      "role": "primary",
+      "statement_sha256": "15a6e1cda93977f784eb2875a2d36f3da6d4bd35e5ec2dde36f37ecaa42d91a7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "pauli-xy-robertson-schrodinger-equality-fixture",
+      "role": "secondary",
+      "statement_sha256": "15a6e1cda93977f784eb2875a2d36f3da6d4bd35e5ec2dde36f37ecaa42d91a7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "47",
+      "key": "operator-theory",
+      "label": "Operator theory",
+      "review_slug": "pauli-xy-robertson-schrodinger-equality-fixture",
+      "role": "secondary",
+      "statement_sha256": "15a6e1cda93977f784eb2875a2d36f3da6d4bd35e5ec2dde36f37ecaa42d91a7",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two exact sides agree at forty-nine over 625 on the specified ray and observable pair.",
+    "reviewed_statement_sha256": "15a6e1cda93977f784eb2875a2d36f3da6d4bd35e5ec2dde36f37ecaa42d91a7",
+    "slug": "pauli-xy-robertson-schrodinger-equality-fixture",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Robertson-Schroedinger inequality sides as exact rationals: 49/625 = 49/625 for ray (3,4) with (X,Y)"
+}

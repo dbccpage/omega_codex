@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-13004::derives::DER-14502",
+  "edge_terms_docs": [],
+  "from_id": "DER-13004",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports Reasoning.ReportClosure for Recoverable, residue_iff, and r12 to instantiate reasoningClosureCompleteInstance.",
+  "note_sha256": "c0823b9c3921c08e3be34ad6fc19500d441dee7cb64d066eab97635b7c311504",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14502"
+}

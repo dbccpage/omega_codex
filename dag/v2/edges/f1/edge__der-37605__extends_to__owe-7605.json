@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-37605::extends_to::OWE-7605",
+  "edge_terms_docs": [],
+  "from_id": "DER-37605",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "DER-37605 supplies severity_join, stable_key_tie.",
+  "note_sha256": "2a260fa4bd4d2600b8189fdedd81620aed3aa29262ab091103c17e47c21ddd01",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-7605"
+}

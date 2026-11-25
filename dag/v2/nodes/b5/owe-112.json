@@ -1,0 +1,79 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "adf382262d1a0c70c71b30f8f01a0d4d8b6621ecd82639feb25e460e3f9add48",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "02c28ffc15f6669aa5572c883c6c52647309b1feadb1c3619b32ebd92331c7de",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/marked_graph_obligations.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "TAW-LEIBNIZIAN-GRAPH-STEP-BOUND",
+  "defines_terms": [
+    "marked_neighbourhood_graph_step_bound"
+  ],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "marked_neighbourhood_graph_step_bound"
+  ],
+  "id": "OWE-112",
+  "incoming_edge_ids": [
+    "EDGE::DER-16041::extends_to::OWE-112",
+    "EDGE::DER-332::motivates_bridge::OWE-112"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N30",
+    "N31"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16041. Every reachable vertex is within n−1 steps. Any common covering radius bounds K. The certified markedDecision enumerates b^(a−1) assignments on balls of sizes a,b, fixes the mark and reconstructs an inverse by scanning the source ball.",
+  "statement_sha256": "0f3f06f1a50ddb8cbe247a0de2571bbc5b34d22796349b46a39d5dfd6fb36c2d",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "marked-ball-cover-radius-and-decision-enumeration",
+      "role": "primary",
+      "statement_sha256": "0f3f06f1a50ddb8cbe247a0de2571bbc5b34d22796349b46a39d5dfd6fb36c2d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "marked-ball-cover-radius-and-decision-enumeration",
+      "role": "secondary",
+      "statement_sha256": "0f3f06f1a50ddb8cbe247a0de2571bbc5b34d22796349b46a39d5dfd6fb36c2d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03D",
+      "key": "computability",
+      "label": "Computability and recursion theory",
+      "review_slug": "marked-ball-cover-radius-and-decision-enumeration",
+      "role": "secondary",
+      "statement_sha256": "0f3f06f1a50ddb8cbe247a0de2571bbc5b34d22796349b46a39d5dfd6fb36c2d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite reach bound gives a covering radius. The marked decision uses the stated assignment count and a separately reconstructed inverse.",
+    "reviewed_statement_sha256": "0f3f06f1a50ddb8cbe247a0de2571bbc5b34d22796349b46a39d5dfd6fb36c2d",
+    "slug": "marked-ball-cover-radius-and-decision-enumeration",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Marked-neighbourhood graph model: the bound n - 1 on the first telling-apart step and a decision procedure better than a search of all maps"
+}

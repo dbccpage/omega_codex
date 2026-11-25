@@ -1,0 +1,87 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOneFinite.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOneFinite",
+      "receipt_path": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneFinite.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "5681b9b96bc485807060c46057b05afcd7ef8809f827fab8a3e908f9ecd94bc6",
+      "theorems": [
+        "swap_involution",
+        "empty_on_exchangeable_pairs",
+        "symmetric_strict_order_empty"
+      ]
+    },
+    {
+      "bound_sha256": "504e9fa132c71f81c0f92e58efe13b7c1ab1d7f97d066ee3255d7122d7ca5022",
+      "crate": "checks_g05",
+      "file": "code/rust/src/checks/checks_g05/tests/test_grade_one_pairs.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_grade_one_pairs"
+    },
+    {
+      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "impossibility",
+  "code": "A1-OWE-3188-PAIRED",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16818",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16818"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16818::extends_to::OWE-3188"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On any carrier where permutations exchange each distinct ordered pair, invariance reverses every strict comparison, contradicting transitivity and irreflexivity. For decidable equality the proof constructs the required permutation.",
+  "statement_sha256": "a6f5d83b20f3bf9f399004b0663a8446b977bae54fb13f7136945bded53a90e8",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "exchangeable-pairs-preclude-invariant-strict-order",
+      "role": "primary",
+      "statement_sha256": "a6f5d83b20f3bf9f399004b0663a8446b977bae54fb13f7136945bded53a90e8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "exchangeable-pairs-preclude-invariant-strict-order",
+      "role": "secondary",
+      "statement_sha256": "a6f5d83b20f3bf9f399004b0663a8446b977bae54fb13f7136945bded53a90e8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Invariance under exchanges of each pair and strict-order transitivity contradict irreflexivity for any strict comparison. With decidable equality the needed permutation is constructed.",
+    "reviewed_statement_sha256": "a6f5d83b20f3bf9f399004b0663a8446b977bae54fb13f7136945bded53a90e8",
+    "slug": "exchangeable-pairs-preclude-invariant-strict-order",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Permutation invariance rules out strict comparisons"
+}

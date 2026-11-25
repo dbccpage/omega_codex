@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "c0e9aedd4abf339a4804c2dc73f3414ecf23aa9f41f60273718055a6024e1ca0",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-coordinate-lift-fable.answer.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4023",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4023",
+  "incoming_edge_ids": [
+    "EDGE::DER-16609::extends_to::OWE-4023",
+    "EDGE::DER-9137::motivates_bridge::OWE-4023",
+    "EDGE::OWE-3000::supplies_terms::OWE-4023"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16609. Recovered claim (low value): [model] Least joint-attainment failure c1=(0,1), c2=(1,0): capacity min(N(v1),N(v2)) violates parallelogram law so admits no pairing. Read in dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-coordinate-lift-fable.answer.md (sha256 c0e9aedd4abf), sec 7. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "e37669b29d943788abe2d8f10471c4368e27fe9a62c0fe09e85c46faa9331d1c",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "incompatible-minima-and-failure-of-quadratic-pairing",
+      "role": "primary",
+      "statement_sha256": "e37669b29d943788abe2d8f10471c4368e27fe9a62c0fe09e85c46faa9331d1c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "incompatible-minima-and-failure-of-quadratic-pairing",
+      "role": "secondary",
+      "statement_sha256": "e37669b29d943788abe2d8f10471c4368e27fe9a62c0fe09e85c46faa9331d1c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16609",
+      "edge_note_sha256": "2e583c255a11f4dfc3e3af24457f76970b06bd6277171e73f6db4fab2df927f2",
+      "statement_sha256": "17fa4c50a129ca02ad137d081ae10027aa15ce4fb52306f701b8c6a720c1b6d2"
+    },
+    "rationale": "The fixture and the coordinate unit vectors give minimum aggregation and parallelogram counterexamples.",
+    "reviewed_statement_sha256": "e37669b29d943788abe2d8f10471c4368e27fe9a62c0fe09e85c46faa9331d1c",
+    "slug": "incompatible-minima-and-failure-of-quadratic-pairing",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "[model] Least joint-attainment failure c1=(0,1), c2=(1,0): capacity min(N(v1),N(v2)) violates …"
+}

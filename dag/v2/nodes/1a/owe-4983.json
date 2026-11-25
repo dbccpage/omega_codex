@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4983",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4983",
+  "incoming_edge_ids": [
+    "EDGE::DER-259::motivates_bridge::OWE-4983",
+    "EDGE::OWE-3000::supplies_terms::OWE-4983"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Swap sigma on Q^2 splits into P+=(I+sigma)/2, P-=(I-sigma)/2; the 1/2 makes the split fail in characteristic 2 (collapse boundary witness). Legacy source: operads/infrastructure/prompt_hierarchy/genesis_relational_derivation.py:derive_stage_02_collision_tagging_and_swap_quotient. Listed in the legacy claim map legacy_2026-11-10/PFP-07.map.json as PFP-07/swap-projector-char2-boundary; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "b721a7f51ba0b6a6fb02d5e2b9fffd448a64c64dae8314c2179e407e0acff9e0",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "swap-eigenspace-projectors-require-two-invertible",
+      "role": "primary",
+      "statement_sha256": "b721a7f51ba0b6a6fb02d5e2b9fffd448a64c64dae8314c2179e407e0acff9e0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "swap-eigenspace-projectors-require-two-invertible",
+      "role": "secondary",
+      "statement_sha256": "b721a7f51ba0b6a6fb02d5e2b9fffd448a64c64dae8314c2179e407e0acff9e0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "swap-eigenspace-projectors-require-two-invertible",
+      "role": "secondary",
+      "statement_sha256": "b721a7f51ba0b6a6fb02d5e2b9fffd448a64c64dae8314c2179e407e0acff9e0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two projector formulas divide by two. The characteristic-two case distinguishes the failure of that eigenspace split.",
+    "reviewed_statement_sha256": "b721a7f51ba0b6a6fb02d5e2b9fffd448a64c64dae8314c2179e407e0acff9e0",
+    "slug": "swap-eigenspace-projectors-require-two-invertible",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Swap sigma on Q^2 splits into P+=(I+sigma)/2, P-=(I-sigma)/2; the 1/2 makes the split fail in …"
+}

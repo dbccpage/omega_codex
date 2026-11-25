@@ -1,0 +1,141 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/SwarmClaimLedgerContract.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.SwarmClaimLedgerContract",
+      "receipt_path": "dag/derivations/witnessed_difference/evidence/wdp_swarm_claim_ledger_contract_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "7803b528db0b7044664b2c4488aec11951024d41aae614aadaee2ae57a0b7ada",
+      "theorems": [
+        "elevateClaim_accepted_spec",
+        "elevateClaim_without_localCheck_refused",
+        "elevateClaim_missing_receipt_refused",
+        "elevateClaim_changed_statement_refused",
+        "ledgerValidBool_record",
+        "filter_nil_of_all_false",
+        "claims_raised_without_local_check_zero",
+        "exhaustion_never_verifiedRefutation",
+        "zero_silent_runs_of_batchAccounted",
+        "silent_run_breaks_batchAccounted",
+        "filter_partition_sum",
+        "total_accounting_closed_plus_abstained_eq_total",
+        "filter_cons_true",
+        "filter_cons_false",
+        "total_accounting_abstention_split",
+        "microdollarsPerClosedOpt_zero",
+        "microdollarsPerClosedOpt_pos",
+        "heldOutDisjointBool_iff_heldOutDisjoint",
+        "heldOut_non_leakage_of_disjoint",
+        "heldOut_leakage_refused",
+        "woland_separation_of_accepted",
+        "woland_shared_checker_refused",
+        "woland_cross_gate_shared_id_refused",
+        "stage9_partition32_valid",
+        "stage9_batch32_contract_exact",
+        "stage9_woland_and_elevation_controls"
+      ]
+    },
+    {
+      "bound_sha256": "500aac3a8158743b25049bf059b00473a51e4cfa757a9b26f6e8dad91c54db98",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_learning_swarm_stage9.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_learning_swarm_stage9"
+    },
+    {
+      "bound_sha256": "a77c36b73d561c10958cbc2e284e6217419379557c3ab0183c1078600930add8",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_learning_swarm_stage9_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_learning_swarm_stage9_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_learning_swarm_stage9_mutations"
+    },
+    {
+      "content_sha256": "6d0c95f8cd571770e7bc52ac7d69fbfa261e7573447deef6c0cce12c204434a8",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/learning_swarm_stage9.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "3ecc2066f48f3958b31e4b10c267209f2083ae75b4ce6fb393702f93438c19f2",
+      "kind": "local_disk",
+      "path": "dag/derivations/witnessed_difference/der_14850_learning_swarm_stage9.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "LEARNING-SWARM-STAGE9-CLAIM-LEDGER-CONTRACT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-14852",
+  "incoming_edge_ids": [
+    "EDGE::DER-13000::derives::DER-14852",
+    "EDGE::DER-14800::derives::DER-14852",
+    "EDGE::OWE-01::supplies_terms::DER-14852"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "legacy_source_record": {
+    "rust_correspondence": "Replays the frozen 32-obligation ready manifest (16 adaptive + 16 held-out), SHA-256 digest binding, Hella prompt routing with 13 do_not_stake isolations at 0 calls, 6 closed + 26 abstained (4 verified refutations + 22 exhaustion), Woland PFP audit (4 = 2 + 2), all contract refusal receipts, and checked integer arithmetic."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-14852::derives::DER-14900",
+    "EDGE::DER-14852::extends_to::OWE-11000",
+    "EDGE::DER-14852::extends_to::OWE-11002"
+  ],
+  "research_map_refs": [
+    "N28"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/SwarmClaimLedgerContract.lean (formal operational specification and claim contract; imports Reasoning.ClaimTerms and WitnessedDifference.EngineReasoningGates; dependencies within propext and Quot.sound): verifies local-checker elevation (elevateClaim_accepted_spec, elevateClaim_without_localCheck_refused, elevateClaim_missing_receipt_refused, elevateClaim_changed_statement_refused, claims_raised_without_local_check_zero), mandatory zero-silence closed-plus-abstained batch accounting (exhaustion_never_verifiedRefutation, total_accounting_closed_plus_abstained_eq_total, total_accounting_abstention_split, zero_silent_runs_of_batchAccounted, silent_run_breaks_batchAccounted) with checked microdollarsPerClosedOpt, frozen held-out non-leakage (heldOutDisjointBool_iff_heldOutDisjoint, heldOut_non_leakage_of_disjoint, heldOut_leakage_refused), and distinct-checker Woland separation (woland_separation_of_accepted, woland_shared_checker_refused, woland_cross_gate_shared_id_refused) instantiated on the canonical 32 = 16 + 16 obligation manifest (6 closed, 26 abstained = 4 verified refutations + 22 exhaustion, 0 silent, 3,300,000 total microdollars, 550,000 microdollars per closed problem, omega = 101 != woland = 202), replayed in code/rust/src/spine/information/learning_swarm_stage9.rs and omega_solvers::router_swarm_learning_client in anomalon.",
+  "statement_sha256": "3dea3884886ca194a74e70a2139e3f7b19845bbb2dba835abfb1426dd14f9b88",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "checker-bound-claim-elevation-and-complete-batch-accounting",
+      "role": "primary",
+      "statement_sha256": "3dea3884886ca194a74e70a2139e3f7b19845bbb2dba835abfb1426dd14f9b88",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "checker-bound-claim-elevation-and-complete-batch-accounting",
+      "role": "secondary",
+      "statement_sha256": "3dea3884886ca194a74e70a2139e3f7b19845bbb2dba835abfb1426dd14f9b88",
+      "system": "MSC2020"
+    },
+    {
+      "code": "62",
+      "key": "statistics",
+      "label": "Statistics",
+      "review_slug": "checker-bound-claim-elevation-and-complete-batch-accounting",
+      "role": "secondary",
+      "statement_sha256": "3dea3884886ca194a74e70a2139e3f7b19845bbb2dba835abfb1426dd14f9b88",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The stated gate checks receipt binding and separation, held-out disjointness and closed-plus-abstained counts. The finite benchmark terms are given.",
+    "reviewed_statement_sha256": "3dea3884886ca194a74e70a2139e3f7b19845bbb2dba835abfb1426dd14f9b88",
+    "slug": "checker-bound-claim-elevation-and-complete-batch-accounting",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Receipt-keeping swarm claim ledger contract, zero-silence abstention accounting, frozen held-out non-leakage, and Woland checker separation"
+}

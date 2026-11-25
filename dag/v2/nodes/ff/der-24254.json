@@ -1,0 +1,109 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/CircuitCensus.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.CircuitCensus",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_fixtures/CircuitCensus.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "b4c440cdc1852664c31c3b704a575d9ef2a5b23259651a66efc3c635477d986e",
+      "theorems": [
+        "three_wiring_mutations"
+      ]
+    },
+    {
+      "bound_sha256": "b3a70ab41a115603fa881f74d1ffec748b457b5e75bfd3687a143c1f443dacff",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/src/bin/check_finite_product_fixtures.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_finite_product_fixtures"
+    },
+    {
+      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "2e6dc999b38a71263c9c427f754611841e85d92d6b704964cccda9be6e546108",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/omega_products_2026-11-13/s4/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b69e9e6ebefd0e39d1536b708c5a9358b7e1ea1762b8e1cc5604be6e4ca39856",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one/finite_product_fixtures.sha256",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "dd39cc288798ac8c0053920e023183c7d02c9cea85427eb9e17598ab6b8fdd61",
+      "kind": "local_disk",
+      "path": "code/rust/src/atpu/atpu_c5/tests/lean.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "INTAKE-RESULT-4254",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24254",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24254"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24254::extends_to::OWE-4254"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Dropping the left input and dropping the right input each disagree with the direct circuit at edge word 0 and label word 1. Reordering edges disagrees at edge word 1 and label word 0. The generated Lean equality fails for each mutated netlist.",
+  "statement_sha256": "4450b35bc731dca186261cb9e22b75071bd1fa138e54635eef028ad03fb25563",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "three-netlist-mutation-counterexamples",
+      "role": "primary",
+      "statement_sha256": "4450b35bc731dca186261cb9e22b75071bd1fa138e54635eef028ad03fb25563",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q06",
+      "key": "circuit-complexity",
+      "label": "Networks and circuits as models of computation; circuit complexity",
+      "review_slug": "three-netlist-mutation-counterexamples",
+      "role": "secondary",
+      "statement_sha256": "4450b35bc731dca186261cb9e22b75071bd1fa138e54635eef028ad03fb25563",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two dropped-input mutations disagree with the direct circuit on one supplied pair. The reordered wiring fails on a different pair.",
+    "reviewed_statement_sha256": "4450b35bc731dca186261cb9e22b75071bd1fa138e54635eef028ad03fb25563",
+    "slug": "three-netlist-mutation-counterexamples",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Counterexamples to three netlist mutations"
+}

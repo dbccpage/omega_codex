@@ -1,0 +1,69 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9ebf3d145d3928eeb998bae58c31720fd5ed033fa76227b2a9b09c83f8e64482",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3677",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3677",
+  "incoming_edge_ids": [
+    "EDGE::DER-103::motivates_bridge::OWE-3677",
+    "EDGE::DER-33677::extends_to::OWE-3677",
+    "EDGE::OWE-3000::supplies_terms::OWE-3677"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-33677. For the declared finite presentation, W, A, Bs, Bc, Bl, C, D and F are equivalent to the eight respective decidable conditions on derivable encoded instances. Bl and A share the same condition. Recovered claim (medium value): Readings W,A,Bs,Bc,Bl,C,D,F of the presented setting are each equivalent to a decidable statement about derivable instances of encode F at the designated pair; Bl = A by located_of_decidable. Legacy source: research/setting_translation/lean/Translation.lean:W_iff,A_iff,Bs_iff,Bc_iff,Bl_iff,C_iff,D_iff,F_iff. Listed in the legacy claim map legacy_2026-11-09/L57-research-21.map.json as L57-research-21/st-readings-on-encoding; main carries only a special case or weaker form (DER-103). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "93868bf030e7c743ee926fce7bfce24608acc457e2999e11e5cf546c4c3903a9",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "finite-encoded-decision-tests-for-eight-presentation-readings",
+      "role": "primary",
+      "statement_sha256": "93868bf030e7c743ee926fce7bfce24608acc457e2999e11e5cf546c4c3903a9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "finite-encoded-decision-tests-for-eight-presentation-readings",
+      "role": "secondary",
+      "statement_sha256": "93868bf030e7c743ee926fce7bfce24608acc457e2999e11e5cf546c4c3903a9",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "matching_source": "DER-33677",
+    "rationale": "Inherited subject classification from discharged source DER-33677.",
+    "reviewed_statement_sha256": "93868bf030e7c743ee926fce7bfce24608acc457e2999e11e5cf546c4c3903a9",
+    "slug": "finite-encoded-decision-tests-for-eight-presentation-readings",
+    "status": "CURRENT",
+    "topic_review": "identical-claim-text"
+  },
+  "title": "Readings W,A,Bs,Bc,Bl,C,D,F of the presented setting are each equivalent to a decidable statement about …"
+}

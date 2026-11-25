@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-336::motivates_bridge::OWE-116",
+  "edge_terms_docs": [],
+  "from_id": "DER-336",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "the step is stated for a chain of integers and the three forms term by term; the source text, the closed ring, the quotient, the particle form, the choice of form and every limit stay open.",
+  "note_sha256": "89b20d04f5d6d20c052cb44d70602a446cdf5ec0d0df1cc278765b47de8ec3a5",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-116"
+}

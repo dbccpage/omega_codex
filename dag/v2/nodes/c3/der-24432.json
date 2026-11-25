@@ -1,0 +1,98 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/FiniteQuantumModels.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.FiniteQuantumModels",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/FiniteQuantumModels.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e8d3bb2339e1c100ec758c9119b278c18ea8b0837843084d4dcc00e3e01a24a4",
+      "theorems": [
+        "fq_tensor_projection_rival_and_u1_connectedness_shadow_closure"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "00bdd9d49688fbf0c8028a3cea04aef1c7f19386e8b1f7b1ffaeada00d8741e9",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154",
+      "kind": "local_disk",
+      "path": "lean4/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "INTAKE-RESULT-4432",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24432",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24432"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24432::extends_to::OWE-4432"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Bilinear rival projDump(u,v)=(v0+v1)u is bilinear but fails Pauli-Z covariance; sign group excluded by connectedness shadow, Gaussian units and Z/3 both pass with orders 4 != 3 (fq_tensor_projection_rival_and_u1_connectedness_shadow_closure).",
+  "statement_sha256": "aff60ee26d726988b7eeb687afb5f6a707366fc875cf3515457d7d89a724a9f6",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "bilinear-pauli-covariance-rival",
+      "role": "primary",
+      "statement_sha256": "aff60ee26d726988b7eeb687afb5f6a707366fc875cf3515457d7d89a724a9f6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "bilinear-pauli-covariance-rival",
+      "role": "secondary",
+      "statement_sha256": "aff60ee26d726988b7eeb687afb5f6a707366fc875cf3515457d7d89a724a9f6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "bilinear-pauli-covariance-rival",
+      "role": "secondary",
+      "statement_sha256": "aff60ee26d726988b7eeb687afb5f6a707366fc875cf3515457d7d89a724a9f6",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The explicitly bilinear map fails the specified Pauli-Z covariance, and the stated phase-group controls remain separate.",
+    "reviewed_statement_sha256": "aff60ee26d726988b7eeb687afb5f6a707366fc875cf3515457d7d89a724a9f6",
+    "slug": "bilinear-pauli-covariance-rival",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Bilinear rival projDump(u,v)=(v0+v1)u is bilinear but fails Pauli-Z covariance; sign group excluded by connectedness shadow, Gaussian units and Z/3 both pass with orders 4 != 3"
+}

@@ -1,0 +1,108 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/ObserverCompletion.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.ObserverCompletion",
+      "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/observer_completion_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374",
+      "theorems": [
+        "find_some_mem_and_true",
+        "find_some_of_mem_true",
+        "list_map_eq_iff",
+        "find_diff_in_list",
+        "panel_decodes_iff_covers_unresolved",
+        "two_case_strict_vs_signedOff",
+        "pair_covered_locally_yet_jointly_banned",
+        "pair_covered_mutation_probe2_eq_target_solvable",
+        "adaptive_tree_factors_through_union_panel",
+        "four_world_tree_cost_two",
+        "four_world_panel_requires_all_three",
+        "non_cartesian_joint_disjoint_same_marginals",
+        "per_fiber_panel_strictly_beats_global",
+        "planUsesOnly_weaken",
+        "planUsesOnly_usesProbe",
+        "usesProbe_sound",
+        "four_world_union_vs_path_billing",
+        "non_cartesian_joint_disjoint_same_full_marginals"
+      ]
+    },
+    {
+      "content_sha256": "48cafa7a0d6581c1dd564f81e33922d5e53aade192e51d0bd81e19ba3eb8757f",
+      "kind": "local_disk",
+      "path": "experiments/institutional_dark_age/derivations/CAND-03_constrained_observer_completion_hierarchy.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "de782602b4391ce1dbc465670ac8f120262b47c9fff9c7f3014c6f6bc11a3d29",
+      "kind": "local_disk",
+      "path": "experiments/institutional_dark_age/paper_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "CW-OBSERVER-COMPLETION",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10608",
+  "incoming_edge_ids": [
+    "EDGE::DER-10575::derives::DER-10608",
+    "EDGE::OWE-01::supplies_terms::DER-10608"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A decoder on the supplied case list exists exactly when the panel covers every target-distinct pair tied by the initial report. A permitted tree agrees on states with equal allowed replies. Witnesses include a Boolean (0,1,1) bundle ban, a four-world unit-cost path of two with all three identities required in every decoding support, and disjoint joint supports with equal full coordinate marginals. Path and union billing are separate contracts. The general six-optimizer hierarchy and solver validation have separate argument and execution evidence.",
+  "statement_sha256": "64f058c99085a0442f2d0437d8ae8577667b3d6fd46c50a62950efa6fafbd496",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "finite-panel-pair-coverage-and-tree-billing-controls",
+      "role": "primary",
+      "statement_sha256": "64f058c99085a0442f2d0437d8ae8577667b3d6fd46c50a62950efa6fafbd496",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "finite-panel-pair-coverage-and-tree-billing-controls",
+      "role": "secondary",
+      "statement_sha256": "64f058c99085a0442f2d0437d8ae8577667b3d6fd46c50a62950efa6fafbd496",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "finite-panel-pair-coverage-and-tree-billing-controls",
+      "role": "secondary",
+      "statement_sha256": "64f058c99085a0442f2d0437d8ae8577667b3d6fd46c50a62950efa6fafbd496",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A panel decoder exists exactly when it separates the tied pairs with different targets. The finite fixtures distinguish path and query-union cost and equal coordinate marginals.",
+    "reviewed_statement_sha256": "64f058c99085a0442f2d0437d8ae8577667b3d6fd46c50a62950efa6fafbd496",
+    "slug": "finite-panel-pair-coverage-and-tree-billing-controls",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Observer completion by panels and binary plans"
+}

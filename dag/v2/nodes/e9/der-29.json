@@ -1,0 +1,133 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext"
+      ],
+      "file": "lean4/TorsorAndOperations.lean",
+      "kind": "lean_decl",
+      "module": "TorsorAndOperations",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/torsor_and_operations_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
+      "theorems": [
+        "diagSwap_involutive_and_free",
+        "transposePair_fixed_iff_diagonal",
+        "pairToFin3_surjective",
+        "pairToFin3_kernel_iff",
+        "pairToFin3_intertwines_swap3_and_offer12",
+        "pairToFin3Dual_intertwines_swap3"
+      ]
+    },
+    {
+      "bound_sha256": "094948846a9808f299f32995f2b6f4e17246e355ac7bfa60206933479a3f64ed",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/tests/test_orbit_decomposed_l1_weights.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_orbit_decomposed_l1_weights"
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "content_sha256": "21ed44b7052b676b1044bb3f65dafdec049bfba679d57bc96a1c14bdba98f9a6",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/pair_quotient.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "8fd7487c1036f8750c0e909c641f45a3a485b7ae7565023f8802084e6abbfd6f",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_29_slice_xiv_pair_quotient_multiplicity_and_symmetry_floor_bridge.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6b34681e89924a11aaa68efd4da2bb0dc094c9c666aa738a3f72dcd9792dd421",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py",
+      "role": "legacy_audit_script_archived"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "SLICE-XIV-PAIR-QUOTIENT-MULTIPLICITY-AND-SYMMETRY-FLOOR-BRIDGE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S2_symmetric_closure"
+  ],
+  "id": "DER-29",
+  "incoming_edge_ids": [
+    "EDGE::DER-02::derives::DER-29",
+    "EDGE::DER-03::derives::DER-29",
+    "EDGE::OWE-01::supplies_terms::DER-29",
+    "EDGE::OWE-03::supplies_terms::DER-29"
+  ],
+  "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+  "outgoing_edge_ids": [
+    "EDGE::DER-29::derives::DER-16117",
+    "EDGE::DER-29::derives::DER-16613",
+    "EDGE::DER-29::derives::DER-56",
+    "EDGE::DER-29::extends_to::DER-256",
+    "EDGE::DER-29::motivates_bridge::OWE-06",
+    "EDGE::DER-29::motivates_bridge::OWE-3686",
+    "EDGE::DER-29::motivates_bridge::OWE-3687"
+  ],
+  "research_map_refs": [
+    "N10",
+    "N12",
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Constructs the 4-element pair space Bool x Bool with diagonal S2Bool action diagSwap and coordinate exchange transposePair (diagSwap_involutive_and_free, transposePair_fixed_iff_diagonal) and exhibits two canonical surjective 3-class quotients pairToFin3 and pairToFin3Dual onto Fin 3 (pairToFin3_surjective, pairToFin3_kernel_iff) that collapse the diagonal or off-diagonal orbit to the fixed point 0 of swap3 and intertwine diagSwap / transposePair with swap3 and offer12 (pairToFin3_intertwines_swap3_and_offer12, pairToFin3Dual_intertwines_swap3), narrowing OWE-06 to non-quotient single-copy carrier extension beyond 2 elements without product formation.",
+  "statement_sha256": "30aadae4b9ba6139109ee28df74acbb25908b75da36eb9a90860e7ca9ec91389",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "equivariant-three-class-quotients-of-boolean-pairs",
+      "role": "primary",
+      "statement_sha256": "30aadae4b9ba6139109ee28df74acbb25908b75da36eb9a90860e7ca9ec91389",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "equivariant-three-class-quotients-of-boolean-pairs",
+      "role": "secondary",
+      "statement_sha256": "30aadae4b9ba6139109ee28df74acbb25908b75da36eb9a90860e7ca9ec91389",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Two surjective quotients of the four-element pair carrier collapse a selected orbit and intertwine the corresponding supplied actions.",
+    "reviewed_statement_sha256": "30aadae4b9ba6139109ee28df74acbb25908b75da36eb9a90860e7ca9ec91389",
+    "slug": "equivariant-three-class-quotients-of-boolean-pairs",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Endogenous Pair-Quotient Multiplicity Bridge (Bool × Bool → Fin 3) and S2Bool × S2Bool Symmetry-Floor Intertwiners"
+}

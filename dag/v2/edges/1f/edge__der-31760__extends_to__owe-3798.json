@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-31760::extends_to::OWE-3798",
+  "edge_terms_docs": [],
+  "from_id": "DER-31760",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Resolved by DER-31760 (eight_sectors, deficit_bound).",
+  "note_sha256": "329e9c4c2fe41b29de61ad13182e382ad340ba5621ecd388f4ba6bd155b13c10",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-3798"
+}

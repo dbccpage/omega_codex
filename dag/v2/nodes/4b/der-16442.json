@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/FiniteGaugeIdentities.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.FiniteGaugeIdentities",
+      "receipt_path": "dag/derivations/integration/next_50_easy/evidence/FiniteGaugeIdentities.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "08432211c4a0f515944c30c105538f3cecbf4b0a0664d8a5514261cf428bb621",
+      "theorems": [
+        "ds_qm033_hermitian_graph_schrodinger_mass_conservation_and_lggr_holonomy"
+      ]
+    },
+    {
+      "content_sha256": "fa3683a9ab2dc09108495c27b95c2676787e9beabdac596f6f4b0ab95d3f7dd0",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_50_easy/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "QUEUE-PROOF-3352",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16442",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16442"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16442::extends_to::OWE-3352"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The integer two-vertex Schrödinger formula has zero mass derivative. On a triangle the change in holonomy under vertex offsets telescopes, so a nonzero cycle sum persists.",
+  "statement_sha256": "4b0fbfa4886462b548f328861c055fc745e97c0cb13adcb021d2bd071da3a0eb",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "645b6143-f550-4fbd-9800-3a1da372088f",
+      "key": "schrodinger-equation",
+      "label": "Schroedinger equation",
+      "review_slug": "two-site-mass-and-triangle-holonomy",
+      "role": "primary",
+      "statement_sha256": "4b0fbfa4886462b548f328861c055fc745e97c0cb13adcb021d2bd071da3a0eb",
+      "system": "PhySH"
+    },
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "two-site-mass-and-triangle-holonomy",
+      "role": "secondary",
+      "statement_sha256": "4b0fbfa4886462b548f328861c055fc745e97c0cb13adcb021d2bd071da3a0eb",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The declared Schrödinger formula has zero mass derivative and the cochain offset leaves the triangle circulation unchanged.",
+    "reviewed_statement_sha256": "4b0fbfa4886462b548f328861c055fc745e97c0cb13adcb021d2bd071da3a0eb",
+    "slug": "two-site-mass-and-triangle-holonomy",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Mass conservation and gauge-invariant cycle holonomy"
+}

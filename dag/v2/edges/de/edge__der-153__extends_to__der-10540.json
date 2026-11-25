@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-153::extends_to::DER-10540",
+  "edge_terms_docs": [],
+  "from_id": "DER-153",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Records the vacuous counter and altered solvers beside report-only acceptance at DER-153.",
+  "note_sha256": "85cd017683600bb68c7a34fe7e86c1be76c6fa29379f93776a6f608436030cc5",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10540"
+}

@@ -1,0 +1,147 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/RetentionChoices.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.RetentionChoices",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_retention_choices_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "3d3c1590856e6da728104dafa8978fbcf9b57c4ffad8aad1bc48010e361b72b4",
+      "theorems": [
+        "every_packet_reassembles",
+        "independently_combined_projections",
+        "word_compatible_is_forward_compatible",
+        "greatest_forward_relation",
+        "word_compatible_reflexive",
+        "word_compatible_symmetric",
+        "comparison_transitive_implies_word_compatible_transitive",
+        "word_compatible_equivalence_iff_transitive",
+        "raw_readout_descends_iff",
+        "fixed_point_free_output_symmetry_refutes_readout",
+        "word_compatible_below_every_approximation",
+        "approximation_respects_reports",
+        "stabilized_approximation_iff_word_compatible",
+        "run_identity",
+        "identity_updates_word_compatible_iff",
+        "declared_tolerance_reflexive_symmetric",
+        "static_tolerance_nontransitive_countermodel"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "content_sha256": "b1b3383e89d3d3c76e26b0b1eb0736ba39ed903c6c0f07e0194eb12cf9e8350f",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/retention_choices.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b17e10ca308a0e27cc16ec935cdb09fb0a62914d1674365107966f9d41cb3561",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0669_wdp_sc22_retention_choices_word_forward_compatibility.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PGW-WDP-SC22-RETENTION-CHOICES",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0669",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0669",
+    "EDGE::TFQ-0668::derives::TFQ-0669"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0670"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0668"
+    ],
+    "stage": "06_wdp",
+    "uuid": "71607adc-0249-58cd-a839-1e56acec2155"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0669::derives::TFQ-0670"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp sc22 retention choices word forward compatibility formalizes exact relations verified by Lean theorems every_packet_reassembles, word_compatible_is_forward_compatible over declared finite carriers.",
+  "statement_sha256": "ff3f34fe79ad5992a4caad8d01a99bcd8f8131e8d6fb825f382ead6a683c979e",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "retention-packet-reassembly-and-word-compatibility",
+      "role": "primary",
+      "statement_sha256": "ff3f34fe79ad5992a4caad8d01a99bcd8f8131e8d6fb825f382ead6a683c979e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "retention-packet-reassembly-and-word-compatibility",
+      "role": "secondary",
+      "statement_sha256": "ff3f34fe79ad5992a4caad8d01a99bcd8f8131e8d6fb825f382ead6a683c979e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "DER-36",
+      "statement_sha256": "a8cd8afbb3449cb9c006b74caa5e8d93fbe054e92cc486997b6936a062469f3d"
+    },
+    "rationale": "The selected laws reassemble an update/readout/comparison packet and show that its all-word comparison is forward-compatible.",
+    "reviewed_statement_sha256": "ff3f34fe79ad5992a4caad8d01a99bcd8f8131e8d6fb825f382ead6a683c979e",
+    "slug": "retention-packet-reassembly-and-word-compatibility",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Sc22 Retention Choices Word Forward Compatibility"
+}

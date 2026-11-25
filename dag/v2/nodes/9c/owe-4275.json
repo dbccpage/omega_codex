@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "010d34f07ec7eccaf4dd7df114a747a2f2854080abd1ab425e29492bf14cdccd",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/recovered_sources/2026-11-06-tower-zeta/mssn_infinity_and_riemann_shadow.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4275",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4275",
+  "incoming_edge_ids": [
+    "EDGE::DER-51::motivates_bridge::OWE-4275",
+    "EDGE::OWE-3000::supplies_terms::OWE-4275"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): S(infinity) = S(0) + sum_n sum_{w in W_n} Delta(w) in N or aleph_0; aleph_0 iff infinitely many W_n nonempty Read in dag/derivations/integration/recovered_sources/2026-11-06-tower-zeta/mssn_infinity_and_riemann_shadow.md (sha256 010d34f07ec7), Section 4. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "0fb0f241908747030bd969de42fec0942e95da07500a0106ea9ff32622e536b6",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "countable-stage-generator-birth-sum-terms",
+      "role": "primary",
+      "statement_sha256": "0fb0f241908747030bd969de42fec0942e95da07500a0106ea9ff32622e536b6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08",
+      "key": "universal-algebra",
+      "label": "General algebraic systems",
+      "review_slug": "countable-stage-generator-birth-sum-terms",
+      "role": "secondary",
+      "statement_sha256": "0fb0f241908747030bd969de42fec0942e95da07500a0106ea9ff32622e536b6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "countable-stage-generator-birth-sum-terms",
+      "role": "secondary",
+      "statement_sha256": "0fb0f241908747030bd969de42fec0942e95da07500a0106ea9ff32622e536b6",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The source counts finitely many births per stage. Infinitely many nonempty witness families force countably many births when each contributes a positive increment and births persist.",
+    "reviewed_statement_sha256": "0fb0f241908747030bd969de42fec0942e95da07500a0106ea9ff32622e536b6",
+    "slug": "countable-stage-generator-birth-sum-terms",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "S(infinity) = S(0) + sum_n sum_{w in W_n} Delta(w) in N or aleph_0; aleph_0 iff infinitely many W_n nonempty"
+}

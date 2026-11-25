@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "cb18d1b26773e2ab13be87fd1aed133d373c75b489a77ad2f6a6c7ffc3e7465b",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9117_lggr_i_e13_packet_insufficiency.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4087",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4087",
+  "incoming_edge_ids": [
+    "EDGE::DER-31746::extends_to::OWE-4087",
+    "EDGE::DER-9117::motivates_bridge::OWE-4087",
+    "EDGE::OWE-3000::supplies_terms::OWE-4087"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-31746 (signed_packets). Recovered claim (low value): Packet admission over 256 signed i8 deltas times 16 flag combinations accepts exactly the three legal packet patterns. Read in dag/derivations/09_information/der_9117_lggr_i_e13_packet_insufficiency.md (sha256 d0c401ae992b), Executable correspondence. A check exists (code/rust/src/spine/information/lggr_packet_insufficiency.rs (packet admission test)) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "0106898875967c5fae5aa36bc8e732596e568c20be2b99bcbece16f1875f4592",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "signed-defect-packet-legal-pattern-census",
+      "role": "primary",
+      "statement_sha256": "0106898875967c5fae5aa36bc8e732596e568c20be2b99bcbece16f1875f4592",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "signed-defect-packet-legal-pattern-census",
+      "role": "secondary",
+      "statement_sha256": "0106898875967c5fae5aa36bc8e732596e568c20be2b99bcbece16f1875f4592",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "signed-defect-packet-legal-pattern-census",
+      "role": "secondary",
+      "statement_sha256": "0106898875967c5fae5aa36bc8e732596e568c20be2b99bcbece16f1875f4592",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The check enumerates every signed byte and all sixteen Boolean flag settings. Exactly three packets satisfy the legal-pattern test.",
+    "reviewed_statement_sha256": "0106898875967c5fae5aa36bc8e732596e568c20be2b99bcbece16f1875f4592",
+    "slug": "signed-defect-packet-legal-pattern-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Packet admission over 256 signed i8 deltas times 16 flag combinations accepts exactly the three legal …"
+}

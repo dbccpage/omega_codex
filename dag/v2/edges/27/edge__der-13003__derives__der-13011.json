@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-13003::derives::DER-13011",
+  "edge_terms_docs": [],
+  "from_id": "DER-13003",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Multi-context odd-XOR cycle obstruction pairs with DER-13003 closed-walk holonomy.",
+  "note_sha256": "01efd76b20c962a30fb84266be52d68018b1bf106257225609eea27df7ae8ad2",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-13011"
+}

@@ -1,0 +1,92 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/MultiplicityNormalization.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.MultiplicityNormalization",
+      "receipt_path": "dag/derivations/09_information/evidence/lean_receipts/rational_multiplicity_normalization_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "bf0d7d2cdf1e91b05a00e13c9a23e82fb28884ffbf965f4a2bd416f46719bf5a",
+      "theorems": [
+        "divided_total",
+        "normalize_total",
+        "two_unit_weights",
+        "integer_quotients_fail"
+      ]
+    },
+    {
+      "content_sha256": "493b6b411c1216479da1e264c1678d7ca070560011b6ffc53bfe116298aaae5a",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/local_observation.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "adeb024cd6a16e064d183aa9594d5de113dadd1bc6ce5a7a13bf32daaa5c0052",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9142_rational_multiplicity_normalization.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "RATIONAL-LIST-MULTIPLICITY-NORMALIZATION",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9142",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9142",
+    "EDGE::TFQ-0552::motivates_bridge::DER-9142",
+    "EDGE::TFQ-0617::derives::DER-9142"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "legacy_source_record": {
+    "rust_correspondence": "The embedded Rust target normalised_multiplicities is executed with cargo test --offline --manifest-path code/rust/Cargo.toml --lib normalised_multiplicities."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9142::derives::DER-9152"
+  ],
+  "research_map_refs": [
+    "N28",
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For a supplied finite list in the constructed rational field Q, summation commutes with division by a common denominator. Dividing each entry by the nonzero sum of the list gives total one. The two-unit fixture gives two halves; the integer-quotient counterexample gives total zero. Rust checks exact reduced fractions on finite nonnegative count lists and refuses zero or overflowing totals and invalid indices. The Lean result establishes the rational sum identity under its stated premise.",
+  "statement_sha256": "8ae008795e03daac307db74905306eab80e9f3d61c763e62d36c82a669d79f73",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "normalizing-a-finite-rational-list-with-nonzero-total",
+      "role": "primary",
+      "statement_sha256": "8ae008795e03daac307db74905306eab80e9f3d61c763e62d36c82a669d79f73",
+      "system": "MSC2020"
+    },
+    {
+      "code": "12J15",
+      "key": "ordered-fields",
+      "label": "Ordered fields",
+      "review_slug": "normalizing-a-finite-rational-list-with-nonzero-total",
+      "role": "secondary",
+      "statement_sha256": "8ae008795e03daac307db74905306eab80e9f3d61c763e62d36c82a669d79f73",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Division by a common nonzero sum gives unit total in the supplied rational field. Integer quotient has a separate failing fixture.",
+    "reviewed_statement_sha256": "8ae008795e03daac307db74905306eab80e9f3d61c763e62d36c82a669d79f73",
+    "slug": "normalizing-a-finite-rational-list-with-nonzero-total",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Rational list normalization with a nonzero total"
+}

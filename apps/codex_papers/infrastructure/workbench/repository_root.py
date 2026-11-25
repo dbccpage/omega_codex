@@ -7,7 +7,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from omega_engine_operations.domain.rop.result import Err, Ok, Refusal, Result
+from apps.codex_papers.domain.rop.result import Err, Ok, Refusal, Result
 
 
 def locate_repository_root(start: Path | None = None) -> Result[Path, Refusal]:
@@ -29,7 +29,8 @@ def locate_repository_root(start: Path | None = None) -> Result[Path, Refusal]:
             or (candidate / "research" / "coda_all_universe" / "coda_atlas").is_dir()
             or (
                 candidate
-                / "omega_engine_research_papers"
+                / "apps"
+                / "codex_papers"
                 / "infrastructure"
                 / "workbench"
                 / "reference_sources"

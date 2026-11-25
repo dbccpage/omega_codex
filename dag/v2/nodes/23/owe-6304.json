@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6304",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6304",
+  "incoming_edge_ids": [
+    "EDGE::DER-198::motivates_bridge::OWE-6304",
+    "EDGE::OWE-3000::supplies_terms::OWE-6304"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Full classification refused; occurrence-relabel result beyond the one member and bound is OPEN and needs Lean. Legacy source: research/sign_slice/CLAIM_LEDGER.md:SS-09. Listed in the legacy claim map legacy_2026-11-09/L57-research-22.map.json as L57-research-22/ss-classification-open; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "4dbe08b7085931f62d2fd0f53d146d5e4bbf9c6268860390afad24ef47a01428",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "general-occurrence-relabelling-section-classification-question",
+      "role": "primary",
+      "statement_sha256": "4dbe08b7085931f62d2fd0f53d146d5e4bbf9c6268860390afad24ef47a01428",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "general-occurrence-relabelling-section-classification-question",
+      "role": "secondary",
+      "statement_sha256": "4dbe08b7085931f62d2fd0f53d146d5e4bbf9c6268860390afad24ef47a01428",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "general-occurrence-relabelling-section-classification-question",
+      "role": "secondary",
+      "statement_sha256": "4dbe08b7085931f62d2fd0f53d146d5e4bbf9c6268860390afad24ef47a01428",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The bounded one-member construction leaves the full occurrence-relabeling classification and general formal result open.",
+    "reviewed_statement_sha256": "4dbe08b7085931f62d2fd0f53d146d5e4bbf9c6268860390afad24ef47a01428",
+    "slug": "general-occurrence-relabelling-section-classification-question",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Full classification refused; occurrence-relabel result beyond the one member and bound is OPEN and needs Lean."
+}

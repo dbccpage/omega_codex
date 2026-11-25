@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-130::derives::DER-131",
+  "edge_terms_docs": [],
+  "from_id": "DER-130",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports WitnessedDifference.FamilyClosureNaturality (same wave) and builds on its declarations",
+  "note_sha256": "b8aecf7edb7594fb00956e4d3a0047e349d39dd5efc3e1f8234b3df307a48c34",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-131"
+}

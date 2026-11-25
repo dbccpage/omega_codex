@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "303c14d819e1d5ec1729d130105696698681fdca9e321e6713844fedfd421e73",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/der_349_accountability_instances.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4201",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4201",
+  "incoming_edge_ids": [
+    "EDGE::DER-32201::extends_to::OWE-4201",
+    "EDGE::DER-349::motivates_bridge::OWE-4201",
+    "EDGE::OWE-3000::supplies_terms::OWE-4201"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-32201 (fixture_results). Recovered claim (low value): Rust fixtures F01-F15 Read in dag/derivations/integration/der_349_accountability_instances.md (sha256 b1134ddfb061), fixtures. A check exists (code/rust/src/checks/checks_g05 tests/test_accountability_fixtures.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "fb77cf16d7adfb364475daebd79dd71bbb5bbd1242bb3827061f08dfed219b84",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "fifteen-accountability-fixture-evaluations",
+      "role": "primary",
+      "statement_sha256": "fb77cf16d7adfb364475daebd79dd71bbb5bbd1242bb3827061f08dfed219b84",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03C",
+      "key": "model-theory",
+      "label": "Model theory",
+      "review_slug": "fifteen-accountability-fixture-evaluations",
+      "role": "secondary",
+      "statement_sha256": "fb77cf16d7adfb364475daebd79dd71bbb5bbd1242bb3827061f08dfed219b84",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The main Lean declaration checks the projected evaluations. The linked Rust verifier has additional endings, transfers and planted-failure checks.",
+    "reviewed_statement_sha256": "fb77cf16d7adfb364475daebd79dd71bbb5bbd1242bb3827061f08dfed219b84",
+    "slug": "fifteen-accountability-fixture-evaluations",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Rust fixtures F01-F15"
+}

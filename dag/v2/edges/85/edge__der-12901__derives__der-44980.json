@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12901::derives::DER-44980",
+  "edge_terms_docs": [],
+  "from_id": "DER-12901",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports SignCancellation.involution_cancel to show global pole-flip sign-reversing sums vanish.",
+  "note_sha256": "c70f8a40c2caae8c5cf108fc8f0173a672cfc520f56934357f5a298f22d90612",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-44980"
+}

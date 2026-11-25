@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4126",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4126",
+  "incoming_edge_ids": [
+    "EDGE::DER-153::motivates_bridge::OWE-4126",
+    "EDGE::DER-16727::extends_to::OWE-4126",
+    "EDGE::OWE-3000::supplies_terms::OWE-4126"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16727. Recovered claim (low value): sliding_window_truncation_vs_horizon_rebalancing_audit: Sliding-window local green vs. full-horizon cumulative drift and rebalancing audit: 1. general 3-block disjoint window partition and ceiling law: - For any 6-step drift sequence (d1, d2, d3, d4, d5, d6) and window budget b_w, if d1 + d2 ≤ b_w Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L3152. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.sliding_window_truncation_vs_horizon_rebalancing_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "62a7f5af40b7d3e4f7899d1a0d15efc4edae8d0bbf3856cc8e95c05c90f777b2",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "window-bounds-and-cumulative-budget",
+      "role": "primary",
+      "statement_sha256": "62a7f5af40b7d3e4f7899d1a0d15efc4edae8d0bbf3856cc8e95c05c90f777b2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "window-bounds-and-cumulative-budget",
+      "role": "secondary",
+      "statement_sha256": "62a7f5af40b7d3e4f7899d1a0d15efc4edae8d0bbf3856cc8e95c05c90f777b2",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16727",
+      "edge_note_sha256": "2e583c255a11f4dfc3e3af24457f76970b06bd6277171e73f6db4fab2df927f2",
+      "statement_sha256": "8356759f73c64e720cf6b599955ac8474ef6bcc0a79408c9cf4e858d1072cc52"
+    },
+    "rationale": "Three windows individually bounded by the same cap yield a total bound of three times the cap. A tighter global threshold needs its own check.",
+    "reviewed_statement_sha256": "62a7f5af40b7d3e4f7899d1a0d15efc4edae8d0bbf3856cc8e95c05c90f777b2",
+    "slug": "window-bounds-and-cumulative-budget",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "sliding_window_truncation_vs_horizon_rebalancing_audit: Sliding-window local green vs"
+}

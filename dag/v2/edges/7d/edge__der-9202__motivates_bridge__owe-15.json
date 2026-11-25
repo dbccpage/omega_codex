@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9202::motivates_bridge::OWE-15",
+  "edge_terms_docs": [],
+  "from_id": "DER-9202",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The raw shared-root L1 minimum fails capacity conservation after squaring.",
+  "note_sha256": "521d20d06b5c9b578050bce1388454929b38eb61fb1d39fe1e8e2a382ac324b1",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-15"
+}

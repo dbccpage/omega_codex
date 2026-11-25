@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a36b963bb67660b15665c69ea3e685dfc17343975f14947f7f447999dcbbda94",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/shortlist_44/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3273",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3273",
+  "incoming_edge_ids": [
+    "EDGE::DER-16385::extends_to::OWE-3273",
+    "EDGE::DER-55::motivates_bridge::OWE-3273",
+    "EDGE::OWE-3000::supplies_terms::OWE-3273"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16385. Recovered claim (medium value): streaming_closed_nonexact_cohomology: On a 4-vertex complex with 5 directed edges `(e01, e12, e02, e23, e03)` where Triangle `(0, 1, 2)` is filled by a 2-cell (`cycleD1 h01 h12 h02`) while Loop `(0, 2, 3)` surrounds an unfilled topological hole: 1. Every coboundary `D0 x` vanishes on the filled 2-ce Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L312. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.streaming_closed_nonexact_cohomology) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "0671b1969788c8d821bf41878adf276aaf1ce0b920725051e5e62f771d2a3156",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "filled-triangle-test-misses-global-potential",
+      "role": "primary",
+      "statement_sha256": "0671b1969788c8d821bf41878adf276aaf1ce0b920725051e5e62f771d2a3156",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "filled-triangle-test-misses-global-potential",
+      "role": "secondary",
+      "statement_sha256": "0671b1969788c8d821bf41878adf276aaf1ce0b920725051e5e62f771d2a3156",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16385",
+      "edge_note_sha256": "6c728d7701379c9f6831c9793297460ea45544bb87fe6418f2a223530ceb63ef",
+      "statement_sha256": "e02b1f6d1e17e4d0b4e8cb012e4eeebde7dbb0b1f052a221e2b2470dea06572f"
+    },
+    "rationale": "The original obligation and its recorded result both concern filled triangle test misses global potential.",
+    "reviewed_statement_sha256": "0671b1969788c8d821bf41878adf276aaf1ce0b920725051e5e62f771d2a3156",
+    "slug": "filled-triangle-test-misses-global-potential",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "streaming_closed_nonexact_cohomology: On a 4-vertex complex with 5 directed edges `(e01, e12, e02, e23, …"
+}

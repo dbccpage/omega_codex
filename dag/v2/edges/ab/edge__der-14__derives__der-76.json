@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-14::derives::DER-76",
+  "edge_terms_docs": [],
+  "from_id": "DER-14",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Sign-invariance and unit normalisation in DER-14 feed the declared-window counting cost in DER-76.",
+  "note_sha256": "64cbce90124d9b54b1ee434d2c97a8d19d5ab17b6f9af5c477fc973a8252b007",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-76"
+}

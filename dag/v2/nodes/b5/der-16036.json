@@ -1,0 +1,66 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "bb9089dba9154eb350382071f69eb83f9b5d225b8d8abf9bc13c31b9efb9f46c",
+      "crate": "lggr_derivations",
+      "file": "code/rust/tests/lggr/archive_review.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:archive_review"
+    },
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18a465a26b76a23297154074c61933f517327985ef973415b375d99383cf898",
+      "kind": "local_disk",
+      "path": "atlas/archive/100_lggr/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "LGGR-C36-WORKFLOW-EVENT-LOGS-ARE-INTACT-HASH-CHAI",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16036",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16036"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-C36"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Each record's sha256 is the digest of its canonical body and links to the previous record; editing one field breaks the chain at that record.",
+  "statement_sha256": "3bf58c962d632a8b2db18514fb515ec8a1289bd8e9c8d97dda50abb697fb90a2",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "canonical-event-hash-chain-tamper-fixture",
+      "role": "primary",
+      "statement_sha256": "3bf58c962d632a8b2db18514fb515ec8a1289bd8e9c8d97dda50abb697fb90a2",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The example test validates an intact two-record chain, then changes the second record and checks that it reports the first broken link. The audit is about the supplied record digests.",
+    "reviewed_statement_sha256": "3bf58c962d632a8b2db18514fb515ec8a1289bd8e9c8d97dda50abb697fb90a2",
+    "slug": "canonical-event-hash-chain-tamper-fixture",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR Workflow event logs are intact hash chains"
+}

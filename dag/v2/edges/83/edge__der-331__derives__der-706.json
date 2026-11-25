@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-331::derives::DER-706",
+  "edge_terms_docs": [],
+  "from_id": "DER-331",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "DER-706 uses rebuild and rebuild_oneway_iff from DER-331.",
+  "note_sha256": "403ecacf11e659d107dd9498f9022ac540c673d631c4b132935a09e2878ddc79",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-706"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-69::extends_to::DER-213",
+  "edge_terms_docs": [],
+  "from_id": "DER-69",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "sits beside decidable observer classification and blind spots: here the Gram response of a linear integer observation has exactly the observation's blind spots, and is read off a supplied energy oracle at listed points.",
+  "note_sha256": "7955c5bdb4637e01bbd1cc001959f7cc00d3bd1e16eaaeab131920d225429bfa",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-213"
+}

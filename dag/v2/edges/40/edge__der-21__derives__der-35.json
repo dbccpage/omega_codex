@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-21::derives::DER-35",
+  "edge_terms_docs": [],
+  "from_id": "DER-21",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Two-sided relational refinement preserves equivalence and stabilizes to the greatest bisimulation.",
+  "note_sha256": "2f1da7e493f922c110e8f39b188f5183c951ec23c542e4d0ffeb19ea37a7da40",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-35"
+}

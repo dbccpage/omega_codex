@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6097",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6097",
+  "incoming_edge_ids": [
+    "EDGE::DER-175::motivates_bridge::OWE-6097",
+    "EDGE::OWE-3000::supplies_terms::OWE-6097"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Rows 010/019/069/070/071 refuse moving from a finite determinant polynomial or a root interval to a continuum or analytic claim (e.g. a graph reciprocal-determinant pole relabelled as a continuum zero; a finite orbit count implying continuation). Legacy source: pfp/infrastructure/adapters/mssn_research/checkers/stage_010.py, stage_019.py, stage_071.py. Listed in the legacy claim map legacy_2026-11-10/PFP-39.map.json as PFP-39/stage-spectral-scope-guards; main carries only a special case or weaker form (DER-175). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "a26c4bae092db1d4393c100c26957294a2837dd39dceb5b78e81c5101e42a9de",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "finite-spectral-verifier-scope-and-continuum-claim-refusals",
+      "role": "primary",
+      "statement_sha256": "a26c4bae092db1d4393c100c26957294a2837dd39dceb5b78e81c5101e42a9de",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "finite-spectral-verifier-scope-and-continuum-claim-refusals",
+      "role": "secondary",
+      "statement_sha256": "a26c4bae092db1d4393c100c26957294a2837dd39dceb5b78e81c5101e42a9de",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26",
+      "key": "real-analysis",
+      "label": "Real functions",
+      "review_slug": "finite-spectral-verifier-scope-and-continuum-claim-refusals",
+      "role": "secondary",
+      "statement_sha256": "a26c4bae092db1d4393c100c26957294a2837dd39dceb5b78e81c5101e42a9de",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The named checks bind the determinant and root statements to a finite input table and refuse conclusions about a different continuum object.",
+    "reviewed_statement_sha256": "a26c4bae092db1d4393c100c26957294a2837dd39dceb5b78e81c5101e42a9de",
+    "slug": "finite-spectral-verifier-scope-and-continuum-claim-refusals",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Rows 010/019/069/070/071 refuse moving from a finite determinant polynomial or a root interval to a …"
+}

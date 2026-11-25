@@ -1,0 +1,171 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/PhaseKernels/TraceCharacterGauss.lean",
+      "kind": "lean_decl",
+      "module": "PhaseKernels.TraceCharacterGauss",
+      "receipt_path": "dag/derivations/10_finite_qm_core/phase_kernels/trace_character_gauss/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "51f4b8614818dd16ba37f7fa7c10a4cb39c140402e97ca527bb6f9fd628d2d5b",
+      "theorems": [
+        "finField_noZeroDivisors",
+        "finField_card_pos",
+        "prodList_perm",
+        "prodList_map_mul",
+        "mem_unitsFieldList",
+        "unitsFieldList_nodup",
+        "unitsFieldList_length",
+        "prodList_ne_zero_of_all_ne_zero",
+        "finField_pow_sub_one_eq_one",
+        "finField_pow_card_eq_self",
+        "sumTo_congr_lt",
+        "sumTo_peel_zero",
+        "mul_sumTo_right",
+        "mul_natMulK_right",
+        "add_pow_binom",
+        "char_p_add_pow",
+        "euclid_nat_of_int",
+        "frob_add",
+        "frob_iter_add",
+        "frob_zero",
+        "frob_sumTo",
+        "absTrace_add",
+        "absTrace_frob_eq_self",
+        "linearTrace_map_neg",
+        "linearTrace_map_natMul",
+        "trace_surjective",
+        "mem_traceFiber",
+        "trace_fiber_eq_ker_length",
+        "countEq_map_eq_filter_length",
+        "list_map_const_sum",
+        "trace_ker_mul_prime_eq_card",
+        "trace_fiber_uniform_prime_pow",
+        "star_pow",
+        "star_sumTo",
+        "trace_linear_char_sum_dichotomy",
+        "trace_quad_gauss_norm_sq",
+        "star_zp_eq_neg",
+        "star_gaussSum_eq_partner",
+        "prime_gauss_sum_norm_and_sq",
+        "omegaExactOrder3",
+        "omegaStar_eq_zp_neg_one",
+        "gf9_trace_eq_absTrace",
+        "gf9_trace_fibers_eq_3",
+        "gf9_trace_gauss_norm_9",
+        "gf27_trace_eq_absTrace",
+        "gf27_trace_fibers_eq_9",
+        "gf27_trace_gauss_norm_27",
+        "zero_trace_countermodel"
+      ]
+    },
+    {
+      "bound_sha256": "a90841f0713766c0129b4c4c2c94ac25a8b235fa987f4a3c89dff61ced0e8f2a",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_trace_character_gauss.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_trace_character_gauss"
+    },
+    {
+      "bound_sha256": "c0484d8803a039928a8ce5d1d4d5a745ee64e0e2ef2e803a96edc123ef8a845a",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_trace_character_gauss_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_trace_character_gauss_mutations"
+    },
+    {
+      "content_sha256": "ebd41cf91dead5cd7ef23735f10e5d34b5cdfaac4c25b362edccd5be72d9cd0a",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/phase_kernels/finite_field_gauss_norm.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "0b38c310a49a542d24e9c555df8c4c78976366a5bf73aa55f01b435679142229",
+      "kind": "local_disk",
+      "path": "code/rust/src/number_theory/src/finite_field.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "0566eed6f33a753c560f0afa30c3ec087cde91c8be0d52ba529f2e518d076a48",
+      "kind": "local_disk",
+      "path": "code/rust/src/number_theory/src/character_sums.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "1483da478b487b43a40ba346be3116982653bce7e162cc7c85d7069630c9105b",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_finite_qm_core/phase_kernels/trace_character_gauss/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PHASE-KERNELS-TRACE-CHARACTER-GAUSS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-11517",
+  "incoming_edge_ids": [
+    "EDGE::DER-11510::derives::DER-11517",
+    "EDGE::DER-11515::derives::DER-11517",
+    "EDGE::DER-11516::derives::DER-11517",
+    "EDGE::OWE-01::supplies_terms::DER-11517"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-11517::extends_to::OWE-3847"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/PhaseKernels/TraceCharacterGauss.lean (core Lean 4.33.0 only, restricted to propext and Quot.sound, zero Classical.choice; imports PhaseKernels.PrimeGaussSignLaw, DER-11516, and PhaseKernels.RootOrderAllModuli, DER-11510; extends DER-11515 and DER-11516): defines FinField.toScalars, derives x^q = x (finField_pow_card_eq_self), prime-characteristic Frobenius additivity (char_p_add_pow, frob_add), and absolute trace additivity and Frobenius invariance (absTrace_add, absTrace_frob_eq_self); establishes uniform p^(k-1) trace fibers (trace_surjective, trace_fiber_eq_ker_length, trace_ker_mul_prime_eq_card, trace_fiber_uniform_prime_pow); constructs traceStarAddChar and instantiates linear-sum dichotomy, quadratic Gauss norm q, and prime Gauss norm/sign laws (trace_linear_char_sum_dichotomy, trace_quad_gauss_norm_sq, prime_gauss_sum_norm_and_sq) with inhabited GF(9) and GF(27) Eisenstein fixtures and zero_trace_countermodel, discharging OWE-3847.",
+  "statement_sha256": "17ed46fa414268f59f52c87ef0cb4d0b745114cc4a6d11c70d3c3a9aed7bf4c6",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "finite-field-trace-fibres-linear-character-dichotomy-and-gauss-laws",
+      "role": "primary",
+      "statement_sha256": "17ed46fa414268f59f52c87ef0cb4d0b745114cc4a6d11c70d3c3a9aed7bf4c6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "43",
+      "key": "harmonic-analysis",
+      "label": "Abstract harmonic analysis",
+      "review_slug": "finite-field-trace-fibres-linear-character-dichotomy-and-gauss-laws",
+      "role": "secondary",
+      "statement_sha256": "17ed46fa414268f59f52c87ef0cb4d0b745114cc4a6d11c70d3c3a9aed7bf4c6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "finite-field-trace-fibres-linear-character-dichotomy-and-gauss-laws",
+      "role": "secondary",
+      "statement_sha256": "17ed46fa414268f59f52c87ef0cb4d0b745114cc4a6d11c70d3c3a9aed7bf4c6",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The additive trace has uniform fibres of the stated size. Its induced character gives linear vanishing and the quadratic norm and prime sign laws on their terms.",
+    "reviewed_statement_sha256": "17ed46fa414268f59f52c87ef0cb4d0b745114cc4a6d11c70d3c3a9aed7bf4c6",
+    "slug": "finite-field-trace-fibres-linear-character-dichotomy-and-gauss-laws",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Odd prime-power trace character, uniform trace fibers, and Gauss-sum laws"
+}

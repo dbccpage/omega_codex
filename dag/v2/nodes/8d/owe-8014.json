@@ -1,0 +1,76 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "ead8cd2eb43c4a7e667849cbaf2159599e0651d7ac37951c52d494c4a016c8ab",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10521_papers004to008.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "CW-M05-UNPORTED",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8014",
+  "incoming_edge_ids": [
+    "EDGE::DER-158::motivates_bridge::OWE-8014",
+    "EDGE::OWE-01::supplies_terms::OWE-8014"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The source direction from kernel inclusion to an interpretation map uses a choice principle and is not ported. ObserverBridge remains at DER-158. The choice-free carrier fixtures are DER-10524.",
+  "statement_sha256": "b73e3123ed66b4e44fd3f6406dc09005715ce0ae37e12d8810db042f06368e59",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03B38",
+      "key": "type-theory",
+      "label": "Type theory",
+      "review_slug": "observer-kernel-inclusion-choice-factor",
+      "role": "primary",
+      "statement_sha256": "b73e3123ed66b4e44fd3f6406dc09005715ce0ae37e12d8810db042f06368e59",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "observer-kernel-inclusion-choice-factor",
+      "role": "secondary",
+      "statement_sha256": "b73e3123ed66b4e44fd3f6406dc09005715ce0ae37e12d8810db042f06368e59",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "observer-kernel-inclusion-choice-factor",
+      "role": "secondary",
+      "statement_sha256": "b73e3123ed66b4e44fd3f6406dc09005715ce0ae37e12d8810db042f06368e59",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The source construction of an interpretation from kernel inclusion uses fibre selection. The finite carrier fixtures have a distinct scope.",
+    "reviewed_statement_sha256": "b73e3123ed66b4e44fd3f6406dc09005715ce0ae37e12d8810db042f06368e59",
+    "slug": "observer-kernel-inclusion-choice-factor",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The choice-bearing transport direction stays unported"
+}

@@ -1,0 +1,152 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/MinimalSeparation.lean",
+      "kind": "lean_decl",
+      "module": "MinimalSeparation",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/minimal_separation_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "909c6e2e1d9102d92d5352ba05990a9d17e888166ab4709b32b34d900504530f",
+      "theorems": [
+        "separable4_not_collapsed4",
+        "separableWithRules_implies_separable4",
+        "ctxKernel4_zeroRel_iff",
+        "collapsed4_iff_all_ctxKernel4_zero",
+        "collapsed4_equivalence",
+        "collapsed4_of_no_insts",
+        "no_insts_no_separation4",
+        "applyDelta4_pair",
+        "collapsed4_fresh_datum_imp",
+        "getD_append_left4",
+        "collapsed4_fresh_form_iff",
+        "separable4_perm_invariant"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "content_sha256": "71b6b8059a7daa5ffd00b08067d845ca67cf80cc44b902a072d4a7910c412a70",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "192c2d2cbac79aab2530b4ebe09090af8b923b0a65d5344d03cef677d3407907",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "326ae34990962839e920666348369c88a15e9f7aadd9e22a555639379edf7145",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_06_wdp_ch01_minimal_separation_regime4.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "0313bc57a09edcd901c3370f1be6a2ed43de691aefd461f30151ffbd21b9f621",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py",
+      "role": "legacy_audit_script_archived"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "reduction",
+  "code": "WDP-CH01-MINIMAL-SEPARATION-REGIME4",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "M2_indexed_context_family"
+  ],
+  "id": "DER-06",
+  "incoming_edge_ids": [
+    "EDGE::DER-02::derives::DER-06",
+    "EDGE::DER-05::derives::DER-06",
+    "EDGE::OWE-01::supplies_terms::DER-06",
+    "EDGE::OWE-04::supplies_terms::DER-06"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [
+    "EDGE::DER-06::derives::DER-07",
+    "EDGE::DER-06::derives::DER-08",
+    "EDGE::DER-06::derives::DER-104",
+    "EDGE::DER-06::derives::DER-105",
+    "EDGE::DER-06::derives::DER-124",
+    "EDGE::DER-06::derives::DER-17",
+    "EDGE::DER-06::derives::DER-18",
+    "EDGE::DER-06::derives::DER-23",
+    "EDGE::DER-06::derives::DER-24",
+    "EDGE::DER-06::derives::DER-26",
+    "EDGE::DER-06::derives::DER-33",
+    "EDGE::DER-06::derives::DER-34",
+    "EDGE::DER-06::derives::DER-37",
+    "EDGE::DER-06::derives::DER-40",
+    "EDGE::DER-06::derives::DER-46",
+    "EDGE::DER-06::derives::DER-93",
+    "EDGE::DER-06::derives::TFQ-0537",
+    "EDGE::DER-06::extends_to::DER-106",
+    "EDGE::DER-06::extends_to::DER-140",
+    "EDGE::DER-06::extends_to::DER-31959",
+    "EDGE::DER-06::motivates_bridge::OWE-07",
+    "EDGE::DER-06::motivates_bridge::OWE-13",
+    "EDGE::DER-06::motivates_bridge::OWE-3009",
+    "EDGE::DER-06::motivates_bridge::OWE-3191",
+    "EDGE::DER-06::motivates_bridge::OWE-3579",
+    "EDGE::DER-06::motivates_bridge::OWE-3946",
+    "EDGE::DER-06::motivates_bridge::OWE-3948",
+    "EDGE::DER-06::motivates_bridge::OWE-3951",
+    "EDGE::DER-06::motivates_bridge::OWE-3957",
+    "EDGE::DER-06::motivates_bridge::OWE-3970",
+    "EDGE::DER-06::motivates_bridge::OWE-4321",
+    "EDGE::DER-06::motivates_bridge::OWE-4322",
+    "EDGE::DER-06::motivates_bridge::OWE-4334"
+  ],
+  "research_map_refs": [
+    "N12",
+    "N17",
+    "N24"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Separability in the 6-tuple WDP regime is independent of rule lists and mention tags, reducing faithfully to the 4-tuple Regime4 = (items, forms, insts, eval); collapsed4 coincides with the joint ZeroEquivalence.Kernel over all instantiated forms; Delta-extensions preserve prior separability and are invariant under item/form bijections.",
+  "statement_sha256": "0da1049e8e00026a805f8cc96e704b68fb94b6245ad711ef68ddb3a58aa41a13",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "four-field-separation-and-joint-kernel",
+      "role": "primary",
+      "statement_sha256": "0da1049e8e00026a805f8cc96e704b68fb94b6245ad711ef68ddb3a58aa41a13",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "four-field-separation-and-joint-kernel",
+      "role": "secondary",
+      "statement_sha256": "0da1049e8e00026a805f8cc96e704b68fb94b6245ad711ef68ddb3a58aa41a13",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Four fields suffice for the separation relation in the declared regime. Joint evaluation kernels give the collapse test, and bijections preserve it.",
+    "reviewed_statement_sha256": "0da1049e8e00026a805f8cc96e704b68fb94b6245ad711ef68ddb3a58aa41a13",
+    "slug": "four-field-separation-and-joint-kernel",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Pruned 4-Tuple Regime4, Mention Irrelevance, Permutation Invariance, and Kernel Bridge"
+}

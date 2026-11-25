@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3849",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3849",
+  "incoming_edge_ids": [
+    "EDGE::DER-195::motivates_bridge::OWE-3849",
+    "EDGE::OWE-3000::supplies_terms::OWE-3849"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): For a real element x of Q(zeta_n), its sign under each of the phi(n)/2 real embeddings 2cos(2 pi k/n) is decided exactly. The method is Sturm isolation on the irreducible Psi_n = minpoly(2cos(2 pi/n)), built from Dickson polynomials, plus interval bisection. Witness: in Q(zeta_5), with t = 2cos(2pi/5), 2t-1 is positive under one embedding and negative under the other, and sqrt5 = 2t+1 has signs (+,-). Psi_n has degree phi(n)/2 (tested for n <= 60; table to n = 120). Q(zeta_120) has 16 real embeddings. Listed in the legacy claim map tfqm_pfprust_2026-11-11/mub_numbertheory-0.map.json as mub_numbertheory-0/cyclotomic-real-embedding-signs; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "4b4b5789c9907485fe50c500a112637f8999b0e7d31b07371b098e78c8d41ed0",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "cyclotomic-real-embedding-sign-by-sturm-isolation",
+      "role": "primary",
+      "statement_sha256": "4b4b5789c9907485fe50c500a112637f8999b0e7d31b07371b098e78c8d41ed0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "65",
+      "key": "numerical-analysis",
+      "label": "Numerical analysis",
+      "review_slug": "cyclotomic-real-embedding-sign-by-sturm-isolation",
+      "role": "secondary",
+      "statement_sha256": "4b4b5789c9907485fe50c500a112637f8999b0e7d31b07371b098e78c8d41ed0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The real embeddings are identified through isolated cosine roots. A sign decision can vary across embeddings of the same cyclotomic element.",
+    "reviewed_statement_sha256": "4b4b5789c9907485fe50c500a112637f8999b0e7d31b07371b098e78c8d41ed0",
+    "slug": "cyclotomic-real-embedding-sign-by-sturm-isolation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For a real element x of Q(zeta_n), its sign under each of the phi(n)/2 real embeddings 2cos(2 pi k/n) is …"
+}

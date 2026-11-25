@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "732f3d57da5af5b7ed954c515196a9760767459322944718261adf10b3dbb1b7",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/notes/wdp_exchange_sign_character.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4046",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4046",
+  "incoming_edge_ids": [
+    "EDGE::DER-32046::extends_to::OWE-4046",
+    "EDGE::DER-330::motivates_bridge::OWE-4046",
+    "EDGE::OWE-3000::supplies_terms::OWE-4046"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-32046 (two_coordinates_do_not_determine_third). Recovered claim (low value): Legacy 19L57G1 source: two coordinates of a triple presentation do not determine the third (two_coordinates_do_not_determine_third); left out Read in dag/derivations/06_wdp/notes/wdp_exchange_sign_character.md (sha256 571f0a02330a), correspondence table. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "3d59f8f359e29ac038057f0a4243349788c51cdbe8cdd69523b6541be319df99",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "third-coordinate-nondetermination-in-a-triple-presentation",
+      "role": "primary",
+      "statement_sha256": "3d59f8f359e29ac038057f0a4243349788c51cdbe8cdd69523b6541be319df99",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "third-coordinate-nondetermination-in-a-triple-presentation",
+      "role": "secondary",
+      "statement_sha256": "3d59f8f359e29ac038057f0a4243349788c51cdbe8cdd69523b6541be319df99",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The recovered target names nondetermination by the first two coordinates. The checked explicit triples also agree on the squared readings.",
+    "reviewed_statement_sha256": "3d59f8f359e29ac038057f0a4243349788c51cdbe8cdd69523b6541be319df99",
+    "slug": "third-coordinate-nondetermination-in-a-triple-presentation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Legacy 19L57G1 source: two coordinates of a triple presentation do not determine the third …"
+}

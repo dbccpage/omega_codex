@@ -1,0 +1,81 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GuardedReadouts.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GuardedReadouts",
+      "receipt_path": "dag/derivations/integration/next_50_easy/evidence/source_layout/GuardedReadouts.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "1144a7dc886bdeb4dc8ef57ca66ca9ab62579940067bff764f9222545dc9cafa",
+      "theorems": [
+        "constant_pass_detector_is_total",
+        "constant_pass_detector_not_adequate",
+        "eight_clause_fidelity_does_not_certify_constant_detector",
+        "finite_bool_fidelity_adequacy_separation"
+      ]
+    },
+    {
+      "content_sha256": "fa3683a9ab2dc09108495c27b95c2676787e9beabdac596f6f4b0ab95d3f7dd0",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_50_easy/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "QUEUE-PROOF-3333",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16430",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16430"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16430::extends_to::OWE-3282",
+    "EDGE::DER-16430::extends_to::OWE-3333"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On the Boolean example, constant-pass is total and fails adequacy even when all eight fidelity clauses hold.",
+  "statement_sha256": "30f7cc4cb3af74769d9c8fc64f5a72195e440077a874d614ee95a9f0dc70488f",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "constant-pass-totality-fidelity-adequacy-gap",
+      "role": "primary",
+      "statement_sha256": "30f7cc4cb3af74769d9c8fc64f5a72195e440077a874d614ee95a9f0dc70488f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "constant-pass-totality-fidelity-adequacy-gap",
+      "role": "secondary",
+      "statement_sha256": "30f7cc4cb3af74769d9c8fc64f5a72195e440077a874d614ee95a9f0dc70488f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The Boolean model gives a total constant-pass detector satisfying the stated fidelity fields and failing adequacy.",
+    "reviewed_statement_sha256": "30f7cc4cb3af74769d9c8fc64f5a72195e440077a874d614ee95a9f0dc70488f",
+    "slug": "constant-pass-totality-fidelity-adequacy-gap",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Eight fidelity clauses coexist with inadequate constant detection"
+}

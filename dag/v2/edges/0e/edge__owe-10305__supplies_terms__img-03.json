@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-10305::supplies_terms::IMG-03",
+  "edge_terms_docs": [],
+  "from_id": "OWE-10305",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Supplies weight_as_probability_terms for the declared isotropic, normalized interpretation.",
+  "note_sha256": "76c9241511a589dde7961852da92301708d80d40f6a598e3568c0a9253f1ae0f",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "weight_as_probability_terms"
+  ],
+  "to_id": "IMG-03"
+}

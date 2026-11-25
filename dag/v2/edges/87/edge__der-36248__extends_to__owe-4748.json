@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-36248::extends_to::OWE-4748",
+  "edge_terms_docs": [],
+  "from_id": "DER-36248",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Independent reduction. left_action_pairing, left_null_refutes, row_add_inverse, row_add_commutes_with_apply.",
+  "note_sha256": "393949d1f676db17f19faee95ab6fbcd9b527d8359211a7bcad8129d325cfe60",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-4748"
+}

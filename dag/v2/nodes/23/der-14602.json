@@ -1,0 +1,129 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/QuadraticPathHolonomy.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.QuadraticPathHolonomy",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_quadratic_path_holonomy_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "fc0d2ce2eff159ba42a8601f4b24a3abcefa46e60abee6f4e3285c605c27a1a1",
+      "theorems": [
+        "walkPhase_nil",
+        "walkPhase_append",
+        "walkPhase_exact_indep",
+        "relative_phase_eq_loop_tally",
+        "loop_phase_cohomologous_eq",
+        "quadDiamond_compCount",
+        "quadDiamond_h1_coord",
+        "quadDiamond_h1_nonzero",
+        "quadDiamond_exact_iff_a_zero",
+        "tally_eq_rec_left",
+        "midBranchWalk_tally",
+        "quadMiddleGraph_sum_eq_quadratic_middle_sum_general"
+      ]
+    },
+    {
+      "bound_sha256": "05d05a166c41e809484b50b2b52c284e494dd0fff770570fa7612e01f96be8a3",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_quantum_stage6.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_quantum_stage6"
+    },
+    {
+      "bound_sha256": "e9b4cf2854d97ca22655f166197f12c2e9d51fdfd8e9496eb27d913c02b875e8",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_quantum_stage6_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_quantum_stage6_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_quantum_stage6_mutations"
+    },
+    {
+      "content_sha256": "749c1ede311af7ebabf5b99c9679540b66b56275aa21d6f560fb371c8c9611f5",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/quantum_stage6.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "628158985ed90f017f74a08782fc41c90649c5c24483a3fed0683ee9e6a9ebc0",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_14600_quantum_stage6.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "QUANTUM-STAGE6-QUADRATIC-PATH-HOLONOMY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "path_amplitude_carrier"
+  ],
+  "id": "DER-14602",
+  "incoming_edge_ids": [
+    "EDGE::DER-11500::extends_to::DER-14602",
+    "EDGE::DER-14500::derives::DER-14602",
+    "EDGE::DER-347::derives::DER-14602",
+    "EDGE::OWE-01::supplies_terms::DER-14602",
+    "EDGE::OWE-118::supplies_terms::DER-14602"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "legacy_source_record": {
+    "rust_correspondence": "Builds quadDiamondGraph(a), quadMiddleGraph(m, a, x0, x2), and time-sliced Z/n lattice step graphs (n = 3, 4, 5, T = 2, 3), verifying Stage 5 H^1 cycle ranks, chord holonomy classes, and cyclotomic middle sums (Z/2, Eisenstein Z[omega], Z[i] period-4 endpoint-dependent magnitude vs a = 2 and a = 0, and Z[zeta_5])."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-14602::motivates_bridge::IMG-03"
+  ],
+  "research_map_refs": [
+    "N27",
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/QuadraticPathHolonomy.lean (formal distinction and algebraic bridge; imports WitnessedDifference.QuadraticPathSum and WitnessedDifference.GraphTallyCohomology; dependencies within propext and Quot.sound; stakes no generic sign-problem claim and no numerical turn-scale constant): defines walkPhase C z turnLen G gamma := iph C z turnLen (Walk.tally gamma) over any PhaseCarrier A, establishing multiplicative concatenation transport (walkPhase_nil, walkPhase_append), endpoint-only phase dependence whenever classOf G G.w = zeroClass G (walkPhase_exact_indep), relative interference phase between coterminal walks via closed-loop tally gamma1 * gamma2^{-1} (relative_phase_eq_loop_tally), and closed-loop phase invariance across cohomologous 1-cochains (loop_phase_cohomologous_eq). Instantiates quadDiamondGraph a (4 places, 4 links, compCount = 1, cycle rank k = 1) with chord coordinate 2 * a (quadDiamond_compCount, quadDiamond_h1_coord, quadDiamond_h1_nonzero, quadDiamond_exact_iff_a_zero) and identifies the m-branch walk-phase sum on quadMiddleGraph m a x0 x2 with QuadraticPathSum.quadratic_middle_sum_general (midBranchWalk_tally, quadMiddleGraph_sum_eq_quadratic_middle_sum_general). Integer-only Rust replay computes Stage 5 H^1(G; Z) cycle ranks across quadDiamondGraph, quadMiddleGraph, and T-step lattice graphs over Z/n (n = 3, 4, 5, T = 2, 3: b1 = 10, 16, 21, 33, 36, 56) alongside cyclotomic middle sums.",
+  "statement_sha256": "6eb0fc717621e5fb3a077664ed19dd001e1241754eeec9cc39cb3cda73200cb1",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "walk-phase-transport-and-cohomology-class",
+      "role": "primary",
+      "statement_sha256": "6eb0fc717621e5fb3a077664ed19dd001e1241754eeec9cc39cb3cda73200cb1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "walk-phase-transport-and-cohomology-class",
+      "role": "secondary",
+      "statement_sha256": "6eb0fc717621e5fb3a077664ed19dd001e1241754eeec9cc39cb3cda73200cb1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "walk-phase-transport-and-cohomology-class",
+      "role": "secondary",
+      "statement_sha256": "6eb0fc717621e5fb3a077664ed19dd001e1241754eeec9cc39cb3cda73200cb1",
+      "system": "PhySH"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Walk phases compose multiplicatively. A closed-loop tally gives the relative phase of coterminal walks and is invariant under a cohomologous change. A named graph supplies the finite quadratic path comparison.",
+    "reviewed_statement_sha256": "6eb0fc717621e5fb3a077664ed19dd001e1241754eeec9cc39cb3cda73200cb1",
+    "slug": "walk-phase-transport-and-cohomology-class",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Multiplicative walk-phase transport, degree-1 H1Class interference holonomy on step graphs, and time-sliced quadratic middle-sum identification"
+}

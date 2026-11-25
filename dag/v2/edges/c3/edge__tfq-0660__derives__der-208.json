@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0660::derives::DER-208",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0660",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports ComponentReports and uses qabs as the absolute value and Collision and FiberConstant for the unsigned-report collision, the signed-report decoding and the chord-drop exactness collision.",
+  "note_sha256": "cf18946d47638d6346a8d2cca847a8bae3f68dce2402ab80bd25b2ac10eb3fce",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-208"
+}

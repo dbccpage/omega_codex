@@ -1,0 +1,104 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/CycleRepairOverlap.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.CycleRepairOverlap",
+      "receipt_path": "dag/derivations/06_wdp/cycle_repair_overlap/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "b0beb83a88717cb12e966ff0ac3a291e49f1066ab6f7b326a4e30f30c32d4b01",
+      "theorems": [
+        "WitnessedDifference.CycleRepairOverlap.minimum_fixes_relative_potential",
+        "WitnessedDifference.CycleRepairOverlap.assemble_recovers_vertex",
+        "WitnessedDifference.CycleRepairOverlap.assemble_attains",
+        "WitnessedDifference.CycleRepairOverlap.joint_minimum_iff_overlap_agrees",
+        "WitnessedDifference.CycleRepairOverlap.overlap_check_exact",
+        "WitnessedDifference.CycleRepairOverlap.disagreement_forces_positive_gap"
+      ]
+    },
+    {
+      "bound_sha256": "b326d8f94d823d32d890c1e689c64a4e36932d5ac352995178b0b113ad71cdb3",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_cycle_repair_overlap.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_cycle_repair_overlap"
+    },
+    {
+      "content_sha256": "640dfa9638ed24d3760c9b6bbb369833f70bfe97cda57f4672e6303e6375eaa6",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/cycle_repair_overlap/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "CHECKED-CYCLE-REPAIR-OVERLAP-COMPATIBILITY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S5_additive_cost_target"
+  ],
+  "id": "DER-9138",
+  "incoming_edge_ids": [
+    "EDGE::DER-114::derives::DER-9138",
+    "EDGE::DER-9137::derives::DER-9138",
+    "EDGE::OWE-01::supplies_terms::DER-9138",
+    "EDGE::OWE-03::supplies_terms::DER-9138"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9138::derives::DER-9152",
+    "EDGE::DER-9138::motivates_bridge::IMG-03"
+  ],
+  "research_map_refs": [
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For supplied finite cycle charts with one common root, strict lightest edge prices determine the local minimizing vertex values relative to that root. A common integer potential attains every separate minimum exactly when the values agree on all identified vertices. The Boolean overlap test decides agreement and table lookup constructs a joint attainer. The construction on agreement also works when prices tie. With strict prices, disagreement forces the joint weighted absolute residual cost above the sum of the separate minima by at least one. Chart and price selection remain supplied (OWE-09); phase and the inner-product bridge remain open.",
+  "statement_sha256": "e6913258c12495019cc3c0c5a6c983bb056abd4d5dddb1f46df5f29db4a55784",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "joint-cycle-repair-attainment-iff-strict-lightest-chart-values-agree",
+      "role": "primary",
+      "statement_sha256": "e6913258c12495019cc3c0c5a6c983bb056abd4d5dddb1f46df5f29db4a55784",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "joint-cycle-repair-attainment-iff-strict-lightest-chart-values-agree",
+      "role": "secondary",
+      "statement_sha256": "e6913258c12495019cc3c0c5a6c983bb056abd4d5dddb1f46df5f29db4a55784",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "joint-cycle-repair-attainment-iff-strict-lightest-chart-values-agree",
+      "role": "secondary",
+      "statement_sha256": "e6913258c12495019cc3c0c5a6c983bb056abd4d5dddb1f46df5f29db4a55784",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Strict lightest edges fix local optimal values relative to the root. Agreement glues a common minimum, and the construction on agreement also permits ties.",
+    "reviewed_statement_sha256": "e6913258c12495019cc3c0c5a6c983bb056abd4d5dddb1f46df5f29db4a55784",
+    "slug": "joint-cycle-repair-attainment-iff-strict-lightest-chart-values-agree",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Exact overlap test for joint attainment of weighted cycle repair minima"
+}

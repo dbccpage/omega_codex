@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-600::derives::DER-16220",
+  "edge_terms_docs": [],
+  "from_id": "DER-600",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports OmegaCodex.Presentation for the checked construction.",
+  "note_sha256": "a8804ca11f646546d3c80fc3bb0a8cc403a9d68f1de1c2ec8ab96f17d579d35f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-16220"
+}

@@ -1,0 +1,76 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext"
+      ],
+      "file": "lean4/Reasoning/QueueTerms.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.QueueTerms",
+      "receipt_path": "dag/derivations/integration/ready_intake_100/evidence/QueueTerms.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "97e71f52aac5d2a02626cb1d3ea8bf0b55b67936fff563afb08a17e1abc4a825",
+      "theorems": [
+        "compare_on_two"
+      ]
+    },
+    {
+      "content_sha256": "d61feec24fe270823104ac513775141c2f4ccd4dcfd08a87e563d07b5261d6d5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "QUEUE-TERMS-3223",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16379",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16379"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16379::extends_to::OWE-3223"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Given two covering points a,b and a proof a≠b, split the supplied alternatives x=a or x=b, then y=a or y=b. Equal cases give equality by substitution and the two mixed cases give inequality by the supplied proof or its symmetry. This constructs the proposition x=y ∨ x≠y from the cover, without installing decidable equality as data.",
+  "statement_sha256": "489f2456a425713e7181854b1b2afd2f1db09bcc165fd08f390e7e72643cba1a",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "03F",
+      "key": "proof-theory",
+      "label": "Proof theory and constructive mathematics",
+      "review_slug": "propositional-equality-comparison-on-a-two-point-cover",
+      "role": "primary",
+      "statement_sha256": "489f2456a425713e7181854b1b2afd2f1db09bcc165fd08f390e7e72643cba1a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "propositional-equality-comparison-on-a-two-point-cover",
+      "role": "secondary",
+      "statement_sha256": "489f2456a425713e7181854b1b2afd2f1db09bcc165fd08f390e7e72643cba1a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The explicit two-point cover and distinctness give equality or inequality for every pair.",
+    "reviewed_statement_sha256": "489f2456a425713e7181854b1b2afd2f1db09bcc165fd08f390e7e72643cba1a",
+    "slug": "propositional-equality-comparison-on-a-two-point-cover",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Constructive point comparison"
+}

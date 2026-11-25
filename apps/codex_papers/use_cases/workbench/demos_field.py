@@ -8,11 +8,11 @@ from __future__ import annotations
 from fractions import Fraction
 from typing import Any, Iterable, Optional
 
-from omega_engine_operations.domain.rop.result import Refusal, Result
+from apps.codex_papers.domain.rop.result import Refusal, Result
 
-from omega_engine_research_papers.domain.workbench.models import DemoCase, DemoReport
-from omega_engine_research_papers.domain.workbench.ports import SourceLoaderPort
-from omega_engine_research_papers.use_cases.workbench.demo_support import (
+from apps.codex_papers.domain.workbench.models import DemoCase, DemoReport
+from apps.codex_papers.domain.workbench.ports import SourceLoaderPort
+from apps.codex_papers.use_cases.workbench.demo_support import (
     _dataclass_outcome,
     _run_loaded,
 )

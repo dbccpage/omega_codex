@@ -1,0 +1,89 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/FiniteControls.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.FiniteControls",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_fixtures/FiniteControls.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "c4a764e7fa7d13210a8caa996f2f62ada146b6caa7f2bba3791771e995d26167",
+      "theorems": [
+        "trace_norm_branches"
+      ]
+    },
+    {
+      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ad72fa69cdde17e4a33a35231e3f9184397f4c0cff30e7dceaf5211c2deca5e3",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_13.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "94358a912e2b220c7930654049f8047b659ea3b097dc7f75a91a6e72f08c8c98",
+      "kind": "local_disk",
+      "path": "code/rust/src/quantum_physics/src/tower_walk_validator.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "INTAKE-RESULT-4709",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24709",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24709"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24709::extends_to::OWE-4709"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For integer numerators of a rational Hermitian 2×2 matrix, clearing the common positive denominator reduces the half trace norm to √D/2 for D ≥ t² and |t|/2 otherwise. The Lean calculation sums the signed surd coefficients of the eigenvalue numerators.",
+  "statement_sha256": "68a825b38d80047c98ad3ad0b388da8d2aa73f6e2db93e29d65e5d79c857ff2d",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "two-by-two-hermitian-half-trace-norm-by-surd-branch",
+      "role": "primary",
+      "statement_sha256": "68a825b38d80047c98ad3ad0b388da8d2aa73f6e2db93e29d65e5d79c857ff2d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "two-by-two-hermitian-half-trace-norm-by-surd-branch",
+      "role": "secondary",
+      "statement_sha256": "68a825b38d80047c98ad3ad0b388da8d2aa73f6e2db93e29d65e5d79c857ff2d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "After clearing a common positive denominator, the discriminant comparison selects the surd or absolute trace formula. Lean computes the signed eigenvalue numerator coefficients.",
+    "reviewed_statement_sha256": "68a825b38d80047c98ad3ad0b388da8d2aa73f6e2db93e29d65e5d79c857ff2d",
+    "slug": "two-by-two-hermitian-half-trace-norm-by-surd-branch",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "2x2 Hermitian half trace norm over Q(i): sqrt(D)/2 when D>=t^2 else |t|/2 (t trace, D discriminant)."
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-401::extends_to::DER-14200",
+  "edge_terms_docs": [],
+  "from_id": "DER-401",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Internalizes DER-401's AtMostOne and Two characterization into the reflected Tarski universe U F and El : U F -> Type.",
+  "note_sha256": "718ed2929bad43df9b110852bd098ad7841e22c18070e7d665deef11eb0b9088",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14200"
+}

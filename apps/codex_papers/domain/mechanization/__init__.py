@@ -1,6 +1,6 @@
 """Lean mechanization values. Inward: stdlib and this domain only, plus Result."""
 
-from omega_engine_research_papers.domain.mechanization.target_resolution_models import (
+from apps.codex_papers.domain.mechanization.target_resolution_models import (
     EXTERNAL_ROOTS,
     BaselineComparison,
     CollisionReport,

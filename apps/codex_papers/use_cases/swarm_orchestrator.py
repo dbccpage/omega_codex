@@ -22,7 +22,7 @@ import json
 from pathlib import Path
 from typing import ClassVar, List, Optional, Sequence
 
-from omega_engine_operations.domain.rop.result import Err
+from apps.codex_papers.domain.rop.result import Err
 from omega_engine_woland.domain.specialization import SwarmSpecializationV1
 from omega_engine_woland.use_cases.base_swarm.specializations import OmegaEnginePaperReviewSwarm
 from omega_engine_woland.use_cases.base_swarm.woland_swarm import (

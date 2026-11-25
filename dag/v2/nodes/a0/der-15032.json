@@ -1,0 +1,151 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/LorentzSprinklingObstruction.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.LorentzSprinklingObstruction",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "c1bb13e47f80a94d29681bc703c0d54fefb8ab093cf888c54d44343bbd1ef75a",
+      "theorems": [
+        "gridSites_length",
+        "siteComparable_symm",
+        "allTuples_length",
+        "range_filter_le_length",
+        "range_filter_ge_length",
+        "range_filter_eq_length",
+        "siteDeg_grid_formula",
+        "sum_range_succ",
+        "sum_range_rev",
+        "sum_range_id",
+        "sum_range_sq",
+        "sum_range_centered_int_sq",
+        "grid_K1_closed",
+        "siteDeg_centered_Q",
+        "grid_centered_dev_sq_Q",
+        "grid_K2_closed_Q",
+        "sum_filter_over_sites",
+        "sum_tuple_filter_deg",
+        "sum_allTuples_relCount",
+        "sum_tuple_filter_deg_sq",
+        "sum_allTuples_degSum",
+        "sum_allTuples_degSum_sq",
+        "sum_allTuples_degSum_mul_relCount",
+        "sum_allTuples_relCount_sq",
+        "meanR_eq_pGrid",
+        "grid_moments_concrete_witnesses",
+        "pGrid_square_bias_bound",
+        "meanSqR_eq_pGrid_sq_add_varGrid",
+        "varGrid_uniform_bounds",
+        "varGrid_sharp_at_N2",
+        "tailFrac_chebyshev_bound",
+        "boostEvent_inj",
+        "boost_preserves_eventWeakComparable",
+        "boost_pushforward_preserves_tuple_hatR",
+        "boosted_grid_resampling_and_collapse"
+      ]
+    },
+    {
+      "bound_sha256": "b83a7cb76d237d227b97a860c1a10991c33513f39fa7d3eaa484eb680216a8e9",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_lorentz_sprinkling_obstruction.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_lorentz_sprinkling_obstruction"
+    },
+    {
+      "bound_sha256": "821e3a85c14682ac4766db1efcad4f740179677e25de77de0c1848c429204824",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_lorentz_sprinkling_obstruction_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_lorentz_sprinkling_obstruction_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_lorentz_sprinkling_obstruction_mutations"
+    },
+    {
+      "content_sha256": "5e845181084d74060242971a4240274aa92c375c1edb5527aa010f062e23044e",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/lorentz_sprinkling_obstruction.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "8e9e6e3a59d5275a5f5192cbded7d20ab851bfaffc050786925ca48f39df2450",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_15032_uniform_grid_sprinkling.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "HYPOTHESIS-H-T2-UNIFORM-GRID-SPRINKLING",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-15032",
+  "incoming_edge_ids": [
+    "EDGE::DER-12610::derives::DER-15032",
+    "EDGE::DER-12612::derives::DER-15032",
+    "EDGE::OWE-01::supplies_terms::DER-15032"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "rust_correspondence": "Exhaustively enumerates all 64 tuples on (2,2,3) and 1,296 tuples on (2,3,4) confirming p, gamma, V, and Chebyshev tail fractions, enforces MAX_GRID_SAMPLE_N = 32 and MAX_GRID_PAIR_WORK = 5_000_000 (refusing A = 1, B = 1, N = 1_000_000 before exponentiation), checks boosted-grid B = 1 collapse, and tests identical-site tie, strict-both tie, and dropped-covariance mutations."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-15032::derives::DER-15033"
+  ],
+  "research_map_refs": [
+    "N22",
+    "N24",
+    "N25",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/LorentzSprinklingObstruction.lean (Wave 1 Test 2, claim_version v1; imports WitnessedDifference.CausalOrder and WitnessedDifference.MyrheimMeyer; declared equal tuple weight term (A * B)^(-N) on (Fin A x Fin B)^N with identical-site ties counted as 0; dependencies within propext and Quot.sound): defines finite-tuple meanR, meanSqR, and tailFrac and certifies for all A, B, N >= 2 exact mean p_{A,B} = ((A + 1)(B + 1) - 4) / (2 A B) (meanR_eq_pGrid; p_{2,2} = 5/8, square bias |p_{M,M} - 1/2| <= 1/M: pGrid_square_bias_bound), exact overlap covariance gamma_{A,B} = (A^2 - 1)(B^2 - 1) / (36 A^2 B^2), exact second moment decomposition meanSqR = p^2 + V_{A,B,N} with V_{A,B,N} = (2 p(1 - p) + 4(N - 2) gamma) / (N(N - 1)) (meanSqR_eq_pGrid_sq_add_varGrid; witnesses (2,2,3) -> 5/8, 1/64, 17/192 and (2,3,4) -> 2/3, 1/54, 4/81: grid_moments_concrete_witnesses), uniform variance bounds V_{A,B,N} <= (2 N + 5)/(18 N(N - 1)) <= 1/(2 N) sharp at N = 2 (varGrid_uniform_bounds, varGrid_sharp_at_N2), and finite Chebyshev tail tailFrac <= min(1, V_{A,B,N} / eps^2) (tailFrac_chebyshev_bound); and separates exact tuple pushforward order preservation at every k > 0 (boost_pushforward_preserves_tuple_hatR) from boosted-grid resampling A = max(1, floor(k M)), B = max(1, floor(M / k)) with B = 1 collapse p_{A,1} = 1 - 1/A, r_{A,1} = 1 for k >= M (boosted_grid_resampling_and_collapse). Independently confirmed by exhaustive Rust tuple enumeration on (2,2,3) (64 tuples) and (2,3,4) (1,296 tuples) plus three killed tie/covariance mutations.",
+  "statement_sha256": "e37f135629dfa2e5f12fa092bbd6bb08d4364ecebc6a526a350714dbc8f78228",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "62",
+      "key": "statistics",
+      "label": "Statistics",
+      "review_slug": "uniform-grid-ordering-statistic-moments-and-boost-resampling-contrast",
+      "role": "primary",
+      "statement_sha256": "e37f135629dfa2e5f12fa092bbd6bb08d4364ecebc6a526a350714dbc8f78228",
+      "system": "MSC2020"
+    },
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "uniform-grid-ordering-statistic-moments-and-boost-resampling-contrast",
+      "role": "secondary",
+      "statement_sha256": "e37f135629dfa2e5f12fa092bbd6bb08d4364ecebc6a526a350714dbc8f78228",
+      "system": "MSC2020"
+    },
+    {
+      "code": "661293d0-1ffe-42d0-87fa-4c769446ecf8",
+      "key": "special-relativity",
+      "label": "Special relativity",
+      "review_slug": "uniform-grid-ordering-statistic-moments-and-boost-resampling-contrast",
+      "role": "secondary",
+      "statement_sha256": "e37f135629dfa2e5f12fa092bbd6bb08d4364ecebc6a526a350714dbc8f78228",
+      "system": "PhySH"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "On equally weighted finite tuples the mean, covariance, variance and tail bounds are exact. Boost pushforward preserves tuple order, and grid resampling has a separate collapse regime.",
+    "reviewed_statement_sha256": "e37f135629dfa2e5f12fa092bbd6bb08d4364ecebc6a526a350714dbc8f78228",
+    "slug": "uniform-grid-ordering-statistic-moments-and-boost-resampling-contrast",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Uniform A x B grid sprinkling U-statistic mean, covariance, sharp 1/(2N) variance bound, Chebyshev tail, and boosted-grid resampling collapse"
+}

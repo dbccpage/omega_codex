@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "5acc0636504e5ef0f1da3fd8708907499f79b65e9f4a30d85592b8acc489f030",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_10_contracts_types_solvers.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3531",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3531",
+  "incoming_edge_ids": [
+    "EDGE::DER-120::motivates_bridge::OWE-3531",
+    "EDGE::OWE-3000::supplies_terms::OWE-3531"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Closure-constrained Phi1 for d1 d0 = K != 0: min ||omega - d0 f||_1,w subject to ||d1 omega - K f||_1 <= ||d1 omega||_1 + tau, with coupled dual; example d0=[[1],[1]], d1=[[1,-2]] gives 3, 2, 1 at tau = 0, 1/2, 1 Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_10_contracts_types_solvers.md (sha256 5acc0636504e), row solver_lp_phi1_quotient.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "6f9e0ede2c4598c9bfd8d5b01ab0cabff38096af3aad3a59ca7c2dd1fc26bd6d",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "curvature-constrained-weighted-l1-repair-duality",
+      "role": "primary",
+      "statement_sha256": "6f9e0ede2c4598c9bfd8d5b01ab0cabff38096af3aad3a59ca7c2dd1fc26bd6d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "curvature-constrained-weighted-l1-repair-duality",
+      "role": "secondary",
+      "statement_sha256": "6f9e0ede2c4598c9bfd8d5b01ab0cabff38096af3aad3a59ca7c2dd1fc26bd6d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "curvature-constrained-weighted-l1-repair-duality",
+      "role": "secondary",
+      "statement_sha256": "6f9e0ede2c4598c9bfd8d5b01ab0cabff38096af3aad3a59ca7c2dd1fc26bd6d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The coupled certificate adds the face-defect budget to L1 minimization when the boundary composite is nonzero. The three exact values belong to the supplied two-edge fixture.",
+    "reviewed_statement_sha256": "6f9e0ede2c4598c9bfd8d5b01ab0cabff38096af3aad3a59ca7c2dd1fc26bd6d",
+    "slug": "curvature-constrained-weighted-l1-repair-duality",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Closure-constrained Phi1 for d1 d0 = K != 0: min ||omega - d0 f||_1,w subject to ||d1 omega - K f||_1 <= …"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0553::extends_to::DER-203",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0553",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "pigeonhole_resolution_limit is the pigeonhole on Fin; the Hall violator uses the same content on duplicate-free lists of rows (inj_length_le, injection form; the subset form on lists is CircuitCounting.nodup_length_le_of_subset); cited, not imported.",
+  "note_sha256": "8fc451a5ba65771179bf390e3d99d3de5cdfb49d046e9be7cafe565397c81297",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-203"
+}

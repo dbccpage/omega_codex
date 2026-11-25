@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "accd9dfe471c4c39d531c402668225fb25e0e0a192658471439f61b9c19f3ff9",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_333/beginning_record/FIRST_50_STEPS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3971",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3971",
+  "incoming_edge_ids": [
+    "EDGE::DER-333::motivates_bridge::OWE-3971",
+    "EDGE::OWE-3000::supplies_terms::OWE-3971"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): two_arises cited but withdrawn. Read in dag/derivations/01_pregenesis/der_333/beginning_record/FIRST_50_STEPS.md (sha256 accd9dfe471c), step citing two_arises. The reader could not decide whether a node carries it (withdrawn theorem). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "f423928ff08938995406799d85d978619ae38941e2c2606be009d1fa1072ba86",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03F",
+      "key": "proof-theory",
+      "label": "Proof theory and constructive mathematics",
+      "review_slug": "withdrawn-two-arises-and-supplied-involution-cycle",
+      "role": "primary",
+      "statement_sha256": "f423928ff08938995406799d85d978619ae38941e2c2606be009d1fa1072ba86",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B38",
+      "key": "type-theory",
+      "label": "Type theory",
+      "review_slug": "withdrawn-two-arises-and-supplied-involution-cycle",
+      "role": "secondary",
+      "statement_sha256": "f423928ff08938995406799d85d978619ae38941e2c2606be009d1fa1072ba86",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "withdrawn-two-arises-and-supplied-involution-cycle",
+      "role": "secondary",
+      "statement_sha256": "f423928ff08938995406799d85d978619ae38941e2c2606be009d1fa1072ba86",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The historical record withdraws the claimed derivation of twoness. The available involution law gives a two-cycle through a supplied element under freeness.",
+    "reviewed_statement_sha256": "f423928ff08938995406799d85d978619ae38941e2c2606be009d1fa1072ba86",
+    "slug": "withdrawn-two-arises-and-supplied-involution-cycle",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "two_arises cited but withdrawn."
+}

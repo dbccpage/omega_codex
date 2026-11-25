@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "ac732f6be1c944796ad1566af30fbe2187cbfa0be2a428579e06ecc644430ff8",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_08.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3470",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3470",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-3470"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-3470::motivates_bridge::IMG-04"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Exact Naimark dilation certificate: isometry V and orthogonal projections P_k with V*P_kV = E_k, all replayed (legacy operational_axiom_selection.rs) Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_08.md (sha256 ac732f6be1c9), row operational_axiom_selection.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "c83310d45af139e4e5aca37615dc97cb505d0522017021598cb81a4815be4779",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81P15",
+      "key": "quantum-measurement",
+      "label": "Quantum measurement theory, state operations, state preparations",
+      "review_slug": "finite-naimark-dilation-certificate",
+      "role": "primary",
+      "statement_sha256": "c83310d45af139e4e5aca37615dc97cb505d0522017021598cb81a4815be4779",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P47",
+      "key": "quantum-channels",
+      "label": "Quantum channels, fidelity",
+      "review_slug": "finite-naimark-dilation-certificate",
+      "role": "secondary",
+      "statement_sha256": "c83310d45af139e4e5aca37615dc97cb505d0522017021598cb81a4815be4779",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "finite-naimark-dilation-certificate",
+      "role": "secondary",
+      "statement_sha256": "c83310d45af139e4e5aca37615dc97cb505d0522017021598cb81a4815be4779",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The reviewed certificate verifies the isometry, projection orthogonality and compressed effects for supplied data.",
+    "reviewed_statement_sha256": "c83310d45af139e4e5aca37615dc97cb505d0522017021598cb81a4815be4779",
+    "slug": "finite-naimark-dilation-certificate",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Exact Naimark dilation certificate: isometry V and orthogonal projections P_k with V*P_kV = E_k, all …"
+}

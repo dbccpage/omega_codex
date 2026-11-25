@@ -1,0 +1,80 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/TreeSubstitutionLaws.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.TreeSubstitutionLaws",
+      "receipt_path": "dag/derivations/integration/parallel_50_after_3391/TreeSubstitutionLaws.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "0e04cac43299997cfcde66eec2512891808bfee445d26b86ab0f56af185d4976",
+      "theorems": [
+        "rees_refl",
+        "rees_symm",
+        "rees_trans",
+        "rees_substitution_congr"
+      ]
+    },
+    {
+      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "QUEUE-PROOF-3402",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16480",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16480"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16480::extends_to::OWE-3402"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The ideal Rees relation is reflexive, symmetric and transitive. Substitution of related outer and inner operations produces related composites.",
+  "statement_sha256": "dffc55c6c7d696146883c97b1889c9bfc75320586131210914b59aae0fdf71c2",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18M60",
+      "key": "operads",
+      "label": "Operads (general)",
+      "review_slug": "rees-relation-substitution-congruence",
+      "role": "primary",
+      "statement_sha256": "dffc55c6c7d696146883c97b1889c9bfc75320586131210914b59aae0fdf71c2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08",
+      "key": "universal-algebra",
+      "label": "General algebraic systems",
+      "review_slug": "rees-relation-substitution-congruence",
+      "role": "secondary",
+      "statement_sha256": "dffc55c6c7d696146883c97b1889c9bfc75320586131210914b59aae0fdf71c2",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The Rees relation is an equivalence compatible with the specified substitution.",
+    "reviewed_statement_sha256": "dffc55c6c7d696146883c97b1889c9bfc75320586131210914b59aae0fdf71c2",
+    "slug": "rees-relation-substitution-congruence",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The Rees relation respects substitution"
+}

@@ -1,0 +1,161 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/BlackHoles/HappyThreeReadings.lean",
+      "kind": "lean_decl",
+      "module": "BlackHoles.HappyThreeReadings",
+      "receipt_path": "dag/derivations/12_black_holes/evidence/lean_receipts/happy_three_readings_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "40985534f0be7be5c6ae175dbf10db2f91ddd3ea60ea68d866b45400a336f408",
+      "theorems": [
+        "allIntervalsChunk_s_lt_20",
+        "mem_of_contains_true",
+        "foldl_dedup_nodup_len",
+        "orb10_elt_inj",
+        "list_nodup_map_on",
+        "d5RawLen_ne_mod4",
+        "d5RawLen_eq_mod4_ok",
+        "d5RawLen_all_5_or_10",
+        "d5SizesChunk_of_raw",
+        "d5_c0_ok",
+        "d5_c1_ok",
+        "d5_c2_ok",
+        "d5_c3_ok",
+        "d5_c4_ok",
+        "baseline_part2_ok",
+        "d5GroupGenMap_ok",
+        "d5GroupStabRotMap_eq",
+        "d5GroupStabReflMap_eq",
+        "d5GroupStabNat_bounds",
+        "d5GroupStabRotNat_ok",
+        "d5GroupStabReflNat_ok",
+        "list_all_comp_fun",
+        "d5GroupStabRot_ok",
+        "d5GroupStabRefl_ok",
+        "baseline_part3_ok",
+        "happy_d5_orbits_and_covariance_reps",
+        "happy_witness_identities_ties_and_mechanisms",
+        "allBoolVecs_length",
+        "dotB_false5",
+        "star6_d0_section",
+        "star6_no_witness",
+        "checkCohomologyWitness_shapes_sound",
+        "malformed_cohomology_dim_rejected",
+        "cohomology_gate_star6_trivial_vs_c3_witness",
+        "bad_reflection_off_by_one_breaks_deficit",
+        "q_lit_lt",
+        "tfqm_renyi_defect_formula",
+        "q_sub_pos",
+        "q_pos_of_gt_one",
+        "tfqm_renyi_defect_pos_of_gt_one",
+        "tfqm_exact_renyi_defects_one_fourth_one_third_three_eighths",
+        "tfqm_code_orthogonal_codimensions",
+        "happy_disconnected_mutual_information_witnesses",
+        "gate0_regge_to_cut_scope_separation"
+      ]
+    },
+    {
+      "bound_sha256": "cf305d6603eb81036931b3c6fc2ec26a0a72aa9fbb13901886b26d49af09e218",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_happy_three_readings.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_happy_three_readings"
+    },
+    {
+      "bound_sha256": "97519b7faf8bc1f37219b09b459fc3ef650a3737d99cd3e73a8a45f8071866de",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_happy_three_readings_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_happy_three_readings_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_happy_three_readings_mutations"
+    },
+    {
+      "content_sha256": "f8e0b17740e44326c4d91be888d330158ba32e59a1c743f2f5539efb09ff2b78",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/happy_three_readings.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "faa3f116737e14081151976847e249fa789153a53869bc034cc578e36098c1a6",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_15042_happy_mechanisms_orbits.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "HYPOTHESIS-H-T3-HAPPY-MECHANISMS-ORBITS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-15042",
+  "incoming_edge_ids": [
+    "EDGE::DER-12801::derives::DER-15042",
+    "EDGE::DER-14502::derives::DER-15042",
+    "EDGE::DER-15009::derives::DER-15042",
+    "EDGE::DER-15040::derives::DER-15042",
+    "EDGE::DER-15041::derives::DER-15042",
+    "EDGE::OWE-01::supplies_terms::DER-15042",
+    "EDGE::TFQ-0617::derives::DER-15042"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "legacy_source_record": {
+    "rust_correspondence": "Replays 70/70 deficit mechanism classification with explicit feasible collision vectors, star_6 vs C_3 / twoLoopOneFace cohomology gate, 410-pair D_5 covariance and D_5 x Z_2 orbits [10, 20, 10], and CheckedRat Renyi defect / W_6 Heron area checks with zero floats."
+  },
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N18",
+    "N28",
+    "N31"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/BlackHoles/HappyThreeReadings.lean (Wave 2 Test 3 slice 3/3, claim_version v1; imports BlackHoles.HappyMincut, WitnessedDifference.LocalGlobalObstructionSchema, and WitnessedDifference.FiniteHermitianization; dependencies within propext and Quot.sound): classifies strict S_QM < c_grav deficits across four mechanisms showing Mechanism A (missing Z-probe domain c_grav - dim E = 1) paired with Mechanism C (feasible cut-assignment E-probe collision d_0_e = 1) while Mechanism B (dim ker f = 0), Mechanism D (symplectic t = 0), and global collision d_0_all = 0 vanish across all 8 Lean orbit representatives and all 70/70 Rust deficit pairs (happy_witness_identities_ties_and_mechanisms); enforces the strict F_2 cohomology gate verifying H^1(star_6; F_2) = 0 (d0 surjects onto all 32 1-cochains, zero valid (z, w) witnesses) contrasted with positive C_3 and twoLoopOneFace witnesses (cohomology_gate_star6_trivial_vs_c3_witness); certifies |D_5| = 10 stabilizer invariance, orbit sizes in {5, 10}, 5 deficit orbits [10, 10, 5, 10, 5], covariance on orbit images, and the reflection off-by-one negative control (happy_d5_orbits_and_covariance_reps, bad_reflection_off_by_one_breaks_deficit); and ports the core-compatible Renyi defect algebra ((n - 1)/(2n)) S_1, orthogonal code codimensions, and disconnected mutual-information witnesses from TFQM@8938928218 over Q together with Gate 0 W_6 Regge-to-cut squared-area separation 9/8 vs 3/2 (tfqm_renyi_defect_formula, tfqm_renyi_defect_pos_of_gt_one, tfqm_exact_renyi_defects_one_fourth_one_third_three_eighths, tfqm_code_orthogonal_codimensions, happy_disconnected_mutual_information_witnesses, gate0_regge_to_cut_scope_separation). Replayed in exact Rust with killed Lean mutations M04..M05.",
+  "statement_sha256": "3c321093d86eea070b8ce768b66fd3e666b95ed3975a47b98bf8dc442500f544",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "81T35",
+      "key": "holography",
+      "label": "Correspondence, duality, holography (AdS/CFT, gauge/gravity, etc.)",
+      "review_slug": "happy-deficit-mechanisms-dihedral-orbits-and-cohomology-control",
+      "role": "primary",
+      "statement_sha256": "3c321093d86eea070b8ce768b66fd3e666b95ed3975a47b98bf8dc442500f544",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "happy-deficit-mechanisms-dihedral-orbits-and-cohomology-control",
+      "role": "secondary",
+      "statement_sha256": "3c321093d86eea070b8ce768b66fd3e666b95ed3975a47b98bf8dc442500f544",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "happy-deficit-mechanisms-dihedral-orbits-and-cohomology-control",
+      "role": "secondary",
+      "statement_sha256": "3c321093d86eea070b8ce768b66fd3e666b95ed3975a47b98bf8dc442500f544",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The named deficit mechanisms and orbit representatives apply to the finite patch. The tree has zero cohomology with explicit positive-cycle controls.",
+    "reviewed_statement_sha256": "3c321093d86eea070b8ce768b66fd3e666b95ed3975a47b98bf8dc442500f544",
+    "slug": "happy-deficit-mechanisms-dihedral-orbits-and-cohomology-control",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "HaPPY deficit mechanism classification, strict F_2 cohomology gate on star_6 vs C_3, |D_5| = 10 orbit partition, and TFQM / Gate 0 Regge-to-cut scope (H_bridge slice 3/3)"
+}

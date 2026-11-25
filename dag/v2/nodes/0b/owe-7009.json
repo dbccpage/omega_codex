@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "84f8be14b78a163e2bbf55229eb3f83a1c3493dd7cd959c0ff21900a4d9ae6ca",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m1.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_snf_retirement_m1"
+    },
+    {
+      "content_sha256": "ac4e547a45df70d848dcbce50504c36ee8b1325aa10b57af79351a7544b6cccb",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/m1_classical_contracts.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "28b36aab9faf7fb9d511057986bd09ff8a6c791adc6796761a7833334f7bf36f",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "SNF-M1-ETNF",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "snf_retirement_intake_2026_11_17"
+  ],
+  "id": "OWE-7009",
+  "incoming_edge_ids": [
+    "EDGE::OWE-7999::supplies_terms::OWE-7009"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The contract nf.classical.etnf declares obligation etnf.between_4nf_and_5nf with declared status theorem_shaped. For functional and join dependencies, essential tuple normal form holds exactly when every implied non-trivial join dependency has at least one superkey component. Fifth normal form implies this form, and this form implies fourth normal form. Both inclusions are strict in the literature. This tree does not establish those inclusions. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+  "statement_sha256": "a46bbea186e32938c2e5f58d952975ddb7d842342bb1042b16546f0cba466404",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68P15",
+      "key": "databases",
+      "label": "Database theory",
+      "review_slug": "essential-tuple-normal-form-between-4nf-and-5nf",
+      "role": "primary",
+      "statement_sha256": "a46bbea186e32938c2e5f58d952975ddb7d842342bb1042b16546f0cba466404",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "essential-tuple-normal-form-between-4nf-and-5nf",
+      "role": "secondary",
+      "statement_sha256": "a46bbea186e32938c2e5f58d952975ddb7d842342bb1042b16546f0cba466404",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The requested characterization uses superkey components of implied nontrivial join dependencies and relates it to fourth and fifth normal forms.",
+    "reviewed_statement_sha256": "a46bbea186e32938c2e5f58d952975ddb7d842342bb1042b16546f0cba466404",
+    "slug": "essential-tuple-normal-form-between-4nf-and-5nf",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Open ETNF obligation on placement between 4NF and 5NF"
+}

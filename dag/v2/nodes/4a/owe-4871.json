@@ -1,0 +1,79 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "5d38a734a1c0e373a357dbf4d58969ea8d5df5ac7a4c2c13b2711859a1a6919e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d70f7cba5055ccc8bf46ace2f0d385dab94c7f6adcca3498c52fa4f2d63c6b93",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f256dd4213c757918c22d0c21782b162f1f082eae56e08490767ea4493477937",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_final/legacy-sources.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d0ca4f0683bb306905c58f855aa69c20870d34bbcb0da10aa3f68c2496e36891",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_final/legacy-results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4871",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4871",
+  "incoming_edge_ids": [
+    "EDGE::OWE-07::motivates_bridge::OWE-4871",
+    "EDGE::OWE-3000::supplies_terms::OWE-4871"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On the declared two-label slots, relabelling contributes the endpoint XORs. Interior XORs cancel along a walk and the cycle parity is invariant. The operational acquisition/invocation bridge OWE-07 still lacks a construction. Recovered claim (low value): 19L57G1 legacy result not carried: slot-parity-laws: relabelled = t xor a xor b and its fold over a walk. Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "104879254e12d94a01db34aa05273161cc05b06df33414c1a4aa658bae7c82b1",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "endpoint-xor-transport-and-cycle-parity-invariance",
+      "role": "primary",
+      "statement_sha256": "104879254e12d94a01db34aa05273161cc05b06df33414c1a4aa658bae7c82b1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "endpoint-xor-transport-and-cycle-parity-invariance",
+      "role": "secondary",
+      "statement_sha256": "104879254e12d94a01db34aa05273161cc05b06df33414c1a4aa658bae7c82b1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Interior endpoint signs cancel along the declared walk. The operational acquisition obligation remains separate.",
+    "reviewed_statement_sha256": "104879254e12d94a01db34aa05273161cc05b06df33414c1a4aa658bae7c82b1",
+    "slug": "endpoint-xor-transport-and-cycle-parity-invariance",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "19L57G1 legacy result not carried: slot-parity-laws: relabelled = t xor a xor b and its fold over a walk."
+}

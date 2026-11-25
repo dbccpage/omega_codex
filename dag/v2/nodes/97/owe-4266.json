@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "1dea43b9becc5794300d2cbb1822e96bb0b5e30299e12df477330035d4fc01c9",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/recovered_sources/2026-11-06-original-mss-tower/mss_n_minimal_symbol_tower_may_2026.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4266",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4266",
+  "incoming_edge_ids": [
+    "EDGE::DER-24266::extends_to::OWE-4266",
+    "EDGE::DER-51::motivates_bridge::OWE-4266",
+    "EDGE::OWE-3000::supplies_terms::OWE-4266"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24266. Recovered claim (low value): Integers in [2,16] absent from the tabulated sequence 2,3,4,5,7,9,10,12,13,15,16 are exactly {6,8,11,14} Read in dag/derivations/integration/recovered_sources/2026-11-06-original-mss-tower/mss_n_minimal_symbol_tower_may_2026.md (sha256 1dea43b9becc), Missing Values. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "4f62d050dc110fdd82c5abc7a99ad3c280c58bd043ce08c2334387ec8d8de7df",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "missing-integers-in-supplied-bounded-table",
+      "role": "primary",
+      "statement_sha256": "4f62d050dc110fdd82c5abc7a99ad3c280c58bd043ce08c2334387ec8d8de7df",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "missing-integers-in-supplied-bounded-table",
+      "role": "secondary",
+      "statement_sha256": "4f62d050dc110fdd82c5abc7a99ad3c280c58bd043ce08c2334387ec8d8de7df",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-24266",
+      "edge_note_sha256": "b6500035dafeb190454ced08a5f69f553d2065b893770ae818651a3dad4d8488",
+      "statement_sha256": "b7792c3625c1f53c4d32ace248f8912a71dce1405703526bd35495e56fd0ed1c"
+    },
+    "rationale": "Filtering the finite interval for entries absent from the given table yields precisely the four stated integers.",
+    "reviewed_statement_sha256": "4f62d050dc110fdd82c5abc7a99ad3c280c58bd043ce08c2334387ec8d8de7df",
+    "slug": "missing-integers-in-supplied-bounded-table",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Integers in [2,16] absent from the tabulated sequence 2,3,4,5,7,9,10,12,13,15,16 are exactly {6,8,11,14}"
+}

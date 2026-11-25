@@ -1,0 +1,84 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/GradeTwo/AgentTwo.lean",
+      "kind": "lean_decl",
+      "module": "GradeTwo.AgentTwo",
+      "receipt_path": "dag/derivations/integration/grade2_agent2/AgentTwo.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a33be1efe2cee07e6c53f78ec6ef7ca6417298d084d8813c51a4f7c366e4d937",
+      "theorems": [
+        "licensed_epk_lift_compatible_with_lggr",
+        "licensed_countermodel"
+      ]
+    },
+    {
+      "content_sha256": "25233ca43c350b1fe0b0c8b7c1407d71e78ca67ec46ca4779c96dc8d5cb9767a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent2/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "02dcf984672fba1eeb46f19e1af897cd84c5a7a5cb1d19449bb8751bad71b5d1",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02539EpkLiftGate.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "INTAKE-RESULT-4295",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24295",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24295"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24295::extends_to::OWE-4295"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The all-five-true lift coexists with the Boolean triple (true,true,false). The local product is 1, the global reading is 0 and the defect is −1.",
+  "statement_sha256": "b8212440c3ff3d5a864e057f86669be870a7f61b23d2947b33c264234dca0889",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "licensed-lift-with-local-global-disagreement",
+      "role": "primary",
+      "statement_sha256": "b8212440c3ff3d5a864e057f86669be870a7f61b23d2947b33c264234dca0889",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "licensed-lift-with-local-global-disagreement",
+      "role": "secondary",
+      "statement_sha256": "b8212440c3ff3d5a864e057f86669be870a7f61b23d2947b33c264234dca0889",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "All five lift flags are true while the local product is one and the global reading is zero. The lift terms permit this disagreement.",
+    "reviewed_statement_sha256": "b8212440c3ff3d5a864e057f86669be870a7f61b23d2947b33c264234dca0889",
+    "slug": "licensed-lift-with-local-global-disagreement",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A fully licensed lift coexists with the LGGR witness (local product 1, global 0, deltaEval = -1) and does …"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-13::derives::DER-30",
+  "edge_terms_docs": [],
+  "from_id": "DER-13",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Triangle and tetrahedron coboundaries d0/d1/d2 extend to exactness (ker d1 = im d0, ker d2 = im d1) and primal-dual L1 minimum defect",
+  "note_sha256": "16af6fbd12dbe65c63bed2036605244b8214487997302b604298121dcaa1e507",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-30"
+}

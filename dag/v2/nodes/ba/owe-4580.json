@@ -1,0 +1,69 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "cb20e651af664734d842b8b2e2d3ccf543423a96e2efa91cf4bb37c622a9b5e0",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N004RoleNonImpersonationAndAuthorityPreservation/Lean4/ExceptionPipeline.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4580",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4580",
+  "incoming_edge_ids": [
+    "EDGE::DER-118::motivates_bridge::OWE-4580",
+    "EDGE::DER-24580::extends_to::OWE-4580",
+    "EDGE::OWE-3000::supplies_terms::OWE-4580"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24580. Recovered claim (low value): RefusalM satisfies left identity, right identity and associativity of bind (bind_pure, bind_right_id, bindR_assoc). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N004RoleNonImpersonationAndAuthorityPreservation/Lean4/ExceptionPipeline.lean (sha256 cb20e651af66), theorems. A check exists (pfp papers/100_role_non_impersonation_and_authority_preservation/lean4/ExceptionPipeline.lean:bindR_assoc) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "2d96443173d3033641072c17ac7dcb4e680ad8e891d7548af4db70c7025f184f",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "refusal-monad-bind-laws",
+      "role": "primary",
+      "statement_sha256": "2d96443173d3033641072c17ac7dcb4e680ad8e891d7548af4db70c7025f184f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B38",
+      "key": "type-theory",
+      "label": "Type theory",
+      "review_slug": "refusal-monad-bind-laws",
+      "role": "secondary",
+      "statement_sha256": "2d96443173d3033641072c17ac7dcb4e680ad8e891d7548af4db70c7025f184f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "matching_source": "DER-24580",
+    "rationale": "Inherited subject classification from discharged source DER-24580.",
+    "reviewed_statement_sha256": "2d96443173d3033641072c17ac7dcb4e680ad8e891d7548af4db70c7025f184f",
+    "slug": "refusal-monad-bind-laws",
+    "status": "CURRENT",
+    "topic_review": "identical-claim-text"
+  },
+  "title": "RefusalM satisfies left identity, right identity and associativity of bind (bind_pure, bind_right_id, …"
+}

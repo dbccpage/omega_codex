@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-162::derives::DER-9116",
+  "edge_terms_docs": [],
+  "from_id": "DER-162",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Existing diagnostic class and defect-value congruence.",
+  "note_sha256": "672aea3a6c3f523a35a8074888ce99dd2daa269a5b1a1d655468eba9228387d8",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9116"
+}

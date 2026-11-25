@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6084",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6084",
+  "incoming_edge_ids": [
+    "EDGE::DER-258::motivates_bridge::OWE-6084",
+    "EDGE::OWE-3000::supplies_terms::OWE-6084"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): All 15 evaluate_pilot_036..050 return literal PASS metrics and the 15 native receipt functions take no candidate; stored Sonnet PASS rows 041/045/050 contradict current filters. Legacy source: pfp/documentation/oepfp_v1_1_rc_evidence/pilots_mub20.md:Findings. Listed in the legacy claim map legacy_2026-11-10/PFP-27.map.json as PFP-27/spec-mub-pilots-literal-pass; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "e4ad45b951c79607d7117f715bffb8ee4165dd1b6bce4d1217cae8e48cff2f82",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "mub-pilot-literal-pass-and-candidate-free-receipts",
+      "role": "primary",
+      "statement_sha256": "e4ad45b951c79607d7117f715bffb8ee4165dd1b6bce4d1217cae8e48cff2f82",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P55",
+      "key": "quantum-bases",
+      "label": "Special bases (entangled, mutual unbiased, etc.)",
+      "review_slug": "mub-pilot-literal-pass-and-candidate-free-receipts",
+      "role": "secondary",
+      "statement_sha256": "e4ad45b951c79607d7117f715bffb8ee4165dd1b6bce4d1217cae8e48cff2f82",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The reported pilot methods return fixed metrics and take no candidate in their native-receipt path. Three older PASS rows disagree with current checks.",
+    "reviewed_statement_sha256": "e4ad45b951c79607d7117f715bffb8ee4165dd1b6bce4d1217cae8e48cff2f82",
+    "slug": "mub-pilot-literal-pass-and-candidate-free-receipts",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "All 15 evaluate_pilot_036..050 return literal PASS metrics and the 15 native receipt functions take no …"
+}

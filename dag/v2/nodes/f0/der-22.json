@@ -1,0 +1,132 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/ProfilePreorderAndGenerator.lean",
+      "kind": "lean_decl",
+      "module": "ProfilePreorderAndGenerator",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/profile_preorder_and_generator_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "391438ca5524909a7d8dd2e10f3fe16f4e439ea0b5999578d90787e5143192bd",
+      "theorems": [
+        "reflectIndex10_involutive",
+        "reflect10_involutive",
+        "stickLeft_reflect_eq_stickRight",
+        "stickLeft_stickRight_raw_vs_reflResidual",
+        "stickLeft_stickMid_reflResidual_pos",
+        "proj2_intertwines_counterpart",
+        "step4_two_projects_to_id_but_flips_sheet",
+        "step4_period_four",
+        "trivial_two_step_lift_also_intertwines"
+      ]
+    },
+    {
+      "bound_sha256": "6f3ecb4fc73f80b1c9b02c03c3a3106fcc40507f75b2ca9a6a163ffcb3d71fa4",
+      "crate": "checks_g06",
+      "file": "code/rust/src/checks/checks_g06/src/bin/profile_preorder_and_generator_models.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:profile_preorder_and_generator_models"
+    },
+    {
+      "bound_sha256": "5f8dfb4247e6dc2bab46a8d7be12ec7e2b1882b136c076be7f01d042b7e1d679",
+      "crate": "checks_g06",
+      "file": "code/rust/src/checks/checks_g06/tests/test_profile_preorder_and_generator.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_profile_preorder_and_generator"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4b5c7e406028500ddd9e4e38f836e387d8bf155478095bc795ddb33f136dca93",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_22_slice_ix_ten_stick_residual_and_phase_lift_models.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "SLICE-IX-TEN-STICK-RESIDUAL-AND-PHASE-LIFT-MODELS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "M2_indexed_context_family",
+    "M3_step_history_dynamics",
+    "ten_stick_carrier_and_period_four_necessity_terms"
+  ],
+  "id": "DER-22",
+  "incoming_edge_ids": [
+    "EDGE::DER-04::derives::DER-22",
+    "EDGE::DER-21::derives::DER-22",
+    "EDGE::DER-25::derives::DER-22",
+    "EDGE::OWE-01::supplies_terms::DER-22",
+    "EDGE::OWE-04::supplies_terms::DER-22",
+    "EDGE::OWE-08::supplies_terms::DER-22"
+  ],
+  "layer": "2_SEAL_AND_ZERO_EQUIVALENCE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-22::derives::DER-49",
+    "EDGE::DER-22::motivates_bridge::OWE-4975"
+  ],
+  "research_map_refs": [
+    "N19",
+    "N20"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "DERIVED_CONDITIONALLY: Under the supplied 10-slot carrier Stick10 = Fin 10 -> Bool, spatial index reversal reflectIndex10(i) = 9 - i, configuration reversal reflect10, Hamming distance hamming10, and reflection-quotient residual reflResidual10(s, t) = min(hamming10 s t, hamming10 s (reflect10 t)), the 1-stick indicator configurations stickLeft (i = 0) and stickRight (i = 9) satisfy reflect10 stickLeft = stickRight, raw Hamming distance 2, and reflection residual 0 (stickLeft_stickRight_raw_vs_reflResidual), whereas stickLeft and stickMid (i = 1) have positive reflection residual 2 (stickLeft_stickMid_reflResidual_pos). Under the supplied 4-state carrier Fin 4 with cyclic step4 and parity readout proj2 : Fin 4 -> Bool, proj2 intertwines step4 with counterpart (proj2_intertwines_counterpart), step4 has exact period 4 (step4_period_four), and two steps project to identity on Bool while flipping the hidden sheet (step4_two_projects_to_id_but_flips_sheet); however, trivial_two_step_lift_also_intertwines shows on Bool x Bool via step4Triv that a 2-step lift also intertwines counterpart. Together with the exact two-sheet holonomy characterization and minimal n = 3 1-stick threshold in DER-25, endogenous forcing of non-trivial sheet-flip holonomy over trivial holonomy and the unforced choice of carrier size 10 over minimal n = 3 remain open in OWE-08.",
+  "statement_sha256": "a916420d02d2259fb75f74760339e958f6e765003a9109061a111acebc0ab588",
+  "status_detail": "DERIVED_CONDITIONALLY",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "ten-slot-reflection-residual-and-period",
+      "role": "primary",
+      "statement_sha256": "a916420d02d2259fb75f74760339e958f6e765003a9109061a111acebc0ab588",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "ten-slot-reflection-residual-and-period",
+      "role": "secondary",
+      "statement_sha256": "a916420d02d2259fb75f74760339e958f6e765003a9109061a111acebc0ab588",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "ten-slot-reflection-residual-and-period",
+      "role": "secondary",
+      "statement_sha256": "a916420d02d2259fb75f74760339e958f6e765003a9109061a111acebc0ab588",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied reflection quotient can identify two Hamming-distinct configurations. The declared lift and phase controls govern the finite examples.",
+    "reviewed_statement_sha256": "a916420d02d2259fb75f74760339e958f6e765003a9109061a111acebc0ab588",
+    "slug": "ten-slot-reflection-residual-and-period",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Conditional Ten-Stick Reflection Residual and Four-Step vs. Two-Step Phase Lift Models (N19-N20)"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9345::motivates_bridge::OWE-5000",
+  "edge_terms_docs": [],
+  "from_id": "DER-9345",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The module H3SeedBaseSecond bears on the base seed; its open remainder stays OWE-5000.",
+  "note_sha256": "a4db9ab4d1696257c7c069a717ce0bef31c9d57d951773700178a3a968a421dd",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-5000"
+}

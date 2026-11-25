@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-347::motivates_bridge::OWE-120",
+  "edge_terms_docs": [],
+  "from_id": "DER-347",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "the exact law holds for the quadratic cost only; cancellation away from a stationary configuration for other costs is owed.",
+  "note_sha256": "38d31e27932817c9a17d908613465fe0dc39caf72fc7caf8092e08d6f22cbd2f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-120"
+}

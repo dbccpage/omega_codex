@@ -1,0 +1,103 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/StandingDemands.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.StandingDemands",
+      "receipt_path": "dag/derivations/integration/next_thousand/StandingDemands.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "958fd3fe03ed6da7551bf6b2644c34c4d82f0d19a6a48103f7e9570bc0730938",
+      "theorems": [
+        "pairsOf_cons",
+        "pairsOf_mem",
+        "pairsOf_length_cons",
+        "demands_congr",
+        "satB_grow",
+        "demands_grow",
+        "demands_persist_under_growth",
+        "growth_generates",
+        "demand_count_grows",
+        "filter_of_false",
+        "empty_commitment_has_no_demand",
+        "empty_commitment_generates_nothing",
+        "accounting_instance",
+        "demand_equations"
+      ]
+    },
+    {
+      "content_sha256": "484d7f9417aaed029f380066d4686ec69af7ccb7ec93e90971227e90e943393a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "FINITE-RECOVERY-16614",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16614",
+  "incoming_edge_ids": [
+    "EDGE::DER-72::derives::DER-16614",
+    "EDGE::OWE-01::supplies_terms::DER-16614"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16614::extends_to::OWE-3688",
+    "EDGE::DER-16614::extends_to::OWE-3689",
+    "EDGE::DER-16614::extends_to::OWE-3690",
+    "EDGE::DER-16614::extends_to::OWE-3691",
+    "EDGE::DER-16614::extends_to::OWE-3692",
+    "EDGE::DER-16614::extends_to::OWE-3693",
+    "EDGE::DER-16614::extends_to::OWE-3694"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A supplied Boolean rule and the current views select unsatisfied ordered pairs. Prepending one datum preserves every old demand and prefixes precisely the newly selected pairs. Under total commitment with empty views a fresh datum adds the old list length to the count. The fixture gives 3, 6 and 10. Empty commitment generates no demands under any finite sequence of additions.",
+  "statement_sha256": "21e02b04e0957159068a7301de439380cb037a6918c5442e7071f932bed56650",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "persistence-and-counting-of-unsatisfied-ordered-pair-demands",
+      "role": "primary",
+      "statement_sha256": "21e02b04e0957159068a7301de439380cb037a6918c5442e7071f932bed56650",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "persistence-and-counting-of-unsatisfied-ordered-pair-demands",
+      "role": "secondary",
+      "statement_sha256": "21e02b04e0957159068a7301de439380cb037a6918c5442e7071f932bed56650",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Prepending a datum preserves prior selected demands and adds the filtered new pairs. Total and empty commitments give the stated counts or emptiness.",
+    "reviewed_statement_sha256": "21e02b04e0957159068a7301de439380cb037a6918c5442e7071f932bed56650",
+    "slug": "persistence-and-counting-of-unsatisfied-ordered-pair-demands",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Pair demands under growth of a represented data list"
+}

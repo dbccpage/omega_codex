@@ -1,0 +1,102 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/CodeArena.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.CodeArena",
+      "receipt_path": "dag/derivations/cw_migration/evidence/code_arena_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "894458089c3085727e37dfdde2a7af05b238565da8670f19d98b817dcce98668",
+      "theorems": [
+        "slide",
+        "residual_row0",
+        "residual_row1",
+        "pos_fixture",
+        "neg_fixture",
+        "singular_four",
+        "det3_invertible",
+        "cramer3_numerators",
+        "residual_3x3",
+        "singular_3x3",
+        "zero_misses_inconsistent",
+        "zero_fits_homogeneous",
+        "honeypot_matches_when_invertible"
+      ]
+    },
+    {
+      "bound_sha256": "e61e3a79c906e8e175e991752a1b78e2ef4d4c53a303bb8541cce2053c472297",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_code_arena.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_code_arena"
+    },
+    {
+      "content_sha256": "bac110849f5e6aed8249046d52c8d1abc69944a31174121dcc4cbda4a4f4eb48",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10539_code_arena.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "CW-M09-CRAMER",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10539",
+  "incoming_edge_ids": [
+    "EDGE::DER-117::extends_to::DER-10539",
+    "EDGE::OWE-01::supplies_terms::DER-10539"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For all integers a, b, c, d, e, and f, the 2 by 2 Cramer numerators e*d-b*f and a*f-e*c meet both rows against the determinant a*d-b*c. The system with rows (2, 1) and (1, 3) and right-hand side (5, 5) has determinant 5 and numerators 10 and 5. The system with rows (1, 2) and (3, 4) and right-hand side (5, 11) has determinant -2 and numerators -2 and -4. The four singular pairs (1, 2; 2, 4), (0, 0; 1, 2), (3, 6; 1, 2), and (2, 4; 1, 2) have determinant 0. The 3 by 3 matrix with rows (2, 1, 0), (1, 3, 1), and (0, 1, 2) has determinant 8, column-replaced numerators 10, 12, and 26, and those numerators meet the right-hand side (4, 9, 8). The matrix with rows (1, 2, 3), (2, 4, 6), and (0, 1, 2) has determinant 0. The zero vector over denominator 1 fails the residual on right-hand side (3, 7) and meets it on right-hand side (0, 0). When the 2 by 2 determinant is not 0, the bypass numerator agrees with the Cramer numerator. These are finite identities in CognitiveWarfare.CodeArena. The fibre criterion stays at DER-117.",
+  "statement_sha256": "5587313b87a7e51d110a86719b92a3be7d43321fcaedc0506dc025a65794b04d",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "integer-cramer-numerator-identities-and-small-system-fixtures",
+      "role": "primary",
+      "statement_sha256": "5587313b87a7e51d110a86719b92a3be7d43321fcaedc0506dc025a65794b04d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "integer-cramer-numerator-identities-and-small-system-fixtures",
+      "role": "secondary",
+      "statement_sha256": "5587313b87a7e51d110a86719b92a3be7d43321fcaedc0506dc025a65794b04d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two-by-two numerator identities hold for arbitrary integer entries. The named two- and three-row systems supply exact and singular controls.",
+    "reviewed_statement_sha256": "5587313b87a7e51d110a86719b92a3be7d43321fcaedc0506dc025a65794b04d",
+    "slug": "integer-cramer-numerator-identities-and-small-system-fixtures",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Cramer residuals and singular fixtures"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-10054::motivates_bridge::OWE-7304",
+  "edge_terms_docs": [],
+  "from_id": "DER-10054",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The composition port replays the unverified certificate example, where a stored verified outcome creates no authority, against pinned Python outputs; this does not discharge the obligation.",
+  "note_sha256": "99950fff00f0fa19378471ab7187c2c51ca6c4adbe59d75c69a48c1e2ebd5fdb",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-7304"
+}

@@ -1,0 +1,162 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "fc10460900b5288219f0ded51143af55b4a8f992e8b20fae7f11c03e77c131df",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_lggr_epk.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_lggr_epk"
+    },
+    {
+      "content_sha256": "eaee7ca01fb914266a59b83b74c4d27e543da380fda5785151bd935e67a59e66",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g09/src/lggr_epk/mod.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "93ecce31223a9725f23f3a35a72565f359462ebe15182416eb4a76da96253cf6",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g09/src/lggr_epk/data.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "353452889e4cf556a68d09004a365228611da213dcab315a4b8ab17b438b0dc8",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g09/src/lggr_epk/kernel.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "c50661789474b0115318306598a0b7c5c1810ee6900c80989ef50f30c0ed0d92",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g09/src/lggr_epk/metrics.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "f9a8a012d7d8d05469565de563e3a0e28434ce05b51eb5e69427bc6d3a27affb",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9131_lggr_i_p3_reference_engine.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "63ccb349a72410f35a45337336569894a4f288917196fcf0e8f815720fed2740",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/api_inventory.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6223c35df4e92a782caa6df3620fab74e578f27ba8a2bda3ffb6d68ca71bfa5f",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/host_adaptations.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "62d19410c2a2172a2f4667b04311b68e246f2afad5e48f2655b5373e4a1a2b47",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/source_custody.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4c8667a9dbdf9e5fbeadea2fb48b1499688d1a1413dc395047ba5705eef3563e",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/proof_reuse.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d429923b4e7eb764e89ba1dca2adec36f31d04d4d8509d4d378b58171ccf798b",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N09Information/LggrIP3ReferenceEngine/P3Oracle.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5b21aaf0df9cb6dcd81772d8c10635eaa00cd58d89722e88f42843e0425f70ba",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/original_reference.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9e62db66ed3690e6f7c6e24d823c1866f25aad61eff3ac3e0693a8dd5260ae2a",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/remote_correspondence.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "97bd2e8356970931bd402e3eb0b067afe2c4f7b349ced829dd348607d63bd977",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/validation.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "324668bac0195cf81d2ded8557dc12c89d9935a29bbb98a1819a19d3c0c88307",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/author_review.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "LGGR-I-P3-REFERENCE-ENGINE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9131",
+  "incoming_edge_ids": [
+    "EDGE::DER-162::derives::DER-9131",
+    "EDGE::DER-364::derives::DER-9131",
+    "EDGE::DER-9101::derives::DER-9131",
+    "EDGE::DER-9102::derives::DER-9131",
+    "EDGE::DER-9103::derives::DER-9131",
+    "EDGE::DER-9104::derives::DER-9131",
+    "EDGE::DER-9105::derives::DER-9131",
+    "EDGE::DER-9106::derives::DER-9131",
+    "EDGE::DER-9107::derives::DER-9131",
+    "EDGE::DER-9115::derives::DER-9131",
+    "EDGE::DER-9122::derives::DER-9131",
+    "EDGE::DER-9128::derives::DER-9131",
+    "EDGE::DER-9129::derives::DER-9131",
+    "EDGE::DER-9132::derives::DER-9131",
+    "EDGE::OWE-01::supplies_terms::DER-9131"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N18",
+    "N28",
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "IMPLEMENTATION_FACT for the LGGR I reference engine at source commit 5a132051a6ca5f44eed0d3e72c964d524b04208f. The typed Rust port maps all 139 declared API items, fields, constants and aliases, and classifies all 130 source test functions without changing the published source. Twelve scoped tests cover states, composition, metadata identity and hashes, forward/reverse G1 validation, strict verdict dispatch, exact counts and report integrity, three weight modes, residuals, expert facades and observed warnings. Original-source differential evidence comprises 4680 ordered Boolean samples, 1377 boundary cases, 657 detector cases, 480 kernel/residual pairs and 754 report-feasibility cases. Twenty-one unchanged Lean declarations from thirteen modules are reused; their full types and axioms are recorded, and actual Lean agrees with Rust on 4680 ordered count rows. Independent two-boundary composition checks cover 48 cases. The capture and 45-file source closure have rejected tamper controls. No new general Lean theorem about the complete Rust program, floating exp/pow, arbitrary Python objects or ndarray interfaces is asserted. Host bounds, explicit Rust defaults and error/warning representations are recorded; source limitations including unvalidated tolerance and sample-only adequacy warnings remain explicit. Existing F3/F4/F5 code is reused unchanged, with pending stack dependencies distinguished from current remote main. This does not close empirical P1, analytic obligations, full Volume I import, main integration or LGGR deletion eligibility.",
+  "statement_sha256": "cacf5b431dfde9032818fd98fa47dc7ba0c94653ca7cd293ee1a13cd8f3ab715",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "reference-engine-api-and-differential-replay",
+      "role": "primary",
+      "statement_sha256": "cacf5b431dfde9032818fd98fa47dc7ba0c94653ca7cd293ee1a13cd8f3ab715",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "reference-engine-api-and-differential-replay",
+      "role": "secondary",
+      "statement_sha256": "cacf5b431dfde9032818fd98fa47dc7ba0c94653ca7cd293ee1a13cd8f3ab715",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The claim maps 139 API items and classifies 130 source test functions. It records the finite differential comparisons, 21 reused Lean declarations and typed Rust choices for host interfaces.",
+    "reviewed_statement_sha256": "cacf5b431dfde9032818fd98fa47dc7ba0c94653ca7cd293ee1a13cd8f3ab715",
+    "slug": "reference-engine-api-and-differential-replay",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR I P3: source-bound reference engine API with explicit Rust adaptations"
+}

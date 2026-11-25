@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "54f1f8b869c423b3113f8d3e4f5bfc4e07dd1ed50b942889c99bafc2b3129802",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_12_functional_gr_lggr_majorana.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "64e778a498f62ba50de80c040a918b34802747fa933d9c6b0c80a1293f9bb6b7",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_source_readouts/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4856",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4856",
+  "incoming_edge_ids": [
+    "EDGE::DER-162::motivates_bridge::OWE-4856",
+    "EDGE::DER-17102::extends_to::OWE-4856",
+    "EDGE::OWE-3000::supplies_terms::OWE-4856"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-17102. Recovered claim (low value): Three-shear cycle is green on every edge at 1/2 yet the product is [[5/4,9/8],[1/2,5/4]] (matrix_path_kernel). Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_12_functional_gr_lggr_majorana.md (sha256 54f1f8b869c4), slice_12 matrix_path_kernel row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "c7cc46d3a2970d77898d58662371888384adca93526185bfc80fdf3895e0efdc",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "three-shear-cycle-local-distance-and-global-product",
+      "role": "primary",
+      "statement_sha256": "c7cc46d3a2970d77898d58662371888384adca93526185bfc80fdf3895e0efdc",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "three-shear-cycle-local-distance-and-global-product",
+      "role": "secondary",
+      "statement_sha256": "c7cc46d3a2970d77898d58662371888384adca93526185bfc80fdf3895e0efdc",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "three-shear-cycle-local-distance-and-global-product",
+      "role": "secondary",
+      "statement_sha256": "c7cc46d3a2970d77898d58662371888384adca93526185bfc80fdf3895e0efdc",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The registered comparison uses two upper shears and one lower shear at distance one half. Their product has diagonal five quarters and the stated off-diagonal entries.",
+    "reviewed_statement_sha256": "c7cc46d3a2970d77898d58662371888384adca93526185bfc80fdf3895e0efdc",
+    "slug": "three-shear-cycle-local-distance-and-global-product",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Three-shear cycle is green on every edge at 1/2 yet the product is [[5/4,9/8],[1/2,5/4]] (matrix_path_kernel)."
+}

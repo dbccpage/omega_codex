@@ -1,0 +1,96 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/GradeTwo/RecoveredContracts.lean",
+      "kind": "lean_decl",
+      "module": "GradeTwo.RecoveredContracts",
+      "receipt_path": "dag/derivations/integration/grade2_agent2/RecoveredContracts.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "5d190b842d34a50636715f3d112b5a6c37c964a06f4e1a3ca4eded4ecc0f3a61",
+      "theorems": [
+        "checksum_alone_refused",
+        "supplied_root_refused"
+      ]
+    },
+    {
+      "content_sha256": "25233ca43c350b1fe0b0c8b7c1407d71e78ca67ec46ca4779c96dc8d5cb9767a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent2/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d461b927661a331002b2a959844b196e79d8eafcbd726208452f0b778d8e7578",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent2/contracts.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4de52909ab68f9286cd4b2e35c0106657d50a1c6d14d0d4bfcf31ccb764e4983",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent2/legacy-fixtures.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "INTAKE-RESULT-6125",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-26125",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-26125"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-26125::extends_to::OWE-6125"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Chain verification uses the pinned root, issuer certify and leaf release rights, certificate signatures and the final digest/target signature. A missing final mark or different root refuses.",
+  "statement_sha256": "1eadb4fe2020cda3e0299d9191f9a4d9348d1840a2f6a79e84c2c4be65b1d51a",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "94A60",
+      "key": "coding-and-cryptography",
+      "label": "Cryptography",
+      "review_slug": "pinned-root-and-release-signature-chain-verification",
+      "role": "primary",
+      "statement_sha256": "1eadb4fe2020cda3e0299d9191f9a4d9348d1840a2f6a79e84c2c4be65b1d51a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "pinned-root-and-release-signature-chain-verification",
+      "role": "secondary",
+      "statement_sha256": "1eadb4fe2020cda3e0299d9191f9a4d9348d1840a2f6a79e84c2c4be65b1d51a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The recorded verifier checks the pinned root, issuer and leaf rights, chain signatures and final target and digest signature.",
+    "reviewed_statement_sha256": "1eadb4fe2020cda3e0299d9191f9a4d9348d1840a2f6a79e84c2c4be65b1d51a",
+    "slug": "pinned-root-and-release-signature-chain-verification",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A body digest must match and its signing chain must start at the pinned root (never a supplied root), with …"
+}

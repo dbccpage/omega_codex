@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12100::extends_to::DER-14101",
+  "edge_terms_docs": [],
+  "from_id": "DER-12100",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Embeds Formed X over OneClosed X into parameter-free OneClosed with SingleFieldWrapper retracts and PEmpty/PProd/PSigma/ULift.",
+  "note_sha256": "4fa99146a254be883a9449968de09ed729ad8b6cc5fe78428d2a1fd38463fee0",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14101"
+}

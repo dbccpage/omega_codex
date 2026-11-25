@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-11::derives::DER-209",
+  "edge_terms_docs": [],
+  "from_id": "DER-11",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports RetentionAndRefusal and uses decodeFin and fiber_const_implies_decodeFin_exact for code_count_le_of_fibreConstant.",
+  "note_sha256": "992dc0c7385762d42b1e35f51116e1afb9dd16387610856ba9f475108de00f8d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-209"
+}

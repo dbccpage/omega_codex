@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-347::motivates_bridge::OWE-49",
+  "edge_terms_docs": [],
+  "from_id": "DER-347",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "the law is stated for any element with a full turn; carriers are built only for three and four units, and a primitive root for general n is owed.",
+  "note_sha256": "11a9e85bf34ebc2cd7aca757909418e6c4e76ebb45e4272dd7861fa46401f3d9",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-49"
+}

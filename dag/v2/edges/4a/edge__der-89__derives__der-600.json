@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-89::derives::DER-600",
+  "edge_terms_docs": [],
+  "from_id": "DER-89",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Newman's lemma and normal-form quotient give the rewrite-system presentation and its sameness test.",
+  "note_sha256": "61546d1b60b0afa0167474d20f11adf1bf714729797353bdbe9e6763806ef28f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-600"
+}

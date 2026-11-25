@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6326",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6326",
+  "incoming_edge_ids": [
+    "EDGE::DER-05::motivates_bridge::OWE-6326",
+    "EDGE::DER-36326::extends_to::OWE-6326",
+    "EDGE::OWE-3000::supplies_terms::OWE-6326"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-36326. Recovered claim (low value): For flagObserver P, ZeroRel false true iff P; so a decider for the zero relation decides P: observer specification is not a decision procedure (cross_zero_iff, deciderForP). Legacy source: textbook/checks/u44_observer_spec_lean.py:cross_zero_iff. Listed in the legacy claim map legacy_2026-11-09/L57-textbook-01.map.json as L57-textbook-01/observer-spec-vs-decider; main carries only a special case or weaker form (DER-05). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "eee778f6a8a2421922fd019e82c4847c594e1a46b7059789dd665477c0e19120",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03D",
+      "key": "computability",
+      "label": "Computability and recursion theory",
+      "review_slug": "deciding-the-flag-observer-zero-relation-decides-its-proposition",
+      "role": "primary",
+      "statement_sha256": "eee778f6a8a2421922fd019e82c4847c594e1a46b7059789dd665477c0e19120",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "deciding-the-flag-observer-zero-relation-decides-its-proposition",
+      "role": "secondary",
+      "statement_sha256": "eee778f6a8a2421922fd019e82c4847c594e1a46b7059789dd665477c0e19120",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-36326",
+      "edge_note_sha256": "0eae73635091828bfd3a4521b08ef31ea032e0781a9ba0bc460714e7fb651d87",
+      "statement_sha256": "8a0ccff0342d1016a91c5f0dc6a7f11a372fa71f5a377143283ef9b308f4d112"
+    },
+    "rationale": "The two Boolean inputs are zero-related exactly when the supplied proposition holds. A decision for that relation supplies a decision for the proposition.",
+    "reviewed_statement_sha256": "eee778f6a8a2421922fd019e82c4847c594e1a46b7059789dd665477c0e19120",
+    "slug": "deciding-the-flag-observer-zero-relation-decides-its-proposition",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For flagObserver P, ZeroRel false true iff P; so a decider for the zero relation decides P: observer …"
+}

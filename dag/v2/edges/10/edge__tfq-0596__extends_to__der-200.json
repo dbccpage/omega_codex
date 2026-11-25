@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0596::extends_to::DER-200",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0596",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "sits beside the PR-box missing-global-table statement without importing it; adds the quantitative distance from a violating table to every local table.",
+  "note_sha256": "4e3a9feec9c1e932320871db3bb12d496e6724cff2a65fa840f45705de479926",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-200"
+}

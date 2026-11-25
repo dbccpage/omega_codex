@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-06::derives::DER-40",
+  "edge_terms_docs": [],
+  "from_id": "DER-06",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Minimal separation context families connect to word-set kernel refinement and separation witnesses.",
+  "note_sha256": "52530c9808a1bef451e2fd84ef11443e5b29264cde68305af18f8d5aa7c61333",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-40"
+}

@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "746eeac93344ab1119b93833b74d3969dc7aa3fc72b0a67515955568caa43d5f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/encounter_and_replay/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3622",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3622",
+  "incoming_edge_ids": [
+    "EDGE::DER-10504::extends_to::OWE-3622",
+    "EDGE::DER-34::motivates_bridge::OWE-3622",
+    "EDGE::OWE-3000::supplies_terms::OWE-3622"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-10504. Recovered claim (medium value): On Bool x Bool with actions id/swap, the reversed-pair encoder commutes with swap and decoding its 2nd slot gives the 1st world bit after every word; storing only the 1st bit fails after one swap. Legacy source: papers/000_relational_reasoning_and_rsi_impossibility/lean4/MemoryImplementation.lean:pair_memory_commutes, pair_memory_preserves_all_words, first_bit_memory_fails_after_swap. Listed in the legacy claim map legacy_2026-11-10/CW-01.map.json as CW-01/pair-swap-memory-fixture; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "be83a3011b79f0b22f555ee8b6597befbf9ad8521c33631897bdfc215df6c73b",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "swapped-pair-memory-decodes-every-word-and-first-bit-fails",
+      "role": "primary",
+      "statement_sha256": "be83a3011b79f0b22f555ee8b6597befbf9ad8521c33631897bdfc215df6c73b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "swapped-pair-memory-decodes-every-word-and-first-bit-fails",
+      "role": "secondary",
+      "statement_sha256": "be83a3011b79f0b22f555ee8b6597befbf9ad8521c33631897bdfc215df6c73b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-10504",
+      "edge_note_sha256": "0ce2c69ceb8df92f71496e1cfc3a8f514c1cf9449c8dcd0fe99659e55366c839",
+      "statement_sha256": "b1bb712e72a86528d6dc57bb3ec060569e2509ccfa59921a268b3cbd525a1868"
+    },
+    "rationale": "The reversed pair commutes with the word update and its second slot decodes the requested output. The first-bit memory fails on the one-swap collision.",
+    "reviewed_statement_sha256": "be83a3011b79f0b22f555ee8b6597befbf9ad8521c33631897bdfc215df6c73b",
+    "slug": "swapped-pair-memory-decodes-every-word-and-first-bit-fails",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "On Bool x Bool with actions id/swap, the reversed-pair encoder commutes with swap and decoding its 2nd …"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-117::motivates_bridge::OWE-8018",
+  "edge_terms_docs": [],
+  "from_id": "DER-117",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Curriculum prose stays owed beside the fibre criterion at DER-117.",
+  "note_sha256": "b95922b13cfe6dde8554ce7cbe80e171a286f28555cc250fa69a66692ea2ed6c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-8018"
+}

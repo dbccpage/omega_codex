@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-02::supplies_terms::DER-86",
+  "edge_terms_docs": [],
+  "from_id": "OWE-02",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "OccurrenceLadder requires off-diagonal pair witness S1_off_diagonal_pair_witness.",
+  "note_sha256": "976a11ae08c45a0c18a410b4b12d58859ae68b5f5ca287d3866e83eaec269c4a",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S1_off_diagonal_pair_witness"
+  ],
+  "to_id": "DER-86"
+}

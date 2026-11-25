@@ -92,8 +92,17 @@ CREATE TABLE IF NOT EXISTS omega_memory.storage_objects (
     size_bytes BIGINT NOT NULL,
     source_category TEXT NOT NULL,
     independent_mirror_uri TEXT,
+    body_omitted BOOLEAN NOT NULL DEFAULT FALSE,
+    is_truncated BOOLEAN NOT NULL DEFAULT FALSE,
+    head_excerpt TEXT,
+    head_excerpt_bytes INTEGER NOT NULL DEFAULT 0,
     created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
 );
+
+ALTER TABLE omega_memory.storage_objects ADD COLUMN IF NOT EXISTS body_omitted BOOLEAN NOT NULL DEFAULT FALSE;
+ALTER TABLE omega_memory.storage_objects ADD COLUMN IF NOT EXISTS is_truncated BOOLEAN NOT NULL DEFAULT FALSE;
+ALTER TABLE omega_memory.storage_objects ADD COLUMN IF NOT EXISTS head_excerpt TEXT;
+ALTER TABLE omega_memory.storage_objects ADD COLUMN IF NOT EXISTS head_excerpt_bytes INTEGER NOT NULL DEFAULT 0;
 
 -- 3. Term Versions (Explicit agreement contracts / holds_on definitions)
 CREATE TABLE IF NOT EXISTS omega_memory.term_versions (
@@ -158,6 +167,11 @@ ALTER TABLE omega_memory.claim_versions ADD COLUMN IF NOT EXISTS primary_subject
 ALTER TABLE omega_memory.claim_versions ADD COLUMN IF NOT EXISTS claim_role TEXT;
 ALTER TABLE omega_memory.claim_versions ADD COLUMN IF NOT EXISTS descriptive_slug TEXT;
 ALTER TABLE omega_memory.claim_versions ADD COLUMN IF NOT EXISTS subject_taxonomy JSONB;
+ALTER TABLE omega_memory.claim_versions ADD COLUMN IF NOT EXISTS outgoing_edge_ids TEXT[] NOT NULL DEFAULT '{}';
+ALTER TABLE omega_memory.claim_versions ADD COLUMN IF NOT EXISTS incoming_edge_ids TEXT[] NOT NULL DEFAULT '{}';
+ALTER TABLE omega_memory.claim_versions ADD COLUMN IF NOT EXISTS gate_status TEXT NOT NULL DEFAULT 'LEGACY_UNATTESTED';
+ALTER TABLE omega_memory.claim_versions ADD COLUMN IF NOT EXISTS statement_sha256 TEXT;
+ALTER TABLE omega_memory.claim_versions ADD COLUMN IF NOT EXISTS node_revision INTEGER NOT NULL DEFAULT 1;
 ALTER TABLE omega_memory.claim_versions ADD COLUMN IF NOT EXISTS embedding_model TEXT;
 
 DO $$
@@ -384,6 +398,90 @@ CREATE INDEX IF NOT EXISTS idx_retrieval_chunks_fts ON omega_memory.retrieval_ch
 CREATE INDEX IF NOT EXISTS idx_retrieval_chunks_emb_sha ON omega_memory.retrieval_chunks (embedding_text_sha256);
 CREATE INDEX IF NOT EXISTS idx_retrieval_chunks_asserted ON omega_memory.retrieval_chunks USING GIN (asserted_claims);
 
+-- 9b. DAG v2 Pluggable Subject Systems, Bidirectional Edge-Terms-Evidence, Federated Locators & Gate Receipts
+CREATE TABLE IF NOT EXISTS omega_memory.subject_systems (
+    system TEXT PRIMARY KEY,
+    domain TEXT NOT NULL,
+    label TEXT NOT NULL,
+    url TEXT,
+    code_pattern TEXT,
+    cross_domain_default_edge TEXT NOT NULL DEFAULT 'motivates_bridge'
+);
+
+CREATE TABLE IF NOT EXISTS omega_memory.edge_transitions (
+    edge_id TEXT NOT NULL,
+    snapshot_revision TEXT NOT NULL REFERENCES omega_memory.snapshots(snapshot_revision) ON DELETE CASCADE,
+    from_id TEXT NOT NULL,
+    to_id TEXT NOT NULL,
+    kind TEXT NOT NULL,
+    is_deductive BOOLEAN NOT NULL,
+    premise_group_ids TEXT[] NOT NULL DEFAULT '{}',
+    terms_applied TEXT[] NOT NULL DEFAULT '{}',
+    gate_status TEXT NOT NULL DEFAULT 'LEGACY_UNATTESTED',
+    gate_receipt_sha256 TEXT,
+    note TEXT NOT NULL DEFAULT '',
+    note_sha256 TEXT,
+    PRIMARY KEY (edge_id, snapshot_revision),
+    FOREIGN KEY (from_id, snapshot_revision)
+        REFERENCES omega_memory.claim_versions(claim_id, claim_version) ON DELETE CASCADE,
+    FOREIGN KEY (to_id, snapshot_revision)
+        REFERENCES omega_memory.claim_versions(claim_id, claim_version) ON DELETE CASCADE
+);
+
+CREATE INDEX IF NOT EXISTS idx_edge_transitions_from ON omega_memory.edge_transitions (from_id, snapshot_revision);
+CREATE INDEX IF NOT EXISTS idx_edge_transitions_to ON omega_memory.edge_transitions (to_id, snapshot_revision);
+
+CREATE TABLE IF NOT EXISTS omega_memory.edge_terms_docs (
+    doc_id TEXT NOT NULL,
+    edge_id TEXT NOT NULL,
+    snapshot_revision TEXT NOT NULL,
+    title TEXT NOT NULL,
+    rule_ids TEXT[] NOT NULL DEFAULT '{}',
+    terms_applied TEXT[] NOT NULL DEFAULT '{}',
+    rationale TEXT NOT NULL,
+    countermodels_and_excluded_scope TEXT[] NOT NULL DEFAULT '{}',
+    witness_locators JSONB NOT NULL DEFAULT '[]'::jsonb,
+    approval_status TEXT NOT NULL DEFAULT 'PENDING',
+    doc_sha256 TEXT NOT NULL,
+    reviewer_ref TEXT,
+    PRIMARY KEY (doc_id, edge_id, snapshot_revision),
+    FOREIGN KEY (edge_id, snapshot_revision)
+        REFERENCES omega_memory.edge_transitions(edge_id, snapshot_revision) ON DELETE CASCADE
+);
+
+CREATE TABLE IF NOT EXISTS omega_memory.artifact_locators (
+    snapshot_revision TEXT NOT NULL REFERENCES omega_memory.snapshots(snapshot_revision) ON DELETE CASCADE,
+    target_kind TEXT NOT NULL,
+    target_id TEXT NOT NULL,
+    locator_ordinal INTEGER NOT NULL,
+    kind TEXT NOT NULL,
+    role TEXT NOT NULL,
+    locator_payload JSONB NOT NULL DEFAULT '{}'::jsonb,
+    health_status TEXT NOT NULL DEFAULT 'UNVERIFIED_EXTERNAL',
+    content_sha256 TEXT,
+    is_truncated BOOLEAN NOT NULL DEFAULT FALSE,
+    body_omitted BOOLEAN NOT NULL DEFAULT FALSE,
+    head_excerpt TEXT,
+    byte_size BIGINT,
+    storage_key TEXT,
+    PRIMARY KEY (snapshot_revision, target_kind, target_id, locator_ordinal)
+);
+
+CREATE INDEX IF NOT EXISTS idx_artifact_locators_kind_health ON omega_memory.artifact_locators (snapshot_revision, kind, health_status);
+
+CREATE TABLE IF NOT EXISTS omega_memory.gate_receipts (
+    snapshot_revision TEXT NOT NULL REFERENCES omega_memory.snapshots(snapshot_revision) ON DELETE CASCADE,
+    target_kind TEXT NOT NULL,
+    target_id TEXT NOT NULL,
+    schema_version TEXT NOT NULL,
+    status TEXT NOT NULL,
+    mode TEXT,
+    checks JSONB NOT NULL DEFAULT '[]'::jsonb,
+    receipt_sha256 TEXT NOT NULL,
+    evaluated_at_utc TEXT NOT NULL,
+    PRIMARY KEY (snapshot_revision, target_kind, target_id)
+);
+
 -- 10. Hybrid Reciprocal Rank Fusion (RRF) Search Function (Full-Text + pgvector)
 -- Defaults to the latest published snapshot when target_version IS NULL so unversioned searches
 -- never mix historical versions of the same claim.
@@ -468,7 +566,8 @@ LIMIT match_count;
 $$;
 
 -- 10b. Subject-Scoped Hybrid RRF Search Function
--- Applies optional controlled-subject restriction (`MSC2020`, `PhySH`, `PhilPapers` code, key, label, or slug)
+-- Applies optional controlled-subject restriction across all registered subject_systems
+-- (`MSC2020`, `PhySH`, `PhilPapers`, `IEEE`, `MeSH`, `ATLA`, `ACM_CCS`, or custom)
 -- INSIDE both `fts` and `vec` CTEs BEFORE `LIMIT`, preventing higher-ranked claims in other subjects from
 -- truncating valid matches in the requested subject.
 CREATE OR REPLACE FUNCTION omega_memory.hybrid_search_claims_filtered(
@@ -527,13 +626,25 @@ eligible_claims AS (
                 AND cs.claim_version = cv.claim_version
                 AND (
                     lower(cs.subject_key) = nd.val
+                    OR lower(cs.subject_system) = nd.val
                     OR lower(cs.subject_code) = nd.val
                     OR lower(cs.subject_system || ' ' || cs.subject_code) = nd.val
+                    OR lower(cs.subject_system || ':' || cs.subject_code) = nd.val
                     OR position(nd.val IN lower(cs.subject_label)) > 0
                     OR (
                         cs.subject_system = 'MSC2020'
                         AND char_length(nd.val) >= 2
                         AND substring(nd.val FROM 1 FOR 1) ~ '^[0-9]$'
+                        AND lower(cs.subject_code) LIKE nd.val || '%'
+                    )
+                    OR (
+                        cs.subject_system = 'ACM_CCS'
+                        AND nd.val ~ '^[0-9]{4,8}$'
+                        AND lower(cs.subject_code) LIKE nd.val || '%'
+                    )
+                    OR (
+                        cs.subject_system = 'MeSH'
+                        AND char_length(nd.val) >= 3
                         AND lower(cs.subject_code) LIKE nd.val || '%'
                     )
                 )
@@ -634,6 +745,11 @@ ALTER TABLE omega_memory.evidence_links ENABLE ROW LEVEL SECURITY;
 ALTER TABLE omega_memory.verification_runs ENABLE ROW LEVEL SECURITY;
 ALTER TABLE omega_memory.research_notes ENABLE ROW LEVEL SECURITY;
 ALTER TABLE omega_memory.retrieval_chunks ENABLE ROW LEVEL SECURITY;
+ALTER TABLE omega_memory.subject_systems ENABLE ROW LEVEL SECURITY;
+ALTER TABLE omega_memory.edge_transitions ENABLE ROW LEVEL SECURITY;
+ALTER TABLE omega_memory.edge_terms_docs ENABLE ROW LEVEL SECURITY;
+ALTER TABLE omega_memory.artifact_locators ENABLE ROW LEVEL SECURITY;
+ALTER TABLE omega_memory.gate_receipts ENABLE ROW LEVEL SECURITY;
 
 DO $$
 DECLARE
@@ -653,7 +769,12 @@ BEGIN
             'evidence_links',
             'verification_runs',
             'research_notes',
-            'retrieval_chunks'
+            'retrieval_chunks',
+            'subject_systems',
+            'edge_transitions',
+            'edge_terms_docs',
+            'artifact_locators',
+            'gate_receipts'
         ]
         LOOP
             EXECUTE format('DROP POLICY IF EXISTS authenticated_read_%I ON omega_memory.%I', tbl, tbl);
@@ -678,7 +799,12 @@ BEGIN
             'evidence_links',
             'verification_runs',
             'research_notes',
-            'retrieval_chunks'
+            'retrieval_chunks',
+            'subject_systems',
+            'edge_transitions',
+            'edge_terms_docs',
+            'artifact_locators',
+            'gate_receipts'
         ]
         LOOP
             EXECUTE format('DROP POLICY IF EXISTS service_role_all_%I ON omega_memory.%I', tbl, tbl);

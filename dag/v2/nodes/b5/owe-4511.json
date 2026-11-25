@@ -1,0 +1,60 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "d943958f408d9f86522238555d1c67166bf838fd8edd703bcf215cf9630fd501",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/Triangulated.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4511",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4511",
+  "incoming_edge_ids": [
+    "EDGE::DER-24511::extends_to::OWE-4511",
+    "EDGE::DER-9108::motivates_bridge::OWE-4511",
+    "EDGE::OWE-3000::supplies_terms::OWE-4511"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24511. Recovered claim (low value): TR2_rotation, distinguished_comp_zero, octahedral_braid: theorem only re-exports a structure field (assumed axiom), not a proof Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/Triangulated.lean (sha256 d943958f408d), lines 188-214. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "a8cb2a84186a813723eeeaed80372b98c210f8e64593ec0efed6250529bf605d",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G80",
+      "key": "triangulated-categories",
+      "label": "Derived categories, triangulated categories",
+      "review_slug": "triangulated-rotation-and-octahedral-fields",
+      "role": "primary",
+      "statement_sha256": "a8cb2a84186a813723eeeaed80372b98c210f8e64593ec0efed6250529bf605d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "matching_source": "DER-24511",
+    "rationale": "Inherited subject classification from discharged source DER-24511.",
+    "reviewed_statement_sha256": "a8cb2a84186a813723eeeaed80372b98c210f8e64593ec0efed6250529bf605d",
+    "slug": "triangulated-rotation-and-octahedral-fields",
+    "status": "CURRENT",
+    "topic_review": "identical-claim-text"
+  },
+  "title": "TR2_rotation, distinguished_comp_zero, octahedral_braid: theorem only re-exports a structure field …"
+}

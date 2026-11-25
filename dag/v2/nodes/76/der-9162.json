@@ -1,0 +1,140 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/TransportIdentifiability.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.TransportIdentifiability",
+      "receipt_path": "dag/derivations/03_finite_obstruction/transport_identifiability/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "266160f8bf4a4cecbfcbe29416564fcb81c03e643d4443632e54f663fae1da57",
+      "theorems": [
+        "rotation_ext",
+        "multiply_assoc",
+        "multiply_comm",
+        "identity_multiply",
+        "multiply_identity",
+        "inverse_inverse",
+        "inverse_multiply",
+        "inverse_identity",
+        "multiply_inverse",
+        "inverse_left",
+        "multiply_right_cancel",
+        "power_zero",
+        "power_one",
+        "power_step",
+        "recurrence_unique",
+        "power_add",
+        "generator_freedom",
+        "generator_determines_transport",
+        "same_generator_same_transport",
+        "transport_reverse",
+        "relative_transport",
+        "relative_two_three",
+        "calibrated_branches",
+        "signed_component_resolves",
+        "both_components_determine_transport",
+        "power_inverse",
+        "all_first_readings_equal",
+        "second_readings_differ",
+        "no_first_history_decoder",
+        "fixed_records_different_overlap",
+        "diamond_obstruction",
+        "so2_classification",
+        "equality_comparison_iff_identity",
+        "calibrated_readouts",
+        "overlap_is_relative_first",
+        "proper_frame_preserves_generator",
+        "passive_reflection_preserves_readout",
+        "calibration_predicts_square_cube"
+      ]
+    },
+    {
+      "bound_sha256": "bca6b16e6ed72e6269afb1af2a1a7faa4169ef652f036e5c94d39d1d91a0b2dc",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_transport_identifiability.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_transport_identifiability"
+    },
+    {
+      "content_sha256": "08719e4684299c0b048e9ac914e7883b43ae29d75c5bc54542e13d0fc2078a69",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/transport_identifiability/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "bbcb941b1f3200276990476f18a7b751b19036993e64e5ee93809b27eea37fac",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/der_9162_transport_identifiability.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "TRANSPORT-IDENTIFIABILITY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9162",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9162",
+    "EDGE::TFQ-0617::derives::DER-9162"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "rust_correspondence": "Exact rational matrix arithmetic checks the independent matrix form against all 52,870 bounded matrices, 972 relative/overlap cases and 2,704 ordered two-readout comparisons. Fourteen tests include assumption-weakening countermodels, calibration ambiguity, passive reflection and square/cube predictions. Finite cases do not replace the quantified Lean theorems."
+  },
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N08",
+    "RT-03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For a supplied rational plane and proper orthogonal integer transport, every unit rational pair defines a representation and its generator determines all integer values. Relative transport at totals 2 and 3 equals the free generator. A calibrated first component 3/5 leaves exactly the rotations (3/5,4/5) and (3/5,-4/5); their first-component histories agree at every integer. A signed second component in a fixed calibrated reference resolves the branch and determines the representation. Passive reflection carries the references too. The carrier, composition, record-to-operation binding and calibration are supplied; OWE-05 and IMG-03 remain open.",
+  "statement_sha256": "1f2ab906da5a489146b3861444080323d0fc94551c31950b62cb87896fcc4de3",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "integer-rotation-generator-identifiability-with-a-signed-calibration",
+      "role": "primary",
+      "statement_sha256": "1f2ab906da5a489146b3861444080323d0fc94551c31950b62cb87896fcc4de3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "integer-rotation-generator-identifiability-with-a-signed-calibration",
+      "role": "secondary",
+      "statement_sha256": "1f2ab906da5a489146b3861444080323d0fc94551c31950b62cb87896fcc4de3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "integer-rotation-generator-identifiability-with-a-signed-calibration",
+      "role": "secondary",
+      "statement_sha256": "1f2ab906da5a489146b3861444080323d0fc94551c31950b62cb87896fcc4de3",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The rational rotation generator determines all integer powers. The cosine calibration leaves two signs agreeing on first-component histories, and a signed reference resolves the branch.",
+    "reviewed_statement_sha256": "1f2ab906da5a489146b3861444080323d0fc94551c31950b62cb87896fcc4de3",
+    "slug": "integer-rotation-generator-identifiability-with-a-signed-calibration",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Generator freedom and calibrated transport identifiability"
+}

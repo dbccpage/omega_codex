@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-10703::supplies_terms::DER-12702",
+  "edge_terms_docs": [],
+  "from_id": "OWE-10703",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "DER-12702 is booked against the supplied Racah formula.",
+  "note_sha256": "de73c7e20b1274e7e2d899450ac201ae7153603ac3b6deb0a4af5790d1414ca4",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "su2_racah_terms"
+  ],
+  "to_id": "DER-12702"
+}

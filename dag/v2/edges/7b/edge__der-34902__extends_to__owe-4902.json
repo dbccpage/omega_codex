@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-34902::extends_to::OWE-4902",
+  "edge_terms_docs": [],
+  "from_id": "DER-34902",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "DER-34902 supplies nat_beq_without_choice.",
+  "note_sha256": "44f2b73ba68fe63813b83fd4c736c241b44b7deca954807909e48e758a179394",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-4902"
+}

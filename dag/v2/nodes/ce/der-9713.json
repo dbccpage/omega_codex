@@ -1,0 +1,94 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/LggrRecovery/Batch01/Contextual.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.LggrRecovery.Batch01.Contextual",
+      "receipt_path": "dag/derivations/integration/lggr_recovery_batch_01/contextual/evidence/execution/lean_receipt.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "4b9eeaf08a00086e308cb888c022faa8c6a7aa8984817b65fc72398159815631",
+      "theorems": [
+        "pvii_c14"
+      ]
+    },
+    {
+      "bound_sha256": "664c82dfcafc8a9b098d27d131477d8ae1c0bacc5ab057179e766110183a0f0a",
+      "crate": "checks_g05",
+      "file": "code/rust/src/checks/checks_g05/tests/test_lggr_batch01_lean.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_batch01_lean.json",
+      "role": "rust_check",
+      "target": "test:test_lggr_batch01_lean"
+    },
+    {
+      "content_sha256": "9a1e33f455d6e3b8f2d9b3acbf1f3d7fa18a67cfed3ef4dbe4edfc5e9f7236eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/lggr_recovery_batch_01/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "8769fd2a180cfdbf660c69ddd3653db5b6ac0e8888e38086e5a589c56972b0a8",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/lggr_recovery_batch_01/contextual/review.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "LGGR-BATCH01-CONTEXTUAL",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9713",
+  "incoming_edge_ids": [
+    "EDGE::DER-164::derives::DER-9713",
+    "EDGE::OWE-01::supplies_terms::DER-9713"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "legacy_source_record": {
+    "rust_correspondence": "Reprints the theorem's axioms and compares them with the stored receipt."
+  },
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/LggrRecovery/Batch01/Contextual.lean (imports CfNegativeMassFixtures (DER-164)). One theorem, pvii_c14, names LGGR-PVII-C-14 by citing the certificates already computed in DER-164: CF(p*) = 19/64, 2 N_min(p*) = 25/128, CF(p*) exceeds twice N_min(p*), and both conjuncts of the ranking reversal against Q_{5/8}. It adds no new certificate; the legacy real-valued inequality and the 7 N_min remark are not stated.",
+  "statement_sha256": "bcbac27df7e3a9a36a9ff40ac26c2fea15d3f9aaa4c3410b2b266c6b87c383e0",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "source-named-contextual-fraction-and-negative-mass-certificate",
+      "role": "primary",
+      "statement_sha256": "bcbac27df7e3a9a36a9ff40ac26c2fea15d3f9aaa4c3410b2b266c6b87c383e0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "source-named-contextual-fraction-and-negative-mass-certificate",
+      "role": "secondary",
+      "statement_sha256": "bcbac27df7e3a9a36a9ff40ac26c2fea15d3f9aaa4c3410b2b266c6b87c383e0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The fixed source row reuses exact DER-164 certificates for contextual fraction, twice minimum negative mass and the rank reversal against the named comparison.",
+    "reviewed_statement_sha256": "bcbac27df7e3a9a36a9ff40ac26c2fea15d3f9aaa4c3410b2b266c6b87c383e0",
+    "slug": "source-named-contextual-fraction-and-negative-mass-certificate",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR recovery batch 01: the contextual-fraction row PVII-C-14 named on the DER-164 certificates"
+}

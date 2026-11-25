@@ -1,0 +1,85 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18a465a26b76a23297154074c61933f517327985ef973415b375d99383cf898",
+      "kind": "local_disk",
+      "path": "atlas/archive/100_lggr/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "3e80ff7005d7bd6dc4ed83ebcbb39d74b739ccaa98d756d730f5fe55191b513e",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/repair.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "LGGR-O02-GENERAL-WEAK-DUALITY-AND-MULTI-POINT-MIN",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8109",
+  "incoming_edge_ids": [
+    "EDGE::DER-16014::extends_to::OWE-8109",
+    "EDGE::DER-16022::extends_to::OWE-8109",
+    "EDGE::DER-16205::extends_to::OWE-8109",
+    "EDGE::OWE-01::supplies_terms::OWE-8109"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-O02"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Formalize LGGR-C14 and LGGR-C22 for arbitrary finite rational data. Reconstruction: DER-16205 checks the following result. The sharp uniform error budget on a finite report table is the largest half-width, attained by fibre midpoints. A positive feasible dual value rules out an exact repair for all finite rational input matrices.",
+  "statement_sha256": "d042af3be6a33985e72cd9fe3e41c4f5ad916d9cfe2cc532dd8b27edf13e7287",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "finite-fibre-minimax-radius-and-positive-dual-obstruction",
+      "role": "primary",
+      "statement_sha256": "d042af3be6a33985e72cd9fe3e41c4f5ad916d9cfe2cc532dd8b27edf13e7287",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "finite-fibre-minimax-radius-and-positive-dual-obstruction",
+      "role": "secondary",
+      "statement_sha256": "d042af3be6a33985e72cd9fe3e41c4f5ad916d9cfe2cc532dd8b27edf13e7287",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "finite-fibre-minimax-radius-and-positive-dual-obstruction",
+      "role": "secondary",
+      "statement_sha256": "d042af3be6a33985e72cd9fe3e41c4f5ad916d9cfe2cc532dd8b27edf13e7287",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The recovered goals concern a uniform fibre error radius and a dual obstruction to an exact fit on finite rational data. The bounded fixture census and the two general finite statements have different scopes.",
+    "reviewed_statement_sha256": "d042af3be6a33985e72cd9fe3e41c4f5ad916d9cfe2cc532dd8b27edf13e7287",
+    "slug": "finite-fibre-minimax-radius-and-positive-dual-obstruction",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR General weak duality and multi-point minimax in Lean"
+}

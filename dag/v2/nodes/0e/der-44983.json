@@ -1,0 +1,135 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Computation/FanoRetractionAndMatchgates.lean",
+      "kind": "lean_decl",
+      "module": "Computation.FanoRetractionAndMatchgates",
+      "receipt_path": "dag/derivations/29_computation/evidence/lean_receipts/computation_fano_retraction_and_matchgates_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "ac101cbb2ef279090e675ad8a6053ea53c302ca577d3c9bcd6cf732e2d79ca2d",
+      "theorems": [
+        "encoder_spec",
+        "reduces_iff_inP",
+        "universality_iff_pequalsnp",
+        "canonical_present_line",
+        "present_line_iff",
+        "all_rows_lift_iff",
+        "present_line_count",
+        "three_rotations",
+        "fixed_readout_weight",
+        "total_rotated_count",
+        "exchange_global_flip",
+        "xor_zero",
+        "section_and_failed_sign_descent",
+        "no_binary_exchange_factor",
+        "odd_fibre_survives_signs",
+        "walsh_nae_table",
+        "wire_is_weighted_equality",
+        "crossing_residuals",
+        "crossing_and_correction",
+        "closed_cancellation",
+        "unit_crossing_algebra",
+        "double_crossing_cancels_in_any_closure",
+        "crossing_fan_two_terms",
+        "planarFanChords_length",
+        "planarFanChords_planar_noncrossing",
+        "phasedWire_parallel_pfaffian_zero",
+        "foldl_mul_int_shift",
+        "foldl_phasedWire_eq",
+        "planar_fan_ordinary_and_fermionic",
+        "disjoint_crossings_closure",
+        "disjoint_two_crossings_normalizations",
+        "chainLinkTuples_length",
+        "chainRelReadouts_length",
+        "easy_chain_linear_witness",
+        "chainRelReadouts_legal",
+        "pair_triple_xor_zero",
+        "filter_empty_of_forall_false",
+        "affine_subspace_chain_card_le",
+        "easy_chain_affine_cover_lower_bound"
+      ]
+    },
+    {
+      "content_sha256": "ebdb2d35892bbf2265387a544eef882158600dc5fb07b3429b837a468d258df8",
+      "kind": "local_disk",
+      "path": "dag/derivations/29_computation/der_44983_fano_retraction_and_matchgates.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "370bcdfe4c5cf22ccfd2d33361b60c568c2cf15001f20353267f46e40b952e0b",
+      "kind": "local_disk",
+      "path": "experiments/computation/witnessed_difference_erasure/paper.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "COMP-FANO-RETRACTION-AND-MATCHGATES",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-44983",
+  "incoming_edge_ids": [
+    "EDGE::DER-16038::derives::DER-44983",
+    "EDGE::DER-191::derives::DER-44983",
+    "EDGE::DER-44977::derives::DER-44983",
+    "EDGE::OWE-01::supplies_terms::DER-44983"
+  ],
+  "layer": "9_COMPUTATION_AND_COMPLEXITY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-44983::derives::DER-44992",
+    "EDGE::DER-44983::motivates_bridge::OWE-51"
+  ],
+  "research_map_refs": [
+    "N01",
+    "N21"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/Computation/FanoRetractionAndMatchgates.lean (core-only Lean 4.33.0, 34 public theorems, 13 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): formalizes the dual-interface punctured-Fano cover (3^m rotated count), conditional fixed-target PEqualsNP equivalence, section vs failed DeltaCongruent sign descent, Walsh-Hadamard NAE table [6, 0, -2, 0], Pfaffian repair X = F + 50P, unit-wire double-crossing cancellation X_u o X_u = I (4 -> 1), two-term decomposition of a k-crossing single-wire fan into k nested non-crossing chords (1 + i, 2k + 1 - i) and 2 boundary pins at 0 and k + 1 whose local phasedWire pairs have fourPortResidual = 0 while the ordinary fan sum has fourPortResidual = 2 at k = 1 (planarFanChords_length, planarFanChords_planar_noncrossing, phasedWire_parallel_pfaffian_zero, planar_fan_ordinary_and_fermionic, unit_crossing_algebra), both weight-5 (1,562,500; +-390,625) and unit-weight (2,500; +-625) disjoint-crossing normalizations (disjoint_two_crossings_normalizations), and the exponential binary-affine-cover lower bound 3^m <= sectors.length * 2^m on the linearly decidable chain. Scope: general planar FKT contraction remains external; OWE-51 stays OPEN.",
+  "statement_sha256": "efe631916a7f126d93c322d93c1177d0760a576f52a5260b37893558e3cb1fb0",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q25",
+      "key": "computational-complexity",
+      "label": "Analysis of algorithms and problem complexity",
+      "review_slug": "fano-interface-count-retraction-crossings-and-affine-cover-bound",
+      "role": "primary",
+      "statement_sha256": "efe631916a7f126d93c322d93c1177d0760a576f52a5260b37893558e3cb1fb0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "fano-interface-count-retraction-crossings-and-affine-cover-bound",
+      "role": "secondary",
+      "statement_sha256": "efe631916a7f126d93c322d93c1177d0760a576f52a5260b37893558e3cb1fb0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "fano-interface-count-retraction-crossings-and-affine-cover-bound",
+      "role": "secondary",
+      "statement_sha256": "efe631916a7f126d93c322d93c1177d0760a576f52a5260b37893558e3cb1fb0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The surviving-line interface, nested non-crossing pole-pinned fan diagrams, and both crossing closure normalizations give explicit count and residual identities. Affine sectors inside the specified chain support obey the derived cover-size inequality.",
+    "reviewed_statement_sha256": "efe631916a7f126d93c322d93c1177d0760a576f52a5260b37893558e3cb1fb0",
+    "slug": "fano-interface-count-retraction-crossings-and-affine-cover-bound",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Fano Dual-Interface Retraction, Matchgate Crossing Algebra, and Exponential Affine-Cover Lower Bound"
+}

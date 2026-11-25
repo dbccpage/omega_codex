@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6279",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6279",
+  "incoming_edge_ids": [
+    "EDGE::DER-251::motivates_bridge::OWE-6279",
+    "EDGE::OWE-3000::supplies_terms::OWE-6279"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Generic runner over Reader: State -> List Nat returns branch iff >=2 operations named (stepDetOf_branch_iff, stepDetOf_of_two); halt/exhausted/refuse/branch distinct; Control.stepDet = stepDetOf ctrlReader by rfl. Legacy source: research/represented_execution/lean/Runner.lean:stepDetOf_branch_iff, ctrl_stepDet. Listed in the legacy claim map legacy_2026-11-09/L57-research-17.map.json as L57-research-17/runner-never-selects; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "84e3fc915d7897b79dc94b34c9292035366463d8e606d263642baa59b923ed6a",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "generic-reader-runner-branches-on-multiple-named-operations",
+      "role": "primary",
+      "statement_sha256": "84e3fc915d7897b79dc94b34c9292035366463d8e606d263642baa59b923ed6a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "generic-reader-runner-branches-on-multiple-named-operations",
+      "role": "secondary",
+      "statement_sha256": "84e3fc915d7897b79dc94b34c9292035366463d8e606d263642baa59b923ed6a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Two or more reader outputs give the branch verdict. Zero fuel, halt and refusal each have their stated outcomes.",
+    "reviewed_statement_sha256": "84e3fc915d7897b79dc94b34c9292035366463d8e606d263642baa59b923ed6a",
+    "slug": "generic-reader-runner-branches-on-multiple-named-operations",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Generic runner over Reader: State -> List Nat returns branch iff >=2 operations named …"
+}

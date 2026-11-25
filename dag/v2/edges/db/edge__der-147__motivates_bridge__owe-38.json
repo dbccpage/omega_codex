@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-147::motivates_bridge::OWE-38",
+  "edge_terms_docs": [],
+  "from_id": "DER-147",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The split number is carried through its monotonicity and fixtures and its clique-size lower bound is listed as open.",
+  "note_sha256": "95fb0d0a3eb8cfb2b743f6ce770a7145baea43528c80a2c30eed5c80170ff32b",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-38"
+}

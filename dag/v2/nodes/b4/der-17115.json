@@ -1,0 +1,90 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/SourceReadouts.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.SourceReadouts",
+      "receipt_path": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "9c1e0798b29f7abbf706291a45ed76be4689b1a9864969d28d5411ae35cbc681",
+      "theorems": [
+        "binary_coboundary"
+      ]
+    },
+    {
+      "content_sha256": "64e778a498f62ba50de80c040a918b34802747fa933d9c6b0c80a1293f9bb6b7",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_source_readouts/results.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c41873cc76594248415b4ded39a169b9882b303334cfbfcf992b2b5aff8158ea",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_source_readouts/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "28a3753f6dc61a1561e9f0b6ae46d1a19ef4079df56e986c82cedd546ccf811d",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/tfqm_pfprust_2026-11-11/ERRATA.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "SOURCE-READOUT-4942",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-17115",
+  "incoming_edge_ids": [
+    "EDGE::DER-250::motivates_bridge::DER-17115",
+    "EDGE::OWE-01::supplies_terms::DER-17115"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-17115::extends_to::OWE-4942"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For every binary cochain with trivial action, δf(1,1) equals f(0). It vanishes exactly for f(0)=0.",
+  "statement_sha256": "33276bc5bf9bf99c2bbcd938ff8645b27a49ce4a70a73e684b98051beb9cc672",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "binary-coboundary-identity-value",
+      "role": "primary",
+      "statement_sha256": "33276bc5bf9bf99c2bbcd938ff8645b27a49ce4a70a73e684b98051beb9cc672",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "binary-coboundary-identity-value",
+      "role": "secondary",
+      "statement_sha256": "33276bc5bf9bf99c2bbcd938ff8645b27a49ce4a70a73e684b98051beb9cc672",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "For the stated trivial action, the named coboundary value equals the cochain value at the identity.",
+    "reviewed_statement_sha256": "33276bc5bf9bf99c2bbcd938ff8645b27a49ce4a70a73e684b98051beb9cc672",
+    "slug": "binary-coboundary-identity-value",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The value at the identity controls the binary coboundary"
+}

@@ -1,0 +1,98 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/IncidenceGraphBudgets.lean",
+      "kind": "lean_decl",
+      "module": "IncidenceGraphBudgets",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/incidence_graph_budgets_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "08080e23e80c6c315c4523b15433b3548e5bf2412a03ba630e2e43925f61a7f4",
+      "theorems": [
+        "graph_coloring_iff_incidence_budget",
+        "clique_budget_iff",
+        "color_ne_spare",
+        "coloring_of_filling"
+      ]
+    },
+    {
+      "bound_sha256": "fddeffe4973190944e871d6c6368e2cb6bfcf55206b98dd3f738780e14de8b72",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/distinction.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_distinction"
+    },
+    {
+      "content_sha256": "912c99e2bbec1bde421819117e50034a62a8df5d002057c4ab18c5b79e089de1",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_362_graph_colouring_and_incidence_budgets.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "GRAPH-COLOURING-INCIDENCE-OCCUPANT-BUDGET",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-362",
+  "incoming_edge_ids": [
+    "EDGE::DER-346::extends_to::DER-362",
+    "EDGE::OWE-01::supplies_terms::DER-362",
+    "EDGE::TFQ-0553::derives::DER-362"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N03",
+    "N05"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For a graph given by vertex and edge types with two declared endpoints per edge, encode each edge as an incidence. A private incidence for each vertex supplies a second pole even for isolated vertices. Linking poles that name the same tagged vertex gives a locally distinct filling with palette Fin k exactly when the graph has a proper k-colouring, for k at least two. The complete graph on Fin n with n at least two has least occupant budget n for this encoding, among fillings respecting the declared links, measured by palette size.",
+  "statement_sha256": "6fc48bd7409e8dff75758acd5457957f880ce1f3e3f89137d284bc95675ad36b",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "incidence-encoding-of-graph-colouring-and-exact-clique-budget",
+      "role": "primary",
+      "statement_sha256": "6fc48bd7409e8dff75758acd5457957f880ce1f3e3f89137d284bc95675ad36b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "incidence-encoding-of-graph-colouring-and-exact-clique-budget",
+      "role": "secondary",
+      "statement_sha256": "6fc48bd7409e8dff75758acd5457957f880ce1f3e3f89137d284bc95675ad36b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "incidence-encoding-of-graph-colouring-and-exact-clique-budget",
+      "role": "secondary",
+      "statement_sha256": "6fc48bd7409e8dff75758acd5457957f880ce1f3e3f89137d284bc95675ad36b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Private incidences represent isolated vertices. Respecting locally distinct fillings match proper colourings for palettes of size at least two, giving the exact clique minimum.",
+    "reviewed_statement_sha256": "6fc48bd7409e8dff75758acd5457957f880ce1f3e3f89137d284bc95675ad36b",
+    "slug": "incidence-encoding-of-graph-colouring-and-exact-clique-budget",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Graph colouring reduces to incidence budgets, with exact clique budgets"
+}

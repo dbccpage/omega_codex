@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-802::derives::DER-14100",
+  "edge_terms_docs": [],
+  "from_id": "DER-802",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Provides orient and localBill equivalence for orientedInitial in C_left_tail.",
+  "note_sha256": "fd8dd21c8f0e0534d8c0178264d2a1d255fb5abaa7a947c5bdc7148b089efa70",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14100"
+}

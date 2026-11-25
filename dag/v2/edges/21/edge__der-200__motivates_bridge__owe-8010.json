@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-200::motivates_bridge::OWE-8010",
+  "edge_terms_docs": [],
+  "from_id": "DER-200",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Extraction logs sit beside the checked repair floor at DER-200 and stay owed.",
+  "note_sha256": "3aee6a35abef9f7deea6f44ed195796a47b19f9ff9795061cb3a9f2e5aca2a90",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-8010"
+}

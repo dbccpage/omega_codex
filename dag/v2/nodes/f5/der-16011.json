@@ -1,0 +1,76 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "bb9089dba9154eb350382071f69eb83f9b5d225b8d8abf9bc13c31b9efb9f46c",
+      "crate": "lggr_derivations",
+      "file": "code/rust/tests/lggr/archive_review.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:archive_review"
+    },
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18a465a26b76a23297154074c61933f517327985ef973415b375d99383cf898",
+      "kind": "local_disk",
+      "path": "atlas/archive/100_lggr/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "LGGR-C11-ONLINE-COLLISION-MONOTONICITY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16011",
+  "incoming_edge_ids": [
+    "EDGE::DER-16001::derives::DER-16011",
+    "EDGE::OWE-01::supplies_terms::DER-16011"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-C11"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A report-fiber collision present in a trace persists in every extension of the trace; an online monitor's collision verdict never retracts.",
+  "statement_sha256": "4f73387479855d37ccaa8f2742398ebb1d8ed0fbebcbdc83f3369ffb6d6c995a",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "report-collision-persists-under-trace-extension",
+      "role": "primary",
+      "statement_sha256": "4f73387479855d37ccaa8f2742398ebb1d8ed0fbebcbdc83f3369ffb6d6c995a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "report-collision-persists-under-trace-extension",
+      "role": "secondary",
+      "statement_sha256": "4f73387479855d37ccaa8f2742398ebb1d8ed0fbebcbdc83f3369ffb6d6c995a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The online append-only table retains the rows exhibiting the report collision. Its stored witness therefore survives every further row append.",
+    "reviewed_statement_sha256": "4f73387479855d37ccaa8f2742398ebb1d8ed0fbebcbdc83f3369ffb6d6c995a",
+    "slug": "report-collision-persists-under-trace-extension",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR Online collision monotonicity"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-44988::derives::DER-44990",
+  "edge_terms_docs": [],
+  "from_id": "DER-44988",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "pairs CountDeriv lower bounds with connected-component and factored O(k) shortcuts.",
+  "note_sha256": "e202f37657cbaafc867133ea1114c82aa2dade80fb6055f9253a31d1642a46de",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-44990"
+}

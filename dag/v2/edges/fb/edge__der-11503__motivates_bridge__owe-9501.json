@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-11503::motivates_bridge::OWE-9501",
+  "edge_terms_docs": [],
+  "from_id": "DER-11503",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Every modulus M stays owed beside the bounded censuses of DER-11503.",
+  "note_sha256": "b0d8fcbd5c64d747d529eb6d948558c797aeb874fe568f72002ff3a2861adaf1",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-9501"
+}

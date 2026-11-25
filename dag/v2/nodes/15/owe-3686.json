@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3686",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3686",
+  "incoming_edge_ids": [
+    "EDGE::DER-16613::extends_to::OWE-3686",
+    "EDGE::DER-29::motivates_bridge::OWE-3686",
+    "EDGE::OWE-3000::supplies_terms::OWE-3686"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16613. Recovered claim (medium value): If f factors through canonical (MachineObservable) and f(rename r pi) = -f r for all r, then f = 0 (carrier_parity_blind); canonical(rename r pi)=canonical r by rfl. Legacy source: research/sign_tower/lean/Carrier.lean:carrier_parity_blind, canonical_orbit_invariance. Listed in the legacy claim map legacy_2026-11-09/L57-research-22.map.json as L57-research-22/st-carrier-parity-blind; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "2e063232830823afb7b6bf47e09a753672adce36fab1b3bea1fabacec8fc4cd3",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "renaming-odd-integer-observation-on-a-canonical-key",
+      "role": "primary",
+      "statement_sha256": "2e063232830823afb7b6bf47e09a753672adce36fab1b3bea1fabacec8fc4cd3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "renaming-odd-integer-observation-on-a-canonical-key",
+      "role": "secondary",
+      "statement_sha256": "2e063232830823afb7b6bf47e09a753672adce36fab1b3bea1fabacec8fc4cd3",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16613",
+      "edge_note_sha256": "2e583c255a11f4dfc3e3af24457f76970b06bd6277171e73f6db4fab2df927f2",
+      "statement_sha256": "ca0e1b8b76cd26febb830861dacaca1491d1ef0588e765eef1839925fe3b1413"
+    },
+    "rationale": "Factoring through the invariant key and negating under renaming forces the integer observation to zero.",
+    "reviewed_statement_sha256": "2e063232830823afb7b6bf47e09a753672adce36fab1b3bea1fabacec8fc4cd3",
+    "slug": "renaming-odd-integer-observation-on-a-canonical-key",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "If f factors through canonical (MachineObservable) and f(rename r pi) = -f r for all r, then f = 0 …"
+}

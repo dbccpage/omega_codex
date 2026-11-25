@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "010d34f07ec7eccaf4dd7df114a747a2f2854080abd1ab425e29492bf14cdccd",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/recovered_sources/2026-11-06-tower-zeta/mssn_infinity_and_riemann_shadow.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4276",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4276",
+  "incoming_edge_ids": [
+    "EDGE::DER-51::motivates_bridge::OWE-4276",
+    "EDGE::OWE-3000::supplies_terms::OWE-4276"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): 2x2 transfer leakage: T_eps = [[1,eps],[0,1+eps]] gives det(I-uT) = (1-u)(1-(1+eps)u), roots 1 and 1/(1+eps); under u = e^{-(s-sigma)} the second has Re s = sigma + log(1+eps) != sigma Read in dag/derivations/integration/recovered_sources/2026-11-06-tower-zeta/mssn_infinity_and_riemann_shadow.md (sha256 010d34f07ec7), Section 5 (Finite Transfer Leakage Theorem). Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "02d4308bc1a8e928e8564617b76c2df05fcf738f3b54dc80ba2d8af9f97841b5",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "triangular-two-state-transfer-off-line-root",
+      "role": "primary",
+      "statement_sha256": "02d4308bc1a8e928e8564617b76c2df05fcf738f3b54dc80ba2d8af9f97841b5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "37",
+      "key": "dynamical-systems",
+      "label": "Dynamical systems and ergodic theory",
+      "review_slug": "triangular-two-state-transfer-off-line-root",
+      "role": "secondary",
+      "statement_sha256": "02d4308bc1a8e928e8564617b76c2df05fcf738f3b54dc80ba2d8af9f97841b5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "triangular-two-state-transfer-off-line-root",
+      "role": "secondary",
+      "statement_sha256": "02d4308bc1a8e928e8564617b76c2df05fcf738f3b54dc80ba2d8af9f97841b5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "For the supplied triangular matrix the two factors depend on the diagonal. Positive epsilon places the second determinant root off the normalization line under the exponential substitution.",
+    "reviewed_statement_sha256": "02d4308bc1a8e928e8564617b76c2df05fcf738f3b54dc80ba2d8af9f97841b5",
+    "slug": "triangular-two-state-transfer-off-line-root",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "2x2 transfer leakage: T_eps = [[1,eps],[0,1+eps]] gives det(I-uT) = (1-u)(1-(1+eps)u), roots 1 and …"
+}

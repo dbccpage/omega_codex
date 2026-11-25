@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "fa216fcdf432eca3b8c8aa4447e9f68176322a317682ae8ff33171f75e9fa786",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_502_integer_source_coding_bound.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4082",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4082",
+  "incoming_edge_ids": [
+    "EDGE::DER-16611::extends_to::OWE-4082",
+    "EDGE::DER-502::motivates_bridge::OWE-4082",
+    "EDGE::OWE-3000::supplies_terms::OWE-4082"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16611. Recovered claim (low value): For a source of two or more letters every Shannon length shLen n m is at least 1 (read off the minimality clause of shLen_spec; no separate Lean statement). Read in dag/derivations/09_information/der_502_integer_source_coding_bound.md (sha256 d81d4875ad3a), §1 statement 5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "c06bcbff6db21d05a37eff74d7f6429657dba8f033762f492bccad7d71884acc",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "shannon-length-at-least-one-for-positive-symbol-counts",
+      "role": "primary",
+      "statement_sha256": "c06bcbff6db21d05a37eff74d7f6429657dba8f033762f492bccad7d71884acc",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "shannon-length-at-least-one-for-positive-symbol-counts",
+      "role": "secondary",
+      "statement_sha256": "c06bcbff6db21d05a37eff74d7f6429657dba8f033762f492bccad7d71884acc",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16611",
+      "edge_note_sha256": "2e583c255a11f4dfc3e3af24457f76970b06bd6277171e73f6db4fab2df927f2",
+      "statement_sha256": "699094e3de47797d64d4d6264ea1b8799e6808e3d1194c2675efd20d49ee4200"
+    },
+    "rationale": "At least two positive counts imply each individual count is below the total and exclude a zero code length.",
+    "reviewed_statement_sha256": "c06bcbff6db21d05a37eff74d7f6429657dba8f033762f492bccad7d71884acc",
+    "slug": "shannon-length-at-least-one-for-positive-symbol-counts",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For a source of two or more letters every Shannon length shLen n m is at least 1 (read off the minimality …"
+}

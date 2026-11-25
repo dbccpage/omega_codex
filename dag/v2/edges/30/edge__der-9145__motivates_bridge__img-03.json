@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9145::motivates_bridge::IMG-03",
+  "edge_terms_docs": [],
+  "from_id": "DER-9145",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Establishes the four-position finite Fourier identity and a Gaussian-integer pairing on supplied coherent returns; does not create the return operation or normalize the general lift.",
+  "note_sha256": "6bb675e1efa856ebcc1b35280f3fe0fe4ce4feb26841114a7d1e2e731ddbfaa2",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-03"
+}

@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-04::supplies_terms::DER-80",
+  "edge_terms_docs": [],
+  "from_id": "OWE-04",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "ReadoutPlurality Slice S5 requires multi-sector carrier multiplicity (M1).",
+  "note_sha256": "e50e92c31e2cea0512e9af7575f571f7c6045fba682d43018ac8a50fd7af4627",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "M1_carrier_multiplicity"
+  ],
+  "to_id": "DER-80"
+}

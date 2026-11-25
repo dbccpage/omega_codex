@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "ac61521774fde14ee9ffaae85509689f48fa8deb0ea9b84733e1d2094164bf22",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_06_mub_part_1.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4716",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4716",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4716"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4716::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Matolcsi-Weiner identity holds for the 7 exact Cyc24 triples (product triple and six Fourier-family seeds) with H = sqrt(6)<u_j,w_k> (finite-sample check, not a proof). Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_06_mub_part_1.md (sha256 ac61521774fd), bin/mub6_conj2_verifier.rs row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "e437d796cfc636befcc9b2edaa167a2a7bfca256a07b267272ff813bdabee77f",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81P55",
+      "key": "quantum-bases",
+      "label": "Special bases (entangled, mutual unbiased, etc.)",
+      "review_slug": "seven-exact-mub-triples-matolcsi-weiner-checks",
+      "role": "primary",
+      "statement_sha256": "e437d796cfc636befcc9b2edaa167a2a7bfca256a07b267272ff813bdabee77f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "seven-exact-mub-triples-matolcsi-weiner-checks",
+      "role": "secondary",
+      "statement_sha256": "e437d796cfc636befcc9b2edaa167a2a7bfca256a07b267272ff813bdabee77f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "seven-exact-mub-triples-matolcsi-weiner-checks",
+      "role": "secondary",
+      "statement_sha256": "e437d796cfc636befcc9b2edaa167a2a7bfca256a07b267272ff813bdabee77f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The product triple and six exact Fourier-family seeds give the checked transition inputs for the two proposed identities.",
+    "reviewed_statement_sha256": "e437d796cfc636befcc9b2edaa167a2a7bfca256a07b267272ff813bdabee77f",
+    "slug": "seven-exact-mub-triples-matolcsi-weiner-checks",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Matolcsi-Weiner identity holds for the 7 exact Cyc24 triples (product triple and six Fourier-family seeds) …"
+}

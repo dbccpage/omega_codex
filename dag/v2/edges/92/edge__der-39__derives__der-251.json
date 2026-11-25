@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-39::derives::DER-251",
+  "edge_terms_docs": [],
+  "from_id": "DER-39",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports BehavioralQuotient; partial equivalence is BehavioralEq of the sink-totalised machine, and quotient_eq_iff_behavioral_eq, quotient_run, behavioral_eq_action carry the class statements.",
+  "note_sha256": "690d02a671c9202ea70ac8de0e2296a6dea4373f2e174d1ea89201f2142ac8cf",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-251"
+}

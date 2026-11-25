@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3772",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3772",
+  "incoming_edge_ids": [
+    "EDGE::DER-31772::extends_to::OWE-3772",
+    "EDGE::DER-65::motivates_bridge::OWE-3772",
+    "EDGE::OWE-3000::supplies_terms::OWE-3772"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-31772 (cluster_factor, meron_vanishes, no_merons). Recovered claim (low value): For k clusters with meron flags eps_i in {+-1} (-1 for a meron), sum over S subset [k] of prod_{i in S} eps_i = prod_i (1+eps_i). This is 0 if any meron is present and 2^k if none is. Listed in the legacy claim map tfqm_pfprust_2026-11-11/fermion_lie-1.map.json as fermion_lie-1/meron-orbit-character-sum; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "7e6a22900d25f7c16079c26162a719d571dbaa1ee4cd3302df5c1a5bd830b8fa",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "finite-meron-subset-product-cancellation",
+      "role": "primary",
+      "statement_sha256": "7e6a22900d25f7c16079c26162a719d571dbaa1ee4cd3302df5c1a5bd830b8fa",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "finite-meron-subset-product-cancellation",
+      "role": "secondary",
+      "statement_sha256": "7e6a22900d25f7c16079c26162a719d571dbaa1ee4cd3302df5c1a5bd830b8fa",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The subset-product sum factors into one plus each sign. A negative flag gives zero and all-positive flags give the power of two.",
+    "reviewed_statement_sha256": "7e6a22900d25f7c16079c26162a719d571dbaa1ee4cd3302df5c1a5bd830b8fa",
+    "slug": "finite-meron-subset-product-cancellation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For k clusters with meron flags eps_i in {+-1} (-1 for a meron), sum over S subset [k] of prod_{i in S} …"
+}

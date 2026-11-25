@@ -1,0 +1,79 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "bb9089dba9154eb350382071f69eb83f9b5d225b8d8abf9bc13c31b9efb9f46c",
+      "crate": "lggr_derivations",
+      "file": "code/rust/tests/lggr/archive_review.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:archive_review"
+    },
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18a465a26b76a23297154074c61933f517327985ef973415b375d99383cf898",
+      "kind": "local_disk",
+      "path": "atlas/archive/100_lggr/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "LGGR-C19-A-CHAIN-RETRACTION-REFLECTS-REPAIR-AND-O",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16019",
+  "incoming_edge_ids": [
+    "EDGE::DER-16016::derives::DER-16019",
+    "EDGE::OWE-01::supplies_terms::DER-16019"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16019::derives::DER-16020",
+    "EDGE::DER-16019::derives::DER-16035"
+  ],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-C19"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "If F commutes with the coboundaries and G is a left-inverse chain map (G_1 D_T = D_S G_0, G F = I), target repairs pull back and source nonrepairability is reflected.",
+  "statement_sha256": "5e31b80a7ac159080a8ae901fdb1a64ae0ace986cb1c0f67a778f08f1fd348ae",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "chain-retraction-pulls-back-repairs",
+      "role": "primary",
+      "statement_sha256": "5e31b80a7ac159080a8ae901fdb1a64ae0ace986cb1c0f67a778f08f1fd348ae",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "chain-retraction-pulls-back-repairs",
+      "role": "secondary",
+      "statement_sha256": "5e31b80a7ac159080a8ae901fdb1a64ae0ace986cb1c0f67a778f08f1fd348ae",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The degree-one left inverse and coboundary equation pull any target repair back to a source repair. Source nonrepairability therefore survives this map.",
+    "reviewed_statement_sha256": "5e31b80a7ac159080a8ae901fdb1a64ae0ace986cb1c0f67a778f08f1fd348ae",
+    "slug": "chain-retraction-pulls-back-repairs",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR A chain retraction reflects repair and obstruction"
+}

@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6228",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6228",
+  "incoming_edge_ids": [
+    "EDGE::DER-252::motivates_bridge::OWE-6228",
+    "EDGE::OWE-3000::supplies_terms::OWE-6228"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Of aggregations a: {0..w} -> Bool with a 0 = false, the number whose induced non-separation is transitive on {0,1}^w is 2,3,4,4 at w=1,2,3,4 (4 of 8 at w=3). Legacy source: research/limit_and_observer/code/readers.py:lawful_aggregations; tests/test_guards.py. Listed in the legacy claim map legacy_2026-11-09/L57-research-11.map.json as L57-research-11/lawful-aggregation-counts; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "3cc4dc8da52ea7515b6450018f6b554408eb6d7447e1340c8b0ac9e056fd46e9",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "boolean-weight-aggregations-with-transitive-nonseparation-census",
+      "role": "primary",
+      "statement_sha256": "3cc4dc8da52ea7515b6450018f6b554408eb6d7447e1340c8b0ac9e056fd46e9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "boolean-weight-aggregations-with-transitive-nonseparation-census",
+      "role": "secondary",
+      "statement_sha256": "3cc4dc8da52ea7515b6450018f6b554408eb6d7447e1340c8b0ac9e056fd46e9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "boolean-weight-aggregations-with-transitive-nonseparation-census",
+      "role": "secondary",
+      "statement_sha256": "3cc4dc8da52ea7515b6450018f6b554408eb6d7447e1340c8b0ac9e056fd46e9",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The comparison counts the aggregations satisfying transitivity for widths one through four under the zero-value term.",
+    "reviewed_statement_sha256": "3cc4dc8da52ea7515b6450018f6b554408eb6d7447e1340c8b0ac9e056fd46e9",
+    "slug": "boolean-weight-aggregations-with-transitive-nonseparation-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Of aggregations a: {0..w} -> Bool with a 0 = false, the number whose induced non-separation is transitive …"
+}

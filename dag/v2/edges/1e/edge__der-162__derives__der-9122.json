@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-162::derives::DER-9122",
+  "edge_terms_docs": [],
+  "from_id": "DER-162",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Existing arbitrary-list failure partition, positive-count witness criterion and strict-gap characterization.",
+  "note_sha256": "da349b7d8b4efb0d9f164376277521fd28e7001b782707f49d6bc0fafb1a0240",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9122"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::OWE-08::motivates_bridge::OWE-10",
+  "edge_terms_docs": [],
+  "from_id": "OWE-08",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Additive/archimedean magnitudes motivate the continuum completeness admission.",
+  "note_sha256": "b48a032f5330addb77938056381f36ac5430cf99e0d2fa29fb1e9ff3ff3e7ebd",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-10"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9105::derives::DER-9106",
+  "edge_terms_docs": [],
+  "from_id": "DER-9105",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Reuses the exact source triple, source-to-Omega map and source-count correspondence; rational metric definitions are not premises.",
+  "note_sha256": "66d8a1c1f8861719bbc8fd610f7322a2cd38ed0d8a0bf8e5fb1a18cded9ddaa5",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9106"
+}

@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6179",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6179",
+  "incoming_edge_ids": [
+    "EDGE::DER-125::motivates_bridge::OWE-6179",
+    "EDGE::OWE-3000::supplies_terms::OWE-6179"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Lifted coarse potential y o pi is admissible on a fine edge if its projection is a coarse edge of equal mu1 or collapses; then coarse gap > budget refuses the fine path. Legacy source: research/endogenous_continuum/lean/DualCertificate.lean:coarsening_preserves_admissibility,coarsening_collapse_admissibility,hierarchical_refusal_soundness. Listed in the legacy claim map legacy_2026-11-09/L57-research-05.map.json as L57-research-05/hierarchical-refusal; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "fb9f50bd31a6fdc573730c13410bad0fde475135d384aa0bcff5c927f83a28c8",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "coarse-potential-pullback-certifies-fine-budget-refusal",
+      "role": "primary",
+      "statement_sha256": "fb9f50bd31a6fdc573730c13410bad0fde475135d384aa0bcff5c927f83a28c8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "coarse-potential-pullback-certifies-fine-budget-refusal",
+      "role": "secondary",
+      "statement_sha256": "fb9f50bd31a6fdc573730c13410bad0fde475135d384aa0bcff5c927f83a28c8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "coarse-potential-pullback-certifies-fine-budget-refusal",
+      "role": "secondary",
+      "statement_sha256": "fb9f50bd31a6fdc573730c13410bad0fde475135d384aa0bcff5c927f83a28c8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The projection must preserve each checked edge cost or collapse its endpoints. With that term the lifted coarse gap supplies a fine lower bound.",
+    "reviewed_statement_sha256": "fb9f50bd31a6fdc573730c13410bad0fde475135d384aa0bcff5c927f83a28c8",
+    "slug": "coarse-potential-pullback-certifies-fine-budget-refusal",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Lifted coarse potential y o pi is admissible on a fine edge if its projection is a coarse edge of equal …"
+}

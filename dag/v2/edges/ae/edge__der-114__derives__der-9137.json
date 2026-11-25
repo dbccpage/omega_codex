@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-114::derives::DER-9137",
+  "edge_terms_docs": [],
+  "from_id": "DER-114",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "The constructive per-cycle lower bound and attaining potential supply each sector weight.",
+  "note_sha256": "8598db713d336d1d5096237cebc5c257304391d0de95899398544a6baf9938d9",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9137"
+}

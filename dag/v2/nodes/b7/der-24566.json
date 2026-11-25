@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/TreeOperations.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.TreeOperations",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/TreeOperations.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f8e0405b6ecf5c596b897ffeb03877e7bd9a1dfce832e8269d3cf32eddc9471d",
+      "theorems": [
+        "reordered_slots_refused_laws"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "2ed294751b426f470e0a4f8a511a6557673d8ebfe0651b3af1b5bce59ca03b68",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ProtectedRewrite.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "INTAKE-RESULT-4566",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24566",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24566"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24566::extends_to::OWE-4566"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Reordering slots, adding a protected slot, changing the source identity or the protected bytes are each refused.",
+  "statement_sha256": "a72bae3bfe2f182e6c547166d8c3d0731a577de0790ac763eb1a78e5dee43a94",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "protected-boundary-refusals",
+      "role": "primary",
+      "statement_sha256": "a72bae3bfe2f182e6c547166d8c3d0731a577de0790ac763eb1a78e5dee43a94",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "protected-boundary-refusals",
+      "role": "secondary",
+      "statement_sha256": "a72bae3bfe2f182e6c547166d8c3d0731a577de0790ac763eb1a78e5dee43a94",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The checker refuses the four stated changes to protected information.",
+    "reviewed_statement_sha256": "a72bae3bfe2f182e6c547166d8c3d0731a577de0790ac763eb1a78e5dee43a94",
+    "slug": "protected-boundary-refusals",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Reordering slots, adding a protected slot, changing the source identity or the protected bytes are each refused"
+}

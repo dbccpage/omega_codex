@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-705::derives::DER-706",
+  "edge_terms_docs": [],
+  "from_id": "DER-705",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "DER-706 uses the reading O from DER-705.",
+  "note_sha256": "c0108585858809dd55ad9a09519484f1aaf11660ba16b063052c1ce100166e62",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-706"
+}

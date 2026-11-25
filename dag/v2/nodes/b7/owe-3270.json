@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "49ca243e0d5826d9ea8e3ec51b5e80573becd6a1470895e70923d76186fa503f",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/f2_real_host_audit/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3270",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3270",
+  "incoming_edge_ids": [
+    "EDGE::OWE-204::motivates_bridge::OWE-3270",
+    "EDGE::OWE-3000::supplies_terms::OWE-3270"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Negative finding: no compatible constructed real host in the audited sources (bounded search) Read in dag/derivations/09_information/f2_real_host_audit/README.md (sha256 8c0e06d462be), Result and scope. The reader could not decide whether a node carries it (no reference). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "1a3abf66745916ad02cca1c3765d33d6e627440afe093bfa7861c90cd789a5f6",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "constructed-real-host-search-audit-boundary",
+      "role": "primary",
+      "statement_sha256": "1a3abf66745916ad02cca1c3765d33d6e627440afe093bfa7861c90cd789a5f6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "46",
+      "key": "functional-analysis",
+      "label": "Functional analysis",
+      "review_slug": "constructed-real-host-search-audit-boundary",
+      "role": "secondary",
+      "statement_sha256": "1a3abf66745916ad02cca1c3765d33d6e627440afe093bfa7861c90cd789a5f6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "constructed-real-host-search-audit-boundary",
+      "role": "secondary",
+      "statement_sha256": "1a3abf66745916ad02cca1c3765d33d6e627440afe093bfa7861c90cd789a5f6",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The cited audit found no matching real host within its searched sources. The finding has that search scope.",
+    "reviewed_statement_sha256": "1a3abf66745916ad02cca1c3765d33d6e627440afe093bfa7861c90cd789a5f6",
+    "slug": "constructed-real-host-search-audit-boundary",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Negative finding: no compatible constructed real host in the audited sources (bounded search)"
+}

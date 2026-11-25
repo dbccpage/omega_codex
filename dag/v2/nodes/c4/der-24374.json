@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/FiniteNormalFormObligations.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.FiniteNormalFormObligations",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one/FiniteNormalFormObligations.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "ad99e41a47b950af82957d409828e46eb37011434645b49a8cf9ad8957607d3b",
+      "theorems": [
+        "micnf_involutive_cancellation"
+      ]
+    },
+    {
+      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "41d66f85238b6c49fccfb472ea0957bc3a1c64ca746e2329ff90daffe6f05e1a",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/NormalFormsCore.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-4374",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24374",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24374"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24374::extends_to::OWE-4374"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The two terms of a MeronPair with common integer weight and declared signs 1 and −1 sum to zero.",
+  "statement_sha256": "2e09c1454b8f97cb358a2c9355816669320d9476ddc0a5067af7962e33f80e98",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "equal-weight-opposite-sign-pair-cancels",
+      "role": "primary",
+      "statement_sha256": "2e09c1454b8f97cb358a2c9355816669320d9476ddc0a5067af7962e33f80e98",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The common weight multiplies one and minus one, so the specified two contributions cancel.",
+    "reviewed_statement_sha256": "2e09c1454b8f97cb358a2c9355816669320d9476ddc0a5067af7962e33f80e98",
+    "slug": "equal-weight-opposite-sign-pair-cancels",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Cancellation of the specified opposite signs"
+}

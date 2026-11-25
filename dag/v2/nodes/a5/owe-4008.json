@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "990b7a822be8d7503590434e2a5560d8a1da5eeb5d6119e1e548505327257396",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r2-b.answer.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4008",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4008",
+  "incoming_edge_ids": [
+    "EDGE::DER-9159::motivates_bridge::OWE-4008",
+    "EDGE::OWE-3000::supplies_terms::OWE-4008"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Enumeration: 35 denominator-4 2x2 tables pass marginal/idempotence; 34 overlap-compatible denominator-2 pairs (18 with zero overlap) glue; omitting sigma division fails on 16. Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r2-b.answer.md (sha256 1115f0d818ad), A4. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "572c8106615bc2c98bfd7dd86c10485c7abacf25d555ecdbee726733782ac815",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "small-rational-conditional-product-gluing-census",
+      "role": "primary",
+      "statement_sha256": "572c8106615bc2c98bfd7dd86c10485c7abacf25d555ecdbee726733782ac815",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "small-rational-conditional-product-gluing-census",
+      "role": "secondary",
+      "statement_sha256": "572c8106615bc2c98bfd7dd86c10485c7abacf25d555ecdbee726733782ac815",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The reported census separates the 35 marginal-idempotence tables, the 34 compatible pairs and the 16 cases detecting omission of the overlap divisor.",
+    "reviewed_statement_sha256": "572c8106615bc2c98bfd7dd86c10485c7abacf25d555ecdbee726733782ac815",
+    "slug": "small-rational-conditional-product-gluing-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Enumeration: 35 denominator-4 2x2 tables pass marginal/idempotence; 34 overlap-compatible denominator-2 …"
+}

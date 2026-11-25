@@ -1,0 +1,89 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/ShadowReadouts.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.ShadowReadouts",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/ShadowReadouts.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "aafbb3f13e8e1b0f14d27f529b7fc8f194010150d1a3b063c06ed8f6522f366e",
+      "theorems": [
+        "fiber_equivalent_shadow_invariant_iff_laws"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ac6584549fd5c018f7c78f4511c43994e18bfe37febe3d7510e1efa6d026c079",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ShadowBoundary.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "17be95e6f2363d9884700ac3bca75c2daa922da445053b6982396efb7f2af213",
+      "kind": "local_disk",
+      "path": "lean4/Tfqm/Imported/LegacyTopLevel/ShadowBoundary.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "INTAKE-RESULT-4385",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24385",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24385"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24385::extends_to::OWE-4385"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Fibre-equivalent shadows, and mutually decodable shadows, have the same invariant values, the same factorizations and the same quotient descents (fiber_equivalent_*_iff, mutually_decodable_*_iff).",
+  "statement_sha256": "81886edead0cac8d889bf21ddba0caaa598e59bc4ecaf7e3493aedb577bbf0af",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "fiber-equivalence-preserves-quotient-descent",
+      "role": "primary",
+      "statement_sha256": "81886edead0cac8d889bf21ddba0caaa598e59bc4ecaf7e3493aedb577bbf0af",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "fiber-equivalence-preserves-quotient-descent",
+      "role": "secondary",
+      "statement_sha256": "81886edead0cac8d889bf21ddba0caaa598e59bc4ecaf7e3493aedb577bbf0af",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "If two reports identify the same pairs or decode each other, their invariant targets and quotient factorizations coincide.",
+    "reviewed_statement_sha256": "81886edead0cac8d889bf21ddba0caaa598e59bc4ecaf7e3493aedb577bbf0af",
+    "slug": "fiber-equivalence-preserves-quotient-descent",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Fibre-equivalent shadows, and mutually decodable shadows, have the same invariant values, the same factorizations and the same quotient descents"
+}

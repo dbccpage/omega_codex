@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "a0208ec0a2d10984c3c86a0e5daccbc536076ffb975aad92f1ff7aa50531954c",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/notes/wdp_external_witness.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "EXT-WITNESS-SELD-ADMISSION",
+  "defines_terms": [
+    "external_witness_selD"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "external_witness_selD"
+  ],
+  "id": "OWE-117",
+  "incoming_edge_ids": [
+    "EDGE::DER-337::motivates_bridge::OWE-117"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-117::motivates_bridge::OWE-4048"
+  ],
+  "research_map_refs": [
+    "N03",
+    "N05"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "OWED: SelD (a licence of x to y needs a licensor distinct from both, Omnisyndetics Vol I v2.1 section 1.9) is an admission of the side branch DER-337 only; the main line does not make it. What DER-337 decides is its price given an asserted licence, irreflexivity and the no-both-orientations law: one more place than the two-point floor of DER-102, and one more pointing where a unique map out is wanted. Not established: (1) the question the source raises before SelD, recorded as open and not as a result: does the inability to articulate witness without contrast show that witness depends on contrast, or only that articulation does? The source (sections 1.5 to 1.8) argues that when equality and inequality are not distinguished the situation is unresolved, with both alternatives still available in potential, and concludes that contrast is irreducible. That treats 'neither answer has been settled'. It does not treat 'what would make these answers, this question, or settlement available has not been admitted', and it does not show the second must contain the first. In the source, distinction comes first and witness enters later as certification of closure (section 2.2); in the Codex, witness is the provisional name for what might precede the ability to distinguish. These are two roles for one word and DER-337 is about neither. Also open on the Codex side: what gives witness any content before it can identify, distinguish, register a difference or support an attribution; (2) whether any later step of the Codex (observer, readout, retention) forces an external witness; DER-86 reduces possible witnessing to irreflexivity through the identity readout, which SelD forbids, and one reading holds that an off-diagonal witness need not be a third simultaneous place because retention could supply it; both are readings, not statements; (3) the source's closure layer (Inv, Ret, Pres with a unique external unit, truth tokens) as Lean statements; (4) fidelity to the source, read from a PDF text extraction; the source defines NoRev and Nons twice (pinned in DER-337) and its Model A (section 0.3) fails its axiom C0 of section 1.9; (5) a comparison of the two floors' bills inside one common class of objects, stated as a minimum with a task, a comparison class and a cost measure. Admitting SelD on the main line, citing the source's prose, or naming an observer does not discharge this node.",
+  "statement_sha256": "88c01f31054067bfd738130448925fdf484a5171521aeb78203447f1285cfe31",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "epistemology",
+      "key": "epistemology",
+      "label": "Epistemology",
+      "review_slug": "external-third-party-witness-and-contrast",
+      "role": "primary",
+      "statement_sha256": "88c01f31054067bfd738130448925fdf484a5171521aeb78203447f1285cfe31",
+      "system": "PhilPapers"
+    },
+    {
+      "code": "philosophy-of-language",
+      "key": "philosophy-of-language",
+      "label": "Philosophy of Language",
+      "review_slug": "external-third-party-witness-and-contrast",
+      "role": "secondary",
+      "statement_sha256": "88c01f31054067bfd738130448925fdf484a5171521aeb78203447f1285cfe31",
+      "system": "PhilPapers"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "external-third-party-witness-and-contrast",
+      "role": "secondary",
+      "statement_sha256": "88c01f31054067bfd738130448925fdf484a5171521aeb78203447f1285cfe31",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03C",
+      "key": "model-theory",
+      "label": "Model theory",
+      "review_slug": "external-third-party-witness-and-contrast",
+      "role": "secondary",
+      "statement_sha256": "88c01f31054067bfd738130448925fdf484a5171521aeb78203447f1285cfe31",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The open questions concern the role of contrast in witnessing and articulation, whether another participant is forced, and the side-branch closure and comparison terms.",
+    "reviewed_statement_sha256": "88c01f31054067bfd738130448925fdf484a5171521aeb78203447f1285cfe31",
+    "slug": "external-third-party-witness-and-contrast",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The External Witness (SelD) as an Admission of the Side Branch Only, and the Open Question It Raises: Whether Witness Depends on Contrast or Only Its Articulation Does"
+}

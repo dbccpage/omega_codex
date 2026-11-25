@@ -14,8 +14,13 @@ export interface AppError {
   readonly code:
     | "UNAUTHENTICATED"
     | "NOT_FOUND"
+    | "CONFLICT"
+    | "GATE_BLOCKED"
+    | "RATE_LIMITED"
+    | "ABORTED"
     | "NETWORK_ERROR"
     | "INVALID_INPUT"
     | "BACKEND_ERROR";
   readonly message: string;
+  readonly details?: Readonly<Record<string, unknown>>;
 }

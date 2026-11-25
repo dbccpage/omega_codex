@@ -1,0 +1,170 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/WdpBatch3.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.WdpBatch3",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch3_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "66a624574fcf88645e5c9820576f801c027c42ee3396aa93e72c22b718837d7e",
+      "theorems": [
+        "legalSwapPath_trans",
+        "legalSwapPath_left_legal",
+        "legalSwapPath_symm",
+        "star_contraction_to_center_aux",
+        "star_contraction_reaches_center",
+        "star_shaped_swap_complex_connected",
+        "swapTotal_append",
+        "swapMoves_preserve_total",
+        "star_shaped_loop_cochain_zero",
+        "punctured_square_loop_not_contractible",
+        "obs_decoder_unique_on_nonempty",
+        "eight_state_realizable_observation_gen_wdp_71",
+        "reuse_g10_f01",
+        "reuse_g21_f12",
+        "reuse_decode_encode2",
+        "reuse_encode_decode_image",
+        "reuse_soundness_iff",
+        "reuse_coverage_iff",
+        "reuse_scan_thresholds_and_task2_trap",
+        "clippedAt_eq_self_of_sum_le",
+        "minH_eq_of_lt",
+        "minH_ge_of_not_lt",
+        "signedCountSum_tail_eq",
+        "signedCountSum_head_eq",
+        "natSum_tail_le_two_h",
+        "natSum_tail_le_h",
+        "general_horizon_clipped_signed_counts_unique",
+        "general_horizon_sharp_collision",
+        "horizonLayerPath_length",
+        "general_horizon_composition_bound",
+        "deformed_probability_normalized",
+        "deformed_probability_nonnegative",
+        "born_rule_nonselection_gen_wdp_65"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "content_sha256": "13d710a216aac6a1dbb9af254d2438242e284a8df056a5bb67e74871c2f542b1",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/rejection_reuse.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "923af2dd569635cab34f156f6dd9e3c1a638ddf9152592fc8cff62a58c0f2a83",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0574_wdp_out_4_rejection_rule_reuse.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "41f64ba22e50e2883404d45b62ae2f68032bc42bc425d16f4ead1734e0291bdc",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp/rejection_and_compression.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "PGW-WDP-OUT-4-REJECTION-RULE-REUSE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0574",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0574",
+    "EDGE::TFQ-0573::derives::TFQ-0574"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0575"
+    ],
+    "claim_type": "PROVED_LEAN",
+    "parents": [
+      "TFQ-0573"
+    ],
+    "primary_rust_module": "code/rust/src/wdp/rejection_and_compression.rs",
+    "stage": "06_wdp",
+    "uuid": "73f577f7-8e45-5bc1-86f3-d97bb42aa7a2"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0574::derives::TFQ-0575"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Rejection rules learned under one computational task can be reused only when representation transport preserves acceptance boundaries. Filter reuse is sound if and only if transport image is covered by target acceptance filter.",
+  "statement_sha256": "814cdf2013fb700edc85cdc83d23851605aa8755dab8deb1c16fd4620aff2621",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "rejection-filter-reuse-under-transport",
+      "role": "primary",
+      "statement_sha256": "814cdf2013fb700edc85cdc83d23851605aa8755dab8deb1c16fd4620aff2621",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "rejection-filter-reuse-under-transport",
+      "role": "secondary",
+      "statement_sha256": "814cdf2013fb700edc85cdc83d23851605aa8755dab8deb1c16fd4620aff2621",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "TFQ-0572",
+      "statement_sha256": "be333f599e2e964c24bcc75ea9711b00de26843c3733c2f42645c0f9d650e084"
+    },
+    "rationale": "Transport soundness for reused filters reduces to the applicable inclusion of predicates on the transported acceptance set. Separate terms control preservation of coverage.",
+    "reviewed_statement_sha256": "814cdf2013fb700edc85cdc83d23851605aa8755dab8deb1c16fd4620aff2621",
+    "slug": "rejection-filter-reuse-under-transport",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Out 4 Rejection Rule Reuse"
+}

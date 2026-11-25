@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16213::extends_to::OWE-10302",
+  "edge_terms_docs": [],
+  "from_id": "DER-16213",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Lossless disjoint recodings and singleton calibration on the stated carrier.",
+  "note_sha256": "0694be62d4800b9be925d5896a0ef837a0570300bda18793d2d24eaf740e3d7d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-10302"
+}

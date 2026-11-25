@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6132",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6132",
+  "incoming_edge_ids": [
+    "EDGE::DER-36132::extends_to::OWE-6132",
+    "EDGE::DER-62::motivates_bridge::OWE-6132",
+    "EDGE::OWE-3000::supplies_terms::OWE-6132"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-36132. Recovered claim (low value): A row of Gaussian rationals has unit size iff sum a^2+b^2 = 1; (1,i) has size 2, while squaring without conjugation would give 0. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/unit_rows/lean/UnitRows.lean:pos_unit_size,own_neg_unit_size. Listed in the legacy claim map legacy_2026-11-10/PFP-31.map.json as PFP-31/unit-rows-mirror; not found on main. Also stated in: pfp/infrastructure/tower_research/level_engine/payload/unit_rows/spec.py; pfp/infrastructure/tower_research/level_engine/payload/unit_rows/RESTATEMENT.md. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "d57a83377032a90750cc7a7fddbea0251e028d116d68a8c80e63bf76d4dec784",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "gaussian-rational-hermitian-row-norm",
+      "role": "primary",
+      "statement_sha256": "d57a83377032a90750cc7a7fddbea0251e028d116d68a8c80e63bf76d4dec784",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "gaussian-rational-hermitian-row-norm",
+      "role": "secondary",
+      "statement_sha256": "d57a83377032a90750cc7a7fddbea0251e028d116d68a8c80e63bf76d4dec784",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-36132",
+      "edge_note_sha256": "d22e9eecbc4ae376597f5b6911aa4f5ac6a151753fe1c6d098b1e1e8512db139",
+      "statement_sha256": "6b822f43bf065619d2bd352cc8b8626c84af532aff853c99b8a6ee28cbdb498f"
+    },
+    "rationale": "The Hermitian norm uses conjugation at every entry and gives squared norm two for (1,i). The unconjugated sum of squares is zero.",
+    "reviewed_statement_sha256": "d57a83377032a90750cc7a7fddbea0251e028d116d68a8c80e63bf76d4dec784",
+    "slug": "gaussian-rational-hermitian-row-norm",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A row of Gaussian rationals has unit size iff sum a^2+b^2 = 1; (1,i) has size 2, while squaring without …"
+}

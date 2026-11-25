@@ -1,0 +1,142 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/WdpBatch7.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.WdpBatch7",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch7_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "325cb7b3dd05bf6b4c4f5081935af36bbddc9493b7404f2bb3cce46bc0e32fc5",
+      "theorems": [
+        "closure_round_bound_allPairs",
+        "closure_fixpoint_no_unresolved_demand",
+        "collapsed_pair_needs_external_policy_or_supply",
+        "identity_is_index_not_profile_u0f",
+        "distinct_indices_can_share_profile",
+        "no_hom_from_self_loop_to_strict_clock",
+        "stuttered_adequate_process_not_state_minimal",
+        "sealed_terminal_clauses_a_to_f_bundle",
+        "sn4_terminal_demand_empty_with_retained_history",
+        "complete_graph_cycle_rank_identity"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "161d67275fac7e574a4d30e7ce6ead168f245147063ae5011e2560abb9839a31",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0516_sn4_policy_closure_cycle_space.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a5d7e8f5455024dfcd85951dfd79c1429259234b69c6c3a89b9fbacd9191cce2",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp/cochains.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PGW-SN4-POLICY-CLOSURE-CYCLE-SPACE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0516",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0516",
+    "EDGE::TFQ-0454::derives::TFQ-0516"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0520"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0454"
+    ],
+    "primary_rust_module": "code/rust/src/wdp/cochains.rs",
+    "stage": "06_wdp",
+    "uuid": "d59a360a-630d-51f0-984b-8cd671f1f702"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0516::derives::TFQ-0520"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The cycle space rank of complete graphs governs the dimension of closed difference constraints in S(n) closure. The cycle rank of complete graph $K_n$ is $(n-1)(n-2)/2$, equaling 3 for $K_4$.",
+  "statement_sha256": "de59d5f3272b120aac3233d74f7da6f08f317f68fb8408f2ab7845f83d1f0d05",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "complete-graph-cycle-rank",
+      "role": "primary",
+      "statement_sha256": "de59d5f3272b120aac3233d74f7da6f08f317f68fb8408f2ab7845f83d1f0d05",
+      "system": "MSC2020"
+    },
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "complete-graph-cycle-rank",
+      "role": "secondary",
+      "statement_sha256": "de59d5f3272b120aac3233d74f7da6f08f317f68fb8408f2ab7845f83d1f0d05",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "complete-graph-cycle-rank",
+      "role": "secondary",
+      "statement_sha256": "de59d5f3272b120aac3233d74f7da6f08f317f68fb8408f2ab7845f83d1f0d05",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "TFQ-0451",
+      "statement_sha256": "c5a4bae5c26187fa13a0a440ff9bdafb5321d3efef176e72b5462a239ba1c18e"
+    },
+    "rationale": "The formula is the complete-graph cycle-rank count. The registered Lean arithmetic relates the defined rank and edge count to m minus one and gives the K4 value.",
+    "reviewed_statement_sha256": "de59d5f3272b120aac3233d74f7da6f08f317f68fb8408f2ab7845f83d1f0d05",
+    "slug": "complete-graph-cycle-rank",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Sn4 Policy Closure Cycle Space"
+}

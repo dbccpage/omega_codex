@@ -1,0 +1,119 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ChalmersCoreBridge.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ChalmersCoreBridge",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_chalmers_core_bridge_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "3e50df39140e04872efbf01b83eb0aecc4b529b5d77973d66ed38ba91d073c48",
+      "theorems": [
+        "s3_group_and_conjugacy_laws",
+        "core_mRefl_108_transition_count",
+        "hol_regauge_conjugation",
+        "evalS3_conj_fixed_eq",
+        "core_enacted_carrier_pi_shadow_commutation_and_erasure",
+        "core_publicly_grounded_bridge_preserves_null_lifts",
+        "core_bare_shadow_terms_zero_leak",
+        "chalmers_core_bridge_obstruction_witness"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "86a58a9255ad426927e77d8e3dc11134869906b8190e783a6ca9d0b20aded5a9",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_chalmers_paths3_to_5_mainline.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_chalmers_paths3_to_5_mainline"
+    },
+    {
+      "content_sha256": "1bd805408159b8ae93d1545cb9b44a59a57884b1818ca1338c9f99f4235350c4",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_16573_chalmers_unification_paths.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f259a9a09dead035e0208c050f226dd2788961c4fe6d1d0c8de1f93e467ee460",
+      "kind": "local_disk",
+      "path": "experiments/chalmers/docs/five_omega_codex_unification_paths.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "CHALMERS-CORE-BRIDGE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16575",
+  "incoming_edge_ids": [
+    "EDGE::DER-14502::derives::DER-16575",
+    "EDGE::DER-16565::derives::DER-16575",
+    "EDGE::DER-16569::derives::DER-16575",
+    "EDGE::OWE-01::supplies_terms::DER-16575"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16575::derives::DER-16576",
+    "EDGE::DER-16575::derives::DER-16577"
+  ],
+  "research_map_refs": [
+    "N28"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Mainlines S3 group laws, mRefl (9x12 = 108 transitions), PiShadowTerms regauging commutation, bare-shadow zero-leak separation, PubliclyGrounded null-lift invariance, and Gate 0 EnactedCarrierPi x Bool dark-copy collision witness on S0_lean_core_host.",
+  "statement_sha256": "8f95e4f1e524c39ffdddeb0be897d4e5f5a392f43533bd4d47c49b58772158bc",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "enacted-carrier-obstruction-schema-bridge",
+      "role": "primary",
+      "statement_sha256": "8f95e4f1e524c39ffdddeb0be897d4e5f5a392f43533bd4d47c49b58772158bc",
+      "system": "MSC2020"
+    },
+    {
+      "code": "philosophy-of-consciousness",
+      "key": "philosophy-of-mind",
+      "label": "Philosophy of Consciousness",
+      "review_slug": "enacted-carrier-obstruction-schema-bridge",
+      "role": "secondary",
+      "statement_sha256": "8f95e4f1e524c39ffdddeb0be897d4e5f5a392f43533bd4d47c49b58772158bc",
+      "system": "PhilPapers"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "enacted-carrier-obstruction-schema-bridge",
+      "role": "secondary",
+      "statement_sha256": "8f95e4f1e524c39ffdddeb0be897d4e5f5a392f43533bd4d47c49b58772158bc",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Connects the finite enacted-carrier shadow schema to mainline pullback-obstruction types and checks five term-drop countermodels.",
+    "reviewed_statement_sha256": "8f95e4f1e524c39ffdddeb0be897d4e5f5a392f43533bd4d47c49b58772158bc",
+    "slug": "enacted-carrier-obstruction-schema-bridge",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Mainline enacted-carrier, S3 conjugacy, and Prop. 2 dark-copy collision bridge"
+}

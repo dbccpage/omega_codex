@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-349::derives::DER-9134",
+  "edge_terms_docs": [],
+  "from_id": "DER-349",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Applies correct_asks_on_mixed to the two situations. The concrete plan syntax, cost objective and permission input are supplied in DER-9134.",
+  "note_sha256": "975b7943bf27f8edab6adbbe4725c8a9f4f4a5e44177acc9a47cd9be2b019d39",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9134"
+}

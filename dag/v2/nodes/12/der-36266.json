@@ -1,0 +1,110 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/AgentFour/UpstreamProofs.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.AgentFour.UpstreamProofs",
+      "receipt_path": "dag/derivations/integration/agent4_final_grade_one/UpstreamProofs.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d96b57ed80461d247ef4ba28a12ff375cad016805dc06875e16e67d2d64931a2",
+      "theorems": [
+        "up_ruledMark_wf",
+        "up_ruledMark_rules_ne",
+        "up_ruledMark_unreachable"
+      ]
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ad8aefa663a44761068864baa7d465c4fd3af39679c2163957c4eaa03a91d2bc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "8dc9dfa41155c77075709e5ad22c583fd477e7eca1a15e8cd5c5bd587b5da90e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/replay_upstream.py",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78a7806ead58b313cd4a74c4337efaa5ecafdf23edfb137b9031e24e7fe3ae7e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/upstream.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "da6e8b70ef01232d4d0acc39fd8931d9fe08105b87dc2140e90745e68b47a394",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f06d9f1da82f0d6c9906d5088d56297df89bb5c044055176267197d0ac46ef10",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/upstream.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "A4-FINAL-6266",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-36266",
+  "incoming_edge_ids": [
+    "EDGE::DER-136::motivates_bridge::DER-36266",
+    "EDGE::OWE-01::supplies_terms::DER-36266"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-36266::extends_to::OWE-6266"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The upstream ruledMark state satisfies the regime bounds and carries a rule. It is unreachable from either declared root.",
+  "statement_sha256": "b3304f68c45097249d8b14deb8aaf3b5fdec8b8742e515a2b6676f92e6bd29c6",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "well-formed-rule-state-is-unreachable-from-both-roots",
+      "role": "primary",
+      "statement_sha256": "b3304f68c45097249d8b14deb8aaf3b5fdec8b8742e515a2b6676f92e6bd29c6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "well-formed-rule-state-is-unreachable-from-both-roots",
+      "role": "secondary",
+      "statement_sha256": "b3304f68c45097249d8b14deb8aaf3b5fdec8b8742e515a2b6676f92e6bd29c6",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied state is well formed, satisfies the bounds and has a rule. Neither declared root reaches it.",
+    "reviewed_statement_sha256": "b3304f68c45097249d8b14deb8aaf3b5fdec8b8742e515a2b6676f92e6bd29c6",
+    "slug": "well-formed-rule-state-is-unreachable-from-both-roots",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A well-formed marked regime is unreachable"
+}

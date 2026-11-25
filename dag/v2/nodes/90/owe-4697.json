@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "9bd5094d2f7be3fba957ddf889f9426a5a698138024056dc0809c43570c49f14",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_09.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4697",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4697",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4697"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4697::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Stabilizer entropy vectors: 4-qubit GHZ satisfies SSA/weak monotonicity but violates MMI with value -1; 6-qubit perfect state entropy min(s,6-s) Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_09.md (sha256 9bd5094d2f7b), row quantum_entropy_cone.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "d4b98b8b03054c1b95570cabaf0bedde445ac9f701f6ab52bbf941f818bc39d0",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "5de0faa9-608e-450b-8d04-5aa4219dad8d",
+      "key": "quantum-entanglement",
+      "label": "Quantum entanglement",
+      "review_slug": "ghz-and-perfect-stabilizer-entropy-fixtures",
+      "role": "primary",
+      "statement_sha256": "d4b98b8b03054c1b95570cabaf0bedde445ac9f701f6ab52bbf941f818bc39d0",
+      "system": "PhySH"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "ghz-and-perfect-stabilizer-entropy-fixtures",
+      "role": "secondary",
+      "statement_sha256": "d4b98b8b03054c1b95570cabaf0bedde445ac9f701f6ab52bbf941f818bc39d0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94B",
+      "key": "codes",
+      "label": "Theory of error-correcting codes and error-detecting codes",
+      "review_slug": "ghz-and-perfect-stabilizer-entropy-fixtures",
+      "role": "secondary",
+      "statement_sha256": "d4b98b8b03054c1b95570cabaf0bedde445ac9f701f6ab52bbf941f818bc39d0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The four-qubit GHZ has the recorded monogamy violation alongside the other tested entropy inequalities. The six-qubit fixture has the stated subset entropy.",
+    "reviewed_statement_sha256": "d4b98b8b03054c1b95570cabaf0bedde445ac9f701f6ab52bbf941f818bc39d0",
+    "slug": "ghz-and-perfect-stabilizer-entropy-fixtures",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Stabilizer entropy vectors: 4-qubit GHZ satisfies SSA/weak monotonicity but violates MMI with value -1; …"
+}

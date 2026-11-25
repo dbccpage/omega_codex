@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "ac732f6be1c944796ad1566af30fbe2187cbfa0be2a428579e06ecc644430ff8",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_08.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3471",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3471",
+  "incoming_edge_ids": [
+    "EDGE::DER-166::motivates_bridge::OWE-3471",
+    "EDGE::OWE-3000::supplies_terms::OWE-3471"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): UD_2(K_5): 15 squares, b1 = 6 over Q and 7 over F2 (one Z/2 torsion) Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_08.md (sha256 ac732f6be1c9), row pauli_spin_statistics_graph.rs. The reader could not decide whether a node carries it (no reference). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "fbb37ecb86bdff11da4c310b77a07e50a8aad33efc10e3a35b673688d87ac170",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "k5-two-particle-complex-betti-and-torsion",
+      "role": "primary",
+      "statement_sha256": "fbb37ecb86bdff11da4c310b77a07e50a8aad33efc10e3a35b673688d87ac170",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "k5-two-particle-complex-betti-and-torsion",
+      "role": "secondary",
+      "statement_sha256": "fbb37ecb86bdff11da4c310b77a07e50a8aad33efc10e3a35b673688d87ac170",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "k5-two-particle-complex-betti-and-torsion",
+      "role": "secondary",
+      "statement_sha256": "fbb37ecb86bdff11da4c310b77a07e50a8aad33efc10e3a35b673688d87ac170",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Squares count disjoint edge pairs. The difference between the rational and mod-two Betti counts detects one 2-primary summand. Its order-two identification uses the additional K5 complex calculation.",
+    "reviewed_statement_sha256": "fbb37ecb86bdff11da4c310b77a07e50a8aad33efc10e3a35b673688d87ac170",
+    "slug": "k5-two-particle-complex-betti-and-torsion",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "UD_2(K_5): 15 squares, b1 = 6 over Q and 7 over F2 (one Z/2 torsion)"
+}

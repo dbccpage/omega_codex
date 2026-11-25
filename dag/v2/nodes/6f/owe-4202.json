@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "f371765976d58f4cc1ee6fac6a8f298b07f3d329bcd9007443b5b02baa9d7daf",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-09/PLAN.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4202",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4202",
+  "incoming_edge_ids": [
+    "EDGE::DER-165::motivates_bridge::OWE-4202",
+    "EDGE::OWE-3000::supplies_terms::OWE-4202"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): TT-07o is true (via de Bruijn) Read in dag/derivations/integration/legacy_2026-11-09/PLAN.md (sha256 f371765976d5), section 4. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ada2a7b9d32cb4a2c125597b434e5fdb1c3dd2edbf535437b8a3828eac4a5c90",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "de-bruijn-window-construction-reference",
+      "role": "primary",
+      "statement_sha256": "ada2a7b9d32cb4a2c125597b434e5fdb1c3dd2edbf535437b8a3828eac4a5c90",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "de-bruijn-window-construction-reference",
+      "role": "secondary",
+      "statement_sha256": "ada2a7b9d32cb4a2c125597b434e5fdb1c3dd2edbf535437b8a3828eac4a5c90",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q",
+      "key": "automata-and-languages",
+      "label": "Theory of computing",
+      "review_slug": "de-bruijn-window-construction-reference",
+      "role": "secondary",
+      "statement_sha256": "ada2a7b9d32cb4a2c125597b434e5fdb1c3dd2edbf535437b8a3828eac4a5c90",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The plan points to de Bruijn sequences for all positive alphabet sizes and natural radii. This is a historical source reference alongside the later OWE-43 construction.",
+    "reviewed_statement_sha256": "ada2a7b9d32cb4a2c125597b434e5fdb1c3dd2edbf535437b8a3828eac4a5c90",
+    "slug": "de-bruijn-window-construction-reference",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "TT-07o is true (via de Bruijn)"
+}

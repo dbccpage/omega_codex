@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "eeff58f2f0990c3b921260528be003e4e5396142fe1b46d7f9eb84d819218c37",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_04_anom_quantum_physics.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4811",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4811",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4811"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4811::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Ising anyon sigma: d^2 = 2, twist zeta_16; toric-code genus-2 ground-state degeneracy 16 and Ising 10 Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_04_anom_quantum_physics.md (sha256 eeff58f2f099), rows anyon.rs, modular_tensor_category.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "23f6dd9ad07ed810cc1f25c56f5b124991acf925477a60e9a48751e4d211531b",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18M15",
+      "key": "ribbon-categories",
+      "label": "Braided monoidal categories and ribbon categories",
+      "review_slug": "ising-twist-and-genus-two-degeneracies",
+      "role": "primary",
+      "statement_sha256": "23f6dd9ad07ed810cc1f25c56f5b124991acf925477a60e9a48751e4d211531b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81T45",
+      "key": "topological-field-theory",
+      "label": "Topological field theories in quantum mechanics",
+      "review_slug": "ising-twist-and-genus-two-degeneracies",
+      "role": "secondary",
+      "statement_sha256": "23f6dd9ad07ed810cc1f25c56f5b124991acf925477a60e9a48751e4d211531b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94B",
+      "key": "codes",
+      "label": "Theory of error-correcting codes and error-detecting codes",
+      "review_slug": "ising-twist-and-genus-two-degeneracies",
+      "role": "secondary",
+      "statement_sha256": "23f6dd9ad07ed810cc1f25c56f5b124991acf925477a60e9a48751e4d211531b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The audit records the dimension and twist of the Ising charge and the separate genus-two counts for the toric and Ising modular data.",
+    "reviewed_statement_sha256": "23f6dd9ad07ed810cc1f25c56f5b124991acf925477a60e9a48751e4d211531b",
+    "slug": "ising-twist-and-genus-two-degeneracies",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Ising anyon sigma: d^2 = 2, twist zeta_16; toric-code genus-2 ground-state degeneracy 16 and Ising 10"
+}

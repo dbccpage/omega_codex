@@ -1,0 +1,145 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/WdpBatch6.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.WdpBatch6",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch6_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "2de97f45612f3e678f11561c4ada7a7c11f3484b8f1aac83e0cab2a78b3543b1",
+      "theorems": [
+        "thickened_affine_cell_soundness",
+        "thickened_affine_boundary_abstains",
+        "thickened_affine_no_false_verdict",
+        "thickened_fiber_not_singleton",
+        "thickened_affine_dyadic_covering_bound",
+        "meron_plaquette_syndrome_adapter_sound",
+        "meron_single_bond_exact_recovery",
+        "meron_quotient_class_ne_physical_operator",
+        "toric_completion_criterion_iff",
+        "toric_star_syndrome_sum_zero",
+        "toric_restricted_tree_error_injective",
+        "toric_cycle_error_in_syndrome_kernel",
+        "toric_adaptive_transcript_indistinguishable",
+        "carrier_cut_challenge_floor_iff",
+        "inert_seed_cannot_generate_irreflexive_cut",
+        "seed_round1_cut_and_residual_collapse",
+        "guarded_3cube_boundary_d2_d1_zero",
+        "guarded_3cube_all_six_paths_equal",
+        "punctured_2face_holonomy_obstruction",
+        "asymmetricStepCost_ne",
+        "orientation_sensitive_pair_defect_nonreflection",
+        "receipt_verification_independent_of_jurisdiction"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6317eb9e63e517dac8e1c5f075e4fc5162ed64229366dead639714ddb7cf8146",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0568_wdp_bridge_o03_guarded_history_coherence.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9b61256dd6c9a54505326cdabfa5726ac113749f3a082cb4ce6c86917ac69b5a",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp/swap_coherence.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "PGW-WDP-BRIDGE-O03-GUARDED-HISTORY-COHERENCE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0568",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0568",
+    "EDGE::TFQ-0566::derives::TFQ-0568"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0567"
+    ],
+    "claim_type": "PROVED_LEAN",
+    "parents": [
+      "TFQ-0566"
+    ],
+    "primary_rust_module": "code/rust/src/wdp/swap_coherence.rs",
+    "stage": "06_wdp",
+    "uuid": "f1fffab0-d543-5f87-8211-3535671833d7"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0568::derives::TFQ-0567"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Guarded commutation in 3D update hypercubes establishes schedule-independence when intermediate faces are contractible. All six paths commute in the guarded 3-cube; puncturing a 2-face breaks coherence.",
+  "statement_sha256": "adce17080f950397f5835b114e809ceea37f84d5228405a4a77ae1179cd944e2",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "guarded-three-cube-schedule-coherence",
+      "role": "primary",
+      "statement_sha256": "adce17080f950397f5835b114e809ceea37f84d5228405a4a77ae1179cd944e2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "guarded-three-cube-schedule-coherence",
+      "role": "secondary",
+      "statement_sha256": "adce17080f950397f5835b114e809ceea37f84d5228405a4a77ae1179cd944e2",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "TFQ-0592",
+      "statement_sha256": "6ca8cee4cf417b97325e4349f81d3915883a8ad7936d3782625fe30e8502a444"
+    },
+    "rationale": "The guarded three-cube agrees on all six paths. A separate punctured face supplies the declared coherence obstruction.",
+    "reviewed_statement_sha256": "adce17080f950397f5835b114e809ceea37f84d5228405a4a77ae1179cd944e2",
+    "slug": "guarded-three-cube-schedule-coherence",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Bridge O03 Guarded History Coherence"
+}

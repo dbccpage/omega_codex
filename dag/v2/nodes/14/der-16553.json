@@ -1,0 +1,98 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/RecoveredStructures.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.RecoveredStructures",
+      "receipt_path": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "94a369abf190d75c036e24aac1cfe4930188581f4713757806fe33bc6f74fd30",
+      "theorems": [
+        "validCount_rename"
+      ]
+    },
+    {
+      "content_sha256": "c7e4ff5af8466d7fad099542fa937f4e50c86c0be593fffbe7ee4e0d5a2b9f0b",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78f6d543b46d54e88b3c49fd6d16de1dd5ea7ca65e4971e436e0c8cf04b5c03f",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/Parallel5043054354/Statements.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b59a82fb9dd98539339a41ec2707446c6a47ce9f91745d27c4b5cca9380872ff",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/TransitionTransport.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "RECOVERED-4338",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16553",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16553"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16553::extends_to::OWE-4338"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For a DRen on the data count, bounded instance arguments, well-formed requirements and in-range response endpoints, a supplied list of deltas has the same valid-response count after transport. Both Boolean predicates must decide their respective validity relations.",
+  "statement_sha256": "e1b205ac021a7da4fd22ef400b754aa440d122e0546d382e8aca5fa4d8a86e75",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "valid-response-count-under-renaming",
+      "role": "primary",
+      "statement_sha256": "e1b205ac021a7da4fd22ef400b754aa440d122e0546d382e8aca5fa4d8a86e75",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "valid-response-count-under-renaming",
+      "role": "secondary",
+      "statement_sha256": "e1b205ac021a7da4fd22ef400b754aa440d122e0546d382e8aca5fa4d8a86e75",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "valid-response-count-under-renaming",
+      "role": "secondary",
+      "statement_sha256": "e1b205ac021a7da4fd22ef400b754aa440d122e0546d382e8aca5fa4d8a86e75",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite response count is unchanged under the declared renaming and correctness of the two Boolean tests.",
+    "reviewed_statement_sha256": "e1b205ac021a7da4fd22ef400b754aa440d122e0546d382e8aca5fa4d8a86e75",
+    "slug": "valid-response-count-under-renaming",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Counting valid responses after renaming"
+}

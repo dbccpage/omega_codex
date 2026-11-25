@@ -1,0 +1,145 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/PrimitiveTermsFloor.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.PrimitiveTermsFloor",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_primitive_terms_floor_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e2c19d915e9f4d70fd165030fd45a4c3025bf629fd825dd65f94ca8e5eb20ee6",
+      "theorems": [
+        "endpoints_apart",
+        "no_cut_on_subsingleton",
+        "identification_breaks_law",
+        "instance_without_law_allows_singleton",
+        "law_without_instance_allows_singleton",
+        "minimum_has_two_orientations",
+        "raw_item_cost_ties",
+        "declared_arity_cost_selects"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_admission_replay"
+    },
+    {
+      "bound_sha256": "1d756e26afef1fefb17c0d3d0c4c524ad6b4c254e3b2fef20a1809c3c2ade8f4",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_wdp_earlier_layers_suites"
+    },
+    {
+      "bound_sha256": "f14c4e2e3f7a5ae52a13b5002a8fb6e99e62f0326b3f36c08bfee5420f2a3cc2",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/floor.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_floor"
+    },
+    {
+      "content_sha256": "989153b6d0b7ec722cc305f0906b480f4b0f3f0d73d3eba086960dced0d4f5fb",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/floor.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "81bb6133b05330e1f978dcfcbe707c03f3106a91bc496d72f03283e93db00b05",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_45_wdp_primitive_terms_floor_no_phantom_reduction.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "impossibility",
+  "code": "WDP-PRIMITIVE-TERMS-FLOOR-NO-PHANTOM-REDUCTION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S1_off_diagonal_pair_witness",
+    "S3_endomorphism_composition"
+  ],
+  "id": "DER-45",
+  "incoming_edge_ids": [
+    "EDGE::DER-01::derives::DER-45",
+    "EDGE::DER-02::derives::DER-45",
+    "EDGE::DER-32::derives::DER-45",
+    "EDGE::OWE-01::supplies_terms::DER-45",
+    "EDGE::OWE-02::supplies_terms::DER-45",
+    "EDGE::OWE-03::supplies_terms::DER-45"
+  ],
+  "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+  "outgoing_edge_ids": [
+    "EDGE::DER-45::derives::DER-401",
+    "EDGE::DER-45::derives::DER-46",
+    "EDGE::DER-45::derives::DER-70"
+  ],
+  "research_map_refs": [
+    "N00",
+    "N03",
+    "N05",
+    "N12"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/PrimitiveTermsFloor.lean, establishes the primitive terms floor showing that an empty supply admits no witness token, every inhabited distinction or pair witness requires explicit supplied terms, and no internal re-indexing or projection creates an inhabited off-diagonal distinction from an empty or un-supplied carrier.",
+  "statement_sha256": "8f6f6d1483d5bfcb566ab5996d8f45ecabd8a9372ac8dbb9a65d52880d8ab375",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "supplied-witnesses-and-nonempty-distinction",
+      "role": "primary",
+      "statement_sha256": "8f6f6d1483d5bfcb566ab5996d8f45ecabd8a9372ac8dbb9a65d52880d8ab375",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B38",
+      "key": "type-theory",
+      "label": "Type theory",
+      "review_slug": "supplied-witnesses-and-nonempty-distinction",
+      "role": "secondary",
+      "statement_sha256": "8f6f6d1483d5bfcb566ab5996d8f45ecabd8a9372ac8dbb9a65d52880d8ab375",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "An exhibited irreflexive relation needs distinct endpoints. Empty or subsingleton carriers obstruct witness supply, and identifying the endpoints obstructs preservation of irreflexivity.",
+    "reviewed_statement_sha256": "8f6f6d1483d5bfcb566ab5996d8f45ecabd8a9372ac8dbb9a65d52880d8ab375",
+    "slug": "supplied-witnesses-and-nonempty-distinction",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Witnessed-Difference Primitive Terms Floor, Non-Empty Token Supply Requirement, and No-Phantom-Reduction Witnesses"
+}

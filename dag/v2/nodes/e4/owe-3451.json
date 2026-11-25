@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "f59243d870e042b6c44b46de65f54cca9f78edad19cb527e333a76b32cdc6dc4",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/Tfqm/PrimitiveDifference.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3451",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3451",
+  "incoming_edge_ids": [
+    "EDGE::DER-05::motivates_bridge::OWE-3451",
+    "EDGE::DER-16503::extends_to::OWE-3451",
+    "EDGE::OWE-3000::supplies_terms::OWE-3451"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16503. Recovered claim (medium value): Delta congruence transfers along setoid implication Read in lean4/DerivationSources/Integration/RecoveredSources/Tfqm/PrimitiveDifference.lean (sha256 f59243d870e0), deltaCongruentMod_of_setoid_imp. A check exists (tfqm/PrimitiveDifference.lean:deltaCongruentMod_of_setoid_imp) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "8598e5d3fa2c445da3304d145b6efa3e0c2b53cad25eb7b8147ba2c78368a30b",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "coarser-setoid-transfer-of-delta-congruence",
+      "role": "primary",
+      "statement_sha256": "8598e5d3fa2c445da3304d145b6efa3e0c2b53cad25eb7b8147ba2c78368a30b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "coarser-setoid-transfer-of-delta-congruence",
+      "role": "secondary",
+      "statement_sha256": "8598e5d3fa2c445da3304d145b6efa3e0c2b53cad25eb7b8147ba2c78368a30b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16503",
+      "edge_note_sha256": "0ce2c69ceb8df92f71496e1cfc3a8f514c1cf9449c8dcd0fe99659e55366c839",
+      "statement_sha256": "c5bea66e846f9c7910598b56dab9d0b9d3cc3d3712211f4e32736b930e572aae"
+    },
+    "rationale": "Implication of target setoids is the condition transferring the congruence.",
+    "reviewed_statement_sha256": "8598e5d3fa2c445da3304d145b6efa3e0c2b53cad25eb7b8147ba2c78368a30b",
+    "slug": "coarser-setoid-transfer-of-delta-congruence",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Delta congruence transfers along setoid implication"
+}

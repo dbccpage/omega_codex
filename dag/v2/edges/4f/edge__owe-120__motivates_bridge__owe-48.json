@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::OWE-120::motivates_bridge::OWE-48",
+  "edge_terms_docs": [],
+  "from_id": "OWE-120",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "the circle and the integral of its characters are the target of the phase for a real action.",
+  "note_sha256": "091e6aa176a858a8abb8400b0e158e4d760d5fd5c58e7cac6b3527df9b03f9fa",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-48"
+}

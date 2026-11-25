@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0589::extends_to::DER-119",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0589",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "calibration of a declared detector is an operational reading in the same non-authority spirit as the observation ladder receipts; no import",
+  "note_sha256": "15f231f2d284c317e3194490926010cbaf4c1b22e096ee14cc5241a3d8901452",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-119"
+}

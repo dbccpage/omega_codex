@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9106::derives::DER-9112",
+  "edge_terms_docs": [],
+  "from_id": "DER-9106",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Exact source signed-sum transport and already checked source pass-gap identity; independent Rust pointwise sum.",
+  "note_sha256": "49e9c21451b1a63100cb520d279bcf33b63b81cc8cf9174771710cd0ac73a27e",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9112"
+}

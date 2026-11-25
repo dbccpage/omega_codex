@@ -1,0 +1,220 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/CochainTransport.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.CochainTransport",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_cochain_transport_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "6cf8d0cc8b4288d487fbcdf7fdaa47356fe84e01a32830f69b6ae246c4f9d031",
+      "theorems": [
+        "repair_transport",
+        "composed_square",
+        "retraction_reflects_repair",
+        "homotopy_agrees_on_closed_classes"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_admission_replay"
+    },
+    {
+      "bound_sha256": "1d756e26afef1fefb17c0d3d0c4c524ad6b4c254e3b2fef20a1809c3c2ade8f4",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_wdp_earlier_layers_suites"
+    },
+    {
+      "bound_sha256": "735b96bd57df81dc03a4ce1b835efcb42b4e81a2a5c94af8bb916c055f078576",
+      "crate": "checks_g05",
+      "file": "code/rust/src/checks/checks_g05/tests/test_lggr_transport_recovery.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_lggr_transport_recovery"
+    },
+    {
+      "content_sha256": "009b9076d1fe666834483ef2b4e3ec759d12ec7ed58018559974adc53f0b83d7",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp/linalg.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "da647e27b38df8937d1187e8e6b33783b057f6dd2c7fa92e68ac91ada52342fa",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/prefix_endpoint.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "aea034634460ca1b2ece6f2b2429c80ec18b286bcca12f5b815ea1b1f22f92f0",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_38_wdp_cochain_transport_naturality.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a4b46ce73a1d00c3a676ef5a9c6a0ed99d9654c8d5bde8435ecb4f9b61685e9c",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/lggr_transport_recovery/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9d250075d2a1a17b9c6e558c36497784f01c44de046c65b6fd61d3fd16d018ff",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/lggr_transport_recovery/recovery.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c85b766e0e01caaf64405f05fedebf5def7420e1f77223f7f9684aff04d6f124",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/lggr_transport_recovery/source_claims.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "8c51260ed751e5cb75dc002e8e06dd585fcde14bbc057b12e55fae43bce23180",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/lggr_transport_recovery/source_custody.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d17a12fcec95282938d87f1103381ae2d66991396949d4f50b75d33b357b717e",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N06Wdp/LggrTransportRecovery/TransportRecovery.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6c1a6fba8a6a30fc13f3b648234896f572f361744989b6b2c92ea59be54c6d40",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N06Wdp/LggrTransportRecovery/Statements.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9de1b507152997bb541b94e6a31d0d42f4ca49ebc19639b2e1515701ab2ed579",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N06Wdp/LggrTransportRecovery/Oracle.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b08b62fb8181367e107abc737399f571a7745148dbeb0574db6d3dc88a9403f6",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/lggr_transport_recovery/inputs.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5daab31fd4b29b2dd0643561b38d39469b8877b7f30bf3dd3c14633f39aa49e7",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/lggr_transport_recovery/execution/summary.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "WDP-COCHAIN-TRANSPORT-NATURALITY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S5_additive_cost_target",
+    "M1_carrier_multiplicity"
+  ],
+  "id": "DER-38",
+  "incoming_edge_ids": [
+    "EDGE::DER-13::derives::DER-38",
+    "EDGE::DER-37::derives::DER-38",
+    "EDGE::OWE-01::supplies_terms::DER-38",
+    "EDGE::OWE-03::supplies_terms::DER-38",
+    "EDGE::OWE-04::supplies_terms::DER-38"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-38::derives::DER-42",
+    "EDGE::DER-38::derives::DER-47",
+    "EDGE::DER-38::derives::DER-48",
+    "EDGE::DER-38::derives::DER-51",
+    "EDGE::DER-38::derives::DER-54",
+    "EDGE::DER-38::derives::DER-71",
+    "EDGE::DER-38::extends_to::DER-208",
+    "EDGE::DER-38::motivates_bridge::DER-34977",
+    "EDGE::DER-38::motivates_bridge::DER-36339",
+    "EDGE::DER-38::motivates_bridge::OWE-3818",
+    "EDGE::DER-38::motivates_bridge::OWE-4045",
+    "EDGE::DER-38::motivates_bridge::OWE-4977",
+    "EDGE::DER-38::motivates_bridge::OWE-6339",
+    "EDGE::DER-38::motivates_bridge::OWE-6340",
+    "EDGE::DER-38::motivates_bridge::OWE-6341"
+  ],
+  "research_map_refs": [
+    "N26",
+    "N27",
+    "N28"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/CochainTransport.lean, Repairs add d x y means there exists r with y = add x (d r). For arbitrary Type carriers and supplied binary operations, repair_transport sends repairs across maps preserving the operation and commuting with d; composed_square composes two commuting squares; retraction_reflects_repair pulls a target repair back when the backward map preserves the operation, commutes with d, and is a left inverse of the forward cochain map; homotopy_agrees_on_closed_classes gives a repair between two maps under the explicitly supplied filler, zero and right-unit laws on a closed input. These four declarations are the actual module inventory; no standalone pullback, coboundary_pullback or coboundary_diff_transport declaration is claimed. The LGGR C19/C20 package at dag/derivations/06_wdp/lggr_transport_recovery/recovery.json applies the retraction theorem to exact-image repair with right-projection operations, reuses the original generic collision lemma and DER-208 chord-drop results, and retains all source conjuncts. Noninjectivity excludes a left inverse but alone does not exclude reflection of exactness; the chord-drop fixture supplies that failure. Native Lean and exact rational Rust checks cover this transport slice, including the distinct original zero-projection JSON fixture. The Rust matrix checker requires both commuting squares and both degreewise left inverses, a stronger contract than the generic Lean reflection theorem. This is no claim of a full LGGR CLI migration, rational rank theorem, physical interpretation or LGGR retirement.",
+  "statement_sha256": "bfa43734e6634553c6f668b43ec88d4545fed2f42ab8d266ac3e8dc992f483fa",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "cochain-repair-transport-and-retraction",
+      "role": "primary",
+      "statement_sha256": "bfa43734e6634553c6f668b43ec88d4545fed2f42ab8d266ac3e8dc992f483fa",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "cochain-repair-transport-and-retraction",
+      "role": "secondary",
+      "statement_sha256": "bfa43734e6634553c6f668b43ec88d4545fed2f42ab8d266ac3e8dc992f483fa",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "cochain-repair-transport-and-retraction",
+      "role": "secondary",
+      "statement_sha256": "bfa43734e6634553c6f668b43ec88d4545fed2f42ab8d266ac3e8dc992f483fa",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Cochain repair transports along commuting maps preserving the operation and reflects along a supplied left inverse with the corresponding laws. The registration also describes a rational-matrix application with its own stronger contract.",
+    "reviewed_statement_sha256": "bfa43734e6634553c6f668b43ec88d4545fed2f42ab8d266ac3e8dc992f483fa",
+    "slug": "cochain-repair-transport-and-retraction",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Cochain Repair Transport, Retraction Reflection, and Homotopy on Closed Classes"
+}

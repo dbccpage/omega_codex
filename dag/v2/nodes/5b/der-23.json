@@ -1,0 +1,175 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/ProfilePreorderAndGenerator.lean",
+      "kind": "lean_decl",
+      "module": "ProfilePreorderAndGenerator",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/profile_preorder_and_generator_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "391438ca5524909a7d8dd2e10f3fe16f4e439ea0b5999578d90787e5143192bd",
+      "theorems": [
+        "stepM_lower_bound_two_steps",
+        "min_witnessed_route_closes",
+        "bridge_facts_not_law",
+        "reflective_chain_growth",
+        "reflective_chain_is_initial_segment",
+        "reflective_chain_successor_relation",
+        "reflective_chain_irreflexive_facts",
+        "reflective_chain_tags",
+        "chain_tagged_iff",
+        "chain_hasIn_iff",
+        "chain_hasOut_iff",
+        "middle_profile",
+        "endpoint0_profile",
+        "endpointN_profile",
+        "depth1_obstructions_are_exactly_middle_pairs",
+        "generation_never_dries",
+        "automark_presence_vacuous",
+        "le_foldr_max",
+        "finite_marks_outrun",
+        "valued_marks_collapse_generation",
+        "middle_swap_not_relation_preserving",
+        "depth2_separates_near_ends_n4",
+        "depth2_obstruction_n5",
+        "filter_range_decide_eq",
+        "filter_range_succ_eq",
+        "filter_range_eq",
+        "ball_length",
+        "profileD_deep",
+        "depth_d_outrun",
+        "depth_d_obstruction",
+        "incoming_edges_interior",
+        "outgoing_edges_interior",
+        "profile2_interior",
+        "profileD_radius_one",
+        "radius_one_agrees_with_sealed_depth2"
+      ]
+    },
+    {
+      "bound_sha256": "6f3ecb4fc73f80b1c9b02c03c3a3106fcc40507f75b2ca9a6a163ffcb3d71fa4",
+      "crate": "checks_g06",
+      "file": "code/rust/src/checks/checks_g06/src/bin/profile_preorder_and_generator_models.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:profile_preorder_and_generator_models"
+    },
+    {
+      "bound_sha256": "5f8dfb4247e6dc2bab46a8d7be12ec7e2b1882b136c076be7f01d042b7e1d679",
+      "crate": "checks_g06",
+      "file": "code/rust/src/checks/checks_g06/tests/test_profile_preorder_and_generator.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_profile_preorder_and_generator"
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "content_sha256": "e37219a756d315d8906530371826f9c2392b3cc56b0c62092d267ef29299ae48",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/generator_trace.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b3b451165b65b87a9ee5279a3a008e7464bfa63419e18a24ada99f1f85f8e6cb",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_23_slice_ix_supplied_generator_trace_and_radius_profile_collision.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "SLICE-IX-SUPPLIED-GENERATOR-TRACE-AND-RADIUS-PROFILE-COLLISION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "M2_indexed_context_family",
+    "M3_step_history_dynamics",
+    "operational_witness_acquisition_invocation_terms",
+    "multi_round_law_and_repair_persistence_terms"
+  ],
+  "id": "DER-23",
+  "incoming_edge_ids": [
+    "EDGE::DER-06::derives::DER-23",
+    "EDGE::DER-21::derives::DER-23",
+    "EDGE::DER-26::derives::DER-23",
+    "EDGE::OWE-01::supplies_terms::DER-23",
+    "EDGE::OWE-04::supplies_terms::DER-23",
+    "EDGE::OWE-07::supplies_terms::DER-23",
+    "EDGE::OWE-13::supplies_terms::DER-23"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [
+    "EDGE::DER-23::derives::DER-100",
+    "EDGE::DER-23::motivates_bridge::OWE-3940"
+  ],
+  "research_map_refs": [
+    "N21",
+    "N22",
+    "N25"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "DERIVED_CONDITIONALLY: Under the externally supplied two-constructor item type MItem (tok vs. receipt in MState), supplied transition rules stepM and stepRefl on PState, and external Nat-indexed iteration reflState, shows in Lean: (1) a 2-step closure witness min_witnessed_route_closes paired with the lower-bound theorem stepM_lower_bound_two_steps over all stepM traces from empty state ⟨[], []⟩ measured by step count; and (2) linear growth of reflState n (n + 1 elements List.range (n + 1), n successor edges (k, k + 1), and n tags at round n in reflective_chain_growth, reflective_chain_is_initial_segment, reflective_chain_successor_relation), depth-1 and radius-d profile collisions for interior vertices when 1 + d <= i < j <= n - 1 - d (depth1_obstructions_are_exactly_middle_pairs, depth_d_obstruction, profileD_deep), and outrunning of any finite valued mark set (finite_marks_outrun, depth_d_outrun). Together with the exact radius-d separation threshold (n <= 2 * d + 2), endogenous tag-count adaptive horizon (adaptiveRadius), and 2^k binary memory capacity lower bound in DER-26, endogenous acquisition/invocation of the witnessing rule remains open in OWE-07 and endogenous non-supplied rule acquisition/repair without external PState structure remains open in OWE-13.",
+  "statement_sha256": "2c41b32087b11bae89e06c78de71a096e773bfb738497d07775edd2b95ceb2c7",
+  "status_detail": "DERIVED_CONDITIONALLY",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "supplied-generator-two-step-closure-and-growth",
+      "role": "primary",
+      "statement_sha256": "2c41b32087b11bae89e06c78de71a096e773bfb738497d07775edd2b95ceb2c7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "supplied-generator-two-step-closure-and-growth",
+      "role": "secondary",
+      "statement_sha256": "2c41b32087b11bae89e06c78de71a096e773bfb738497d07775edd2b95ceb2c7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "supplied-generator-two-step-closure-and-growth",
+      "role": "secondary",
+      "statement_sha256": "2c41b32087b11bae89e06c78de71a096e773bfb738497d07775edd2b95ceb2c7",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two-step lower bound compares supplied-rule traces from empty by step count. Separate iteration terms give the growing chain and tags.",
+    "reviewed_statement_sha256": "2c41b32087b11bae89e06c78de71a096e773bfb738497d07775edd2b95ceb2c7",
+    "slug": "supplied-generator-two-step-closure-and-growth",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Conditional Supplied-Rule Generator Growth, Lower Bound, and Radius-d Profile Collision (N21-N22)"
+}

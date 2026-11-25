@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-800::derives::DER-14102",
+  "edge_terms_docs": [],
+  "from_id": "DER-800",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Relates BinarySelection and UniqueChoice to U0FamilySection and Z/2-equivariant bundle sections.",
+  "note_sha256": "171349e83874fd46448c7eb2702ff3e97777d078d26c5cc73ab3b514d9a3a003",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14102"
+}

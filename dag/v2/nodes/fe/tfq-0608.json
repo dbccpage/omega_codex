@@ -1,0 +1,125 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/ProjectionObstruction/Curvature/CurvedDerivation.lean",
+      "kind": "lean_decl",
+      "module": "ProjectionObstruction.Curvature.CurvedDerivation",
+      "receipt_path": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_curvature_curved_derivation_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "1ae18729f74d9859147d24c5bb71fd5208bfd3c99e69c508597f48983febc07e",
+      "theorems": [
+        "delta2_delta1_eq_commutator_core"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "7dc88faf2564dac3ab48e93fbc2c75c6293dca87c986221508511c959b31d669",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/tfq_0608_po035_zero_container_relational_spacetime_and_witness_holonomy.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "7e0f1869d536afdd2588f906256093b1104a1e09b1cc7bc5c0ef600ad71156c2",
+      "kind": "local_disk",
+      "path": "code/rust/src/po/relational_spacetime.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "projection-of-terms",
+  "code": "PGW-PO-035-RELATIONAL-SPACETIME",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0608",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0608",
+    "EDGE::TFQ-0605::derives::TFQ-0608"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "children": [],
+    "claim_type": "CONDITIONAL",
+    "parents": [
+      "TFQ-0605"
+    ],
+    "primary_rust_module": "code/rust/src/po/relational_spacetime.rs",
+    "stage": "03_finite_obstruction",
+    "uuid": "23e24195-e018-5dbf-ace2-1a260a31091b"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0608::derives::DER-120",
+    "EDGE::TFQ-0608::motivates_bridge::DER-36394",
+    "EDGE::TFQ-0608::motivates_bridge::DER-36396",
+    "EDGE::TFQ-0608::motivates_bridge::OWE-3120",
+    "EDGE::TFQ-0608::motivates_bridge::OWE-3843",
+    "EDGE::TFQ-0608::motivates_bridge::OWE-6393",
+    "EDGE::TFQ-0608::motivates_bridge::OWE-6394",
+    "EDGE::TFQ-0608::motivates_bridge::OWE-6395",
+    "EDGE::TFQ-0608::motivates_bridge::OWE-6396"
+  ],
+  "research_map_refs": [
+    "N08",
+    "RT-03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In a relational spacetime complex, curvature concentrates on codimension-2 bones, where holonomy deficit angles generate projection friction. Scope note: this node's Lean module (ProjectionObstruction.Curvature.CurvedDerivation) carries one checked theorem, delta2_delta1_eq_commutator_core, whose hypothesis h_cancel is its own goal after unfolding, so on its own it carries no identity. The derivation of delta_2 delta_1 t = [K, t] from additivity of two maps over Int is carried by DER-120 (delta2_delta1_eq_commutator_of_additive, cancel_hypothesis_of_additive). That additive cochain identity is not a statement about a Regge deficit: DER-53 separates the tetrahedral d1 cochain curvature from the combinatorial Regge vertex deficit (its four obl_r03 theorems), and no deficit angle and no spacetime reading is derived here.",
+  "statement_sha256": "4bef69912372282bfec14c7d4f85461faa5a33c279799711a3b5b2a9e3b71cfb",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "curved-derivation-cancellation-is-supplied",
+      "role": "primary",
+      "statement_sha256": "4bef69912372282bfec14c7d4f85461faa5a33c279799711a3b5b2a9e3b71cfb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "curved-derivation-cancellation-is-supplied",
+      "role": "secondary",
+      "statement_sha256": "4bef69912372282bfec14c7d4f85461faa5a33c279799711a3b5b2a9e3b71cfb",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The checked implication takes cancellation as a term with the same unfolded conclusion. The additive cochain derivation is registered separately.",
+    "reviewed_statement_sha256": "4bef69912372282bfec14c7d4f85461faa5a33c279799711a3b5b2a9e3b71cfb",
+    "slug": "curved-derivation-cancellation-is-supplied",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Po035 Zero Container Relational Spacetime And Witness Holonomy"
+}

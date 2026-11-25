@@ -1,0 +1,86 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d61feec24fe270823104ac513775141c2f4ccd4dcfd08a87e563d07b5261d6d5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1771deb910ab6bb5dc7884a6c88d209f34d811f88c6f383841c2970626a100fc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/results.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3181",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3181",
+  "incoming_edge_ids": [
+    "EDGE::DER-16816::extends_to::OWE-3181",
+    "EDGE::DER-9154::motivates_bridge::OWE-3181",
+    "EDGE::OWE-3000::supplies_terms::OWE-3181"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16816. Recovered claim (medium value): QM_020 Theorem 4 certificate: bornNormalization_redundant_certificate and the bornProbFromNormSq lemmas named in the paper; the module PaperQF002.L010_01_BornRedundancy is in none of the three repositories at HEAD. Source: TFQM qm_020 (Hilbert lift paper), Theorem 4. From the phase-origin report of 2026-11-16. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ef5398efb403f8dbefcd521d453d1166eb03660820225ee2d8929f81f932c0ed",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "born-normalization-on-equal-squared-and-sector-weights",
+      "role": "primary",
+      "statement_sha256": "ef5398efb403f8dbefcd521d453d1166eb03660820225ee2d8929f81f932c0ed",
+      "system": "MSC2020"
+    },
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "born-normalization-on-equal-squared-and-sector-weights",
+      "role": "secondary",
+      "statement_sha256": "ef5398efb403f8dbefcd521d453d1166eb03660820225ee2d8929f81f932c0ed",
+      "system": "PhySH"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16816",
+      "edge_note_sha256": "7c9d33e43f5e0b85d3394caee83431362363a6197513adbd7ec9e8e662aa0782",
+      "statement_sha256": "7c9d33e43f5e0b85d3394caee83431362363a6197513adbd7ec9e8e662aa0782"
+    },
+    "rationale": "The historical intake asks for the source normalization certificate. The linked proof covers finite rational squared and sector weights on the stated equal-weight and total terms.",
+    "reviewed_statement_sha256": "ef5398efb403f8dbefcd521d453d1166eb03660820225ee2d8929f81f932c0ed",
+    "slug": "born-normalization-on-equal-squared-and-sector-weights",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "QM_020 Theorem 4 certificate: bornNormalization_redundant_certificate and the bornProbFromNormSq lemmas …"
+}

@@ -10,12 +10,27 @@ import re
 from typing import Any, Callable
 
 from ..models import (
+    ArtifactLocator,
+    BlobTruncationMeta,
+    BlobTruncationPolicy,
     ClaimContract,
     EvidenceState,
+    ExternalUriLocator,
+    GitBlobLocator,
+    GraphDbLocator,
     HumanReviewRecord,
+    LeanDeclLocator,
+    LocalDiskLocator,
+    LocatorHealthStatus,
+    ObjectStorageLocator,
+    PostgresPgvectorLocator,
     ResultCard,
+    RustCheckLocator,
     SubjectClassification,
     SubjectEntry,
+    VectorStoreLocator,
+    compute_blob_truncation,
+    parse_artifact_locator,
 )
 
 WITNESS_LINE_RE = re.compile(r"^(countermodel|obstructs):\s+(.+)$", re.IGNORECASE)
@@ -24,10 +39,16 @@ WITNESS_LINE_RE = re.compile(r"^(countermodel|obstructs):\s+(.+)$", re.IGNORECAS
 def parse_subject_taxonomy(
     dag_subjects_tsv: str,
     vocabulary_raw: list[dict[str, Any]],
+    extensions_raw_list: list[list[dict[str, Any]]] | None = None,
 ) -> dict[str, SubjectClassification]:
-    """Parse `dag/taxonomy/dag_subjects.tsv` and `vocabulary.json` into domain classifications."""
+    """Parse `dag/taxonomy/dag_subjects.tsv`, `vocabulary.json`, and extension registries into domain classifications."""
     vocab_by_key: dict[str, tuple[str, str, str]] = {}
-    for entry in vocabulary_raw:
+    all_entries: list[dict[str, Any]] = list(vocabulary_raw)
+    if extensions_raw_list:
+        for ext_entries in extensions_raw_list:
+            if isinstance(ext_entries, list):
+                all_entries.extend(ext_entries)
+    for entry in all_entries:
         if isinstance(entry, dict) and entry.get("key"):
             key = str(entry["key"]).strip()
             vocab_by_key[key] = (
@@ -612,3 +633,168 @@ def build_result_cards(
             )
         )
     return cards
+
+
+def truncate_oversized_blob(
+    raw_bytes: bytes,
+    policy: BlobTruncationPolicy = BlobTruncationPolicy(),
+) -> BlobTruncationMeta:
+    """Apply >256 KB truncation with UTF-8-safe 8 KB head excerpt and SHA-256 CAS key."""
+    return compute_blob_truncation(raw_bytes, policy=policy)
+
+
+def evaluate_locator_health(
+    locator: ArtifactLocator,
+    tracked_set: set[str],
+    reloc_map: dict[str, str],
+    source_digest: Callable[[str], str],
+    read_blob: Callable[[str], bytes] | None = None,
+) -> tuple[LocatorHealthStatus, BlobTruncationMeta | None]:
+    """Evaluate federated ArtifactLocator health and >256 KB truncation state against tracked blobs."""
+    if isinstance(locator, LocalDiskLocator):
+        resolved = reloc_map.get(locator.path, locator.path)
+        if resolved not in tracked_set:
+            return LocatorHealthStatus.MISSING, None
+        meta: BlobTruncationMeta | None = None
+        if read_blob is not None:
+            meta = compute_blob_truncation(read_blob(resolved))
+            if locator.content_sha256 and meta.content_sha256 != locator.content_sha256:
+                return LocatorHealthStatus.HASH_MISMATCH, meta
+            if meta.is_truncated:
+                return LocatorHealthStatus.TRUNCATED, meta
+        elif locator.content_sha256 and source_digest(resolved) != locator.content_sha256:
+            return LocatorHealthStatus.HASH_MISMATCH, None
+        return LocatorHealthStatus.PRESENT, meta
+
+    if isinstance(locator, GitBlobLocator):
+        resolved = reloc_map.get(locator.path, locator.path)
+        if resolved not in tracked_set:
+            return LocatorHealthStatus.MISSING, None
+        if read_blob is not None:
+            meta = compute_blob_truncation(read_blob(resolved))
+            if meta.is_truncated:
+                return LocatorHealthStatus.TRUNCATED, meta
+            return LocatorHealthStatus.PRESENT, meta
+        return LocatorHealthStatus.PRESENT, None
+
+    if isinstance(locator, LeanDeclLocator):
+        resolved = reloc_map.get(locator.file, locator.file)
+        if resolved not in tracked_set:
+            return LocatorHealthStatus.MISSING, None
+        if locator.source_sha256 and source_digest(resolved) != locator.source_sha256:
+            return LocatorHealthStatus.HASH_MISMATCH, None
+        if locator.receipt_path:
+            rec_resolved = reloc_map.get(locator.receipt_path, locator.receipt_path)
+            if rec_resolved not in tracked_set:
+                return LocatorHealthStatus.MISSING, None
+        if read_blob is not None:
+            meta = compute_blob_truncation(read_blob(resolved))
+            if meta.is_truncated:
+                return LocatorHealthStatus.TRUNCATED, meta
+            return LocatorHealthStatus.PRESENT, meta
+        return LocatorHealthStatus.PRESENT, None
+
+    if isinstance(locator, RustCheckLocator):
+        if locator.file:
+            resolved = reloc_map.get(locator.file, locator.file)
+            if resolved not in tracked_set:
+                return LocatorHealthStatus.MISSING, None
+        if locator.receipt_path:
+            rec_resolved = reloc_map.get(locator.receipt_path, locator.receipt_path)
+            if rec_resolved not in tracked_set:
+                return LocatorHealthStatus.MISSING, None
+            return LocatorHealthStatus.PRESENT, None
+        return LocatorHealthStatus.UNVERIFIED_EXTERNAL, None
+
+    if isinstance(locator, ObjectStorageLocator):
+        if locator.byte_size is not None and locator.byte_size > BlobTruncationPolicy().max_inline_bytes:
+            return LocatorHealthStatus.TRUNCATED, None
+        return LocatorHealthStatus.UNVERIFIED_EXTERNAL, None
+
+    if isinstance(
+        locator,
+        (VectorStoreLocator, PostgresPgvectorLocator, GraphDbLocator, ExternalUriLocator),
+    ):
+        return LocatorHealthStatus.UNVERIFIED_EXTERNAL, None
+
+    return LocatorHealthStatus.UNVERIFIED_EXTERNAL, None
+
+
+def resolve_v2_locators_for_target(
+    target_kind: str,
+    target_id: str,
+    raw_locators: list[dict[str, Any]],
+    tracked_set: set[str],
+    reloc_map: dict[str, str],
+    source_digest: Callable[[str], str],
+    read_blob: Callable[[str], bytes] | None = None,
+) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    """Parse and evaluate all ArtifactLocators for a node or edge doc, emitting locator rows + storage_objects."""
+    locator_rows: list[dict[str, Any]] = []
+    storage_rows: list[dict[str, Any]] = []
+    for ordinal, raw_loc in enumerate(raw_locators):
+        loc_res = parse_artifact_locator(raw_loc)
+        if loc_res.is_err:
+            locator_rows.append(
+                {
+                    "target_kind": target_kind,
+                    "target_id": target_id,
+                    "locator_ordinal": ordinal,
+                    "kind": str(raw_loc.get("kind", "unknown")) if isinstance(raw_loc, dict) else "unknown",
+                    "role": str(raw_loc.get("role", "unknown")) if isinstance(raw_loc, dict) else "unknown",
+                    "locator_payload": raw_loc if isinstance(raw_loc, dict) else {},
+                    "health_status": LocatorHealthStatus.MISSING.value,
+                    "content_sha256": None,
+                    "is_truncated": False,
+                    "body_omitted": False,
+                    "head_excerpt": None,
+                    "byte_size": None,
+                    "storage_key": None,
+                }
+            )
+            continue
+        loc = loc_res.unwrap()
+        health, meta = evaluate_locator_health(
+            loc,
+            tracked_set=tracked_set,
+            reloc_map=reloc_map,
+            source_digest=source_digest,
+            read_blob=read_blob,
+        )
+        content_sha = meta.content_sha256 if meta is not None else getattr(loc, "content_sha256", None) or getattr(
+            loc, "source_sha256", None
+        ) or getattr(loc, "bound_sha256", None) or getattr(loc, "cached_cas_sha256", None)
+        locator_rows.append(
+            {
+                "target_kind": target_kind,
+                "target_id": target_id,
+                "locator_ordinal": ordinal,
+                "kind": loc.kind,
+                "role": loc.role,
+                "locator_payload": loc.to_dict(),
+                "health_status": health.value,
+                "content_sha256": content_sha,
+                "is_truncated": meta.is_truncated if meta is not None else False,
+                "body_omitted": meta.body_omitted if meta is not None else False,
+                "head_excerpt": meta.head_excerpt if meta is not None else None,
+                "byte_size": meta.byte_size if meta is not None else getattr(loc, "byte_size", None),
+                "storage_key": meta.storage_key if meta is not None else getattr(loc, "storage_key", None),
+            }
+        )
+        if meta is not None:
+            orig_path = getattr(loc, "path", None) or getattr(loc, "file", None) or target_id
+            storage_rows.append(
+                {
+                    "object_sha256": meta.content_sha256,
+                    "storage_key": meta.storage_key,
+                    "original_path": orig_path,
+                    "media_type": "text/plain",
+                    "size_bytes": meta.byte_size,
+                    "source_category": "dag_v2_locator",
+                    "body_omitted": meta.body_omitted,
+                    "is_truncated": meta.is_truncated,
+                    "head_excerpt": meta.head_excerpt,
+                    "head_excerpt_bytes": meta.head_excerpt_bytes,
+                }
+            )
+    return locator_rows, storage_rows

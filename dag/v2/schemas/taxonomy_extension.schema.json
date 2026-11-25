@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://omega-codex.local/schemas/taxonomy_extension.schema.json",
+  "title": "Omega Codex Multi-Domain Taxonomy Registry & Extension Schema",
+  "description": "Schema for subject_systems.json and vocabulary_extensions/*.json supporting math, physics, philosophy, engineering, medicine, theology, computer science, and custom domain extensions.",
+  "oneOf": [
+    {
+      "title": "SubjectSystemsList",
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/SubjectSystemDef" }
+    },
+    {
+      "title": "VocabularyExtensionList",
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/VocabularyEntry" }
+    },
+    {
+      "title": "CustomDomainBundle",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schema_version", "subject_system", "entries"],
+      "properties": {
+        "schema_version": { "const": "2.0.0" },
+        "subject_system": { "$ref": "#/$defs/SubjectSystemDef" },
+        "entries": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/VocabularyEntry" }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "SubjectSystemDef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["system", "domain", "label", "url", "code_pattern", "cross_domain_default_edge"],
+      "properties": {
+        "system": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_.-]*$"
+        },
+        "domain": {
+          "type": "string",
+          "minLength": 1
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": "string",
+          "pattern": "^https?://.+"
+        },
+        "code_pattern": {
+          "type": "string",
+          "minLength": 1
+        },
+        "cross_domain_default_edge": {
+          "type": "string",
+          "enum": ["derives", "supplies_terms", "extends_to", "discharges", "motivates_bridge"]
+        },
+        "verifier_adapter": {
+          "type": "string"
+        }
+      }
+    },
+    "VocabularyEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["key", "system", "code", "label", "url", "title_pattern"],
+      "properties": {
+        "key": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+        },
+        "system": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_.-]*$"
+        },
+        "code": {
+          "type": "string",
+          "minLength": 1
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": "string",
+          "pattern": "^https?://.+"
+        },
+        "title_pattern": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  }
+}

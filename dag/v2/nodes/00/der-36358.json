@@ -1,0 +1,79 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwo/MatrixFixtures.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwo.MatrixFixtures",
+      "receipt_path": "dag/derivations/integration/grade_two_nine_row_follow_up/MatrixFixtures.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "575ebce96e8d37c16a41af90e50a043730fc0004fa94da44771c09bea4baa552",
+      "theorems": [
+        "imaginary_pivot_replay",
+        "imaginary_factor_inverse"
+      ]
+    },
+    {
+      "content_sha256": "aabf7ad0cf84bda0c7e138579da79b62a730ae7fc81ca57c0333cca4eda9ec36",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_two_nine_row_follow_up/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "GRADE-TWO-NINE-ROW-4758",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-36358",
+  "incoming_edge_ids": [
+    "EDGE::DER-36258::derives::DER-36358",
+    "EDGE::OWE-01::supplies_terms::DER-36358"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-36358::extends_to::OWE-4758"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For the supplied imaginary off-diagonal two by two Hermitian matrix, the exact factor replays all entries of the diagonal (2,-1/2) and has the checked two-sided inverse.",
+  "statement_sha256": "487382263605f914642f7aede83c0c676bb8c299bd39f726966b3b49c816f0ef",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "imaginary-off-diagonal-hermitian-congruence-fixture",
+      "role": "primary",
+      "statement_sha256": "487382263605f914642f7aede83c0c676bb8c299bd39f726966b3b49c816f0ef",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "imaginary-off-diagonal-hermitian-congruence-fixture",
+      "role": "secondary",
+      "statement_sha256": "487382263605f914642f7aede83c0c676bb8c299bd39f726966b3b49c816f0ef",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The given two-sided inverse and congruence reproduce the two diagonal entries exactly on the stated matrix.",
+    "reviewed_statement_sha256": "487382263605f914642f7aede83c0c676bb8c299bd39f726966b3b49c816f0ef",
+    "slug": "imaginary-off-diagonal-hermitian-congruence-fixture",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Gaussian rational replay of the imaginary pivot"
+}

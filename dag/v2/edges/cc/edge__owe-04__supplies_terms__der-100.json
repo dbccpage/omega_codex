@@ -1,0 +1,16 @@
+{
+  "edge_id": "EDGE::OWE-04::supplies_terms::DER-100",
+  "edge_terms_docs": [],
+  "from_id": "OWE-04",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "LocalStrategyCapacity reads the Nat-indexed chain reflState and its readout profile1 (M2_indexed_context_family, M3_step_history_dynamics) in BaseObstructed, structuralColour and window_on_chain.",
+  "note_sha256": "b3755a1e99955dbbf7271921e90cd08f2ae21cd43cdaacee1617b7c75440283b",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "M2_indexed_context_family",
+    "M3_step_history_dynamics"
+  ],
+  "to_id": "DER-100"
+}

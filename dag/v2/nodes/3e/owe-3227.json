@@ -1,0 +1,82 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "cc33a4c9451ddc0c7faec9c533034c4555b5cf65a4f4f4cb842557fcdbd13873",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/evidence/action_projection_research/astra_proposals.answer.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d61feec24fe270823104ac513775141c2f4ccd4dcfd08a87e563d07b5261d6d5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1771deb910ab6bb5dc7884a6c88d209f34d811f88c6f383841c2970626a100fc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/results.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3227",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3227",
+  "incoming_edge_ids": [
+    "EDGE::DER-9160::motivates_bridge::OWE-3227",
+    "EDGE::OWE-3000::supplies_terms::OWE-3227"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Uniform deterministic Z2 parity edge tables admit a nonnegative joint iff b is in im d. Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/astra_proposals.answer.md (sha256 cc33a4c9451d), Proposal 3, Thm 3B. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "418b8d86061ff809c6cd458cd2b3211eb669abfccd93505604ad21556ea753d0",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "binary-parity-joint-iff-edge-labels-are-exact",
+      "role": "primary",
+      "statement_sha256": "418b8d86061ff809c6cd458cd2b3211eb669abfccd93505604ad21556ea753d0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "binary-parity-joint-iff-edge-labels-are-exact",
+      "role": "secondary",
+      "statement_sha256": "418b8d86061ff809c6cd458cd2b3211eb669abfccd93505604ad21556ea753d0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "binary-parity-joint-iff-edge-labels-are-exact",
+      "role": "secondary",
+      "statement_sha256": "418b8d86061ff809c6cd458cd2b3211eb669abfccd93505604ad21556ea753d0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A normalized nonnegative joint of the deterministic uniform parity contexts supplies a satisfying vertex assignment. Translating one assignment gives the requested edge laws.",
+    "reviewed_statement_sha256": "418b8d86061ff809c6cd458cd2b3211eb669abfccd93505604ad21556ea753d0",
+    "slug": "binary-parity-joint-iff-edge-labels-are-exact",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Uniform deterministic Z2 parity edge tables admit a nonnegative joint iff b is in im d."
+}

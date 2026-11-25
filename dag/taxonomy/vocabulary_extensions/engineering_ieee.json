@@ -1,0 +1,26 @@
+[
+  {
+    "key": "control-systems-engineering",
+    "system": "IEEE",
+    "code": "Control_Systems",
+    "label": "Control systems and feedback engineering",
+    "url": "https://www.ieee.org/publications/services/thesaurus-access-page.html",
+    "title_pattern": "\\b(control system\\w*|feedback loop\\w*|pid controller|lyapunov stability|state observer)\\b"
+  },
+  {
+    "key": "signal-processing-engineering",
+    "system": "IEEE",
+    "code": "Signal_Processing",
+    "label": "Signal processing and discrete filtering",
+    "url": "https://www.ieee.org/publications/services/thesaurus-access-page.html",
+    "title_pattern": "\\b(signal processing|fourier filter\\w*|kalman filter\\w*|sampling theorem)\\b"
+  },
+  {
+    "key": "fault-tolerant-systems",
+    "system": "IEEE",
+    "code": "Fault_Tolerance",
+    "label": "Fault-tolerant hardware and system reliability",
+    "url": "https://www.ieee.org/publications/services/thesaurus-access-page.html",
+    "title_pattern": "\\b(fault toleran\\w*|hardware redundancy|reliability engineering|byzantine agreement)\\b"
+  }
+]

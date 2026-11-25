@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-811::derives::DER-812",
+  "edge_terms_docs": [],
+  "from_id": "DER-811",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "The exact readout price and the verdict image refine the reflection comparison.",
+  "note_sha256": "c43e84af9f7d4e1cade42e04386847bf4f7edcea5fc7198120bf34e44d7b496c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-812"
+}

@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "69c6ffc33f846370e978919c737e3d1a26e04ac11b83fca4a0fc8a9c8ad6db57",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_06_mub_part_2.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4718",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4718",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4718"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4718::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): On 14 exact Cyc24 test vectors against the d=6 product triple: (rank J, dim H1) is (11,5) for controls and (10,6) for two flat vectors, and is not a function of the exact mass sum(|<e_i,v>|^2-1/6)^2 (generic_unit and flat_ramp2 both mass 1/2); dim H1 = 16 - rank on every sample. Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_06_mub_part_2.md (sha256 69c6ffc33f84), d6_exact_deformation_invariance_probe.rs row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ab15784192dc6176907a30e169903f4ed7c63fd26f52f34cf487003d9af3f1e4",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81P55",
+      "key": "quantum-bases",
+      "label": "Special bases (entangled, mutual unbiased, etc.)",
+      "review_slug": "fixed-mub-triple-equal-mass-distinct-deformation-ranks",
+      "role": "primary",
+      "statement_sha256": "ab15784192dc6176907a30e169903f4ed7c63fd26f52f34cf487003d9af3f1e4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "fixed-mub-triple-equal-mass-distinct-deformation-ranks",
+      "role": "secondary",
+      "statement_sha256": "ab15784192dc6176907a30e169903f4ed7c63fd26f52f34cf487003d9af3f1e4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "fixed-mub-triple-equal-mass-distinct-deformation-ranks",
+      "role": "secondary",
+      "statement_sha256": "ab15784192dc6176907a30e169903f4ed7c63fd26f52f34cf487003d9af3f1e4",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Two of the fourteen vectors share mass one half and have different Jacobian rank and first cohomology. The dimension formula is checked on all samples.",
+    "reviewed_statement_sha256": "ab15784192dc6176907a30e169903f4ed7c63fd26f52f34cf487003d9af3f1e4",
+    "slug": "fixed-mub-triple-equal-mass-distinct-deformation-ranks",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "On 14 exact Cyc24 test vectors against the d=6 product triple: (rank J, dim H1) is (11,5) for controls and …"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-05::derives::DER-35",
+  "edge_terms_docs": [],
+  "from_id": "DER-05",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Static report-kernel equivalence generalizes to labelled strong bisimulation Setoid and quotientReport.",
+  "note_sha256": "32d770aa6f841e22fe7f058308b0fb3d0bb6ac93324b391493bbf5cc09c3ab05",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-35"
+}

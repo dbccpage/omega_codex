@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/OperatorProposals.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.OperatorProposals",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/OperatorProposals.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f80a9daa788b5903678775a187c1f481812cd8893e9bbff2165e8a029f298441",
+      "theorems": [
+        "global_step_not_descent"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "cc3cef35e1133abd161489354d3c4043111268abaa1bfbb4afac8c27719e620a",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N026OperatorProposalLayerForFiniteL1ObstructionSystems/Lean4/Proposal.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "INTAKE-RESULT-4665",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24665",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24665"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24665::extends_to::OWE-4665"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A global step is not a descent step (fixture).",
+  "statement_sha256": "da9c1f2425dd177f08ee40dd1a63c73ab5a528196ec39fc11f99ce3686aa8e60",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "global-step-distinct-from-descent-fixture",
+      "role": "primary",
+      "statement_sha256": "da9c1f2425dd177f08ee40dd1a63c73ab5a528196ec39fc11f99ce3686aa8e60",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "global-step-distinct-from-descent-fixture",
+      "role": "secondary",
+      "statement_sha256": "da9c1f2425dd177f08ee40dd1a63c73ab5a528196ec39fc11f99ce3686aa8e60",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The registered fixture separates global proposal movement from the declared descent condition.",
+    "reviewed_statement_sha256": "da9c1f2425dd177f08ee40dd1a63c73ab5a528196ec39fc11f99ce3686aa8e60",
+    "slug": "global-step-distinct-from-descent-fixture",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A global step is not a descent step (fixture)"
+}

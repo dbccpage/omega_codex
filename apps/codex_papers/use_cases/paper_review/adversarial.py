@@ -8,13 +8,13 @@ import stat
 from pathlib import Path
 from typing import Any
 
-import omega_engine_research_papers.infrastructure.rules  # noqa: F401  (registers the native paper-rules adapter)
-from omega_engine_research_papers.domain.models.paper_review import (
+import apps.codex_papers.infrastructure.rules  # noqa: F401  (registers the native paper-rules adapter)
+from apps.codex_papers.domain.models.paper_review import (
     ReviewBundle,
     SourceBinding,
     validate_bundle,
 )
-from omega_engine_research_papers.domain.rules.paper_review_rules import adjudicate
+from apps.codex_papers.domain.rules.paper_review_rules import adjudicate
 
 
 def _object_without_duplicates(pairs: list[tuple[str, Any]]) -> dict[str, Any]:

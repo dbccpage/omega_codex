@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-62::derives::DER-80",
+  "edge_terms_docs": [],
+  "from_id": "DER-62",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Two-point Parseval identity and 2-adic sqrt(2) obstruction in DER-62 motivate QS2 readout plurality in DER-80.",
+  "note_sha256": "f9662060b69b789816645d87db947e186769e65807beac82a2efce1c97598ec6",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-80"
+}

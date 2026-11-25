@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "58373d52ca29176fc602a0e3b72fde9c5dbc1a009fd1cb590342727da385c7be",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_03.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4738",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4738",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4738"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4738::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Mobius function of a finite poset agrees by recursion, exact zeta inversion over Q, and reduced Euler characteristic of the open-interval order complex; width with Dilworth certificate. Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_03.md (sha256 58373d52ca29), finite_poset.rs row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ddc6b61caff0c27e1026e49f9497ee321dc7f1797c3020bdc3110a2e27a14932",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "finite-poset-mobius-comparisons-and-dilworth-witness",
+      "role": "primary",
+      "statement_sha256": "ddc6b61caff0c27e1026e49f9497ee321dc7f1797c3020bdc3110a2e27a14932",
+      "system": "MSC2020"
+    },
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "finite-poset-mobius-comparisons-and-dilworth-witness",
+      "role": "secondary",
+      "statement_sha256": "ddc6b61caff0c27e1026e49f9497ee321dc7f1797c3020bdc3110a2e27a14932",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "finite-poset-mobius-comparisons-and-dilworth-witness",
+      "role": "secondary",
+      "statement_sha256": "ddc6b61caff0c27e1026e49f9497ee321dc7f1797c3020bdc3110a2e27a14932",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Recursion, zeta inversion and the open-interval order complex compute the same Mobius values. The width witness is a chain partition paired with an antichain.",
+    "reviewed_statement_sha256": "ddc6b61caff0c27e1026e49f9497ee321dc7f1797c3020bdc3110a2e27a14932",
+    "slug": "finite-poset-mobius-comparisons-and-dilworth-witness",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Mobius function of a finite poset agrees by recursion, exact zeta inversion over Q, and reduced Euler …"
+}

@@ -1,0 +1,79 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/ExactMeasurementTables.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.ExactMeasurementTables",
+      "receipt_path": "dag/derivations/integration/next_50_easy/evidence/source_layout/ExactMeasurementTables.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "6d3d8d0e798d2a73d0dfdef404fd2efc692f336ebf123ddf44fdb5e6d5687028",
+      "theorems": [
+        "far_blind_pos_splits_valid",
+        "far_blind_pos_table_exact",
+        "far_blind_pos_far_choice_blind"
+      ]
+    },
+    {
+      "content_sha256": "fa3683a9ab2dc09108495c27b95c2676787e9beabdac596f6f4b0ab95d3f7dd0",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_50_easy/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "QUEUE-PROOF-3378",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16460",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16460"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16460::extends_to::OWE-3378"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The entangled table gives the specified Z and X joint weights, with Alice’s marginal (½, ½) in both settings.",
+  "statement_sha256": "f1eed324bf09f88c3173aa19ebebf48fbce23cb4244c825b518bd99a19837c7f",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "5de0faa9-608e-450b-8d04-5aa4219dad8d",
+      "key": "quantum-entanglement",
+      "label": "Quantum entanglement",
+      "review_slug": "two-setting-entangled-marginals",
+      "role": "primary",
+      "statement_sha256": "f1eed324bf09f88c3173aa19ebebf48fbce23cb4244c825b518bd99a19837c7f",
+      "system": "PhySH"
+    },
+    {
+      "code": "81P15",
+      "key": "quantum-measurement",
+      "label": "Quantum measurement theory, state operations, state preparations",
+      "review_slug": "two-setting-entangled-marginals",
+      "role": "secondary",
+      "statement_sha256": "f1eed324bf09f88c3173aa19ebebf48fbce23cb4244c825b518bd99a19837c7f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The given entangled table has the stated Z and X joint weights and a common Alice marginal.",
+    "reviewed_statement_sha256": "f1eed324bf09f88c3173aa19ebebf48fbce23cb4244c825b518bd99a19837c7f",
+    "slug": "two-setting-entangled-marginals",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Entangled joint weights with a common marginal"
+}

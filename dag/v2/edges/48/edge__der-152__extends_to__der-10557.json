@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-152::extends_to::DER-10557",
+  "edge_terms_docs": [],
+  "from_id": "DER-152",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Records the query-gap numerals beside the query budget at DER-152.",
+  "note_sha256": "a6c4dcf442d6eaac82ce8e94d41f6cb7284e1f063a2990affc053728fceb23b5",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10557"
+}

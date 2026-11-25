@@ -1,0 +1,135 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/CoherentPresentation2Groupoid.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.CoherentPresentation2Groupoid",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_coherent_presentation_2groupoid_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "6d5bc6e1ca1029a06663aee65b8dd20bd8cbf303d19da5d6f462f59f9748db27",
+      "theorems": [
+        "whiskerL_id2",
+        "whiskerR_id2",
+        "whiskerL_vcomp",
+        "whiskerR_vcomp",
+        "hcomp_eq_whiskerR_whiskerL",
+        "hcomp_eq_whiskerL_whiskerR",
+        "whisker_exchange",
+        "whiskerL_id1_conj",
+        "whiskerR_id1_conj",
+        "whiskerL_id1_eq_whiskerR_id1",
+        "hcomp_id1_eq_conj_vcomp",
+        "eckmann_hilton_hcomp_eq_vcomp",
+        "eckmann_hilton_hcomp_comm",
+        "eckmann_hilton_vcomp_comm",
+        "int2Groupoid_non_subsingleton_loops",
+        "common_unit_interchange_forces_comm",
+        "nonAbelianInterchange_refuted",
+        "pres2Groupoid_strict_1cells_and_nontrivial_1loops",
+        "pres2Groupoid_eckmann_hilton"
+      ]
+    },
+    {
+      "bound_sha256": "f2b64a1218e3331fa16bcbfab273f583e48e0e66c44b668b88fa4874c8ecc4c5",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_higher_categories_stage4.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_higher_categories_stage4"
+    },
+    {
+      "bound_sha256": "ddd8980fa8282b7e875614619ea7bfe3b84209160fe4398d594b070026fc6a08",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_higher_categories_stage4_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_higher_categories_stage4_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_higher_categories_stage4_mutations"
+    },
+    {
+      "content_sha256": "78b8e8aed1101f8eee73e27527ef8e00a892ca00ae8bdc22bdebac13e4674f87",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/higher_categories_stage4.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "ae1d070fc61122e2e503262ec3d4658119a2566fcd4ef9db646faa9588ecc039",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_14400_higher_categories_stage4.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "IDENTITY-STAGE4-COHERENT-PRESENTATION-2GROUPOID",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-14400",
+  "incoming_edge_ids": [
+    "EDGE::DER-14300::derives::DER-14400",
+    "EDGE::DER-600::extends_to::DER-14400",
+    "EDGE::OWE-01::supplies_terms::DER-14400"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "legacy_source_record": {
+    "rust_correspondence": "The integer-only Rust module checks 1,782,871 pentagon 4-tuples and 8,635 triangle/whiskering/interchange pairs on 88,154 DiffObs presentations, 6,135,094 joint and 2,066,521 carrier-only pentagon 4-tuples on 26,122 unary presentations, 16 multi-object pentagon 4-tuples, Z/2..=Z/6 and Int [-3, 3] Eckmann-Hilton bigroupoids (0 failures), and the S_3 non-abelian negative control (648/1,296 interchange failures)."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-14400::derives::DER-14401",
+    "EDGE::DER-14400::extends_to::DER-14402"
+  ],
+  "research_map_refs": [
+    "N11",
+    "N17",
+    "N18"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/CoherentPresentation2Groupoid.lean (formal distinction and structural obstruction; imports WitnessedIdentityGroupoid; dependencies within propext and Quot.sound): defines Coherent2Groupoid with 1-cells, 2-cells, associator, left and right unitors, horizontal-vertical interchange, naturality, Mac Lane pentagon and triangle laws, and lunitor_id1_eq_runitor_id1 without assuming 2-cell proof irrelevance. Derives whiskering laws (whiskerL_id2, whiskerR_id2, whiskerL_vcomp, whiskerR_vcomp, hcomp_eq_whiskerR_whiskerL, hcomp_eq_whiskerL_whiskerR, whisker_exchange, whiskerL_id1_conj, whiskerR_id1_conj, whiskerL_id1_eq_whiskerR_id1, hcomp_id1_eq_conj_vcomp) and general Eckmann-Hilton on 2-endomorphisms of id1 a (eckmann_hilton_hcomp_eq_vcomp, eckmann_hilton_hcomp_comm, eckmann_hilton_vcomp_comm, plus common_unit_interchange_forces_comm) with zero host soundness dependencies. Instantiates non-0-truncated int2Groupoid on Int 2-loops with (1 : Int) != 0 (int2Groupoid_non_subsingleton_loops), refutes common-unit interchange on non-abelian Fin 3 -> Fin 3 (nonAbelianInterchange_refuted), and instantiates pres2Groupoid on ungraded (Pres, WPath, WPath2) showing strict refl2 associators and unitors satisfy Mac Lane pentagon and triangle while retaining distinct 1-loops on xorPres (pres2Groupoid_strict_1cells_and_nontrivial_1loops, pres2Groupoid_eckmann_hilton). Exhaustive integer-only Rust censuses in code/rust/src/spine/information/higher_categories_stage4.rs check Mac Lane pentagon, Mac Lane triangle, whiskering, interchange, and Eckmann-Hilton with 0 failures across 88,154 lawful DiffObs presentations on 11 bounds (1,1)..(3,3), (4,1), (4,2) (2,311 canonical classes, 3,153 automorphisms, 1,782,871 pentagon 4-tuples, 8,635 triangle/whiskering/interchange pairs, 2,311 id1 loops), all 26,122 unary OmegaCodex.Presentation instances on 1 <= n <= 4, 1 <= m <= 3 (joint: 399 classes, 848 automorphisms, 6,135,094 pentagon 4-tuples, 6,070 triangle/whiskering/interchange pairs; carrier-only: 1,471 classes, 2,237 automorphisms, 2,066,521 pentagon 4-tuples, 7,825 triangle/whiskering/interchange pairs), a 5-presentation (2, 3) chain (16 pentagon 4-tuples, 4 triangle pairs), Z/m 2-loop bigroupoids for m = 2..=6 (90 loop pairs, 440 conjugated triples, 2,274 interchange 4-tuples), bounded Int [-3, 3] 2-loops (49 loop pairs, 2,401 interchange 4-tuples), and the S_3 negative control (18/36 non-commuting pairs, 648/1,296 interchange failures).",
+  "statement_sha256": "0dde17d6c01e85bd46a5a30b5755ec33e680acf685a7851f7c9eccb66b87c618",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18N",
+      "key": "higher-categories",
+      "label": "Higher categories and homotopical algebra",
+      "review_slug": "coherent-two-groupoid-and-eckmann-hilton-for-identity-two-loops",
+      "role": "primary",
+      "statement_sha256": "0dde17d6c01e85bd46a5a30b5755ec33e680acf685a7851f7c9eccb66b87c618",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B38",
+      "key": "type-theory",
+      "label": "Type theory",
+      "review_slug": "coherent-two-groupoid-and-eckmann-hilton-for-identity-two-loops",
+      "role": "secondary",
+      "statement_sha256": "0dde17d6c01e85bd46a5a30b5755ec33e680acf685a7851f7c9eccb66b87c618",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "coherent-two-groupoid-and-eckmann-hilton-for-identity-two-loops",
+      "role": "secondary",
+      "statement_sha256": "0dde17d6c01e85bd46a5a30b5755ec33e680acf685a7851f7c9eccb66b87c618",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied coherence and exchange laws give commuting two-loop operations. The integer two-loop example and strict presentation example have different truncation behavior.",
+    "reviewed_statement_sha256": "0dde17d6c01e85bd46a5a30b5755ec33e680acf685a7851f7c9eccb66b87c618",
+    "slug": "coherent-two-groupoid-and-eckmann-hilton-for-identity-two-loops",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Coherent 2-groupoids, general Eckmann-Hilton on 2-loops, non-0-truncated Int model, and strictness on ungraded presentations"
+}

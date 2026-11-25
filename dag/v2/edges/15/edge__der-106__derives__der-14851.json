@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-106::derives::DER-14851",
+  "edge_terms_docs": [],
+  "from_id": "DER-106",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports WitnessedDifference.RungIso for RungRegime, wfCtx, separable, collapsed, honour, Demand, HasDemand, and Iso.",
+  "note_sha256": "70900bb9dba5e5925b5ec1d3dca65da3ab2335a7d52243aee174b7e3617f44a4",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14851"
+}

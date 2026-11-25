@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9813::derives::DER-9814",
+  "edge_terms_docs": [],
+  "from_id": "DER-9813",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "BookedPhase.ProjEquiv imports BookedPhase.Choi.",
+  "note_sha256": "e52bc6057abbee5fe77b05fe626c74d73f0c24aef5d9df1ab9cb8aaedc1c0438",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9814"
+}

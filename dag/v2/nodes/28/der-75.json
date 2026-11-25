@@ -1,0 +1,158 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/WdpBatch13.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.WdpBatch13",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch13_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "9591cd1e7f5164483f62b9430976e774cc4fe1ffe7f6071515473caaf08076a3",
+      "theorems": [
+        "guardedEnforcement_respects_boundary",
+        "o05_authorization_firewall_and_policy_enforcement_separation",
+        "int_natAbs_add_le",
+        "m1_int_paired_bound",
+        "wdp_meron_m1_scoped_finite_correlation_and_scaling_obstruction",
+        "binary_spin_fourth_cumulant_neg_two",
+        "wdp_meron_m2_scoped_fourth_cumulant_nonselection",
+        "m3_margin_positivity_bypass",
+        "wdp_meron_m3_gate_e_obstruction_and_margin_bypass",
+        "mul4_rev",
+        "finite_history_sum_eq_ordered_trace",
+        "signed_vs_unsigned_trace_discrepancy",
+        "wdp_meron_spacetime_finite_history_trace_and_sign_discrepancy"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_admission_replay"
+    },
+    {
+      "bound_sha256": "6103907743991083ecb9edcd31383ea7e1bb8e3fc978d86e3e3e807f03d877bd",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/test_wdp_layer6_suites.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_wdp_layer6_suites"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4a9d4d35dc791c7af86cd387bb5aa76ea1ea55ea4033079f898eb3d86be91487",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_75_wdp_batch_13_terminal_capstone_synthesis.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "WDP-BATCH-13-TERMINAL-CAPSTONE-SYNTHESIS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S4_retention_state_bit",
+    "S5_additive_cost_target",
+    "M1_carrier_multiplicity"
+  ],
+  "id": "DER-75",
+  "incoming_edge_ids": [
+    "EDGE::DER-62::derives::DER-75",
+    "EDGE::DER-64::derives::DER-75",
+    "EDGE::DER-74::derives::DER-75",
+    "EDGE::OWE-01::supplies_terms::DER-75",
+    "EDGE::OWE-03::supplies_terms::DER-75",
+    "EDGE::OWE-04::supplies_terms::DER-75"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-75::extends_to::DER-261",
+    "EDGE::DER-75::extends_to::IMG-04",
+    "EDGE::DER-75::extends_to::IMG-09",
+    "EDGE::DER-75::extends_to::IMG-10"
+  ],
+  "research_map_refs": [
+    "N00",
+    "N20",
+    "N29",
+    "N33",
+    "OQ-08"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.WdpBatch13 (13 theorems, zero sorry, zero Classical.choice): completes the Batch 9-13 synthesis chain across distinction floor, retention choice, tree gauge normalization, simplicial cohomology, and Gaussian-integer quantum readout invariants.",
+  "statement_sha256": "ab6381ac56be03388b7af6d8070a4e705240461b3a1347011d56a0ac588f6ce6",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "finite-witnessed-difference-results-bundle",
+      "role": "primary",
+      "statement_sha256": "ab6381ac56be03388b7af6d8070a4e705240461b3a1347011d56a0ac588f6ce6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "finite-witnessed-difference-results-bundle",
+      "role": "secondary",
+      "statement_sha256": "ab6381ac56be03388b7af6d8070a4e705240461b3a1347011d56a0ac588f6ce6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "finite-witnessed-difference-results-bundle",
+      "role": "secondary",
+      "statement_sha256": "ab6381ac56be03388b7af6d8070a4e705240461b3a1347011d56a0ac588f6ce6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "finite-witnessed-difference-results-bundle",
+      "role": "secondary",
+      "statement_sha256": "ab6381ac56be03388b7af6d8070a4e705240461b3a1347011d56a0ac588f6ce6",
+      "system": "PhySH"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The registration bundles separation, retention, graph gauge normalization, cohomology and Gaussian-integer facts. Each component needs its own evidence scope.",
+    "reviewed_statement_sha256": "ab6381ac56be03388b7af6d8070a4e705240461b3a1347011d56a0ac588f6ce6",
+    "slug": "finite-witnessed-difference-results-bundle",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "WDP Batch 13 Terminal Synthesis: End-to-End Witnessed Difference Programme Replay Closure"
+}

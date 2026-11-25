@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/FiniteFixturesB.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.FiniteFixturesB",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/FiniteFixturesB.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "88362f6efd98037fe8675ebb95f9ed2514cf46661a1b3fc80d95d7757772891b",
+      "theorems": [
+        "OverlapChoicesVerdicts"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b2d13bf20624b65e7017d97c58ea3cb65590f50720333742d4db871b5919331f",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/OverlapChoices.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "INTAKE-RESULT-4528",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24528",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24528"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24528::extends_to::OWE-4528"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Two 'distinct' and one 'same' context rules admit agreeing labels on overlaps; three 'distinct' rules on a triangle force an overlap disagreement (own_neg).",
+  "statement_sha256": "6f867e5c9d207946c9e30658ced7a0c838363986598a0977e4e078c48e4decf9",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "triangle-parity-obstructs-context-gluing",
+      "role": "primary",
+      "statement_sha256": "6f867e5c9d207946c9e30658ced7a0c838363986598a0977e4e078c48e4decf9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "triangle-parity-obstructs-context-gluing",
+      "role": "secondary",
+      "statement_sha256": "6f867e5c9d207946c9e30658ced7a0c838363986598a0977e4e078c48e4decf9",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Two unequal and one equal label constraints can agree globally. Three unequal Boolean constraints around a triangle cannot.",
+    "reviewed_statement_sha256": "6f867e5c9d207946c9e30658ced7a0c838363986598a0977e4e078c48e4decf9",
+    "slug": "triangle-parity-obstructs-context-gluing",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Two 'distinct' and one 'same' context rules admit agreeing labels on overlaps; three 'distinct' rules on a triangle force an overlap disagreement"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12101::motivates_bridge::OWE-201",
+  "edge_terms_docs": [],
+  "from_id": "DER-12101",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Elaborated-expression floor census records host dependencies; cross-signature comparison OWE-201 stays open.",
+  "note_sha256": "99d6b41f888428b89a46f47dbd32c6474f51299813265d93541cc8037722e428",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-201"
+}

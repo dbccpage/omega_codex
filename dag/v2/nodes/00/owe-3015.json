@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "462e418db9cc22291ee5e1ec1b9d83c414a9bae0691d7f7dbb97c40aba9dc181",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/evidence/action_projection_research/sources/tfqm_review_expanded.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3015",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3015",
+  "incoming_edge_ids": [
+    "EDGE::DER-11514::extends_to::OWE-3015",
+    "EDGE::DER-9159::motivates_bridge::OWE-3015",
+    "EDGE::OWE-3000::supplies_terms::OWE-3015"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-11514. Recovered claim (high value): Normalized Gaussian at rest satisfies H=C=0 but S[psi] = (hbar^2/8m sigma^4)(x^2-2 sigma^2) psi != 0; the exact solution spreads. Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/sources/tfqm_review_expanded.md (sha256 462e418db9cc), Section 3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "96636179f0be9f33414869957445e1c998db877568a342b199bd076255cd5723",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "35",
+      "key": "differential-equations",
+      "label": "Partial differential equations",
+      "review_slug": "formal-gaussian-at-rest-residual-under-classical-balance",
+      "role": "primary",
+      "statement_sha256": "96636179f0be9f33414869957445e1c998db877568a342b199bd076255cd5723",
+      "system": "MSC2020"
+    },
+    {
+      "code": "645b6143-f550-4fbd-9800-3a1da372088f",
+      "key": "schrodinger-equation",
+      "label": "Schroedinger equation",
+      "review_slug": "formal-gaussian-at-rest-residual-under-classical-balance",
+      "role": "secondary",
+      "statement_sha256": "96636179f0be9f33414869957445e1c998db877568a342b199bd076255cd5723",
+      "system": "PhySH"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-11514",
+      "edge_note_sha256": "02e672dc9170e7c81411452807ff46a888fa8069573d1afd49d6ebf15c4a67e1",
+      "statement_sha256": "816e2add1bc6e8c997b0a4a115aa7163e6217d7b5173758adc91970c8f0b8a01"
+    },
+    "rationale": "The Gaussian-at-rest series meets the two classical conditions and has a nonzero formal residual. The analytic spreading question carries further terms.",
+    "reviewed_statement_sha256": "96636179f0be9f33414869957445e1c998db877568a342b199bd076255cd5723",
+    "slug": "formal-gaussian-at-rest-residual-under-classical-balance",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Normalized Gaussian at rest satisfies H=C=0 but S[psi] = (hbar^2/8m sigma^4)(x^2-2 sigma^2) psi != 0; the …"
+}

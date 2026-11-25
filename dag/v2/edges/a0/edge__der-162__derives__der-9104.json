@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-162::derives::DER-9104",
+  "edge_terms_docs": [],
+  "from_id": "DER-162",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Reuse cancellation_countermodel directly, including nonzero pointwise defects and EGD two.",
+  "note_sha256": "22e4d0035132b02f66ac9004524f59e435cf73d76c218f6552dec913e7bed1db",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9104"
+}

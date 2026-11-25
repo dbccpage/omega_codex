@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "6abff226d3a09901bb196ac9edd55913ab5027c9714d806fd5a01599882ee22a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/2026-11-06-original-mss-tower-findings.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "fa3c224cde5e887974c8e33f49915e84a8697a6516678763791494abbef0842f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_4/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4863",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4863",
+  "incoming_edge_ids": [
+    "EDGE::DER-17040::extends_to::OWE-4863",
+    "EDGE::DER-189::motivates_bridge::OWE-4863",
+    "EDGE::OWE-3000::supplies_terms::OWE-4863"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-17040. Recovered claim (low value): The prefix has five blocks and four alternations. Read in dag/derivations/integration/source_reviews/2026-11-06-original-mss-tower-findings.md (sha256 6abff226d3a0), findings. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "6c14c7f1535e2db80b5f7c1664097db99ebcd69d1fbe8b66ceb4221713501f71",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "five-quantifier-blocks-and-four-switches",
+      "role": "primary",
+      "statement_sha256": "6c14c7f1535e2db80b5f7c1664097db99ebcd69d1fbe8b66ceb4221713501f71",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "five-quantifier-blocks-and-four-switches",
+      "role": "secondary",
+      "statement_sha256": "6c14c7f1535e2db80b5f7c1664097db99ebcd69d1fbe8b66ceb4221713501f71",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied syntactic prefix has four alternations between adjacent blocks.",
+    "reviewed_statement_sha256": "6c14c7f1535e2db80b5f7c1664097db99ebcd69d1fbe8b66ceb4221713501f71",
+    "slug": "five-quantifier-blocks-and-four-switches",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The prefix has five blocks and four alternations."
+}

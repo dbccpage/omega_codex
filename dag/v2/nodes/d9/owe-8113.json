@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18a465a26b76a23297154074c61933f517327985ef973415b375d99383cf898",
+      "kind": "local_disk",
+      "path": "atlas/archive/100_lggr/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "supplied-terms",
+  "code": "LGGR-CHOICE-BEARING-LEAN-DECLARATIONS",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8113",
+  "incoming_edge_ids": [
+    "EDGE::DER-16038::extends_to::OWE-8113",
+    "EDGE::OWE-01::supplies_terms::OWE-8113"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-L-CHOICE"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Declarations in lean4/LGGR relying on Classical.choice or non-constructive pair alternatives are retained as unported host admissions pending constructive reconstruction.",
+  "statement_sha256": "b7fe4ad4f9d6400fa301d570ba77abf409342a2af4e748eed2b6249d9753449a",
+  "status_detail": "SUPPLIED_HOST_TERMS",
+  "subjects": [
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "retained-choice-and-nonconstructive-lean-dependencies",
+      "role": "primary",
+      "statement_sha256": "b7fe4ad4f9d6400fa301d570ba77abf409342a2af4e748eed2b6249d9753449a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03F",
+      "key": "proof-theory",
+      "label": "Proof theory and constructive mathematics",
+      "review_slug": "retained-choice-and-nonconstructive-lean-dependencies",
+      "role": "secondary",
+      "statement_sha256": "b7fe4ad4f9d6400fa301d570ba77abf409342a2af4e748eed2b6249d9753449a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The host record identifies choice-dependent and nonconstructive statements in the Lean inventory that await constructive reconstruction.",
+    "reviewed_statement_sha256": "b7fe4ad4f9d6400fa301d570ba77abf409342a2af4e748eed2b6249d9753449a",
+    "slug": "retained-choice-and-nonconstructive-lean-dependencies",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR Choice-Bearing and Non-Constructive Lean Inventory Declarations"
+}

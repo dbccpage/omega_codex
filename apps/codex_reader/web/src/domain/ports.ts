@@ -20,6 +20,19 @@ import type {
   TrackedFileItem,
   WallAssetItem,
 } from "./models";
+import type {
+  ContextPacketV2,
+  EdgeDetailV2,
+  GapsReportV2,
+  GraphOverviewV2,
+  HybridSearchResultV2,
+  IngestSourceResultV2,
+  LeaseClaimResultV2,
+  NodeDetailV2,
+  PaperCompileResultV2,
+  PrerequisiteChainV2,
+  ProposalRecordV2,
+} from "./v2Models";
 import type { AppError, Result } from "./result";
 
 export interface AuthPort {
@@ -98,7 +111,70 @@ export interface ChatPort {
     history: readonly { readonly role: "user" | "assistant"; readonly content: string }[];
     provider: string;
     activeClaimId?: string;
+    endpoint?: "/api/v2/chat" | "/api/chat";
     onChunk: (chunk: ChatStreamChunk) => void;
     signal?: AbortSignal;
   }): Promise<Result<void, AppError>>;
+}
+
+export interface DagV2Port {
+  getOverview(
+    params?: { readonly limit?: number; readonly subject?: string; readonly bucket?: string },
+    signal?: AbortSignal
+  ): Promise<Result<GraphOverviewV2, AppError>>;
+  getNode(nodeId: string, signal?: AbortSignal): Promise<Result<NodeDetailV2, AppError>>;
+  getEdge(edgeId: string, signal?: AbortSignal): Promise<Result<EdgeDetailV2, AppError>>;
+  getPrerequisiteChain(
+    nodeId: string,
+    includeNonDeductive?: boolean,
+    signal?: AbortSignal
+  ): Promise<Result<PrerequisiteChainV2, AppError>>;
+  searchHybrid(
+    req: {
+      readonly query: string;
+      readonly snapshot_revision?: number | null;
+      readonly subject_filter?: string | null;
+      readonly bucket_filter?: string | null;
+      readonly limit?: number;
+    },
+    signal?: AbortSignal
+  ): Promise<Result<HybridSearchResultV2, AppError>>;
+  buildPacket(
+    req: {
+      readonly question: string;
+      readonly token_budget?: number;
+      readonly snapshot_revision?: number | null;
+      readonly subject_filter?: string | null;
+    },
+    signal?: AbortSignal
+  ): Promise<Result<ContextPacketV2, AppError>>;
+  getGaps(
+    params?: { readonly limit?: number; readonly kind?: string; readonly subject?: string },
+    signal?: AbortSignal
+  ): Promise<Result<GapsReportV2, AppError>>;
+  claimLease(req: {
+    readonly target_id: string;
+    readonly queue?: string;
+    readonly agent_id: string;
+    readonly snapshot_revision?: number | string;
+    readonly ttl_seconds?: number;
+  }): Promise<Result<LeaseClaimResultV2, AppError>>;
+  proposeNode(req: Record<string, unknown>): Promise<Result<ProposalRecordV2, AppError>>;
+  proposeEdge(req: Record<string, unknown>): Promise<Result<ProposalRecordV2, AppError>>;
+  verifyProposal(proposalId: string): Promise<Result<ProposalRecordV2, AppError>>;
+  compilePaper(req: {
+    readonly dag_ids: readonly string[];
+    readonly allow_conditional?: boolean;
+    readonly out_dir?: string;
+  }): Promise<Result<PaperCompileResultV2, AppError>>;
+  ingestSource(req: {
+    readonly scheme: string;
+    readonly identifier: string;
+    readonly uri: string;
+    readonly media_type: string;
+    readonly filename?: string;
+    readonly content: string;
+    readonly content_sha256: string;
+    readonly attach_to: string;
+  }): Promise<Result<IngestSourceResultV2, AppError>>;
 }

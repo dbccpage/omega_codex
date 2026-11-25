@@ -1,0 +1,118 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Handoffs/InvolutionPrimitive/InvolutionPrimitiveTrial.lean",
+      "kind": "lean_decl",
+      "module": "Handoffs.InvolutionPrimitive.InvolutionPrimitiveTrial",
+      "receipt_path": "dag/derivations/11_registered_modules/involution_primitive_trial/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "fa7d192e5d2c1a3da02102ea710df75c484dc06135b0f792223de9ee52298192",
+      "theorems": [
+        "trivialModel_is_id",
+        "subsingleton_invol_id",
+        "moved_gives_two",
+        "ne_id_iff",
+        "moved_or_fixed",
+        "moved_of_ne_id_list",
+        "moves_irrefl",
+        "moves_symm",
+        "moves_witnessed",
+        "transp_invol",
+        "transp_moves",
+        "wir_gives_invol",
+        "D2_irrefl",
+        "D2_witnessed",
+        "D2_preserver_is_id",
+        "D2_not_symm",
+        "cross_twice",
+        "once_is_a_difference",
+        "nf_two_values",
+        "char_classification",
+        "both_characters",
+        "again_not_decodable",
+        "invariant_recognition_collapses",
+        "right_inverse_is_s",
+        "nf_model_law",
+        "nf_model_nontrivial"
+      ]
+    },
+    {
+      "content_sha256": "f4cd7fb2f8c50b18e0315d5a7a610df43ac4d8096070b8a76e04a88af23f3e03",
+      "kind": "local_disk",
+      "path": "dag/derivations/11_registered_modules/involution_primitive_trial/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d23934eb61bbc5ce4d5495044592c5717345d9b749fe5ef9ca8db2c03dbe25ed",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/involution_primitive/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "WIR-INVOLUTION-PRIMITIVE-TRIAL",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9719",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9719"
+  ],
+  "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9719::motivates_bridge::DER-9720"
+  ],
+  "research_map_refs": [
+    "N03",
+    "N05"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/Handoffs/InvolutionPrimitive/InvolutionPrimitiveTrial.lean (trial file of the involution research record of 2026-11-11; no imports). (1) The involution laws alone admit the identity on one point, and on a subsingleton every involution is the identity (trivialModel_is_id, subsingleton_invol_id); a moved point yields two distinct relata (moved_gives_two); s differs from id exactly when not every point is fixed, and a moved point is obtained from that only with decidability, here on lists (ne_id_iff, moved_or_fixed, moved_of_ne_id_list). (2) The moves relation of an involution is irreflexive, symmetric and witnessed (moves_irrefl, moves_symm, moves_witnessed); with decidable equality a transposition is an involution that moves its two points, so a witnessed irreflexive pair gives an involution (transp_invol, transp_moves, wir_gives_invol). (3) The two-point ordered relation D2 is irreflexive and witnessed, its only preserver is the identity and it is not symmetric (D2_irrefl, D2_witnessed, D2_preserver_is_id, D2_not_symm); crossing twice returns and once is a difference (cross_twice, once_is_a_difference). (4) Normal forms take two values, the characters are classified as trivial or sign and both occur, a second application cannot be decoded, invariant recognition collapses, a right inverse is s, and the normal-form model obeys the law and is nontrivial (nf_two_values, char_classification, both_characters, again_not_decodable, invariant_recognition_collapses, right_inverse_is_s, nf_model_law, nf_model_nontrivial). This records a road tried: the involution is derived from a witnessed pair with decidable equality (DER-102, DER-330), not taken as primitive.",
+  "statement_sha256": "7862951e208c10768a5b24cfcab876d7a5d1393af4d61042961108595565c9f6",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "involution-laws-and-the-distinct-moved-point-term",
+      "role": "primary",
+      "statement_sha256": "7862951e208c10768a5b24cfcab876d7a5d1393af4d61042961108595565c9f6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03F",
+      "key": "proof-theory",
+      "label": "Proof theory and constructive mathematics",
+      "review_slug": "involution-laws-and-the-distinct-moved-point-term",
+      "role": "secondary",
+      "statement_sha256": "7862951e208c10768a5b24cfcab876d7a5d1393af4d61042961108595565c9f6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "involution-laws-and-the-distinct-moved-point-term",
+      "role": "secondary",
+      "statement_sha256": "7862951e208c10768a5b24cfcab876d7a5d1393af4d61042961108595565c9f6",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The identity provides a one-point model. A supplied moved point gives two distinct values and the decidable transposition construction uses its own terms.",
+    "reviewed_statement_sha256": "7862951e208c10768a5b24cfcab876d7a5d1393af4d61042961108595565c9f6",
+    "slug": "involution-laws-and-the-distinct-moved-point-term",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Involution as a candidate primitive: what the laws give and what a moved point needs"
+}

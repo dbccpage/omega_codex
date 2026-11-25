@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "52d9421d3cb40e024d1c930f054c4c71903b1499b3325042d8a7ef04e508e26d",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/tfqm-proof-review-growth-demand.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3585",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3585",
+  "incoming_edge_ids": [
+    "EDGE::DER-189::motivates_bridge::OWE-3585",
+    "EDGE::OWE-3000::supplies_terms::OWE-3585"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Demand accounting: exact integer cardinality formula for active/discharged/born finite sets accounting for overlap; s-d+b under discharge subset and survivor/birth disjointness; exact iff; every count pair realizable (Python-checked on all 512 subset triples of a 3-set). Read in dag/derivations/integration/source_reviews/tfqm-proof-review-growth-demand.md (sha256 52d9421d3cb4), row DemandAccounting; Independent finite checks. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "88ede5c67849028c77cc841c3c7ed5555d7d3252c25ce1b656bb1ba173c9fec1",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "finite-demand-backlog-count-overlap-accounting-criterion",
+      "role": "primary",
+      "statement_sha256": "88ede5c67849028c77cc841c3c7ed5555d7d3252c25ce1b656bb1ba173c9fec1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "finite-demand-backlog-count-overlap-accounting-criterion",
+      "role": "secondary",
+      "statement_sha256": "88ede5c67849028c77cc841c3c7ed5555d7d3252c25ce1b656bb1ba173c9fec1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "finite-demand-backlog-count-overlap-accounting-criterion",
+      "role": "secondary",
+      "statement_sha256": "88ede5c67849028c77cc841c3c7ed5555d7d3252c25ce1b656bb1ba173c9fec1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The exact count includes survivor and birth overlap and discharge outside the active set. The 512-case census uses all subset triples of a three-point carrier.",
+    "reviewed_statement_sha256": "88ede5c67849028c77cc841c3c7ed5555d7d3252c25ce1b656bb1ba173c9fec1",
+    "slug": "finite-demand-backlog-count-overlap-accounting-criterion",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Demand accounting: exact integer cardinality formula for active/discharged/born finite sets accounting for …"
+}

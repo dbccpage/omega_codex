@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-200::extends_to::DER-10546",
+  "edge_terms_docs": [],
+  "from_id": "DER-200",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Records the erasure and garbling numerals beside the Bell checks at DER-200.",
+  "note_sha256": "2539f58e00e316f95a99e99a0c3ae5ee40f838fcfbf0d158659bf4c3f33be060",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10546"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-06::derives::DER-33",
+  "edge_terms_docs": [],
+  "from_id": "DER-06",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "AdmissionReplay imports MinimalSeparation and wraps Regime4, Item4, applyItem4, and applyDelta4 as a WDP TransitionSystem.",
+  "note_sha256": "202a62bf33a42373074ce067448dfb7326bc503adf74a04946389ca330d3586f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-33"
+}

@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "66ac1572ebfe1bcc59dd52953bf0016a2bb399e4520496afbf1742e27d29813a",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_l1_to_l2/der_12305_unit_calibration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b80b0b9ea48e89b60678128c2a9ae00d4088294e0d5555bf5793282c50e59921",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/readout.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "supplied-terms",
+  "code": "ATOMIC-SHARED-UNIT-TERMS",
+  "defines_terms": [
+    "atomic_shared_unit_terms"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "atomic_shared_unit_terms"
+  ],
+  "id": "OWE-10307",
+  "incoming_edge_ids": [
+    "EDGE::DER-12305::motivates_bridge::OWE-10307"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-10307::motivates_bridge::IMG-03"
+  ],
+  "research_map_refs": [
+    "N29",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "CHOSEN term, an alternative to OWE-10306, recorded as owed: DER-12305 checks that q(1, 0) = L(1, 0) fixes w = 1 and that at w = 1 the two readouts agree on {-1, 0, 1}^2. Owed: say what makes the mark count's unit the shared one. Reconstruction: A joint one-mark reference protocol sets both displays to one on the same event, giving w=1 by DER-12305.",
+  "statement_sha256": "ef4bdf5e75e28586d9e663caa44055619b22a1edb5bb58cf7501228d972bdddf",
+  "status_detail": "SUPPLIED_HOST_TERMS",
+  "subjects": [
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "shared-one-mark-calibration-of-square-and-count-readouts",
+      "role": "primary",
+      "statement_sha256": "ef4bdf5e75e28586d9e663caa44055619b22a1edb5bb58cf7501228d972bdddf",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "shared-one-mark-calibration-of-square-and-count-readouts",
+      "role": "secondary",
+      "statement_sha256": "ef4bdf5e75e28586d9e663caa44055619b22a1edb5bb58cf7501228d972bdddf",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The joint reference sets both displays to one on the same one-mark event. The recorded finite comparison determines the weight parameter on that term.",
+    "reviewed_statement_sha256": "ef4bdf5e75e28586d9e663caa44055619b22a1edb5bb58cf7501228d972bdddf",
+    "slug": "shared-one-mark-calibration-of-square-and-count-readouts",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Atomic shared unit: one atom reads the same under the square readout and the mark count"
+}

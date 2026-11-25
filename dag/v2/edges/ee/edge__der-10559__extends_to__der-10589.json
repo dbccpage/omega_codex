@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-10559::extends_to::DER-10589",
+  "edge_terms_docs": [],
+  "from_id": "DER-10559",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Records the archive theorems beside the checked-archive numerals at DER-10559.",
+  "note_sha256": "7f585a7ed76161b86221a7ba1fe08fc72ebeb3e509e3fe217b9336b9c8a3e507",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10589"
+}

@@ -1,0 +1,17 @@
+{
+  "edge_id": "EDGE::OWE-04::supplies_terms::DER-33",
+  "edge_terms_docs": [],
+  "from_id": "OWE-04",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Uses M1 carrier multiplicity, M2 indexed context family (Regime4), and M3 step/history dynamics for Item4 admission replay.",
+  "note_sha256": "f8590c7e583297a158c9794798451d7659e49882ed454f5e8e2e1dddff6b761d",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "M1_carrier_multiplicity",
+    "M2_indexed_context_family",
+    "M3_step_history_dynamics"
+  ],
+  "to_id": "DER-33"
+}

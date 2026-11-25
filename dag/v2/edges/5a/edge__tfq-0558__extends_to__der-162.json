@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0558::extends_to::DER-162",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0558",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Sits beside TFQ-0558 without importing it: adds the evaluator-level gluing defect, dashboard countermodels and carrier-mixing forced negative defect.",
+  "note_sha256": "87c357b5eb45e68ed12b028ee06900ba80e878e6a7456fe81df728f301260620",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-162"
+}

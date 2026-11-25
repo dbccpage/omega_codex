@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4948",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4948",
+  "incoming_edge_ids": [
+    "EDGE::DER-116::motivates_bridge::OWE-4948",
+    "EDGE::OWE-3000::supplies_terms::OWE-4948"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): LEARN-01: retaining three bit observations determines all 7 nonzero parities of {0,1}^3; retaining one checked parity determines 1; 360 episodes show 24 vs 104 reads at cap 2. Legacy source: documentation/experiments/longitudinal.md:22-48; claims.md:LEARN-01. Listed in the legacy claim map legacy_2026-11-10/CW-00.map.json as CW-00/evidence-vs-latest-answer-retention; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "3eb823abce51251d67e42a2d104cc74d91debcee1edd0e1452a831efe4e2bc59",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "retained-bit-observations-and-parity-query-coverage",
+      "role": "primary",
+      "statement_sha256": "3eb823abce51251d67e42a2d104cc74d91debcee1edd0e1452a831efe4e2bc59",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "retained-bit-observations-and-parity-query-coverage",
+      "role": "secondary",
+      "statement_sha256": "3eb823abce51251d67e42a2d104cc74d91debcee1edd0e1452a831efe4e2bc59",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Three retained observations determine seven parity queries. The finite episode read counts are a separate comparison at the stated cap.",
+    "reviewed_statement_sha256": "3eb823abce51251d67e42a2d104cc74d91debcee1edd0e1452a831efe4e2bc59",
+    "slug": "retained-bit-observations-and-parity-query-coverage",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LEARN-01: retaining three bit observations determines all 7 nonzero parities of {0,1}^3; retaining one …"
+}

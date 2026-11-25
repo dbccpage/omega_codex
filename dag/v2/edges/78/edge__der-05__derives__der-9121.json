@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-05::derives::DER-9121",
+  "edge_terms_docs": [],
+  "from_id": "DER-05",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Existing quotient class equality, unary factors, uniqueness and subsingleton criterion.",
+  "note_sha256": "316104fb066c5cbb0b7611ac51d33f9abd7db89192e0fb2d83629dc2391cafbb",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9121"
+}

@@ -1,0 +1,90 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/Remaining/FiniteCertificates.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.Remaining.FiniteCertificates",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_final/FiniteCertificates.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "62be72bb71337c2cd0a74ee5293c6409e971221a1accf7e3710e529556d74344",
+      "theorems": [
+        "simultaneous_return",
+        "cycle_return"
+      ]
+    },
+    {
+      "content_sha256": "d70f7cba5055ccc8bf46ace2f0d385dab94c7f6adcca3498c52fa4f2d63c6b93",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "461b745a90d7336b6668b5974d69f8dbf4060a36eee97c5522e82b70e0bfbbb9",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_07_symbol_game_woland.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "fc5ec1547c6b1e30caeb931b6fac6b009cfad6e15a4cb4667e27347435c067f7",
+      "kind": "local_disk",
+      "path": "code/rust/src/runtime/symbol_host_runtime/src/rewriting/permutation.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "INTAKE-RESULT-4829",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24829",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24829"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24829::extends_to::OWE-4829"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On a disjoint cycle of positive length c the kth iterate advances k modulo c. It fixes all positions exactly when c divides k. Taking all cycles yields the multiples of their lcm, whose least positive member is the permutation order. The empty permutation has order one.",
+  "statement_sha256": "dbef9b7d42108ef42e0dcc299945ae19af3f05944f58101ffad2f56c5235452d",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "permutation-order-is-lcm-of-cycle-lengths",
+      "role": "primary",
+      "statement_sha256": "dbef9b7d42108ef42e0dcc299945ae19af3f05944f58101ffad2f56c5235452d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "permutation-order-is-lcm-of-cycle-lengths",
+      "role": "secondary",
+      "statement_sha256": "dbef9b7d42108ef42e0dcc299945ae19af3f05944f58101ffad2f56c5235452d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "An iterate fixes each cycle exactly when its length divides the exponent. The least positive common multiple gives the order.",
+    "reviewed_statement_sha256": "dbef9b7d42108ef42e0dcc299945ae19af3f05944f58101ffad2f56c5235452d",
+    "slug": "permutation-order-is-lcm-of-cycle-lengths",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Order of a permutation given as single-symbol rules equals lcm of its cycle lengths"
+}

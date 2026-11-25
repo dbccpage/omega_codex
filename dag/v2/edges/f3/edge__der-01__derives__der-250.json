@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-01::derives::DER-250",
+  "edge_terms_docs": [],
+  "from_id": "DER-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "PrimitivePassage imports PrimitiveDifference and uses Irrefl in asserted_irrefl.",
+  "note_sha256": "44d40b29e264ac09655126b46a978ab41044ef89bbf6c58fad94f85a1001bb55",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-250"
+}

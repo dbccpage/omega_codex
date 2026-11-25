@@ -1,0 +1,121 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/ProjectionObstruction/CAQD/Core.lean",
+      "kind": "lean_decl",
+      "module": "ProjectionObstruction.CAQD.Core",
+      "receipt_path": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_caqd_core_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "369c36c00bf5970acd9ab67ee03b073b75d9c95b781823bd123532c4e5490f96",
+      "theorems": [
+        "op_norm_zero_of_normZero",
+        "trace_norm_zero_of_normZero"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f26efc41c2c8453e37c379b79fd68b0dadd31d5d17e213baafbc2c4c6494840a",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/tfq_0606_po033_certified_adaptive_quantum_dynamics.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "86f0385808ad59e0185e1ad78e44280cc9fce58027b5d748a24c0bbbb3760d89",
+      "kind": "local_disk",
+      "path": "code/rust/src/po/caqd.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_alignment": {
+    "note": "Earlier statement: a Holder bound on cumulative observable error. The two recorded theorems are the components of a supplied zero-norm conjunction; restated to them, with the error bound named as not established here.",
+    "reviewed": "2026-11-17",
+    "status": "MATCHED"
+  },
+  "claim_role": "projection-of-terms",
+  "code": "PGW-PO-033-CAQD-DYNAMICS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0606",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0606",
+    "EDGE::TFQ-0600::derives::TFQ-0606"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "children": [],
+    "claim_type": "CONDITIONAL",
+    "parents": [
+      "TFQ-0600"
+    ],
+    "primary_rust_module": "code/rust/src/po/caqd.rs",
+    "stage": "03_finite_obstruction",
+    "uuid": "f8f7316f-0d52-5b34-a5a7-61e5a9b97d9e"
+  },
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N08",
+    "RT-03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In an abstract OperatorSpace (natural-number scaled norms, integer trace pairing), the NormZero conjunction gives op_norm 0 = 0 and trace_norm 0 = 0 (op_norm_zero_of_normZero, trace_norm_zero_of_normZero). Not established here: the cumulative observable error bound B_O(K) = ||O||_infinity * sum ||R_k||_1. Its nearest Lean form is duhamel_observable_bound in ProjectionObstruction.CAQD.Duhamel (TFQ-0610), which bounds the defined sum stepPairing; identifying that sum with the error of an actual trajectory is not stated in Lean.",
+  "statement_sha256": "4d15c745a2af7ecce6b24aec6ca5569b0b851ddb3d61fbe03d7e2c835c86fd82",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "47",
+      "key": "operator-theory",
+      "label": "Operator theory",
+      "review_slug": "operator-and-trace-norm-zero-fields",
+      "role": "primary",
+      "statement_sha256": "4d15c745a2af7ecce6b24aec6ca5569b0b851ddb3d61fbe03d7e2c835c86fd82",
+      "system": "MSC2020"
+    },
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "operator-and-trace-norm-zero-fields",
+      "role": "secondary",
+      "statement_sha256": "4d15c745a2af7ecce6b24aec6ca5569b0b851ddb3d61fbe03d7e2c835c86fd82",
+      "system": "PhySH"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The checked conclusions extract the two zero-norm laws from the supplied conjunction.",
+    "reviewed_statement_sha256": "4d15c745a2af7ecce6b24aec6ca5569b0b851ddb3d61fbe03d7e2c835c86fd82",
+    "slug": "operator-and-trace-norm-zero-fields",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Po033 Certified Adaptive Quantum Dynamics"
+}

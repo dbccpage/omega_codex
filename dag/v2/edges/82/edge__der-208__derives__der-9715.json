@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-208::derives::DER-9715",
+  "edge_terms_docs": [],
+  "from_id": "DER-208",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "The canonical prefix, endpoint, telescope and unsigned-report theorems are cited.",
+  "note_sha256": "6dde3b4b3c38a21b6eea2c19d164a2d138b498023f5dd758e782ebfb2c423c7c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9715"
+}

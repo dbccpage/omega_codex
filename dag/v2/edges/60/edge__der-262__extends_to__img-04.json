@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-262::extends_to::IMG-04",
+  "edge_terms_docs": [],
+  "from_id": "DER-262",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "finite drop-one witnesses for the continuous-time, CPTP, Wigner and complex-field imports of the finite quantum package, with supporting positive facts at d = 2 (every derivation of M2 is inner with a Hermitian generator; block realification); none derives the imported structure.",
+  "note_sha256": "1ef4e7980d89a4e21ea43dab7eca12353681d31c634233a4d0e2c396b6126dfa",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-04"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9124::derives::DER-9128",
+  "edge_terms_docs": [],
+  "from_id": "DER-9124",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Existing rational quotient and standard field/order instances instantiate exact fixtures.",
+  "note_sha256": "862ccbf970e7a0ec4ba0d6ada93c1d5d190d811c7b04f3bbd0b19fe861c373b9",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9128"
+}

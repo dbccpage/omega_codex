@@ -1,0 +1,130 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/TseitinParity.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.TseitinParity",
+      "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_tseitin_parity_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "11ba825beedf118109cbbf9b871912adf6339e45521187335fb23193c45cea86",
+      "theorems": [
+        "val_le",
+        "sum_map_add",
+        "sum_map_zero",
+        "sum_indicator",
+        "head_count",
+        "count_even",
+        "incidence_allEven",
+        "handshake_total_even",
+        "xor_step",
+        "xor_eq_sum_mod",
+        "handshake_xor",
+        "sum_mod_congr",
+        "tseitin_odd_unsat",
+        "tseitin_c3_even_sat",
+        "tseitin_c3_odd_unsat",
+        "tseitin_c4_even_sat",
+        "tseitin_c4_odd_unsat",
+        "tseitin_k4_even_sat",
+        "tseitin_k4_odd_unsat",
+        "tseitin_c5_even_sat",
+        "tseitin_c5_odd_unsat",
+        "out_of_range_edge_sat",
+        "disconnected_even_unsat",
+        "self_loop_odd_unsat",
+        "multi_edge_odd_unsat"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "fdae9d8f50f4884bfd32913c8bd2a5ef1b0442133d31530fca0a5bfe191580ce",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_tseitin_parity_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_tseitin_parity_mutations"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "impossibility",
+  "code": "WDP-TSEITIN-HANDSHAKE-PARITY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-161",
+  "incoming_edge_ids": [
+    "EDGE::DER-116::derives::DER-161",
+    "EDGE::OWE-01::supplies_terms::DER-161",
+    "EDGE::TFQ-0622::extends_to::DER-161"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-161::derives::DER-205",
+    "EDGE::DER-161::extends_to::DER-211",
+    "EDGE::DER-161::motivates_bridge::OWE-6116"
+  ],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/TseitinParity.lean (core-only reconstruction of the Tseitin cases c042_base_25 to c042_base_32 of PFP@8050c66:workflows/tasks/certified_challenges/c042_sat_with_drat_certificates/judge_packet/cases, which the source checks by SAT with DRAT certificates; the source states the general claim in c042 CHALLENGE.md section 3 item 4 (connected graphs, degree at most 4, at most 60 vertices, odd charge unsatisfiable, even satisfiable) and participant_packet/TASK.md; layer structural obstruction, no physical reading): for an arbitrary edge list on vertices below n (multi-edges and self-loops allowed, all endpoints below n) every edge index has even degree in the incidence built from the list (incidence_allEven, using count_even and the handshake count head_count); with total_even of ContextParityCertificates this gives that for any Bool assignment to the edges the sum over vertices of the incident edge values is even (handshake_total_even) and the xor of the vertex parities is false (handshake_xor); hence if the total charge is odd no edge assignment meets every vertex constraint (tseitin_odd_unsat). Decided instances: explicit satisfying assignments for the even-charge cases on C3, C4, K4, C5 (tseitin_c3_even_sat, tseitin_c4_even_sat, tseitin_k4_even_sat, tseitin_c5_even_sat) and unsatisfiability of the odd-charge cases from the general theorem, not by enumeration (tseitin_c3_odd_unsat, tseitin_c4_odd_unsat, tseitin_k4_odd_unsat, tseitin_c5_odd_unsat). Negative fixtures: an edge with an endpoint outside the vertex range makes an odd charge satisfiable (out_of_range_edge_sat); two disjoint triangles with even total charge are unsatisfiable, so the converse needs connectivity (disconnected_even_unsat); a self-loop and a doubled edge are covered (self_loop_odd_unsat, multi_edge_odd_unsat). Differences from the source: only the direction odd charge implies unsatisfiable is a theorem, the legacy claim is UNSAT iff odd charge on connected graphs and its converse (connected graph with even charge is satisfiable) is not derived and connectivity is not encoded; no DRAT certificates; the legacy limits (connected, degree at most 4, at most 60 vertices) are not needed for the forward direction; well-formedness of endpoints is an explicit hypothesis; vertices are Nat, edges pairs of Nat, assignments Nat to Bool. Admissions: Lean core host, chosen carrier, F2 charges as Bool, the readout of a vertex constraint as the parity of the sum of incident 0/1 edge values, DecidableEq on Nat. No minimum is claimed. OPEN/OWED: the converse on connected graphs, connectivity, DRAT certificate reproduction.",
+  "statement_sha256": "4443f9e1022060d6434c547c5f3d0df798150220c2f18dc6c8932f5c066cc55b",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "odd-tseitin-charge-impossible-by-edge-incidence-parity",
+      "role": "primary",
+      "statement_sha256": "4443f9e1022060d6434c547c5f3d0df798150220c2f18dc6c8932f5c066cc55b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "odd-tseitin-charge-impossible-by-edge-incidence-parity",
+      "role": "secondary",
+      "statement_sha256": "4443f9e1022060d6434c547c5f3d0df798150220c2f18dc6c8932f5c066cc55b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "odd-tseitin-charge-impossible-by-edge-incidence-parity",
+      "role": "secondary",
+      "statement_sha256": "4443f9e1022060d6434c547c5f3d0df798150220c2f18dc6c8932f5c066cc55b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The edge-list incidence contributes an even total, including the stated loops and repeated edges. An odd total vertex charge therefore excludes a Boolean edge solution.",
+    "reviewed_statement_sha256": "4443f9e1022060d6434c547c5f3d0df798150220c2f18dc6c8932f5c066cc55b",
+    "slug": "odd-tseitin-charge-impossible-by-edge-incidence-parity",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Tseitin Handshake Parity on Edge Lists: Odd Total Charge Is Infeasible"
+}

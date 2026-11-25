@@ -1,0 +1,66 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "84f8be14b78a163e2bbf55229eb3f83a1c3493dd7cd959c0ff21900a4d9ae6ca",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m1.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_snf_retirement_m1"
+    },
+    {
+      "content_sha256": "ac4e547a45df70d848dcbce50504c36ee8b1325aa10b57af79351a7544b6cccb",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/m1_classical_contracts.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "28b36aab9faf7fb9d511057986bd09ff8a6c791adc6796761a7833334f7bf36f",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "SNF-M1-4NF",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "snf_retirement_intake_2026_11_17"
+  ],
+  "id": "OWE-7003",
+  "incoming_edge_ids": [
+    "EDGE::DER-10053::motivates_bridge::OWE-7003",
+    "EDGE::OWE-7999::supplies_terms::OWE-7003"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The contract nf.classical.4nf declares obligation 4nf.fagin_multivalued_dependency_theorem with declared status theorem_shaped. Every non-trivial multivalued dependency has a superkey determinant. The Fagin split on a violating multivalued dependency is lossless. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+  "statement_sha256": "3173c3519397bcd797cbca9ab6a0c1fa61f4e0287b471ab3fc310651070b9772",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68P15",
+      "key": "databases",
+      "label": "Database theory",
+      "review_slug": "fourth-normal-form-multivalued-dependency-and-lossless-split",
+      "role": "primary",
+      "statement_sha256": "3173c3519397bcd797cbca9ab6a0c1fa61f4e0287b471ab3fc310651070b9772",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The question concerns the 4NF superkey condition for nontrivial multivalued dependencies and the lossless Fagin split.",
+    "reviewed_statement_sha256": "3173c3519397bcd797cbca9ab6a0c1fa61f4e0287b471ab3fc310651070b9772",
+    "slug": "fourth-normal-form-multivalued-dependency-and-lossless-split",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Open 4NF obligation on multivalued dependency splits"
+}

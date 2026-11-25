@@ -1,0 +1,100 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ExchangeLinearForest.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ExchangeLinearForest",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/der_16114.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "32af5737718a7f76c8f24a0293633f95729787dd22ff125b3b7530ff29da18b9",
+      "theorems": [
+        "edge_ne",
+        "ordered_basis",
+        "hop_entry",
+        "sign_transport",
+        "stable_of_rephasable",
+        "rephasable_of_stable",
+        "unique_in",
+        "unique_out",
+        "pred_spec",
+        "add_vote",
+        "advances",
+        "chart_step",
+        "chart_cases",
+        "chart_injective",
+        "forest_of_stable",
+        "stable_of_forest",
+        "exchange_iff_linear_forest"
+      ]
+    },
+    {
+      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "EXCHANGE-LINEAR-FOREST",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16114",
+  "incoming_edge_ids": [
+    "EDGE::DER-155::derives::DER-16114",
+    "EDGE::OWE-01::supplies_terms::DER-16114"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16114::extends_to::OWE-20"
+  ],
+  "research_map_refs": [
+    "N27",
+    "N28",
+    "N29",
+    "N30",
+    "N31",
+    "OQ-02",
+    "RT-04"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For every finite simple site graph, the signed two-particle hopping matrix on sorted distinct sites can be made negative on every nonzero off-diagonal entry by diagonal signs exactly when its components have contiguous path coordinates, including isolated sites. The proof constructs these coordinates from a given gauge.",
+  "statement_sha256": "7428119467aa637cfa130da06f27afa1429d0739815f3a7df747047f337dbd23",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "two-occupant-hopping-rephasable-exactly-on-linear-forests",
+      "role": "primary",
+      "statement_sha256": "7428119467aa637cfa130da06f27afa1429d0739815f3a7df747047f337dbd23",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "two-occupant-hopping-rephasable-exactly-on-linear-forests",
+      "role": "secondary",
+      "statement_sha256": "7428119467aa637cfa130da06f27afa1429d0739815f3a7df747047f337dbd23",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "For every finite simple site graph the diagonal signs exist exactly when the specified path coordinates cover its components.",
+    "reviewed_statement_sha256": "7428119467aa637cfa130da06f27afa1429d0739815f3a7df747047f337dbd23",
+    "slug": "two-occupant-hopping-rephasable-exactly-on-linear-forests",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Diagonal rephasing of two-site hopping is equivalent to a linear forest"
+}

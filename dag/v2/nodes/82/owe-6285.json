@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6285",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6285",
+  "incoming_edge_ids": [
+    "EDGE::DER-134::motivates_bridge::OWE-6285",
+    "EDGE::OWE-3000::supplies_terms::OWE-6285"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Python genesis readings L/F stop before the imposed requirement while Lean R2L/R2F hold it; predictions J-12 and P-13 missed on this difference; no refinement proof joins carriers. Legacy source: research/second/claim_ledger.md:SD-RUN-6,SD-08-5. Listed in the legacy claim map legacy_2026-11-09/L57-research-18.map.json as L57-research-18/python-lean-carrier-mismatch; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "9268d84ad5159353caf03afc7a7e742260114e489e668e29cf0b746937a4e5e0",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "python-and-lean-genesis-seed-requirement-carrier-mismatch",
+      "role": "primary",
+      "statement_sha256": "9268d84ad5159353caf03afc7a7e742260114e489e668e29cf0b746937a4e5e0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "python-and-lean-genesis-seed-requirement-carrier-mismatch",
+      "role": "secondary",
+      "statement_sha256": "9268d84ad5159353caf03afc7a7e742260114e489e668e29cf0b746937a4e5e0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "python-and-lean-genesis-seed-requirement-carrier-mismatch",
+      "role": "secondary",
+      "statement_sha256": "9268d84ad5159353caf03afc7a7e742260114e489e668e29cf0b746937a4e5e0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The Python source stops before imposition and the Lean regime includes the requirement. The two predictions were evaluated across these different carriers.",
+    "reviewed_statement_sha256": "9268d84ad5159353caf03afc7a7e742260114e489e668e29cf0b746937a4e5e0",
+    "slug": "python-and-lean-genesis-seed-requirement-carrier-mismatch",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Python genesis readings L/F stop before the imposed requirement while Lean R2L/R2F hold it; predictions …"
+}

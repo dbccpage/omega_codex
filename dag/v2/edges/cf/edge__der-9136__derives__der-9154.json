@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9136::derives::DER-9154",
+  "edge_terms_docs": [],
+  "from_id": "DER-9136",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Uses exact rational block mass for the coordinate comparison.",
+  "note_sha256": "578e6b5f6ba0d513e872b9c1d02c56c32d52915dd525214b532d33c262c89437",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9154"
+}

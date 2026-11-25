@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-53::motivates_bridge::DER-12700",
+  "edge_terms_docs": [],
+  "from_id": "DER-53",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "DER-53 separates cochain curvature from the Regge deficit; DER-12700 varies a sum of deficits times hinge sizes on box cells. It imports nothing from DER-53.",
+  "note_sha256": "019f6fba2f15a0c6b91bb7b026b4effddc9f93aa39a5735fc44de93504a5ed6d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-12700"
+}

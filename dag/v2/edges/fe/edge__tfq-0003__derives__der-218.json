@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0003::derives::DER-218",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0003",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports ZeroGap and uses triangleCoboundary, triangleWitnessY, triangleGammaStar and triangle_witness_is_cocycle for the triangle rational bound, optimum and negative fixtures.",
+  "note_sha256": "7c7e14f154f47447e2ec434c2f6aaf68ea8ebc445b02008dfc04aa11b3d76391",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-218"
+}

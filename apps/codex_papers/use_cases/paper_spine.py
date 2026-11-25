@@ -9,7 +9,7 @@ from pathlib import Path
 
 
 def implementation():
-    return importlib.import_module("omega_engine_research_papers.infrastructure.paper_spine_impl")
+    return importlib.import_module("apps.codex_papers.infrastructure.paper_spine_impl")
 
 
 def main(argv=None):
@@ -33,7 +33,7 @@ def main(argv=None):
     try:
         module = implementation()
     except ModuleNotFoundError as error:
-        if error.name != "omega_engine_research_papers.infrastructure.paper_spine_impl":
+        if error.name != "apps.codex_papers.infrastructure.paper_spine_impl":
             raise
         print("SPINE_IMPLEMENTATION_ABSENT")
         return 2

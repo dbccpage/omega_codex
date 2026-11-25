@@ -1,0 +1,184 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/FiniteDistinction.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.FiniteDistinction",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_finite_distinction_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f9d24bffacd77ea20333c3c3f24bb0cf82e4c72d317b3582db08797c522ff692",
+      "theorems": [
+        "list_all_true",
+        "nat_beq_self",
+        "related_refl",
+        "related_symm",
+        "related_trans",
+        "related_mono",
+        "list_all_congr",
+        "related_stable",
+        "sharp_m5_bound",
+        "wordInAlphabet_nil",
+        "wordInAlphabet_cons",
+        "word_kernel_agreement",
+        "polyRelated_observe",
+        "polyRelated_mono",
+        "poly_word_kernel_agreement",
+        "strict_refinement_count_lower_bound",
+        "stabilization_horizon_le_card_sub_b0",
+        "runWord_sharpUpdate_replicate",
+        "sharp_chain_general_witness",
+        "isUpdateCongruence_iff_r1_eq_r0",
+        "r1_eq_r0_iff_forall_rn_eq_r0",
+        "forall_rn_eq_r0_iff_no_separating_word",
+        "no_escape_equivalence",
+        "exists_of_list_all_eq_false",
+        "related_observe_eq",
+        "shortest_separating_word",
+        "factored_report_preserves_polyRelated",
+        "factored_report_preserves_related",
+        "unfactored_report_splits_r0",
+        "rInfinity_iff_word_kernel",
+        "rInfinity_coarsest_congruence",
+        "stabilized_polyRelated_iff_rInfinity",
+        "minimal_runWord",
+        "minimal_deterministic_quotient_factorization"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_admission_replay"
+    },
+    {
+      "bound_sha256": "1d756e26afef1fefb17c0d3d0c4c524ad6b4c254e3b2fef20a1809c3c2ade8f4",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_wdp_earlier_layers_suites"
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "content_sha256": "6102cc56aeb35ec67cabf46d7b126465b049ec366c55e7a52344c82df9939750",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/finite_distinction.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c0782da6413ea09af1abea42e1efb77a07457a626b135c7a0489c5a1f8395cf3",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_34_wdp_finite_distinction_horizon_and_minimal_quotient.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "WDP-FINITE-DISTINCTION-HORIZON-AND-MINIMAL-QUOTIENT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "M1_carrier_multiplicity",
+    "M3_step_history_dynamics"
+  ],
+  "id": "DER-34",
+  "incoming_edge_ids": [
+    "EDGE::DER-05::derives::DER-34",
+    "EDGE::DER-06::derives::DER-34",
+    "EDGE::DER-21::derives::DER-34",
+    "EDGE::DER-26::derives::DER-34",
+    "EDGE::OWE-01::supplies_terms::DER-34",
+    "EDGE::OWE-04::supplies_terms::DER-34"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [
+    "EDGE::DER-34::derives::DER-101",
+    "EDGE::DER-34::derives::DER-251",
+    "EDGE::DER-34::derives::DER-39",
+    "EDGE::DER-34::derives::DER-40",
+    "EDGE::DER-34::derives::DER-41",
+    "EDGE::DER-34::derives::DER-60",
+    "EDGE::DER-34::derives::DER-600",
+    "EDGE::DER-34::extends_to::DER-126",
+    "EDGE::DER-34::extends_to::DER-31701",
+    "EDGE::DER-34::extends_to::DER-31727",
+    "EDGE::DER-34::motivates_bridge::OWE-3621",
+    "EDGE::DER-34::motivates_bridge::OWE-3622",
+    "EDGE::DER-34::motivates_bridge::OWE-3623",
+    "EDGE::DER-34::motivates_bridge::OWE-3727",
+    "EDGE::DER-34::motivates_bridge::OWE-3736"
+  ],
+  "research_map_refs": [
+    "N14",
+    "N15",
+    "N16",
+    "N22"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Wd2 formalizes finite-horizon relations and their word kernels, the no-escape equivalence, shortest separating words, endpoint-factored reports, and the greatest observation-preserving update congruence and minimal deterministic quotient. For WD2-T2, stabilization_horizon_le_card_sub_b0 establishes N ≤ cardS − b 0 for a supplied class-count sequence with strict growth before N and b N ≤ cardS. sharp_chain_general_witness exhibits a separating word of length m − 2 for m ≥ 2, and sharp_m5_bound checks selected five-state relations. Rust checks the first stable horizon on chains of sizes 2–9 and the count bound on sampled machines. Open in Lean are the class-count bridge for arbitrary finite machines and the exact first stable horizon of the sharp family. WD2-T6 is formalized by rInfinity_coarsest_congruence and minimal_deterministic_quotient_factorization.",
+  "statement_sha256": "67377262cebc4fd625e42a4de0e047712befa882b5cbda8750d0e2819231ff03",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "finite-horizon-kernels-and-refinement-stabilization",
+      "role": "primary",
+      "statement_sha256": "67377262cebc4fd625e42a4de0e047712befa882b5cbda8750d0e2819231ff03",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "finite-horizon-kernels-and-refinement-stabilization",
+      "role": "secondary",
+      "statement_sha256": "67377262cebc4fd625e42a4de0e047712befa882b5cbda8750d0e2819231ff03",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Words and their report kernels give the comparison quotient. A supplied strictly growing class-count sequence bounds stabilization, with a separating chain fixture.",
+    "reviewed_statement_sha256": "67377262cebc4fd625e42a4de0e047712befa882b5cbda8750d0e2819231ff03",
+    "slug": "finite-horizon-kernels-and-refinement-stabilization",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Witnessed-Difference Finite Horizon Relations, Stabilization Pigeonhole Bound, No-Escape Congruence, and Minimal Deterministic Quotient"
+}

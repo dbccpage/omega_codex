@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "1075f465d704a209fbf04916feee6370bd4b65fa0b4ae0698a097bf59a83c6a6",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/Publication/AuthorReview20261023/N004/Lean4/Topology50.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4602",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4602",
+  "incoming_edge_ids": [
+    "EDGE::DER-24602::extends_to::OWE-4602",
+    "EDGE::DER-349::motivates_bridge::OWE-4602",
+    "EDGE::OWE-3000::supplies_terms::OWE-4602"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24602. Recovered claim (low value): Remaining connectedness/compactness benchmarks (thm_45-thm_50) (Mathlib-standard, benchmark only) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/Publication/AuthorReview20261023/N004/Lean4/Topology50.lean (sha256 1075f465d704), thm_45..thm_50. A check exists (external_sources/proposal_fidelity_protocol_pfp/papers/publication/author_review_2026_10_23/004/lean4/Topology50.lean:thm_45..thm_50) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "7d5c9a8313083e47fd3d27a7af61ae3254a2f0f70c737f10fbfbf4b9b636504d",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "54",
+      "key": "topology",
+      "label": "General topology",
+      "review_slug": "numbered-closure-and-connectedness-compactness-benchmarks",
+      "role": "primary",
+      "statement_sha256": "7d5c9a8313083e47fd3d27a7af61ae3254a2f0f70c737f10fbfbf4b9b636504d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "numbered-closure-and-connectedness-compactness-benchmarks",
+      "role": "secondary",
+      "statement_sha256": "7d5c9a8313083e47fd3d27a7af61ae3254a2f0f70c737f10fbfbf4b9b636504d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-24602",
+      "edge_note_sha256": "d286a2cc53e726a57aced8168fcddf5566adefd0a547f77b6243d718877bfa9d",
+      "statement_sha256": "2308c91487fa70f9d354bcab4159bbced8994cc57445936e772a9e46e78352d2"
+    },
+    "rationale": "The historical request groups the numbered suite. The linked module also supplies the explicit finite compact union and connected image proofs.",
+    "reviewed_statement_sha256": "7d5c9a8313083e47fd3d27a7af61ae3254a2f0f70c737f10fbfbf4b9b636504d",
+    "slug": "numbered-closure-and-connectedness-compactness-benchmarks",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Remaining connectedness/compactness benchmarks (thm_45-thm_50) (Mathlib-standard, benchmark only)"
+}

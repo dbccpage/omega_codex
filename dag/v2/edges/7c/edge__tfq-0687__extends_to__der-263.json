@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0687::extends_to::DER-263",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0687",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "ClassicalPackage has Markov composition and lumpability on fixtures; here lumpability descent for signed transfer matrices of any size and the forgetting law of instruments; cited, not imported.",
+  "note_sha256": "0700dadbd260c67669e98010c6f88bf446e696772265c9a96e734ad2ad22e137",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-263"
+}

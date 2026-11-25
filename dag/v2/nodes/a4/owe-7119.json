@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "dfbee33883b81f80257637c8cbe63de1308937bea6d5ad99beca003fc9e5fb98",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_snf_retirement_m3"
+    },
+    {
+      "content_sha256": "361d1b4828866c6bdd9c3d96fba652dc20071969a75c71787ac55e3a615be6fd",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "28b36aab9faf7fb9d511057986bd09ff8a6c791adc6796761a7833334f7bf36f",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "SNF-M3-SCNF-TIED",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "snf_retirement_intake_2026_11_17"
+  ],
+  "id": "OWE-7119",
+  "incoming_edge_ids": [
+    "EDGE::OWE-7999::supplies_terms::OWE-7119"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The contract nf.derivation.scnf declares this proof obligation, whitespace collapsed: id scnf.item_count_measure_admits_tied_minimizers, status upstream_theorem, ref 19L57G1, section paper/paper.md. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+  "statement_sha256": "cfeb94c38546d411ff9fb79253923958e6550c71cc1054c192eb752f00bc6173",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "tied-first-separators-under-item-count",
+      "role": "primary",
+      "statement_sha256": "cfeb94c38546d411ff9fb79253923958e6550c71cc1054c192eb752f00bc6173",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "tied-first-separators-under-item-count",
+      "role": "secondary",
+      "statement_sha256": "cfeb94c38546d411ff9fb79253923958e6550c71cc1054c192eb752f00bc6173",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The target concerns equal-cost minimizers of the declared separation problem under item count.",
+    "reviewed_statement_sha256": "cfeb94c38546d411ff9fb79253923958e6550c71cc1054c192eb752f00bc6173",
+    "slug": "tied-first-separators-under-item-count",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Open SCNF obligation on tied item-count minimizers"
+}

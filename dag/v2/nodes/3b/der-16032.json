@@ -1,0 +1,80 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "bb9089dba9154eb350382071f69eb83f9b5d225b8d8abf9bc13c31b9efb9f46c",
+      "crate": "lggr_derivations",
+      "file": "code/rust/tests/lggr/archive_review.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:archive_review"
+    },
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18a465a26b76a23297154074c61933f517327985ef973415b375d99383cf898",
+      "kind": "local_disk",
+      "path": "atlas/archive/100_lggr/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "LGGR-C32-HOST-ELIMINATION-RULE-NO-FALSE-ACCEPT-IN",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16032",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16032"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16032::derives::DER-16033",
+    "EDGE::DER-16032::derives::DER-16034",
+    "EDGE::DER-16032::extends_to::OWE-8101",
+    "EDGE::DER-16032::extends_to::OWE-8103"
+  ],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-C32"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "If the true hypothesis is in the declared space and every observation is faithful, the host rule (accept iff every surviving hypothesis passes) never accepts a failing system and never rejects a passing one.",
+  "statement_sha256": "174c264b8f3ed653d827cddc8af8e5047ea0ca9522b538a3222bd851b6ce062d",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03C",
+      "key": "model-theory",
+      "label": "Model theory",
+      "review_slug": "in-model-faithful-observation-verdict-soundness",
+      "role": "primary",
+      "statement_sha256": "174c264b8f3ed653d827cddc8af8e5047ea0ca9522b538a3222bd851b6ce062d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "in-model-faithful-observation-verdict-soundness",
+      "role": "secondary",
+      "statement_sha256": "174c264b8f3ed653d827cddc8af8e5047ea0ca9522b538a3222bd851b6ce062d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Faithful observations retain the true hypothesis. A unanimous accept or reject therefore gives the right verdict. The implemented rule can defer on mixed survivors.",
+    "reviewed_statement_sha256": "174c264b8f3ed653d827cddc8af8e5047ea0ca9522b538a3222bd851b6ce062d",
+    "slug": "in-model-faithful-observation-verdict-soundness",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR Host elimination rule: no false accept in model"
+}

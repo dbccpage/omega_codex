@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-191::motivates_bridge::OWE-62",
+  "edge_terms_docs": [],
+  "from_id": "DER-191",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "the classes are defined relative to the declared model; fnModel meets the laws and collapses them.",
+  "note_sha256": "c18f0f8937ff10a8d4f1a1c182a63f6942b0632273a42037f7f12c809ef69a7f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-62"
+}

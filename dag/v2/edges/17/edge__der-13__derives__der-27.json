@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-13::derives::DER-27",
+  "edge_terms_docs": [],
+  "from_id": "DER-13",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Simplicial cochain complexes frame general n-edge weightedL1Gen and unitCochain evaluation.",
+  "note_sha256": "5d8183d8acbfba3fc63a364dc7f13d158f2edb9122dfdcc81efb0eed820f3e30",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-27"
+}

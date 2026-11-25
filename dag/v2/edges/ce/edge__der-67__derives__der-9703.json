@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-67::derives::DER-9703",
+  "edge_terms_docs": [],
+  "from_id": "DER-67",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "order (2^n) and order_positive of DyadicPresentation are imported.",
+  "note_sha256": "35480e5f801ced2cd7894148611233c2be56691f5c10d31024102980aaeef391",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9703"
+}

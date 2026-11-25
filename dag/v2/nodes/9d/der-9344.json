@@ -1,0 +1,89 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/H3AccountTwentyfourth.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.H3AccountTwentyfourth",
+      "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_account_twentyfourth.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "25ddd4cdece7f821b61a622d832c41b3ad0137367318bad5b81179cbd9928471",
+      "theorems": [
+        "reading_c_i3",
+        "records_blind",
+        "series_splits_at_four",
+        "half_without_fixed"
+      ]
+    },
+    {
+      "content_sha256": "46ecccd5d7cd65a246c2dec3c45bdefe4f5081fa32f3539e8e7f3fa8fa4a08c3",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9325_twentyfourth.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "H3-ACCOUNT-TWENTYFOURTH-MODULE",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9344",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9344"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9344::motivates_bridge::OWE-5021"
+  ],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Task: keep a bystander under identification, clear a filled merge, and show two states can share a record while their excess differs. The two-term series is the L1 recurrence, not the reading-note list. Comparison class: three terms with a bystander at 2, and two-term norms through 5. Cost measure: whether identification still sees a filled mark, and the orbit count (ways(4, t) + ways(2, t / 2) when t is even) / 2. Lean module WitnessedDifference.H3AccountTwentyfourth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the twentyfourth seed (DER-9325; row full). It does not change any seed row.",
+  "statement_sha256": "4973c0c0a4d30cd419e7481582dac0bf0b3fb058e9e9a47575ae5ba0ed610cc6",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "filled-mark-identification-controls-blind-records-and-two-term-series",
+      "role": "primary",
+      "statement_sha256": "4973c0c0a4d30cd419e7481582dac0bf0b3fb058e9e9a47575ae5ba0ed610cc6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "filled-mark-identification-controls-blind-records-and-two-term-series",
+      "role": "secondary",
+      "statement_sha256": "4973c0c0a4d30cd419e7481582dac0bf0b3fb058e9e9a47575ae5ba0ed610cc6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "filled-mark-identification-controls-blind-records-and-two-term-series",
+      "role": "secondary",
+      "statement_sha256": "4973c0c0a4d30cd419e7481582dac0bf0b3fb058e9e9a47575ae5ba0ed610cc6",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The declared filled-mark policy has the bystander control. Equal records can carry different excess. The recurrence gives one hundred at total four against the historical series value 92.",
+    "reviewed_statement_sha256": "4973c0c0a4d30cd419e7481582dac0bf0b3fb058e9e9a47575ae5ba0ed610cc6",
+    "slug": "filled-mark-identification-controls-blind-records-and-two-term-series",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Twenty-fourth seed: reading C-I3, blind records, and the two-term series"
+}

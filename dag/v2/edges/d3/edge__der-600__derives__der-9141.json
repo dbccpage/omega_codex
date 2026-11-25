@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-600::derives::DER-9141",
+  "edge_terms_docs": [],
+  "from_id": "DER-600",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "The compression comparison uses the canonical presentation and behavioral relation.",
+  "note_sha256": "026367880d6690c164b96d3c866a27473b1e3359612b61a5b8f73e4532cecd2a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9141"
+}

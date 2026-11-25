@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "d5db5dfdb6b00a2279ab97d03e67a9bdf9e16dd4a476edbc05b202148513ce62",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-10/ledgers/PFP_LEDGER.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4236",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4236",
+  "incoming_edge_ids": [
+    "EDGE::DER-114::motivates_bridge::OWE-4236",
+    "EDGE::OWE-3000::supplies_terms::OWE-4236"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): demo9 Betti numbers are (1,0,1,2,1), not declared (1,0,2,0,1) Read in dag/derivations/integration/legacy_2026-11-10/ledgers/PFP_LEDGER.md (sha256 9ec900b4a7ec), refuted rows. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "30c310bad81a3577d41b09b37d01ab94af5101cfb02df1f89e300372b0da00e5",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "demo-nine-betti-recomputation-refutes-declared-space",
+      "role": "primary",
+      "statement_sha256": "30c310bad81a3577d41b09b37d01ab94af5101cfb02df1f89e300372b0da00e5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "demo-nine-betti-recomputation-refutes-declared-space",
+      "role": "secondary",
+      "statement_sha256": "30c310bad81a3577d41b09b37d01ab94af5101cfb02df1f89e300372b0da00e5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "demo-nine-betti-recomputation-refutes-declared-space",
+      "role": "secondary",
+      "statement_sha256": "30c310bad81a3577d41b09b37d01ab94af5101cfb02df1f89e300372b0da00e5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied matrices yield the tuple 1,0,1,2,1. The declared tuple is 1,0,2,0,1.",
+    "reviewed_statement_sha256": "30c310bad81a3577d41b09b37d01ab94af5101cfb02df1f89e300372b0da00e5",
+    "slug": "demo-nine-betti-recomputation-refutes-declared-space",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "demo9 Betti numbers are (1,0,1,2,1), not declared (1,0,2,0,1)"
+}

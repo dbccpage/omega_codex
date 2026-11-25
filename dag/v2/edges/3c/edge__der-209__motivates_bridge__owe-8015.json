@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-209::motivates_bridge::OWE-8015",
+  "edge_terms_docs": [],
+  "from_id": "DER-209",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Repair prose and the pedagogy note stay owed beside the side-record minimum at DER-209.",
+  "note_sha256": "68a9a37e703d1b8f9bd89042c8dda227587ba6276965661009b99977d3c0af93",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-8015"
+}

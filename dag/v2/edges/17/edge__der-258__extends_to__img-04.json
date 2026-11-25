@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-258::extends_to::IMG-04",
+  "edge_terms_docs": [],
+  "from_id": "DER-258",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Finite core-only models supporting downstream stage IMG-04; the admission itself stays with IMG-04.",
+  "note_sha256": "aac114d2ad1e678e79dbd8ecfed8cf64bcd142e531f078c3ec3d8e869944bb9d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-04"
+}

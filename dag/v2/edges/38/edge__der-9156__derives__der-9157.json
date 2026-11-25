@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9156::derives::DER-9157",
+  "edge_terms_docs": [],
+  "from_id": "DER-9156",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Supplies a rooted potential realizing all independent chart minima on the declared carrier.",
+  "note_sha256": "0ebc28103864848abfc090aaeb45f4572f0e22114b1ccb18d05a7f9970e7e96d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9157"
+}

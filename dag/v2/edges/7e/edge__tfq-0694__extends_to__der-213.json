@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0694::extends_to::DER-213",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0694",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "sits beside the 2 x 2 Gaussian-rational identity |Kv|^2 = <v, K*K v> (InstrumentAdapter gram); here r x c integer matrices with probing by energy queries; cited, not imported.",
+  "note_sha256": "2c9fba33bad7f0d7cb14ab6713a81ae797224b7987390001d18844db7ffa02bf",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-213"
+}

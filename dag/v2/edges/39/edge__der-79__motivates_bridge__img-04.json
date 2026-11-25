@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-79::motivates_bridge::IMG-04",
+  "edge_terms_docs": [],
+  "from_id": "DER-79",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Quadratic witness capacity bound s^2 <= 8 in DER-79 motivates the finite quantum frame additivity stage in IMG-04.",
+  "note_sha256": "c98367846e84e7a10fe2b9c610c89dec51a0179c34973cfd26d072f8b51bfbc6",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-04"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9125::extends_to::OWE-204",
+  "edge_terms_docs": [],
+  "from_id": "DER-9125",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "The real analysis host specializes the core activation derivative on the paper interval and supplies its subinterval secants.",
+  "note_sha256": "5fc93384257b7bb000dc2fd25d01b55a8d18499b41fb405ac97dbae47853b20b",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-204"
+}

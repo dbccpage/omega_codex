@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-11000::motivates_bridge::OWE-9000",
+  "edge_terms_docs": [],
+  "from_id": "DER-11000",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The candidate count of the Rust search stays owed beside the checked peel recursion.",
+  "note_sha256": "49431d4af137f1c7014bbe7e26c396d435bd3aa17fd6695b9af768fc2140b18e",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-9000"
+}

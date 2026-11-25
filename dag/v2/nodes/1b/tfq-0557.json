@@ -1,0 +1,169 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/AdmissionReplay.lean",
+      "kind": "lean_decl",
+      "module": "AdmissionReplay",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/admission_replay_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f3e967ab5dc07316853f2dc7b2dc05fe8003a279e2e6c4a2e76e5124d7d53010",
+      "theorems": [
+        "replay_eq_applyDelta",
+        "accepted_iff_history",
+        "history_endpoint",
+        "refusal_iff_no_history",
+        "composed_events",
+        "composed_cost",
+        "endpoint_question",
+        "history_keeps_separation",
+        "move_step_commutes",
+        "presented_moves_replay",
+        "literal_prefix_replay",
+        "rooted_accepted_history",
+        "rooted_refusal",
+        "supply_empty",
+        "datum_changes_empty",
+        "data_prefix_replay",
+        "reading_initializations",
+        "unary_endpoints",
+        "unary_separations",
+        "unary_prices",
+        "invalid_order_refuses",
+        "malformed_refuses",
+        "same_endpoint_different_occurrences",
+        "accepted_idle_not_refusal",
+        "fresh_response_has_history",
+        "mul_div_cancel_pos",
+        "le_mul_iff_pos_right",
+        "mul_pred_eq_mul_sub",
+        "mul_sub_div_pos",
+        "decide_le_mul_eq_decide_pos",
+        "multi_ledger_scaled_budget_arithmetic",
+        "step_multi_ledger_wdp_world_admit_commutes_of_funded",
+        "step_multi_ledger_wdp_world_require_commutes_of_funded",
+        "step_multi_ledger_wdp_world_non_aux_events_commute",
+        "multi_ledger_resolves_interleaved_embezzlement_trace",
+        "multi_ledger_prevents_intra_auxiliary_cross_subsidization",
+        "multi_ledger_residual_boundaries_cEv_zero_and_underfunded",
+        "multi_locus_co_membership_collapses_pair",
+        "mem_decide_eq_of_all_singleton_sepB_false",
+        "sepB_multi_locus_false_of_all_singletons_false",
+        "sepB_cons_of_ne",
+        "sepB_multi_locus_implies_exists_singleton_sepB",
+        "increaseB_false_of_constituent_singletons_present",
+        "multi_locus_mark_refinement_protocol_and_obstruction",
+        "proj_replenish_aux_pools_invariant",
+        "step_admitTok_budget",
+        "step_require_budget",
+        "step_refuse_budget",
+        "step_replenished_multi_ledger_commutes_all_events",
+        "replay_replenished_multi_ledger_commutes",
+        "unreplenished_aux_pools_monotone_and_exhaustion_boundary"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "7f51243981fc85eae46ebb5571996664aad48b2e44ebe19616dc812ac2d7a913",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0557_wdp_synthesis_trunk_tiers.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "94c845cda24b62d2af0c4a74a62085eeb6ec665680741ad35851679c2afbd3ae",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp/chapters/ch22_synthesis_calculus.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "PGW-WDP-SYNTHESIS-TRUNK-TIERS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0557",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0557",
+    "EDGE::TFQ-0554::derives::TFQ-0557"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0536"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0554"
+    ],
+    "primary_rust_module": "code/rust/src/wdp/chapters/ch22_synthesis_calculus.rs",
+    "stage": "06_wdp",
+    "uuid": "33121e43-8366-5ef7-8e64-692c97750bbb"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0557::derives::TFQ-0536"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The tripartite architecture achieves synthesis closure under rooted accepted history replay across all 22 chapters.",
+  "statement_sha256": "a7f6d946ad61a86c936eb90644346d7f63f887a5c6c4d0e051e2a893d0560bdb",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "rooted-history-replay-and-accepted-refused-conditions",
+      "role": "primary",
+      "statement_sha256": "a7f6d946ad61a86c936eb90644346d7f63f887a5c6c4d0e051e2a893d0560bdb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "rooted-history-replay-and-accepted-refused-conditions",
+      "role": "secondary",
+      "statement_sha256": "a7f6d946ad61a86c936eb90644346d7f63f887a5c6c4d0e051e2a893d0560bdb",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The registered module concerns rooted replay, event and cost composition and the history terms for acceptance or refusal.",
+    "reviewed_statement_sha256": "a7f6d946ad61a86c936eb90644346d7f63f887a5c6c4d0e051e2a893d0560bdb",
+    "slug": "rooted-history-replay-and-accepted-refused-conditions",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Synthesis Trunk Tiers and Master Replay Closure"
+}

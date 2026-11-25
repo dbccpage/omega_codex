@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6186",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6186",
+  "incoming_edge_ids": [
+    "EDGE::DER-136::motivates_bridge::OWE-6186",
+    "EDGE::OWE-3000::supplies_terms::OWE-6186"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): A never-selects reader of admitted instances (I1) returns pair (0,1) while reqs stays empty; it lies outside C_reqs and stays OPEN. Legacy source: research/endogenous_demand/reader.py; research/endogenous_demand/candidates.py:witness_i1; CLAIMS.md:CL-ED-OPEN. Listed in the legacy claim map legacy_2026-11-09/L57-research-05.map.json as L57-research-05/instance-channel-open; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "fae86e22fb5f78c7cf9d3cdb99cc83cc87ba57d21b9d96253873702b8195bfc5",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "declared-instance-reader-outside-requirement-only-class",
+      "role": "primary",
+      "statement_sha256": "fae86e22fb5f78c7cf9d3cdb99cc83cc87ba57d21b9d96253873702b8195bfc5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "declared-instance-reader-outside-requirement-only-class",
+      "role": "secondary",
+      "statement_sha256": "fae86e22fb5f78c7cf9d3cdb99cc83cc87ba57d21b9d96253873702b8195bfc5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The proposal reads supplied instances without selecting, even when requirements are empty. The recorded requirement-only result leaves this class open.",
+    "reviewed_statement_sha256": "fae86e22fb5f78c7cf9d3cdb99cc83cc87ba57d21b9d96253873702b8195bfc5",
+    "slug": "declared-instance-reader-outside-requirement-only-class",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A never-selects reader of admitted instances (I1) returns pair (0,1) while reqs stays empty; it lies …"
+}

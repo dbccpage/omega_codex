@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-111::derives::DER-195",
+  "edge_terms_docs": [],
+  "from_id": "DER-111",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "uses weights and mix of PhaseMultiplicity in the exact decoder and the coherence identity",
+  "note_sha256": "92827155e666ce421da9fe8dc6df26f25e9cbf22e6236ae12339353e666b10f6",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-195"
+}

@@ -1,0 +1,109 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Source/ProofKnowledgeObligations.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Source.ProofKnowledgeObligations",
+      "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/proof_knowledge_obligations_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "60d613cde603338b9473e6905af9be24c1b34d2763d6b03f2d1368b5fdaee48e",
+      "theorems": [
+        "empty_never_supported",
+        "matched_positive_supported",
+        "matched_negative_refutes",
+        "conflicting_observations_empty",
+        "release_requires_mandate"
+      ]
+    },
+    {
+      "bound_sha256": "3c764db9c8d3844c8d0cfb81b9feda64dd172547ad710b9e911c19aa7c990fa0",
+      "crate": "inquiry-boundary",
+      "file": "code/rust/src/cognitive_warfare/tests/proof_obligations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:proof_obligations"
+    },
+    {
+      "content_sha256": "a4a69edf6fdba056be845a131865e20d1917ce3839a8351813b64c750e88d273",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/proof_obligations.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "4bc1c48eadc594c54872519c4f9bec7425c8fe91442592ad8205561c4c9c21c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "CW-M29-PROOF-KNOWLEDGE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10602",
+  "incoming_edge_ids": [
+    "EDGE::DER-209::extends_to::DER-10602",
+    "EDGE::OWE-01::supplies_terms::DER-10602"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In CognitiveWarfare.Source.ProofKnowledgeObligations, 5 theorems check the following. A reserve a from 0 through 120 is compatible with observations of b when each observed b equals 100 - a, and the target asks 0 at most a and 0 at most 100 - a. An empty compatible set is never supported, the observation 20 supports the target, the observation -20 leaves compatible values that all miss the target, the observations 20 and -20 together leave none, and release without a mandate is refused. Axioms used are within propext and Quot.sound. The Rust port code/rust/src/cognitive_warfare/src/proof_obligations.rs is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/proof_obligations.rs (2 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.",
+  "statement_sha256": "4745ba5f6d0ea5925bd50e36262c1de0a90b22b1420108d3ba12f2523e049c6a",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "fixed-total-reserve-observation-support-and-refusal-fixtures",
+      "role": "primary",
+      "statement_sha256": "4745ba5f6d0ea5925bd50e36262c1de0a90b22b1420108d3ba12f2523e049c6a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "fixed-total-reserve-observation-support-and-refusal-fixtures",
+      "role": "secondary",
+      "statement_sha256": "4745ba5f6d0ea5925bd50e36262c1de0a90b22b1420108d3ba12f2523e049c6a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "fixed-total-reserve-observation-support-and-refusal-fixtures",
+      "role": "secondary",
+      "statement_sha256": "4745ba5f6d0ea5925bd50e36262c1de0a90b22b1420108d3ba12f2523e049c6a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite support cases check the positive reserve observation, the negative observation, their inconsistent combination and the missing-mandate control.",
+    "reviewed_statement_sha256": "4745ba5f6d0ea5925bd50e36262c1de0a90b22b1420108d3ba12f2523e049c6a",
+    "slug": "fixed-total-reserve-observation-support-and-refusal-fixtures",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Proof-knowledge obligations on the reserve split"
+}

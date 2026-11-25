@@ -1,0 +1,155 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "file": "lean4/WitnessedDifference/ProductOfExperts.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ProductOfExperts",
+      "receipt_path": "dag/derivations/09_information/der_9128/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "6febce32691ce01345ca1fa889490412c36b1154293351cbff805c3c5a4a09a7",
+      "theorems": [
+        "product_nonnegative",
+        "product_zero_iff",
+        "product_positive_iff",
+        "total_nonnegative",
+        "member_le_total",
+        "total_positive_iff",
+        "masses_nonnegative",
+        "denominator_positive_iff",
+        "denominator_zero_iff",
+        "total_div",
+        "normalized_total",
+        "normalized_nonnegative",
+        "normalized_le_one",
+        "normalized_hard_veto",
+        "normalize_none_iff",
+        "gibbs_product",
+        "gibbs_positive",
+        "total_scaled",
+        "cancel_right_nonzero",
+        "scaled_ratio",
+        "normalize_success",
+        "gibbs_common_scale",
+        "gibbs_normalized_energy",
+        "source_fixture_normalized",
+        "source_veto_normalized",
+        "disjoint_support_refused",
+        "empty_candidates_refused",
+        "mathematical_empty_expert_convention",
+        "negative_scores_need_admission",
+        "dyadic_add",
+        "dyadic_positive",
+        "dyadic_energy_fixture"
+      ]
+    },
+    {
+      "bound_sha256": "c8533ed5c61c04fd8aeef165fa443a48b2c8d3668068fa11b1d08b4b95dfc21e",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_product_of_experts.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_product_of_experts"
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "content_sha256": "f90d1abfe68292418e25587d2abe57d07e8be7ab56f26f1c91ce550b2f4013c0",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g09/src/product_of_experts.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "588346150b71757269685212b48f0068c43a56356aa000cff505ea0c2ecb0c06",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9128_lggr_i_f4_product_of_experts.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "67fa0a531ed721dd39033e56d74f2f00181e0ec99dc6f0dca4cb580282d93bfb",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9128/evidence/source_custody.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a8d35407c4a25ee789155b997f9cae939517194d34209d642e68a0f55d60437b",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9128/evidence/validation.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "8e1931d935100333dfc49afacf99964f01a0d0395c8df850707c727a97076f96",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N09Information/Der9128/Evidence/PoeOracle.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "LGGR-F4-PRODUCT-OF-EXPERTS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "f4_real_gibbs_weight_terms"
+  ],
+  "id": "DER-9128",
+  "incoming_edge_ids": [
+    "EDGE::DER-9123::derives::DER-9128",
+    "EDGE::DER-9124::derives::DER-9128",
+    "EDGE::OWE-01::supplies_terms::DER-9128",
+    "EDGE::OWE-205::supplies_terms::DER-9128"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9128::derives::DER-9129",
+    "EDGE::DER-9128::derives::DER-9130",
+    "EDGE::DER-9128::derives::DER-9131",
+    "EDGE::DER-9128::motivates_bridge::OWE-4098"
+  ],
+  "research_map_refs": [
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For arbitrary finite lists of nonnegative scores over a supplied decidably ordered field, a positive sum of expert products is equivalent to at least one candidate having every expert score positive. Empty joint support has zero denominator and is refused. Under a positive denominator, normalized masses are nonnegative, bounded by one and sum to one; any zero expert factor vetoes its candidate. For a supplied positive Gibbs weight with weight(0)=1 and weight(a+b)=weight(a)*weight(b), candidate-independent positive expert constants factor out and cancel, leaving the weight of the summed energy over its finite normalizer. A nonconstant dyadic natural-energy instance and exact source rational fixtures are checked. Thirty-two Lean declarations reuse the existing constructive ordered-field and rational host. The Rust source port retains log-domain scaling, full validation after zero factors, the original two distributions and the 1100-expert underflow fixture. Actual Lean and independent integer-product Rust agree on 21297 matrices. The literal real exponential and its law are not constructed; no floating-point all-input accuracy or empirical reliability claim is made. Full F4 import and LGGR deletion eligibility remain false.",
+  "statement_sha256": "ce2e35110d16b434a162387ddb5b2121c0c94d412d70f6e848b02aafe0b128eb",
+  "status_detail": "DERIVED_CONDITIONALLY",
+  "subjects": [
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "positive-joint-support-and-conditional-finite-gibbs-normalization",
+      "role": "primary",
+      "statement_sha256": "ce2e35110d16b434a162387ddb5b2121c0c94d412d70f6e848b02aafe0b128eb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "12J15",
+      "key": "ordered-fields",
+      "label": "Ordered fields",
+      "review_slug": "positive-joint-support-and-conditional-finite-gibbs-normalization",
+      "role": "secondary",
+      "statement_sha256": "ce2e35110d16b434a162387ddb5b2121c0c94d412d70f6e848b02aafe0b128eb",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The product normalizer is positive exactly when some candidate has positive score in every expert. The Gibbs formula uses the supplied multiplicative energy law.",
+    "reviewed_statement_sha256": "ce2e35110d16b434a162387ddb5b2121c0c94d412d70f6e848b02aafe0b128eb",
+    "slug": "positive-joint-support-and-conditional-finite-gibbs-normalization",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR F4: common support, hard veto and conditional Gibbs normalization"
+}

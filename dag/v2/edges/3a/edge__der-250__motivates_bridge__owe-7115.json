@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-250::motivates_bridge::OWE-7115",
+  "edge_terms_docs": [],
+  "from_id": "DER-250",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "DER-250 rebuilds the cited source module in core Lean; the obligation is not yet matched to one of its theorems.",
+  "note_sha256": "9c63f40f9972b40c39ce62032272889205b1f3f97a93f0778200ce1fdc4b1448",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-7115"
+}

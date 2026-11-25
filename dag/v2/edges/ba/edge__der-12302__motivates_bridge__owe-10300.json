@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12302::motivates_bridge::OWE-10300",
+  "edge_terms_docs": [],
+  "from_id": "DER-12302",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Finite carriers, disjoint additivity, reversible recoding and normalisation do not force weight keeping (no_common_scale for |a| + |b|): the term OWE-10300 names is independent of these four.",
+  "note_sha256": "fd2cbe16a335ef3ffaf9c579e5f7234f9096bbb64aaadb3d0e36ac79cbd46cf1",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-10300"
+}

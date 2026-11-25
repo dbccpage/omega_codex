@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4979",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4979",
+  "incoming_edge_ids": [
+    "EDGE::DER-127::motivates_bridge::OWE-4979",
+    "EDGE::OWE-3000::supplies_terms::OWE-4979"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): An encoding injective on the target image preserves and reflects shadow fiber invariance and quotient descent of the target; a collision of encoded distinct targets forces non-injectivity. Legacy source: lean4/ShadowBoundary.lean:target_image_injective_shadow_invariant_iff,target_image_injective_quotient_descent_iff,encoded_invariant_on_target_collision_forces_noninjective. Listed in the legacy claim map legacy_2026-11-10/PFP-43.map.json as PFP-43/target-encoding-transfer; main carries only a special case or weaker form (DER-127). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "2d6bca5004d7bbe5f5ed7797ca4d3b891069dee05590abe8494b27834a1299a6",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "injective-target-encoding-preserves-and-reflects-fibre-descent",
+      "role": "primary",
+      "statement_sha256": "2d6bca5004d7bbe5f5ed7797ca4d3b891069dee05590abe8494b27834a1299a6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "injective-target-encoding-preserves-and-reflects-fibre-descent",
+      "role": "secondary",
+      "statement_sha256": "2d6bca5004d7bbe5f5ed7797ca4d3b891069dee05590abe8494b27834a1299a6",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Injectivity on the target image makes equality of encoded and original readings equivalent, including inside the relevant report fibres.",
+    "reviewed_statement_sha256": "2d6bca5004d7bbe5f5ed7797ca4d3b891069dee05590abe8494b27834a1299a6",
+    "slug": "injective-target-encoding-preserves-and-reflects-fibre-descent",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "An encoding injective on the target image preserves and reflects shadow fiber invariance and quotient …"
+}

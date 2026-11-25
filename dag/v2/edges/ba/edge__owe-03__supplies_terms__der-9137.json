@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-03::supplies_terms::DER-9137",
+  "edge_terms_docs": [],
+  "from_id": "OWE-03",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "The cost is the additive sum of weighted absolute residuals over the supplied cycles.",
+  "note_sha256": "7b58769cce0f001b6c1e49d9b04b63f8652a0bcbdf0b904b0a16feb048ed7c8c",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S5_additive_cost_target"
+  ],
+  "to_id": "DER-9137"
+}

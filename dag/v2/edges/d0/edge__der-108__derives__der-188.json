@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-108::derives::DER-188",
+  "edge_terms_docs": [],
+  "from_id": "DER-108",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports DiagonalFlip and uses diagFlip and diagFlip_ne_row for the two-argument headline.",
+  "note_sha256": "30d2fc01f67a4efaf9bac724ed74284c183d411190556c68e301a579561261ac",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-188"
+}

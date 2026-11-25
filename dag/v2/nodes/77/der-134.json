@@ -1,0 +1,188 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/RungRoundCounts.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.RungRoundCounts",
+      "receipt_path": "dag/derivations/08_succession/evidence/lean_receipts/wdp_rung_round_counts_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "7b644095f591290f3c94a728363ac4dd8010321969059df42a4e7664ee13f0f8",
+      "theorems": [
+        "tally_cons",
+        "tally_cons_none",
+        "replay_cons_some",
+        "replay_cons_none",
+        "step_parts",
+        "step_kinds",
+        "growths_counted",
+        "rest_counted",
+        "changes_eq_growths_add_rest",
+        "elems_eq_base_add_changes",
+        "tally_append",
+        "still_of_no_changes",
+        "growths_rest_from_regimes",
+        "changingCount_eq_changes",
+        "no_return_class",
+        "recurrence_is_stutter",
+        "counts_of_class",
+        "counts_of_class_genesis",
+        "filter_length_snoc",
+        "naming_snoc_inst",
+        "naming_snoc_req",
+        "naming_step",
+        "after_le_rest",
+        "naming_bounded",
+        "tail_forced",
+        "pinned_by_requirement",
+        "split_fixture",
+        "pinned_fixture",
+        "tail_needs_empty_base_naming",
+        "naming_bound_attained",
+        "no_return_instance",
+        "no_return_needs_change",
+        "recurrence_instance",
+        "recurrence_applies",
+        "counts_of_class_instance",
+        "counts_of_class_applies",
+        "exists_nodup",
+        "added_eq_gen",
+        "inI_mono",
+        "inF_mono",
+        "inQ_mono",
+        "Ext.refl",
+        "nodup_trans",
+        "Ext.trans",
+        "Ext.step",
+        "Ext.replay",
+        "sortPair_in",
+        "elems_iso_of_reach",
+        "counts_of_class_noclean",
+        "recurrence_noclean",
+        "no_return_noclean"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "21af11950bf67b09d990904038b136024f400a0991781bcaf3bdec7a8abdad9f",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_rung_round_counts_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_rung_round_counts_mutations"
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "content_sha256": "dda0522bc47e6a9fdc76523256fa54401bc3d99a4fe71c8ea8238ca1f350a8a4",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/rung_counts.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "bd03cdb52dd33838f17fd734bf33f857add12680e3d47c5e1242a226b835ca17",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_succession/der_134_rung_round_counts_growth_rest_split.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "L57-RUNG-ROUND-COUNTS-GROWTH-REST-SPLIT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "M2_indexed_context_family",
+    "M3_step_history_dynamics"
+  ],
+  "id": "DER-134",
+  "incoming_edge_ids": [
+    "EDGE::DER-106::derives::DER-134",
+    "EDGE::DER-73::derives::DER-134",
+    "EDGE::OWE-01::supplies_terms::DER-134",
+    "EDGE::OWE-04::supplies_terms::DER-134"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-134::derives::DER-139",
+    "EDGE::DER-134::extends_to::DER-31678",
+    "EDGE::DER-134::extends_to::DER-31730",
+    "EDGE::DER-134::extends_to::OWE-6300",
+    "EDGE::DER-134::extends_to::OWE-6301",
+    "EDGE::DER-134::motivates_bridge::DER-36316",
+    "EDGE::DER-134::motivates_bridge::OWE-3681",
+    "EDGE::DER-134::motivates_bridge::OWE-4209",
+    "EDGE::DER-134::motivates_bridge::OWE-6285",
+    "EDGE::DER-134::motivates_bridge::OWE-6316"
+  ],
+  "research_map_refs": [
+    "N12",
+    "N30",
+    "N32"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/RungRoundCounts.lean (core-only reconstruction of 19L57G1@217130a:research/second_duration/lean/SecondDuration/{Rounds,Gaps}.lean and research/second_class/lean/SecondClass/{Rounds,Recur}.lean; layer formal distinction): on WdpBatch9.RungRegime, one recursion tally sums a step weight over a replayed history and gives four counts, growths (datum count rises), rest (regime changes, datum count does not rise), changes (regime changes) and after t (rest rounds taken while the regime has more than t data); step_kinds classifies an accepted event as stutter, growth or rest round. States: for a replayed history the datum count reached is the base's plus the growths and the element count is the base's plus the growths plus the rest rounds (growths_counted, rest_counted), with both counts equal to WdpBatch11.growthCountFromState and restSumFromState of base and regime reached (growths_rest_from_regimes); changes is growths plus rest, the unsplit law rungElems r = rungElems b + changes b h is derived from the split as a helper, and changes is WdpBatch11.changingCount on replayable histories (changes_eq_growths_add_rest, elems_eq_base_add_changes, changingCount_eq_changes); counts of a concatenation add (tally_append) and a replayed history with zero changes reaches its base (still_of_no_changes). On a RungIso.Clean base: after a changing first event no later regime is Iso to the base (no_return_class), a regime reached after the whole history that is Iso to one reached after a prefix equals it and the remainder changes nothing (recurrence_is_stutter), and two histories to Iso regimes share changes, growths and rest (counts_of_class, counts_of_class_genesis); these use RungIso.no_return_to_class, components_iso, size_iso, clean_replay and replay_append; the same three statements hold for every base with no Clean hypothesis (counts_of_class_noclean, recurrence_noclean, no_return_noclean, through the extension relation Ext and elems_iso_of_reach). Naming: a replayed history leaves the number of instances with an argument at or above t plus requirements with second datum at or above t at most the base's value plus after t b h, with no well-formedness hypothesis (naming_step, after_le_rest, naming_bounded); if the base names nothing and the regime reached names as many as the history has rest rounds, every rest round is taken after t (tail_forced); every history from genesisRegime to baseR2L has exactly one rest round, taken after the second growth (pinned_by_requirement). Fixtures: split_fixture, pinned_fixture, naming_bound_attained, no_return_instance, recurrence_instance, recurrence_applies, counts_of_class_instance, counts_of_class_applies. Negative fixtures: split_fixture (element count differs from base plus growths, so the rest term is needed), tail_needs_empty_base_naming (base already naming a datum), no_return_needs_change (stutter step with an Iso of the regime to itself). Minima: none stated; naming_bounded is an upper bound and pinned_by_requirement an equality attained on pinned_fixture. Admissions without a catalog key, named in the module: chosen CHANGING reading of a round, chosen carrier RungRegime, chosen naming readout with supplied threshold t, supplied Iso datum, Clean base hypothesis of the legacy-form theorems, DecidableEq RungRegime. Differences from the source: four recursions become one weighted recursion; growths_given_base and rest_given_base become explicit equalities with WdpBatch11 functions; replayE_split is cited as RungIso.replay_append; counts_not_of_class is not carried (duplicate of WdpBatch11.rung6_succession_element_count_and_countermodels). OPEN/OWED: the duration vectors and during counts of Gaps.lean are not carried; the headline unsplit succession law and its countermodels belong to WitnessedDifference.RungSuccessionCount.",
+  "statement_sha256": "126ca360fea0f5d090969861a36dee11d47431933554f0f2dcd24c0b0cee26f2",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "replay-growth-rest-and-stutter-round-counts",
+      "role": "primary",
+      "statement_sha256": "126ca360fea0f5d090969861a36dee11d47431933554f0f2dcd24c0b0cee26f2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "replay-growth-rest-and-stutter-round-counts",
+      "role": "secondary",
+      "statement_sha256": "126ca360fea0f5d090969861a36dee11d47431933554f0f2dcd24c0b0cee26f2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "replay-growth-rest-and-stutter-round-counts",
+      "role": "secondary",
+      "statement_sha256": "126ca360fea0f5d090969861a36dee11d47431933554f0f2dcd24c0b0cee26f2",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "One replay tally distinguishes growth, proper rest and stutter. The stated order and recurrence laws use those event classes.",
+    "reviewed_statement_sha256": "126ca360fea0f5d090969861a36dee11d47431933554f0f2dcd24c0b0cee26f2",
+    "slug": "replay-growth-rest-and-stutter-round-counts",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "RungRegime History Round Counts: Growth and Rest Split, No Return and Recurrence on a Clean Base, Naming Bounds"
+}

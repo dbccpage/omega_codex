@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6067",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6067",
+  "incoming_edge_ids": [
+    "EDGE::DER-20::motivates_bridge::OWE-6067",
+    "EDGE::OWE-3000::supplies_terms::OWE-6067"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): C045/C046 second checkers accept {}, bare abstention, any refusal with a reason; trivial no-maths answers pass 10,10,0,3,2,1 of 10 in C045..C050; exact checkers still accept any refusal. Legacy source: papers/pfp/publication/010/claim_ledger.source.md:PFP10-38,PFP10-39,PFP10-41. Listed in the legacy claim map legacy_2026-11-10/PFP-25.map.json as PFP-25/p010-second-checker-vacuous; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "dbc3f7a85e7f8deaca6a7e762e4928bf3ab64bf07f9bd3bcfa7784ef96c860b1",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "vacuous-second-checker-acceptance-and-trivial-answer-census",
+      "role": "primary",
+      "statement_sha256": "dbc3f7a85e7f8deaca6a7e762e4928bf3ab64bf07f9bd3bcfa7784ef96c860b1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "vacuous-second-checker-acceptance-and-trivial-answer-census",
+      "role": "secondary",
+      "statement_sha256": "dbc3f7a85e7f8deaca6a7e762e4928bf3ab64bf07f9bd3bcfa7784ef96c860b1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Empty and refusal answers exercise the weak acceptance paths. The six counts describe the ten-case sets in the recorded version.",
+    "reviewed_statement_sha256": "dbc3f7a85e7f8deaca6a7e762e4928bf3ab64bf07f9bd3bcfa7784ef96c860b1",
+    "slug": "vacuous-second-checker-acceptance-and-trivial-answer-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "C045/C046 second checkers accept {}, bare abstention, any refusal with a reason; trivial no-maths answers …"
+}

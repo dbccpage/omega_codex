@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/TreeOperations.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.TreeOperations",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/TreeOperations.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f8e0405b6ecf5c596b897ffeb03877e7bd9a1dfce832e8269d3cf32eddc9471d",
+      "theorems": [
+        "step_is_admitted_laws"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9b72555b1c3d37d6f3021d763c45cbbb18dc6aa421f528b3b0e3c5547b85aa9c",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcretePromptRewrite.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-4556",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24556",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24556"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24556::extends_to::OWE-4556"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The hint step preserves the protected boundary and is admitted; no second hint step applies and the result is normal (step_is_admitted, no_second_step, hint_normal_after_step).",
+  "statement_sha256": "9d2380b7caf1586c611913a1ebe69ff42f303552bd113788d1d6a3cec309e5ad",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "hint-rewrite-normal-form",
+      "role": "primary",
+      "statement_sha256": "9d2380b7caf1586c611913a1ebe69ff42f303552bd113788d1d6a3cec309e5ad",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "hint-rewrite-normal-form",
+      "role": "secondary",
+      "statement_sha256": "9d2380b7caf1586c611913a1ebe69ff42f303552bd113788d1d6a3cec309e5ad",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The declared one-step rewrite is legal, keeps the boundary and reaches the stated normal form.",
+    "reviewed_statement_sha256": "9d2380b7caf1586c611913a1ebe69ff42f303552bd113788d1d6a3cec309e5ad",
+    "slug": "hint-rewrite-normal-form",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The hint step preserves the protected boundary and is admitted; no second hint step applies and the result is normal"
+}

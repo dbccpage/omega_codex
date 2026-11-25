@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6274",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6274",
+  "incoming_edge_ids": [
+    "EDGE::DER-251::motivates_bridge::OWE-6274",
+    "EDGE::OWE-3000::supplies_terms::OWE-6274"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Same next-value function, active datum, record and fuel give the same observation at every scale (obs_bisim, robs_bisim); coarser observation is a prefix (obs_take). Legacy source: research/record_reading/lean/Select.lean:obs_bisim; Record.lean:stepDet_spec. Listed in the legacy claim map legacy_2026-11-09/L57-research-17.map.json as L57-research-17/next-value-bisim; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "5a37e57cbc4fdbdb43137a701d22e2d2624df74db93909e56b0d972607995b78",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "next-value-observation-bisimulation-and-prefix-projection",
+      "role": "primary",
+      "statement_sha256": "5a37e57cbc4fdbdb43137a701d22e2d2624df74db93909e56b0d972607995b78",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "next-value-observation-bisimulation-and-prefix-projection",
+      "role": "secondary",
+      "statement_sha256": "5a37e57cbc4fdbdb43137a701d22e2d2624df74db93909e56b0d972607995b78",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The comparison identifies the next-value function and the listed state fields. On those terms, all observations agree, with coarser views obtained by prefix.",
+    "reviewed_statement_sha256": "5a37e57cbc4fdbdb43137a701d22e2d2624df74db93909e56b0d972607995b78",
+    "slug": "next-value-observation-bisimulation-and-prefix-projection",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Same next-value function, active datum, record and fuel give the same observation at every scale …"
+}

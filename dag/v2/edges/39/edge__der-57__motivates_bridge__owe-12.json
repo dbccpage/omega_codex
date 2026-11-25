@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-57::motivates_bridge::OWE-12",
+  "edge_terms_docs": [],
+  "from_id": "DER-57",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "DER-57 formalizes constructive reductions and boundary certificates motivating OWE-12.",
+  "note_sha256": "cc1690e2bafdf9e3df5820f2c4c0f27f2b94d8c8cce3d70575bc59e3b74e16b5",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-12"
+}

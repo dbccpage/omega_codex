@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-27::motivates_bridge::OWE-09",
+  "edge_terms_docs": [],
+  "from_id": "DER-27",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "General orbit-constancy and transitive uniformity theorems isolate the remaining OWE-09 obligation: selecting cross-orbit weight ratios when >= 2 edge orbits exist.",
+  "note_sha256": "c62e4df3321e36c5649dda8325de2009ac7205d3eb6d74b949e1af400ae71b65",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-09"
+}

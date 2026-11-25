@@ -1,0 +1,122 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean",
+      "kind": "lean_decl",
+      "module": "ProjectionObstruction.GaugeRigidity.CycleQuotient",
+      "receipt_path": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_gauge_rigidity_cycle_quotient_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "c993577a236de4fc99c64e7dde9d77ade2276ac00f0c8366aade0dcd4631a991",
+      "theorems": [
+        "sumDiff_telescope",
+        "closed_cycle_coboundary_zero",
+        "cycle_circulation_gauge_invariance",
+        "cycle_quotient_uniqueness"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "fa5df76fc46849666f3206a9bf15e1d67663686d01dedd6a5181172e1347e7b4",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/tfq_0604_gs002_so_k_invariant_gauge_rigidity.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "729706350f34eb9b56ccd57ba1f0d9b789e5308ba5d6904d3e39f0c877abf8c4",
+      "kind": "local_disk",
+      "path": "code/rust/src/gauge_selection/gs002_so_k.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PGW-GS-002-SO-K-RIGIDITY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0604",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0604",
+    "EDGE::TFQ-0603::derives::TFQ-0604"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0605"
+    ],
+    "claim_type": "PROVED_LEAN",
+    "parents": [
+      "TFQ-0603"
+    ],
+    "primary_rust_module": "code/rust/src/gauge_selection/gs002_so_k.rs",
+    "stage": "03_finite_obstruction",
+    "uuid": "5a5ff0ed-22ff-574f-bbd6-f8e941f9c350"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0604::derives::TFQ-0605"
+  ],
+  "research_map_refs": [
+    "N08",
+    "RT-03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Local SO(k) invariance forces local l2 Euclidean norms on stalks, while cycle-wise additivity selects outer l1 aggregation.",
+  "statement_sha256": "6d66f0546ee184b908844b2e63ad501ccfe6b10b794d32badd3046fd23edeaa5",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "closed-cycle-coboundary-sum-and-circulation-invariance",
+      "role": "primary",
+      "statement_sha256": "6d66f0546ee184b908844b2e63ad501ccfe6b10b794d32badd3046fd23edeaa5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "closed-cycle-coboundary-sum-and-circulation-invariance",
+      "role": "secondary",
+      "statement_sha256": "6d66f0546ee184b908844b2e63ad501ccfe6b10b794d32badd3046fd23edeaa5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The registered cycle theorems telescope integer potential differences and preserve circulation. The stated equality lemma subtracts equal circulations.",
+    "reviewed_statement_sha256": "6d66f0546ee184b908844b2e63ad501ccfe6b10b794d32badd3046fd23edeaa5",
+    "slug": "closed-cycle-coboundary-sum-and-circulation-invariance",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Gs002 So K Invariant Gauge Rigidity"
+}

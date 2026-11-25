@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "ff3486c0d159ce03c4353e1a98617c2add813243bbf10e9d6636064a84a9d79e",
+      "kind": "local_disk",
+      "path": "dag/derivations/architecture_review/2026-11-13/u0_to_clock_starting_point.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4194",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4194",
+  "incoming_edge_ids": [
+    "EDGE::DER-384::motivates_bridge::OWE-4194",
+    "EDGE::OWE-3000::supplies_terms::OWE-4194"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): r10 affine counterexample with residual 1 Read in dag/derivations/architecture_review/2026-11-13/u0_to_clock_starting_point.md (sha256 ff3486c0d159), M1 section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "b136218855f4f5ab480870f3df158cc821b8cf225f7cc425fa9f15a8cc09856c",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "affine-restriction-breaks-algebraic-bianchi-cancellation",
+      "role": "primary",
+      "statement_sha256": "b136218855f4f5ab480870f3df158cc821b8cf225f7cc425fa9f15a8cc09856c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "affine-restriction-breaks-algebraic-bianchi-cancellation",
+      "role": "secondary",
+      "statement_sha256": "b136218855f4f5ab480870f3df158cc821b8cf225f7cc425fa9f15a8cc09856c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The displayed restriction operator x maps to twice x plus one. Its constant part violates the subtraction law and leaves the recorded residual one.",
+    "reviewed_statement_sha256": "b136218855f4f5ab480870f3df158cc821b8cf225f7cc425fa9f15a8cc09856c",
+    "slug": "affine-restriction-breaks-algebraic-bianchi-cancellation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "r10 affine counterexample with residual 1"
+}

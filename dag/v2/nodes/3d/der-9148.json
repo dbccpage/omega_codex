@@ -1,0 +1,91 @@
+{
+  "artifacts": [
+    {
+      "file": "lean4/WitnessedDifference/BoundaryReceipt.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.BoundaryReceipt",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/boundary_receipt_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "8964b07fbf8dbc316e3544a4dd3ba3468b8499767ced7fda5a20d68b399e4c60",
+      "theorems": [
+        "receive_exact",
+        "received_event_exact",
+        "refused_frame_emits_nothing",
+        "receipt_prefixed_replay"
+      ]
+    },
+    {
+      "bound_sha256": "d0ae314269754b542dfab96154425c4df26dd209624dd857fd0026ada6e1a84a",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_boundary_receipt.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_boundary_receipt"
+    },
+    {
+      "content_sha256": "537643e2c912102d6f79a8d0a687bc5b9ce87290e9c507a4e47822d2fdf14757",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/owe_05/der_9148_boundary_receipt.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "EXACT-BOUNDARY-RECEIPT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9148",
+  "incoming_edge_ids": [
+    "EDGE::DER-33::derives::DER-9148",
+    "EDGE::DER-9143::motivates_bridge::DER-9148",
+    "EDGE::OWE-01::supplies_terms::DER-9148"
+  ],
+  "layer": "1_MINIMAL_CHAIN_CORE",
+  "legacy_source_record": {
+    "rust_correspondence": "test_boundary_receipt compares every frame of length at most two with Lean and an independent literal oracle, rejects five longer controls, and compares replay with and without receipt on the declared DER-33 fixtures."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9148::derives::DER-9149",
+    "EDGE::DER-9148::motivates_bridge::OWE-05"
+  ],
+  "research_map_refs": [
+    "N00",
+    "N03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For a supplied framed byte list, receipt emits the existing literal supply event exactly at bytes 3C 3E and emits no event for other frames. Prefixing that event to any presented replay preserves its result, including refusal. Rust compares the 65,793 short frames and five longer controls with Lean and checks unchanged replay outcomes for the 365 bounded and 13 named DER-33 cases. Framing and arrival are supplied. OWE-05 remains open.",
+  "statement_sha256": "e59690be7084cb712ba3a3c724b555c479b9ce64881845218fb6a10e024b8793",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "exact-two-byte-frame-receipt-and-supply-prefix-replay",
+      "role": "primary",
+      "statement_sha256": "e59690be7084cb712ba3a3c724b555c479b9ce64881845218fb6a10e024b8793",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "exact-two-byte-frame-receipt-and-supply-prefix-replay",
+      "role": "secondary",
+      "statement_sha256": "e59690be7084cb712ba3a3c724b555c479b9ce64881845218fb6a10e024b8793",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied byte framing selects the existing event only at the named pair. Its prefix preserves every presented outcome, including refusal.",
+    "reviewed_statement_sha256": "e59690be7084cb712ba3a3c724b555c479b9ce64881845218fb6a10e024b8793",
+    "slug": "exact-two-byte-frame-receipt-and-supply-prefix-replay",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Exact boundary receipt and replay preservation"
+}

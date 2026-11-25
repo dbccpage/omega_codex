@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-192::derives::DER-44990",
+  "edge_terms_docs": [],
+  "from_id": "DER-192",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports TagColouring bipartite parity baseline for quantitative r-erased-mark solving.",
+  "note_sha256": "ff8ed46b978393e3e3951a86eb17d6d665839fe0fee5246dc13fd02b25cb808f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-44990"
+}

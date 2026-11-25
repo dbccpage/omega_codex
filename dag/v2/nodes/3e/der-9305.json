@@ -1,0 +1,109 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/H3DischargeThird.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.H3DischargeThird",
+      "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_third.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "ebc1344cacf87d1b497c55cdbdda6fffed46755e16b861da3b09c59b14e8ad2c",
+      "theorems": [
+        "up_to_writing",
+        "missing_mark_blocks",
+        "step_length",
+        "reach_length",
+        "reach_eq_of_zero",
+        "length_unique",
+        "contain_of_reach",
+        "reach_append",
+        "up_to_writing_reach",
+        "later_only_when_inside",
+        "reach_antisymm",
+        "no_return",
+        "append_length_zero_left",
+        "suffix_antisymm",
+        "contain_marks",
+        "answers_obstructed_mask",
+        "step_two_kinds",
+        "permMarks_length",
+        "perm_g0",
+        "fewest_changes_add_term",
+        "destroyed_zero_on_result",
+        "split_mono_add_term"
+      ]
+    },
+    {
+      "bound_sha256": "81edb9e85636fb5b73960566fe7972d23a1b0e8416736aa04564f1976f9a6950",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/tests/h3_discharge_third.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:h3_discharge_third"
+    },
+    {
+      "content_sha256": "85ee03e9f4191cea52d780fbadfd2987598c19053612fa75eb9b0bf640431d3f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9305_third.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "H3-THIRD-CONTAINMENT-LENGTH",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9305",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9305"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_third."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9305::motivates_bridge::OWE-5002"
+  ],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On the third pin carrier, a later writing contains the earlier one, a reached writing has one length, and a nonempty extension does not return. A name swap preserves length. Adding one term raises the term-plus-assert count by 1 and does not lower the term count. Destroyed is 0 on that result. Task: compare the anchor with one added term. Comparison class: the record g0 and its one-term extension, plus one swap of names 0 and 1. Cost: the change in term-plus-assert count. Historical helper declarations are not restated one by one.",
+  "statement_sha256": "4f57b29d6bffb68159c1b0e514548521b28e1b857893f051b43a0aa27b5490e0",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "additive-writing-containment-and-unique-length",
+      "role": "primary",
+      "statement_sha256": "4f57b29d6bffb68159c1b0e514548521b28e1b857893f051b43a0aa27b5490e0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "additive-writing-containment-and-unique-length",
+      "role": "secondary",
+      "statement_sha256": "4f57b29d6bffb68159c1b0e514548521b28e1b857893f051b43a0aa27b5490e0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Adding prefix symbols preserves containment and raises length by the number of steps. A nonempty extension cannot return and a rename preserves length.",
+    "reviewed_statement_sha256": "4f57b29d6bffb68159c1b0e514548521b28e1b857893f051b43a0aa27b5490e0",
+    "slug": "additive-writing-containment-and-unique-length",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Containment, unique length, and no return"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12800::motivates_bridge::OWE-10800",
+  "edge_terms_docs": [],
+  "from_id": "DER-12800",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Fibre sizes are checked on the fixture and in Rust for n at most 5; the statement for every finite carrier stays owed.",
+  "note_sha256": "8506d993633a7e5cb54c9654449e38ef808ce66be95cfd8158efd32d488b357b",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-10800"
+}

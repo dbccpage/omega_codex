@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/FiniteFixturesC.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.FiniteFixturesC",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/FiniteFixturesC.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "5d4622ccc57dff7f3971f764560bbce01f29ff052b800d2a17902955731c6861",
+      "theorems": [
+        "SizeKeepingVerdicts"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9488e7d486ee0040cf9ef2792d931fd67ea6d2f387590dde8c7b339eca3fd008",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/SizeKeeping.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "INTAKE-RESULT-4537",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24537",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24537"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24537::extends_to::OWE-4537"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "[[3/5,-4/5],[4/5,3/5]] keeps size and maps e0 to (3/5,4/5); the shear [[1,1],[0,1]] does not keep size.",
+  "statement_sha256": "1be020c1e056ffead9ef6ed58503e4fb2eadb081cecaeb2ef050f2e9c067dcfd",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "rotation-versus-shear-size-preservation",
+      "role": "primary",
+      "statement_sha256": "1be020c1e056ffead9ef6ed58503e4fb2eadb081cecaeb2ef050f2e9c067dcfd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "rotation-versus-shear-size-preservation",
+      "role": "secondary",
+      "statement_sha256": "1be020c1e056ffead9ef6ed58503e4fb2eadb081cecaeb2ef050f2e9c067dcfd",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The specified rational rotation preserves size and the shear supplies a control that fails the same check.",
+    "reviewed_statement_sha256": "1be020c1e056ffead9ef6ed58503e4fb2eadb081cecaeb2ef050f2e9c067dcfd",
+    "slug": "rotation-versus-shear-size-preservation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "[[3/5,-4/5],[4/5,3/5]] keeps size and maps e0 to (3/5,4/5); the shear [[1,1],[0,1]] does not keep size."
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-13::extends_to::DER-214",
+  "edge_terms_docs": [],
+  "from_id": "DER-13",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "oq02_vortex_not_in_im_d0, a single triangle defect is not exact; here for every nonzero single edge and on the E1 triangle list. Cited, not imported.",
+  "note_sha256": "01c891523d553f61bbb83fb04731a61ae27752ddc9e19ed1495a9c6bfda07a1a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-214"
+}

@@ -1,0 +1,60 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "1075f465d704a209fbf04916feee6370bd4b65fa0b4ae0698a097bf59a83c6a6",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/Publication/AuthorReview20261023/N004/Lean4/Topology50.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4597",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4597",
+  "incoming_edge_ids": [
+    "EDGE::DER-24597::extends_to::OWE-4597",
+    "EDGE::DER-349::motivates_bridge::OWE-4597",
+    "EDGE::OWE-3000::supplies_terms::OWE-4597"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24597. Recovered claim (low value): Composition of continuous maps is continuous (Mathlib-standard, benchmark only) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/Publication/AuthorReview20261023/N004/Lean4/Topology50.lean (sha256 1075f465d704), thm_23_continuous_comp. A check exists (external_sources/proposal_fidelity_protocol_pfp/papers/publication/author_review_2026_10_23/004/lean4/Topology50.lean:thm_23_continuous_comp) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "8b0a7a10d0d791f0ea2f4153e55de58680fe88f377af1da52043dfafc17690e9",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "54",
+      "key": "topology",
+      "label": "General topology",
+      "review_slug": "continuous-map-composition-benchmark",
+      "role": "primary",
+      "statement_sha256": "8b0a7a10d0d791f0ea2f4153e55de58680fe88f377af1da52043dfafc17690e9",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "matching_source": "DER-24597",
+    "rationale": "Inherited subject classification from discharged source DER-24597.",
+    "reviewed_statement_sha256": "8b0a7a10d0d791f0ea2f4153e55de58680fe88f377af1da52043dfafc17690e9",
+    "slug": "continuous-map-composition-benchmark",
+    "status": "CURRENT",
+    "topic_review": "identical-claim-text"
+  },
+  "title": "Composition of continuous maps is continuous (Mathlib-standard, benchmark only)"
+}

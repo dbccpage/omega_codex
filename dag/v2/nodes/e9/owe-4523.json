@@ -1,0 +1,69 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "3c00a74f52e4e1b0964f2c89fac002c866614d80b6d64d43b58618a643f8b8df",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/LoopProducts.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4523",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4523",
+  "incoming_edge_ids": [
+    "EDGE::DER-206::motivates_bridge::OWE-4523",
+    "EDGE::DER-24523::extends_to::OWE-4523",
+    "EDGE::OWE-3000::supplies_terms::OWE-4523"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24523. Recovered claim (low value): Quarter turns R12 and R02 in SO(4) give a commutator R_a R_b R_a^T R_b^T different from the identity (open loop); the Gram form of the unit 4-simplex is positive. Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/LoopProducts.lean (sha256 3c00a74f52e4), pos_open_stays_open, pos_gram_positive. A check exists (level_engine/LoopProducts.lean:pos_open_stays_open) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "a1631ac3c049abb8586337ba9acb08b4ea6f94b1abd9c988e851f6063a5c011f",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "noncommuting-four-dimensional-rotations",
+      "role": "primary",
+      "statement_sha256": "a1631ac3c049abb8586337ba9acb08b4ea6f94b1abd9c988e851f6063a5c011f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "noncommuting-four-dimensional-rotations",
+      "role": "secondary",
+      "statement_sha256": "a1631ac3c049abb8586337ba9acb08b4ea6f94b1abd9c988e851f6063a5c011f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "matching_source": "DER-24523",
+    "rationale": "Inherited subject classification from discharged source DER-24523.",
+    "reviewed_statement_sha256": "a1631ac3c049abb8586337ba9acb08b4ea6f94b1abd9c988e851f6063a5c011f",
+    "slug": "noncommuting-four-dimensional-rotations",
+    "status": "CURRENT",
+    "topic_review": "identical-claim-text"
+  },
+  "title": "Quarter turns R12 and R02 in SO(4) give a commutator R_a R_b R_a^T R_b^T different from the identity (open …"
+}

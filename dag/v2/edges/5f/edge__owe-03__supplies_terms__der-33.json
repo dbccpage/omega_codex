@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-03::supplies_terms::DER-33",
+  "edge_terms_docs": [],
+  "from_id": "OWE-03",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Uses S5 additive cost target for eventCost occurrence pricing across replayed Item4 histories.",
+  "note_sha256": "f1ac859b5e1c13f8d1148c9d0db7e1b3aaa9823dff1641ee888b36b764864cf3",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S5_additive_cost_target"
+  ],
+  "to_id": "DER-33"
+}

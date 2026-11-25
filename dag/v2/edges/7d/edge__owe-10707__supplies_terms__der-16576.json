@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-10707::supplies_terms::DER-16576",
+  "edge_terms_docs": [],
+  "from_id": "OWE-10707",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Supplies ruler_presentation_terms for nonabelian S3 curvature shadow separation.",
+  "note_sha256": "0535d5cd94dc012b0aed155ba582acc5bc28d79940e10f25769a30d69d8ed7fc",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "ruler_presentation_terms"
+  ],
+  "to_id": "DER-16576"
+}

@@ -1,0 +1,84 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "adee39ba0ce0303ef192197627b7484db10330fc7a157e0e4bc193acfae2f4cd",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_finite_qm_core/phase_kernels/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "PHASE-KERNELS-DESTINATION-COEFFICIENT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-9503",
+  "incoming_edge_ids": [
+    "EDGE::DER-11506::motivates_bridge::OWE-9503",
+    "EDGE::DER-11512::extends_to::OWE-9503",
+    "EDGE::OWE-01::supplies_terms::OWE-9503"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-11512. OWED (milestone 5.4): for K(y, x) = z^(alpha(x)(x - y)^2) on Z/p with z of exact order p, show that the distinct rows pair to zero iff alpha is constant mod p and not divisible by p, at every odd prime. DER-11506 settles the row-indexed coefficient alpha(y) in Lean; the destination-indexed census gives p - 1 of p^p at p = 3, 5, 7 in Rust only (code/rust/src/checks/checks_g07/tests/test_site_cost.rs). The row pair is then a sum of z^(alpha(x)(y' - y)(2x - y - y')), not a single quadratic Gauss sum, so the route of DER-11506 does not apply directly.",
+  "statement_sha256": "04e5894db95f10bae519f8f6ccc8d74d5b1a3899668bcc8eefca1350fb8ac3e1",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "destination-indexed-prime-phase-kernel-coefficient-classification",
+      "role": "primary",
+      "statement_sha256": "04e5894db95f10bae519f8f6ccc8d74d5b1a3899668bcc8eefca1350fb8ac3e1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "43",
+      "key": "harmonic-analysis",
+      "label": "Abstract harmonic analysis",
+      "review_slug": "destination-indexed-prime-phase-kernel-coefficient-classification",
+      "role": "secondary",
+      "statement_sha256": "04e5894db95f10bae519f8f6ccc8d74d5b1a3899668bcc8eefca1350fb8ac3e1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "destination-indexed-prime-phase-kernel-coefficient-classification",
+      "role": "secondary",
+      "statement_sha256": "04e5894db95f10bae519f8f6ccc8d74d5b1a3899668bcc8eefca1350fb8ac3e1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-11512",
+      "edge_note_sha256": "80e2fa26d39ac91e44f808516041ce212c1e71706ddb216c506cab78a0657379",
+      "statement_sha256": "b3068478b4d89c414659816d07408c9805ab146a813c1d4c3b6639771524c59d"
+    },
+    "rationale": "The row-orthogonality condition forces every destination coefficient to the same nonzero residue, and that condition suffices.",
+    "reviewed_statement_sha256": "04e5894db95f10bae519f8f6ccc8d74d5b1a3899668bcc8eefca1350fb8ac3e1",
+    "slug": "destination-indexed-prime-phase-kernel-coefficient-classification",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A destination-indexed quadratic coefficient keeps mass only when it is constant, at every odd prime"
+}

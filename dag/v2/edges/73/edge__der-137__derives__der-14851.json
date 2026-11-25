@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-137::derives::DER-14851",
+  "edge_terms_docs": [],
+  "from_id": "DER-137",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports WitnessedDifference.TwoNessFloor for Reps, reps_iso, and HoldsTwo.",
+  "note_sha256": "4a683a313a326eb28f84f12227c72f0aca368054ccabf4e5d6ec13820c5c60a0",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14851"
+}

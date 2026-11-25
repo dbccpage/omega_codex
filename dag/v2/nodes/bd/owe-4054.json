@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "4631e01fcebbbe4dc0b2cddce59ff9915eaf674d9da851ff0ca2db9b8c8e9b26",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/observer_readout/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4054",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4054",
+  "incoming_edge_ids": [
+    "EDGE::DER-31772::extends_to::OWE-4054",
+    "EDGE::DER-366::motivates_bridge::OWE-4054",
+    "EDGE::OWE-3000::supplies_terms::OWE-4054"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-31772 (reversed_cost). Recovered claim (low value): Swapping action costs turns the M1 cost change 0->10 into 10->0: witnesses alone cannot distinguish the two price comparisons Read in dag/derivations/06_wdp/observer_readout/README.md (sha256 91d75b11cc9d), Manipulation and cost, Derived. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "c27493f20429137d6ee3ac3d189b9bec07d368b3c25c7762e965281508d905c8",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "reversed-price-comparison-with-the-same-witnesses",
+      "role": "primary",
+      "statement_sha256": "c27493f20429137d6ee3ac3d189b9bec07d368b3c25c7762e965281508d905c8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "reversed-price-comparison-with-the-same-witnesses",
+      "role": "secondary",
+      "statement_sha256": "c27493f20429137d6ee3ac3d189b9bec07d368b3c25c7762e965281508d905c8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Changing the two assigned costs reverses the numerical comparison in the stated fixture.",
+    "reviewed_statement_sha256": "c27493f20429137d6ee3ac3d189b9bec07d368b3c25c7762e965281508d905c8",
+    "slug": "reversed-price-comparison-with-the-same-witnesses",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Swapping action costs turns the M1 cost change 0->10 into 10->0: witnesses alone cannot distinguish the …"
+}

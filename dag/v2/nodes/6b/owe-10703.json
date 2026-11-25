@@ -1,0 +1,80 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "516668047c634b815a131f7d8a98b6ad69a64bc1c8380be0da499d04c2de8f62",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/gravity/der_12702_six_j_fixtures.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ae05e8f75429666549f15bc73c2cf915d433e2abc64d6106779560fa80db2a77",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/gravity/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "SU2-RACAH-TERMS",
+  "defines_terms": [
+    "su2_racah_terms"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-10703",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::OWE-10703"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-10703::supplies_terms::DER-12702"
+  ],
+  "research_map_refs": [
+    "N28",
+    "N30"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "OWED: DER-12702 computes 6j symbols by the Racah formula, which it supplies. Owed: derive the 6j symbols as recoupling coefficients of three ladder representations on a declared finite carrier (from the ladder of OWE-10702), and check the Biedenharn-Elliott identity exactly; then, separately, the relation of 6j symbols to the Regge action of a tetrahedron (Ponzano-Regge), which needs a real host and stays with OWE-10701 and IMG-08.",
+  "statement_sha256": "c28df72314a17c6955867117360e3a8e88b670643336fa2ef5ca5bab7ce395b1",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "racah-recoupling-coefficients",
+      "role": "primary",
+      "statement_sha256": "c28df72314a17c6955867117360e3a8e88b670643336fa2ef5ca5bab7ce395b1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "racah-recoupling-coefficients",
+      "role": "secondary",
+      "statement_sha256": "c28df72314a17c6955867117360e3a8e88b670643336fa2ef5ca5bab7ce395b1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "6287ac05-d956-4c3c-9882-8ea7a798f964",
+      "key": "general-relativity",
+      "label": "General relativity",
+      "review_slug": "racah-recoupling-coefficients",
+      "role": "secondary",
+      "statement_sha256": "c28df72314a17c6955867117360e3a8e88b670643336fa2ef5ca5bab7ce395b1",
+      "system": "PhySH"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The source supplies the Racah formula. The finite recoupling identity and the geometric tetrahedron interpretation require separate terms.",
+    "reviewed_statement_sha256": "c28df72314a17c6955867117360e3a8e88b670643336fa2ef5ca5bab7ce395b1",
+    "slug": "racah-recoupling-coefficients",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Racah formula for 6j symbols: supplied, not derived from recoupling"
+}

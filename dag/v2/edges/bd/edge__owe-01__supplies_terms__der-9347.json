@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-9347",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Node DER-9347 requires the constructive host admitted by OWE-01.",
+  "note_sha256": "e65f2ed26a87f9e8cc1a1e8ea86fb90fa5393f947f3ba9d6ff41b7caa7aba2b8",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-9347"
+}

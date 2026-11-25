@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::OWE-61::motivates_bridge::OWE-3518",
+  "edge_terms_docs": [],
+  "from_id": "OWE-61",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Recovered claim that belongs next to OWE-61.",
+  "note_sha256": "cf70da8df614ea871fff6bd1684661b4ff017efda3e865955b9283f33cf82cf4",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-3518"
+}

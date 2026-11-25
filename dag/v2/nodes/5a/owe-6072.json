@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6072",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6072",
+  "incoming_edge_ids": [
+    "EDGE::DER-114::motivates_bridge::OWE-6072",
+    "EDGE::DER-36072::extends_to::OWE-6072",
+    "EDGE::OWE-3000::supplies_terms::OWE-6072"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-36072. Recovered claim (low value): Triangle claims (1,1,1), weights (1,2,3): weighted minimum is 3, attained at f=(0,-2,-1) with r=(3,0,0); replacing claims by (-2,1,1) gives zero but changes the problem. Legacy source: papers/pfp/publication/author_review_2026_10_23/005/paper.md:Sec 2; 005/code/tests/test_offline_worksheet.py:test_lower_bound_is_attained_and_replacement_is_consistent. Listed in the legacy claim map legacy_2026-11-10/PFP-23.map.json as PFP-23/worked-triangle-weighted; main carries only a special case or weaker form (DER-114). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "273964dc357a91d1f96c6b9d3bb4a9262ae3c5ee03f40c054c84becf3f1219be",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "weighted-triangle-fit-minimum-with-observed-reports-fixed",
+      "role": "primary",
+      "statement_sha256": "273964dc357a91d1f96c6b9d3bb4a9262ae3c5ee03f40c054c84becf3f1219be",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "weighted-triangle-fit-minimum-with-observed-reports-fixed",
+      "role": "secondary",
+      "statement_sha256": "273964dc357a91d1f96c6b9d3bb4a9262ae3c5ee03f40c054c84becf3f1219be",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-36072",
+      "edge_note_sha256": "93db30ed62e4f107931279e1ae76fd2acbc869b1d4a950b2fc9cd796ab889bfe",
+      "statement_sha256": "11894e3ae5e6e78be26bb7f63c92e949ccba2ff0830a7987e9aef5795db9e328"
+    },
+    "rationale": "The specified triangle reports and weights give minimum cost three, attained by the displayed potential. The same potential fits the altered reports at zero cost.",
+    "reviewed_statement_sha256": "273964dc357a91d1f96c6b9d3bb4a9262ae3c5ee03f40c054c84becf3f1219be",
+    "slug": "weighted-triangle-fit-minimum-with-observed-reports-fixed",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Triangle claims (1,1,1), weights (1,2,3): weighted minimum is 3, attained at f=(0,-2,-1) with r=(3,0,0); …"
+}

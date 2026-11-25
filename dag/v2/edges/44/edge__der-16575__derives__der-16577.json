@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16575::derives::DER-16577",
+  "edge_terms_docs": [],
+  "from_id": "DER-16575",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Uses ChalmersCoreBridge Prop. 2 dark-copy and encounter closure terms.",
+  "note_sha256": "2ef118f5cb7a0acccc63de266cf8bbeb89183dfc54cd7d760e14272101cb302a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-16577"
+}

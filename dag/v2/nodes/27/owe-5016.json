@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "eb4246f8693b9b4aa2a8559431e6641137437b4284dc3bde7a0cd41b988fa6ca",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "01b4578a8d17029fc68032d17d122e6041d852172a3d614d1c1991d81ccd8e84",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "H3-NINETEENTH-OPEN-REMAINDER",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-5016",
+  "incoming_edge_ids": [
+    "EDGE::DER-9301::motivates_bridge::OWE-5016",
+    "EDGE::DER-9320::extends_to::OWE-5016",
+    "EDGE::DER-9333::motivates_bridge::OWE-5016",
+    "EDGE::DER-9347::motivates_bridge::OWE-5016",
+    "EDGE::OWE-01::supplies_terms::OWE-5016"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-9320. Historical helper declarations of the nineteenth seed are not restated one by one. The blocking sentences are on DER-9320. This node adds no further blocking claim.",
+  "statement_sha256": "ff20e33cbb3fd7d7bcc28bb58442ec0af377fdff340c6ab73ad0c6a3a5c0794d",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "nineteenth-seed-helper-coverage-record",
+      "role": "primary",
+      "statement_sha256": "ff20e33cbb3fd7d7bcc28bb58442ec0af377fdff340c6ab73ad0c6a3a5c0794d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "nineteenth-seed-helper-coverage-record",
+      "role": "secondary",
+      "statement_sha256": "ff20e33cbb3fd7d7bcc28bb58442ec0af377fdff340c6ab73ad0c6a3a5c0794d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The discharged registration points to the selected one-assertion rewrite and its recorded census bounds.",
+    "reviewed_statement_sha256": "ff20e33cbb3fd7d7bcc28bb58442ec0af377fdff340c6ab73ad0c6a3a5c0794d",
+    "slug": "nineteenth-seed-helper-coverage-record",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Unrestated helpers of the nineteenth seed"
+}

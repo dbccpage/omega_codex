@@ -1,0 +1,49 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6bbb327fca80512a0b563cbef700cba1b2c87d1261618d53c523898a47a45264",
+      "kind": "local_disk",
+      "path": "atlas/archive/070_pea/090_representation_abundance_is_not_physical_authority/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "catalogue-record",
+  "code": "LGGR-PAPER-003",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8122",
+  "incoming_edge_ids": [
+    "EDGE::DER-16001::extends_to::OWE-8122",
+    "EDGE::OWE-01::supplies_terms::OWE-8122"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-P003"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Preserved byte-locked archive package for Paper 003 (090_representation_abundance_is_not_physical_authority), containing 46 files and 20 source claims retained as unverified historical source records.",
+  "statement_sha256": "ed3494709af19c41ffaa1f5070bac8b757e71ffcf539a2ff2195fac1705bdff9",
+  "status_detail": "ARCHIVED_UNREPLAYED_PAPER",
+  "subjects": [],
+  "taxonomy_review": {
+    "rationale": "The node registers a byte-preserved paper package containing historical source claims. The subjects of particular claims belong to their own records.",
+    "reviewed_statement_sha256": "ed3494709af19c41ffaa1f5070bac8b757e71ffcf539a2ff2195fac1705bdff9",
+    "slug": "representation-abundance-is-not-physical-authority",
+    "status": "CURRENT",
+    "topic_review": "reviewed-catalogue-record"
+  },
+  "title": "Archived Paper Package 003: 090_representation_abundance_is_not_physical_authority"
+}

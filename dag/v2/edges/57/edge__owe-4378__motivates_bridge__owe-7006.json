@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::OWE-4378::motivates_bridge::OWE-7006",
+  "edge_terms_docs": [],
+  "from_id": "OWE-4378",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "OWE-4378 records the source Lean theorem bcnf_implies_3nf that this contract cites.",
+  "note_sha256": "fdb66e5d5c1a7f4bb93a5694adebb9234ba421022607b94837350c0fe5c95f67",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-7006"
+}

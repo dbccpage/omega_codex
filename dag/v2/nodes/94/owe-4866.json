@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "5d38a734a1c0e373a357dbf4d58969ea8d5df5ac7a4c2c13b2711859a1a6919e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4866",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4866",
+  "incoming_edge_ids": [
+    "EDGE::OWE-07::motivates_bridge::OWE-4866",
+    "EDGE::OWE-3000::supplies_terms::OWE-4866"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): 19L57G1 legacy result not carried: twin tariff sums: twinCount = 2^(n-1); cumulative sums 2^N-1 and (N-1)2^N+1. Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "da9ea3de66d7fe2e40bc213bfcee4f81593342d446338ba6ad6b5a68515c1519",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "binary-twin-counts-and-weighted-tariff-partial-sums",
+      "role": "primary",
+      "statement_sha256": "da9ea3de66d7fe2e40bc213bfcee4f81593342d446338ba6ad6b5a68515c1519",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "binary-twin-counts-and-weighted-tariff-partial-sums",
+      "role": "secondary",
+      "statement_sha256": "da9ea3de66d7fe2e40bc213bfcee4f81593342d446338ba6ad6b5a68515c1519",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two closed forms count positive-depth twins under unit and depth-weighted tariffs.",
+    "reviewed_statement_sha256": "da9ea3de66d7fe2e40bc213bfcee4f81593342d446338ba6ad6b5a68515c1519",
+    "slug": "binary-twin-counts-and-weighted-tariff-partial-sums",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "19L57G1 legacy result not carried: twin tariff sums: twinCount = 2^(n-1); cumulative sums 2^N-1 and …"
+}

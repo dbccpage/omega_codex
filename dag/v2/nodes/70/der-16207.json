@@ -1,0 +1,107 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/BoxSubdivision.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.BoxSubdivision",
+      "receipt_path": "dag/derivations/08_spine/obligation_derivations/evidence/BoxSubdivision.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "10cc06fa8a0d0c7cdd4e9bc2a4c06e2bfba07bb254ff6ff1572218e3751d5df5",
+      "theorems": [
+        "locate_child",
+        "child_locate",
+        "volume_conservation"
+      ]
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "content_sha256": "075360276979622030d12645d1f4669c9a3bd1db140f7ef36ea0b322636adc00",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/box_subdivision.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "a4e543ed8a93a4dfd59d6274dca1d5866824462349ca38f27989cca239844fb1",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/geometry.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c67c44c928be0849d5bc4bbebd55055b41e49bc212e753b689d4989272eba7a9",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_16207_box_subdivision.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "712d1e4c788dbb7cece9dcd8e101678712a426dc527b8a31a14a2c6a51b1895b",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/atlas_summaries/der_16207_box_subdivision.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "BOXSUBDIVISION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16207",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16207"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16207::derives::DER-16578",
+    "EDGE::DER-16207::extends_to::OWE-10706"
+  ],
+  "research_map_refs": [
+    "N28",
+    "N30"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Each level-(n+1) cell has a unique parent and octant, and the summed geometric volume of the eight children equals the parent volume. The Rust census checks every parent cell at levels 0 through 3 and every octant (4680 pairs) and every cell at levels 1 through 4 (4680 cells): each pair satisfies locate(child(parent, octant)) = (parent, octant) and each cell equals child(locate(cell)), and for exponents 0 through 12 it checks 8 * 8^n = 8^(n+1); that census does not claim every level.",
+  "statement_sha256": "25233ec0462f2140e0540ede6efce81890fbe63e5800023a1ce90139f24321dd",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "52",
+      "key": "combinatorial-geometry",
+      "label": "Convex and discrete geometry",
+      "review_slug": "dyadic-box-parent-octant-bijection-and-volume-conservation",
+      "role": "primary",
+      "statement_sha256": "25233ec0462f2140e0540ede6efce81890fbe63e5800023a1ce90139f24321dd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "dyadic-box-parent-octant-bijection-and-volume-conservation",
+      "role": "secondary",
+      "statement_sha256": "25233ec0462f2140e0540ede6efce81890fbe63e5800023a1ce90139f24321dd",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Each refined cell has its unique parent and octant. Child volumes sum to the parent value under the finite dyadic subdivision.",
+    "reviewed_statement_sha256": "25233ec0462f2140e0540ede6efce81890fbe63e5800023a1ce90139f24321dd",
+    "slug": "dyadic-box-parent-octant-bijection-and-volume-conservation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Dyadic refinement of a finite three-dimensional box"
+}

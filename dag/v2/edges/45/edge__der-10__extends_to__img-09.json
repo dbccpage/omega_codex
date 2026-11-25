@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-10::extends_to::IMG-09",
+  "edge_terms_docs": [],
+  "from_id": "DER-10",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "16/1024 memory retention laws and merger erasure extend to constructor theory and Landauer cost.",
+  "note_sha256": "511400480b09af1c4d70078b394547f2804c6eac5ce686e16712453df57efced",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-09"
+}

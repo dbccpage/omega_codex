@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-805::extends_to::DER-14100",
+  "edge_terms_docs": [],
+  "from_id": "DER-805",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Extends tightness recovery from Prop apartness to Type-witnessed W0Prop and W0Type bills.",
+  "note_sha256": "cd82df1df86e6c003a96caa5bf1ef4c563d53a57d55392ec7a963bd7f1709312",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14100"
+}

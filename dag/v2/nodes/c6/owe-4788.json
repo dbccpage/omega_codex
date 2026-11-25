@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "0f7f4b4f866bfc70c2cc00866ce020fda63ffc0e6a849e9a3321320b923d893c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_01_anom_tests_a.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4788",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4788",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4788"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4788::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Classical storage bound 3/4 attained Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_01_anom_tests_a.md (sha256 0f7f4b4f866b), storage row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "027157cfff6a46a9e8a6be70d0ef3507c43d402946b58623c8c46279d14d83d0",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81P47",
+      "key": "quantum-channels",
+      "label": "Quantum channels, fidelity",
+      "review_slug": "four-state-classical-storage-attainment",
+      "role": "primary",
+      "statement_sha256": "027157cfff6a46a9e8a6be70d0ef3507c43d402946b58623c8c46279d14d83d0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "four-state-classical-storage-attainment",
+      "role": "secondary",
+      "statement_sha256": "027157cfff6a46a9e8a6be70d0ef3507c43d402946b58623c8c46279d14d83d0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "four-state-classical-storage-attainment",
+      "role": "secondary",
+      "statement_sha256": "027157cfff6a46a9e8a6be70d0ef3507c43d402946b58623c8c46279d14d83d0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The four X and Z eigenstates specify the average-survival score for measure-and-prepare storage. The cited cases attain three quarters and the upper bound relies on the separate certificate logic.",
+    "reviewed_statement_sha256": "027157cfff6a46a9e8a6be70d0ef3507c43d402946b58623c8c46279d14d83d0",
+    "slug": "four-state-classical-storage-attainment",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Classical storage bound 3/4 attained"
+}

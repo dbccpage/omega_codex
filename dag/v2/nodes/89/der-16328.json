@@ -1,0 +1,82 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "8667f484857e4394a5e1bceff2afc9bb9cb3adaf8f253a00d7e0935c8fc0767c",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/tests/test_ready_intake_receipts.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_ready_intake_receipts"
+    },
+    {
+      "content_sha256": "88f052be9e540b5369a20ebc06b2e5d3200ca22fb77e265e1b2f988e3fbc0727",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_50/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "69eac2ae316cc6aefb8bef5707450c7a67804f2b4cdd8a7828224ae673c703f3",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9369449e15db27a3691e939214b1ac81bdd456bebbae416c8a74de83f937c1d3",
+      "kind": "local_disk",
+      "path": "atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/operator_incidence_verification.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "READY-INTAKE-3042",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16328",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16328"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16328::extends_to::OWE-3042"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The original Lean host records the following theorem. In the all-degree parity DGA an odd connection a has DₐFₐ=0 (Bianchi). The Rust check binds the declaration and its recorded dependencies to the archived source and successful elaboration.",
+  "statement_sha256": "4c45601a8b16b3b06327b43a2db6b8b3ea34366196048bfb6b747ab67fced216",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "parity-dga-bianchi-identity",
+      "role": "primary",
+      "statement_sha256": "4c45601a8b16b3b06327b43a2db6b8b3ea34366196048bfb6b747ab67fced216",
+      "system": "MSC2020"
+    },
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "parity-dga-bianchi-identity",
+      "role": "secondary",
+      "statement_sha256": "4c45601a8b16b3b06327b43a2db6b8b3ea34366196048bfb6b747ab67fced216",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The original parity-graded algebra proof applies the covariant differential to the curvature of an odd connection and obtains zero.",
+    "reviewed_statement_sha256": "4c45601a8b16b3b06327b43a2db6b8b3ea34366196048bfb6b747ab67fced216",
+    "slug": "parity-dga-bianchi-identity",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Recorded Lean proof for OWE-3042 on its declared host"
+}

@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "d5db5dfdb6b00a2279ab97d03e67a9bdf9e16dd4a476edbc05b202148513ce62",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-10/ledgers/PFP_LEDGER.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4229",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4229",
+  "incoming_edge_ids": [
+    "EDGE::DER-114::motivates_bridge::OWE-4229",
+    "EDGE::DER-31730::extends_to::OWE-4229",
+    "EDGE::OWE-3000::supplies_terms::OWE-4229"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-31730 (alternation_changes_value). Recovered claim (low value): Quantifier-order countermodel Read in dag/derivations/integration/legacy_2026-11-10/ledgers/PFP_LEDGER.md (sha256 9ec900b4a7ec), REFERENCE. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "c89ee2f90fe9ab434de9fd035752da867b2af903598d7f3d9a296ffe782682ee",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "five-move-alternation-and-premature-existential-choice-countermodel",
+      "role": "primary",
+      "statement_sha256": "c89ee2f90fe9ab434de9fd035752da867b2af903598d7f3d9a296ffe782682ee",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03F",
+      "key": "proof-theory",
+      "label": "Proof theory and constructive mathematics",
+      "review_slug": "five-move-alternation-and-premature-existential-choice-countermodel",
+      "role": "secondary",
+      "statement_sha256": "c89ee2f90fe9ab434de9fd035752da867b2af903598d7f3d9a296ffe782682ee",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "DER-31730 gives a winning response for the alternating moves and refutes the reordered game in which the third move must precede the second.",
+    "reviewed_statement_sha256": "c89ee2f90fe9ab434de9fd035752da867b2af903598d7f3d9a296ffe782682ee",
+    "slug": "five-move-alternation-and-premature-existential-choice-countermodel",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Quantifier-order countermodel"
+}

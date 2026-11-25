@@ -1,0 +1,82 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/ExactMeasurementTables.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.ExactMeasurementTables",
+      "receipt_path": "dag/derivations/integration/next_50_easy/evidence/source_layout/ExactMeasurementTables.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "6d3d8d0e798d2a73d0dfdef404fd2efc692f336ebf123ddf44fdb5e6d5687028",
+      "theorems": [
+        "class_operations_pos_natural",
+        "class_operations_near_natural_natural",
+        "class_operations_pos_test_cocycles",
+        "class_operations_pos_class_kept"
+      ]
+    },
+    {
+      "content_sha256": "fa3683a9ab2dc09108495c27b95c2676787e9beabdac596f6f4b0ab95d3f7dd0",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_50_easy/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "QUEUE-PROOF-3373",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16456",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16456"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16456::extends_to::OWE-3373",
+    "EDGE::DER-16456::extends_to::OWE-3374",
+    "EDGE::DER-16456::motivates_bridge::DER-33669"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The finite cup-square calculation respects the six-vertex fold on the listed tests. Its constant-term modification fails the naturality test. On the supplied triangulation of the real projective plane, the listed cohomologous test cocycles give cohomologous cup squares.",
+  "statement_sha256": "0ca809b9be7aee7ae81292f289554556e5c9081b0b06d994fbf55d6ce37516e8",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "finite-cup-square-fold-naturality",
+      "role": "primary",
+      "statement_sha256": "0ca809b9be7aee7ae81292f289554556e5c9081b0b06d994fbf55d6ce37516e8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "finite-cup-square-fold-naturality",
+      "role": "secondary",
+      "statement_sha256": "0ca809b9be7aee7ae81292f289554556e5c9081b0b06d994fbf55d6ce37516e8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The stated projective-plane tests check fold naturality and distinguish the constant-term modification.",
+    "reviewed_statement_sha256": "0ca809b9be7aee7ae81292f289554556e5c9081b0b06d994fbf55d6ce37516e8",
+    "slug": "finite-cup-square-fold-naturality",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Cup-square class preservation and fold naturality on the projective-plane test"
+}

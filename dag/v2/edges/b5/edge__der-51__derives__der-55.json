@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-51::derives::DER-55",
+  "edge_terms_docs": [],
+  "from_id": "DER-51",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Degree-1 L1-Linfinity duality generalizes to degree-2 hollow-tetrahedron Bianchi charge L1 duality.",
+  "note_sha256": "fe5307dc4700b39775b1c6ee4ceb8f1155e61f3bc7eacdf3dfd698ecb71c8f1e",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-55"
+}

@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/SetoidTransfers.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.SetoidTransfers",
+      "receipt_path": "dag/derivations/integration/parallel_50_after_3391/SetoidTransfers.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f6fb9e739b80f016fc9b27522834c32ac396b3d01458623906d2645f82a3684c",
+      "theorems": [
+        "deltaCongruentMod_of_setoid_imp"
+      ]
+    },
+    {
+      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "QUEUE-PROOF-3451",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16503",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16503"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16503::extends_to::OWE-3451"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "If every S-related output pair is T-related, delta congruence modulo S implies delta congruence modulo T.",
+  "statement_sha256": "c5bea66e846f9c7910598b56dab9d0b9d3cc3d3712211f4e32736b930e572aae",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "delta-congruence-under-coarsening-the-output-setoid",
+      "role": "primary",
+      "statement_sha256": "c5bea66e846f9c7910598b56dab9d0b9d3cc3d3712211f4e32736b930e572aae",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "delta-congruence-under-coarsening-the-output-setoid",
+      "role": "secondary",
+      "statement_sha256": "c5bea66e846f9c7910598b56dab9d0b9d3cc3d3712211f4e32736b930e572aae",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "An implication of output relations transfers input-fibre congruence to the coarser relation.",
+    "reviewed_statement_sha256": "c5bea66e846f9c7910598b56dab9d0b9d3cc3d3712211f4e32736b930e572aae",
+    "slug": "delta-congruence-under-coarsening-the-output-setoid",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Delta congruence transfers to a coarser output setoid"
+}

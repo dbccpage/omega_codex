@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-331::derives::DER-333",
+  "edge_terms_docs": [],
+  "from_id": "DER-331",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports PointingFloor and uses qRel, endS, endT, glue, quiver_token, quiver_irrefl_iff and own_ends_noloop: support, re-housing and the one-occurrence object are stated for the quiver relation and the unglued-ends representation defined there",
+  "note_sha256": "7dae895c518fe26629cf2af62797c4dd0ff205cbe845049d8e797cb3c0610418",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-333"
+}

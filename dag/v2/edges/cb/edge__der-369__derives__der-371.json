@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-369::derives::DER-371",
+  "edge_terms_docs": [],
+  "from_id": "DER-369",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Reuse the completed recheck verdict precedence.",
+  "note_sha256": "61e17302ebd3aee99e82f70f9fd12236a66c283bae81570e3a170bafaec29121",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-371"
+}

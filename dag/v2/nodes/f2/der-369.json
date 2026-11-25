@@ -1,0 +1,108 @@
+{
+  "artifacts": [
+    {
+      "file": "lean4/WitnessedDifference/WolandSuccessorRecheck.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.WolandSuccessorRecheck",
+      "receipt_path": "dag/derivations/06_wdp/woland_successor_recheck/evidence/lean_receipts/woland_successor_recheck_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "65f46fded45c32ed611a4f89816346d88632979b92240d7c7bcc81294ccc3397",
+      "theorems": [
+        "original_exit_irrelevant",
+        "prior_recheck_stays_open",
+        "blocked_successor_stays_open",
+        "binding_mismatch_precedes_manifest",
+        "changed_manifest_precedes_exit",
+        "current_final_exit_decides"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "008069b317a6162420d26eeb8284a3136a90dc269096b018a812ba638701bf00",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/tests/test_woland_successor_recheck.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_woland_successor_recheck"
+    },
+    {
+      "content_sha256": "02f5c6d976ac47615279835fabdf6c1ff1847dae30ee0cbd360ec72a3ac9251d",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/woland_successor_recheck/evidence/rust_verification.json",
+      "role": "rust_verification_receipt"
+    },
+    {
+      "content_sha256": "c27b02f1ee63c27f558cb9b8d188d716d99b29d34081024f1bfd28793c18067f",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/woland_successor_recheck/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "02f5c6d976ac47615279835fabdf6c1ff1847dae30ee0cbd360ec72a3ac9251d",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/woland_successor_recheck/evidence/rust_verification.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "WOLAND-SUCCESSOR-RECHECK",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-369",
+  "incoming_edge_ids": [
+    "EDGE::DER-368::derives::DER-369",
+    "EDGE::OWE-01::supplies_terms::DER-369"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-369::derives::DER-370",
+    "EDGE::DER-369::derives::DER-371"
+  ],
+  "research_map_refs": [
+    "N14"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Fix an admitted, current Woland acceptance successor and an original replayed recheck. Before the successor has a replayed recheck, the verdict stays OPEN_RESIDUAL with CURRENT_ACCEPTANCE_UNCHECKED. The latest successor recheck controls the verdict regardless of the original exit: blocked gives LAST_RECHECK_BLOCKED, a binding mismatch gives CHECK_BINDING_MISMATCH, and a differing final manifest gives CHECK_NOT_ON_FINAL_CANDIDATE. A completed, correctly bound successor recheck on the final manifest gives CHECK_PASSED at exit zero and CHECK_FAILED otherwise. Six Lean theorems have no axiom dependencies. Seven Rust tests cover both original exits in each case.",
+  "statement_sha256": "fb32af82b78cdc084c3bea854ef301b0c910aa190893958fab13ba7d3b79f914",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "acceptance-successor-awaits-and-uses-its-own-recheck",
+      "role": "primary",
+      "statement_sha256": "fb32af82b78cdc084c3bea854ef301b0c910aa190893958fab13ba7d3b79f914",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "acceptance-successor-awaits-and-uses-its-own-recheck",
+      "role": "secondary",
+      "statement_sha256": "fb32af82b78cdc084c3bea854ef301b0c910aa190893958fab13ba7d3b79f914",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The successor stays open until its replayed recheck. The current selected successor evidence determines block, binding, candidate and exit outcomes.",
+    "reviewed_statement_sha256": "fb32af82b78cdc084c3bea854ef301b0c910aa190893958fab13ba7d3b79f914",
+    "slug": "acceptance-successor-awaits-and-uses-its-own-recheck",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Woland successor recheck verdict"
+}

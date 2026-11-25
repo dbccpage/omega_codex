@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-10055::motivates_bridge::OWE-7608",
+  "edge_terms_docs": [],
+  "from_id": "DER-10055",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The IR wiring port replays the guard pass authorization cases against pinned Python outputs; this does not discharge the obligation.",
+  "note_sha256": "3fefd676dfc236df13bab7ac26b510bc98ad1ab99a939121034c3ac5ddf3c972",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-7608"
+}

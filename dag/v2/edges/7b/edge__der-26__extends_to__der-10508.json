@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-26::extends_to::DER-10508",
+  "edge_terms_docs": [],
+  "from_id": "DER-26",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Extends the pigeonhole bound at DER-26 to a 17-step pair orbit on four states.",
+  "note_sha256": "9ffc8b0f3aa6ba89bc51eb66903b07c200c921166a8f249474f80fd66dc7ae6b",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10508"
+}

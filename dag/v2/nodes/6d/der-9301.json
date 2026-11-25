@@ -1,0 +1,144 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/H3SeedFourteenFifteenNineteen.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.H3SeedFourteenFifteenNineteen",
+      "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_seed_fourteen_fifteen_nineteen.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "25ca2e9e4b9ee5f133469fc829f21a59eedb7e70312a1a005de02f8ffd674252",
+      "theorems": [
+        "leftover_split",
+        "leftover_not_assertion",
+        "leftover_not_answer",
+        "r_leftover_is_s",
+        "leftover_remove_ne_nothing",
+        "clearing_not_a_kind",
+        "rel_two",
+        "leftover_identify_merge",
+        "reachNothing",
+        "reachLoop",
+        "reachPair",
+        "reachTwo",
+        "reachMerge",
+        "three_one_term_results",
+        "atoms_need_two",
+        "pair_tag_lower",
+        "pair_tag_minimum",
+        "tagged_cost_fails14",
+        "admission_split",
+        "admission_not_assertion",
+        "reaching_does_not_admit",
+        "reaching_ne_admitted",
+        "admission_names_no_relation",
+        "step_reaches_not_or_record",
+        "every_reached_can_be_admitted",
+        "admOneNot",
+        "admOneYes",
+        "one_not_lower",
+        "admitted_tag_lower",
+        "two_one_term_results",
+        "admitted_tag_minimum",
+        "tagged_cost_fails15",
+        "performPartial_terms",
+        "subTerm_left",
+        "subTerm_right",
+        "cooccur_is_loop",
+        "side_partial_eq",
+        "side_partial_legal",
+        "side_not_identify",
+        "identify_smaller",
+        "length_insert_ge",
+        "PStep.card_ge",
+        "PReach.card_ge",
+        "givenA_card",
+        "oneTerm_card",
+        "oneTerm_unreachable",
+        "global_identification_not_recovered",
+        "addTerm_preserves_legal",
+        "no_last_result",
+        "maxTerm_mem_le",
+        "fresh_not_mem",
+        "length_insert_new",
+        "card_can_rise",
+        "four_does_not_return",
+        "reachable_inside_three"
+      ]
+    },
+    {
+      "bound_sha256": "ceab3fabdde911a4f9b522ef32c49dbf5901b6610fe8e4ba6b8c672698abdb64",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/tests/h3_seed_fourteen_fifteen_nineteen.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:h3_seed_fourteen_fifteen_nineteen"
+    },
+    {
+      "content_sha256": "f1fe718ee00036b44ffcf05180f54a23edd470e94aa337d9ca2d6faba7c8c2c6",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9301_fourteen_family.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "H3-FOURTEEN-FIFTEEN-NINETEEN-FINITE-MINIMA",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9301",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9301"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "rust_correspondence": "Runs the shipped fourteenth, fifteenth, and nineteenth census at a bounded term and round count."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9301::motivates_bridge::OWE-5013",
+    "EDGE::DER-9301::motivates_bridge::OWE-5014",
+    "EDGE::DER-9301::motivates_bridge::OWE-5016"
+  ],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On the fourteenth, fifteenth, and nineteenth pin carriers, a tagged removal reaches a one-term leftover in three changes at size 1, an admitted tag reaches its one-term result in two acts, and the one-term state is unreachable from the given start. Source paths are the fourteenth, fifteenth, and nineteenth files at H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. The two-relation census, Rename, and a closed form for the bounded walks stay on OWE-5013, OWE-5014, and OWE-5016.",
+  "statement_sha256": "eb2f8c86e2f39921955b4ad45725d2b9aea170bc4c92bd2901f5b986c9a8b3f5",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "tagged-leftover-record-and-partial-rewrite-reach-controls",
+      "role": "primary",
+      "statement_sha256": "eb2f8c86e2f39921955b4ad45725d2b9aea170bc4c92bd2901f5b986c9a8b3f5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "tagged-leftover-record-and-partial-rewrite-reach-controls",
+      "role": "secondary",
+      "statement_sha256": "eb2f8c86e2f39921955b4ad45725d2b9aea170bc4c92bd2901f5b986c9a8b3f5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The three native statements give a three-change leftover minimum, a two-act recorded minimum and the nondecreasing term-count obstruction.",
+    "reviewed_statement_sha256": "eb2f8c86e2f39921955b4ad45725d2b9aea170bc4c92bd2901f5b986c9a8b3f5",
+    "slug": "tagged-leftover-record-and-partial-rewrite-reach-controls",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Finite minima on the fourteenth, fifteenth, and nineteenth carriers"
+}

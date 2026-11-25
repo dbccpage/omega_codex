@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9106::derives::DER-9115",
+  "edge_terms_docs": [],
+  "from_id": "DER-9106",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Exact local-pass correspondence and preserved E2 occurrence comparison table.",
+  "note_sha256": "74bc0be290d4c3558f00fa0783279534f61c25fa62180723d5f3c1bae82af184",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9115"
+}

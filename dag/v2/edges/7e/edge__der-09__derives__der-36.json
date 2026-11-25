@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-09::derives::DER-36",
+  "edge_terms_docs": [],
+  "from_id": "DER-09",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Packet retention semantics generalize to arbitrary report comparison relations and raw_readout_descends_iff.",
+  "note_sha256": "45e59be07cb7bc1205ebec49d1a4a0099e59d88408b42fd4ac4839ae80f0b129",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-36"
+}

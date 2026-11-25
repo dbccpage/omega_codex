@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/HigherCategories.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.HigherCategories",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/HigherCategories.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "03610f95c1947683ec574897c8e5acf845cbbe17a72f85a3a1d2564c1ebe58f1",
+      "theorems": [
+        "quantumTrace_id_eq_quantumDim"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5b4d07db8910d6c5e0593c847445976ab8daf3ff4d9edaf753de917d5bc8fbe4",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/Ribbon.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "definition",
+  "code": "INTAKE-RESULT-4507",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24507",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24507"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24507::extends_to::OWE-4507"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Quantum trace of identity is quantum dimension, by rfl (quantumTrace_id_eq_quantumDim).",
+  "statement_sha256": "6443636e1466e3d32c1800cc1083e2afaf4d2175aef458412f4bd1fad6f8cad5",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18M10",
+      "key": "compact-closed-categories",
+      "label": "Traced monoidal categories, compact closed categories, star-autonomous categories",
+      "review_slug": "identity-quantum-trace",
+      "role": "primary",
+      "statement_sha256": "6443636e1466e3d32c1800cc1083e2afaf4d2175aef458412f4bd1fad6f8cad5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The identity quantum trace and quantum dimension agree by definition.",
+    "reviewed_statement_sha256": "6443636e1466e3d32c1800cc1083e2afaf4d2175aef458412f4bd1fad6f8cad5",
+    "slug": "identity-quantum-trace",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Quantum trace of identity is quantum dimension, by rfl (quantumTrace_id_eq_quantumDim)"
+}

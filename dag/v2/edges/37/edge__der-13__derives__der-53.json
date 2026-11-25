@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-13::derives::DER-53",
+  "edge_terms_docs": [],
+  "from_id": "DER-13",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Tetrahedral coboundary cancellation grounds the oriented Bianchi identity and Regge deficit comparison.",
+  "note_sha256": "749559dea4961c7b74156825cd8b2ec847bec5e3146d9556d744772d237a8257",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-53"
+}

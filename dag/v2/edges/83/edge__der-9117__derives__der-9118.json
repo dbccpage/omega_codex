@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9117::derives::DER-9118",
+  "edge_terms_docs": [],
+  "from_id": "DER-9117",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Full packet/delta/kind correspondence, verdict transport and necessity of adding an absolute bit.",
+  "note_sha256": "9cff83afc05847292dd045e1b8996c5b8aea4e9cc8791a5613bfa5b2cf5d8a1f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9118"
+}

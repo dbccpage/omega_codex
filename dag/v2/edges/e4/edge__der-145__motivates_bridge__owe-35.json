@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-145::motivates_bridge::OWE-35",
+  "edge_terms_docs": [],
+  "from_id": "DER-145",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "One-way reachability on the record state uses the mass bound, with the aggregate analogue cited and not imported.",
+  "note_sha256": "7dc62b29b371084827ad95f72fe41a6c2451d3f81bf3049f883c86f144a76764",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-35"
+}

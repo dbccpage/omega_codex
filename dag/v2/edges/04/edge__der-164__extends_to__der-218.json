@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-164::extends_to::DER-218",
+  "edge_terms_docs": [],
+  "from_id": "DER-164",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "the same representation of rational points as Int vectors at every positive scale, used there for the packing and negative-mass optima; cited for the shape, not imported.",
+  "note_sha256": "c16574113d4479488decdd0a33fdc865f12def3be43244bd24deaea16d7443b9",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-218"
+}

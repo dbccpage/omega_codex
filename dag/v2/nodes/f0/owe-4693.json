@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "f6f8eaaab2c78f8850ffb3b7b56c3451bec47c739a371984dd622a05a62025a5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_06.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4693",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4693",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4693"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4693::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Commutant of Pauli algebra on qubit 0 of 3 equals algebra on qubits 1,2 (dims 4,16); even two-mode fermion algebra dim 8 with 2-dim center Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_06.md (sha256 f6f8eaaab2c7), row local_operator_algebra.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "b5d057609e5a20477b1aee77d5e01ada424af2b0d15904d6d0c11c20eea44f70",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "47",
+      "key": "operator-theory",
+      "label": "Operator theory",
+      "review_slug": "local-pauli-commutant-and-even-fermion-center",
+      "role": "primary",
+      "statement_sha256": "b5d057609e5a20477b1aee77d5e01ada424af2b0d15904d6d0c11c20eea44f70",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "local-pauli-commutant-and-even-fermion-center",
+      "role": "secondary",
+      "statement_sha256": "b5d057609e5a20477b1aee77d5e01ada424af2b0d15904d6d0c11c20eea44f70",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15A66",
+      "key": "clifford-algebra",
+      "label": "Clifford algebras, spinors",
+      "review_slug": "local-pauli-commutant-and-even-fermion-center",
+      "role": "secondary",
+      "statement_sha256": "b5d057609e5a20477b1aee77d5e01ada424af2b0d15904d6d0c11c20eea44f70",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The three-qubit commutant and two-mode even-algebra center are computed in their distinct finite matrix carriers.",
+    "reviewed_statement_sha256": "b5d057609e5a20477b1aee77d5e01ada424af2b0d15904d6d0c11c20eea44f70",
+    "slug": "local-pauli-commutant-and-even-fermion-center",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Commutant of Pauli algebra on qubit 0 of 3 equals algebra on qubits 1,2 (dims 4,16); even two-mode fermion …"
+}
