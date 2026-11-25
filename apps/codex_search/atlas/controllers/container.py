@@ -5,11 +5,14 @@ from __future__ import annotations
 from pathlib import Path
 
 from apps.codex_search.atlas.infrastructure import (
+    FastEmbedProvider,
     FileSystemExportBundleReader,
     FileSystemExportBundleWriter,
     InkscapePdfRendererAdapter,
     LocalFileSystemAdapter,
+    OpenAIEmbeddingProvider,
     PlaywrightBrowserExportAdapter,
+    PsycopgPostgresMemorySync,
     PyYamlParserAdapter,
     ShardedDagV2GraphAdapter,
     SqliteResearchMemoryStore,
@@ -40,6 +43,7 @@ from apps.codex_search.atlas.use_cases import (
     PackageWallAtlasUseCase,
     RefreshWallAtlasUseCase,
     SearchMemoryUseCase,
+    SyncPostgresUseCase,
     SyncVectorStoreUseCase,
     VerifyDerivationSourcesUseCase,
     VerifyLocatorsUseCase,
@@ -147,3 +151,22 @@ class AtlasContainer:
 
     def verify_derivation_sources(self) -> VerifyDerivationSourcesUseCase:
         return VerifyDerivationSourcesUseCase(self.fs, self.git)
+
+    def sync_postgres(
+        self,
+        postgres_uri: str,
+        *,
+        embedding_provider: str = "fastembed",
+        embedding_model: str | None = None,
+        openai_api_key: str = "",
+    ) -> SyncPostgresUseCase:
+        pg_sync = PsycopgPostgresMemorySync(postgres_uri)
+        embedder: FastEmbedProvider | OpenAIEmbeddingProvider | None = None
+        if embedding_provider == "fastembed":
+            embedder = FastEmbedProvider(model_name=embedding_model or "BAAI/bge-small-en-v1.5")
+        elif embedding_provider == "openai":
+            embedder = OpenAIEmbeddingProvider(
+                api_key=openai_api_key,
+                model_name=embedding_model or "text-embedding-3-small",
+            )
+        return SyncPostgresUseCase(self.bundle_reader, pg_sync, embedder)

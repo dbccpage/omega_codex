@@ -38,7 +38,7 @@ def main():
             sheet["roster"] = roster
         sheets.append(sheet)
     result = subprocess.run(["lake", "env", "lean", "--run", str(here / "replay.lean")],
-                            cwd=here.parents[2], capture_output=True, text=True, check=True)
+                            cwd=here.parents[1], capture_output=True, text=True, check=True)
     rows = result.stdout.splitlines()
     assert len(rows) == 3 * len(sheets), "unexpected Lean output"
     checked = 0

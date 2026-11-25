@@ -14,7 +14,7 @@ jobs:
             python-version: "3.12"
       - run:
           name: Install audit dependencies
-          command: python -m pip install pytest pyyaml lizard mccabe ruff
+          command: python -m pip install pytest pytest-asyncio pyyaml lizard mccabe ruff
       - run:
           name: Lint governance audit Python suite
           command: python -m ruff check --no-cache governance/e2e_yaml_audit
@@ -62,15 +62,29 @@ jobs:
           command: |
             set -euo pipefail
             LEAN_VERSION="4.33.0"
-            LEAN_SHA256="4b3fb03c29a1e0a253fb1d11f9bae3725f19a0dc6fc09b3ea16d2c9df3349e2c"
+            LEAN_SHA256="b68029218b1525fd3f56b34d6e1dbfa925c37bfd0bf0e397725557958040d2f3"
             LEAN_DIR="$HOME/.local/lean-${LEAN_VERSION}"
             if [ ! -x "$LEAN_DIR/bin/lake" ]; then
-              curl --retry 5 --retry-all-errors -fsSL -o /tmp/lean.tar.zst \
-                "https://github.com/leanprover/lean4/releases/download/v${LEAN_VERSION}/lean-${LEAN_VERSION}-linux.tar.zst"
-              echo "${LEAN_SHA256}  /tmp/lean.tar.zst" | sha256sum -c -
-              mkdir -p "$LEAN_DIR"
-              tar --zstd -xf /tmp/lean.tar.zst --strip-components=1 -C "$LEAN_DIR"
-              rm -f /tmp/lean.tar.zst
+              attempt=1
+              until curl --retry 5 --retry-delay 2 -fsSL -o /tmp/lean.zip \
+                "https://github.com/leanprover/lean4/releases/download/v${LEAN_VERSION}/lean-${LEAN_VERSION}-linux.zip"; do
+                if [ "$attempt" -ge 5 ]; then
+                  exit 1
+                fi
+                attempt=$((attempt + 1))
+                sleep 2
+              done
+              echo "${LEAN_SHA256}  /tmp/lean.zip" | sha256sum -c -
+              rm -rf /tmp/lean-unpack "$LEAN_DIR"
+              mkdir -p /tmp/lean-unpack "$HOME/.local"
+              unzip -q /tmp/lean.zip -d /tmp/lean-unpack
+              if [ -x /tmp/lean-unpack/bin/lake ]; then
+                mv /tmp/lean-unpack "$LEAN_DIR"
+              else
+                mv /tmp/lean-unpack/lean-* "$LEAN_DIR"
+                rm -rf /tmp/lean-unpack
+              fi
+              rm -f /tmp/lean.zip
             fi
             echo "export PATH=\"$LEAN_DIR/bin:\$PATH\"" >> "$BASH_ENV"
       - save_cache:

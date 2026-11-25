@@ -6,10 +6,9 @@ import json
 from pathlib import Path
 
 import pytest
-
 from audit_lib.yaml_fastload import (
-    StructuredParseError,
     UTF8_BOM,
+    StructuredParseError,
     batch_load_structured,
     batch_sha256,
     load_strict_json_object_bytes,
@@ -57,7 +56,7 @@ def test_self_fastload_rejects_malformed_json() -> None:
 @pytest.mark.selftest
 @pytest.mark.parametrize("token", ["NaN", "Infinity", "-Infinity"])
 def test_self_fastload_rejects_non_finite_json_constants_and_outer_yaml(token: str) -> None:
-    payload = f'{{"val": {token}}}\n'.encode("utf-8")
+    payload = f'{{"val": {token}}}\n'.encode()
     with pytest.raises(StructuredParseError, match="non-finite JSON constant"):
         load_structured_bytes(payload, source_name="nonfinite.json")
     with pytest.raises(StructuredParseError, match="non-finite JSON constant"):
@@ -115,7 +114,7 @@ def test_self_fastload_strict_rejects_dup_keys_non_scalar_keys_and_non_finite_ya
 @pytest.mark.selftest
 @pytest.mark.parametrize("token", ["1e999", "-1e999"])
 def test_self_fastload_rejects_non_finite_json_float_overflow(token: str) -> None:
-    payload = f'{{"v": {token}}}\n'.encode("utf-8")
+    payload = f'{{"v": {token}}}\n'.encode()
     with pytest.raises(StructuredParseError, match="non-finite JSON float overflow"):
         load_structured_bytes(payload, source_name="overflow.json")
     with pytest.raises(StructuredParseError, match="non-finite JSON float overflow"):

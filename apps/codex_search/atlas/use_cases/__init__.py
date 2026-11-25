@@ -28,6 +28,7 @@ from .query_memory import (
     VerifyLocatorsUseCase,
     WorkQueueUseCase,
 )
+from .sync_postgres import SyncPostgresUseCase
 from .sync_vector_store import SyncVectorStoreUseCase
 
 __all__ = [
@@ -51,6 +52,7 @@ __all__ = [
     "PackageWallAtlasUseCase",
     "RefreshWallAtlasUseCase",
     "SearchMemoryUseCase",
+    "SyncPostgresUseCase",
     "SyncVectorStoreUseCase",
     "VerifyDerivationSourcesUseCase",
     "VerifyLocatorsUseCase",

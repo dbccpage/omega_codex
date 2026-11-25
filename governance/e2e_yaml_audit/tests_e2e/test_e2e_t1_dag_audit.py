@@ -6,7 +6,6 @@ from pathlib import Path
 from typing import Any
 
 import pytest
-
 from audit_lib.dag_validators import (
     PROTECTED_DAG_LIVE_FILES,
     validate_dag_audit_manifest,

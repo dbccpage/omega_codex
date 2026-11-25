@@ -4,7 +4,8 @@ from __future__ import annotations
 
 import math
 import os
-from typing import Any, Sequence
+from collections.abc import Sequence
+from typing import Any
 
 from audit_lib.claim_hygiene import validate_role_summary
 from audit_lib.repo_discovery import BUILD_SKIP_DIRS
@@ -340,18 +341,20 @@ def validate_inventory_complexity(
                     errors.append(f"{ctx}: methods[{midx}].ccn must be >= 1, got {ccn!r}")
                 else:
                     method_ccn_sum += ccn
-                    if ccn > method_max_ccn:
-                        method_max_ccn = ccn
+                    method_max_ccn = max(method_max_ccn, ccn)
                 if not _is_strict_int(params) or params < 0:
                     errors.append(f"{ctx}: methods[{midx}].params invalid: {params!r}")
                 if not isinstance(is_test, bool):
                     errors.append(f"{ctx}: methods[{midx}].is_test must be bool, got {is_test!r}")
 
-            if _is_strict_int(comp.get("max_ccn")) and _is_strict_int(comp.get("total_ccn")):
-                if comp["max_ccn"] > comp["total_ccn"]:
-                    errors.append(
-                        f"{ctx}: complexity.max_ccn={comp['max_ccn']} > total_ccn={comp['total_ccn']}"
-                    )
+            if (
+                _is_strict_int(comp.get("max_ccn"))
+                and _is_strict_int(comp.get("total_ccn"))
+                and comp["max_ccn"] > comp["total_ccn"]
+            ):
+                errors.append(
+                    f"{ctx}: complexity.max_ccn={comp['max_ccn']} > total_ccn={comp['total_ccn']}"
+                )
 
             if _is_strict_number(avg_ccn):
                 if _is_strict_int(comp.get("max_ccn")) and float(avg_ccn) > float(comp["max_ccn"]) + 1e-6:

@@ -102,7 +102,7 @@ def main():
     elif not args.python_only:
         res = subprocess.run(
             ["lake", "env", "lean", "--run", str(ROOT / "replay_paths.lean")],
-            cwd=ROOT.parents[2],
+            cwd=ROOT.parents[1],
             capture_output=True,
             text=True,
             encoding="ascii",
