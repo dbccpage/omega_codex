@@ -1,0 +1,1926 @@
+{
+  "schema_id": "omega.z_jhc.encyclopedia_source_pin.v1",
+  "authority_effect": "None",
+  "pin_commit": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+  "pin_repo": "https://github.com/dbccpage/omega_codex",
+  "note": "Intake paths are the names used while reading. canonical_path is a blob at pin_commit when located is pin. located pull_request means the file is tracked in this pull request and is not assumed to exist at pin_commit. located absent means the name is not in that tree and not in this pull request. This pull request does not contain the dag_derivations or owe_05_bundle trees.",
+  "counts": {
+    "intake_paths": 273,
+    "pin": 268,
+    "pull_request": 1,
+    "absent": 4
+  },
+  "entries": [
+    {
+      "intake_name": "CLAIM_LEDGER.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/CLAIM_LEDGER.md",
+      "canonical_path": "dag/derivations/01_pregenesis/CLAIM_LEDGER.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/01_pregenesis/CLAIM_LEDGER.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "FIRST_50_STEPS.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/der_333/beginning_record/FIRST_50_STEPS.md",
+      "canonical_path": "dag/derivations/01_pregenesis/der_333/beginning_record/FIRST_50_STEPS.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/01_pregenesis/der_333/beginning_record/FIRST_50_STEPS.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_9143_first_things.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_05/der_9143_first_things.md",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_05/der_9143_first_things.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/01_pregenesis/owe_05/der_9143_first_things.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_9148_boundary_receipt.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_05/der_9148_boundary_receipt.md",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_05/der_9148_boundary_receipt.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/01_pregenesis/owe_05/der_9148_boundary_receipt.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_9149_receipt_admission.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_05/der_9149_receipt_admission.md",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_05/der_9149_receipt_admission.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/01_pregenesis/owe_05/der_9149_receipt_admission.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_9150_receipt_partner_incidence.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_05/der_9150_receipt_partner_incidence.md",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_05/der_9150_receipt_partner_incidence.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/01_pregenesis/owe_05/der_9150_receipt_partner_incidence.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "codex_extension.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_05/evidence/codex_extension.md",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_05/evidence/codex_extension.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/01_pregenesis/owe_05/evidence/codex_extension.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "codex_floor.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_05/evidence/codex_floor.md",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_05/evidence/codex_floor.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/01_pregenesis/owe_05/evidence/codex_floor.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "route-foundation-fable.answer.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "route-foundation-fable.prompt.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.prompt.md",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.prompt.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.prompt.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "route-wave1-sol-adversary.answer.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "route-wave1-sol-adversary.prompt.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.prompt.md",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.prompt.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.prompt.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "route-wave1-sol-design.answer.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-design.answer.md",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-design.answer.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-design.answer.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "route-wave1-sol-design.prompt.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-design.prompt.md",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-design.prompt.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-design.prompt.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "fable_extension.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_05/evidence/fable_extension.md",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_05/evidence/fable_extension.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/01_pregenesis/owe_05/evidence/fable_extension.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "fable_floor.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_05/evidence/fable_floor.md",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_05/evidence/fable_floor.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/01_pregenesis/owe_05/evidence/fable_floor.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "extension_review_prompt.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_05/extension_review_prompt.md",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_05/extension_review_prompt.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/01_pregenesis/owe_05/extension_review_prompt.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "first_things_fable_scenario.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_05/first_things_fable_scenario.md",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_05/first_things_fable_scenario.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/01_pregenesis/owe_05/first_things_fable_scenario.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "first_things_scenario.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_05/first_things_scenario.md",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_05/first_things_scenario.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/01_pregenesis/owe_05/first_things_scenario.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "floor_review_prompt.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_05/floor_review_prompt.md",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_05/floor_review_prompt.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/01_pregenesis/owe_05/floor_review_prompt.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "review.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_05/review.md",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_05/review.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/01_pregenesis/owe_05/review.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "README.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_200/constructor_rules/README.md",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_200/constructor_rules/README.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/01_pregenesis/owe_200/constructor_rules/README.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "fork_conversion_review.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_200/fork_conversion_review.md",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_200/fork_conversion_review.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/01_pregenesis/owe_200/fork_conversion_review.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "README.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_200/fork_lists/README.md",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_200/fork_lists/README.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/01_pregenesis/owe_200/fork_lists/README.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "README.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_200/fork_primitives/README.md",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_200/fork_primitives/README.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/01_pregenesis/owe_200/fork_primitives/README.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "README.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_200/indexed_w/README.md",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_200/indexed_w/README.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/01_pregenesis/owe_200/indexed_w/README.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "README.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_200/record_projection/README.md",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_200/record_projection/README.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/01_pregenesis/owe_200/record_projection/README.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_2600_comp_mark_admission_gap.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/tfq_2600_comp_mark_admission_gap.md",
+      "canonical_path": "dag/derivations/01_pregenesis/tfq_2600_comp_mark_admission_gap.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/01_pregenesis/tfq_2600_comp_mark_admission_gap.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_12702_six_j_fixtures.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/03_finite_obstruction/gravity/der_12702_six_j_fixtures.md",
+      "canonical_path": "dag/derivations/03_finite_obstruction/gravity/der_12702_six_j_fixtures.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/03_finite_obstruction/gravity/der_12702_six_j_fixtures.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "qm_103_packet_evidence_checklist.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/04_authorization/sources/qm_103_packet_evidence_checklist.md",
+      "canonical_path": "dag/derivations/04_authorization/sources/qm_103_packet_evidence_checklist.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/04_authorization/sources/qm_103_packet_evidence_checklist.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_166_two_occupant_exchange_sign_census.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/06_wdp/der_166_two_occupant_exchange_sign_census.md",
+      "canonical_path": "dag/derivations/06_wdp/der_166_two_occupant_exchange_sign_census.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/06_wdp/der_166_two_occupant_exchange_sign_census.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "wdp_discrete_fisher.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/06_wdp/notes/wdp_discrete_fisher.md",
+      "canonical_path": "dag/derivations/06_wdp/notes/wdp_discrete_fisher.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/06_wdp/notes/wdp_discrete_fisher.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "wdp_leibnizian_graph.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/06_wdp/notes/wdp_leibnizian_graph.md",
+      "canonical_path": "dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "wdp_relative_holonomy_bridge.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/06_wdp/notes/wdp_relative_holonomy_bridge.md",
+      "canonical_path": "dag/derivations/06_wdp/notes/wdp_relative_holonomy_bridge.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/06_wdp/notes/wdp_relative_holonomy_bridge.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "wdp_relative_phase_witness.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/06_wdp/notes/wdp_relative_phase_witness.md",
+      "canonical_path": "dag/derivations/06_wdp/notes/wdp_relative_phase_witness.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/06_wdp/notes/wdp_relative_phase_witness.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1026_fq_impl_wdp_amplitude_bridge.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/06_wdp/tfq_1026_fq_impl_wdp_amplitude_bridge.md",
+      "canonical_path": "dag/derivations/06_wdp/tfq_1026_fq_impl_wdp_amplitude_bridge.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/06_wdp/tfq_1026_fq_impl_wdp_amplitude_bridge.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1027_fq_impl_realification_adapter.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/06_wdp/tfq_1027_fq_impl_realification_adapter.md",
+      "canonical_path": "dag/derivations/06_wdp/tfq_1027_fq_impl_realification_adapter.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/06_wdp/tfq_1027_fq_impl_realification_adapter.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1000_l1_operator_lift_trace_embed_013.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/08_l1_to_l2/tfq_1000_l1_operator_lift_trace_embed_013.md",
+      "canonical_path": "dag/derivations/08_l1_to_l2/tfq_1000_l1_operator_lift_trace_embed_013.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/08_l1_to_l2/tfq_1000_l1_operator_lift_trace_embed_013.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1005_l1_qm003_c17_composable_factorization.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/08_l1_to_l2/tfq_1005_l1_qm003_c17_composable_factorization.md",
+      "canonical_path": "dag/derivations/08_l1_to_l2/tfq_1005_l1_qm003_c17_composable_factorization.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/08_l1_to_l2/tfq_1005_l1_qm003_c17_composable_factorization.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_16200_local_tableau.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/atlas_summaries/der_16200_local_tableau.md",
+      "canonical_path": "dag/derivations/08_spine/atlas_summaries/der_16200_local_tableau.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/08_spine/atlas_summaries/der_16200_local_tableau.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_16202_erasing_reach.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/atlas_summaries/der_16202_erasing_reach.md",
+      "canonical_path": "dag/derivations/08_spine/atlas_summaries/der_16202_erasing_reach.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/08_spine/atlas_summaries/der_16202_erasing_reach.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_16208_modular_digons.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/atlas_summaries/der_16208_modular_digons.md",
+      "canonical_path": "dag/derivations/08_spine/atlas_summaries/der_16208_modular_digons.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/08_spine/atlas_summaries/der_16208_modular_digons.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_16210_sat_graph_gadgets.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/atlas_summaries/der_16210_sat_graph_gadgets.md",
+      "canonical_path": "dag/derivations/08_spine/atlas_summaries/der_16210_sat_graph_gadgets.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/08_spine/atlas_summaries/der_16210_sat_graph_gadgets.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_16212_binary_tm_clock.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/atlas_summaries/der_16212_binary_tm_clock.md",
+      "canonical_path": "dag/derivations/08_spine/atlas_summaries/der_16212_binary_tm_clock.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/08_spine/atlas_summaries/der_16212_binary_tm_clock.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_16214_peel_candidate_bounds.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/atlas_summaries/der_16214_peel_candidate_bounds.md",
+      "canonical_path": "dag/derivations/08_spine/atlas_summaries/der_16214_peel_candidate_bounds.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/08_spine/atlas_summaries/der_16214_peel_candidate_bounds.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_16219_terminal_track.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/atlas_summaries/der_16219_terminal_track.md",
+      "canonical_path": "dag/derivations/08_spine/atlas_summaries/der_16219_terminal_track.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/08_spine/atlas_summaries/der_16219_terminal_track.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_16222_tm_projection.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/atlas_summaries/der_16222_tm_projection.md",
+      "canonical_path": "dag/derivations/08_spine/atlas_summaries/der_16222_tm_projection.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/08_spine/atlas_summaries/der_16222_tm_projection.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_16224_tm_class_correspondence.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/atlas_summaries/der_16224_tm_class_correspondence.md",
+      "canonical_path": "dag/derivations/08_spine/atlas_summaries/der_16224_tm_class_correspondence.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/08_spine/atlas_summaries/der_16224_tm_class_correspondence.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_16226_kleene_deciders.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/atlas_summaries/der_16226_kleene_deciders.md",
+      "canonical_path": "dag/derivations/08_spine/atlas_summaries/der_16226_kleene_deciders.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/08_spine/atlas_summaries/der_16226_kleene_deciders.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_16227_kleene_arithmetic.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/atlas_summaries/der_16227_kleene_arithmetic.md",
+      "canonical_path": "dag/derivations/08_spine/atlas_summaries/der_16227_kleene_arithmetic.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/08_spine/atlas_summaries/der_16227_kleene_arithmetic.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_16228_canonical_start_word.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/atlas_summaries/der_16228_canonical_start_word.md",
+      "canonical_path": "dag/derivations/08_spine/atlas_summaries/der_16228_canonical_start_word.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/08_spine/atlas_summaries/der_16228_canonical_start_word.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_16200_local_tableau.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/der_16200_local_tableau.md",
+      "canonical_path": "dag/derivations/08_spine/der_16200_local_tableau.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/08_spine/der_16200_local_tableau.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_16202_erasing_reach.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/der_16202_erasing_reach.md",
+      "canonical_path": "dag/derivations/08_spine/der_16202_erasing_reach.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/08_spine/der_16202_erasing_reach.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_16208_modular_digons.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/der_16208_modular_digons.md",
+      "canonical_path": "dag/derivations/08_spine/der_16208_modular_digons.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/08_spine/der_16208_modular_digons.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_16210_sat_graph_gadgets.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/der_16210_sat_graph_gadgets.md",
+      "canonical_path": "dag/derivations/08_spine/der_16210_sat_graph_gadgets.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/08_spine/der_16210_sat_graph_gadgets.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_16212_binary_tm_clock.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/der_16212_binary_tm_clock.md",
+      "canonical_path": "dag/derivations/08_spine/der_16212_binary_tm_clock.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/08_spine/der_16212_binary_tm_clock.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_16214_peel_candidate_bounds.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/der_16214_peel_candidate_bounds.md",
+      "canonical_path": "dag/derivations/08_spine/der_16214_peel_candidate_bounds.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/08_spine/der_16214_peel_candidate_bounds.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_16219_terminal_track.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/der_16219_terminal_track.md",
+      "canonical_path": "dag/derivations/08_spine/der_16219_terminal_track.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/08_spine/der_16219_terminal_track.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_16222_tm_projection.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/der_16222_tm_projection.md",
+      "canonical_path": "dag/derivations/08_spine/der_16222_tm_projection.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/08_spine/der_16222_tm_projection.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_16224_tm_class_correspondence.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/der_16224_tm_class_correspondence.md",
+      "canonical_path": "dag/derivations/08_spine/der_16224_tm_class_correspondence.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/08_spine/der_16224_tm_class_correspondence.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_16226_kleene_deciders.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/der_16226_kleene_deciders.md",
+      "canonical_path": "dag/derivations/08_spine/der_16226_kleene_deciders.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/08_spine/der_16226_kleene_deciders.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_16227_kleene_arithmetic.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/der_16227_kleene_arithmetic.md",
+      "canonical_path": "dag/derivations/08_spine/der_16227_kleene_arithmetic.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/08_spine/der_16227_kleene_arithmetic.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_16228_canonical_start_word.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/der_16228_canonical_start_word.md",
+      "canonical_path": "dag/derivations/08_spine/der_16228_canonical_start_word.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/08_spine/der_16228_canonical_start_word.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_702_reach_certificate_checker.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/der_702_reach_certificate_checker.md",
+      "canonical_path": "dag/derivations/08_spine/der_702_reach_certificate_checker.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/08_spine/der_702_reach_certificate_checker.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_703_checker_inputs_are_words.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/der_703_checker_inputs_are_words.md",
+      "canonical_path": "dag/derivations/08_spine/der_703_checker_inputs_are_words.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/08_spine/der_703_checker_inputs_are_words.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "README.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/obligation_derivations/README.md",
+      "canonical_path": "dag/derivations/08_spine/obligation_derivations/README.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/08_spine/obligation_derivations/README.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "computation.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/obligation_derivations/computation.md",
+      "canonical_path": "dag/derivations/08_spine/obligation_derivations/computation.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/08_spine/obligation_derivations/computation.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_165_obstruction_readings_census.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/08_succession/der_165_obstruction_readings_census.md",
+      "canonical_path": "dag/derivations/08_succession/der_165_obstruction_readings_census.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/08_succession/der_165_obstruction_readings_census.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_168_orbit_periodicity_census.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/08_succession/der_168_orbit_periodicity_census.md",
+      "canonical_path": "dag/derivations/08_succession/der_168_orbit_periodicity_census.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/08_succession/der_168_orbit_periodicity_census.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_172_identification_undo_census.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/08_succession/der_172_identification_undo_census.md",
+      "canonical_path": "dag/derivations/08_succession/der_172_identification_undo_census.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/08_succession/der_172_identification_undo_census.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_167_sharp_observer_knowledge_window_capacity_census.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/09_information/der_167_sharp_observer_knowledge_window_capacity_census.md",
+      "canonical_path": "dag/derivations/09_information/der_167_sharp_observer_knowledge_window_capacity_census.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/09_information/der_167_sharp_observer_knowledge_window_capacity_census.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_171_probe_acquisition_census.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/09_information/der_171_probe_acquisition_census.md",
+      "canonical_path": "dag/derivations/09_information/der_171_probe_acquisition_census.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/09_information/der_171_probe_acquisition_census.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_501_kraft_inequality.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/09_information/der_501_kraft_inequality.md",
+      "canonical_path": "dag/derivations/09_information/der_501_kraft_inequality.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/09_information/der_501_kraft_inequality.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_502_integer_source_coding_bound.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/09_information/der_502_integer_source_coding_bound.md",
+      "canonical_path": "dag/derivations/09_information/der_502_integer_source_coding_bound.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/09_information/der_502_integer_source_coding_bound.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_9118_lggr_i_e14_one_bit_reconstruction.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/09_information/der_9118_lggr_i_e14_one_bit_reconstruction.md",
+      "canonical_path": "dag/derivations/09_information/der_9118_lggr_i_e14_one_bit_reconstruction.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/09_information/der_9118_lggr_i_e14_one_bit_reconstruction.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_9119_lggr_i_e15_defect_kind.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/09_information/der_9119_lggr_i_e15_defect_kind.md",
+      "canonical_path": "dag/derivations/09_information/der_9119_lggr_i_e15_defect_kind.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/09_information/der_9119_lggr_i_e15_defect_kind.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "README.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/10_finite_qm_core/phase_kernels/cyclotomic_sqrt_conductor/README.md",
+      "canonical_path": "dag/derivations/10_finite_qm_core/phase_kernels/cyclotomic_sqrt_conductor/README.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/10_finite_qm_core/phase_kernels/cyclotomic_sqrt_conductor/README.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_13010_nonlying_engine_and_m8_m9.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/12_reasoning/der_13010_nonlying_engine_and_m8_m9.md",
+      "canonical_path": "dag/derivations/12_reasoning/der_13010_nonlying_engine_and_m8_m9.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/12_reasoning/der_13010_nonlying_engine_and_m8_m9.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "README.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/README.md",
+      "canonical_path": "dag/derivations/29_computation/README.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/README.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "comparison_propagation.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/comparison_propagation.md",
+      "canonical_path": "dag/derivations/29_computation/comparison_propagation.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/comparison_propagation.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_11000_peel_one_form.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_11000_peel_one_form.md",
+      "canonical_path": "dag/derivations/29_computation/der_11000_peel_one_form.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/der_11000_peel_one_form.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_12900_check_against_blind_search.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_12900_check_against_blind_search.md",
+      "canonical_path": "dag/derivations/29_computation/der_12900_check_against_blind_search.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/der_12900_check_against_blind_search.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_12901_sign_reversing_involution.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_12901_sign_reversing_involution.md",
+      "canonical_path": "dag/derivations/29_computation/der_12901_sign_reversing_involution.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/der_12901_sign_reversing_involution.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_12902_counted_np_verifier.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_12902_counted_np_verifier.md",
+      "canonical_path": "dag/derivations/29_computation/der_12902_counted_np_verifier.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/der_12902_counted_np_verifier.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_182_rewriting.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_182_rewriting.md",
+      "canonical_path": "dag/derivations/29_computation/der_182_rewriting.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/der_182_rewriting.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_183_boole_from_difference.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_183_boole_from_difference.md",
+      "canonical_path": "dag/derivations/29_computation/der_183_boole_from_difference.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/der_183_boole_from_difference.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_184_binary_coding.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_184_binary_coding.md",
+      "canonical_path": "dag/derivations/29_computation/der_184_binary_coding.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/der_184_binary_coding.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_185_circuit_counting.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_185_circuit_counting.md",
+      "canonical_path": "dag/derivations/29_computation/der_185_circuit_counting.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/der_185_circuit_counting.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_186_word_rewriting.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_186_word_rewriting.md",
+      "canonical_path": "dag/derivations/29_computation/der_186_word_rewriting.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/der_186_word_rewriting.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_187_turing_rewriting.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_187_turing_rewriting.md",
+      "canonical_path": "dag/derivations/29_computation/der_187_turing_rewriting.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/der_187_turing_rewriting.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_188_diagonal_halting.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_188_diagonal_halting.md",
+      "canonical_path": "dag/derivations/29_computation/der_188_diagonal_halting.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/der_188_diagonal_halting.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_189_authorization_boundary.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_189_authorization_boundary.md",
+      "canonical_path": "dag/derivations/29_computation/der_189_authorization_boundary.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/der_189_authorization_boundary.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_190_authorization_machines.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_190_authorization_machines.md",
+      "canonical_path": "dag/derivations/29_computation/der_190_authorization_machines.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/der_190_authorization_machines.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_191_poly_time_classes.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_191_poly_time_classes.md",
+      "canonical_path": "dag/derivations/29_computation/der_191_poly_time_classes.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/der_191_poly_time_classes.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_192_tag_colouring.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_192_tag_colouring.md",
+      "canonical_path": "dag/derivations/29_computation/der_192_tag_colouring.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/der_192_tag_colouring.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_193_signed_sum_count.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_193_signed_sum_count.md",
+      "canonical_path": "dag/derivations/29_computation/der_193_signed_sum_count.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/der_193_signed_sum_count.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_194_fault_tolerance_recurrences.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_194_fault_tolerance_recurrences.md",
+      "canonical_path": "dag/derivations/29_computation/der_194_fault_tolerance_recurrences.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/der_194_fault_tolerance_recurrences.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "fixed_basis_fit_worked_example.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_363/evidence/fixed_basis_fit_worked_example.md",
+      "canonical_path": "dag/derivations/29_computation/der_363/evidence/fixed_basis_fit_worked_example.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/der_363/evidence/fixed_basis_fit_worked_example.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_363_fixed_basis_fit_fixture.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_363_fixed_basis_fit_fixture.md",
+      "canonical_path": "dag/derivations/29_computation/der_363_fixed_basis_fit_fixture.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/der_363_fixed_basis_fit_fixture.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_44977_witnessed_difference_erasure.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_44977_witnessed_difference_erasure.md",
+      "canonical_path": "dag/derivations/29_computation/der_44977_witnessed_difference_erasure.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/der_44977_witnessed_difference_erasure.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_44978_difference_patch_algebra.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_44978_difference_patch_algebra.md",
+      "canonical_path": "dag/derivations/29_computation/der_44978_difference_patch_algebra.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/der_44978_difference_patch_algebra.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_44979_local_replacement_obstructions.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_44979_local_replacement_obstructions.md",
+      "canonical_path": "dag/derivations/29_computation/der_44979_local_replacement_obstructions.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/der_44979_local_replacement_obstructions.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_44980_erasure_counting_and_barriers.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_44980_erasure_counting_and_barriers.md",
+      "canonical_path": "dag/derivations/29_computation/der_44980_erasure_counting_and_barriers.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/der_44980_erasure_counting_and_barriers.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_44981_cost_model_independence.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_44981_cost_model_independence.md",
+      "canonical_path": "dag/derivations/29_computation/der_44981_cost_model_independence.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/der_44981_cost_model_independence.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_44982_parsimonious_patch_algebra.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_44982_parsimonious_patch_algebra.md",
+      "canonical_path": "dag/derivations/29_computation/der_44982_parsimonious_patch_algebra.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/der_44982_parsimonious_patch_algebra.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_44983_fano_retraction_and_matchgates.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_44983_fano_retraction_and_matchgates.md",
+      "canonical_path": "dag/derivations/29_computation/der_44983_fano_retraction_and_matchgates.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/der_44983_fano_retraction_and_matchgates.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_44984_replacement_cost_and_reversal_barrier.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_44984_replacement_cost_and_reversal_barrier.md",
+      "canonical_path": "dag/derivations/29_computation/der_44984_replacement_cost_and_reversal_barrier.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/der_44984_replacement_cost_and_reversal_barrier.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_44985_witnessed_occurrence_cost.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_44985_witnessed_occurrence_cost.md",
+      "canonical_path": "dag/derivations/29_computation/der_44985_witnessed_occurrence_cost.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/der_44985_witnessed_occurrence_cost.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_44986_linear_machine_compiler.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_44986_linear_machine_compiler.md",
+      "canonical_path": "dag/derivations/29_computation/der_44986_linear_machine_compiler.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/der_44986_linear_machine_compiler.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_44987_oracle_tape_bgs.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_44987_oracle_tape_bgs.md",
+      "canonical_path": "dag/derivations/29_computation/der_44987_oracle_tape_bgs.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/der_44987_oracle_tape_bgs.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_44988_count_deriv_lower_bounds.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_44988_count_deriv_lower_bounds.md",
+      "canonical_path": "dag/derivations/29_computation/der_44988_count_deriv_lower_bounds.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/der_44988_count_deriv_lower_bounds.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_44989_explicit_expander_family.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_44989_explicit_expander_family.md",
+      "canonical_path": "dag/derivations/29_computation/der_44989_explicit_expander_family.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/der_44989_explicit_expander_family.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_44990_shortcuts_and_quantitative_erasure.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_44990_shortcuts_and_quantitative_erasure.md",
+      "canonical_path": "dag/derivations/29_computation/der_44990_shortcuts_and_quantitative_erasure.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/der_44990_shortcuts_and_quantitative_erasure.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_44991_sparse_counting_compiler.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_44991_sparse_counting_compiler.md",
+      "canonical_path": "dag/derivations/29_computation/der_44991_sparse_counting_compiler.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/der_44991_sparse_counting_compiler.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "der_44992_boundary_projection_bridge.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_44992_boundary_projection_bridge.md",
+      "canonical_path": "dag/derivations/29_computation/der_44992_boundary_projection_bridge.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/der_44992_boundary_projection_bridge.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "genesis_to_universal_computation.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/genesis_to_universal_computation.md",
+      "canonical_path": "dag/derivations/29_computation/genesis_to_universal_computation.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/genesis_to_universal_computation.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "owe_4264_auth_incompleteness_replay_audit.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/owe_4264_auth_incompleteness_replay_audit.md",
+      "canonical_path": "dag/derivations/29_computation/owe_4264_auth_incompleteness_replay_audit.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/owe_4264_auth_incompleteness_replay_audit.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "quantum_computation_self_obstruction.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/quantum_computation_self_obstruction.md",
+      "canonical_path": "dag/derivations/29_computation/quantum_computation_self_obstruction.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/quantum_computation_self_obstruction.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1283_comp_c1_first_separation_replay.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1283_comp_c1_first_separation_replay.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1283_comp_c1_first_separation_replay.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1283_comp_c1_first_separation_replay.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1284_comp_c1_canonical_separated_alphabet.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1284_comp_c1_canonical_separated_alphabet.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1284_comp_c1_canonical_separated_alphabet.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1284_comp_c1_canonical_separated_alphabet.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1285_comp_c1_identity_convention_input.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1285_comp_c1_identity_convention_input.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1285_comp_c1_identity_convention_input.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1285_comp_c1_identity_convention_input.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1286_comp_c2_word_rewriting.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1286_comp_c2_word_rewriting.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1286_comp_c2_word_rewriting.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1286_comp_c2_word_rewriting.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1287_comp_c2_letter_rename_commutes.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1287_comp_c2_letter_rename_commutes.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1287_comp_c2_letter_rename_commutes.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1287_comp_c2_letter_rename_commutes.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1288_comp_c2_one_hole_contexts.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1288_comp_c2_one_hole_contexts.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1288_comp_c2_one_hole_contexts.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1288_comp_c2_one_hole_contexts.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1289_comp_c2_context_counts_checked.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1289_comp_c2_context_counts_checked.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1289_comp_c2_context_counts_checked.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1289_comp_c2_context_counts_checked.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1290_comp_c2_step3_not_word_step.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1290_comp_c2_step3_not_word_step.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1290_comp_c2_step3_not_word_step.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1290_comp_c2_step3_not_word_step.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1291_comp_c3_bounded_reach_decidable.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1291_comp_c3_bounded_reach_decidable.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1291_comp_c3_bounded_reach_decidable.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1291_comp_c3_bounded_reach_decidable.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1292_comp_c3_verdict_sound.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1292_comp_c3_verdict_sound.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1292_comp_c3_verdict_sound.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1292_comp_c3_verdict_sound.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1293_comp_c3_context_decision_partial.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1293_comp_c3_context_decision_partial.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1293_comp_c3_context_decision_partial.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1293_comp_c3_context_decision_partial.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1294_comp_c3_runner_needs_blanks.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1294_comp_c3_runner_needs_blanks.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1294_comp_c3_runner_needs_blanks.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1294_comp_c3_runner_needs_blanks.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1295_comp_c3_no_fixed_bound.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1295_comp_c3_no_fixed_bound.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1295_comp_c3_no_fixed_bound.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1295_comp_c3_no_fixed_bound.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1296_comp_c4_stepe_uncapped.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1296_comp_c4_stepe_uncapped.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1296_comp_c4_stepe_uncapped.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1296_comp_c4_stepe_uncapped.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1297_comp_c4_unbounded_supply_import.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1297_comp_c4_unbounded_supply_import.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1297_comp_c4_unbounded_supply_import.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1297_comp_c4_unbounded_supply_import.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1298_comp_c4_supply_growth.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1298_comp_c4_supply_growth.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1298_comp_c4_supply_growth.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1298_comp_c4_supply_growth.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1299_comp_c5_tm0_step_simulation.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1299_comp_c5_tm0_step_simulation.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1299_comp_c5_tm0_step_simulation.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1299_comp_c5_tm0_step_simulation.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1300_comp_c5_closures_halting.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1300_comp_c5_closures_halting.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1300_comp_c5_closures_halting.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1300_comp_c5_closures_halting.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1301_comp_c5_mark_budget_rule_list.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1301_comp_c5_mark_budget_rule_list.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1301_comp_c5_mark_budget_rule_list.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1301_comp_c5_mark_budget_rule_list.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1302_comp_c5_small_machines_checked.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1302_comp_c5_small_machines_checked.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1302_comp_c5_small_machines_checked.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1302_comp_c5_small_machines_checked.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1303_comp_c6_eval_has_a_code.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1303_comp_c6_eval_has_a_code.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1303_comp_c6_eval_has_a_code.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1303_comp_c6_eval_has_a_code.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1304_comp_c6_tm2_output_form.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1304_comp_c6_tm2_output_form.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1304_comp_c6_tm2_output_form.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1304_comp_c6_tm2_output_form.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1305_comp_c6_tm0_halting_equivalence.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1305_comp_c6_tm0_halting_equivalence.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1305_comp_c6_tm0_halting_equivalence.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1305_comp_c6_tm0_halting_equivalence.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1306_comp_c6_finite_marks.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1306_comp_c6_finite_marks.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1306_comp_c6_finite_marks.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1306_comp_c6_finite_marks.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1307_comp_c6_tm0_output_form_open.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1307_comp_c6_tm0_output_form_open.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1307_comp_c6_tm0_output_form_open.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1307_comp_c6_tm0_output_form_open.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1308_comp_c7_machine_halting_undecidable.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1308_comp_c7_machine_halting_undecidable.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1308_comp_c7_machine_halting_undecidable.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1308_comp_c7_machine_halting_undecidable.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1309_comp_c7_nf_reach_undecidable.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1309_comp_c7_nf_reach_undecidable.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1309_comp_c7_nf_reach_undecidable.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1309_comp_c7_nf_reach_undecidable.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1310_comp_c7_encoded_instance_reduction.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1310_comp_c7_encoded_instance_reduction.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1310_comp_c7_encoded_instance_reduction.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1310_comp_c7_encoded_instance_reduction.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1311_comp_c7_fixed_target_open.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1311_comp_c7_fixed_target_open.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1311_comp_c7_fixed_target_open.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1311_comp_c7_fixed_target_open.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1312_comp_c8_binary_coding.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1312_comp_c8_binary_coding.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1312_comp_c8_binary_coding.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1312_comp_c8_binary_coding.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1313_comp_c8_minimality_fence.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1313_comp_c8_minimality_fence.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1313_comp_c8_minimality_fence.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1313_comp_c8_minimality_fence.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1314_qcv_question_self_limiting_repair.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1314_qcv_question_self_limiting_repair.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1314_qcv_question_self_limiting_repair.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1314_qcv_question_self_limiting_repair.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1315_qcv_self_obstruction_model.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1315_qcv_self_obstruction_model.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1315_qcv_self_obstruction_model.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1315_qcv_self_obstruction_model.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1316_qcv_net_rate_backlog_dichotomy.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1316_qcv_net_rate_backlog_dichotomy.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1316_qcv_net_rate_backlog_dichotomy.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1316_qcv_net_rate_backlog_dichotomy.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1317_qcv_repair_needed_but_costly.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1317_qcv_repair_needed_but_costly.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1317_qcv_repair_needed_but_costly.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1317_qcv_repair_needed_but_costly.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1318_qcv_import_threshold_theorem.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1318_qcv_import_threshold_theorem.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1318_qcv_import_threshold_theorem.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1318_qcv_import_threshold_theorem.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1319_qcv_concatenation_threshold_dichotomy.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1319_qcv_concatenation_threshold_dichotomy.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1319_qcv_concatenation_threshold_dichotomy.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1319_qcv_concatenation_threshold_dichotomy.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1320_qcv_overhead_growth_criterion.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1320_qcv_overhead_growth_criterion.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1320_qcv_overhead_growth_criterion.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1320_qcv_overhead_growth_criterion.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1321_qcv_import_noisy_reversible_limits.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1321_qcv_import_noisy_reversible_limits.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1321_qcv_import_noisy_reversible_limits.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1321_qcv_import_noisy_reversible_limits.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1322_qcv_noisy_history_trace_distance_decay.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1322_qcv_noisy_history_trace_distance_decay.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1322_qcv_noisy_history_trace_distance_decay.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1322_qcv_noisy_history_trace_distance_decay.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1323_qcv_qubit_bloch_decay_exact.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1323_qcv_qubit_bloch_decay_exact.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1323_qcv_qubit_bloch_decay_exact.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1323_qcv_qubit_bloch_decay_exact.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1324_qcv_conditional_viability_certificate.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1324_qcv_conditional_viability_certificate.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1324_qcv_conditional_viability_certificate.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1324_qcv_conditional_viability_certificate.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1325_qcv_viability_needs_all_requirements.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1325_qcv_viability_needs_all_requirements.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1325_qcv_viability_needs_all_requirements.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1325_qcv_viability_needs_all_requirements.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1326_qcv_physical_satisfiability_open.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1326_qcv_physical_satisfiability_open.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1326_qcv_physical_satisfiability_open.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1326_qcv_physical_satisfiability_open.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1327_qcv_fresh_mark_supply_bridge.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1327_qcv_fresh_mark_supply_bridge.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1327_qcv_fresh_mark_supply_bridge.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1327_qcv_fresh_mark_supply_bridge.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1328_auth_tc0_tape_control_typing.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1328_auth_tc0_tape_control_typing.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1328_auth_tc0_tape_control_typing.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1328_auth_tc0_tape_control_typing.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1329_auth_tc2_finite_transition_contract.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1329_auth_tc2_finite_transition_contract.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1329_auth_tc2_finite_transition_contract.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1329_auth_tc2_finite_transition_contract.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1330_auth_dtm0_finite_rule_machine.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1330_auth_dtm0_finite_rule_machine.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1330_auth_dtm0_finite_rule_machine.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1330_auth_dtm0_finite_rule_machine.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1331_auth_fuel_exhaustion_typed_stop.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1331_auth_fuel_exhaustion_typed_stop.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1331_auth_fuel_exhaustion_typed_stop.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1331_auth_fuel_exhaustion_typed_stop.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1332_auth_dtm1_token_code_roundtrip.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1332_auth_dtm1_token_code_roundtrip.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1332_auth_dtm1_token_code_roundtrip.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1332_auth_dtm1_token_code_roundtrip.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1333_auth_dtm2_input_request_planned.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1333_auth_dtm2_input_request_planned.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1333_auth_dtm2_input_request_planned.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1333_auth_dtm2_input_request_planned.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1334_auth_g5a_class_relative_transport.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1334_auth_g5a_class_relative_transport.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1334_auth_g5a_class_relative_transport.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1334_auth_g5a_class_relative_transport.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1335_auth_g5c_terminalization_consequence.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1335_auth_g5c_terminalization_consequence.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1335_auth_g5c_terminalization_consequence.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1335_auth_g5c_terminalization_consequence.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1336_auth_g5b_carrier_admission_gate.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1336_auth_g5b_carrier_admission_gate.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1336_auth_g5b_carrier_admission_gate.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1336_auth_g5b_carrier_admission_gate.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1337_auth_rice_theorem_import.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1337_auth_rice_theorem_import.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1337_auth_rice_theorem_import.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1337_auth_rice_theorem_import.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1338_auth_g5_global_computability_lift.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1338_auth_g5_global_computability_lift.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1338_auth_g5_global_computability_lift.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1338_auth_g5_global_computability_lift.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1339_auth_blind_derivation_protocol.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1339_auth_blind_derivation_protocol.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1339_auth_blind_derivation_protocol.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1339_auth_blind_derivation_protocol.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1340_authf_dtm0_rule_machine.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1340_authf_dtm0_rule_machine.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1340_authf_dtm0_rule_machine.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1340_authf_dtm0_rule_machine.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1341_authf_dtm0_halt_iff_state.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1341_authf_dtm0_halt_iff_state.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1341_authf_dtm0_halt_iff_state.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1341_authf_dtm0_halt_iff_state.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1342_authf_dtm0_fixtures.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1342_authf_dtm0_fixtures.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1342_authf_dtm0_fixtures.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1342_authf_dtm0_fixtures.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1343_authf_dtm1_token_grammar.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1343_authf_dtm1_token_grammar.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1343_authf_dtm1_token_grammar.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1343_authf_dtm1_token_grammar.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1344_authf_dtm1_roundtrip.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1344_authf_dtm1_roundtrip.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1344_authf_dtm1_roundtrip.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1344_authf_dtm1_roundtrip.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1345_authf_dtm1_malformed_codes.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1345_authf_dtm1_malformed_codes.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1345_authf_dtm1_malformed_codes.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1345_authf_dtm1_malformed_codes.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1347_authf_class_relative_transport.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1347_authf_class_relative_transport.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1347_authf_class_relative_transport.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1347_authf_class_relative_transport.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1348_authf_mathlib_halting_bridge.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1348_authf_mathlib_halting_bridge.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1348_authf_mathlib_halting_bridge.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1348_authf_mathlib_halting_bridge.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1349_authf_terminal_accept_bit.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1349_authf_terminal_accept_bit.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1349_authf_terminal_accept_bit.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1349_authf_terminal_accept_bit.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1350_authf_terminal_closed_two_sided.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1350_authf_terminal_closed_two_sided.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1350_authf_terminal_closed_two_sided.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1350_authf_terminal_closed_two_sided.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1351_authf_terminal_bool_fixture.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1351_authf_terminal_bool_fixture.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1351_authf_terminal_bool_fixture.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1351_authf_terminal_bool_fixture.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1352_authf_tape_control_reports.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1352_authf_tape_control_reports.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1352_authf_tape_control_reports.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1352_authf_tape_control_reports.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1353_authf_halt_not_policy.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1353_authf_halt_not_policy.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1353_authf_halt_not_policy.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1353_authf_halt_not_policy.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1354_authf_transition_invariants.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1354_authf_transition_invariants.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1354_authf_transition_invariants.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1354_authf_transition_invariants.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1355_authf_transition_adequacy.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1355_authf_transition_adequacy.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1355_authf_transition_adequacy.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1355_authf_transition_adequacy.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1356_authf_replay_bound_submission.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1356_authf_replay_bound_submission.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1356_authf_replay_bound_submission.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1356_authf_replay_bound_submission.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1357_authf_replay_substitutions.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1357_authf_replay_substitutions.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1357_authf_replay_substitutions.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1357_authf_replay_substitutions.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1358_authf_logical_externality.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1358_authf_logical_externality.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1358_authf_logical_externality.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1358_authf_logical_externality.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1359_authf_pd_extension_nonunique.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1359_authf_pd_extension_nonunique.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1359_authf_pd_extension_nonunique.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1359_authf_pd_extension_nonunique.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1360_authf_pd_quotient_bridge.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1360_authf_pd_quotient_bridge.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1360_authf_pd_quotient_bridge.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1360_authf_pd_quotient_bridge.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1361_authf_replay_packet_python.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1361_authf_replay_packet_python.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1361_authf_replay_packet_python.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1361_authf_replay_packet_python.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1362_authf_carrier_admission_gate.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1362_authf_carrier_admission_gate.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1362_authf_carrier_admission_gate.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1362_authf_carrier_admission_gate.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1363_authf_rice_godel_open.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1363_authf_rice_godel_open.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1363_authf_rice_godel_open.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1363_authf_rice_godel_open.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1364_authf_dtm0_simulation_open.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1364_authf_dtm0_simulation_open.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_1364_authf_dtm0_simulation_open.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_1364_authf_dtm0_simulation_open.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_2601_comp_utm_conditional_route.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_2601_comp_utm_conditional_route.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_2601_comp_utm_conditional_route.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_2601_comp_utm_conditional_route.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_2602_comp_cost_model_import.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_2602_comp_cost_model_import.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_2602_comp_cost_model_import.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_2602_comp_cost_model_import.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_2603_comp_p_definition.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_2603_comp_p_definition.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_2603_comp_p_definition.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_2603_comp_p_definition.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_2604_comp_np_verifier_equivalence.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_2604_comp_np_verifier_equivalence.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_2604_comp_np_verifier_equivalence.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_2604_comp_np_verifier_equivalence.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_2605_comp_unary_bounded_reach_np.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_2605_comp_unary_bounded_reach_np.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_2605_comp_unary_bounded_reach_np.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_2605_comp_unary_bounded_reach_np.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_2606_comp_cook_levin_import.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_2606_comp_cook_levin_import.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_2606_comp_cook_levin_import.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_2606_comp_cook_levin_import.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_2607_comp_p_vs_np_open.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_2607_comp_p_vs_np_open.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_2607_comp_p_vs_np_open.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_2607_comp_p_vs_np_open.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_2608_comp_polynomial_presentation_invariance.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_2608_comp_polynomial_presentation_invariance.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_2608_comp_polynomial_presentation_invariance.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_2608_comp_polynomial_presentation_invariance.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_2609_comp_reversible_boolean_embedding.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_2609_comp_reversible_boolean_embedding.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_2609_comp_reversible_boolean_embedding.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_2609_comp_reversible_boolean_embedding.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_2614_qc_uniform_circuits_bqp.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_2614_qc_uniform_circuits_bqp.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_2614_qc_uniform_circuits_bqp.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_2614_qc_uniform_circuits_bqp.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_2615_qc_gate_error_budget.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_2615_qc_gate_error_budget.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_2615_qc_gate_error_budget.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_2615_qc_gate_error_budget.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_2616_qc_fault_tolerance_open.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_2616_qc_fault_tolerance_open.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_2616_qc_fault_tolerance_open.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_2616_qc_fault_tolerance_open.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_2617_qc_np_bqp_relation_open.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_2617_qc_np_bqp_relation_open.md",
+      "canonical_path": "dag/derivations/29_computation/tfq_2617_qc_np_bqp_relation_open.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/29_computation/tfq_2617_qc_np_bqp_relation_open.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "chatgpt_vs_jeremy_what_is_a_computation.md",
+      "intake_path": "experiments/z_jhc/chatgpt_vs_jeremy_what_is_a_computation.md",
+      "canonical_path": null,
+      "blob": null,
+      "located": "absent"
+    },
+    {
+      "intake_name": "classical_computation_definitions.md",
+      "intake_path": "experiments/z_jhc/classical_computation_definitions.md",
+      "canonical_path": "experiments/z_jhc/classical_computation_definitions.md",
+      "blob": null,
+      "located": "pull_request"
+    },
+    {
+      "intake_name": "tfq_1017_fq_busch_effect_frame.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/16_finite_qm_structure/tfq_1017_fq_busch_effect_frame.md",
+      "canonical_path": "dag/derivations/16_finite_qm_structure/tfq_1017_fq_busch_effect_frame.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/16_finite_qm_structure/tfq_1017_fq_busch_effect_frame.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1036_gp_gap_exact_duality.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/16_finite_qm_structure/tfq_1036_gp_gap_exact_duality.md",
+      "canonical_path": "dag/derivations/16_finite_qm_structure/tfq_1036_gp_gap_exact_duality.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/16_finite_qm_structure/tfq_1036_gp_gap_exact_duality.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1041_ds_qm206_boundary_synthesis.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/16_finite_qm_structure/tfq_1041_ds_qm206_boundary_synthesis.md",
+      "canonical_path": "dag/derivations/16_finite_qm_structure/tfq_1041_ds_qm206_boundary_synthesis.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/16_finite_qm_structure/tfq_1041_ds_qm206_boundary_synthesis.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1042_ds_qm207_211_five_import_cascade.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/16_finite_qm_structure/tfq_1042_ds_qm207_211_five_import_cascade.md",
+      "canonical_path": "dag/derivations/16_finite_qm_structure/tfq_1042_ds_qm207_211_five_import_cascade.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/16_finite_qm_structure/tfq_1042_ds_qm207_211_five_import_cascade.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1185_fsp_jordan_wigner_hop_sign.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/26_fsp/tfq_1185_fsp_jordan_wigner_hop_sign.md",
+      "canonical_path": "dag/derivations/26_fsp/tfq_1185_fsp_jordan_wigner_hop_sign.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/26_fsp/tfq_1185_fsp_jordan_wigner_hop_sign.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1191_fsp_free_triangle_representation.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/26_fsp/tfq_1191_fsp_free_triangle_representation.md",
+      "canonical_path": "dag/derivations/26_fsp/tfq_1191_fsp_free_triangle_representation.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/26_fsp/tfq_1191_fsp_free_triangle_representation.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1194_fsp_gin_equal_weight_pairing.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/26_fsp/tfq_1194_fsp_gin_equal_weight_pairing.md",
+      "canonical_path": "dag/derivations/26_fsp/tfq_1194_fsp_gin_equal_weight_pairing.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/26_fsp/tfq_1194_fsp_gin_equal_weight_pairing.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1219_fsp_hinge_lineon_sign_claim.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/26_fsp/tfq_1219_fsp_hinge_lineon_sign_claim.md",
+      "canonical_path": "dag/derivations/26_fsp/tfq_1219_fsp_hinge_lineon_sign_claim.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/26_fsp/tfq_1219_fsp_hinge_lineon_sign_claim.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "README.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/28_majorana/README.md",
+      "canonical_path": "dag/derivations/28_majorana/README.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/28_majorana/README.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1143_maj_trichotomy_elimination_decision.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/28_majorana/tfq_1143_maj_trichotomy_elimination_decision.md",
+      "canonical_path": "dag/derivations/28_majorana/tfq_1143_maj_trichotomy_elimination_decision.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/28_majorana/tfq_1143_maj_trichotomy_elimination_decision.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1145_maj_torus_2x2_worked_grid.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/28_majorana/tfq_1145_maj_torus_2x2_worked_grid.md",
+      "canonical_path": "dag/derivations/28_majorana/tfq_1145_maj_torus_2x2_worked_grid.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/28_majorana/tfq_1145_maj_torus_2x2_worked_grid.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1146_maj_lggr_torus_instance.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/28_majorana/tfq_1146_maj_lggr_torus_instance.md",
+      "canonical_path": "dag/derivations/28_majorana/tfq_1146_maj_lggr_torus_instance.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/28_majorana/tfq_1146_maj_lggr_torus_instance.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1152_maj_tetron_betti_computed.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/28_majorana/tfq_1152_maj_tetron_betti_computed.md",
+      "canonical_path": "dag/derivations/28_majorana/tfq_1152_maj_tetron_betti_computed.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/28_majorana/tfq_1152_maj_tetron_betti_computed.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1155_maj_torus_3x4_coset_weights.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/28_majorana/tfq_1155_maj_torus_3x4_coset_weights.md",
+      "canonical_path": "dag/derivations/28_majorana/tfq_1155_maj_torus_3x4_coset_weights.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/28_majorana/tfq_1155_maj_torus_3x4_coset_weights.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1159_maj_capped_coset_search.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/28_majorana/tfq_1159_maj_capped_coset_search.md",
+      "canonical_path": "dag/derivations/28_majorana/tfq_1159_maj_capped_coset_search.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/28_majorana/tfq_1159_maj_capped_coset_search.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1160_maj_torus_6x6_benchmark.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/28_majorana/tfq_1160_maj_torus_6x6_benchmark.md",
+      "canonical_path": "dag/derivations/28_majorana/tfq_1160_maj_torus_6x6_benchmark.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/28_majorana/tfq_1160_maj_torus_6x6_benchmark.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1164_maj_syndrome_readout_inadequate.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/28_majorana/tfq_1164_maj_syndrome_readout_inadequate.md",
+      "canonical_path": "dag/derivations/28_majorana/tfq_1164_maj_syndrome_readout_inadequate.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/28_majorana/tfq_1164_maj_syndrome_readout_inadequate.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1169_maj_kitaev_sweetspot_exact.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/28_majorana/tfq_1169_maj_kitaev_sweetspot_exact.md",
+      "canonical_path": "dag/derivations/28_majorana/tfq_1169_maj_kitaev_sweetspot_exact.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/28_majorana/tfq_1169_maj_kitaev_sweetspot_exact.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1171_maj_ising_braid_exact_open.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/28_majorana/tfq_1171_maj_ising_braid_exact_open.md",
+      "canonical_path": "dag/derivations/28_majorana/tfq_1171_maj_ising_braid_exact_open.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/28_majorana/tfq_1171_maj_ising_braid_exact_open.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1172_maj_majorana_braid_yb_exact.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/28_majorana/tfq_1172_maj_majorana_braid_yb_exact.md",
+      "canonical_path": "dag/derivations/28_majorana/tfq_1172_maj_majorana_braid_yb_exact.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/28_majorana/tfq_1172_maj_majorana_braid_yb_exact.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_1174_maj_parity_sector_split_exact.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/28_majorana/tfq_1174_maj_parity_sector_split_exact.md",
+      "canonical_path": "dag/derivations/28_majorana/tfq_1174_maj_parity_sector_split_exact.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/28_majorana/tfq_1174_maj_parity_sector_split_exact.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_2505_ops_noisy_pr_ncf.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/36_foc035_observer_presheaf/tfq_2505_ops_noisy_pr_ncf.md",
+      "canonical_path": "dag/derivations/36_foc035_observer_presheaf/tfq_2505_ops_noisy_pr_ncf.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/36_foc035_observer_presheaf/tfq_2505_ops_noisy_pr_ncf.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_2507_ops_arc_cover_nge_witness.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/36_foc035_observer_presheaf/tfq_2507_ops_arc_cover_nge_witness.md",
+      "canonical_path": "dag/derivations/36_foc035_observer_presheaf/tfq_2507_ops_arc_cover_nge_witness.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/36_foc035_observer_presheaf/tfq_2507_ops_arc_cover_nge_witness.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_2511_ops_parity_cycle_descent_ncf.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/36_foc035_observer_presheaf/tfq_2511_ops_parity_cycle_descent_ncf.md",
+      "canonical_path": "dag/derivations/36_foc035_observer_presheaf/tfq_2511_ops_parity_cycle_descent_ncf.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/36_foc035_observer_presheaf/tfq_2511_ops_parity_cycle_descent_ncf.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_2515_ops_vorobev_path_instance.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/36_foc035_observer_presheaf/tfq_2515_ops_vorobev_path_instance.md",
+      "canonical_path": "dag/derivations/36_foc035_observer_presheaf/tfq_2515_ops_vorobev_path_instance.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/36_foc035_observer_presheaf/tfq_2515_ops_vorobev_path_instance.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_2516_ops_test_482_repair.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/36_foc035_observer_presheaf/tfq_2516_ops_test_482_repair.md",
+      "canonical_path": "dag/derivations/36_foc035_observer_presheaf/tfq_2516_ops_test_482_repair.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/36_foc035_observer_presheaf/tfq_2516_ops_test_482_repair.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_2521_ops_three_role_gate.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/36_foc035_observer_presheaf/tfq_2521_ops_three_role_gate.md",
+      "canonical_path": "dag/derivations/36_foc035_observer_presheaf/tfq_2521_ops_three_role_gate.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/36_foc035_observer_presheaf/tfq_2521_ops_three_role_gate.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "tfq_2522_ops_self_certification_packet.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/36_foc035_observer_presheaf/tfq_2522_ops_self_certification_packet.md",
+      "canonical_path": "dag/derivations/36_foc035_observer_presheaf/tfq_2522_ops_self_certification_packet.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/36_foc035_observer_presheaf/tfq_2522_ops_self_certification_packet.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "ranking.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/cw_migration/source/documentation/experiments/ranking.md",
+      "canonical_path": "dag/derivations/cw_migration/source/documentation/experiments/ranking.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/cw_migration/source/documentation/experiments/ranking.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "README.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/integration/agent4_grade_one_remainder/README.md",
+      "canonical_path": "dag/derivations/integration/agent4_grade_one_remainder/README.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/integration/agent4_grade_one_remainder/README.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "REPORT.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/integration/computation_2026-11-11/REPORT.md",
+      "canonical_path": "dag/derivations/integration/computation_2026-11-11/REPORT.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/integration/computation_2026-11-11/REPORT.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "REVIEW_LEDGER.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/integration/computation_2026-11-11/REVIEW_LEDGER.md",
+      "canonical_path": "dag/derivations/integration/computation_2026-11-11/REVIEW_LEDGER.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/integration/computation_2026-11-11/REVIEW_LEDGER.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "README.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/integration/grade2_agent3/README.md",
+      "canonical_path": "dag/derivations/integration/grade2_agent3/README.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/integration/grade2_agent3/README.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "README.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/integration/grade_one_agent_4/README.md",
+      "canonical_path": "dag/derivations/integration/grade_one_agent_4/README.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/integration/grade_one_agent_4/README.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "slice_10_contracts_types_solvers_s10_part_01.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/integration/rust_source_review_2026-11-12/pass2/slice_10_contracts_types_solvers_s10_part_01.md",
+      "canonical_path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_10_contracts_types_solvers_s10_part_01.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_10_contracts_types_solvers_s10_part_01.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "computation.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/integration/tfqm/computation.md",
+      "canonical_path": "dag/derivations/integration/tfqm/computation.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/integration/tfqm/computation.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "computation_authorization.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/integration/tfqm/computation_authorization.md",
+      "canonical_path": "dag/derivations/integration/tfqm/computation_authorization.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/integration/tfqm/computation_authorization.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "computation_viability.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/integration/tfqm/computation_viability.md",
+      "canonical_path": "dag/derivations/integration/tfqm/computation_viability.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/integration/tfqm/computation_viability.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "everett_proof_sources.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/integration/tfqm/everett_proof_sources.md",
+      "canonical_path": "dag/derivations/integration/tfqm/everett_proof_sources.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/integration/tfqm/everett_proof_sources.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "ERRATA.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/integration/tfqm_pfprust_2026-11-11/ERRATA.md",
+      "canonical_path": "dag/derivations/integration/tfqm_pfprust_2026-11-11/ERRATA.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/integration/tfqm_pfprust_2026-11-11/ERRATA.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "028.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/lggr/11_archive_papers/papers/028.md",
+      "canonical_path": "dag/derivations/lggr/11_archive_papers/papers/028.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/lggr/11_archive_papers/papers/028.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "campaign.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/owe_350_r7_presentation_paths/campaign.md",
+      "canonical_path": "dag/derivations/owe_350_r7_presentation_paths/campaign.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/owe_350_r7_presentation_paths/campaign.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "disjoint_interchange.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/owe_350_r7_presentation_paths/disjoint_interchange.md",
+      "canonical_path": "dag/derivations/owe_350_r7_presentation_paths/disjoint_interchange.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/owe_350_r7_presentation_paths/disjoint_interchange.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "native_boundary.md",
+      "intake_path": "experiments/z_jhc/dag_derivations/owe_350_r7_presentation_paths/native_boundary.md",
+      "canonical_path": "dag/derivations/owe_350_r7_presentation_paths/native_boundary.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/owe_350_r7_presentation_paths/native_boundary.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "deepseek.md",
+      "intake_path": "experiments/z_jhc/deepseek.md",
+      "canonical_path": null,
+      "blob": null,
+      "located": "absent"
+    },
+    {
+      "intake_name": "fugu.md",
+      "intake_path": "experiments/z_jhc/fugu.md",
+      "canonical_path": null,
+      "blob": null,
+      "located": "absent"
+    },
+    {
+      "intake_name": "gemini_carbon_high.md",
+      "intake_path": "experiments/z_jhc/gemini_carbon_high.md",
+      "canonical_path": null,
+      "blob": null,
+      "located": "absent"
+    },
+    {
+      "intake_name": "OmegaOne.agda",
+      "intake_path": "experiments/z_jhc/owe_05_bundle/codex_omega_one/OmegaOne.agda",
+      "canonical_path": "apps/codex_omega_one/OmegaOne.agda",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/apps/codex_omega_one/OmegaOne.agda",
+      "located": "pin"
+    },
+    {
+      "intake_name": "README.md",
+      "intake_path": "experiments/z_jhc/owe_05_bundle/codex_omega_one/README.md",
+      "canonical_path": "apps/codex_omega_one/README.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/apps/codex_omega_one/README.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "TruncatedEdge.agda",
+      "intake_path": "experiments/z_jhc/owe_05_bundle/codex_omega_one/TruncatedEdge.agda",
+      "canonical_path": "apps/codex_omega_one/TruncatedEdge.agda",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/apps/codex_omega_one/TruncatedEdge.agda",
+      "located": "pin"
+    },
+    {
+      "intake_name": "fugu_prompt.md",
+      "intake_path": "experiments/z_jhc/owe_05_bundle/codex_omega_one/fugu_prompt.md",
+      "canonical_path": "apps/codex_omega_one/fugu_prompt.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/apps/codex_omega_one/fugu_prompt.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "CLAIM_LEDGER.md",
+      "intake_path": "experiments/z_jhc/owe_05_bundle/dag_owe_05_occurrence_license/CLAIM_LEDGER.md",
+      "canonical_path": "dag/derivations/CLAIM_LEDGER.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/CLAIM_LEDGER.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "README.md",
+      "intake_path": "experiments/z_jhc/owe_05_bundle/dag_owe_05_occurrence_license/README.md",
+      "canonical_path": "dag/derivations/owe_05_occurrence_license/README.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/owe_05_occurrence_license/README.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "campaign.md",
+      "intake_path": "experiments/z_jhc/owe_05_bundle/dag_owe_05_occurrence_license/campaign.md",
+      "canonical_path": "dag/derivations/owe_05_occurrence_license/campaign.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/owe_05_occurrence_license/campaign.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "chart_gluing.md",
+      "intake_path": "experiments/z_jhc/owe_05_bundle/dag_owe_05_occurrence_license/chart_gluing.md",
+      "canonical_path": "dag/derivations/owe_05_occurrence_license/chart_gluing.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/owe_05_occurrence_license/chart_gluing.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "README.md",
+      "intake_path": "experiments/z_jhc/owe_05_bundle/dag_owe_05_occurrence_license/edge_without_nodes/README.md",
+      "canonical_path": "dag/derivations/owe_05_occurrence_license/edge_without_nodes/README.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/owe_05_occurrence_license/edge_without_nodes/README.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "mark_byte_positions.md",
+      "intake_path": "experiments/z_jhc/owe_05_bundle/dag_owe_05_occurrence_license/mark_byte_positions.md",
+      "canonical_path": "dag/derivations/owe_05_occurrence_license/mark_byte_positions.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/owe_05_occurrence_license/mark_byte_positions.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "README.md",
+      "intake_path": "experiments/z_jhc/owe_05_bundle/grade5_campaign/README.md",
+      "canonical_path": "experiments/grade5_campaign/README.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/experiments/grade5_campaign/README.md",
+      "located": "pin"
+    },
+    {
+      "intake_name": "next_15_targets.md",
+      "intake_path": "experiments/z_jhc/owe_05_bundle/grade5_campaign/next_15_targets.md",
+      "canonical_path": "experiments/grade5_campaign/next_15_targets.md",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/experiments/grade5_campaign/next_15_targets.md",
+      "located": "pin"
+    }
+  ]
+}

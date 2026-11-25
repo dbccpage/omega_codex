@@ -12,7 +12,7 @@
     "logit_bias": null,
     "generation_id": 2
   },
-  "checker_digest": "sha256:2234e335eeb35f126f9d911ab2c4d7f197fdcf199cad7cbf2a988ac57d6b9841",
+  "checker_digest": "sha256:f92afcf5a6a396947fb5cdfbd6db523c349bafbea44dc66b0abc7776f3cd570b",
   "host_accepted": false,
-  "receipt_digest": "sha256:3231c1e366698146b1170f587a8154a997b672d828618cbf299b7184b4130e36"
+  "receipt_digest": "sha256:40dbff773fb0d3a7c46b0061ea74268ba908eea636cf4670065a257d27ecf4e5"
 }

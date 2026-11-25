@@ -226,17 +226,22 @@ def execute_single_dispatch(
     }
 
 
-def run_static_gates() -> dict[str, Any]:
-    """Run P0/P1 deterministic host gates: lexical gap audit, Thymus selection, WF56 operad catalog."""
-    EVIDENCE_DIR.mkdir(parents=True, exist_ok=True)
+def run_static_gates(evidence_dir: Path | None = None) -> dict[str, Any]:
+    """Run P0/P1 deterministic host gates: lexical gap audit, Thymus selection, WF56 operad catalog.
+
+    `evidence_dir` is the caller's receipt directory. Campaign startup passes its isolated
+    receipts folder so these writes do not replace the shared historical evidence files.
+    """
+    target = evidence_dir if evidence_dir is not None else EVIDENCE_DIR
+    target.mkdir(parents=True, exist_ok=True)
     tb_audit = audit_textbook_definitions(PKG_ROOT.parent / "classical_computation_definitions.md")
-    (EVIDENCE_DIR / "textbook_definition_audit.json").write_text(json.dumps(tb_audit, indent=2) + "\n", encoding="utf-8")
+    (target / "textbook_definition_audit.json").write_text(json.dumps(tb_audit, indent=2) + "\n", encoding="utf-8")
 
     thymus_batch = screen_all_candidates()
-    (EVIDENCE_DIR / "thymus_screening_receipt.json").write_text(json.dumps(thymus_batch, indent=2) + "\n", encoding="utf-8")
+    (target / "thymus_screening_receipt.json").write_text(json.dumps(thymus_batch, indent=2) + "\n", encoding="utf-8")
 
     op_audit = audit_operad_catalog(YAML_DIR / "operad_catalog.yaml")
-    (EVIDENCE_DIR / "operad_catalog_audit.json").write_text(json.dumps(op_audit, indent=2) + "\n", encoding="utf-8")
+    (target / "operad_catalog_audit.json").write_text(json.dumps(op_audit, indent=2) + "\n", encoding="utf-8")
     return {"textbook_audit": tb_audit, "thymus": thymus_batch, "operad_catalog": op_audit}
 
 

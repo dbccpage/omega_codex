@@ -439,15 +439,49 @@ def fs_cycle_mismatch(n1: int, n2: int) -> dict[str, Any]:
     return {"product_bound": bound, "first_mismatch_step": None}
 
 
+_DECL_LINE = re.compile(
+    r"^\s*(?:private\s+|protected\s+|noncomputable\s+)*(?:theorem|lemma|def|abbrev|structure|inductive|class)\s+([A-Za-z_][A-Za-z0-9_']*)"
+)
+_NAMESPACE_LINE = re.compile(r"^\s*namespace\s+([A-Za-z_][A-Za-z0-9_'.]*)")
+_END_LINE = re.compile(r"^\s*end(?:\s+([A-Za-z_][A-Za-z0-9_'.]*))?\s*$")
+
+
+def _lean_declared_names(src: str) -> set[str]:
+    """Short names and namespace-qualified names. A qualifier is kept, not discarded."""
+    names: set[str] = set()
+    stack: list[str] = []
+    visible = _strip_lean_comments(src)
+    for raw in visible.splitlines():
+        code = raw.strip()
+        if not code:
+            continue
+        opened = _NAMESPACE_LINE.match(code)
+        if opened:
+            stack.extend(part for part in opened.group(1).split(".") if part)
+            continue
+        closed = _END_LINE.match(code)
+        if closed:
+            parts = [part for part in (closed.group(1) or "").split(".") if part]
+            if parts and stack[-len(parts) :] == parts:
+                del stack[-len(parts) :]
+            elif stack:
+                stack.pop()
+            continue
+        found = _DECL_LINE.match(code)
+        if not found:
+            continue
+        short = found.group(1)
+        names.add(short)
+        if stack:
+            names.add(".".join([*stack, short]))
+    return names
+
+
 def scan_repo_lean_index() -> dict[str, set[str]]:
     """Scan all `.lean` files in `omega_codex` (excluding `.lake`) mapping basename -> declared identifiers."""
     global _LEAN_INDEX_CACHE
     if _LEAN_INDEX_CACHE is not None:
         return _LEAN_INDEX_CACHE
-    decl_pat = re.compile(
-        r"^\s*(?:private\s+|protected\s+)?(?:theorem|def|abbrev|structure|inductive|class)\s+([A-Za-z_][A-Za-z0-9_']*)",
-        re.MULTILINE,
-    )
     index: dict[str, set[str]] = {}
     for sub in ("lean4", "experiments/computation", "experiments/z_jhc/pfp_classical_computation"):
         base = REPO_ROOT / sub
@@ -456,8 +490,7 @@ def scan_repo_lean_index() -> dict[str, set[str]]:
         for p in base.rglob("*.lean"):
             if ".lake" in p.parts:
                 continue
-            txt = p.read_text(encoding="utf-8", errors="replace")
-            decls = set(decl_pat.findall(txt))
+            decls = _lean_declared_names(p.read_text(encoding="utf-8", errors="replace"))
             if p.name in index:
                 index[p.name] |= decls
             else:
@@ -507,8 +540,8 @@ def verify_lean_citation_exists(file_basename: str, declaration_name: str) -> st
     clean_base = Path(file_basename.strip()).name
     if clean_base not in idx:
         return f"PHANTOM_FILE_CITATION: {file_basename!r} not found in repo Lean sources"
-    short_decl = declaration_name.strip().split(".")[-1]
-    if not short_decl or short_decl not in idx[clean_base]:
+    declared = declaration_name.strip()
+    if not declared or declared not in idx[clean_base]:
         return f"PHANTOM_DECL_CITATION: {declaration_name!r} not declared in {clean_base!r}"
     return None
 
@@ -910,14 +943,43 @@ def grade_task_reply(
     }
 
 
+def _strip_lean_comments(src: str) -> str:
+    """Replace line and block comments, including nested block comments, with spaces. Newlines stay."""
+    out: list[str] = []
+    i = 0
+    n = len(src)
+    depth = 0
+    while i < n:
+        if depth == 0 and src.startswith("--", i):
+            while i < n and src[i] != "\n":
+                out.append(" ")
+                i += 1
+            continue
+        if src.startswith("/-", i):
+            depth += 1
+            out.extend("  ")
+            i += 2
+            continue
+        if depth > 0 and src.startswith("-/", i):
+            depth -= 1
+            out.extend("  ")
+            i += 2
+            continue
+        ch = src[i]
+        out.append("\n" if ch == "\n" else (ch if depth == 0 else " "))
+        i += 1
+    return "".join(out)
+
+
 def _check_lean_candidate_safety(lean_code: str) -> list[str]:
     """Static fail-closed gate: require `import Init` only and ban metaprogramming/IO/commands."""
     errs: list[str] = []
     if not lean_code.strip():
         return ["empty lean_code"]
-    for idx, line in enumerate(lean_code.splitlines(), start=1):
+    visible = _strip_lean_comments(lean_code)
+    for idx, line in enumerate(visible.splitlines(), start=1):
         stripped = line.strip()
-        if stripped.startswith("--") or not stripped:
+        if not stripped:
             continue
         if re.match(r"^import\b", stripped):
             if stripped != "import Init":

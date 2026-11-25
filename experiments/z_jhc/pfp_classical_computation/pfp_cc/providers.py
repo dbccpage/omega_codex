@@ -181,12 +181,17 @@ class BudgetLedger:
         row["cost_source"] = cost_source
         if type(actual_microusd) is int:
             row["settlement_exceeded_reservation"] = actual_microusd > int(row.get("reserved_microusd", 0))
+            row["unresolved_cost"] = False
             data["spent_microusd"] = int(data.get("spent_microusd", 0)) + actual_microusd
         else:
+            reserved = row.get("reserved_microusd")
+            charged = int(reserved) if type(reserved) is int else 0
             row["settlement_exceeded_reservation"] = False
-            if row.get("rate_known", True):
-                data["unreported_cost_attempts"] = int(data.get("unreported_cost_attempts", 0)) + 1
-                data["cap_mode"] = "ESTIMATE_THRESHOLD_WITH_UNREPORTED_PROVIDERS"
+            row["unresolved_cost"] = True
+            row["charged_pending_reconciliation_microusd"] = charged
+            data["spent_microusd"] = int(data.get("spent_microusd", 0)) + charged
+            data["unreported_cost_attempts"] = int(data.get("unreported_cost_attempts", 0)) + 1
+            data["cap_mode"] = "ESTIMATE_THRESHOLD_WITH_UNREPORTED_PROVIDERS"
         data["cap_exceeded_after_settlement"] = int(data.get("spent_microusd", 0)) > int(data.get("cap_microusd", self.cap_microusd))
         self.path.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
 

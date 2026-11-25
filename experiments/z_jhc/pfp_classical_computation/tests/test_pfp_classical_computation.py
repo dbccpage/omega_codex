@@ -319,6 +319,21 @@ class TestPfpClassicalComputation(unittest.TestCase):
         self.assertFalse(bad_import["accepted"])
         self.assertTrue(any("disallowed import" in e for e in bad_import["errors"]))
 
+        commented_import = verify_lean_snippet(
+            "/- comment -/ import Lean\nnamespace LivePfpCandidate\nend LivePfpCandidate",
+            ["prob_mass_zero_sum_free"],
+            task_id="LEAN_PROB_WEIGHT_ZERO_SUM_FREE",
+        )
+        self.assertFalse(commented_import["accepted"])
+        self.assertTrue(any("disallowed import" in e for e in commented_import["errors"]))
+
+        line_comment_import = verify_lean_snippet(
+            "import Init\n-- import Lean\nnamespace LivePfpCandidate\nend LivePfpCandidate",
+            ["prob_mass_zero_sum_free"],
+            task_id="LEAN_PROB_WEIGHT_ZERO_SUM_FREE",
+        )
+        self.assertFalse(any("disallowed import" in e for e in line_comment_import["errors"]))
+
         if _resolve_lean_binary() is None:
             self.skipTest("Lean compiler unavailable for compilation check")
 
@@ -485,6 +500,23 @@ class TestPfpClassicalComputation(unittest.TestCase):
             with self.assertRaises(RuntimeError):
                 bl.reserve(run_name="s3", provider="openai", model="gpt-4o-mini", est_microusd=100)
 
+    def test_unknown_settlement_cost_stays_against_cap(self) -> None:
+        """An unknown settlement cost keeps the reserved amount against the cap."""
+        from pfp_cc.providers import BudgetLedger
+
+        with tempfile.TemporaryDirectory() as tmp:
+            ledger_p = Path(tmp) / "budget.json"
+            bl = BudgetLedger(ledger_p, cap_microusd=100, allow_unreported_providers=False)
+            attempt = bl.reserve(run_name="u1", provider="openai", model="gpt-4o-mini", est_microusd=80)
+            bl.settle(attempt, state="timeout", actual_microusd=None, cost_source="UNKNOWN")
+            snap = load_json_strict(ledger_p)
+            self.assertEqual(snap["spent_microusd"], 80)
+            self.assertTrue(snap["attempts"][0]["unresolved_cost"])
+            self.assertEqual(snap["attempts"][0]["charged_pending_reconciliation_microusd"], 80)
+            self.assertNotEqual(snap["attempts"][0]["state"], "RESERVED")
+            with self.assertRaises(RuntimeError):
+                bl.reserve(run_name="u2", provider="openai", model="gpt-4o-mini", est_microusd=80)
+
     def test_textbook_audit_and_lean_axiom_receipt(self) -> None:
         """Lexical gap audit detects >=5 gaps; Lean axiom audit verifies >=50 clean theorems with zero Choice/sorry."""
         tb = audit_textbook_definitions(PKG_ROOT.parent / "classical_computation_definitions.md")
@@ -533,6 +565,20 @@ class TestPfpClassicalComputation(unittest.TestCase):
         self.assertFalse(res_bad2["accepted"])
         self.assertTrue(any("PHANTOM_FILE_CITATION" in e for e in res_bad2["errors"]))
 
+        invented = json.loads(json.dumps(good))
+        for row in invented["citations"]:
+            row["declaration_name"] = "DefinitelyDoesNotExist." + row["declaration_name"]
+        res_invented = grade_task_reply("VS_01_CORPUS_ANCHORED_CLASSICAL_COMPUTATION", invented)
+        self.assertFalse(res_invented["accepted"])
+        self.assertTrue(any("PHANTOM_DECL_CITATION" in e for e in res_invented["errors"]))
+
+        qualified = json.loads(json.dumps(good))
+        qualified["citations"][0]["declaration_name"] = (
+            "WitnessedDifference.FirstThings.inscription_underdetermines_floor"
+        )
+        res_qualified = grade_task_reply("VS_01_CORPUS_ANCHORED_CLASSICAL_COMPUTATION", qualified)
+        self.assertTrue(res_qualified["accepted"], res_qualified["errors"])
+
     def test_claim_hygiene_new_authored_docs_and_code(self) -> None:
         """Newly authored README / synthesis docs contain zero forbidden hype words outside verbatim quotes."""
         targets = [
@@ -546,6 +592,55 @@ class TestPfpClassicalComputation(unittest.TestCase):
             filtered = "\n".join(ln for ln in t.read_text(encoding="utf-8").splitlines() if not ln.lstrip().startswith(">"))
             hits = find_hype_words(filtered)
             self.assertEqual(hits, [], f"Forbidden hype words in {t.name}: {hits}")
+
+    def test_unreported_providers_and_campaign_receipt_isolation(self) -> None:
+        """Wave flags do not enable unpriced providers, and startup writes receipts only in the campaign directory."""
+        import argparse
+        import hashlib
+
+        import run_campaign
+
+        off = argparse.Namespace(allow_unreported_providers=False, wave1=True, all=True)
+        on = argparse.Namespace(allow_unreported_providers=True, wave1=False, all=False)
+        self.assertFalse(run_campaign._unreported_providers_allowed(off))
+        self.assertTrue(run_campaign._unreported_providers_allowed(on))
+
+        evidence = PKG_ROOT / "evidence"
+        watched = [
+            evidence / "textbook_definition_audit.json",
+            evidence / "thymus_screening_receipt.json",
+            evidence / "operad_catalog_audit.json",
+        ]
+        before = {path: hashlib.sha256(path.read_bytes()).hexdigest() for path in watched}
+        campaign_id = "pr582_gate_isolation"
+        campaign_dir = PKG_ROOT / "runs" / "campaigns" / campaign_id
+        originals = {
+            name: getattr(run_campaign, name)
+            for name in ("run_wave1", "run_wave2", "run_wave3", "run_wave4")
+        }
+
+        def _stub_wave(budget, ledger=None):
+            self.assertFalse(budget.allow_unreported_providers)
+            return {}
+
+        try:
+            for name in originals:
+                setattr(run_campaign, name, _stub_wave)
+            code = run_campaign.main(["--campaign-id", campaign_id, "--all"])
+            self.assertEqual(code, 0)
+            after = {path: hashlib.sha256(path.read_bytes()).hexdigest() for path in watched}
+            self.assertEqual(before, after)
+            receipts = campaign_dir / "receipts"
+            self.assertTrue((receipts / "textbook_definition_audit.json").is_file())
+            self.assertTrue((receipts / "thymus_screening_receipt.json").is_file())
+            self.assertTrue((receipts / "operad_catalog_audit.json").is_file())
+            ledger = load_json_strict(campaign_dir / "budget_ledger.json")
+            self.assertEqual(ledger["cap_mode"], "PRICED_PROVIDERS_RESERVED_BOUND")
+        finally:
+            for name, fn in originals.items():
+                setattr(run_campaign, name, fn)
+            if campaign_dir.exists():
+                shutil.rmtree(campaign_dir)
 
 
 if __name__ == "__main__":

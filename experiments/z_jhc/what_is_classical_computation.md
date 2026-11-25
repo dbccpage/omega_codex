@@ -2,7 +2,7 @@
 
 AuthorityEffect: None.
 
-The notes were read from `experiments/z_jhc/dag_derivations`, `experiments/z_jhc/owe_05_bundle`, and the named root notes. This collation is not a certified definition and not a Lean proof.
+The notes were read from the snapshots mapped by [`source_pin_manifest.json`](_encyclopedia_intake/source_pin_manifest.json) at commit `9a4cf3ec08b886775fef538e391a5ba0bdb8350e`. The names `dag_derivations` and `owe_05_bundle` are intake names. Those trees are not directories in this pull request. `classical_computation_definitions.md` is in this tree, and its bytes match the textbook-audit receipt. This collation is not a certified definition and not a Lean proof.
 
 The files do not install one definition. They hold two textbook descriptions, one shared wording that is not a checked theorem, and checked pieces that hold only on the terms the source names. The items in the last section stay open.
 
@@ -24,7 +24,7 @@ Neither file is a checked theorem that this wording is the definition.
 
 A declared rule relation on words has one-step replacement in a context, and `Reach` is its reflexive-transitive closure (`der_182_rewriting.md`, `tfq_1286_comp_c2_word_rewriting.md`). Genesis `Step3` is not shown to be one of those steps (`tfq_1290_comp_c2_step3_not_word_step.md`).
 
-On a supplied two-slot carrier, reading a supplied point as false gives mutually inverse maps to `Bool` that send the involution to `not`. Difference-and-constant formulas do not express `and`. With a supplied NAND, every `n`-input Boolean function has a NAND formula of size at most `10·2^n − 7`. That bound is an upper bound for the construction, not a minimum (`der_183_boole_from_difference.md`).
+On a supplied two-slot carrier with decidable equality and a selected point `a`, reading `a` as false gives mutually inverse maps to `Bool` that send the involution to `not`. Difference-and-constant formulas do not express `and`. With a supplied NAND, every `n`-input Boolean function has a NAND formula of size at most `10·2^n − 7`. That bound is an upper bound for the construction, not a minimum (`der_183_boole_from_difference.md`).
 
 For injective fixed-width coding of `N` letters into Bool strings, a code exists if and only if `N ≤ 2^w`, so at `N = 2^k` the exact width is `k`. The legacy width `clog N + 1` is one more than that letter-code floor (`der_184_binary_coding.md`). Separately, `tfq_1312_comp_c8_binary_coding.md` states that the letter-by-letter code of width `clog 2 |alphabet| + 1` is an injective monoid homomorphism with `decodeWord`, including when the target alphabet is the two separated marks. That code is not an isomorphism of free monoids, and the file claims no simulation of a machine over the original alphabet.
 

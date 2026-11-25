@@ -2,7 +2,7 @@
 
 AuthorityEffect: None.
 
-The notes were read from `experiments/z_jhc/dag_derivations`, `experiments/z_jhc/owe_05_bundle`, and the named root notes. This collation is not a certified definition and not a Lean proof.
+The notes were read from the snapshots mapped by [`source_pin_manifest.json`](_encyclopedia_intake/source_pin_manifest.json) at commit `9a4cf3ec08b886775fef538e391a5ba0bdb8350e`. The names `dag_derivations` and `owe_05_bundle` are intake names. Those trees are not directories in this pull request. `classical_computation_definitions.md` is in this tree, and its bytes match the textbook-audit receipt. This collation is not a certified definition and not a Lean proof.
 
 The files do not contain a derivation from the inscription `<>` to a bit. Each block states what one file contains and stops there. The breaks are listed at the end. They are not filled.
 
@@ -32,7 +32,7 @@ The inscription `<>` is received as a mark. `tfq_2600_comp_mark_admission_gap.md
 
 ## A later map
 
-`der_183_boole_from_difference.md` is a later map, not a step from the inscription. On a type with a fixed-point-free involution `c` and a point `a` such that every element is `a` or `c a`, reading `a` as false gives mutually inverse maps to `Bool` sending `c` to `not`. Without the two-slot hypothesis the transfer fails.
+`der_183_boole_from_difference.md` is a later map, not a step from the inscription. On a supplied two-slot carrier with decidable equality and a selected point `a`, reading `a` as false gives mutually inverse maps to `Bool` that send the involution to `not`. Without the two-slot hypothesis the transfer fails.
 
 ## Codes of an alphabet already in hand
 
@@ -61,7 +61,7 @@ The letter-by-letter code of width `clog 2 |alphabet| + 1` is an injective monoi
 - The propositional two-point floor does not yield executable endpoint data. `der_9143_first_things.md` leaves uniform extraction from a bare `Prop` premise open, and self-swap obstructs an exchange-invariant choice of one end.
 - The one-bit separation of the two byte-0 readings in `mark_byte_positions.md` starts only after `X = Bool` and the binding terms are supplied.
 - `OmegaOne.agda` names a bit only after an ordered edge and a covering path are supplied. It does not read `<>`.
-- The map to `Bool` in `der_183_boole_from_difference.md` reads a supplied point `a` as false. That is a selected end. The exchange-invariant floor does not provide one.
+- The map to `Bool` in `der_183_boole_from_difference.md` reads a supplied point `a` as false and uses decidable equality on the carrier. The exchange-invariant floor supplies neither that selected end nor that equality decision.
 - The binary codes start from an admitted finite alphabet. The width `k` at `N = 2^k` and the width `clog 2 |alphabet| + 1` are different sentences. Neither file simulates the original machine on two marks and a blank.
 - The verdict bit in `der_9118_lggr_i_e14_one_bit_reconstruction.md` is determined by a supplied defect packet and a supplied absolute verdict. It is not extracted from the mark or from `U0`.
 - `fugu.md` and the Kimi reply describe a next structure only after an explicit directed update, or a new noninvertible endofunction, is allowed. Neither reply is a discharge, and neither produces a programmable computer.

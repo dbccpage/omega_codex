@@ -1,5 +1,8 @@
 # Reader E intake
 
+Source paths in this digest are intake names. [source_pin_manifest.json](source_pin_manifest.json) maps each name to commit `9a4cf3ec08b886775fef538e391a5ba0bdb8350e`, or records that the name is absent from that tree.
+
+
 ## experiments/README.md
 
 - path: experiments/README.md
@@ -10,7 +13,7 @@
 
 ## experiments/z_jhc/chatgpt_vs_jeremy_what_is_a_computation.md
 
-- path: experiments/z_jhc/chatgpt_vs_jeremy_what_is_a_computation.md
+- path: experiments/z_jhc/chatgpt_vs_jeremy_what_is_a_computation.md (not in pin `9a4cf3ec08b886775fef538e391a5ba0bdb8350e`)
 - statement: In the Omega Codex framing the file argues from, "a computation is not a tape-and-head machine assumed at the start; it is a priced sequence of finite local rewrites over witnessed distinctions, explicitly parameterized by its declared terms." A quantum computation is the same finite boundary pushforward `(q_* w)(b)`, except the additive monoid carries phases with additive inverses so two nonzero paths can cancel to 0, whereas the `Nat → Bool` support homomorphism does not. The file's closing position treats that priced-rewrite specification as legitimate and leaves open what it already entails.
 - scope: No complex Hilbert-space container is assumed. The same carrier, pairing, and output-length charge can give opposite `PEqualsNP` verdicts when only the program grammar changes. Rule 90 has a dyadic shortcut; `rule110_not_additive` and `rule30_not_additive` break that shortcut "without establishing general predictor hardness." Wolfram's thesis is said to overclaim irreducibility as the default wall. The note stops before the argument: "You have the first move."
 - depends_on: `MultiwaySys`, `MPath`, `HistoryEqv`, `HistoryClass`, `BoundaryProjectionBridge.lean`, `OWE-56`, `WitnessedSecondEndErasure.lean` (`CS-01`), `DER-44992`, `IrreducibilityAndHierarchy.lean`, `DER-185`, `DER-188`, `ClosedInterferometerRegge.lean` (`SD-08B`), `DER-9824`, `CheapPhases.EighthTurnBoundary`, `closed_interferometer_and_multi_hinge_regge.md`, `witnessed_second_end_computation_shadow.md`.
@@ -18,7 +21,7 @@
 
 ## experiments/z_jhc/classical_computation_definitions.md
 
-- path: experiments/z_jhc/classical_computation_definitions.md
+- path: experiments/z_jhc/classical_computation_definitions.md tracked at [experiments/z_jhc/classical_computation_definitions.md](../classical_computation_definitions.md)
 - statement: Two model replies define classical computation as step-by-step transformation of bits (definite 0 or 1) by a finite instruction set on a Turing machine or von Neumann machine, using Boolean gates and classical physics, in contrast with qubits. The Kimi section then says there is no canonical predecessor or successor to `U0`, and boxes: "U0 supplies distinction and symmetry, but neither selection, direction, nor irreversibility." `U1 = (H, swap, e)` is only a minimal reset/erase machine, not a programmable computer.
 - scope: Bare irreflexivity does not force `U0`. `U0` cannot select a pole or manufacture an irreversible instruction from its own endomorphisms (`id` and `swap` only). Symmetry breaking is not required for every instruction: a new record element `r` with `E(a) = E(b) = r` erases without selecting a pole. The model replies do not derive that claim, and the file does not choose between them.
 - depends_on: `U0` and the two-element carrier `H` with `swap`; no prior file or DAG node is named.
@@ -26,7 +29,7 @@
 
 ## experiments/z_jhc/dag_derivations/16_finite_qm_structure/tfq_1017_fq_busch_effect_frame.md
 
-- path: experiments/z_jhc/dag_derivations/16_finite_qm_structure/tfq_1017_fq_busch_effect_frame.md
+- path: experiments/z_jhc/dag_derivations/16_finite_qm_structure/tfq_1017_fq_busch_effect_frame.md pinned at [dag/derivations/16_finite_qm_structure/tfq_1017_fq_busch_effect_frame.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/16_finite_qm_structure/tfq_1017_fq_busch_effect_frame.md)
 - statement: At declared real places, an informationally complete POVM family and a polyhedral frame cone are distinguished (`busch_ic_povm_vs_polyhedral_frame_cone`), and Galois-conjugate negativity versus SOS total positivity is witnessed (`galois_conjugate_negativity_vs_sos_total_positivity`). "Busch-type effect hypotheses are explicit." Status is `COMPUTATIONAL_CONTROL` on node `FQ-BUSCH-EFFECT-FRAME`.
 - scope: "Lean evaluates fixed rational traces, determinants, Bloch sums and minors for the declared effects and frame cone. No general Busch-type theorem is stated."
 - depends_on: Parent `TFQ-1009` (`FQ` declared quantum interface). Structural imports labeled "Admitted": "effect algebra and trace frame function (assumption)" and "declared real places (assumption)". Theorems in `FiniteQM.lean` and `EffectFrameBusch.lean`; cited `finite_quantum_mechanics.md:1332` and ledger `#SRC-122`. Source status names the H058 family (38 theorems).
@@ -34,7 +37,7 @@
 
 ## experiments/z_jhc/dag_derivations/16_finite_qm_structure/tfq_1036_gp_gap_exact_duality.md
 
-- path: experiments/z_jhc/dag_derivations/16_finite_qm_structure/tfq_1036_gp_gap_exact_duality.md
+- path: experiments/z_jhc/dag_derivations/16_finite_qm_structure/tfq_1036_gp_gap_exact_duality.md pinned at [dag/derivations/16_finite_qm_structure/tfq_1036_gp_gap_exact_duality.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/16_finite_qm_structure/tfq_1036_gp_gap_exact_duality.md)
 - statement: "A complete nine-witness rational l1 dual control has exact zero gap; Lean establishes the literal triangle/positive-sign identities." Exact zero-duality-gap primal=dual certificates for `K_{2,3}` and the 3-cycle are recorded as mechanized. Node `GP-GAP-EXACT-DUALITY` is `COMPUTATIONALLY_CHECKED`.
 - scope: "This two-coordinate support function is not the general quotient theorem or a revalidation of the source K2,3 model." The broader source statement is kept in `pfp_review.prior_statement`. The node is a leaf.
 - depends_on: Parent `TFQ-0185` (the `K_{2,3}` finite certificate as the pair 6 and 9/2). See also `FQ-TRACE-ZERO-DUALITY-K23`. Lean: `DualWitness`, `k23_uncentered_zero_duality_gap`, `k23_centered_scaled2_zero_duality_gap`, `totalSatWeight3_le_two_mul_mass`.
@@ -42,7 +45,7 @@
 
 ## experiments/z_jhc/dag_derivations/16_finite_qm_structure/tfq_1041_ds_qm206_boundary_synthesis.md
 
-- path: experiments/z_jhc/dag_derivations/16_finite_qm_structure/tfq_1041_ds_qm206_boundary_synthesis.md
+- path: experiments/z_jhc/dag_derivations/16_finite_qm_structure/tfq_1041_ds_qm206_boundary_synthesis.md pinned at [dag/derivations/16_finite_qm_structure/tfq_1041_ds_qm206_boundary_synthesis.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/16_finite_qm_structure/tfq_1041_ds_qm206_boundary_synthesis.md)
 - statement: "On a declared four-vertex toy map the image and kernel and all composition controls are exact, and additive homomorphism, collision and missed-arrow statements hold." The same paragraph says that toy map "is not the intended descent functor from the graph-transport category to finite-dimensional Hilbert spaces; functoriality, non-fullness and non-faithfulness are not established."
 - scope: The toy map is not the GTOC/Hilb descent functor. The node is a leaf. Source status separately says QM206-C1, QM206-C3, and QM206-C7 non-full/non-faithful diagonal descent are mechanized; the governing text does not treat that as the intended functor.
 - depends_on: Parent `TFQ-0250` (Mermin–Peres contextuality on a finite cochain). Lean names `ds_qm206_four_tier_cochain_exactness_holonomy_invariance_and_nonfull_nonfaithful_descent` and `ds_qm206_207_211_non_full_non_faithful_descent_and_five_import_independence` in `DerivationDagQMClosure.lean`. Cited `QM206-C1`, `QM206-C4`, `QM206-C7`.
@@ -50,7 +53,7 @@
 
 ## experiments/z_jhc/dag_derivations/16_finite_qm_structure/tfq_1042_ds_qm207_211_five_import_cascade.md
 
-- path: experiments/z_jhc/dag_derivations/16_finite_qm_structure/tfq_1042_ds_qm207_211_five_import_cascade.md
+- path: experiments/z_jhc/dag_derivations/16_finite_qm_structure/tfq_1042_ds_qm207_211_five_import_cascade.md pinned at [dag/derivations/16_finite_qm_structure/tfq_1042_ds_qm207_211_five_import_cascade.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/16_finite_qm_structure/tfq_1042_ds_qm207_211_five_import_cascade.md)
 - statement: "Exact phase/readout and noncommutative matrix controls are retained, and the cross-term and quartic-gap polynomials are exact identities over the rationals." Those controls "do not derive the five imports (U(1) phase fiber, quadratic readout, operator algebra, Born uniqueness, continuous dynamics) or establish that those imports are independent."
 - scope: The retained identities are not proofs of the five physical-necessity claims and are not an independence theorem for all five. Source status says QM207–QM211, including five-import drop-one independence, are mechanized; the governing text refuses that reading. The node is a leaf.
 - depends_on: Parent `TFQ-0253` (conditional complex carrier selector). Lean: `operator_algebra_shadow`, `quartic_not_proportional`, and the `ds_qm207_211` / `ds_qm090_093_and_207_211` closure theorems. Cited `QM207-C1`, `QM208-C3`, `QM209-C2`, `QM210-C3`, `QM211-C1`, `QM211-C3`.
@@ -58,7 +61,7 @@
 
 ## experiments/z_jhc/dag_derivations/26_fsp/tfq_1185_fsp_jordan_wigner_hop_sign.md
 
-- path: experiments/z_jhc/dag_derivations/26_fsp/tfq_1185_fsp_jordan_wigner_hop_sign.md
+- path: experiments/z_jhc/dag_derivations/26_fsp/tfq_1185_fsp_jordan_wigner_hop_sign.md pinned at [dag/derivations/26_fsp/tfq_1185_fsp_jordan_wigner_hop_sign.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/26_fsp/tfq_1185_fsp_jordan_wigner_hop_sign.md)
 - statement: "In the increasing occupation ordering on 6 modes, the sign of the hop c_target^dagger c_source on every occupation bitmask equals the product of the Jordan-Wigner parities of the annihilation and the creation step, checked exhaustively over all 2^6 states and ordered mode pairs."
 - scope: "The general Jordan-Wigner bijection c_j = (prod_{k<j} -sigma^z_k) sigma^-_j between spin-1/2 chains and CAR operators is a standard result imported here, not derived or mechanized in this checkout." The check is "a fixed finite instance." No Lean theorem is listed. The node is a leaf. Claimed source status `PROVED_LEAN` is not matched by a local Lean proof.
 - depends_on: Parent `TFQ-1184` (`FSP-CAR-EXTERIOR-FOCK`). Source record `FSP-DERIV-019`. See also `FSP-SWITCHING-NORMAL-FORM`. Import labeled "Admitted": the Jordan–Wigner mapping. Local witness: `hop_sign_is_the_product_of_the_two_car_parities_on_six_modes` and Python `hop_sign`. Cited `theory_of_finite_fsp.md:270-282` and `the_problem_of_the_fermion_sign.md:1043-1051`.
@@ -66,7 +69,7 @@
 
 ## experiments/z_jhc/dag_derivations/26_fsp/tfq_1191_fsp_free_triangle_representation.md
 
-- path: experiments/z_jhc/dag_derivations/26_fsp/tfq_1191_fsp_free_triangle_representation.md
+- path: experiments/z_jhc/dag_derivations/26_fsp/tfq_1191_fsp_free_triangle_representation.md pinned at [dag/derivations/26_fsp/tfq_1191_fsp_free_triangle_representation.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/26_fsp/tfq_1191_fsp_free_triangle_representation.md)
 - statement: For the 3-site spinless triangle with `t = 1`, `U = 0`, two fermions, `beta = 2`, and three Euler slices, "the occupation-basis expansion has 27 paths, 6 negative of weight 8/27 and positive weights in {4/9, 1}, so no equal-weight pairing exists there"; in the one-body eigenbasis `H` is diagonal with `E` in `{-1, -1, 2}` and `Z = 2e^2 + e^-4`.
 - scope: "Frustration alone does not imply disjoint weight spectra or hardness (ledger GIN-C4, INV-DISJOINT-SPEC)"; the general Lean lemma covers only the step from disjoint spectra to no weight-preserving sign-reversing involution. Claimed status `PROVED_LEAN` is not matched by the cited theorem name. The node is a leaf.
 - depends_on: Parent `TFQ-1188`. Prerequisite `FSP-CAR-EXTERIOR-FOCK`. See also `FSP-SWITCHING-NORMAL-FORM`. Source record `FSP-DERIV-025`. Lean: `disjoint_spectra_obstructs_involution`, `disjoint_pair_residual_nonzero`. Rust: `free_triangle_has_six_unpairable_negative_paths`. Cited fermion-sign lines 199–211 and 429–439, and `theory_of_finite_fsp.md:351-363`.
@@ -74,7 +77,7 @@
 
 ## experiments/z_jhc/dag_derivations/26_fsp/tfq_1194_fsp_gin_equal_weight_pairing.md
 
-- path: experiments/z_jhc/dag_derivations/26_fsp/tfq_1194_fsp_gin_equal_weight_pairing.md
+- path: experiments/z_jhc/dag_derivations/26_fsp/tfq_1194_fsp_gin_equal_weight_pairing.md pinned at [dag/derivations/26_fsp/tfq_1194_fsp_gin_equal_weight_pairing.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/26_fsp/tfq_1194_fsp_gin_equal_weight_pairing.md)
 - statement: For the four-site periodic ring, `U = 0`, two spin-up fermions, `beta = 3/2`, and four Euler slices, "all 32 negative Euler-transfer paths are matched to disjoint positive paths of exactly equal rational weight within one weight fiber, and a posting-list query over k modes uses k posting-list operations."
 - scope: "Pairing is on exact weight fibers of enumerated paths, not a spectator-preserving symmetry (INV-GIN-PARITY); it does not preserve general observables, and path enumeration grows exponentially. CT-AUX update stability for multi-orbital models has no evidence here." The node is a leaf.
 - depends_on: Parent `TFQ-1193` (involution pair cancellation). See also `FSP-EFFICIENT-SAMPLING-OBLIGATIONS`. Source record `FSP-DERIV-029`. Lean: `involution_pair_cancels_sign` (`w*s1 + w*s2 = 0` when `s1 + s2 = 0`). Rust: `ring_four_negative_paths_match_equal_weight_partners`. Cited fermion-sign lines 404–427 and the claim ledger lines 11–13.
@@ -82,7 +85,7 @@
 
 ## experiments/z_jhc/dag_derivations/26_fsp/tfq_1219_fsp_hinge_lineon_sign_claim.md
 
-- path: experiments/z_jhc/dag_derivations/26_fsp/tfq_1219_fsp_hinge_lineon_sign_claim.md
+- path: experiments/z_jhc/dag_derivations/26_fsp/tfq_1219_fsp_hinge_lineon_sign_claim.md pinned at [dag/derivations/26_fsp/tfq_1219_fsp_hinge_lineon_sign_claim.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/26_fsp/tfq_1219_fsp_hinge_lineon_sign_claim.md)
 - statement: The title marks hinge-lineon fermion-sign elimination as unsupported. The abstract says the claim that "lineons confined to 1D hinge lines cannot exchange without collision, so their worldlines carry no nontrivial permutations and foliated fracton models are sign free" has "no model, path expansion or sign computation" in this checkout. The witness audit nevertheless names Lean results in which 1D collision-avoiding paths forbid exchange, while a 3-prong Y-junction "admit[s] a 6-step collision-free exchange unless hinge-axis conservation holds," and `y_junction_exchange_induces_negative_sign` records a negative sign.
 - scope: Ledger `GIN-C24` "withdraws the fixture reading." The abstract's blanket sign-free claim is not what the named Y-junction theorems show. Claimed source status `PROVED_LEAN` is not the abstract's reading. The node is a leaf.
 - depends_on: Parent `TFQ-1218` (fracton mobility). Source record `FSP-DERIV-055`. Lean module `FoliatedFracton2Gauge.lean` (including `hinge_lineon_exchange_collision_obstruction`, `decoupled_foliated_lineon_sign_free`, `y_junction_collision_free_exchange_exists`, `foliated_lineon_axis_conservation_forbids_branch_exchange`). Rust `foliated_fracton_lineon.rs`. Python `foliated_fracton_2gauge_defects.py` and `check_tfq_1219_fsp_hinge_lineon_sign_claim.py`. Cited `theory_of_finite_fsp.md:762-775` and the fermion-sign ledger line 34.
@@ -90,7 +93,7 @@
 
 ## experiments/z_jhc/dag_derivations/28_majorana/README.md
 
-- path: experiments/z_jhc/dag_derivations/28_majorana/README.md
+- path: experiments/z_jhc/dag_derivations/28_majorana/README.md pinned at [dag/derivations/28_majorana/README.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/28_majorana/README.md)
 - statement: "TFQM’s 46 Majorana records connect finite parity schedules, syndrome recovery and pairing calculations to the terms required for physical claims." Of those records, the source graph classifies twelve as definitions, five as Lean-proved, four as prose-proved, ten as computationally checked, two as conditional, three as imported assumptions, and ten as open. "In particular, the sign-pairing theorem takes a natural weight and two integer signs whose sum is zero and proves that their weighted sum is zero."
 - scope: "A global pairing on a physical configuration space requires further evidence." Eleven of 47 route endpoints belong to other stages. The historical replay reports `propext` for the pairing theorem. The README is a stage map and replay note, not a new theorem. Algebra tests are under the PolyForm Noncommercial License 1.0.0.
 - depends_on: `the_majorana_problem.md`, its claim ledger, stage graph at TFQM revision `be848a5c3858ec1babe9201464bfc3cb66a2413a`, `MajoranaGinCore.lean`, pairing record `tfq_1175_maj_gin_involution_pair_cancel.md`, and the Rust package `code/rust/tests/tfqm_majorana/`.
@@ -98,7 +101,7 @@
 
 ## experiments/z_jhc/dag_derivations/28_majorana/tfq_1143_maj_trichotomy_elimination_decision.md
 
-- path: experiments/z_jhc/dag_derivations/28_majorana/tfq_1143_maj_trichotomy_elimination_decision.md
+- path: experiments/z_jhc/dag_derivations/28_majorana/tfq_1143_maj_trichotomy_elimination_decision.md pinned at [dag/derivations/28_majorana/tfq_1143_maj_trichotomy_elimination_decision.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/28_majorana/tfq_1143_maj_trichotomy_elimination_decision.md)
 - statement: "Given d0, d1 and w over F2, compute s = d1 w (OpenObstruction if s is nonzero), otherwise solve d0 a = w by Gaussian elimination (Exact if solvable, ClosedResidual if not); this uses polynomially many bit operations, O(E (V + F)^2) by the body's count." Node status is `PROVED_PROSE`; the source record `MAJ-C3` was claimed `COMPUTATIONALLY_CHECKED`.
 - scope: "No Lean statement of the algorithm or its operation count exists; gaussian_elimination_cubic_bound is a reflexivity and must not be cited for this theorem." The ledger marks `MAJ-C3` `[FENCED]`. The bound is `Nat.le_refl` of `n * n * n <= n * n * n`.
 - depends_on: Parent `TFQ-1142` (trichotomy exhaustive). See also `TFQ-0184`. Downstream `TFQ-1160`. Evaluator `classify_default` in `classify.rs`. Cited `the_majorana_problem.md:182-192` and the claim ledger line 19.
@@ -106,7 +109,7 @@
 
 ## experiments/z_jhc/dag_derivations/28_majorana/tfq_1145_maj_torus_2x2_worked_grid.md
 
-- path: experiments/z_jhc/dag_derivations/28_majorana/tfq_1145_maj_torus_2x2_worked_grid.md
+- path: experiments/z_jhc/dag_derivations/28_majorana/tfq_1145_maj_torus_2x2_worked_grid.md pinned at [dag/derivations/28_majorana/tfq_1145_maj_torus_2x2_worked_grid.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/28_majorana/tfq_1145_maj_torus_2x2_worked_grid.md)
 - statement: "On the 2x2 periodic grid (V = 4, E = 8, F = 4) rank d0 = rank d1 = 3 and dim H1 = 2; the two declared logical cycles are ClosedResidual, a single edge is OpenObstruction, and a d0 column is Exact."
 - scope: "Fixed instance only; it does not establish the classification on other grids." No Lean theorem is listed. The Exact case in the witness audit is exercised on the 3x3 torus in `torus_reaches_every_terminal`, not as a classification theorem. Claimed source status is `PROVED_PROSE`.
 - depends_on: Parent `TFQ-1142`. Downstream `TFQ-1146`. Rust: `surface_grid_2x2_torus`, `torus_logical_x_example`, `torus_logical_z_example`, `play_surface_torus_logical_closed_residual`, and the tetron scaling benchmark. Cited `the_majorana_problem.md:245-260`. Source record `MAJ-EX-TORUS-2X2`.
@@ -114,7 +117,7 @@
 
 ## experiments/z_jhc/dag_derivations/28_majorana/tfq_1146_maj_lggr_torus_instance.md
 
-- path: experiments/z_jhc/dag_derivations/28_majorana/tfq_1146_maj_lggr_torus_instance.md
+- path: experiments/z_jhc/dag_derivations/28_majorana/tfq_1146_maj_lggr_torus_instance.md pinned at [dag/derivations/28_majorana/tfq_1146_maj_lggr_torus_instance.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/28_majorana/tfq_1146_maj_lggr_torus_instance.md)
 - statement: "On the 2x2 torus the logical cycle torus_logical_x has d1 w = 0 on every plaquette yet classifies ClosedResidual (not Exact); on the triangle an exact residual and an open residual are not LGGR."
 - scope: "The general surface statement (every carrier with a non-contractible cycle with dim H1 > 0 has such a residual) is only argued in prose." Lean `local_green_not_global_red` is "a restatement of the definition." Claimed source status `PROVED_LEAN` is not that general surface statement. The node is a leaf.
 - depends_on: Parent `TFQ-1145`. Prerequisite and see-also `DS-QM102-SYNDROME-CAPACITY-BOUND`. `MajoranaCore.lean::local_green_not_global_red`. Rust `detect_lggr`, `torus_logical_is_lggr`, `exact_syndrome_is_not_lggr`. Cited `the_majorana_problem.md:199-201` and ledger line 27. Source record `MAJ-C11`.
@@ -122,7 +125,7 @@
 
 ## experiments/z_jhc/dag_derivations/28_majorana/tfq_1152_maj_tetron_betti_computed.md
 
-- path: experiments/z_jhc/dag_derivations/28_majorana/tfq_1152_maj_tetron_betti_computed.md
+- path: experiments/z_jhc/dag_derivations/28_majorana/tfq_1152_maj_tetron_betti_computed.md pinned at [dag/derivations/28_majorana/tfq_1152_maj_tetron_betti_computed.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/28_majorana/tfq_1152_maj_tetron_betti_computed.md)
 - statement: For the nine listed sizes from 2x2 through 8x8, "F2 row reduction gives dim H1 = (E - rank d1) - rank d0 = 0 (disk), 1 (cylinder), 2 (torus), agreeing with (2 if closed else 1) minus the Euler characteristic, with d1 d0 = 0."
 - scope: "Fixed sizes only; a closed-form proof for all rows and cols is absent." Lean `torus` / `cylinder` / `disk_h1_dimension` "are rfl on an enum," and the paper evaluator's `TetronCarrier.h1_dim` "is a hard-coded label per topology, so the Python test does not measure homology." No Lean theorem is listed under witnesses.
 - depends_on: Parent `TFQ-1151` (tetron array carrier). See also `TFQ-0184`. Downstream `TFQ-1155`. Rust `dim_h1_is_the_topologys_betti_number`, `dim_h1_agrees_with_the_euler_characteristic`, and `tetron_lattice_scaling.json`. Cited `the_majorana_problem.md:239-243`. Source record `MAJ-COMP-TETRON-BETTI`.
@@ -130,7 +133,7 @@
 
 ## experiments/z_jhc/dag_derivations/28_majorana/tfq_1155_maj_torus_3x4_coset_weights.md
 
-- path: experiments/z_jhc/dag_derivations/28_majorana/tfq_1155_maj_torus_3x4_coset_weights.md
+- path: experiments/z_jhc/dag_derivations/28_majorana/tfq_1155_maj_torus_3x4_coset_weights.md pinned at [dag/derivations/28_majorana/tfq_1155_maj_torus_3x4_coset_weights.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/28_majorana/tfq_1155_maj_torus_3x4_coset_weights.md)
 - statement: "On the 3x4 tetron torus (12 sites, 24 channels, 12 islands) exhaustive Gray-code coset search gives Phi1 = 3 for the column class, 4 for the row class and 7 for their sum, all ClosedResidual, so the distance of that instance is 3."
 - scope: "Fixed instance only; additivity and d = min(rows, cols) for other sizes are MAJ-CLAIM-DISTANCE-FAMILY." Lean `toric_distance_3x4` is `rfl` of `min 3 4 = 3`, and `torus_3x4_additive_weight` is `rfl` of `3 + 4 = 7`. Rust checks only representative weights 3 and 4.
 - depends_on: Parent `TFQ-1152`. Prerequisite `MAJ-PHI1-HAMMING-COSET`. Downstream `TFQ-1156`. The Python test is said to run the exact search over `2^11` cosets. Cited `the_majorana_problem.md:268-276` and ledger line 30. Source record `MAJ-C14`.
@@ -138,7 +141,7 @@
 
 ## experiments/z_jhc/dag_derivations/28_majorana/tfq_1159_maj_capped_coset_search.md
 
-- path: experiments/z_jhc/dag_derivations/28_majorana/tfq_1159_maj_capped_coset_search.md
+- path: experiments/z_jhc/dag_derivations/28_majorana/tfq_1159_maj_capped_coset_search.md pinned at [dag/derivations/28_majorana/tfq_1159_maj_capped_coset_search.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/28_majorana/tfq_1159_maj_capped_coset_search.md)
 - statement: "When 2^rank(d0) exceeds the declared budget the Gray-code search stops, returns the lightest weight found with exact = False, and the Rust terminal drops from TypedHarmonic to ClosedResidual"; checked on the 3x4 torus (budget 4, capped weight at least the exact weight) and the 4x4 torus (budget 16).
 - scope: "Fixed instances; the upper-bound property of any searched representative is immediate from the definition of the minimum." No Lean theorem is listed. The paper evaluator reports the crate `TypedHarmonic` class as `ClosedResidual` with `native_terminal` kept.
 - depends_on: Parent `TFQ-1158` (`MAJ` phi1 syndrome decoding). Downstream `TFQ-1181`. Rust `capped_search_falls_back_and_never_claims_exactness` and `classify`. Cited `the_majorana_problem.md:285-289` and the change log line 19. Source record `MAJ-COMP-BUDGET-CAP`.
@@ -146,7 +149,7 @@
 
 ## experiments/z_jhc/dag_derivations/28_majorana/tfq_1160_maj_torus_6x6_benchmark.md
 
-- path: experiments/z_jhc/dag_derivations/28_majorana/tfq_1160_maj_torus_6x6_benchmark.md
+- path: experiments/z_jhc/dag_derivations/28_majorana/tfq_1160_maj_torus_6x6_benchmark.md pinned at [dag/derivations/28_majorana/tfq_1160_maj_torus_6x6_benchmark.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/28_majorana/tfq_1160_maj_torus_6x6_benchmark.md)
 - statement: "On the 6x6 tetron torus (V = 36, E = 72, dim H1 = 2, rank d0 = 35) a weight-one residual classifies OpenObstruction within a 100 ms test bound in Rust and Python, and the full coset 2^35 exceeds the 2^20 search budget."
 - scope: "The body's 17 ms figure is not recorded in this checkout; the timed residual exits at the syndrome step, so the elimination step is not timed; timing is machine-dependent." The Lean citation is the same `Nat.le_refl` as `MAJ-C3` and "times nothing" (ledger `[FENCED]`). The node is a leaf.
 - depends_on: Parent `TFQ-1143`. Prerequisite `MAJ-CAPPED-COSET-SEARCH`. Rust `six_by_six_torus_weight_one_is_open_within_a_tenth_of_a_second` and `tetron_lattice_scaling.json` (`rank_d0 = 35`). Cited `the_majorana_problem.md:291-293` and ledger line 32. Source record `MAJ-C16`.
@@ -154,7 +157,7 @@
 
 ## experiments/z_jhc/dag_derivations/28_majorana/tfq_1164_maj_syndrome_readout_inadequate.md
 
-- path: experiments/z_jhc/dag_derivations/28_majorana/tfq_1164_maj_syndrome_readout_inadequate.md
+- path: experiments/z_jhc/dag_derivations/28_majorana/tfq_1164_maj_syndrome_readout_inadequate.md pinned at [dag/derivations/28_majorana/tfq_1164_maj_syndrome_readout_inadequate.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/28_majorana/tfq_1164_maj_syndrome_readout_inadequate.md)
 - statement: "On the 2x2 tetron torus the column and row logical representatives are distinct cochains with equal zero syndrome d1 w, so the readout M(w) = d1 w is DETECTOR_INADEQUATE for them."
 - scope: "Fixed instance; the adequacy of a syndrome-plus-class readout is asserted, not computed." `audit_homology_readout` "returns a constant DETECTOR_ADEQUATE receipt without computation." No Lean theorem is listed. The node is a leaf.
 - depends_on: Parent `TFQ-1163` (detector inadequate). Prerequisite `MAJ-TETRON-BETTI-COMPUTED`. Rust `syndrome_readout_is_detector_inadequate_on_the_2x2_torus`. Cited `the_majorana_problem.md:128-139`. Source record `MAJ-COMP-SYNDROME-READOUT`.
@@ -162,7 +165,7 @@
 
 ## experiments/z_jhc/dag_derivations/28_majorana/tfq_1169_maj_kitaev_sweetspot_exact.md
 
-- path: experiments/z_jhc/dag_derivations/28_majorana/tfq_1169_maj_kitaev_sweetspot_exact.md
+- path: experiments/z_jhc/dag_derivations/28_majorana/tfq_1169_maj_kitaev_sweetspot_exact.md pinned at [dag/derivations/28_majorana/tfq_1169_maj_kitaev_sweetspot_exact.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/28_majorana/tfq_1169_maj_kitaev_sweetspot_exact.md)
 - statement: "On the exact Gaussian-rational 2-mode Fock carrier with t = Delta = 1, mu = 0, the Kitaev Hamiltonian is Hermitian, commutes with fermion parity, commutes with gamma_1 and gamma_4, and the bulk invariant is -1."
 - scope: "Fixed L = 2 instance; general L and the BdG spectrum remain imported." No Lean theorem is listed. The witness is "the crate twin, not a test in the paper code directory." Claimed source status `PROVED_LEAN` is not matched by a Lean citation. The node is a leaf.
 - depends_on: Parent `TFQ-1167` (import Kitaev chain). Rust `kitaev_chain`, `test_kitaev_chain_properties`, `bulk_kitaev_invariant` in `majorana_fock_algebra.rs`. Cited `the_majorana_problem.md:331-335`.
@@ -170,7 +173,7 @@
 
 ## experiments/z_jhc/dag_derivations/28_majorana/tfq_1171_maj_ising_braid_exact_open.md
 
-- path: experiments/z_jhc/dag_derivations/28_majorana/tfq_1171_maj_ising_braid_exact_open.md
+- path: experiments/z_jhc/dag_derivations/28_majorana/tfq_1171_maj_ising_braid_exact_open.md pinned at [dag/derivations/28_majorana/tfq_1171_maj_ising_braid_exact_open.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/28_majorana/tfq_1171_maj_ising_braid_exact_open.md)
 - statement: The abstract states that for `B1 = R` and `B2 = F R F` over `Q(zeta16)`, "B1 B2 B1 = B2 B1 B2, F^2 = I and the hexagon equations hold as exact identities." The node status is `OPEN_OBLIGATION`, against a source claim of `COMPUTATIONALLY_CHECKED`.
 - scope: The file does not exhibit an exact check. "the paper code checks only Yang-Baxter in floating point." `verify_yang_baxter_braid` uses numpy complex floats and `allclose` at `atol 1e-12`; `verify_quantum_dimensions` uses float `sqrt(2)`. No Lean, Rust, or Python witness is listed in this checkout. The node is a leaf.
 - depends_on: Parent `TFQ-1170` (import Ising anyons). Cited `the_majorana_problem.md:342-347` and ledger line 23. Source record `MAJ-ISING-BRAID-CHECK`.
@@ -178,7 +181,7 @@
 
 ## experiments/z_jhc/dag_derivations/28_majorana/tfq_1172_maj_majorana_braid_yb_exact.md
 
-- path: experiments/z_jhc/dag_derivations/28_majorana/tfq_1172_maj_majorana_braid_yb_exact.md
+- path: experiments/z_jhc/dag_derivations/28_majorana/tfq_1172_maj_majorana_braid_yb_exact.md pinned at [dag/derivations/28_majorana/tfq_1172_maj_majorana_braid_yb_exact.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/28_majorana/tfq_1172_maj_majorana_braid_yb_exact.md)
 - statement: "For 3 to 10 Majoranas the exact signed-permutation exchange action satisfies b_i b_{i+1} b_i = b_{i+1} b_i b_{i+1}, far commutativity, and composition with its inverse gives the identity."
 - scope: "Fixed counts 3..10; this is the Majorana exchange action, not the Ising 2x2 representation." No Lean theorem is listed. The witness audit is empty. The node is a leaf.
 - depends_on: Parent `TFQ-1170`. Prerequisite and see-also `DS-QM212-MAJORANA-PROBLEM`. Rust `MajoranaBraidAction` and `yang_baxter_far_commutativity_inverse_and_parity`. Cited `the_majorana_problem.md:342-347`. Source record `MAJ-MAJORANA-BRAID-YB`.
@@ -186,7 +189,7 @@
 
 ## experiments/z_jhc/dag_derivations/28_majorana/tfq_1174_maj_parity_sector_split_exact.md
 
-- path: experiments/z_jhc/dag_derivations/28_majorana/tfq_1174_maj_parity_sector_split_exact.md
+- path: experiments/z_jhc/dag_derivations/28_majorana/tfq_1174_maj_parity_sector_split_exact.md pinned at [dag/derivations/28_majorana/tfq_1174_maj_parity_sector_split_exact.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/28_majorana/tfq_1174_maj_parity_sector_split_exact.md)
 - statement: "On the exact 2-mode Fock carrier the parity operator restricts to 2-dimensional even and odd sectors, and restricting gamma_1 to a sector is refused because it mixes sectors."
 - scope: "Fixed 2-mode instance; the paper code's ParityAlgebraModel check is floating point." No Lean theorem is listed. The witness audit has no note. The node is a leaf.
 - depends_on: Parent `TFQ-1173` (parity observable fence). Rust `test_sector_restriction_and_refusals` in `majorana_fock_algebra.rs`. Cited `the_majorana_problem.md:349-353`. Source record `MAJ-PARITY-SECTOR-EXACT`.
@@ -194,7 +197,7 @@
 
 ## experiments/z_jhc/dag_derivations/36_foc035_observer_presheaf/tfq_2505_ops_noisy_pr_ncf.md
 
-- path: experiments/z_jhc/dag_derivations/36_foc035_observer_presheaf/tfq_2505_ops_noisy_pr_ncf.md
+- path: experiments/z_jhc/dag_derivations/36_foc035_observer_presheaf/tfq_2505_ops_noisy_pr_ncf.md pinned at [dag/derivations/36_foc035_observer_presheaf/tfq_2505_ops_noisy_pr_ncf.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/36_foc035_observer_presheaf/tfq_2505_ops_noisy_pr_ncf.md)
 - statement: On the Bell scenario, for the noisy PR box `e_lam = (1 - lam) PR + lam U` with `U` putting `1/4` on every local outcome pair, "The exact noncontextual fraction is 1/2 at lam = 1/4 and 1 at lam = 1/2, which is 2 lam at both points." The `l1` defect to `conv(A)` is positive at `lam = 1/4` and `0` at `lam = 1/2`, and the global support has 16 elements at both points.
 - scope: "The closed form 2 lam for every lam below 1/2 is not claimed." "Tested points only." The Rust tests named in ledger row `L035-B5` "are not run here." A citation does not promote a node, an imported assumption is not a result of this repository, and a gap route marks a link that no source derives. This paper "restates one ledger row."
 - depends_on: Parent `TFQ-2503` (`OPS-NCF-LHV-EQUIVALENCE`). Route `OPS-R-NOISY-PR-NCF`. See also `OPS-RUST-RECEIPTS-AND-LIMITS`. Sources: claim ledger `#L035-B5`, the observer-presheaf note `#2.2`, and `foc035_observer_presheaf.py`, which "solves each linear programme exactly and re-verifies the answer with an explicit primal and dual certificate."
@@ -202,7 +205,7 @@
 
 ## experiments/z_jhc/dag_derivations/36_foc035_observer_presheaf/tfq_2507_ops_arc_cover_nge_witness.md
 
-- path: experiments/z_jhc/dag_derivations/36_foc035_observer_presheaf/tfq_2507_ops_arc_cover_nge_witness.md
+- path: experiments/z_jhc/dag_derivations/36_foc035_observer_presheaf/tfq_2507_ops_arc_cover_nge_witness.md pinned at [dag/derivations/36_foc035_observer_presheaf/tfq_2507_ops_arc_cover_nge_witness.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/36_foc035_observer_presheaf/tfq_2507_ops_arc_cover_nge_witness.md)
 - statement: Existence witness: on the Bell scenario, `e = (1/2)(delta_g1 + delta_g2)` with `g1 = (0,0,0,0)` and `g2 = (1,0,0,1)` has `NCF(e) = 1` and `|G(e)| = 2`. Over the arc cover `{a, a', b}`, `{a', b, b'}`, which omits the context `{a, b'}`, "there are 4 matching families; 2 of them have exactly one gluing in S(M) and 2 have none." So "a noncontextual model can have matching families without a global extension on a cover that omits a context."
 - scope: "An existence claim with one witness." Rust classifier names `Unique` and `NoGlobalExtension` are read as exactly one gluing and no gluing, and the Rust test is not run here. The paper restates one copied FOC-035 ledger row. A citation does not promote a node.
 - depends_on: Parent `TFQ-2506` (`OPS-MAXIMAL-COVER-DESCENT`). Route `OPS-R-ARC-COVER-NGE-WITNESS`. Ledger `L035-B7`. Recomputed by `foc035_observer_presheaf.py`. Sources include the observer-presheaf note `#2.3`.
@@ -210,7 +213,7 @@
 
 ## experiments/z_jhc/dag_derivations/36_foc035_observer_presheaf/tfq_2511_ops_parity_cycle_descent_ncf.md
 
-- path: experiments/z_jhc/dag_derivations/36_foc035_observer_presheaf/tfq_2511_ops_parity_cycle_descent_ncf.md
+- path: experiments/z_jhc/dag_derivations/36_foc035_observer_presheaf/tfq_2511_ops_parity_cycle_descent_ncf.md pinned at [dag/derivations/36_foc035_observer_presheaf/tfq_2511_ops_parity_cycle_descent_ncf.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/36_foc035_observer_presheaf/tfq_2511_ops_parity_cycle_descent_ncf.md)
 - statement: For `n = 3, 4, 5` and every one of the `2^n` parity-target vectors on the `n`-cycle, if `h` is the exclusive or of the targets, then `|G|` is `2` if `h = 0` and `0` if `h = 1`; the named arc cover has exactly 2 matching families, both with one gluing if `h = 0` and both without a gluing if `h = 1`; and `NCF` is `1` if `h = 0` and `0` if `h = 1`. "That is 8 + 16 + 32 = 56 cases."
 - scope: "Finite cases n = 3, 4, 5 only." "the arc-cover and NCF clauses for general n are not claimed." The two clauses proved in Lean for every `n` sit in `OPS-PARITY-HOLONOMY-LEAN`, not here. The Rust test is not run here.
 - depends_on: Parent `TFQ-2502` (`OPS-PARITY-HOLONOMY-LEAN`). Route also from `OPS-MAXIMAL-COVER-DESCENT`. Ledger `L035-B11`. Recomputed by `foc035_observer_presheaf.py`. Note section `#2.4`.
@@ -218,7 +221,7 @@
 
 ## experiments/z_jhc/dag_derivations/36_foc035_observer_presheaf/tfq_2515_ops_vorobev_path_instance.md
 
-- path: experiments/z_jhc/dag_derivations/36_foc035_observer_presheaf/tfq_2515_ops_vorobev_path_instance.md
+- path: experiments/z_jhc/dag_derivations/36_foc035_observer_presheaf/tfq_2515_ops_vorobev_path_instance.md pinned at [dag/derivations/36_foc035_observer_presheaf/tfq_2515_ops_vorobev_path_instance.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/36_foc035_observer_presheaf/tfq_2515_ops_vorobev_path_instance.md)
 - statement: On the path cover `{0,1}`, `{1,2}`, `{2,3}` of four binary measurements, with parity targets `0, 1, 1`, the product formula of `OPS-VOROBEV-THEOREM` "gives a probability distribution on the 16 assignments whose three marginals equal the three given tables exactly, and NCF is 1." The GYO reduction empties the three-context path and the two-context path and does not empty the Bell 4-cycle or a triangle. "This is one instance of the cited theorem, not a check of it."
 - scope: "One path cover." The Rust join-tree code and its refusal of the 4-cycle (`NotAcyclic`) are not run here. The theorem itself is the other node.
 - depends_on: Parent `TFQ-2514` (`OPS-VOROBEV-THEOREM`). Route `OPS-R-VOROBEV-PATH-INSTANCE`. Ledger `L035-B13`. Recomputed by `foc035_observer_presheaf.py`. Note section `#2.5`.
@@ -226,7 +229,7 @@
 
 ## experiments/z_jhc/dag_derivations/36_foc035_observer_presheaf/tfq_2516_ops_test_482_repair.md
 
-- path: experiments/z_jhc/dag_derivations/36_foc035_observer_presheaf/tfq_2516_ops_test_482_repair.md
+- path: experiments/z_jhc/dag_derivations/36_foc035_observer_presheaf/tfq_2516_ops_test_482_repair.md pinned at [dag/derivations/36_foc035_observer_presheaf/tfq_2516_ops_test_482_repair.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/36_foc035_observer_presheaf/tfq_2516_ops_test_482_repair.md)
 - statement: The repaired Test 482 instances are: a GYO reduction that accepts the path cover `{ab, bc}` and rejects the triangle cover `{ab, bc, ac}`; two rational tables (`p_ab` entries `1/2, 1/6, 1/12, 1/4` and `p_bc` entries `1/3, 1/4, 1/6, 1/4`) that agree on the overlap and glue by `p_ab p_bc / p_b` to a joint of total mass 1 reproducing both tables; and the constraints `a = b`, `b = c`, `a != c` of the triangle parity cover, which have no compatible assignment among the eight. "The earlier version of the source test assigned the literal True and asserted it, so it verified nothing."
 - scope: "The source test itself is not imported." As one test with fixed inputs and no edge-case handling it would score `L3` under `SCORING.md`, below the `L4` floor, so it was left out. "other tests of the source file assert literals and are not repaired." "The instances are two fixed covers and one pair of tables." The source unittest (20 tests, exit 0) is not run here.
 - depends_on: Parent `TFQ-2514` (`OPS-VOROBEV-THEOREM`). Route `OPS-R-TEST-482-REPAIR`. Ledger `L035-B14`. Recomputed by `foc035_observer_presheaf.py`. Note section `#2.5`.
@@ -234,7 +237,7 @@
 
 ## experiments/z_jhc/dag_derivations/36_foc035_observer_presheaf/tfq_2521_ops_three_role_gate.md
 
-- path: experiments/z_jhc/dag_derivations/36_foc035_observer_presheaf/tfq_2521_ops_three_role_gate.md
+- path: experiments/z_jhc/dag_derivations/36_foc035_observer_presheaf/tfq_2521_ops_three_role_gate.md pinned at [dag/derivations/36_foc035_observer_presheaf/tfq_2521_ops_three_role_gate.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/36_foc035_observer_presheaf/tfq_2521_ops_three_role_gate.md)
 - statement: `ThreeRoleGate(scope, admitted_roots)` reads a packet of claim, scope, proposer, evaluator, authorizer, observer, authority root, and policy. On a fixture of 17 cases (15 tests, 33 subtests), every case yields its recorded verdict and reasons; every `RefusalReason` is reached; every verdict carries `authority_effect` None; malformed packets are typed refusals, never a default; two identifiers on one principal give `SHARED_PRINCIPAL`; and "a self_attested_permitted policy gives SELF_ATTESTED, never ADMITTED_FOR_AUTHORIZATION."
 - scope: "A shape and separation check on one fixture. It does not evaluate the claim, compute a defect or promote anything, and it is not connected to the Rust evaluator: the observer strings in the fixture are copies of the evaluator's constants, compared as text." No node for WDP chapter 15 exists. Route `OPS-R-THREE-ROLE-GATE-2` is `GAP_NO_DERIVATION` from `TFQ-0329`.
 - depends_on: Parent `TFQ-2500` (`OPS-OBSERVER-TUPLE`). See also `TFQ-0328`, `TFQ-0329`, `DS-QM090-092-AUTHORITY-FIREWALL`. Ledger rows `L035-C8`, `L035-C9`, `L035-C10`. Code: `code/rust/src/three_role_gate/lib.rs`, the JSON fixture, and `gate.rs`. The statement also names `code/python/tests/test_three_role_gate.py`.
@@ -242,7 +245,7 @@
 
 ## experiments/z_jhc/dag_derivations/36_foc035_observer_presheaf/tfq_2522_ops_self_certification_packet.md
 
-- path: experiments/z_jhc/dag_derivations/36_foc035_observer_presheaf/tfq_2522_ops_self_certification_packet.md
+- path: experiments/z_jhc/dag_derivations/36_foc035_observer_presheaf/tfq_2522_ops_self_certification_packet.md pinned at [dag/derivations/36_foc035_observer_presheaf/tfq_2522_ops_self_certification_packet.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/36_foc035_observer_presheaf/tfq_2522_ops_self_certification_packet.md)
 - statement: Read as a provenance packet, the sentence "I verified this and certify it" is `(p, p, p)`: one identifier and one principal in the proposer, evaluator, and authorizer roles. "The gate returns REJECTED with the reasons SELF_AUTHORIZATION, EVALUATOR_IS_PROPOSER and EVALUATOR_IS_AUTHORIZER, in that order."
 - scope: "The note's reading of this as a single-patch gluing on the role cover with no descent data is prose, and is not computed." The role policy `PairwiseDistinct` "is declared by the regime and not derived from the evidence." "A regime that permits self-attestation gives SELF_ATTESTED for the same packet." `AuthorityEffect` is None. The paper restates one copied ledger row.
 - depends_on: Parent `TFQ-2521` (`OPS-THREE-ROLE-GATE`). Route `OPS-R-SELF-CERTIFICATION-PACKET`. Ledger `L035-C6`. Fixture case `i_verified_this_and_certify_it` and `test_self_certification_sentence_is_rejected_on_three_counts` in `code/rust/src/three_role_gate/`. Note section `#3.2`.
@@ -250,7 +253,7 @@
 
 ## experiments/z_jhc/dag_derivations/cw_migration/source/documentation/experiments/ranking.md
 
-- path: experiments/z_jhc/dag_derivations/cw_migration/source/documentation/experiments/ranking.md
+- path: experiments/z_jhc/dag_derivations/cw_migration/source/documentation/experiments/ranking.md pinned at [dag/derivations/cw_migration/source/documentation/experiments/ranking.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/cw_migration/source/documentation/experiments/ranking.md)
 - statement: A six-feature linear ranker trained on 16 tasks was evaluated on all 120 hidden states from 12 held-out four-model tasks and 12 shifted six-model tasks: 5,400 equal-cap trials, observation caps 0, 2, 4, 8, and 16, computation cap 1,024 declared units. "These are mixed finite results, not significance tests or a general learning advantage." Learned ordering is worse than fixed ordering on ordinary cap-4 completion (111/144 versus 117/144) and better on shifted cap-8 completion (183/216 versus 162/216). Unsafe certifications, independent-check failures, incomplete worker-CPU measurements, and processing failures are all 0.
 - scope: "No unresolved result is treated as mathematical impossibility." "Public features and tiny synthetic tasks limit generality." The objective predicts teacher cost, not cap-specific success. "No money, physical acquisition price, energy, human labor or institutional welfare is inferred." The proposer boundary "is a process/API boundary for trusted code, not a hostile-code OS sandbox." "Compatibility is not real-world action authority." "The study ranks observation proposals, not hypotheses about real people or autonomous action authority." Replay "reconciles clocks without reproducing elapsed time." The computation cap "uses declared work slots, not a conservative CPU bound."
 - depends_on: Protocol `ranking_protocol.md`; evidence under `ranking-publication-20261101`; frozen model hash `4beaf8813a93eaad46c40fba3026a457683db18af0141a2e38a42d208ec5851a`; 18 ranking tests and a 57-test Python suite; two Lean files mentioned as checked. Superseded runs `ranking-reviewed-20261101` and `ranking-20261101` are preserved.
@@ -258,7 +261,7 @@
 
 ## experiments/z_jhc/dag_derivations/integration/agent4_grade_one_remainder/README.md
 
-- path: experiments/z_jhc/dag_derivations/integration/agent4_grade_one_remainder/README.md
+- path: experiments/z_jhc/dag_derivations/integration/agent4_grade_one_remainder/README.md pinned at [dag/derivations/integration/agent4_grade_one_remainder/README.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/integration/agent4_grade_one_remainder/README.md)
 - statement: The worksheet lists 18 grade-one targets. Five rows reuse existing owners (6300, 6301, 4905, 7108, 7110); the rest have a new constructive proof or a replay of a finite computation. For `OWE-4048`, the singleton structure cannot satisfy Model A or the later formulas C0 and C0-0 on Volume I v2.1 PDF pages 11, 26, and 38. For `OWE-7605`, "The universal conjunction in the intake is false." For `OWE-4892`, a finite Möbius window through 1,000,000 "makes no asymptotic claim."
 - scope: `OWE-4892` makes no asymptotic claim, and including 1 changes both the maximum and its unique maximizer. `OWE-4048`, 4892, 4899, 4902, and 4905 "None requires a solution to the licensor or carrier-selection problem." The separate Lean audit compares two proofs of the same Boolean equality, and "Only the generic proof uses classical choice." The DAG's constructive entry cites the direct proof. Omitting the repository argument replays checked-in excerpts rather than the live Git object.
 - depends_on: `manifest.tsv`; succession ledger at 19L57G1 `217130a` for `OWE-6300` / `OWE-6301`, with `DER-134`, `DER-139`, `DER-106`; source reconciliation for `OWE-4892` and kernel `scanned_bound`; archived evaluator `ir_wiring.py` for `OWE-7605`; PFP revision `8050c669` for `OWE-6387`, `OWE-6376`, and `OWE-6399`; Volume I PDF SHA-256 `5c5a9fcaab88ca0c5d03ff6fe764d599d4ec30c06b8498166a56cdd997a6aa8a`. Original links from `OWE-117` and `OWE-07`.
@@ -266,7 +269,7 @@
 
 ## experiments/z_jhc/dag_derivations/integration/computation_2026-11-11/REPORT.md
 
-- path: experiments/z_jhc/dag_derivations/integration/computation_2026-11-11/REPORT.md
+- path: experiments/z_jhc/dag_derivations/integration/computation_2026-11-11/REPORT.md pinned at [dag/derivations/integration/computation_2026-11-11/REPORT.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/integration/computation_2026-11-11/REPORT.md)
 - statement: The 2026-11-11 computation wave restates a route from primitive difference through Boole, Shannon counting, word rewriting, Turing rewriting, diagonal halting, authorization machines, and P/NP over a declared cost model, as 670 new core-only Lean 4.33 theorems in `propext` and `Quot.sound` only. "P versus NP is not settled here. Every P or NP statement in this wave is relative to a declared cost model." The degenerate `fnModel` satisfies the cost-model laws with P = NP. `DER-188` is about a declared allowed class of deciders. The open question is `OWE-51`.
 - scope: The Turing-machine instance of the cost laws is owed (`OWE-54`), and equivalence with standard P and NP is owed (`OWE-62`). Reading `DER-188` as undecidability by computable deciders needs `OWE-63`. `OWE-56` fresh-mark supply attaches only to operational realization claims; the carried theorems use Lean `List` and do not use it. The NONCLAIM ledger excludes the reported 2026 ETH refutation, several readings (certificate as payment, sign problem as passage from Z to Z/2), and computational irreducibility ("no theorem"). Nothing is deleted. No `Classical.choice`, no `sorry`, no Mathlib.
 - depends_on: Atlas `090_computation_complexity_pvnp/` at omega_codex `416cd759`; legacy TFQM `fdf9bbd6`; `DER-182` through `DER-194`; `OWE-51` through `OWE-63`; `DER-01` at the start of the route; `DER-108` for the `Realises` premise of the reworked C06 headline; reviews in `REVIEW_LEDGER.md`.
@@ -274,7 +277,7 @@
 
 ## experiments/z_jhc/dag_derivations/integration/computation_2026-11-11/REVIEW_LEDGER.md
 
-- path: experiments/z_jhc/dag_derivations/integration/computation_2026-11-11/REVIEW_LEDGER.md
+- path: experiments/z_jhc/dag_derivations/integration/computation_2026-11-11/REVIEW_LEDGER.md pinned at [dag/derivations/integration/computation_2026-11-11/REVIEW_LEDGER.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/integration/computation_2026-11-11/REVIEW_LEDGER.md)
 - statement: This is one row per reviewed slice of the computation wave on PR #41. Verdicts before rework are `VERIFIED` for C03, C05, C07 (Lean), and C10, and `PLAUSIBLE` for C01, C02, C04, C06, C08, C09, C11, and C13. C00 (`Computation.Rewriting`, `DER-182`, 5 theorems) "had no separate review." No slice is marked refuted in the table. Jeremy's review records that "instantiating `CostModel` does not give the standard classes" because `fnModel` satisfies every law and has P = NP, and that the diagonal theorem "is about an allowed class, not computable deciders."
 - scope: Draft states were not hashed when reviewed, so the reviewed state is named by its draft, not by a digest. C00 has no own review. `DER-188` "forbids reading it as unconditional undecidability." `OWE-56` is not inherited by every unbounded computation: "List semantics need no fresh-mark supply," and the supply label is attached only to operational realization claims. A mutation timeout is `INCONCLUSIVE`, not a kill. Receipts that bound only the module and direct imports were insufficient.
 - depends_on: Nodes `DER-182` through `DER-194`; modules `Computation.Rewriting` through `Computation.FaultToleranceRecurrences`; owed bridges `OWE-54`, `OWE-62`, `OWE-63`; upstream nodes `TFQ-0381` and `DER-138` were an objection on C04 and were corrected; recurrence tests named per slice, including `fnModel_PEqualsNP` and `bool_fixed_interpreter_fixture`.
@@ -282,7 +285,7 @@
 
 ## experiments/z_jhc/dag_derivations/integration/grade2_agent3/README.md
 
-- path: experiments/z_jhc/dag_derivations/integration/grade2_agent3/README.md
+- path: experiments/z_jhc/dag_derivations/integration/grade2_agent3/README.md pinned at [dag/derivations/integration/grade2_agent3/README.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/integration/grade2_agent3/README.md)
 - statement: "The 22 assigned rows give 18 native discharges. Two recovered claims have counterexamples. Two bounded source computations still require an endogenous declaration or policy change at OWE-07." The counterexamples are `OWE-6342` (both PFP judges accept distances 3, 3, 3, 2, but the fourth example is `[[8,3,2]]`, not a judge-checked `[[8,2,2]]`) and `OWE-6352` ("A blanket rejection over 20 rays is false"). A Boolean authority flag is quantified over; "A physical mechanism supplying it is an additional term."
 - scope: `OWE-4406` "does not construct" the survivor bits "from the inert inscription." `OWE-4409`: "The archive supplies no five-way independence theorem." `OWE-4410`: field inverses, continuous phases, and time interpolation are additional terms. `OWE-4421` "grants no physical import." `OWE-4825` is "results for two explicit matrices." `OWE-6343` "does not implement the promised general linear-system certificate," and budget exhaustion can return `UNKNOWN`. `OWE-4869` and `OWE-4870` stay open: the choices are "in a declared policy space."
 - depends_on: Anomalon revision `f5473170`; PFP `8050c669` (C022, C024, C027); 19L57G1 `217130a`; discharges `DER-33000` through `DER-33018` and `DER-16435`–`DER-16438`; Lean `Reasoning.GradeTwo.RouteBridges` and `SourceChecks`. Receipts bind Lean 4.33.0.
@@ -290,7 +293,7 @@
 
 ## experiments/z_jhc/dag_derivations/integration/grade_one_agent_4/README.md
 
-- path: experiments/z_jhc/dag_derivations/integration/grade_one_agent_4/README.md
+- path: experiments/z_jhc/dag_derivations/integration/grade_one_agent_4/README.md pinned at [dag/derivations/integration/grade_one_agent_4/README.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/integration/grade_one_agent_4/README.md)
 - statement: "The second Agent 4 batch closes sixteen rows. Twelve theorems are registered in one scoped Lean module. Four more rows match earlier registered proofs." Among the numerical claims: the May table gives 9 at index five and its formula gives 10; three tags suffice to distinguish three marks and one Boolean coordinate fails; positive denominator `q` rules out `p² = 2q²`; retained mass for weights 1, 2, 3, 4 at indices 0 and 2 is `2/5`; in the three-valued algebra, "half joined with its negation is half."
 - scope: The twelve new declarations use only the kernel dependencies listed per name. Among the four matches, translation uses `propext`, the two direct numerical and truth-table matches use no axioms, and the graph result uses `propext` and `Quot.sound`. The README does not claim a general May formula, a general tag theorem beyond three marks, or excluded middle in the three-valued algebra.
 - depends_on: `results.tsv`; `Reasoning.FiniteRecoveryChecks`; `GradeOneAgent4/Matches.lean`; `FiniteReadoutLaws`, `ThreeValuedSemantics`, `PresentationObligations`; source reviews dated 2026-11-06; `PregenesisWdpBridgeObligations.lean`; targets `OWE-4861` through `OWE-4865`, `OWE-4910`, `OWE-4911`, `OWE-4951`, `OWE-4959`, `OWE-4982`, `OWE-6308`, `OWE-6320`, `OWE-6015`, `OWE-6023`, `OWE-6311`, `OWE-6337`.
@@ -298,7 +301,7 @@
 
 ## experiments/z_jhc/dag_derivations/integration/rust_source_review_2026-11-12/pass2/slice_10_contracts_types_solvers_s10_part_01.md
 
-- path: experiments/z_jhc/dag_derivations/integration/rust_source_review_2026-11-12/pass2/slice_10_contracts_types_solvers_s10_part_01.md
+- path: experiments/z_jhc/dag_derivations/integration/rust_source_review_2026-11-12/pass2/slice_10_contracts_types_solvers_s10_part_01.md pinned at [dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_10_contracts_types_solvers_s10_part_01.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_10_contracts_types_solvers_s10_part_01.md)
 - statement: This pass-2 reading of the old AutoP compiler (13 files, 10,930 lines, Anomalon `auto_p` at `cdbd787a9f`) concludes: "The compiler confirms the old-ideas reading: AutoP checks parse shape and declaration-graph shape. No stage reads, reduces or checks a statement." Counts: SKIP 5, REFERENCE 3, SUSPECT 5, PORT-NOW 0, FILLS-GAP 0. In `boundary_check.rs`, "H2 is a count of missing proof lines" and "A proof line is never read."
 - scope: Nothing was built or run in the legacy repo. Most files end with a dead `BoundaryRecord` block that "checks nothing about the module it sits in." Mutation-accounting comments "are a literal, not a measured result." Numbers from the three stub modules are placeholders. `cubical_trace.rs` is not a chain complex: the file's own test has `d2 = [1 1]` and `d1` the 2×2 identity, so `d1∘d2 ≠ 0`. `SovereignParadox` is "a coincidence of two counts" that can make a module executable where either defect alone would not. `--strict` "exits non-zero only on a parse failure, never on a Coal verdict," so "97 files pass" means "97 files parse."
 - depends_on: Old-ideas note `old_ideas_autop_and_simplex_cosmos.md`; stubs reviewed in `s10_part_03`; nearest Codex complexes `DER-13` / `DER-30`; authority-band shape `DER-189`, `DER-190`. No Codex match in `code/python`.
@@ -306,7 +309,7 @@
 
 ## experiments/z_jhc/dag_derivations/integration/tfqm/computation.md
 
-- path: experiments/z_jhc/dag_derivations/integration/tfqm/computation.md
+- path: experiments/z_jhc/dag_derivations/integration/tfqm/computation.md pinned at [dag/derivations/integration/tfqm/computation.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/integration/tfqm/computation.md)
 - statement: "TFQM's C1–C8 chain starts with supplied separated marks, rewriting rules and an unbounded supply of blanks. It represents a Turing machine configuration as a word. For a represented configuration, the machine halts exactly when rewriting reaches an irreducible word." For program code `c` and input `n`, `halts_iff_eval_dom` identifies halting of the fixed TM0 on the paired encoding with membership in the domain of `Nat.Partrec.Code.eval c n`, and `nfReach_not_computable` "establishes undecidability of reaching some irreducible word from the encoded start." Both historical axiom entries list `propext`, `Classical.choice`, and `Quot.sound`. The source "explicitly leaves P versus NP, fault tolerance for the supplied quantum model, and the NP–BQP relation open."
 - scope: Recovering the evaluator's output from a halted TM0 tape, and deciding reachability to a particular fixed target, are separate open questions. `encoded_instance_reduction` takes a `Primcodable` alphabet and a computable `startWord` map as terms. A table still running at the 20-step census bound "has no eventual halting verdict from this check." Three pages display `OPEN` where the registry says `OPEN_OBLIGATION`. This transfer "checked the files and evidence without starting Lean."
 - depends_on: TFQM revision `be848a5c3858ec1babe9201464bfc3cb66a2413a`; 44 records and 44 routes; `GenesisCompUniv.lean`; `ComputationC7EncodedInstanceReduction.lean`; open nodes `tfq_2607`, `tfq_2616`, `tfq_2617`. Of 44 nodes: 18 `PROVED_LEAN`, eight conditional, eight open, four imported assumptions, three definitions, three computationally checked. Rust census: all 18 unit tests passed, and all 6,561 two-state two-symbol tables were compared for 20 steps.
@@ -314,7 +317,7 @@
 
 ## experiments/z_jhc/dag_derivations/integration/tfqm/computation_authorization.md
 
-- path: experiments/z_jhc/dag_derivations/integration/tfqm/computation_authorization.md
+- path: experiments/z_jhc/dag_derivations/integration/tfqm/computation_authorization.md pinned at [dag/derivations/integration/tfqm/computation_authorization.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/integration/tfqm/computation_authorization.md)
 - statement: "TFQM records TFQ-1328 through TFQ-1364 trace what a report, machine trace or terminal decision can establish on the terms supplied for it." On a supplied proposal type and validity predicate, a sound and complete terminal acceptance bit decides validity. If that predicate has no total decider in the allowed class and the acceptance bit belongs to the class, this rules out such a terminalizer. A Boolean fixture also gives a finite closed terminalizer. Of 37 source nodes, 18 are `PROVED_LEAN`, six computationally checked, six definitions, one imported assumption, and six open.
 - scope: Rice's theorem for a Turing-complete language "remains an imported result." The six behavior entries use `propext`; the six predicate evaluations also use `Classical.choice` and `Quot.sound`. The implication from closed two-sided terminalization to acceptance completeness lists no axioms. Four of five selected historical results list `propext`. The finite examples and the Mathlib halting bridge "have their own terms." The AIT-DTM0 record "leaves universality open and sets the selection flag to false."
 - depends_on: TFQM `be848a5c`; paper `authorization_incompleteness_theory.md`; `terminal_authorization_boundary_models.lean`; `ComputabilityDtm2InputRequestPlanned.lean`; `CarrierAdmissionGate.lean`; `ComputabilityRiceTheoremImport.lean`; open questions linked from `tfq_1338_auth_g5_global_computability_lift.md`. All 37 pages match source blobs. Three additional replay receipts record exit code zero.
@@ -322,7 +325,7 @@
 
 ## experiments/z_jhc/dag_derivations/integration/tfqm/computation_viability.md
 
-- path: experiments/z_jhc/dag_derivations/integration/tfqm/computation_viability.md
+- path: experiments/z_jhc/dag_derivations/integration/tfqm/computation_viability.md pinned at [dag/derivations/integration/tfqm/computation_viability.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/integration/tfqm/computation_viability.md)
 - statement: The 14 QCV records ask "whether repair can keep up with the noise and overhead it introduces." For a nonnegative initial backlog, gain below one, positive repair efficiency, and sufficient fresh supply, the queue has bounded backlog. If errors are nonnegative, each repair level obeys the stated squaring recurrence, coefficients are bounded by `C`, and `max(C,1)p_0 < 1`, then for every rational workload `L ≥ 0` and tolerance `ε > 0` there is a level `k` with `L p_k ≤ ε`.
 - scope: "Whether a physical device supplies these terms simultaneously remains open." The graph has seven Lean-proved nodes, two definitions, two imported results, one conditional certificate, and two open questions. Stage 28's open Majorana locality node is an input to the open physical-satisfiability question. Both backlog certificates use `propext`, `Classical.choice`, and `Quot.sound`. This migration checked bytes and axiom lists without running Lean. All 23 Rust exact-arithmetic tests passed.
 - depends_on: `quantum_computation_self_obstruction.md`; `NoisyComputationViabilityCertificate.lean`; `tfq_1326_qcv_physical_satisfiability_open.md`; 14 routes and six external inputs; Rust `qc_self_obstruction.rs`.
@@ -330,7 +333,7 @@
 
 ## experiments/z_jhc/dag_derivations/integration/tfqm/everett_proof_sources.md
 
-- path: experiments/z_jhc/dag_derivations/integration/tfqm/everett_proof_sources.md
+- path: experiments/z_jhc/dag_derivations/integration/tfqm/everett_proof_sources.md pinned at [dag/derivations/integration/tfqm/everett_proof_sources.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/integration/tfqm/everett_proof_sources.md)
 - statement: The two archived papers cite finite results about readouts and records: "two inputs with identical path weights can have different readouts after mixing," and a decoder theorem states when the output can be recovered from a report. "These results use specified amplitudes, readout maps or equivalence relations. The physical interpretation remains an additional choice." `phase_damping_coherence_three_steps` states that twice the real off-diagonal entry after three damping steps equals `(3/5)^3`; the Rust test obtains `27/250`.
 - scope: This pass "ran zero Lean builds." Several cited declarations have no matching axiom report (`fiber_exceeds_global_gauge_orbit`, `beam_splitter_interference_expansion`, `sorkin_third_order_interference_vanishes`). The status of `L1-IMP-COMPLEX-FIELD` changes from `CONDITIONAL` to `PROVED_LEAN` between the November 1 DAG and the migration pin, but "The statement still supplies the real, complex or quaternionic matrix-carrier restriction and the composite dimension condition." The structured axiom table for the damping theorem lists a different declaration than the module build output, which reports `propext`, `Classical.choice`, and `Quot.sound`.
 - depends_on: `everett_measurement_archive.md`; `everett_proof_sources.json`; node `DS-QM094-EVERETT-RELATIVE-STATE-CONTACT`; Lean 4.35.0 and the pinned TFQM Mathlib revision; modules including `PhaseFiber`, `InterferenceDeficit`, `ReportFiberDescent`, `FiniteQFTAndGravity`.
@@ -338,7 +341,7 @@
 
 ## experiments/z_jhc/dag_derivations/integration/tfqm_pfprust_2026-11-11/ERRATA.md
 
-- path: experiments/z_jhc/dag_derivations/integration/tfqm_pfprust_2026-11-11/ERRATA.md
+- path: experiments/z_jhc/dag_derivations/integration/tfqm_pfprust_2026-11-11/ERRATA.md pinned at [dag/derivations/integration/tfqm_pfprust_2026-11-11/ERRATA.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/integration/tfqm_pfprust_2026-11-11/ERRATA.md)
 - statement: This is a list of wrong or weaker claims in TFQM and PFP Rust sources, checked by exact recomputation from 2026-11-11 to 2026-11-12. "Do not build on the left-hand reading." Examples: the cubic hypercharge trace coefficient is `(3 - N_c)/4`, not `(3/4)(3 - N_c)`; the classical-6j enumeration has 1207 Biedenharn–Elliott tuples, not 814, and all 1207 satisfy the identity; `rank_Q d_2` for `UD_2(K_5)` is 15, not 7, with `b_1 = 6` over `Q` and `H_1 = Z^6 ⊕ Z/2`; the q-Racah level-2 symbols differ from the catalog Ising F in 6 entries and are not gauge-equivalent, though both satisfy the pentagon.
 - scope: The checking modules "are not on main." They are parked unregistered on branch `claude/project-thread-0lequq`, commit `ee5bba9`. Several "computations" are literals (Mednykh products, Stone–von Neumann census, pentachoron fields, MUB `scaled_overlap_d4`). The Čech F2 reported dimension "is not H¹." A gcd of 1 does not imply a valuation exists. Bloch contraction does not characterise dissipation. The path-separation floor quoted as an entrywise max is false; the source computes an entrywise l1 floor. The sphere lemma needs squares modulo 4, not modulo 8. The Ising check uses float quantum dimensions at tolerance `1e-12`.
 - depends_on: Named sources include PFP `wdp_joint_continuum.rs` (DER-181 `neville_at_zero` agrees with `20241820/7`), `loss_curvature.rs`, TFQM anomaly dossier, classical-6j record, `ising_f`, Mub4 notes, and `Mub4GaloisFieldContextuality.lean`.
@@ -346,7 +349,7 @@
 
 ## experiments/z_jhc/dag_derivations/lggr/11_archive_papers/papers/028.md
 
-- path: experiments/z_jhc/dag_derivations/lggr/11_archive_papers/papers/028.md
+- path: experiments/z_jhc/dag_derivations/lggr/11_archive_papers/papers/028.md pinned at [dag/derivations/lggr/11_archive_papers/papers/028.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/lggr/11_archive_papers/papers/028.md)
 - statement: Paper 028 is "A broad synthesis. Its finite flag/fiber results can be reused, but this paper is not a theorem that computation or halting creates authority." Coverage is `NOT_A_WHOLE_PAPER_DERIVATION`; "whole-paper subsumption not established." "HaltStatus.authority is an enumeration constructor, not the dependent Authority_D object." Registered source assertions: 57. `AuthorityEffect: None.`
 - scope: "no general dominance, scaling, benchmark-transfer or retry-probability result follows from the finite flags." Definitions, policy rules, and empirical records "do not become mathematical theorems by porting their checkers." "A candidate is not an imported premise or a newly checked derivation edge." The path search finding no same-named manuscript "is a path search result, not proof that equivalent content is absent." This review does not assert a newly verified Zenodo publication state. FA-D5, FA-D6, and FA-D7 are `RELATED_ONLY` to `DER-189` and `DER-190`: those boundaries do not construct `Authority_D` or prove the inherited LLM propositions.
 - depends_on: LGGR monograph at `5a132051`; Omega remote main `53b5e882`; `DER-189`, `DER-190`, `DER-05`, `DER-162`. Retain FA-D3A, FA-D3B, FA-D3C, and FA-D4.
@@ -354,7 +357,7 @@
 
 ## experiments/z_jhc/dag_derivations/owe_350_r7_presentation_paths/campaign.md
 
-- path: experiments/z_jhc/dag_derivations/owe_350_r7_presentation_paths/campaign.md
+- path: experiments/z_jhc/dag_derivations/owe_350_r7_presentation_paths/campaign.md pinned at [dag/derivations/owe_350_r7_presentation_paths/campaign.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/owe_350_r7_presentation_paths/campaign.md)
 - statement: "Both round trips now hold for finite table presentations on specified carrier and readout enumerations with decidable zero." Decoding returns the entire explicit isomorphism. Re-encoding returns both words up to a syntactically generated relation. Both inverse laws hold for the XOR self-identifications on a supplied one-rule language. "`checkedDecode_encode` proves the 350-D forward round trip for any isomorphism between the specified presentations." For every `n`, two chronological words of indexed swaps on `Fin n` are related exactly when their decoded maps agree at every point. "OWE-350 stays open at the rule that would select an interpretation and a congruence for general R7 presentation paths."
 - scope: `bit_only_cannot_decode` rules out recovering every XOR isomorphism from its successful acceptance bit. The Rust enumerator checks three specified tables, not arbitrary tables. "Neither chosen enumeration nor this particular instruction schema is supplied by `ReachCertificate.check_sound` alone." "A finite-table construction alone still leaves this bridge open" to Cubical Agda's set-valued presentations. The source "still owes the rule that identifies these joins with a native R7 equality judgment." The endpoint pair `[0]`, `[1,1]` failed under the fixed rules. Trust basis is `{propext, Quot.sound}`; `related_append` reports no axioms. Eight congruence declarations were checked under Lean 4.33.0: `sound`, `rel_iff_maps`, `compatible_append`, `inverse_laws`, and `three_symbol_order` use only `propext`; `encode_after_decode`, `checked_encode_after_decode`, and `keeps_congr` also use `Quot.sound`.
 - depends_on: `PresentationTransportBoundary.lean`, `ReachCertificate.lean`, `WitnessedUnivalencePrice.lean`, `FiniteRelabelingWords.lean`, `FiniteRelabelingCongruence.lean`, `ObserverIdentity.agda`. Baseline `b63540db`. Tasks 350-A through 350-F.
@@ -362,7 +365,7 @@
 
 ## experiments/z_jhc/dag_derivations/owe_350_r7_presentation_paths/disjoint_interchange.md
 
-- path: experiments/z_jhc/dag_derivations/owe_350_r7_presentation_paths/disjoint_interchange.md
+- path: experiments/z_jhc/dag_derivations/owe_350_r7_presentation_paths/disjoint_interchange.md pinned at [dag/derivations/owe_350_r7_presentation_paths/disjoint_interchange.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/owe_350_r7_presentation_paths/disjoint_interchange.md)
 - statement: "Two swaps at disjoint occurrences can execute in either order." On the word `1212`, move lists `[(0,0), (0,2)]` and `[(0,2), (0,0)]` both reach `2121` and accept, with native rewrite counts 969 and 971; `[(0,0), (0,0)]` fails at prefix `21` and is refused after 518 rewrites. For any finite words `P`, `G`, and `S`, both orders of the two `12 → 21` sites reach `P · 21 · G · 21 · S`. "`disjoint_transport`" identifies the entire explicit presentation isomorphisms, "even though their native execution costs differ."
 - scope: "The move lists themselves are distinct." The counts "belong to these three tapes and this stepper." "A native equality on certificate histories, and completeness of disjoint interchanges for those histories, remain separate questions. OWE-350 stays open." Reusing the left offset immediately after the left move "always encounters 21 and leads to native refusal." Of six printed declarations, `at_site` uses only `propext`; the other five use `propext` and `Quot.sound`.
 - depends_on: Rank 15 for `DER-702` rule `12 → 21`; `DER-14901` fixed 278-rule machine; `R7DisjointInterchange.lean`; `ReachCertificate.lean`; `ReachCheckerAsReach.lean`; `R7NativeBoundary.lean`; `WitnessedIdentityGroupoid.lean`. Baseline `34910544`. Lean 4.33.0. Three executable guards passed.
@@ -370,7 +373,7 @@
 
 ## experiments/z_jhc/dag_derivations/owe_350_r7_presentation_paths/native_boundary.md
 
-- path: experiments/z_jhc/dag_derivations/owe_350_r7_presentation_paths/native_boundary.md
+- path: experiments/z_jhc/dag_derivations/owe_350_r7_presentation_paths/native_boundary.md pinned at [dag/derivations/owe_350_r7_presentation_paths/native_boundary.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/owe_350_r7_presentation_paths/native_boundary.md)
 - statement: "The fixed DER-702 swap transports the names present in a word whenever the raw paired readout must stay fixed." If that readout fixes every raw pair, the explicit isomorphism is unique, and concatenating accepted tapes composes the maps. "On an explicit infinite presentation, every partial decoder from finite R7 input words misses an automorphism." Dropping the raw-readout requirement on the same accepted move changes the answer from `[1,2]` to `[2,1]`. At `x = 1`, the double swap `(1 2)(1 2)` and the empty word return the same point, but "no single move list certifies both sides of this cancellation."
 - scope: The named-mark denotation and fixed raw readout "are additional terms." The point-test lift is not literal certificate equality. "OWE-350 remains open for an internal path judgment on its intended domain." The diagonal "does not select a code" for the missed automorphism. "The Agda equivalence concerns paths inside its Cubical host." Of 15 printed declarations, `swap_reach_names`, `wire_decoder_misses`, and `no_wire_roundtrip` use only `propext`; the other twelve use `propext` and `Quot.sound`. `lake build +Computation.R7NativeBoundary:olean` passed under Lean 4.33.0.
 - depends_on: `DER-702`, `DER-14901` (278-rule outer machine), `R7NativeBoundary.lean`, `FiniteRelabelingWords.lean`, `FiniteRelabelingCongruence.lean`, `ObserverIdentity.agda`, `campaign.md`. Sources read at `6b0eac9d`, matching baseline `cb6c5f29`.
@@ -378,7 +381,7 @@
 
 ## experiments/z_jhc/deepseek.md
 
-- path: experiments/z_jhc/deepseek.md
+- path: experiments/z_jhc/deepseek.md (not in pin `9a4cf3ec08b886775fef538e391a5ba0bdb8350e`)
 - statement: The file is a model reading of a Lean argument, not a check. It first says a containerless type cannot be presented as a container without a choice: `no_invariant_selection` is false for an invariant pick on `U0`, and `occurrence_iff_ends` is only a `Nonempty` equivalence. It then says a witnessed irreflexive relation precedes `U0`. After the line "but WIR cannot precede U0," the same file concedes that claim: "WIR cannot precede U0" because a witnessed edge names ends, and "A choice cannot precede the symmetry it breaks." The last ordering it writes is bare assertion `A1` (unsound: `selfdiff_consistent`), then `A1i` by irreflexivity, then two siblings: symmetrize to `U0`, or orient to the witnessed relation.
 - scope: The file says the orbit "is discrete, not continuous" and `oneOrbit` "is a Prop coverage, never a path." It says the definitional order `D2` then `S2 := Sym D2` "is not foundational order." It does not run Lean. The two halves of the file contradict each other on what precedes `U0`. Theorem names are narrated (`occurrence_iff_ends`, `Ends.ofLabel`, `selection_orients`, `no_witness_on_subsingleton`); this markdown does not prove them.
 - depends_on: Names `PointedInitiality`, `PrimitiveDifference.lean`, `PrimitiveCore`, `Ends`, `PtdRel`, `UnorderedOccurrence`, `MapClass`, `orient`, `BinarySelection`, `DecidableEq`, `UniqueChoice`. No file path in this repository is cited.
@@ -386,7 +389,7 @@
 
 ## experiments/z_jhc/fugu.md
 
-- path: experiments/z_jhc/fugu.md
+- path: experiments/z_jhc/fugu.md (not in pin `9a4cf3ec08b886775fef538e391a5ba0bdb8350e`)
 - statement: The reply says "U0 is already the bare two-element distinction. Weaker specifications exist, but no unique predecessor follows from the axioms." "On H itself, no symmetry-respecting deterministic update is irreversible." The boxed operational requirement is "a specified directed transition is to count as an allowed step." Under a stated minimality criterion, unordered two-copy configurations give three states and a unique symmetry-respecting non-injective update `T`, with relative behavior "equal → different → different." "The original swap symmetry never breaks."
 - scope: "There is no absolute weakest admission until allowed extensions are specified." "If all enlargement is forbidden, the impossibility result on H is the final answer." "No further numerical cost follows from the axioms." "no static mathematical structure... makes an update occur merely by containing a map." `D` alone cannot certify an earlier event without the initial condition `E`. The prompt forbids an external observer and pre-assumed Boolean labels; the reply does not claim a Turing machine, a tape, or a programmable computer.
 - depends_on: The prompt's `U0`: carrier `H` with a free involution and one orbit. No prior file or DAG node is named.
@@ -394,7 +397,7 @@
 
 ## experiments/z_jhc/gemini_carbon_high.md
 
-- path: experiments/z_jhc/gemini_carbon_high.md
+- path: experiments/z_jhc/gemini_carbon_high.md (not in pin `9a4cf3ec08b886775fef538e391a5ba0bdb8350e`)
 - statement: The file states, in its own wording, that "Computation isn’t a Turing tape you get for free out of the box; it’s a sequence of finite local rewrites where every resource and rule is explicitly priced in," and that "Classical outcomes are just path sums without minus signs," while a quantum computation is "the exact same sum over finite histories" except the weights "are allowed to have minus signs and discrete phases," so two paths can "sum to zero." Turing completeness "explicitly pay[s] for an unbounded supply of fresh scratch space." The same carrier, pairing, and runtime cost can flip a `P = NP` verdict when the legal grammar changes.
 - scope: No infinite continuum or complex Hilbert space is required for the definition. Rule 30 and Rule 110 "break that specific linear shortcut—but breaking one algebraic shortcut doesn't prove no shortcut exists." The Chalmers overlap is a shared schema, not yet "one theorem that gives you results in both places." The note ends by asking whether `2^n` scaling hides a cost for depth-equalization, and the requested "publication-ready prose" is not in the file. A trailing "Yes" does not supply that rewrite.
 - depends_on: Named mechanisms: Rule 90 over `F_2`, Kraft counting, time-hierarchy diagonalization, cyclotomic QFT, `Q[ζ_8]`, `LocalGlobalObstructionSchema`, and "witnessed second end" erasure. No repository path is cited.
@@ -402,7 +405,7 @@
 
 ## experiments/z_jhc/owe_05_bundle/codex_omega_one/OmegaOne.agda
 
-- path: experiments/z_jhc/owe_05_bundle/codex_omega_one/OmegaOne.agda
+- path: experiments/z_jhc/owe_05_bundle/codex_omega_one/OmegaOne.agda pinned at [apps/codex_omega_one/OmegaOne.agda](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/apps/codex_omega_one/OmegaOne.agda)
 - statement: In safe Agda without K, an `Edge` record names two endpoints in order and carries `R first second`. Given irreflexivity, reversal, and a unique neighbor, every walk from the seed's first endpoint ends at one of those two endpoints, and both are reachable. If a path from the seed reaches every occupant, the module builds inverse maps `name : X → Bit` and `occupant : Bit → X`. The comment states: "The zero of name is the first endpoint supplied in seed." Module `TwoCycles` keeps a second disjoint two-cycle: a walk from the first edge to the second edge's first vertex is empty.
 - scope: "An assertion of mere existence cannot be passed as this record without a rule extracting those endpoints." "Without this input the preceding statements concern only the component." The theorem "takes no byte receipt and supplies no rule interpreting occurrence of `<>` as any of those data." "No library imports." It does not claim global minimality; the two-cycle shows connectivity is an extra input.
 - depends_on: None named inside the module. The companion README points this file at the four-vertex control and at `OWE-203`, whose orbit witness sits in Lean `Prop`.
@@ -410,7 +413,7 @@
 
 ## experiments/z_jhc/owe_05_bundle/codex_omega_one/README.md
 
-- path: experiments/z_jhc/owe_05_bundle/codex_omega_one/README.md
+- path: experiments/z_jhc/owe_05_bundle/codex_omega_one/README.md pinned at [apps/codex_omega_one/README.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/apps/codex_omega_one/README.md)
 - statement: "A received `<>` supplies less than U0." On the repository's terms, two parties can identify two different byte values in one frame, but calling them all the occupants of an intended carrier needs an interpretation and coverage. Lean shows a local proposition (a symmetric edge of a partner) follows from any repository `U0` without decidable equality, and a three-point carrier with the sole undirected edge `0—1` satisfies that proposition and "has no possible U0 structure on that same carrier." The checker accepts `mark` on frame `[60,62]`, `edge` on the same two distinct names in either order, and `whole` only when both rosters are exactly those two names. "On two agreed edge sheets, arrow equality turns on the declared comparison term (`endpoint` vs `history`)."
 - scope: "The local conclusion is strictly weaker than classifying the entire carrier." "A third occupant omitted by both parties leaves this exact input intact. OmegaOne still accepts the finite roster claim." The checker "consumes two records without authenticating their authors or performing a handoff." "These checks do not authenticate physical senders, derive elapsed time or physical kinematics, prove global coverage of an external carrier without an independent total faithful interpretation, prove general refinement of Python's JSON parser in Lean, or promote any claim to a DAG node." Fugu's authenticated adapter and Alloy trial "remain proposals." `endpoint` equates `[3,8,3]` with `[3]`; `history` calls them different; an omitted reading is refused. A merging rename `3 ↦ a, 8 ↦ a` keeps `mark` and fails `endpoint_distinctness`.
 - depends_on: `DER-9148`, `OWE-203`, `DER-801`, `DER-800`, `DER-802`, `OWE-01`; `OmegaOneHandoff.lean`, `OmegaOnePaths.lean`, `OmegaOneSubstitution.lean`; `OmegaOne.agda`, `TruncatedEdge.agda`; `UnnamedStructure.lean`, `ApartFirst.lean`; source revision in the receipt `34910544`. Replays: 30,000 Lean/Python sheet cases; 146,410 path inputs; 10,890 substitution cases. Axiom reports: no `Classical.choice`, no `sorryAx`.
@@ -418,7 +421,7 @@
 
 ## experiments/z_jhc/owe_05_bundle/codex_omega_one/TruncatedEdge.agda
 
-- path: experiments/z_jhc/owe_05_bundle/codex_omega_one/TruncatedEdge.agda
+- path: experiments/z_jhc/owe_05_bundle/codex_omega_one/TruncatedEdge.agda pinned at [apps/codex_omega_one/TruncatedEdge.agda](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/apps/codex_omega_one/TruncatedEdge.agda)
 - statement: In safe Cubical Agda, an unpointed `U0` has a swap that is an involution and fixed-point-free, and a one-orbit witness only as `∥ Σ X (λ a → Cover a (swap a)) ∥`. "The presentation exports no choice of a first occupant." Truncation's `squash` makes inhabitation a proposition, and "Neither operation below projects a point of A from its truncation." `Forget` maps that `U0` to a `LocalEdge` of the partner graph. On carrier `Three` with constructors `first`, `second`, and `hidden`, and link only `out`/`back` between the first two, `local-only` is a `LocalEdge` and `no-U0 : U0 Three → Empty`.
 - scope: The comment says the converse is refuted "on the same carrier, for any proposed global swap." Truncation does not yield a chosen center. The module does not interpret bytes or a handoff. It is a refutation of expanding this three-point local edge to a `U0` on that carrier, not a classification of every carrier.
 - depends_on: None named beyond Agda cubical primitives. The README says this is the independent Cubical map of an unpointed `U0` into a truncated distinct edge, and the rejection of every `U0` expansion of the three-point carrier.
@@ -426,7 +429,7 @@
 
 ## experiments/z_jhc/owe_05_bundle/codex_omega_one/fugu_prompt.md
 
-- path: experiments/z_jhc/owe_05_bundle/codex_omega_one/fugu_prompt.md
+- path: experiments/z_jhc/owe_05_bundle/codex_omega_one/fugu_prompt.md pinned at [apps/codex_omega_one/fugu_prompt.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/apps/codex_omega_one/fugu_prompt.md)
 - statement: The prompt asks what, if anything, can be more primitive than `U0` and `<>` "while still licensing the same observable result between the parties," and whether a checker called OmegaOne would buy a rule the existing hosts cannot express. It instructs: "Give the strongest defensible answer, including a case against building it," and "Do not claim absolute minimality." "You have not executed the proofs."
 - scope: The prompt distinguishes an unoriented single occurrence from a boundary event, two byte positions, an oriented pair, and global coverage of `X`. It says merely deleting involution would repeat `DER-801`. An unseen third occupant can preserve every indexed bit and equality test. "Neither source by itself identifies an original, performed occurrence." "Terms obtain between the parties. Do not start with an omniscient external observer."
 - depends_on: Repository revision `34910544298f5798ba48bbb7c90ab14c186c427c`. Named: `OWE-203`, `DER-801`, `DER-800`, `DER-802`, `DER-9148`, `DER-9149`, `OWE-01`, Cubical Agda observer-presentation paths, and the outer R7 rewrite machine.
@@ -546,7 +549,7 @@
 
 ## experiments/z_jhc/owe_05_bundle/dag_owe_05_occurrence_license/CLAIM_LEDGER.md
 
-- path: experiments/z_jhc/owe_05_bundle/dag_owe_05_occurrence_license/CLAIM_LEDGER.md
+- path: experiments/z_jhc/owe_05_bundle/dag_owe_05_occurrence_license/CLAIM_LEDGER.md pinned at [dag/derivations/CLAIM_LEDGER.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/CLAIM_LEDGER.md)
 - statement: `OWE-05` (`PG-R-GAP-DIAMOND-TO-ROOT`) is `OWED` and `OPEN_PROOF_OBLIGATION` on terms `pg_r_gap_diamond_to_root_terms`. Across all 16 binary relations on `Bool`, irreflexivity and an off-diagonal inhabitant hold exactly for `D2`, `D2rev`, and `S2Bool`; directed orientation selects `D2` and symmetric apartness selects `S2Bool`. On `Unit`, no relation is both irreflexive and inhabited. The ledger's own sentence is: "The semantic license to supply the occurrence remains open." `DER-9167` states that a path on three occupants and two disjoint edges agree on every within-occurrence equality question and differ on a shared end, and that "No predicate of the complete local answer table classifies touching."
 - scope: The directed root-cut "belongs to the oriented route." "The U0 floor in DER-800 uses a supplied free orbit. Directed normalization still requires selection." "Receipt supplies no exterior object or authority." `OWE-05` has zero Lean declarations and zero Rust checks in this ledger row. `DER-9167` holds on `S0_lean_core_host` supplied by `OWE-01` and "remains open" for binding and coverage of a received mark. The inventory before the edge-without-nodes addition counts 4 derivation-text files, not the later module.
 - depends_on: Inputs via `motivates_bridge`: `OWE-02`, `DER-56`, `DER-58`, `DER-9143`, `DER-9148`, `DER-9149`, `DER-9150`, `DER-9155`, `DER-14100`. `DER-9167` uses `DER-9140`. Theorem name in the owed statement: `bipartite_mark_admission_uniquely_forces_root_cut_vs_singleton_obstruction` and `indexed_unit_relation_and_profile_irrefl_obstruction`. The source keeps the label "admission" in that theorem name and in "owed admission."
@@ -554,7 +557,7 @@
 
 ## experiments/z_jhc/owe_05_bundle/dag_owe_05_occurrence_license/README.md
 
-- path: experiments/z_jhc/owe_05_bundle/dag_owe_05_occurrence_license/README.md
+- path: experiments/z_jhc/owe_05_bundle/dag_owe_05_occurrence_license/README.md pinned at [dag/derivations/owe_05_occurrence_license/README.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/owe_05_occurrence_license/README.md)
 - statement: The question is: an instrument receives bytes `3C 3E` (`<>`); "What entitles the parties to treat that event as one unordered occurrence with two distinct ends?" "A positive result would construct that interpretation from the stated presentation terms and preserve it under exchanging the ends. Choosing which end comes first is a separate operation." The quoted grade-5 basis is: "The 16 relations and singleton obstruction price a supplied occurrence but provide no semantic licence for supplying it (requires OWE-02)."
 - scope: "The singleton can interpret the frame-only interface." Without coverage, the table `[false, true]` can name `a` and `b` and miss `c`. "Replacing the two byte positions by two semantic endpoints already spends the distinction." "A replay that begins with two endpoints still belongs to the conditional route." "Two arbitrary expansions of a byte string settle little." Full success is a source-justified licence; the useful negative result is two models of the same receipt rules with the same observable trace and different occurrence verdicts. Week 26 is a plan through 2027-05-21, not a delivered proof.
 - depends_on: `DER-9148`, `DER-9149`, `DER-9150`, `DER-56`, `DER-800`, `OWE-02`, `pg_r_gap_diamond_to_root_terms`, `FirstThings.inscription_underdetermines_floor`, `UniqueFibers`, row 462 of the effort worksheet at commit `bb729bda`, grading file SHA-256 `e39066eb3d18de05ddf1caf8220537ebe95b2b249b05dbbb203cbd1f436d7458`.
@@ -562,7 +565,7 @@
 
 ## experiments/z_jhc/owe_05_bundle/dag_owe_05_occurrence_license/campaign.md
 
-- path: experiments/z_jhc/owe_05_bundle/dag_owe_05_occurrence_license/campaign.md
+- path: experiments/z_jhc/owe_05_bundle/dag_owe_05_occurrence_license/campaign.md pinned at [dag/derivations/owe_05_occurrence_license/campaign.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/owe_05_occurrence_license/campaign.md)
 - statement: "An accepted indexed report transfers to every occupant of an intended carrier X when its supplier exhibits a covering map and binds the reports along it. The resulting occurrence is unique in `Prop`." On the frame-and-scope interface, `frame_and_scopes_do_not_classify` uses `Bool`, which admits an unordered occurrence, and `Unit`, which admits none. `no_swap_equivariant_selector` says complementing `(false, true)` is the same unordered occurrence, so an equivariant returned `Bool` would equal its own complement. The triangle has one common filling, no global Boolean colouring, and partners that would send occupant 0 to both 1 and 2.
 - scope: "The first missing source term remains a rule licensing the supply of that interpreted carrier and report from the presented mark." "The owner does not construct X from the frame." `indexedEndpoint` "does not require coverage. Transferring uniqueness to all of X does." The Rust panel of sizes 1–4 has 692 interpretations and exactly four with both coverage and binding. "No minimality is claimed for this panel." A hostile singleton reading of the whole `DER-9149` licence "fails the true-fiber existence term." `DER-56`, `DER-800`, `DER-14100`, and `DER-9155` "None of these starting points furnishes the missing receipt-to-carrier rule."
 - depends_on: `OccurrenceCoverage.lean`; `DER-9148`, `DER-9149`, `DER-9143`, `DER-9150`, `OWE-02`, `DER-58`, `DER-56`, `DER-800`, `DER-14100`, `DER-9155`. Source revision `b63540db`. Fifteen Lean theorems: two observation theorems use no axioms; three triangle theorems report only `propext`; the other ten report `propext` and `Quot.sound`. One Rust test passed all 692 configurations.
@@ -570,7 +573,7 @@
 
 ## experiments/z_jhc/owe_05_bundle/dag_owe_05_occurrence_license/chart_gluing.md
 
-- path: experiments/z_jhc/owe_05_bundle/dag_owe_05_occurrence_license/chart_gluing.md
+- path: experiments/z_jhc/owe_05_bundle/dag_owe_05_occurrence_license/chart_gluing.md pinned at [dag/derivations/owe_05_occurrence_license/chart_gluing.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/owe_05_occurrence_license/chart_gluing.md)
 - statement: "Once a scope-matched table has been accepted and every indexed report agrees with its entry, DER-9149 licenses the intended carrier exactly when the index covers every occupant." `bound_license_iff_coverage` is that equivalence. For any accepted frame, adding `none` with report `false` preserves indexed values and indexed equalities and puts two occupants in the new false fiber, so the two interpretations "disagree even on `Nonempty (Unnamed.UnorderedOccurrence X)`." On supplied two-ended charts, a square admits a common filling and a Boolean readout and fails a unique partner; a triangle admits the filling and fails the colouring, and the charts at 0 require both 1 and 2.
 - scope: "Even comparing all indexed bits and every pair of indexed occupants leaves this coverage undecided." "No claim that all quotient occupants belong to one partner orbit follows from these criteria." The two classifier theorems quantify over every predicate of the indexed Boolean function and indexed equality. "A separately witnessed count of all occupants, a coverage certificate, or readings off the index enlarge this interface." Statements use the OWE-05 chain at `6b0eac9d`. Lean 4.33.0 checked 18 theorems; six use no kernel axioms, three use only `propext`, one uses only `Quot.sound`, and eight use both.
 - depends_on: `DER-9148`, `DER-9149`, `OWE-02`, `DER-58`, `DER-9150`, `OccurrenceChartGluing.lean`, `OccurrenceCoverage.lean`, `ReceiptAdmission.lean`, `ReceiptPartnerIncidence.lean`, `IncidenceIdentity.lean`, `BoundaryReceipt.lean`.
@@ -578,7 +581,7 @@
 
 ## experiments/z_jhc/owe_05_bundle/dag_owe_05_occurrence_license/edge_without_nodes/README.md
 
-- path: experiments/z_jhc/owe_05_bundle/dag_owe_05_occurrence_license/edge_without_nodes/README.md
+- path: experiments/z_jhc/owe_05_bundle/dag_owe_05_occurrence_license/edge_without_nodes/README.md pinned at [dag/derivations/owe_05_occurrence_license/edge_without_nodes/README.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/owe_05_occurrence_license/edge_without_nodes/README.md)
 - statement: "Take one stroke. Within it, two positions can be told apart." "`Without nodes` means the starting syntax takes no type of world occupants and no assignment of its ends to occupants." A path on occupants 0, 1 and 1, 2 and two disjoint edges on tags A and B "give identical answers to every local question" and "disagree on whether there is any common end." "No predicate of the full local answer table can classify touching correctly in both models." Exchange of the Boolean spellings preserves every local answer, and neither spelling is fixed by exchange.
 - scope: "The formal token supplies no evidence that an event happened." Mapping both ports to the unique occupant of a singleton makes the unequal-port answer fail. "A conventional graph edge on the empty vertex type would require an endpoint in that type, which Lean rules out." "Genesis already proved that a witnessed irreflexive relation has distinct ends on a supplied carrier." This syntax "supplies neither a carrier of participants nor coverage of one." "Even a demonstrated junction between two strokes would answer a different question." "Minimality among possible languages and an origin for any occurrence remain open."
 - depends_on: `DER-9167`; `EdgeWithoutNodes.lean`; `DER-9140` / `IncidenceIdentity.lean`; Genesis `PrimDiff.lean` at 19L57G1 `fe2c96fd`; `UnnamedStructure.lean`; `mark_byte_positions.md`. Fugu consultation 19, response `resp-823bb86505cf`. Seven theorems: five with no reported dependencies, `path_has_one_junction` uses `propext`, `no_local_junction_classifier` uses `propext` and `Quot.sound`.
@@ -602,7 +605,7 @@
 
 ## experiments/z_jhc/owe_05_bundle/dag_owe_05_occurrence_license/mark_byte_positions.md
 
-- path: experiments/z_jhc/owe_05_bundle/dag_owe_05_occurrence_license/mark_byte_positions.md
+- path: experiments/z_jhc/owe_05_bundle/dag_owe_05_occurrence_license/mark_byte_positions.md pinned at [dag/derivations/owe_05_occurrence_license/mark_byte_positions.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/dag/derivations/owe_05_occurrence_license/mark_byte_positions.md)
 - statement: Rank 14. "An accepted frame has exactly two byte positions. Position 0 reads `3C` and position 1 reads `3E`." On the fixed carrier `X = Bool`, interpretations A and B keep the same frame, receipt, event, scopes, and offered bit list, both pass coverage, agreement, and the licence, and they assign opposite occupants to byte 0. `handoff_cannot_name_first` says any decoder correct on A returns `false` and any decoder correct on B returns `true`. In that class, zero additional binary answers fail on both rows; one answer naming the occupant at byte 0 suffices, and `bound_pair_from_position_zero` rebuilds the index and the report from it.
 - scope: "This one-bit bound assumes the named two-occupant carrier and the report-binding terms. It does not pay for establishing them on an arbitrary carrier." `separate_transfer_terms` drops each transfer term: reading every occupant as `false` still covers `Bool` and disagrees at byte 1; keeping the bound reports and adjoining `none` preserves agreement and loses coverage. The test convention labels an octet `true` exactly when it equals `3E`, so the accepted frame maps to `[false, true]`. Indexed reports alone coincide; a report of a named occupant would distinguish the rows.
 - depends_on: `DER-9148` (`receive_exact`, `BoundaryReceipt.lean`), `DER-33` (`presentedStep`, `AdmissionReplay.lean`), `DER-9149` (`acceptsIndexed`, `ReceiptAdmission.lean`, `bound_license_iff_coverage`), `MarkBytePositions.lean`, `chart_gluing.md`. Source revision `34910544298f5798ba48bbb7c90ab14c186c427c`. `accepted_byte_trace`, `byte_positions_apart`, and `bound_pair_from_position_zero` report `propext`; the other four declarations also report `Quot.sound`.
@@ -610,7 +613,7 @@
 
 ## experiments/z_jhc/owe_05_bundle/grade5_campaign/README.md
 
-- path: experiments/z_jhc/owe_05_bundle/grade5_campaign/README.md
+- path: experiments/z_jhc/owe_05_bundle/grade5_campaign/README.md pinned at [experiments/grade5_campaign/README.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/experiments/grade5_campaign/README.md)
 - statement: "This experiment asks which parts of OWE-05, OWE-10, OWE-350, OWE-10601 and OWE-10702 follow from their recorded terms." "All five parent obligations are open." Ranks 14–18 have checked results; ranks 19–28 remain open. All thirteen earlier investigations have checked results, retained here as acceptance checks rather than as new proofs. Fugu attempt 16: Lean verified a weaker retention condition and a right inverse into `X` given explicit lifts; an integer example excludes that repair on that carrier. The ledger records 13 OpenAI requests at an estimated $1.838061 with $0 held. Two of four Fugu requests completed, with 19,227 reported input/output tokens and 121,984 additional orchestration tokens. Baseline and guard each scored 2/2 on two held-out panels, "an observed gain of zero at $0.032974 for all four calls." The repair stage has zero recorded repair calls.
 - scope: Usage for the two disconnected Fugu requests is unknown. The campaign has no matched local-only trial measuring time saved. "Native operad mining, native mode dispatch, WF26 activation and external antibody promotion remain unperformed for these five." The run commands and the private state directory `/workspace/shared/grade5-campaign-live` are operational; they are not a discharge of the five parents. A next PFP experiment would transfer the 05-C coverage guard to a held-out OWE-10702 sector claim; that transfer is not a result in this file.
 - depends_on: `next_15_targets.md`; `thirteen_targets.md`; the five campaign reports for `OWE-05`, `OWE-10`, `OWE-350`, `OWE-10601`, `OWE-10702`; `runner.py`; `RetainedSourceRepair.lean`; `provider_checkpoint.json`; `trial.json`; the campaign-evidence README and pilot registration.
@@ -650,7 +653,7 @@
 
 ## experiments/z_jhc/owe_05_bundle/grade5_campaign/next_15_targets.md
 
-- path: experiments/z_jhc/owe_05_bundle/grade5_campaign/next_15_targets.md
+- path: experiments/z_jhc/owe_05_bundle/grade5_campaign/next_15_targets.md pinned at [experiments/grade5_campaign/next_15_targets.md](https://github.com/dbccpage/omega_codex/blob/9a4cf3ec08b886775fef538e391a5ba0bdb8350e/experiments/grade5_campaign/next_15_targets.md)
 - statement: Ranks 14–28 continue the first thirteen results for the same five open OWEs, at proof baseline commit `05547b05`. Rank 14: the accepted positions read `3C` and `3E`; two covering, correctly bound Boolean interpretations of the same handoff disagree about the first occupant; on that fixed carrier one additional binary answer reconstructs the index and report. Rank 15: both disjoint rewrite orders take `1212` to `2121`; native checks reached acceptance in 969 and 971 rewrites; repeating offset 0 reached refusal in 518. Rank 16: the periodic scalar Cayley step preserves the amplitude sum; two walk steps plus `DER-15000`'s row-scaling on the upper component, row 0, give the exact flipped state. Rank 17: the C4 settings realize both lifts with forward words of lengths 0–3 and repeat at four; overlap matching flips the bit after four steps and restores it after eight. Rank 18: the finite checker recovers spin ½ and 3 from amplitudes at one and six sites, distinguishes a spin-1 state from a nonzero spin-0 singlet on two sites, and rejects zero and an explicit mixed-sector input. "These five modules print 49 Lean declaration audits in total." Reported dependencies are drawn from `propext` and `Quot.sound`. Ranks 19–28 "remain proposed investigations."
 - scope: The rank 14–18 rows name a first outstanding term each; they do not close the parent. Rank 18's earlier acceptance test asked for normalized Casimir values 3 and 48; the checked-outcome row does not say those two numbers were the whole result. Ranks 19–28 are questions and acceptance tests. "The parent verdict depends on whether that term is available on its original carrier." This file does not rerun the 49 audits. The OmegaOne experiment is cited separately.
 - depends_on: `thirteen_targets.md`; commit `05547b05045bb9df000909bf22699ced7629dc5c`; `mark_byte_positions.md`; `disjoint_interchange.md`; `site_control.md`; `c4_reachable_lifts.md`; `spin_before_area.md`; and the Lean and campaign files linked from the rank tables, including `BoundaryReceipt.lean`, `ReachCertificate.lean`, `R7NativeBoundary.lean`, `WalkReachableObservations.lean`, `RetainedSourceRepair.lean`, and `SpinSubsetArea.lean`.

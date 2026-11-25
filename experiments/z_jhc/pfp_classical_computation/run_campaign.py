@@ -591,6 +591,11 @@ def run_wave4(budget: BudgetLedger) -> dict[str, Any]:
     return out
 
 
+def _unreported_providers_allowed(args: argparse.Namespace) -> bool:
+    """Unpriced providers stay off unless the explicit flag is set. A wave flag is not that flag."""
+    return bool(args.allow_unreported_providers)
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Run WF_ZJHC_CLASSICAL_COMPUTATION live waves in an isolated campaign directory.")
     parser.add_argument("--campaign-id", default=DEFAULT_CAMPAIGN_ID, help="Isolated campaign subdirectory under runs/campaigns/<id>/ (keeps historical evidence/ immutable).")
@@ -602,12 +607,12 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--all", action="store_true")
     args = parser.parse_args(argv)
 
-    run_static_gates()
     _rdir, rcpt_dir, budget_path, ledger_path = _configure_campaign_dirs(args.campaign_id)
+    run_static_gates(rcpt_dir)
     budget = BudgetLedger(
         budget_path,
         cap_microusd=4_000_000,
-        allow_unreported_providers=bool(args.allow_unreported_providers or args.wave1 or args.wave2 or args.wave3 or args.wave4 or args.all),
+        allow_unreported_providers=_unreported_providers_allowed(args),
     )
     ledger = FailureAndRuleLedger(ledger_path)
 
