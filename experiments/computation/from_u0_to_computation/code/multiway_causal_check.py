@@ -431,8 +431,80 @@ def build_receipt() -> dict[str, Any]:
     if guard_res["state_count"] != 5:
         raise AssertionError
 
+    # Unified finite boundary projection (q_* w)(b) = sum_{q(e)=b} w(e)
+    # aligned with BoundaryProjectionBridge.lean (DER-44992 & §4.8).
+    # Total carrier E = {0, 1, 2, 3}, projection q = (0, 0, 1, 1) onto B = {0, 1}.
+    q_map = (0, 0, 1, 1)
+    retained_fibres = {b: [e for e in range(4) if q_map[e] == b] for b in (0, 1)}
+    if retained_fibres != {0: [0, 1], 1: [2, 3]}:
+        raise ValueError("unexpected retained fibres")
+
+    nat_weights = (1, 2, 2, 1)
+    nat_push = {b: sum(nat_weights[e] for e in retained_fibres[b]) for b in (0, 1)}
+    bool_from_nat = {b: (nat_push[b] > 0) for b in (0, 1)}
+    bool_push = {b: any(nat_weights[e] > 0 for e in retained_fibres[b]) for b in (0, 1)}
+    if nat_push != {0: 3, 1: 3} or bool_from_nat != bool_push or bool_push != {0: True, 1: True}:
+        raise ValueError("Boolean shadow commutation check failed")
+
+    signed_weights = (1, -1, 1, 1)
+    signed_push = {b: sum(signed_weights[e] for e in retained_fibres[b]) for b in (0, 1)}
+    signed_supp_nonempty_at_0 = any(signed_weights[e] != 0 for e in retained_fibres[0])
+    if signed_push != {0: 0, 1: 2} or not signed_supp_nonempty_at_0:
+        raise ValueError("signed cancellation witness check failed")
+
+    gi_weights = ((1, 0), (-1, 0), (0, 1), (0, 1))
+    gi_push = {
+        b: [
+            sum(gi_weights[e][0] for e in retained_fibres[b]),
+            sum(gi_weights[e][1] for e in retained_fibres[b]),
+        ]
+        for b in (0, 1)
+    }
+    if gi_push != {0: [0, 0], 1: [0, 2]}:
+        raise ValueError("Gaussian-integer cancellation witness check failed")
+
+    diamond_12012_schedules = confluent_cases["disjoint_gap_12012"]["path_count"]
+    diamond_12012_classes = 1 if confluent_cases["disjoint_gap_12012"]["causal_dag_isomorphism_all_paths"] else 0
+    three_12012012_schedules = confluent_cases["disjoint_three_12012012"]["path_count"]
+    three_12012012_classes = 1 if confluent_cases["disjoint_three_12012012"]["causal_dag_isomorphism_all_paths"] else 0
+    if diamond_12012_schedules != 2 or diamond_12012_classes != 1:
+        raise ValueError("diamond schedule vs causal-class separation check failed")
+    if three_12012012_schedules != 6 or three_12012012_classes != 1:
+        raise ValueError("3-redex schedule vs causal-class separation check failed")
+
+    # Ordered-list grouping counterexample (ordered_list_pushforward_noncomm_counterexample):
+    list_carrier = [0, 1, 2]
+    list_q = {0: 0, 1: 1, 2: 0}
+    list_direct = [e for e in list_carrier if True]
+    list_grouped = [e for b in (0, 1) for e in list_carrier if list_q[e] == b]
+    if list_direct != [0, 1, 2] or list_grouped != [0, 2, 1] or list_direct == list_grouped:
+        raise ValueError("ordered list non-commutative grouping check failed")
+
+    boundary_projection_bridge = {
+        "bool_shadow_commutes_with_nat": bool_from_nat == bool_push,
+        "diamond_12012": {
+            "causal_class_count": diamond_12012_classes,
+            "schedule_count": diamond_12012_schedules,
+        },
+        "disjoint_three_12012012": {
+            "causal_class_count": three_12012012_classes,
+            "schedule_count": three_12012012_schedules,
+        },
+        "gi_pushforward": {"0": gi_push[0], "1": gi_push[1]},
+        "nat_pushforward": {"0": nat_push[0], "1": nat_push[1]},
+        "ordered_list_grouping_counterexample": {
+            "common_nat_count": len(list_direct),
+            "direct_filter": list_direct,
+            "grouped_concat": list_grouped,
+        },
+        "retained_fibres": {"0": retained_fibres[0], "1": retained_fibres[1]},
+        "signed_cancels_at_0": signed_push[0] == 0 and signed_supp_nonempty_at_0,
+        "signed_pushforward": {"0": signed_push[0], "1": signed_push[1]},
+    }
+
     return {
         "all_checks_passed": True,
+        "boundary_projection_bridge": boundary_projection_bridge,
         "confluent_cases": confluent_cases,
         "module": "multiway_causal_check",
         "non_confluent_countermodels": non_confluent_countermodels,
@@ -447,8 +519,8 @@ def build_receipt() -> dict[str, Any]:
         "schema_version": "1.0.0",
         "scope_fence": {
             "does_not_support": "Unbounded infinite string-rewriting termination or full physical spacetime continuum claims.",
-            "narrowest_claim": "Checks exact finite multiway state graphs, disjoint-redex diamonds, labeled causal DAG isomorphism, and overlapping-redex non-confluence countermodels.",
-            "supports": "Finite multiway causal invariance witnesses and non-confluence countermodels aligned with Computation.R7DisjointInterchange.",
+            "narrowest_claim": "Checks exact finite multiway state graphs, disjoint-redex diamonds, labeled causal DAG isomorphism, finite boundary pushforwards across semiring weights, and overlapping-redex non-confluence countermodels.",
+            "supports": "Finite multiway causal invariance witnesses, boundary-pushforward schedule-vs-class separations, and non-confluence countermodels aligned with Computation.R7DisjointInterchange and BoundaryProjectionBridge.",
         },
         "terms": [
             "Bounded depth and path budget exploration over finite string-rewrite systems.",

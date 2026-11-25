@@ -1,22 +1,22 @@
-# Two-Person Adversarial Test Gap Catalog across 4793 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 4796 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 4793 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 4796 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 4793 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 4796 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 4793 | 100.0% |
-| Unconditionally Perfected Nodes | 942 | 19.7% |
+| Total Derivation DAG Nodes Audited | 4796 | 100.0% |
+| Unconditionally Perfected Nodes | 942 | 19.6% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 20 | 0.4% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 3831 | 79.9% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 3834 | 79.9% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 29 | 0.6% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
 | Total Missing Unit Test Prescriptions | 2410 | N/A |
@@ -57036,7 +57036,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 #### `DER-16574` — CHALMERS-PATH1-METRIC-REGGE: Metric-induced SO(4) Regge hinge holonomy from Cayley-Menger Schur inner products
 
 - **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 70 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/src/checks/checks_g07/tests/test_chalmers_path1_path2_mainline.rs']`
+- **Current Coverage**: 71 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/src/checks/checks_g07/tests/test_chalmers_path1_path2_mainline.rs']`
 
 **Key Adversarial Vulnerabilities**:
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
@@ -69132,7 +69132,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-### Layer: 9_COMPUTATION_AND_COMPLEXITY (65 Nodes)
+### Layer: 9_COMPUTATION_AND_COMPLEXITY (68 Nodes)
 
 #### `DER-182` — COMP-WORD-REWRITING-BASE: Word Rewriting over Admitted Marks: One Step, Reach, Contexts
 
@@ -70427,7 +70427,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 #### `DER-44977` — COMP-WITNESSED-DIFFERENCE-ERASURE: Witnessed-Difference Erasure Threshold, Punctured-Fano x5 Context Compression, and Clocked Machine Reduction
 
 - **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 27 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Current Coverage**: 43 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
@@ -70438,7 +70438,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 #### `DER-44978` — COMP-DIFFERENCE-PATCH-ALGEBRA: Exact Classification of Boundary Relations Realized by Witnessed-Difference Patches
 
 - **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 15 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Current Coverage**: 27 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
@@ -70449,7 +70449,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 #### `DER-44979` — COMP-LOCAL-REPLACEMENT-OBSTRUCTIONS: Local Replacement Obstructions, Parsimonious Double-Punctured AG(2,3), and Hyperforest 3-Boundary Transparency
 
 - **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 17 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Current Coverage**: 31 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
@@ -70460,7 +70460,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 #### `DER-44980` — COMP-ERASURE-COUNTING-AND-BARRIERS: Global Pole-Flip Involution, Sign Cancellation, and Modular Counting Blindness
 
 - **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 16 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Current Coverage**: 21 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
@@ -70471,7 +70471,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 #### `DER-44981` — COMP-COST-MODEL-INDEPENDENCE-BOUNDED-ORACLE: Cost-Model Independence of PEqualsNP via a Constructive Bounded-Query Oracle Algebra
 
 - **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 23 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Current Coverage**: 32 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
@@ -70482,7 +70482,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 #### `DER-44982` — COMP-PARSIMONIOUS-PATCH-ALGEBRA: Arbitrary-Arity Strictly Linear Parsimonious (x1) Witnessed-Difference Patch Algebra
 
 - **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 20 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Current Coverage**: 43 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
@@ -70493,7 +70493,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 #### `DER-44983` — COMP-FANO-RETRACTION-AND-MATCHGATES: Fano Dual-Interface Retraction, Matchgate Crossing Algebra, and Exponential Affine-Cover Lower Bound
 
 - **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 29 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Current Coverage**: 39 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
@@ -70504,7 +70504,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 #### `DER-44984` — COMP-REPLACEMENT-COST-AND-REVERSAL-BARRIER: Local-Replacement Cost Systems (SupportDeriv vs CountDeriv) and Bounded-Degree Graph Reversal Defect Barrier
 
 - **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 26 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Current Coverage**: 51 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
@@ -70515,7 +70515,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 #### `DER-44985` — COMP-WITNESSED-OCCURRENCE-COST-AND-ERASURE: Second-End Erasure Equivalence, Grammar vs Run-Charge Separation, and Shared-First-End Two-Target Symmetry
 
 - **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 21 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Current Coverage**: 22 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
@@ -70526,7 +70526,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 #### `DER-44986` — COMP-LINEAR-MACHINE-COMPILER: Strictly 3-Uniform Linear Monotone Compiler Directly on LocalTableau.Machine
 
 - **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 20 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Current Coverage**: 27 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
@@ -70534,10 +70534,10 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-#### `DER-44987` — COMP-ORACLE-TAPE-BGS: Unbounded-Loop Oracle-Tape Extension of StandardTapeClasses and Baker-Gill-Solovay Separating Oracle
+#### `DER-44987` — COMP-ORACLE-TAPE-BGS: Unbounded-Loop Oracle-Tape Extension of StandardTapeClasses and Full Two-Sided Baker-Gill-Solovay Relativization
 
 - **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 21 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Current Coverage**: 93 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
@@ -70545,10 +70545,10 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-#### `DER-44988` — COMP-COUNT-DERIV-LOWER-BOUNDS: Treewidth Balanced-Cut and Exact-Integer Factor-Rank Lower Bounds on CountDeriv
+#### `DER-44988` — COMP-COUNT-DERIV-LOWER-BOUNDS: Live-Port Exact ContractionDeriv Marginalization, Factor-Rank Lower Bounds, and Boolean Shadow Theorem
 
 - **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 34 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Current Coverage**: 97 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
@@ -70559,7 +70559,40 @@ Missing tests and existing tests are counted apart. An adversary item that names
 #### `DER-44989` — COMP-EXPLICIT-EXPANDER-FAMILY: Explicit Infinite Constant-Degree Zig-Zag Expander Family Lifting Reversal and ContractionDeriv Barriers to Omega(N_t) and 2^Omega(N_t)
 
 - **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 61 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Current Coverage**: 89 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-44990` — COMP-SHORTCUTS-AND-QUANTITATIVE-ERASURE: Connected-Component Equality-Assembly Shortcut, Factored Parallel Equality, and Quantitative r-Erased-Mark Solver
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 49 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-44991` — COMP-SPARSE-COUNTING-COMPILER: Sparse Symmetry-Normalized #P Counting Compiler and Encoded Runtime Accounting
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 63 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-44992` — COMP-BOUNDARY-PROJECTION-BRIDGE: Unified Finite Boundary Projection Across Histories, Support, Counting, Signs, and Gaussian Integers
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 17 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
@@ -76109,23 +76142,26 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-9167` | `EDGE-WITHOUT-NODES` | `1_MINIMAL_CHAIN_CORE` | `NON_PERFECTED` | 7 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-11515` | `PHASE-KERNELS-FINITE-FIELD-GAUSS-NORM` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 79 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-11516` | `PHASE-KERNELS-PRIME-GAUSS-SIGN-LAW` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 61 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-44977` | `COMP-WITNESSED-DIFFERENCE-ERASURE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 27 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-44978` | `COMP-DIFFERENCE-PATCH-ALGEBRA` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 15 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-44979` | `COMP-LOCAL-REPLACEMENT-OBSTRUCTIONS` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 17 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-44980` | `COMP-ERASURE-COUNTING-AND-BARRIERS` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 16 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-44981` | `COMP-COST-MODEL-INDEPENDENCE-BOUNDED-ORACLE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 23 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-44982` | `COMP-PARSIMONIOUS-PATCH-ALGEBRA` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 20 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-44983` | `COMP-FANO-RETRACTION-AND-MATCHGATES` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 29 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-44984` | `COMP-REPLACEMENT-COST-AND-REVERSAL-BARRIER` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 26 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-44985` | `COMP-WITNESSED-OCCURRENCE-COST-AND-ERASURE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 21 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-44986` | `COMP-LINEAR-MACHINE-COMPILER` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 20 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-44987` | `COMP-ORACLE-TAPE-BGS` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 21 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-44988` | `COMP-COUNT-DERIV-LOWER-BOUNDS` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 34 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-44989` | `COMP-EXPLICIT-EXPANDER-FAMILY` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 61 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-44977` | `COMP-WITNESSED-DIFFERENCE-ERASURE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 43 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-44978` | `COMP-DIFFERENCE-PATCH-ALGEBRA` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 27 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-44979` | `COMP-LOCAL-REPLACEMENT-OBSTRUCTIONS` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 31 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-44980` | `COMP-ERASURE-COUNTING-AND-BARRIERS` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 21 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-44981` | `COMP-COST-MODEL-INDEPENDENCE-BOUNDED-ORACLE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 32 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-44982` | `COMP-PARSIMONIOUS-PATCH-ALGEBRA` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 43 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-44983` | `COMP-FANO-RETRACTION-AND-MATCHGATES` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 39 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-44984` | `COMP-REPLACEMENT-COST-AND-REVERSAL-BARRIER` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 51 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-44985` | `COMP-WITNESSED-OCCURRENCE-COST-AND-ERASURE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 22 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-44986` | `COMP-LINEAR-MACHINE-COMPILER` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 27 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-44987` | `COMP-ORACLE-TAPE-BGS` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 93 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-44988` | `COMP-COUNT-DERIV-LOWER-BOUNDS` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 97 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-44989` | `COMP-EXPLICIT-EXPANDER-FAMILY` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 89 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-11517` | `PHASE-KERNELS-TRACE-CHARACTER-GAUSS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 48 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-11518` | `PHASE-KERNELS-CYCLOTOMIC-QUADRATIC-SQRT` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 55 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-44990` | `COMP-SHORTCUTS-AND-QUANTITATIVE-ERASURE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 49 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-44991` | `COMP-SPARSE-COUNTING-COMPILER` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 63 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-44992` | `COMP-BOUNDARY-PROJECTION-BRIDGE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 17 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-16573` | `CHALMERS-PATH2-JUNCTION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 25 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-16574` | `CHALMERS-PATH1-METRIC-REGGE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 70 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16574` | `CHALMERS-PATH1-METRIC-REGGE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 71 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-16575` | `CHALMERS-CORE-BRIDGE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 8 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-16576` | `CHALMERS-PATH3-CECH-HOLONOMY` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `CONDITIONALLY_PERFECTED` | 14 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-16577` | `CHALMERS-PATH4-DYADIC-HANDOVER` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 8 | NO | 0 | 0 | 0 | 0 | **0** |

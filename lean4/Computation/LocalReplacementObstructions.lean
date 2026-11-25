@@ -32,7 +32,7 @@ Establishes four sharp structural results on what local witness-erasure replacem
      small sub-patch is a hyperforest and hence transparent on all `<= 3`-port boundaries, so any
      complete replacement procedure must either expand boundary arity (`>= 4`) or traverse cycles.
 
-Core-only Lean 4.33.0, axioms within `[propext, Quot.sound]`, zero `Classical.choice`, zero `sorry`.
+Core-only Lean 4.33.0, axioms within `[propext, Quot.sound]`, zero `Classical.choice`, zero `sorryAx`.
 -/
 
 set_option autoImplicit false

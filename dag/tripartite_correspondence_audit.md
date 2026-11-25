@@ -1,14 +1,14 @@
 # Tri-Partite Correspondence Audit (`dag/tripartite_correspondence_audit.md`)
 
-This audit provides an exhaustive, machine-checked tri-partite correspondence evaluation for all 4793 nodes in the Omega Codex derivation graph ([`derivation_dag.json`](derivation_dag.json)), assessing:
+This audit provides an exhaustive, machine-checked tri-partite correspondence evaluation for all 4796 nodes in the Omega Codex derivation graph ([`derivation_dag.json`](derivation_dag.json)), assessing:
 
-1. **Facet 1: Lean 4 Formalization** — Constructive Lean 4.33.0 core proofs (`lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, `lean4/OmegaCodex/*.lean`), checked under `propext` and `Quot.sound` with zero `sorry` and zero `Classical.choice`, verified via SHA-256 receipts under `dag/derivations/` (964 modules, 23105 theorems).
+1. **Facet 1: Lean 4 Formalization** — Constructive Lean 4.33.0 core proofs (`lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, `lean4/OmegaCodex/*.lean`), checked under `propext` and `Quot.sound` with zero `sorry` and zero `Classical.choice`, verified via SHA-256 receipts under `dag/derivations/` (967 modules, 23520 theorems).
 2. **Facet 2: Code Mechanization** — Rust check programs and test targets (`code/rust/src/checks/<crate>/src/bin/*.rs`, `code/rust/src/checks/<crate>/tests/*.rs`, `code/rust/tests/port/*.rs`; 1176 nodes) plus source-bound Rust kernels and 4-tier Cargo test suites (`code/rust/src/lib.rs`, `code/rust/tests/{unit,integration,e2e,mutation}/*.rs`; 4762 Rust source files covering 501 nodes), present on disk. The audit does not execute the checks; environment-gated checks (real-Lean mutation suites, 335 nodes) are read from execution receipts in `dag/derivations/integration/verification/evidence/gated_execution_receipts/` bound to the current bytes (223 nodes with every gated check verified by a receipt of its own run; 103 nodes whose gated checks have valid receipts recorded under Python, not yet re-recorded in Rust).
 3. **Facet 3: Mathematical Prose** — 4-section (`§1`–`§4`) derivation manuscripts in `dag/derivations/{01_pregenesis,03_finite_obstruction,06_wdp}/*.md` and research map bindings in `dag/derivations/`, `research/*.md`, and `dag/README.md` referencing research map tokens (`N00`–`N33`, `OQ-01`–`OQ-08`, `RT-01`–`RT-12`).
 
 ## Claim Hygiene Statement
 
-- **Supports**: A strict, deterministic audit of all 4793 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 942 nodes as unconditionally perfected, 20 nodes as conditionally perfected, and 3831 nodes as non-perfected.
+- **Supports**: A strict, deterministic audit of all 4796 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 942 nodes as unconditionally perfected, 20 nodes as conditionally perfected, and 3834 nodes as non-perfected.
 - **Does not support**: Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.
 - **Narrowest defensible claim**: All 942 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 501 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.
 - **Next test needed**: Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 1348 remaining open bridge obligations.
@@ -19,10 +19,10 @@ This audit provides an exhaustive, machine-checked tri-partite correspondence ev
 
 | Metric | Count | Percentage | Description |
 |---|---:|---:|---|
-| **Total DAG Nodes** | **4793** | 100.0% | Complete node population in `derivation_dag.json` |
+| **Total DAG Nodes** | **4796** | 100.0% | Complete node population in `derivation_dag.json` |
 | **Perfected Nodes** | **942** | 19.7% | All three facets verified, unconditionally derived, zero open bridge dependencies |
 | **Conditionally Perfected** | **20** | 0.4% | All three facets verified for stepped models; conditional on open bridge obligations |
-| **Non-Perfected Nodes** | **3831** | 79.9% | Missing one or more facets, or records an admission, an obligation, or a prospective target |
+| **Non-Perfected Nodes** | **3834** | 79.9% | Missing one or more facets, or records an admission, an obligation, or a prospective target |
 | — *DERIVED (Non-Perfected)* | 1130 | 23.6% | Derived nodes with an incomplete facet |
 | — *OWED (Supplied Premises and Choices)* | 43 | 0.9% | Priced host substrate, supplied modelling premises, and unfreezing choices |
 | — *OWED (Open Bridge Obligations)* | 1348 | 28.1% | Questions awaiting a checked result |
@@ -34,9 +34,9 @@ This audit provides an exhaustive, machine-checked tri-partite correspondence ev
 
 | Facet | Verified / Documented | Missing / Open | Total Theorems / Scripts |
 |---|---:|---:|---|
-| **Facet 1: Lean 4 Formalization** | 1974 derived + 7 partial | 2812 missing | 23105 theorems across 964 modules |
-| **Facet 2: Rust Mechanization** | 2092 derived + 82 owed (501 Rust-mechanized) | 3617 missing | 687 Rust checks + 4762 Rust kernel files (presence; 223/335 gated nodes with verified Rust execution receipts, 103 recorded under Python) |
-| **Facet 3: Mathematical Prose** | 4793 nodes (100%) | 0 missing | Pinned doc references across all nodes |
+| **Facet 1: Lean 4 Formalization** | 1977 derived + 7 partial | 2812 missing | 23520 theorems across 967 modules |
+| **Facet 2: Rust Mechanization** | 2095 derived + 82 owed (501 Rust-mechanized) | 3620 missing | 687 Rust checks + 4762 Rust kernel files (presence; 223/335 gated nodes with verified Rust execution receipts, 103 recorded under Python) |
+| **Facet 3: Mathematical Prose** | 4796 nodes (100%) | 0 missing | Pinned doc references across all nodes |
 
 ---
 
@@ -50,7 +50,7 @@ Each node in the derivation DAG is evaluated under three criteria:
 
 - **`PERFECTED` (942 nodes)**: Satisfies all three facets unconditionally. All Lean theorems are verified, Rust checks are present and every gated check has a verified execution receipt, prose is complete, and zero open bridge obligations are required.
 - **`CONDITIONALLY_PERFECTED` (20 nodes: `DER-12`, `DER-22`, `DER-23`, `DER-82`)**: All three facets are implemented and verified for simplified, stepped, or single-view models, but the node carries an explicit `supplies_terms` edge from an open bridge obligation (`OWE-07`, `OWE-08`, `OWE-12`, `OWE-13`, `OWE-14`, `OWE-15`, `OWE-16`).
-- **`NON_PERFECTED` (3831 nodes)**: Fails tri-partite correspondence due to missing formalization (`DER-20`), being an admitted substrate foundation (`OWE-01` through `OWE-04`), being an open bridge obligation (`OWE-05` through `OWE-10`, `OWE-12` through `OWE-17`), or being a prospective downstream stage (`IMG-01` through `IMG-10`).
+- **`NON_PERFECTED` (3834 nodes)**: Fails tri-partite correspondence due to missing formalization (`DER-20`), being an admitted substrate foundation (`OWE-01` through `OWE-04`), being an open bridge obligation (`OWE-05` through `OWE-10`, `OWE-12` through `OWE-17`), or being a prospective downstream stage (`IMG-01` through `IMG-10`).
 
 A classification records that each facet passes, not that the facets correspond to one another. Nodes may declare an `evidence_class`: `FORMALLY_CORRESPONDENT` (the node's claim is the Lean statement itself) or `LEAN_ANCHORED_COMPUTATIONAL_CHECK` (the Lean anchor holds the exact algebra a Rust check relies on; the Rust implementation is not shown correct in Lean, and its checks cover the sampled cases stated in the node). `LEAN_ANCHORED_COMPUTATIONAL_CHECK` nodes: `DER-179`, `DER-180`, `DER-181`.
 
@@ -1019,7 +1019,7 @@ The nodes:
 | `DER-33698` | `GLYPH-RENAMING-EXTENSION` | `2_MINIMAL_CHAIN_CORE` | `Reasoning.GlyphRenamingExtension` | 9 | `code/rust/src/checks/checks_g05/src/bin/check_glyph_renamings.rs` | `dag/derivations/integration/agent2_glyph_renamings/README.md` |
 | `DER-33695` | `STANDING-COMMITMENT-BUDGETS` | `1_PRE_SEAL_MARK_AND_TORSOR` | `Reasoning.StandingBudgets` | 5 | `code/rust/src/checks/checks_g05/src/bin/check_standing_commitment.rs` | `dag/derivations/integration/agent2_grade_two_first20/README.md` |
 | `DER-16573` | `CHALMERS-PATH2-JUNCTION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.ValidTimelikeJunction` | 25 | `code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/08_spine/der_16573_chalmers_unification_paths.md` |
-| `DER-16574` | `CHALMERS-PATH1-METRIC-REGGE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.MetricInducedReggeHolonomy` | 70 | `code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/08_spine/der_16573_chalmers_unification_paths.md` |
+| `DER-16574` | `CHALMERS-PATH1-METRIC-REGGE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.MetricInducedReggeHolonomy` | 71 | `code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/08_spine/der_16573_chalmers_unification_paths.md` |
 | `DER-16575` | `CHALMERS-CORE-BRIDGE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.ChalmersCoreBridge` | 8 | `code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/08_spine/der_16573_chalmers_unification_paths.md` |
 | `DER-16577` | `CHALMERS-PATH4-DYADIC-HANDOVER` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.DyadicEncounterHandover` | 8 | `code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/08_spine/der_16573_chalmers_unification_paths.md` |
 | `DER-16578` | `CHALMERS-PATH5-REGGE-RENORM` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.ReggeRenormalizationGate` | 3 | `code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs` | `dag/derivations/08_spine/der_16573_chalmers_unification_paths.md` |
@@ -2215,6 +2215,9 @@ The 3831 non-perfected nodes include the following records.
 | `DER-44989` | `COMP-EXPLICIT-EXPANDER-FAMILY` |  | `dag/derivations/29_computation/der_44989_explicit_expander_family.md`, `experiments/computation/witnessed_difference_erasure/paper.md` | Lacks Rust mechanization: no Rust check is registered. |
 | `DER-11517` | `PHASE-KERNELS-TRACE-CHARACTER-GAUSS` | `code/rust/src/checks/checks_g07/tests/test_trace_character_gauss.rs`, `code/rust/src/checks/checks_g09/tests/test_trace_character_gauss_mutations.rs` | `dag/derivations/10_finite_qm_core/phase_kernels/trace_character_gauss/README.md` | Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/evidence/gated_execution_receipts/: code/rust/src/checks/checks_g09/tests/test_trace_character_gauss_mutations.rs (GATED_NO_RECEIPT). An ungated run skips them and exits 0, so presence is not execution evidence. |
 | `DER-11518` | `PHASE-KERNELS-CYCLOTOMIC-QUADRATIC-SQRT` | `code/rust/src/checks/checks_g07/tests/test_cyclotomic_sqrt_conductor.rs`, `code/rust/src/checks/checks_g09/tests/test_cyclotomic_sqrt_conductor_mutations.rs` | `dag/derivations/10_finite_qm_core/phase_kernels/cyclotomic_sqrt_conductor/README.md` | Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/evidence/gated_execution_receipts/: code/rust/src/checks/checks_g09/tests/test_cyclotomic_sqrt_conductor_mutations.rs (GATED_NO_RECEIPT). An ungated run skips them and exits 0, so presence is not execution evidence. |
+| `DER-44990` | `COMP-SHORTCUTS-AND-QUANTITATIVE-ERASURE` |  | `dag/derivations/29_computation/der_44990_shortcuts_and_quantitative_erasure.md`, `experiments/computation/witnessed_difference_erasure/paper.md` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-44991` | `COMP-SPARSE-COUNTING-COMPILER` |  | `dag/derivations/29_computation/der_44991_sparse_counting_compiler.md`, `experiments/computation/witnessed_difference_erasure/paper.md` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-44992` | `COMP-BOUNDARY-PROJECTION-BRIDGE` |  | `dag/derivations/29_computation/der_44992_boundary_projection_bridge.md`, `experiments/computation/witnessed_difference_erasure/paper.md`, `experiments/computation/from_u0_to_computation/paper.md` | Lacks Rust mechanization: no Rust check is registered. |
 
 ### Group 3.2: OWED Supplied Premises and Choices (43 Nodes)
 
@@ -9694,23 +9697,26 @@ The 3831 non-perfected nodes include the following records.
 | `DER-9167` | `EDGE-WITHOUT-NODES` | `DERIVED` | `LEAN4_VERIFIED` | `WitnessedDifference.EdgeWithoutNodes` | 7 | 0 scripts | `NON_PERFECTED` |
 | `DER-11515` | `PHASE-KERNELS-FINITE-FIELD-GAUSS-NORM` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `PhaseKernels.FiniteFieldGaussNorm` | 79 | 2 scripts | `NON_PERFECTED` |
 | `DER-11516` | `PHASE-KERNELS-PRIME-GAUSS-SIGN-LAW` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `PhaseKernels.PrimeGaussSignLaw` | 61 | 2 scripts | `NON_PERFECTED` |
-| `DER-44977` | `COMP-WITNESSED-DIFFERENCE-ERASURE` | `DERIVED` | `LEAN4_VERIFIED` | `Computation.WitnessedDifferenceErasure` | 27 | 0 scripts | `NON_PERFECTED` |
-| `DER-44978` | `COMP-DIFFERENCE-PATCH-ALGEBRA` | `DERIVED` | `LEAN4_VERIFIED` | `Computation.DifferencePatchAlgebra` | 15 | 0 scripts | `NON_PERFECTED` |
-| `DER-44979` | `COMP-LOCAL-REPLACEMENT-OBSTRUCTIONS` | `DERIVED` | `LEAN4_VERIFIED` | `Computation.LocalReplacementObstructions` | 17 | 0 scripts | `NON_PERFECTED` |
-| `DER-44980` | `COMP-ERASURE-COUNTING-AND-BARRIERS` | `DERIVED` | `LEAN4_VERIFIED` | `Computation.ErasureCountingAndBarriers` | 16 | 0 scripts | `NON_PERFECTED` |
-| `DER-44981` | `COMP-COST-MODEL-INDEPENDENCE-BOUNDED-ORACLE` | `DERIVED` | `LEAN4_VERIFIED` | `Computation.CostModelIndependence` | 23 | 0 scripts | `NON_PERFECTED` |
-| `DER-44982` | `COMP-PARSIMONIOUS-PATCH-ALGEBRA` | `DERIVED` | `LEAN4_VERIFIED` | `Computation.ParsimoniousPatchAlgebra` | 20 | 0 scripts | `NON_PERFECTED` |
-| `DER-44983` | `COMP-FANO-RETRACTION-AND-MATCHGATES` | `DERIVED` | `LEAN4_VERIFIED` | `Computation.FanoRetractionAndMatchgates` | 29 | 0 scripts | `NON_PERFECTED` |
-| `DER-44984` | `COMP-REPLACEMENT-COST-AND-REVERSAL-BARRIER` | `DERIVED` | `LEAN4_VERIFIED` | `Computation.ReplacementCostAndReversalBarrier` | 26 | 0 scripts | `NON_PERFECTED` |
-| `DER-44985` | `COMP-WITNESSED-OCCURRENCE-COST-AND-ERASURE` | `DERIVED` | `LEAN4_VERIFIED` | `Computation.WitnessedOccurrenceCost` | 21 | 0 scripts | `NON_PERFECTED` |
-| `DER-44986` | `COMP-LINEAR-MACHINE-COMPILER` | `DERIVED` | `LEAN4_VERIFIED` | `Computation.LinearMachineCompiler` | 20 | 0 scripts | `NON_PERFECTED` |
-| `DER-44987` | `COMP-ORACLE-TAPE-BGS` | `DERIVED` | `LEAN4_VERIFIED` | `Computation.OracleTapeBGS` | 21 | 0 scripts | `NON_PERFECTED` |
-| `DER-44988` | `COMP-COUNT-DERIV-LOWER-BOUNDS` | `DERIVED` | `LEAN4_VERIFIED` | `Computation.CountDerivLowerBounds` | 34 | 0 scripts | `NON_PERFECTED` |
-| `DER-44989` | `COMP-EXPLICIT-EXPANDER-FAMILY` | `DERIVED` | `LEAN4_VERIFIED` | `Computation.ExplicitExpanderFamily` | 61 | 0 scripts | `NON_PERFECTED` |
+| `DER-44977` | `COMP-WITNESSED-DIFFERENCE-ERASURE` | `DERIVED` | `LEAN4_VERIFIED` | `Computation.WitnessedDifferenceErasure` | 43 | 0 scripts | `NON_PERFECTED` |
+| `DER-44978` | `COMP-DIFFERENCE-PATCH-ALGEBRA` | `DERIVED` | `LEAN4_VERIFIED` | `Computation.DifferencePatchAlgebra` | 27 | 0 scripts | `NON_PERFECTED` |
+| `DER-44979` | `COMP-LOCAL-REPLACEMENT-OBSTRUCTIONS` | `DERIVED` | `LEAN4_VERIFIED` | `Computation.LocalReplacementObstructions` | 31 | 0 scripts | `NON_PERFECTED` |
+| `DER-44980` | `COMP-ERASURE-COUNTING-AND-BARRIERS` | `DERIVED` | `LEAN4_VERIFIED` | `Computation.ErasureCountingAndBarriers` | 21 | 0 scripts | `NON_PERFECTED` |
+| `DER-44981` | `COMP-COST-MODEL-INDEPENDENCE-BOUNDED-ORACLE` | `DERIVED` | `LEAN4_VERIFIED` | `Computation.CostModelIndependence` | 32 | 0 scripts | `NON_PERFECTED` |
+| `DER-44982` | `COMP-PARSIMONIOUS-PATCH-ALGEBRA` | `DERIVED` | `LEAN4_VERIFIED` | `Computation.ParsimoniousPatchAlgebra` | 43 | 0 scripts | `NON_PERFECTED` |
+| `DER-44983` | `COMP-FANO-RETRACTION-AND-MATCHGATES` | `DERIVED` | `LEAN4_VERIFIED` | `Computation.FanoRetractionAndMatchgates` | 39 | 0 scripts | `NON_PERFECTED` |
+| `DER-44984` | `COMP-REPLACEMENT-COST-AND-REVERSAL-BARRIER` | `DERIVED` | `LEAN4_VERIFIED` | `Computation.ReplacementCostAndReversalBarrier` | 51 | 0 scripts | `NON_PERFECTED` |
+| `DER-44985` | `COMP-WITNESSED-OCCURRENCE-COST-AND-ERASURE` | `DERIVED` | `LEAN4_VERIFIED` | `Computation.WitnessedOccurrenceCost` | 22 | 0 scripts | `NON_PERFECTED` |
+| `DER-44986` | `COMP-LINEAR-MACHINE-COMPILER` | `DERIVED` | `LEAN4_VERIFIED` | `Computation.LinearMachineCompiler` | 27 | 0 scripts | `NON_PERFECTED` |
+| `DER-44987` | `COMP-ORACLE-TAPE-BGS` | `DERIVED` | `LEAN4_VERIFIED` | `Computation.OracleTapeBGS` | 93 | 0 scripts | `NON_PERFECTED` |
+| `DER-44988` | `COMP-COUNT-DERIV-LOWER-BOUNDS` | `DERIVED` | `LEAN4_VERIFIED` | `Computation.CountDerivLowerBounds` | 97 | 0 scripts | `NON_PERFECTED` |
+| `DER-44989` | `COMP-EXPLICIT-EXPANDER-FAMILY` | `DERIVED` | `LEAN4_VERIFIED` | `Computation.ExplicitExpanderFamily` | 89 | 0 scripts | `NON_PERFECTED` |
 | `DER-11517` | `PHASE-KERNELS-TRACE-CHARACTER-GAUSS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `PhaseKernels.TraceCharacterGauss` | 48 | 2 scripts | `NON_PERFECTED` |
 | `DER-11518` | `PHASE-KERNELS-CYCLOTOMIC-QUADRATIC-SQRT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `PhaseKernels.CyclotomicQuadraticSqrt` | 55 | 2 scripts | `NON_PERFECTED` |
+| `DER-44990` | `COMP-SHORTCUTS-AND-QUANTITATIVE-ERASURE` | `DERIVED` | `LEAN4_VERIFIED` | `Computation.ShortcutsAndQuantitativeErasure` | 49 | 0 scripts | `NON_PERFECTED` |
+| `DER-44991` | `COMP-SPARSE-COUNTING-COMPILER` | `DERIVED` | `LEAN4_VERIFIED` | `Computation.SparseCountingCompiler` | 63 | 0 scripts | `NON_PERFECTED` |
+| `DER-44992` | `COMP-BOUNDARY-PROJECTION-BRIDGE` | `DERIVED` | `LEAN4_VERIFIED` | `Computation.BoundaryProjectionBridge` | 17 | 0 scripts | `NON_PERFECTED` |
 | `DER-16573` | `CHALMERS-PATH2-JUNCTION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ValidTimelikeJunction` | 25 | 2 scripts | `PERFECTED` |
-| `DER-16574` | `CHALMERS-PATH1-METRIC-REGGE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.MetricInducedReggeHolonomy` | 70 | 2 scripts | `PERFECTED` |
+| `DER-16574` | `CHALMERS-PATH1-METRIC-REGGE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.MetricInducedReggeHolonomy` | 71 | 2 scripts | `PERFECTED` |
 | `DER-16575` | `CHALMERS-CORE-BRIDGE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ChalmersCoreBridge` | 8 | 2 scripts | `PERFECTED` |
 | `DER-16576` | `CHALMERS-PATH3-CECH-HOLONOMY` | `DERIVED` | `DERIVED_CONDITIONALLY` | `WitnessedDifference.CechToHolonomyBridge` | 14 | 3 scripts | `CONDITIONALLY_PERFECTED` |
 | `DER-16577` | `CHALMERS-PATH4-DYADIC-HANDOVER` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.DyadicEncounterHandover` | 8 | 3 scripts | `PERFECTED` |

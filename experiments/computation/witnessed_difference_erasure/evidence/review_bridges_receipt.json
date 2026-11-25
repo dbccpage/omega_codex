@@ -1,0 +1,190 @@
+{
+  "all_checks_passed": true,
+  "authority_effect": "None",
+  "module": "review_bridges_check",
+  "schema_version": "1.0.0",
+  "section_2_repairs_and_counterexamples": {
+    "s2_1_double_projection_overcount": {
+      "live_port_guard_blocks_second_project": true,
+      "single_projection_table": {
+        "00": 1,
+        "01": 2,
+        "10": 2,
+        "11": 1
+      },
+      "true_model_count": 6,
+      "unguarded_double_projection_sum": 12,
+      "unguarded_double_projection_table": {
+        "00": 2,
+        "01": 4,
+        "10": 4,
+        "11": 2
+      }
+    },
+    "s2_2_parity_and_unused_flags": {
+      "finlinwire_unused_flag_models": 4,
+      "sparsewire_zero_unused_flag_models": 2,
+      "uneven_formula_models": 1,
+      "unpinned_nonempty_always_even": true,
+      "x_or_y_models": 3
+    },
+    "s2_3_unsealed_fano_counterexamples": {
+      "breached_14vertex_16report_strictly_linear": true,
+      "breached_14vertex_halfCount": 1,
+      "breached_14vertex_models": 2,
+      "breached_7report_halfCount": 4,
+      "breached_7report_models": 8
+    },
+    "s2_4_disjoint_crossing_normalizations": {
+      "unit_adjacent": {
+        "signed_sum": 0,
+        "single_closure": 50,
+        "two_disjoint_signed_terms": [
+          625,
+          -625,
+          -625,
+          625
+        ],
+        "two_disjoint_unsigned": 2500
+      },
+      "weight5_adjacent": {
+        "signed_sum": 0,
+        "single_closure": 1250,
+        "two_disjoint_signed_terms": [
+          390625,
+          -390625,
+          -390625,
+          390625
+        ],
+        "two_disjoint_unsigned": 1562500
+      }
+    },
+    "s2_5_three_symmetry_targets": {
+      "forgotten_base_bool_to_unit": {
+        "ordinary_sections": 2,
+        "swap_equivariant_sections": 0
+      },
+      "punctured_fano_boundary_projection": {
+        "fixed_full_colorings": 0,
+        "global_flip_equivariant_sections": 5,
+        "legal_colorings": 10,
+        "ordinary_sections": 25
+      }
+    },
+    "s2_6_planar_fan_chords_and_k1_residuals": {
+      "k1_fermionic_fan_residual": 0,
+      "k1_ordinary_fan_residual": 2,
+      "k1_pinned_false_residual": 0,
+      "k1_pinned_true_residual": 0,
+      "pin_positions_k1": [
+        0,
+        2
+      ],
+      "planar_fan_chords_k1": [
+        [
+          1,
+          3
+        ]
+      ]
+    }
+  },
+  "shortcuts_and_partial_erasure": {
+    "nested_closure_lookup_counterexample": {
+      "n32_m1_visits_vs_closure_cmps": [
+        70,
+        502
+      ],
+      "n3_path2_visits_vs_closure_cmps": [
+        17,
+        18
+      ],
+      "n8_m0_visits_vs_closure_cmps": [
+        17,
+        28
+      ],
+      "n8_m1_visits_vs_closure_cmps": [
+        22,
+        34
+      ]
+    },
+    "partial_erasure_arr_fano_unsat": {
+      "bound": 7840,
+      "sat": false,
+      "store_ops": 5426
+    },
+    "partial_erasure_arr_punctured_fano_sat": {
+      "bound": 3584,
+      "sat": true,
+      "store_ops": 2506
+    },
+    "petersen_assembly_models": 2,
+    "petersen_components": 1,
+    "repeated_port_removePort_vs_erase": {
+      "double_projection_overcount_sum": 4,
+      "report": [
+        0,
+        0,
+        1
+      ],
+      "single_projection_table": [
+        1,
+        1
+      ],
+      "true_models": 2
+    },
+    "two_triangles_assembly_models": 4,
+    "two_triangles_components": 2
+  },
+  "sparse_compiler_and_pushforward": {
+    "det_gate_unique_all_8_inputs": true,
+    "diamond_schedule_vs_causal_class": {
+      "causal_classes": 1,
+      "raw_schedules": 2
+    },
+    "encode_report_bin_012": {
+      "bound_at_d2": 18,
+      "port_bit_lengths": [
+        4,
+        6,
+        6
+      ],
+      "total_bits": 16
+    },
+    "ordered_list_grouping_counterexample": {
+      "common_nat_count": 3,
+      "direct_filter": [
+        0,
+        1,
+        2
+      ],
+      "grouped_concat": [
+        0,
+        2,
+        1
+      ]
+    },
+    "pushforward_cancellation": {
+      "bool_support": true,
+      "gi_sum": [
+        0,
+        0
+      ],
+      "int_sum": 0
+    },
+    "sparse_mixed_width_cnf_end_to_end": {
+      "num_ports": 368,
+      "num_reports": 465,
+      "pinned_count": 1,
+      "strictly_linear": true,
+      "unpinned_count": 2
+    },
+    "sparse_x_or_y_end_to_end": {
+      "num_ports": 271,
+      "num_reports": 341,
+      "num_wires": 7,
+      "pinned_count": 3,
+      "strictly_linear": true,
+      "unpinned_count": 6
+    }
+  }
+}

@@ -30,7 +30,7 @@ DEFAULT_MAX_RETRIES = 0
 FUGU_DIR = Path(__file__).resolve().parent
 REPO_ROOT = FUGU_DIR.parent
 RESPONSES_DIR = FUGU_DIR / "responses"
-PFP_DATA_DIR = REPO_ROOT / "experiments" / "pfp_data"
+PFP_DATA_DIR = REPO_ROOT / "experiments" / "pfp" / "pfp_data"
 
 
 def load_api_key(provider: str = DEFAULT_PROVIDER) -> tuple[str, str]:

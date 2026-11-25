@@ -1,8 +1,9 @@
 import Computation.StandardTapeClasses
 import Computation.CostModelIndependence
+import Computation.UnaryWitnessBudget
 
 /-!
-# Unbounded-Loop Oracle-Tape Turing Machines & Constructive Baker–Gill–Solovay Separation
+# Unbounded-Loop Oracle-Tape Turing Machines & Full Two-Sided Baker–Gill–Solovay Relativization
 
 Slice 11 of the Witnessed-Difference Erasure campaign (`OWE-51`).
 Extends `Computation.StandardTapeClasses` (`DER-16233`) with an explicit write-only binary oracle
@@ -24,17 +25,25 @@ unbounded-loop polynomial-time oracle Turing machines:
 3. **Constructive Baker–Gill–Solovay Separating Oracle (`bgsOracle`, `bgs_separating_oracle`):**
    - Uses an explicit total machine-and-polynomial encoding `encodeSpec` / `decodeSpec`, an
      elementary exponential-dominates-polynomial bound (`poly_lt_two_pow_diagLength`), and
-     total fuel-bounded tracing (`otmTrace`, `otmTrace_agree`, `otmTrace_queries_le_steps`) to
+     total fuel-bounded tracing (`otmTrace`, `otmTrace_agree`, `otmTrace_steps_le`) to
      construct a single computable oracle `bgsOracle : Word → Bool` such that
      `OracleNP bgsOracle (oracleSearchLang bgsOracle)`,
      `¬ OracleP bgsOracle (oracleSearchLang bgsOracle)`, and
      `¬ OraclePEqualsNP bgsOracle`.
+4. **Constructive Baker–Gill–Solovay Collapsing Oracle (`bgsCollapseOracle`, `bgs_collapsing_oracle`)
+   & Full Two-Sided Relativization (`bgs_full_relativization`):**
+   - Proves `otmTrace_init_query_len_lt` (`∀ q ∈ queries, q.length < T`), constructs the
+     length-padded bounded-halting oracle `bgsCollapseOracle` by fuel-stabilized recursion
+     (`bgsCollapseFuel_stabilize`), compiles padded query construction through
+     `UnaryWitnessBudget.prepare` + `TapePairMap.joinPair` into a single-query polynomial-time
+     `OTMProgram`, and proves `OraclePEqualsNP bgsCollapseOracle` alongside
+     `bgs_full_relativization : (∃ B, ¬ OraclePEqualsNP B) ∧ (∃ A, OraclePEqualsNP A)`.
 
-Scope boundary: establishes relativized separation for unbounded-loop oracle Turing machines
-extending `DER-16233`; does not resolve unrelativized `StandardP` vs `StandardNP` (`OWE-51`
-remains `OPEN`).
+Scope boundary: establishes two-sided relativization (Baker–Gill–Solovay 1975) for unbounded-loop
+oracle Turing machines extending `DER-16233`; does not resolve unrelativized `StandardP` vs
+`StandardNP` (`OWE-51` remains `OPEN`).
 
-Core-only Lean 4.33.0, axioms within `[propext, Quot.sound]`, zero `Classical.choice`, zero `sorry`.
+Core-only Lean 4.33.0, axioms within `[propext, Quot.sound]`, zero `Classical.choice`, zero `sorryAx`.
 -/
 
 set_option autoImplicit false
@@ -1977,6 +1986,694 @@ theorem bgs_separating_oracle :
       ¬ OraclePEqualsNP B :=
   ⟨bgsOracle, searchLang_in_OracleNP bgsOracle, no_otm_decides_bgs,
     fun h => no_otm_decides_bgs (h _ (searchLang_in_OracleNP bgsOracle))⟩
+
+/-! ## Part 6. Constructive Collapsing Oracle (`bgsCollapseOracle`) & Two-Sided Relativization -/
+
+/-- Every query word `q` emitted during `fuel` steps from `c` satisfies `q.length + 1 ≤ c.oracle.length + fuel`. -/
+theorem otmTrace_query_len_bound {n : Nat} (O : Word → Bool) (p : OTMProgram n) :
+    ∀ (fuel : Nat) (c : OTMConfig n) (q : Word),
+      q ∈ (otmTrace O p fuel c).2.2 → q.length + 1 ≤ c.oracle.length + fuel := by
+  intro fuel
+  induction fuel with
+  | zero =>
+    intro c q hq
+    unfold otmTrace at hq
+    cases hst : otmStep O p c with
+    | none => rw [hst] at hq; cases hq
+    | some _ => rw [hst] at hq; cases hq
+  | succ t ih =>
+    intro c q hq
+    unfold otmTrace otmStep at hq
+    cases hp : p c.q c.head with
+    | none =>
+      rw [hp] at hq; exact nomatch hq
+    | some instr =>
+      rw [hp] at hq
+      cases instr with
+      | tape q' s =>
+        cases s with
+        | write b =>
+          have h := ih _ q hq; dsimp only at h; omega
+        | moveLeft =>
+          have h := ih _ q hq; dsimp only at h; omega
+        | moveRight =>
+          have h := ih _ q hq; dsimp only at h; omega
+      | writeOracle q' b =>
+        have h := ih _ q hq
+        simp only [List.length_cons] at h
+        omega
+      | clearOracle q' =>
+        have h := ih _ q hq
+        simp only [List.length_nil, Nat.zero_add] at h
+        omega
+      | query qYes qNo =>
+        dsimp only at hq
+        rcases List.mem_cons.mp hq with rfl | hq'
+        · rw [List.length_reverse]; omega
+        · have h := ih _ q hq'
+          simp only [List.length_nil, Nat.zero_add] at h
+          omega
+
+/-- Starting from `otmInit start u` (empty oracle tape), every query emitted within `T` steps
+    has length strictly less than `T`. -/
+theorem otmTrace_init_query_len_lt {n : Nat} (O : Word → Bool) (p : OTMProgram n)
+    (start : Fin n) (u : Word) (T : Nat) {q : Word}
+    (hq : q ∈ (otmTrace O p T (otmInit start u)).2.2) : q.length < T := by
+  have hb := otmTrace_query_len_bound O p T (otmInit start u) q hq
+  simp only [otmInit, List.length_nil, Nat.zero_add] at hb
+  omega
+
+theorem encode_decodeWord (m : Nat) : encodeWord (decodeWord m) = m := by
+  refine Nat.strongRecOn (motive := fun k => encodeWord (decodeWord k) = k) m (fun k ih => ?_)
+  rw [decodeWord]
+  by_cases h0 : k = 0
+  · subst h0; rfl
+  · rw [dif_neg h0]
+    by_cases h1 : k % 2 = 1
+    · rw [if_pos h1, encodeWord, ih ((k - 1) / 2) (by omega)]
+      omega
+    · rw [if_neg h1, encodeWord, ih ((k - 2) / 2) (by omega)]
+      omega
+
+def wordsOfLen : Nat → List Word
+  | 0 => [[]]
+  | k + 1 => (wordsOfLen k).map (false :: ·) ++ (wordsOfLen k).map (true :: ·)
+
+theorem mem_wordsOfLen_iff : ∀ (k : Nat) (y : Word), y ∈ wordsOfLen k ↔ y.length = k
+  | 0, [] => ⟨fun _ => rfl, fun _ => List.mem_singleton_self []⟩
+  | 0, _ :: _ => by
+    constructor
+    · intro h; cases List.mem_singleton.mp h
+    · intro h; cases h
+  | k + 1, [] => by
+    constructor
+    · intro h
+      rw [wordsOfLen, List.mem_append, List.mem_map, List.mem_map] at h
+      rcases h with ⟨_, _, heq⟩ | ⟨_, _, heq⟩ <;> cases heq
+    · intro h; cases h
+  | k + 1, false :: ys => by
+    rw [wordsOfLen, List.mem_append, List.mem_map, List.mem_map]
+    constructor
+    · rintro (⟨u, hu, heq⟩ | ⟨u, _, heq⟩)
+      · injection heq with _ hu_eq
+        subst hu_eq
+        simp only [List.length_cons, (mem_wordsOfLen_iff k u).mp hu]
+      · injection heq with hb _; cases hb
+    · intro hl
+      have hys : ys.length = k := Nat.succ.inj hl
+      exact Or.inl ⟨ys, (mem_wordsOfLen_iff k ys).mpr hys, rfl⟩
+  | k + 1, true :: ys => by
+    rw [wordsOfLen, List.mem_append, List.mem_map, List.mem_map]
+    constructor
+    · rintro (⟨u, _, heq⟩ | ⟨u, hu, heq⟩)
+      · injection heq with hb _; cases hb
+      · injection heq with _ hu_eq
+        subst hu_eq
+        simp only [List.length_cons, (mem_wordsOfLen_iff k u).mp hu]
+    · intro hl
+      have hys : ys.length = k := Nat.succ.inj hl
+      exact Or.inr ⟨ys, (mem_wordsOfLen_iff k ys).mpr hys, rfl⟩
+
+def wordsUpTo : Nat → List Word
+  | 0 => [[]]
+  | k + 1 => wordsUpTo k ++ wordsOfLen (k + 1)
+
+theorem mem_wordsUpTo_iff : ∀ (B : Nat) (y : Word), y ∈ wordsUpTo B ↔ y.length ≤ B
+  | 0, [] => ⟨fun _ => Nat.le_refl 0, fun _ => List.mem_singleton_self []⟩
+  | 0, _ :: _ => by
+    constructor
+    · intro h; cases List.mem_singleton.mp h
+    · intro h; exact absurd h (Nat.not_succ_le_zero _)
+  | k + 1, y => by
+    rw [wordsUpTo, List.mem_append, mem_wordsUpTo_iff k y, mem_wordsOfLen_iff (k + 1) y]
+    constructor
+    · rintro (h | h)
+      · exact Nat.le_succ_of_le h
+      · exact h ▸ Nat.le_refl _
+    · intro h
+      by_cases hle : y.length ≤ k
+      · exact Or.inl hle
+      · exact Or.inr (by omega)
+
+def encodeNPSpec (s : OTMSpec) (cw dw : Nat) : Nat :=
+  encodeNatList [encodeSpec s, cw, dw]
+
+def decodeNPSpec (e : Nat) : Option (OTMSpec × Nat × Nat) :=
+  match decodeNatList e with
+  | [es, cw, dw] =>
+    match decodeSpec es with
+    | some s => some (s, cw, dw)
+    | none => none
+  | _ => none
+
+theorem decodeNPSpec_encodeNPSpec (s : OTMSpec) (cw dw : Nat) :
+    decodeNPSpec (encodeNPSpec s cw dw) = some (s, cw, dw) := by
+  unfold encodeNPSpec decodeNPSpec
+  rw [decode_encodeNatList]
+  dsimp only
+  rw [decodeSpec_encodeSpec]
+
+def npWitBound (cw dw m : Nat) : Nat := cw * (m + 1) ^ dw
+
+def npStepBound (cv dv cw dw m : Nat) : Nat :=
+  cv * (2 * m + 2 + npWitBound cw dw m + 1) ^ dv
+
+theorem verifier_budget_le_npStepBound (cv dv cw dw : Nat) (x y : Word)
+    (hy : y.length ≤ npWitBound cw dw x.length) :
+    cv * ((tpair x y).length + 1) ^ dv ≤ npStepBound cv dv cw dw x.length := by
+  have htp : (tpair x y).length + 1 ≤ 2 * x.length + 2 + npWitBound cw dw x.length + 1 := by
+    have hl : (tpair x y).length = 2 * x.length + 2 + y.length := by
+      simp [tpair, dbl_length]
+      omega
+    omega
+  exact Nat.mul_le_mul_left cv (Nat.pow_le_pow_left htp dv)
+
+/-- Length-padded collapsing query word `tpair (decodeWord e) (tpair x (replicate pad true))`. -/
+def collapseQueryWord (e : Nat) (x : Word) (pad : Nat) : Word :=
+  tpair (decodeWord e) (tpair x (List.replicate pad true))
+
+theorem collapseQueryWord_len_gt (e : Nat) (x : Word) (M : Nat) :
+    M < (collapseQueryWord e x (M + 1)).length := by
+  unfold collapseQueryWord
+  simp [tpair, dbl_length]
+  omega
+
+/-- Fuel-recursive collapsing oracle testing bounded-witness acceptance on queries strictly shorter
+    than the padded query word. -/
+def bgsCollapseFuel : Nat → Word → Bool
+  | 0, _ => false
+  | fuel + 1, w =>
+    let p1 := dec w
+    let e := encodeWord p1.1
+    let x := (dec p1.2).1
+    match decodeNPSpec e with
+    | none => false
+    | some (s, cw, dw) =>
+      let B := npWitBound cw dw x.length
+      let T := npStepBound s.c s.d cw dw x.length
+      if T < w.length ∧ T ≤ fuel then
+        (wordsUpTo B).any (fun y =>
+          match (otmTrace (bgsCollapseFuel fuel) s.p T (otmInit s.start (tpair x y))).1 with
+          | some z => s.accept z.q
+          | none => false)
+      else
+        false
+
+private theorem list_any_congr {α : Type} (xs : List α) (f g : α → Bool)
+    (hfg : ∀ a ∈ xs, f a = g a) : xs.any f = xs.any g := by
+  induction xs with
+  | nil => rfl
+  | cons a xs ih =>
+    simp only [List.any_cons]
+    rw [hfg a (List.mem_cons_self ..), ih (fun b hb => hfg b (List.mem_cons_of_mem _ hb))]
+
+theorem bgsCollapseFuel_stabilize :
+    ∀ (f₁ f₂ : Nat) (w : Word), w.length ≤ f₁ → w.length ≤ f₂ →
+      bgsCollapseFuel f₁ w = bgsCollapseFuel f₂ w := by
+  intro f₁
+  induction f₁ with
+  | zero =>
+    intro f₂ w hw₁ _
+    have hw0 : w.length = 0 := Nat.le_zero.mp hw₁
+    cases f₂ with
+    | zero => rfl
+    | succ t₂ =>
+      unfold bgsCollapseFuel
+      dsimp only
+      cases decodeNPSpec (encodeWord (dec w).1) with
+      | none => rfl
+      | some scd =>
+        rcases scd with ⟨s, cw, dw⟩
+        dsimp only
+        rw [if_neg (by omega)]
+  | succ t₁ ih =>
+    intro f₂ w hw₁ hw₂
+    cases f₂ with
+    | zero =>
+      have hw0 : w.length = 0 := Nat.le_zero.mp hw₂
+      unfold bgsCollapseFuel
+      dsimp only
+      cases decodeNPSpec (encodeWord (dec w).1) with
+      | none => rfl
+      | some scd =>
+        rcases scd with ⟨s, cw, dw⟩
+        dsimp only
+        rw [if_neg (by omega)]
+    | succ t₂ =>
+      unfold bgsCollapseFuel
+      dsimp only
+      cases decodeNPSpec (encodeWord (dec w).1) with
+      | none => rfl
+      | some scd =>
+        rcases scd with ⟨s, cw, dw⟩
+        dsimp only
+        by_cases hT : npStepBound s.c s.d cw dw (dec (dec w).2).1.length < w.length
+        · have hc₁ : npStepBound s.c s.d cw dw (dec (dec w).2).1.length < w.length ∧
+              npStepBound s.c s.d cw dw (dec (dec w).2).1.length ≤ t₁ := ⟨hT, by omega⟩
+          have hc₂ : npStepBound s.c s.d cw dw (dec (dec w).2).1.length < w.length ∧
+              npStepBound s.c s.d cw dw (dec (dec w).2).1.length ≤ t₂ := ⟨hT, by omega⟩
+          rw [if_pos hc₁, if_pos hc₂]
+          apply list_any_congr
+          intro y _
+          have hag : ∀ q ∈ (otmTrace (bgsCollapseFuel t₁) s.p
+              (npStepBound s.c s.d cw dw (dec (dec w).2).1.length)
+              (otmInit s.start (tpair (dec (dec w).2).1 y))).2.2,
+              bgsCollapseFuel t₁ q = bgsCollapseFuel t₂ q := by
+            intro q hq
+            have hqlt := otmTrace_init_query_len_lt (bgsCollapseFuel t₁) s.p s.start
+              (tpair (dec (dec w).2).1 y) _ hq
+            exact ih t₂ q (by omega) (by omega)
+          rw [otmTrace_agree (bgsCollapseFuel t₁) (bgsCollapseFuel t₂) s.p _ _ hag]
+        · rw [if_neg (fun h => hT h.1), if_neg (fun h => hT h.1)]
+
+/-- Computable collapsing Baker–Gill–Solovay oracle (`P^A = NP^A`). -/
+def bgsCollapseOracle (w : Word) : Bool :=
+  bgsCollapseFuel w.length w
+
+theorem bgsCollapseOracle_query (s : OTMSpec) (cw dw M : Nat) (x : Word)
+    (hM : npStepBound s.c s.d cw dw x.length ≤ M) :
+    bgsCollapseOracle (collapseQueryWord (encodeNPSpec s cw dw) x (M + 1)) =
+      (wordsUpTo (npWitBound cw dw x.length)).any (fun y =>
+        match (otmTrace bgsCollapseOracle s.p (npStepBound s.c s.d cw dw x.length)
+            (otmInit s.start (tpair x y))).1 with
+        | some z => s.accept z.q
+        | none => false) := by
+  let w := collapseQueryWord (encodeNPSpec s cw dw) x (M + 1)
+  change bgsCollapseFuel w.length w = _
+  have hMlt : M < w.length := collapseQueryWord_len_gt (encodeNPSpec s cw dw) x M
+  have hTlt : npStepBound s.c s.d cw dw x.length < w.length := Nat.lt_of_le_of_lt hM hMlt
+  have hwpos : 0 < w.length := Nat.lt_of_le_of_lt (Nat.zero_le _) hMlt
+  have hlen_succ : w.length = (w.length - 1) + 1 := by omega
+  rw [hlen_succ]
+  unfold bgsCollapseFuel
+  have hp1 : dec w = (decodeWord (encodeNPSpec s cw dw), tpair x (List.replicate (M + 1) true)) := by
+    unfold w collapseQueryWord; exact dec_tpair _ _
+  have hp2 : dec (tpair x (List.replicate (M + 1) true)) = (x, List.replicate (M + 1) true) :=
+    dec_tpair _ _
+  dsimp only
+  rw [hp1]
+  dsimp only
+  rw [encode_decodeWord, decodeNPSpec_encodeNPSpec, hp2]
+  dsimp only
+  have hc : npStepBound s.c s.d cw dw x.length < w.length ∧
+      npStepBound s.c s.d cw dw x.length ≤ w.length - 1 := ⟨hTlt, by omega⟩
+  rw [if_pos hc]
+  apply list_any_congr
+  intro y _
+  have hag : ∀ q ∈ (otmTrace (bgsCollapseFuel (w.length - 1)) s.p
+      (npStepBound s.c s.d cw dw x.length) (otmInit s.start (tpair x y))).2.2,
+      bgsCollapseFuel (w.length - 1) q = bgsCollapseOracle q := by
+    intro q hq
+    have hqlt := otmTrace_init_query_len_lt (bgsCollapseFuel (w.length - 1)) s.p s.start
+      (tpair x y) _ hq
+    exact bgsCollapseFuel_stabilize (w.length - 1) q.length q (by omega) (Nat.le_refl _)
+  rw [otmTrace_agree (bgsCollapseFuel (w.length - 1)) bgsCollapseOracle s.p _ _ hag]
+
+/-- 4-state postlude appended to a `CleanProgram` `cp`:
+    when `cp.machine` halts on the blank before `(cp.result w).1`, step right across the output
+    word copying each bit onto the oracle tape, then issue a single `.query` and halt. -/
+def cleanQueryProg (cp : CleanProgram) : OTMProgram (cp.states + 4) :=
+  fun i a =>
+    Fin.addCases
+      (fun q =>
+        match cp.machine q a with
+        | some (q', act) => some (.tape (Fin.castAdd 4 q') act)
+        | none => some (.tape (Fin.natAdd cp.states ⟨0, by decide⟩) .moveRight))
+      (fun s =>
+        match s.val, a with
+        | 0, some b => some (.writeOracle (Fin.natAdd cp.states ⟨1, by decide⟩) b)
+        | 0, none =>
+          some (.query (Fin.natAdd cp.states ⟨2, by decide⟩) (Fin.natAdd cp.states ⟨3, by decide⟩))
+        | 1, _ => some (.tape (Fin.natAdd cp.states ⟨0, by decide⟩) .moveRight)
+        | _, _ => none)
+      i
+
+private def liftCleanCfg (cp : CleanProgram) (c : Config cp.states) : OTMConfig (cp.states + 4) :=
+  ⟨Fin.castAdd 4 c.q, c.head, c.left, c.right, []⟩
+
+private theorem cleanQuery_sim_seg (O : Word → Bool) (cp : CleanProgram) :
+    ∀ {c z : Config cp.states} {t : Nat},
+      Run cp.machine c t z →
+      OTMSeg O (cleanQueryProg cp) (liftCleanCfg cp c) t (liftCleanCfg cp z) [] := by
+  intro c z t hrun
+  induction hrun with
+  | stop _ => exact .refl _
+  | @advance c d z t hs _ ih =>
+    rcases c with ⟨q, a, l, r⟩
+    have hstep : otmStep O (cleanQueryProg cp) (liftCleanCfg cp ⟨q, a, l, r⟩) =
+        some (liftCleanCfg cp d, none) := by
+      unfold step at hs
+      unfold otmStep cleanQueryProg liftCleanCfg
+      dsimp only
+      rw [Fin.addCases_left]
+      cases hm : cp.machine q a with
+      | none => rw [hm] at hs; cases hs
+      | some pair =>
+        rcases pair with ⟨q', act⟩
+        rw [hm] at hs
+        cases act <;> (cases hs; rfl)
+    exact .step hstep ih
+
+private theorem cleanQuery_copy_seg (O : Word → Bool) (cp : CleanProgram) :
+    ∀ (u : Word) (left : List Cell) (hi : Nat) (ora : Word),
+      OTMSeg O (cleanQueryProg cp)
+        ⟨Fin.natAdd cp.states ⟨0, by decide⟩,
+          (u.map some ++ List.replicate hi none).headD none,
+          left,
+          (u.map some ++ List.replicate hi none).tail,
+          ora⟩
+        (2 * u.length)
+        ⟨Fin.natAdd cp.states ⟨0, by decide⟩,
+          none,
+          u.reverse.map some ++ left,
+          List.replicate (hi - 1) none,
+          u.reverse ++ ora⟩
+        [] := by
+  intro u
+  induction u with
+  | nil =>
+    intro left hi ora
+    simp only [List.map_nil, List.nil_append, List.length_nil, Nat.mul_zero,
+      List.reverse_nil, headD_replicate_none, tail_replicate_none]
+    exact .refl _
+  | cons b u ih =>
+    intro left hi ora
+    simp only [List.map_cons, List.cons_append, List.headD_cons, List.tail_cons]
+    have hs1 : otmStep O (cleanQueryProg cp)
+        ⟨Fin.natAdd cp.states ⟨0, by decide⟩, some b, left,
+          u.map some ++ List.replicate hi none, ora⟩ =
+        some (⟨Fin.natAdd cp.states ⟨1, by decide⟩, some b, left,
+          u.map some ++ List.replicate hi none, b :: ora⟩, none) := by
+      unfold otmStep cleanQueryProg
+      dsimp only
+      rw [Fin.addCases_right]
+      rfl
+    have hs2 : otmStep O (cleanQueryProg cp)
+        ⟨Fin.natAdd cp.states ⟨1, by decide⟩, some b, left,
+          u.map some ++ List.replicate hi none, b :: ora⟩ =
+        some (⟨Fin.natAdd cp.states ⟨0, by decide⟩,
+          (u.map some ++ List.replicate hi none).headD none,
+          some b :: left,
+          (u.map some ++ List.replicate hi none).tail,
+          b :: ora⟩, none) := by
+      unfold otmStep cleanQueryProg
+      dsimp only
+      rw [Fin.addCases_right]
+      rfl
+    have hrec := ih (some b :: left) hi (b :: ora)
+    have hrev1 : (b :: u).reverse.map some ++ left = u.reverse.map some ++ (some b :: left) := by
+      simp [List.reverse_cons, List.map_append, List.append_assoc]
+    have hrev2 : (b :: u).reverse ++ ora = u.reverse ++ (b :: ora) := by
+      simp [List.reverse_cons, List.append_assoc]
+    have hlen : 2 * (b :: u).length = (2 * u.length + 1) + 1 := by
+      simp only [List.length_cons]; omega
+    rw [hlen, hrev1, hrev2]
+    exact .step hs1 (.step hs2 hrec)
+
+/-- Any polynomial-time `CleanProgram` with polynomially bounded output length induces an
+    `OracleP O` decider for `fun w => O (cp.result w).1 = true`. -/
+theorem oracleP_of_cleanQuery (O : Word → Bool) (cp : CleanProgram)
+    (hpoly : PolyProg model cp)
+    (houtLen : ∃ co do_, ∀ w : Word, ((cp.result w).1).length ≤ co * (w.length + 1) ^ do_) :
+    OracleP O (fun w => O (cp.result w).1 = true) := by
+  obtain ⟨ct, dt, htime⟩ := hpoly
+  obtain ⟨co, do_, hlen⟩ := houtLen
+  have htot : PolyBounded (fun m => ct * (m + 1) ^ dt + 2 * (co * (m + 1) ^ do_) + 2) :=
+    polyBounded_add
+      (polyBounded_add (polyBounded_powBound ct dt)
+        (polyBounded_mul (polyBounded_const 2) (polyBounded_powBound co do_)))
+      (polyBounded_const 2)
+  obtain ⟨cf, df, hcf⟩ := htot
+  refine ⟨cp.states + 4, cleanQueryProg cp, Fin.castAdd 4 cp.entry,
+    (fun q => decide (q.val = cp.states + 2)), cf, df, fun w => ?_⟩
+  obtain ⟨halt, lo, hi, hrun⟩ := cp.runs w 0 0
+  have hstop : cp.machine halt none = none := by
+    have hterm : ∀ {a b : Config cp.states} {k : Nat}, Run cp.machine a k b → step cp.machine b = none := by
+      intro a b k hr; induction hr with | stop s => exact s | advance _ _ ih => exact ih
+    have heq := hterm hrun
+    cases hm : cp.machine halt none with
+    | none => rfl
+    | some v => obtain ⟨s, act⟩ := v; cases act <;> simp [step, ready, hm] at heq
+  have hseg1 := cleanQuery_sim_seg O cp hrun
+  have hinit_eq : liftCleanCfg cp (ready cp.entry w 0 0) = otmInit (Fin.castAdd 4 cp.entry) w := by
+    unfold liftCleanCfg ready otmInit; simp
+  rw [hinit_eq] at hseg1
+  let out := (cp.result w).1
+  have hs_enter : otmStep O (cleanQueryProg cp) (liftCleanCfg cp (ready halt out lo hi)) =
+      some (⟨Fin.natAdd cp.states ⟨0, by decide⟩,
+        (out.map some ++ List.replicate hi none).headD none,
+        none :: List.replicate lo none,
+        (out.map some ++ List.replicate hi none).tail,
+        []⟩, none) := by
+    unfold otmStep cleanQueryProg liftCleanCfg ready
+    dsimp only
+    rw [Fin.addCases_left, hstop]
+  have hseg2 := cleanQuery_copy_seg O cp out (none :: List.replicate lo none) hi []
+  rw [List.append_nil] at hseg2
+  let qEnd : Fin (cp.states + 4) :=
+    if O out then Fin.natAdd cp.states ⟨2, by decide⟩ else Fin.natAdd cp.states ⟨3, by decide⟩
+  have hs_query : otmStep O (cleanQueryProg cp)
+      ⟨Fin.natAdd cp.states ⟨0, by decide⟩, none,
+        out.reverse.map some ++ (none :: List.replicate lo none),
+        List.replicate (hi - 1) none, out.reverse⟩ =
+      some (⟨qEnd, none,
+        out.reverse.map some ++ (none :: List.replicate lo none),
+        List.replicate (hi - 1) none, []⟩, some out) := by
+    unfold otmStep cleanQueryProg qEnd
+    dsimp only
+    rw [Fin.addCases_right]
+    simp [List.reverse_reverse]
+  have hs_halt : otmStep O (cleanQueryProg cp)
+      ⟨qEnd, none,
+        out.reverse.map some ++ (none :: List.replicate lo none),
+        List.replicate (hi - 1) none, []⟩ = none := by
+    unfold otmStep cleanQueryProg qEnd
+    cases ho : O out <;> (simp only [Bool.false_eq_true, if_false, if_true]; rw [Fin.addCases_right]; rfl)
+  have htail : OTMRun O (cleanQueryProg cp)
+      (liftCleanCfg cp (ready halt out lo hi)) (2 * out.length + 2)
+      ⟨qEnd, none,
+        out.reverse.map some ++ (none :: List.replicate lo none),
+        List.replicate (hi - 1) none, []⟩ [out] := by
+    have hqrun : OTMRun O (cleanQueryProg cp)
+        ⟨Fin.natAdd cp.states ⟨0, by decide⟩, none,
+          out.reverse.map some ++ (none :: List.replicate lo none),
+          List.replicate (hi - 1) none, out.reverse⟩ 1 _ [out] :=
+      .advance hs_query (.stop hs_halt)
+    have hcopy_run := otmSeg_to_run hseg2 hqrun
+    rw [List.nil_append] at hcopy_run
+    exact .advance hs_enter hcopy_run
+  have hfull := otmSeg_to_run hseg1 htail
+  rw [List.nil_append] at hfull
+  refine ⟨_, (cp.result w).2 + (2 * out.length + 2), [out], hfull, ?_, ?_⟩
+  · have ht1 : (cp.result w).2 ≤ ct * (w.length + 1) ^ dt := htime w
+    have hl1 : out.length ≤ co * (w.length + 1) ^ do_ := hlen w
+    have hcfw := hcf w.length
+    dsimp only at hcfw ⊢
+    omega
+  · dsimp only [qEnd]
+    cases ho : O out <;> simp [Fin.natAdd]
+
+section CollapseStackBuilder
+
+open OmegaCodex.Computation.BinaryStackTape
+open OmegaCodex.Computation.StackRoutines
+open OmegaCodex.Computation.StackTransfers
+open OmegaCodex.Computation.StackCounting
+open OmegaCodex.Computation.TapePairMap
+open OmegaCodex.Computation.UnaryWitnessBudget
+
+private def pushWord0 : Word → Routine 7
+  | [] => skip 7
+  | b :: bs => seq (pushWord0 bs) (push (0 : Fin 7) b)
+
+private theorem pushWord0_done :
+    ∀ (hdr : Word) (tail : List Word),
+      ∃ t, t ≤ 2 * hdr.length ∧ (pushWord0 hdr).Done ([] :: tail) (hdr :: tail) t
+  | [], tail => ⟨0, Nat.le_refl 0, skip_done ([] :: tail)⟩
+  | b :: bs, tail => by
+    obtain ⟨t, ht, hbs⟩ := pushWord0_done bs tail
+    have hb := push_done [] tail bs b (0 : Fin 7) rfl
+    exact ⟨t + 1 + 1, by simp only [List.length_cons]; omega, seq_done hbs hb⟩
+
+private def collapseQueryRoutine (hdr : Word) (C D : Nat) : Routine 7 :=
+  seq (prepare C D)
+    (seq (clear (3 : Fin 7))
+      (seq (push (2 : Fin 7) true)
+        (seq (reverseOnto false (2 : Fin 7) (4 : Fin 7))
+          (seq (joinPair 1)
+            (seq (reverseOnto false (0 : Fin 7) (4 : Fin 7))
+              (seq (pushWord0 hdr) (joinPair 1)))))))
+
+private theorem collapseQueryRoutine_done (hdr : Word) (C D : Nat) (x : Word) :
+    let M := C * (x.length + 1) ^ D
+    ∃ t,
+      t ≤ prepareTicks C D x.length + 60 * (hdr.length + x.length + M + 1) ∧
+      (collapseQueryRoutine hdr C D).Done
+        (cells 6 x)
+        (cells 6 (tpair hdr (tpair x (tokens (M + 1)))))
+        t := by
+  intro M
+  have h1 := prepare_done C D x []
+  have h2 := clear_done (3 : Fin 7) [x, [], tokens M] (tokens (x.length + 1)) [[], [], []] rfl
+  have h3 := push_done [x, []] [[], [], [], []] (tokens M) true (2 : Fin 7) rfl
+  have h4 := transfer_done false (2 : Fin 7) (4 : Fin 7)
+    (fun s d => [x, [], s, [], d, [], []])
+    (fun d => ⟨[x, []], [[], d, [], []], rfl, fun _ => rfl⟩)
+    (fun s => ⟨[x, [], s, []], [[], []], rfl, fun _ => rfl⟩)
+    (tokens (M + 1)) []
+  simp only [copyBits, Bool.false_eq_true, if_false, List.append_nil, tokens,
+    List.length_replicate] at h2 h3 h4
+  obtain ⟨t5, ht5, h5⟩ := join_done 1 x (List.replicate (M + 1) true) [[]]
+  let u := tpair x (List.replicate (M + 1) true)
+  have h6 := transfer_done false (0 : Fin 7) (4 : Fin 7)
+    (fun s d => [s, [], [], [], d, [], []])
+    (fun d => ⟨[], [[], [], [], d, [], []], rfl, fun _ => rfl⟩)
+    (fun s => ⟨[s, [], [], []], [[], []], rfl, fun _ => rfl⟩)
+    u []
+  simp only [copyBits, Bool.false_eq_true, if_false, List.append_nil] at h6
+  obtain ⟨t7, ht7, h7⟩ := pushWord0_done hdr [[], [], [], u.reverse, [], []]
+  obtain ⟨t8, ht8, h8⟩ := join_done 1 hdr u [[]]
+  have hcells_in : cells 6 x = layout x [] [] [] [] [] [] := rfl
+  have hcells_out : frame (tpair hdr u) [] [] [[]] =
+      cells 6 (tpair hdr (tpair x (List.replicate (M + 1) true))) := rfl
+  have hall := seq_done h1 (seq_done h2 (seq_done h3 (seq_done h4
+    (seq_done h5 (seq_done h6 (seq_done h7 h8))))))
+  rw [← hcells_in] at hall
+  change (collapseQueryRoutine hdr C D).Done (cells 6 x)
+    (frame (tpair hdr u) [] [] [[]]) _ at hall
+  rw [hcells_out] at hall
+  have hu_len : u.length = 2 * x.length + 2 + (M + 1) := by
+    dsimp only [u]; simp [tpair, dbl_length]; omega
+  refine ⟨_, ?_, hall⟩
+  simp only [List.length_replicate] at ht5
+  omega
+
+private def collapseQueryContract (e C D : Nat) :
+    Contract (k := 6) (collapseQueryRoutine (decodeWord e) C D) where
+  output x := collapseQueryWord e x (C * (x.length + 1) ^ D + 1)
+  limit x :=
+    prepareTicks C D x.length +
+      60 * ((decodeWord e).length + x.length + C * (x.length + 1) ^ D + 1)
+  terminates x := collapseQueryRoutine_done (decodeWord e) C D x
+
+def collapseQueryClean (e C D : Nat) : CleanProgram :=
+  program (collapseQueryRoutine (decodeWord e) C D) (collapseQueryContract e C D)
+
+theorem collapseQueryClean_out (e C D : Nat) (x : Word) :
+    ((collapseQueryClean e C D).result x).1 =
+      collapseQueryWord e x (C * (x.length + 1) ^ D + 1) :=
+  program_output _ (collapseQueryContract e C D) x
+
+theorem collapseQueryClean_poly (e C D : Nat) :
+    PolyProg model (collapseQueryClean e C D) := by
+  let f : Nat → Nat := fun m =>
+    prepareTicks C D m + 60 * ((decodeWord e).length + m + C * (m + 1) ^ D + 1)
+  have hf : PolyBounded f :=
+    polyBounded_add (prepare_poly C D)
+      (polyBounded_mul (polyBounded_const 60)
+        (polyBounded_add
+          (polyBounded_add
+            (polyBounded_add (polyBounded_const (decodeWord e).length) polyBounded_id)
+            (polyBounded_powBound C D))
+          (polyBounded_const 1)))
+  exact program_poly _ (collapseQueryContract e C D) f hf (fun _ => Nat.le_refl _)
+
+theorem collapseQueryClean_out_len (e C D : Nat) :
+    ∃ co do_, ∀ w : Word, (((collapseQueryClean e C D).result w).1).length ≤ co * (w.length + 1) ^ do_ := by
+  have hpb : PolyBounded (fun m =>
+      2 * (decodeWord e).length + 2 * m + C * (m + 1) ^ D + 5) :=
+    polyBounded_add
+      (polyBounded_add
+        (polyBounded_add (polyBounded_const (2 * (decodeWord e).length))
+          (polyBounded_mul (polyBounded_const 2) polyBounded_id))
+        (polyBounded_powBound C D))
+      (polyBounded_const 5)
+  obtain ⟨co, do_, hco⟩ := hpb
+  refine ⟨co, do_, fun w => ?_⟩
+  rw [collapseQueryClean_out]
+  have hl : (collapseQueryWord e w (C * (w.length + 1) ^ D + 1)).length =
+      2 * (decodeWord e).length + 2 * w.length + C * (w.length + 1) ^ D + 5 := by
+    unfold collapseQueryWord
+    simp [tpair, dbl_length]
+    omega
+  rw [hl]
+  exact hco w.length
+
+end CollapseStackBuilder
+
+private theorem polyBounded_pow_nat {f : Nat → Nat} (hf : PolyBounded f) :
+    ∀ d : Nat, PolyBounded (fun m => (f m) ^ d)
+  | 0 => polyBounded_const 1
+  | d + 1 => by
+    have hrec := polyBounded_pow_nat hf d
+    obtain ⟨c, k, hck⟩ := polyBounded_mul hrec hf
+    exact ⟨c, k, fun m => by dsimp only; rw [Nat.pow_succ]; exact hck m⟩
+
+private theorem npStepBound_poly (cv dv cw dw : Nat) :
+    PolyBounded (npStepBound cv dv cw dw) := by
+  have hinner : PolyBounded (fun m => 2 * m + 2 + npWitBound cw dw m + 1) :=
+    polyBounded_add
+      (polyBounded_add
+        (polyBounded_add (polyBounded_mul (polyBounded_const 2) polyBounded_id)
+          (polyBounded_const 2))
+        (polyBounded_powBound cw dw))
+      (polyBounded_const 1)
+  exact polyBounded_mul (polyBounded_const cv) (polyBounded_pow_nat hinner dv)
+
+/-- **Unbounded-Loop Baker–Gill–Solovay Collapsing Oracle (`DER-44987`):**
+    Under the computable length-padded bounded-halting oracle `bgsCollapseOracle`,
+    every `OracleNP bgsCollapseOracle` language belongs to `OracleP bgsCollapseOracle`
+    (`P^A = NP^A`). -/
+theorem bgs_collapsing_oracle : OraclePEqualsNP bgsCollapseOracle := by
+  intro lang hnp
+  obtain ⟨cw, dw, v, hv, hlang⟩ := hnp
+  obtain ⟨nv, pv, startv, accv, cv, dv, hvdec⟩ := hv
+  let s : OTMSpec := ⟨nv, pv, startv, accv, cv, dv⟩
+  let e := encodeNPSpec s cw dw
+  obtain ⟨C, D, hCD⟩ := npStepBound_poly cv dv cw dw
+  have horacleP := oracleP_of_cleanQuery bgsCollapseOracle (collapseQueryClean e C D)
+    (collapseQueryClean_poly e C D) (collapseQueryClean_out_len e C D)
+  obtain ⟨nq, pq, startq, accq, cq, dq, hqdec⟩ := horacleP
+  refine ⟨nq, pq, startq, accq, cq, dq, fun x => ?_⟩
+  obtain ⟨zq, kq, qsq, hrunq, hkq, hiffq⟩ := hqdec x
+  refine ⟨zq, kq, qsq, hrunq, hkq, ?_⟩
+  rw [← hiffq]
+  dsimp only
+  rw [collapseQueryClean_out]
+  let M := C * (x.length + 1) ^ D
+  have hM : npStepBound s.c s.d cw dw x.length ≤ M := hCD x.length
+  rw [bgsCollapseOracle_query s cw dw M x hM, List.any_eq_true]
+  rw [hlang x]
+  constructor
+  · rintro ⟨y, hyl, hvy⟩
+    have hy_mem : y ∈ wordsUpTo (npWitBound cw dw x.length) :=
+      (mem_wordsUpTo_iff _ y).mpr hyl
+    obtain ⟨zv, kv, qsv, hrunv, hkv, hiffv⟩ := hvdec (tpair x y)
+    have hkv_le : kv ≤ npStepBound s.c s.d cw dw x.length :=
+      Nat.le_trans hkv (verifier_budget_le_npStepBound cv dv cw dw x y hyl)
+    have htr := otmRun_trace hrunv (npStepBound s.c s.d cw dw x.length) hkv_le
+    refine ⟨y, hy_mem, ?_⟩
+    rw [htr]
+    exact hiffv.mp hvy
+  · rintro ⟨y, hy_mem, hacc⟩
+    have hyl : y.length ≤ npWitBound cw dw x.length :=
+      (mem_wordsUpTo_iff _ y).mp hy_mem
+    obtain ⟨zv, kv, qsv, hrunv, hkv, hiffv⟩ := hvdec (tpair x y)
+    have hkv_le : kv ≤ npStepBound s.c s.d cw dw x.length :=
+      Nat.le_trans hkv (verifier_budget_le_npStepBound cv dv cw dw x y hyl)
+    have htr := otmRun_trace hrunv (npStepBound s.c s.d cw dw x.length) hkv_le
+    rw [htr] at hacc
+    exact ⟨y, hyl, hiffv.mpr hacc⟩
+
+/-- **Full Two-Sided Baker–Gill–Solovay Relativization (`DER-44987`):**
+    Over the same unbounded-loop oracle Turing-machine model extending `StandardTapeClasses`
+    (`DER-16233`), there exist computable oracles `B` and `A` such that `P^B ≠ NP^B` and
+    `P^A = NP^A`. -/
+theorem bgs_full_relativization :
+    (∃ B : Word → Bool, ¬ OraclePEqualsNP B) ∧
+    (∃ A : Word → Bool, OraclePEqualsNP A) :=
+  ⟨⟨bgsOracle, fun h => no_otm_decides_bgs (h _ (searchLang_in_OracleNP bgsOracle))⟩,
+   ⟨bgsCollapseOracle, bgs_collapsing_oracle⟩⟩
 
 end OmegaCodex.Computation.OracleTapeBGS
 

@@ -26,7 +26,7 @@ Connects the counting multiplicities of Slices 1–3 (`x5` for punctured Fano, `
 3. **Exact hypertree counts:** 1-edge report has `total = 6` (`half = 3`) and 2-edge hypertree
    has `total = 18` (`half = 9`), matching `2 * 3^m`.
 
-Core-only Lean 4.33.0, axioms within `[propext, Quot.sound]`, zero `Classical.choice`, zero `sorry`.
+Core-only Lean 4.33.0, axioms within `[propext, Quot.sound]`, zero `Classical.choice`, zero `sorryAx`.
 -/
 
 set_option autoImplicit false
@@ -296,5 +296,54 @@ theorem hypertree_small_counts :
     totalCountHead 5 [⟨0, 1, 2⟩, ⟨2, 3, 4⟩] = 18 ∧
     halfCount 4 [⟨0, 1, 2⟩, ⟨2, 3, 4⟩] = 9 := by
   decide
+
+/-! ## Part 3. Sealed-Interior Scope Boundary for Mod-5 Compression -/
+
+/-- Unsealed 7-report countermodel (`fanoPatch` plus `NAE(0, 1, 3)` touching interior port `3`):
+    breaks interior interchangeability, leaving `totalCountHead = 8` and `halfCount = 4 ≢ 0 (mod 5)`. -/
+def fanoBreached7Nat : List (Report Nat) :=
+  fanoPatch 0 1 2 3 4 5 6 ++ [⟨0, 1, 3⟩]
+
+/-- Strictly 3-uniform, strictly linear 14-vertex, 16-report countermodel attaching
+    `ag23TenPatch` equality wire `(0, 3)` between boundary port `0` and interior port `3` with fresh
+    ports `7..13` (since `(0, 1, 2)` is deleted in `ag23TenPatch`, no triple of the equality block
+    contains both `0` and `3`, preserving pairwise intersection `≤ 1`). -/
+def fanoBreachedLinear14Nat : List (Report Nat) :=
+  fanoPatch 0 1 2 3 4 5 6 ++ ag23TenPatch 0 3 7 8 9 10 11 12 13
+
+private def checkStrictlyLinearNat (rs : List (Report Nat)) : Bool :=
+  rs.all (fun r => decide (r.anchor ≠ r.left) && decide (r.anchor ≠ r.right) && decide (r.left ≠ r.right)) &&
+  rs.all (fun r₁ => rs.all fun r₂ =>
+    decide (r₁ = r₂) ||
+    decide ((([r₁.anchor, r₁.left, r₁.right]).filter fun x =>
+      decide (x ∈ [r₂.anchor, r₂.left, r₂.right])).length ≤ 1))
+
+section UnsealedFanoMod5
+set_option maxRecDepth 10000
+set_option maxHeartbeats 4000000
+
+/-- **Unsealed Punctured-Fano Mod-5 Counterexamples (`[propext, Quot.sound]`):**
+    1. Adding `NAE(0, 1, 3)` to `fanoPatch` yields `8` models (`halfCount = 4 ≢ 0 mod 5`).
+    2. Attaching `ag23TenPatch 0 3 7..13` to `fanoPatch` yields a **strictly 3-uniform, strictly
+       linear** 14-vertex, 16-report instance containing `fanoPatch` as a sub-hypergraph whose
+       total model count is `2` (`halfCount = 1 ≢ 0 mod 5`).
+    Thus the `×5` / `mod 5 = 0` factor holds when the ambient context meets `fanoPatch` ONLY
+    through its declared boundary `{0, 1, 2}` (`countModels_fano_compression` in `DER-44977`), and
+    is no longer guaranteed once external reports touch interior ports `{3, 4, 5, 6}` (it can fail,
+    as below, though e.g. adjoining `NAE(3, 7, 8)` with fresh `7, 8` gives `30` models and
+    `halfCount = 15`). -/
+theorem fano_unsealed_interior_breaks_mod5 :
+    fanoBreached7Nat.length = 7 ∧
+    totalCountHead 7 fanoBreached7Nat = 8 ∧
+    halfCount 6 fanoBreached7Nat = 4 ∧
+    halfCount 6 fanoBreached7Nat % 5 ≠ 0 ∧
+    fanoBreachedLinear14Nat.length = 16 ∧
+    checkStrictlyLinearNat fanoBreachedLinear14Nat = true ∧
+    totalCountHead 14 fanoBreachedLinear14Nat = 2 ∧
+    halfCount 13 fanoBreachedLinear14Nat = 1 ∧
+    halfCount 13 fanoBreachedLinear14Nat % 5 ≠ 0 := by
+  decide +kernel
+
+end UnsealedFanoMod5
 
 end OmegaCodex.Computation.ErasureCountingAndBarriers

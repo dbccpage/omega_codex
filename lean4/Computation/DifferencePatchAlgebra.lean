@@ -23,7 +23,7 @@ at the boundary ports `0..k-1` by a finite patch of pure monotone 3-occurrence d
      relation `¬(a = b ∧ c = d ∧ a ≠ c)` with exact multiplicity histogram `(0: 2, 1: 10, 2: 4)`,
      demonstrating arity growth (`3 -> 4`) under single-port elimination.
 
-Core-only Lean 4.33.0, axioms within `[propext, Quot.sound]`, zero `Classical.choice`, zero `sorry`.
+Core-only Lean 4.33.0, axioms within `[propext, Quot.sound]`, zero `Classical.choice`, zero `sorryAx`.
 -/
 
 set_option autoImplicit false

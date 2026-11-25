@@ -1,14 +1,14 @@
 {
   "verified": true,
   "source": "lean4/Computation/ParsimoniousPatchAlgebra.lean",
-  "source_sha256": "28b9651b79676c75b69294427bd3c2710a746112ed30d4345bdad2d8b67a9256",
+  "source_sha256": "41161dc6000d9cf8f858a81e97b8ed1cd6ddc7cd1db71886536c7d55f73997c9",
   "direct_imports": {
-    "lean4/Computation/DifferencePatchAlgebra.lean": "4a1be33deff439873080ba86fc2bc8c013aac87a73e3c6837e15b196bf96bdfd",
-    "lean4/Computation/LocalReplacementObstructions.lean": "3fe3988616a33afcfd6b06fde1e6eadf59a9f9effeeb703ba5f1653c3ee69772"
+    "lean4/Computation/DifferencePatchAlgebra.lean": "75072881bd8b60adeed2d248bb70ad0a3de304dcb2f44f38e06fcb7714acee96",
+    "lean4/Computation/LocalReplacementObstructions.lean": "2c9ce1f618a4105d06c1e0426bb6231b6505ebdd31e1e8a7fea76adffc0d924d"
   },
   "import_closure": {
-    "lean4/Computation/DifferencePatchAlgebra.lean": "4a1be33deff439873080ba86fc2bc8c013aac87a73e3c6837e15b196bf96bdfd",
-    "lean4/Computation/LocalReplacementObstructions.lean": "3fe3988616a33afcfd6b06fde1e6eadf59a9f9effeeb703ba5f1653c3ee69772",
+    "lean4/Computation/DifferencePatchAlgebra.lean": "75072881bd8b60adeed2d248bb70ad0a3de304dcb2f44f38e06fcb7714acee96",
+    "lean4/Computation/LocalReplacementObstructions.lean": "2c9ce1f618a4105d06c1e0426bb6231b6505ebdd31e1e8a7fea76adffc0d924d",
     "lean4/Computation/LocalTableau.lean": "58fa1b5ac538c78448d41aab4d42a4c1295f4875475d9a49ba8550a668f523ec",
     "lean4/Computation/SATGraphGadgets.lean": "7b4b6970c4ed6b0189d7db76c03fd467ad5f62ca07a94a8eba4e846e81fa5578",
     "lean4/Computation/TagColouring.lean": "0d42f81f274267a6942a822e1884edb09d35c7eaf28d3e05fe7343e0d0d027a1",
@@ -16,8 +16,8 @@
     "lean4/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 20,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 43,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -30,11 +30,18 @@
     "shareAtMostOne_of_disjoint": [
       "propext"
     ],
+    "strictlyLinear_of_bool": [
+      "propext",
+      "Quot.sound"
+    ],
     "ag23TenFin_strictlyLinear": [
       "propext",
       "Quot.sound"
     ],
     "uniform3_mapReport": [],
+    "mem_reportPorts_map": [
+      "propext"
+    ],
     "shareAtMostOne_mapReport": [
       "propext"
     ],
@@ -50,6 +57,10 @@
       "propext",
       "Quot.sound"
     ],
+    "extraRowCheck_iff": [
+      "propext",
+      "Quot.sound"
+    ],
     "ternaryPatch27_exact_one": [
       "propext",
       "Quot.sound"
@@ -58,6 +69,18 @@
     "relOr3_eq_anchor_iff": [],
     "detGate_iff": [],
     "chainPortMap_injective": [
+      "propext",
+      "Quot.sound"
+    ],
+    "liftChainVal_chainPortMap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "liftChainVal_clauseLitPort": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_chainBlockReports_portVar": [
       "propext",
       "Quot.sound"
     ],
@@ -73,10 +96,16 @@
       "propext",
       "Quot.sound"
     ],
+    "auxTarget_eq_u0_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "evalSignedLit_repPol": [],
     "antipodalSplitClauses_distinct": [
       "propext",
       "Quot.sound"
     ],
+    "evalSignedLit_not": [],
     "antipodalSplitClauses_iff": [
       "propext",
       "Quot.sound"
@@ -85,7 +114,58 @@
       "propext",
       "Quot.sound"
     ],
+    "nodup_map_inj": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nodup_flatMap_disj": [
+      "propext",
+      "Quot.sound"
+    ],
+    "allSumPorts_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_allSumPorts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "allSplitVars_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "allChainPorts_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_allChainPorts": [
+      "propext",
+      "Quot.sound"
+    ],
     "arbitrary_arity_linear_parsimonious": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nodup_filter_local": [
+      "propext"
+    ],
+    "get_indexInList": [
+      "propext",
+      "Quot.sound"
+    ],
+    "indexInList_get_of_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "get_append_left_local": [],
+    "get_finRange_local": [
+      "propext"
+    ],
+    "linearParsimoniousRealized_iff_fin": [
+      "propext",
+      "Quot.sound"
+    ],
+    "arbitrary_arity_linear_parsimonious_fin": [
       "propext",
       "Quot.sound"
     ]

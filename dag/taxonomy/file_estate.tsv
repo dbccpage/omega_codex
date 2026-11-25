@@ -17586,10 +17586,14 @@ dag/derivations/29_computation/der_44986_linear_machine_compiler.md	derivations	
 dag/derivations/29_computation/der_44987_oracle_tape_bgs.md	derivations		direct-reference	DER-44987	automata-and-languages,computability,computational-complexity
 dag/derivations/29_computation/der_44988_count_deriv_lower_bounds.md	derivations		direct-reference	DER-44988	computational-complexity,graph-theory,linear-algebra
 dag/derivations/29_computation/der_44989_explicit_expander_family.md	derivations		direct-reference	DER-44989	computational-complexity,graph-theory,linear-algebra
+dag/derivations/29_computation/der_44990_shortcuts_and_quantitative_erasure.md	derivations		direct-reference	DER-44990	computational-complexity,enumeration,graph-theory
+dag/derivations/29_computation/der_44991_sparse_counting_compiler.md	derivations		direct-reference	DER-44991	computational-complexity,enumeration,logic
+dag/derivations/29_computation/der_44992_boundary_projection_bridge.md	derivations		direct-reference	DER-44992	computational-complexity,rewriting,universal-algebra
 dag/derivations/29_computation/evidence/lean_receipts/computation_authorization_boundary_verification.json	derivations		direct-reference	DER-189	computability,formal-verification,sets-and-relations
 dag/derivations/29_computation/evidence/lean_receipts/computation_authorization_machines_verification.json	derivations		direct-reference	DER-190	automata-and-languages,formal-verification
 dag/derivations/29_computation/evidence/lean_receipts/computation_binary_coding_verification.json	derivations		direct-reference	DER-184	automata-and-languages,enumeration
 dag/derivations/29_computation/evidence/lean_receipts/computation_boole_from_difference_verification.json	derivations		direct-reference	DER-183	circuit-complexity,logic
+dag/derivations/29_computation/evidence/lean_receipts/computation_boundary_projection_bridge_verification.json	derivations		direct-reference	DER-44992	computational-complexity,rewriting,universal-algebra
 dag/derivations/29_computation/evidence/lean_receipts/computation_certificate_verifier_verification.json	derivations		direct-reference	DER-12902	computational-complexity,formal-verification,rewriting
 dag/derivations/29_computation/evidence/lean_receipts/computation_check_search_cost_verification.json	derivations		direct-reference	DER-12900	computational-complexity,formal-verification,rewriting
 dag/derivations/29_computation/evidence/lean_receipts/computation_circuit_counting_verification.json	derivations		direct-reference	DER-185	circuit-complexity,enumeration
@@ -17610,8 +17614,10 @@ dag/derivations/29_computation/evidence/lean_receipts/computation_phi_one_dichot
 dag/derivations/29_computation/evidence/lean_receipts/computation_poly_time_classes_verification.json	derivations		direct-reference	DER-191	computational-complexity,formal-verification,rewriting
 dag/derivations/29_computation/evidence/lean_receipts/computation_replacement_cost_and_reversal_barrier_verification.json	derivations		direct-reference	DER-44984	computational-complexity,discrete-optimization,graph-theory
 dag/derivations/29_computation/evidence/lean_receipts/computation_rewriting_verification.json	derivations		direct-reference	DER-182	automata-and-languages,rewriting
+dag/derivations/29_computation/evidence/lean_receipts/computation_shortcuts_and_quantitative_erasure_verification.json	derivations		direct-reference	DER-44990	computational-complexity,enumeration,graph-theory
 dag/derivations/29_computation/evidence/lean_receipts/computation_sign_cancellation_verification.json	derivations		direct-reference	DER-12901	enumeration,group-theory
 dag/derivations/29_computation/evidence/lean_receipts/computation_signed_sum_count_verification.json	derivations		direct-reference	DER-193	computational-complexity,enumeration,logic
+dag/derivations/29_computation/evidence/lean_receipts/computation_sparse_counting_compiler_verification.json	derivations		direct-reference	DER-44991	computational-complexity,enumeration,logic
 dag/derivations/29_computation/evidence/lean_receipts/computation_tag_colouring_verification.json	derivations		direct-reference	DER-192	codes,discrete-optimization,graph-theory
 dag/derivations/29_computation/evidence/lean_receipts/computation_turing_rewriting_verification.json	derivations		direct-reference	DER-187	automata-and-languages,computability,rewriting
 dag/derivations/29_computation/evidence/lean_receipts/computation_witnessed_difference_erasure_verification.json	derivations		direct-reference	DER-44977	computational-complexity,graph-theory,logic
@@ -28088,6 +28094,7 @@ experiments/computation/from_u0_to_computation/evidence/quantum_bridge_receipt.j
 experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation.lean	experiments		no-direct-reference		
 experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/AlgebrizationQueryEvasion.lean	experiments		no-direct-reference		
 experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/AlgorithmicComplexity.lean	experiments		no-direct-reference		
+experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/BoundaryProjectionBridge.lean	experiments		no-direct-reference		
 experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/CombinatorAndReversibleBasis.lean	experiments		no-direct-reference		
 experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/CyclotomicQFT.lean	experiments		no-direct-reference		
 experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/IrreducibilityAndHierarchy.lean	experiments		no-direct-reference		
@@ -28098,7 +28105,7 @@ experiments/computation/from_u0_to_computation/lean4/lakefile.toml	experiments		
 experiments/computation/from_u0_to_computation/lean4/lean-toolchain	experiments		no-direct-reference		
 experiments/computation/from_u0_to_computation/packets/from_u0_to_computation_packet.json	experiments		no-direct-reference		
 experiments/computation/from_u0_to_computation/packets/owe_51_packet.json	experiments		no-direct-reference		
-experiments/computation/from_u0_to_computation/paper.md	experiments		no-direct-reference		
+experiments/computation/from_u0_to_computation/paper.md	experiments		direct-reference	DER-44992	computational-complexity,rewriting,universal-algebra
 experiments/computation/from_u0_to_computation/paper_change_log.md	experiments		no-direct-reference		
 experiments/computation/from_u0_to_computation/paper_claim_ledger.md	experiments		no-direct-reference		
 experiments/computation/from_u0_to_computation/sources/ADDENDUM_SHA256_MANIFEST.json	experiments		no-direct-reference		
@@ -28111,13 +28118,15 @@ experiments/computation/from_u0_to_computation/sources/perplexity_p_np_2026_11_2
 experiments/computation/p_vs_np_and_eth_from_genesis.md	experiments		no-direct-reference		
 experiments/computation/witnessed_difference_erasure/README.md	experiments		no-direct-reference		
 experiments/computation/witnessed_difference_erasure/code/erasure_census.py	experiments		no-direct-reference		
+experiments/computation/witnessed_difference_erasure/code/review_bridges_check.py	experiments		no-direct-reference		
 experiments/computation/witnessed_difference_erasure/evidence/auth_incompleteness_audit.json	experiments		no-direct-reference		
 experiments/computation/witnessed_difference_erasure/evidence/auth_incompleteness_formal_replay.json	experiments		no-direct-reference		
 experiments/computation/witnessed_difference_erasure/evidence/erasure_census.json	experiments		no-direct-reference		
 experiments/computation/witnessed_difference_erasure/evidence/lean_axiom_audit.json	experiments		no-direct-reference		
+experiments/computation/witnessed_difference_erasure/evidence/review_bridges_receipt.json	experiments		no-direct-reference		
 experiments/computation/witnessed_difference_erasure/packets/owe_4264_auth_packet.json	experiments		no-direct-reference		
 experiments/computation/witnessed_difference_erasure/packets/owe_51_packet.json	experiments		no-direct-reference		
-experiments/computation/witnessed_difference_erasure/paper.md	experiments		direct-reference	DER-44977,DER-44978,DER-44979,DER-44980,DER-44981,DER-44982,DER-44983,DER-44984,DER-44985,DER-44986,DER-44987,DER-44988,DER-44989	automata-and-languages,computability,computational-complexity,discrete-optimization,enumeration,graph-theory,group-theory,linear-algebra,logic,sets-and-relations
+experiments/computation/witnessed_difference_erasure/paper.md	experiments		direct-reference	DER-44977,DER-44978,DER-44979,DER-44980,DER-44981,DER-44982,DER-44983,DER-44984,DER-44985,DER-44986,DER-44987,DER-44988,DER-44989,DER-44990,DER-44991,DER-44992	automata-and-languages,computability,computational-complexity,discrete-optimization,enumeration,graph-theory,group-theory,linear-algebra,logic,rewriting,sets-and-relations,universal-algebra
 experiments/computation/witnessed_difference_erasure/paper_change_log.md	experiments		no-direct-reference		
 experiments/computation/witnessed_difference_erasure/paper_claim_ledger.md	experiments		no-direct-reference		
 experiments/computation/witnessed_difference_erasure/sources/WitnessedDifferenceErasure_seed.lean	experiments		no-direct-reference		
@@ -28832,39 +28841,95 @@ experiments/omega_simplex_cosmos/smplx_000_simplex_cosmos/simplex_topological_ar
 experiments/omega_simplex_cosmos/smplx_000_simplex_cosmos/smplrepo.py	experiments		no-direct-reference		
 experiments/omega_simplex_cosmos/smplx_000_simplex_cosmos/sql_server_vs_smpl_cache.md	experiments		no-direct-reference		
 experiments/omega_simplex_cosmos/smplx_000_simplex_cosmos/test_smplrepo.py	experiments		no-direct-reference		
-experiments/pfp_data/chalmers_stalk_miner_minimax.md	experiments		no-direct-reference		
-experiments/pfp_data/owe200_s1_miner_glm53_flash.md	experiments		no-direct-reference		
-experiments/pfp_data/owe200_s1_miner_gpt54_mini.md	experiments		no-direct-reference		
-experiments/pfp_data/owe200_s1_miner_minimax.md	experiments		no-direct-reference		
-experiments/pfp_data/owe200_s1_openai_gpt62_sol.md	experiments		no-direct-reference		
-experiments/pfp_data/owe200_s2_openai_gpt62_sol.md	experiments		no-direct-reference		
-experiments/pfp_data/owe200_seed_01_fork_defeq_soundness.yaml	experiments		no-direct-reference		
-experiments/pfp_data/owe200_seed_02_diaconescu_fork_soundness.yaml	experiments		no-direct-reference		
-experiments/pfp_data/owe_200.md	experiments		no-direct-reference		
-experiments/pfp_data/prompt_1.md	experiments		no-direct-reference		
-experiments/pfp_data/prompt_1a.md	experiments		no-direct-reference		
-experiments/pfp_data/prompt_2.md	experiments		no-direct-reference		
-experiments/pfp_data/prompt_3.md	experiments		no-direct-reference		
-experiments/pfp_data/prompt_3a.md	experiments		no-direct-reference		
-experiments/pfp_data/prompt_4.md	experiments		no-direct-reference		
-experiments/pfp_data/retry_1.md	experiments		no-direct-reference		
-experiments/pfp_data/retry_3.md	experiments		no-direct-reference		
-experiments/pfp_data/seed_01_fugu_ultra.md	experiments		no-direct-reference		
-experiments/pfp_data/seed_01_local_n2_marginals.md	experiments		no-direct-reference		
-experiments/pfp_data/seed_01_local_n2_marginals.yaml	experiments		no-direct-reference		
-experiments/pfp_data/seed_01_miner_cerebras_qwen27b.md	experiments		no-direct-reference		
-experiments/pfp_data/seed_01_miner_gpt4o_mini.md	experiments		no-direct-reference		
-experiments/pfp_data/seed_01_miner_groq_20b.md	experiments		no-direct-reference		
-experiments/pfp_data/seed_01_miner_nvidia_minimax_flash.md	experiments		no-direct-reference		
-experiments/pfp_data/seed_01_openai_gpt62_sol.md	experiments		no-direct-reference		
-experiments/pfp_data/seed_02_openai_gpt62_sol.md	experiments		no-direct-reference		
-experiments/pfp_data/seed_02_operad_n2_three_sector_pinch.yaml	experiments		no-direct-reference		
-experiments/pfp_data/seed_03_fugu_ultra.md	experiments		no-direct-reference		
-experiments/pfp_data/seed_03_miner_nvidia_nemotron30b.md	experiments		no-direct-reference		
-experiments/pfp_data/seed_03_openai_gpt62_sol.md	experiments		no-direct-reference		
-experiments/pfp_data/seed_03_operad_all_seven_sectors.yaml	experiments		no-direct-reference		
-experiments/pfp_data/ultimate_mystery_miner_minimax.md	experiments		no-direct-reference		
-experiments/pfp_data/ultimate_mystery_openai_gpt62_sol.md	experiments		no-direct-reference		
+experiments/pfp/README.md	experiments		no-direct-reference		
+experiments/pfp/actors/README.md	experiments		no-direct-reference		
+experiments/pfp/eis/README.md	experiments		no-direct-reference		
+experiments/pfp/institutions/README.md	experiments		no-direct-reference		
+experiments/pfp/operads/README.md	experiments		no-direct-reference		
+experiments/pfp/operads/code/README.md	experiments		no-direct-reference		
+experiments/pfp/operads/code/pfp_operads/__init__.py	experiments		no-direct-reference		
+experiments/pfp/operads/code/pfp_operads/__main__.py	experiments		no-direct-reference		
+experiments/pfp/operads/code/pfp_operads/cli.py	experiments		no-direct-reference		
+experiments/pfp/operads/code/pfp_operads/colours.py	experiments		no-direct-reference		
+experiments/pfp/operads/code/pfp_operads/inventory.py	experiments		no-direct-reference		
+experiments/pfp/operads/code/pfp_operads/planar.py	experiments		no-direct-reference		
+experiments/pfp/operads/code/pfp_operads/polarized.py	experiments		no-direct-reference		
+experiments/pfp/operads/code/pfp_operads/receipts.py	experiments		no-direct-reference		
+experiments/pfp/operads/code/pfp_operads/resolver.py	experiments		no-direct-reference		
+experiments/pfp/operads/code/pfp_operads/slices.py	experiments		no-direct-reference		
+experiments/pfp/operads/code/pfp_operads/treg_residual.py	experiments		no-direct-reference		
+experiments/pfp/operads/code/rust/Cargo.lock	experiments		no-direct-reference		
+experiments/pfp/operads/code/rust/Cargo.toml	experiments		no-direct-reference		
+experiments/pfp/operads/code/rust/src/colours.rs	experiments		no-direct-reference		
+experiments/pfp/operads/code/rust/src/json.rs	experiments		no-direct-reference		
+experiments/pfp/operads/code/rust/src/lib.rs	experiments		no-direct-reference		
+experiments/pfp/operads/code/rust/src/planar.rs	experiments		no-direct-reference		
+experiments/pfp/operads/code/rust/src/polarized.rs	experiments		no-direct-reference		
+experiments/pfp/operads/code/rust/src/ratio.rs	experiments		no-direct-reference		
+experiments/pfp/operads/code/rust/src/receipt.rs	experiments		no-direct-reference		
+experiments/pfp/operads/code/rust/src/resolver.rs	experiments		no-direct-reference		
+experiments/pfp/operads/code/rust/src/sha256.rs	experiments		no-direct-reference		
+experiments/pfp/operads/code/rust/src/slices.rs	experiments		no-direct-reference		
+experiments/pfp/operads/code/rust/src/treg.rs	experiments		no-direct-reference		
+experiments/pfp/operads/code/rust/tests/hostile_refusals.rs	experiments		no-direct-reference		
+experiments/pfp/operads/code/rust/tests/operad_laws.rs	experiments		no-direct-reference		
+experiments/pfp/operads/code/rust/tests/parity_vectors.rs	experiments		no-direct-reference		
+experiments/pfp/operads/code/rust/tests/sha256_and_receipts.rs	experiments		no-direct-reference		
+experiments/pfp/operads/code/tests/parity_vectors.json	experiments		no-direct-reference		
+experiments/pfp/operads/code/tests/test_hygiene_and_parity.py	experiments		no-direct-reference		
+experiments/pfp/operads/code/tests/test_planar_laws.py	experiments		no-direct-reference		
+experiments/pfp/operads/code/tests/test_polarized_resolver_slices.py	experiments		no-direct-reference		
+experiments/pfp/operads/code/tests/test_treg_residual_receipts_inventory.py	experiments		no-direct-reference		
+experiments/pfp/operads/docs/00_source_map_and_reconciliation.md	experiments		no-direct-reference		
+experiments/pfp/operads/docs/01_architecture_v0.md	experiments		no-direct-reference		
+experiments/pfp/operads/docs/02_roadmap_v0_to_v1rc.md	experiments		no-direct-reference		
+experiments/pfp/operads/lean4/PfpOperads.lean	experiments		no-direct-reference		
+experiments/pfp/operads/lean4/README.md	experiments		no-direct-reference		
+experiments/pfp/operads/paper.md	experiments		no-direct-reference		
+experiments/pfp/operads/paper_claim_ledger.md	experiments		no-direct-reference		
+experiments/pfp/pciv/README.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/chalmers_stalk_miner_minimax.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/owe200_s1_miner_glm53_flash.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/owe200_s1_miner_gpt54_mini.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/owe200_s1_miner_minimax.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/owe200_s1_openai_gpt62_sol.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/owe200_s2_openai_gpt62_sol.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/owe200_seed_01_fork_defeq_soundness.yaml	experiments		no-direct-reference		
+experiments/pfp/pfp_data/owe200_seed_02_diaconescu_fork_soundness.yaml	experiments		no-direct-reference		
+experiments/pfp/pfp_data/owe_200.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/prompt_1.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/prompt_1a.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/prompt_2.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/prompt_3.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/prompt_3a.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/prompt_4.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/retry_1.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/retry_3.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/seed_01_fugu_ultra.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/seed_01_local_n2_marginals.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/seed_01_local_n2_marginals.yaml	experiments		no-direct-reference		
+experiments/pfp/pfp_data/seed_01_miner_cerebras_qwen27b.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/seed_01_miner_gpt4o_mini.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/seed_01_miner_groq_20b.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/seed_01_miner_nvidia_minimax_flash.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/seed_01_openai_gpt62_sol.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/seed_02_openai_gpt62_sol.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/seed_02_operad_n2_three_sector_pinch.yaml	experiments		no-direct-reference		
+experiments/pfp/pfp_data/seed_03_fugu_ultra.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/seed_03_miner_nvidia_nemotron30b.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/seed_03_openai_gpt62_sol.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/seed_03_operad_all_seven_sectors.yaml	experiments		no-direct-reference		
+experiments/pfp/pfp_data/ultimate_mystery_miner_minimax.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/ultimate_mystery_openai_gpt62_sol.md	experiments		no-direct-reference		
+experiments/pfp/plans/00_master_pfp_migration_plan.md	experiments		no-direct-reference		
+experiments/pfp/plans/01_operads_v0_to_v1rc_7day_plan.md	experiments		no-direct-reference		
+experiments/pfp/plans/02_sibling_pillars_migration_plans.md	experiments		no-direct-reference		
+experiments/pfp/plans/03_eis_v0_migration_plan.md	experiments		no-direct-reference		
+experiments/pfp/plans/04_eis_v0_to_v1rc_7day_plan.md	experiments		no-direct-reference		
+experiments/pfp/plans/05_pciv_v0_migration_plan.md	experiments		no-direct-reference		
+experiments/pfp/plans/06_pciv_v0_to_v1rc_7day_plan.md	experiments		no-direct-reference		
+experiments/pfp/plans/07_oepfp_protocol_core_review_and_plan.md	experiments		no-direct-reference		
+experiments/pfp/workflows/README.md	experiments		no-direct-reference		
 experiments/product_paper_ripper/aaronson_ambainis_proof_claim/1_README.md	experiments		no-direct-reference		
 experiments/product_paper_ripper/aaronson_ambainis_proof_claim/2_dag.json	experiments		no-direct-reference		
 experiments/product_paper_ripper/aaronson_ambainis_proof_claim/3_paper.md	experiments		no-direct-reference		
@@ -29377,6 +29442,7 @@ lean4/Computation/BinaryCoding.lean	lean	pascal-case	direct-reference	DER-184	au
 lean4/Computation/BinaryStackTape.lean	lean	pascal-case	direct-reference	DER-16230	automata-and-languages,computational-complexity
 lean4/Computation/BinaryTMClock.lean	lean	pascal-case	direct-reference	DER-16212	automata-and-languages,computational-complexity,finite-state-behavior
 lean4/Computation/BooleFromDifference.lean	lean	pascal-case	direct-reference	DER-183	circuit-complexity,logic
+lean4/Computation/BoundaryProjectionBridge.lean	lean	pascal-case	direct-reference	DER-44992	computational-complexity,rewriting,universal-algebra
 lean4/Computation/CanonicalStartWord.lean	lean	pascal-case	direct-reference	DER-16228	automata-and-languages,codes,computability
 lean4/Computation/CertificateVerifier.lean	lean	pascal-case	direct-reference	DER-12902	computational-complexity,formal-verification,rewriting
 lean4/Computation/CheckSearchCost.lean	lean	pascal-case	direct-reference	DER-12900	computational-complexity,formal-verification,rewriting
@@ -29414,10 +29480,12 @@ lean4/Computation/ReplacementCostAndReversalBarrier.lean	lean	pascal-case	direct
 lean4/Computation/Rewriting.lean	lean	pascal-case	direct-reference	DER-182	automata-and-languages,rewriting
 lean4/Computation/SATGraphGadgets.lean	lean	pascal-case	direct-reference	DER-16210	computational-complexity,graph-theory,logic
 lean4/Computation/SeparatedWordsStateBound.lean	lean	pascal-case	direct-reference	DER-210	automata-and-languages,enumeration
+lean4/Computation/ShortcutsAndQuantitativeErasure.lean	lean	pascal-case	direct-reference	DER-44990	computational-complexity,enumeration,graph-theory
 lean4/Computation/SignCancellation.lean	lean	pascal-case	direct-reference	DER-12901	enumeration,group-theory
 lean4/Computation/SignedSumCount.lean	lean	pascal-case	direct-reference	DER-193	computational-complexity,enumeration,logic
 lean4/Computation/SortingNetworkObstructions.lean	lean	pascal-case	direct-reference	DER-211	circuit-complexity,discrete-optimization
 lean4/Computation/SourceCoding.lean	lean	pascal-case	direct-reference	DER-501,DER-502	codes,elementary-number-theory,information-theory
+lean4/Computation/SparseCountingCompiler.lean	lean	pascal-case	direct-reference	DER-44991	computational-complexity,enumeration,logic
 lean4/Computation/StackCounting.lean	lean	pascal-case	direct-reference	DER-16237	automata-and-languages,computational-complexity
 lean4/Computation/StackMachineSimulation.lean	lean	pascal-case	direct-reference	DER-16232	automata-and-languages,computational-complexity
 lean4/Computation/StackRoutines.lean	lean	pascal-case	direct-reference	DER-16231	automata-and-languages,finite-state-behavior

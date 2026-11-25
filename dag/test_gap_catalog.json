@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "title": "Two-Person Adversarial Test Gap Catalog across 4793 Derivation DAG Nodes",
-  "generated_at": "2026-11-25T01:29:10.085766+00:00",
+  "title": "Two-Person Adversarial Test Gap Catalog across 4796 Derivation DAG Nodes",
+  "generated_at": "2026-11-25T05:54:45.192274+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -13,7 +13,7 @@
     }
   ],
   "claim_hygiene_summary": {
-    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 4793 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
+    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 4796 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
     "does_not_support": "Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.",
     "narrowest_defensible_claim": "The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.",
     "next_test_needed": "Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions."
@@ -133,10 +133,10 @@
     }
   ],
   "census_summary": {
-    "total_nodes_audited": 4793,
+    "total_nodes_audited": 4796,
     "perfected_nodes": 942,
     "conditionally_perfected_nodes": 20,
-    "non_perfected_nodes": 3831,
+    "non_perfected_nodes": 3834,
     "nodes_missing_standalone_rust_mechanization": 29,
     "zero_assertion_check_scripts_count": 3,
     "total_missing_unit_tests": 2410,
@@ -495,7 +495,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 0,
-        "outgoing_edge_count": 2222
+        "outgoing_edge_count": 2225
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -941,7 +941,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 3,
-        "outgoing_edge_count": 4
+        "outgoing_edge_count": 5
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -26889,7 +26889,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
-        "outgoing_edge_count": 8
+        "outgoing_edge_count": 9
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -27097,7 +27097,7 @@
         "rust_checks": [],
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
-        "incoming_edge_count": 19,
+        "incoming_edge_count": 22,
         "outgoing_edge_count": 0
       },
       "adversary_1_findings": {
@@ -40572,7 +40572,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 1,
-        "outgoing_edge_count": 1
+        "outgoing_edge_count": 2
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -40583,7 +40583,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 1, Outgoing edges: 1.",
+        "integration_seams": "Incoming edges: 1, Outgoing edges: 2.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
@@ -158194,7 +158194,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 1,
-        "outgoing_edge_count": 4
+        "outgoing_edge_count": 5
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -158205,7 +158205,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 1, Outgoing edges: 4.",
+        "integration_seams": "Incoming edges: 1, Outgoing edges: 5.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
@@ -158994,7 +158994,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 5,
-        "outgoing_edge_count": 1
+        "outgoing_edge_count": 2
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -159005,7 +159005,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 5, Outgoing edges: 1.",
+        "integration_seams": "Incoming edges: 5, Outgoing edges: 2.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
@@ -201403,7 +201403,7 @@
       "status_detail": "LEAN4_VERIFIED",
       "title": "Witnessed-Difference Erasure Threshold, Punctured-Fano x5 Context Compression, and Clocked Machine Reduction",
       "current_coverage": {
-        "lean_theorems_count": 27,
+        "lean_theorems_count": 43,
         "rust_checks": [],
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
@@ -201442,7 +201442,7 @@
       "status_detail": "LEAN4_VERIFIED",
       "title": "Exact Classification of Boundary Relations Realized by Witnessed-Difference Patches",
       "current_coverage": {
-        "lean_theorems_count": 15,
+        "lean_theorems_count": 27,
         "rust_checks": [],
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
@@ -201481,7 +201481,7 @@
       "status_detail": "LEAN4_VERIFIED",
       "title": "Local Replacement Obstructions, Parsimonious Double-Punctured AG(2,3), and Hyperforest 3-Boundary Transparency",
       "current_coverage": {
-        "lean_theorems_count": 17,
+        "lean_theorems_count": 31,
         "rust_checks": [],
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
@@ -201520,12 +201520,12 @@
       "status_detail": "LEAN4_VERIFIED",
       "title": "Global Pole-Flip Involution, Sign Cancellation, and Modular Counting Blindness",
       "current_coverage": {
-        "lean_theorems_count": 16,
+        "lean_theorems_count": 21,
         "rust_checks": [],
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
         "incoming_edge_count": 5,
-        "outgoing_edge_count": 2
+        "outgoing_edge_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -201536,7 +201536,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 5, Outgoing edges: 2.",
+        "integration_seams": "Incoming edges: 5, Outgoing edges: 3.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
@@ -201559,7 +201559,7 @@
       "status_detail": "LEAN4_VERIFIED",
       "title": "Cost-Model Independence of PEqualsNP via a Constructive Bounded-Query Oracle Algebra",
       "current_coverage": {
-        "lean_theorems_count": 23,
+        "lean_theorems_count": 32,
         "rust_checks": [],
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
@@ -201598,7 +201598,46 @@
       "status_detail": "LEAN4_VERIFIED",
       "title": "Arbitrary-Arity Strictly Linear Parsimonious (x1) Witnessed-Difference Patch Algebra",
       "current_coverage": {
-        "lean_theorems_count": 20,
+        "lean_theorems_count": 43,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 4,
+        "outgoing_edge_count": 4
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 4, Outgoing edges: 4.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-44983": {
+      "id": "DER-44983",
+      "code": "COMP-FANO-RETRACTION-AND-MATCHGATES",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "Fano Dual-Interface Retraction, Matchgate Crossing Algebra, and Exponential Affine-Cover Lower Bound",
+      "current_coverage": {
+        "lean_theorems_count": 39,
         "rust_checks": [],
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
@@ -201628,45 +201667,6 @@
       "existing_tests_execution_evidence": [],
       "adversarial_review": "PENDING"
     },
-    "DER-44983": {
-      "id": "DER-44983",
-      "code": "COMP-FANO-RETRACTION-AND-MATCHGATES",
-      "layer": "9_COMPUTATION_AND_COMPLEXITY",
-      "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
-      "status_detail": "LEAN4_VERIFIED",
-      "title": "Fano Dual-Interface Retraction, Matchgate Crossing Algebra, and Exponential Affine-Cover Lower Bound",
-      "current_coverage": {
-        "lean_theorems_count": 29,
-        "rust_checks": [],
-        "standalone_rust_mechanization": false,
-        "meta_validation_only": false,
-        "incoming_edge_count": 4,
-        "outgoing_edge_count": 1
-      },
-      "adversary_1_findings": {
-        "role": "Formal Soundness and Mathematical Prose",
-        "soundness_critique": "",
-        "prose_vs_code": "",
-        "boundaries_and_assumptions": ""
-      },
-      "adversary_2_findings": {
-        "role": "Mechanization and Integration Architecture",
-        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 4, Outgoing edges: 1.",
-        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
-      },
-      "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
-        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
-      ],
-      "missing_unit_tests": [],
-      "missing_integration_tests": [],
-      "missing_end_to_end_tests": [],
-      "missing_mutation_tests": [],
-      "existing_tests_execution_evidence": [],
-      "adversarial_review": "PENDING"
-    },
     "DER-44984": {
       "id": "DER-44984",
       "code": "COMP-REPLACEMENT-COST-AND-REVERSAL-BARRIER",
@@ -201676,7 +201676,7 @@
       "status_detail": "LEAN4_VERIFIED",
       "title": "Local-Replacement Cost Systems (SupportDeriv vs CountDeriv) and Bounded-Degree Graph Reversal Defect Barrier",
       "current_coverage": {
-        "lean_theorems_count": 26,
+        "lean_theorems_count": 51,
         "rust_checks": [],
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
@@ -201715,7 +201715,7 @@
       "status_detail": "LEAN4_VERIFIED",
       "title": "Second-End Erasure Equivalence, Grammar vs Run-Charge Separation, and Shared-First-End Two-Target Symmetry",
       "current_coverage": {
-        "lean_theorems_count": 21,
+        "lean_theorems_count": 22,
         "rust_checks": [],
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
@@ -201754,7 +201754,46 @@
       "status_detail": "LEAN4_VERIFIED",
       "title": "Strictly 3-Uniform Linear Monotone Compiler Directly on LocalTableau.Machine",
       "current_coverage": {
-        "lean_theorems_count": 20,
+        "lean_theorems_count": 27,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 4,
+        "outgoing_edge_count": 2
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 4, Outgoing edges: 2.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-44987": {
+      "id": "DER-44987",
+      "code": "COMP-ORACLE-TAPE-BGS",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "Unbounded-Loop Oracle-Tape Extension of StandardTapeClasses and Full Two-Sided Baker-Gill-Solovay Relativization",
+      "current_coverage": {
+        "lean_theorems_count": 93,
         "rust_checks": [],
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
@@ -201784,45 +201823,6 @@
       "existing_tests_execution_evidence": [],
       "adversarial_review": "PENDING"
     },
-    "DER-44987": {
-      "id": "DER-44987",
-      "code": "COMP-ORACLE-TAPE-BGS",
-      "layer": "9_COMPUTATION_AND_COMPLEXITY",
-      "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
-      "status_detail": "LEAN4_VERIFIED",
-      "title": "Unbounded-Loop Oracle-Tape Extension of StandardTapeClasses and Baker-Gill-Solovay Separating Oracle",
-      "current_coverage": {
-        "lean_theorems_count": 21,
-        "rust_checks": [],
-        "standalone_rust_mechanization": false,
-        "meta_validation_only": false,
-        "incoming_edge_count": 3,
-        "outgoing_edge_count": 1
-      },
-      "adversary_1_findings": {
-        "role": "Formal Soundness and Mathematical Prose",
-        "soundness_critique": "",
-        "prose_vs_code": "",
-        "boundaries_and_assumptions": ""
-      },
-      "adversary_2_findings": {
-        "role": "Mechanization and Integration Architecture",
-        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 3, Outgoing edges: 1.",
-        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
-      },
-      "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
-        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
-      ],
-      "missing_unit_tests": [],
-      "missing_integration_tests": [],
-      "missing_end_to_end_tests": [],
-      "missing_mutation_tests": [],
-      "existing_tests_execution_evidence": [],
-      "adversarial_review": "PENDING"
-    },
     "DER-44988": {
       "id": "DER-44988",
       "code": "COMP-COUNT-DERIV-LOWER-BOUNDS",
@@ -201830,14 +201830,14 @@
       "bucket": "DERIVED",
       "tripartite_status": "NON_PERFECTED",
       "status_detail": "LEAN4_VERIFIED",
-      "title": "Treewidth Balanced-Cut and Exact-Integer Factor-Rank Lower Bounds on CountDeriv",
+      "title": "Live-Port Exact ContractionDeriv Marginalization, Factor-Rank Lower Bounds, and Boolean Shadow Theorem",
       "current_coverage": {
-        "lean_theorems_count": 34,
+        "lean_theorems_count": 97,
         "rust_checks": [],
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
         "incoming_edge_count": 3,
-        "outgoing_edge_count": 2
+        "outgoing_edge_count": 4
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -201848,7 +201848,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 3, Outgoing edges: 2.",
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 4.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
@@ -201871,12 +201871,12 @@
       "status_detail": "LEAN4_VERIFIED",
       "title": "Explicit Infinite Constant-Degree Zig-Zag Expander Family Lifting Reversal and ContractionDeriv Barriers to Omega(N_t) and 2^Omega(N_t)",
       "current_coverage": {
-        "lean_theorems_count": 61,
+        "lean_theorems_count": 89,
         "rust_checks": [],
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
         "incoming_edge_count": 3,
-        "outgoing_edge_count": 1
+        "outgoing_edge_count": 2
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -201887,7 +201887,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 3, Outgoing edges: 1.",
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 2.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
@@ -201997,6 +201997,123 @@
       ],
       "adversarial_review": "PENDING"
     },
+    "DER-44990": {
+      "id": "DER-44990",
+      "code": "COMP-SHORTCUTS-AND-QUANTITATIVE-ERASURE",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "Connected-Component Equality-Assembly Shortcut, Factored Parallel Equality, and Quantitative r-Erased-Mark Solver",
+      "current_coverage": {
+        "lean_theorems_count": 49,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 5,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 5, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-44991": {
+      "id": "DER-44991",
+      "code": "COMP-SPARSE-COUNTING-COMPILER",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "Sparse Symmetry-Normalized #P Counting Compiler and Encoded Runtime Accounting",
+      "current_coverage": {
+        "lean_theorems_count": 63,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 5,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 5, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-44992": {
+      "id": "DER-44992",
+      "code": "COMP-BOUNDARY-PROJECTION-BRIDGE",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "Unified Finite Boundary Projection Across Histories, Support, Counting, Signs, and Gaussian Integers",
+      "current_coverage": {
+        "lean_theorems_count": 17,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 5,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 5, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
     "DER-16573": {
       "id": "DER-16573",
       "code": "CHALMERS-PATH2-JUNCTION",
@@ -202047,7 +202164,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Metric-induced SO(4) Regge hinge holonomy from Cayley-Menger Schur inner products",
       "current_coverage": {
-        "lean_theorems_count": 70,
+        "lean_theorems_count": 71,
         "rust_checks": [
           "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/src/checks/checks_g07/tests/test_chalmers_path1_path2_mainline.rs"

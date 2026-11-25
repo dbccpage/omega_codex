@@ -23436,7 +23436,7 @@
   {
     "dag_id": "DER-44980",
     "code": "COMP-ERASURE-COUNTING-AND-BARRIERS",
-    "statement_sha256": "b8ff3dfcb01a608d093d9615ef85f816d047e5e397d02b389928ae06c0068192",
+    "statement_sha256": "d37b40aabe3c9897f02cc142a107f627d9bebfaefee1c106ab0544439dfaf61d",
     "primary": "enumeration",
     "secondary": [
       "group-theory",
@@ -23444,7 +23444,7 @@
     ],
     "role": "countermodel",
     "slug": "global-pole-flip-pairing-and-modular-count-blindness",
-    "rationale": "The fixed-point-free global flip pairs nonempty solutions and cancels antisymmetric sums. The finite count fixtures agree modulo the stated tests despite different satisfiability verdicts."
+    "rationale": "The fixed-point-free global flip pairs nonempty solutions and cancels antisymmetric sums. Sealed-interior fixtures agree modulo the stated moduli despite different satisfiability verdicts, while external interior contacts can break mod-5 divisibility."
   },
   {
     "dag_id": "DER-44981",
@@ -23461,7 +23461,7 @@
   {
     "dag_id": "DER-44982",
     "code": "COMP-PARSIMONIOUS-PATCH-ALGEBRA",
-    "statement_sha256": "5669aa57eb47d948b568b655c4935febfc4829a590f0978b5ea9bdb8734f174b",
+    "statement_sha256": "6a08bc8e02b352bbfa1b246b6bf32855c4527e4b69bc085da37b93354bba041f",
     "primary": "logic",
     "secondary": [
       "enumeration",
@@ -23469,12 +23469,12 @@
     ],
     "role": "construction",
     "slug": "strictly-linear-parsimonious-patches-for-flip-invariant-boundaries",
-    "rationale": "The construction uses distinct ports per triple and at most one shared port between triples. Each allowed boundary has one interior realization and each forbidden boundary has zero."
+    "rationale": "The finite port carrier uses distinct ports per triple and at most one shared port between triples, indexed equivalently over Fin (k + m). Each allowed flip-invariant boundary has one interior realization and each forbidden boundary has zero."
   },
   {
     "dag_id": "DER-44983",
     "code": "COMP-FANO-RETRACTION-AND-MATCHGATES",
-    "statement_sha256": "9d8d01aba17f7d0ebf7ba62807cc3b5036237d0b23b5be2d5bee3d72ea7ae3f7",
+    "statement_sha256": "efe631916a7f126d93c322d93c1177d0760a576f52a5260b37893558e3cb1fb0",
     "primary": "computational-complexity",
     "secondary": [
       "linear-algebra",
@@ -23482,7 +23482,7 @@
     ],
     "role": "bound",
     "slug": "fano-interface-count-retraction-crossings-and-affine-cover-bound",
-    "rationale": "The surviving-line interface and rotated copies give explicit count identities. The affine sectors inside the specified chain support obey the derived cover-size inequality."
+    "rationale": "The surviving-line interface, nested non-crossing pole-pinned fan diagrams, and both crossing closure normalizations give explicit count and residual identities. Affine sectors inside the specified chain support obey the derived cover-size inequality."
   },
   {
     "dag_id": "DER-44984",
@@ -23500,7 +23500,7 @@
   {
     "dag_id": "DER-44985",
     "code": "COMP-WITNESSED-OCCURRENCE-COST-AND-ERASURE",
-    "statement_sha256": "132ddd026097f194a740194d8bf02c6666814872bd7ad3c1b4aa9cca847f82de",
+    "statement_sha256": "26623efe0d51e889ad7e7b3ae45308cd321bc9f42d6603ffe0ade4d46f682835",
     "primary": "computational-complexity",
     "secondary": [
       "sets-and-relations",
@@ -23508,7 +23508,7 @@
     ],
     "role": "characterization",
     "slug": "bounded-witness-projection-equivalence-and-program-grammar-charge-separation",
-    "rationale": "Polynomial second-end erasure is equivalent to class equality in the declared calculus. Holding run charge equal to output length gives different class behavior under the two grammars."
+    "rationale": "Polynomial second-end erasure is equivalent to class equality in the declared calculus. Holding run charge equal to output length separates the two grammars, and boundary projection distinguishes decision, ordinary sections, and equivariant sections."
   },
   {
     "dag_id": "DER-44986",
@@ -23526,28 +23526,28 @@
   {
     "dag_id": "DER-44987",
     "code": "COMP-ORACLE-TAPE-BGS",
-    "statement_sha256": "e1db8c1b5265afea455c95f2fc2ab8b9200e45180062801b11139178054aea14",
+    "statement_sha256": "a9533c6910c7ef264eb42099005e3f197cfb45db4ed3fa89137f6929e05680db",
     "primary": "computational-complexity",
     "secondary": [
       "computability",
       "automata-and-languages"
     ],
     "role": "countermodel",
-    "slug": "polynomial-oracle-tape-separating-language-and-empty-oracle-equivalence",
-    "rationale": "The extension recovers standard tape classes at the empty oracle. The oracle verifier and stage-diagonal oracle separate the relativized classes for the unbounded-loop tape grammar."
+    "slug": "oracle-tape-separating-and-collapsing-relativization-on-standard-tapes",
+    "rationale": "The oracle-tape extension recovers standard tape classes at the empty oracle. Computable stage-diagonalizing and length-padded bounded-halting oracles respectively separate and collapse the relativized classes for the unbounded-loop tape grammar."
   },
   {
     "dag_id": "DER-44988",
     "code": "COMP-COUNT-DERIV-LOWER-BOUNDS",
-    "statement_sha256": "b70e10bc3209aec5a537bed362a2a03a1786746635eab9e7708da3e91bae191b",
+    "statement_sha256": "f5fdc5e48b3314537a8babe57a28f11c739b28fe0949b055794393cdf7d46a1b",
     "primary": "computational-complexity",
     "secondary": [
       "linear-algebra",
       "graph-theory"
     ],
     "role": "bound",
-    "slug": "balanced-boundary-and-factor-rank-lower-bounds-for-count-derivations",
-    "rationale": "Read-once contraction carries cut boundary ports. General counted derivations of parallel equality obey the stated factor-rank bound on their port count, peak arity and total entries."
+    "slug": "live-port-contraction-marginals-factor-rank-bounds-and-boolean-shadow",
+    "rationale": "Live-port-indexed read-once contraction evaluates exact marginals and obeys the balanced-cut bound. Counted derivations obey the factor-rank bound on parallel equality and project onto equal-cost Boolean support refutations at zero count."
   },
   {
     "dag_id": "DER-44989",
@@ -23561,6 +23561,45 @@
     "role": "bound",
     "slug": "explicit-constant-degree-expanders-for-reversal-and-contraction-bounds",
     "rationale": "The exact rotation-map construction gives unbounded size and fixed degree with spectral and cut bounds. The applications use single-port reversal and read-once contraction, with their stated cost measures."
+  },
+  {
+    "dag_id": "DER-44990",
+    "code": "COMP-SHORTCUTS-AND-QUANTITATIVE-ERASURE",
+    "statement_sha256": "e1b10fa7c7ed52bb904ee7c7c42b587e2e0bf0d73e2185ca23152b01325072b5",
+    "primary": "computational-complexity",
+    "secondary": [
+      "graph-theory",
+      "enumeration"
+    ],
+    "role": "construction",
+    "slug": "component-count-shortcuts-and-indexed-array-partial-erasure-solver",
+    "rationale": "Equality assemblies have model count two to the number of connected components beside the read-once contraction table-entry lower bound on expanders. The threaded array-store solver bounds partial witness erasure in the unit-cost indexed-array model."
+  },
+  {
+    "dag_id": "DER-44991",
+    "code": "COMP-SPARSE-COUNTING-COMPILER",
+    "statement_sha256": "826012239ecbee75be54e25fae8fcbe4ef3a9c741845182e2d4f15fbaf87cb21",
+    "primary": "computational-complexity",
+    "secondary": [
+      "enumeration",
+      "logic"
+    ],
+    "role": "construction",
+    "slug": "sparse-symmetry-normalized-monotone-ternary-counting-compiler",
+    "rationale": "Clause-sized prefix flags remove unused padding variables and occurrence-indexed equality chains compile formulas in linear report count. Reference-pole pinning preserves exact witness counts and unpinned evaluation doubles them."
+  },
+  {
+    "dag_id": "DER-44992",
+    "code": "COMP-BOUNDARY-PROJECTION-BRIDGE",
+    "statement_sha256": "101ff2be4e871ae6aa08ba9fe11ff31234c0bcbfe134db602c042d8723cb756b",
+    "primary": "universal-algebra",
+    "secondary": [
+      "rewriting",
+      "computational-complexity"
+    ],
+    "role": "characterization",
+    "slug": "commutative-monoid-boundary-pushforwards-and-ordered-fibre-separation",
+    "rationale": "Finite pushforwards compose functorially over commutative additive monoids and commute with monoid homomorphisms along fixed fibres. Ordered list concatenation violates regrouped composition, signed and Gaussian sums cancel support, and schedule counts weight causal classes."
   },
   {
     "dag_id": "IMG-01",

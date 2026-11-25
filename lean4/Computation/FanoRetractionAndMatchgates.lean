@@ -33,7 +33,7 @@ mechanization of the easy-chain exponential binary-affine-cover lower bound:
    `2 * 3^m` legal readouts, yet any binary affine subspace contained in its legal set has size
    `≤ 2 * 2^m`, forcing `3^m ≤ S * 2^m` for any exact union of `S` affine sectors.
 
-Core-only Lean 4.33.0, axioms within `[propext, Quot.sound]`, zero `Classical.choice`, zero `sorry`.
+Core-only Lean 4.33.0, axioms within `[propext, Quot.sound]`, zero `Classical.choice`, zero `sorryAx`.
 -/
 
 set_option autoImplicit false
@@ -336,6 +336,161 @@ theorem crossing_fan_two_terms {k : Nat} (a a' : Bool) (b b' : Fin k → Bool) :
   unfold fanOrdinary fanPinned
   cases a <;> cases a' <;> by_cases hb : ∀ i, b i = b' i <;> simp [hb]
 
+/-- Ordered perimeter chord `(u, v)` (`u < v`) on cyclic disk boundary `0 .. 2k + 1`
+    (`0` = left port `a`, `1..k` = top ports `b_0..b_{k-1}`, `k + 1` = right port `a'`,
+    `k + 2 .. 2k + 1` = bottom ports `b'_{k-1}..b'_0`). -/
+structure PlanarChord where
+  u : Nat
+  v : Nat
+  deriving DecidableEq
+
+/-- Two chords on a cyclic disk perimeter cross iff their endpoints strictly interlace
+    (`u₁ < u₂ < v₁ < v₂` or `u₂ < u₁ < v₂ < v₁`) or share an endpoint (`u₁ = u₂` etc.). -/
+def ChordsCross (c₁ c₂ : PlanarChord) : Prop :=
+  (c₁.u < c₂.u ∧ c₂.u < c₁.v ∧ c₁.v < c₂.v) ∨
+  (c₂.u < c₁.u ∧ c₁.u < c₂.v ∧ c₂.v < c₁.v)
+
+/-- Explicit `O(k)` list of `k` nested vertical chords `(1 + i, 2k + 1 - i)` after pinning ports
+    `0` (`a`) and `k + 1` (`a'`) on the boundary. -/
+def planarFanChords (k : Nat) : List PlanarChord :=
+  (List.finRange k).map fun i => ⟨1 + i.val, 2 * k + 1 - i.val⟩
+
+/-- Linear construction size: `planarFanChords k` builds `k` two-terminal chords (plus the `2`
+    boundary pins at `0` and `k + 1`, totaling `k + 2` planar local matchgates). -/
+theorem planarFanChords_length (k : Nat) :
+    (planarFanChords k).length = k := by
+  simp [planarFanChords]
+
+/-- **Planar Zero-Crossing Realization:** Every pair of chords in `planarFanChords k` is strictly
+    nested on the disk perimeter (`¬ ChordsCross`) and avoids boundary pin positions `0` and `k + 1`. -/
+theorem planarFanChords_planar_noncrossing (k : Nat) :
+    (∀ c ∈ planarFanChords k,
+      0 < c.u ∧ c.u < k + 1 ∧ k + 1 < c.v ∧ c.v ≤ 2 * k + 1) ∧
+    (∀ c₁ ∈ planarFanChords k, ∀ c₂ ∈ planarFanChords k, ¬ ChordsCross c₁ c₂) := by
+  refine ⟨?_, ?_⟩
+  · intro c hc
+    obtain ⟨i, _, rfl⟩ := List.mem_map.mp hc
+    have hi := i.isLt
+    dsimp only
+    exact ⟨by omega, by omega, by omega, by omega⟩
+  · intro c₁ hc₁ c₂ hc₂ hcr
+    obtain ⟨i₁, _, rfl⟩ := List.mem_map.mp hc₁
+    obtain ⟨i₂, _, rfl⟩ := List.mem_map.mp hc₂
+    have h1 := i₁.isLt
+    have h2 := i₂.isLt
+    rcases hcr with ⟨hu, _, hv⟩ | ⟨hu, _, hv⟩ <;> dsimp only at hu hv <;> omega
+
+/-- Pole-conditioned 2-terminal matchgate wire: ordinary equality when `ferm = false` or
+    `pole = false`, and `(-1)^x` Z-phased equality when `ferm = true ∧ pole = true`. -/
+def phasedWire (pole ferm x y : Bool) : Int :=
+  if ferm && pole && x then -unitWire x y else unitWire x y
+
+/-- Parallel pairs of `phasedWire` satisfy the 4-port matchgate Pfaffian identity (`residual = 0`)
+    for every `(pole, ferm)`. -/
+theorem phasedWire_parallel_pfaffian_zero (pole₁ ferm₁ pole₂ ferm₂ : Bool) :
+    fourPortResidual (fun a b c d =>
+      phasedWire pole₁ ferm₁ a d * phasedWire pole₂ ferm₂ b c) = 0 := by
+  cases pole₁ <;> cases ferm₁ <;> cases pole₂ <;> cases ferm₂ <;> decide
+
+/-- Explicit product evaluation of the planar `pole`-pinned `k`-chord matchgate diagram. -/
+def evalPlanarFanDiagram {k : Nat} (pole ferm a a' : Bool) (b b' : Fin k → Bool) : Int :=
+  (if a = pole then 1 else 0) * (if a' = pole then 1 else 0) *
+  ((List.finRange k).map fun i => phasedWire pole ferm (b i) (b' i)).foldl (· * ·) 1
+
+/-- Fermionic `k`-crossing single-wire fan (`(-1)^{a · Σ b_i}` times wire-equality indicator). -/
+def fanFermionic {k : Nat} (a a' : Bool) (b b' : Fin k → Bool) : Int :=
+  if a = a' ∧ (∀ i, b i = b' i) then
+    ((List.finRange k).map fun i => if a && b i then (-1 : Int) else 1).foldl (· * ·) 1
+  else 0
+
+private theorem foldl_mul_int_shift (xs : List Int) (acc : Int) :
+    xs.foldl (· * ·) acc = acc * xs.foldl (· * ·) 1 := by
+  induction xs generalizing acc with
+  | nil => simp
+  | cons x xs ih =>
+    simp only [List.foldl_cons, Int.one_mul]
+    rw [ih (acc * x), ih x, Int.mul_assoc]
+
+private theorem foldl_phasedWire_eq {k : Nat} (pole ferm : Bool) (b b' : Fin k → Bool) :
+    ((List.finRange k).map fun i => phasedWire pole ferm (b i) (b' i)).foldl (· * ·) 1 =
+    if ∀ i, b i = b' i then
+      ((List.finRange k).map fun i => if ferm && pole && b i then (-1 : Int) else 1).foldl (· * ·) 1
+    else 0 := by
+  have hgen : ∀ (is : List (Fin k)),
+      (is.map fun i => phasedWire pole ferm (b i) (b' i)).foldl (· * ·) 1 =
+      if ∀ i ∈ is, b i = b' i then
+        (is.map fun i => if ferm && pole && b i then (-1 : Int) else 1).foldl (· * ·) 1
+      else 0 := by
+    intro is
+    induction is with
+    | nil => simp
+    | cons i is ih =>
+      simp only [List.map_cons, List.foldl_cons, Int.one_mul]
+      rw [foldl_mul_int_shift, ih]
+      by_cases hbi : b i = b' i
+      · have hw : phasedWire pole ferm (b i) (b' i) =
+            (if ferm && pole && b i then (-1 : Int) else 1) := by
+          unfold phasedWire unitWire
+          rw [if_pos hbi]
+        rw [hw]
+        by_cases htail : ∀ j ∈ is, b j = b' j
+        · have hall : ∀ j ∈ i :: is, b j = b' j := by
+            intro j hj
+            rcases List.mem_cons.mp hj with rfl | hjm
+            · exact hbi
+            · exact htail j hjm
+          rw [if_pos htail, if_pos hall]
+          exact (foldl_mul_int_shift _ _).symm
+        · have hnot : ¬ (∀ j ∈ i :: is, b j = b' j) :=
+            fun hall => htail (fun j hj => hall j (List.mem_cons_of_mem i hj))
+          rw [if_neg htail, if_neg hnot, Int.mul_zero]
+      · have hw : phasedWire pole ferm (b i) (b' i) = 0 := by
+          unfold phasedWire unitWire
+          rw [if_neg hbi]
+          cases (ferm && pole && b i) <;> rfl
+        have hnot : ¬ (∀ j ∈ i :: is, b j = b' j) :=
+          fun hall => hbi (hall i (List.mem_cons_self ..))
+        rw [hw, Int.zero_mul, if_neg hnot]
+  have h := hgen (List.finRange k)
+  by_cases hall : ∀ i, b i = b' i
+  · rw [if_pos hall]
+    rw [if_pos (fun i _ => hall i)] at h
+    exact h
+  · rw [if_neg hall]
+    rw [if_neg (fun h' => hall (fun i => h' i (List.mem_finRange i)))] at h
+    exact h
+
+/-- **Planar Two-Term Matchgate Fan Decomposition (Ordinary & Fermionic):**
+    For every `k : Nat`, summing `evalPlanarFanDiagram pole ferm` over `pole ∈ {false, true}`
+    realizes `fanOrdinary` (at `ferm = false`) and `fanFermionic` (at `ferm = true`) using two
+    outerplanar zero-crossing matchgate diagrams of `k` chords and `2` boundary pins each. -/
+theorem planar_fan_ordinary_and_fermionic {k : Nat} (a a' : Bool) (b b' : Fin k → Bool) :
+    (∀ pole, evalPlanarFanDiagram pole false a a' b b' = fanPinned pole a a' b b') ∧
+    evalPlanarFanDiagram false false a a' b b' + evalPlanarFanDiagram true false a a' b b' =
+      fanOrdinary a a' b b' ∧
+    evalPlanarFanDiagram false true a a' b b' + evalPlanarFanDiagram true true a a' b b' =
+      fanFermionic a a' b b' := by
+  have hord : ∀ pole, evalPlanarFanDiagram pole false a a' b b' = fanPinned pole a a' b b' := by
+    intro pole
+    unfold evalPlanarFanDiagram fanPinned
+    rw [foldl_phasedWire_eq]
+    have hones : ∀ (xs : List (Fin k)),
+        (xs.map fun i => if false && pole && b i then (-1 : Int) else 1).foldl (· * ·) 1 = 1 := by
+      intro xs
+      induction xs with
+      | nil => rfl
+      | cons _ xs ih =>
+        simp only [List.map_cons, Bool.false_and, Bool.false_eq_true, if_false,
+          List.foldl_cons, Int.one_mul]
+        exact ih
+    rw [hones]
+    cases pole <;> cases a <;> cases a' <;> by_cases hb : ∀ i, b i = b' i <;> simp [hb]
+  refine ⟨hord, ?_, ?_⟩
+  · rw [hord false, hord true, ← crossing_fan_two_terms]
+  · unfold evalPlanarFanDiagram fanFermionic
+    rw [foldl_phasedWire_eq, foldl_phasedWire_eq]
+    cases a <;> cases a' <;> by_cases hb : ∀ i, b i = b' i <;> simp [hb]
+
 /-- Exact contrast for `k` disjoint crossings closed by `adjacent`: the ordinary closure equals
     `1250^k` (strictly positive), whereas the pure fermionic closure vanishes for every `k ≥ 1`. -/
 def disjointClosurePow (val : Int) : Nat → Int
@@ -357,6 +512,36 @@ theorem disjoint_crossings_closure (k : Nat) :
     | succ k' =>
       unfold disjointClosurePow
       rw [closed_cancellation.2.1, Int.zero_mul]
+
+/-- Unit-weight adjacent closure `unitAdjacent(a,b,c,d) = [a=b][c=d]`, distinguishing weighted
+    closures (`equalityWire` weight `5`, giving `1250² = 1,562,500` and `±390,625`) from
+    unit-wire closures (`50² = 2,500` and `±625`). -/
+def unitAdjacent (a b c d : Bool) : Int := unitWire a b * unitWire c d
+
+/-- **Two Disjoint Crossings: Weighted (`±390,625` / `1,562,500`) vs Unit-Closure (`±625` / `2,500`)
+    Normalizations (`0` axioms):**
+    1. Under `adjacent` (weight-`5` equality wires on both crossings and closures), each single
+       copy contributes `+625` at `0000` and `-625` at `1111` (unsigned `1,250`, signed `0`), so
+       two independent copies have four nonzero joint states `[+390625, -390625, -390625, +390625]`,
+       unsigned total `1,562,500 = 1250^2`, and signed sum `0`.
+    2. Under `unitAdjacent` (weight-`5` crossings closed by unit-weight wires), each single copy
+       contributes `+25` at `0000` and `-25` at `1111` (unsigned `50`, signed `0`), so two
+       independent copies have four nonzero joint states `[+625, -625, -625, +625]`, unsigned total
+       `2,500 = 50^2`, and signed sum `0`. -/
+theorem disjoint_two_crossings_normalizations :
+    let wTerm := fun p q : Bool =>
+      (fermionic p p p p * adjacent p p p p) * (fermionic q q q q * adjacent q q q q)
+    let uTerm := fun p q : Bool =>
+      (fermionic p p p p * unitAdjacent p p p p) * (fermionic q q q q * unitAdjacent q q q q)
+    [wTerm false false, wTerm false true, wTerm true false, wTerm true true] =
+      [390625, -390625, -390625, 390625] ∧
+    disjointClosurePow (close ordinary adjacent) 2 = 1562500 ∧
+    disjointClosurePow (close fermionic adjacent) 2 = 0 ∧
+    [uTerm false false, uTerm false true, uTerm true false, uTerm true true] =
+      [625, -625, -625, 625] ∧
+    disjointClosurePow (close ordinary unitAdjacent) 2 = 2500 ∧
+    disjointClosurePow (close fermionic unitAdjacent) 2 = 0 := by
+  decide
 
 /-! ## Part 5. Easy-chain exponential binary-affine-cover lower bound -/
 
