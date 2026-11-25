@@ -591,3 +591,8 @@ required-features = ["grp_c"]
 name = "test_chalmers_path1_path2_mainline"
 path = "tests/test_chalmers_path1_path2_mainline.rs"
 required-features = ["grp_c"]
+
+[[test]]
+name = "test_chalmers_paths3_to_5_mainline"
+path = "tests/test_chalmers_paths3_to_5_mainline.rs"
+required-features = ["grp_c"]

@@ -1,22 +1,22 @@
-# Two-Person Adversarial Test Gap Catalog across 4768 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 4793 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 4768 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 4793 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 4768 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 4793 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 4768 | 100.0% |
-| Unconditionally Perfected Nodes | 908 | 19.0% |
-| Conditionally Perfected Nodes (Bridge-Dependent) | 19 | 0.4% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 3841 | 80.6% |
+| Total Derivation DAG Nodes Audited | 4793 | 100.0% |
+| Unconditionally Perfected Nodes | 942 | 19.7% |
+| Conditionally Perfected Nodes (Bridge-Dependent) | 20 | 0.4% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 3831 | 79.9% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 29 | 0.6% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
 | Total Missing Unit Test Prescriptions | 2410 | N/A |
@@ -24,8 +24,8 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Total Missing End-to-End Test Prescriptions | 1955 | N/A |
 | Total Missing Mutation Test Prescriptions | 2018 | N/A |
 | **Grand Total Cataloged Test Prescriptions** | **8366** | **100.0%** |
-| Existing Tests, Execution Evidence Sufficient (verified receipt) | 332 | not missing |
-| Existing Tests, Execution Evidence Insufficient | 113 | not missing |
+| Existing Tests, Execution Evidence Sufficient (verified receipt) | 327 | not missing |
+| Existing Tests, Execution Evidence Insufficient | 122 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `dag/derivations/integration/verification/evidence/gated_execution_receipts/`).
 
@@ -5200,7 +5200,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-### Layer: 5_INTERNAL_METATHEORY (800 Nodes)
+### Layer: 5_INTERNAL_METATHEORY (801 Nodes)
 
 #### `DER-56` — WDP-BRIDGE-OBLIGATION-REDUCTIONS-OWE05-TO-OWE13: Constructive Five-Obligation Ledger Algebra and Minimal-Premise Reductions for OWE-05 through OWE-10, OWE-12, and OWE-13
 
@@ -6185,22 +6185,20 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-16118` — ANONYMOUS-WITNESS-STEP: A deterministic update commuting with all site permutations fixes each anonymous site
 
-- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 4 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 4 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/succession.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
 
 #### `DER-16119` — SYMMETRIC-REPAIR-MEMORY: A symmetric repair preserves site collisions and full history needs exactly two to the k states
 
-- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 4 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 4 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/succession.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -14467,6 +14465,17 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
+#### `DER-36410` — GRADE-TWO-BATCH1-4710: Repeat-free interval separation on unused channels with rational prices
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 101 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
 #### `DER-36987` — GRADE-TWO-NINE-ROW-4887: Cyclotomic quotient certificate for the first ten V6 rows
 
 - **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
@@ -15769,22 +15778,20 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-16117` — BINARY-WINDOW-COST: Two binary fields are the exact price of three readings
 
-- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 2 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/succession.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
 
 #### `DER-16120` — FINITE-HOST-PRINCIPLES: Finite selection, finite Boolean comprehension and a propositional fork model
 
-- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 10 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 10 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/succession.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -18228,7 +18235,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9710` — HYP-A-M2-WITNESSED-PACKAGE-COMPOSITION: Witnessed package composition with additive certificate cost, and the clocked TM0 and behavioral-quotient fixtures built on it
 
-- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 354 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/src/checks/checks_g09/tests/test_wave1_wave2_mutations.rs', 'code/rust/src/checks/checks_g08/tests/test_tm0_cost_model.rs', 'code/rust/src/checks/checks_g08/tests/test_five_input_circuit_counting.rs', 'code/rust/src/checks/checks_g07/tests/test_bench_behavioral_quotient.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -24002,8 +24009,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -24046,8 +24052,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -31796,8 +31801,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -31829,8 +31833,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -36171,10 +36174,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 #### `OWE-4264` — INTAKE-4264: AIT-G3: concrete SHA-256 replay packet with 23 unit cases and 21 rejected mutations
 
 - **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
 
 **Independent adversarial review pending.**
@@ -40773,8 +40775,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -52602,7 +52603,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 6_WDP_CANONICAL_REPLAY_AND_BRIDGE (159 Nodes)
+### Layer: 6_WDP_CANONICAL_REPLAY_AND_BRIDGE (169 Nodes)
 
 #### `DER-57` — WDP-GUARDED-SCHEDULE-TOPOLOGY-AND-ONE-BIT-RETENTION: Exact 5-Gate Guarded Schedule Topology, Validated One-Bit Retention Automaton, and Positive-Cost Commutation Limits
 
@@ -56498,8 +56499,8 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-16039` — STAKE-MENU-TRANSPORT: Stake readings, label-map cost and demand transport
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 11 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `[]`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 11 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/succession.rs']`
 
 **Key Adversarial Vulnerabilities**:
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
@@ -56508,19 +56509,18 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-16040` — TRACE-AND-GLUING: Visible trace indistinguishability and the logical strength of component gluing
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 10 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 10 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/succession.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
 
 #### `DER-16041` — MARKED-GRAPH-BOUNDS: Marked graph component extension, finite search and extremal variety
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 38 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `[]`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 38 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/succession.rs']`
 
 **Key Adversarial Vulnerabilities**:
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
@@ -56529,121 +56529,110 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-16200` — LOCALTABLEAU: Clocked local Boolean machine reduces to CNF
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 10 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 10 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/succession.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
 
 #### `DER-16201` — ENGINEPREFIXSIMULATION: Initial declaration under finite run-prefix inclusion
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 4 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 4 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/succession.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
 
 #### `DER-16202` — ERASINGREACH: Quadratic reach certificates for deletion of a zero
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 4 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 4 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/succession.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
 
 #### `DER-16203` — CONTRACTCORRESPONDENCE: BCNF implication, deterministic replay and square-readout curvature
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 3 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 3 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/succession.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
 
 #### `DER-16204` — FORESTCUTPOTENTIAL: Integer and rational potentials on a graph forest
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 3 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 3 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/succession.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
 
 #### `DER-16205` — FIBRERADIUS: Finite rational fibre minimax and a dual obstruction to exactness
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 9 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 9 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/succession.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
 
 #### `DER-16206` — SHIFTMINIMUMBOUNDS: Two-sided bounds for the least integer shift
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 2 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/succession.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
 
 #### `DER-16207` — BOXSUBDIVISION: Dyadic refinement of a finite three-dimensional box
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 3 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 3 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/succession.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
 
 #### `DER-16208` — MODULARDIGONS: Graph colouring and cut thresholds on finite two-complexes
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 7 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 7 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/succession.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
 
 #### `DER-16209` — BLOCHDECAY: Rational rotations, depolarization and the Pauli square
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 12 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 12 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/succession.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
 
 #### `DER-16210` — SATGRAPHGADGETS: CNF and the clocked tableau reduce to 3-colouring and MAX-CUT
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 21 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 21 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/succession.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -56660,55 +56649,50 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-16212` — BINARYTMCLOCK: Clocked finite-state TM0 on binary input and output
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 6 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 6 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/succession.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
 
 #### `DER-16213` — DISJOINTMATRIX: Lossless disjoint recodings and singleton calibration
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 12 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 12 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/succession.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
 
 #### `DER-16214` — PEELCANDIDATEBOUNDS: Binary null-subspace points, bounded contraction rows and branch budgets
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 14 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 14 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/succession.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
 
 #### `DER-16215` — ORBITCALIBRATION: Identification of positive cross-orbit weights by measured cycle costs
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 4 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 4 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/succession.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
 
 #### `DER-16216` — DYADICTOWER: An exact domain with compatible primitive dyadic roots
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 47 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 47 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/succession.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -56725,55 +56709,50 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-16218` — SIGNMATRIXCLASSIFICATION: Classification of separable readouts at every sign matrix of order at least two
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 36 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 36 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/succession.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
 
 #### `DER-16219` — TERMINALTRACK: Binary output decoding on the terminal main track
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 4 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 4 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/succession.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
 
 #### `DER-16220` — CYCLOTOMICCHARTS: Cyclotomic and real-quadratic chart maps and common readout transport
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 19 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 19 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/succession.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
 
 #### `DER-16221` — REFINEDMARKPAIRS: Natural pair bijection for mixing with recorded mark origins
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 7 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 7 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/succession.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
 
 #### `DER-16222` — TMPROJECTION: A bounded binary tape projection program
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 5 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 5 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/succession.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -56791,55 +56770,50 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-16224` — TMCLASSCORRESPONDENCE: Polynomial classes and uniform clean-output tape machines
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 9 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 9 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/succession.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
 
 #### `DER-16225` — ORBITEDITCLOCK: Cycle calibration by a shortest unit-edit clock
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 7 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 7 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/succession.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
 
 #### `DER-16226` — KLEENEDECIDERS: Boolean deciders for the eight-constructor Kleene language
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 14 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 14 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/succession.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
 
 #### `DER-16227` — KLEENEARITHMETIC: Arithmetic and bounded loops compile to Kleene programs
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 21 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 21 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/succession.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
 
 #### `DER-16228` — CANONICALSTARTWORD: A computable canonical entry word for a fixed interpreter
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 15 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 15 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/succession.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -57005,6 +56979,108 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Key Adversarial Vulnerabilities**:
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-11515` — PHASE-KERNELS-FINITE-FIELD-GAUSS-NORM: Finite-group Gauss-sum modulus, odd prime-power fields, and odd-characteristic q+1 MUB Gram and basis theorems
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 79 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/src/checks/checks_g07/tests/test_finite_field_gauss_norm.rs', 'code/rust/src/checks/checks_g09/tests/test_finite_field_gauss_norm_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-11516` — PHASE-KERNELS-PRIME-GAUSS-SIGN-LAW: Prime-field quadratic Gauss-sum sign law, reality characterization, and multiplicative-shift action
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 61 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/src/checks/checks_g07/tests/test_prime_gauss_sign_law.rs', 'code/rust/src/checks/checks_g09/tests/test_prime_gauss_sign_law_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-11517` — PHASE-KERNELS-TRACE-CHARACTER-GAUSS: Odd prime-power trace character, uniform trace fibers, and Gauss-sum laws
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 48 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/src/checks/checks_g07/tests/test_trace_character_gauss.rs', 'code/rust/src/checks/checks_g09/tests/test_trace_character_gauss_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-11518` — PHASE-KERNELS-CYCLOTOMIC-QUADRATIC-SQRT: Cyclotomic quadratic radicals, conductor divisibility criterion, and 1680-pair census
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 55 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/src/checks/checks_g07/tests/test_cyclotomic_sqrt_conductor.rs', 'code/rust/src/checks/checks_g09/tests/test_cyclotomic_sqrt_conductor_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16573` — CHALMERS-PATH2-JUNCTION: Timelike arm-junction pairing, S3 vertex regauging invariance, and SR shadow obstruction
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 25 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/src/checks/checks_g07/tests/test_chalmers_path1_path2_mainline.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16574` — CHALMERS-PATH1-METRIC-REGGE: Metric-induced SO(4) Regge hinge holonomy from Cayley-Menger Schur inner products
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 70 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/src/checks/checks_g07/tests/test_chalmers_path1_path2_mainline.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16575` — CHALMERS-CORE-BRIDGE: Mainline enacted-carrier, S3 conjugacy, and Prop. 2 dark-copy collision bridge
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 8 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/src/checks/checks_g07/tests/test_chalmers_paths3_to_5_mainline.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16576` — CHALMERS-PATH3-CECH-HOLONOMY: C5 Z2 Cech contextuality, CH-07 19-sector Q(sqrt(2)) cocycle, and S3 tidal holonomy bridge
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `CONDITIONALLY_PERFECTED`
+- **Current Coverage**: 14 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/src/checks/checks_g07/tests/test_chalmers_paths3_to_5_mainline.rs', 'code/rust/tests/spine/information.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'ruler_presentation_terms'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16577` — CHALMERS-PATH4-DYADIC-HANDOVER: Dyadic encounter handover, 2-bit sealed testimony lower bound, and Prop. 2 dark-copy persistence
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 8 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/src/checks/checks_g07/tests/test_chalmers_paths3_to_5_mainline.rs', 'code/rust/tests/spine/information.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16578` — CHALMERS-PATH5-REGGE-RENORM: Dyadic Regge UV regulator convergence vs shape-regularity blow-up and TriSqLinks obstruction
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 3 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/src/checks/checks_g07/tests/test_chalmers_paths3_to_5_mainline.rs', 'code/rust/tests/spine/information.rs']`
+
+**Key Adversarial Vulnerabilities**:
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -67765,7 +67841,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9707` — HYP-B2-INCREMENTAL-F2-REPAIR: Incremental F2 syndrome, dual-basis maintenance and rank-one row-update repair
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 66 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/src/checks/checks_g04/tests/test_bench_incremental_repair.rs', 'code/rust/src/checks/checks_g09/tests/test_wave1_wave2_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -68595,7 +68671,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-### Layer: 1_MINIMAL_CHAIN_CORE (15 Nodes)
+### Layer: 1_MINIMAL_CHAIN_CORE (16 Nodes)
 
 #### `DER-86` — OCCURRENCE-LADDER-POSSIBLE-OCCURRED-WITNESSED-RETAINED: Occurrence Ladder: Asserted, Irreflexive, Readout-Separated, Occurred, and Retained Witnessing
 
@@ -69047,7 +69123,18 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-### Layer: 9_COMPUTATION_AND_COMPLEXITY (52 Nodes)
+#### `DER-9167` — EDGE-WITHOUT-NODES: An edge without nodes
+
+- **Layer**: `1_MINIMAL_CHAIN_CORE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 7 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+### Layer: 9_COMPUTATION_AND_COMPLEXITY (65 Nodes)
 
 #### `DER-182` — COMP-WORD-REWRITING-BASE: Word Rewriting over Admitted Marks: One Step, Reach, Contexts
 
@@ -69545,7 +69632,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/src/checks/checks_g09/tests/test_poly_time_classes_mutations.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/src/checks/checks_g09/tests/test_poly_time_classes_mutations.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
@@ -70019,7 +70106,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9709` — HYP-N2-FERMAT-NUMBERS-EULER-LUCAS: Fermat numbers: Goldbach coprimality, the Euler-Lucas factor congruence and Pepin's test
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 86 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/src/checks/checks_g02/tests/test_fermat_witness.rs', 'code/rust/src/checks/checks_g09/tests/test_wave1_wave2_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -70309,7 +70396,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-12902` — M9-COUNTED-NP-VERIFIER: A Counted Certificate Check Is a Polynomial Verifier, and Languages Cut by Its Cubic Witness Bound Are NP on This Cost Model
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 45 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/src/checks/checks_g08/tests/test_certificate_verifier.rs', 'code/rust/src/checks/checks_g09/tests/test_certificate_verifier_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -70332,6 +70419,149 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 - **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 4 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-44977` — COMP-WITNESSED-DIFFERENCE-ERASURE: Witnessed-Difference Erasure Threshold, Punctured-Fano x5 Context Compression, and Clocked Machine Reduction
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 27 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-44978` — COMP-DIFFERENCE-PATCH-ALGEBRA: Exact Classification of Boundary Relations Realized by Witnessed-Difference Patches
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 15 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-44979` — COMP-LOCAL-REPLACEMENT-OBSTRUCTIONS: Local Replacement Obstructions, Parsimonious Double-Punctured AG(2,3), and Hyperforest 3-Boundary Transparency
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 17 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-44980` — COMP-ERASURE-COUNTING-AND-BARRIERS: Global Pole-Flip Involution, Sign Cancellation, and Modular Counting Blindness
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 16 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-44981` — COMP-COST-MODEL-INDEPENDENCE-BOUNDED-ORACLE: Cost-Model Independence of PEqualsNP via a Constructive Bounded-Query Oracle Algebra
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 23 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-44982` — COMP-PARSIMONIOUS-PATCH-ALGEBRA: Arbitrary-Arity Strictly Linear Parsimonious (x1) Witnessed-Difference Patch Algebra
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 20 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-44983` — COMP-FANO-RETRACTION-AND-MATCHGATES: Fano Dual-Interface Retraction, Matchgate Crossing Algebra, and Exponential Affine-Cover Lower Bound
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 29 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-44984` — COMP-REPLACEMENT-COST-AND-REVERSAL-BARRIER: Local-Replacement Cost Systems (SupportDeriv vs CountDeriv) and Bounded-Degree Graph Reversal Defect Barrier
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 26 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-44985` — COMP-WITNESSED-OCCURRENCE-COST-AND-ERASURE: Second-End Erasure Equivalence, Grammar vs Run-Charge Separation, and Shared-First-End Two-Target Symmetry
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 21 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-44986` — COMP-LINEAR-MACHINE-COMPILER: Strictly 3-Uniform Linear Monotone Compiler Directly on LocalTableau.Machine
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 20 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-44987` — COMP-ORACLE-TAPE-BGS: Unbounded-Loop Oracle-Tape Extension of StandardTapeClasses and Baker-Gill-Solovay Separating Oracle
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 21 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-44988` — COMP-COUNT-DERIV-LOWER-BOUNDS: Treewidth Balanced-Cut and Exact-Integer Factor-Rank Lower Bounds on CountDeriv
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 34 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-44989` — COMP-EXPLICIT-EXPANDER-FAMILY: Explicit Infinite Constant-Degree Zig-Zag Expander Family Lifting Reversal and ContractionDeriv Barriers to Omega(N_t) and 2^Omega(N_t)
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 61 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
@@ -71757,10 +71987,10 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-9704` | `LGGR-F2-COMPATIBILITY-PROBE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9705` | `LGGR-F2-SCORE-BOUNDS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 106 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9706` | `LGGR-F2-REAL-HOST-REDUCTIONS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 87 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9707` | `HYP-B2-INCREMENTAL-F2-REPAIR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 66 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9707` | `HYP-B2-INCREMENTAL-F2-REPAIR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 66 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9708` | `RATIONAL-LORENTZ-BOOST-INTERVAL` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9709` | `HYP-N2-FERMAT-NUMBERS-EULER-LUCAS` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 86 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9710` | `HYP-A-M2-WITNESSED-PACKAGE-COMPOSITION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 354 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9709` | `HYP-N2-FERMAT-NUMBERS-EULER-LUCAS` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 86 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9710` | `HYP-A-M2-WITNESSED-PACKAGE-COMPOSITION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 354 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9711` | `LGGR-BATCH01-COCHAINS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 12 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9712` | `LGGR-BATCH01-COMPLETION-FINITE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 13 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9713` | `LGGR-BATCH01-CONTEXTUAL` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
@@ -74601,7 +74831,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-12307` | `INNER-BOOKKEEPING-CERTIFICATE-AND-QUARTER-TURN-EQUIVALENCE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 41 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-12308` | `OPERATIONAL-INNER-SPLITTING-EQUIVALENCES-AND-UPSTREAM-INDEPENDENCE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 25 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-10310` | `INNER-SLOT-INDEPENDENCE-TERMS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-12902` | `M9-COUNTED-NP-VERIFIER` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 45 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-12902` | `M9-COUNTED-NP-VERIFIER` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 45 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-10900` | `SHORT-CERTIFICATE-LENGTH-FOR-REACH` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-12101` | `WDP-FLOOR-DEPENDENCY-LEDGER-AND-FORMER-CLOSURE` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-12102` | `WDP-ODD-CARRIER-INV-OBSTRUCTION-AND-PROOF-LIFT-COLLAPSE` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 4 | NO | 0 | 0 | 0 | 0 | **0** |
@@ -74772,42 +75002,42 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-16114` | `EXCHANGE-LINEAR-FOREST` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 17 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-16115` | `DE-BRUIJN-WINDOWS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 25 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-16116` | `ORDERED-PAIR-READOUT` | `8_ONE_WAY_OF_SEEING_SEAM` | `NON_PERFECTED` | 24 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-16117` | `BINARY-WINDOW-COST` | `1_PRE_SEAL_MARK_AND_TORSOR` | `NON_PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-16118` | `ANONYMOUS-WITNESS-STEP` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 4 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-16119` | `SYMMETRIC-REPAIR-MEMORY` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 4 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-16120` | `FINITE-HOST-PRINCIPLES` | `1_PRE_SEAL_MARK_AND_TORSOR` | `NON_PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-16039` | `STAKE-MENU-TRANSPORT` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 11 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-16040` | `TRACE-AND-GLUING` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-16041` | `MARKED-GRAPH-BOUNDS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 38 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-16200` | `LOCALTABLEAU` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-16201` | `ENGINEPREFIXSIMULATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 4 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-16202` | `ERASINGREACH` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 4 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-16203` | `CONTRACTCORRESPONDENCE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-16204` | `FORESTCUTPOTENTIAL` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-16205` | `FIBRERADIUS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 9 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-16206` | `SHIFTMINIMUMBOUNDS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-16207` | `BOXSUBDIVISION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-16208` | `MODULARDIGONS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 7 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-16209` | `BLOCHDECAY` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 12 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-16210` | `SATGRAPHGADGETS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 21 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16117` | `BINARY-WINDOW-COST` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16118` | `ANONYMOUS-WITNESS-STEP` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 4 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16119` | `SYMMETRIC-REPAIR-MEMORY` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 4 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16120` | `FINITE-HOST-PRINCIPLES` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16039` | `STAKE-MENU-TRANSPORT` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 11 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16040` | `TRACE-AND-GLUING` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16041` | `MARKED-GRAPH-BOUNDS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 38 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16200` | `LOCALTABLEAU` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16201` | `ENGINEPREFIXSIMULATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 4 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16202` | `ERASINGREACH` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 4 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16203` | `CONTRACTCORRESPONDENCE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16204` | `FORESTCUTPOTENTIAL` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16205` | `FIBRERADIUS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 9 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16206` | `SHIFTMINIMUMBOUNDS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16207` | `BOXSUBDIVISION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16208` | `MODULARDIGONS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 7 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16209` | `BLOCHDECAY` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 12 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16210` | `SATGRAPHGADGETS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 21 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-16211` | `RATIONALCIRCUITERROR` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 6 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-16212` | `BINARYTMCLOCK` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 6 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-16213` | `DISJOINTMATRIX` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 12 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-16214` | `PEELCANDIDATEBOUNDS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 14 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-16215` | `ORBITCALIBRATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 4 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-16216` | `DYADICTOWER` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 47 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16212` | `BINARYTMCLOCK` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 6 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16213` | `DISJOINTMATRIX` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 12 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16214` | `PEELCANDIDATEBOUNDS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 14 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16215` | `ORBITCALIBRATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 4 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16216` | `DYADICTOWER` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 47 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-16217` | `PLACECENSUS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 6 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-16218` | `SIGNMATRIXCLASSIFICATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 36 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-16219` | `TERMINALTRACK` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 4 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-16220` | `CYCLOTOMICCHARTS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 19 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-16221` | `REFINEDMARKPAIRS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 7 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-16222` | `TMPROJECTION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16218` | `SIGNMATRIXCLASSIFICATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 36 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16219` | `TERMINALTRACK` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 4 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16220` | `CYCLOTOMICCHARTS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 19 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16221` | `REFINEDMARKPAIRS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 7 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16222` | `TMPROJECTION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-16223` | `TMSEQUENCING` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 7 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-16224` | `TMCLASSCORRESPONDENCE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 9 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-16225` | `ORBITEDITCLOCK` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 7 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-16226` | `KLEENEDECIDERS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 14 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-16227` | `KLEENEARITHMETIC` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 21 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-16228` | `CANONICALSTARTWORD` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 15 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16224` | `TMCLASSCORRESPONDENCE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 9 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16225` | `ORBITEDITCLOCK` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 7 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16226` | `KLEENEDECIDERS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 14 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16227` | `KLEENEARITHMETIC` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 21 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16228` | `CANONICALSTARTWORD` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 15 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-16229` | `CLEANPROJECTION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 17 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-16230` | `BINARYSTACKTAPE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 30 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-16231` | `STACKROUTINES` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 11 | NO | 0 | 0 | 0 | 0 | **0** |
@@ -75860,6 +76090,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-36348` | `GRADE-TWO-NINE-ROW-4748` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-36358` | `GRADE-TWO-NINE-ROW-4758` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-36310` | `GRADE-TWO-NINE-ROW-4710` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 4 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-36410` | `GRADE-TWO-BATCH1-4710` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 101 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-36987` | `GRADE-TWO-NINE-ROW-4887` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-33658` | `CUT-CENSUS-BOUNDARY` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 16 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-33661` | `CYCLE-SUM-SLOTS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 8 | NO | 0 | 0 | 0 | 0 | **0** |
@@ -75877,6 +76108,30 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-33685` | `SIGNED-SQUARE-SUM-BLINDNESS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-33703` | `THINGHOOD-LAW-LATTICE` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-33706` | `TOTAL-APART-GROWTH-CENSUS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9167` | `EDGE-WITHOUT-NODES` | `1_MINIMAL_CHAIN_CORE` | `NON_PERFECTED` | 7 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-11515` | `PHASE-KERNELS-FINITE-FIELD-GAUSS-NORM` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 79 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-11516` | `PHASE-KERNELS-PRIME-GAUSS-SIGN-LAW` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 61 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-44977` | `COMP-WITNESSED-DIFFERENCE-ERASURE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 27 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-44978` | `COMP-DIFFERENCE-PATCH-ALGEBRA` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 15 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-44979` | `COMP-LOCAL-REPLACEMENT-OBSTRUCTIONS` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 17 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-44980` | `COMP-ERASURE-COUNTING-AND-BARRIERS` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 16 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-44981` | `COMP-COST-MODEL-INDEPENDENCE-BOUNDED-ORACLE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 23 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-44982` | `COMP-PARSIMONIOUS-PATCH-ALGEBRA` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 20 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-44983` | `COMP-FANO-RETRACTION-AND-MATCHGATES` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 29 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-44984` | `COMP-REPLACEMENT-COST-AND-REVERSAL-BARRIER` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 26 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-44985` | `COMP-WITNESSED-OCCURRENCE-COST-AND-ERASURE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 21 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-44986` | `COMP-LINEAR-MACHINE-COMPILER` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 20 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-44987` | `COMP-ORACLE-TAPE-BGS` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 21 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-44988` | `COMP-COUNT-DERIV-LOWER-BOUNDS` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 34 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-44989` | `COMP-EXPLICIT-EXPANDER-FAMILY` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 61 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-11517` | `PHASE-KERNELS-TRACE-CHARACTER-GAUSS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 48 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-11518` | `PHASE-KERNELS-CYCLOTOMIC-QUADRATIC-SQRT` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 55 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16573` | `CHALMERS-PATH2-JUNCTION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 25 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16574` | `CHALMERS-PATH1-METRIC-REGGE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 70 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16575` | `CHALMERS-CORE-BRIDGE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 8 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16576` | `CHALMERS-PATH3-CECH-HOLONOMY` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `CONDITIONALLY_PERFECTED` | 14 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16577` | `CHALMERS-PATH4-DYADIC-HANDOVER` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 8 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16578` | `CHALMERS-PATH5-REGGE-RENORM` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

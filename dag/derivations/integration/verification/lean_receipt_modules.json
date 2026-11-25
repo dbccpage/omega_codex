@@ -11090,6 +11090,97 @@
         "Computation.CountDerivLowerBounds"
       ],
       "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_explicit_expander_family_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.ValidTimelikeJunction",
+      "namespace": "WitnessedDifference.ValidTimelikeJunction.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Reasoning.EncounterClocks"
+      ],
+      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_valid_timelike_junction_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.MetricInducedReggeHolonomy",
+      "namespace": "WitnessedDifference.MetricInducedReggeHolonomy.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.FiniteHermitianization",
+        "WitnessedDifference.CayleyMengerSchlafli",
+        "WitnessedDifference.FiniteGravityObstructions",
+        "WitnessedDifference.NonabelianCurvatureShadow"
+      ],
+      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_metric_induced_regge_holonomy_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.ChalmersCoreBridge",
+      "namespace": "WitnessedDifference.ChalmersCoreBridge.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Reasoning.ReportDescent",
+        "WitnessedDifference.LocalGlobalObstructionSchema",
+        "WitnessedDifference.FiniteCorrespondenceGate"
+      ],
+      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_chalmers_core_bridge_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.CechToHolonomyBridge",
+      "namespace": "WitnessedDifference.CechToHolonomyBridge.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.CechContextCohomology",
+        "WitnessedDifference.ClassicalZeroClassRetract",
+        "WitnessedDifference.LocalGlobalObstructionSchema",
+        "WitnessedDifference.NonabelianCurvatureShadow",
+        "WitnessedDifference.FiniteCorrespondenceGate",
+        "WitnessedDifference.ChalmersCoreBridge"
+      ],
+      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_cech_to_holonomy_bridge_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.DyadicEncounterHandover",
+      "namespace": "WitnessedDifference.DyadicEncounterHandover.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Reasoning.EncounterTestimony",
+        "Reasoning.ReportDescent",
+        "WitnessedDifference.ResidueRefinement",
+        "WitnessedDifference.NoSignallingCore",
+        "WitnessedDifference.ChalmersCoreBridge"
+      ],
+      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_dyadic_encounter_handover_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.ReggeRenormalizationGate",
+      "namespace": "WitnessedDifference.ReggeRenormalizationGate.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Reasoning.ReportDescent",
+        "WitnessedDifference.FiniteCorrespondenceGate",
+        "WitnessedDifference.CurvatureRefinement",
+        "WitnessedDifference.BoxSubdivision",
+        "WitnessedDifference.LocalGlobalObstructionSchema",
+        "WitnessedDifference.ChalmersCoreBridge"
+      ],
+      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_regge_renormalization_gate_verification.json"
     }
   ]
 }

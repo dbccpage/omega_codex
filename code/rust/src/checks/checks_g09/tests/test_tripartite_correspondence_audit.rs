@@ -51,21 +51,21 @@ fn schema_and_summary_totals() {
     let audit = audit();
     assert_eq!(audit["schema_version"], "1.0.0");
     let summary = &audit["summary"];
-    assert_eq!(summary["total_nodes"], 4768);
-    assert_eq!(summary["perfected_count"], 908);
-    assert_eq!(summary["conditionally_perfected_count"], 19);
-    assert_eq!(summary["non_perfected_count"], 3841);
-    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 2067, "OWED": 2691, "IMAGINED": 10}));
-    assert_eq!(summary["lean_formalized_total_theorems"], 22296);
-    assert_eq!(summary["lean_formalized_total_modules"], 939);
-    assert_eq!(summary["unique_rust_checks"], 677);
-    assert_eq!(summary["facet_counts"]["gated_nodes"], 331);
-    assert_eq!(summary["facet_counts"]["gated_execution_verified"], 228);
+    assert_eq!(summary["total_nodes"], 4793);
+    assert_eq!(summary["perfected_count"], 942);
+    assert_eq!(summary["conditionally_perfected_count"], 20);
+    assert_eq!(summary["non_perfected_count"], 3831);
+    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 2092, "OWED": 2691, "IMAGINED": 10}));
+    assert_eq!(summary["lean_formalized_total_theorems"], 23105);
+    assert_eq!(summary["lean_formalized_total_modules"], 964);
+    assert_eq!(summary["unique_rust_checks"], 687);
+    assert_eq!(summary["facet_counts"]["gated_nodes"], 335);
+    assert_eq!(summary["facet_counts"]["gated_execution_verified"], 223);
     assert_eq!(summary["facet_counts"]["gated_recorded_under_python"], 103);
     assert_eq!(summary["rust_verified"], true);
     // Source inventory at regeneration, including the imported Rust modules and standalone tests.
-    assert_eq!(summary["rust_files_present"], 4403);
-    assert_eq!(summary["rust_mechanized_nodes_count"], 461);
+    assert_eq!(summary["rust_files_present"], 4762);
+    assert_eq!(summary["rust_mechanized_nodes_count"], 501);
 }
 
 #[test]
@@ -81,9 +81,9 @@ fn node_set_parity_with_dag() {
     let cond_perfected = id_set(&audit["conditionally_perfected_nodes"]);
     let non_perfected = id_set(&audit["non_perfected_nodes"]);
 
-    assert_eq!(perfected.len(), 908);
-    assert_eq!(cond_perfected.len(), 19);
-    assert_eq!(non_perfected.len(), 3841);
+    assert_eq!(perfected.len(), 942);
+    assert_eq!(cond_perfected.len(), 20);
+    assert_eq!(non_perfected.len(), 3831);
     let union: BTreeSet<String> = perfected.iter().chain(&cond_perfected).chain(&non_perfected).cloned().collect();
     assert_eq!(union, dag_ids);
     assert!(perfected.is_disjoint(&cond_perfected));
@@ -94,7 +94,7 @@ fn node_set_parity_with_dag() {
 #[test]
 fn conditional_nodes_exact_enumeration() {
     let expected: BTreeSet<String> =
-        ["DER-12", "DER-22", "DER-23", "DER-82", "DER-9128", "DER-11301", "DER-12700", "DER-12701", "DER-12600", "DER-12601", "DER-12602", "DER-12703", "DER-12610", "DER-12710", "DER-14601", "DER-14700", "DER-14701", "DER-14702", "DER-14703"].iter().map(|s| s.to_string()).collect();
+        ["DER-12", "DER-22", "DER-23", "DER-82", "DER-9128", "DER-11301", "DER-12700", "DER-12701", "DER-12600", "DER-12601", "DER-12602", "DER-12703", "DER-12610", "DER-12710", "DER-14601", "DER-14700", "DER-14701", "DER-14702", "DER-14703", "DER-16576"].iter().map(|s| s.to_string()).collect();
     assert_eq!(id_set(&audit()["conditionally_perfected_nodes"]), expected);
 }
 
@@ -183,6 +183,9 @@ fn non_perfected_derived_baseline() {
             "DER-9143",
             "DER-9704",
             "DER-9706",
+            "DER-9707",
+            "DER-9709",
+            "DER-9710",
             "DER-9719",
             "DER-9720",
             "DER-9327",
@@ -218,6 +221,7 @@ fn non_perfected_derived_baseline() {
             "DER-10055",
             "DER-10601",
             "DER-12702",
+            "DER-12902",
             "DER-16001",
             "DER-16002",
             "DER-16003",
@@ -280,40 +284,7 @@ fn non_perfected_derived_baseline() {
             "DER-16114",
             "DER-16115",
             "DER-16116",
-            "DER-16117",
-            "DER-16118",
-            "DER-16119",
-            "DER-16120",
-            "DER-16039",
-            "DER-16040",
-            "DER-16041",
-            "DER-16200",
-            "DER-16201",
-            "DER-16202",
-            "DER-16203",
-            "DER-16204",
-            "DER-16205",
-            "DER-16206",
-            "DER-16207",
-            "DER-16208",
-            "DER-16209",
-            "DER-16210",
-            "DER-16212",
-            "DER-16213",
-            "DER-16214",
-            "DER-16215",
-            "DER-16216",
-            "DER-16218",
-            "DER-16219",
-            "DER-16220",
-            "DER-16221",
-            "DER-16222",
             "DER-16223",
-            "DER-16224",
-            "DER-16225",
-            "DER-16226",
-            "DER-16227",
-            "DER-16228",
             "DER-16229",
             "DER-16230",
             "DER-16231",
@@ -1289,6 +1260,24 @@ fn non_perfected_derived_baseline() {
             "DER-33685",
             "DER-33703",
             "DER-33706",
+            "DER-9167",
+            "DER-11515",
+            "DER-11516",
+            "DER-44977",
+            "DER-44978",
+            "DER-44979",
+            "DER-44980",
+            "DER-44981",
+            "DER-44982",
+            "DER-44983",
+            "DER-44984",
+            "DER-44985",
+            "DER-44986",
+            "DER-44987",
+            "DER-44988",
+            "DER-44989",
+            "DER-11517",
+            "DER-11518",
         ]
     )
 }
