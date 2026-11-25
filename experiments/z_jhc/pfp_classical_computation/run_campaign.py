@@ -602,12 +602,12 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--all", action="store_true")
     args = parser.parse_args(argv)
 
-    run_static_gates()
     _rdir, rcpt_dir, budget_path, ledger_path = _configure_campaign_dirs(args.campaign_id)
+    run_static_gates(receipts_dir=rcpt_dir)
     budget = BudgetLedger(
         budget_path,
         cap_microusd=4_000_000,
-        allow_unreported_providers=bool(args.allow_unreported_providers or args.wave1 or args.wave2 or args.wave3 or args.wave4 or args.all),
+        allow_unreported_providers=bool(args.allow_unreported_providers),
     )
     ledger = FailureAndRuleLedger(ledger_path)
 

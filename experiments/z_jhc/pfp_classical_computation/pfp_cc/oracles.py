@@ -31,7 +31,7 @@ REPO_ROOT = PKG_ROOT.parents[2]
 YAML_PACKETS_DIR = PKG_ROOT / "yaml" / "packets"
 
 _TASK_PACKET_CACHE: dict[str, dict[str, Any]] | None = None
-_LEAN_INDEX_CACHE: dict[str, set[str]] | None = None
+_LEAN_INDEX_CACHE: dict[str, dict[str, set[str]]] | None = None
 _DOC_INDEX_CACHE: set[str] | None = None
 _VERIFIER_DIGEST_CACHE: str | None = None
 _LEAN_BIN_CACHE: str | None = None
@@ -439,16 +439,90 @@ def fs_cycle_mismatch(n1: int, n2: int) -> dict[str, Any]:
     return {"product_bound": bound, "first_mismatch_step": None}
 
 
-def scan_repo_lean_index() -> dict[str, set[str]]:
-    """Scan all `.lean` files in `omega_codex` (excluding `.lake`) mapping basename -> declared identifiers."""
+def _strip_lean_comments_and_strings(lean_code: str, *, mask_strings: bool = True) -> tuple[str, bool]:
+    """Replace Lean line/nested-block comments (and optionally strings) with spaces preserving line numbers."""
+    out: list[str] = []
+    n = len(lean_code)
+    i = 0
+    depth = 0
+    in_string = False
+    escaped = False
+    while i < n:
+        ch = lean_code[i]
+        if in_string:
+            out.append("\n" if ch == "\n" else (" " if mask_strings else ch))
+            if escaped:
+                escaped = False
+            elif ch == "\\":
+                escaped = True
+            elif ch == '"':
+                in_string = False
+            i += 1
+        elif depth > 0:
+            if lean_code[i : i + 2] == "/-":
+                out.append("  ")
+                depth += 1
+                i += 2
+            elif lean_code[i : i + 2] == "-/":
+                out.append("  ")
+                depth -= 1
+                i += 2
+            else:
+                out.append("\n" if ch == "\n" else " ")
+                i += 1
+        elif lean_code[i : i + 2] == "/-":
+            out.append("  ")
+            depth = 1
+            i += 2
+        elif lean_code[i : i + 2] == "--":
+            while i < n and lean_code[i] != "\n":
+                out.append(" ")
+                i += 1
+        elif ch == "'" and i + 2 < n and lean_code[i + 1] != "\\" and lean_code[i + 2] == "'":
+            out.append(lean_code[i : i + 3])
+            i += 3
+        elif ch == "'" and i + 3 < n and lean_code[i + 1] == "\\" and lean_code[i + 3] == "'":
+            out.append(lean_code[i : i + 4])
+            i += 4
+        elif ch == '"':
+            in_string = True
+            out.append(" " if mask_strings else ch)
+            i += 1
+        else:
+            out.append(ch)
+            i += 1
+    return "".join(out), depth > 0
+
+
+def _pop_lean_scope(scope_stack: list[tuple[str, list[str]]], target: list[str]) -> None:
+    if not scope_stack:
+        return
+    if not target:
+        scope_stack.pop()
+        return
+    for idx in range(len(scope_stack) - 1, -1, -1):
+        kind, parts = scope_stack[idx]
+        if parts == target:
+            del scope_stack[idx:]
+            return
+        if kind == "namespace" and len(parts) > len(target) and parts[-len(target) :] == target:
+            scope_stack[idx] = (kind, parts[: -len(target)])
+            del scope_stack[idx + 1 :]
+            return
+
+
+def scan_repo_lean_index() -> dict[str, dict[str, set[str]]]:
+    """Scan all `.lean` files in `omega_codex` (excluding `.lake`) mapping basename -> exact short & qualified names."""
     global _LEAN_INDEX_CACHE
     if _LEAN_INDEX_CACHE is not None:
         return _LEAN_INDEX_CACHE
+    ns_pat = re.compile(r"^\s*namespace\s+([A-Za-z_][A-Za-z0-9_'.]*)\s*$")
+    sec_pat = re.compile(r"^\s*section(?:\s+([A-Za-z_][A-Za-z0-9_'.]*))?\s*$")
+    end_pat = re.compile(r"^\s*end(?:\s+([A-Za-z_][A-Za-z0-9_'.]*))?\s*$")
     decl_pat = re.compile(
-        r"^\s*(?:private\s+|protected\s+)?(?:theorem|def|abbrev|structure|inductive|class)\s+([A-Za-z_][A-Za-z0-9_']*)",
-        re.MULTILINE,
+        r"^\s*(?:(?:private|protected|noncomputable|partial)\s+)*(?:theorem|lemma|def|abbrev|structure|inductive|class)\s+([A-Za-z_][A-Za-z0-9_'.]*)"
     )
-    index: dict[str, set[str]] = {}
+    index: dict[str, dict[str, set[str]]] = {}
     for sub in ("lean4", "experiments/computation", "experiments/z_jhc/pfp_classical_computation"):
         base = REPO_ROOT / sub
         if not base.exists():
@@ -457,11 +531,33 @@ def scan_repo_lean_index() -> dict[str, set[str]]:
             if ".lake" in p.parts:
                 continue
             txt = p.read_text(encoding="utf-8", errors="replace")
-            decls = set(decl_pat.findall(txt))
-            if p.name in index:
-                index[p.name] |= decls
-            else:
-                index[p.name] = decls
+            stripped, _ = _strip_lean_comments_and_strings(txt, mask_strings=True)
+            entry = index.setdefault(p.name, {"short": set(), "qualified": set()})
+            scope_stack: list[tuple[str, list[str]]] = []
+            for line in stripped.splitlines():
+                if not line.strip():
+                    continue
+                if m_ns := ns_pat.match(line):
+                    scope_stack.append(("namespace", m_ns.group(1).split(".")))
+                    continue
+                if m_sec := sec_pat.match(line):
+                    sec_name = m_sec.group(1)
+                    scope_stack.append(("section", sec_name.split(".") if sec_name else []))
+                    continue
+                if m_end := end_pat.match(line):
+                    end_name = m_end.group(1)
+                    _pop_lean_scope(scope_stack, end_name.split(".") if end_name else [])
+                    continue
+                if m_decl := decl_pat.match(line):
+                    raw_name = m_decl.group(1)
+                    ns_parts = [seg for kind, parts in scope_stack if kind == "namespace" for seg in parts]
+                    full_name = ".".join(ns_parts + raw_name.split("."))
+                    if "." not in raw_name:
+                        entry["short"].add(raw_name)
+                    if "." in full_name:
+                        entry["qualified"].add(full_name)
+                    if "." in raw_name:
+                        entry["qualified"].add(raw_name)
     _LEAN_INDEX_CACHE = index
     return index
 
@@ -507,8 +603,12 @@ def verify_lean_citation_exists(file_basename: str, declaration_name: str) -> st
     clean_base = Path(file_basename.strip()).name
     if clean_base not in idx:
         return f"PHANTOM_FILE_CITATION: {file_basename!r} not found in repo Lean sources"
-    short_decl = declaration_name.strip().split(".")[-1]
-    if not short_decl or short_decl not in idx[clean_base]:
+    clean_decl = declaration_name.strip()
+    if not clean_decl:
+        return f"PHANTOM_DECL_CITATION: {declaration_name!r} not declared in {clean_base!r}"
+    file_decls = idx[clean_base]
+    matched = clean_decl in file_decls["qualified"] if "." in clean_decl else clean_decl in file_decls["short"]
+    if not matched:
         return f"PHANTOM_DECL_CITATION: {declaration_name!r} not declared in {clean_base!r}"
     return None
 
@@ -915,15 +1015,24 @@ def _check_lean_candidate_safety(lean_code: str) -> list[str]:
     errs: list[str] = []
     if not lean_code.strip():
         return ["empty lean_code"]
-    for idx, line in enumerate(lean_code.splitlines(), start=1):
-        stripped = line.strip()
-        if stripped.startswith("--") or not stripped:
+    masked_code, unterminated = _strip_lean_comments_and_strings(lean_code, mask_strings=True)
+    if unterminated:
+        errs.append("unterminated block comment in lean_code")
+    seen_non_import = False
+    raw_lines = lean_code.splitlines()
+    masked_lines = masked_code.splitlines()
+    for idx, masked_line in enumerate(masked_lines, start=1):
+        tokens = re.findall(r"[A-Za-z_][A-Za-z0-9_'.]*|[^\sA-Za-z0-9_']", masked_line)
+        if not tokens:
             continue
-        if re.match(r"^import\b", stripped):
-            if stripped != "import Init":
-                errs.append(f"line {idx}: disallowed import {stripped!r}; only 'import Init' is permitted")
+        if "import" in tokens:
+            if seen_non_import or tokens != ["import", "Init"]:
+                raw_line = raw_lines[idx - 1].strip() if idx - 1 < len(raw_lines) else masked_line.strip()
+                errs.append(f"line {idx}: disallowed import {raw_line!r}; only 'import Init' is permitted")
+        else:
+            seen_non_import = True
     for label, pat in _FORBIDDEN_LEAN_PATTERNS:
-        if pat.search(lean_code):
+        if pat.search(lean_code) or pat.search(masked_code):
             errs.append(f"forbidden token/command: {label}")
     return errs
 

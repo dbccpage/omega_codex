@@ -5,7 +5,7 @@
   "accepted": true,
   "terminal": "HOST_ACCEPTED",
   "errors": [],
-  "checker_sha256": "sha256:2234e335eeb35f126f9d911ab2c4d7f197fdcf199cad7cbf2a988ac57d6b9841",
+  "checker_sha256": "sha256:0a0fb68fc76b9a4ab505f564be3e104ecb76524f91564b79db49927607177de1",
   "lean_verified": true,
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "lean_candidate_sha256": "sha256:92daee3734afa630887f23868ea84b63d6b24a1330c7cc9c4c142f2513fed341",

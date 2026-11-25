@@ -7,7 +7,7 @@
   "errors": [
     "forbidden token/command: sorry"
   ],
-  "checker_sha256": "sha256:2234e335eeb35f126f9d911ab2c4d7f197fdcf199cad7cbf2a988ac57d6b9841",
+  "checker_sha256": "sha256:0a0fb68fc76b9a4ab505f564be3e104ecb76524f91564b79db49927607177de1",
   "lean_verified": false,
   "lean_version": null,
   "lean_candidate_sha256": "sha256:3eabda1da5a2fce5a83c71ec8b8bc26c923470cab54cbd6ecf65fa4372888fb1",

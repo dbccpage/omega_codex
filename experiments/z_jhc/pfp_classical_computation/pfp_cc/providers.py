@@ -119,13 +119,17 @@ class BudgetLedger:
             }
             self.path.write_text(json.dumps(init_doc, indent=2) + "\n", encoding="utf-8")
 
+    @staticmethod
+    def _attempt_held_microusd(row: dict[str, Any]) -> int:
+        if row.get("state") == "RESERVED" and type(row.get("reserved_microusd")) is int:
+            return row["reserved_microusd"]
+        if type(row.get("unresolved_liability_microusd")) is int:
+            return row["unresolved_liability_microusd"]
+        return 0
+
     def open_reserved_microusd(self) -> int:
         data = json.loads(self.path.read_text(encoding="utf-8"))
-        return sum(
-            row["reserved_microusd"]
-            for row in data.get("attempts", [])
-            if row.get("state") == "RESERVED" and type(row.get("reserved_microusd")) is int
-        )
+        return sum(BudgetLedger._attempt_held_microusd(row) for row in data.get("attempts", []))
 
     def reserve(
         self,
@@ -143,11 +147,7 @@ class BudgetLedger:
         else:
             reserved_amt = int(est_microusd)
 
-        open_reserved = sum(
-            row["reserved_microusd"]
-            for row in data.get("attempts", [])
-            if row.get("state") == "RESERVED" and type(row.get("reserved_microusd")) is int
-        )
+        open_reserved = sum(BudgetLedger._attempt_held_microusd(row) for row in data.get("attempts", []))
         spent = int(data.get("spent_microusd", 0))
         cap = int(data.get("cap_microusd", self.cap_microusd))
         if data.get("cap_exceeded_after_settlement") or spent >= cap or (spent + open_reserved + reserved_amt > cap):
@@ -163,6 +163,7 @@ class BudgetLedger:
                 "model": model,
                 "state": "RESERVED",
                 "reserved_microusd": reserved_amt,
+                "unresolved_liability_microusd": 0,
                 "actual_microusd": None,
                 "rate_known": est_microusd is not None,
             }
@@ -176,17 +177,22 @@ class BudgetLedger:
     def settle(self, attempt_id: int, *, state: str, actual_microusd: int | None, cost_source: str) -> None:
         data = json.loads(self.path.read_text(encoding="utf-8"))
         row = data["attempts"][attempt_id - 1]
+        if type(row.get("actual_microusd")) is int:
+            raise RuntimeError(f"Attempt {attempt_id} already settled with known cost")
         row["state"] = state
         row["actual_microusd"] = actual_microusd
         row["cost_source"] = cost_source
         if type(actual_microusd) is int:
+            row["unresolved_liability_microusd"] = 0
             row["settlement_exceeded_reservation"] = actual_microusd > int(row.get("reserved_microusd", 0))
             data["spent_microusd"] = int(data.get("spent_microusd", 0)) + actual_microusd
         else:
             row["settlement_exceeded_reservation"] = False
             if row.get("rate_known", True):
-                data["unreported_cost_attempts"] = int(data.get("unreported_cost_attempts", 0)) + 1
-                data["cap_mode"] = "ESTIMATE_THRESHOLD_WITH_UNREPORTED_PROVIDERS"
+                row["unresolved_liability_microusd"] = int(row.get("reserved_microusd", 0))
+                data["unresolved_cost_attempts"] = int(data.get("unresolved_cost_attempts", 0)) + 1
+            else:
+                row["unresolved_liability_microusd"] = 0
         data["cap_exceeded_after_settlement"] = int(data.get("spent_microusd", 0)) > int(data.get("cap_microusd", self.cap_microusd))
         self.path.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
 

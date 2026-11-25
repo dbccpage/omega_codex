@@ -319,6 +319,25 @@ class TestPfpClassicalComputation(unittest.TestCase):
         self.assertFalse(bad_import["accepted"])
         self.assertTrue(any("disallowed import" in e for e in bad_import["errors"]))
 
+        for obfuscated in (
+            "/- leading comment -/ import Lean\n",
+            "/- outer /- inner -/ outer -/ import Lean\n",
+            "import Init import Lean\n",
+            "/- unterminated comment\nimport Init\n",
+        ):
+            bad_obf = verify_lean_snippet(
+                obfuscated,
+                ["prob_mass_zero_sum_free"],
+                task_id="LEAN_PROB_WEIGHT_ZERO_SUM_FREE",
+            )
+            self.assertFalse(bad_obf["accepted"], f"Expected rejection for {obfuscated!r}")
+        from pfp_cc.oracles import _check_lean_candidate_safety
+
+        self.assertEqual(
+            _check_lean_candidate_safety("/- safe comment -/\nimport Init\ntheorem ok : True := trivial\n"),
+            [],
+        )
+
         if _resolve_lean_binary() is None:
             self.skipTest("Lean compiler unavailable for compilation check")
 
@@ -485,6 +504,71 @@ class TestPfpClassicalComputation(unittest.TestCase):
             with self.assertRaises(RuntimeError):
                 bl.reserve(run_name="s3", provider="openai", model="gpt-4o-mini", est_microusd=100)
 
+        # Finding 3 regression: settling unknown actual_microusd retains reservation as unresolved liability
+        with tempfile.TemporaryDirectory() as tmp:
+            ledger_p = Path(tmp) / "budget_unresolved.json"
+            bl = BudgetLedger(ledger_p, cap_microusd=100, allow_unreported_providers=False)
+            a1 = bl.reserve(run_name="timeout_run", provider="openai", model="gpt-6.2-sol", est_microusd=80)
+            bl.settle(a1, state="incomplete", actual_microusd=None, cost_source="PROVIDER_UNREPORTED")
+            self.assertEqual(bl.open_reserved_microusd(), 80)
+            snap = load_json_strict(ledger_p)
+            self.assertEqual(snap["cap_mode"], "PRICED_PROVIDERS_RESERVED_BOUND")
+            self.assertEqual(snap["unresolved_cost_attempts"], 1)
+            with self.assertRaises(RuntimeError):
+                bl.reserve(run_name="exceeds_with_liability", provider="openai", model="gpt-6.2-sol", est_microusd=80)
+            # Remaining headroom (20) still allowed
+            a2 = bl.reserve(run_name="small_followup", provider="openai", model="gpt-4o-mini", est_microusd=20)
+            bl.settle(a2, state="completed", actual_microusd=0, cost_source="NONBILLING_CONFIRMED")
+            # Re-settling attempt 1 once nonbilling (0) is confirmed releases the 80 liability
+            bl.settle(a1, state="failed", actual_microusd=0, cost_source="NONBILLING_CONFIRMED")
+            self.assertEqual(bl.open_reserved_microusd(), 0)
+            a3 = bl.reserve(run_name="after_release", provider="openai", model="gpt-6.2-sol", est_microusd=80)
+            self.assertEqual(a3, 3)
+
+    def test_campaign_startup_preserves_unreported_opt_in_and_isolates_static_gates(self) -> None:
+        """Campaign wave flags do not override allow_unreported_providers, and static gates write into campaign dir."""
+        from unittest.mock import patch
+
+        import run_campaign as rc_mod
+
+        ev_dir = PKG_ROOT / "evidence"
+        hist_names = (
+            "textbook_definition_audit.json",
+            "thymus_screening_receipt.json",
+            "operad_catalog_audit.json",
+        )
+        before_bytes = {name: (ev_dir / name).read_bytes() for name in hist_names}
+
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_runs = Path(tmp) / "runs"
+            seen_budgets: list[object] = []
+
+            def fake_wave1(budget: object, ledger: object) -> dict[str, object]:
+                del ledger
+                seen_budgets.append(budget)
+                return {"accepted_count": 0, "total_runs": 0}
+
+            with (
+                patch.object(rc_mod, "RUNS_DIR", tmp_runs),
+                patch.object(rc_mod, "run_wave1", side_effect=fake_wave1),
+            ):
+                rc = rc_mod.main(["--campaign-id", "iso_default", "--wave1"])
+                self.assertEqual(rc, 0)
+                rc2 = rc_mod.main(["--campaign-id", "iso_optin", "--wave1", "--allow-unreported-providers"])
+                self.assertEqual(rc2, 0)
+
+            self.assertEqual(len(seen_budgets), 2)
+            b_default, b_optin = seen_budgets
+            self.assertFalse(b_default.allow_unreported_providers)  # type: ignore[attr-defined]
+            with self.assertRaises(RuntimeError):
+                b_default.reserve(run_name="nv_test", provider="nvidia", model="nv-x", est_microusd=None)  # type: ignore[attr-defined]
+            self.assertTrue(b_optin.allow_unreported_providers)  # type: ignore[attr-defined]
+
+            rcpt_dir = tmp_runs / "campaigns" / "iso_default" / "receipts"
+            for name in hist_names:
+                self.assertTrue((rcpt_dir / name).is_file(), f"Missing isolated receipt {name}")
+                self.assertEqual((ev_dir / name).read_bytes(), before_bytes[name], f"Historical {name} was mutated")
+
     def test_textbook_audit_and_lean_axiom_receipt(self) -> None:
         """Lexical gap audit detects >=5 gaps; Lean axiom audit verifies >=50 clean theorems with zero Choice/sorry."""
         tb = audit_textbook_definitions(PKG_ROOT.parent / "classical_computation_definitions.md")
@@ -526,6 +610,28 @@ class TestPfpClassicalComputation(unittest.TestCase):
         res_bad = grade_task_reply("VS_01_CORPUS_ANCHORED_CLASSICAL_COMPUTATION", bad_decl)
         self.assertFalse(res_bad["accepted"])
         self.assertTrue(any("PHANTOM_DECL_CITATION" in e for e in res_bad["errors"]))
+
+        # Invented namespace prefix on otherwise valid short names must fail closed (Finding 2)
+        bad_ns = json.loads(json.dumps(good))
+        for cit in bad_ns["citations"]:
+            cit["declaration_name"] = f"DefinitelyDoesNotExist.{cit['declaration_name']}"
+        res_bad_ns = grade_task_reply("VS_01_CORPUS_ANCHORED_CLASSICAL_COMPUTATION", bad_ns)
+        self.assertFalse(res_bad_ns["accepted"])
+        self.assertEqual(len(res_bad_ns["errors"]), 4)
+        self.assertTrue(all("PHANTOM_DECL_CITATION" in e for e in res_bad_ns["errors"]))
+
+        # Exact namespace-qualified declarations are accepted
+        good_qual = json.loads(json.dumps(good))
+        prefixes = (
+            "WitnessedDifference.FirstThings.",
+            "FromU0ToComputation.MultiwayCausalInvariance.",
+            "FromU0ToComputation.BoundaryProjectionBridge.",
+            "ZjhcClassicalComputation.",
+        )
+        for cit, pref in zip(good_qual["citations"], prefixes):
+            cit["declaration_name"] = pref + cit["declaration_name"]
+        res_qual = grade_task_reply("VS_01_CORPUS_ANCHORED_CLASSICAL_COMPUTATION", good_qual)
+        self.assertTrue(res_qual["accepted"], f"Expected exact qualified names accepted: {res_qual['errors']}")
 
         bad_file = json.loads(json.dumps(good))
         bad_file["citations"][0]["file_basename"] = "NoSuchFileOnDisk.lean"
