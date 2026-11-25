@@ -143,6 +143,12 @@ fn lean_mainline_modules_present_core_only_and_axiom_clean() {
             "hostile_drop_pythagorean_normal_rotation",
             "hostile_drop_clock_phase_calibration",
             "hostile_drop_hinge_orientation_gluing",
+            "So4Q.detector_invariance",
+            "MetricSimplexArmLoop.legacy_regauge_escapes_validPyth",
+            "CovariantMetricLoop",
+            "CovariantMetricLoop.validPyth_regaugeCovariant",
+            "CovariantMetricLoop.inducedPPlus_regaugeCovariant",
+            "CovariantMetricLoop.ofBase_pPlus_eq",
         ],
     );
     verify_core_only_lean_file(
@@ -581,6 +587,26 @@ fn path1_metric_induced_regge_holonomy_and_hostile_mimics() {
     assert_eq!(gauged_stab.m[2][2], curved_hol.m[2][2]);
     assert!(!gauged_stab.is_identity());
     assert!(!gauged_rot.is_identity());
+
+    // Coordinate-free detector covariance across arbitrary SO(4, Q) gauges (including non-e2-stabilizing g_rot):
+    // <G v | (G R G^T) | G v> == <v | R | v>, whereas fixed e_2 axis without rotating detector fails invariance.
+    let dot4 = |u: &[Rational; 4], v: &[Rational; 4]| -> Rational {
+        &(&(&u[0] * &v[0]) + &(&u[1] * &v[1])) + &(&(&u[2] * &v[2]) + &(&u[3] * &v[3]))
+    };
+    let mat_vec4 = |m: &So4, v: &[Rational; 4]| -> [Rational; 4] {
+        std::array::from_fn(|i| dot4(&m.m[i], v))
+    };
+    let e2_vec = [ri(0), ri(0), ri(1), ri(0)];
+    for g in [&g_stab, &g_rot] {
+        let gauged_r = curved_loop.gauged_holonomy(g).expect("gauged holonomy");
+        let g_e2 = mat_vec4(g, &e2_vec);
+        let r_e2 = mat_vec4(&curved_hol, &e2_vec);
+        let grgt_ge2 = mat_vec4(&gauged_r, &g_e2);
+        assert_eq!(dot4(&g_e2, &g_e2), ri(1));
+        assert_eq!(dot4(&g_e2, &grgt_ge2), dot4(&e2_vec, &r_e2));
+        assert_eq!(dot4(&g_e2, &grgt_ge2), rq(277_729, 390_625));
+    }
+    assert_ne!(gauged_rot.m[2][2], curved_hol.m[2][2]);
 
     // Hostile mimics
     let alg_star = build_uniform_four_star(ri(1));
