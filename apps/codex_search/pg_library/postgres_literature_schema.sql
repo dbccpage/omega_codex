@@ -35,8 +35,11 @@ CREATE TABLE IF NOT EXISTS omega_library.embedding_config (
     provider TEXT NOT NULL,
     model_name TEXT NOT NULL,
     dimensions INTEGER NOT NULL DEFAULT 384 CHECK (dimensions = 384),
+    generation BIGINT NOT NULL DEFAULT 1,
     updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
 );
+
+ALTER TABLE omega_library.embedding_config ADD COLUMN IF NOT EXISTS generation BIGINT NOT NULL DEFAULT 1;
 
 CREATE TABLE IF NOT EXISTS omega_library.chunks (
     chunk_id TEXT PRIMARY KEY,
@@ -62,6 +65,23 @@ CREATE INDEX IF NOT EXISTS idx_lib_chunks_fts ON omega_library.chunks USING GIN 
 CREATE INDEX IF NOT EXISTS idx_lib_chunks_corpus_section ON omega_library.chunks (corpus, section);
 CREATE INDEX IF NOT EXISTS idx_lib_chunks_doc ON omega_library.chunks (doc_sha256, chunk_ordinal);
 CREATE INDEX IF NOT EXISTS idx_lib_chunks_emb_sha ON omega_library.chunks (embedding_text_sha256);
+
+CREATE TABLE IF NOT EXISTS omega_library.openai_file_imports (
+    vector_store_id TEXT NOT NULL,
+    openai_file_id TEXT NOT NULL,
+    vector_store_name TEXT NOT NULL,
+    filename TEXT NOT NULL,
+    openai_bytes BIGINT,
+    doc_sha256 TEXT REFERENCES omega_library.documents(doc_sha256) ON DELETE SET NULL,
+    import_status TEXT NOT NULL, -- 'imported', 'dedup_existing_sha', 'quarantined_html_signin', 'quarantined_empty', 'failed'
+    error_detail TEXT,
+    page_count INTEGER NOT NULL DEFAULT 0,
+    imported_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+    PRIMARY KEY (vector_store_id, openai_file_id)
+);
+
+CREATE INDEX IF NOT EXISTS idx_lib_oai_imports_status ON omega_library.openai_file_imports (vector_store_id, import_status);
+CREATE INDEX IF NOT EXISTS idx_lib_oai_imports_sha ON omega_library.openai_file_imports (doc_sha256);
 
 -- Two-stage Pattern-2 Hybrid RRF Search (Binary Hamming ANN -> Exact halfvec Re-rank + GIN FTS)
 DROP FUNCTION IF EXISTS omega_library.hybrid_search_chunks(TEXT, halfvec(384), TEXT, TEXT, INT, INT, INT);

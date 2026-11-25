@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import os
 import secrets
 import shutil
@@ -16,6 +17,7 @@ from dotenv import load_dotenv
 
 from apps.codex_search.pg_library import cli as pg_cli
 from apps.codex_search.pg_library import ingest as pg_lib
+from apps.codex_search.pg_library import openai_import as pg_oai
 
 REPO_ROOT = Path(__file__).resolve().parents[3]
 
@@ -39,14 +41,22 @@ class PgLibraryUnitTests(unittest.TestCase):
         self.assertEqual(pg_lib.normalize_pg_uri(enc), enc)
 
         with_query_at = "postgresql://postgres:pw123@127.0.0.1:5432/omega_codex?application_name=agent@example.com"
-        self.assertEqual(pg_lib.normalize_pg_uri(with_query_at), with_query_at)
+        cred_free_query_at = "postgresql://localhost/db?application_name=agent@example.com"
+        cred_free_path_at = "postgresql://localhost/db@example"
+        for candidate in (with_query_at, cred_free_query_at, cred_free_path_at):
+            self.assertEqual(pg_lib.normalize_pg_uri(candidate), candidate)
+            with patch.dict("sys.modules", {"psycopg": None}):
+                self.assertEqual(pg_lib.normalize_pg_uri(candidate), candidate)
+
         try:
             from psycopg.conninfo import conninfo_to_dict
 
-            parsed = conninfo_to_dict(pg_lib.normalize_pg_uri(with_query_at))
-            self.assertEqual(parsed["host"], "127.0.0.1")
-            self.assertEqual(parsed["dbname"], "omega_codex")
-            self.assertEqual(parsed["application_name"], "agent@example.com")
+            p1 = conninfo_to_dict(pg_lib.normalize_pg_uri(with_query_at))
+            self.assertEqual((p1["host"], p1["dbname"], p1["application_name"]), ("127.0.0.1", "omega_codex", "agent@example.com"))
+            p2 = conninfo_to_dict(pg_lib.normalize_pg_uri(cred_free_query_at))
+            self.assertEqual((p2["host"], p2["dbname"], p2["application_name"]), ("localhost", "db", "agent@example.com"))
+            p3 = conninfo_to_dict(pg_lib.normalize_pg_uri(cred_free_path_at))
+            self.assertEqual((p3["host"], p3["dbname"]), ("localhost", "db@example"))
         except ImportError:
             pass
 
@@ -88,9 +98,21 @@ class PgLibraryUnitTests(unittest.TestCase):
             first_init = seen_calls[0]["init"]
             first_req = seen_calls[0]["req"]
             self.assertEqual(first_init["base_url"], pg_lib.DEFAULT_NVIDIA_BASE_URL)  # type: ignore[index]
-            self.assertEqual(first_req["model"], pg_lib.DEFAULT_NVIDIA_MODEL)  # type: ignore[index]
+            self.assertEqual(first_req["model"], "nvidia/nemotron-3.5-embed-1b")  # type: ignore[index]
             self.assertEqual(first_req["input"], ["a", "b"])  # type: ignore[index]
             self.assertEqual(first_req["extra_body"], {"input_type": "query", "truncate": "END"})  # type: ignore[index]
+
+            # Explicit 8b model override works with NVIDIA provider
+            seen_calls.clear()
+            vecs_8b, _ = pg_lib.embed_texts_with_provider(
+                ["quotient"],
+                provider="nvidia",
+                model_name="nvidia/nemotron-3.5-embed-8b",
+                api_key="nvapi-test",
+                input_type="passage",
+            )
+            self.assertEqual(len(vecs_8b), 1)
+            self.assertEqual(seen_calls[0]["req"]["model"], "nvidia/nemotron-3.5-embed-8b")  # type: ignore[index]
 
             # Batch by aggregate token cap even when batch_size is huge
             seen_calls.clear()
@@ -105,6 +127,51 @@ class PgLibraryUnitTests(unittest.TestCase):
                 )
             self.assertEqual(len(vecs2), 3)
             self.assertEqual(len(seen_calls), 3)
+
+            # Reviewer P2-3 counterexample: 64 numeric-array chunks (5,760 bytes each, ~348k cl100k tokens)
+            # must split below OpenAI's 300,000 aggregate token limit.
+            numeric_chunks = [
+                " ".join([f"[{i},1,2,3,4,5,6,7]"] + ["[0,1,2,3,4,5,6,7]"] * 319)
+                for i in range(64)
+            ]
+            seen_calls.clear()
+            num_vecs, _ = pg_lib.embed_texts_with_provider(
+                numeric_chunks,
+                provider="openai",
+                batch_size=64,
+                api_key="sk-test",
+            )
+            self.assertEqual(len(num_vecs), 64)
+            self.assertGreaterEqual(len(seen_calls), 3)
+            for call in seen_calls:
+                batch_inputs = call["req"]["input"]  # type: ignore[index]
+                self.assertLessEqual(sum(len(s.encode("utf-8")) for s in batch_inputs), pg_lib.API_BATCH_MAX_EST_TOKENS)
+
+        # Stdlib HTTPS fallback when `openai` SDK is not installed
+        seen_http: list[dict[str, object]] = []
+
+        def fake_http(base_url: str, api_key: str, payload: dict[str, object], **kwargs: object) -> list[dict[str, object]]:
+            del kwargs
+            seen_http.append({"url": base_url, "key": api_key, "payload": payload})
+            items = payload["input"]
+            return [{"index": i, "embedding": [0.02] * 384} for i in range(len(items))]  # type: ignore[arg-type]
+
+        with (
+            patch.dict("sys.modules", {"openai": None}),
+            patch.object(pg_lib, "_post_embeddings_http", side_effect=fake_http),
+        ):
+            fb_vecs, _ = pg_lib.embed_texts_with_provider(
+                ["alpha", "beta"],
+                provider="nvidia",
+                model_name="nvidia/nemotron-3.5-embed-8b",
+                api_key="nvapi-fallback",
+                input_type="query",
+            )
+        self.assertEqual(len(fb_vecs), 2)
+        self.assertEqual(seen_http[0]["url"], pg_lib.DEFAULT_NVIDIA_BASE_URL)
+        self.assertEqual(seen_http[0]["payload"]["model"], "nvidia/nemotron-3.5-embed-8b")  # type: ignore[index]
+        self.assertEqual(seen_http[0]["payload"]["input_type"], "query")  # type: ignore[index]
+        self.assertEqual(seen_http[0]["payload"]["dimensions"], 384)  # type: ignore[index]
 
     def test_cli_search_parser_accepts_model_and_reset_embeddings(self) -> None:
         parser = pg_cli.build_parser()
@@ -124,6 +191,40 @@ class PgLibraryUnitTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "Configured omega_library model"):
                 pg_cli.main(["--postgres-uri", "postgresql://u:p@localhost/db", "search", "q", "--provider", "openai"])
             mock_embed.assert_not_called()
+
+    def test_fetch_vector_store_file_content_paginates_next_page(self) -> None:
+        responses = iter(
+            [
+                {"data": [{"text": "page one"}], "has_more": True, "next_page": "tok2"},
+                {"data": [{"text": "page two"}], "has_more": False, "next_page": None},
+            ]
+        )
+        seen_paths: list[str] = []
+
+        def fake_get(path: str, api_key: str) -> dict[str, object]:
+            del api_key
+            seen_paths.append(path)
+            return next(responses)
+
+        with patch.object(pg_oai, "openai_get_json", side_effect=fake_get):
+            text, pages = pg_oai.fetch_vector_store_file_content("sk-test", "vs_1", "file-1")
+        self.assertEqual(text, "page one\n\npage two")
+        self.assertEqual(pages, 2)
+        self.assertEqual(
+            seen_paths,
+            [
+                "/vector_stores/vs_1/files/file-1/content",
+                "/vector_stores/vs_1/files/file-1/content?page=tok2",
+            ],
+        )
+
+    def test_cli_parser_accepts_import_openai_stores(self) -> None:
+        parser = pg_cli.build_parser()
+        args = parser.parse_args(["import-openai-stores", "--stores", "vs_a", "vs_b", "--workers", "4", "--max-files", "5"])
+        self.assertEqual(args.cmd, "import-openai-stores")
+        self.assertEqual(args.stores, ["vs_a", "vs_b"])
+        self.assertEqual(args.workers, 4)
+        self.assertEqual(args.max_files, 5)
 
     def test_classify_source_bytes_quarantines_html_signin_and_invalid_pdf(self) -> None:
         self.assertEqual(
@@ -308,6 +409,7 @@ class PgLibraryIntegrationTests(unittest.TestCase):
                 qvec_lit = pg_lib._format_halfvec(qvec)
                 with psycopg.connect(test_uri, autocommit=False) as conn, conn.transaction():
                     conn.execute("SET LOCAL enable_seqscan = off")
+                    conn.execute("SET LOCAL enable_sort = off")
                     plan = "\n".join(
                         r[0]
                         for r in conn.execute(
@@ -338,6 +440,197 @@ class PgLibraryIntegrationTests(unittest.TestCase):
                 self.assertGreaterEqual(len(vec_hits), 1)
                 self.assertEqual(vec_hits[0]["rel_path"], "good_quotient.md")
                 self.assertLess(vec_hits[0]["cosine_dist"], 0.01)
+
+                # Resumable + SHA-deduplicated OpenAI vector store importer test
+                ledger_path = src / "upload_ledger.jsonl"
+                quotient_sha = pg_lib._sha256_text(
+                    "# Quotient Readout Theorem\n"
+                    "Relational quotient equivalence and cochain obstruction in finite quantum theory."
+                )
+                # Use raw bytes SHA matching local documents table row
+                raw_q_sha = __import__("hashlib").sha256((src / "good_quotient.md").read_bytes()).hexdigest()
+                del quotient_sha
+                ledger_path.write_text(
+                    json.dumps({"file_id": "file-ledger-dup", "sha256": raw_q_sha}) + "\n",
+                    encoding="utf-8",
+                )
+                content_calls: list[str] = []
+                fail_once = {"done": False}
+
+                def fake_oai_get(path: str, api_key: str) -> dict[str, object]:
+                    del api_key
+                    if path.startswith("/files?"):
+                        return {
+                            "data": [
+                                {"id": "file-ledger-dup", "filename": "dup_from_ledger.md", "bytes": 100},
+                                {"id": "file-new-1", "filename": "Why_GATs.md", "bytes": 120},
+                                {"id": "file-text-dup", "filename": "good_topology_copy.md", "bytes": 80},
+                                {"id": "file-bad-signin", "filename": "signin.md", "bytes": 90},
+                                {"id": "file-transient-err", "filename": "recovered_oai.md", "bytes": 60},
+                            ],
+                            "has_more": False,
+                        }
+                    if path == "/vector_stores/vs_a":
+                        return {"id": "vs_a", "name": "store_a"}
+                    if path == "/vector_stores/vs_b":
+                        return {"id": "vs_b", "name": "store_b"}
+                    if path.startswith("/vector_stores/vs_a/files?"):
+                        return {
+                            "data": [
+                                {"id": "file-ledger-dup"},
+                                {"id": "file-new-1"},
+                                {"id": "file-text-dup"},
+                                {"id": "file-bad-signin"},
+                                {"id": "file-transient-err"},
+                            ],
+                            "has_more": False,
+                        }
+                    if path.startswith("/vector_stores/vs_b/files?"):
+                        return {"data": [{"id": "file-new-1"}], "has_more": False}
+                    if "/files/file-ledger-dup/content" in path:
+                        content_calls.append(path)
+                        raise AssertionError("Ledger SHA match must skip content HTTP download")
+                    if "/files/file-new-1/content" in path:
+                        content_calls.append(path)
+                        if "page=p2" in path:
+                            return {"data": [{"text": "Generic Associated Types motivation details."}], "has_more": False}
+                        return {"data": [{"text": "# Why GATs?"}], "has_more": True, "next_page": "p2"}
+                    if "/files/file-text-dup/content" in path:
+                        content_calls.append(path)
+                        return {
+                            "data": [{"text": (src / "good_topology.md").read_bytes().decode("utf-8")}],
+                            "has_more": False,
+                        }
+                    if "/files/file-bad-signin/content" in path:
+                        content_calls.append(path)
+                        return {
+                            "data": [{"text": "<!doctype html><html>accounts.google.com/v3/signin</html>"}],
+                            "has_more": False,
+                        }
+                    if "/files/file-transient-err/content" in path:
+                        content_calls.append(path)
+                        if not fail_once["done"]:
+                            fail_once["done"] = True
+                            raise RuntimeError("Transient 503")
+                        return {"data": [{"text": "# Recovered OpenAI Doc\nSecond run recovers."}], "has_more": False}
+                    raise AssertionError(f"Unexpected path: {path}")
+
+                with patch.object(pg_oai, "openai_get_json", side_effect=fake_oai_get):
+                    imp1 = pg_oai.import_openai_vector_stores(
+                        test_uri,
+                        ["vs_a", "vs_b"],
+                        api_key="sk-test",
+                        workers=2,
+                        commit_every=2,
+                        ledger_path=ledger_path,
+                        apply_schema_first=True,
+                    )
+                    self.assertEqual(imp1["status"], "PARTIAL_WITH_FAILURES")
+                    self.assertEqual(imp1["totals"]["imported_new_docs"], 1)
+                    self.assertEqual(imp1["totals"]["dedup_existing_sha"], 3)
+                    self.assertEqual(imp1["totals"]["quarantined"], 1)
+                    self.assertEqual(imp1["totals"]["failed"], 1)
+                    self.assertFalse(any("file-ledger-dup" in p for p in content_calls))
+
+                    imp2 = pg_oai.import_openai_vector_stores(
+                        test_uri,
+                        ["vs_a", "vs_b"],
+                        api_key="sk-test",
+                        workers=2,
+                        commit_every=2,
+                        ledger_path=ledger_path,
+                        apply_schema_first=False,
+                    )
+                    self.assertEqual(imp2["status"], "OK")
+                    self.assertEqual(imp2["totals"]["skipped_already_processed"], 5)
+                    self.assertEqual(imp2["totals"]["imported_new_docs"], 1)
+                    self.assertEqual(imp2["totals"]["failed"], 0)
+
+                oai_hits = pg_lib.search_chunks(test_uri, "Generic Associated Types", query_embedding=None, limit=3)
+                self.assertEqual(len(oai_hits), 1)
+                self.assertEqual(oai_hits[0]["rel_path"], "Why_GATs.md")
+                stats_after_oai = pg_lib.get_library_stats(test_uri)
+                self.assertGreaterEqual(len(stats_after_oai["openai_imports"]), 3)
+
+                # P2-1 regression: same-directory mislabelled PDF + valid Markdown with identical bytes
+                for batch_docs, suffix in ((1, "seq"), (100, "samebatch")):
+                    with tempfile.TemporaryDirectory(prefix=f"omega_lib_dup_{suffix}_") as dup_dir:
+                        dup_path = Path(dup_dir)
+                        shared_md = f"# Shared Valid Theorem {suffix}\n".encode() + b"Canonical quotient proof body. " * 20
+                        (dup_path / "a_mislabelled.pdf").write_bytes(shared_md)
+                        (dup_path / "b_valid.md").write_bytes(shared_md)
+                        dup_res = pg_lib.ingest_directory(
+                            test_uri,
+                            dup_path,
+                            corpus="literature",
+                            section=f"same_dir_dup_{suffix}",
+                            commit_every_docs=batch_docs,
+                            apply_schema_first=False,
+                        )
+                        self.assertEqual(dup_res["indexed_docs"], 1)
+                        self.assertEqual(dup_res["quarantined_counts"], {"quarantined_invalid_pdf": 1})
+                        self.assertGreaterEqual(dup_res["chunks_inserted"], 1)
+
+                # P2-4 regression: blank-page PDF and NUL-only text file must record quarantined_empty
+                try:
+                    import pymupdf as fitz_mod
+                except ImportError:
+                    import fitz as fitz_mod
+                with tempfile.TemporaryDirectory(prefix="omega_lib_empty_") as empty_dir:
+                    empty_path = Path(empty_dir)
+                    blank_doc = fitz_mod.open()
+                    blank_doc.new_page()
+                    blank_doc.save(str(empty_path / "blank_page.pdf"))
+                    blank_doc.close()
+                    (empty_path / "nul_only.txt").write_bytes(b"\x00\x00\x00\x00")
+                    empty_res = pg_lib.ingest_directory(
+                        test_uri,
+                        empty_path,
+                        corpus="literature",
+                        section="empty_extract_test",
+                        commit_every_docs=1,
+                        apply_schema_first=False,
+                    )
+                    self.assertEqual(empty_res["indexed_docs"], 0)
+                    self.assertEqual(empty_res["quarantined_counts"], {"quarantined_empty": 2})
+
+                # P2-5 regression: concurrent reset during running backfill_embeddings aborts stale worker
+                with psycopg.connect(test_uri, autocommit=True) as conn:
+                    conn.execute("UPDATE omega_library.chunks SET embedding = NULL, embedding_model = NULL")
+                    conn.execute("DELETE FROM omega_library.embedding_config")
+
+                reset_triggered = {"done": False}
+
+                def stale_worker_embed(texts: list[str], **kwargs: object) -> tuple[list[list[float]], object]:
+                    del kwargs
+                    model_arg = len(texts)
+                    if not reset_triggered["done"]:
+                        reset_triggered["done"] = True
+                        with patch.object(pg_lib, "embed_texts_with_provider", side_effect=fake_embed):
+                            pg_lib.backfill_embeddings(
+                                test_uri,
+                                provider="openai",
+                                model_name="text-embedding-3-small",
+                                api_key="sk-test",
+                                reset_embeddings=True,
+                            )
+                    return [[0.2] * 384 for _ in range(model_arg)], None
+
+                with (
+                    patch.object(pg_lib, "embed_texts_with_provider", side_effect=stale_worker_embed),
+                    self.assertRaisesRegex(RuntimeError, "embedding_config changed"),
+                ):
+                    pg_lib.backfill_embeddings(test_uri, provider="fastembed-dml", commit_every=1)
+
+                cfg_final = pg_lib.get_embedding_config(test_uri)
+                self.assertIsNotNone(cfg_final)
+                self.assertEqual(cfg_final["model_name"], "text-embedding-3-small")  # type: ignore[index]
+                self.assertEqual(cfg_final["generation"], 2)  # type: ignore[index]
+                with psycopg.connect(test_uri, autocommit=True) as conn:
+                    stored_models = conn.execute(
+                        "SELECT DISTINCT embedding_model FROM omega_library.chunks WHERE embedding IS NOT NULL"
+                    ).fetchall()
+                    self.assertEqual(stored_models, [("text-embedding-3-small",)])
         finally:
             with psycopg.connect(norm_admin, autocommit=True) as admin_conn:
                 admin_conn.execute(sql.SQL("DROP DATABASE IF EXISTS {} WITH (FORCE)").format(sql.Identifier(temp_db)))

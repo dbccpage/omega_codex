@@ -21,6 +21,7 @@ from .ingest import (
     resolve_embedding_model_name,
     search_chunks,
 )
+from .openai_import import DEFAULT_OPENAI_STORE_IDS, import_openai_vector_stores
 
 REPO_ROOT = Path(__file__).resolve().parents[3]
 DEFAULT_ENV_PATH = REPO_ROOT / ".env"
@@ -92,6 +93,20 @@ def build_parser() -> argparse.ArgumentParser:
     p_src.add_argument("--model", default=None, help="Embedding model identifier (defaults to persisted embedding_config)")
 
     sub.add_parser("stats", help="Print omega_library document/chunk/index counts and sizes")
+
+    p_oai = sub.add_parser(
+        "import-openai-stores",
+        help="Resumably export and SHA-deduplicate OpenAI Vector Store files into PG19 omega_library",
+    )
+    p_oai.add_argument("--stores", nargs="+", default=list(DEFAULT_OPENAI_STORE_IDS))
+    p_oai.add_argument("--workers", type=int, default=12)
+    p_oai.add_argument("--commit-every", type=int, default=100)
+    p_oai.add_argument("--max-files", type=int, default=None)
+    p_oai.add_argument(
+        "--ledger-path",
+        default=str(REPO_ROOT / "apps" / "codex_search" / "state" / "upload_ledger.jsonl"),
+        help="Optional upload_ledger.jsonl for zero-HTTP SHA pre-deduplication",
+    )
     return parser
 
 
@@ -186,6 +201,17 @@ def main(argv: list[str] | None = None) -> int:
         out = {"query": args.query, "hits": hits}
     elif args.cmd == "stats":
         out = get_library_stats(uri)
+    elif args.cmd == "import-openai-stores":
+        api_key = os.environ.get("OPENAI_API_KEY", "").strip()
+        out = import_openai_vector_stores(
+            uri,
+            args.stores,
+            api_key=api_key,
+            workers=args.workers,
+            commit_every=args.commit_every,
+            max_files=args.max_files,
+            ledger_path=Path(args.ledger_path) if args.ledger_path else None,
+        )
     else:
         raise ValueError(f"Unknown command: {args.cmd}")
 
